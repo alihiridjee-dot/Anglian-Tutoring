@@ -8,3 +8,12 @@
 - **Gap (EDEX 5.96, OCR 5.5.2e)**: no worked frequency or wavelength from a pair of levels, and identifying elements in stars is one line.
 - **Misplaced**: none. The fluorescent tube is rightly in the AQA extra, but under the heading "Detail this course asks for".
 - **Hard for a beginner**: no everyday picture of discrete levels, no stops or quick checks, `key-points` in every section, and "ΔE" used before it is named.
+
+## Check
+
+- Every audit line is fixed: the slider and practice now use atom X, not hydrogen, with 1243.125 ÷ ΔE and ΔE × 16 ÷ 6.63, the same h, c and e as the hand sums. Both slider ends agree with hand working (1.2 eV: 1036 nm, 2.90 × 10¹⁴ Hz; 10.8 eV: 115 nm, 26.06 × 10¹⁴ Hz), and the 2.4 eV drop gives 518 nm in the slider and the worked example.
+- Atom X's levels are self-consistent: the six gaps (1.2, 2.4, 3.6, 7.2, 9.6, 10.8 eV) match every place they appear, ionisation is 12.0 eV, and the 10.0 V electron and the 9.0 eV photon are judged correctly against them.
+- Check 5 was the emission twin of pack questions on why only certain frequencies appear. It now asks about atom X's own lines.
+- Check 3 (four levels, how many lines) repeated the counting row word for word. It now asks for atom X's six photon energies on the way down from n = 4.
+- Named the level count N in the counting rule, so it no longer clashes with the quantum number n.
+- Worked every other sum, the tips against each scheme and all four worked examples: all right. Validator passes. Signed.

@@ -9,3 +9,13 @@
 - **Hard for a beginner**: "conjugate base" and "reservoir" are used before they are explained; no picture of which mixtures make a buffer.
 - **Checks**: three checks without marking points; no worked examples.
 - **Road**: no stops, key-points in every section, a table, no quick checks; extras headed "Detail this course asks for".
+
+## Check
+
+- Worked every sum by hand: buffer pH 4.40, excess-acid buffer 4.84, the 0.09 rise after NaOH against 12.00 in water, the 13.2 g design, and the [H⁺] practice at both ends (0.40 to 30.00 × 10⁻⁵, inside its 1% tolerance at 2 decimal places).
+- Check 3 restaged the AQA worked example's numbers (0.025 mol of salt in 500 cm³). It now uses 0.0300 mol of salt in 250 cm³, answer pH 4.08.
+- Check 4 reused a Cambridge question's volumes (20.0 cm³ alkali with 50.0 cm³ acid). It now mixes 30.0 cm³ of 0.200 mol dm⁻³ acid with 16.0 cm³ of 0.125 mol dm⁻³ NaOH; the same moles keep its answer, pH 3.85.
+- Every audit line is fixed: units, large reservoirs and the ratio, no 1.74 × 10⁻⁵ anywhere, excess acid with alkali, adding to a buffer, designing one, basic-buffer equations, dilution, no restated extras, a sort picture, points on every check.
+- Tips checked against the schemes: "H⁺ neutralises the propanoate" is refused (Edexcel), Henderson–Hasselbalch is accepted, and the square-root method loses the pH marks (OCR). The 3.57 and 4.03 slips cost the marks the tips say.
+- The four worked examples match their pack questions and schemes.
+- Signed.

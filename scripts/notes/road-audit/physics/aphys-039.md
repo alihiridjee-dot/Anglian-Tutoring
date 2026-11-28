@@ -10,3 +10,13 @@
 - **Misplaced**: none, but the Cambridge extra is headed "Detail this course asks for".
 - **Hard for a beginner**: no everyday picture of a quantum, no stops, no quick checks, `key-points` in every section, and no worked numbers in the teaching.
 - **Maths**: no calculation is worked anywhere in the note. Check 1 has no marking points.
+
+## Check
+
+- Every audit line is fixed in the note: whole photons, one photon to one electron, N = P ÷ E, model history, keV/MeV and MeV/c², beam force, the LED method with graph and worked h.
+- Worked every sum, slider end (200 nm: 6.22 eV; 800 nm: 1.55 eV), both practice formulas and the LED graph (gradient 1.24 × 10⁻⁶ V m gives h = 6.61 × 10⁻³⁴ J s): all right.
+- OCR worked example rounded the light photon to 2.44 eV before dividing, which gives 1967, not 1969. The line now keeps 2.4375 eV, as the scheme does.
+- OCR tip said "1969, not 2000", but that scheme allows 2000 from 2.4 eV. Now it asks for at least 3 significant figures and the unrounded value.
+- Added "in a vacuum" to the photon speed fact.
+- Compared every check, quick check and worked number with all 24 pack questions: no copies (kaon, 254 nm lamp, 780 nm beam and 15 keV are new).
+- Validator passes. Signed.

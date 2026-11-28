@@ -3,192 +3,564 @@
   "concept_id": "iphys-003",
   "subject": "physics",
   "title": "Centre of gravity and stability",
-  "key_idea": "The centre of gravity is the point where the whole weight of an object seems to act. An object is more stable with a low centre of gravity and a wide base. It topples when a vertical line from its centre of gravity falls outside its base.",
+  "key_idea": "The centre of gravity is the point where an object's whole weight seems to act. Its weight always acts through that point, straight down. A low centre of gravity and a wide base make an object more stable.",
   "sections": [
     {
-      "heading": "What centre of gravity means",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
-        { "type": "paragraph", "text": "Every part of an object has weight. We can treat all of that weight as one force acting from a single point." },
+        {
+          "type": "paragraph",
+          "text": "Every bit of an object has weight. Adding up all those tiny pulls is hard. Physics lets you treat them as one force, acting from one point."
+        },
+        {
+          "type": "analogy",
+          "text": "Balance a plate on one fingertip. There is just one spot where it stays level. Push there and it is as if the whole plate pressed down on that one spot.",
+          "map": [
+            {
+              "emoji": "🍽️",
+              "lead": "The plate",
+              "text": "is the **object**, with weight spread all through it."
+            },
+            {
+              "emoji": "☝️",
+              "lead": "The balance spot",
+              "text": "is the **centre of gravity**."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "The press on your finger",
+              "text": "is the **weight**, acting through that one point."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
         {
           "type": "definitions",
           "items": [
-            { "term": "Centre of gravity", "meaning": "The point where the whole weight of an object seems to act." },
-            { "term": "Lamina", "meaning": "A thin, flat sheet of material." }
+            {
+              "term": "Centre of gravity",
+              "meaning": "The point where the whole weight of an object seems to act."
+            },
+            {
+              "term": "Centre of mass",
+              "meaning": "The same point here. Mark schemes accept either name."
+            },
+            {
+              "term": "Stability",
+              "meaning": "How hard it is to make an object topple over."
+            }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The weight of an object acts **through** its centre of gravity, vertically downwards.",
-            "For a regular object of uniform material, the centre of gravity is at its geometric centre.",
-            "For an irregular object it must be found by experiment.",
-            "The centre of gravity does not have to be inside the object. A ring has its centre of gravity in the hole."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Centre of gravity is the point where all the weight seems to act.",
-            "Weight acts through the centre of gravity."
-          ]
+          "type": "quick-check",
+          "q": "A uniform plank rests on a support. Where does its weight act?",
+          "options": [
+            "Through its centre of gravity",
+            "At both ends equally",
+            "Only where it touches the support"
+          ],
+          "answer": 0,
+          "right": "Right. All its weight can be treated as acting from that one point.",
+          "wrong": "Not quite. Look at the key words. Which point does the whole weight act through?"
         }
       ]
     },
     {
-      "heading": "Finding the centre of gravity of a lamina",
+      "heading": "Where the weight acts",
+      "stop": {
+        "emoji": "⬇️",
+        "word": "One point, straight down"
+      },
       "blocks": [
-        { "type": "paragraph", "text": "A freely hanging lamina comes to rest with its centre of gravity directly below the point it hangs from. A plumb line shows the vertical." },
         {
-          "type": "steps",
-          "items": [
-            { "lead": "Make holes", "text": "Make three small holes near the edge of the lamina." },
-            { "lead": "Hang it", "text": "Hang the lamina from a pin in a clamp, through one hole, so that it swings freely." },
-            { "lead": "Add the plumb line", "text": "Hang a plumb line from the same pin. Wait until both are still." },
-            { "lead": "Mark the line", "text": "Mark two points on the lamina where the string passes. Draw a line through them with a ruler." },
-            { "lead": "Repeat", "text": "Hang the lamina from each of the other holes and draw the lines." },
-            { "lead": "Find the point", "text": "The lines cross at the centre of gravity." }
-          ]
+          "type": "paragraph",
+          "text": "This stop covers how to draw an object's weight."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Two lines are enough, and the third checks the result.",
-            "A uniform metre ruler balances on a pivot at its centre of gravity. The balance point is the centre of gravity."
+            {
+              "emoji": "🎯",
+              "lead": "Through G:",
+              "text": "the weight of a body acts **through its centre of gravity**. Diagrams often mark it G."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Straight down:",
+              "text": "the weight always acts **vertically downwards**, towards the centre of the Earth."
+            },
+            {
+              "emoji": "🔢",
+              "lead": "Size:",
+              "text": "the arrow's size is the whole weight, in newtons."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sequence",
-            "alt": "A sequencing activity. Put the steps for finding the centre of gravity of a lamina in the correct order.",
-            "prompt": "Put the steps for finding the centre of gravity of an irregular lamina in order.",
-            "steps": [
-              "Make small holes near the edge of the lamina.",
-              "Hang the lamina from a pin through one hole.",
-              "Hang a plumb line from the same pin.",
-              "Draw a line along the plumb line on the lamina.",
-              "Repeat with the other holes.",
-              "The centre of gravity is where the lines cross."
-            ]
+            "kind": "figure",
+            "title": "Weight acting through G",
+            "alt": "A crate resting on the floor. Its weight of 300 N is drawn as one arrow straight down from its centre, and the floor pushes up with 300 N.",
+            "brief": {
+              "kind": "forces",
+              "object": "crate",
+              "forces": [
+                {
+                  "direction": "down",
+                  "name": "weight",
+                  "size": 300
+                },
+                {
+                  "direction": "up",
+                  "name": "push of floor",
+                  "size": 300
+                }
+              ],
+              "toScale": true
+            }
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "A hanging lamina has its centre of gravity vertically below the pin.",
-            "Plumb-line lines from different holes cross at the centre of gravity."
+            {
+              "wrong": "Drawing the weight from a corner or the base",
+              "right": "Start the arrow at the **centre of gravity**"
+            },
+            {
+              "wrong": "Drawing the weight at a slant on a slope",
+              "right": "Weight always points **straight down**"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A box sits on a sloping ramp. Which way does its weight act?",
+          "options": [
+            "Straight down",
+            "Down the slope",
+            "At right angles to the ramp"
+          ],
+          "answer": 0,
+          "right": "Yes. Weight acts vertically downwards from G, whatever the surface does.",
+          "wrong": "Not quite. Gravity pulls towards the centre of the Earth. Does the slope change that?"
         }
       ]
     },
     {
-      "heading": "Stability",
+      "heading": "Finding it on simple shapes",
+      "stop": {
+        "emoji": "🔷",
+        "word": "Regular or not"
+      },
       "blocks": [
-        { "type": "paragraph", "text": "Stability is how hard an object is to topple. It depends on where the centre of gravity is and how wide the base is." },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "This stop covers where the centre of gravity sits in some everyday shapes."
+        },
+        {
+          "type": "rows",
           "items": [
-            "If you tilt an object, its centre of gravity moves with it.",
-            "While a vertical line down from the centre of gravity stays **inside the base**, the weight turns the object back.",
-            "When the line moves **outside the base**, the weight turns the object over and it topples."
+            {
+              "emoji": "⬛",
+              "lead": "Regular and uniform:",
+              "text": "the centre of gravity is at the **middle**. For a rectangle, it is where the diagonals cross."
+            },
+            {
+              "emoji": "⚪",
+              "lead": "Circle:",
+              "text": "a uniform disc has its centre of gravity at its centre."
+            },
+            {
+              "emoji": "💍",
+              "lead": "Ring:",
+              "text": "it can be **outside** the material. A ring's is in the middle of the hole."
+            },
+            {
+              "emoji": "🧩",
+              "lead": "Irregular:",
+              "text": "you can't work it out by eye, so you find it by experiment."
+            }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Feature", "More stable", "Less stable"],
-          "rows": [
-            ["Centre of gravity", "Low", "High"],
-            ["Base", "Wide", "Narrow"]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "A low centre of gravity and a wide base mean the object has to tilt further before it topples.",
-            "A ship carries its heaviest containers at the bottom, so its centre of gravity is lower.",
-            "A tall, thin transmitter without wires is very unstable. A small tilt puts the centre of gravity outside the base."
-          ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "sort",
-            "alt": "A sorting activity. Sort the features into those that make an object more stable and those that make it less stable.",
-            "prompt": "Does each feature make an object more stable or less stable?",
-            "groups": ["More stable", "Less stable"],
-            "items": [
-              { "text": "Low centre of gravity", "group": 0 },
-              { "text": "Wide base", "group": 0 },
-              { "text": "Heavy load kept at the bottom", "group": 0 },
-              { "text": "High centre of gravity", "group": 1 },
-              { "text": "Narrow base", "group": 1 },
-              { "text": "Heavy load kept at the top", "group": 1 }
-            ]
-          }
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "An object topples when its centre of gravity is no longer above its base.",
-            "A low centre of gravity and a wide base give greater stability."
-          ]
+          "type": "quick-check",
+          "q": "Where is the centre of gravity of a uniform hula hoop?",
+          "options": [
+            "In the middle, where there is no material",
+            "On the hoop, at the bottom",
+            "There isn't one"
+          ],
+          "answer": 0,
+          "right": "Right. The weight is spread evenly round the hoop, so it balances about its centre.",
+          "wrong": "Not quite. Think about a ring. Does the point have to be inside the material?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State what is meant by centre of gravity.",
-      "a": "The point where the whole weight of the object seems to act.",
-      "marks": 1
+      "q": "A uniform square tile is 30 cm wide. Where is its centre of gravity?",
+      "a": "At its centre, where the diagonals cross: 15 cm from each edge.",
+      "marks": 1,
+      "points": [
+        "At the **centre**, where the diagonals cross (15 cm from each edge)."
+      ]
     },
     {
-      "q": "Describe how a plumb line is used to find the centre of gravity of an irregular lamina.",
-      "a": "Hang the lamina freely from a pin through a hole and hang a plumb line from the same pin. Draw the vertical line on the lamina. Repeat from another hole. The centre of gravity is where the lines cross.",
-      "marks": 3
+      "q": "A student draws the weight of a box as an arrow from one bottom corner. Explain what is wrong, and how to correct it.",
+      "a": "The weight acts through the centre of gravity, not the corner. Draw one arrow from the centre of gravity, straight down.",
+      "marks": 2,
+      "points": [
+        "Weight acts through the **centre of gravity**.",
+        "Draw it **vertically downwards** from that point."
+      ]
     },
     {
-      "q": "Explain why a bus with its heavy luggage at the bottom is less likely to topple.",
-      "a": "The centre of gravity is lower, so the bus has to tilt further before the centre of gravity is outside the base.",
-      "marks": 2
+      "q": "Explain how the centre of gravity of a uniform ring can be at a point with no material.",
+      "a": "The ring's weight is spread evenly all the way round. It balances about the middle, so its weight acts as if from the centre of the hole.",
+      "marks": 2,
+      "points": [
+        "Weight is spread **evenly** round the ring.",
+        "So the whole weight seems to act from the **centre** of the hole."
+      ]
+    },
+    {
+      "q": "A uniform metre rule is marked from 0 cm to 100 cm. At which mark is its centre of gravity?",
+      "a": "At the 50 cm mark, its middle.",
+      "marks": 1,
+      "points": [
+        "**50 cm**"
+      ]
+    },
+    {
+      "q": "A uniform brick has a mass of 2.5 kg. Taking g as 10 N/kg, give the size of its weight and say where and which way it acts.",
+      "a": "Weight = 2.5 × 10 = 25 N. It acts vertically downwards through the centre of the brick, its centre of gravity.",
+      "marks": 3,
+      "points": [
+        "weight = 2.5 × 10 = **25 N**",
+        "Acts through the **centre of gravity** (the middle of the brick).",
+        "Acts **vertically downwards**."
+      ]
     }
   ],
   "boards": {
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 1.5.3.1", "CAIE 1.5.3.2", "CAIE 1.5.3.3"],
+      "spec_codes": [
+        "CAIE 1.5.3.1",
+        "CAIE 1.5.3.2",
+        "CAIE 1.5.3.3"
+      ],
       "worked_example": {
         "exemplar_id": "8f0f50dd-aa53-43fa-a918-9722067c538c",
         "source": "CAMBRIDGE mar 2023, Paper 42, Q2(b)",
-        "question": "The containers with the greatest mass are loaded near the bottom of a ship. State and explain the effect on the stability of the ship of loading the containers in this way.",
+        "question": "A ship carries containers. The containers with the greatest mass are loaded near the bottom of the ship.\n\n**State and explain the effect on the stability of the ship of loading the containers in this way.**",
         "marks": 2,
-        "answer_points": [
-          "The centre of gravity is lower.",
-          "So the ship is more stable."
+        "think": [
+          "Where is most of the mass? So where is the centre of gravity?",
+          "What does that position do to stability?"
         ],
-        "tip": "One mark for the lower centre of gravity and one for the effect on stability."
-      }
+        "answer_points": [
+          "The centre of gravity is **lower**.",
+          "So the ship is **more stable**."
+        ],
+        "tip": "Give both halves. Either one on its own earns only one of the two marks."
+      },
+      "extra": [
+        {
+          "heading": "Finding it by hanging",
+          "stop": {
+            "emoji": "🧷",
+            "word": "Hang and plumb"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course asks you to find the centre of gravity of an irregular, flat shape by experiment."
+            },
+            {
+              "type": "definitions",
+              "items": [
+                {
+                  "term": "Lamina",
+                  "meaning": "A thin, flat sheet, such as a piece of card."
+                },
+                {
+                  "term": "Plumb line",
+                  "meaning": "A weight on a string. It hangs straight down and shows the vertical."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Make holes",
+                  "text": "Make three small holes near the edge of the lamina."
+                },
+                {
+                  "lead": "Hang it",
+                  "text": "Hang it from a pin in a clamp, through one hole.",
+                  "why": "It must swing freely, so it can settle with G directly below the pin."
+                },
+                {
+                  "lead": "Plumb line",
+                  "text": "Hang a plumb line from the same pin and wait until both are still."
+                },
+                {
+                  "lead": "Draw the line",
+                  "text": "Mark two points under the string, then join them with a ruler.",
+                  "why": "G lies somewhere on this vertical line."
+                },
+                {
+                  "lead": "Repeat",
+                  "text": "Hang it from the other holes and draw those lines too."
+                },
+                {
+                  "lead": "Find G",
+                  "text": "The centre of gravity is where the lines cross.",
+                  "why": "Two lines fix the point. The third checks it."
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "sequence",
+                "alt": "A sequencing activity. Put the steps for finding the centre of gravity of a lamina in the correct order.",
+                "prompt": "Put the steps for finding the centre of gravity of an irregular lamina in order.",
+                "steps": [
+                  "Make small holes near the edge of the lamina.",
+                  "Hang the lamina from a pin through one hole.",
+                  "Hang a plumb line from the same pin.",
+                  "Draw a line along the plumb line on the lamina.",
+                  "Repeat with the other holes.",
+                  "The centre of gravity is where the lines cross."
+                ]
+              }
+            },
+            {
+              "type": "subheading",
+              "text": "A ruler or rod"
+            },
+            {
+              "type": "paragraph",
+              "text": "For a long, thin object, balance it on a pivot with nothing else on it. Move it until it balances. The balance point is its centre of gravity."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why must the lamina swing freely on the pin?",
+              "options": [
+                "So it settles with G directly below the pin",
+                "So the plumb line stays still",
+                "So the holes don't tear"
+              ],
+              "answer": 0,
+              "right": "Right. Only a free lamina can turn until its weight hangs straight below the pin.",
+              "wrong": "Not quite. Think about where G ends up when the lamina comes to rest."
+            }
+          ]
+        },
+        {
+          "heading": "Stability",
+          "stop": {
+            "emoji": "🏗️",
+            "word": "Low and wide"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course asks how the position of the centre of gravity affects stability."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Tilting an object: while the line down from G is inside the base it falls back; at the edge it is about to topple; once outside the base it topples.",
+                "stops": [
+                  {
+                    "emoji": "↩️",
+                    "label": "Inside the base",
+                    "word": "Falls back"
+                  },
+                  {
+                    "emoji": "📐",
+                    "label": "At the edge",
+                    "word": "About to tip"
+                  },
+                  {
+                    "emoji": "💥",
+                    "label": "Outside the base",
+                    "word": "Topples"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "↩️",
+                  "lead": "Line inside the base:",
+                  "text": "the weight's turning effect pulls the object **back** onto its base."
+                },
+                {
+                  "emoji": "💥",
+                  "lead": "Line outside the base:",
+                  "text": "the weight's turning effect pulls it **over**. It topples."
+                },
+                {
+                  "emoji": "⬇️",
+                  "lead": "Low centre of gravity:",
+                  "text": "it must tilt **further** before the line leaves the base."
+                },
+                {
+                  "emoji": "↔️",
+                  "lead": "Wide base:",
+                  "text": "the line has further to travel before it gets outside."
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "compare",
+                "alt": "A stable object has a low centre of gravity and a wide base and must tilt a long way to topple. An unstable one has a high centre of gravity and a narrow base and topples after a small tilt.",
+                "items": [
+                  "Stable",
+                  "Unstable"
+                ],
+                "rows": [
+                  {
+                    "feature": "Centre of gravity",
+                    "values": [
+                      "Low",
+                      "High"
+                    ]
+                  },
+                  {
+                    "feature": "Base",
+                    "values": [
+                      "Wide",
+                      "Narrow"
+                    ]
+                  },
+                  {
+                    "feature": "Tilt before it topples",
+                    "values": [
+                      "Large",
+                      "Small"
+                    ]
+                  },
+                  {
+                    "feature": "Example",
+                    "values": [
+                      "A traffic cone",
+                      "A tall vase"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "sort",
+                "alt": "A sorting activity. Sort the features into those that make an object more stable and those that make it less stable.",
+                "prompt": "Does each feature make an object more stable or less stable?",
+                "groups": [
+                  "More stable",
+                  "Less stable"
+                ],
+                "items": [
+                  {
+                    "text": "Low centre of gravity",
+                    "group": 0
+                  },
+                  {
+                    "text": "Wide base",
+                    "group": 0
+                  },
+                  {
+                    "text": "Heavy parts kept low down",
+                    "group": 0
+                  },
+                  {
+                    "text": "High centre of gravity",
+                    "group": 1
+                  },
+                  {
+                    "text": "Narrow base",
+                    "group": 1
+                  },
+                  {
+                    "text": "Heavy parts kept high up",
+                    "group": 1
+                  }
+                ]
+              }
+            },
+            {
+              "type": "tip",
+              "text": "Say where the line down from the centre of gravity falls: **inside** or **outside the base**. \"It is top-heavy\" alone explains nothing."
+            },
+            {
+              "type": "quick-check",
+              "q": "A full bookcase is easier to tip over when the heavy books are on the top shelf. Why?",
+              "options": [
+                "Its centre of gravity is higher",
+                "Its base is wider",
+                "Its weight is smaller"
+              ],
+              "answer": 0,
+              "right": "Yes. A high G leaves the base after only a small tilt.",
+              "wrong": "Not quite. Moving the books doesn't change the base or the weight. What does it move?"
+            }
+          ]
+        }
+      ]
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 1.31P"],
+      "spec_codes": [
+        "IGCSE 1.31P"
+      ],
       "worked_example": {
         "exemplar_id": "e3adc50d-3525-4af0-9f31-6e44641ac368",
         "source": "EDEXCEL jan 2021, Paper 2 (PR), Q2(a)(i)",
-        "question": "A metal block sits on top of a wooden block and is held stationary by a force F. The weight of the metal block acts through point G. Give the name of point G.",
+        "question": "A metal block rests on top of a wooden block. The metal block is held stationary by a force F.\n\nThe weight of the metal block acts through point G.\n\n**Give the name of point G.**",
         "marks": 1,
-        "answer_points": [
-          "Centre of gravity (centre of mass is also accepted)."
+        "think": [
+          "The question says the whole weight acts through G.",
+          "Which named point does a body's weight always act through?"
         ],
-        "tip": "The weight of a body always acts through its centre of gravity."
+        "answer_points": [
+          "**Centre of gravity** (centre of mass is also accepted)."
+        ],
+        "tip": "Centre of mass is accepted too, and so is \"centre of weight\"."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-06",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-06",
-    "spec_point_ids": ["05ad5d18-209e-4941-a415-903a85bc64d9", "2aa05729-a20f-4907-82c1-6ece3efdcbf2", "6558e116-0407-49f2-bd99-8a1a61e0fd3b", "653a31af-88c1-4442-a0f9-da1da83b604b"],
-    "exemplar_ids": ["8f0f50dd-aa53-43fa-a918-9722067c538c", "e3adc50d-3525-4af0-9f31-6e44641ac368"]
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "spec_point_ids": [
+      "05ad5d18-209e-4941-a415-903a85bc64d9",
+      "2aa05729-a20f-4907-82c1-6ece3efdcbf2",
+      "6558e116-0407-49f2-bd99-8a1a61e0fd3b",
+      "653a31af-88c1-4442-a0f9-da1da83b604b"
+    ],
+    "exemplar_ids": [
+      "8f0f50dd-aa53-43fa-a918-9722067c538c",
+      "e3adc50d-3525-4af0-9f31-6e44641ac368"
+    ]
   }
 }

@@ -3,242 +3,312 @@
   "concept_id": "abio-041",
   "subject": "biology",
   "title": "Epigenetics and cancer",
-  "key_idea": "Epigenetic changes alter gene expression without changing the DNA base sequence. DNA methylation and histone modification can switch genes off, and may be passed on at cell division. Mutated or abnormally silenced oncogenes and tumour suppressor genes can lead to cancer.",
+  "key_idea": "**Epigenetic** changes alter which genes are transcribed without changing the base sequence. More **DNA methylation** or less **histone acetylation** stops transcription. The environment can cause these changes, and they are copied when cells divide. Abnormal marks on genes that control division can lead to cancer.",
   "sections": [
     {
-      "heading": "Genotype, environment and phenotype",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Phenotype depends on both genes and the environment."
+          "text": "Every cell in your body has the same DNA, yet a liver cell and a skin cell use different genes. Chemical marks on the DNA and its proteins decide which genes can be read. Your surroundings can change those marks."
         },
         {
-          "type": "list",
-          "items": [
-            "The genotype sets what is possible. The environment affects which genes are expressed.",
-            "Identical twins have the same base sequence but can differ in phenotype as they age, because of different environments.",
-            "Diet, smoking, stress and exposure to chemicals can change gene expression."
+          "type": "analogy",
+          "text": "Think of one cookbook given to every kitchen. Nobody rewrites the recipes. Each kitchen clips some pages shut and leaves others open, so each cooks different dishes.",
+          "map": [
+            { "emoji": "📖", "lead": "The printed recipes", "text": "are the **base sequence**, the same in every cell." },
+            { "emoji": "📎", "lead": "Clipping a page shut", "text": "is **methylation** or tight winding: the gene can't be read." },
+            { "emoji": "🍳", "lead": "The dishes cooked", "text": "are the proteins made, so the cell's **phenotype**." },
+            { "emoji": "📠", "lead": "Photocopying the book, clips and all", "text": "is the marks being copied when the cell **divides**." }
           ]
         },
-        {
-          "type": "key-points",
-          "items": [
-            "Phenotype = interaction of genotype and environment.",
-            "The environment can change which genes are active."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Epigenetic control of gene expression",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Epigenetics is about heritable changes in gene function without changes to the DNA base sequence."
-        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Epigenetics",
-              "meaning": "Heritable changes in gene function that do not involve a change to the DNA base sequence."
-            },
-            {
-              "term": "DNA methylation",
-              "meaning": "The addition of methyl groups to cytosine bases in DNA."
-            },
-            {
-              "term": "Histone modification",
-              "meaning": "A chemical change to histones, such as removal of acetyl groups (deacetylation), that changes how tightly DNA is wound."
-            }
+            { "term": "Genotype", "meaning": "The alleles an organism has." },
+            { "term": "Phenotype", "meaning": "The characteristics an organism shows, from its genotype interacting with its environment." },
+            { "term": "Epigenetics", "meaning": "Heritable changes in gene function without any change to the base sequence of DNA." },
+            { "term": "Histones", "meaning": "Positively charged proteins that DNA wraps around. DNA plus histones is **chromatin**." },
+            { "term": "Promoter", "meaning": "The stretch of DNA before a gene where transcription factors and RNA polymerase bind to start transcription." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "**Increased methylation** of DNA, especially of cytosine bases in the promoter region, stops transcription factors and RNA polymerase binding. The gene is switched off.",
-            "**Decreased acetylation** of histones makes them hold DNA more tightly. The DNA is wound up so transcription factors cannot reach the gene, which inhibits transcription.",
-            "Increased acetylation does the opposite: DNA is loosely wound and the genes can be transcribed.",
-            "Changes in the environment cause these changes. They do not alter the base sequence."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Epigenetic changes can be inherited"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The pattern of methylation can be copied when DNA replicates, so daughter cells after mitosis keep the same genes switched off.",
-            "Epigenetics is relevant to the development and treatment of disease, especially cancer."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "More methylation or less histone acetylation inhibits transcription.",
-            "No change to the base sequence, but the change can be inherited by daughter cells.",
-            "The environment can cause epigenetic changes."
-          ]
+          "type": "quick-check",
+          "q": "Which of these is an epigenetic change?",
+          "options": [
+            "Methyl groups added to cytosines in a promoter",
+            "A base substitution in a gene",
+            "A chromosome lost during meiosis"
+          ],
+          "answer": 0,
+          "right": "Right. The bases are the same; only a chemical mark has been added.",
+          "wrong": "Not quite. An epigenetic change leaves the base sequence alone."
         }
       ]
     },
     {
-      "heading": "Tumours, oncogenes and tumour suppressor genes",
+      "heading": "Genes and environment",
+      "stop": { "emoji": "🌦️", "word": "Nature meets nurture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Cancer is uncontrolled cell division. A tumour is a mass of cells that divide when they should not."
+          "text": "This stop covers how genotype and environment together make the phenotype, and how to tell from data which matters more."
         },
         {
-          "type": "table",
-          "columns": [
-            "Feature",
-            "Benign tumour",
-            "Malignant tumour"
-          ],
-          "rows": [
-            [
-              "Growth",
-              "Usually slow",
-              "Usually rapid"
-            ],
-            [
-              "Boundary",
-              "Often surrounded by a capsule",
-              "No capsule; cells invade neighbouring tissue"
-            ],
-            [
-              "Spread",
-              "Does not spread to other parts of the body",
-              "Cells break off and spread (metastasis) to form secondary tumours"
-            ],
-            [
-              "Cell appearance",
-              "Cells resemble normal cells",
-              "Cells are unspecialised and irregular"
-            ],
-            [
-              "Danger",
-              "Usually not life threatening",
-              "Often life threatening"
-            ]
+          "type": "rows",
+          "items": [
+            { "emoji": "🧬", "lead": "Genotype sets the range:", "text": "it fixes which proteins a cell could make." },
+            { "emoji": "🌱", "lead": "Environment acts on it:", "text": "diet, stress, toxins and hormones change which genes are **expressed**, and how much." },
+            { "emoji": "👯", "lead": "Identical twins:", "text": "they have the same **alleles**, so any difference between them must come from the environment." },
+            { "emoji": "👫", "lead": "Non-identical twins:", "text": "they share about half their alleles but grow up in a similar environment, so they make a fair comparison." }
           ]
         },
+        { "type": "subheading", "text": "Reading twin data" },
         {
-          "type": "subheading",
-          "text": "The two kinds of gene"
-        },
-        {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "A **proto-oncogene** normally stimulates cell division. A mutation or abnormal methylation makes it an **oncogene**, which is permanently active, so cells divide too often.",
-            "A **tumour suppressor gene** slows cell division, repairs DNA mistakes or causes cell death (apoptosis). If it is mutated or silenced by hypermethylation, it is switched off, so cells divide in an uncontrolled way."
+            { "term": "Concordance", "meaning": "Of twin pairs where one twin has a trait, the percentage where the other twin has it too." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "compare",
-            "alt": "Oncogenes compared with tumour suppressor genes.",
-            "items": [
-              "Oncogene",
-              "Tumour suppressor gene"
+            "kind": "figure",
+            "title": "Concordance in twins",
+            "alt": "A bar chart of concordance for two conditions. Condition P: identical twins 70%, non-identical twins 20%. Condition Q: identical twins 25%, non-identical twins 21%.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": { "title": "twin study", "categories": ["condition P", "condition Q"] },
+              "y": { "title": "concordance in %", "min": 0, "max": 100, "step": 20 },
+              "series": [
+                { "name": "identical", "values": [70, 25] },
+                { "name": "non-identical", "values": [20, 21] }
+              ]
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "In 40 identical pairs, one twin has condition P. In 28 of them the other twin has it too.",
+            "Concordance = 28 ÷ 40 × 100 = 70%.",
+            "In 50 non-identical pairs, 10 are concordant: 10 ÷ 50 × 100 = 20%.",
+            "Identical twins are 70 ÷ 20 = 3.5 times as concordant, so genotype has a strong influence on P.",
+            "Concordance in identical twins is below 100%, so the environment also plays a part.",
+            "For Q, both kinds of twin are about the same, so the environment has the bigger influence."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out the concordance for a condition in a group of identical twins, with new numbers each time.",
+            "question": "In {t} pairs of identical twins, at least one twin has a condition. In {b} of those pairs, both twins have it. Calculate the concordance.",
+            "variables": [
+              { "id": "b", "min": 4, "max": 20, "step": 1 },
+              { "id": "t", "min": 25, "max": 60, "step": 1 }
             ],
-            "rows": [
-              {
-                "feature": "Normal job",
-                "values": [
-                  "Stimulates cell division (as a proto-oncogene)",
-                  "Slows cell division and causes apoptosis"
-                ]
-              },
-              {
-                "feature": "Fault",
-                "values": [
-                  "Gene becomes overactive",
-                  "Gene is inactivated"
-                ]
-              },
-              {
-                "feature": "Abnormal methylation",
-                "values": [
-                  "Hypomethylation (too little) switches the gene on permanently",
-                  "Hypermethylation (too much) switches the gene off"
-                ]
-              },
-              {
-                "feature": "Result",
-                "values": [
-                  "Too much cell division",
-                  "Cell division is not stopped"
-                ]
-              }
+            "answer": { "formula": "b / t * 100", "unit": "%", "decimals": 1 },
+            "working": [
+              "Concordance = pairs where both have it ÷ all pairs × 100",
+              "= {b} ÷ {t} × 100 = {answer}%"
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Oestrogen and some breast cancers"
-        },
-        {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Oestrogen stimulates transcription of genes in cells that have its receptor, including genes that promote cell division.",
-            "Increased oestrogen concentrations can therefore stimulate division of some breast cells and contribute to some breast cancers."
+            { "wrong": "High concordance in identical twins proves a trait is all genetic", "right": "Unless it is 100%, the environment plays a part too" },
+            { "wrong": "Comparing identical twins with unrelated people", "right": "Compare them with non-identical twins, who share a similar upbringing" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Malignant tumours invade and spread; benign tumours do not.",
-            "An overactive oncogene drives division; an inactive tumour suppressor gene fails to stop it.",
-            "Abnormal methylation can switch either kind of gene the wrong way."
-          ]
+          "type": "tip",
+          "text": "One mark scheme ignores \"same genes\" or \"same DNA\" for identical twins. Say they have the same **alleles** or **genotype**."
+        },
+        {
+          "type": "quick-check",
+          "q": "For a trait, identical and non-identical twins show almost the same concordance. What does this suggest?",
+          "options": [
+            "The environment has more influence than genotype",
+            "Genotype has more influence than the environment",
+            "The trait is caused by one gene"
+          ],
+          "answer": 0,
+          "right": "Right. Sharing more alleles made no difference, so genes are not the main cause.",
+          "wrong": "Not quite. Identical twins share more alleles. Did that raise concordance?"
         }
       ]
     },
     {
-      "heading": "Using this knowledge",
+      "heading": "Methylation and histones",
+      "stop": { "emoji": "🔒", "word": "Lock or loosen" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Understanding the genes involved helps in prevention, treatment and cure."
+          "text": "This stop covers the two marks that control whether a gene can be transcribed. Both work by deciding whether **transcription factors** and **RNA polymerase** can reach the promoter."
+        },
+        { "type": "subheading", "text": "DNA methylation" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How methylation silences a gene: methyl groups are added to cytosines in the promoter, transcription factors can't bind, RNA polymerase can't start, no mRNA is made, so no protein forms.",
+            "stops": [
+              { "emoji": "🏷️", "label": "Methyl added", "word": "On cytosines in the promoter" },
+              { "emoji": "🚫", "label": "Promoter blocked", "word": "Transcription factors can't bind" },
+              { "emoji": "🛑", "label": "No start", "word": "RNA polymerase not attached" },
+              { "emoji": "📭", "label": "No mRNA", "word": "Gene not transcribed" },
+              { "emoji": "🧩", "label": "No protein", "word": "Gene not expressed" }
+            ]
+          }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Genetic testing can find people with mutated tumour suppressor genes or oncogenes, so they can be screened early.",
-            "Drugs can target the abnormal methylation or restore silenced tumour suppressor genes.",
-            "Drugs can block the oestrogen receptor in oestrogen-dependent breast cancer.",
-            "Evidence shows correlations between genetic and environmental factors and cancer. A correlation alone does not prove cause, so evaluate sample size, controls and repeats."
+            { "emoji": "🏷️", "lead": "Increased methylation:", "text": "methyl groups (CH₃) are added to **cytosine** bases, often in the promoter. Transcription is **inhibited**." },
+            { "emoji": "🔓", "lead": "Decreased methylation:", "text": "fewer methyl groups, so transcription factors bind and the gene can be transcribed." }
+          ]
+        },
+        { "type": "subheading", "text": "Histone acetylation" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧲", "lead": "Why DNA grips histones:", "text": "histones are positive and DNA's phosphates are negative, so they attract." },
+            { "emoji": "🔓", "lead": "Acetylated histones:", "text": "acetyl groups reduce the positive charge. DNA is held **loosely**, so the promoter is exposed and the gene can be transcribed." },
+            { "emoji": "🔒", "lead": "Decreased acetylation:", "text": "histones grip DNA **tightly**. Chromatin condenses, transcription factors can't reach the promoter, and transcription is **inhibited**." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each change into whether it inhibits or allows transcription of a gene.",
+            "prompt": "Does this inhibit or allow transcription?",
+            "groups": ["Inhibits transcription", "Allows transcription"],
+            "items": [
+              { "text": "More methyl groups on the DNA", "group": 0 },
+              { "text": "Acetyl groups removed from histones", "group": 0 },
+              { "text": "Chromatin tightly condensed", "group": 0 },
+              { "text": "Methyl groups removed from the promoter", "group": 1 },
+              { "text": "More acetyl groups on histones", "group": 1 },
+              { "text": "DNA loosely wound round histones", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Knowing which genes are faulty allows screening and targeted treatment.",
-            "Correlation between a factor and cancer does not prove the factor causes it."
+            { "wrong": "Methylation changes the bases", "right": "The base sequence stays the same; a mark is added to cytosine" },
+            { "wrong": "Acetylation of DNA", "right": "Acetylation is of histones; methylation is of DNA" },
+            { "wrong": "Methylation stops translation", "right": "It stops transcription, so no mRNA is made" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "One mark scheme ignores \"methylation of histones\" and \"acetylation of DNA\". Pair **methylation** with DNA and **acetylation** with histones, and link each to transcription, not just to switching a gene on or off."
+        },
+        {
+          "type": "quick-check",
+          "q": "A drug stops the enzyme that removes acetyl groups from histones. What happens to genes in that region?",
+          "options": [
+            "More are transcribed, because the DNA stays loosely wound",
+            "Fewer are transcribed, because the DNA winds tightly",
+            "Their base sequence changes"
+          ],
+          "answer": 0,
+          "right": "Right. Histones stay acetylated, so the promoters stay open.",
+          "wrong": "Not quite. What do acetyl groups do to how tightly histones hold DNA?"
+        }
+      ]
+    },
+    {
+      "heading": "Passed on when cells divide",
+      "stop": { "emoji": "📠", "word": "Copied to daughters" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why epigenetic changes are called heritable. The marks are copied along with the DNA, so daughter cells use the same genes as their parent."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Replicate", "text": "DNA replicates. Each new molecule has one old, methylated strand and one new, unmethylated strand." },
+            { "lead": "Copy the marks", "text": "An enzyme reads the old strand and adds methyl groups to the matching cytosines on the new strand.", "why": "So the pattern of silenced genes is the same in both daughter cells." },
+            { "lead": "Rebuild histones", "text": "Histone marks are largely re-made on the new chromatin, so open and closed regions stay the same." },
+            { "lead": "Divide", "text": "After mitosis, both daughter cells keep the same genes switched off." }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧱", "lead": "Specialised cells stay specialised:", "text": "a dividing skin cell makes more skin cells, because the same genes stay silenced." },
+            { "emoji": "🤰", "lead": "In an embryo:", "text": "the mother's diet or stress can change marks in embryo cells. Different genes are expressed, so tissues may **develop** differently." },
+            { "emoji": "🧓", "lead": "Through life:", "text": "marks build up with age and environment, which is one reason identical twins grow less alike." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why do the daughter cells of a methylated cell keep the same genes silenced?",
+          "options": [
+            "The methylation pattern is copied onto the new DNA strand",
+            "The base sequence of those genes is changed",
+            "Daughter cells receive no histones"
+          ],
+          "answer": 0,
+          "right": "Right. The old strand guides where the new methyl groups go.",
+          "wrong": "Not quite. Think about what happens to the marks when DNA replicates."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain how increased methylation of the DNA of a gene can prevent the gene being expressed.",
-      "a": "Methyl groups added to the DNA, especially in the promoter, stop transcription factors and RNA polymerase binding. The gene is not transcribed, so no mRNA or protein is made. The base sequence is unchanged.",
-      "marks": 3
+      "q": "Define the term epigenetics.",
+      "a": "Heritable changes in gene function or expression that do not change the base sequence of DNA.",
+      "marks": 2,
+      "points": [
+        "**Heritable** change in gene function or expression.",
+        "No change to the DNA **base sequence**."
+      ]
     },
     {
-      "q": "Distinguish between a benign tumour and a malignant tumour.",
-      "a": "A benign tumour is usually slow growing, often has a capsule and does not spread. A malignant tumour grows rapidly, invades surrounding tissue and spreads to other parts of the body (metastasis).",
-      "marks": 3
+      "q": "Explain how decreased acetylation of histones inhibits transcription of a gene.",
+      "a": "Fewer acetyl groups leave histones more positive, so they bind DNA more tightly. The chromatin condenses, so transcription factors and RNA polymerase cannot bind to the promoter.",
+      "marks": 3,
+      "points": [
+        "Histones bind DNA **more tightly** (chromatin condenses).",
+        "Promoter not accessible.",
+        "**Transcription factors** or **RNA polymerase** cannot bind."
+      ]
     },
     {
-      "q": "Explain how a mutation in a tumour suppressor gene can lead to a tumour.",
-      "a": "The gene no longer makes a functional protein (or is switched off by methylation). Cell division is not slowed and damaged cells are not repaired or killed by apoptosis. Cells divide uncontrollably and form a tumour.",
-      "marks": 3
+      "q": "In 24 identical twin pairs where one twin has a condition, both twins have it in 18 pairs. Calculate the concordance.",
+      "a": "18 ÷ 24 × 100 = 75%.",
+      "marks": 1,
+      "points": [
+        "**75%**."
+      ]
+    },
+    {
+      "q": "A condition has 75% concordance in identical twins and 35% in non-identical twins. What does this suggest about the causes of the condition?",
+      "a": "Identical twins share all their alleles and are much more concordant, so genotype has an influence. Concordance is below 100% in identical twins, so environmental factors also play a part.",
+      "marks": 2,
+      "points": [
+        "Higher in identical twins, who have the **same alleles**, so genotype has an influence.",
+        "Below 100%, so the **environment** also contributes."
+      ]
+    },
+    {
+      "q": "Explain how an epigenetic change in a cell can still be present in its daughter cells after mitosis.",
+      "a": "When the DNA replicates, the methylation pattern on the old strand is copied onto the new strand, so the same genes stay methylated and silenced in both daughter cells.",
+      "marks": 2,
+      "points": [
+        "Methylation pattern **copied** onto the new strand at replication.",
+        "Same genes stay **silenced** in the daughter cells."
+      ]
     }
   ],
   "boards": {
@@ -250,48 +320,146 @@
         "AQA 3.8.2.3a",
         "AQA 3.8.2.3b"
       ],
+      "worked_example": {
+        "exemplar_id": "7cb543ff-ac44-494f-a468-e87e5dc4d9b8",
+        "source": "AQA jun 2018, Paper 2, Q02.2",
+        "question": "**Describe how alterations to tumour suppressor genes can lead to the development of tumours.**",
+        "marks": 3,
+        "think": [
+          "Which two kinds of alteration can affect a gene?",
+          "What does each do to the gene's protein?",
+          "What happens to cell division without that protein?"
+        ],
+        "answer_points": [
+          "**Increased methylation** of tumour suppressor genes, or a **mutation** in them.",
+          "The genes are **not transcribed**, or the amino acid sequence of the protein is **altered**.",
+          "This results in **rapid, uncontrolled cell division**."
+        ],
+        "tip": "Any three. Hypermethylation is accepted. \"Growth\" gets no mark: say cell division is rapid or uncontrolled."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Tumours and the genes behind them",
+          "stop": { "emoji": "🚦", "word": "Division out of control" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks how tumours form, how epigenetics links to cancer, and how evidence about cancer is judged. A **tumour** is a mass of cells made by uncontrolled mitosis."
+            },
+            { "type": "subheading", "text": "Benign and malignant tumours" },
+            {
+              "type": "table",
+              "columns": ["Feature", "Benign", "Malignant (cancer)"],
+              "rows": [
+                ["Growth", "Usually slow", "Usually rapid"],
+                ["Cells", "Look like normal, specialised cells", "Unspecialised, with large, irregular nuclei"],
+                ["Edge", "Often in a capsule, so easy to remove", "No capsule; invades nearby tissue"],
+                ["Spread", "Stays in one place", "Cells enter blood or lymph and form secondary tumours (**metastasis**)"],
+                ["Harm", "Usually less, though it can press on organs", "Often life-threatening"]
+              ]
+            },
+            { "type": "subheading", "text": "Two kinds of gene" },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "compare",
+                "alt": "Oncogenes compared with tumour suppressor genes.",
+                "items": ["Oncogene", "Tumour suppressor gene"],
+                "rows": [
+                  { "feature": "Normal gene", "values": ["A proto-oncogene stimulates cell division", "Slows division, repairs DNA or triggers apoptosis"] },
+                  { "feature": "Fault", "values": ["Permanently activated", "Inactivated"] },
+                  { "feature": "Abnormal methylation", "values": ["Decreased methylation: transcribed too much", "Increased methylation: not transcribed"] },
+                  { "feature": "Result", "values": ["Division is stimulated all the time", "Division is not slowed or stopped"] }
+                ]
+              }
+            },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Mutation", "text": "The **base sequence** of the gene changes." },
+                { "lead": "Protein changes", "text": "The amino acid sequence changes, so the protein's **tertiary structure** changes. An oncogene's protein may also be made in larger amounts." },
+                { "lead": "Control lost", "text": "An oncogene's protein drives division all the time; a tumour suppressor protein no longer works." },
+                { "lead": "Tumour", "text": "Cells undergo **rapid, uncontrolled division**." }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Each cell has two copies of a tumour suppressor gene. One working copy is often enough, so usually both must be faulty before control is lost."
+            },
+            { "type": "subheading", "text": "Oestrogen and some breast cancers" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🔑", "lead": "Oestrogen enters:", "text": "it is lipid-soluble, so it diffuses into the cell and binds its **receptor**." },
+                { "emoji": "📜", "lead": "It switches genes on:", "text": "the receptor-oestrogen complex acts as a **transcription factor**, binding promoters of genes that stimulate division." },
+                { "emoji": "📈", "lead": "More oestrogen, more division:", "text": "after the menopause, fat tissue in the breast can make oestrogen, so tumour growth is stimulated." },
+                { "emoji": "💊", "lead": "Blocking drugs:", "text": "a drug shaped like oestrogen binds the receptor but does not activate it, so the genes stay off." }
+              ]
+            },
+            { "type": "subheading", "text": "Using what we know" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🔎", "lead": "Prevention:", "text": "screen people for inherited faulty tumour suppressor alleles, then offer closer checks or surgery." },
+                { "emoji": "💉", "lead": "Epigenetic drugs:", "text": "drugs that block the enzyme adding methyl groups, or the one removing acetyl groups, let a silenced tumour suppressor gene be **transcribed** again." },
+                { "emoji": "🎯", "lead": "Targeted treatment:", "text": "a drug can block the protein made by a specific oncogene, so division slows." }
+              ]
+            },
+            { "type": "subheading", "text": "Judging the evidence" },
             {
               "type": "list",
               "items": [
-                "Epigenetic changes arise from changes in the environment that inhibit transcription by increased methylation of DNA or decreased acetylation of associated histones.",
-                "Abnormal methylation of tumour suppressor genes and oncogenes is involved in tumour development.",
-                "Be able to evaluate evidence for correlations between genetic and environmental factors and various forms of cancer.",
-                "Be able to interpret information on how understanding oncogenes and tumour suppressor genes could be used in the prevention, treatment and cure of cancer."
+                "A **correlation** between a factor and a cancer does not show the factor causes it.",
+                "Trust it more with a large sample, other factors such as age and smoking controlled, and results repeated by other studies.",
+                "A dose-response pattern and a known mechanism make a causal link more likely."
               ]
+            },
+            {
+              "type": "tip",
+              "text": "These mark schemes ignore \"growth\". Say cell division is **rapid** or **uncontrolled**, and link a mutation to a change in the amino acid sequence, not to \"no protein made\"."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why can decreased methylation of an oncogene lead to a tumour?",
+              "options": [
+                "The oncogene is transcribed more, so division is stimulated",
+                "The oncogene is silenced, so division stops",
+                "The oncogene's base sequence changes"
+              ],
+              "answer": 0,
+              "right": "Right. Fewer methyl groups leave the promoter open, so more of its protein is made.",
+              "wrong": "Not quite. What does methylation normally do to transcription?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 3.14"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Phenotype is the result of an interaction between the genotype and the environment.",
-                "Epigenetic changes, including DNA methylation and histone modification, can modify the activation of certain genes.",
-                "Epigenetic changes can be passed on following cell division."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["EDEX 3.14"],
+      "worked_example": {
+        "exemplar_id": "a8dc76f7-5ba7-41a5-962e-d041ddb2dfe0",
+        "source": "EDEXCEL nov 2021, Paper 1, Q4(c)",
+        "question": "Fertilisation in humans involves the fusion of a sperm cell with an egg cell.\n\nFactors such as the diet of the mother during pregnancy can cause epigenetic changes in the embryo.\n\n**Explain how epigenetic changes affect the development of tissues in the embryo.**",
+        "marks": 3,
+        "think": [
+          "What is DNA wrapped around, and what mark changes how tightly?",
+          "What mark is added to the DNA itself, and what does it affect?",
+          "What is the overall effect on the genes a tissue uses?"
+        ],
+        "answer_points": [
+          "DNA is wrapped around **histones**.",
+          "**Acetylation** (modification) of histones affects chromatin unwinding and the binding of RNA polymerase.",
+          "**Methylation** of DNA affects transcription of genes.",
+          "So **gene expression** is altered."
+        ],
+        "tip": "Any three. \"Different proteins are synthesised\" is accepted for gene expression being altered."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "44d63814-38a1-4e07-9a77-66e3cf057e3f",
       "cf2bb868-7a0c-47d4-bf78-163065f0c5f5",
@@ -300,8 +468,9 @@
       "ace6fe73-b924-4ded-b5c3-454d84bd882f",
       "37e449c2-2b09-4a86-b2c0-8248b0cf26ab"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "7cb543ff-ac44-494f-a468-e87e5dc4d9b8",
+      "a8dc76f7-5ba7-41a5-962e-d041ddb2dfe0"
+    ]
   }
 }

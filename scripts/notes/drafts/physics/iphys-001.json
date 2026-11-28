@@ -3,165 +3,417 @@
   "concept_id": "iphys-001",
   "subject": "physics",
   "title": "Measuring length, volume and time",
-  "key_idea": "Use a ruler or measuring cylinder with your eye at the right position, and a clock or timer for time. To find a very small distance or a very short time, measure many together and divide, so the reading error is shared out.",
+  "key_idea": "Read a ruler or measuring cylinder with your eye level and at right angles to the scale. Pick a clock or timer that suits the interval. For a tiny distance or a short time, measure many together and divide.",
   "sections": [
     {
-      "heading": "Measuring length and volume",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A ruler measures length and a measuring cylinder measures the volume of a liquid. This section covers how to read each one accurately."
+          "text": "Every experiment starts with measuring. A result is only as good as the readings behind it. This note shows how to measure length, volume and time well."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Parallax error",
-              "meaning": "A wrong reading caused by looking at a scale from an angle."
+              "meaning": "A wrong reading from looking at a scale from an angle."
             },
             {
               "term": "Meniscus",
               "meaning": "The curved surface of a liquid in a narrow tube."
+            },
+            {
+              "term": "Oscillation",
+              "meaning": "One complete swing, out and back to where it started."
+            },
+            {
+              "term": "Period",
+              "meaning": "The time for one complete oscillation, in seconds."
             }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Using a ruler"
+          "type": "quick-check",
+          "q": "You read a scale while looking at it from slightly above. What kind of error might you make?",
+          "options": [
+            "Parallax error",
+            "Reaction time error",
+            "No error at all"
+          ],
+          "answer": 0,
+          "right": "Right. Looking from an angle makes the mark seem to line up with the wrong number.",
+          "wrong": "Not quite. Look at the key words. Which one is about the angle you look from?"
+        }
+      ]
+    },
+    {
+      "heading": "Measuring length",
+      "stop": {
+        "emoji": "📏",
+        "word": "Ruler and eye"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how to use a ruler so your length is right."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Put the ruler **close to** the object, so the scale touches what you are measuring.",
-            "View the scale from directly in front, at right angles, to avoid **parallax error**.",
-            "Check that the ruler is straight along the object (use a set-square to check it is vertical).",
-            "Length is measured in metres (m), centimetres (cm) or millimetres (mm)."
+            {
+              "emoji": "🤏",
+              "lead": "Close:",
+              "text": "hold the ruler **close to** the object, touching it if you can."
+            },
+            {
+              "emoji": "👀",
+              "lead": "Straight on:",
+              "text": "look at the scale at **right angles**, so there is no parallax error."
+            },
+            {
+              "emoji": "📐",
+              "lead": "Upright:",
+              "text": "use a **set-square** (a plastic right-angled triangle) to check a ruler is vertical, or to line up the ends of an object with the scale."
+            },
+            {
+              "emoji": "➖",
+              "lead": "Level:",
+              "text": "to check a ruler is horizontal, measure its height above the bench at **two places**. The two heights should be equal."
+            },
+            {
+              "emoji": "↔️",
+              "lead": "Two ends:",
+              "text": "read both ends and subtract. The end of a ruler may be worn, so you need not start at zero."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Reading a length",
+            "alt": "A ruler marked in centimetres from 0 to 8 cm, every 0.2 cm. An object's left end lies at 1.0 cm and its right end at 6.4 cm, so it is 5.4 cm long.",
+            "brief": {
+              "kind": "scale-reading",
+              "instrument": "ruler",
+              "min": 0,
+              "max": 8,
+              "step": 1,
+              "minor": 5,
+              "readings": [
+                1.0,
+                6.4
+              ],
+              "unit": "cm"
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The left end is at **1.0 cm** and the right end is at **6.4 cm**.",
+            "length = 6.4 − 1.0 = **5.4 cm**"
           ]
         },
         {
           "type": "subheading",
-          "text": "Using a measuring cylinder"
+          "text": "A volume from lengths"
         },
         {
-          "type": "list",
-          "items": [
-            "Stand the cylinder on a flat, level surface.",
-            "Put your eye level with the liquid surface.",
-            "Read the **bottom of the meniscus**. The volume between the bottom and the top of the curve is very small.",
-            "Volume is measured in cm³ (1 cm³ is the same as 1 ml)."
+          "type": "paragraph",
+          "text": "A ruler can find the volume of a regular block too. Measure its length, width and height, then multiply."
+        },
+        {
+          "type": "equation",
+          "label": "Volume of a block",
+          "formula": "volume = length × width × height",
+          "arrows": [
+            {
+              "point": "volume",
+              "label": "Volume (cm³)"
+            },
+            {
+              "point": "length",
+              "label": "Length (cm)"
+            },
+            {
+              "point": "height",
+              "label": "Height (cm)"
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Look at right angles to the scale to avoid parallax error.",
-            "Read a measuring cylinder at the bottom of the meniscus, on a level surface."
+            "A block is **6.0 cm** long, **2.5 cm** wide and **4.0 cm** high.",
+            "volume = 6.0 × 2.5 × 4.0 = **60 cm³**"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An object's ends line up with 3.0 cm and 9.5 cm on a ruler. How long is it?",
+          "options": [
+            "6.5 cm",
+            "9.5 cm",
+            "12.5 cm"
+          ],
+          "answer": 0,
+          "right": "Yes. 9.5 − 3.0 = 6.5 cm.",
+          "wrong": "Not quite. The object doesn't start at zero. What do you do with the two readings?"
+        }
+      ]
+    },
+    {
+      "heading": "Measuring volume",
+      "stop": {
+        "emoji": "🧪",
+        "word": "Read the meniscus"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how to read the volume of a liquid in a measuring cylinder."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🟰",
+              "lead": "Flat:",
+              "text": "stand the cylinder on a **level** surface, so the liquid isn't tilted."
+            },
+            {
+              "emoji": "👁️",
+              "lead": "Eye level:",
+              "text": "bend down so your eye is level with the liquid surface."
+            },
+            {
+              "emoji": "🌊",
+              "lead": "Bottom of the curve:",
+              "text": "read at the **bottom of the meniscus**. The curve holds so little liquid that the bottom gives a fair reading."
+            },
+            {
+              "emoji": "🧊",
+              "lead": "Units:",
+              "text": "volume is in cm³. 1 cm³ is the same as 1 ml."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Reading a measuring cylinder",
+            "alt": "A measuring cylinder marked from 0 to 50 cm³, every 2 cm³. The bottom of the meniscus sits at 34 cm³.",
+            "brief": {
+              "kind": "scale-reading",
+              "instrument": "measuring-cylinder",
+              "min": 0,
+              "max": 50,
+              "step": 10,
+              "minor": 5,
+              "readings": [
+                34
+              ],
+              "unit": "cm³"
+            }
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Reading the top edge of the curve",
+              "right": "Read at the bottom of the meniscus"
+            },
+            {
+              "wrong": "Looking down at the cylinder from above",
+              "right": "Put your eye level with the liquid"
+            },
+            {
+              "wrong": "Counting each small mark as 1 cm³",
+              "right": "Work out what one small division is worth first"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A cylinder has numbered marks every 10 cm³, with 5 small spaces between them. What is one small space worth?",
+          "options": [
+            "2 cm³",
+            "5 cm³",
+            "1 cm³"
+          ],
+          "answer": 0,
+          "right": "Right. 10 ÷ 5 = 2 cm³ per space.",
+          "wrong": "Not quite. Share the gap between two numbers by the number of spaces."
         }
       ]
     },
     {
       "heading": "Measuring time",
+      "stop": {
+        "emoji": "⏱️",
+        "word": "Pick the timer"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Clocks and timers measure time intervals. Pick the one that suits the length of the interval."
+          "text": "This stop covers which timer suits which interval, and how to time well."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A **clock** or watch is suitable for long intervals, such as minutes or hours.",
-            "A **stopwatch** or digital timer is suitable for short intervals. A digital timer can read to 0.01 s.",
-            "Your reaction time (about 0.2 s) causes an error in every hand-timed reading. The error matters most for short intervals."
+            {
+              "emoji": "🕰️",
+              "lead": "Long intervals:",
+              "text": "minutes or hours, such as a candle burning down. A **clock** or watch is fine."
+            },
+            {
+              "emoji": "⏱️",
+              "lead": "Short intervals:",
+              "text": "seconds, such as a ball rolling down a ramp. Use a **stopwatch** or digital timer."
+            },
+            {
+              "emoji": "🤚",
+              "lead": "Reaction time:",
+              "text": "starting and stopping by hand adds an error of about **0.2 s**. It matters most for short intervals."
+            },
+            {
+              "emoji": "🔦",
+              "lead": "Very short events:",
+              "text": "a digital timer joined to **light gates** starts and stops by itself, so there is no reaction time."
+            }
           ]
         },
         {
           "type": "subheading",
-          "text": "Timing precisely"
+          "text": "Readings at set times"
         },
         {
           "type": "list",
           "items": [
-            "Keep the timer and the experiment close together, so you can see both.",
-            "Start and stop the timer at the same point in the motion each time.",
-            "To record a reading at an exact time, set a timer to go off at that time, or let a second person read the instrument."
+            "Place the timer right beside the instrument you are reading, so you see both at once.",
+            "Or let the timer beep at each reading time.",
+            "Or work in a pair: one person calls the time, the other reads the instrument."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Use a clock for long intervals and a stopwatch or digital timer for short ones.",
-            "Reaction time is the main error in hand-timed short intervals."
-          ]
+          "type": "quick-check",
+          "q": "A student times a toy car crossing a 30 cm gap. It takes about 0.3 s. What is the best way to time it?",
+          "options": [
+            "Light gates and a digital timer",
+            "A wall clock",
+            "A stopwatch, started by hand"
+          ],
+          "answer": 0,
+          "right": "Yes. A reaction time of 0.2 s would be most of a 0.3 s interval, so time it automatically.",
+          "wrong": "Not quite. Compare your reaction time with 0.3 s. Which method avoids it?"
         }
       ]
     },
     {
       "heading": "Small distances and short times",
+      "stop": {
+        "emoji": "🔁",
+        "word": "Many, then divide"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "One very small distance or one very short time is hard to measure well. Measure many together and divide."
+          "text": "One sheet of paper, or one swing of a pendulum, is too small to measure well on its own. Measure many together, then divide."
         },
         {
-          "type": "equation",
-          "label": "Average of multiples",
-          "formula": "average = total measurement ÷ number measured",
-          "arrows": [
-            {
-              "point": "total measurement",
-              "label": "Whole length (m) or time (s)"
-            },
-            {
-              "point": "number measured",
-              "label": "Count of sheets or oscillations"
-            }
+          "type": "fraction",
+          "lhs": "value for one",
+          "top": "total measured",
+          "bottom": "number of items"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A stack of **120 sheets** of card is **14.4 mm** thick.",
+            "one sheet = 14.4 ÷ 120 = **0.12 mm**"
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "To find the thickness of one sheet of paper, measure a stack of 100 sheets and divide by 100.",
-            "To find the **period** of a pendulum, time 10 or 20 complete oscillations and divide by that number.",
-            "Start and stop the timer as the pendulum passes the same point, such as the middle of its swing.",
-            "Repeat the whole measurement and take an average."
-          ]
+          "type": "subheading",
+          "text": "The period of a pendulum"
         },
         {
-          "type": "definitions",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Finding the period of a pendulum: pick a marker point, time 20 swings, divide by 20, then repeat and average.",
+            "stops": [
+              {
+                "emoji": "📍",
+                "label": "Marker",
+                "word": "Middle of swing"
+              },
+              {
+                "emoji": "⏱️",
+                "label": "Time 20",
+                "word": "Count them"
+              },
+              {
+                "emoji": "➗",
+                "label": "Divide",
+                "word": "By 20"
+              },
+              {
+                "emoji": "🔄",
+                "label": "Repeat",
+                "word": "Then average"
+              }
+            ]
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            {
-              "term": "Oscillation",
-              "meaning": "One complete swing out and back to the starting position."
-            },
-            {
-              "term": "Period",
-              "meaning": "The time taken for one complete oscillation, in seconds."
-            }
+            "20 oscillations take **31.6 s**.",
+            "period = 31.6 ÷ 20 = **1.58 s**"
           ]
         },
         {
           "type": "paragraph",
-          "text": "Timing many oscillations is more accurate than timing one. The same timing error is spread over a longer time, so it is a smaller part of the result."
+          "text": "Why bother with 20? Your reaction time error is the same whether you time one swing or twenty. Over a longer time, it is a much smaller part of the result."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Timing one swing of 1.6 s, a 0.2 s error is 0.2 ÷ 1.6 × 100 = **12.5%**.",
+            "Timing 20 swings, 32 s, the same error is 0.2 ÷ 32 × 100 = **0.625%**."
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice question. Find the period of a pendulum from the time for several oscillations.",
-            "question": "A student times {n} complete oscillations of a pendulum. The total time is {t} s. Calculate the period of the pendulum.",
+            "alt": "A practice question. Find the period of a pendulum from the time for many oscillations.",
+            "question": "A pendulum makes {n} complete oscillations in {t} s. Calculate its period.",
             "variables": [
               {
                 "id": "n",
-                "min": 10,
-                "max": 20,
+                "min": 20,
+                "max": 40,
                 "step": 10
               },
               {
                 "id": "t",
-                "min": 15,
-                "max": 30,
-                "step": 0.5
+                "min": 24,
+                "max": 60,
+                "step": 0.4
               }
             ],
             "answer": {
@@ -177,62 +429,111 @@
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Measure many, then divide, to find a small distance or short time.",
-            "Timing many oscillations reduces the effect of reaction-time errors."
-          ]
+          "type": "paragraph",
+          "text": "Start and stop the timer each time the bob passes the **same point**. The middle of the swing is best: the bob moves fastest there, so the moment it passes is easy to see."
+        },
+        {
+          "type": "quick-check",
+          "q": "A pile of 50 coins is 9.0 cm tall. How thick is one coin?",
+          "options": [
+            "0.18 cm",
+            "0.45 cm",
+            "4.5 cm"
+          ],
+          "answer": 0,
+          "right": "Right. 9.0 ÷ 50 = 0.18 cm.",
+          "wrong": "Not quite. Divide the total height by the number of coins."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe how to read the volume of water in a measuring cylinder accurately.",
-      "a": "Stand it on a level surface, put your eye level with the liquid and read at the bottom of the meniscus.",
-      "marks": 2
+      "q": "What is parallax error, and how do you avoid it when reading a ruler?",
+      "a": "A wrong reading from looking at the scale at an angle. Look at the scale at right angles, with the ruler close to the object.",
+      "marks": 2,
+      "points": [
+        "Looking at the scale from an **angle** gives a wrong reading.",
+        "View the scale at **right angles** (perpendicular)."
+      ]
     },
     {
-      "q": "Explain why timing 10 oscillations of a pendulum gives a more accurate period than timing one.",
-      "a": "The timing (reaction time) error is spread over a longer time, so it has less effect on the period.",
-      "marks": 1
+      "q": "A metal block is 5.0 cm long, 3.0 cm wide and 2.0 cm high. Calculate its volume.",
+      "a": "5.0 × 3.0 × 2.0 = 30 cm³",
+      "marks": 1,
+      "points": [
+        "**30 cm³**"
+      ]
     },
     {
-      "q": "A stack of 200 sheets of paper is 2.0 cm thick. Calculate the thickness of one sheet.",
-      "a": "2.0 ÷ 200 = 0.010 cm (0.1 mm).",
-      "marks": 2
+      "q": "A student times how long an ice cube takes to melt on a plate. It takes about 40 minutes. Which timer is suitable, and why?",
+      "a": "A clock, watch or stopwatch. The interval is long, so a reaction time of a fraction of a second hardly matters.",
+      "marks": 2,
+      "points": [
+        "A **clock**, watch or stopwatch.",
+        "The interval is **long**, so the reaction-time error is tiny by comparison."
+      ]
+    },
+    {
+      "q": "A pendulum makes 25 oscillations in 40.0 s. Calculate its period.",
+      "a": "40.0 ÷ 25 = 1.60 s",
+      "marks": 2,
+      "points": [
+        "period = total time ÷ number of oscillations",
+        "**1.60 s**"
+      ]
+    },
+    {
+      "q": "A pin is about 0.6 mm thick. Describe how to find its thickness more accurately than with one reading on a ruler.",
+      "a": "Line up many identical pins side by side, measure the total width, and divide by the number of pins.",
+      "marks": 2,
+      "points": [
+        "Measure **many** pins together.",
+        "**Divide** the total by the number of pins."
+      ]
     }
   ],
   "boards": {
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 1.1.1", "CAIE 1.1.2", "CAIE 1.1.3"],
+      "spec_codes": [
+        "CAIE 1.1.1",
+        "CAIE 1.1.2",
+        "CAIE 1.1.3"
+      ],
       "worked_example": {
         "exemplar_id": "ca94bc6f-2a7f-4918-a458-7399bd29995e",
         "source": "CAMBRIDGE mar 2025, Paper 62, Q1(a)",
-        "question": "A student investigates the behaviour of a spring. She suspends a mass of 100 g from the spring and measures the stretched length of the spring. Describe two techniques for measuring the length of the spring, to ensure an accurate reading.",
+        "question": "A student investigates the behaviour of a spring. She suspends a mass of 100 g from the spring and measures the stretched length of the spring with a ruler.\n\n**Describe two techniques for measuring the length of the spring, to ensure an accurate reading.**",
         "marks": 2,
-        "answer_points": [
-          "Read the ruler viewing it perpendicularly (at right angles).",
-          "Put the ruler close to the spring.",
-          "Use a set-square or short ruler to measure the length of the spring.",
-          "Use a set-square to check that the ruler is vertical.",
-          "Use a horizontal marker."
+        "think": [
+          "Where should the ruler be, and how should it stand?",
+          "Where should your eye be when you read it?",
+          "How can you line up the ends of the spring with the scale?"
         ],
-        "tip": "Any two score one mark each. Name the technique, not just \"be careful\"."
+        "answer_points": [
+          "View the scale at **right angles** (perpendicular).",
+          "Or hold the ruler **close to** the spring.",
+          "Or use a **set-square** to line up the end of the spring with the scale.",
+          "Or use a set-square to check the ruler is **vertical**.",
+          "Or line up a horizontal marker, such as a pointer, with the bottom of the spring. Any two, one mark each."
+        ],
+        "tip": "Each mark needs a different technique. Reading at right angles and holding the ruler close to the spring are two separate marks."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-06",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-06",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "a99d6578-2692-4abe-86da-5532a15f4c35",
       "5878bf60-6c66-4253-83e8-16b9e4cbe9c7",
       "43e2ae15-1e41-41c1-ae49-110709e53567"
     ],
-    "exemplar_ids": ["ca94bc6f-2a7f-4918-a458-7399bd29995e"]
+    "exemplar_ids": [
+      "ca94bc6f-2a7f-4918-a458-7399bd29995e"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

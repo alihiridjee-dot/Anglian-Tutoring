@@ -10,3 +10,13 @@
 - **Hard for a beginner**: no picture beside the reading-a-formula rules, and "fixed proportions" is never shown with an example. The particle diagram is never used for a question.
 - **Gap, AQA 4.1.1.1 (Higher tier)**: half and ionic equations get one line in the shared stop; they are AQA's alone, so they move to an AQA extra with an example of each.
 - **Format**: no stops, key-points in every section, extras headed "Detail this course asks for", checks lack marking points, only three checks.
+
+## Check
+
+- Every audit line ticked off against the note: ionic formulae, mixtures and "molecule" are shared; hydroxide named as the -ide exception; AQA half and ionic equations in its extra; Cambridge model-to-formula stop present.
+- Copied: the balancing walk-through used nitrogen + hydrogen → ammonia, the context of a pack question on NH₃. Replaced with 2H₂ + O₂ → 2H₂O.
+- Copied: the iron(II) chloride quick check reused the iron and chlorine pair from a pack question; now copper(II) chloride, CuCl₂.
+- Copied: the -ide example KBr is a pack answer (bromine and potassium iodide); now sodium fluoride, NaF.
+- Cambridge extra: reworded the line before the methane dot-and-cross so it no longer says the picture has no dots and crosses. Figure regenerated from SMILES and matches.
+- Worked all sums (Mg(NO₃)₂ 9 atoms, Al₂(SO₄)₃ 17, K₂CO₃ 6, 4Al + 3O₂ → 2Al₂O₃) and every worked example against its scheme and tip: all right.
+- Signed.

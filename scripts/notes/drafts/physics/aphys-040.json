@@ -74,7 +74,8 @@
           "items": [
             { "lead": "Charge it", "text": "Give the zinc plate a negative charge. The leaf and the stem carry the same charge, so the leaf is pushed out from the stem." },
             { "lead": "Shine ultraviolet", "text": "Shine ultraviolet on the zinc. The leaf falls at once.", "why": "Photons free electrons from the zinc, so the negative charge leaks away." },
-            { "lead": "Try visible light", "text": "With visible light instead, the leaf stays up.", "why": "Each visible photon has less energy than zinc's work function." }
+            { "lead": "Block it with glass", "text": "Put a sheet of glass between the lamp and the zinc. The leaf stops falling.", "why": "Glass absorbs ultraviolet, so no photons reach the zinc to free electrons." },
+            { "lead": "Move the lamp closer", "text": "Take the glass away and bring the lamp nearer. The leaf falls faster.", "why": "More photons arrive each second, so more electrons leave each second." }
           ]
         },
         {
@@ -216,8 +217,8 @@
               }
             ],
             "outputs": [
-              { "label": "Photon energy", "unit": "eV", "formula": "0.414 * f", "decimals": 2 },
-              { "label": "Maximum kinetic energy", "unit": "eV", "formula": "max(0, 0.414 * f - w)", "decimals": 2, "bar": true }
+              { "label": "Photon energy", "unit": "eV", "formula": "0.414375 * f", "decimals": 2 },
+              { "label": "Maximum kinetic energy", "unit": "eV", "formula": "max(0, 0.414375 * f - w)", "decimals": 2, "bar": true }
             ]
           }
         },
@@ -376,11 +377,11 @@
         },
         {
           "type": "quick-check",
-          "q": "The same radiation now falls on a metal with a bigger work function. What happens to Vₛ?",
-          "options": ["It gets bigger", "It stays the same", "It gets smaller"],
-          "answer": 2,
-          "right": "Right. More of hf goes on φ, so Eₖ(max) and Vₛ are smaller.",
-          "wrong": "Not quite. Use eVₛ = hf − φ with hf fixed."
+          "q": "You repeat the Vₛ against f graph for a metal with a bigger work function. How does its line compare?",
+          "options": ["Steeper, through the same f₀", "Parallel, but cutting the f-axis further right", "The same line"],
+          "answer": 1,
+          "right": "Right. The gradient is h ÷ e for every metal. A bigger φ means a bigger f₀, so the line moves right.",
+          "wrong": "Not quite. Which part of Vₛ = (h/e)f − φ/e depends on the metal?"
         }
       ]
     }
@@ -478,8 +479,8 @@
           "Rearrange for v and take the square root."
         ],
         "answer_points": [
-          "hf = Φ + ½mvₘₐₓ², with Φ = hf₀ = 6.63 × 10⁻³⁴ × 8.8 × 10¹⁴ = 5.8 × 10⁻¹⁹ J",
-          "6.63 × 10⁻³⁴ × 11 × 10¹⁴ = 5.8 × 10⁻¹⁹ + ½ × 9.11 × 10⁻³¹ × vₘₐₓ²",
+          "hf = Φ + ½mvₘₐₓ², with Φ = hf₀ = 6.63 × 10⁻³⁴ × 8.8 × 10¹⁴ = 5.83 × 10⁻¹⁹ J",
+          "6.63 × 10⁻³⁴ × 11 × 10¹⁴ = 5.83 × 10⁻¹⁹ + ½ × 9.11 × 10⁻³¹ × vₘₐₓ²",
           "vₘₐₓ = **5.7 × 10⁵ m s⁻¹**"
         ],
         "tip": "The first mark is for writing hf = Φ + ½mvₘₐₓ² down. Write the equation before you put any numbers in."
@@ -511,6 +512,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "27b335fe-5961-46f3-98a5-63e45a7b33ed",
       "8b88bfda-4ba6-4656-b1c5-162906e79c65",

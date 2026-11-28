@@ -3,208 +3,342 @@
   "concept_id": "achem-043",
   "subject": "chemistry",
   "title": "Partition coefficient",
-  "key_idea": "The partition coefficient, Kpc, is the ratio of the concentrations of a solute in two immiscible solvents at equilibrium. It depends on the polarity of the solute and of each solvent.",
+  "key_idea": "Shake a solute with two solvents that do not mix and it shares itself between them. At equilibrium the ratio of its concentrations is a constant, the **partition coefficient**, Kpc. Its size depends on how well the solute's **polarity** matches each solvent.",
   "sections": [
     {
-      "heading": "What the partition coefficient is",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A solute shaken with two solvents that do not mix will distribute itself between them. The ratio of its concentrations settles at a constant value."
+          "text": "Water and hexane do not mix: they sit in two layers. Shake a solute with both and some ends up in each layer. Kpc tells you how it shares out, which is how chemists pull a product out of a mixture."
         },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Using a separating funnel: add the solution and the second solvent, shake, let the two layers settle, then run off the lower layer and measure how much solute is in each.",
+            "stops": [
+              { "emoji": "🫙", "label": "Add", "word": "Two solvents" },
+              { "emoji": "🫨", "label": "Shake", "word": "Solute moves" },
+              { "emoji": "⏳", "label": "Settle", "word": "Two layers" },
+              { "emoji": "🚰", "label": "Separate", "word": "Run off" },
+              { "emoji": "📏", "label": "Measure", "word": "Each layer" }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
+            { "term": "Immiscible", "meaning": "Liquids that do **not mix**, so they form two layers." },
+            { "term": "Solute", "meaning": "The substance that dissolves, here in both layers." },
             {
               "term": "Partition coefficient, Kpc",
-              "meaning": "The ratio of the concentrations of a solute in two immiscible solvents, at equilibrium, at a given temperature."
-            },
-            {
-              "term": "Immiscible",
-              "meaning": "Describes liquids that do not mix, such as water and hexane."
+              "meaning": "The **equilibrium constant** for a solute shared between two immiscible solvents: the ratio of its concentrations in them at a given temperature."
             }
           ]
         },
         {
-          "type": "equation",
-          "label": "Partition coefficient",
-          "formula": "Kpc = [X] in solvent 1 ÷ [X] in solvent 2",
-          "arrows": [
-            {
-              "point": "Kpc",
-              "label": "No unit if concentration units match"
-            },
-            {
-              "point": "[X]",
-              "in": "[X] in solvent 1",
-              "label": "Equilibrium concentration (mol/dm³ or g/dm³)"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "The ratio is constant at a constant temperature.",
-            "The solute must be in the same physical state, and the same molecular form, in both solvents. It must not associate or dissociate in one of them.",
-            "State which solvent is on top of the fraction. Kpc for solvent 2 ÷ solvent 1 is the reciprocal."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Kpc is a ratio of concentrations in two immiscible solvents.",
-            "It applies when the solute is in the same state in both."
-          ]
+          "type": "quick-check",
+          "q": "Why does a solute end up in both layers?",
+          "options": [
+            "It reacts with both solvents",
+            "It dissolves in both, and moves between them until equilibrium",
+            "The layers mix while you shake them"
+          ],
+          "answer": 1,
+          "right": "Right. Solute moves both ways across the boundary until the rates are equal.",
+          "wrong": "Not quite. The solvents stay separate. What does the solute do?"
         }
       ]
     },
     {
-      "heading": "Calculations with Kpc",
+      "heading": "The Kpc expression",
+      "stop": { "emoji": "⚖️", "word": "A ratio of concentrations" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Use the expression to find a concentration, or to find how much solute ends up in each layer."
+          "text": "Kpc is one concentration divided by the other, both measured at equilibrium."
+        },
+        {
+          "type": "equation",
+          "label": "Partition coefficient",
+          "formula": "Kpc = [solute in solvent 1] ÷ [solute in solvent 2]",
+          "arrows": [
+            { "point": "[solute in solvent 1]", "label": "Concentration at equilibrium" },
+            { "point": "÷", "label": "The named solvent goes on top" }
+          ],
+          "where": ["Kpc has no units: the concentration units cancel."]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔝", "lead": "Which way up:", "text": "\"between hexane and water\" means hexane on top. Swap them and you get the reciprocal." },
+            { "emoji": "🧊", "lead": "Same state in both:", "text": "the solute must be dissolved, in the same form, in each layer." },
+            { "emoji": "🌡️", "lead": "Fixed temperature:", "text": "like any equilibrium constant, Kpc changes with temperature." },
+            { "emoji": "📦", "lead": "Any concentration unit:", "text": "g dm⁻³ works as well as mol dm⁻³, as long as both layers use the same one." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Kpc between hexane and water is 4.0. What is Kpc between water and hexane?",
+          "options": ["4.0", "0.25", "−4.0"],
+          "answer": 1,
+          "right": "Yes. Turn the ratio upside down: 1 ÷ 4.0 = 0.25.",
+          "wrong": "Not quite. Which solvent is now on top?"
+        }
+      ]
+    },
+    {
+      "heading": "Working out Kpc",
+      "stop": { "emoji": "🧮", "word": "Masses to a ratio" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Usually you know the total mass of solute and the mass in one layer. Find the other layer by subtracting."
         },
         {
           "type": "steps",
           "items": [
+            { "lead": "Find the mass in each layer.", "text": "Mass in water = total − mass in the organic layer." },
             {
-              "lead": "Set up",
-              "text": "Let the mass in one solvent be m, so the other holds the total minus m."
+              "lead": "Divide each mass by its own volume.",
+              "text": "That gives each concentration.",
+              "why": "The layers are rarely the same size, so masses alone give the wrong ratio."
             },
-            {
-              "lead": "Concentrations",
-              "text": "Divide each mass by the volume of its solvent."
-            },
-            {
-              "lead": "Solve",
-              "text": "Put the concentrations into Kpc and solve for m."
-            }
+            { "lead": "Divide in the right order.", "text": "Put the solvent the question names first on top." }
           ]
         },
         {
+          "type": "worked",
+          "items": [
+            "1.20 g of a solute in 60.0 cm³ of water is shaken with 40.0 cm³ of hexane. At equilibrium 0.90 g is in the hexane",
+            "Mass left in water = 1.20 − 0.90 = 0.30 g",
+            "[hexane layer] = 0.90 ÷ 40.0 = 0.0225 g cm⁻³",
+            "[water layer] = 0.30 ÷ 60.0 = 0.0050 g cm⁻³",
+            "Kpc (hexane ÷ water) = 0.0225 ÷ 0.0050 = **4.5**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Using the total mass for the water layer", "right": "Subtract what moved into the other layer" },
+            { "wrong": "Dividing the two masses", "right": "Divide each mass by its own volume first" },
+            { "wrong": "Putting the wrong solvent on top", "right": "The first solvent named goes on top" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Write the **mass left in the water** as its own line. One mark scheme gives a mark for that step alone."
+        },
+        {
+          "type": "quick-check",
+          "q": "Equal volumes of ether and water share 1.0 g of solute: 0.80 g goes into the ether. What is Kpc (ether ÷ water)?",
+          "options": ["0.80", "4.0", "0.25"],
+          "answer": 1,
+          "right": "Right. 0.20 g is left in water, and with equal volumes Kpc = 0.80 ÷ 0.20 = 4.0.",
+          "wrong": "Not quite. How much is left in the water?"
+        }
+      ]
+    },
+    {
+      "heading": "Using Kpc to find a mass",
+      "stop": { "emoji": "🔄", "word": "Share it out" },
+      "blocks": [
+        {
           "type": "paragraph",
-          "text": "X has Kpc = 8.0 for ether ÷ water. 1.0 g of X in 100 cm³ water is shaken with 50 cm³ ether. Then 2m ÷ (1.0 − m) = 8.0, so m = 0.80 g is in the ether."
+          "text": "Given Kpc, you can work out how much solute moves into the other layer. Call the unknown mass y."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Find the mass you start with.", "text": "If only part of a solution is used, scale the mass down by volume first." },
+            { "lead": "Write both masses with y.", "text": "y g moves into the organic layer, so (total − y) g stays in the water." },
+            { "lead": "Put them into Kpc.", "text": "Kpc = (y ÷ organic volume) ÷ ((total − y) ÷ water volume)." },
+            { "lead": "Solve for y.", "text": "Multiply out the brackets and collect the y terms." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Kpc (ether ÷ water) = 8.0. 1.0 g of solute in 100 cm³ of water is shaken with 50 cm³ of ether",
+            "8.0 = (y ÷ 50) ÷ ((1.0 − y) ÷ 100), which tidies to 8.0 = 2y ÷ (1.0 − y)",
+            "8.0 − 8.0y = 2y, so 10y = 8.0",
+            "y = **0.80 g** in the ether, leaving 0.20 g in the water"
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice question using a partition coefficient to find a concentration.",
-            "question": "A solute has Kpc = {k} (ether ÷ water). Its concentration in the water layer is {w} g/dm³. Calculate its concentration in the ether layer.",
+            "alt": "Calculate the mass of solute that moves into an organic solvent, from Kpc, the total mass and the two volumes.",
+            "question": "{t} g of a solute in {w} cm³ of water is shaken with {v} cm³ of an organic solvent. Kpc (organic ÷ water) = {k}. Calculate the mass of solute in the organic layer at equilibrium.",
             "variables": [
-              {
-                "id": "k",
-                "min": 2,
-                "max": 10,
-                "step": 0.5
-              },
-              {
-                "id": "w",
-                "min": 1,
-                "max": 5,
-                "step": 0.5
-              }
+              { "id": "t", "min": 0.5, "max": 3, "step": 0.5 },
+              { "id": "w", "min": 50, "max": 100, "step": 10 },
+              { "id": "v", "min": 20, "max": 50, "step": 10 },
+              { "id": "k", "min": 2, "max": 12, "step": 1 }
             ],
-            "answer": {
-              "formula": "k*w",
-              "unit": "g/dm³",
-              "decimals": 1
-            },
+            "answer": { "formula": "k * t * v / (w + k * v)", "unit": "g", "decimals": 3, "tolerance_percent": 2 },
             "working": [
-              "Kpc = [ether] ÷ [water].",
-              "[ether] = Kpc × [water] = {k} × {w} = {answer} g/dm³."
+              "{k} = (y ÷ {v}) ÷ (({t} − y) ÷ {w})",
+              "{k} × {v} × ({t} − y) = {w} × y",
+              "y = {k} × {t} × {v} ÷ ({w} + {k} × {v})",
+              "y = **{answer} g**"
             ]
           }
         },
+        { "type": "subheading", "text": "Several small portions beat one big one" },
         {
-          "type": "list",
-          "items": [
-            "Several small extractions remove more solute than one large one of the same total volume.",
-            "In the example, two extractions with 25 cm³ of ether remove 0.89 g, compared with 0.80 g from one 50 cm³ extraction."
-          ]
+          "type": "paragraph",
+          "text": "Using the same 50 cm³ of ether in smaller portions, one after another, pulls out more solute each time."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Kpc = concentration in solvent 1 ÷ concentration in solvent 2.",
-            "Repeated extractions with small portions are more effective."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Kpc = 8.0, 1.0 g in 100 cm³ of water, 50 cm³ of ether in all",
+            "alt": "A bar chart of the mass extracted into ether. One 50 cm³ portion: 0.80 g. Two 25 cm³ portions: 0.89 g. Five 10 cm³ portions: 0.95 g.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": { "title": "how the ether is used", "categories": ["1 × 50 cm³", "2 × 25 cm³", "5 × 10 cm³"] },
+              "y": { "title": "mass extracted in g", "min": 0, "max": 1, "step": 0.2 },
+              "series": [{ "name": "mass extracted", "values": [0.8, 0.89, 0.95] }]
+            }
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Kpc (organic ÷ water) is 5.0 and the two volumes are equal. What fraction of the solute ends up in the organic layer?",
+          "options": ["1/5", "5/6", "4/5"],
+          "answer": 1,
+          "right": "Yes. The masses are in the ratio 5 : 1, so 5 parts out of 6 are organic.",
+          "wrong": "Not quite. With equal volumes the masses are in the ratio 5 : 1. How many parts in all?"
         }
       ]
     },
     {
-      "heading": "Factors that affect Kpc",
+      "heading": "What sets the size of Kpc",
+      "stop": { "emoji": "🧲", "word": "Like dissolves like" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Kpc is large when the solute is much more soluble in one solvent. This depends on polarity."
+          "text": "A solute goes where its attractions to the solvent are strongest. That comes down to **polarity**."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A polar or ionic solute dissolves better in a polar solvent such as water. It can form hydrogen bonds or ion-dipole attractions with water.",
-            "A non-polar solute dissolves better in a non-polar solvent such as hexane. It forms instantaneous dipole-induced dipole forces.",
-            "Kpc is therefore large for a solute whose polarity matches one solvent and not the other.",
-            "Temperature also changes Kpc, so it is quoted at a stated temperature."
+            { "emoji": "💧", "lead": "Polar or ionic solutes", "text": "prefer water. They form hydrogen bonds or ion–dipole attractions with it." },
+            { "emoji": "🛢️", "lead": "Non-polar solutes", "text": "prefer non-polar solvents like hexane, through instantaneous dipole–induced dipole forces." },
+            { "emoji": "📈", "lead": "Big mismatch, extreme value:", "text": "Kpc (organic ÷ water) is large for a non-polar solute and small for a polar one." }
           ]
         },
+        { "type": "subheading", "text": "Changing the molecule" },
         {
-          "type": "table",
-          "columns": ["Solute", "Likely to prefer", "Reason"],
-          "rows": [
-            [
-              "Iodine, I₂",
-              "Hexane or other organic solvent",
-              "Non-polar, so it is not attracted to polar water"
-            ],
-            ["Sodium chloride", "Water", "Ionic, so it forms ion-dipole attractions with water"],
-            ["Glucose", "Water", "Its many OH groups hydrogen bond to water"]
-          ]
-        },
-        {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Polar solutes prefer polar solvents. Non-polar solutes prefer non-polar solvents.",
-            "Temperature changes Kpc."
+            { "emoji": "🔗", "lead": "Longer carbon chain:", "text": "the molecule is less polar overall, so Kpc (organic ÷ water) **rises**." },
+            { "emoji": "🧷", "lead": "More –OH, –COOH or –NH₂ groups:", "text": "more hydrogen bonds to water, so Kpc (organic ÷ water) **falls**." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort solutes by whether they would mostly go into water or into hexane.",
+            "prompt": "Shaken with water and hexane, where does most of it go?",
+            "groups": ["Mostly water", "Mostly hexane"],
+            "items": [
+              { "text": "Sodium chloride", "group": 0 },
+              { "text": "Glucose", "group": 0 },
+              { "text": "Ethanoic acid", "group": 0 },
+              { "text": "Iodine, I₂", "group": 1 },
+              { "text": "Octane", "group": 1 },
+              { "text": "Bromine, Br₂", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Which has the larger Kpc between hexane and water: propan-1-ol or pentan-1-ol?",
+          "options": ["Propan-1-ol", "Pentan-1-ol", "They are the same"],
+          "answer": 1,
+          "right": "Right. Its longer chain makes it less polar, so more goes into hexane.",
+          "wrong": "Not quite. Both have one –OH. Which has the longer non-polar chain?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State what is meant by the partition coefficient of a solute between two solvents.",
-      "a": "The ratio of the concentration of the solute in one solvent to its concentration in the other solvent, at equilibrium and constant temperature (the two solvents being immiscible).",
-      "marks": 2
+      "q": "A solute has Kpc = 0.25 between hexane and water. What does this value tell you?",
+      "a": "At equilibrium its concentration in hexane is a quarter of its concentration in water, so it is more soluble in water.",
+      "marks": 2,
+      "points": [
+        "Concentration in hexane is **0.25 times** that in water, at equilibrium.",
+        "So the solute is **more soluble in water**."
+      ]
     },
     {
-      "q": "Kpc for a compound between ether and water is 12 (ether ÷ water). The concentration in water is 0.050 mol/dm³. Calculate its concentration in ether.",
-      "a": "[ether] = 12 × 0.050 = 0.60 mol/dm³.",
-      "marks": 2
+      "q": "Kpc (ether ÷ water) for a compound is 6.0. Its concentration in the water layer is 0.035 mol dm⁻³. Calculate its concentration in the ether layer.",
+      "a": "[ether] = 6.0 × 0.035 = 0.21 mol dm⁻³.",
+      "marks": 1,
+      "points": ["[ether] = **0.21 mol dm⁻³**"]
     },
     {
-      "q": "Suggest why iodine has a large Kpc for hexane ÷ water.",
-      "a": "Iodine is non-polar. It dissolves well in non-polar hexane through instantaneous dipole-induced dipole forces and poorly in polar water.",
-      "marks": 2
+      "q": "2.00 g of a solute in 80.0 cm³ of water is shaken with 20.0 cm³ of dichloromethane. Kpc (dichloromethane ÷ water) = 12.0. Calculate the mass in the dichloromethane at equilibrium.",
+      "a": "12.0 = (y ÷ 20.0) ÷ ((2.00 − y) ÷ 80.0), so 4y = 12.0(2.00 − y), 16y = 24.0, y = 1.50 g.",
+      "marks": 2,
+      "points": ["12.0 = (y ÷ 20.0) ÷ ((2.00 − y) ÷ 80.0)", "y = **1.50 g**"]
+    },
+    {
+      "q": "0.500 g of a solute in 50.0 cm³ of water is shaken with 25.0 cm³ of hexane. 0.150 g ends up in the hexane. Calculate Kpc (hexane ÷ water).",
+      "a": "0.350 g is left in water. [hexane] = 0.150 ÷ 25.0 = 0.00600 g cm⁻³; [water] = 0.350 ÷ 50.0 = 0.00700 g cm⁻³. Kpc = 0.857.",
+      "marks": 2,
+      "points": ["Mass in water = **0.350 g**", "Kpc = 0.00600 ÷ 0.00700 = **0.857**"]
+    },
+    {
+      "q": "Explain why hexan-1-ol has a larger Kpc between hexane and water than ethanol does.",
+      "a": "Hexan-1-ol has a much longer hydrocarbon chain, so it is less polar overall. It forms stronger instantaneous dipole–induced dipole forces with hexane, and the single –OH group has less effect.",
+      "marks": 2,
+      "points": [
+        "Hexan-1-ol has a **longer non-polar chain**, so it is less polar.",
+        "So it is **more soluble in hexane** (stronger instantaneous dipole–induced dipole forces)."
+      ]
     }
   ],
   "boards": {
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 25.2.1", "CAIE 25.2.2", "CAIE 25.2.3"]
+      "spec_codes": ["CAIE 25.2.1", "CAIE 25.2.2", "CAIE 25.2.3"],
+      "worked_example": {
+        "exemplar_id": "9655a8ae-062c-4028-a15b-be663bb06a52",
+        "source": "CAMBRIDGE jun 2024, Paper 41, Q6(a)(ii)",
+        "question": "The partition coefficient, Kpc, for a compound, X, between carbon disulfide, CS₂, and water is 10.5.\n\n1.85 g of X is dissolved in water and made up to 100.0 cm³ in a volumetric flask. 40.0 cm³ of this aqueous solution is shaken with 25.0 cm³ of CS₂. The mixture is left to reach equilibrium.\n\n**Calculate the mass of X, in g, extracted into the CS₂ layer.**",
+        "marks": 2,
+        "think": [
+          "Only 40.0 of the 100.0 cm³ is used, so the mass you start with is 1.85 × 40.0 ÷ 100.0 = 0.740 g.",
+          "Let y g go into the CS₂, leaving (0.740 − y) g in the water.",
+          "CS₂ is named first, so it goes on top: 10.5 = (y ÷ 25.0) ÷ ((0.740 − y) ÷ 40.0).",
+          "Rearrange: 7.77 = 12.1y, so y = 0.642."
+        ],
+        "answer_points": [
+          "10.5 = (y ÷ 25.0) ÷ ((0.740 − y) ÷ 40.0)",
+          "y = **0.642 g**"
+        ],
+        "tip": "Scale the mass down to the 40.0 cm³ actually used before you set up the expression: the first mark is for the expression with 0.74."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "d9b3f8e7-2642-4eec-8f2b-964262247c1e",
       "83c06afd-03cd-4384-ab5a-33a39e2406ae",
       "d24d04af-f05b-4176-ab42-e75782772397"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": ["9655a8ae-062c-4028-a15b-be663bb06a52"]
   }
 }

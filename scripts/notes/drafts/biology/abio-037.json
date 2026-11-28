@@ -3,126 +3,300 @@
   "concept_id": "abio-037",
   "subject": "biology",
   "title": "Genes, chromosomes and the genetic code",
-  "key_idea": "A gene is a base sequence of DNA that codes for the amino acid sequence of a polypeptide, or for a functional RNA. DNA is packaged with histones into chromosomes in eukaryotes. The genetic code is triplet, non-overlapping, degenerate and universal.",
+  "key_idea": "A **gene** is a sequence of DNA bases that codes for the amino acid sequence of a polypeptide. The bases are read three at a time. The genetic code is **triplet**, **non-overlapping**, **degenerate** and **universal**, with start and stop codons.",
   "sections": [
     {
-      "heading": "DNA, genes and chromosomes",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "DNA is stored differently in prokaryotes and eukaryotes. This section covers where it is found and what a gene is."
+          "text": "Every protein in your body is built from instructions stored in DNA. A stretch of DNA that holds one set of instructions is a **gene**. This note is about how a string of four bases can spell out a chain of amino acids."
         },
         {
-          "type": "table",
-          "columns": [
-            "Feature",
-            "Prokaryotic DNA",
-            "Eukaryotic nuclear DNA"
-          ],
-          "rows": [
-            [
-              "Shape",
-              "Short and circular",
-              "Very long and linear"
-            ],
-            [
-              "Associated proteins",
-              "Not associated with proteins",
-              "Associated with proteins called histones"
-            ],
-            [
-              "Form",
-              "A single circular DNA molecule",
-              "Chromosomes: a DNA molecule and its histones"
-            ]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "The DNA in mitochondria and chloroplasts is like prokaryotic DNA: short, circular and not associated with protein.",
-            "A eukaryotic **chromosome** is one DNA molecule wound around histones, which packages the long molecule into the nucleus.",
-            "A **gene** is a base sequence of DNA that codes for the amino acid sequence of a polypeptide, or for a functional RNA such as ribosomal RNA or tRNA.",
-            "A gene occupies a fixed position, called a **locus**, on a particular DNA molecule."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Introns and exons"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Much of the nuclear DNA of eukaryotes does not code for polypeptides.",
-            "There are non-coding multiple repeats of base sequences between genes.",
-            "Within a gene, **exons** code for amino acid sequences.",
-            "Exons are separated by one or more non-coding sequences called **introns**."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Prokaryotes: short circular DNA, no histones. Eukaryotic nucleus: long linear DNA with histones.",
-            "A gene codes for a polypeptide or a functional RNA, and has a fixed locus.",
-            "Exons code for amino acids; introns do not."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "The genetic code",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "The base sequence of a gene is a code for the sequence of amino acids in a polypeptide, which is its primary structure."
-        },
-        {
-          "type": "list",
-          "items": [
-            "A sequence of three DNA bases, a **triplet**, codes for a specific amino acid.",
-            "Some triplets are not amino acids: a start triplet marks where a gene begins and stop triplets mark where it ends.",
-            "Three bases per amino acid give 64 possible triplets, which is more than enough for 20 amino acids."
-          ]
-        },
-        {
-          "type": "definitions",
-          "items": [
+          "type": "analogy",
+          "text": "Think of a recipe written with an alphabet of only four letters, where every word is exactly three letters long. Each word names one ingredient. The cook adds the ingredients in the order the words are written.",
+          "map": [
             {
-              "term": "Triplet code",
-              "meaning": "Three bases code for one amino acid."
+              "emoji": "🔤",
+              "lead": "The four letters",
+              "text": "are the four **bases**: A, T, C and G."
             },
             {
-              "term": "Non-overlapping",
-              "meaning": "Each base is part of only one triplet. The code is read in order, three bases at a time."
+              "emoji": "📝",
+              "lead": "A three-letter word",
+              "text": "is a **triplet** of bases, coding for one amino acid."
             },
             {
-              "term": "Degenerate",
-              "meaning": "Most amino acids are coded for by more than one triplet."
+              "emoji": "📖",
+              "lead": "The recipe",
+              "text": "is the **gene**."
             },
             {
-              "term": "Universal",
-              "meaning": "The same triplets code for the same amino acids in almost all organisms."
+              "emoji": "🍲",
+              "lead": "The finished dish",
+              "text": "is the **polypeptide**, its amino acids in order."
             }
           ]
         },
         {
           "type": "subheading",
-          "text": "What these features mean"
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Base",
+              "meaning": "The part of a nucleotide that varies: adenine (A), thymine (T), cytosine (C) or guanine (G). RNA has uracil (U) in place of T."
+            },
+            {
+              "term": "Gene",
+              "meaning": "A sequence of bases (nucleotides), part of a DNA molecule, that codes for the amino acid sequence of a polypeptide."
+            },
+            {
+              "term": "Triplet",
+              "meaning": "Three DNA bases in a row that code for one amino acid."
+            },
+            {
+              "term": "Codon",
+              "meaning": "The matching three bases on mRNA, copied from a DNA triplet."
+            },
+            {
+              "term": "Polypeptide",
+              "meaning": "A chain of amino acids joined by peptide bonds."
+            },
+            {
+              "term": "Primary structure",
+              "meaning": "The order of amino acids in a polypeptide."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "How many DNA bases code for one amino acid?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer": 2,
+          "right": "Right. Three bases, a triplet, code for one amino acid.",
+          "wrong": "Not quite. Think about the three-letter words in the recipe."
+        }
+      ]
+    },
+    {
+      "heading": "What a gene does",
+      "stop": {
+        "emoji": "🧬",
+        "word": "Bases to amino acids"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how the order of bases in a gene sets the order of amino acids in a polypeptide."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A gene's base sequence is copied into mRNA, read one codon at a time, and each codon adds one amino acid, giving a polypeptide with a set primary structure.",
+            "stops": [
+              {
+                "emoji": "🧬",
+                "label": "Gene",
+                "word": "Base sequence in DNA"
+              },
+              {
+                "emoji": "📝",
+                "label": "mRNA",
+                "word": "Copy of the bases"
+              },
+              {
+                "emoji": "🔤",
+                "label": "Codons",
+                "word": "Read three at a time"
+              },
+              {
+                "emoji": "🔗",
+                "label": "Amino acids",
+                "word": "One per codon, in order"
+              },
+              {
+                "emoji": "🧶",
+                "label": "Polypeptide",
+                "word": "Primary structure set"
+              }
+            ]
+          }
         },
         {
           "type": "list",
           "items": [
-            "Because the code is degenerate, a change to one base does not always change the amino acid. This is covered in the note on gene mutations.",
-            "Because the code is non-overlapping, adding or removing a base shifts how every later triplet is read.",
-            "Because the code is universal, a gene from one species can be read by another, as in genetic engineering."
+            "The **sequence of bases** in a gene codes for the **sequence of amino acids**.",
+            "Each triplet codes for one amino acid, so the order of the triplets gives the order of the amino acids.",
+            "The order of amino acids is the polypeptide's **primary structure**. That decides how it folds, and so the shape of the protein.",
+            "The gene is first copied into mRNA (transcription), then the mRNA is read at a ribosome (translation). Each process has its own note."
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "One base codes for one amino acid",
+              "right": "Three bases, a triplet, code for one amino acid"
+            },
+            {
+              "wrong": "A gene codes for the shape of a protein",
+              "right": "It codes for the amino acid sequence. The shape follows from how that chain folds"
+            },
+            {
+              "wrong": "A gene is a chromosome",
+              "right": "A gene is a short part of the DNA molecule in a chromosome"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes credit a gene definition in two parts: a **sequence of bases** (or nucleotides) in DNA, and that it **codes for a polypeptide** (an amino acid sequence)."
+        },
+        {
+          "type": "quick-check",
+          "q": "Two bases in the middle of a gene swap places. Why might the polypeptide change?",
+          "options": [
+            "A triplet changes, so it may code for a different amino acid",
+            "The gene moves to another chromosome",
+            "The polypeptide gets two amino acids longer"
+          ],
+          "answer": 0,
+          "right": "Right. A new triplet can code for a new amino acid, changing the primary structure.",
+          "wrong": "Not quite. What do the bases do in groups of three?"
+        }
+      ]
+    },
+    {
+      "heading": "Reading the code",
+      "stop": {
+        "emoji": "🔤",
+        "word": "Three at a time"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why the code uses three bases, and how a sequence is read from start to stop."
+        },
+        {
+          "type": "subheading",
+          "text": "Why three bases"
+        },
+        {
+          "type": "list",
+          "items": [
+            "There are 20 amino acids to code for, and only four bases.",
+            "Two bases at a time gives 4 × 4 = 16 combinations. That is too few.",
+            "Three bases at a time gives 4 × 4 × 4 = 64 combinations. That is more than enough, so some amino acids have several triplets."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Start and stop"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🟢",
+              "lead": "Start codon:",
+              "text": "AUG on mRNA (TAC on the DNA template strand). It codes for **methionine** and marks where translation begins."
+            },
+            {
+              "emoji": "🔴",
+              "lead": "Stop codons:",
+              "text": "UAA, UAG and UGA on mRNA. They code for **no amino acid**, so the chain ends and the polypeptide is released."
+            },
+            {
+              "emoji": "🔵",
+              "lead": "All the others:",
+              "text": "each of the other codons codes for one specific amino acid."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Here is a short mRNA: AUGUUCGGAGGCCAUUAA.",
+            "Start at AUG and split it into threes: AUG UUC GGA GGC CAU UAA.",
+            "Read each codon: methionine, phenylalanine, glycine, glycine, histidine, stop.",
+            "18 ÷ 3 = 6 codons, but the stop codon adds nothing, so the chain has 5 amino acids.",
+            "GGA and GGC both give glycine: two codons for one amino acid."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which codon adds no amino acid to the chain?",
+          "options": [
+            "AUG",
+            "UAG",
+            "GGC",
+            "CAU"
+          ],
+          "answer": 1,
+          "right": "Right. UAG is a stop codon: it ends the chain.",
+          "wrong": "Not quite. AUG starts the chain and still adds an amino acid. Which one ends it?"
+        }
+      ]
+    },
+    {
+      "heading": "Four features of the code",
+      "stop": {
+        "emoji": "🧩",
+        "word": "How the code behaves"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the four words examiners use to describe the genetic code, and what each one means for a cell."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "3️⃣",
+              "lead": "Triplet:",
+              "text": "three bases code for one amino acid."
+            },
+            {
+              "emoji": "🧱",
+              "lead": "Non-overlapping:",
+              "text": "each base belongs to **one triplet only**. The code is read in separate blocks of three. Adding or removing a base shifts every triplet after it."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Degenerate:",
+              "text": "most amino acids have **more than one triplet**. Some base changes leave the amino acid the same."
+            },
+            {
+              "emoji": "🌍",
+              "lead": "Universal:",
+              "text": "the same triplet codes for the same amino acid in almost all organisms. A human gene put into a bacterium makes the same polypeptide."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Non-overlapping is easy to picture with nine bases. Read in blocks, they give 9 ÷ 3 = 3 triplets. If the code overlapped, a new triplet would start at every base, giving 7 triplets from the same nine bases."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "Sort statements into the features of the genetic code.",
-            "prompt": "Match each statement to the feature of the genetic code it describes.",
+            "alt": "Sort statements into the features of the genetic code: degenerate, non-overlapping or universal.",
+            "prompt": "Which feature of the code does each statement show?",
             "groups": [
               "Degenerate",
               "Non-overlapping",
@@ -134,7 +308,7 @@
                 "group": 0
               },
               {
-                "text": "Different triplets can code for the same amino acid",
+                "text": "A base change can leave the amino acid the same",
                 "group": 0
               },
               {
@@ -142,11 +316,11 @@
                 "group": 1
               },
               {
-                "text": "The code is read three bases at a time without sharing bases",
+                "text": "Deleting one base changes every triplet after it",
                 "group": 1
               },
               {
-                "text": "The same triplet codes for the same amino acid in nearly all organisms",
+                "text": "A codon means the same amino acid in a plant and a mouse",
                 "group": 2
               },
               {
@@ -157,31 +331,175 @@
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "A triplet of bases codes for one amino acid, or marks a start or stop.",
-            "Degenerate: more than one triplet per amino acid. Non-overlapping: no shared bases. Universal: same in nearly all organisms.",
-            "A gene sets the primary structure of a polypeptide."
+            {
+              "wrong": "Degenerate means the code is faulty",
+              "right": "It means most amino acids have more than one triplet"
+            },
+            {
+              "wrong": "Degenerate means one triplet codes for several amino acids",
+              "right": "It's the other way round: several triplets code for one amino acid"
+            },
+            {
+              "wrong": "Every triplet codes for an amino acid",
+              "right": "Stop triplets code for none"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A bacterium is given a gene from a firefly and makes working firefly enzyme. Which feature does this show?",
+          "options": [
+            "Universal",
+            "Degenerate",
+            "Non-overlapping"
+          ],
+          "answer": 0,
+          "right": "Right. The bacterium reads the firefly's codons the same way the firefly does.",
+          "wrong": "Not quite. What has to be the same in both organisms for the gene to work?"
+        }
+      ]
+    },
+    {
+      "heading": "Why genes are longer than they look",
+      "stop": {
+        "emoji": "📏",
+        "word": "Bases versus amino acids"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why a gene has far more base pairs than its polypeptide has amino acids."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "3️⃣",
+              "lead": "Three each:",
+              "text": "every amino acid needs three bases."
+            },
+            {
+              "emoji": "✂️",
+              "lead": "Introns:",
+              "text": "in eukaryotes, a gene has non-coding sections called **introns** between the coding **exons**. Introns are removed from the primary transcript (pre-mRNA), and only exons are joined into mRNA."
+            },
+            {
+              "emoji": "🛑",
+              "lead": "Stop codon:",
+              "text": "it codes for no amino acid."
+            },
+            {
+              "emoji": "🎛️",
+              "lead": "Control regions:",
+              "text": "a gene also has non-coding sequences, such as a promoter, that control it."
+            },
+            {
+              "emoji": "✂️",
+              "lead": "First amino acid:",
+              "text": "the methionine from the start codon is often removed after translation."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "An mRNA's coding part, from start codon to stop codon, is 732 bases.",
+            "Codons: 732 ÷ 3 = 244.",
+            "The stop codon codes for no amino acid: 244 − 1 = 243.",
+            "The polypeptide has 243 amino acids."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out how many amino acids an mRNA coding sequence gives, from its length in bases.",
+            "question": "The coding part of an mRNA, from the start codon to the stop codon, is {b} bases long. How many amino acids are in the polypeptide?",
+            "variables": [
+              {
+                "id": "b",
+                "min": 300,
+                "max": 1500,
+                "step": 3
+              }
+            ],
+            "answer": {
+              "formula": "b / 3 - 1",
+              "decimals": 0
+            },
+            "working": [
+              "Codons = {b} ÷ 3",
+              "The stop codon codes for no amino acid, so take one away: {answer} amino acids"
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "One mark scheme gives no mark for saying introns are removed from mRNA. Say they are removed from the **primary transcript** (pre-mRNA), before the mRNA is made."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does the mRNA in a eukaryotic cell have fewer bases than the gene it came from?",
+          "options": [
+            "Introns were removed before the mRNA was finished",
+            "Each codon lost one base",
+            "Stop codons were cut out of the DNA"
+          ],
+          "answer": 0,
+          "right": "Right. Splicing takes the introns out, so only exons are left.",
+          "wrong": "Not quite. Which parts of a gene don't code for amino acids?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State three differences between the DNA of a prokaryotic cell and the DNA in the nucleus of a eukaryotic cell.",
-      "a": "Prokaryotic DNA is short and circular and is not associated with proteins. Eukaryotic nuclear DNA is very long and linear and is associated with histones, forming chromosomes.",
-      "marks": 3
+      "q": "The coding part of an mRNA, from its start codon to its stop codon, is 1158 bases long. Calculate the number of amino acids in the polypeptide.",
+      "a": "1158 ÷ 3 = 386 codons. The stop codon codes for no amino acid, so 386 − 1 = 385 amino acids.",
+      "marks": 2,
+      "points": [
+        "1158 ÷ 3 = 386 codons.",
+        "Subtract the stop codon: **385** amino acids."
+      ]
     },
     {
-      "q": "Explain what is meant by a genetic code that is degenerate and non-overlapping.",
-      "a": "Degenerate: most amino acids are coded for by more than one triplet of bases. Non-overlapping: each base is part of only one triplet, so the code is read in separate groups of three.",
-      "marks": 2
+      "q": "A sequence is nine bases long. State how many triplets are read from it in the real genetic code, and how many could be read if the code were overlapping. Explain the difference.",
+      "a": "Three triplets in the real code, seven if it overlapped. The real code is non-overlapping: each base is part of only one triplet, so the bases are read in separate blocks of three.",
+      "marks": 3,
+      "points": [
+        "**3** triplets in the real code.",
+        "**7** if overlapping.",
+        "Non-overlapping: each base is in **one triplet only**."
+      ]
     },
     {
-      "q": "Distinguish between an exon and an intron.",
-      "a": "An exon is a part of a gene that codes for amino acids. An intron is a non-coding sequence within a gene that separates exons.",
-      "marks": 2
+      "q": "A mutation changes the mRNA codon GGA to GGU. The polypeptide is unchanged. Explain why.",
+      "a": "The genetic code is degenerate: most amino acids have more than one codon. GGA and GGU both code for glycine, so the amino acid sequence stays the same.",
+      "marks": 2,
+      "points": [
+        "The code is **degenerate**: more than one codon per amino acid.",
+        "Both codons code for the **same amino acid**, so the primary structure is unchanged."
+      ]
+    },
+    {
+      "q": "A gene from a jellyfish is put into a bacterium. The bacterium makes the jellyfish protein. Explain how the nature of the genetic code makes this possible.",
+      "a": "The code is universal: the same codons code for the same amino acids in both organisms. So the bacterium joins the same amino acids in the same order and makes the same polypeptide.",
+      "marks": 2,
+      "points": [
+        "The code is **universal**: same codon, same amino acid in almost all organisms.",
+        "So the **same amino acid sequence** is made."
+      ]
+    },
+    {
+      "q": "A mutation turns a triplet near the start of a gene into a stop triplet. Suggest the effect on the polypeptide.",
+      "a": "Translation stops early at the new stop codon, so the polypeptide is much shorter. It is missing most of its amino acids, so it probably won't fold into a working protein.",
+      "marks": 2,
+      "points": [
+        "Translation ends early: a **shorter** polypeptide.",
+        "Wrong primary structure, so the protein probably **doesn't work**."
+      ]
     }
   ],
   "boards": {
@@ -195,17 +513,128 @@
         "AQA 3.4.1f",
         "AQA 3.4.1g"
       ],
+      "worked_example": {
+        "exemplar_id": "df998c71-1750-4dc4-884b-9800b5dd94bf",
+        "source": "AQA jun 2020, Paper 1, Q08.1",
+        "question": "A table has two columns: DNA in the nucleus of a plant cell, and DNA in a prokaryotic cell.\n\n**Complete the table to show three differences between DNA in the nucleus of a plant cell and DNA in a prokaryotic cell.**",
+        "marks": 3,
+        "think": [
+          "Is each DNA wound round proteins?",
+          "What shape is each, and how long?",
+          "Which one also has small extra loops, and which has non-coding sections inside its genes?"
+        ],
+        "answer_points": [
+          "Plant nucleus: associated with **histones** (proteins). Prokaryote: no histones.",
+          "Plant nucleus: **linear**. Prokaryote: **circular**.",
+          "Plant nucleus: **long**. Prokaryote: short.",
+          "Plant nucleus: no **plasmids**. Prokaryote: plasmids.",
+          "Plant nucleus: **introns**. Prokaryote: no introns."
+        ],
+        "tip": "Any three pairs score. Write each pair opposite each other: half a pair earns nothing, and calling prokaryotic DNA single-stranded or not helical caps you at two."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "How DNA is stored",
+          "stop": {
+            "emoji": "📦",
+            "word": "Loops and chromosomes"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks how DNA is stored in different cells, what a chromosome is, and what else DNA codes for."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "compare",
+                "alt": "DNA in prokaryotes, the eukaryotic nucleus, and mitochondria and chloroplasts compared by length, shape, proteins and plasmids.",
+                "items": [
+                  "Prokaryote",
+                  "Eukaryotic nucleus",
+                  "Mitochondria and chloroplasts"
+                ],
+                "rows": [
+                  {
+                    "feature": "Length",
+                    "values": [
+                      "Short",
+                      "Very long",
+                      "Short"
+                    ]
+                  },
+                  {
+                    "feature": "Shape",
+                    "values": [
+                      "Circular",
+                      "Linear",
+                      "Circular"
+                    ]
+                  },
+                  {
+                    "feature": "Proteins",
+                    "values": [
+                      "Not associated with proteins",
+                      "Wound round histones",
+                      "Not associated with proteins"
+                    ]
+                  },
+                  {
+                    "feature": "Plasmids",
+                    "values": [
+                      "Often present too",
+                      "None",
+                      "None"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "rows",
               "items": [
-                "A gene can code for a functional RNA, including ribosomal RNA and tRNA, as well as for a polypeptide.",
-                "Mitochondria and chloroplasts of eukaryotic cells also contain short, circular DNA that is not associated with protein.",
-                "In eukaryotes, much nuclear DNA is non-coding, including multiple repeats of base sequences between genes."
+                {
+                  "emoji": "🧵",
+                  "lead": "Chromosome:",
+                  "text": "one long DNA molecule with its **histones**. The histones pack the DNA tightly so it fits in the nucleus."
+                },
+                {
+                  "emoji": "📍",
+                  "lead": "Locus:",
+                  "text": "a gene sits at a **fixed position** on a particular DNA molecule."
+                },
+                {
+                  "emoji": "🧾",
+                  "lead": "Functional RNA:",
+                  "text": "some genes code for RNA that is used as it is, not for a polypeptide. Ribosomal RNA and tRNA are examples."
+                },
+                {
+                  "emoji": "🔁",
+                  "lead": "Non-coding DNA:",
+                  "text": "much of the nuclear DNA codes for nothing, including **multiple repeats** of base sequences between genes."
+                },
+                {
+                  "emoji": "🧩",
+                  "lead": "Exons and introns:",
+                  "text": "within a gene, only the **exons** code for amino acids. They are separated by one or more non-coding **introns**."
+                }
               ]
+            },
+            {
+              "type": "tip",
+              "text": "Prokaryotic DNA is still a double helix. One mark scheme caps the marks if you call it single-stranded or not helical."
+            },
+            {
+              "type": "quick-check",
+              "q": "Which DNA is short, circular and not associated with proteins?",
+              "options": [
+                "DNA in a mitochondrion",
+                "DNA in a plant cell's nucleus",
+                "DNA in a human chromosome"
+              ],
+              "answer": 0,
+              "right": "Right. Mitochondria and chloroplasts have DNA like a prokaryote's.",
+              "wrong": "Not quite. Nuclear DNA is long, linear and wound round histones."
             }
           ]
         }
@@ -215,53 +644,77 @@
       "spec_codes": [
         "EDEX 2.7",
         "EDEX 2.8"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "63f72516-059b-4987-a5fe-bebe65b407c7",
+        "source": "EDEXCEL jun 2017, Paper 1, Q2(c)(ii)",
+        "question": "Some epithelial cells in the lungs contain CFTR proteins in their cell surface membranes.\n\nPart of the gene that codes for the CFTR protein is ATTAAAGAAAATATCATCTTTGGTGTTTCCTAT. The amino acid sequence it codes for, one letter per amino acid, is I K E N I I F G V S Y.\n\n**Explain how this information demonstrates the nature of the genetic code.**",
+        "marks": 3,
+        "think": [
+          "Count: 33 bases, 11 amino acids. How many bases per amino acid?",
+          "Split the bases into threes from the start. Does any base belong to two triplets?",
+          "Look for one amino acid that has two different triplets."
+        ],
+        "answer_points": [
+          "**Triplet** code: three bases code for each amino acid.",
+          "**Non-overlapping**: ATT codes for I, then the next three, AAA, code for K.",
+          "**Degenerate**: ATT and ATC both code for I."
+        ],
+        "tip": "Each mark needs evidence from the sequence. Quote the actual triplets, not just the feature's name."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
         "CAIE 6.2.1",
         "CAIE 6.2.2"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "A polypeptide is coded for by a gene, which is a sequence of nucleotides forming part of a DNA molecule.",
-                "Different triplets of DNA bases either code for specific amino acids or correspond to start and stop codons.",
-                "A start codon signals where translation begins, and a stop codon signals that the polypeptide is complete."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "f517840e-b7fa-4bca-933d-dbfc62a959eb",
+        "source": "CAMBRIDGE mar 2023, Paper 22, Q2(d)(iv)",
+        "question": "Cystic fibrosis is caused by a mutation in the human CFTR gene.\n\nThe normal CFTR allele is approximately 189 000 base pairs in length. The CFTR polypeptide consists of only 1480 amino acids.\n\n**Explain the reasons for this difference between the number of base pairs and the number of amino acids.**",
+        "marks": 3,
+        "think": [
+          "How many bases code for one amino acid?",
+          "Which parts of the gene never reach the mRNA?",
+          "Which codon adds nothing, and what can happen to the first amino acid?"
+        ],
+        "answer_points": [
+          "**Three bases** code for one amino acid.",
+          "**Introns** do not code for amino acids.",
+          "Introns are removed from the **primary transcript**.",
+          "Only **exons** are joined to form the mRNA.",
+          "The **stop** codon does not code for an amino acid.",
+          "The methionine from the **start** codon may be removed.",
+          "The gene has non-coding **regulatory** sequences, such as a promoter."
+        ],
+        "tip": "Any three score. Introns are removed from the primary transcript; say so in that context."
+      }
     },
     "ocr_alevel": {
       "spec_codes": [
         "OCR 2.1.3f"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Be able to explain how a gene determines the sequence of amino acids in a polypeptide, which is the primary structure of a protein.",
-                "Use all four features of the code: triplet, non-overlapping, degenerate and universal."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "9ba85e65-0212-46f4-a6e3-03e7b9e7b264",
+        "source": "OCR jun 2018, Paper 2, Q21(c)(iii)",
+        "question": "DNA sequencing finds the order of bases in a piece of DNA.\n\n**Explain how DNA sequencing allows the sequence of amino acids in a polypeptide to be predicted.**",
+        "marks": 2,
+        "think": [
+          "What does the order of bases code for?",
+          "How many bases go with each amino acid?"
+        ],
+        "answer_points": [
+          "The **order of bases** codes for the **order of amino acids**.",
+          "Each **triplet** (three bases, a codon) codes for one amino acid."
+        ],
+        "tip": "Talk about bases and triplets. Mentions of base pairs are ignored."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "b573ff82-d2b8-4188-bdfd-1bc3ea74b24a",
       "aa4b4d68-45a4-48f7-bb81-753978ae473c",
@@ -276,8 +729,11 @@
       "18e91483-be91-4a11-b543-e44336eb1847",
       "e893fd17-ea40-4ab4-9526-8bcaea26b88d"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "df998c71-1750-4dc4-884b-9800b5dd94bf",
+      "63f72516-059b-4987-a5fe-bebe65b407c7",
+      "f517840e-b7fa-4bca-933d-dbfc62a959eb",
+      "9ba85e65-0212-46f4-a6e3-03e7b9e7b264"
+    ]
   }
 }

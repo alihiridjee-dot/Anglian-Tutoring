@@ -82,7 +82,11 @@
         {
           "type": "quick-check",
           "q": "You know the image size and the magnification. How do you find the real size?",
-          "options": ["Image size ÷ magnification", "Image size × magnification", "Magnification ÷ image size"],
+          "options": [
+            "Image size ÷ magnification",
+            "Image size × magnification",
+            "Magnification ÷ image size"
+          ],
           "answer": 0,
           "right": "Yes. The real object is smaller than its image, so you divide.",
           "wrong": "Not quite. Is the real object bigger or smaller than its image?"
@@ -113,7 +117,7 @@
           "type": "rows",
           "items": [
             { "emoji": "⬇️", "lead": "To a smaller unit:", "text": "**multiply** by 1000. 0.035 mm × 1000 = 35 μm." },
-            { "emoji": "⬆️", "lead": "To a bigger unit:", "text": "**divide** by 1000. 2400 nm ÷ 1000 = 2.4 μm." },
+            { "emoji": "⬆️", "lead": "To a bigger unit:", "text": "**divide** by 1000. 84 μm ÷ 1000 = 0.084 mm." },
             { "emoji": "📐", "lead": "From cm:", "text": "1 cm = 10 mm, so multiply by 10 first." }
           ]
         },
@@ -148,14 +152,14 @@
           "type": "rows",
           "items": [
             { "emoji": "🐘", "lead": "Big number:", "text": "positive power. 3200 μm = 3.2 × 10³ μm." },
-            { "emoji": "🐜", "lead": "Small number:", "text": "negative power. 0.0008 mm = 8 × 10⁻⁴ mm." }
+            { "emoji": "🐜", "lead": "Small number:", "text": "negative power. 0.0007 mm = 7 × 10⁻⁴ mm." }
           ]
         },
         {
           "type": "mistakes",
           "items": [
             { "wrong": "Dividing by 1000 to go from mm to μm", "right": "μm are smaller, so there are **more** of them: multiply." },
-            { "wrong": "0.0008 = 8 × 10⁴", "right": "A number below 1 has a **negative** power: 8 × 10⁻⁴." }
+            { "wrong": "0.0007 = 7 × 10⁴", "right": "A number below 1 has a **negative** power: 7 × 10⁻⁴." }
           ]
         },
         {
@@ -264,7 +268,7 @@
           "type": "rows",
           "items": [
             { "emoji": "🔟", "lead": "One order of magnitude:", "text": "10 times bigger. Two orders is 100 times bigger." },
-            { "emoji": "➗", "lead": "To compare:", "text": "same units, then divide. A 100 μm plant cell and a 1 μm bacterium: 100 ÷ 1 = 100, so two orders of magnitude." }
+            { "emoji": "➗", "lead": "To compare:", "text": "same units, then divide. A 0.1 mm plant cell is 100 μm. A bacterium is 1 μm. 100 ÷ 1 = 100, so two orders of magnitude." }
           ]
         },
         {
@@ -275,10 +279,10 @@
         },
         {
           "type": "quick-check",
-          "q": "A field of view is 2 mm across and 8 cells fit across it. About how long is one cell?",
-          "options": ["0.25 mm", "16 mm", "4 mm"],
+          "q": "A field of view is 2 mm across and 5 cells fit across it. About how long is one cell?",
+          "options": ["0.4 mm", "10 mm", "2.5 mm"],
           "answer": 0,
-          "right": "Right. 2 ÷ 8 = 0.25 mm, which is 250 μm.",
+          "right": "Right. 2 ÷ 5 = 0.4 mm, which is 400 μm.",
           "wrong": "Not quite. Share the width of the view between the cells."
         }
       ]
@@ -355,11 +359,7 @@
           "Both are already in mm, so just divide.",
           "Then write the small answer in standard form, with a negative power."
         ],
-        "answer_points": [
-          "6 ÷ 150.",
-          "= 0.04 mm.",
-          "= **4.0 × 10⁻² mm**."
-        ],
+        "answer_points": ["6 ÷ 150.", "= 0.04 mm.", "= **4.0 × 10⁻² mm**."],
         "tip": "4 × 10⁻² also scores full marks. Don't stop at 0.04 when the question asks for standard form."
       },
       "extra": [
@@ -409,16 +409,13 @@
       "worked_example": {
         "exemplar_id": "8c0a0acf-b0ed-4a2c-a265-bda8914683a1",
         "source": "OCR jun 2022, Paper 3, Q22(b)",
-        "question": "For gases to enter a leaf, the stomata must be open.\n\nThe diagram has a magnification of ×400. The width of the stoma is 5 mm.\n\n**Calculate the actual size of the stoma.** Give your answer in micrometres.\n\n(1 mm = 1000 micrometres)",
+        "question": "For gases to enter a leaf, the stomata must be open.\n\nA diagram of a stoma has a magnification of ×400. The width of the stoma in the diagram is 5 mm.\n\n**Calculate the actual size of the stoma.** Give your answer in micrometres.\n\n(1 mm = 1000 micrometres)",
         "marks": 2,
         "think": [
           "Actual size = image size ÷ magnification. That gives mm.",
           "Then multiply by 1000 for micrometres."
         ],
-        "answer_points": [
-          "5 ÷ 400 = 0.0125 mm.",
-          "0.0125 × 1000 = **12.5 μm**."
-        ],
+        "answer_points": ["5 ÷ 400 = 0.0125 mm.", "0.0125 × 1000 = **12.5 μm**."],
         "tip": "A correct conversion by × 1000 earns a mark even if the division went wrong."
       }
     },
@@ -433,30 +430,10 @@
           "(Supplement) Micrometres are smaller than millimetres, so the number gets bigger.",
           "Multiply by 1000."
         ],
-        "answer_points": [
-          "0.00075 × 1000 = **0.75 μm**."
-        ],
+        "answer_points": ["0.00075 × 1000 = **0.75 μm**."],
         "tip": "7.5 × 10⁻¹ μm is also accepted."
       }
     }
   },
-  "meta": {
-    "status": "draft",
-    "written_by": "claude-opus-5-5-road-2026-11-28",
-    "written_at": "2026-11-28",
-    "spec_point_ids": [
-      "6d5e3b85-92a8-4504-b4c7-ec63c293aea1",
-      "fa0bba27-ee0b-4783-ab88-954822ee4545",
-      "e501296b-de8d-42d0-a0d4-2a67f325d649",
-      "14451cb8-a207-4872-862e-3ffe74a811ff",
-      "8712e1a8-c756-400c-beda-44fe02f17301",
-      "d2775477-0a43-4ae2-b081-64467748c39d"
-    ],
-    "exemplar_ids": [
-      "ef102107-9714-4b17-88d8-d082d1f2a842",
-      "6cf56d86-20f1-46fd-ba32-cc3cb0418790",
-      "8c0a0acf-b0ed-4a2c-a265-bda8914683a1",
-      "169769cb-77ef-4744-b9fc-53e5b9817b8b"
-    ]
-  }
+  "meta": { "status": "draft", "written_by": "claude-opus-5-5-road-2026-11-28", "written_at": "2026-11-28", "spec_point_ids": ["6d5e3b85-92a8-4504-b4c7-ec63c293aea1", "fa0bba27-ee0b-4783-ab88-954822ee4545", "e501296b-de8d-42d0-a0d4-2a67f325d649", "14451cb8-a207-4872-862e-3ffe74a811ff", "8712e1a8-c756-400c-beda-44fe02f17301", "d2775477-0a43-4ae2-b081-64467748c39d"], "exemplar_ids": ["ef102107-9714-4b17-88d8-d082d1f2a842", "6cf56d86-20f1-46fd-ba32-cc3cb0418790", "8c0a0acf-b0ed-4a2c-a265-bda8914683a1", "169769cb-77ef-4744-b9fc-53e5b9817b8b"], "checked_by": "opus-5-5-road-check", "checked_at": "2026-11-28" }
 }

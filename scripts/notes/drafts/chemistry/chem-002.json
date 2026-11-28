@@ -3,153 +3,178 @@
   "concept_id": "chem-002",
   "subject": "chemistry",
   "title": "Mixtures and separation techniques",
-  "key_idea": "A **mixture** is two or more substances that are not chemically combined, so each keeps its own properties. Mixtures are separated by physical processes: filtration, crystallisation, simple distillation, fractional distillation and chromatography. No new substances are made.",
+  "key_idea": "A **mixture** is two or more substances not chemically combined, so each keeps its own properties. You separate it by a physical process: filtration, crystallisation, simple or fractional distillation, or chromatography. Pick the method from the property that differs.",
   "sections": [
     {
-      "heading": "What a mixture is",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A mixture can contain elements, compounds or both. This section covers how a mixture differs from a compound."
+          "text": "Most things around you are mixtures: sea water, air, ink, crude oil. This note shows how to pull a mixture apart and how to choose the right method."
         },
+        {
+          "type": "analogy",
+          "text": "Picture a bag of mixed sweets. You can pick them apart by size, by colour or by shape, and every sweet stays exactly as it was. Separating a mixture works the same way.",
+          "map": [
+            { "emoji": "🍬", "lead": "Each kind of sweet", "text": "is one **substance** in the mixture." },
+            { "emoji": "🔍", "lead": "Sorting by size or colour", "text": "is using a **property** that differs." },
+            { "emoji": "✅", "lead": "No sweet changes", "text": "because it is a **physical process**: nothing new is made." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Mixture",
-              "meaning": "Two or more elements or compounds not chemically combined together."
-            },
-            {
-              "term": "Physical process",
-              "meaning": "A method that separates substances without a chemical reaction. No new substances are made."
-            }
+            { "term": "Mixture", "meaning": "Two or more elements or compounds not chemically combined." },
+            { "term": "Physical process", "meaning": "A change with no chemical reaction, so no new substance is made." },
+            { "term": "Soluble", "meaning": "Able to dissolve, for example in water." },
+            { "term": "Insoluble", "meaning": "Does not dissolve." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The chemical properties of each substance in a mixture are unchanged.",
-            "The substances are not in a fixed ratio.",
-            "Examples: air, sea water, ink, crude oil.",
-            "A mixture is separated by physical processes. A compound can only be separated by a chemical reaction."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "In a mixture the substances are not chemically combined.",
-            "Each substance keeps its own chemical properties.",
-            "Separating a mixture does not make new substances."
-          ]
+          "type": "quick-check",
+          "q": "Sugar is stirred into water until it disappears. What do you now have?",
+          "options": ["A mixture", "A new compound", "A pure element"],
+          "answer": 0,
+          "right": "Right. The sugar is still there, unchanged. It still tastes sweet.",
+          "wrong": "Not quite. Has a chemical reaction happened, or is the sugar just spread through the water?"
         }
       ]
     },
     {
-      "heading": "Separation techniques",
+      "heading": "Filtration and crystallisation",
+      "stop": { "emoji": "☕", "word": "Solids from liquids" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Each technique uses a different property of the substances. Pick the method from the property that differs."
+          "text": "This stop covers two ways to get a solid out of a liquid. Which one you use depends on whether the solid is dissolved."
         },
+        { "type": "subheading", "text": "Filtration: an insoluble solid" },
         {
-          "type": "table",
-          "columns": [
-            "Technique",
-            "Separates",
-            "It works because"
-          ],
-          "rows": [
-            [
-              "Filtration",
-              "An insoluble solid from a liquid",
-              "The solid is too big to pass through the filter paper. The liquid passes through."
-            ],
-            [
-              "Crystallisation",
-              "A soluble solid from its solution",
-              "Water is evaporated, and the solid forms crystals as the solution cools."
-            ],
-            [
-              "Simple distillation",
-              "A liquid from a solution with dissolved solid",
-              "The liquid evaporates and is condensed again. The solid stays behind."
-            ],
-            [
-              "Fractional distillation",
-              "A mixture of liquids that mix together",
-              "The liquids have different boiling points."
-            ],
-            [
-              "Chromatography",
-              "Coloured substances, such as the dyes in ink",
-              "The substances move different distances up the paper."
-            ]
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Filtration and crystallisation"
-        },
-        {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "Filtration removes an insoluble solid, such as sand or unreacted metal. Dissolved ions pass through the filter.",
-            "To crystallise: heat the solution until crystals start to form (crystallisation point). Do not heat it to dryness.",
-            "Then leave the solution to cool and crystallise. Filter off the crystals and dry them."
+            { "lead": "Fold.", "text": "Put a folded filter paper in a funnel over a flask." },
+            { "lead": "Pour.", "text": "Pour the mixture in. Liquid and anything dissolved pass through the tiny holes.", "why": "Undissolved bits are too big to fit through the paper." },
+            { "lead": "Wash and dry.", "text": "Rinse the solid on the paper with a little water, then leave it to dry." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Simple distillation"
+          "type": "definitions",
+          "items": [
+            { "term": "Residue", "meaning": "The solid left on the filter paper." },
+            { "term": "Filtrate", "meaning": "The liquid or solution that passes through." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Tea leaves are filtered out of a cup of tea. What is the tea that drips through?",
+          "options": ["The filtrate", "The residue", "The solvent only"],
+          "answer": 0,
+          "right": "Yes. What passes through the filter is the filtrate. The leaves are the residue.",
+          "wrong": "Not quite. Which word is for what goes through the paper?"
+        },
+        { "type": "subheading", "text": "Crystallisation: a dissolved solid" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Crystallisation: heat the solution to drive off some water, stop when crystals start to form, leave it to cool, then filter off and dry the crystals.",
+            "stops": [
+              { "emoji": "🔥", "label": "Heat", "word": "Some water goes" },
+              { "emoji": "💎", "label": "First crystals", "word": "Stop heating" },
+              { "emoji": "❄️", "label": "Cool", "word": "More crystals grow" },
+              { "emoji": "🧻", "label": "Filter, dry", "word": "Pat between papers" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "♨️", "lead": "Why heat:", "text": "evaporating some water makes the solution more **concentrated**." },
+            { "emoji": "❄️", "lead": "Why cool:", "text": "less solid can stay dissolved in cold water, so the extra comes out as **crystals**." },
+            { "emoji": "🥢", "lead": "When to stop:", "text": "dip in a glass rod. If crystals form on it as it cools, stop heating." }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Heating until all the water has gone can cost a mark: many schemes want you to stop when crystals first form, then **leave to cool**."
+        }
+      ]
+    },
+    {
+      "heading": "Distillation",
+      "stop": { "emoji": "♨️", "word": "Boil, cool, collect" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers getting a liquid back out of a mixture. Distillation turns the liquid to vapour and then back to liquid somewhere else."
+        },
+        { "type": "subheading", "text": "Simple distillation: a liquid from a solution" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Simple distillation of a solution of potassium chloride: heat the flask, the water evaporates, the vapour cools in the condenser and turns back to liquid, and pure water drips into the beaker while the potassium chloride stays in the flask.",
+            "stops": [
+              { "emoji": "🔥", "label": "Heat", "word": "In a flask" },
+              { "emoji": "💨", "label": "Evaporate", "word": "Water turns to vapour" },
+              { "emoji": "🧊", "label": "Condense", "word": "Cooled back to liquid" },
+              { "emoji": "🥛", "label": "Collect", "word": "Pure water drips out" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧂", "lead": "The solid stays:", "text": "a dissolved solid has a much higher boiling point, so it is left in the flask." },
+            { "emoji": "🚿", "lead": "The condenser:", "text": "cold water flows round its outer jacket, in at the bottom, so the vapour inside cools." },
+            { "emoji": "🌡️", "lead": "The thermometer:", "text": "sits level with the side arm. It reads 100 °C while pure water distils." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A solution of potassium chloride is distilled. Where does the potassium chloride end up?",
+          "options": ["Left in the flask", "In the beaker", "Inside the condenser"],
+          "answer": 0,
+          "right": "Right. Only the water boils, so the potassium chloride stays behind.",
+          "wrong": "Not quite. Which part of the solution turns to vapour at 100 °C?"
+        },
+        { "type": "subheading", "text": "Fractional distillation: liquids that mix" },
+        {
+          "type": "paragraph",
+          "text": "Two liquids that mix completely can be separated if their boiling points differ. A **fractionating column** sits between the flask and the condenser."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🌡️", "lead": "Hot at the bottom, cooler at the top:", "text": "only the liquid with the **lowest boiling point** stays a gas all the way up." },
+            { "emoji": "1️⃣", "lead": "First out:", "text": "with methanol (boils at 65 °C) and water (100 °C), methanol reaches the condenser first." },
+            { "emoji": "📈", "lead": "Then a jump:", "text": "when the thermometer starts to rise, the next liquid is coming over. Change the beaker." },
+            { "emoji": "🛢️", "lead": "Big scale:", "text": "crude oil is split into fractions, such as petrol, in the same way." }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Say the **water** evaporates and then **condenses**. One scheme ignores \"sea water evaporates\", because the salt stays behind."
+        }
+      ]
+    },
+    {
+      "heading": "Paper chromatography",
+      "stop": { "emoji": "🎨", "word": "Spots on paper" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers separating coloured substances, such as the dyes in an ink. Each dye travels a different distance up the paper."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Heat.",
-              "text": "The solution is heated and the water evaporates."
-            },
-            {
-              "lead": "Condense.",
-              "text": "The vapour cools in the condenser and turns to a liquid."
-            },
-            {
-              "lead": "Collect.",
-              "text": "Pure water collects in the beaker. The salt is left in the flask."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Cold water flows through the outside of the condenser. It warms up as it removes heat from the vapour.",
-            "The thermometer shows 100 °C while pure water distils."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Fractional distillation"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The mixture is heated and passes up a fractionating column.",
-            "The liquid with the lowest boiling point reaches the top first and is condensed and collected.",
-            "Example: ethanol (boiling point 78 °C) is collected before water (100 °C).",
-            "Crude oil is separated into fractions in the same way."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Paper chromatography"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Draw a pencil line near the bottom of the paper and put a spot of ink on it. Pencil does not dissolve in the solvent.",
-            "Stand the paper in a solvent such as water, with the line above the solvent level.",
-            "The solvent soaks up the paper and carries the dyes with it. Different dyes travel different distances.",
-            "Each separate spot is a different substance. A pure substance gives one spot."
+            { "lead": "Draw a start line.", "text": "Use pencil, near the bottom of the paper.", "why": "Pencil does not dissolve, so it won't run up the paper." },
+            { "lead": "Spot the ink.", "text": "Put a small spot of ink on the line." },
+            { "lead": "Stand it in solvent.", "text": "The solvent level must be below the line.", "why": "Otherwise the ink dissolves into the solvent in the beaker." },
+            { "lead": "Wait.", "text": "The solvent soaks up the paper and carries each dye a different distance." }
           ]
         },
         {
@@ -160,249 +185,228 @@
             "alt": "A paper chromatogram with the start line at 0 cm and the solvent front at 8 cm: black ink separates into three spots, at 1.6, 3.6 and 6.4 cm, and a pure dye gives one spot at 3.6 cm, level with one of the ink's spots.",
             "brief": {
               "kind": "chromatogram",
-              "y": {
-                "title": "distance in cm",
-                "min": 0,
-                "max": 10,
-                "step": 1
-              },
+              "y": { "title": "distance in cm", "min": 0, "max": 10, "step": 1 },
               "front": 8,
               "samples": [
-                {
-                  "name": "black ink",
-                  "spots": [1.6, 3.6, 6.4]
-                },
-                {
-                  "name": "pure dye",
-                  "spots": [3.6]
-                }
+                { "name": "black ink", "spots": [1.6, 3.6, 6.4] },
+                { "name": "pure dye", "spots": [3.6] }
               ]
             }
           }
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "sort",
-            "alt": "Sort each separation into filtration, crystallisation or distillation.",
-            "prompt": "Which technique separates it?",
-            "groups": [
-              "Filtration",
-              "Crystallisation",
-              "Distillation"
-            ],
-            "items": [
-              {
-                "text": "Sand from a mixture of sand and water",
-                "group": 0
-              },
-              {
-                "text": "Copper sulfate crystals from copper sulfate solution",
-                "group": 1
-              },
-              {
-                "text": "Pure water from salt solution",
-                "group": 2
-              },
-              {
-                "text": "Ethanol from a mixture of ethanol and water",
-                "group": 2
-              },
-              {
-                "text": "Unreacted magnesium from magnesium chloride solution",
-                "group": 0
-              },
-              {
-                "text": "Solid sodium chloride from sodium chloride solution",
-                "group": 1
-              }
-            ]
-          }
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Filtration removes insoluble solids. Crystallisation recovers dissolved solids.",
-            "Distillation separates liquids using their boiling points. The lowest boiling point comes off first.",
-            "Distillation: the liquid evaporates, then the vapour condenses.",
-            "Chromatography separates coloured substances by how far each moves up the paper."
-          ]
+          "type": "quick-check",
+          "q": "Look at the chromatogram. How many different dyes are in the black ink?",
+          "options": ["1", "2", "3"],
+          "answer": 2,
+          "right": "Yes. Three spots means three dyes. One of them matches the pure dye.",
+          "wrong": "Not quite. Count the separate spots above the black ink."
         }
       ]
     },
     {
       "heading": "Choosing a method",
+      "stop": { "emoji": "🧠", "word": "Match the property" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "To plan a separation, look at which substances are soluble in water, which are liquids and what their boiling points are."
+          "text": "This stop covers planning a separation from information about the substances. Find the property that differs, then pick the method that uses it."
         },
         {
-          "type": "subheading",
-          "text": "Example: salt and sand"
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Dissolve.",
-              "text": "Add water to the mixture and stir. The salt dissolves. The sand does not."
-            },
-            {
-              "lead": "Filter.",
-              "text": "The sand stays on the filter paper. The salt solution passes through. Wash and dry the sand."
-            },
-            {
-              "lead": "Crystallise.",
-              "text": "Heat the salt solution to concentrate it, then leave it to cool so crystals form."
-            },
-            {
-              "lead": "Dry.",
-              "text": "Filter off the crystals and dry them."
-            }
+          "type": "table",
+          "columns": ["If the mixture is…", "Use"],
+          "rows": [
+            ["An insoluble solid in a liquid", "Filtration"],
+            ["A dissolved solid, and you want the solid", "Crystallisation"],
+            ["A dissolved solid, and you want the liquid", "Simple distillation"],
+            ["Liquids that mix, with different boiling points", "Fractional distillation"],
+            ["Coloured substances in a solution", "Chromatography"],
+            ["A magnetic solid with a non-magnetic one", "A magnet"]
           ]
         },
         {
-          "type": "subheading",
-          "text": "Using the properties"
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "A sorting activity: separations sorted into filtration, crystallisation or simple distillation.",
+            "prompt": "Which method would you use?",
+            "groups": ["Filtration", "Crystallisation", "Simple distillation"],
+            "items": [
+              { "text": "Tea leaves from tea", "group": 0 },
+              { "text": "Chalk powder from chalky water", "group": 0 },
+              { "text": "Potassium nitrate crystals from its solution", "group": 1 },
+              { "text": "Zinc sulfate crystals from its solution", "group": 1 },
+              { "text": "Pure water from potassium chloride solution", "group": 2 },
+              { "text": "Pure water from sugar solution", "group": 2 }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "A plan with two steps" },
+        {
+          "type": "paragraph",
+          "text": "Chalk is insoluble and potassium chloride is soluble. To get both pure, dissolve, filter, then crystallise."
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps for getting pure chalk and pure potassium chloride from a mixture of the two in order.",
+            "prompt": "Put the plan in order.",
+            "steps": [
+              "Add water to the mixture and stir to dissolve the potassium chloride",
+              "Filter: the chalk stays on the paper",
+              "Rinse the chalk with water and leave it to dry",
+              "Heat the filtrate until crystals start to form",
+              "Leave it to cool, then filter off and dry the crystals"
+            ],
+            "free": [[2, 3]]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Insoluble solid and soluble solid: add water, filter, then evaporate or crystallise the filtrate.",
-            "Solid dissolved in a liquid, and you want the liquid: simple distillation.",
-            "Two liquids that mix, with different boiling points: fractional distillation.",
-            "Iron and sulfur: use a magnet, because only iron is magnetic."
+            { "wrong": "Distilling before filtering", "right": "Take out the insoluble solid first, then deal with the solution" },
+            { "wrong": "Naming a method with no reason", "right": "Add the property: \"because chalk is insoluble\"" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Do the steps in a sensible order: filter before you distil or crystallise.",
-            "Name the property that makes each method work, such as solubility or boiling point."
-          ]
+          "type": "quick-check",
+          "q": "Which property lets you separate chalk from potassium chloride using water and a filter?",
+          "options": ["Solubility in water", "Boiling point", "Colour"],
+          "answer": 0,
+          "right": "Right. One dissolves and one doesn't, so the filter catches only the chalk.",
+          "wrong": "Not quite. What does the water do to one solid but not the other?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the difference between a mixture and a compound.",
-      "a": "In a mixture the substances are not chemically combined and keep their own properties. In a compound the elements are chemically combined in fixed proportions.",
-      "marks": 2
+      "q": "Explain why separating a mixture does not make any new substances.",
+      "a": "The substances in a mixture are not chemically combined. Separating them is a physical process, with no chemical reaction.",
+      "marks": 2,
+      "points": [
+        "The substances are **not chemically combined**.",
+        "Separation is a **physical process**: no chemical reaction."
+      ]
     },
     {
-      "q": "Name the method used to separate ethanol (boiling point 78 °C) from water (boiling point 100 °C). Which one is collected first?",
-      "a": "Fractional distillation. Ethanol is collected first because it has the lower boiling point.",
-      "marks": 2
+      "q": "Powdered chalk is stirred into water and the mixture is filtered. Name the residue and the filtrate.",
+      "a": "The residue is the chalk. The filtrate is the water.",
+      "marks": 2,
+      "points": ["Residue: **chalk**.", "Filtrate: **water**."]
     },
     {
-      "q": "Describe how to obtain crystals of copper sulfate from copper sulfate solution.",
-      "a": "Heat the solution to evaporate some of the water. Leave it to cool so that crystals form.",
-      "marks": 2
+      "q": "Propanone boils at 56 °C and water at 100 °C. They mix completely. Explain why filtration cannot separate them, and name a method that can.",
+      "a": "Both are liquids that have mixed, so nothing is left on the filter. Fractional distillation works because their boiling points differ.",
+      "marks": 3,
+      "points": [
+        "Both are liquids / nothing **insoluble** to catch.",
+        "**Fractional distillation**.",
+        "They have **different boiling points**."
+      ]
+    },
+    {
+      "q": "In crystallisation, explain why the hot solution is left to cool.",
+      "a": "Less of the solid can stay dissolved in cold water, so the extra comes out of solution as crystals.",
+      "marks": 2,
+      "points": [
+        "Less solid **dissolves** at a lower temperature.",
+        "So the extra forms **crystals**."
+      ]
+    },
+    {
+      "q": "In paper chromatography, why is the start line drawn in pencil and not in ink?",
+      "a": "Pencil does not dissolve in the solvent. Ink would dissolve and run up the paper.",
+      "marks": 1,
+      "points": ["Pencil **does not dissolve** in the solvent."]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": [
-        "AQA 4.1.1.2",
-        "AQA T 5.1.1.2"
-      ],
+      "spec_codes": ["AQA 4.1.1.2", "AQA T 5.1.1.2"],
       "worked_example": {
         "exemplar_id": "e4ac9d60-0348-4b6a-8f1d-694e348c035b",
         "source": "AQA jun 2019, Paper 1 (F), Q03.7",
-        "question": "A student distils a sample of salt solution to produce pure water using standard distillation apparatus.\n\nDescribe how the process of distillation produces pure water from salt solution.",
+        "question": "This question is about elements, compounds and mixtures.\n\nA student distils a sample of salt solution to produce pure water, using simple distillation apparatus.\n\n**Describe how the process of distillation produces pure water from salt solution.**",
         "marks": 4,
-        "answer_points": [
-          "The solution is heated.",
-          "The water evaporates (boils or vaporises is also accepted).",
-          "The vapour cools in the condenser.",
-          "The vapour condenses, turning to a liquid.",
-          "The pure water collects in the beaker."
+        "think": [
+          "Follow the water from the flask to the beaker.",
+          "What turns it to vapour, and what turns it back?",
+          "Where does the salt end up?"
         ],
-        "tip": "Any four of these score one mark each. Use the order evaporate, then condense."
+        "answer_points": [
+          "The solution is **heated**.",
+          "The water **evaporates** (boils).",
+          "The vapour cools in the **condenser**.",
+          "The vapour **condenses**: it turns back to liquid.",
+          "Pure water **collects** in the beaker. Any four."
+        ],
+        "tip": "\"Boils\" or \"vaporises\" is accepted for evaporates."
       }
     },
     "edexcel": {
-      "spec_codes": [
-        "EDEX 2.7",
-        "EDEX 2.8"
-      ],
+      "spec_codes": ["EDEX 2.7", "EDEX 2.8"],
       "worked_example": {
         "exemplar_id": "de41311a-924c-4f19-800e-7348a2337bea",
         "source": "EDEXCEL nov 2020, Paper 1 (H), Q5(a)(ii)",
-        "question": "A sample of rock salt contains a mixture of sodium chloride and some insoluble substances.\nThe rock salt is added to water and the mixture stirred.\nThe mixture is then filtered to obtain a filtrate of sodium chloride solution.\n\nDescribe how a sample of pure, dry sodium chloride crystals can be obtained from the filtrate.",
+        "question": "A sample of rock salt contains a mixture of sodium chloride and some insoluble substances.\n\nThe rock salt is added to water and the mixture stirred. The mixture is then filtered to obtain a filtrate of sodium chloride solution.\n\n**Describe how a sample of pure, dry sodium chloride crystals can be obtained from the filtrate.**",
         "marks": 3,
-        "answer_points": [
-          "Heat the solution to concentrate it.",
-          "Leave the solution to cool, or in a warm place, so that it crystallises.",
-          "Filter off the crystals, or decant the liquid from them.",
-          "Pat the crystals dry between filter papers, or dry them in an oven."
+        "think": [
+          "The salt is dissolved, so this is crystallisation.",
+          "Concentrate, then let crystals form.",
+          "Finish with dry crystals: how do you get them out and dry?"
         ],
-        "tip": "Any three score one mark each. If no other marks are scored, the word crystallisation alone gets one mark."
+        "answer_points": [
+          "**Heat** the solution to concentrate it.",
+          "Leave it to **cool**, or in a warm place, so it crystallises.",
+          "**Filter** off the crystals, or pour off the liquid.",
+          "**Dry** them between filter papers or in an oven. Any three."
+        ],
+        "tip": "If nothing else scores, naming crystallisation earns one mark."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "What is in an ink",
+          "stop": { "emoji": "🖊️", "word": "Water, then dyes" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course has a core practical on inks. An ink is coloured dyes dissolved in a solvent such as water, so you use two methods."
+            },
+            {
+              "type": "rows",
               "items": [
-                "In fractional distillation, heat the mixture to a temperature above the lower boiling point and below the higher one. Only the liquid with the lower boiling point boils and reaches the top of the column.",
-                "Sodium chloride is a giant lattice of ions with strong electrostatic attraction between them. A lot of energy is needed to separate the ions, so its boiling point is very high.",
-                "Water is simple molecular, with weak forces between its molecules. Little energy is needed to make it boil, so distillation separates water from sodium chloride."
+                { "emoji": "♨️", "lead": "Simple distillation:", "text": "heat the ink with a Bunsen burner or electric heater. The water evaporates, condenses and is collected. The dyes stay in the flask." },
+                { "emoji": "🎨", "lead": "Paper chromatography:", "text": "separates the dyes, one spot for each." },
+                { "emoji": "🌡️", "lead": "Check it is water:", "text": "the thermometer reads 100 °C while it distils." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which method separates the different dyes in an ink?",
+              "options": ["Paper chromatography", "Simple distillation", "Filtration"],
+              "answer": 0,
+              "right": "Right. Distillation only takes the water away. Chromatography splits the dyes.",
+              "wrong": "Not quite. Which method gives one spot for each dye?"
             }
           ]
         },
         {
-          "heading": "Core practical: composition of inks",
+          "heading": "Concentrated ethanol (Chemistry only)",
+          "stop": { "emoji": "🍶", "word": "From a fermented mix" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Ink is a mixture of coloured substances dissolved in water. Distillation collects the water. Paper chromatography separates the coloured substances."
+              "text": "(Chemistry only) Fermentation gives a dilute solution of ethanol in water. Fractional distillation makes it more concentrated."
             },
             {
               "type": "steps",
               "items": [
-                {
-                  "lead": "Heat.",
-                  "text": "Heat the ink in a flask with a Bunsen burner, spirit burner, electric heater or heating mantle."
-                },
-                {
-                  "lead": "Evaporate.",
-                  "text": "The water evaporates. The coloured substances stay in the flask."
-                },
-                {
-                  "lead": "Condense.",
-                  "text": "Cooling water runs into the bottom of the condenser. The vapour cools and turns to liquid water, which collects in a beaker."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "(Separate science) Concentrated ethanol from fermentation",
-          "blocks": [
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Remove the yeast.",
-                  "text": "Filter the fermentation mixture, or decant the liquid, to leave a dilute ethanol solution."
-                },
-                {
-                  "lead": "Set up.",
-                  "text": "Put the solution in a flask with a fractionating column, a thermometer at the top and a condenser."
-                },
-                {
-                  "lead": "Heat.",
-                  "text": "Heat to above the boiling point of ethanol and below the boiling point of water."
-                },
-                {
-                  "lead": "Collect.",
-                  "text": "Ethanol vapour reaches the top first. It condenses in the condenser, and the concentrated ethanol is collected."
-                }
+                { "lead": "Remove the yeast.", "text": "Filter the mixture, or pour the liquid off the yeast." },
+                { "lead": "Set up.", "text": "Flask, fractionating column, thermometer at the top, then a condenser." },
+                { "lead": "Heat.", "text": "Keep the top above ethanol's boiling point but below water's.", "why": "Then mostly ethanol reaches the condenser." },
+                { "lead": "Collect.", "text": "Concentrated ethanol drips from the condenser." }
               ]
             }
           ]
@@ -410,133 +414,142 @@
       ]
     },
     "ocr": {
-      "spec_codes": [
-        "OCR C2.1f",
-        "OCR C2.1j"
-      ],
+      "spec_codes": ["OCR C2.1f", "OCR C2.1j"],
       "worked_example": {
         "exemplar_id": "d65a65ae-4ea7-459a-b87c-2fd8ada5ab73",
         "source": "OCR jun 2018, Paper 3, Q20(a)",
-        "question": "A student has a mixture of three substances.\n\nSand: insoluble in water, melting point 1710 °C, boiling point 2230 °C.\nSodium chloride: soluble in water, melting point 801 °C, boiling point 1413 °C.\nWater: melting point 0 °C, boiling point 100 °C.\n\nDescribe how the student can separate the mixture to get pure samples of all three substances.\n\nExplain why each method of separation works.",
+        "question": "A student has a mixture of three substances.\n\nSand: melting point 1710 °C, boiling point 2230 °C, insoluble in water.\n\nSodium chloride: melting point 801 °C, boiling point 1413 °C, soluble in water.\n\nWater: melting point 0 °C, boiling point 100 °C.\n\n**Describe how the student can separate the mixture to get pure samples of all three substances. Explain why each method of separation works.**",
         "marks": 4,
-        "answer_points": [
-          "Filter to remove the sand.",
-          "This works because sand is insoluble in water and sodium chloride is soluble.",
-          "Distil the filtered mixture.",
-          "Water has a much lower boiling point (100 °C) than sodium chloride (1413 °C). The water boils off and condenses as pure water, and the solid sodium chloride stays in the flask."
+        "think": [
+          "Which one is insoluble? Take it out first.",
+          "You need the water as well as the salt. Which method keeps both?",
+          "Give a reason for each method."
         ],
-        "tip": "Keep to the order: filter, then distil. The wrong order scores at most 3 marks, and each method needs its reason."
+        "answer_points": [
+          "**Filter** to remove the sand.",
+          "Because sand is **insoluble** in water and sodium chloride is soluble.",
+          "**Distil** the filtrate.",
+          "Pure water boils off and condenses; solid sodium chloride stays in the flask, as its **boiling point is much higher**."
+        ],
+        "tip": "Distilling before filtering scores at most 3. Evaporating or crystallising is not credited, because the water is lost."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Why boiling points differ",
+          "stop": { "emoji": "🧲", "word": "Forces between molecules" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course asks you to explain why one liquid distils before another."
+            },
+            {
+              "type": "rows",
               "items": [
-                "To filter, fold the filter paper and put it in the funnel. Pour the mixture through the funnel into a conical flask. The insoluble solid stays on the filter paper and the filtrate collects in the flask.",
-                "A **fractionating column** has a large surface area. It improves the separation of liquids compared with simple distillation.",
-                "Of two liquids, the one with stronger forces between its molecules has the higher boiling point, so it distils later."
+                { "emoji": "💪", "lead": "Stronger forces between molecules:", "text": "more energy is needed to pull them apart, so a **higher boiling point**." },
+                { "emoji": "🪶", "lead": "Weaker forces:", "text": "a lower boiling point, so that liquid boils off and is collected **first**." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Liquid A has stronger forces between its molecules than liquid B. Which distils first?",
+              "options": ["B", "A", "They come over together"],
+              "answer": 0,
+              "right": "Yes. Weaker forces mean a lower boiling point, so B comes over first.",
+              "wrong": "Not quite. Which liquid needs less energy to boil?"
             }
           ]
         }
       ]
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 12.4.1",
-        "CAIE 12.4.2",
-        "CAIE 2.1.1",
-        "CAIE 12.1.3"
-      ],
+      "spec_codes": ["CAIE 12.4.1", "CAIE 12.4.2", "CAIE 2.1.1", "CAIE 12.1.3"],
       "worked_example": {
         "exemplar_id": "7d6105b4-f3e5-48b1-bfb1-62e871df0e1b",
         "source": "CAMBRIDGE jun 2024, Paper 61, Q4",
-        "question": "A mixture contains three compounds: liquid ethanol, solid sodium chloride and solid zinc carbonate.\nEthanol is soluble in water. Sodium chloride is soluble in water but insoluble in ethanol. Zinc carbonate is insoluble in both water and ethanol.\nDescribe how to obtain a pure sample of each of the three compounds from the mixture. You are provided with common laboratory apparatus.",
+        "question": "A mixture contains three compounds: liquid ethanol, solid sodium chloride and solid zinc carbonate.\n\nEthanol is soluble in water. Sodium chloride is soluble in water but insoluble in ethanol. Zinc carbonate is insoluble in water and in ethanol.\n\n**Describe how to obtain a pure sample of each of the three compounds, ethanol, sodium chloride and zinc carbonate, from the mixture.**\n\nYou are provided with common laboratory apparatus.",
         "marks": 6,
-        "answer_points": [
-          "Filter the initial mixture: the ethanol is the filtrate",
-          "Add water to the residue and stir (or warm)",
-          "Filter again to leave zinc carbonate as the residue",
-          "Wash the residue with water",
-          "Dry the solid zinc carbonate",
-          "Heat the filtrate from the second filtration to remove the water and leave solid sodium chloride"
+        "think": [
+          "Neither solid dissolves in ethanol. So what does filtering the mixture as it is give you?",
+          "Which solid dissolves in water? Use water to split the two solids.",
+          "Finish each solid: wash and dry one, evaporate to get the other."
         ],
-        "tip": "One mark for each point, up to 6. Getting the ethanol as the first filtrate is worth a mark of its own."
+        "answer_points": [
+          "**Filter** the mixture: the ethanol is the filtrate.",
+          "Add **water** to the residue and stir or warm.",
+          "Filter again: zinc carbonate is the residue.",
+          "**Wash** the zinc carbonate with water.",
+          "**Dry** the zinc carbonate.",
+          "**Heat** the filtrate to remove the water, leaving solid sodium chloride."
+        ],
+        "tip": "Adding more ethanol before the first filtering loses the mark for the ethanol."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Solutions and solvents",
+          "stop": { "emoji": "🫙", "word": "Pick the solvent" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course asks for the words for solutions, and for separating with a suitable solvent."
+            },
             {
               "type": "definitions",
               "items": [
-                {
-                  "term": "Solute",
-                  "meaning": "A substance that is dissolved in a solvent."
-                },
-                {
-                  "term": "Solvent",
-                  "meaning": "A substance that dissolves a solute."
-                },
-                {
-                  "term": "Solution",
-                  "meaning": "A mixture of one or more solutes dissolved in a solvent."
-                },
-                {
-                  "term": "Saturated solution",
-                  "meaning": "A solution holding the maximum amount of solute at a given temperature."
-                },
-                {
-                  "term": "Residue",
-                  "meaning": "The substance left behind after filtering, evaporating or distilling."
-                },
-                {
-                  "term": "Filtrate",
-                  "meaning": "The liquid or solution that has passed through the filter."
-                }
+                { "term": "Solvent", "meaning": "A substance that dissolves a solute." },
+                { "term": "Solute", "meaning": "A substance dissolved in a solvent." },
+                { "term": "Solution", "meaning": "One or more solutes dissolved in a solvent." },
+                { "term": "Saturated solution", "meaning": "Holds the most solute that can dissolve, at a stated temperature." }
               ]
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Use a suitable solvent to separate a mixture: pick a liquid that dissolves one component but not the other.",
-                "Filter. The insoluble solid is the residue and the solution is the filtrate.",
-                "Recover the dissolved solid from the filtrate by crystallisation."
+                { "emoji": "💅", "lead": "A suitable solvent:", "text": "dissolves the substance you want and **not** the rest. Nail varnish won't dissolve in water, but it does in propanone." },
+                { "emoji": "☕", "lead": "Then filter:", "text": "the undissolved solid is the residue, and the solution is the filtrate." },
+                { "emoji": "♨️", "lead": "Then recover it:", "text": "evaporate or crystallise the filtrate to get the dissolved substance back." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In salt water, which is the solute?",
+              "options": ["The salt", "The water", "The salt water"],
+              "answer": 0,
+              "right": "Right. The salt is dissolved; the water is the solvent.",
+              "wrong": "Not quite. The solute is the one that gets dissolved."
             }
           ]
         }
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": [
-        "IGCSE 1.10",
-        "IGCSE 1.8"
-      ],
+      "spec_codes": ["IGCSE 1.10", "IGCSE 1.8"],
       "worked_example": {
         "exemplar_id": "04652eb5-06cb-493b-94df-ccd53a7faf5e",
         "source": "EDEXCEL jun 2022, Paper 1 (C), Q2(b)(iii)",
-        "question": "A student plans to obtain salt crystals from a mixture of salt and sand.\nThe student adds pure water to the mixture to dissolve the salt.\nDescribe how the student can obtain pure dry crystals of salt from the salt solution.",
+        "question": "A student plans to obtain salt crystals from a mixture of salt and sand.\n\nThe student adds pure water to the mixture to dissolve the salt.\n\n**Describe how the student can obtain pure dry crystals of salt from the salt solution.**",
         "marks": 4,
-        "answer_points": [
-          "Heat or boil the solution",
-          "Evaporate some of the water",
-          "Leave the solution to cool so that crystals form",
-          "Pour off the liquid or filter to obtain the crystals",
-          "Dry the crystals, for example in an oven or between filter paper"
+        "think": [
+          "The salt is dissolved: concentrate the solution first.",
+          "How do the crystals form, and how do you take them out?",
+          "End with them dry."
         ],
-        "tip": "Any four of these points score 4 marks."
+        "answer_points": [
+          "**Heat** or boil the solution.",
+          "**Evaporate** some of the water.",
+          "Leave to **cool** so crystals form.",
+          "Pour off the liquid or **filter** to get the crystals.",
+          "**Dry** the crystals, for example in an oven or on filter paper. Any four."
+        ],
+        "tip": "Here, heating until all the water is gone still scores the heating and drying points."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08",
-    "checked_at": "2026-11-09",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-01",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "d6e4f3d2-c0bf-4b7f-908b-a4bc43695285",
       "6a18b610-93b5-424a-8b1b-0a8fb1589b4e",
