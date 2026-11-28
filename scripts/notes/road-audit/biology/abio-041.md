@@ -11,3 +11,12 @@
 - **Hard for a beginner**: histones, chromatin, promoter and transcription factor are used without explanation; there is no picture of how methylation blocks transcription.
 - **Maths**: none. The rebuild adds twin concordance with a figure, a worked sum and a practice.
 - **Format**: no stops, key-points used, extras headed "Detail this course asks for", checks lack marking points, and no worked examples though both courses have usable questions.
+
+## Check
+
+- Every audit line ticked off against the note: twin concordance, acetylation charge, mutation chain, oestrogen receptor, copying of methylation, drug treatment, correlation evidence and the AQA-only extra are all in place.
+- Sums worked: 28 ÷ 40 = 70%, 10 ÷ 50 = 20%, 70 ÷ 20 = 3.5, 18 ÷ 24 = 75%; the bar chart matches. Practice ends: 4 ÷ 60 = 6.7% and 20 ÷ 25 = 80%, both sensible.
+- Checks and quick checks compared with all 15 pack questions: none copies a question, context or answer.
+- AQA worked example: split "methylation or mutation" into two answer points, as the scheme gives them as separate marks.
+- Methylation tip: no longer implies "switching on or off" is refused everywhere; one scheme pack accepts it, so it now says some schemes ignore it on its own.
+- Signed.

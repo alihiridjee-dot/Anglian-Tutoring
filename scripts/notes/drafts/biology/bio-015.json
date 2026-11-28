@@ -3,376 +3,326 @@
   "concept_id": "bio-015",
   "subject": "biology",
   "title": "Exchange surfaces and surface area to volume ratio",
-  "key_idea": "Cells need to take in substances such as oxygen and get rid of waste. Small organisms can do this across their surface. Large organisms have a small **surface area to volume ratio**, so they need exchange surfaces with a large surface area and a transport system.",
+  "key_idea": "Small organisms have a large **surface area to volume ratio**, so diffusion across their surface is enough. Large organisms have a small ratio and long distances, so they need exchange surfaces and a transport system.",
   "sections": [
     {
-      "heading": "Why large organisms need exchange surfaces",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every cell must take in substances and remove waste. This section covers why size decides how an organism does it."
+          "text": "Every cell needs to take in things like oxygen and get rid of waste. How an organism does this depends on its size."
         },
+        {
+          "type": "analogy",
+          "text": "Picture people leaving a building through doors in its outside walls. A tiny hut empties at once. A huge hall has far more people, but only a few more doors, and people in the middle have a long walk.",
+          "map": [
+            { "emoji": "🚪", "lead": "The doors", "text": "are the **surface area**, where things get in and out." },
+            { "emoji": "👥", "lead": "The people", "text": "are the **volume**: all the cells that need supplies." },
+            { "emoji": "🚶", "lead": "The long walk", "text": "is the **diffusion distance** to cells deep inside." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Diffusion",
-              "meaning": "The net movement of particles from where they are in high concentration to where they are in low concentration."
-            },
-            {
-              "term": "Exchange surface",
-              "meaning": "A part of the body where substances cross in and out, such as the lungs."
-            },
-            {
-              "term": "Transport system",
-              "meaning": "A system, such as the blood, that carries substances between the exchange surface and the cells."
-            }
+            { "term": "Surface area to volume ratio", "meaning": "How much surface an object has for each unit of its volume." },
+            { "term": "Diffusion", "meaning": "The net movement of particles from a high concentration to a low concentration." },
+            { "term": "Exchange surface", "meaning": "A part of the body where substances cross in and out, such as the lungs." },
+            { "term": "Transport system", "meaning": "A system, such as the blood, that carries substances between exchange surfaces and cells." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Single-celled organisms"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Very small, with a **large surface area** compared with their volume.",
-            "Short distance from the surface to the middle of the cell.",
-            "Diffusion across the cell surface is enough."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Large multicellular organisms"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Volume increases faster than surface area, so the surface area to volume ratio is **smaller**.",
-            "Long distance from the surface to the cells inside.",
-            "Diffusion alone would take too long.",
-            "So they have exchange surfaces **and** a transport system."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Bigger organism: smaller surface area to volume ratio.",
-            "Diffusion alone is too slow over a long distance.",
-            "Large organisms need exchange surfaces and a transport system."
-          ]
+          "type": "quick-check",
+          "q": "Which of these has the largest surface area to volume ratio?",
+          "options": ["An ant", "A cat", "A horse"],
+          "answer": 0,
+          "right": "Right. The smaller the organism, the larger its surface area to volume ratio.",
+          "wrong": "Not quite. Think of the tiny hut and the huge hall. Which is smallest?"
         }
       ]
     },
     {
-      "heading": "Calculating surface area to volume ratio",
+      "heading": "Working out the ratio",
+      "stop": { "emoji": "🧮", "word": "Area over volume" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The ratio compares the surface area with the volume. It is written like 6 : 1, meaning 6 units of surface area for every 1 unit of volume."
+          "text": "This stop covers how to calculate the ratio. You write it as a number to 1, such as 1.2 : 1."
         },
         {
           "type": "equation",
           "label": "Surface area to volume ratio",
-          "formula": "SA:V = surface area ÷ volume",
+          "formula": "ratio = surface area ÷ volume",
           "arrows": [
-            {
-              "point": "surface area",
-              "label": "Square centimetres (cm²)"
-            },
-            {
-              "point": "volume",
-              "label": "Cubic centimetres (cm³)"
-            }
-          ]
+            { "point": "surface area", "label": "cm² (or mm², μm²)" },
+            { "point": "volume", "label": "cm³ (or mm³, μm³)" }
+          ],
+          "where": ["Use the same length unit for both."]
         },
+        { "type": "subheading", "text": "A cube" },
         {
-          "type": "subheading",
-          "text": "For a cube"
-        },
-        {
-          "type": "equation",
-          "label": "Surface area of a cube",
-          "formula": "surface area = 6 × side × side",
-          "arrows": [
-            {
-              "point": "6",
-              "label": "Six square faces"
-            },
-            {
-              "point": "side",
-              "in": "6 × side",
-              "label": "Centimetres (cm)"
-            }
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Volume of a cube",
-          "formula": "volume = side × side × side"
-        },
-        {
-          "type": "steps",
+          "type": "list",
           "items": [
-            {
-              "lead": "Surface area.",
-              "text": "A cube with sides of 2 cm: 6 × 2 × 2 = 24 cm²."
-            },
-            {
-              "lead": "Volume.",
-              "text": "2 × 2 × 2 = 8 cm³."
-            },
-            {
-              "lead": "Ratio.",
-              "text": "24 : 8 = 3 : 1."
-            }
+            "Surface area = 6 × side × side, because a cube has six square faces.",
+            "Volume = side × side × side."
           ]
         },
         {
-          "type": "table",
-          "columns": ["Side of cube", "Surface area", "Volume", "Surface area to volume ratio"],
-          "rows": [
-            ["1 cm", "6 cm²", "1 cm³", "6 : 1"],
-            ["2 cm", "24 cm²", "8 cm³", "3 : 1"],
-            ["3 cm", "54 cm²", "27 cm³", "2 : 1"]
+          "type": "worked",
+          "items": [
+            "A cube has sides of 5 cm.",
+            "Surface area = 6 × 5 × 5 = 150 cm².",
+            "Volume = 5 × 5 × 5 = 125 cm³.",
+            "Ratio = 150 ÷ 125 = 1.2, so 1.2 : 1."
           ]
+        },
+        { "type": "subheading", "text": "A block that is not a cube" },
+        {
+          "type": "paragraph",
+          "text": "Find the area of each pair of faces and add them. Then divide by the volume."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A block is 4 cm by 2 cm by 1 cm.",
+            "Surface area = 2 × 4 × 2 + 2 × 4 × 1 + 2 × 2 × 1 = 28 cm².",
+            "Volume = 4 × 2 × 1 = 8 cm³.",
+            "Ratio = 28 ÷ 8 = 3.5, so 3.5 : 1."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Bigger cube, smaller ratio",
+            "alt": "A line graph of surface area to volume ratio against the side length of a cube. The ratio is 6 at 1 cm, 3 at 2 cm, 2 at 3 cm, 1.5 at 4 cm, 1.2 at 5 cm and 1 at 6 cm. It falls steeply at first, then more slowly.",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": { "title": "side of cube in cm", "min": 0, "max": 6, "step": 1 },
+              "y": { "title": "surface area : volume", "min": 0, "max": 6, "step": 1 },
+              "series": [
+                { "name": "cube", "points": [[1, 6], [2, 3], [3, 2], [4, 1.5], [5, 1.2], [6, 1]] }
+              ]
+            }
+          }
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise calculating the surface area to volume ratio of a cube. The side length changes each time.",
-            "question": "A cube has sides of **{s} cm**. Calculate its surface area to volume ratio. Give your answer in the form ___ : 1.",
+            "alt": "Calculate the surface area to volume ratio of a block.",
+            "question": "A block measures {a} cm by {b} cm by {c} cm. Calculate its surface area to volume ratio. Give the first number of the ratio (the number : 1) to 2 decimal places.",
             "variables": [
-              {
-                "id": "s",
-                "min": 1,
-                "max": 6,
-                "step": 1
-              }
+              { "id": "a", "min": 1, "max": 4, "step": 0.5 },
+              { "id": "b", "min": 1, "max": 4, "step": 0.5 },
+              { "id": "c", "min": 1, "max": 4, "step": 0.5 }
             ],
-            "answer": {
-              "formula": "6 * s * s / (s * s * s)",
-              "unit": ": 1",
-              "decimals": 1
-            },
+            "answer": { "formula": "2 * (a * b + a * c + b * c) / (a * b * c)", "decimals": 2 },
             "working": [
-              "Surface area = 6 × {s} × {s}",
-              "Volume = {s} × {s} × {s}",
-              "Ratio = surface area ÷ volume = **{answer} : 1**"
+              "Surface area = 2 × {a} × {b} + 2 × {a} × {c} + 2 × {b} × {c}.",
+              "Volume = {a} × {b} × {c}.",
+              "Ratio = surface area ÷ volume = {answer}, so the ratio is {answer} : 1."
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "For a block that is not a cube"
-        },
-        {
-          "type": "equation",
-          "label": "Surface area of a block",
-          "formula": "surface area = 2XY + 2XZ + 2YZ",
-          "where": ["X, Y and Z are the three sides, in cm"]
-        },
-        {
-          "type": "paragraph",
-          "text": "Work out the area of each face, add them, then divide by the volume."
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "line-graph",
-            "alt": "A line graph showing the surface area to volume ratio of a cube falling steeply as the side of the cube increases from 1 cm to 6 cm, then falling more slowly.",
-            "x": {
-              "label": "Side of cube",
-              "min": 0,
-              "max": 6,
-              "ticks": [0, 1, 2, 3, 4, 5, 6],
-              "unit": "cm"
-            },
-            "y": {
-              "label": "Surface area to volume ratio"
-            },
-            "series": [
-              {
-                "name": "Cube",
-                "points": [
-                  [1, 1],
-                  [2, 0.5],
-                  [3, 0.33],
-                  [4, 0.25],
-                  [5, 0.2],
-                  [6, 0.17]
-                ]
-              }
-            ]
-          }
-        },
-        {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "SA:V = surface area ÷ volume.",
-            "As size increases, the ratio decreases.",
-            "Small animals have a large ratio. Large animals have a small ratio."
+            { "wrong": "Forgetting that a cube has six faces", "right": "Surface area = 6 × side × side" },
+            { "wrong": "Dividing volume by surface area", "right": "Surface area goes on top" },
+            { "wrong": "Mixing cm and mm", "right": "Use one length unit throughout" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A cell has a surface area of 240 μm² and a volume of 200 μm³. What is its surface area to volume ratio?",
+          "options": ["1.2 : 1", "0.83 : 1", "40 : 1"],
+          "answer": 0,
+          "right": "Yes. 240 ÷ 200 = 1.2, so 1.2 : 1.",
+          "wrong": "Not quite. Which number goes on top: the surface area or the volume?"
         }
       ]
     },
     {
-      "heading": "What organisms exchange",
+      "heading": "Why size matters",
+      "stop": { "emoji": "🐘", "word": "Small and large" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Organisms take in some substances and get rid of others."
+          "text": "This stop covers why large organisms need extra help that small ones don't."
         },
         {
-          "type": "table",
-          "columns": ["Substance", "Moves", "Why"],
-          "rows": [
-            ["Oxygen", "Into cells", "Needed for aerobic respiration"],
-            ["Carbon dioxide", "Out of cells", "A waste product of respiration"],
-            ["Water", "Into cells", "Needed by all cells. Plants take it in from the soil"],
-            [
-              "Dissolved food molecules, such as glucose",
-              "Into cells",
-              "Used for respiration and growth"
-            ],
-            [
-              "Mineral ions, such as nitrate",
-              "Into cells",
-              "Needed for healthy growth. Plants take them in from the soil"
-            ],
-            [
-              "Urea",
-              "Out of the body",
-              "A waste product made when excess amino acids are broken down. It is carried in the blood to the kidneys and removed in urine"
-            ]
-          ]
-        },
-        {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "In: oxygen, water, food molecules, mineral ions.",
-            "Out: carbon dioxide and urea."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "How exchange surfaces are adapted",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Exchange surfaces are adapted so that diffusion is fast. Examples are the alveoli in the lungs, the gills of a fish and the villi in the small intestine."
-        },
-        {
-          "type": "table",
-          "columns": ["Adaptation", "Why it speeds up diffusion"],
-          "rows": [
-            [
-              "**Large surface area**, from folds or many small projections",
-              "More particles can cross at once"
-            ],
-            ["**Thin walls**, often one cell thick", "Short diffusion distance"],
-            [
-              "**Good blood supply**, a network of capillaries",
-              "Carries substances away, so the concentration gradient stays steep"
-            ],
-            [
-              "Ventilation (lungs and gills)",
-              "Brings fresh air or water, so the concentration gradient stays steep"
-            ]
+            { "emoji": "🦠", "lead": "Single-celled organisms:", "text": "a **large** ratio and a short distance to the middle. Diffusion across the cell surface is enough." },
+            { "emoji": "📈", "lead": "As size goes up:", "text": "volume grows faster than surface area, so the ratio gets **smaller**." },
+            { "emoji": "🐋", "lead": "Large organisms:", "text": "too little surface for their volume, and long distances to inner cells. Diffusion alone would be too slow." },
+            { "emoji": "🫀", "lead": "So they need:", "text": "**exchange surfaces** with a large area, and a **transport system** to carry substances to every cell." }
           ]
         },
-        {
-          "type": "paragraph",
-          "text": "A steep concentration gradient is a big difference in concentration across the surface. The steeper it is, the faster the diffusion."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Large surface area, thin walls, good blood supply.",
-            "Always link each adaptation to its effect on diffusion."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Investigating the effect of surface area to volume ratio",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A common investigation uses jelly cubes of different sizes. The jelly contains an indicator that changes colour when acid reaches it."
-        },
+        { "type": "subheading", "text": "Size and heat loss" },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Set up.",
-              "text": "Cut cubes of different sizes and place them in acid."
-            },
-            {
-              "lead": "Time.",
-              "text": "Measure the time for the colour to change throughout each cube."
-            },
-            {
-              "lead": "Conclude.",
-              "text": "Small cubes change faster. They have a larger ratio, so acid diffuses to the middle more quickly."
-            }
+            { "lead": "Larger ratio", "text": "A small warm-blooded animal, such as a shrew, has a large surface area for its volume." },
+            { "lead": "More heat lost", "text": "It loses heat faster for each unit of its volume." },
+            { "lead": "More respiration", "text": "It must respire faster to release more heat and stay warm.", "why": "So its metabolic rate is higher than an elephant's." }
           ]
+        },
+        { "type": "subheading", "text": "Modelling it with jelly cubes" },
+        {
+          "type": "paragraph",
+          "text": "Cubes of jelly holding an indicator are put in acid. The colour changes as acid diffuses in. Small cubes change all the way through first."
         },
         {
           "type": "equation",
           "label": "Rate of colour change",
           "formula": "rate = 1 ÷ time",
           "arrows": [
-            {
-              "point": "rate",
-              "label": "Per second"
-            },
-            {
-              "point": "time",
-              "label": "Time to change colour (s)"
-            }
+            { "point": "time", "label": "Time to change colour (s)" }
+          ],
+          "where": ["The rate is in per second (s⁻¹)."]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A small cube changes colour in 40 s.",
+            "Rate = 1 ÷ 40 = 0.025 per second.",
+            "In standard form, that is 2.5 × 10⁻² s⁻¹."
           ]
         },
         {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Divide.",
-              "text": "A cube takes 132 s. 1 ÷ 132 = 0.0076 per second."
-            },
-            {
-              "lead": "Standard form.",
-              "text": "7.6 × 10⁻³ per second."
-            }
+          "type": "quick-check",
+          "q": "Why would a large animal die without a transport system?",
+          "options": ["Diffusion alone would be too slow to reach its inner cells", "Its cells would have no membranes", "Its surface area would be too large"],
+          "answer": 0,
+          "right": "Right. The distance is too long and the ratio too small for diffusion alone.",
+          "wrong": "Not quite. Think about the long walk from the doors to the middle of the hall."
+        }
+      ]
+    },
+    {
+      "heading": "What goes in and out",
+      "stop": { "emoji": "📦", "word": "In and out" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the substances organisms take in and get rid of."
+        },
+        {
+          "type": "table",
+          "columns": ["Substance", "Moves", "Why"],
+          "rows": [
+            ["Oxygen", "In", "Needed for aerobic respiration"],
+            ["Dissolved food, such as glucose", "In", "Used for respiration and growth"],
+            ["Water", "In", "Needed by every cell; plants take it from the soil"],
+            ["Mineral ions, such as nitrate", "In", "Needed for healthy growth; plants take them from the soil"],
+            ["Carbon dioxide", "Out", "A waste product of respiration"],
+            ["Urea", "Out", "Made in the liver from excess amino acids; removed by the kidneys in urine"]
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each substance into whether an animal takes it in or gets rid of it.",
+            "prompt": "Does an animal take it in or get rid of it?",
+            "groups": ["Taken in", "Got rid of"],
+            "items": [
+              { "text": "Oxygen", "group": 0 },
+              { "text": "Glucose", "group": 0 },
+              { "text": "Water", "group": 0 },
+              { "text": "Carbon dioxide", "group": 1 },
+              { "text": "Urea", "group": 1 }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Built for exchange",
+      "stop": { "emoji": "🫁", "word": "Big, thin, supplied" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how exchange surfaces are adapted so diffusion is fast."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Higher surface area to volume ratio gives a faster rate of diffusion.",
-            "Rate = 1 ÷ time."
+            { "emoji": "🌐", "lead": "Large surface area:", "text": "more particles can cross at once." },
+            { "emoji": "📄", "lead": "Thin walls, one cell thick:", "text": "a **short diffusion distance**." },
+            { "emoji": "🩸", "lead": "Good blood supply:", "text": "blood carries substances away, keeping the **concentration gradient** steep." },
+            { "emoji": "🌬️", "lead": "Ventilation:", "text": "breathing brings in fresh air, keeping the gradient steep." }
           ]
+        },
+        { "type": "subheading", "text": "The lungs" },
+        {
+          "type": "list",
+          "items": [
+            "Millions of tiny air sacs, the **alveoli**, give a huge surface area.",
+            "Alveolus and capillary walls are one cell thick and pressed close together.",
+            "The alveoli are moist, so gases dissolve before they diffuse.",
+            "Oxygen diffuses into the blood; carbon dioxide diffuses out into the air."
+          ]
+        },
+        { "type": "subheading", "text": "The small intestine" },
+        {
+          "type": "list",
+          "items": [
+            "The wall is covered in **villi**, finger-like folds. The cells on them have **microvilli**. Both increase the surface area.",
+            "Villi have thin walls and a network of capillaries close to the surface.",
+            "The blood carries digested food away, keeping the gradient steep.",
+            "The lining cells have many mitochondria, for the active transport of sugar."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Link each feature to what it does for diffusion. Levelled schemes need the link, not just a list of features."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which change would slow down gas exchange in the lungs?",
+          "options": ["Thicker alveolus walls", "More capillaries round each alveolus", "Faster breathing"],
+          "answer": 0,
+          "right": "Yes. Thicker walls mean a longer diffusion distance.",
+          "wrong": "Not quite. Two of these keep the gradient steep. Which one adds distance?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Calculate the surface area to volume ratio of a cube with sides of 3 cm.",
-      "a": "Surface area = 6 × 3 × 3 = 54 cm². Volume = 3 × 3 × 3 = 27 cm³. Ratio = 54 : 27 = 2 : 1.",
-      "marks": 2
+      "q": "Calculate the surface area to volume ratio of a cube with sides of 10 cm.",
+      "a": "Surface area = 6 × 10 × 10 = 600 cm². Volume = 10 × 10 × 10 = 1000 cm³. 600 ÷ 1000 = 0.6, so 0.6 : 1.",
+      "marks": 2,
+      "points": ["Surface area **600 cm²** and volume **1000 cm³**.", "Ratio **0.6 : 1**."]
     },
     {
-      "q": "Explain why a large multicellular organism needs a transport system but a single-celled organism does not.",
-      "a": "A large organism has a small surface area to volume ratio and a long diffusion distance, so diffusion alone would take too long. A single-celled organism has a large ratio and a short distance, so diffusion is enough.",
-      "marks": 2
+      "q": "A flatworm is flat and very thin, and has no blood system. Explain how it can survive without one.",
+      "a": "Being flat gives it a large surface area to volume ratio, and every cell is close to the surface. So diffusion alone is fast enough.",
+      "marks": 2,
+      "points": ["Large **surface area to volume ratio**, and a short distance to every cell.", "So **diffusion** alone is enough."]
     },
     {
-      "q": "Give three ways an exchange surface is adapted for fast diffusion.",
-      "a": "A large surface area, thin walls (a short diffusion distance) and a good blood supply to keep a steep concentration gradient.",
-      "marks": 3
+      "q": "Explain how a good blood supply helps the small intestine absorb glucose.",
+      "a": "The blood carries absorbed glucose away. This keeps the glucose concentration in the blood low, so the concentration gradient stays steep.",
+      "marks": 2,
+      "points": ["Blood **carries glucose away**.", "Keeps the **concentration gradient** steep."]
+    },
+    {
+      "q": "Name two waste substances an animal must remove, and say where each comes from.",
+      "a": "Carbon dioxide, from respiration. Urea, made in the liver from excess amino acids.",
+      "marks": 2,
+      "points": ["**Carbon dioxide**, from respiration.", "**Urea**, from excess amino acids."]
+    },
+    {
+      "q": "A jelly cube changes colour in 80 s. Calculate the rate of colour change, in standard form.",
+      "a": "1 ÷ 80 = 0.0125, which is 1.25 × 10⁻² s⁻¹.",
+      "marks": 2,
+      "points": ["1 ÷ 80 = **0.0125**.", "**1.25 × 10⁻² s⁻¹**."]
     }
   ],
   "boards": {
@@ -381,46 +331,44 @@
       "worked_example": {
         "exemplar_id": "b92b3d1b-4a11-4b5b-886d-1868794fad6b",
         "source": "AQA jun 2025, Paper 1 (H), Q06.2",
-        "question": "Fish exchange gases through gills. Oxygen from the water enters the blood of a fish through the gills, which have filaments and capillaries.\n\nExplain how gills are adapted to maximise the exchange of oxygen between the water and the blood.",
+        "question": "Diffusion is important for gas exchange.\n\nFish exchange gases through gills. Oxygen from the water enters the blood of a fish through the gills.\n\n**Explain how gills are adapted to maximise the exchange of oxygen between the water and the blood.**",
         "marks": 4,
-        "answer_points": [
-          "The gills and filaments provide a large surface area for diffusion.",
-          "A good blood supply, or a network of capillaries, maintains the concentration gradient.",
-          "The filaments and capillaries have thin walls, one cell thick, for a short diffusion distance.",
-          "The water is in close proximity to the blood supply for a short diffusion distance."
+        "think": [
+          "Name each feature that speeds up diffusion: area, distance, gradient.",
+          "For each one, say what it does for diffusion."
         ],
-        "tip": "Each adaptation scores a mark only when it is linked to its effect on diffusion."
+        "answer_points": [
+          "Gills and filaments give a **large surface area** for diffusion.",
+          "A good blood supply, or a capillary network, keeps the **concentration gradient**.",
+          "Filament and capillary walls are thin, one cell thick, for a **short diffusion distance**.",
+          "The water is close to the blood supply, for a short diffusion distance."
+        ],
+        "tip": "Each feature scores only when linked to its effect. Talk of cell walls gets no credit: animal cells have none."
       },
       "extra": [
         {
-          "heading": "Surface area to volume ratio and heat loss",
+          "heading": "Gills, roots and leaves",
+          "stop": { "emoji": "🐟", "word": "More exchange surfaces" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A warm-blooded animal with a large surface area to volume ratio loses heat faster per unit volume."
+              "text": "Your course also asks how fish and plants are adapted for exchange."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "It needs a greater rate of respiration to release more heat and keep warm.",
-                "Respiration is a large part of metabolism, so its metabolic rate is higher.",
-                "Small warm-blooded animals therefore have a higher metabolic rate than large ones."
+                { "emoji": "🐟", "lead": "Gills:", "text": "many thin filaments give a large surface area. Water flows over them, close to the blood in their capillaries." },
+                { "emoji": "🌱", "lead": "Roots:", "text": "root hair cells give a large surface area for taking in water and mineral ions." },
+                { "emoji": "🍃", "lead": "Leaves:", "text": "flat and thin, with air spaces inside. Gases move through **stomata**, which guard cells open and close." }
               ]
-            }
-          ]
-        },
-        {
-          "heading": "Exchange surfaces in different organs",
-          "blocks": [
+            },
             {
-              "type": "list",
-              "items": [
-                "**Lungs**: many alveoli give a large surface area. The alveolus and capillary walls are one cell thick and close together, so the diffusion path is short. A network of capillaries gives a good blood supply.",
-                "**Small intestine**: villi, with microvilli on their cells, give a large surface area. The walls of the villi and capillaries are one cell thick. The small intestine is long, which gives more time for absorption.",
-                "Cells of the villi have many mitochondria. They release energy by aerobic respiration for the active transport of sugars.",
-                "**Gills**: filaments give a large surface area. The filament and capillary walls are one cell thick, and the water flows close to the blood.",
-                "**Plants**: root hair cells have a large surface area. Leaves exchange gases through stomata, which guard cells open and close to control gas exchange and water loss."
-              ]
+              "type": "quick-check",
+              "q": "Why are most leaves flat and thin?",
+              "options": ["A large surface area and a short distance for gases", "So they hold more water", "So guard cells can't close"],
+              "answer": 0,
+              "right": "Right. Carbon dioxide has a large area to enter and only a short way to go.",
+              "wrong": "Not quite. Think about the two features that speed up diffusion."
             }
           ]
         }
@@ -431,77 +379,55 @@
       "worked_example": {
         "exemplar_id": "d86138a0-8ff7-4c18-8956-c12f8a5478e5",
         "source": "EDEXCEL jun 2019, Paper 2 (H), Q9(c)",
-        "question": "Explain, using Fick's law, the factors that affect the diffusion rate of molecules into and out of cells.",
+        "question": "**Explain, using Fick's law, the factors that affect the diffusion rate of molecules into and out of cells.**",
         "marks": 6,
-        "answer_points": [
-          "Fick's law: the rate of diffusion is proportional to surface area and concentration difference, and inversely proportional to the thickness of the membrane.",
-          "Surface area: as surface area increases, the rate of diffusion increases, because there are more places for diffusion to happen.",
-          "Concentration difference: the larger the difference between inside and outside the cell, the faster the rate of diffusion.",
-          "Thickness of the membrane: the thicker the membrane, the slower the rate of diffusion, because the diffusion distance is greater."
+        "think": [
+          "Write down what Fick's law says the rate is proportional to.",
+          "Take each of the three factors in turn.",
+          "Say whether a bigger value speeds diffusion up or slows it down, and why."
         ],
-        "tip": "Full marks need all three factors with their effects, and one reference to proportionality."
+        "answer_points": [
+          "Rate of diffusion is **proportional** to surface area and concentration difference, and inversely proportional to membrane thickness.",
+          "Larger **surface area**: faster, because there are more places for diffusion to happen.",
+          "Larger **concentration difference** between inside and outside: faster.",
+          "Thicker **membrane**: slower, because the diffusion distance is greater."
+        ],
+        "tip": "The top level needs all three factors with their effects, and the idea of proportion."
       },
       "extra": [
         {
           "heading": "Fick's law",
+          "stop": { "emoji": "⚖️", "word": "Three factors" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Fick's law links the rate of diffusion to three factors."
+              "text": "Your course links the rate of diffusion to three factors with one rule."
             },
             {
               "type": "equation",
               "label": "Fick's law",
               "formula": "rate of diffusion ∝ (surface area × concentration difference) ÷ thickness of membrane",
               "arrows": [
-                {
-                  "point": "∝",
-                  "label": "Is proportional to"
-                }
+                { "point": "∝", "label": "Is proportional to" }
               ]
             },
             {
-              "type": "table",
-              "columns": ["Factor", "If it increases", "Effect on rate of diffusion"],
-              "rows": [
-                ["Surface area", "More places for particles to cross", "Rate increases"],
-                ["Concentration difference", "Steeper concentration gradient", "Rate increases"],
-                ["Thickness of the membrane", "Longer diffusion distance", "Rate decreases"]
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "(Separate science) Calculating with Fick's law",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Fick's law compares rates. A calculation scales a known rate by how much each factor has changed."
-            },
-            {
-              "type": "steps",
+              "type": "worked",
               "items": [
-                {
-                  "lead": "Find each factor.",
-                  "text": "For each quantity, divide the new value by the old value."
-                },
-                {
-                  "lead": "Combine.",
-                  "text": "Multiply the surface area factor by the concentration difference factor, then divide by the thickness factor."
-                },
-                {
-                  "lead": "Scale.",
-                  "text": "Multiply the original rate by the combined factor."
-                }
+                "Surface A: area 40, concentration difference 6, thickness 2.",
+                "A: 40 × 6 ÷ 2 = 120.",
+                "Surface B: area 30, concentration difference 10, thickness 3.",
+                "B: 30 × 10 ÷ 3 = 100.",
+                "120 is larger than 100, so diffusion is faster across A."
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "If the surface area and the membrane thickness both double, the factors cancel and the rate does not change.",
-                "If the surface area is trebled and the thickness is halved, the rate is multiplied by 3 ÷ 0.5 = 6.",
-                "To compare two surfaces, work out (surface area × concentration difference) ÷ thickness for each. The larger value has the faster rate of diffusion."
-              ]
+              "type": "quick-check",
+              "q": "A membrane becomes twice as thick. Nothing else changes. What happens to the rate of diffusion?",
+              "options": ["It halves", "It doubles", "It stays the same"],
+              "answer": 0,
+              "right": "Yes. Thickness is on the bottom, so doubling it halves the rate.",
+              "wrong": "Not quite. Is thickness on the top or the bottom of Fick's law?"
             }
           ]
         }
@@ -512,67 +438,81 @@
       "worked_example": {
         "exemplar_id": "d4d1b2f1-51aa-4e53-8fb1-e9afa8234707",
         "source": "OCR nov 2020, Paper 1, Q21(a)(i)",
-        "question": "Some students investigate the effect of the surface area : volume ratio on the rate of diffusion in animal cells.\n\nThey use hydrochloric acid and gelatine cubes that have been stained blue using a pH indicator solution. The indicator will turn red in acidic conditions.\n\nThey put different sized cubes into 3 different test tubes of hydrochloric acid and time how long it takes for the cubes to completely change to red.\n\nThe table shows the students' results.\n\nLength of each side of the cube (mm) | surface area : volume ratio | Time to completely change colour (seconds)\n2 | | 32\n4 | 3 : 2 | 61\n6 | 1 : 1 | 170\n\nCalculate the surface area : volume ratio for the cube with sides of 2 mm.",
+        "question": "Some students investigate the effect of the surface area : volume ratio on the rate of diffusion in animal cells.\n\nThey use hydrochloric acid and gelatine cubes that have been stained blue using a pH indicator solution. The indicator will turn red in acidic conditions.\n\nThey put different sized cubes into 3 different test tubes of hydrochloric acid and time how long it takes for the cubes to completely change to red.\n\nThe results: a cube with 2 mm sides took 32 s (ratio not given); a cube with 4 mm sides, ratio 3 : 2, took 61 s; a cube with 6 mm sides, ratio 1 : 1, took 170 s.\n\n**Calculate the surface area : volume ratio for the cube with sides of 2 mm.**",
         "marks": 2,
+        "think": [
+          "Surface area of a cube: six faces, each side × side.",
+          "Volume: side × side × side.",
+          "Divide, and write it as a number to 1."
+        ],
         "answer_points": [
           "Surface area = 6 × 2 × 2 = 24 mm². Volume = 2 × 2 × 2 = 8 mm³.",
-          "The ratio is 24 : 8, which is 3 : 1."
+          "Ratio 24 : 8, which is **3 : 1**."
         ],
-        "tip": "A correct answer of 3 : 1 on the answer line scores both marks. Show 24 : 8 to be safe."
+        "tip": "3 : 1 on the answer line scores both marks. Showing 24 : 8 earns a mark even if the last step slips."
       }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 3.1.4", "CAIE 7.5.3S"],
-      "extra": [
-        {
-          "heading": "Villi and microvilli",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "(Supplement) The small intestine absorbs digested food through a very large internal surface area."
-            },
-            {
-              "type": "list",
-              "items": [
-                "**Villi** are finger-like projections of the wall of the small intestine.",
-                "**Microvilli** are tiny projections on the surface of the cells that cover the villi.",
-                "Both increase the surface area, so more digested food is absorbed more quickly."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "1affca32-7954-4cfb-b97e-41f5d7a79786",
+        "source": "CAMBRIDGE mar 2023, Paper 42, Q2(c)",
+        "question": "**State the name of the structures that increase the surface area for absorption in the small intestine.**",
+        "marks": 1,
+        "think": [
+          "What covers the inside wall of the small intestine?",
+          "Name the finger-like folds, or the tiny ones on their cells."
+        ],
+        "answer_points": [
+          "**Villi**, or microvilli."
+        ],
+        "tip": "Either name scores the mark."
+      }
     },
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 2.51", "IGCSE 2.52", "IGCSE 2.16"],
       "worked_example": {
         "exemplar_id": "8a5175a0-5ef5-4ace-a49e-9d2db13d429f",
         "source": "EDEXCEL jun 2023, Paper 1 (B), Q3(b)",
-        "question": "A cell is shaped like a cube.\nEach side has a length of 0.053 mm.\nCalculate the surface area to volume ratio of this cell.\nGive your answer in the form n : 1",
+        "question": "A cell is shaped like a cube.\n\nEach side has a length of 0.053 mm.\n\n**Calculate the surface area to volume ratio of this cell.**\n\nGive your answer in the form n : 1",
         "marks": 3,
-        "answer_points": [
-          "Volume = 0.053 × 0.053 × 0.053 = 0.000 148 877 mm³ (or 0.00015 mm³).",
-          "Surface area = 6 × 0.053 × 0.053 = 0.016 854 mm² (or 0.017 mm²).",
-          "Surface area to volume ratio = 0.016 854 ÷ 0.000 148 877 = 113 : 1 (113.2 : 1)."
+        "think": [
+          "Work out the surface area: 6 × side × side.",
+          "Work out the volume: side × side × side.",
+          "Divide, keeping all the digits until the end."
         ],
-        "tip": "The correct answer with no working scores full marks. One mark each for the surface area and the volume."
+        "answer_points": [
+          "Volume = 0.053 × 0.053 × 0.053 = 0.000148877 mm³.",
+          "Surface area = 6 × 0.053 × 0.053 = 0.016854 mm².",
+          "Ratio = 0.016854 ÷ 0.000148877 = **113.2 : 1**."
+        ],
+        "tip": "The right answer alone scores full marks. The surface area and the volume each earn a mark on their own."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "What speeds up movement",
+          "stop": { "emoji": "🌡️", "word": "Four factors" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The rate at which substances move into and out of a cell increases with:"
+              "text": "Your course asks for four factors that change how fast substances move into and out of cells."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "a larger surface area to volume ratio",
-                "a shorter distance to travel",
-                "a higher temperature, because the particles move faster",
-                "a steeper concentration gradient"
+                { "emoji": "🌐", "lead": "Larger surface area to volume ratio:", "text": "faster." },
+                { "emoji": "📏", "lead": "Shorter distance:", "text": "faster." },
+                { "emoji": "🌡️", "lead": "Higher temperature:", "text": "faster, because particles have more energy and move faster." },
+                { "emoji": "⛰️", "lead": "Steeper concentration gradient:", "text": "faster." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does diffusion speed up when it is warmer?",
+              "options": ["The particles move faster", "The membrane gets thinner", "The cells get bigger"],
+              "answer": 0,
+              "right": "Right. Warmer particles have more kinetic energy.",
+              "wrong": "Not quite. What does heating do to particles?"
             }
           ]
         }
@@ -581,24 +521,14 @@
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27",
-    "written_by": "writer-c",
-    "written_at": "2026-10-01",
-    "spec_point_ids": [
-      "979cae12-1b47-4466-a056-3f32560f414d",
-      "5b20b2fb-6b7d-4a34-80b5-c0e9d3f7d61f",
-      "dd4fa697-a501-46f9-8902-2c2949f499d8",
-      "7277d655-ac69-4187-86a3-e203de2f690c",
-      "a93cee80-af5b-46ed-b2b4-a29383473029",
-      "a2be5d4d-feee-4e41-9e53-6ceaa2dc6e36",
-      "419cf44c-8041-480e-8ec5-8b7857090a5c",
-      "54a09bd1-f7f8-44ce-b883-e010dbe57b89"
-    ],
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "spec_point_ids": ["979cae12-1b47-4466-a056-3f32560f414d", "5b20b2fb-6b7d-4a34-80b5-c0e9d3f7d61f", "dd4fa697-a501-46f9-8902-2c2949f499d8", "7277d655-ac69-4187-86a3-e203de2f690c", "a93cee80-af5b-46ed-b2b4-a29383473029", "a2be5d4d-feee-4e41-9e53-6ceaa2dc6e36", "419cf44c-8041-480e-8ec5-8b7857090a5c", "54a09bd1-f7f8-44ce-b883-e010dbe57b89"],
     "exemplar_ids": [
       "b92b3d1b-4a11-4b5b-886d-1868794fad6b",
       "d86138a0-8ff7-4c18-8956-c12f8a5478e5",
       "d4d1b2f1-51aa-4e53-8fb1-e9afa8234707",
+      "1affca32-7954-4cfb-b97e-41f5d7a79786",
       "8a5175a0-5ef5-4ace-a49e-9d2db13d429f"
     ]
   }

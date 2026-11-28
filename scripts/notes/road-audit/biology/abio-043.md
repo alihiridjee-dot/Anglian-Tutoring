@@ -10,3 +10,16 @@
 - **Hard for a beginner**: a Punnett square appears before the note explains why each gamete carries one allele; "carrier" is used and never defined.
 - **Maths**: none. The rebuild adds expected numbers from a ratio, with a worked sum and a practice.
 - **Format**: no stops, key-points used, extras headed "Detail this course asks for", checks lack marking points, no worked examples though all three courses have usable questions.
+
+## Check
+
+- Every audit line ticked off: gene definition includes functional RNA, roan cattle with superscript notation, ratio-to-numbers sum and practice, test cross for both genotypes, pedigree figure with deductions, incomplete dominance on a new example set against codominance, F1 and F2 shared, carrier defined.
+- Crosses worked: Rr × Rr 1 : 2 : 1 and 3 : 1; Rr × rr 1 : 1; CᴿCᵂ × CᴿCᵂ 1 : 2 : 1; O × AB gives A or B; IᴬIᴮ × Iᴮi gives 1 AB : 1 A : 2 B.
+- Numbers: 320 ÷ 4 = 80 and 240; 360 ÷ 4 = 90; practice ends 40 ÷ 4 = 10 and 400 ÷ 4 = 100, whole numbers at every step of 4.
+- Pedigree: 1 and 2 unaffected with affected son 3, so recessive; 3 and 8 are nn, so 1, 2, 4 and 6 are Nn; 5 and 7 are NN or Nn; next child of 4 × 6 has a 0.25 chance. All follow from the figure.
+- Worked examples match their pack questions (AQA test cross from the full pack); answer points follow each scheme.
+- Checks and quick checks compared with all 24 pack questions: none copies one; the guinea-pig and pea-seed examples are new.
+- Diagram tip overclaimed: one scheme accepts phenotypes not lined up with genotypes, so it now says some schemes want them linked.
+- Added lethal homozygotes turning 3 : 1 into 2 : 1, which two pack questions test.
+- Dihybrid, sex-linked, linked and epistatic crosses in AQA 3.7.1e are taught in abio-044, as the pack scope intends.
+- Signed.

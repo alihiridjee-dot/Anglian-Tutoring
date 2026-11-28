@@ -3,191 +3,149 @@
   "concept_id": "bio-016",
   "subject": "biology",
   "title": "Culturing microorganisms and aseptic technique",
-  "key_idea": "Bacteria multiply by **binary fission**, and can be grown (cultured) on agar in a Petri dish. **Aseptic technique** keeps unwanted microorganisms out. A clear zone around an antibiotic disc shows where bacteria were killed, and its area is calculated with πr².",
+  "key_idea": "Bacteria multiply fast by **binary fission**, and can be grown on agar or in nutrient broth. **Aseptic technique** keeps unwanted microorganisms out. A clear zone round an antibiotic disc shows where bacteria were killed; its area is πr².",
   "sections": [
     {
-      "heading": "How bacteria grow and how to count them",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Bacteria reproduce by simple cell division. This section covers the conditions they need and how to work out numbers."
+          "text": "Scientists grow bacteria in the lab to test antibiotics and disinfectants. The culture must hold only the bacteria being tested, or the results mean nothing."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Binary fission",
-              "meaning": "One bacterial cell dividing to make two."
-            },
-            {
-              "term": "Culture",
-              "meaning": "A population of microorganisms grown in the laboratory."
-            },
-            {
-              "term": "Agar",
-              "meaning": "A jelly containing nutrients that bacteria grow on in a Petri dish."
-            }
+            { "term": "Binary fission", "meaning": "One bacterial cell dividing into two. With enough nutrients and warmth, it can happen every **20 minutes**." },
+            { "term": "Culture", "meaning": "A population of microorganisms grown in the lab." },
+            { "term": "Nutrient broth", "meaning": "A liquid of nutrients that bacteria grow in." },
+            { "term": "Agar", "meaning": "A nutrient jelly in a Petri dish. Bacteria grow on it as **colonies**." },
+            { "term": "Aseptic technique", "meaning": "Ways of working that stop unwanted microorganisms getting into a culture." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Bacteria can divide as often as once every 20 minutes, if they have enough nutrients and a suitable temperature.",
-            "To keep a high rate of reproduction, add more sugar, amino acids and oxygen.",
-            "Also keep a suitable temperature, remove toxins and waste, maintain the pH, and stir the culture."
-          ]
+          "type": "paragraph",
+          "text": "Why uncontaminated? Other microorganisms could grow too, or react differently to the antibiotic. Then you could not tell what the antibiotic alone did."
         },
         {
-          "type": "equation",
-          "label": "Number of bacteria",
-          "formula": "number of bacteria = starting number × 2ⁿ",
-          "arrows": [
-            {
-              "point": "ⁿ",
-              "label": "Number of divisions"
-            }
-          ],
-          "where": ["n = time ÷ time for one division"]
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Divisions.",
-              "text": "One bacterium divides every 20 minutes. In 2 hours (120 minutes): n = 120 ÷ 20 = 6."
-            },
-            {
-              "lead": "Calculate.",
-              "text": "Number = 1 × 2⁶ = 64 bacteria."
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Estimating numbers"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Dilute each sample, and count the bacteria using a microscope.",
-            "Find the mean number of bacteria. Example: (15 + 12 + 13 + 16) ÷ 4 = 14.",
-            "Scale up to 1 cm³. If each sample is 0.02 cm³, multiply the mean by 50."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Bacteria multiply by binary fission, as often as every 20 minutes in good conditions.",
-            "The number doubles with every division.",
-            "Take a mean of several samples, then scale up to estimate the number in 1 cm³."
-          ]
+          "type": "quick-check",
+          "q": "Bacteria in good conditions divide every 20 minutes. How many times do they divide in one hour?",
+          "options": ["3", "20", "60"],
+          "answer": 0,
+          "right": "Right. 60 ÷ 20 = 3 divisions.",
+          "wrong": "Not quite. How many 20-minute blocks fit into 60 minutes?"
         }
       ]
     },
     {
-      "heading": "Culturing bacteria safely",
+      "heading": "Aseptic technique",
+      "stop": { "emoji": "🔥", "word": "Keep it clean" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Aseptic technique stops unwanted microorganisms getting into the culture and stops harmful bacteria escaping."
+          "text": "This stop covers how to prepare a plate so only your bacteria grow on it."
         },
         {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Aseptic technique",
-              "meaning": "Methods that prevent contamination of a culture by unwanted microorganisms."
-            },
-            {
-              "term": "Sterilise",
-              "meaning": "Kill all microorganisms on equipment or in agar, for example in an autoclave."
-            },
-            {
-              "term": "Inoculate",
-              "meaning": "Put bacteria onto the agar, for example using an inoculating loop."
-            }
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Preparing a culture in five stages: sterilise the dish and agar, pour the agar, flame the loop, spread the bacteria, then tape the lid.",
+            "stops": [
+              { "emoji": "♨️", "label": "Sterilise", "word": "Autoclave dish, agar" },
+              { "emoji": "🫗", "label": "Pour", "word": "Let it set" },
+              { "emoji": "🔥", "label": "Flame", "word": "Loop red-hot" },
+              { "emoji": "🧫", "label": "Spread", "word": "Lid lifted slightly" },
+              { "emoji": "🩹", "label": "Tape", "word": "Not all round" }
+            ]
+          }
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Sterilise.",
-              "text": "Sterilise the Petri dish and agar before use, for example in an autoclave. This kills unwanted microorganisms."
-            },
-            {
-              "lead": "Pour.",
-              "text": "Melt the agar, pour it into the Petri dish, and let it cool and set."
-            },
-            {
-              "lead": "Flame the loop.",
-              "text": "Pass the inoculating loop through a Bunsen flame to sterilise it, then let it cool so the bacteria are not killed."
-            },
-            {
-              "lead": "Inoculate.",
-              "text": "Collect a sample of bacteria with the loop and spread it over the agar. Lift the lid only a little."
-            },
-            {
-              "lead": "Tape the lid.",
-              "text": "Seal the lid with tape, but not all the way round. Some air must get in."
-            },
-            {
-              "lead": "Incubate.",
-              "text": "Incubate the dish upside down, at 25 °C in school."
-            }
+            { "lead": "Clean the bench", "text": "Wipe it with **alcohol** or disinfectant, and wash your hands.", "why": "Kills microorganisms on the surface." },
+            { "lead": "Sterilise", "text": "Heat the Petri dishes and agar in an **autoclave** before use.", "why": "Kills microorganisms that would compete for nutrients or spoil the results." },
+            { "lead": "Pour", "text": "Pour the warm agar into the dish. Let it cool and set." },
+            { "lead": "Flame the loop", "text": "Hold the **inoculating loop** in a Bunsen flame until it glows, then let it cool.", "why": "Heat kills microbes on it; a hot loop would kill your bacteria." },
+            { "lead": "Spread", "text": "Dip the loop in the culture and spread it over the agar. Lift the lid only a little, near the flame.", "why": "The flame makes air rise, so microbes don't fall onto the agar." },
+            { "lead": "Cover", "text": "Put the lid back at once. Keep dishes and culture bottles covered." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Why these steps"
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps for preparing an uncontaminated culture in order.",
+            "prompt": "Put the steps in order.",
+            "steps": [
+              "Sterilise the Petri dish and agar in an autoclave",
+              "Pour the agar into the dish and let it set",
+              "Pass the inoculating loop through a flame",
+              "Let the loop cool",
+              "Spread the bacteria, lifting the lid only slightly",
+              "Tape the lid on"
+            ]
+          }
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Working near a Bunsen flame creates an upward air current. It stops microorganisms in the air falling onto the plate.",
-            "Disinfect the work surface, and keep the lid on for as short a time as possible when it is off.",
-            "Taping the lid stops microorganisms getting in or out. Leaving a gap lets oxygen in, so that harmful bacteria that do not need oxygen do not grow.",
-            "School cultures are kept at 25 °C, which prevents the growth of bacteria that are harmful to humans.",
-            "Scientists studying bacteria that infect humans may use 37 °C, which is body temperature, where those bacteria grow best."
+            { "wrong": "Using the loop while it is still hot", "right": "Let it cool, or it kills the bacteria you are moving" },
+            { "wrong": "Taking the lid right off", "right": "Lift it slightly, for as short a time as possible" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Sterilise equipment and agar, flame the loop, and lift the lid only a little.",
-            "Aseptic technique prevents contamination.",
-            "School cultures are incubated at 25 °C so that harmful bacteria do not grow."
-          ]
+          "type": "quick-check",
+          "q": "Why do you work close to a lit Bunsen burner?",
+          "options": ["Rising air carries microbes away from the agar", "The heat helps the bacteria grow", "It keeps the agar runny"],
+          "answer": 0,
+          "right": "Yes. The flame makes an upward current of air, so microbes don't drop onto the plate.",
+          "wrong": "Not quite. Think about which way hot air moves."
         }
       ]
     },
     {
-      "heading": "Measuring zones of inhibition",
+      "heading": "Growing the culture",
+      "stop": { "emoji": "🌡️", "word": "Tape, flip, incubate" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "To test an antibiotic or antiseptic, a paper disc soaked in it is placed on a plate of bacteria. Where the bacteria are killed, a clear area forms."
+          "text": "This stop covers how the dish is sealed and kept while the bacteria grow."
         },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
-            {
-              "term": "Zone of inhibition",
-              "meaning": "The clear area around a disc where no bacteria are growing."
-            },
-            {
-              "term": "Control disc",
-              "meaning": "A disc soaked in water, with no antibiotic, to show the effect of no antibiotic."
-            }
+            { "emoji": "🩹", "lead": "Tape, but not all round:", "text": "the tape stops microbes getting in or out. A gap lets **oxygen** in, so harmful bacteria that grow without oxygen can't thrive." },
+            { "emoji": "🙃", "lead": "Upside down:", "text": "water that condenses on the lid can't drip onto the agar and spread the colonies." },
+            { "emoji": "🏫", "lead": "25 °C in school:", "text": "warm enough to grow, but too cool for most bacteria that cause disease in humans." },
+            { "emoji": "🔬", "lead": "Up to 37 °C in labs:", "text": "trained scientists may use body temperature, where many human bacteria grow fastest." }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "Why is the dish stored upside down?",
+          "options": ["So drips from the lid don't fall on the agar", "So the bacteria get more light", "So the agar sets faster"],
+          "answer": 0,
+          "right": "Right. Condensation stays on the lid instead of spreading over the colonies.",
+          "wrong": "Not quite. Where does water collect in a warm, closed dish?"
+        }
+      ]
+    },
+    {
+      "heading": "Testing antibiotics",
+      "stop": { "emoji": "💊", "word": "Look for clear zones" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how to test antibiotics, antiseptics or plant extracts on a plate of bacteria."
+        },
+        {
+          "type": "steps",
           "items": [
-            "A bigger zone of inhibition means the antibiotic killed more bacteria.",
-            "Measure the diameter or radius of the clear area. Radius = diameter ÷ 2.",
-            "Repeat the investigation and calculate a mean to improve it.",
-            "If bacteria are resistant to an antibiotic, none of them are killed and there is no clear zone."
+            { "lead": "Make a lawn", "text": "Spread bacteria evenly over the whole agar surface." },
+            { "lead": "Soak discs", "text": "Soak a paper disc in each substance. Soak one in **water** as a control." },
+            { "lead": "Place them", "text": "Use sterile forceps to put the discs on the agar, spaced apart. Label the dish." },
+            { "lead": "Incubate", "text": "Keep the dish at 25 °C for a set time, such as two days." },
+            { "lead": "Measure", "text": "Measure the clear zone round each disc." }
           ]
         },
         {
@@ -195,146 +153,196 @@
           "diagram": {
             "kind": "figure",
             "title": "Clear zones round discs",
-            "alt": "An agar plate covered with bacteria, with three paper discs. Disc A has a clear zone 20 mm across, disc B has a clear zone 12 mm across, and the control disc soaked in water has no clear zone.",
+            "alt": "An agar plate covered with bacteria and three paper discs. Disc A has a clear zone 24 mm across, disc B has a clear zone 14 mm across, and the control disc soaked in water has no clear zone.",
             "brief": {
               "kind": "agar-plate",
               "discs": [
-                {
-                  "label": "A",
-                  "zone": 20
-                },
-                {
-                  "label": "B",
-                  "zone": 12
-                },
-                {
-                  "label": "water",
-                  "zone": 0
-                }
+                { "label": "A", "zone": 24 },
+                { "label": "B", "zone": 14 },
+                { "label": "water", "zone": 0 }
               ]
             }
           }
         },
         {
-          "type": "equation",
-          "label": "Area of a zone of inhibition",
-          "formula": "area = π × r²",
-          "arrows": [
-            {
-              "point": "area",
-              "label": "Square millimetres (mm²)"
-            },
-            {
-              "point": "π",
-              "label": "Use 3.14 unless told otherwise"
-            },
-            {
-              "point": "r",
-              "in": "r²",
-              "label": "Radius of the clear zone (mm)"
-            }
+          "type": "definitions",
+          "items": [
+            { "term": "Zone of inhibition", "meaning": "The clear area round a disc where bacteria have been killed or stopped growing." },
+            { "term": "Control disc", "meaning": "A disc with no antibiotic. It shows the disc alone kills nothing." }
           ]
         },
         {
-          "type": "steps",
+          "type": "rows",
           "items": [
-            {
-              "lead": "Radius.",
-              "text": "The zone has a diameter of 9 mm, so the radius is 9 ÷ 2 = 4.5 mm."
-            },
-            {
-              "lead": "Substitute.",
-              "text": "Area = 3.14 × 4.5²."
-            },
-            {
-              "lead": "Answer.",
-              "text": "Area = 63.6 mm² (to 1 decimal place)."
-            }
+            { "emoji": "⭕", "lead": "Bigger zone:", "text": "the substance killed more bacteria, so it is more effective." },
+            { "emoji": "🚫", "lead": "No zone:", "text": "the bacteria were not killed. They may be **resistant**." },
+            { "emoji": "⚖️", "lead": "A fair comparison:", "text": "use the same concentration of each substance and the same type of bacteria. Repeat and take a mean." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "On this plate, which disc held the most effective antibiotic?",
+          "options": ["Disc A", "Disc B", "The water disc"],
+          "answer": 0,
+          "right": "Yes. Disc A has the largest clear zone, 24 mm across.",
+          "wrong": "Not quite. The most effective antibiotic kills bacteria furthest from its disc."
+        }
+      ]
+    },
+    {
+      "heading": "Area of a zone",
+      "stop": { "emoji": "📏", "word": "Area with πr²" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how to turn a measured width into an area. It works for a clear zone or a colony."
+        },
+        {
+          "type": "equation",
+          "label": "Area of a circle",
+          "formula": "area = πr²",
+          "arrows": [
+            { "point": "π", "label": "Use 3.14 unless told otherwise" },
+            { "point": "r", "in": "πr²", "label": "Radius (mm): half the diameter" }
+          ],
+          "where": ["The area is in mm²."]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Disc B's clear zone is 14 mm across.",
+            "Radius = 14 ÷ 2 = 7 mm.",
+            "Area = 3.14 × 7 × 7 = 153.86 mm².",
+            "To 1 decimal place, that is 153.9 mm²."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise calculating the area of a clear zone of inhibition from its diameter. The numbers change each time.",
-            "question": "The clear zone around an antibiotic disc has a diameter of **{D} mm**. Calculate the area of the zone. Use π = 3.14 and give your answer to 1 decimal place.",
+            "alt": "Calculate the area of a clear zone from its diameter.",
+            "question": "A clear zone is {D} mm across. Calculate its area. Use π = 3.14 and give your answer to 1 decimal place.",
             "variables": [
-              {
-                "id": "D",
-                "min": 10,
-                "max": 30,
-                "step": 1
-              }
+              { "id": "D", "min": 10, "max": 30, "step": 1 }
             ],
-            "answer": {
-              "formula": "3.14 * (D / 2) ^ 2",
-              "unit": "mm²",
-              "decimals": 1
-            },
+            "answer": { "formula": "3.14 * (D / 2) ^ 2", "unit": "mm²", "decimals": 1 },
             "working": [
-              "Radius = diameter ÷ 2 = {D} ÷ 2",
-              "Area = π × r²",
-              "Area = 3.14 × ({D} ÷ 2)² = **{answer}**"
+              "Radius = {D} ÷ 2.",
+              "Area = 3.14 × ({D} ÷ 2)² = {answer}."
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "A larger clear zone means the antibiotic is more effective.",
-            "Use the radius in πr². Halve the diameter first.",
-            "A control disc with no antibiotic shows the effect of the disc alone."
+            { "wrong": "Putting the diameter into πr²", "right": "Halve it first to get the radius" },
+            { "wrong": "Doubling the radius instead of squaring it", "right": "r² means r × r" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A colony is 6 mm across. What radius goes into πr²?",
+          "options": ["3 mm", "6 mm", "12 mm"],
+          "answer": 0,
+          "right": "Right. The radius is half the diameter.",
+          "wrong": "Not quite. Is 6 mm the full width or half of it?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Why is the inoculating loop passed through a flame, and then left to cool?",
-      "a": "To sterilise it and kill unwanted microorganisms. It cools so that it does not kill the bacteria being transferred.",
-      "marks": 2
+      "q": "Why is an inoculating loop heated in a flame and then allowed to cool before use?",
+      "a": "Heating kills microorganisms on the loop. It must cool so it does not kill the bacteria being transferred.",
+      "marks": 2,
+      "points": ["Heating **sterilises** the loop, killing unwanted microorganisms.", "Cooling stops it **killing the bacteria** being moved."]
     },
     {
-      "q": "One bacterium divides every 20 minutes. How many bacteria are there after 1 hour?",
-      "a": "1 hour = 3 divisions. 1 × 2³ = 8 bacteria.",
-      "marks": 2
+      "q": "Why must a culture be uncontaminated when it is used to test an antibiotic?",
+      "a": "Other microorganisms could grow or be affected differently. Then the result would not show the effect of the antibiotic on the chosen bacteria alone.",
+      "marks": 2,
+      "points": ["Other microorganisms could **affect the results**.", "So only the effect of the **antibiotic** on that bacterium is measured."]
     },
     {
-      "q": "A clear zone has a radius of 5 mm. Calculate its area (π = 3.14).",
-      "a": "3.14 × 5² = 78.5 mm².",
-      "marks": 2
+      "q": "A clear zone is 16 mm across. Calculate its area, using π = 3.14.",
+      "a": "Radius = 16 ÷ 2 = 8 mm. Area = 3.14 × 8 × 8 = 200.96, so 201.0 mm².",
+      "marks": 3,
+      "points": ["Radius = **8 mm**.", "3.14 × 8 × 8 = **200.96**.", "**201.0 mm²** to 1 decimal place."]
+    },
+    {
+      "q": "Disc P has a clear zone 22 mm across and disc Q one 11 mm across. The water disc has none. Which substance is more effective, and why is the water disc used?",
+      "a": "P, because its clear zone is larger, so it killed more bacteria. The water disc is a control: it shows the disc alone does not kill bacteria.",
+      "marks": 2,
+      "points": ["**P**: larger clear zone, so more bacteria killed.", "Water disc is a **control**, showing the disc alone kills nothing."]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 1.5"],
       "worked_example": {
-        "exemplar_id": "23cf1df0-d171-4b01-914e-a8d915fabe7a",
-        "source": "AQA jun 2025, Paper 1 (F), Q04.1",
-        "question": "A student investigated the effect of antibiotics on the growth of bacteria. The student prepared an agar gel plate using this equipment: a Bunsen burner, an inoculating loop, an empty Petri dish, a bottle of agar and a bottle of bacteria. Describe a method the student could use to prepare a sterile agar gel plate, and to grow an uncontaminated sample of bacteria on the agar gel plate.",
-        "marks": 6,
-        "answer_points": [
-          "Preparation of the plate: melt the agar, pour it into the Petri dish, and allow it to cool and set.",
-          "Transfer of bacteria: spread the bacteria on the agar using an inoculating loop, or pour on a liquid culture.",
-          "Aseptic technique: disinfect the table or hands, sterilise the agar and Petri dish (autoclave or heating), pass the loop through a flame, work next to a Bunsen flame, and lift the lid only a little.",
-          "Growth: tape the lid on correctly, incubate the dish upside down at 25 °C."
+        "exemplar_id": "52768018-0936-4dfe-bf21-e13caa9872c1",
+        "source": "AQA jun 2023, Paper 1 (H), Q03.4",
+        "question": "Salmonella bacteria cause outbreaks of food poisoning in humans.\n\nScientists investigated the effectiveness of five different antibiotics on the Salmonella bacteria in the outbreak.\n\nThe scientists incubated the bacteria at 37 °C. Students in school laboratories incubate bacteria at 25 °C.\n\n**Explain why scientists use 37 °C but students must use 25 °C to incubate bacteria.**",
+        "marks": 3,
+        "think": [
+          "What is special about 37 °C for humans?",
+          "So how well do bacteria from a human infection grow there?",
+          "What does the cooler temperature stop?"
         ],
-        "tip": "Marks are by level. The top level needs the preparation of the plate, the transfer of bacteria, and sterile technique, in a logical order."
+        "answer_points": [
+          "37 °C is human **body temperature**.",
+          "Salmonella **grows best** at 37 °C.",
+          "25 °C reduces or prevents the growth of bacteria that are **harmful to humans**."
+        ],
+        "tip": "Give one reason for each temperature. \"Too low for human pathogens to grow\" also earns the 25 °C mark."
       },
       "extra": [
         {
-          "heading": "(Separate science) Detail this course asks for",
+          "heading": "Counting bacteria",
+          "stop": { "emoji": "🔢", "word": "Doubling and counting" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course asks you to work out how many bacteria a population grows to, and to estimate numbers from samples."
+            },
+            {
+              "type": "equation",
+              "label": "Number of bacteria",
+              "formula": "number of bacteria = starting number × 2ⁿ",
+              "arrows": [
+                { "point": "ⁿ", "label": "Number of divisions" }
+              ],
+              "where": ["n = time ÷ time for one division"]
+            },
+            {
+              "type": "worked",
               "items": [
-                "Bacteria can be grown in a **nutrient broth** solution or as colonies on an agar gel plate.",
-                "The culture must be uncontaminated when testing disinfectants or antibiotics. Then other microorganisms cannot affect the results, so only the effect of the chemical is measured.",
-                "Store the taped dish upside down, so that drops of condensation from the lid do not fall onto the agar.",
-                "The area of a colony is found in the same way as a clear zone: use πr², with the radius as half the diameter.",
-                "(Higher tier) Give large numbers of bacteria in **standard form**. One bacterium dividing every 20 minutes for 8 hours: n = 480 ÷ 20 = 24, so 1 × 2²⁴ = 16 777 216 ≈ 1.7 × 10⁷ bacteria."
+                "One bacterium divides every 30 minutes, for 3 hours.",
+                "3 hours = 180 minutes, so n = 180 ÷ 30 = 6.",
+                "Number = 1 × 2⁶ = 64 bacteria."
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "(Higher tier) Give a very large answer in **standard form**. After 30 divisions, one bacterium becomes about 1.07 × 10⁹ bacteria."
+            },
+            { "type": "subheading", "text": "Estimating from samples" },
+            {
+              "type": "worked",
+              "items": [
+                "Four 0.05 cm³ samples are diluted and counted under a microscope: 22, 18, 25 and 19.",
+                "Mean = (22 + 18 + 25 + 19) ÷ 4 = 21.",
+                "1 cm³ holds 1 ÷ 0.05 = 20 samples.",
+                "Estimate = 21 × 20 = 420 bacteria in 1 cm³."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Two bacteria divide every 25 minutes for 100 minutes. How many are there at the end?",
+              "options": ["32", "16", "8"],
+              "answer": 0,
+              "right": "Yes. n = 100 ÷ 25 = 4, and 2 × 2⁴ = 32.",
+              "wrong": "Not quite. Work out n first, then multiply the starting number by 2ⁿ."
             }
           ]
         }
@@ -345,108 +353,85 @@
       "worked_example": {
         "exemplar_id": "4fc2ae85-62dd-429b-935d-d53230b665b5",
         "source": "EDEXCEL nov 2021, Paper 1 (H), Q4(b)(i)",
-        "question": "A filter paper disc soaked in toothpaste mixed with saliva (disc A) was placed on an agar jelly plate of bacteria and kept at 37 °C for 24 hours. The diameter of the zone of inhibition around disc A is 9 mm. Calculate the area of this zone of inhibition using the equation πr². Use a value of 3.14 for π. Give your answer to 1 decimal place.",
+        "question": "A scientist placed a filter paper disc soaked in toothpaste mixed with saliva (disc A) on one half of an agar jelly plate of bacteria. A filter paper disc soaked in only saliva (disc B) was placed on the other half. The plate was kept at 37 °C for 24 hours.\n\nThe diameter of the zone of inhibition around disc A is 9 mm.\n\n**Calculate the area of this zone of inhibition using the equation πr².**\n\nUse a value of 3.14 for π. Give your answer to 1 decimal place.",
         "marks": 3,
-        "answer_points": [
-          "Radius = 4.5 mm.",
-          "Calculation: 3.14 × 4.5 × 4.5 (or 3.14 × 4.5²) = 63.585.",
-          "Answer to 1 decimal place: 63.6 mm²."
+        "think": [
+          "Halve the diameter to get the radius.",
+          "Square the radius and multiply by 3.14.",
+          "Round only at the end, to 1 decimal place."
         ],
-        "tip": "Full marks for the correct answer without working. If the diameter is used by mistake, one or two marks can still be given."
-      },
-      "extra": [
-        {
-          "heading": "(Separate science) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Wash hands, wear gloves and clean the bench with ethanol or another disinfectant before starting.",
-                "Autoclaving the agar and Petri dishes destroys unwanted microorganisms. They then cannot compete with the culture for nutrients or affect its growth.",
-                "Keep Petri dishes and culture vials covered, and remove a lid for as short a time as possible.",
-                "The area of a bacterial culture is found in the same way as a clear zone: use πr², with the radius as half the diameter."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Radius = **4.5 mm**.",
+          "3.14 × 4.5 × 4.5 = 63.585.",
+          "To 1 decimal place: **63.6 mm²**."
+        ],
+        "tip": "The right answer alone scores full marks. Using the diameter by mistake can still earn one or two marks."
+      }
     },
     "ocr": {
-      "spec_codes": ["OCR 6.3p"],
+      "spec_codes": ["OCR 6.3p", "OCR 7.7"],
       "worked_example": {
         "exemplar_id": "890a0e90-8d44-41d9-95e5-36e4e23fbab5",
         "source": "OCR jun 2025, Paper 2, Q20(b)(i)",
-        "question": "Farmers sometimes give farm animals antibiotics, even if the animals are not ill. Scientists tested to see if bacteria in samples from farm animals were killed by the antibiotics. Describe how you would use this equipment to test if bacteria are killed by an antibiotic. Equipment: Petri dish with bacteria growing on nutrient agar; laboratory incubator; filter paper discs; antibiotic.",
+        "question": "Farmers sometimes give farm animals antibiotics, even if the animals are not ill. Scientists took samples from different farm animals and tested to see if bacteria in the samples were killed by the antibiotics.\n\n**Describe how you would use this equipment to test if bacteria are killed by an antibiotic.**\n\nEquipment: Petri dish with bacteria growing on nutrient agar; laboratory incubator; filter paper discs; antibiotic.",
         "marks": 3,
-        "answer_points": [
-          "Soak the filter paper discs in the antibiotic.",
-          "Place the discs on the surface of the nutrient agar.",
-          "Put the dish in the incubator.",
-          "After a few days look to see if there is a clear area around the disc."
+        "think": [
+          "How do you get the antibiotic onto the agar?",
+          "What do you do with the dish next?",
+          "What would show the bacteria were killed?"
         ],
-        "tip": "Any three score one mark each. Putting antibiotic straight onto the bacteria or Petri dish is ignored."
-      },
-      "extra": [
-        {
-          "heading": "Aseptic technique: more detail",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Wipe the work surface with **alcohol** to disinfect it before starting.",
-                "Glassware and the growth medium are sterilised in an **autoclave** before use.",
-                "Move filter paper discs with sterile forceps, to prevent contamination by other microorganisms."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Practical: testing antimicrobials on a bacterial lawn",
-          "blocks": [
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Make the lawn.",
-                  "text": "Spread bacteria evenly over the sterile agar with a loop or spreader, or pour a liquid culture over it. Lift the lid only slightly."
-                },
-                {
-                  "lead": "Add the discs.",
-                  "text": "Soak a filter paper disc in each antimicrobial and place it on the lawn. Include a control disc with no antimicrobial."
-                },
-                {
-                  "lead": "Incubate.",
-                  "text": "Put the dish in an incubator at 25 °C for a set time, such as a few days."
-                },
-                {
-                  "lead": "Compare.",
-                  "text": "Look for a clear area around each disc. A larger clear area means the antimicrobial killed more bacteria."
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "To compare two antimicrobials fairly, test them at the same concentrations and on the same type of bacteria.",
-                "Repeating with different concentrations, or with more than one type of bacteria, makes the comparison stronger."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Soak the filter paper discs in the **antibiotic**.",
+          "Place the discs on the surface of the nutrient agar.",
+          "Put the dish in the **incubator**.",
+          "After a set time, look for a **clear area** round the disc."
+        ],
+        "tip": "Any three score a mark each. Just putting antibiotic onto the bacteria, with no disc, gets no credit."
+      }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 21.1.1"],
+      "worked_example": {
+        "exemplar_id": "14cf17d6-d2ec-48ed-8c48-cbf24cafd978",
+        "source": "CAMBRIDGE nov 2023, Paper 43, Q5(b)",
+        "question": "**State why bacteria are useful in biotechnology.**",
+        "marks": 3,
+        "think": [
+          "How fast do bacteria reproduce?",
+          "What can they make?",
+          "What makes them easy to keep and to modify?"
+        ],
+        "answer_points": [
+          "They **reproduce rapidly**.",
+          "They can make **complex molecules**.",
+          "They are small and simple to grow, with few ethical concerns.",
+          "They have **plasmids**, and share the same genetic code as other organisms."
+        ],
+        "tip": "Any three score a mark each."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Bacteria in biotechnology",
+          "stop": { "emoji": "🏭", "word": "Tiny factories" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course asks why bacteria are so useful in biotechnology and genetic modification."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Bacteria are useful in biotechnology and genetic modification because they reproduce rapidly.",
-                "They can also make complex molecules, such as human proteins."
+                { "emoji": "⏩", "lead": "Rapid reproduction:", "text": "a few cells become millions in hours, so a product builds up fast." },
+                { "emoji": "🧬", "lead": "Complex molecules:", "text": "bacteria can make large molecules, such as human proteins, once given the right gene." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which human protein is made by genetically modified bacteria for people with diabetes?",
+              "options": ["Insulin", "Haemoglobin", "Amylase"],
+              "answer": 0,
+              "right": "Right. Bacteria given the human insulin gene make insulin.",
+              "wrong": "Not quite. Which hormone controls blood glucose?"
             }
           ]
         }
@@ -455,20 +440,14 @@
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09",
-    "written_by": "Claude Sonnet 5.5",
-    "written_at": "2026-10-01",
-    "spec_point_ids": [
-      "1ecc7050-672e-436c-8309-68342e32789e",
-      "74d87d71-5c60-4cfb-b017-236a09fb92ae",
-      "6fa5f4cb-8093-4c37-b93f-b54f2f4fcfad",
-      "1c9ed8d2-e8cc-444a-8851-203a3b83628c"
-    ],
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "spec_point_ids": ["1ecc7050-672e-436c-8309-68342e32789e", "74d87d71-5c60-4cfb-b017-236a09fb92ae", "6fa5f4cb-8093-4c37-b93f-b54f2f4fcfad", "1c9ed8d2-e8cc-444a-8851-203a3b83628c"],
     "exemplar_ids": [
-      "23cf1df0-d171-4b01-914e-a8d915fabe7a",
+      "52768018-0936-4dfe-bf21-e13caa9872c1",
       "4fc2ae85-62dd-429b-935d-d53230b665b5",
-      "890a0e90-8d44-41d9-95e5-36e4e23fbab5"
+      "890a0e90-8d44-41d9-95e5-36e4e23fbab5",
+      "14cf17d6-d2ec-48ed-8c48-cbf24cafd978"
     ]
   }
 }

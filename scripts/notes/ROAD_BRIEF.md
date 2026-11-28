@@ -115,7 +115,11 @@ course with nothing extra has no `extra`.
   them. No board, year or paper anywhere a student reads. A course with no
   usable question gets no worked example: never invent one.
 - `checks` (shared): 4 to 6 questions in your own words, never a copied exam
-  question or a past paper's numbers. The same goes for every `quick-check`. Mix recall, explain and calculate. Each has `q`, `a`, `marks`
+  question or a past paper's numbers. The same goes for every `quick-check`.
+  A canonical fact the spec itself teaches (Mendeleev swapping tellurium and
+  iodine, eka-silicon becoming germanium) is still taught in the stops even
+  when a past question uses it; only checks and quick checks must not restage
+  that question. Mix recall, explain and calculate. Each has `q`, `a`, `marks`
   (1 to 3) and `points`, its marking points one per line.
 
 **Rules the validator holds you to.**

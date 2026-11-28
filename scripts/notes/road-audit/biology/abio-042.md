@@ -9,3 +9,14 @@
 - **Hard for a beginner**: transcription factor and body plan are used before they are explained; there is no picture of how a Hox gene acts or of apoptosis in stages.
 - **Maths**: none in the old note. The rebuild adds a short cell-doubling sum.
 - **Format**: no stops, key-points used, checks lack marking points, no worked example though the pack has usable questions.
+
+## Check
+
+- Every audit line ticked off: apoptosis wording, homeodomain, conservation, Hox order and polarity, stimuli, mitosis and the Hayflick limit, trail and sequence pictures, cell-doubling sum.
+- Sums worked: 90 ÷ 18 = 5 and 2⁵ = 32; 60 ÷ 15 = 4 and 2⁴ = 16.
+- Checks and quick checks compared with all 8 pack questions, cloze options included: none copies a question or its answers.
+- Body-form tip overclaimed: it said full marks need the stimuli idea. The level scheme needs mitosis and apoptosis in detail with examples; stimuli is one credited point. Reworded.
+- Added that Hox proteins regulate mitosis and apoptosis in each region, which the homeobox scheme credits.
+- Hayflick limit "about 50 times" for "most body cells" over-generalised; now "many human body cells, about 40 to 60 times".
+- Apoptosis sequence: DNA breakdown moved to the shrinking stage, where it happens, so the order is right.
+- Signed.

@@ -7,7 +7,10 @@
   "sections": [
     {
       "heading": "Start here",
-      "stop": { "emoji": "🧭", "word": "The big picture" },
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -20,24 +23,51 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Proton", "meaning": "A positive particle in the nucleus." },
-            { "term": "Neutron", "meaning": "A particle with no charge, also in the nucleus." },
-            { "term": "Electron", "meaning": "A negative particle in the shells around the nucleus." },
-            { "term": "Atomic number", "meaning": "The number of protons in an atom. Also called the proton number." },
-            { "term": "Mass number", "meaning": "The number of protons plus neutrons. Also called the nucleon number." }
+            {
+              "term": "Proton",
+              "meaning": "A positive particle in the nucleus."
+            },
+            {
+              "term": "Neutron",
+              "meaning": "A particle with no charge, also in the nucleus."
+            },
+            {
+              "term": "Electron",
+              "meaning": "A negative particle in the shells around the nucleus."
+            },
+            {
+              "term": "Atomic number",
+              "meaning": "The number of protons in an atom. Also called the proton number."
+            },
+            {
+              "term": "Mass number",
+              "meaning": "The number of protons plus neutrons. Also called the nucleon number."
+            }
           ]
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🪪", "lead": "Protons name the element.", "text": "Every atom of an element has the **same number of protons**, and no other element has that number." },
-            { "emoji": "⚖️", "lead": "Atoms are neutral.", "text": "An atom has as many electrons as protons, so the charges cancel." }
+            {
+              "emoji": "🪪",
+              "lead": "Protons name the element.",
+              "text": "Every atom of an element has the **same number of protons**, and no other element has that number."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Atoms are neutral.",
+              "text": "An atom has as many electrons as protons, so the charges cancel."
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "Which number tells you which element an atom belongs to?",
-          "options": ["The atomic number", "The mass number", "The number of neutrons"],
+          "options": [
+            "The atomic number",
+            "The mass number",
+            "The number of neutrons"
+          ],
           "answer": 0,
           "right": "Yes. The number of protons is unique to each element.",
           "wrong": "Not quite. Which particle does every atom of one element have the same number of?"
@@ -46,7 +76,10 @@
     },
     {
       "heading": "Counting particles in an atom",
-      "stop": { "emoji": "🔢", "word": "Top and bottom" },
+      "stop": {
+        "emoji": "🔢",
+        "word": "Top and bottom"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -55,10 +88,16 @@
         {
           "type": "equation",
           "label": "How an atom is written",
-          "formula": "⁷⁹₃₅Br",
+          "formula": "¹⁰⁷₄₇Ag",
           "arrows": [
-            { "point": "⁷⁹", "label": "Mass number: protons + neutrons" },
-            { "point": "₃₅", "label": "Atomic number: protons" }
+            {
+              "point": "¹⁰⁷",
+              "label": "Mass number: protons + neutrons"
+            },
+            {
+              "point": "₄₇",
+              "label": "Atomic number: protons"
+            }
           ]
         },
         {
@@ -72,19 +111,31 @@
             "kind": "trail",
             "alt": "Three steps to count the particles in an atom: protons from the atomic number, electrons equal to the protons, neutrons from the mass number minus the atomic number.",
             "stops": [
-              { "emoji": "➕", "label": "Protons", "word": "Atomic number" },
-              { "emoji": "➖", "label": "Electrons", "word": "Same as protons" },
-              { "emoji": "⚪", "label": "Neutrons", "word": "Mass − atomic" }
+              {
+                "emoji": "➕",
+                "label": "Protons",
+                "word": "Atomic number"
+              },
+              {
+                "emoji": "➖",
+                "label": "Electrons",
+                "word": "Same as protons"
+              },
+              {
+                "emoji": "⚪",
+                "label": "Neutrons",
+                "word": "Mass − atomic"
+              }
             ]
           }
         },
         {
           "type": "worked",
           "items": [
-            "Count the particles in ⁷⁹₃₅Br.",
-            "Protons: the atomic number, 35.",
-            "Electrons: an atom is neutral, so also 35.",
-            "Neutrons: 79 − 35 = 44."
+            "Count the particles in ¹⁰⁷₄₇Ag, an atom of silver.",
+            "Protons: the atomic number, 47.",
+            "Electrons: an atom is neutral, so also 47.",
+            "Neutrons: 107 − 47 = 60."
           ]
         },
         {
@@ -94,10 +145,23 @@
             "alt": "Practise calculating the number of neutrons from an atom's mass number and atomic number. The numbers change each time.",
             "question": "An atom has atomic number {Z} and mass number {A}. Calculate the number of neutrons in the atom.",
             "variables": [
-              { "id": "Z", "min": 26, "max": 30, "step": 1 },
-              { "id": "A", "min": 58, "max": 68, "step": 1 }
+              {
+                "id": "Z",
+                "min": 26,
+                "max": 30,
+                "step": 1
+              },
+              {
+                "id": "A",
+                "min": 60,
+                "max": 66,
+                "step": 1
+              }
             ],
-            "answer": { "formula": "A - Z", "decimals": 0 },
+            "answer": {
+              "formula": "A - Z",
+              "decimals": 0
+            },
             "working": [
               "Neutrons = mass number − atomic number",
               "Neutrons = {A} − {Z} = {answer}"
@@ -107,15 +171,29 @@
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Taking the bottom number as the mass number", "right": "The **bigger** number is the mass number. The smaller one is the atomic number." },
-            { "wrong": "Saying electrons = neutrons", "right": "In an atom, electrons = **protons**." },
-            { "wrong": "Using the decimal number from a periodic table box", "right": "That is the relative atomic mass, an average for the element. Use the mass number of the atom you are given." }
+            {
+              "wrong": "Taking the bottom number as the mass number",
+              "right": "The **bigger** number is the mass number. The smaller one is the atomic number."
+            },
+            {
+              "wrong": "Saying electrons = neutrons",
+              "right": "In an atom, electrons = **protons**."
+            },
+            {
+              "wrong": "Using the decimal number from a periodic table box",
+              "right": "That is the relative atomic mass, an average for the element. Use the mass number of the atom you are given."
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "An atom is ⁵⁹₂₇Co. How many neutrons does it have?",
-          "options": ["32", "27", "59", "86"],
+          "options": [
+            "32",
+            "27",
+            "59",
+            "86"
+          ],
           "answer": 0,
           "right": "Right. 59 − 27 = 32.",
           "wrong": "Not quite. Take the atomic number away from the mass number."
@@ -124,7 +202,10 @@
     },
     {
       "heading": "Particles in ions",
-      "stop": { "emoji": "⚡", "word": "Lose or gain" },
+      "stop": {
+        "emoji": "⚡",
+        "word": "Lose or gain"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -133,7 +214,10 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Ion", "meaning": "An atom or group of atoms with a charge, because it has lost or gained electrons." }
+            {
+              "term": "Ion",
+              "meaning": "An atom or group of atoms with a charge, because it has lost or gained electrons."
+            }
           ]
         },
         {
@@ -141,16 +225,33 @@
           "label": "How an ion is written",
           "formula": "³⁴₁₆S²⁻",
           "arrows": [
-            { "point": "³⁴", "label": "Mass number" },
-            { "point": "₁₆", "label": "Atomic number" },
-            { "point": "²⁻", "label": "Charge: 2 extra electrons" }
+            {
+              "point": "³⁴",
+              "label": "Mass number"
+            },
+            {
+              "point": "₁₆",
+              "label": "Atomic number"
+            },
+            {
+              "point": "²⁻",
+              "label": "Charge: 2 extra electrons"
+            }
           ]
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔺", "lead": "Positive ion:", "text": "it has **lost** electrons. Mg²⁺ has 12 − 2 = 10 electrons." },
-            { "emoji": "🔻", "lead": "Negative ion:", "text": "it has **gained** electrons. O²⁻ has 8 + 2 = 10 electrons." }
+            {
+              "emoji": "🔺",
+              "lead": "Positive ion:",
+              "text": "it has **lost** electrons. Mg²⁺ has 12 − 2 = 10 electrons."
+            },
+            {
+              "emoji": "🔻",
+              "lead": "Negative ion:",
+              "text": "it has **gained** electrons. O²⁻ has 8 + 2 = 10 electrons."
+            }
           ]
         },
         {
@@ -159,23 +260,61 @@
             "kind": "figure",
             "title": "An oxide ion, O²⁻",
             "alt": "An oxide ion: a nucleus marked O with 8 protons, and 10 electrons in two shells, 2 and 8, inside square brackets with a 2− charge.",
-            "brief": { "kind": "electron-shells", "element": "O", "charge": -2, "shells": [2, 8], "letter": null }
+            "brief": {
+              "kind": "electron-shells",
+              "element": "O",
+              "charge": -2,
+              "shells": [
+                2,
+                8
+              ],
+              "letter": null
+            }
           }
         },
         {
           "type": "table",
-          "columns": ["Ion", "Protons", "Neutrons", "Electrons"],
+          "columns": [
+            "Ion",
+            "Protons",
+            "Neutrons",
+            "Electrons"
+          ],
           "rows": [
-            ["²⁵₁₂Mg²⁺", "12", "13", "10"],
-            ["¹⁶₈O²⁻", "8", "8", "10"],
-            ["³⁴₁₆S²⁻", "16", "18", "18"],
-            ["⁸¹₃₅Br⁻", "35", "46", "36"]
+            [
+              "²⁵₁₂Mg²⁺",
+              "12",
+              "13",
+              "10"
+            ],
+            [
+              "¹⁶₈O²⁻",
+              "8",
+              "8",
+              "10"
+            ],
+            [
+              "³⁴₁₆S²⁻",
+              "16",
+              "18",
+              "18"
+            ],
+            [
+              "¹²⁷₅₃I⁻",
+              "53",
+              "74",
+              "54"
+            ]
           ]
         },
         {
           "type": "quick-check",
           "q": "A particle has 12 protons and 10 electrons. What is its charge?",
-          "options": ["2+", "2−", "No charge"],
+          "options": [
+            "2+",
+            "2−",
+            "No charge"
+          ],
           "answer": 0,
           "right": "Yes. It has two more protons than electrons, so it is 2+.",
           "wrong": "Not quite. Are there more positive or more negative particles?"
@@ -184,7 +323,10 @@
     },
     {
       "heading": "Isotopes",
-      "stop": { "emoji": "👯", "word": "Same element, new mass" },
+      "stop": {
+        "emoji": "👯",
+        "word": "Same element, new mass"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -193,7 +335,10 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Isotopes", "meaning": "Atoms of the same element with the same number of protons but different numbers of neutrons." }
+            {
+              "term": "Isotopes",
+              "meaning": "Atoms of the same element with the same number of protons but different numbers of neutrons."
+            }
           ]
         },
         {
@@ -201,13 +346,46 @@
           "diagram": {
             "kind": "compare",
             "alt": "Carbon-12 and carbon-14 compared: both have 6 protons and 6 electrons; carbon-12 has 6 neutrons and mass number 12, carbon-14 has 8 neutrons and mass number 14.",
-            "items": ["Carbon-12", "Carbon-14"],
+            "items": [
+              "Carbon-12",
+              "Carbon-14"
+            ],
             "rows": [
-              { "feature": "Symbol", "values": ["¹²₆C", "¹⁴₆C"] },
-              { "feature": "Protons", "values": ["6", "6"] },
-              { "feature": "Electrons", "values": ["6", "6"] },
-              { "feature": "Neutrons", "values": ["6", "8"] },
-              { "feature": "Mass number", "values": ["12", "14"] }
+              {
+                "feature": "Symbol",
+                "values": [
+                  "¹²₆C",
+                  "¹⁴₆C"
+                ]
+              },
+              {
+                "feature": "Protons",
+                "values": [
+                  "6",
+                  "6"
+                ]
+              },
+              {
+                "feature": "Electrons",
+                "values": [
+                  "6",
+                  "6"
+                ]
+              },
+              {
+                "feature": "Neutrons",
+                "values": [
+                  "6",
+                  "8"
+                ]
+              },
+              {
+                "feature": "Mass number",
+                "values": [
+                  "12",
+                  "14"
+                ]
+              }
             ]
           }
         },
@@ -217,14 +395,35 @@
             "kind": "sort",
             "alt": "A sorting activity: features that are the same in two isotopes of an element, and features that are different.",
             "prompt": "Same or different in two isotopes of one element?",
-            "groups": ["Same", "Different"],
+            "groups": [
+              "Same",
+              "Different"
+            ],
             "items": [
-              { "text": "Number of protons", "group": 0 },
-              { "text": "Atomic number", "group": 0 },
-              { "text": "Number of electrons in the atom", "group": 0 },
-              { "text": "Number of neutrons", "group": 1 },
-              { "text": "Mass number", "group": 1 },
-              { "text": "Mass of one atom", "group": 1 }
+              {
+                "text": "Number of protons",
+                "group": 0
+              },
+              {
+                "text": "Atomic number",
+                "group": 0
+              },
+              {
+                "text": "Number of electrons in the atom",
+                "group": 0
+              },
+              {
+                "text": "Number of neutrons",
+                "group": 1
+              },
+              {
+                "text": "Mass number",
+                "group": 1
+              },
+              {
+                "text": "Mass of one atom",
+                "group": 1
+              }
             ]
           }
         },
@@ -235,7 +434,11 @@
         {
           "type": "quick-check",
           "q": "Which pair are isotopes of the same element?",
-          "options": ["¹⁶₈O and ¹⁸₈O", "¹⁴₆C and ¹⁴₇N", "²⁴₁₂Mg and ²⁴₁₂Mg²⁺"],
+          "options": [
+            "¹⁶₈O and ¹⁸₈O",
+            "¹⁴₆C and ¹⁴₇N",
+            "²⁴₁₂Mg and ²⁴₁₂Mg²⁺"
+          ],
           "answer": 0,
           "right": "Right. Both have 8 protons, but 8 and 10 neutrons.",
           "wrong": "Not quite. Look for the same atomic number and a different mass number."
@@ -248,36 +451,55 @@
       "q": "An atom is ⁷⁵₃₃As. Give the numbers of protons, neutrons and electrons.",
       "a": "33 protons, 42 neutrons (75 − 33), 33 electrons.",
       "marks": 3,
-      "points": ["**33** protons.", "**42** neutrons.", "**33** electrons."]
+      "points": [
+        "**33** protons.",
+        "**42** neutrons.",
+        "**33** electrons."
+      ]
     },
     {
       "q": "Give the numbers of protons, neutrons and electrons in the ion ⁵²₂₄Cr³⁺.",
       "a": "24 protons, 28 neutrons (52 − 24), 21 electrons (24 − 3).",
       "marks": 3,
-      "points": ["**24** protons.", "**28** neutrons.", "**21** electrons."]
+      "points": [
+        "**24** protons.",
+        "**28** neutrons.",
+        "**21** electrons."
+      ]
     },
     {
-      "q": "Neon-20 and neon-22 are isotopes. Neon's atomic number is 10. Explain what this tells you about their atoms.",
-      "a": "Both have 10 protons, because they are the same element. Neon-20 has 10 neutrons and neon-22 has 12 neutrons.",
+      "q": "Magnesium-24 and magnesium-26 are isotopes. Magnesium's atomic number is 12. Explain what this tells you about their atoms.",
+      "a": "Both have 12 protons, because they are the same element. Magnesium-24 has 12 neutrons and magnesium-26 has 14 neutrons.",
       "marks": 2,
-      "points": ["Same number of **protons** (10).", "Different numbers of **neutrons** (10 and 12)."]
+      "points": [
+        "Same number of **protons** (12).",
+        "Different numbers of **neutrons** (12 and 14)."
+      ]
     },
     {
       "q": "A particle has 20 protons, 24 neutrons and 18 electrons. Is it an atom or an ion? Give its charge.",
       "a": "An ion, because it has more protons than electrons. Its charge is 2+.",
       "marks": 2,
-      "points": ["An **ion**: protons and electrons are not equal.", "Charge **2+**."]
+      "points": [
+        "An **ion**: protons and electrons are not equal.",
+        "Charge **2+**."
+      ]
     },
     {
       "q": "Element Q has atomic number 16. Could an atom with 17 protons be an atom of Q? Explain.",
       "a": "No. Every atom of an element has the same number of protons, so an atom with 17 protons is a different element.",
       "marks": 1,
-      "points": ["No: the number of **protons** is unique to each element."]
+      "points": [
+        "No: the number of **protons** is unique to each element."
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.1.1.5", "AQA T 5.1.1.5"],
+      "spec_codes": [
+        "AQA 4.1.1.5",
+        "AQA T 5.1.1.5"
+      ],
       "worked_example": {
         "exemplar_id": "52465696-426e-48c4-91c1-6a811d7277f1",
         "source": "AQA jun 2018, Paper 1 (H), Q02.2",
@@ -288,13 +510,20 @@
           "An atom is neutral, so the electrons equal the protons.",
           "Neutrons = mass number − atomic number."
         ],
-        "answer_points": ["Protons: **26**.", "Neutrons: 56 − 26 = **30**.", "Electrons: **26**."],
+        "answer_points": [
+          "Protons: **26**.",
+          "Neutrons: 56 − 26 = **30**.",
+          "Electrons: **26**."
+        ],
         "tip": "Give the three numbers in the order the question asks for them."
       },
       "extra": [
         {
           "heading": "How small atoms are",
-          "stop": { "emoji": "🔬", "word": "Size and scale" },
+          "stop": {
+            "emoji": "🔬",
+            "word": "Size and scale"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -303,18 +532,42 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "⚛️", "lead": "An atom:", "text": "radius about **0.1 nm**, which is 1 × 10⁻¹⁰ m." },
-                { "emoji": "🎯", "lead": "Its nucleus:", "text": "radius less than 1/10 000 of the atom's, about **1 × 10⁻¹⁴ m**." },
-                { "emoji": "🏋️", "lead": "Its mass:", "text": "almost all of it is in the **nucleus**." }
+                {
+                  "emoji": "⚛️",
+                  "lead": "An atom:",
+                  "text": "radius about **0.1 nm**, which is 1 × 10⁻¹⁰ m."
+                },
+                {
+                  "emoji": "🎯",
+                  "lead": "Its nucleus:",
+                  "text": "radius less than 1/10 000 of the atom's, about **1 × 10⁻¹⁴ m**."
+                },
+                {
+                  "emoji": "🏋️",
+                  "lead": "Its mass:",
+                  "text": "almost all of it is in the **nucleus**."
+                }
               ]
             },
             {
               "type": "table",
-              "columns": ["Particle", "Relative mass"],
+              "columns": [
+                "Particle",
+                "Relative mass"
+              ],
               "rows": [
-                ["Proton", "1"],
-                ["Neutron", "1"],
-                ["Electron", "Very small"]
+                [
+                  "Proton",
+                  "1"
+                ],
+                [
+                  "Neutron",
+                  "1"
+                ],
+                [
+                  "Electron",
+                  "Very small"
+                ]
               ]
             },
             {
@@ -342,7 +595,13 @@
       ]
     },
     "edexcel": {
-      "spec_codes": ["EDEX 1.7", "EDEX 1.8", "EDEX 1.9", "EDEX 1.10", "EDEX 1.23"],
+      "spec_codes": [
+        "EDEX 1.7",
+        "EDEX 1.8",
+        "EDEX 1.9",
+        "EDEX 1.10",
+        "EDEX 1.23"
+      ],
       "worked_example": {
         "exemplar_id": "2f96af33-ee15-418e-af40-8e277910750f",
         "source": "EDEXCEL nov 2021, Paper 1 (H), Q9(a)",
@@ -353,12 +612,17 @@
           "Protons = 54 − 2.",
           "Then neutrons = mass number − protons."
         ],
-        "answer_points": ["Protons: 54 − 2 = **52**.", "Neutrons: 125 − 52 = **73**."],
+        "answer_points": [
+          "Protons: 54 − 2 = **52**.",
+          "Neutrons: 125 − 52 = **73**."
+        ],
         "tip": "The neutron mark is for 125 minus your number of protons, so it can still be earned if the protons are wrong."
       }
     },
     "ocr": {
-      "spec_codes": ["OCR C1.2e"],
+      "spec_codes": [
+        "OCR C1.2e"
+      ],
       "worked_example": {
         "exemplar_id": "788a9834-883d-433f-bc15-b54082298d92",
         "source": "OCR jun 2024, Paper 3, Q19(b)(iii)",
@@ -376,7 +640,13 @@
       }
     },
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 2.2.3", "CAIE 2.2.4", "CAIE 2.3.1", "CAIE 2.3.2", "CAIE 2.3.3S"],
+      "spec_codes": [
+        "CAIE 2.2.3",
+        "CAIE 2.2.4",
+        "CAIE 2.3.1",
+        "CAIE 2.3.2",
+        "CAIE 2.3.3S"
+      ],
       "worked_example": {
         "exemplar_id": "61985f22-d3ab-4260-b7dc-08c8cc87b5b2",
         "source": "CAMBRIDGE mar 2025, Paper 42, Q5(a)",
@@ -397,7 +667,10 @@
       "extra": [
         {
           "heading": "Why isotopes react the same way",
-          "stop": { "emoji": "🧪", "word": "Same electrons" },
+          "stop": {
+            "emoji": "🧪",
+            "word": "Same electrons"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -409,17 +682,37 @@
                 "kind": "trail",
                 "alt": "Why isotopes react the same: same protons, so the same number of electrons, so the same electronic configuration, so the same reactions.",
                 "stops": [
-                  { "emoji": "➕", "label": "Same protons", "word": "Same element" },
-                  { "emoji": "➖", "label": "Same electrons", "word": "Atoms are neutral" },
-                  { "emoji": "🐚", "label": "Same configuration", "word": "Same shells" },
-                  { "emoji": "🧪", "label": "Same reactions", "word": "Same chemistry" }
+                  {
+                    "emoji": "➕",
+                    "label": "Same protons",
+                    "word": "Same element"
+                  },
+                  {
+                    "emoji": "➖",
+                    "label": "Same electrons",
+                    "word": "Atoms are neutral"
+                  },
+                  {
+                    "emoji": "🐚",
+                    "label": "Same configuration",
+                    "word": "Same shells"
+                  },
+                  {
+                    "emoji": "🧪",
+                    "label": "Same reactions",
+                    "word": "Same chemistry"
+                  }
                 ]
               }
             },
             {
               "type": "rows",
               "items": [
-                { "emoji": "⚖️", "lead": "Neutrons change the mass,", "text": "not the chemistry. Reactions depend on the electrons." }
+                {
+                  "emoji": "⚖️",
+                  "lead": "Neutrons change the mass,",
+                  "text": "not the chemistry. Reactions depend on the electrons."
+                }
               ]
             },
             {
@@ -439,7 +732,9 @@
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 1.16"],
+      "spec_codes": [
+        "IGCSE 1.16"
+      ],
       "worked_example": {
         "exemplar_id": "9405cca0-759b-4bc8-9f44-44d6f9557345",
         "source": "EDEXCEL nov 2021, Paper 1 (C), Q4(a)(iii)",
@@ -449,13 +744,19 @@
           "Same element means the same number of protons. Both have 7.",
           "Isotopes differ in neutrons: 7 and 8."
         ],
-        "answer_points": ["The same number of **protons**.", "Different numbers of **neutrons**."],
+        "answer_points": [
+          "The same number of **protons**.",
+          "Different numbers of **neutrons**."
+        ],
         "tip": "Electrons are ignored for these marks. The protons decide the element."
       },
       "extra": [
         {
           "heading": "Relative atomic mass",
-          "stop": { "emoji": "⚖️", "word": "An average mass" },
+          "stop": {
+            "emoji": "⚖️",
+            "word": "An average mass"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -464,14 +765,25 @@
             {
               "type": "definitions",
               "items": [
-                { "term": "Relative atomic mass (Aᵣ)", "meaning": "The average mass of an atom of an element, compared with 1/12 of the mass of a carbon-12 atom." }
+                {
+                  "term": "Relative atomic mass (Aᵣ)",
+                  "meaning": "The weighted average mass of an atom of an element, compared with 1/12 of the mass of a carbon-12 atom."
+                }
               ]
             },
             {
               "type": "rows",
               "items": [
-                { "emoji": "🔢", "lead": "Mass number:", "text": "for one atom. Always a **whole number**." },
-                { "emoji": "📊", "lead": "Relative atomic mass:", "text": "an **average** over all the element's isotopes, so it need not be whole." }
+                {
+                  "emoji": "🔢",
+                  "lead": "Mass number:",
+                  "text": "for one atom. Always a **whole number**."
+                },
+                {
+                  "emoji": "📊",
+                  "lead": "Relative atomic mass:",
+                  "text": "an **average** over all the element's isotopes, weighted by how common each one is, so it need not be whole."
+                }
               ]
             },
             {
@@ -517,6 +829,8 @@
       "788a9834-883d-433f-bc15-b54082298d92",
       "61985f22-d3ab-4260-b7dc-08c8cc87b5b2",
       "9405cca0-759b-4bc8-9f44-44d6f9557345"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

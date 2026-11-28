@@ -10,3 +10,13 @@
 - **Worked examples**: two layers cite questions that are not in the road pack; pick from the pack for every layer.
 - **Maths**: the practice ranges can give atoms with far fewer neutrons than protons, which no real atom of that size has; narrow them to realistic nuclei.
 - **Checks**: no marking points; rewrite with new particles and add points.
+
+## Check
+
+- Worked examples: all five `exemplar_id`s are in the road pack, and each question and its answer points match the pack question and scheme. Tips checked against the schemes (protons ECF on the neutron mark, electrons ignored, relative atomic mass ignored).
+- Copied: the bromine-79 worked count (35 protons, 44 neutrons) is the answer to a past question in the full pack, and both bromine isotopes appear in two more. The worked atom is now silver-107 (47, 47, 60) and the table's Br⁻ row is now ¹²⁷₅₃I⁻ (53, 74, 54).
+- Copied: the neon-20 / neon-22 check restaged a past question on those two isotopes. Now magnesium-24 / magnesium-26 (12 protons; 12 and 14 neutrons).
+- Maths: practice ranges still allowed 28 neutrons with 30 protons. Mass number now 60 to 66 with atomic number 26 to 30, so neutrons run from 30 (60 − 30) to 40 (66 − 26 = 40), never fewer than protons.
+- Science: relative atomic mass is a **weighted** average; definition and row now say so.
+- Every other sum worked: 59 − 27 = 32, Mg²⁺ 10, O²⁻ 10, S²⁻ 16/18/18, As 33/42/33, Cr³⁺ 24/28/21, 20p 18e = 2+, marble scale 200 m. All right. Every audit line ticked off.
+- Signed.

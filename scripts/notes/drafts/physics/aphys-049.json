@@ -3,399 +3,544 @@
   "concept_id": "aphys-049",
   "subject": "physics",
   "title": "Alpha, beta and gamma radiation",
-  "key_idea": "Unstable nuclei emit α particles, β particles or γ rays. The three differ in charge, mass, ionising power and penetration. A decay equation balances nucleon number and charge on both sides.",
+  "key_idea": "Unstable nuclei emit α particles, β particles or γ rays. The more strongly a radiation ionises, the sooner it loses its energy, so α is stopped by paper and γ is never fully stopped. A decay equation balances nucleon number and proton number on both sides.",
   "sections": [
     {
-      "heading": "The three types of radiation",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An unstable nucleus becomes more stable by emitting radiation. This section covers what each type is and how far it travels."
+          "text": "Some nuclei are unstable. Sooner or later they give out radiation and become a different, more stable nucleus. There are three kinds of this radiation, and telling them apart is what this topic is about."
         },
+        {
+          "type": "analogy",
+          "text": "Three things cross a crowded hall. A bulldozer barges into everyone and grinds to a halt after a few metres. A cyclist clips a few people and gets further. A ghost drifts through almost untouched and comes out the far side.",
+          "map": [
+            { "emoji": "🚜", "lead": "The bulldozer", "text": "is **α**: it ionises strongly, so it stops quickly." },
+            { "emoji": "🚲", "lead": "The cyclist", "text": "is **β**: it ionises less and travels further." },
+            { "emoji": "👻", "lead": "The ghost", "text": "is **γ**: it barely ionises, so it is the most penetrating." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Ionising radiation",
-              "meaning": "Radiation that removes electrons from atoms it passes, leaving charged ions."
-            },
-            {
-              "term": "Penetration",
-              "meaning": "How far the radiation travels into a material before it is absorbed."
-            },
-            {
-              "term": "Positron",
-              "meaning": "The antiparticle of the electron, with the same mass and a charge of +e."
-            }
+            { "term": "Ionising radiation", "meaning": "Radiation that knocks electrons out of atoms it passes, leaving ions." },
+            { "term": "Range", "meaning": "How far the radiation travels in a material before it is absorbed." },
+            { "term": "Penetration", "meaning": "How easily it passes through materials. Long range means penetrating." },
+            { "term": "Positron", "meaning": "The electron's antiparticle: the same mass, but charge +e." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "**α radiation** is a helium nucleus: 2 protons and 2 neutrons, charge +2e, mass 4 u.",
-            "**β⁻ radiation** is a fast electron, charge −e. A β⁺ particle is a positron, charge +e.",
-            "β particles have a tiny mass, about 1/1800 of a nucleon.",
-            "**γ radiation** is a high-energy photon from the nucleus. It has no charge and no mass."
-          ]
+          "type": "quick-check",
+          "q": "Each time radiation ionises an atom, it loses some energy. Which radiation runs out of energy soonest?",
+          "options": ["The most ionising one", "The least ionising one"],
+          "answer": 0,
+          "right": "Right. It ionises atoms all along its path, so its energy is used up in a short distance.",
+          "wrong": "Not quite. Think of the bulldozer."
+        }
+      ]
+    },
+    {
+      "heading": "What each radiation is",
+      "stop": { "emoji": "🧬", "word": "Three radiations" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each radiation is a different thing. What it is decides how strongly it ionises, and that decides how far it gets."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "compare",
-            "alt": "A comparison of alpha, beta and gamma radiation by nature, charge, ionising power, range in air and what stops them.",
+            "alt": "Alpha, beta and gamma compared: what each is, its mass and charge, how strongly it ionises, its range in air and what stops it.",
             "items": ["α", "β", "γ"],
             "rows": [
-              {
-                "feature": "Nature",
-                "values": ["Helium nucleus", "Electron or positron", "Electromagnetic wave"]
-              },
-              {
-                "feature": "Charge",
-                "values": ["+2e", "−e (β⁻) or +e (β⁺)", "None"]
-              },
-              {
-                "feature": "Ionising power",
-                "values": ["Strong", "Weak", "Very weak"]
-              },
-              {
-                "feature": "Range in air",
-                "values": ["A few cm", "About 1 m", "Very long, intensity falls with distance"]
-              },
-              {
-                "feature": "Stopped by",
-                "values": [
-                  "Paper or skin",
-                  "A few mm of aluminium",
-                  "Never fully stopped; thick lead reduces it"
-                ]
-              }
+              { "feature": "What it is", "values": ["Helium nucleus: 2p + 2n", "β⁻ electron or β⁺ positron", "High-energy photon"] },
+              { "feature": "Mass", "values": ["4 u", "About 1/1800 u", "None"] },
+              { "feature": "Charge", "values": ["+2e", "−e or +e", "None"] },
+              { "feature": "Ionising", "values": ["Strongly", "Weakly", "Very weakly"] },
+              { "feature": "Range in air", "values": ["A few cm", "Up to about 1 m", "Very long"] },
+              { "feature": "Stopped by", "values": ["A sheet of paper", "A few mm of aluminium", "Never fully: thick lead cuts it"] }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "α particles are heavy and highly charged, so they ionise strongly and lose their energy in a few centimetres of air.",
-            "β particles are lighter and ionise less, so they travel further.",
-            "γ rays have no charge, so they ionise least and are the most penetrating.",
-            "A radiation that ionises strongly is absorbed quickly: strong ionisation and long range do not go together."
+            { "emoji": "🐘", "lead": "α is heavy, slow and doubly charged,", "text": "so it pulls hard on the electrons it passes. It ionises densely and loses its energy in a few cm of air." },
+            { "emoji": "🏃", "lead": "β is light and singly charged,", "text": "so it ionises far less per mm and travels further." },
+            { "emoji": "💡", "lead": "γ has no charge,", "text": "so it ionises least. Its intensity drops gradually in lead or concrete, but never quite reaches zero." },
+            { "emoji": "💥", "lead": "A β⁺ source also gives γ:", "text": "each positron soon meets an electron and they annihilate into two γ photons." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "α is a helium nucleus, β is an electron or positron, γ is a photon.",
-            "Ionising power falls from α to β to γ, while penetration rises.",
-            "γ is never fully stopped. Thick lead only reduces its intensity."
+            { "wrong": "γ is a particle with a tiny mass", "right": "γ is an electromagnetic photon: no mass, no charge" },
+            { "wrong": "α is the most dangerous, so it is the most penetrating", "right": "α is the least penetrating; it ionises most" },
+            { "wrong": "β radiation is electrons from the atom's shells", "right": "β⁻ electrons are made in the nucleus when a neutron changes" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which radiation is not deflected by a magnetic field?",
+          "options": ["α", "β⁻", "γ"],
+          "answer": 2,
+          "right": "Right. γ has no charge, so a field cannot push on it.",
+          "wrong": "Not quite. A field only pushes on charges. Which one has none?"
         }
       ]
     },
     {
-      "heading": "Background radiation and absorption experiments",
+      "heading": "Background and absorption",
+      "stop": { "emoji": "🔬", "word": "Identify a source" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Radiation is all around us, so every measurement must be corrected. This section covers the sources of background and how to identify a source by absorption."
+          "text": "A Geiger–Müller (GM) tube clicks even with no source nearby. That is **background radiation**, and every measurement must be corrected for it."
         },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
-            {
-              "term": "Background radiation",
-              "meaning": "The ionising radiation always present from natural and artificial sources."
-            },
-            {
-              "term": "Corrected count rate",
-              "meaning": "The measured count rate with the background count rate subtracted."
-            }
+            { "emoji": "🪨", "lead": "Natural sources:", "text": "radon gas from rocks, rocks and soil, cosmic rays, and food, drink and our own bodies." },
+            { "emoji": "🏥", "lead": "Artificial sources:", "text": "medical X-rays and scans, fallout from weapons tests, and the nuclear industry." },
+            { "emoji": "➖", "lead": "Correct for it:", "text": "measure the count with the source removed, turn it into a rate, and subtract it from every reading." },
+            { "emoji": "⏳", "lead": "Count for longer:", "text": "decay is random, so a longer count gives a bigger total and a smaller percentage uncertainty." }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Natural sources: radon gas from rocks, cosmic rays, rocks and soil, food and drink, and the human body.",
-            "Artificial sources: medical procedures, fallout from weapons testing and the nuclear industry.",
-            "To remove it, measure the count rate with no source present, then subtract it from every reading."
+            "With no source, a GM tube records **360 counts in 10 minutes**. With the source, it records **1500 counts in 5 minutes**.",
+            "Background rate: 360 ÷ 600 = 0.60 counts per second",
+            "Measured rate: 1500 ÷ 300 = 5.00 counts per second",
+            "Corrected count rate: 5.00 − 0.60 = **4.40 counts per second**"
           ]
         },
-        {
-          "type": "subheading",
-          "text": "Identifying a source by absorption"
-        },
+        { "type": "subheading", "text": "Finding out what a source emits" },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Measure background.",
-              "text": "Record the count rate on a Geiger–Müller tube and counter with the source removed."
-            },
-            {
-              "lead": "Fix the geometry.",
-              "text": "Place the source a set distance from the tube, then place different absorbers between them."
-            },
-            {
-              "lead": "Record and correct.",
-              "text": "Take the count rate with each absorber and subtract the background."
-            },
-            {
-              "lead": "Interpret.",
-              "text": "Paper stops α. A few mm of aluminium stops β. Only thick lead greatly reduces γ."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "If paper cuts the count rate to background, the source is an α emitter.",
-            "If paper has little effect but aluminium does, the source emits β.",
-            "If only lead reduces it, the source emits γ. A mixed source gives a drop at each stage.",
-            "The same idea is used in thickness gauges: β radiation through paper or foil, γ radiation through steel. A change in count rate means a change in thickness.",
-            "Safe handling: use tongs, keep the source pointed away, store it in a lead-lined box and keep exposure short."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Always subtract the background count rate to get the corrected count rate.",
-            "The material that stops a radiation identifies it.",
-            "Thickness gauges use the way a material absorbs radiation."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Nuclear decay equations",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A decay equation shows the parent nucleus, the daughter nucleus and the particle emitted. This section covers how to write and balance one."
-        },
-        {
-          "type": "list",
-          "items": [
-            "The total A is the same before and after the decay.",
-            "The total charge (the sum of Z) is the same before and after the decay."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "α decay",
-          "formula": "²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂α",
-          "arrows": [
-            {
-              "point": "²³⁸",
-              "label": "Nucleon number A"
-            },
-            {
-              "point": "₉₂",
-              "label": "Proton number Z"
-            }
-          ],
-          "where": ["A falls by 4", "Z falls by 2"]
-        },
-        {
-          "type": "equation",
-          "label": "β⁻ decay",
-          "formula": "¹⁴₆C → ¹⁴₇N + ⁰₋₁β + ν̄ₑ",
-          "arrows": [
-            {
-              "point": "ν̄ₑ",
-              "label": "Electron antineutrino"
-            }
-          ],
-          "where": ["A is unchanged", "Z rises by 1"]
-        },
-        {
-          "type": "equation",
-          "label": "β⁺ decay",
-          "formula": "²²₁₁Na → ²²₁₀Ne + ⁰₊₁β + νₑ",
-          "arrows": [
-            {
-              "point": "νₑ",
-              "label": "Electron neutrino"
-            }
-          ],
-          "where": ["A is unchanged", "Z falls by 1"]
-        },
-        {
-          "type": "list",
-          "items": [
-            "In β⁻ decay a neutron changes to a proton: n → p + e⁻ + ν̄ₑ.",
-            "In β⁺ decay a proton changes to a neutron: p → n + e⁺ + νₑ.",
-            "γ emission changes neither A nor Z. The nucleus only loses energy."
+            { "lead": "Background", "text": "Measure the background count rate with the source removed." },
+            { "lead": "No absorber", "text": "Clamp the source a few cm from the GM tube and measure the count rate.", "why": "α only travels a few cm in air, so a source too far away hides any α." },
+            { "lead": "Paper", "text": "Put a sheet of paper in between and measure again." },
+            { "lead": "Aluminium, then lead", "text": "Swap in a few mm of aluminium, then a few cm of lead. Correct every reading for background." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Pick a type of decay to see how the nucleon number and proton number of the nucleus change.",
-            "prompt": "Pick a type of decay",
-            "result_labels": [
-              "Change in nucleon number A",
-              "Change in proton number Z",
-              "Particle emitted"
-            ],
+            "alt": "Choose a source and see what happens to its corrected count rate with each absorber, and what it emits.",
+            "prompt": "Choose a source.",
+            "result_labels": ["Paper", "3 mm aluminium", "5 cm lead", "It emits"],
             "options": [
-              {
-                "label": "α decay",
-                "results": ["Falls by 4", "Falls by 2", "Helium nucleus ⁴₂α"]
-              },
-              {
-                "label": "β⁻ decay",
-                "results": ["No change", "Rises by 1", "Electron and antineutrino"]
-              },
-              {
-                "label": "β⁺ decay",
-                "results": ["No change", "Falls by 1", "Positron and neutrino"]
-              },
-              {
-                "label": "γ emission",
-                "results": ["No change", "No change", "γ photon"]
-              }
+              { "label": "Source P", "results": ["Falls to zero", "Zero", "Zero", "α only"] },
+              { "label": "Source Q", "results": ["No change", "Falls to zero", "Zero", "β only"] },
+              { "label": "Source R", "results": ["No change", "No change", "Falls, but not to zero", "γ only"] },
+              { "label": "Source S", "results": ["Falls a little", "Falls to zero", "Zero", "α and β"] },
+              { "label": "Source T", "results": ["No change", "Falls a lot", "Falls, but not to zero", "β and γ"] }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Balance A and Z on both sides of every decay equation.",
-            "α lowers A by 4 and Z by 2. β⁻ raises Z by 1. β⁺ lowers Z by 1.",
-            "γ emission changes neither A nor Z."
+            { "emoji": "🧲", "lead": "β⁻ or β⁺?", "text": "Both are stopped by aluminium. Put a strong magnetic field across the beam and move the GM tube to find which way it bends: β⁻ and β⁺ curve opposite ways. γ goes straight on." },
+            { "emoji": "🧤", "lead": "Safe handling:", "text": "use long tongs, point the source away from people, keep your time near it short, and store it in a lead-lined box." }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Say both halves of a background correction: measure it with the source removed, then subtract it from each reading. Mark schemes give a mark for each."
+        },
+        {
+          "type": "quick-check",
+          "q": "A source's corrected count rate is unchanged by paper but falls to zero behind 3 mm of aluminium. What does it emit?",
+          "options": ["α", "β", "γ"],
+          "answer": 1,
+          "right": "Right. Paper doesn't stop it, so no α; aluminium does, so no γ.",
+          "wrong": "Not quite. Which radiation does aluminium stop but paper not?"
+        }
+      ]
+    },
+    {
+      "heading": "Nuclear equations",
+      "stop": { "emoji": "⚖️", "word": "Balance top, bottom" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A nuclear equation gives every nucleus and particle two numbers. The top one, A, is the nucleon number. The bottom one, Z, is the proton number, or the charge for a particle."
+        },
+        {
+          "type": "equation",
+          "label": "α decay",
+          "formula": "²¹⁰₈₄Po → ²⁰⁶₈₂Pb + ⁴₂α",
+          "arrows": [
+            { "point": "²¹⁰", "label": "Nucleon number A" },
+            { "point": "₈₄", "label": "Proton number Z" },
+            { "point": "⁴₂α", "label": "α: A down 4, Z down 2" }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "β⁻ decay",
+          "formula": "¹³¹₅₃I → ¹³¹₅₄Xe + ⁰₋₁β + ν̄ₑ",
+          "arrows": [
+            { "point": "⁰₋₁β", "label": "Electron: Z rises by 1" },
+            { "point": "ν̄ₑ", "label": "Electron antineutrino" }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "β⁺ decay",
+          "formula": "¹⁵₈O → ¹⁵₇N + ⁰₊₁β + νₑ",
+          "arrows": [
+            { "point": "⁰₊₁β", "label": "Positron: Z falls by 1" },
+            { "point": "νₑ", "label": "Electron neutrino" }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔝", "lead": "Top numbers:", "text": "add to the same total on both sides. Polonium: 210 = 206 + 4." },
+            { "emoji": "🔽", "lead": "Bottom numbers:", "text": "add to the same total too. Iodine: 53 = 54 + (−1) + 0." },
+            { "emoji": "✨", "lead": "γ emission", "text": "changes neither A nor Z. The nucleus just loses energy." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick a type of decay to see how the nucleon number and the proton number change, and what is emitted.",
+            "prompt": "Pick a type of decay.",
+            "result_labels": ["Nucleon number A", "Proton number Z", "Emitted"],
+            "options": [
+              { "label": "α decay", "results": ["Falls by 4", "Falls by 2", "⁴₂α"] },
+              { "label": "β⁻ decay", "results": ["No change", "Rises by 1", "⁰₋₁β and ν̄ₑ"] },
+              { "label": "β⁺ decay", "results": ["No change", "Falls by 1", "⁰₊₁β and νₑ"] },
+              { "label": "γ emission", "results": ["No change", "No change", "A γ photon"] }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Any nuclear reaction" },
+        {
+          "type": "paragraph",
+          "text": "The same two totals balance when a nucleus is hit by a particle. Use what is left over to name an unknown."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Find X: ¹⁴₇N + ⁴₂α → ¹⁷₈O + X",
+            "Top: 14 + 4 = 18, so X has A = 18 − 17 = 1",
+            "Bottom: 7 + 2 = 9, so X has Z = 9 − 8 = 1",
+            "A = 1 and Z = 1: X is a **proton**, ¹₁p"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "A practice calculation. A nucleus goes through a number of α and β⁻ decays; find its new proton number.",
+            "question": "A nucleus has proton number {z}. It emits {na} α particles and {nb} β⁻ particles, one after another. What is the proton number of the final nucleus?",
+            "variables": [
+              { "id": "z", "min": 84, "max": 94, "step": 1 },
+              { "id": "na", "min": 1, "max": 4, "step": 1 },
+              { "id": "nb", "min": 0, "max": 4, "step": 1 }
+            ],
+            "answer": { "formula": "z - 2 * na + nb", "decimals": 0 },
+            "working": [
+              "Each α lowers Z by 2; each β⁻ raises Z by 1",
+              "Z = {z} − 2 × {na} + {nb} = {answer}"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Writing β⁻ as ⁰₊₁β", "right": "An electron has charge −1: ⁰₋₁β" },
+            { "wrong": "Leaving out the (anti)neutrino", "right": "β⁻ needs ν̄ₑ and β⁺ needs νₑ" },
+            { "wrong": "Changing A in β decay", "right": "A stays the same; only Z changes" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Put the neutrino or antineutrino in every β equation. Some mark schemes give it a mark of its own, and a neutrino in place of an antineutrino loses it."
+        },
+        {
+          "type": "quick-check",
+          "q": "A nucleus with A = 32 and Z = 15 emits a β⁻ particle. What are A and Z now?",
+          "options": ["A = 32, Z = 16", "A = 32, Z = 14", "A = 31, Z = 16"],
+          "answer": 0,
+          "right": "Right. A neutron became a proton: A is unchanged and Z goes up by 1.",
+          "wrong": "Not quite. Does β⁻ decay change the number of nucleons?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A source's count rate falls to the background level when a sheet of paper is placed in front of it. State the type of radiation emitted and explain your answer.",
-      "a": "α radiation, because α particles are strongly ionising and are absorbed by paper, whereas β and γ would pass through it.",
-      "marks": 2
+      "q": "Explain why α particles have a much shorter range in air than β particles.",
+      "a": "α particles have a larger charge and move more slowly, so they ionise far more strongly. They lose their energy after a short distance.",
+      "marks": 2,
+      "points": ["α has **greater charge** (and mass, so is slower): it **ionises more strongly**", "So it loses its energy in a **shorter distance**"]
     },
     {
-      "q": "Complete the equation for the decay of radium-226 by α emission: ²²⁶₈₈Ra → ?Rn + ⁴₂α.",
-      "a": "²²²₈₆Rn. The nucleon number falls from 226 to 222 and the proton number from 88 to 86.",
-      "marks": 2
+      "q": "With no source present, a GM tube records 240 counts in 8 minutes. With a source, it records 2700 counts in 6 minutes. Calculate the corrected count rate in counts per second.",
+      "a": "Background = 240 ÷ 480 = 0.50 s⁻¹. Measured = 2700 ÷ 360 = 7.50 s⁻¹. Corrected = 7.50 − 0.50 = 7.00 s⁻¹.",
+      "marks": 2,
+      "points": ["Background rate = 0.50 s⁻¹ and measured rate = 7.50 s⁻¹", "Corrected count rate = **7.00 s⁻¹**"]
     },
     {
-      "q": "State the change in the nucleus, and the particles emitted, in β⁻ decay.",
-      "a": "A neutron changes into a proton, and an electron and an electron antineutrino are emitted. The proton number rises by 1 and the nucleon number is unchanged.",
-      "marks": 3
+      "q": "Radon-222 (²²²₈₆Rn) decays by α emission to polonium (Po). Write the decay equation.",
+      "a": "²²²₈₆Rn → ²¹⁸₈₄Po + ⁴₂α",
+      "marks": 2,
+      "points": ["²¹⁸₈₄Po", "+ ⁴₂α"]
+    },
+    {
+      "q": "Identify X in the reaction ⁹₄Be + ⁴₂α → ¹²₆C + X.",
+      "a": "Top: 13 − 12 = 1. Bottom: 6 − 6 = 0. X is a neutron, ¹₀n.",
+      "marks": 2,
+      "points": ["A = 1 and Z = 0", "X is a **neutron**, ¹₀n"]
+    },
+    {
+      "q": "A source's corrected count rate does not change with paper or with 5 mm of aluminium, but falls with 5 cm of lead. What does it emit? Explain.",
+      "a": "γ only. Paper would stop α and aluminium would stop β, and neither changed the count rate. Only lead reduces γ.",
+      "marks": 2,
+      "points": ["**γ** only", "No drop with paper or aluminium, so **no α or β**"]
+    },
+    {
+      "q": "What is a β⁺ particle, and what is its charge?",
+      "a": "A positron, the antiparticle of the electron, with charge +e.",
+      "marks": 1,
+      "points": ["A **positron**, charge **+e** (+1.60 × 10⁻¹⁹ C)"]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.8.1.2", "AQA 3.8.1.4"],
+      "worked_example": {
+        "exemplar_id": "37a68d4c-f72f-41d8-a6aa-a51602bc45d0",
+        "source": "AQA jun 2018, Paper 2, Q05.4",
+        "question": "A student detects the counts from a radioactive source using a G-M radiation detector.\n\nThe student measures the count rate for three different distances d. The table shows the count rate, in counts per minute, corrected for background, for each of these distances.\n\nd = 0.20 m: 9013 counts per minute\n\nd = 0.50 m: 1395 counts per minute\n\nd = 1.00 m: 242 counts per minute\n\n**State two possible reasons why the results do not follow the expected inverse-square law.**",
+        "marks": 2,
+        "think": [
+          "Check first: from 0.20 m to 1.00 m is 5 times the distance, so the rate should fall 25 times, to about 360. It falls further than that.",
+          "The law assumes a point source of pure γ, with d the true distance and nothing absorbed on the way.",
+          "Think about the detector too: does it count every photon that arrives?"
+        ],
+        "answer_points": [
+          "Any two of: the source is not a point source, or d is not the true distance from source to detector",
+          "Dead time in the G-M detector; the source is not a pure γ emitter (it also emits β); the random nature of the count; absorption between source and detector"
+        ],
+        "tip": "Background is no answer here: the rates are already corrected. Bland answers such as \"systematic error\" score nothing either."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Distance, stability and medicine",
+          "stop": { "emoji": "📉", "word": "Distance and stability" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "The inverse-square law for γ radiation"
+              "type": "paragraph",
+              "text": "Your course adds the inverse-square law for γ, uses of absorption, and which nuclei are unstable and why."
+            },
+            {
+              "type": "equation",
+              "label": "Inverse-square law for γ",
+              "formula": "I = k ÷ x²",
+              "arrows": [
+                { "point": "I", "label": "Intensity, or corrected count rate" },
+                { "point": "k", "label": "A constant for that source" },
+                { "point": "x", "label": "Distance from the source (m)" }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A γ source gives a corrected count rate of **480 s⁻¹** at 0.10 m. Find it at **0.30 m**.",
+                "The distance is 0.30 ÷ 0.10 = 3 times bigger",
+                "So the rate is 3² = 9 times smaller: 480 ÷ 9 = **53.3 s⁻¹**"
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "A practice calculation using the inverse-square law for γ radiation.",
+                "question": "A γ source gives a corrected count rate of {c} s⁻¹ at 0.10 m from a GM tube. Calculate the corrected count rate at {d} m.",
+                "variables": [
+                  { "id": "c", "min": 100, "max": 900, "step": 50 },
+                  { "id": "d", "min": 0.2, "max": 0.8, "step": 0.1 }
+                ],
+                "answer": { "formula": "c * (0.1 / d) ^ 2", "unit": "s⁻¹", "decimals": 1 },
+                "working": [
+                  "I ∝ 1 ÷ x², so I = {c} × (0.10 ÷ {d})²",
+                  "I = {answer} s⁻¹"
+                ]
+              }
+            },
+            {
+              "type": "list",
+              "items": [
+                "**To verify it:** measure the corrected count rate C at several distances. The true distance is d + c, where c is an unknown offset inside the holder and tube.",
+                "Plot 1 ÷ √C against d. A straight line confirms the law, and where it cuts the d axis gives −c.",
+                "**Safe handling** follows from it: doubling your distance cuts your dose to a quarter, so use tongs and keep well back."
+              ]
+            },
+            { "type": "subheading", "text": "Uses and hazards" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "📄", "lead": "Thickness gauges:", "text": "β passes partly through paper or aluminium foil, and γ through steel. If the count rate falls, the sheet has got thicker." },
+                { "emoji": "🫁", "lead": "Inside the body,", "text": "α is the worst: it dumps all its energy in a tiny volume of tissue." },
+                { "emoji": "🧍", "lead": "Outside the body,", "text": "β and γ are the hazard, because they get through skin. α is stopped by the dead outer layer." },
+                { "emoji": "⚖️", "lead": "In medicine,", "text": "every X-ray or scan risks damaging cells, so it is used only when the benefit of diagnosis or treatment outweighs that risk." }
+              ]
+            },
+            { "type": "subheading", "text": "Which nuclei are unstable" },
+            {
+              "type": "list",
+              "items": [
+                "On a graph of neutron number N against proton number Z, stable nuclei lie in a narrow band. Light ones have N ≈ Z; heavy ones have more neutrons than protons.",
+                "**Above the band** (too many neutrons): β⁻ decay, which lowers N by 1 and raises Z by 1.",
+                "**Below the band** (too many protons): β⁺ decay or **electron capture**, p + e⁻ → n + νₑ. Both lower Z by 1 and raise N by 1.",
+                "**Very heavy nuclei** decay by α, which lowers N and Z by 2 each."
+              ]
             },
             {
               "type": "paragraph",
-              "text": "γ rays from a small source spread out in all directions, so their intensity falls quickly with distance."
+              "text": "After α or β decay, the new nucleus is often left in an **excited state**. It drops to its ground state by giving out a γ photon, whose energy is the gap between the two levels."
             },
             {
-              "type": "equation",
-              "label": "Inverse-square law",
-              "formula": "I = k / x²",
-              "arrows": [
-                {
-                  "point": "I",
-                  "label": "Intensity, or corrected count rate"
-                },
-                {
-                  "point": "k",
-                  "label": "A constant for the source"
-                },
-                {
-                  "point": "x",
-                  "label": "Distance from the source (m)"
-                }
-              ]
+              "type": "paragraph",
+              "text": "**Technetium-99m** is a long-lived excited state that gives out only γ. Its half-life is about 6 hours: long enough for a scan, short enough to fade fast. γ leaves the body to reach the camera, and with no α or β the dose stays low."
             },
             {
-              "type": "list",
-              "items": [
-                "Doubling the distance cuts the intensity to one quarter.",
-                "To verify the law, measure the corrected count rate at several distances and plot it against 1/x². A straight line through the origin confirms it.",
-                "The distance is measured to the tube, so keep the source small and well away from the tube.",
-                "For safe handling, keep a long distance from a source and spend as little time near it as possible."
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Stability and the N–Z graph"
-            },
-            {
-              "type": "list",
-              "items": [
-                "On a graph of neutron number N against proton number Z, stable nuclei lie along a narrow band.",
-                "Light stable nuclei have N ≈ Z. Heavier ones have more neutrons than protons.",
-                "A nucleus above the band has too many neutrons and decays by **β⁻** emission.",
-                "A nucleus below the band has too few neutrons and decays by **β⁺** emission or electron capture.",
-                "Large nuclei beyond the band decay by α emission, which lowers both N and Z."
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "Electron capture",
-              "formula": "p + e⁻ → n + νₑ",
-              "where": ["Z falls by 1", "N rises by 1", "A is unchanged"]
-            },
-            {
-              "type": "list",
-              "items": [
-                "After α or β decay the daughter nucleus is often in an excited state and then emits a γ photon.",
-                "A nuclear energy level diagram shows the excited state above the ground state. The γ photon carries the energy difference between the two levels.",
-                "Technetium-99m is a pure γ source with a half-life of about 6 hours. It is used as a tracer in medical diagnosis.",
-                "Medical uses of radiation are a balance between the benefit of a diagnosis or treatment and the risk of exposure.",
-                "Outside the body, β and γ are the greater hazard because they penetrate skin. Inside the body, α is the most hazardous because it deposits all its energy in a small volume of tissue."
-              ]
+              "type": "quick-check",
+              "q": "A γ source's corrected count rate is 400 s⁻¹ at 0.20 m. What is it at 0.40 m?",
+              "options": ["200 s⁻¹", "100 s⁻¹", "50 s⁻¹"],
+              "answer": 1,
+              "right": "Right. Twice the distance gives a quarter of the rate.",
+              "wrong": "Not quite. The rate depends on 1 ÷ x², not 1 ÷ x."
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 11.168", "EDEX 11.169", "EDEX 11.170"]
+      "spec_codes": ["EDEX 11.168", "EDEX 11.169", "EDEX 11.170"],
+      "worked_example": {
+        "exemplar_id": "694736d3-6d79-4ef8-9f57-c6ccccf1bcb9",
+        "source": "EDEXCEL jun 2024, Paper 2, Q19(b)",
+        "question": "A radioactive source used in a school laboratory emits alpha and beta radiation.\n\n**Describe how the percentage of the activity due to beta radiation may be determined using a Geiger–Müller tube and ratemeter.**",
+        "marks": 4,
+        "think": [
+          "Every reading includes background, so measure that first.",
+          "Measure the source as it is: that is α and β together.",
+          "Paper stops the α but lets the β through, so a reading with paper is β alone.",
+          "The percentage is β ÷ total × 100, with background taken off both."
+        ],
+        "answer_points": [
+          "Measure the **background** count rate",
+          "Measure the count rate from the source",
+          "Put **paper** between source and tube to absorb the α, and measure again",
+          "Percentage = (count rate with paper − background) ÷ (count rate without paper − background) × 100"
+        ],
+        "tip": "The last mark needs the background subtracted from both count rates, not just one."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 11.1.7", "CAIE 11.1.10", "CAIE 11.1.11"],
+      "worked_example": {
+        "exemplar_id": "91bff475-0ba7-40fd-bce7-5ddf979bba4e",
+        "source": "CAMBRIDGE nov 2024, Paper 22, Q6(a)",
+        "question": "**Compare an α‑particle with a β⁺ particle in terms of their masses and charges.**",
+        "marks": 3,
+        "think": [
+          "An α-particle is a helium nucleus, 4 u. A β⁺ particle is a positron, about 1/1800 u.",
+          "Charges: α is +2e and β⁺ is +e.",
+          "Three marks: one for mass, two for the charges (same sign, different size)."
+        ],
+        "answer_points": [
+          "The α-particle's mass is **much greater**",
+          "Both are **positively** charged",
+          "The α-particle's charge is **twice** the β⁺ particle's"
+        ],
+        "tip": "Compare, don't just list: say which is bigger and by how much."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Energies of α and β particles",
+          "stop": { "emoji": "📊", "word": "Lines and spreads" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Energies of α and β particles"
+              "type": "paragraph",
+              "text": "Every α-particle from one kind of nucleus comes out with the same energy. β particles come out with every energy from zero up to a maximum."
             },
             {
-              "type": "list",
+              "type": "diagram",
+              "diagram": {
+                "kind": "line-graph",
+                "alt": "The energy spectrum of β⁻ particles from a source whose maximum β energy is 1.0 MeV. The number of particles rises from low energy to a peak at about 0.25 MeV, then falls smoothly to zero at 1.0 MeV.",
+                "x": { "label": "Kinetic energy of the β particle", "min": 0, "max": 1.0, "ticks": [0, 0.25, 0.5, 0.75, 1.0], "unit": "MeV" },
+                "y": { "label": "Number of β particles" },
+                "series": [
+                  { "name": "β⁻ particles", "points": [[0, 0.15], [0.1, 0.7], [0.25, 1], [0.4, 0.9], [0.6, 0.55], [0.8, 0.2], [1.0, 0]] }
+                ],
+                "markers": [{ "x": 1.0, "label": "Maximum energy" }]
+              }
+            },
+            {
+              "type": "rows",
               "items": [
-                "α particles from one type of nucleus have discrete energies. Each decay releases the same energy, shared between the α particle and the daughter nucleus.",
-                "β particles have a continuous range of energies, from zero up to a maximum.",
-                "This is because the energy is shared between the β particle and an (anti)neutrino, in a different split each time.",
-                "The continuous β spectrum was the evidence that a third particle, the neutrino, must be emitted."
+                { "emoji": "🎯", "lead": "α: discrete energies.", "text": "Each decay releases the same energy, split between just two bodies, the α and the new nucleus. Momentum fixes that split, so every α gets the same share." },
+                { "emoji": "🌈", "lead": "β: a continuous range.", "text": "The energy is shared between three: the β particle, the nucleus and an (anti)neutrino. The split is different every time." },
+                { "emoji": "👻", "lead": "The evidence:", "text": "this spread of β energies is why physicists decided an (anti)neutrino must be emitted, long before one was detected." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why do β particles from one source have a range of energies?",
+              "options": [
+                "The energy is shared with an (anti)neutrino",
+                "Some β particles are slowed by the nucleus",
+                "Each nucleus releases a different energy"
+              ],
+              "answer": 0,
+              "right": "Right. Each decay releases the same total energy, but the (anti)neutrino takes a different share each time.",
+              "wrong": "Not quite. How many particles share the energy in β decay?"
             }
           ]
         }
       ]
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 6.4.3b", "OCR 6.4.3c", "OCR 6.4.4k"]
+      "spec_codes": ["OCR 6.4.3b", "OCR 6.4.3c", "OCR 6.4.4k"],
+      "worked_example": {
+        "exemplar_id": "83018ac8-8a54-4b1a-a98f-4beaba9720c9",
+        "source": "OCR jun 2018, Paper 2, Q24(b)(i)",
+        "question": "Polonium-213 (²¹³₈₄Po) first decays into lead-209 (²⁰⁹₈₂Pb), and this lead isotope then decays into the stable isotope of bismuth (Bi).\n\nA pure sample of polonium-213 is being produced in a research laboratory. The half-life of polonium-213 is very small compared with the half-life of lead-209. After a very short time, the ionising radiation detected from the sample is mainly from the beta-minus decay of the lead-209 nuclei.\n\n**Briefly describe and explain an experiment that can be carried out to confirm the beta-minus radiation emitted from the lead nuclei.**",
+        "marks": 2,
+        "think": [
+          "What stops β but not γ, and doesn't stop β until a few mm? Aluminium.",
+          "Or use what only a charge does: it bends in a magnetic or electric field.",
+          "Say what you would see that confirms β⁻."
+        ],
+        "answer_points": [
+          "Place an **aluminium** sheet between the source and the detector",
+          "The count rate **falls** (to background)",
+          "Or: use a magnetic or electric field, and see the deflection in the direction expected for electrons"
+        ],
+        "tip": "Two marks: one for the method, one for what it shows. Name the absorber, then say what happens to the count rate."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "58559e1e-c471-4a64-992e-9e6202fce634",
       "38a954e7-ec78-4b3a-b2f5-785a9aa19cdb",
@@ -409,8 +554,11 @@
       "d03d6071-a6dc-4cec-a0d5-2f4dc51d70fc",
       "409f11e2-8272-4bc8-8fec-4f2010e669a8"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "37a68d4c-f72f-41d8-a6aa-a51602bc45d0",
+      "694736d3-6d79-4ef8-9f57-c6ccccf1bcb9",
+      "91bff475-0ba7-40fd-bce7-5ddf979bba4e",
+      "83018ac8-8a54-4b1a-a98f-4beaba9720c9"
+    ]
   }
 }

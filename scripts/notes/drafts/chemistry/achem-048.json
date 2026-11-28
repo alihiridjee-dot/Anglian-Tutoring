@@ -3,291 +3,443 @@
   "concept_id": "achem-048",
   "subject": "chemistry",
   "title": "Storage cells and fuel cells",
-  "key_idea": "A storage cell makes electricity from a redox reaction between chemicals stored inside it, and it can be recharged if the reaction is reversible. A fuel cell is supplied with a fuel and oxygen continuously, so it never needs recharging.",
+  "key_idea": "A storage cell holds its chemicals inside and runs until they are used up; a rechargeable one can be run backwards. A fuel cell is fed fuel and oxygen all the time, so it never needs recharging. Both get their voltage from two electrode potentials.",
   "sections": [
     {
-      "heading": "Storage cells",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Cells turn chemical energy into electrical energy. This section covers non-rechargeable and rechargeable cells and how to use electrode data on them."
+          "text": "Phones, cars and laptops run on electrochemical cells. Each one is a redox reaction split across two electrodes, so the electrons have to travel through your device to get from one side to the other."
         },
+        {
+          "type": "analogy",
+          "text": "A torch battery is like a packed lunch: once it's eaten, it's gone. A rechargeable battery is a lunchbox you refill at home. A fuel cell is a buffet that keeps bringing food as long as you sit there.",
+          "map": [
+            {
+              "emoji": "🥪",
+              "lead": "The packed lunch",
+              "text": "is a **non-rechargeable cell**. Its reaction can't be reversed."
+            },
+            {
+              "emoji": "🍱",
+              "lead": "The refillable lunchbox",
+              "text": "is a **rechargeable cell**. A current pushed in backwards remakes the reactants."
+            },
+            {
+              "emoji": "🍽️",
+              "lead": "The buffet",
+              "text": "is a **fuel cell**. Fuel and oxygen are fed in all the time."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Non-rechargeable cell",
-              "meaning": "A cell whose reaction is irreversible. It stops when the reactants are used up."
+              "term": "Storage cell",
+              "meaning": "A cell that holds its reacting chemicals inside it, such as a phone battery."
             },
             {
-              "term": "Rechargeable cell",
-              "meaning": "A cell whose reaction can be reversed by passing a current through it in the opposite direction."
+              "term": "Electrolyte",
+              "meaning": "The substance between the electrodes that carries ions, so the circuit is complete."
+            },
+            {
+              "term": "Fuel cell",
+              "meaning": "A cell that uses the energy from a fuel reacting with oxygen to make a voltage."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "Which kind of cell never needs to be plugged in to recharge?",
+          "options": ["A fuel cell", "A rechargeable cell", "A non-rechargeable cell"],
+          "answer": 0,
+          "right": "Right. As long as fuel and oxygen keep coming, it keeps working.",
+          "wrong": "Not quite. Which one has its reactants fed in while it runs?"
+        }
+      ]
+    },
+    {
+      "heading": "How a cell makes a current",
+      "stop": { "emoji": "🔋", "word": "Electrons round the loop" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every cell, storage or fuel, makes its current the same way. You'll be asked to explain it in order."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How a cell makes a current: oxidation at the negative electrode releases electrons, they flow through the external circuit, and reduction at the positive electrode takes them in.",
+            "stops": [
+              { "emoji": "➖", "label": "Negative electrode", "word": "Oxidation frees electrons" },
+              { "emoji": "💡", "label": "External circuit", "word": "Electrons do work" },
+              { "emoji": "➕", "label": "Positive electrode", "word": "Reduction takes them" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "Each electrode reaction is a half-equation with an Eᶿ value. The more positive electrode is the positive terminal.",
-            "The emf of the cell is Eᶿ(positive) − Eᶿ(negative).",
-            "Oxidation happens at the negative electrode. Reduction happens at the positive electrode.",
-            "On recharging, the electrode reactions run in reverse and the cell is restored."
+            {
+              "emoji": "➖",
+              "lead": "Negative electrode:",
+              "text": "the half-cell with the **more negative** Eᶿ. It is **oxidised** and releases electrons."
+            },
+            {
+              "emoji": "➕",
+              "lead": "Positive electrode:",
+              "text": "the **more positive** Eᶿ. It is **reduced** and takes in electrons."
+            },
+            {
+              "emoji": "📏",
+              "lead": "The emf",
+              "text": "is Eᶿ(positive) − Eᶿ(negative)."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Step by step: the lead–acid car battery" },
+        {
+          "type": "paragraph",
+          "text": "A car battery is a rechargeable storage cell. Here are its two electrodes."
+        },
+        {
+          "type": "table",
+          "columns": ["Half-equation", "Eᶿ / V"],
+          "rows": [
+            ["PbSO₄(s) + 2e⁻ ⇌ Pb(s) + SO₄²⁻(aq)", "−0.36"],
+            ["PbO₂(s) + 4H⁺(aq) + SO₄²⁻(aq) + 2e⁻ ⇌ PbSO₄(s) + 2H₂O(l)", "+1.69"]
           ]
         },
         {
-          "type": "subheading",
-          "text": "The lithium cell"
+          "type": "worked",
+          "items": [
+            "PbO₂ is more positive, so it is the **positive electrode** and goes forwards",
+            "Lead is more negative, so it is the **negative electrode** and runs backwards: Pb + SO₄²⁻ → PbSO₄ + 2e⁻",
+            "Both have 2e⁻, so add them: **Pb + PbO₂ + 4H⁺ + 2SO₄²⁻ → 2PbSO₄ + 2H₂O**",
+            "emf = +1.69 − (−0.36) = +2.05",
+            "emf = **+2.05 V**"
+          ]
+        },
+        { "type": "subheading", "text": "Recharging" },
+        {
+          "type": "paragraph",
+          "text": "Push a current through the cell the other way and both electrode reactions run in **reverse**. The PbSO₄ turns back into Pb and PbO₂, ready to discharge again. A non-rechargeable cell can't do this, because its reaction can't be reversed."
+        },
+        {
+          "type": "quick-check",
+          "q": "In the lead–acid cell, which electrode do the electrons leave from?",
+          "options": ["The lead electrode", "The lead(IV) oxide electrode"],
+          "answer": 0,
+          "right": "Yes. Lead has the more negative Eᶿ, so it is oxidised and gives up electrons.",
+          "wrong": "Not quite. Electrons leave where oxidation happens."
+        }
+      ]
+    },
+    {
+      "heading": "Hydrogen–oxygen fuel cells",
+      "stop": { "emoji": "💧", "word": "Fuel in, water out" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A fuel cell is fed a fuel at the negative electrode and oxygen at the positive electrode. The commonest fuel is hydrogen."
         },
         {
           "type": "list",
           "items": [
-            "Positive electrode: Li⁺ + CoO₂ + e⁻ → Li⁺[CoO₂]⁻",
-            "Negative electrode: Li → Li⁺ + e⁻",
-            "Overall: Li + CoO₂ → Li⁺[CoO₂]⁻",
-            "Electrons flow through the external circuit from the lithium electrode to the cobalt oxide electrode. Li⁺ ions move through the electrolyte.",
-            "Lithium has a very negative Eᶿ, so lithium cells give a high voltage."
+            "Each electrode is **porous** and coated in a catalyst such as platinum, so the gases can soak in and react.",
+            "The overall reaction is **2H₂ + O₂ → 2H₂O**, in acid or in alkali.",
+            "The emf stays steady as long as fuel and oxygen keep flowing in. It never needs electrical recharging."
           ]
+        },
+        {
+          "type": "table",
+          "columns": ["Electrolyte", "Negative electrode (oxidation)", "Positive electrode (reduction)"],
+          "rows": [
+            ["Acidic", "H₂ → 2H⁺ + 2e⁻", "O₂ + 4H⁺ + 4e⁻ → 2H₂O"],
+            ["Alkaline", "H₂ + 2OH⁻ → 2H₂O + 2e⁻", "O₂ + 2H₂O + 4e⁻ → 4OH⁻"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Double the hydrogen half-equation so both sides have 4e⁻, then add. In both electrolytes the H⁺ or OH⁻ cancels and you are left with 2H₂ + O₂ → 2H₂O."
+        },
+        { "type": "subheading", "text": "Other fuels" },
+        {
+          "type": "paragraph",
+          "text": "**Methanol** and other hydrogen-rich fuels also work. They release H⁺ and electrons, but also make carbon dioxide."
+        },
+        {
+          "type": "equation",
+          "label": "Methanol at the negative electrode, in acid",
+          "formula": "CH₃OH + H₂O → CO₂ + 6H⁺ + 6e⁻",
+          "arrows": [
+            { "point": "CH₃OH", "label": "The fuel" },
+            { "point": "CO₂", "label": "Carbon-based fuels make CO₂" },
+            { "point": "6e⁻", "label": "Electrons released: oxidation" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Asked how a fuel cell differs from a storage cell, say the fuel and oxygen are **supplied continuously**. One mark scheme ignores comments about pollution or efficiency there."
+        },
+        {
+          "type": "quick-check",
+          "q": "In an acidic hydrogen–oxygen fuel cell, which ion does the negative electrode make?",
+          "options": ["H⁺", "OH⁻", "O²⁻"],
+          "answer": 0,
+          "right": "Right. Hydrogen is oxidised and loses its electrons, leaving H⁺.",
+          "wrong": "Not quite. What is left when an H₂ molecule loses its electrons?"
+        }
+      ]
+    },
+    {
+      "heading": "Cells you have never met",
+      "stop": { "emoji": "🧩", "word": "Fill the gap" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Exams often give you a new cell: the overall equation and one electrode. You work out the other electrode from them."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Use the data.",
-              "text": "Write each half-equation with its Eᶿ."
+              "lead": "Missing half-equation:",
+              "text": "subtract the known half-equation from the overall equation, then balance with H₂O, H⁺ or OH⁻ to match the electrolyte, and add electrons to balance the charge."
             },
             {
-              "lead": "Find the electrodes.",
-              "text": "The more negative Eᶿ is the negative electrode and is oxidised."
+              "lead": "Missing Eᶿ:",
+              "text": "rearrange emf = Eᶿ(positive) − Eᶿ(negative).",
+              "why": "Eᶿ(negative) = Eᶿ(positive) − emf, and Eᶿ(positive) = emf + Eᶿ(negative)."
             },
             {
-              "lead": "Combine.",
-              "text": "Add the half-equations, cancel the electrons and subtract Eᶿ values to get the emf."
+              "lead": "Check the direction.",
+              "text": "The fuel is always oxidised, so its electrons go on the right."
             }
           ]
         },
+        { "type": "subheading", "text": "Step by step: a hydrazine fuel cell" },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "A rechargeable cell has reversible electrode reactions.",
-            "The negative electrode is oxidised and the positive electrode is reduced.",
-            "The emf is Eᶿ(positive) − Eᶿ(negative)."
+            "Overall: N₂H₄ + O₂ → N₂ + 2H₂O, in alkali. Positive electrode: O₂ + 2H₂O + 4e⁻ → 4OH⁻, Eᶿ = **+0.40 V**. emf = **1.56 V**",
+            "Take the oxygen side away: N₂H₄ goes to N₂, with 4OH⁻ in and 4H₂O out",
+            "Negative electrode: **N₂H₄ + 4OH⁻ → N₂ + 4H₂O + 4e⁻**",
+            "Eᶿ(negative) = +0.40 − 1.56 = −1.16",
+            "Eᶿ(negative) = **−1.16 V**: the sign is part of the answer"
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the standard electrode potential of the negative electrode from the positive electrode's value and the cell's emf.",
+            "question": "A cell's positive electrode has Eᶿ = +{a} V. The cell's emf is {c} V. Calculate Eᶿ for the negative electrode.",
+            "variables": [
+              { "id": "a", "min": 0.3, "max": 1.3, "step": 0.01 },
+              { "id": "c", "min": 1.4, "max": 2.6, "step": 0.01 }
+            ],
+            "answer": { "formula": "a - c", "unit": "V", "decimals": 2 },
+            "working": [
+              "Eᶿ(negative) = Eᶿ(positive) − emf",
+              "Eᶿ(negative) = +{a} − {c} = {answer} V"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A cell has emf 1.10 V and its negative electrode is −0.76 V. What is Eᶿ of its positive electrode?",
+          "options": ["+0.34 V", "+1.86 V", "−0.34 V"],
+          "answer": 0,
+          "right": "Right. Eᶿ(positive) = 1.10 + (−0.76) = +0.34 V.",
+          "wrong": "Not quite. Add the emf to the negative electrode's value."
         }
       ]
     },
     {
-      "heading": "Fuel cells",
+      "heading": "Benefits and risks",
+      "stop": { "emoji": "⚖️", "word": "Good and bad" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A fuel cell uses the energy from a fuel reacting with oxygen to make a voltage. This section covers the hydrogen–oxygen cell."
+          "text": "Each kind of cell helps society and brings risks. Exams ask you to weigh them."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The fuel and oxygen are fed in continuously. The cell does not need recharging.",
-            "Hydrogen is common. Methanol and other hydrogen-rich fuels are also used.",
-            "The only product of a hydrogen–oxygen cell is water.",
-            "Electrons flow from the hydrogen electrode (negative) to the oxygen electrode (positive) through the external circuit."
+            {
+              "emoji": "♻️",
+              "lead": "Rechargeable cells:",
+              "text": "reused hundreds of times, so less waste. But lithium and cobalt must be mined, and a damaged cell can **catch fire**."
+            },
+            {
+              "emoji": "🗑️",
+              "lead": "Non-rechargeable cells:",
+              "text": "cheap and need no charger. But they are used once, and their metals end up as waste unless recycled."
+            },
+            {
+              "emoji": "💧",
+              "lead": "Hydrogen fuel cells:",
+              "text": "the only product is **water**, with no CO₂ at the point of use. But hydrogen is **flammable**, hard to store, and is mostly made from fossil fuels."
+            }
           ]
         },
         {
-          "type": "table",
-          "columns": [
-            "Electrolyte",
-            "Negative electrode",
-            "Positive electrode"
-          ],
-          "rows": [
-            [
-              "Acidic",
-              "H₂ → 2H⁺ + 2e⁻",
-              "O₂ + 4H⁺ + 4e⁻ → 2H₂O"
-            ],
-            [
-              "Alkaline",
-              "H₂ + 2OH⁻ → 2H₂O + 2e⁻",
-              "O₂ + 2H₂O + 4e⁻ → 4OH⁻"
-            ]
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "In both cells the overall reaction is 2H₂ + O₂ → 2H₂O. Each electrode is a porous surface with a catalyst, such as platinum, so the gases can react."
+          "type": "tip",
+          "text": "\"More efficient\" on its own earns nothing on one mark scheme. Name the harmless product, or say it is less reliant on fossil fuels."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
             "alt": "Sort statements into non-rechargeable cells, rechargeable cells and fuel cells.",
-            "prompt": "Sort each statement into the right type of cell.",
-            "groups": [
-              "Non-rechargeable cell",
-              "Rechargeable cell",
-              "Fuel cell"
-            ],
+            "prompt": "Which kind of cell does each statement describe?",
+            "groups": ["Non-rechargeable cell", "Rechargeable cell", "Fuel cell"],
             "items": [
-              {
-                "text": "The reaction cannot be reversed",
-                "group": 0
-              },
-              {
-                "text": "The cell stops when the reactants are used up",
-                "group": 0
-              },
-              {
-                "text": "A current in the reverse direction restores the reactants",
-                "group": 1
-              },
-              {
-                "text": "It can be used many times, with charging in between",
-                "group": 1
-              },
-              {
-                "text": "Hydrogen and oxygen are supplied continuously",
-                "group": 2
-              },
-              {
-                "text": "The only product is water",
-                "group": 2
-              },
-              {
-                "text": "It never needs electrical recharging",
-                "group": 2
-              },
-              {
-                "text": "It is thrown away once the reactants are used up",
-                "group": 0
-              }
+              { "text": "Its reaction cannot be reversed", "group": 0 },
+              { "text": "It is thrown away once its reactants run out", "group": 0 },
+              { "text": "A current in reverse remakes its reactants", "group": 1 },
+              { "text": "Used many times, charged in between", "group": 1 },
+              { "text": "Fuel and oxygen are fed in while it runs", "group": 2 },
+              { "text": "It never needs electrical recharging", "group": 2 }
             ]
           }
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A fuel cell is supplied with fuel and oxygen. It does not need recharging.",
-            "In an acidic cell, H⁺ forms at the negative electrode. In an alkaline cell, OH⁻ is used there.",
-            "Overall: 2H₂ + O₂ → 2H₂O."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Benefits and risks to society",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Every cell has benefits and risks. This section covers those for rechargeable and fuel cells."
-        },
-        {
-          "type": "table",
-          "columns": [
-            "Type of cell",
-            "Benefits",
-            "Risks"
-          ],
-          "rows": [
-            [
-              "Rechargeable cells",
-              "They can be reused many times. They are light and store a lot of energy.",
-              "Lithium and cobalt must be mined. Disposal and fires are risks if the cell is damaged or overheated."
-            ],
-            [
-              "Hydrogen fuel cells",
-              "The only product is water. They are efficient and do not need recharging.",
-              "Hydrogen is flammable and hard to store. It is often made from fossil fuels, which release CO₂."
-            ],
-            [
-              "Non-rechargeable cells",
-              "They are cheap and need no charger.",
-              "They are used once and thrown away. Their metals are lost as waste."
-            ]
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Fuel cells make only water, but the hydrogen has to be produced and stored.",
-            "Rechargeable cells reduce waste but need mined metals."
-          ]
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Write the half-equation at the negative electrode of an alkaline hydrogen–oxygen fuel cell.",
-      "a": "H₂ + 2OH⁻ → 2H₂O + 2e⁻",
-      "marks": 1
+      "q": "What happens to the electrode reactions when a rechargeable cell is recharged?",
+      "a": "A current is passed through the cell in the opposite direction, so both electrode reactions run in reverse and the reactants are remade.",
+      "marks": 1,
+      "points": ["Both electrode reactions **run in reverse**, remaking the reactants."]
     },
     {
-      "q": "State one difference between a fuel cell and a rechargeable cell.",
-      "a": "A fuel cell is supplied continuously with a fuel and oxygen and does not need recharging. A rechargeable cell holds its chemicals inside and must be recharged with an electric current.",
-      "marks": 1
+      "q": "Write the half-equation at the negative electrode of a methanol fuel cell with an acidic electrolyte. Methanol forms carbon dioxide.",
+      "a": "CH₃OH + H₂O → CO₂ + 6H⁺ + 6e⁻",
+      "marks": 2,
+      "points": ["CH₃OH and H₂O on the left; CO₂ and H⁺ on the right.", "Balanced with electrons: **CH₃OH + H₂O → CO₂ + 6H⁺ + 6e⁻**"]
     },
     {
-      "q": "A cell has electrode reactions with Eᶿ = +0.80 V and Eᶿ = −0.44 V. Identify the negative electrode and calculate the emf.",
-      "a": "The −0.44 V electrode is negative and is oxidised. Emf = +0.80 − (−0.44) = +1.24 V.",
-      "marks": 2
+      "q": "A cell's positive electrode has Eᶿ = +0.80 V and its emf is 1.56 V. Calculate Eᶿ of the negative electrode.",
+      "a": "Eᶿ = +0.80 − 1.56 = −0.76 V",
+      "marks": 1,
+      "points": ["Eᶿ = +0.80 − 1.56 = **−0.76 V**"]
+    },
+    {
+      "q": "Give one benefit and one risk of using hydrogen fuel cells in cars.",
+      "a": "Benefit: the only product is water, so no CO₂ or other pollutants come from the car. Risk: hydrogen is flammable and hard to store, and is mostly made from fossil fuels.",
+      "marks": 2,
+      "points": ["Benefit: only **water** is made at the car.", "Risk: hydrogen is **flammable** and hard to store, or is made from fossil fuels."]
+    },
+    {
+      "q": "Explain, in terms of the electrode reactions, how a lead–acid battery lights a bulb.",
+      "a": "Lead is oxidised at the negative electrode and releases electrons. They flow through the bulb to the positive electrode, where PbO₂ is reduced.",
+      "marks": 2,
+      "points": ["Oxidation at the **negative electrode** releases electrons.", "Electrons flow **through the bulb** to the positive electrode, where reduction takes them in."]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 5.2.3j",
-        "OCR 5.2.3k"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Details of storage cells, equations and electrode potential data are provided in the exam. You apply the principles to them.",
-                "You do not need to recall fuel cells or their equations. You explain what happens at each electrode from the data given."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["OCR 5.2.3j", "OCR 5.2.3k"],
+      "worked_example": {
+        "exemplar_id": "84300390-8b82-4624-b797-a7d7e8c8e5fe",
+        "source": "OCR jun 2025, Paper 3, Q5(c)(ii)",
+        "question": "NaBH₄/O₂ cells are being investigated as potential fuel cells.\n\nThe positive electrode contains O₂. The negative electrode contains NaBH₄.\n\nReaction at the positive electrode: O₂ + 2H₂O + 4e⁻ → 4OH⁻   Eᶿ = +0.40 V\n\nOverall cell reaction: NaBH₄ + 2O₂ → NaBO₂ + 2H₂O   Eᶿcell = 1.64 V\n\n**Construct the equation for the reaction at the negative electrode of this cell.**",
+        "marks": 2,
+        "think": [
+          "The fuel, NaBH₄, is oxidised at the negative electrode, so electrons go on the right.",
+          "The electrolyte is alkaline (OH⁻ at the positive electrode), so balance with OH⁻ and H₂O.",
+          "Two O₂ take 8e⁻, so the negative electrode must release 8e⁻. Check atoms and charge."
+        ],
+        "answer_points": [
+          "NaBH₄ + OH⁻ on the left, NaBO₂ + H₂O on the right.",
+          "Balanced with electrons: **NaBH₄ + 8OH⁻ → NaBO₂ + 6H₂O + 8e⁻**"
+        ],
+        "tip": "Cancel anything that appears on both sides, or the second mark is lost."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 14.15",
-        "EDEX 14.16",
-        "EDEX 14.17"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Know the electrode reactions of the hydrogen–oxygen fuel cell with both acidic and alkaline electrolytes.",
-                "Know that methanol and other hydrogen-rich fuels are used in fuel cells."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["EDEX 14.15", "EDEX 14.16", "EDEX 14.17"],
+      "worked_example": {
+        "exemplar_id": "66fd1ab0-883f-46fe-b516-abfb08e05107",
+        "source": "EDEXCEL jun 2024, Paper 1, Q5(d)",
+        "question": "Direct Ethanol Fuel Cells are being developed to power small electronic devices. The overall reaction is:\n\nC₂H₅OH(l) + 3O₂(g) → 3H₂O(l) + 2CO₂(g)\n\nUnder acidic conditions, at one electrode the ethanol is oxidised in the presence of water to produce carbon dioxide, hydrogen ions and electrons. At the other electrode, the hydrogen ions and electrons combine with oxygen to form water.\n\n**Write the two ionic half-equations for this process.**\n\nState symbols are not required.",
+        "marks": 2,
+        "think": [
+          "Oxidation: C₂H₅OH + H₂O on the left, 2CO₂ + H⁺ + e⁻ on the right. Balance O with water, then H with H⁺, then charge with electrons.",
+          "Reduction: O₂ with H⁺ and electrons gives water, just as in the hydrogen cell."
+        ],
+        "answer_points": [
+          "Oxidation: **C₂H₅OH + 3H₂O → 2CO₂ + 12H⁺ + 12e⁻**",
+          "Reduction: **O₂ + 4H⁺ + 4e⁻ → 2H₂O**"
+        ],
+        "tip": "Both correct but with oxidation and reduction swapped earns only one mark. Write each one forwards."
+      }
     },
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.1.11.2"
-      ],
+      "spec_codes": ["AQA 3.1.11.2"],
+      "worked_example": {
+        "exemplar_id": "2e9da401-272f-4bb0-ac25-9436a92a1371",
+        "source": "AQA jun 2021, Paper 1, Q09.1",
+        "question": "The value of Eᶿ for lithium suggests that a lithium cell could have a large EMF.\n\nLi⁺(aq) + e⁻ → Li(s)   Eᶿ = −3.04 V\n\n2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq)   Eᶿ = −0.83 V\n\n½I₂(s) + e⁻ → I⁻(aq)   Eᶿ = +0.54 V\n\n**Use these data to explain why an aqueous electrolyte is not used for a lithium cell.**",
+        "marks": 2,
+        "think": [
+          "Compare lithium with water: which Eᶿ is more negative?",
+          "The more negative one is oxidised. So lithium would reduce water, and the electrode would be used up."
+        ],
+        "answer_points": [
+          "Lithium would **react with the water** in the electrolyte.",
+          "Eᶿ for Li⁺/Li is **more negative** than for water, or the EMF for that reaction is +2.21 V."
+        ],
+        "tip": "Saying only that the EMF is negative earns nothing: the point is that lithium reacts with water."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The lithium cell",
+          "stop": { "emoji": "📱", "word": "Phone battery" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course asks you to know the simplified reactions in a lithium cell, the rechargeable cell in phones and laptops."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Learn the simplified lithium cell reactions given above. You use electrode data to deduce the reactions in non-rechargeable and rechargeable cells.",
-                "Explain how the electrode reactions generate an electric current: oxidation releases electrons at the negative electrode, they flow round the external circuit, and reduction uses them at the positive electrode.",
-                "Fuel cells generate a current and do not need electrical recharging."
+                {
+                  "emoji": "➖",
+                  "lead": "Negative electrode:",
+                  "text": "Li → Li⁺ + e⁻. Lithium is oxidised."
+                },
+                {
+                  "emoji": "➕",
+                  "lead": "Positive electrode:",
+                  "text": "Li⁺ + CoO₂ + e⁻ → Li⁺[CoO₂]⁻. Cobalt(IV) oxide is reduced."
+                },
+                {
+                  "emoji": "🔁",
+                  "lead": "Recharging",
+                  "text": "runs both reactions backwards, moving lithium back to the negative electrode."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Lithium has a very negative Eᶿ, so its cells give a large EMF from a light electrode."
+            },
+            {
+              "type": "quick-check",
+              "q": "In a lithium cell, which way do electrons flow in the external circuit?",
+              "options": ["From the lithium electrode to the cobalt oxide electrode", "From the cobalt oxide electrode to the lithium electrode"],
+              "answer": 0,
+              "right": "Right. Lithium is oxidised, so electrons leave from it.",
+              "wrong": "Not quite. Which electrode releases electrons?"
             }
           ]
         }
@@ -296,8 +448,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "58d695cd-32d5-4b1d-b8d0-0123d767dbaa",
       "1ee9bcce-e836-4cfc-9de1-1afeb956fa4e",
@@ -306,8 +458,10 @@
       "4a4f4ee3-dc97-41b1-8a0b-23f385b58afc",
       "4ab3802f-8f07-4de6-b8cd-fd870fb65361"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "84300390-8b82-4624-b797-a7d7e8c8e5fe",
+      "66fd1ab0-883f-46fe-b516-abfb08e05107",
+      "2e9da401-272f-4bb0-ac25-9436a92a1371"
+    ]
   }
 }

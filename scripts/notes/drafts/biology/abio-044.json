@@ -29,6 +29,7 @@
             { "term": "Dihybrid cross", "meaning": "A cross that follows the inheritance of two genes at once." },
             { "term": "Locus", "meaning": "The position of a gene on a chromosome. Plural: loci." },
             { "term": "Independent assortment", "meaning": "Homologous pairs line up at random in meiosis I, so alleles of genes on different chromosomes end up in gametes in every combination." },
+            { "term": "Parental type", "meaning": "An offspring or gamete with the same combination of alleles as one of the parent's chromosomes." },
             { "term": "Recombinant", "meaning": "An offspring or gamete with a combination of alleles not found in either parent's chromosomes." }
           ]
         },
@@ -349,14 +350,15 @@
         },
         {
           "type": "table",
-          "columns": ["Degrees of freedom", "Critical value at p = 0.05"],
-          "rows": [["1", "3.84"], ["2", "5.99"], ["3", "7.82"]]
+          "columns": ["Degrees of freedom", "Critical value at p = 0.05", "Critical value at p = 0.01"],
+          "rows": [["1", "3.84", "6.64"], ["2", "5.99", "9.21"], ["3", "7.82", "11.35"]]
         },
         {
           "type": "rows",
           "items": [
             { "emoji": "⬆️", "lead": "χ² above the critical value:", "text": "reject the null hypothesis. The difference is **significant**: there is less than a 5% probability it is due to chance." },
-            { "emoji": "⬇️", "lead": "χ² below the critical value:", "text": "accept the null hypothesis. The difference is **not significant** and is likely due to chance." }
+            { "emoji": "⬇️", "lead": "χ² below the critical value:", "text": "accept the null hypothesis. The difference is **not significant** and is likely due to chance." },
+            { "emoji": "🔬", "lead": "Above the p = 0.01 value too:", "text": "there is less than a 1% probability the difference is due to chance, so the evidence is even stronger." }
           ]
         },
         {
@@ -371,12 +373,11 @@
             ],
             "answer": {
               "formula": "(a - 0.75 * (a + b)) * (a - 0.75 * (a + b)) / (0.75 * (a + b)) + (b - 0.25 * (a + b)) * (b - 0.25 * (a + b)) / (0.25 * (a + b))",
-              "decimals": 2,
-              "tolerance_percent": 1
+              "decimals": 2
             },
             "working": [
               "Total = {a} + {b}. Expected dominant = three quarters of the total. Expected recessive = one quarter of the total.",
-              "For each class, work out (O − E)² ÷ E.",
+              "For each class, work out (O − E)² ÷ E. Keep every figure until the end, then round.",
               "Add the two values: χ² = {answer}.",
               "Degrees of freedom = 1. Compare with the critical value 3.84 at p = 0.05."
             ]
@@ -521,6 +522,34 @@
     },
     "ocr_alevel": {
       "spec_codes": ["OCR 6.1.2b", "OCR 6.1.2c"],
+      "extra": [
+        {
+          "heading": "One gene: codominance and multiple alleles",
+          "stop": { "emoji": "🩸", "word": "One gene first" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks for crosses with one gene, called **monogenic** inheritance, including codominant and multiple alleles."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "1️⃣", "lead": "One gene, two alleles:", "text": "Aa × Aa gives 3 dominant : 1 recessive; Aa × aa gives 1 : 1." },
+                { "emoji": "🐄", "lead": "Codominance:", "text": "both alleles are expressed in a heterozygote. Write one letter with superscripts: in cattle, CᴿCᵂ is roan, with red and white hairs. CᴿCᵂ × CᴿCᵂ gives 1 red : 2 roan : 1 white." },
+                { "emoji": "🔢", "lead": "Multiple alleles:", "text": "a gene with three or more alleles in the population, though each diploid organism has only two. The ABO gene has Iᴬ and Iᴮ, which are codominant, and i, which is recessive to both." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Parents with genotypes Iᴬi and Iᴮi have children. What is the ratio of blood groups expected?",
+              "options": ["1 AB : 1 A : 1 B : 1 O", "3 A : 1 O", "1 A : 1 B"],
+              "answer": 0,
+              "right": "Right. Gametes Iᴬ, i and Iᴮ, i give IᴬIᴮ, Iᴬi, Iᴮi and ii.",
+              "wrong": "Not quite. Write two gametes for each parent and fill the square."
+            }
+          ]
+        }
+      ],
       "worked_example": {
         "exemplar_id": "5cc06aba-c19f-40c8-9a66-9bf543ba28f8",
         "source": "OCR sample null, Paper 2, Q17(b)(i)",
@@ -546,6 +575,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "f73eb487-f7f3-4751-b549-d92966ab17f1",
       "22161438-c914-4b59-95d8-b70770b1e7ff",

@@ -3,372 +3,431 @@
   "concept_id": "aphys-050",
   "subject": "physics",
   "title": "Radioactive decay and half-life",
-  "key_idea": "Radioactive decay is spontaneous and random, so only the chance of decay is fixed. The number of undecayed nuclei, and the activity, fall exponentially. Each falls by half in every half-life.",
+  "key_idea": "Each nucleus has a fixed chance of decaying per second, its decay constant λ. So activity A = λN, and N and A fall exponentially, halving every half-life. λt½ = ln 2 links the two.",
   "sections": [
     {
-      "heading": "Random and spontaneous decay",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "We cannot say when one nucleus will decay, only how likely it is. This section covers what random and spontaneous mean and the evidence for them."
+          "text": "You can never say when one nucleus will decay. But with billions of them, you can say very precisely how fast a sample decays. That is what lets doctors dose tracers and archaeologists date bones."
         },
+        {
+          "type": "analogy",
+          "text": "Picture a huge crowd, each person tossing a coin once a minute and sitting down on heads. Nobody knows when they personally will sit. But every minute, about half of those still standing sit down.",
+          "map": [
+            { "emoji": "🧍", "lead": "Each person standing", "text": "is an **undecayed nucleus**." },
+            { "emoji": "🪙", "lead": "The coin's fixed chance", "text": "is the **decay constant**: the same for everyone, every time." },
+            { "emoji": "⏱️", "lead": "One minute", "text": "is the **half-life**: the time for half of them to go." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Spontaneous",
-              "meaning": "Decay is not caused or changed by outside conditions such as temperature, pressure or chemical bonding."
-            },
-            {
-              "term": "Random",
-              "meaning": "It is impossible to predict when a given nucleus will decay. Each nucleus has the same constant chance per unit time."
-            }
+            { "term": "Spontaneous", "meaning": "Not triggered or changed by anything outside the nucleus, such as temperature, pressure or chemical bonds." },
+            { "term": "Random", "meaning": "You cannot predict when a given nucleus will decay, only the probability that it will in a given time." },
+            { "term": "Activity A", "meaning": "The number of nuclei that decay per second, in becquerels (Bq). 1 Bq is one decay per second." },
+            { "term": "Decay constant λ", "meaning": "The probability that a given nucleus decays per unit time, in s⁻¹." },
+            { "term": "Half-life t½", "meaning": "The time for the number of undecayed nuclei, or the activity, to fall to half." }
           ]
         },
+        {
+          "type": "quick-check",
+          "q": "A sample of a radioactive isotope is heated strongly. What happens to its rate of decay?",
+          "options": ["It speeds up", "It slows down", "It stays the same"],
+          "answer": 2,
+          "right": "Right. Decay is spontaneous: outside conditions don't affect it.",
+          "wrong": "Not quite. What does spontaneous mean?"
+        }
+      ]
+    },
+    {
+      "heading": "Random but predictable",
+      "stop": { "emoji": "🎲", "word": "Chance per second" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every nucleus of an isotope has the same chance of decaying in the next second, and that chance never changes. A nucleus that has lasted a long time is no more likely to decay next."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📈", "lead": "Evidence for randomness:", "text": "count a steady source for equal times and the counts **fluctuate** about an average. They are never all the same." },
+            { "emoji": "👥", "lead": "Large numbers:", "text": "the average behaviour of billions of nuclei is very predictable, even though each one is not." },
+            { "emoji": "🔢", "lead": "λ = 0.010 s⁻¹", "text": "means each nucleus has a 1% chance of decaying in the next second. Out of 5000 nuclei, about 50 decay in that second." }
+          ]
+        },
+        { "type": "subheading", "text": "Modelling it" },
         {
           "type": "list",
           "items": [
-            "Every nucleus of an isotope has the same probability of decaying in each second.",
-            "With a large number of nuclei, the average rate of decay is predictable.",
-            "Count rate readings fluctuate about an average, even with a constant source. This is evidence of randomness.",
-            "A nucleus that has survived for a long time is no more likely to decay next. It has no memory."
+            "**Dice:** each die is a nucleus. Throw them all and remove every six. Each die has a 1 in 6 chance per throw, like a constant λ.",
+            "The number left falls by about a sixth each throw, so it halves in about 3.8 throws. The curve is bumpy, because the throws are random.",
+            "**Step by step:** use ΔN = −λNΔt with a small time step Δt. Find ΔN, add it to N, and repeat. A spreadsheet does this quickly."
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Decay is spontaneous: nothing outside the nucleus triggers it.",
-            "Decay is random: the exact time for one nucleus cannot be predicted.",
-            "Fluctuating count rates are evidence for randomness."
+            "Model N₀ = 1000 nuclei with λ = 0.10 s⁻¹ and a step Δt = 1 s.",
+            "Step 1: ΔN = −0.10 × 1000 × 1 = −100, so N = 900",
+            "Step 2: ΔN = −0.10 × 900 × 1 = −90, so N = 810",
+            "The exact value after 2 s is 1000 × e^(−0.20) = 819. A **smaller step** gets closer to it."
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A nucleus has not decayed for ten half-lives. What is its chance of decaying in the next half-life?",
+          "options": ["One half", "Much more than a half", "Almost zero"],
+          "answer": 0,
+          "right": "Right. Its chance per unit time never changes: it has no memory.",
+          "wrong": "Not quite. Does a coin remember its last ten tosses?"
         }
       ]
     },
     {
       "heading": "Activity and the decay constant",
+      "stop": { "emoji": "⚡", "word": "A = λN" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Activity measures how fast a source decays. It depends on how many undecayed nuclei there are and on the decay constant."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Activity",
-              "meaning": "The number of nuclei that decay each second, measured in becquerel (Bq)."
-            },
-            {
-              "term": "Decay constant λ",
-              "meaning": "The probability that a given nucleus decays per unit time, in s⁻¹."
-            }
-          ]
+          "text": "If each nucleus has a chance λ per second, and there are N of them, then about λN decay each second. That is the activity."
         },
         {
           "type": "equation",
           "label": "Activity",
           "formula": "A = λN",
           "arrows": [
-            {
-              "point": "A",
-              "label": "Activity (Bq)"
-            },
-            {
-              "point": "λ",
-              "label": "Decay constant (s⁻¹)"
-            },
-            {
-              "point": "N",
-              "label": "Number of undecayed nuclei"
-            }
+            { "point": "A", "label": "Activity (Bq)" },
+            { "point": "λ", "label": "Decay constant (s⁻¹)" },
+            { "point": "N", "label": "Number of undecayed nuclei" }
           ]
         },
         {
           "type": "equation",
           "label": "Rate of decay",
-          "formula": "ΔN / Δt = −λN",
+          "formula": "ΔN ÷ Δt = −λN",
           "arrows": [
-            {
-              "point": "ΔN / Δt",
-              "label": "Rate of change of N (s⁻¹)"
-            },
-            {
-              "point": "−",
-              "label": "Minus sign: N falls"
-            }
+            { "point": "ΔN ÷ Δt", "label": "Rate of change of N (s⁻¹)" },
+            { "point": "−", "label": "N goes down" }
           ]
         },
         {
-          "type": "list",
+          "type": "equation",
+          "label": "Half-life",
+          "formula": "λt½ = ln 2",
+          "arrows": [{ "point": "t½", "label": "Half-life (same time unit as λ)" }],
+          "where": ["ln 2 = 0.693. A short half-life means a large λ."]
+        },
+        {
+          "type": "worked",
           "items": [
-            "A larger λ means each nucleus is more likely to decay, so the source decays faster.",
-            "Activity falls as N falls, because there are fewer nuclei left to decay.",
-            "1 Bq is one decay per second."
+            "Iodine-131 has a half-life of **8.0 days**. A sample holds **5.0 × 10¹² nuclei**. Find its activity.",
+            "t½ in seconds: 8.0 × 24 × 3600 = 691 200 s",
+            "λ = 0.693 ÷ 691 200 = 1.003 × 10⁻⁶ s⁻¹",
+            "A = λN = 1.003 × 10⁻⁶ × 5.0 × 10¹² = **5.0 × 10⁶ Bq**"
+          ]
+        },
+        { "type": "subheading", "text": "N from a mass" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Moles", "text": "Divide the mass in grams by the molar mass in g mol⁻¹." },
+            { "lead": "Nuclei", "text": "Multiply by the Avogadro constant, 6.02 × 10²³ mol⁻¹.", "why": "Or divide the mass in kg by the mass of one atom, using 1 u = 1.66 × 10⁻²⁷ kg." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Activity A = λN, and it is the rate of decay.",
-            "λ is the probability of decay per unit time for one nucleus.",
-            "Activity is proportional to the number of undecayed nuclei."
+            "Find the activity of **1.0 μg** of strontium-90 (molar mass 90 g mol⁻¹, half-life 28.8 years).",
+            "Moles: 1.0 × 10⁻⁶ ÷ 90 = 1.111 × 10⁻⁸ mol",
+            "N = 1.111 × 10⁻⁸ × 6.02 × 10²³ = 6.689 × 10¹⁵",
+            "λ = 0.693 ÷ (28.8 × 3.16 × 10⁷ s) = 7.615 × 10⁻¹⁰ s⁻¹",
+            "A = 7.615 × 10⁻¹⁰ × 6.689 × 10¹⁵ = **5.1 × 10⁶ Bq**"
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "A practice calculation. Turn a half-life in hours into a decay constant in s⁻¹.",
+            "question": "An isotope has a half-life of {T} hours. Calculate its decay constant, giving your answer in units of 10⁻⁵ s⁻¹.",
+            "variables": [{ "id": "T", "min": 1, "max": 24, "step": 1 }],
+            "answer": { "formula": "69300 / (T * 3600)", "unit": "× 10⁻⁵ s⁻¹", "decimals": 2, "tolerance_percent": 1 },
+            "working": [
+              "t½ = {T} × 3600 s",
+              "λ = 0.693 ÷ t½ = {answer} × 10⁻⁵ s⁻¹"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "λ in h⁻¹ used with A = λN to get Bq", "right": "For A in Bq, λ must be in s⁻¹" },
+            { "wrong": "Using the mass in kg with a molar mass in g mol⁻¹", "right": "Keep the units matched: grams with g mol⁻¹" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Convert the half-life to seconds before you find λ for A = λN. Mark schemes cap an answer whose λ is in hours⁻¹ or min⁻¹ here."
+        },
+        {
+          "type": "quick-check",
+          "q": "Isotope X has twice the half-life of isotope Y. Samples of each have the same number of nuclei. Which has the greater activity?",
+          "options": ["X", "Y", "They are equal"],
+          "answer": 1,
+          "right": "Right. Y's shorter half-life means a bigger λ, so a bigger λN.",
+          "wrong": "Not quite. Is λ bigger for a short half-life or a long one?"
         }
       ]
     },
     {
-      "heading": "Half-life and exponential decay",
+      "heading": "Exponential decay",
+      "stop": { "emoji": "📉", "word": "Halving again" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Because the chance of decay is constant, the number of nuclei falls by the same fraction in equal times. This is exponential decay."
+          "text": "The rate of decay is proportional to N. So as N falls, the rate falls too, and N drops by the same fraction in every equal time. That is **exponential decay**."
         },
         {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Half-life",
-              "meaning": "The time taken for half of the undecayed nuclei of an isotope to decay. The activity also halves in this time."
-            }
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "The fraction of nuclei left plotted against time in half-lives. It starts at 1, falls to 0.5 after one half-life, 0.25 after two, 0.125 after three and 0.0625 after four, flattening towards zero without reaching it.",
+            "x": { "label": "Time", "min": 0, "max": 4, "ticks": [0, 1, 2, 3, 4], "unit": "half-lives" },
+            "y": { "label": "Fraction left, N ÷ N₀" },
+            "series": [
+              { "name": "N ÷ N₀", "points": [[0, 1], [0.5, 0.7071], [1, 0.5], [1.5, 0.3536], [2, 0.25], [2.5, 0.1768], [3, 0.125], [3.5, 0.0884], [4, 0.0625]] }
+            ],
+            "markers": [{ "x": 1, "label": "Half left" }, { "x": 2, "label": "Quarter left" }]
+          }
         },
         {
           "type": "equation",
           "label": "Exponential decay",
-          "formula": "N = N₀e^(−λt)",
+          "formula": "x = x₀e^(−λt)",
           "arrows": [
-            {
-              "point": "N",
-              "in": "N =",
-              "label": "Undecayed nuclei at time t"
-            },
-            {
-              "point": "N₀",
-              "label": "Undecayed nuclei at t = 0"
-            },
-            {
-              "point": "λ",
-              "label": "Decay constant (s⁻¹)"
-            },
-            {
-              "point": "t",
-              "label": "Time (s)"
-            }
-          ]
+            { "point": "x", "in": "x =", "label": "N, A or count rate now" },
+            { "point": "x₀", "label": "Its value at t = 0" },
+            { "point": "λ", "label": "Decay constant" },
+            { "point": "t", "label": "Time, in units to match λ" }
+          ],
+          "where": ["So N = N₀e^(−λt) and A = A₀e^(−λt). After n half-lives, (½)ⁿ is left."]
         },
         {
-          "type": "equation",
-          "label": "Activity over time",
-          "formula": "A = A₀e^(−λt)",
-          "arrows": [
-            {
-              "point": "A",
-              "in": "A =",
-              "label": "Activity at time t (Bq)"
-            },
-            {
-              "point": "A₀",
-              "label": "Activity at t = 0 (Bq)"
-            }
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Half-life and decay constant",
-          "formula": "λt½ = ln 2 = 0.693",
-          "arrows": [
-            {
-              "point": "t½",
-              "label": "Half-life (s)"
-            }
-          ]
-        },
-        {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "The same law applies to the activity, the number of nuclei, and the corrected count rate.",
-            "After n half-lives the amount left is (½)ⁿ of the start.",
-            "A short half-life means a large λ and a source that decays quickly."
+            "A source has activity **640 Bq** and a half-life of **15 min**. Find its activity after **40 min**.",
+            "λ = 0.693 ÷ 15 = 0.0462 min⁻¹, so λt = 0.0462 × 40 = 1.848",
+            "A = 640 × e^(−1.848) = **101 Bq**",
+            "Check: 40 min is 2.67 half-lives, and 640 × (½)ⁿ with n = 2.67 also gives about 101 Bq"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider for time in a source of technetium-99m, which has a half-life of 6 hours. Moving the slider shows the fraction of nuclei that have decayed.",
+            "alt": "A slider for time in a sample of iodine-131, half-life 8.0 days. Moving it shows the percentage of nuclei left and the percentage that have decayed.",
             "inputs": [
-              {
-                "id": "t",
-                "label": "Time",
-                "unit": "hours",
-                "min": 0,
-                "max": 36,
-                "step": 2,
-                "value": 6
-              }
+              { "id": "t", "label": "Time", "unit": "days", "min": 0, "max": 40, "step": 2, "value": 8 }
             ],
             "outputs": [
-              {
-                "label": "Undecayed nuclei remaining",
-                "unit": "%",
-                "formula": "100 * 0.5 ^ (t / 6)",
-                "decimals": 1
-              },
-              {
-                "label": "Decayed",
-                "unit": "%",
-                "formula": "100 - 100 * 0.5 ^ (t / 6)",
-                "decimals": 1,
-                "bar": true
-              }
+              { "label": "Undecayed nuclei left", "unit": "%", "formula": "100 * 0.5 ^ (t / 8)", "decimals": 1 },
+              { "label": "Decayed", "unit": "%", "formula": "100 - 100 * 0.5 ^ (t / 8)", "decimals": 1, "bar": true }
             ],
-            "scene": {
-              "kind": "half-life",
-              "time": "t",
-              "half_life": 6
-            }
+            "scene": { "kind": "half-life", "time": "t", "half_life": 8 }
           }
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A calculation of the activity of a source after a given time, using its half-life.",
+            "alt": "A practice calculation. Find a source's activity after a given time from its half-life.",
             "question": "A source has an initial activity of {A0} kBq and a half-life of {T} hours. Calculate its activity after {t} hours.",
             "variables": [
-              {
-                "id": "A0",
-                "min": 400,
-                "max": 2000,
-                "step": 200
-              },
-              {
-                "id": "T",
-                "min": 2,
-                "max": 8,
-                "step": 2
-              },
-              {
-                "id": "t",
-                "min": 2,
-                "max": 12,
-                "step": 2
-              }
+              { "id": "A0", "min": 400, "max": 2000, "step": 200 },
+              { "id": "T", "min": 2, "max": 8, "step": 2 },
+              { "id": "t", "min": 2, "max": 12, "step": 2 }
             ],
-            "answer": {
-              "formula": "A0 * 0.5 ^ (t / T)",
-              "unit": "kBq",
-              "decimals": 1,
-              "tolerance_percent": 2
-            },
+            "answer": { "formula": "A0 * 0.5 ^ (t / T)", "unit": "kBq", "decimals": 1, "tolerance_percent": 2 },
             "working": [
-              "Number of half-lives = {t} ÷ {T}.",
-              "A = {A0} × 0.5 ^ ({t} ÷ {T}) = {answer} kBq."
+              "λ = 0.693 ÷ {T} h⁻¹, or count half-lives: {t} ÷ {T}",
+              "A = {A0} × e^(−λ × {t}) = {A0} × 0.5^({t} ÷ {T}) = {answer} kBq"
             ]
           }
         },
+        { "type": "subheading", "text": "Finding a time" },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Decay is exponential: equal times give equal fractional falls.",
-            "N, A and count rate all follow x = x₀e^(−λt).",
-            "λt½ = ln 2 links the decay constant and half-life."
+            "How long until **2000 Bq** falls to **250 Bq**, if t½ = 3.0 h?",
+            "Take logs: t = ln(A₀ ÷ A) ÷ λ",
+            "λ = 0.693 ÷ 3.0 = 0.231 h⁻¹, and ln(2000 ÷ 250) = ln 8 = 2.079",
+            "t = 2.079 ÷ 0.231 = **9.0 h**, which is exactly 3 half-lives"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A source's activity falls from 1200 Bq to 150 Bq in 24 hours. What is its half-life?",
+          "options": ["6 hours", "8 hours", "12 hours"],
+          "answer": 1,
+          "right": "Right. 1200 → 600 → 300 → 150 is 3 half-lives, and 24 ÷ 3 = 8 hours.",
+          "wrong": "Not quite. Count how many halvings take 1200 down to 150."
         }
       ]
     },
     {
-      "heading": "Finding half-life and using decay",
+      "heading": "Half-life from data",
+      "stop": { "emoji": "📊", "word": "Curves and logs" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Half-life can be read from a decay curve and used to date old material. This section covers both."
+          "text": "In the lab you record count rates over time. There are two ways to get the half-life from them."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Measure.",
-              "text": "Record the count rate at regular times and subtract the background count rate."
-            },
-            {
-              "lead": "Plot.",
-              "text": "Draw the corrected count rate against time as a smooth decay curve."
-            },
-            {
-              "lead": "Read off.",
-              "text": "Find the time for the count rate to halve. Repeat from different starting points and take the mean."
-            }
+            { "lead": "Measure", "text": "Record the count rate at equal time intervals, and subtract the background from each." },
+            { "lead": "Decay curve", "text": "Plot corrected count rate against time. Read the time to fall from any value to half of it.", "why": "Repeat from two or three starting points and take a mean: a fair reading of a scattered curve." },
+            { "lead": "Log graph", "text": "Or plot ln(count rate) against time. It is a straight line." }
           ]
         },
+        {
+          "type": "equation",
+          "label": "The log form",
+          "formula": "ln A = ln A₀ − λt",
+          "arrows": [
+            { "point": "ln A", "in": "ln A =", "label": "Plotted on the y axis" },
+            { "point": "λ", "label": "Gradient is −λ" },
+            { "point": "ln A₀", "label": "Intercept on the y axis" }
+          ],
+          "where": ["It comes from taking ln of both sides of A = A₀e^(−λt). The same works for N."]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A graph of ln(count rate) against time falls in a straight line from **8.0** at t = 0 to **5.0** at t = 60 min.",
+            "Gradient = (5.0 − 8.0) ÷ 60 = −0.050 min⁻¹, so λ = 0.050 min⁻¹",
+            "t½ = 0.693 ÷ 0.050 = **13.9 min**"
+          ]
+        },
+        { "type": "subheading", "text": "Radioactive dating" },
         {
           "type": "list",
           "items": [
-            "Radioactive dating compares the activity now with the activity the sample began with.",
-            "In carbon dating, living things take in carbon-14 from the air, keeping a constant fraction of it.",
-            "When the organism dies, no more is taken in and the carbon-14 decays, with a half-life of about 5700 years.",
-            "The lower activity per gram of carbon compared with living material gives the age.",
-            "Waste with a long half-life stays dangerous for a very long time, so it needs secure storage."
+            "Living things keep taking in carbon, so their carbon-14 stays at a steady fraction. When they die, it stops being replaced and decays, half-life **5730 years**.",
+            "Compare the activity per gram of carbon in the sample with that in living material, and solve A = A₀e^(−λt) for t.",
+            "Pick an isotope whose half-life is similar to the ages you want to measure: rocks need far longer half-lives than carbon-14."
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Half-life is read from the time for the corrected count rate to halve.",
-            "Dating uses the fall in activity since the organism died.",
-            "Long half-lives are a problem for waste storage."
+            "Living wood gives **0.25 Bq** per gram of carbon. An old sample gives **0.080 Bq** per gram. Find its age.",
+            "λ = ln 2 ÷ t½ = 1.209 × 10⁻⁴ year⁻¹",
+            "t = ln(0.25 ÷ 0.080) ÷ λ = 1.139 ÷ (1.209 × 10⁻⁴)",
+            "t = **9400 years**"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A graph of ln A against time has a gradient of −0.020 s⁻¹. What is the decay constant?",
+          "options": ["0.020 s⁻¹", "−0.020 s⁻¹", "50 s⁻¹"],
+          "answer": 0,
+          "right": "Right. The gradient is −λ, so λ = 0.020 s⁻¹.",
+          "wrong": "Not quite. The gradient is −λ, and λ itself is positive."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain what is meant by saying that radioactive decay is random.",
-      "a": "It is impossible to predict when a particular nucleus will decay. Each nucleus has the same constant probability of decay per unit time.",
-      "marks": 2
+      "q": "Explain what is meant by radioactive decay being spontaneous and random.",
+      "a": "Spontaneous: it is not affected by outside conditions such as temperature. Random: you cannot predict when a particular nucleus will decay, only the probability of decay in a given time.",
+      "marks": 2,
+      "points": ["Spontaneous: **not affected by outside conditions**", "Random: **cannot predict** when a given nucleus decays; only the probability is fixed"]
     },
     {
-      "q": "A source contains 4.0 × 10¹⁰ undecayed nuclei with a decay constant of 2.5 × 10⁻⁶ s⁻¹. Calculate its activity.",
-      "a": "A = λN = 2.5 × 10⁻⁶ × 4.0 × 10¹⁰ = 1.0 × 10⁵ Bq.",
-      "marks": 2
+      "q": "An isotope has a half-life of 2.5 hours. Calculate its decay constant in s⁻¹.",
+      "a": "t½ = 2.5 × 3600 = 9000 s. λ = 0.693 ÷ 9000 = 7.7 × 10⁻⁵ s⁻¹.",
+      "marks": 2,
+      "points": ["t½ = 9000 s", "λ = 0.693 ÷ 9000 = **7.7 × 10⁻⁵ s⁻¹**"]
     },
     {
-      "q": "An isotope has a half-life of 12 hours. Calculate its decay constant in s⁻¹.",
-      "a": "t½ = 12 × 3600 = 4.32 × 10⁴ s. λ = 0.693 ÷ 4.32 × 10⁴ = 1.6 × 10⁻⁵ s⁻¹.",
-      "marks": 3
+      "q": "A sample contains 3.0 × 10¹⁴ undecayed nuclei with a decay constant of 4.0 × 10⁻⁶ s⁻¹. Calculate its activity.",
+      "a": "A = λN = 4.0 × 10⁻⁶ × 3.0 × 10¹⁴ = 1.2 × 10⁹ Bq.",
+      "marks": 1,
+      "points": ["A = λN = **1.2 × 10⁹ Bq**"]
+    },
+    {
+      "q": "A source's activity falls from 960 Bq to 60 Bq in 36 minutes. Find its half-life.",
+      "a": "960 ÷ 60 = 16 = 2⁴, so 4 half-lives. t½ = 36 ÷ 4 = 9 minutes.",
+      "marks": 2,
+      "points": ["960 ÷ 60 = 16, so **4 half-lives**", "t½ = 36 ÷ 4 = **9 min**"]
+    },
+    {
+      "q": "A wooden tool's carbon-14 activity per gram of carbon is 40% of that in living wood. The half-life of carbon-14 is 5730 years. Estimate its age.",
+      "a": "λ = ln 2 ÷ t½ = 1.209 × 10⁻⁴ year⁻¹. 0.40 = e^(−λt), so t = ln(2.5) ÷ λ = 0.916 ÷ (1.209 × 10⁻⁴) = 7600 years.",
+      "marks": 3,
+      "points": ["λ = 1.209 × 10⁻⁴ year⁻¹", "0.40 = e^(−λt)", "t = **7600 years**"]
+    },
+    {
+      "q": "Explain why a graph of ln A against time for a radioactive source is a straight line, and state what its gradient gives.",
+      "a": "Taking ln of A = A₀e^(−λt) gives ln A = ln A₀ − λt, which has the form y = c + mx. The gradient is −λ.",
+      "marks": 2,
+      "points": ["ln A = ln A₀ − λt is a **straight-line** equation", "Gradient = **−λ**"]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.8.1.3"],
+      "worked_example": {
+        "exemplar_id": "ca82137f-1148-47fa-9471-0d443e833491",
+        "source": "AQA jun 2018, Paper 2, Q06.5",
+        "question": "The age of the Moon has been estimated from rock samples containing rubidium (Rb) and strontium (Sr), brought back from Moon landings.\n\n⁸⁷₃₇Rb decays to ⁸⁷₃₈Sr with a radioactive decay constant of 1.42 × 10⁻¹¹ year⁻¹.\n\nA sample of Moon rock contains 1.23 mg of ⁸⁷₃₇Rb.\n\n**Calculate the mass, in g, of ⁸⁷₃₇Rb that the rock sample contained when it was formed 4.47 × 10⁹ years ago. Give your answer to an appropriate number of significant figures.**",
+        "marks": 3,
+        "think": [
+          "Mass is proportional to the number of nuclei, so m = m₀e^(−λt). You want m₀, so m₀ = m e^(+λt).",
+          "λ is in year⁻¹ and t in years, so no conversion is needed.",
+          "The data are to 3 significant figures, so give 3."
+        ],
+        "answer_points": [
+          "λt = 1.42 × 10⁻¹¹ × 4.47 × 10⁹ = 0.0635",
+          "m₀ = 1.23 × 10⁻³ × e^(0.0635) = 1.31 × 10⁻³ g",
+          "Given to **3 significant figures**"
+        ],
+        "tip": "The answer is asked for in g, not mg. The significant-figures mark needs a final mass from a real exponential calculation."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Half-life and storing waste",
+          "stop": { "emoji": "🛢️", "word": "Waste and choice" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Logarithmic graphs"
+              "type": "paragraph",
+              "text": "Your course asks how half-life decides what we do with a radioactive material."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Taking natural logs of N = N₀e^(−λt) gives ln N = ln N₀ − λt.",
-                "A graph of ln N (or ln A) against t is a straight line with gradient −λ.",
-                "The half-life then follows from t½ = ln 2 ÷ λ."
+                { "emoji": "🏔️", "lead": "Long half-life waste", "text": "stays radioactive for thousands of years, so it must be stored securely and sealed, deep underground." },
+                { "emoji": "🔥", "lead": "Short half-life waste", "text": "has a high activity at first, so it is hot and dangerous, but it soon decays. It is stored until its activity is low." },
+                { "emoji": "🩺", "lead": "Medical tracers", "text": "need a half-life of hours: long enough to do the scan, short enough that the dose to the patient stays small." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Finding N from a mass"
-            },
-            {
-              "type": "list",
-              "items": [
-                "To find N, divide the mass of the sample by the molar mass, then multiply by the Avogadro constant, 6.02 × 10²³ mol⁻¹.",
-                "Use this N in A = λN to find the activity of a given mass.",
-                "Storage of radioactive waste is judged by the half-lives of the isotopes in it."
-              ]
+              "type": "quick-check",
+              "q": "Why is waste with a short half-life often more dangerous at first than waste with a long one?",
+              "options": [
+                "Its activity is higher, because λ is larger",
+                "It emits more penetrating radiation",
+                "It contains more nuclei"
+              ],
+              "answer": 0,
+              "right": "Right. For the same N, a larger λ gives a larger A = λN.",
+              "wrong": "Not quite. Think about A = λN."
             }
           ]
         }
@@ -376,96 +435,126 @@
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 11.172", "EDEX 11.173"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "subheading",
-              "text": "Log equations"
-            },
-            {
-              "type": "list",
-              "items": [
-                "You must be able to derive and use the log form of each decay equation.",
-                "From N = N₀e^(−λt): ln N = ln N₀ − λt.",
-                "From A = A₀e^(−λt): ln A = ln A₀ − λt.",
-                "A graph of ln N or ln A against t is straight with a gradient of −λ.",
-                "Half-life is found graphically from the decay curve, or from λ using λ = ln 2 ÷ t½."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "46cce2a0-aaa9-4051-98a4-b5b432d45394",
+        "source": "EDEXCEL jun 2022, Paper 2, Q13",
+        "question": "Actinium-225 and bismuth-210 are radioactive isotopes. A sample of each isotope is prepared so that each sample has the same number of nuclei initially.\n\nhalf-life of actinium-225 = 10 days\n\nhalf-life of bismuth-210 = 5 days\n\n**Explain why the activity of each sample would be the same after 10 days.**",
+        "marks": 4,
+        "think": [
+          "Same N at the start, so compare λ: λ = ln 2 ÷ t½, so bismuth's λ is twice actinium's.",
+          "So bismuth starts with twice the activity.",
+          "10 days is one half-life for actinium but two for bismuth.",
+          "Actinium falls to ½ of its start, bismuth to ¼ of its doubled start. Both end at the same value."
+        ],
+        "answer_points": [
+          "Use of λ = ln 2 ÷ t½: actinium's λ is half bismuth's",
+          "So actinium's **initial activity is 50%** of bismuth's",
+          "After 10 days actinium has had 1 half-life and bismuth 2: A_Ac = ½A₀(Ac), A_Bi = ¼A₀(Bi)",
+          "½ × ½A₀(Bi) = ¼A₀(Bi), so the activities are **equal**"
+        ],
+        "tip": "Show it with numbers or symbols, such as ln 2 ÷ 20 × N for both. The last mark needs the two activities shown equal, not just stated."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 23.2.1",
-        "CAIE 23.2.2",
-        "CAIE 23.2.3",
-        "CAIE 23.2.4",
-        "CAIE 23.2.5",
-        "CAIE 23.2.6"
-      ],
+      "spec_codes": ["CAIE 23.2.1", "CAIE 23.2.2", "CAIE 23.2.3", "CAIE 23.2.4", "CAIE 23.2.5", "CAIE 23.2.6"],
+      "worked_example": {
+        "exemplar_id": "95bdcafa-cef1-4a61-b29f-308ecc48b959",
+        "source": "CAMBRIDGE jun 2025, Paper 41, Q9(b)",
+        "question": "**Explain why the variation with time of the activity of a radioactive sample is exponential in nature.**",
+        "marks": 3,
+        "think": [
+          "Start from A = λN: activity is proportional to N.",
+          "Activity is also how fast N is falling.",
+          "A quantity whose rate of fall is proportional to itself falls exponentially."
+        ],
+        "answer_points": [
+          "Activity is **proportional to the number of undecayed nuclei**",
+          "Activity is the (negative) **rate of change** of the number of undecayed nuclei",
+          "So the rate of change of N is proportional to N, which gives exponential variation"
+        ],
+        "tip": "Give all three links. Saying only \"because decay is random\" earns none of them."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Count rate and activity",
+          "stop": { "emoji": "📟", "word": "What a detector sees" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Count rate and sketching"
+              "type": "paragraph",
+              "text": "The law x = x₀e^(−λt) works for the count rate a detector receives too. But the count rate is always smaller than the activity."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "The fluctuations in a count rate about its average are evidence for the random nature of decay.",
-                "The exponential law x = x₀e^(−λt) applies to activity, to undecayed nuclei and to the received count rate.",
-                "A sketch shows a curve starting at x₀ on the vertical axis, falling steeply, then flattening towards zero but never reaching it.",
-                "The curve halves every half-life, so mark the values x₀, ½x₀ and ¼x₀ at t½ and 2t½.",
-                "Use λ = 0.693 ÷ t½ to link the constant and the half-life."
+                { "emoji": "🌐", "lead": "Every direction:", "text": "the source emits all round, but the detector only catches the radiation heading its way." },
+                { "emoji": "🧱", "lead": "Absorption:", "text": "some radiation is absorbed in the source, the air or the detector's window." },
+                { "emoji": "🙈", "lead": "Missed counts:", "text": "some radiation passes through the detector without ionising it." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Half-life is fixed for a nuclide: it does not depend on how many nuclei the sample starts with. A sketch of x against t starts at x₀, passes ½x₀ at t½ and ¼x₀ at 2t½, and never reaches zero."
+            },
+            {
+              "type": "quick-check",
+              "q": "A sample has twice as many nuclei as another of the same isotope. How do their half-lives compare?",
+              "options": ["The bigger sample's is twice as long", "They are the same", "The bigger sample's is half as long"],
+              "answer": 1,
+              "right": "Right. Half-life depends only on λ, not on how much you have.",
+              "wrong": "Not quite. Does λt½ = ln 2 contain N?"
             }
           ]
         }
       ]
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 6.4.3a",
-        "OCR 6.4.3d",
-        "OCR 6.4.3e",
-        "OCR 6.4.3f",
-        "OCR 6.4.3g",
-        "OCR 6.4.3h"
-      ],
+      "spec_codes": ["OCR 6.4.3a", "OCR 6.4.3d", "OCR 6.4.3e", "OCR 6.4.3f", "OCR 6.4.3g", "OCR 6.4.3h"],
+      "worked_example": {
+        "exemplar_id": "43d4b4d0-28b6-494f-8e03-b2380d286546",
+        "source": "OCR jun 2025, Paper 2, Q19(c)",
+        "question": "The half-life of carbon-11 is 1220 s.\n\nA sample of carbon-11 has an activity of 800 Bq.\n\n**Calculate the activity, A, of this sample of carbon-11 after 5.0 minutes.**",
+        "marks": 3,
+        "think": [
+          "λ from the half-life: λ = ln 2 ÷ 1220 s.",
+          "The time is in minutes, so change it to seconds: 300 s.",
+          "A = A₀e^(−λt)."
+        ],
+        "answer_points": [
+          "λ = ln 2 ÷ 1220 = 5.7 × 10⁻⁴ s⁻¹",
+          "A = 800 × e^(−5.7 × 10⁻⁴ × 300)",
+          "A = **670 Bq** (675 Bq)"
+        ],
+        "tip": "Using t in minutes with λ in s⁻¹ gives about 798 Bq and loses the last mark. Match the units first."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Measuring a half-life in class",
+          "stop": { "emoji": "🧪", "word": "Time a decay" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Modelling decay"
+              "type": "paragraph",
+              "text": "Most isotopes decay too slowly to watch. Protactinium-234 has a half-life of about 70 s, so you can time its whole decay in a lesson."
             },
             {
-              "type": "list",
+              "type": "steps",
               "items": [
-                "Dice can simulate decay. Each die stands for a nucleus, and a six means it has decayed and is removed.",
-                "Repeating the throws gives a decay curve, which is only roughly smooth because decay is random.",
-                "A spreadsheet can model ΔN/Δt = −λN. Take a small time step Δt and repeat: ΔN = −λNΔt, then new N = old N + ΔN.",
-                "Smaller steps give a curve closer to N = N₀e^(−λt)."
+                { "lead": "Background", "text": "Measure the background count rate first." },
+                { "lead": "Separate", "text": "Shake the sealed bottle so the protactinium collects in the top layer, next to the GM tube." },
+                { "lead": "Count", "text": "Record the count in each 10 s interval for a few minutes." },
+                { "lead": "Analyse", "text": "Subtract the background, then plot ln(count rate) against time. λ = −gradient, and t½ = ln 2 ÷ λ." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Measuring a half-life"
-            },
-            {
-              "type": "list",
-              "items": [
-                "A protactinium generator gives a short-lived isotope with a half-life of about 70 s, so the whole decay can be timed in class.",
-                "Record the count rate at equal intervals, subtract the background and plot the curve.",
-                "Read the time taken for the corrected count rate to halve."
-              ]
+              "type": "quick-check",
+              "q": "Why plot ln(count rate) rather than the count rate itself?",
+              "options": [
+                "It gives a straight line whose gradient is −λ",
+                "It removes the background count",
+                "It makes the counts less random"
+              ],
+              "answer": 0,
+              "right": "Right. A straight line is easy to fit, and its gradient gives λ directly.",
+              "wrong": "Not quite. What shape is ln A = ln A₀ − λt?"
             }
           ]
         }
@@ -474,8 +563,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "adf81d46-0793-4d58-a8fa-7bc77ad796d6",
       "45580465-c266-4792-982d-2da1d8439075",
@@ -493,8 +582,11 @@
       "5353bc19-5999-4ecf-89fe-5bc8bf99de15",
       "e1e1bd84-f856-4a2b-96e4-9360d78ca695"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "ca82137f-1148-47fa-9471-0d443e833491",
+      "46cce2a0-aaa9-4051-98a4-b5b432d45394",
+      "95bdcafa-cef1-4a61-b29f-308ecc48b959",
+      "43d4b4d0-28b6-494f-8e03-b2380d286546"
+    ]
   }
 }
