@@ -10,3 +10,13 @@
 - **Hard for a beginner**: δ+ and δ− appear before the note says why oxygen pulls electrons; "metabolite" is never defined; two dense three-column tables carry most of the content; no picture of cooling by evaporation.
 - **Maths**: no numbers anywhere. Add a bar chart of real specific heat capacities (water 4.2 J g⁻¹ °C⁻¹).
 - **Format**: no stops, key-points used, no worked examples although the pack has a usable question for every course.
+
+## Check
+
+- Hydrogen-bond tip claimed schemes refuse a bond inside one molecule; no scheme in the pack says so. It now says what the schemes credit: δ+ on hydrogen, δ− on oxygen, the bond between molecules.
+- Sweating tip said "sweat cools you" earns nothing, but the Edexcel scheme credits evaporative cooling on its own. It now says each link in the chain is its own mark.
+- Checked every other tip against its schemes (transpiration alone not credited, named organisms credited, nitrogen ions ignored, the blood-temperature point linked to specific heat capacity): all match.
+- Bar chart values match real data and the pack's own table (water 4.2, steam 2.1, air 1.0 J g⁻¹ °C⁻¹); sort, explorer and quick checks are right.
+- All four worked examples match their pack questions and schemes; the checks are my own wording and correct.
+- Every audit line is fixed. Every icon is a real emoji.
+- Signed.

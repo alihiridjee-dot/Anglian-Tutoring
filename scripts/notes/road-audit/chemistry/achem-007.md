@@ -10,3 +10,11 @@
 - **Misplaced**: every board extra repeats the spec or the shared sections and teaches nothing new. Significant figures matter to every course but sit in the Cambridge extra.
 - **Hard for a beginner**: no picture of the mass → moles → ratio → moles → answer path, and "divide by the coefficient" is given with no reason.
 - **Maths**: worked calculations are written as steps, not line by line, and the checks have no marking points.
+
+## Check
+
+- Fixed the Edexcel tip. It said 71.0 cm³ is refused because the data don't justify it. The scheme refuses it because 70.93 rounds to 70.9, not 71.0; the tip now says so and gives 71 or 70.9.
+- Reworded a mistake row ("Dividing g dm⁻³ by nothing") that made no sense. It now says not to treat g dm⁻³ as mol dm⁻³.
+- Every sum worked again: moles, 29.3 g dm⁻³, 0.600 dm³ CO₂, 10.0 g CaCO₃, C₃H₈ from volumes (50 cm³ O₂ used, 30 cm³ CO₂), limiting HCl and 0.120 dm³ H₂, 2.65 g Na₂CO₃, dilution to 0.0500 mol dm⁻³, 4.83 g with M = 241.5, 70.9 cm³, 6.59 g aspirin, 30.9% atom economy, 40.0 cm³. All right, and both practices are right at both ends.
+- All four worked examples match their questions and schemes. Ionic equations in AQA 3.1.2.5 are taught in achem-005.
+- Signed.

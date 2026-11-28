@@ -11,3 +11,12 @@
 - **Hard for a beginner**: AQA's fractionation extra says "isotonic" without the scheme's warning that it stops organelles, not cells, bursting; the unit table has no worked conversion; there is no picture of calibration.
 - **Maths**: sums checked and right (45 000 ÷ 15 = 3000; 100 ÷ 40 = 2.5; 60 ÷ 1200 = 0.05 mm). The practice working line "{image} × 1000 µm" never shows the converted number.
 - **Format**: no stops, key-points used, extras headed "Detail this course asks for", no worked examples though every course has usable questions.
+
+## Check
+
+- Science, coverage and every audit line checked against all three courses' specs and schemes: right. Calibration has steps, a worked example and a practice rather than a drawing, as no figure kind draws a graticule.
+- Every sum worked through (×3000, 3 μm, ×2000 and 25 μm, 2.5 μm and 30 μm, 0.625 μm, the 0.2 mm comparison): all right. Both practices give sensible answers at the ends of their ranges.
+- Worked examples match their pack questions; answer points and tips follow each scheme ("clearer", artefacts, "yes" needing numbers and units).
+- Changed the magnification quick check: it repeated a past-paper question's numbers and wording; now a 5 μm cell under a new objective.
+- Reworded the first check so it no longer copies a past-paper question.
+- Signed.

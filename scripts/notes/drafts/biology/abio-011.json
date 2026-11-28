@@ -3,14 +3,44 @@
   "concept_id": "abio-011",
   "subject": "biology",
   "title": "The cell cycle and mitosis",
-  "key_idea": "The cell cycle is the series of events between one cell division and the next: interphase, mitosis and cytokinesis. Mitosis makes two daughter cells with identical copies of the parent's DNA. It is used for growth, repair and asexual reproduction. If it is not controlled, it can form a tumour.",
+  "key_idea": "The cell cycle is interphase, mitosis and cytokinesis. DNA is copied in the S phase of interphase. Mitosis then shares the copies equally, making two genetically identical daughter cells for growth, repair and asexual reproduction. When control of the cycle is lost, a tumour can form.",
   "sections": [
     {
-      "heading": "The cell cycle",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Eukaryotic cells that keep the ability to divide go through the cell cycle. Not all cells do: some in a multicellular organism stop dividing."
+          "text": "You started as one cell. Now you are made of trillions, and every one has the same DNA. That works because a cell copies its DNA exactly, then splits so each new cell gets one full copy. That split is **mitosis**."
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Chromosome", "meaning": "One long DNA molecule wound round proteins. Human body cells have 46." },
+            { "term": "Sister chromatids", "meaning": "The two identical copies of a chromosome made when DNA replicates, still joined together." },
+            { "term": "Centromere", "meaning": "The point where two sister chromatids are held together." },
+            { "term": "Spindle", "meaning": "Fibres made of microtubules that pull chromatids apart." },
+            { "term": "Daughter cells", "meaning": "The two cells made when a cell divides." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "After DNA replicates, how many chromatids does one chromosome have?",
+          "options": ["Two", "One", "Four"],
+          "answer": 0,
+          "right": "Right. Two identical sister chromatids, joined at the centromere.",
+          "wrong": "Not quite. Replication makes one copy of the DNA molecule."
+        }
+      ]
+    },
+    {
+      "heading": "The cell cycle",
+      "stop": { "emoji": "🔄", "word": "Grow, copy, divide" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the stages a cell goes through from one division to the next."
         },
         {
           "type": "diagram",
@@ -28,38 +58,81 @@
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "**Interphase** is the longest part. It has three phases: G₁, S and G₂.",
-            "In G₁ the cell grows, makes proteins and copies its organelles.",
-            "In the S phase the DNA is replicated, so that each chromosome has two identical sister chromatids.",
-            "In G₂ the cell grows further, makes more proteins and checks the copied DNA.",
-            "**Mitosis** divides the nucleus into two nuclei with identical DNA.",
-            "**Cytokinesis** divides the cytoplasm to form two daughter cells."
+            { "emoji": "🌱", "lead": "G₁:", "text": "the cell grows, makes proteins and copies its organelles." },
+            { "emoji": "🧬", "lead": "S phase:", "text": "the DNA **replicates**, so each chromosome becomes two sister chromatids." },
+            { "emoji": "🔋", "lead": "G₂:", "text": "the cell grows more, makes the proteins for division and checks the copied DNA." },
+            { "emoji": "✂️", "lead": "Mitosis:", "text": "the **nucleus** divides into two nuclei with identical DNA." },
+            { "emoji": "👯", "lead": "Cytokinesis:", "text": "the **cytoplasm** divides, making two daughter cells." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "G₁, S and G₂ together are **interphase**, the longest part of the cycle. Chromosomes can't be seen in interphase: the DNA is spread out as chromatin."
+        },
+        {
+          "type": "list",
           "items": [
-            "DNA replicates in the S phase of interphase, not in mitosis.",
-            "The result of one cycle is two genetically identical cells."
+            "Not every cell in a multicellular organism keeps dividing.",
+            "Specialised cells, such as nerve cells, usually leave the cycle and enter a resting phase called **G₀**."
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In which part of the cycle is DNA replicated?",
+          "options": ["S phase of interphase", "Prophase of mitosis", "Cytokinesis"],
+          "answer": 0,
+          "right": "Right. DNA is copied in interphase, before mitosis starts.",
+          "wrong": "Not quite. The copying must be finished before the nucleus divides."
         }
       ]
     },
     {
       "heading": "The stages of mitosis",
+      "stop": { "emoji": "🎬", "word": "Four stages" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Mitosis has four stages. Chromosomes, the nuclear envelope and the spindle each change at every stage."
+          "text": "This stop covers the four stages of mitosis: **prophase, metaphase, anaphase, telophase**. Watch three things in each: the chromosomes, the nuclear envelope and the spindle."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick a stage of the cell cycle to see what the chromosomes, nuclear envelope and spindle are doing.",
+            "prompt": "Pick a stage to see what is happening.",
+            "result_labels": ["Chromosomes", "Nuclear envelope", "Spindle"],
+            "options": [
+              {
+                "label": "Interphase",
+                "results": ["Spread out as chromatin, not visible. DNA replicates in S", "Intact, with a nucleolus", "Not formed. Centrioles copy themselves"]
+              },
+              {
+                "label": "Prophase",
+                "results": ["Condense and become visible as two sister chromatids", "Breaks down. The nucleolus disappears", "Centrioles move to opposite poles and the spindle forms"]
+              },
+              {
+                "label": "Metaphase",
+                "results": ["Line up on the equator", "Gone", "Fibres attach to each centromere"]
+              },
+              {
+                "label": "Anaphase",
+                "results": ["Centromeres split. Sister chromatids are pulled to opposite poles, centromere first", "Gone", "Fibres shorten, pulling the chromatids"]
+              },
+              {
+                "label": "Telophase",
+                "results": ["Reach the poles and uncoil", "Re-forms round each set. Nucleoli reappear", "Breaks down"]
+              }
+            ]
+          }
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
             "alt": "Put the stages of the cell cycle in the right order.",
-            "prompt": "Put the stages in the order they happen.",
+            "prompt": "Put the stages of the cell cycle in order.",
             "steps": [
               "Interphase: DNA replicates",
               "Prophase: chromosomes condense",
@@ -70,267 +143,319 @@
             ]
           }
         },
-        {
-          "type": "table",
-          "columns": ["Stage", "Chromosomes", "Nuclear envelope and spindle"],
-          "rows": [
-            [
-              "Prophase",
-              "Condense and become visible, as two sister chromatids joined at a centromere",
-              "Nucleolus disappears. Centrioles move to opposite poles and spindle fibres form. Nuclear envelope breaks down"
-            ],
-            [
-              "Metaphase",
-              "Line up on the equator, each attached to spindle fibres by its centromere",
-              "Spindle is complete"
-            ],
-            [
-              "Anaphase",
-              "Centromeres divide. Sister chromatids are pulled to opposite poles, centromere first",
-              "Spindle fibres shorten"
-            ],
-            [
-              "Telophase",
-              "Arrive at the poles and uncoil, becoming less visible",
-              "Nuclear envelopes re-form around each set. Spindle breaks down. Nucleolus reappears"
-            ]
-          ]
-        },
+        { "type": "subheading", "text": "How the chromatids are split" },
         {
           "type": "list",
           "items": [
-            "Spindle fibres are protein microtubules. They shorten using energy (ATP) from mitochondria.",
-            "In an **animal cell**, the cell surface membrane pinches in at the equator in cytokinesis.",
-            "In a **plant cell**, vesicles gather at the equator, form a cell plate and make a new cell wall. Plant cells have no centrioles."
+            "The **centromere** holds the two sister chromatids together and is where a spindle fibre attaches in metaphase.",
+            "In anaphase the centromere splits. The spindle fibres **shorten**, using ATP, and pull one chromatid of each pair to each pole.",
+            "So each pole gets one copy of every chromosome, and the two new nuclei are identical."
+          ]
+        },
+        { "type": "subheading", "text": "Cytokinesis" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🐾", "lead": "Animal cells:", "text": "the cell surface membrane pinches in at the equator until the cell splits in two." },
+            { "emoji": "🌿", "lead": "Plant cells:", "text": "vesicles gather at the equator and form a **cell plate**, which becomes a new cell wall. Plant cells have no centrioles." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Order: prophase, metaphase, anaphase, telophase, then cytokinesis.",
-            "In anaphase the sister chromatids separate and move to opposite poles."
+            { "wrong": "DNA replicates during prophase", "right": "It replicates in the S phase of interphase" },
+            { "wrong": "Homologous chromosomes move to opposite poles in anaphase", "right": "Sister chromatids move to opposite poles" },
+            { "wrong": "Mitosis divides the cell", "right": "Mitosis divides the nucleus. Cytokinesis divides the cell" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Asked to name the stages of mitosis? Give only prophase, metaphase, anaphase and telophase. Adding interphase or cytokinesis loses a mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "In which stage do sister chromatids separate?",
+          "options": ["Anaphase", "Metaphase", "Telophase"],
+          "answer": 0,
+          "right": "Right. The centromeres split and the spindle pulls the chromatids apart.",
+          "wrong": "Not quite. In metaphase they are still lined up together."
         }
       ]
     },
     {
-      "heading": "Looking at mitosis in root tips",
+      "heading": "Seeing mitosis in a root tip",
+      "stop": { "emoji": "🧅", "word": "Stain and squash" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Cells in a root tip divide often, so many are in mitosis. A stained squash lets you see them with a light microscope."
+          "text": "This stop covers how to see mitosis with a light microscope, and how to work out what fraction of cells are dividing. Cells just behind a root tip divide often, so many are in mitosis."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Cut",
-              "text": "Cut a thin tip from a growing root."
-            },
-            {
-              "lead": "Soften",
-              "text": "Warm it in hydrochloric acid, which breaks down the middle lamella so that the cells separate."
-            },
-            {
-              "lead": "Stain",
-              "text": "Stain with a dye such as acetic orcein, which colours the chromosomes."
-            },
-            {
-              "lead": "Squash",
-              "text": "Place the tip on a slide under a cover slip and press down so that the cells form a single layer."
-            },
-            {
-              "lead": "Observe",
-              "text": "Find cells in each stage and draw labelled diagrams of the chromosomes you see."
-            }
+            { "lead": "Cut", "text": "Cut the last few millimetres from a growing root tip, such as onion or garlic." },
+            { "lead": "Acid", "text": "Warm it in dilute **hydrochloric acid**.", "why": "This breaks down the links between cell walls so cells separate, lets the stain in, and stops mitosis." },
+            { "lead": "Stain", "text": "Rinse, then stain with a stain for DNA, such as **toluidine blue** or orcein, so chromosomes show up." },
+            { "lead": "Squash", "text": "Put the tip on a slide under a cover slip and press down firmly.", "why": "This spreads the cells into a single layer, so light passes through and cells don't overlap." },
+            { "lead": "Look", "text": "Find the stages at high power. Draw labelled diagrams of the chromosomes in each." }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Cells in prophase show condensed chromosomes with no clear nuclear envelope.",
-            "In metaphase the chromosomes are in a line across the middle of the cell.",
-            "In anaphase there are two groups of V-shaped chromatids moving apart.",
-            "In telophase there are two groups of chromosomes at opposite poles, often with a new nuclear envelope.",
-            "Cells in interphase have a clear nucleus and nucleolus, with chromosomes not visible."
+            { "emoji": "⚪", "lead": "Interphase:", "text": "a clear nucleus with a nucleolus; no separate chromosomes." },
+            { "emoji": "🧶", "lead": "Prophase:", "text": "thick, visible chromosomes; no clear nuclear envelope." },
+            { "emoji": "➖", "lead": "Metaphase:", "text": "chromosomes in a line across the middle of the cell." },
+            { "emoji": "↔️", "lead": "Anaphase:", "text": "two V-shaped groups of chromatids moving apart." },
+            { "emoji": "⚫", "lead": "Telophase:", "text": "two tight groups at opposite ends, often with new nuclear envelopes." }
+          ]
+        },
+        { "type": "subheading", "text": "Mitotic index" },
+        {
+          "type": "fraction",
+          "lhs": "Mitotic index",
+          "top": "number of cells with visible chromosomes",
+          "bottom": "total number of cells observed"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "In one field of view, 20 of 160 cells have visible chromosomes.",
+            "Mitotic index = 20 ÷ 160 = 0.125.",
+            "The cell cycle lasts 16 hours: 16 × 60 = 960 minutes.",
+            "Time in mitosis ≈ 0.125 × 960 = 120 minutes."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Acid, stain and squash give a single layer of stained cells.",
-            "Identify the stage from the position and shape of the chromosomes."
-          ]
+          "type": "paragraph",
+          "text": "That last step works because the fraction of cells in mitosis matches the fraction of the cycle spent in mitosis. A higher index means more cells are dividing."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "A mitotic index calculation with new numbers each time.",
+            "question": "In a root tip squash, {m} of {t} cells have visible chromosomes. Calculate the mitotic index.",
+            "variables": [
+              { "id": "m", "min": 10, "max": 40, "step": 2 },
+              { "id": "t", "min": 100, "max": 400, "step": 20 }
+            ],
+            "answer": { "formula": "m / t", "decimals": 2, "tolerance_percent": 3 },
+            "working": [
+              "Mitotic index = cells with visible chromosomes ÷ total cells.",
+              "= {m} ÷ {t}",
+              "= {answer}"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is the root tip squashed under the cover slip?",
+          "options": ["To spread the cells into a single layer", "To push the stain out", "To start mitosis"],
+          "answer": 0,
+          "right": "Right. One layer lets light through and stops cells overlapping.",
+          "wrong": "Not quite. Think about what light needs to pass through."
         }
       ]
     },
     {
-      "heading": "Why mitosis matters, and when it goes wrong",
+      "heading": "Why mitosis matters",
+      "stop": { "emoji": "🌳", "word": "Identical copies" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Mitosis produces genetically identical cells. These are needed in four situations."
+          "text": "This stop covers when an organism needs genetically identical cells. Plants, animals and fungi all use mitosis in their life cycles."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "**Growth** of a multicellular organism, as the number of cells increases.",
-            "**Replacement** of dead or damaged cells, such as skin and gut lining.",
-            "**Repair** of tissues, by cell replacement in a wound.",
-            "**Asexual reproduction**, which makes offspring identical to the parent, for example plant runners, budding in yeast and Hydra."
+            { "emoji": "📈", "lead": "Growth:", "text": "a multicellular organism grows by making more cells." },
+            { "emoji": "🔁", "lead": "Replacement:", "text": "dead or damaged cells are replaced, such as skin cells and red blood cells." },
+            { "emoji": "🩹", "lead": "Repair:", "text": "a damaged tissue is mended by replacing its cells, as when a cut heals." },
+            { "emoji": "🍓", "lead": "Asexual reproduction:", "text": "offspring identical to the parent, such as strawberry runners, budding in yeast and in Hydra." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Mitosis is a controlled process. If control is lost, cells divide again and again."
+          "text": "Asexual reproduction uses mitosis, not meiosis. Mitosis keeps the **chromosome number** the same and makes offspring **genetically identical** to the parent. When conditions suit the parent, they suit its offspring too, and many can be made quickly."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why must new skin cells be made by mitosis?",
+          "options": ["They must be genetically identical to the cells they replace", "They need half the chromosome number", "They need new combinations of alleles"],
+          "answer": 0,
+          "right": "Right. A replacement cell needs exactly the same DNA.",
+          "wrong": "Not quite. Halving the chromosomes and mixing alleles is what meiosis does."
+        }
+      ]
+    },
+    {
+      "heading": "When division goes wrong",
+      "stop": { "emoji": "⚠️", "word": "Out of control" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how uncontrolled division makes a tumour, and how cancer treatments slow it down. Normally, genes control when a cell divides and when it stops."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How a tumour forms: a mutation in a gene that controls the cycle leads to uncontrolled mitosis, which builds a mass of abnormal cells.",
+            "stops": [
+              { "emoji": "🧬", "label": "Mutation", "word": "In a control gene" },
+              { "emoji": "🔁", "label": "Uncontrolled mitosis", "word": "Divides again and again" },
+              { "emoji": "🔴", "label": "Tumour", "word": "Mass of cells" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🚀", "lead": "Proto-oncogenes", "text": "switch division on. A mutation can turn one into an **oncogene**, which keeps division switched on." },
+            { "emoji": "🛑", "lead": "Tumour suppressor genes", "text": "slow division and repair DNA. A mutation can **switch one off**." },
+            { "emoji": "💀", "lead": "Apoptosis", "text": "is programmed cell death. Tumour cells often escape it, so damaged cells survive." }
+          ]
         },
         {
           "type": "list",
           "items": [
-            "A mutation in a gene that controls the cell cycle can make a cell ignore the signals that stop division.",
-            "The cell divides repeatedly by mitosis and forms a mass of cells, called a **tumour**.",
-            "A malignant tumour invades surrounding tissue, and cells can spread to other parts of the body.",
-            "A benign tumour stays in one place."
+            "A **benign** tumour stays in one place.",
+            "A **malignant** tumour is a cancer. It invades nearby tissue, and its cells can spread round the body.",
+            "Many cancer treatments target division. Some block **DNA replication**, so cells can't pass the S phase.",
+            "Others stop the **spindle** working, so chromatids can't be pulled apart and the cell is stuck in metaphase."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Mitosis is used for growth, replacement, repair and asexual reproduction.",
-            "Uncontrolled mitosis forms a tumour."
-          ]
+          "type": "quick-check",
+          "q": "A drug stops spindle fibres from shortening. Where does mitosis stop?",
+          "options": ["Metaphase", "Prophase", "Telophase"],
+          "answer": 0,
+          "right": "Right. Without shortening fibres, anaphase can't begin.",
+          "wrong": "Not quite. Which stage needs the fibres to shorten to start?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe what happens to the chromosomes during anaphase.",
-      "a": "The centromeres divide. The spindle fibres shorten and pull the sister chromatids to opposite poles of the cell, centromere first.",
-      "marks": 3
+      "q": "State what happens in the S phase and why it must happen before mitosis.",
+      "a": "DNA replicates, so each chromosome has two sister chromatids. Each daughter cell then gets a full, identical copy of the DNA.",
+      "marks": 2,
+      "points": ["**DNA replicates**, making two sister chromatids.", "So each daughter cell gets a **full identical copy**."]
     },
     {
-      "q": "State what happens in the S phase of the cell cycle and why it is needed before mitosis.",
-      "a": "The DNA is replicated, so each chromosome has two identical sister chromatids. Each daughter cell can then receive a complete, identical copy of the DNA.",
-      "marks": 2
+      "q": "Describe what happens to the chromosomes in metaphase.",
+      "a": "They line up on the equator of the cell, with a spindle fibre attached to the centromere of each.",
+      "marks": 2,
+      "points": ["Line up on the **equator**.", "Spindle fibres attach to each **centromere**."]
     },
     {
-      "q": "Explain how mitosis can cause a tumour.",
-      "a": "If the control of the cell cycle is lost, for example by a mutation, the cell divides repeatedly and uncontrollably by mitosis, forming a mass of cells, a tumour.",
-      "marks": 2
+      "q": "In a root tip squash, 18 of 150 cells have visible chromosomes. Calculate the mitotic index.",
+      "a": "18 ÷ 150 = 0.12.",
+      "marks": 2,
+      "points": ["Cells with visible chromosomes ÷ total cells: 18 ÷ 150.", "= **0.12**."]
+    },
+    {
+      "q": "Explain why the two cells made by mitosis are genetically identical.",
+      "a": "DNA is replicated exactly in interphase. In anaphase the sister chromatids separate and one of each goes to each pole, so both nuclei get the same chromosomes.",
+      "marks": 2,
+      "points": ["DNA is **replicated** exactly before mitosis.", "**Sister chromatids** separate, one to each pole."]
+    },
+    {
+      "q": "Explain how a drug that blocks DNA replication can slow the growth of a tumour.",
+      "a": "Cells can't complete the S phase, so they can't divide by mitosis. Fewer new cells are made.",
+      "marks": 2,
+      "points": ["Cells can't pass the **S phase**.", "So **mitosis** and division stop, and the tumour grows more slowly."]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.2.2a",
-        "AQA 3.2.2b",
-        "AQA 3.2.2c",
-        "AQA 3.2.2d",
-        "AQA 3.2.2e",
-        "AQA 3.2.2f",
-        "AQA 3.2.2g",
-        "AQA 3.2.2 RP2"
-      ],
+      "spec_codes": ["AQA 3.2.2a", "AQA 3.2.2b", "AQA 3.2.2c", "AQA 3.2.2d", "AQA 3.2.2e", "AQA 3.2.2f", "AQA 3.2.2g", "AQA 3.2.2 RP2"],
+      "worked_example": {
+        "exemplar_id": "49bef944-ccb7-4d60-abf7-94a51d46ebe4",
+        "source": "AQA jun 2024, Paper 1, Q05.1",
+        "question": "**Describe the appearance and behaviour of chromosomes during prophase and during anaphase of mitosis.**",
+        "marks": 4,
+        "think": [
+          "Two stages, so split the answer: prophase first, then anaphase.",
+          "Prophase: what the chromosomes look like, and what they join to.",
+          "Anaphase: what splits, and where the chromatids go."
+        ],
+        "answer_points": [
+          "Prophase: chromosomes **condense**.",
+          "Prophase: chromosomes become **visible**.",
+          "Prophase: chromosomes attach to **spindle fibres**.",
+          "Anaphase: **centromeres divide**.",
+          "Anaphase: chromatids are pulled to **opposite poles**."
+        ],
+        "tip": "At most two marks come from prophase. Saying homologous chromosomes move apart is refused: it is sister chromatids."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Binary fission, viruses and real cell size",
+          "stop": { "emoji": "🦠", "word": "Splitting and hijacking" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Mitotic index and actual size"
+              "type": "paragraph",
+              "text": "Your course also asks how prokaryotes divide, why viruses don't, and how to find the real size of root tip cells."
             },
             {
-              "type": "equation",
-              "label": "Mitotic index",
-              "formula": "mitotic index = number of cells with visible chromosomes ÷ total number of cells observed",
-              "arrows": [
-                {
-                  "point": "number of cells with visible chromosomes",
-                  "label": "Cells in a stage of mitosis"
-                },
-                {
-                  "point": "total number of cells observed",
-                  "label": "All cells in the field of view"
-                }
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Binary fission: the circular DNA and plasmids replicate, then the cytoplasm divides to make two daughter cells.",
+                "stops": [
+                  { "emoji": "⭕", "label": "Copy DNA", "word": "Circular DNA" },
+                  { "emoji": "🔵", "label": "Copy plasmids", "word": "Any number" },
+                  { "emoji": "✂️", "label": "Divide", "word": "Cytoplasm splits" }
+                ]
+              }
+            },
+            {
+              "type": "list",
+              "items": [
+                "In **binary fission** the circular DNA and the plasmids replicate. Then the cytoplasm divides to make two daughter cells.",
+                "Each daughter cell has one copy of the circular DNA, and a variable number of plasmids.",
+                "There is no nucleus, no chromosome condensing and no spindle, so it isn't mitosis."
               ]
             },
+            { "type": "subheading", "text": "Viruses don't divide" },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Attach", "text": "Attachment proteins bind to receptors on a host cell." },
+                { "lead": "Enter", "text": "The virus's nucleic acid enters the cell." },
+                { "lead": "Copy", "text": "The host cell replicates the nucleic acid. In HIV, reverse transcriptase first makes DNA from RNA." },
+                { "lead": "Build", "text": "The host cell makes viral proteins, such as capsid proteins." },
+                { "lead": "Release", "text": "New virus particles are assembled and released." }
+              ]
+            },
+            { "type": "subheading", "text": "Real size of a cell" },
             {
               "type": "equation",
               "label": "Actual size",
-              "formula": "actual size = size of image ÷ magnification",
-              "arrows": [
-                {
-                  "point": "actual size",
-                  "label": "Convert the answer to µm"
-                },
-                {
-                  "point": "size of image",
-                  "label": "Measured on the image, in any unit"
-                }
-              ]
+              "formula": "actual size = size of image ÷ magnification"
             },
             {
-              "type": "subheading",
-              "text": "Cancer, binary fission and viruses"
-            },
-            {
-              "type": "list",
+              "type": "worked",
               "items": [
-                "Many cancer treatments control the rate of cell division. Some block DNA replication in the S phase, and some stop the spindle from forming.",
-                "**Binary fission** is how prokaryotic cells divide. The circular DNA and the plasmids replicate, then the cytoplasm divides.",
-                "Each daughter cell has a single copy of the circular DNA and a variable number of copies of plasmids.",
-                "Viruses are non-living, so they do not divide. The infected host cell replicates the virus particles after the nucleic acid is injected."
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "edexcel_alevel": {
-      "spec_codes": ["EDEX 3.10"]
-    },
-    "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 5.1.1",
-        "CAIE 5.1.2",
-        "CAIE 5.1.3",
-        "CAIE 5.1.4",
-        "CAIE 5.1.6",
-        "CAIE 5.2.1",
-        "CAIE 5.2.2"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "subheading",
-              "text": "Structure of a chromosome"
-            },
-            {
-              "type": "list",
-              "items": [
-                "A chromosome is made of one DNA molecule wound around **histone** proteins.",
-                "After replication, it has two identical **sister chromatids** held together at the **centromere**.",
-                "**Telomeres** are repeated, non-coding sequences at the ends of the chromosomes."
+                "A root tip cell's image is 8 mm wide at ×400.",
+                "Change to μm: 8 × 1000 = 8000 μm.",
+                "Actual size = 8000 ÷ 400 = 20 μm."
               ]
             },
             {
-              "type": "subheading",
-              "text": "Telomeres"
+              "type": "tip",
+              "text": "Describing binary fission? Write circular DNA, not \"chromosome\", and never call it mitosis."
             },
             {
-              "type": "list",
-              "items": [
-                "DNA replication cannot copy the very end of a linear chromosome, so each replication shortens it.",
-                "The telomere is lost, rather than genes. This protects the genes at the end of the chromosome.",
-                "Telomeres get shorter each time a cell divides."
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "Interphase is described as G₁ and G₂ (growth) with DNA replication in the S phase. The nuclear envelope, cell surface membrane and spindle behave as in the stage table above."
+              "type": "quick-check",
+              "q": "After binary fission, what does each daughter cell always have?",
+              "options": ["One copy of the circular DNA", "The same number of plasmids", "A nucleus"],
+              "answer": 0,
+              "right": "Right. Plasmid numbers can vary, but each gets one copy of the main DNA.",
+              "wrong": "Not quite. Plasmids are shared out unevenly, and bacteria have no nucleus."
             }
           ]
         }
@@ -338,26 +463,131 @@
     },
     "ocr_alevel": {
       "spec_codes": ["OCR 2.1.6a", "OCR 2.1.6b", "OCR 2.1.6c", "OCR 2.1.6d", "OCR 2.1.6e"],
+      "worked_example": {
+        "exemplar_id": "47f150ee-9372-495a-9df2-9c99b8ac7670",
+        "source": "OCR jun 2024, Paper 2, Q21(c)",
+        "question": "The cell cycle of an onion cell is estimated to be 15 h. A root-tip squash from an onion contained 124 cells. 16 of the cells were undergoing mitosis.\n\n**Calculate the mean length of time each cell spent undergoing mitosis. Give your answer in minutes to 3 significant figures.**",
+        "marks": 2,
+        "think": [
+          "The fraction of cells in mitosis equals the fraction of the cycle spent in mitosis.",
+          "Fraction: 16 ÷ 124 = 0.129.",
+          "Cycle in minutes: 15 × 60 = 900. Multiply, then round to 3 significant figures."
+        ],
+        "answer_points": [
+          "Proportion in mitosis: 16 ÷ 124 = **0.129**.",
+          "Time: 0.129 × 900 minutes = **116 minutes**."
+        ],
+        "tip": "Give minutes to 3 significant figures. An answer in hours, or the proportion alone, earns only one mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Checkpoints",
+          "stop": { "emoji": "🚦", "word": "Check before moving on" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The cell cycle is regulated by checkpoints. A checkpoint stops the cycle until the cell is ready to go on."
+              "text": "Your course also asks how the cycle is regulated. **Checkpoints** stop the cycle until a cell is ready to go on."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "**G₁ checkpoint**: checks that the cell is large enough, has nutrients and its DNA is undamaged.",
-                "**G₂ checkpoint**: checks that the DNA has been replicated and is undamaged.",
-                "**Spindle checkpoint** in metaphase: checks that every chromosome is attached to the spindle before anaphase.",
-                "A cell that fails a check stops, tries to repair the damage, or is destroyed by apoptosis."
+                { "emoji": "1️⃣", "lead": "G₁ checkpoint", "text": "checks cell size, nutrients and whether the DNA is damaged. Pass, and the cell enters S. Fail, and it may enter G₀." },
+                { "emoji": "2️⃣", "lead": "G₂ checkpoint", "text": "checks cell size, that all the DNA has been replicated, and that it isn't damaged." },
+                { "emoji": "3️⃣", "lead": "Spindle checkpoint", "text": "in metaphase, checks every chromosome is attached to the spindle before anaphase starts." }
               ]
             },
             {
               "type": "paragraph",
-              "text": "Mitosis is significant in the life cycles of plants, animals and fungi: it gives growth, tissue repair and asexual reproduction."
+              "text": "A cell that fails a check pauses while it repairs the damage. If it can't, it may be destroyed by **apoptosis**. Specialised cells that no longer divide stay in **G₀**."
+            },
+            {
+              "type": "quick-check",
+              "q": "Which checkpoint stops anaphase starting before every chromosome is on the spindle?",
+              "options": ["Spindle checkpoint", "G₁ checkpoint", "G₂ checkpoint"],
+              "answer": 0,
+              "right": "Right. It acts in metaphase.",
+              "wrong": "Not quite. Which checkpoint sits just before anaphase?"
+            }
+          ]
+        }
+      ]
+    },
+    "edexcel_alevel": {
+      "spec_codes": ["EDEX 3.10"],
+      "worked_example": {
+        "exemplar_id": "50a257ee-bdc2-40e0-ab56-d284a2630b75",
+        "source": "EDEXCEL jun 2024, Paper 1, Q3(c)",
+        "question": "Paclitaxel is a drug used in the treatment of cancer. Cancer involves cells dividing repeatedly in an uncontrolled manner.\n\nPaclitaxel prevents spindle fibres from changing in length.\n\n**Deduce why Paclitaxel prevents cell division in cancer cells.**",
+        "marks": 3,
+        "think": [
+          "What do spindle fibres normally do by shortening?",
+          "If they can't shorten, which stage can't happen?",
+          "So where does mitosis stop?"
+        ],
+        "answer_points": [
+          "Shortening of the spindle fibres **separates the chromatids**.",
+          "If the fibres can't shorten, chromatids **can't be pulled to opposite poles**, so the cell stays in metaphase.",
+          "So the cell can't enter **anaphase**, and mitosis can't be completed."
+        ],
+        "tip": "Link each step: fibres can't shorten, so chromatids aren't pulled apart, so mitosis stops."
+      }
+    },
+    "cambridge_alevel": {
+      "spec_codes": ["CAIE 5.1.1", "CAIE 5.1.2", "CAIE 5.1.3", "CAIE 5.1.4", "CAIE 5.1.6", "CAIE 5.2.1", "CAIE 5.2.2"],
+      "worked_example": {
+        "exemplar_id": "c54ffd0c-eb09-4c15-94f4-0215d2e0281d",
+        "source": "CAMBRIDGE jun 2025, Paper 21, Q4(c)",
+        "question": "Melanoma is a type of tumour that develops from pigment-producing skin cells known as melanocytes.\n\n**Outline how a tumour may form from a melanocyte.**",
+        "marks": 4,
+        "think": [
+          "Start with the cause: a mutation, and name the kinds of gene.",
+          "Then what changes: division is no longer controlled.",
+          "End with the result: a mass of abnormal cells."
+        ],
+        "answer_points": [
+          "A **mutation** in a gene.",
+          "A **proto-oncogene** becomes an oncogene, or a **tumour suppressor gene** is switched off.",
+          "This leads to **uncontrolled mitosis**.",
+          "Normal **checkpoints** don't work.",
+          "Cells don't carry out **apoptosis**.",
+          "A **mass of abnormal cells** forms."
+        ],
+        "tip": "Calling the cells \"undifferentiated\" earns nothing. Name the genes and say division is uncontrolled."
+      },
+      "extra": [
+        {
+          "heading": "Chromosome structure and telomeres",
+          "stop": { "emoji": "🧶", "word": "Histones and telomeres" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks for the full structure of a chromosome, and what telomeres do."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🧬", "lead": "DNA:", "text": "each chromatid is one long DNA molecule." },
+                { "emoji": "🧵", "lead": "Histones:", "text": "proteins the DNA winds round, so it can coil up tightly." },
+                { "emoji": "👯", "lead": "Sister chromatids:", "text": "two identical copies after replication, held at the **centromere**." },
+                { "emoji": "🧢", "lead": "Telomeres:", "text": "long repeated, non-coding base sequences at the ends of each chromosome." }
+              ]
+            },
+            { "type": "subheading", "text": "Why telomeres matter" },
+            {
+              "type": "list",
+              "items": [
+                "DNA replication can't copy the very end of a linear DNA molecule, so a little is lost every time.",
+                "The bit lost is telomere, not a gene. So **genes are not lost** from the ends of chromosomes.",
+                "That lets DNA be replicated, and the cell divide, many times. Telomeres shorten with each division."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "What do telomeres prevent during DNA replication?",
+              "options": ["Loss of genes from the chromosome ends", "Mutations in the middle of genes", "Chromatids separating"],
+              "answer": 0,
+              "right": "Right. The ends lost are telomere, which carries no genes.",
+              "wrong": "Not quite. Think about which part of a chromosome is lost each time it is copied."
             }
           ]
         }
@@ -366,8 +596,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "c6b5d0c4-6aa0-4931-ae47-13a0c1352675",
       "b4bbeb2c-6f40-4d5c-af51-b81631a1908f",
@@ -391,8 +621,11 @@
       "9eca41c8-4f31-4f9d-99df-a739e3fdbd1b",
       "5104c03f-f3a2-4c4c-9c44-998759071a19"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "49bef944-ccb7-4d60-abf7-94a51d46ebe4",
+      "47f150ee-9372-495a-9df2-9c99b8ac7670",
+      "50a257ee-bdc2-40e0-ab56-d284a2630b75",
+      "c54ffd0c-eb09-4c15-94f4-0215d2e0281d"
+    ]
   }
 }

@@ -10,3 +10,12 @@
 - **Hard for a beginner**: the note opens with a list of twelve organelles and no picture of how they work together; 70S and 80S are used without saying S is a size measure.
 - **Maths**: none in the old note. The rebuild adds a Golgi stack height in μm (sums checked: 4 × 20 = 80 nm, 3 × 30 = 90 nm, 170 nm = 0.17 μm).
 - **Format**: no stops, key-points and tables used, no worked examples though all four courses have usable questions.
+
+## Check
+
+- Science, coverage and every audit line checked against all four courses' specs and schemes: right, except the lysosome below.
+- Lysosome: the explorer only said it "can release its enzymes". It now says it has one membrane, fuses with vesicles to digest their contents by hydrolysis, and can fuse with the cell surface membrane to release enzymes by exocytosis, which one course's scheme marks.
+- Swapped two icons that are arrow and dash symbols (〰️ for cilia, ↔️ in the centriole trail) for real picture emoji.
+- Golgi stack check worked through (80 + 90 = 170 nm = 0.17 μm): right, and not the past-paper numbers.
+- Worked examples match their pack questions; answer points and tips follow each scheme (structure and function caps, "genetic material", cilia ignored, exocytosis ignored for a membrane protein, both organelles needed).
+- Signed.

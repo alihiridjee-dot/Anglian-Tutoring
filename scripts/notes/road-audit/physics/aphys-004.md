@@ -10,3 +10,17 @@
 - **Misplaced**: oscilloscope detail (amplitude from the centre line, what a flat line means) sits in the Cambridge extra, but OCR asks for it too. It moves to the shared stop and the Cambridge extra goes. Core measuring skills stay shared; circuits, waves, light, data loggers and radiation are OCR-only, so they go in OCR's extra.
 - **Hard for a beginner**: resolution, zero error and parallax are used before they are explained, and there are no pictures of a method.
 - **Maths**: the slider and the check sums are right, but the checks have no marking points and no course has a worked example.
+
+## Check
+
+- Decided the writer's question: scales, small lengths and timing are listed only by OCR (Cambridge's one point here is the oscilloscope), so those three stops moved into OCR's extra. The shared road is now Start here and the oscilloscope.
+- Start here: key words now fit both courses (resolution, division, period, amplitude); zero error, parallax and interpolate moved to the scale stop where they are first needed.
+- key_idea rewritten to match the shared stops.
+- Shared checks rewritten so every one can be answered from the shared stops (four oscilloscope, one resolution); the micrometer, pendulum, light-gate and thermometer checks were OCR-only.
+- Replaced the vertical-line row icon ❘ (a symbol) with the emoji ↕️.
+- Named the cathode-ray oscilloscope (CRO), the term Cambridge uses.
+- OCR circuits stop: the potential-divider tip is not in any pack scheme, so it is now a plain paragraph.
+- OCR waves stop: added the d sin θ against n graph with gradient λ, which the grating scheme credits.
+- Newton-meter quick check now asks for precision, not resolution, so it no longer clashes with the definition.
+- Worked every sum, the slider and the practice at both ends of their ranges: all right. Worked example matches its question and scheme.
+- Signed.

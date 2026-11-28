@@ -10,3 +10,13 @@
 - **Hard for a beginner**: "RCOOH" and "osmotically inactive" are used without a plain explanation; no picture of three condensations making three ester bonds; two dense tables.
 - **Maths**: none. Add a worked percentage of unsaturated fat and a practice, as Edexcel tests it (checked: 7.5 ÷ 12.0 × 100 = 62.5%).
 - **Format**: no stops, key-points used, no worked examples though every course has usable questions.
+
+## Check
+
+- Phospholipid tip said "bonds between phospholipids" called covalent lose the mark; the OCR scheme refuses a covalent bond between the heads and water. The tip now says that.
+- Swapped the Phospholipids stop icon 🫧, which older phones don't show, for 🧼.
+- Worked the sums (62.5%, 60%) and the practice at both ends of its ranges: all right, and the saturated value can never exceed the total.
+- Checked the emulsion, compare-and-contrast, double-bond and hydrolysis tips against every scheme in the pack: they match.
+- All four worked examples match their pack questions and schemes; the checks are my own wording and correct.
+- Every audit line is fixed.
+- Signed.

@@ -11,3 +11,14 @@
 - **Not fixable with the figure kit**: CAIE 2.2.1 asks students to draw both rings. No figure kind draws a sugar ring with groups above and below, so the rebuild describes how to draw it step by step instead.
 - **Maths**: none. The rebuild adds the balanced condensation of two glucose molecules (atoms checked: C₁₂H₂₄O₁₂ on each side).
 - **Format**: no stops, key-points used, no worked examples although every course has usable questions.
+
+## Check
+
+- OCR extra used the symbols ⬡ and ⬠ as row icons; they are now the emoji 6️⃣ and 5️⃣.
+- The cellulose tip implied "fibrils" never scores, but the AQA scheme accepts micro or macro fibrils. It now says some schemes ignore "fibrils".
+- The Benedict's tip claimed a refusal no scheme states; it now says what the AQA scheme does: the reheat mark needs the acid-and-neutralise step first.
+- Ring drawing: added where the OH sits on carbons 2, 3 and 4, so a Cambridge student can draw the whole ring.
+- Edexcel extra: the "store both" line now names the insect and trehalose, as the pack's question does, instead of a vague animal storing a disaccharide.
+- Checked the condensation equation atom by atom, the compare tables, the sort and the sequence: all right. Every worked example matches its question and scheme; the other tips match their schemes.
+- Every audit line is fixed.
+- Signed.

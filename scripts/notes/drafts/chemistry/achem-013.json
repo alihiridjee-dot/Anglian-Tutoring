@@ -3,170 +3,379 @@
   "concept_id": "achem-013",
   "subject": "chemistry",
   "title": "Shapes of molecules and ions",
-  "key_idea": "Pairs of electrons in the outer shell repel each other and arrange themselves as far apart as possible. The number of bonding pairs and lone pairs round the central atom gives the shape. Lone pairs repel more than bonding pairs, so they squeeze the bond angles.",
+  "key_idea": "Electron pairs round a central atom repel each other and spread **as far apart as possible**. The number of bonding pairs and lone pairs sets the shape. Lone pairs repel more than bonding pairs, so they **squeeze the bond angles**.",
   "sections": [
     {
-      "heading": "Electron pair repulsion",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Each pair of electrons in the outer shell of the central atom forms a charge cloud. This section covers how the clouds repel."
+          "text": "Molecules have real 3-D shapes. Methane is a tetrahedron and water is bent. The shape decides how molecules pack, how polar they are and how they react, so you need to predict it."
         },
         {
-          "type": "list",
+          "type": "analogy",
+          "text": "Tie four balloons together at their necks. They push each other away and settle pointing to the corners of a tetrahedron. Tie on six and they point up, down and four ways round.",
+          "map": [
+            { "emoji": "🪢", "lead": "The knot", "text": "is the **central atom**." },
+            { "emoji": "🎈", "lead": "Each balloon", "text": "is a **pair of electrons**, bonding or lone." },
+            { "emoji": "↔️", "lead": "The pushing", "text": "is **repulsion** between the negative pairs." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
           "items": [
-            "Bonding pairs and lone pairs are charge clouds that repel each other.",
-            "They move as far apart as possible to minimise the repulsion.",
-            "A double or triple bond counts as one charge cloud in the same direction, because its electrons are shared between the same two atoms.",
-            "The shape is named from the positions of the atoms only, not the lone pairs."
+            { "term": "Central atom", "meaning": "The atom in the middle that the others are bonded to: C in CH₄, N in NH₃." },
+            { "term": "Bonding pair", "meaning": "A pair of electrons shared in a bond to another atom." },
+            { "term": "Lone pair", "meaning": "A pair of outer electrons on the central atom that is not in a bond." },
+            { "term": "Bond angle", "meaning": "The angle between two bonds that meet at the central atom." },
+            { "term": "Electron pair repulsion", "meaning": "The theory that pairs round a central atom repel and spread out. Also called **VSEPR**." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Order of repulsion"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Lone pair–lone pair repulsion is the greatest.",
-            "Lone pair–bonding pair repulsion is smaller.",
-            "Bonding pair–bonding pair repulsion is the smallest."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Each lone pair therefore reduces the bond angle by about 2.5° compared with the ideal angle."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Electron pairs repel and spread out as far as possible.",
-            "Lone pair repulsion is greater than bonding pair repulsion.",
-            "Name the shape from the atoms only."
-          ]
+          "type": "quick-check",
+          "q": "Why do electron pairs round a central atom spread out?",
+          "options": [
+            "They are attracted to the other atoms",
+            "They repel each other, so they move as far apart as possible",
+            "The nucleus pushes them away"
+          ],
+          "answer": 1,
+          "right": "Right. All the pairs are negative, so they minimise repulsion by spreading out.",
+          "wrong": "Not quite. Think about the balloons tied together."
         }
       ]
     },
     {
-      "heading": "The shapes and bond angles",
+      "heading": "Shapes with no lone pairs",
+      "stop": { "emoji": "🔺", "word": "Pairs spread evenly" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The number of electron pairs sets the basic arrangement, and lone pairs change the shape name. This table covers up to six pairs."
+          "text": "When every pair is a bonding pair, they all repel equally. Each number of pairs gives one shape."
         },
         {
-          "type": "table",
-          "columns": ["Pairs (bonding + lone)", "Shape", "Bond angle", "Example"],
-          "rows": [
-            ["2 + 0", "Linear", "180°", "BeCl₂, CO₂"],
-            ["3 + 0", "Trigonal planar", "120°", "BCl₃, BF₃"],
-            ["2 + 1", "Non-linear (bent)", "About 119°", "SO₂"],
-            ["4 + 0", "Tetrahedral", "109.5°", "CH₄, NH₄⁺"],
-            ["3 + 1", "Pyramidal", "107°", "NH₃"],
-            ["2 + 2", "Non-linear (bent)", "104.5°", "H₂O"],
-            ["5 + 0", "Trigonal bipyramidal", "120° and 90°", "PCl₅, PF₅"],
-            ["6 + 0", "Octahedral", "90°", "SF₆"],
-            ["4 + 2", "Square planar", "90°", "XeF₄"]
+          "type": "rows",
+          "items": [
+            { "emoji": "➖", "lead": "2 pairs: linear, 180°.", "text": "BeCl₂, CO₂." },
+            { "emoji": "🔺", "lead": "3 pairs: trigonal planar, 120°.", "text": "BF₃, BCl₃. Flat." },
+            { "emoji": "🔻", "lead": "4 pairs: tetrahedral, 109.5°.", "text": "CH₄, NH₄⁺." },
+            { "emoji": "💎", "lead": "5 pairs: trigonal bipyramidal, 120° and 90°.", "text": "PCl₅, PF₅. Three round the middle, one above, one below." },
+            { "emoji": "🎲", "lead": "6 pairs: octahedral, 90°.", "text": "SF₆. Up, down and four round the middle." }
           ]
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "A double or triple bond points one way, so it counts as **one region**, just like a single bond. CO₂ has two double bonds and no lone pairs on C, so it is linear."
+        },
+        {
+          "type": "quick-check",
+          "q": "BCl₃ has three bonding pairs and no lone pairs on boron. What is its bond angle?",
+          "options": ["109.5°", "120°", "180°"],
+          "answer": 1,
+          "right": "Yes. Three equal pairs spread out flat, at 120° to each other.",
+          "wrong": "Not quite. How far apart can three pairs get in one plane?"
+        }
+      ]
+    },
+    {
+      "heading": "Lone pairs squeeze the angles",
+      "stop": { "emoji": "🤏", "word": "Lone pairs push harder" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A lone pair is held by only one nucleus, so it sits closer to the central atom and spreads wider. It repels more than a bonding pair does."
+        },
+        {
+          "type": "rows",
           "items": [
-            "In NH₃ there are three bonding pairs and one lone pair. The lone pair squeezes the angle from 109.5° to 107°.",
-            "In H₂O there are two bonding pairs and two lone pairs. The two lone pairs squeeze the angle to 104.5°.",
-            "In NH₄⁺ there are four bonding pairs and no lone pair, so the ion is a regular tetrahedron with all angles 109.5°."
+            { "emoji": "🥇", "lead": "Lone pair–lone pair", "text": "repulsion is the **greatest**." },
+            { "emoji": "🥈", "lead": "Lone pair–bonding pair", "text": "repulsion is in the middle." },
+            { "emoji": "🥉", "lead": "Bonding pair–bonding pair", "text": "repulsion is the **smallest**." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "CH₄, NH₃ and H₂O each have four pairs round the central atom. Swap bonding pairs for lone pairs and the bonds are pushed closer together."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Four pairs, more of them lone",
+            "alt": "A bar chart of bond angle in degrees: CH₄ 109.5 with no lone pairs, NH₃ 107 with one, and H₂O 104.5 with two.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": { "title": "molecule", "categories": ["CH₄", "NH₃", "H₂O"] },
+              "y": { "title": "bond angle in °", "min": 0, "max": 120, "step": 20 },
+              "series": [{ "name": "bond angle", "values": [109.5, 107, 104.5] }]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔻", "lead": "CH₄: 4 bonding, 0 lone.", "text": "Tetrahedral, **109.5°**." },
+            { "emoji": "⛰️", "lead": "NH₃: 3 bonding, 1 lone.", "text": "Pyramidal, **107°**." },
+            { "emoji": "🪃", "lead": "H₂O: 2 bonding, 2 lone.", "text": "Non-linear (bent), **104.5°**." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each lone pair takes roughly 2.5° off the angle: 109.5 − 2.5 = 107, and 107 − 2.5 = 104.5. The shape is named from the **atoms only**, so the lone pairs are invisible in the name."
+        },
+        {
+          "type": "tip",
+          "text": "Make the repulsion a comparison: lone pair–bond pair repulsion is **greater than** bond pair–bond pair repulsion. Some schemes give nothing for \"the lone pair repels more\" on its own."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is the bond angle in H₂O smaller than in NH₃?",
+          "options": [
+            "H₂O has two lone pairs, which repel more than NH₃'s one",
+            "Oxygen is smaller than nitrogen",
+            "H₂O has more bonding pairs"
+          ],
+          "answer": 0,
+          "right": "Right. Two lone pairs push the two bonds closer than one lone pair can.",
+          "wrong": "Not quite. Count the lone pairs on each central atom."
+        }
+      ]
+    },
+    {
+      "heading": "Predicting any shape",
+      "stop": { "emoji": "🔢", "word": "Count the pairs" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "You can predict the shape of a molecule or ion you have never seen. This method works for any central atom joined by single bonds."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Predicting a shape: count the central atom's electrons, halve to get pairs, split into bonding and lone pairs, then name the shape and angle.",
+            "stops": [
+              { "emoji": "🧮", "label": "Count", "word": "Outer electrons" },
+              { "emoji": "➗", "label": "Halve", "word": "Total pairs" },
+              { "emoji": "🔀", "label": "Split", "word": "Bonding and lone" },
+              { "emoji": "📐", "label": "Name", "word": "Shape and angle" }
+            ]
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Central atom's electrons", "text": "Start with its outer electrons: its group number, such as N 5 or S 6." },
+            { "lead": "Add the bonds", "text": "Add one electron for each atom bonded to it by a single bond." },
+            { "lead": "Adjust for charge", "text": "Add one for each negative charge. Take one away for each positive charge." },
+            { "lead": "Halve it", "text": "Divide by two to get the number of pairs. The bonded atoms give the bonding pairs; the rest are lone pairs." }
+          ]
+        },
+        { "type": "subheading", "text": "Two ions of nitrogen" },
+        {
+          "type": "worked",
+          "items": [
+            "NH₄⁺: 5 + 4 − 1 = 8 electrons, so 8 ÷ 2 = 4 pairs",
+            "4 bonded H, so 4 bonding pairs and 0 lone: **tetrahedral, 109.5°**",
+            "NH₂⁻: 5 + 2 + 1 = 8 electrons, so 8 ÷ 2 = 4 pairs",
+            "2 bonded H, so 2 bonding pairs and 2 lone: **non-linear, 104.5°**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Species with the same pairs have the same shape. PH₃ is like NH₃: pyramidal. H₃O⁺ is like NH₃ too. H₂S and SCl₂ are like H₂O: non-linear."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort the species by how many electron pairs surround the central atom: three, four or six.",
+            "prompt": "How many electron pairs surround the central atom?",
+            "groups": ["3 pairs", "4 pairs", "6 pairs"],
+            "items": [
+              { "text": "BF₃", "group": 0 },
+              { "text": "AlCl₃", "group": 0 },
+              { "text": "PCl₃", "group": 1 },
+              { "text": "H₂S", "group": 1 },
+              { "text": "NH₄⁺", "group": 1 },
+              { "text": "SF₆", "group": 2 },
+              { "text": "XeF₄", "group": 2 }
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Forgetting the charge on an ion", "right": "Add one electron per − charge, take one per + charge" },
+            { "wrong": "Naming NH₃ tetrahedral", "right": "Name the shape from the atoms: pyramidal" },
+            { "wrong": "Calling a bent molecule linear", "right": "Two lone pairs make H₂O non-linear" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Predict the shape of PH₃.",
+          "options": ["Trigonal planar", "Pyramidal", "Tetrahedral"],
+          "answer": 1,
+          "right": "Yes. 5 + 3 = 8 electrons, so 4 pairs: 3 bonding and 1 lone.",
+          "wrong": "Not quite. Count P's electrons plus one per H, then halve."
+        }
+      ]
+    },
+    {
+      "heading": "Five and six pairs with lone pairs",
+      "stop": { "emoji": "🎲", "word": "Bigger central atoms" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Atoms from Period 3 down can hold five or six pairs. Some of those can be lone pairs, and they go where they have the most room."
+        },
+        { "type": "subheading", "text": "Six pairs" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🎲", "lead": "6 bonding, 0 lone:", "text": "octahedral, 90°. SF₆." },
+            { "emoji": "⛺", "lead": "5 bonding, 1 lone:", "text": "square pyramidal, just under 90°. BrF₅." },
+            { "emoji": "🟦", "lead": "4 bonding, 2 lone:", "text": "**square planar**, 90°. XeF₄, ICl₄⁻." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In XeF₄ the two lone pairs sit **opposite** each other, 180° apart. That keeps the strongest repulsion, lone pair–lone pair, as small as possible."
+        },
+        { "type": "subheading", "text": "Five pairs" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "💎", "lead": "5 bonding, 0 lone:", "text": "trigonal bipyramidal. PCl₅." },
+            { "emoji": "🎠", "lead": "4 bonding, 1 lone:", "text": "see-saw. SF₄." },
+            { "emoji": "🔨", "lead": "3 bonding, 2 lone:", "text": "T-shaped. ClF₃." },
+            { "emoji": "➖", "lead": "2 bonding, 3 lone:", "text": "linear, 180°. XeF₂." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "ICl₄⁻: I has 7, plus 4 from the Cl atoms, plus 1 for the charge: 7 + 4 + 1 = 12",
+            "12 ÷ 2 = 6 pairs: 4 bonding and 2 lone",
+            "The lone pairs sit opposite, so the shape is **square planar**, 90°"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "A predictor. Pick a molecule or ion to see its electron pairs, shape and bond angle.",
+            "alt": "Pick a molecule or ion to see its electron pairs, shape and bond angle.",
             "prompt": "Pick a molecule or ion",
-            "result_labels": ["Bonding pairs and lone pairs", "Shape", "Bond angle"],
+            "result_labels": ["Bonding and lone pairs", "Shape", "Bond angle"],
             "options": [
-              { "label": "BeCl₂", "results": ["2 bonding, 0 lone", "Linear", "180°"], "explanation": "Be has two bonding pairs and no lone pair, so they sit opposite each other." },
+              { "label": "BeCl₂", "results": ["2 bonding, 0 lone", "Linear", "180°"], "explanation": "Two pairs sit opposite each other." },
               { "label": "BCl₃", "results": ["3 bonding, 0 lone", "Trigonal planar", "120°"], "explanation": "Three pairs spread evenly in a flat plane." },
               { "label": "CH₄", "results": ["4 bonding, 0 lone", "Tetrahedral", "109.5°"], "explanation": "Four equal pairs spread evenly in three dimensions." },
-              { "label": "NH₃", "results": ["3 bonding, 1 lone", "Pyramidal", "107°"], "explanation": "The lone pair repels the bonding pairs more strongly and squeezes the angle." },
+              { "label": "NH₃", "results": ["3 bonding, 1 lone", "Pyramidal", "107°"], "explanation": "The lone pair repels the bonding pairs more and squeezes the angle." },
               { "label": "H₂O", "results": ["2 bonding, 2 lone", "Non-linear", "104.5°"], "explanation": "Two lone pairs squeeze the angle further than one." },
-              { "label": "NH₄⁺", "results": ["4 bonding, 0 lone", "Tetrahedral", "109.5°"], "explanation": "The dative bond uses the lone pair, leaving four equal bonding pairs." },
-              { "label": "PCl₅", "results": ["5 bonding, 0 lone", "Trigonal bipyramidal", "120° and 90°"], "explanation": "Three bonds lie in a plane at 120° and two lie above and below at 90°." },
-              { "label": "SF₆", "results": ["6 bonding, 0 lone", "Octahedral", "90°"], "explanation": "Six equal pairs point to the corners of an octahedron." }
+              { "label": "NH₄⁺", "results": ["4 bonding, 0 lone", "Tetrahedral", "109.5°"], "explanation": "The lone pair of NH₃ is now a bonding pair, so all four pairs are equal." },
+              { "label": "PCl₅", "results": ["5 bonding, 0 lone", "Trigonal bipyramidal", "120° and 90°"], "explanation": "Three bonds lie in a plane at 120°, and two lie above and below at 90°." },
+              { "label": "SF₆", "results": ["6 bonding, 0 lone", "Octahedral", "90°"], "explanation": "Six equal pairs point to the corners of an octahedron." },
+              { "label": "XeF₄", "results": ["4 bonding, 2 lone", "Square planar", "90°"], "explanation": "The two lone pairs sit opposite each other, leaving the four F atoms flat." }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Learn the shape and angle for each number of bonding and lone pairs.",
-            "Each lone pair reduces the angle by about 2.5°.",
-            "Draw shapes in three dimensions, using solid, wedge and dashed bonds."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Predicting the shape of an unfamiliar species",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "The same method works for any simple molecule or ion. This section gives the steps."
-        },
-        {
-          "type": "steps",
-          "items": [
-            { "lead": "Find the central atom", "text": "This is usually the atom that forms the most bonds." },
-            { "lead": "Count its outer electrons", "text": "Add one for each single bond it makes (count a double or triple bond as one charge cloud instead), and adjust for any charge: add one for each negative charge and subtract one for each positive charge." },
-            { "lead": "Divide by two", "text": "This gives the total number of electron pairs." },
-            { "lead": "Subtract the bonding pairs", "text": "The remainder is the number of lone pairs." },
-            { "lead": "Match the arrangement", "text": "Use the table. Lone pairs change the name of the shape and lower the angle." }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "For example, in PH₃ the P atom has 5 outer electrons plus 3 from the bonds, which is 4 pairs. Three are bonding and one is a lone pair, so the shape is pyramidal and the angle is about 107°."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Count pairs, then use the table.",
-            "Analogous species have the same shape: PH₃ is like NH₃ and H₃O⁺ is like NH₃."
-          ]
+          "type": "quick-check",
+          "q": "XeF₄ has six pairs round xenon. Where do its two lone pairs go?",
+          "options": ["Next to each other, 90° apart", "Opposite each other, 180° apart"],
+          "answer": 1,
+          "right": "Right. Lone pair–lone pair repulsion is strongest, so they get as far apart as they can.",
+          "wrong": "Not quite. Which repulsion is the strongest, and how can it be kept small?"
         }
       ]
     }
   ],
   "checks": [
     {
+      "q": "Put these in order, greatest first: bonding pair–bonding pair, lone pair–lone pair and lone pair–bonding pair repulsion.",
+      "a": "Lone pair–lone pair, then lone pair–bonding pair, then bonding pair–bonding pair.",
+      "marks": 1,
+      "points": ["**Lone pair–lone pair** > lone pair–bonding pair > **bonding pair–bonding pair**."]
+    },
+    {
+      "q": "State the shape of BF₃ and its bond angle, and explain why it has this shape.",
+      "a": "Trigonal planar, 120°. Boron has three bonding pairs and no lone pairs, which repel equally and spread as far apart as possible.",
+      "marks": 2,
+      "points": ["**Trigonal planar** and **120°**.", "Three bonding pairs, no lone pairs, repel equally and get **as far apart as possible**."]
+    },
+    {
+      "q": "Predict the shape of PH₃ and its bond angle.",
+      "a": "Pyramidal, about 107°. P has 5 + 3 = 8 electrons, so 4 pairs: 3 bonding and 1 lone.",
+      "marks": 2,
+      "points": ["**Pyramidal**, about **107°**.", "3 bonding pairs and **1 lone pair**."]
+    },
+    {
       "q": "Explain why the bond angle in NH₃ is smaller than in CH₄.",
-      "a": "NH₃ has three bonding pairs and one lone pair. The lone pair repels the bonding pairs more than bonding pairs repel each other, so the angle is reduced from 109.5° to 107°.",
-      "marks": 3
+      "a": "NH₃ has a lone pair and CH₄ has none. Lone pair–bonding pair repulsion is greater than bonding pair–bonding pair repulsion, so the N–H bonds are pushed closer.",
+      "marks": 2,
+      "points": ["NH₃ has **one lone pair**; CH₄ has none.", "Lone pair–bonding pair repulsion is **greater than** bonding pair–bonding pair repulsion."]
     },
     {
-      "q": "State the shape of SF₆ and the bond angle, and explain why.",
-      "a": "Octahedral, 90°. There are six bonding pairs and no lone pairs, and they repel equally and spread as far apart as possible.",
-      "marks": 3
-    },
-    {
-      "q": "Predict the shape of the CO₂ molecule and the O=C=O bond angle.",
-      "a": "Linear, 180°. The carbon atom has two double bonds, which are two charge clouds that repel as far apart as possible.",
-      "marks": 2
+      "q": "Predict the shape of the ICl₂⁻ ion. Show how you count its electron pairs.",
+      "a": "I has 7 + 2 + 1 = 10 electrons, so 5 pairs: 2 bonding and 3 lone. The shape is linear, 180°.",
+      "marks": 2,
+      "points": ["7 + 2 + 1 = 10, so **5 pairs**: 2 bonding, 3 lone.", "**Linear**, 180°."]
     }
   ],
   "boards": {
     "ocr_alevel": {
       "spec_codes": ["OCR 2.2.2g", "OCR 2.2.2h"],
+      "worked_example": {
+        "exemplar_id": "df91c708-51e7-4ed9-99b1-8aa27432a929",
+        "source": "OCR jun 2017, Paper 1, Q16(b)",
+        "question": "This question is about ions and compounds containing hydrogen.\n\nNitrogen forms NH₄⁺ and NH₂⁻ ions.\n\n**Predict the name of the shape of, and H–N–H bond angle in, NH₄⁺ and NH₂⁻.**",
+        "marks": 2,
+        "think": [
+          "NH₄⁺: 5 + 4 − 1 = 8 electrons, so 4 pairs, all bonding.",
+          "NH₂⁻: 5 + 2 + 1 = 8 electrons, so 4 pairs: 2 bonding and 2 lone, like water.",
+          "Name each shape from its atoms, then give the angle."
+        ],
+        "answer_points": [
+          "NH₄⁺: **tetrahedral** and **109.5°**.",
+          "NH₂⁻: **non-linear** and **104.5°**."
+        ],
+        "tip": "Each mark needs the shape and the angle together. Bent, V-shaped or angular are accepted for non-linear."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Drawing shapes in 3-D",
+          "stop": { "emoji": "✏️", "word": "Wedges and dashes" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You need to draw shapes so they look three-dimensional. Three kinds of line do it."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "➖", "lead": "A plain line", "text": "is a bond in the plane of the paper." },
+                { "emoji": "🔺", "lead": "A solid wedge", "text": "is a bond coming **towards** you." },
+                { "emoji": "🔙", "lead": "A dashed wedge", "text": "is a bond going **away** from you, behind the paper." }
+              ]
+            },
             {
               "type": "list",
               "items": [
-                "Draw three-dimensional diagrams of the shapes, using solid lines, wedges and dashes.",
-                "Know the bond angles of the common examples: CH₄ is 109.5°, NH₃ is 107° and H₂O is 104.5°."
+                "CH₄: two plain lines, one wedge and one dash, with the angle 109.5° marked.",
+                "NH₃: draw the lone pair on N as well as the three bonds.",
+                "SF₆: four bonds round the middle (two plain, one wedge, one dash) and one straight up and one straight down."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In a 3-D drawing, what does a solid wedge show?",
+              "options": ["A bond behind the paper", "A bond coming towards you", "A double bond"],
+              "answer": 1,
+              "right": "Yes. The wedge widens towards you, as if the bond is coming out of the page.",
+              "wrong": "Not quite. A dashed wedge goes back. What does the solid one do?"
             }
           ]
         }
@@ -174,48 +383,94 @@
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 2A.10", "EDEX 2A.11", "EDEX 2A.12"],
+      "worked_example": {
+        "exemplar_id": "4d2ab5ba-244a-4a22-acfe-5b9b3f3b3f23",
+        "source": "EDEXCEL jun 2017, Paper 1, Q1(b)(i)",
+        "question": "Phosphorus(III) chloride molecules are pyramidal with a bond angle less than 109.5°.\n\n**Explain why a phosphorus(III) chloride molecule has this shape and bond angle.**",
+        "marks": 2,
+        "think": [
+          "PCl₃: P has 5 + 3 = 8 electrons, so 4 pairs: 3 bonding and 1 lone.",
+          "The four pairs spread out to **minimise repulsion**, giving a pyramid of atoms.",
+          "The lone pair repels the bonding pairs more than they repel each other, so the angle falls below 109.5°."
+        ],
+        "answer_points": [
+          "There are **3 bond pairs and 1 lone pair** round P, arranged to **minimise repulsion**.",
+          "**Lone pair–bond pair repulsion is greater** than bond pair–bond pair repulsion, so the angle is less than 109.5°."
+        ],
+        "tip": "The second mark needs a comparison. \"The lone pair repels more\" on its own gets nothing, and calling the particles ions scores zero."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Shapes in organic molecules",
+          "stop": { "emoji": "🌿", "word": "Each carbon counts" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "In an organic molecule, treat each carbon as its own central atom. Its shape depends on how many regions surround it."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Examples include BeCl₂, BCl₃, CH₄, NH₃, NH₄⁺, H₂O, CO₂, PCl₅(g) and SF₆(g).",
-                "Apply the same ideas to the simple organic molecules in the course, for example the carbon atoms in alkanes (tetrahedral, 109.5°) and alkenes (trigonal planar, 120°)."
+                { "emoji": "🔻", "lead": "Four single bonds:", "text": "tetrahedral, 109.5°. Every carbon in an alkane." },
+                { "emoji": "🔺", "lead": "One double bond and two single:", "text": "three regions, so trigonal planar, 120°. Each carbon of C=C in an alkene." },
+                { "emoji": "🧪", "lead": "Oxygen in an alcohol:", "text": "two bonds and two lone pairs, so bent, about 104.5°, like water." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "What is the H–C–H bond angle at a carbon in ethene, C₂H₄?",
+              "options": ["109.5°", "120°", "180°"],
+              "answer": 1,
+              "right": "Right. The double bond counts as one region, so each carbon has three: trigonal planar.",
+              "wrong": "Not quite. Count regions round one carbon, with the double bond as one."
             }
           ]
         }
       ]
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.1.3.5"]
+      "spec_codes": ["AQA 3.1.3.5"],
+      "worked_example": {
+        "exemplar_id": "4f60a81c-72b5-41d2-8f7b-3ed69fdd2b64",
+        "source": "AQA jun 2024, Paper 1, Q05.6",
+        "question": "This question is about chlorine.\n\nChlorine forms an ion with the Group 3 element thallium (Tl).\n\n**State and explain the bond angle in TlCl₂⁺.**",
+        "marks": 2,
+        "think": [
+          "Tl is in Group 3, so it has 3 outer electrons. Add 2 for the Cl atoms and take 1 for the charge: 3 + 2 − 1 = 4.",
+          "4 ÷ 2 = 2 pairs, both bonding, with no lone pairs.",
+          "Two pairs get furthest apart on opposite sides: 180°."
+        ],
+        "answer_points": [
+          "**180°**.",
+          "The two bond pairs **repel** to be **as far apart as possible**."
+        ],
+        "tip": "The marks are for the angle and the reason. Naming the shape linear earns nothing on its own."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 3.5.1", "CAIE 3.5.2"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Know these examples with their shapes and angles: BF₃ (trigonal planar, 120°), CO₂ (linear, 180°), CH₄ (tetrahedral, 109.5°), NH₃ (pyramidal, 107°), H₂O (non-linear, 104.5°), SF₆ (octahedral, 90°) and PF₅ (trigonal bipyramidal, 120° and 90°).",
-                "Predict the shapes of analogous molecules and ions, such as NH₄⁺ and PH₃."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "965b763d-6a7e-44ab-9ce0-a36c3eecedca",
+        "source": "CAMBRIDGE jun 2023, Paper 21, Q1(e)",
+        "question": "Tellurium is an element in Group 16. Its electronic configuration is [Kr] 4d¹⁰ 5s² 5p⁴.\n\nTe reacts with F₂ at 150 °C to form TeFₓ. Molecules of TeFₓ are octahedral with bond angles of 90°.\n\n**Explain why TeFₓ is octahedral with bond angles of 90°.**",
+        "marks": 2,
+        "think": [
+          "Octahedral means six pairs round the central atom with no lone pairs.",
+          "Te has 6 outer electrons. With six F atoms: 6 + 6 = 12, so 6 pairs, all bonding. So x = 6.",
+          "Six equal pairs repel equally and point to the corners of an octahedron, 90° apart."
+        ],
+        "answer_points": [
+          "There are **6 bonding pairs** and no lone pairs: x = 6.",
+          "The bonding pairs **repel equally**, as far apart as possible."
+        ],
+        "tip": "There are two separate marks: six bonding pairs with no lone pairs, then that the pairs repel equally."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11",
-    "written_by": "Claude Sonnet 5.5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "1f4859a1-3815-424b-a6c7-809584ca29bf",
       "bdcc50e4-c637-44f0-9bfa-0cc7f6e640d8",
@@ -226,6 +481,11 @@
       "28219468-4077-4250-a7b8-1ab145482876",
       "75148d38-6c6f-4bba-b117-7bacb9989e2b"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "df91c708-51e7-4ed9-99b1-8aa27432a929",
+      "4d2ab5ba-244a-4a22-acfe-5b9b3f3b3f23",
+      "4f60a81c-72b5-41d2-8f7b-3ed69fdd2b64",
+      "965b763d-6a7e-44ab-9ce0-a36c3eecedca"
+    ]
   }
 }

@@ -7,7 +7,10 @@
   "sections": [
     {
       "heading": "Start here",
-      "stop": { "emoji": "🧭", "word": "The big picture" },
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -20,17 +23,36 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Projectile", "meaning": "An object moving under gravity alone, with no air resistance." },
-            { "term": "Trajectory", "meaning": "The path it follows: a curve called a parabola." },
-            { "term": "Component", "meaning": "The part of a velocity in one direction: horizontal or vertical." },
-            { "term": "Time of flight", "meaning": "How long the projectile is in the air." },
-            { "term": "Range", "meaning": "The horizontal distance it travels." }
+            {
+              "term": "Projectile",
+              "meaning": "An object moving under gravity alone, with no air resistance."
+            },
+            {
+              "term": "Trajectory",
+              "meaning": "The path it follows: a curve called a parabola."
+            },
+            {
+              "term": "Component",
+              "meaning": "The part of a velocity in one direction: horizontal or vertical."
+            },
+            {
+              "term": "Time of flight",
+              "meaning": "How long the projectile is in the air."
+            },
+            {
+              "term": "Range",
+              "meaning": "The horizontal distance it travels."
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "Once a ball has left your hand, which force acts on it, ignoring air resistance?",
-          "options": ["The force of your throw", "Its weight only", "Its weight and a forward force"],
+          "options": [
+            "The force of your throw",
+            "Its weight only",
+            "Its weight and a forward force"
+          ],
           "answer": 1,
           "right": "Right. The throw stops when the ball leaves your hand. Only its weight acts.",
           "wrong": "Not quite. Is your hand still pushing once the ball has gone?"
@@ -39,7 +61,10 @@
     },
     {
       "heading": "Two motions, one time",
-      "stop": { "emoji": "↔️", "word": "Split it in two" },
+      "stop": {
+        "emoji": "↔️",
+        "word": "Split it in two"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -50,28 +75,75 @@
           "diagram": {
             "kind": "compare",
             "alt": "A comparison of the horizontal and the vertical motion of a projectile.",
-            "items": ["Horizontal", "Vertical"],
+            "items": [
+              "Horizontal",
+              "Vertical"
+            ],
             "rows": [
-              { "feature": "Force", "values": ["None (ignoring air resistance)", "Weight, mg downwards"] },
-              { "feature": "Acceleration", "values": ["Zero", "g = 9.81 m s⁻² downwards"] },
-              { "feature": "Velocity", "values": ["Constant", "Changes by 9.81 m s⁻¹ every second"] },
-              { "feature": "Equation", "values": ["s = vₕt", "the suvat equations, with a = g"] }
+              {
+                "feature": "Force",
+                "values": [
+                  "None (ignoring air resistance)",
+                  "Weight, mg downwards"
+                ]
+              },
+              {
+                "feature": "Acceleration",
+                "values": [
+                  "Zero",
+                  "g = 9.81 m s⁻² downwards"
+                ]
+              },
+              {
+                "feature": "Velocity",
+                "values": [
+                  "Constant",
+                  "Changes by 9.81 m s⁻¹ every second"
+                ]
+              },
+              {
+                "feature": "Equation",
+                "values": [
+                  "s = vₕt",
+                  "the suvat equations, with a = g"
+                ]
+              }
             ]
           }
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "⚖️", "lead": "Weight is vertical,", "text": "so it changes only the vertical velocity. Nothing pushes sideways." },
-            { "emoji": "🏐", "lead": "Drop one ball, fire another sideways", "text": "from the same height at the same moment: they **land together**. Their vertical motion is the same." },
-            { "emoji": "⏱️", "lead": "Time is shared:", "text": "it is the one quantity that links the two motions." },
-            { "emoji": "⚡", "lead": "Same idea, other forces:", "text": "an electron fired between charged plates moves at constant velocity along them and accelerates at right angles. It follows a parabola too." }
+            {
+              "emoji": "⚖️",
+              "lead": "Weight is vertical,",
+              "text": "so it changes only the vertical velocity. Nothing pushes sideways."
+            },
+            {
+              "emoji": "🏐",
+              "lead": "Drop one ball, fire another sideways",
+              "text": "from the same height at the same moment: they **land together**. Their vertical motion is the same."
+            },
+            {
+              "emoji": "⏱️",
+              "lead": "Time is shared:",
+              "text": "it is the one quantity that links the two motions."
+            },
+            {
+              "emoji": "⚡",
+              "lead": "Same idea, other forces:",
+              "text": "an electron fired between charged plates moves at constant velocity along them and accelerates at right angles. It follows a parabola too."
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "A ball is fired horizontally at 20 m s⁻¹. What is its horizontal velocity 2 s later, with no air resistance?",
-          "options": ["0 m s⁻¹", "20 m s⁻¹", "39.6 m s⁻¹"],
+          "options": [
+            "0 m s⁻¹",
+            "20 m s⁻¹",
+            "39.6 m s⁻¹"
+          ],
           "answer": 1,
           "right": "Right. No horizontal force, so no horizontal acceleration.",
           "wrong": "Not quite. Is there any force acting sideways?"
@@ -80,7 +152,10 @@
     },
     {
       "heading": "Launched horizontally",
-      "stop": { "emoji": "➡️", "word": "Fall, then slide" },
+      "stop": {
+        "emoji": "➡️",
+        "word": "Fall, then slide"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -100,16 +175,45 @@
             "kind": "slider",
             "alt": "A slider for an object launched horizontally. Changing the launch speed and the height changes the time of fall and how far it lands from the base.",
             "inputs": [
-              { "id": "vx", "label": "Horizontal launch speed", "unit": "m s⁻¹", "min": 1, "max": 30, "step": 1, "value": 12 },
-              { "id": "h", "label": "Launch height", "unit": "m", "min": 1, "max": 80, "step": 1, "value": 45 }
+              {
+                "id": "vx",
+                "label": "Horizontal launch speed",
+                "unit": "m s⁻¹",
+                "min": 1,
+                "max": 30,
+                "step": 1,
+                "value": 12
+              },
+              {
+                "id": "h",
+                "label": "Launch height",
+                "unit": "m",
+                "min": 1,
+                "max": 80,
+                "step": 1,
+                "value": 45
+              }
             ],
             "outputs": [
-              { "label": "Time of fall, t = √(2h ÷ g)", "unit": "s", "formula": "sqrt(2 * h / 9.81)", "decimals": 2 },
-              { "label": "Horizontal distance, vₕt", "unit": "m", "formula": "vx * sqrt(2 * h / 9.81)", "decimals": 1 }
+              {
+                "label": "Time of fall, t = √(2h ÷ g)",
+                "unit": "s",
+                "formula": "sqrt(2 * h / 9.81)",
+                "decimals": 2
+              },
+              {
+                "label": "Horizontal distance, vₕt",
+                "unit": "m",
+                "formula": "vx * sqrt(2 * h / 9.81)",
+                "decimals": 1
+              }
             ]
           }
         },
-        { "type": "subheading", "text": "How fast, and which way, it lands" },
+        {
+          "type": "subheading",
+          "text": "How fast, and which way, it lands"
+        },
         {
           "type": "paragraph",
           "text": "The velocity at any moment has both parts. Find each, then join them with Pythagoras for the size and tan for the angle."
@@ -130,17 +234,39 @@
             "alt": "Find how far a ball rolling off a bench lands from it.",
             "question": "A ball rolls off a horizontal bench {h} m high at {v} m s⁻¹. Ignoring air resistance, how far from the foot of the bench does it land? Use g = 9.81 m s⁻².",
             "variables": [
-              { "id": "h", "min": 0.8, "max": 1.2, "step": 0.1 },
-              { "id": "v", "min": 1, "max": 5, "step": 0.5 }
+              {
+                "id": "h",
+                "min": 0.8,
+                "max": 1.2,
+                "step": 0.1
+              },
+              {
+                "id": "v",
+                "min": 1,
+                "max": 5,
+                "step": 0.5
+              }
             ],
-            "answer": { "formula": "v * sqrt(2 * h / 9.81)", "unit": "m", "decimals": 2 },
-            "working": ["Vertically, u = 0: t = √(2 × {h} ÷ 9.81)", "Horizontally: distance = {v} × t", "Distance = {answer} m"]
+            "answer": {
+              "formula": "v * sqrt(2 * h / 9.81)",
+              "unit": "m",
+              "decimals": 2
+            },
+            "working": [
+              "Vertically, u = 0: t = √(2 × {h} ÷ 9.81)",
+              "Horizontally: distance = {v} × t",
+              "Distance = {answer} m"
+            ]
           }
         },
         {
           "type": "quick-check",
           "q": "Two balls roll off the same bench, one twice as fast as the other. Which lands first?",
-          "options": ["The faster one", "The slower one", "They land together"],
+          "options": [
+            "The faster one",
+            "The slower one",
+            "They land together"
+          ],
           "answer": 2,
           "right": "Right. Both start with zero vertical velocity and fall the same height.",
           "wrong": "Not quite. Does the horizontal speed change how long the fall takes?"
@@ -149,7 +275,10 @@
     },
     {
       "heading": "Launched at an angle",
-      "stop": { "emoji": "↗️", "word": "Resolve first" },
+      "stop": {
+        "emoji": "↗️",
+        "word": "Resolve first"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -160,22 +289,51 @@
           "label": "Horizontal component",
           "formula": "uₕ = u cos θ",
           "arrows": [
-            { "point": "uₕ", "label": "Horizontal component (m s⁻¹)" },
-            { "point": "u ", "label": "Launch speed (m s⁻¹)" },
-            { "point": "θ", "label": "Angle above the horizontal" }
+            {
+              "point": "uₕ",
+              "label": "Horizontal component (m s⁻¹)"
+            },
+            {
+              "point": "u ",
+              "label": "Launch speed (m s⁻¹)"
+            },
+            {
+              "point": "θ",
+              "label": "Angle above the horizontal"
+            }
           ]
         },
-        { "type": "equation", "label": "Vertical component", "formula": "uᵥ = u sin θ" },
+        {
+          "type": "equation",
+          "label": "Vertical component",
+          "formula": "uᵥ = u sin θ"
+        },
         {
           "type": "diagram",
           "diagram": {
             "kind": "trail",
             "alt": "Solving an angled launch in four stages: resolve the velocity, use the vertical motion to find the time, use the horizontal motion with that time, then check the answer.",
             "stops": [
-              { "emoji": "📐", "label": "Resolve", "word": "cos and sin" },
-              { "emoji": "⬆️", "label": "Vertical", "word": "Find the time" },
-              { "emoji": "➡️", "label": "Horizontal", "word": "Distance = vₕt" },
-              { "emoji": "✅", "label": "Check", "word": "Signs and units" }
+              {
+                "emoji": "📐",
+                "label": "Resolve",
+                "word": "cos and sin"
+              },
+              {
+                "emoji": "⬆️",
+                "label": "Vertical",
+                "word": "Find the time"
+              },
+              {
+                "emoji": "➡️",
+                "label": "Horizontal",
+                "word": "Distance = vₕt"
+              },
+              {
+                "emoji": "✅",
+                "label": "Check",
+                "word": "Signs and units"
+              }
             ]
           }
         },
@@ -188,12 +346,59 @@
             "brief": {
               "kind": "line-graph",
               "curve": true,
-              "x": { "title": "horizontal distance in m", "min": 0, "max": 40, "step": 5 },
-              "y": { "title": "height in m", "min": 0, "max": 6, "step": 1 },
+              "x": {
+                "title": "horizontal distance in m",
+                "min": 0,
+                "max": 40,
+                "step": 5
+              },
+              "y": {
+                "title": "height in m",
+                "min": 0,
+                "max": 6,
+                "step": 1
+              },
               "series": [
                 {
                   "name": "path",
-                  "points": [[0, 0], [4.33, 2.19], [8.66, 3.77], [12.99, 4.74], [17.65, 5.1], [21.65, 4.84], [25.98, 3.96], [30.31, 2.48], [35.3, 0]]
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      4.33,
+                      2.19
+                    ],
+                    [
+                      8.66,
+                      3.77
+                    ],
+                    [
+                      12.99,
+                      4.74
+                    ],
+                    [
+                      17.65,
+                      5.1
+                    ],
+                    [
+                      21.65,
+                      4.84
+                    ],
+                    [
+                      25.98,
+                      3.96
+                    ],
+                    [
+                      30.31,
+                      2.48
+                    ],
+                    [
+                      35.3,
+                      0
+                    ]
+                  ]
                 }
               ]
             }
@@ -213,22 +418,43 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔝", "lead": "At the top:", "text": "the vertical velocity is zero, but the horizontal velocity is not. So the speed is **least** there, and equals uₕ." },
-            { "emoji": "✖️", "lead": "Double the launch speed:", "text": "both components double, so the time doubles and the horizontal speed doubles. The range is **four times** as far." }
+            {
+              "emoji": "🔝",
+              "lead": "At the top:",
+              "text": "the vertical velocity is zero, but the horizontal velocity is not. So the speed is **least** there, and equals uₕ."
+            },
+            {
+              "emoji": "✖️",
+              "lead": "Double the launch speed:",
+              "text": "both components double, so the time doubles and the horizontal speed doubles. The range is **four times** as far."
+            }
           ]
         },
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Using u in the horizontal distance", "right": "Use the horizontal component, u cos θ" },
-            { "wrong": "Swapping cos and sin", "right": "cos goes with the side next to the angle: horizontal, for an angle to the ground" },
-            { "wrong": "Saying the speed is zero at the top", "right": "Only the vertical velocity is zero there" }
+            {
+              "wrong": "Using u in the horizontal distance",
+              "right": "Use the horizontal component, u cos θ"
+            },
+            {
+              "wrong": "Swapping cos and sin",
+              "right": "cos goes with the side next to the angle: horizontal, for an angle to the ground"
+            },
+            {
+              "wrong": "Saying the speed is zero at the top",
+              "right": "Only the vertical velocity is zero there"
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "A ball is launched at 15 m s⁻¹ at 60° to the ground. What is its speed at the top of its path?",
-          "options": ["0 m s⁻¹", "7.5 m s⁻¹", "13 m s⁻¹"],
+          "options": [
+            "0 m s⁻¹",
+            "7.5 m s⁻¹",
+            "13 m s⁻¹"
+          ],
           "answer": 1,
           "right": "Right. At the top only uₕ is left: 15 cos 60° = 7.5 m s⁻¹.",
           "wrong": "Not quite. Which component is still there at the top?"
@@ -237,7 +463,10 @@
     },
     {
       "heading": "Landing higher or lower",
-      "stop": { "emoji": "🎯", "word": "Signs and two answers" },
+      "stop": {
+        "emoji": "🎯",
+        "word": "Signs and two answers"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -246,12 +475,27 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "➕", "lead": "Choose up as positive:", "text": "then uᵥ is positive and a = **−9.81 m s⁻²**." },
-            { "emoji": "↕️", "lead": "In s = ut + ½at²,", "text": "the ut term and the ½at² term have **opposite signs**." },
-            { "emoji": "⬇️", "lead": "Lands below the start:", "text": "s comes out negative. Its size is the drop." }
+            {
+              "emoji": "➕",
+              "lead": "Choose up as positive:",
+              "text": "then uᵥ is positive and a = **−9.81 m s⁻²**."
+            },
+            {
+              "emoji": "↕️",
+              "lead": "In s = ut + ½at²,",
+              "text": "the ut term and the ½at² term have **opposite signs**."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Lands below the start:",
+              "text": "s comes out negative. Its size is the drop."
+            }
           ]
         },
-        { "type": "subheading", "text": "When there are two times" },
+        {
+          "type": "subheading",
+          "text": "When there are two times"
+        },
         {
           "type": "paragraph",
           "text": "A ball reaches any height below its peak twice: once going up, once coming down. So s = ut + ½at² can give a quadratic with two answers."
@@ -273,7 +517,11 @@
         {
           "type": "quick-check",
           "q": "A ball must clear a bar on its way down. Which of the two times do you choose?",
-          "options": ["The smaller time", "The larger time", "Their average"],
+          "options": [
+            "The smaller time",
+            "The larger time",
+            "Their average"
+          ],
           "answer": 1,
           "right": "Right. The smaller time is on the way up; the larger is coming down.",
           "wrong": "Not quite. The ball passes that height twice. Which pass is later?"
@@ -286,42 +534,65 @@
       "q": "A stone is thrown horizontally at 8.0 m s⁻¹ from a bridge 20 m above the water. Find how long it takes to reach the water and how far it travels horizontally.",
       "a": "t = √(2 × 20 ÷ 9.81) = 2.0 s. Distance = 8.0 × 2.0 = 16 m.",
       "marks": 3,
-      "points": ["Uses s = ½gt² with u = 0 vertically", "t = **2.0 s**", "Distance = 8.0 × 2.0 = **16 m**"]
+      "points": [
+        "Uses s = ½gt² with u = 0 vertically",
+        "t = **2.0 s**",
+        "Distance = 8.0 × 2.0 = **16 m**"
+      ]
     },
     {
       "q": "Explain why a projectile's horizontal velocity stays the same but its vertical velocity changes.",
       "a": "The only force is its weight, which is vertical. There is no horizontal force, so no horizontal acceleration. Weight gives a constant downward acceleration g, so the vertical velocity changes.",
       "marks": 2,
-      "points": ["**No horizontal force**, so no horizontal acceleration.", "Weight acts **vertically**, giving acceleration g downwards."]
+      "points": [
+        "**No horizontal force**, so no horizontal acceleration.",
+        "Weight acts **vertically**, giving acceleration g downwards."
+      ]
     },
     {
       "q": "A ball is kicked from level ground with a vertical component of 20.0 m s⁻¹ and a horizontal component of 15.0 m s⁻¹. Find its range.",
       "a": "Time of flight = 2 × 20.0 ÷ 9.81 = 4.08 s. Range = 15.0 × 4.08 = 61 m.",
       "marks": 3,
-      "points": ["Time to the top = 20.0 ÷ 9.81 = 2.04 s", "Time of flight = 2 × 2.04 = 4.08 s", "Range = 15.0 × 4.08 = **61 m**"]
+      "points": [
+        "Time to the top = 20.0 ÷ 9.81 = 2.04 s",
+        "Time of flight = 2 × 2.04 = 4.08 s",
+        "Range = 15.0 × 4.08 = **61 m**"
+      ]
     },
     {
       "q": "For the ball in the last question, state its least speed during the flight and explain where it happens.",
       "a": "15.0 m s⁻¹, at the top, where the vertical velocity is zero and only the constant horizontal velocity is left.",
       "marks": 2,
-      "points": ["**15.0 m s⁻¹**", "At the top: vertical velocity is zero, horizontal velocity is constant."]
+      "points": [
+        "**15.0 m s⁻¹**",
+        "At the top: vertical velocity is zero, horizontal velocity is constant."
+      ]
     },
     {
       "q": "A ball is fired horizontally at 15 m s⁻¹. Find the size and direction of its velocity 2.0 s later.",
       "a": "Vertical velocity = 9.81 × 2.0 = 19.6 m s⁻¹. Speed = √(15² + 19.6²) = 25 m s⁻¹. tan θ = 19.6 ÷ 15, so θ = 53° below the horizontal.",
       "marks": 3,
-      "points": ["Vertical velocity = 9.81 × 2.0 = 19.6 m s⁻¹", "Speed = √(15² + 19.6²) = **25 m s⁻¹**", "Angle = **53° below the horizontal**"]
+      "points": [
+        "Vertical velocity = 9.81 × 2.0 = 19.6 m s⁻¹",
+        "Speed = √(15² + 19.6²) = **25 m s⁻¹**",
+        "Angle = **53° below the horizontal**"
+      ]
     },
     {
       "q": "A projectile is fired from level ground. It is fired again at the same angle with twice the speed. How does the range change?",
       "a": "Both components double, so the time of flight doubles and the horizontal velocity doubles. The range is four times as far.",
       "marks": 2,
-      "points": ["Time of flight and horizontal velocity **both double**.", "Range is **four times** as far."]
+      "points": [
+        "Time of flight and horizontal velocity **both double**.",
+        "Range is **four times** as far."
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.4.1.4"],
+      "spec_codes": [
+        "AQA 3.4.1.4"
+      ],
       "worked_example": {
         "exemplar_id": "2ff89df3-06b3-44cb-92a9-9c5c9adb8c50",
         "source": "AQA jun 2021, Paper 1, Q05.3",
@@ -343,7 +614,10 @@
       "extra": [
         {
           "heading": "Friction, drag and terminal speed",
-          "stop": { "emoji": "🪂", "word": "Air pushes back" },
+          "stop": {
+            "emoji": "🪂",
+            "word": "Air pushes back"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -352,10 +626,22 @@
             {
               "type": "definitions",
               "items": [
-                { "term": "Friction", "meaning": "A force that opposes surfaces sliding over each other." },
-                { "term": "Drag", "meaning": "A resistive force on an object moving through a fluid, such as air or water." },
-                { "term": "Lift", "meaning": "A force at right angles to the motion of an object through a fluid, as on a wing." },
-                { "term": "Terminal speed", "meaning": "The steady speed reached when the resistive forces balance the driving force." }
+                {
+                  "term": "Friction",
+                  "meaning": "A force that opposes surfaces sliding over each other."
+                },
+                {
+                  "term": "Drag",
+                  "meaning": "A resistive force on an object moving through a fluid, such as air or water."
+                },
+                {
+                  "term": "Lift",
+                  "meaning": "A force at right angles to the motion of an object through a fluid, as on a wing."
+                },
+                {
+                  "term": "Terminal speed",
+                  "meaning": "The steady speed reached when the resistive forces balance the driving force."
+                }
               ]
             },
             {
@@ -364,26 +650,62 @@
                 "kind": "trail",
                 "alt": "How a falling object reaches terminal speed: it is released, speeds up, drag grows with speed, drag equals weight, and it then falls at a steady terminal speed.",
                 "stops": [
-                  { "emoji": "🫳", "label": "Release", "word": "Weight only" },
-                  { "emoji": "⏩", "label": "Speeds up", "word": "Drag grows" },
-                  { "emoji": "⚖️", "label": "Balance", "word": "Drag = weight" },
-                  { "emoji": "➡️", "label": "Terminal", "word": "Steady speed" }
+                  {
+                    "emoji": "✋",
+                    "label": "Release",
+                    "word": "Weight only"
+                  },
+                  {
+                    "emoji": "⏩",
+                    "label": "Speeds up",
+                    "word": "Drag grows"
+                  },
+                  {
+                    "emoji": "⚖️",
+                    "label": "Balance",
+                    "word": "Drag = weight"
+                  },
+                  {
+                    "emoji": "➡️",
+                    "label": "Terminal",
+                    "word": "Steady speed"
+                  }
                 ]
               }
             },
             {
               "type": "rows",
               "items": [
-                { "emoji": "📈", "lead": "Air resistance increases with speed.", "text": "So as an object speeds up, the resultant force on it falls." },
-                { "emoji": "🎯", "lead": "At terminal speed", "text": "the resultant force is zero, so the acceleration is zero." },
-                { "emoji": "🚗", "lead": "A vehicle's top speed", "text": "is reached when drag equals the driving force. A streamlined shape, a smaller front area or more power raise it." },
-                { "emoji": "🏀", "lead": "With air resistance, a projectile", "text": "goes less high and less far. Its path is no longer symmetrical: it comes down more steeply than it went up." }
+                {
+                  "emoji": "📈",
+                  "lead": "Air resistance increases with speed.",
+                  "text": "So as an object speeds up, the resultant force on it falls."
+                },
+                {
+                  "emoji": "🎯",
+                  "lead": "At terminal speed",
+                  "text": "the resultant force is zero, so the acceleration is zero."
+                },
+                {
+                  "emoji": "🚗",
+                  "lead": "A vehicle's top speed",
+                  "text": "is reached when drag equals the driving force. A streamlined shape, a smaller front area or more power raise it."
+                },
+                {
+                  "emoji": "🏀",
+                  "lead": "With air resistance, a projectile",
+                  "text": "goes less high and less far. Its path is no longer symmetrical: it comes down more steeply than it went up."
+                }
               ]
             },
             {
               "type": "quick-check",
               "q": "A skydiver is falling at terminal speed. What is the resultant force on her?",
-              "options": ["Zero", "Her weight, downwards", "The drag, upwards"],
+              "options": [
+                "Zero",
+                "Her weight, downwards",
+                "The drag, upwards"
+              ],
               "answer": 0,
               "right": "Right. Drag balances weight, so the forces cancel and she doesn't accelerate.",
               "wrong": "Not quite. If her speed is steady, what is her acceleration?"
@@ -393,7 +715,9 @@
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 2.15"],
+      "spec_codes": [
+        "EDEX 2.15"
+      ],
       "worked_example": {
         "exemplar_id": "c2bc12e3-5263-4e7a-96c5-fad86c8ec8ca",
         "source": "EDEXCEL jun 2023, Paper 1, Q17(a)",
@@ -415,7 +739,9 @@
       }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 2.1.9"],
+      "spec_codes": [
+        "CAIE 2.1.9"
+      ],
       "worked_example": {
         "exemplar_id": "643cde76-bc9e-4adb-a35e-1e4cf7b77454",
         "source": "CAMBRIDGE jun 2024, Paper 21, Q2(b)(iii)",
@@ -435,7 +761,10 @@
       }
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 3.1.3a", "OCR 3.1.3b"],
+      "spec_codes": [
+        "OCR 3.1.3a",
+        "OCR 3.1.3b"
+      ],
       "worked_example": {
         "exemplar_id": "1b1579fc-87f0-4b6d-830f-2ff39f07d4ac",
         "source": "OCR nov 2020, Paper 1, Q18(c)",
@@ -447,11 +776,11 @@
           "Then horizontal distance = 68 cos 11° × time. Take off the 90 m to the target."
         ],
         "answer_points": [
-          "Time to the top = 68 sin 11° ÷ 9.81 = 1.32 s, so time of flight = 2 × 1.32 = 2.6 s",
-          "Horizontal distance = 68 cos 11° × 2.6 = 174 m",
-          "It misses by 174 − 90 = **84 m**"
+          "Time to the top = 68 sin 11° ÷ 9.81 = 1.32 s, so the time of flight is 2.65 s",
+          "Horizontal distance = 68 cos 11° × 2.65 = 177 m",
+          "It misses by 177 − 90 = **87 m**"
         ],
-        "tip": "Rounding the time changes the answer a little: the scheme accepts 84 m to 87 m. Keep the time unrounded if you can."
+        "tip": "Rounding the time changes the answer a little: the scheme accepts 84 m, 86 m or 87 m. Keep the time unrounded until the end."
       }
     }
   },
@@ -471,6 +800,8 @@
       "c2bc12e3-5263-4e7a-96c5-fad86c8ec8ca",
       "643cde76-bc9e-4adb-a35e-1e4cf7b77454",
       "1b1579fc-87f0-4b6d-830f-2ff39f07d4ac"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

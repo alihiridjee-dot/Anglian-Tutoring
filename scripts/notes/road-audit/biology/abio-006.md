@@ -9,3 +9,12 @@
 - **Hard for a beginner**: "complementary" is used but never defined; the energy graph is shown without saying what the peak means; the two models sit in a three-column table.
 - **Maths**: none in the note. The rebuild adds the "how many times faster" sum the schemes ask for: 578 ÷ 0.000000003 = 1.93 × 10¹¹, with a practice.
 - **Format**: no stops, key-points and a table used, checks lack marking points, no worked examples although every course has usable questions, old checked_by left on.
+
+## Check
+
+- Fixed the history of the models. The note said the no-binding view came "even earlier" than lock and key, which put it in the wrong order. It now says only that some early ideas had no binding, and that both models have an enzyme-substrate complex, with lock and key replaced by induced fit.
+- Starch phosphorylase worked example checked: the note's science is right. The enzyme joins G 1-P to the chain with an α-1,4 glycosidic bond and releases a phosphate ion, not water, so it is not a condensation. The note never says condensation, and the answer points use the scheme's phosphate-ion credit.
+- Sums worked: 578 ÷ (3.0 × 10⁻⁹) = 1.93 × 10¹¹; 400 ÷ (2.0 × 10⁻⁶) = 2.0 × 10⁸; the practice gives a ÷ b million times, which is right at both ends (11.1 and 900).
+- Energy graph (same start and end, lower peak), sort and sequence are right. All four worked examples and tips match their schemes.
+- The rate factors in AQA 3.1.4.2c are taught in abio-007, as the audit says.
+- Signed.

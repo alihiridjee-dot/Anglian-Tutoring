@@ -9,3 +9,13 @@
 - **Misplaced**: the AQA extra is right to hold friction, lift, drag and terminal speed, which only AQA asks for, but it is a bare list with no stop or quick check.
 - **Hard for a beginner**: no picture of the path, and "component" and "time of flight" are used before they are explained.
 - **Maths**: the worked sums are right (3.0 s, 36 m; 2.0 s, 16 m), but the worked example is in steps, the checks have no marking points, and no course has a worked example.
+
+## Check
+
+- OCR worked example: the answer rounded the time to 2.6 s against its own tip, and wrote 2 × 1.32 as 2.6. It now keeps 2.65 s, giving 177 m and a miss of 87 m, which the scheme accepts; the tip now names exactly the answers the scheme allows (84, 86 or 87 m).
+- AQA extra trail: swapped 🫳, which older phones don't show, for ✋.
+- Worked every sum myself: cliff (3.03 s, 36 m, 32 m s⁻¹ at 68°), 30° launch (5.10 m, 35.3 m), every point on the path figure, the quadratic (0.26 s, 1.58 s), all six checks, and the AQA, Edexcel and Cambridge examples: all right.
+- Slider and practice give sensible answers at both ends of their ranges.
+- Each worked example matches its pack question, and its answer points follow its scheme.
+- Every audit line is fixed.
+- Signed.

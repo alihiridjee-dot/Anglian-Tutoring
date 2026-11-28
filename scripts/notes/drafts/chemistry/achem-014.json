@@ -3,150 +3,369 @@
   "concept_id": "achem-014",
   "subject": "chemistry",
   "title": "Sigma and pi bonds and hybridisation",
-  "key_idea": "A sigma bond forms by direct overlap of orbitals along the line between two nuclei. A pi bond forms by sideways overlap of p orbitals above and below that line. Mixing s and p orbitals gives sp³, sp² and sp hybrid orbitals, which set the shape round an atom.",
+  "key_idea": "A **σ bond** is direct, head-on overlap of orbitals between two nuclei. A **π bond** is sideways overlap of p orbitals above and below the σ bond. Mixing s and p orbitals gives **sp³, sp² and sp** hybrids, which set the shape round an atom.",
   "sections": [
     {
-      "heading": "Sigma and pi bonds",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Covalent bonds form when atomic orbitals overlap. This section covers the two ways that overlap can happen."
+          "text": "A covalent bond forms when an orbital on one atom overlaps an orbital on another, and a pair of electrons fills the overlap. How the orbitals overlap decides how strong the bond is and the shape of the molecule."
         },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            { "term": "Sigma (σ) bond", "meaning": "A bond formed by the direct, end-on overlap of orbitals between the bonding atoms." },
-            { "term": "Pi (π) bond", "meaning": "A bond formed by the sideways overlap of adjacent p orbitals, above and below the σ bond." }
+            { "term": "Orbital", "meaning": "A region round a nucleus that holds up to two electrons." },
+            { "term": "s orbital", "meaning": "A sphere round the nucleus." },
+            { "term": "p orbital", "meaning": "A dumbbell: two lobes either side of the nucleus. There are three, at right angles to each other." },
+            { "term": "Overlap", "meaning": "Two orbitals sharing the same region of space, so a pair of electrons can sit between both nuclei." },
+            { "term": "Hybrid orbital", "meaning": "One of a set of equal orbitals made by mixing an atom's s and p orbitals." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Every single bond is one σ bond.",
-            "A double bond is one σ bond and one π bond.",
-            "A triple bond is one σ bond and two π bonds.",
-            "A π bond has electron density above and below the line between the nuclei, not along it.",
-            "Sideways overlap is weaker than direct overlap, so a π bond is easier to break than a σ bond."
-          ]
-        },
-        {
-          "type": "table",
-          "columns": ["Molecule", "σ bonds", "π bonds"],
-          "rows": [
-            ["H₂", "1", "0"],
-            ["C₂H₆", "7", "0"],
-            ["C₂H₄", "5", "1"],
-            ["HCN", "2", "2"],
-            ["N₂", "1", "2"]
-          ]
-        },
-        { "type": "subheading", "text": "How the bonds form in these molecules" },
-        {
-          "type": "list",
-          "items": [
-            "**H₂:** the two 1s orbitals overlap directly to form one σ bond.",
-            "**C₂H₆:** each C–H σ bond is an sp³ orbital overlapping an s orbital. The C–C σ bond is two sp³ orbitals overlapping directly.",
-            "**C₂H₄:** the C=C σ bond is two sp² orbitals overlapping directly. The π bond is the sideways overlap of the two unhybridised p orbitals.",
-            "**HCN:** the C–H and C≡N σ bonds use sp orbitals on carbon. The two π bonds are two sideways overlaps of p orbitals, at right angles to each other.",
-            "**N₂:** one σ bond from direct overlap, and two π bonds from sideways overlap of p orbitals at right angles."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "σ bonds are direct overlap. π bonds are sideways overlap of p orbitals.",
-            "A double bond is one σ and one π. A triple bond is one σ and two π."
-          ]
+          "type": "quick-check",
+          "q": "What shape is a p orbital?",
+          "options": ["A sphere", "A dumbbell with two lobes", "A flat ring"],
+          "answer": 1,
+          "right": "Right. It has two lobes, one on each side of the nucleus.",
+          "wrong": "Not quite. The sphere is the s orbital."
         }
       ]
     },
     {
-      "heading": "Hybridisation and shape",
+      "heading": "Sigma and pi bonds",
+      "stop": { "emoji": "🤝", "word": "Head-on or sideways" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Hybridisation mixes s and p orbitals into new orbitals of equal energy. This section covers the three types and the shapes they give."
+          "text": "Orbitals can overlap in two ways. Each way makes a different kind of bond."
         },
         {
-          "type": "table",
-          "columns": ["Hybridisation", "Orbitals mixed", "Shape", "Bond angle", "Example"],
-          "rows": [
-            ["sp³", "One s and three p", "Tetrahedral", "109.5°", "C in CH₄ and C₂H₆"],
-            ["sp²", "One s and two p", "Trigonal planar", "120°", "C in C₂H₄"],
-            ["sp", "One s and one p", "Linear", "180°", "C in HCN and C₂H₂"]
+          "type": "definitions",
+          "items": [
+            { "term": "σ (sigma) bond", "meaning": "Formed by **direct**, head-on overlap of orbitals between the bonding atoms." },
+            { "term": "π (pi) bond", "meaning": "Formed by **sideways** overlap of adjacent p orbitals, above and below the σ bond." }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "A sigma bond and a pi bond compared: how the orbitals overlap, where the electron density is, the orbitals used, and the strength.",
+            "items": ["σ bond", "π bond"],
+            "rows": [
+              { "feature": "Overlap", "values": ["Head-on, end to end", "Sideways"] },
+              { "feature": "Electron density", "values": ["On the line between the nuclei", "Above and below that line"] },
+              { "feature": "Orbitals", "values": ["s, p or hybrid", "p only"] },
+              { "feature": "Strength", "values": ["Stronger", "Weaker: overlap is smaller"] }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "In sp³ hybridisation all four orbitals form σ bonds.",
-            "In sp² hybridisation the three hybrid orbitals form σ bonds. The remaining unhybridised p orbital overlaps sideways to form a π bond.",
-            "In sp hybridisation the two hybrid orbitals form σ bonds. Two unhybridised p orbitals form two π bonds.",
-            "In ethene the six atoms all lie in the same flat plane, so the molecule is **planar**. The π bond stops the C=C bond rotating."
+            { "emoji": "1️⃣", "lead": "Single bond:", "text": "one σ bond." },
+            { "emoji": "2️⃣", "lead": "Double bond:", "text": "one σ bond and **one π** bond." },
+            { "emoji": "3️⃣", "lead": "Triple bond:", "text": "one σ bond and **two π** bonds, at right angles to each other." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A π bond's electrons sit above and below the molecule, out in the open. That region of **high electron density** attracts electrophiles, which is why ethene reacts with them and ethane does not."
+        },
+        {
+          "type": "quick-check",
+          "q": "How many π bonds are in N≡N?",
+          "options": ["One", "Two", "Three"],
+          "answer": 1,
+          "right": "Yes. A triple bond is one σ and two π.",
+          "wrong": "Not quite. One of the three bonds is always σ."
+        }
+      ]
+    },
+    {
+      "heading": "Making hybrid orbitals",
+      "stop": { "emoji": "🧪", "word": "Promote, then mix" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Carbon is 1s² 2s² 2p², with only two unpaired electrons. Yet it forms four equal bonds in methane. Hybridisation explains how."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Hybridisation in carbon: one 2s electron is promoted to 2p, the 2s and 2p orbitals mix into equal hybrids, the hybrids spread out, and each forms a sigma bond.",
+            "stops": [
+              { "emoji": "⬆️", "label": "Promote", "word": "2s electron to 2p" },
+              { "emoji": "🌀", "label": "Mix", "word": "Equal hybrid orbitals" },
+              { "emoji": "↔️", "label": "Spread", "word": "As far apart" },
+              { "emoji": "🔗", "label": "Bond", "word": "Each forms σ" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔻", "lead": "sp³:", "text": "2s mixed with **all three** 2p. Four sp³ orbitals point to a tetrahedron, **109.5°**. No p orbital left over." },
+            { "emoji": "🔺", "lead": "sp²:", "text": "2s mixed with **two** 2p. Three sp² orbitals lie flat at **120°**. One p orbital is left, at right angles to the plane." },
+            { "emoji": "➖", "lead": "sp:", "text": "2s mixed with **one** 2p. Two sp orbitals point opposite ways, **180°**. Two p orbitals are left, at right angles." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The hybrid orbitals repel each other and spread out as far as possible, just like electron pairs. The p orbitals left over are the ones that make **π bonds**."
+        },
+        {
+          "type": "paragraph",
+          "text": "To find an atom's hybridisation, count its σ bonds plus lone pairs. Four is sp³, three is sp² and two is sp."
+        },
+        {
+          "type": "quick-check",
+          "q": "A carbon atom forms one double bond and two single bonds. What is its hybridisation?",
+          "options": ["sp³", "sp²", "sp"],
+          "answer": 1,
+          "right": "Right. That is three σ bonds, so three hybrids: sp², with one p left for the π bond.",
+          "wrong": "Not quite. Count only the σ bonds: one in each bond."
+        }
+      ]
+    },
+    {
+      "heading": "Bonds in five molecules",
+      "stop": { "emoji": "🔬", "word": "Overlap by overlap" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop describes every bond in five molecules you must know, orbital by orbital."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🎈", "lead": "H₂:", "text": "the two 1s orbitals overlap head-on. **1 σ**, 0 π." },
+            { "emoji": "🔥", "lead": "C₂H₆:", "text": "each C is sp³. C–C is sp³–sp³ head-on; each C–H is sp³–1s. **7 σ**, 0 π." },
+            { "emoji": "🌿", "lead": "C₂H₄:", "text": "each C is sp². C=C is an sp²–sp² σ bond plus a π bond from the two leftover 2p orbitals. **5 σ**, 1 π." },
+            { "emoji": "☠️", "lead": "HCN:", "text": "C is sp. C–H and the σ part of C≡N use sp orbitals; two pairs of p orbitals make two π bonds. **2 σ**, 2 π." },
+            { "emoji": "🌬️", "lead": "N₂:", "text": "one head-on σ bond, and two π bonds from sideways overlap of p orbitals at right angles. **1 σ**, 2 π." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "A sorting activity. Sort the carbon atoms by their hybridisation.",
-            "prompt": "What is the hybridisation of the carbon atom?",
+            "alt": "Sort the carbon atoms by their hybridisation: sp³, sp² or sp.",
+            "prompt": "What is the hybridisation of this carbon atom?",
             "groups": ["sp³", "sp²", "sp"],
             "items": [
               { "text": "C in methane, CH₄", "group": 0 },
               { "text": "Each C in ethane, C₂H₆", "group": 0 },
               { "text": "Each C in ethene, C₂H₄", "group": 1 },
+              { "text": "The C=O carbon in propanone", "group": 1 },
               { "text": "C in HCN", "group": 2 },
-              { "text": "C in CO₂", "group": 2 },
-              { "text": "C in the carbonyl group, C=O, of propanone", "group": 1 }
+              { "text": "C in CO₂", "group": 2 }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "tip",
+          "text": "To describe a bond, give both the orbitals and the overlap: the σ bond in ethene is **sp²–sp², direct**; the π bond is **2p–2p, sideways**. Mark schemes want both for each."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which orbitals overlap to make the C–H bonds in ethane?",
+          "options": ["sp³ on C and 1s on H", "sp² on C and 1s on H", "2p on C and 2p on H"],
+          "answer": 0,
+          "right": "Yes. Each carbon in ethane is sp³, and hydrogen only has its 1s orbital.",
+          "wrong": "Not quite. Ethane's carbons have four single bonds. Which hybrid does that give?"
+        }
+      ]
+    },
+    {
+      "heading": "Counting σ and π bonds",
+      "stop": { "emoji": "🧮", "word": "Count every bond" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a bigger molecule, draw it out with every bond, then count."
+        },
+        {
+          "type": "steps",
           "items": [
-            "The number of σ bonds plus lone pairs gives the hybridisation: four is sp³, three is sp² and two is sp.",
-            "sp³ is tetrahedral, sp² is trigonal planar and sp is linear.",
-            "π bonds are formed only from unhybridised p orbitals."
+            { "lead": "Draw every bond", "text": "Write the displayed formula, with every C–H shown." },
+            { "lead": "One σ each", "text": "Every bond, single, double or triple, has exactly **one σ**." },
+            { "lead": "Add the π", "text": "Add one π for each double bond and two for each triple bond." }
           ]
+        },
+        { "type": "subheading", "text": "Propene, CH₂=CHCH₃" },
+        {
+          "type": "worked",
+          "items": [
+            "C–H bonds: 2 + 1 + 3 = 6",
+            "C–C bonds: one C=C and one C–C, so 2 bonds",
+            "σ bonds: 6 + 2 = 8",
+            "π bonds: one C=C, so 1"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Count the sigma bonds in an alkane with a given number of carbon atoms.",
+            "question": "An alkane has {n} carbon atoms. How many σ bonds does one molecule have?",
+            "variables": [{ "id": "n", "min": 2, "max": 10, "step": 1 }],
+            "answer": { "formula": "3*n+1", "decimals": 0 },
+            "working": [
+              "An alkane with n carbons is CₙH₂ₙ₊₂: n − 1 C–C bonds and 2n + 2 C–H bonds.",
+              "Every bond is single, so each is one σ bond and there are no π bonds.",
+              "Total: (n − 1) + (2n + 2) = 3n + 1, so 3 × {n} + 1 = {answer} σ bonds."
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Forgetting the C–H bonds", "right": "Draw every H before you count" },
+            { "wrong": "Counting a double bond as two σ bonds", "right": "A double bond is one σ and one π" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "How many σ and π bonds are in ethyne, H–C≡C–H?",
+          "options": ["3 σ and 2 π", "5 σ and 0 π", "2 σ and 3 π"],
+          "answer": 0,
+          "right": "Right. Two C–H and the σ of C≡C make 3 σ; the triple bond adds 2 π.",
+          "wrong": "Not quite. Each bond has one σ; then add the π from the triple bond."
+        }
+      ]
+    },
+    {
+      "heading": "Shapes from hybrids",
+      "stop": { "emoji": "📐", "word": "Flat or not" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The hybridisation of each atom gives the shape and bond angles round it. Lone pairs sit in hybrid orbitals too."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔻", "lead": "sp³ C in alkanes:", "text": "tetrahedral, 109.5°." },
+            { "emoji": "⛰️", "lead": "sp³ N in NH₃:", "text": "one hybrid holds the lone pair, so pyramidal, 107°." },
+            { "emoji": "🪃", "lead": "sp³ O in H₂O or an alcohol:", "text": "two hybrids hold lone pairs, so bent, 104.5°." },
+            { "emoji": "🔺", "lead": "sp² C in alkenes:", "text": "trigonal planar, 120°." },
+            { "emoji": "➖", "lead": "sp C in HCN or ethyne:", "text": "linear, 180°." }
+          ]
+        },
+        { "type": "subheading", "text": "Why ethene is planar" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Planar", "meaning": "With all the atoms in one flat plane." }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Each carbon is flat", "text": "Each sp² carbon has its three σ bonds in one plane at 120°." },
+            { "lead": "The p orbitals line up", "text": "The leftover p orbitals must be **parallel** to overlap sideways and form the π bond." },
+            { "lead": "No twisting", "text": "Twisting about C=C would pull the p orbitals apart and break the π bond. So both CH₂ groups stay in the same plane.", "why": "This is why the C=C bond can't rotate." }
+          ]
+        },
+        { "type": "subheading", "text": "Benzene" },
+        {
+          "type": "paragraph",
+          "text": "Each carbon in benzene, C₆H₆, is sp². It makes σ bonds to two carbons and one hydrogen at 120°, so the ring is a flat hexagon."
+        },
+        {
+          "type": "paragraph",
+          "text": "Each carbon's leftover p orbital overlaps sideways with the p orbitals on **both** neighbours. That makes a ring of π electron density above and below the plane."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why can't ethene twist about its C=C bond?",
+          "options": [
+            "Twisting would break the π bond, because the p orbitals would no longer overlap",
+            "The σ bond is too short",
+            "The hydrogen atoms would collide"
+          ],
+          "answer": 0,
+          "right": "Yes. Sideways overlap needs the two p orbitals to stay parallel.",
+          "wrong": "Not quite. Which bond needs its orbitals lined up side by side?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State how the σ and π bonds in a C=C double bond are formed.",
-      "a": "The σ bond is formed by direct overlap of orbitals between the carbon atoms. The π bond is formed by sideways overlap of adjacent p orbitals above and below the σ bond.",
-      "marks": 2
+      "q": "Describe how a σ bond and a π bond form.",
+      "a": "A σ bond forms by direct, head-on overlap of orbitals between the bonding atoms. A π bond forms by sideways overlap of adjacent p orbitals, above and below the σ bond.",
+      "marks": 2,
+      "points": ["σ: **direct** (head-on) overlap of orbitals between the atoms.", "π: **sideways** overlap of adjacent **p orbitals**, above and below the σ bond."]
     },
     {
-      "q": "State the number of σ bonds and π bonds in HCN, and the hybridisation of the carbon atom.",
-      "a": "Two σ bonds and two π bonds. The carbon atom is sp hybridised.",
-      "marks": 3
+      "q": "How many σ and π bonds are in ethanenitrile, CH₃C≡N?",
+      "a": "5 σ and 2 π. There are three C–H, one C–C and one C≡N bond, and the triple bond has two π bonds.",
+      "marks": 2,
+      "points": ["**5 σ** bonds.", "**2 π** bonds."]
     },
     {
-      "q": "Explain why ethene is planar and has bond angles of about 120°.",
-      "a": "Each carbon atom is sp² hybridised and forms three σ bonds, which are trigonal planar at 120°. The unhybridised p orbitals overlap sideways to form the π bond, which holds the atoms in one plane.",
-      "marks": 3
+      "q": "State the hybridisation of each carbon in ethyne, C₂H₂, and the H–C–C bond angle.",
+      "a": "Each carbon is sp hybridised, and the bond angle is 180°.",
+      "marks": 2,
+      "points": ["**sp**.", "**180°**: the two sp orbitals point opposite ways."]
+    },
+    {
+      "q": "Explain why ethene molecules are planar.",
+      "a": "Each carbon is sp² with its three σ bonds in a plane at 120°. The p orbitals must stay parallel to overlap sideways in the π bond, so the molecule can't twist and all six atoms stay in one plane.",
+      "marks": 2,
+      "points": ["Each carbon is **sp²**, trigonal planar at 120°.", "The p orbitals must be **parallel** for the π bond, so there is no rotation."]
+    },
+    {
+      "q": "Explain why ethene reacts with electrophiles but ethane does not.",
+      "a": "Ethene has a π bond, a region of high electron density above and below the C–C σ bond. Ethane has only σ bonds, with no exposed electron density.",
+      "marks": 2,
+      "points": ["Ethene's **π bond** is a region of **high electron density**.", "It lies above and below the σ bond, where electrophiles are attracted to it."]
+    },
+    {
+      "q": "What is the hybridisation of the nitrogen atom in ammonia?",
+      "a": "sp³: three σ bonds and one lone pair, four hybrid orbitals in all.",
+      "marks": 1,
+      "points": ["**sp³** (three σ bonds plus one lone pair)."]
     }
   ],
   "boards": {
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 3.4.2", "CAIE 13.3.2", "CAIE 13.3.3", "CAIE 13.3.4"]
+      "spec_codes": ["CAIE 3.4.2", "CAIE 13.3.2", "CAIE 13.3.3", "CAIE 13.3.4"],
+      "worked_example": {
+        "exemplar_id": "808097c7-630e-44b8-abb4-68773272172b",
+        "source": "CAMBRIDGE jun 2023, Paper 41, Q4(a)",
+        "question": "**State the hybridisation of the carbon atoms and the C–C–H bond angle in benzene, C₆H₆.**\n\n**Explain how orbital overlap leads to the formation of σ and π bonds in benzene.**",
+        "marks": 3,
+        "think": [
+          "Each carbon bonds to three atoms: two C and one H. Three σ bonds means **sp²**, so the angle is 120°.",
+          "The σ bonds come from head-on overlap of the sp² orbitals with neighbouring orbitals.",
+          "Each carbon has one p orbital left over. It overlaps **sideways** with its neighbours' p orbitals to make the π bonding."
+        ],
+        "answer_points": [
+          "The bond angle is **120°** and the carbons are **sp²** hybridised.",
+          "σ bonds are formed by **head-on** (end-on, direct) overlap of orbitals.",
+          "π bonds are formed by **sideways** overlap of p orbitals."
+        ],
+        "tip": "The first mark needs both the angle and sp². For σ, head-on, end-on or direct overlap are all accepted; for π, sideways or lateral."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11",
-    "written_by": "Claude Sonnet 5.5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "86b3ff31-e56c-4517-a51b-c34c5cf22129",
       "d06e8cf7-fa6c-4727-b8ae-337351f5afc3",
       "8ebdd3e6-6e57-4d25-9c15-b63255851bf3",
       "061485cb-d7e6-4c81-a728-1b6ecb518d53"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": ["808097c7-630e-44b8-abb4-68773272172b"]
   }
 }

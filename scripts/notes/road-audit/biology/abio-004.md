@@ -11,3 +11,10 @@
 - **Hard for a beginner**: "R group", "residue" and "prosthetic group" are used before they are explained, the four levels sit in a dense table, and there is no drawing of a real amino acid.
 - **Maths**: none in the note. The rebuild adds no calculation.
 - **Format**: no stops, key-points and tables used, checks have no marking points, no worked examples although every course has usable questions, and it still carries an old checked_by.
+
+## Check
+
+- Science, coverage, worked examples, sort, explorer and the alanine figure all checked against the pack: right.
+- Fixed one mistake row that called "the 3D shape changes" wrong. One course's scheme accepts 3D shape, so it now says to name the tertiary structure because some schemes ignore 3D.
+- Every audit line is fixed: pH bonds, peptide bond, hydrophilic interactions, iron, collagen fibres and cross-links, biuret in the AQA extra with no heating.
+- Signed.

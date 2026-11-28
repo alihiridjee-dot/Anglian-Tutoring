@@ -7,27 +7,52 @@
   "sections": [
     {
       "heading": "Start here",
-      "stop": { "emoji": "🧭", "word": "The big picture" },
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
           "text": "Lipids are the fats and oils of living things. They don't dissolve in water, but they do dissolve in ethanol. The two groups you need are **triglycerides**, which store energy, and **phospholipids**, which build membranes."
         },
-        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
         {
           "type": "definitions",
           "items": [
-            { "term": "Fatty acid", "meaning": "A long chain of carbon and hydrogen atoms with a carboxyl group, –COOH, at one end." },
-            { "term": "Glycerol", "meaning": "A small molecule with three –OH groups. Fatty acids join onto them." },
-            { "term": "Ester bond", "meaning": "The bond that joins a fatty acid to glycerol, made by condensation." },
-            { "term": "Hydrophobic", "meaning": "Non-polar, so not attracted to water and doesn't mix with it." },
-            { "term": "Hydrophilic", "meaning": "Polar or charged, so attracted to water." }
+            {
+              "term": "Fatty acid",
+              "meaning": "A long chain of carbon and hydrogen atoms with a carboxyl group, –COOH, at one end."
+            },
+            {
+              "term": "Glycerol",
+              "meaning": "A small molecule with three –OH groups. Fatty acids join onto them."
+            },
+            {
+              "term": "Ester bond",
+              "meaning": "The bond that joins a fatty acid to glycerol, made by condensation."
+            },
+            {
+              "term": "Hydrophobic",
+              "meaning": "Non-polar, so not attracted to water and doesn't mix with it."
+            },
+            {
+              "term": "Hydrophilic",
+              "meaning": "Polar or charged, so attracted to water."
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "Which two groups of lipid does this note cover?",
-          "options": ["Triglycerides and phospholipids", "Starch and glycogen", "Fatty acids and amino acids"],
+          "options": [
+            "Triglycerides and phospholipids",
+            "Starch and glycogen",
+            "Fatty acids and amino acids"
+          ],
           "answer": 0,
           "right": "Right. One stores energy, the other builds membranes.",
           "wrong": "Not quite. Starch and glycogen are carbohydrates."
@@ -36,7 +61,10 @@
     },
     {
       "heading": "Fatty acids",
-      "stop": { "emoji": "⛓️", "word": "Saturated or not" },
+      "stop": {
+        "emoji": "⛓️",
+        "word": "Saturated or not"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -47,8 +75,14 @@
           "label": "A fatty acid",
           "formula": "R–COOH",
           "arrows": [
-            { "point": "R", "label": "Hydrocarbon chain: varies" },
-            { "point": "COOH", "label": "Carboxyl group: same in all" }
+            {
+              "point": "R",
+              "label": "Hydrocarbon chain: varies"
+            },
+            {
+              "point": "COOH",
+              "label": "Carboxyl group: same in all"
+            }
           ]
         },
         {
@@ -60,13 +94,46 @@
           "diagram": {
             "kind": "compare",
             "alt": "Saturated and unsaturated fatty acids compared: double bonds, hydrogens, shape, packing and state at room temperature.",
-            "items": ["Saturated", "Unsaturated"],
+            "items": [
+              "Saturated",
+              "Unsaturated"
+            ],
             "rows": [
-              { "feature": "C=C double bonds", "values": ["None: all C–C single", "At least one"] },
-              { "feature": "Hydrogens", "values": ["As many as possible", "Fewer"] },
-              { "feature": "Chain shape", "values": ["Straight", "Kinked at each C=C"] },
-              { "feature": "Packing", "values": ["Close together", "Further apart"] },
-              { "feature": "At room temperature", "values": ["Usually solid (fats)", "Usually liquid (oils)"] }
+              {
+                "feature": "C=C double bonds",
+                "values": [
+                  "None: all C–C single",
+                  "At least one"
+                ]
+              },
+              {
+                "feature": "Hydrogens",
+                "values": [
+                  "As many as possible",
+                  "Fewer"
+                ]
+              },
+              {
+                "feature": "Chain shape",
+                "values": [
+                  "Straight",
+                  "Kinked at each C=C"
+                ]
+              },
+              {
+                "feature": "Packing",
+                "values": [
+                  "Close together",
+                  "Further apart"
+                ]
+              },
+              {
+                "feature": "At room temperature",
+                "values": [
+                  "Usually solid (fats)",
+                  "Usually liquid (oils)"
+                ]
+              }
             ]
           }
         },
@@ -78,7 +145,10 @@
             "The kinks stop unsaturated chains packing closely, so they have **lower melting points**."
           ]
         },
-        { "type": "subheading", "text": "Working out unsaturated fat" },
+        {
+          "type": "subheading",
+          "text": "Working out unsaturated fat"
+        },
         {
           "type": "paragraph",
           "text": "Food labels give total fat and saturated fat. The rest is unsaturated: it contains C=C double bonds. A snack bar has 12.0 g of fat, of which 4.5 g is saturated."
@@ -98,10 +168,24 @@
             "alt": "Calculate the percentage of the fat in a food that is unsaturated, from its total fat and saturated fat.",
             "question": "A food contains {f} g of fat, of which {s} g is saturated. Calculate the percentage of the fat that is unsaturated.",
             "variables": [
-              { "id": "f", "min": 6, "max": 12, "step": 0.5 },
-              { "id": "s", "min": 1.5, "max": 5, "step": 0.5 }
+              {
+                "id": "f",
+                "min": 6,
+                "max": 12,
+                "step": 0.5
+              },
+              {
+                "id": "s",
+                "min": 1.5,
+                "max": 5,
+                "step": 0.5
+              }
             ],
-            "answer": { "formula": "(f - s) / f * 100", "unit": "%", "decimals": 1 },
+            "answer": {
+              "formula": "(f - s) / f * 100",
+              "unit": "%",
+              "decimals": 1
+            },
             "working": [
               "Unsaturated fat = {f} − {s} g",
               "Percentage = unsaturated fat ÷ {f} × 100 = {answer}"
@@ -124,7 +208,10 @@
     },
     {
       "heading": "Making a triglyceride",
-      "stop": { "emoji": "🔗", "word": "Three ester bonds" },
+      "stop": {
+        "emoji": "🔗",
+        "word": "Three ester bonds"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -136,10 +223,26 @@
             "kind": "trail",
             "alt": "Making a triglyceride: one glycerol and three fatty acids, three condensation reactions each removing water, giving three ester bonds.",
             "stops": [
-              { "emoji": "🧩", "label": "Glycerol", "word": "Three OH groups" },
-              { "emoji": "➕", "label": "Fatty acids", "word": "Three of them" },
-              { "emoji": "💧", "label": "Condensation", "word": "Three waters out" },
-              { "emoji": "🔗", "label": "Triglyceride", "word": "Three ester bonds" }
+              {
+                "emoji": "🧩",
+                "label": "Glycerol",
+                "word": "Three OH groups"
+              },
+              {
+                "emoji": "➕",
+                "label": "Fatty acids",
+                "word": "Three of them"
+              },
+              {
+                "emoji": "💧",
+                "label": "Condensation",
+                "word": "Three waters out"
+              },
+              {
+                "emoji": "🔗",
+                "label": "Triglyceride",
+                "word": "Three ester bonds"
+              }
             ]
           }
         },
@@ -148,7 +251,10 @@
           "label": "Making a triglyceride",
           "formula": "glycerol + 3 fatty acids → triglyceride + 3H₂O",
           "arrows": [
-            { "point": "3H₂O", "label": "One water per ester bond" }
+            {
+              "point": "3H₂O",
+              "label": "One water per ester bond"
+            }
           ]
         },
         {
@@ -162,15 +268,28 @@
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Glycerol and fatty acids join by a glycosidic bond", "right": "They join by ester bonds. Glycosidic bonds join sugars" },
-            { "wrong": "One water is released per triglyceride", "right": "Three: one for each ester bond" },
-            { "wrong": "A triglyceride is a polymer", "right": "It isn't: glycerol and fatty acids are not repeating monomers" }
+            {
+              "wrong": "Glycerol and fatty acids join by a glycosidic bond",
+              "right": "They join by ester bonds. Glycosidic bonds join sugars"
+            },
+            {
+              "wrong": "One water is released per triglyceride",
+              "right": "Three: one for each ester bond"
+            },
+            {
+              "wrong": "A triglyceride is a polymer",
+              "right": "It isn't: glycerol and fatty acids are not repeating monomers"
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "How many water molecules are used to hydrolyse one triglyceride fully?",
-          "options": ["One", "Two", "Three"],
+          "options": [
+            "One",
+            "Two",
+            "Three"
+          ],
           "answer": 2,
           "right": "Right. One for each of the three ester bonds.",
           "wrong": "Not quite. Count the ester bonds."
@@ -179,7 +298,10 @@
     },
     {
       "heading": "What triglycerides do",
-      "stop": { "emoji": "🔋", "word": "Energy in store" },
+      "stop": {
+        "emoji": "🔋",
+        "word": "Energy in store"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -231,7 +353,10 @@
     },
     {
       "heading": "Phospholipids",
-      "stop": { "emoji": "🫧", "word": "Heads and tails" },
+      "stop": {
+        "emoji": "🧼",
+        "word": "Heads and tails"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -242,13 +367,46 @@
           "diagram": {
             "kind": "compare",
             "alt": "A triglyceride and a phospholipid compared: what they are made of, their elements, polarity, behaviour in water and main role.",
-            "items": ["Triglyceride", "Phospholipid"],
+            "items": [
+              "Triglyceride",
+              "Phospholipid"
+            ],
             "rows": [
-              { "feature": "Made of", "values": ["Glycerol + 3 fatty acids", "Glycerol + 2 fatty acids + phosphate group"] },
-              { "feature": "Elements", "values": ["C, H, O", "C, H, O and P"] },
-              { "feature": "Polarity", "values": ["Hydrophobic throughout", "Hydrophilic head, hydrophobic tails"] },
-              { "feature": "In water", "values": ["Forms droplets or a separate layer", "Forms a bilayer, micelle or surface monolayer"] },
-              { "feature": "Main role", "values": ["Energy store", "Cell membranes"] }
+              {
+                "feature": "Made of",
+                "values": [
+                  "Glycerol + 3 fatty acids",
+                  "Glycerol + 2 fatty acids + phosphate group"
+                ]
+              },
+              {
+                "feature": "Elements",
+                "values": [
+                  "C, H, O",
+                  "C, H, O and P"
+                ]
+              },
+              {
+                "feature": "Polarity",
+                "values": [
+                  "Hydrophobic throughout",
+                  "Hydrophilic head, hydrophobic tails"
+                ]
+              },
+              {
+                "feature": "In water",
+                "values": [
+                  "Forms droplets or a separate layer",
+                  "Forms a bilayer, micelle or surface monolayer"
+                ]
+              },
+              {
+                "feature": "Main role",
+                "values": [
+                  "Energy store",
+                  "Cell membranes"
+                ]
+              }
             ]
           }
         },
@@ -256,7 +414,10 @@
           "type": "paragraph",
           "text": "Both have glycerol, ester bonds and fatty acids that may be saturated or unsaturated. Both are **insoluble** in water."
         },
-        { "type": "subheading", "text": "Why a bilayer forms" },
+        {
+          "type": "subheading",
+          "text": "Why a bilayer forms"
+        },
         {
           "type": "list",
           "items": [
@@ -276,27 +437,58 @@
             "kind": "sort",
             "alt": "A sorting activity. Statements are sorted into triglyceride only, phospholipid only, or both.",
             "prompt": "Sort each statement: triglyceride, phospholipid, or both?",
-            "groups": ["Triglyceride", "Phospholipid", "Both"],
+            "groups": [
+              "Triglyceride",
+              "Phospholipid",
+              "Both"
+            ],
             "items": [
-              { "text": "Three fatty acids", "group": 0 },
-              { "text": "Hydrophobic all over", "group": 0 },
-              { "text": "Contains phosphorus", "group": 1 },
-              { "text": "Forms a bilayer in water", "group": 1 },
-              { "text": "Has a hydrophilic head", "group": 1 },
-              { "text": "Contains ester bonds", "group": 2 },
-              { "text": "Insoluble in water", "group": 2 },
-              { "text": "Contains glycerol", "group": 2 }
+              {
+                "text": "Three fatty acids",
+                "group": 0
+              },
+              {
+                "text": "Hydrophobic all over",
+                "group": 0
+              },
+              {
+                "text": "Contains phosphorus",
+                "group": 1
+              },
+              {
+                "text": "Forms a bilayer in water",
+                "group": 1
+              },
+              {
+                "text": "Has a hydrophilic head",
+                "group": 1
+              },
+              {
+                "text": "Contains ester bonds",
+                "group": 2
+              },
+              {
+                "text": "Insoluble in water",
+                "group": 2
+              },
+              {
+                "text": "Contains glycerol",
+                "group": 2
+              }
             ]
           }
         },
         {
           "type": "tip",
-          "text": "Name the parts and say which way they face: **hydrophilic heads** towards water, **hydrophobic tails** away from it. Calling the bonds between phospholipids covalent loses the mark."
+          "text": "Name the parts and say which way they face: **hydrophilic heads** towards water, **hydrophobic tails** away from it. Calling the attraction between the heads and water a covalent bond loses the mark."
         },
         {
           "type": "quick-check",
           "q": "Which part of a phospholipid faces the cytoplasm?",
-          "options": ["The phosphate head", "The fatty acid tails"],
+          "options": [
+            "The phosphate head",
+            "The fatty acid tails"
+          ],
           "answer": 0,
           "right": "Right. The cytoplasm is watery, so the hydrophilic heads face it.",
           "wrong": "Not quite. The cytoplasm is mostly water. Which part is attracted to water?"
@@ -305,7 +497,10 @@
     },
     {
       "heading": "The emulsion test",
-      "stop": { "emoji": "🥛", "word": "Milky means lipid" },
+      "stop": {
+        "emoji": "🥛",
+        "word": "Milky means lipid"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -314,9 +509,21 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Dissolve", "text": "Shake the sample with **ethanol**.", "why": "Any lipid dissolves in the ethanol." },
-            { "lead": "Add water", "text": "Pour the ethanol into water and shake.", "why": "The lipid can't stay dissolved in water, so it comes out as tiny droplets." },
-            { "lead": "Look", "text": "A **milky white emulsion** means lipid is present. A clear liquid means none.", "why": "The droplets scatter light, which makes the liquid look white." }
+            {
+              "lead": "Dissolve",
+              "text": "Shake the sample with **ethanol**.",
+              "why": "Any lipid dissolves in the ethanol."
+            },
+            {
+              "lead": "Add water",
+              "text": "Pour the ethanol into water and shake.",
+              "why": "The lipid can't stay dissolved in water, so it comes out as tiny droplets."
+            },
+            {
+              "lead": "Look",
+              "text": "A **milky white emulsion** means lipid is present. A clear liquid means none.",
+              "why": "The droplets scatter light, which makes the liquid look white."
+            }
           ]
         },
         {
@@ -362,7 +569,10 @@
       "q": "A food has 9.0 g of fat, of which 3.6 g is saturated. What percentage of the fat is unsaturated?",
       "a": "9.0 − 3.6 = 5.4 g; 5.4 ÷ 9.0 × 100 = 60%",
       "marks": 2,
-      "points": ["Unsaturated fat: 9.0 − 3.6 = **5.4 g**", "5.4 ÷ 9.0 × 100 = **60%**"]
+      "points": [
+        "Unsaturated fat: 9.0 − 3.6 = **5.4 g**",
+        "5.4 ÷ 9.0 × 100 = **60%**"
+      ]
     },
     {
       "q": "Give two ways a triglyceride's structure suits it as an energy store.",
@@ -385,7 +595,15 @@
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.1.3a", "AQA 3.1.3b", "AQA 3.1.3c", "AQA 3.1.3d", "AQA 3.1.3e", "AQA 3.1.3f", "AQA 3.1.3g"],
+      "spec_codes": [
+        "AQA 3.1.3a",
+        "AQA 3.1.3b",
+        "AQA 3.1.3c",
+        "AQA 3.1.3d",
+        "AQA 3.1.3e",
+        "AQA 3.1.3f",
+        "AQA 3.1.3g"
+      ],
       "worked_example": {
         "exemplar_id": "24c871c5-a544-4d94-b595-6286c955348f",
         "source": "AQA jun 2018, Paper 1, Q10.2",
@@ -410,7 +628,11 @@
       }
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 2.1.2h", "OCR 2.1.2i", "OCR 2.1.2j"],
+      "spec_codes": [
+        "OCR 2.1.2h",
+        "OCR 2.1.2i",
+        "OCR 2.1.2j"
+      ],
       "worked_example": {
         "exemplar_id": "7e534919-f778-41b4-8e06-383d92d2ab72",
         "source": "OCR nov 2021, Paper 2, Q18(a)",
@@ -431,7 +653,10 @@
       "extra": [
         {
           "heading": "Cholesterol",
-          "stop": { "emoji": "🧱", "word": "Membrane stabiliser" },
+          "stop": {
+            "emoji": "🧱",
+            "word": "Membrane stabiliser"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -469,7 +694,11 @@
             {
               "type": "quick-check",
               "q": "What does cholesterol do to a cell membrane?",
-              "options": ["Increases its stability", "Makes it fully permeable", "Gives it a cell wall"],
+              "options": [
+                "Increases its stability",
+                "Makes it fully permeable",
+                "Gives it a cell wall"
+              ],
               "answer": 0,
               "right": "Right. It keeps fluidity in check as the temperature changes.",
               "wrong": "Not quite. Think about what it does to fluidity in heat and cold."
@@ -479,7 +708,9 @@
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 1.14"],
+      "spec_codes": [
+        "EDEX 1.14"
+      ],
       "worked_example": {
         "exemplar_id": "0a1cb593-1f3b-415e-9bfd-fb472a671502",
         "source": "EDEXCEL jun 2018, Paper 2, Q2(a)(ii)",
@@ -500,7 +731,11 @@
       }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 2.2.9", "CAIE 2.2.10", "CAIE 2.2.11"],
+      "spec_codes": [
+        "CAIE 2.2.9",
+        "CAIE 2.2.10",
+        "CAIE 2.2.11"
+      ],
       "worked_example": {
         "exemplar_id": "0016ec42-3527-4ce3-9100-2c11ca0359ff",
         "source": "CAMBRIDGE jun 2025, Paper 24, Q2(b)(ii)",
@@ -510,7 +745,10 @@
           "A bond is being broken by an enzyme in the gut, using water: that is **hydrolysis**.",
           "The bond between glycerol and a fatty acid is the **ester** bond."
         ],
-        "answer_points": ["**Hydrolysis**.", "An **ester** bond."],
+        "answer_points": [
+          "**Hydrolysis**.",
+          "An **ester** bond."
+        ],
         "tip": "Each word is one mark. Glycosidic and peptide bonds belong to sugars and proteins."
       }
     }
@@ -540,6 +778,8 @@
       "7e534919-f778-41b4-8e06-383d92d2ab72",
       "0a1cb593-1f3b-415e-9bfd-fb472a671502",
       "0016ec42-3527-4ce3-9100-2c11ca0359ff"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

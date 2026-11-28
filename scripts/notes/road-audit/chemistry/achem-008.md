@@ -8,3 +8,11 @@
 - **Misplaced**: the origin of pressure and the ideal-gas assumptions are asked for only by Cambridge (CAIE 4.1.1, 4.1.2), yet sit in the shared sections. The three extras only repeat the spec.
 - **Hard for a beginner**: unit conversions come as a bare table with no reason why SI units are needed, and no picture shows particles hitting the wall.
 - **Maths**: sums are right (1.23 dm³, 0.0808 mol), but they are written as steps, and the checks have no marking points.
+
+## Check
+
+- Fixed the units tip. It said a wrong unit also loses the final-answer mark, but the schemes in the pack carry an error forward and still credit later marks. It now says the wrong unit loses the conversion mark and later marks can still follow, so show every line.
+- Trimmed the Cambridge tip's "commonest slip" claim, which no scheme supports.
+- Sums worked: 1.23 dm³, 487 cm³, Mᵣ 44.0, 0.0808 mol, 249 and 248 cm³, Mᵣ 61.4, 2.45 × 10⁻³ mol and 183 for Cl₂O₇, 7.47 × 10⁻³ and 0.0149 mol, Mᵣ 76.3 for CS₂. All right. The slider (kPa × dm³ gives J) and both practices are right at both ends.
+- Real-gas wording, slider alt text, the Cambridge extra and the lab method all fix their audit lines.
+- Signed.

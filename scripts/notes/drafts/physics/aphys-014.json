@@ -3,293 +3,476 @@
   "concept_id": "aphys-014",
   "subject": "physics",
   "title": "Momentum, impulse and force",
-  "key_idea": "Momentum is mass × velocity, and it has a direction. A resultant force changes momentum, and the force equals the rate of change of momentum. The change in momentum is the impulse, which is the area under a force–time graph.",
+  "key_idea": "Momentum is mass × velocity, and it has a direction. A resultant force changes momentum: the force equals the rate of change of momentum. The change in momentum is the impulse, FΔt, which is the area under a force–time graph.",
   "sections": [
     {
-      "heading": "Linear momentum",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section defines momentum and shows why its direction matters."
+          "text": "A lorry rolling slowly and a bullet flying fast are both hard to stop. **Momentum** measures that: how much motion an object has, and in which direction."
         },
+        {
+          "type": "paragraph",
+          "text": "Forces change momentum. Knowing how lets you work out the force in a crash, a kick or a bounce, and why air bags and crumple zones save lives."
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Linear momentum",
-              "meaning": "The product of an object's mass and its velocity."
-            },
-            {
-              "term": "Vector",
-              "meaning": "A quantity with both size and direction."
-            }
+            { "term": "Linear momentum", "meaning": "Mass × velocity. A vector, in the direction of the velocity." },
+            { "term": "Vector", "meaning": "A quantity with both size and direction." },
+            { "term": "Δ (delta)", "meaning": "\"Change in\": Δp is final momentum − initial momentum." },
+            { "term": "Impulse", "meaning": "Force × the time it acts for. It equals the change in momentum." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is momentum a vector?",
+          "options": ["Because velocity is a vector", "Because mass is a vector", "Because it is measured in N s"],
+          "answer": 0,
+          "right": "Right. Mass has no direction, so momentum takes its direction from the velocity.",
+          "wrong": "Not quite. Momentum is mass × velocity. Which of the two has a direction?"
+        }
+      ]
+    },
+    {
+      "heading": "Momentum",
+      "stop": { "emoji": "🎳", "word": "Mass times velocity" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop gives the momentum equation and shows how to handle its direction."
         },
         {
           "type": "equation",
           "label": "Linear momentum",
           "formula": "p = mv",
           "arrows": [
-            {
-              "point": "p",
-              "label": "Momentum (kg m/s or N s)"
-            },
-            {
-              "point": "m",
-              "label": "Mass (kg)"
-            },
-            {
-              "point": "v",
-              "label": "Velocity (m/s)"
-            }
+            { "point": "p", "label": "Momentum (kg m s⁻¹)" },
+            { "point": "m", "label": "Mass (kg)" },
+            { "point": "v", "label": "Velocity (m s⁻¹)" }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Momentum is a **vector**. It points in the same direction as the velocity.",
-            "In one dimension, choose one direction as positive. Momentum in the opposite direction is negative.",
-            "A heavy, slow object and a light, fast object can have the same momentum."
+            { "emoji": "➡️", "lead": "Pick a positive direction.", "text": "Momentum the other way is **negative**." },
+            { "emoji": "🟰", "lead": "Units:", "text": "kg m s⁻¹, which is the same as **N s**, because 1 N = 1 kg m s⁻²." },
+            { "emoji": "⚖️", "lead": "Heavy and slow, or light and fast,", "text": "can have the same momentum." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Momentum = mass × velocity, measured in kg m/s.",
-            "Momentum is a vector, so its sign shows its direction."
+            "A **1200 kg** car moves at **15 m s⁻¹** east. Find its momentum.",
+            "p = mv = 1200 × 15 = **18 000 kg m s⁻¹** east"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A 2.0 kg trolley moves right at 3.0 m s⁻¹. A 1.0 kg trolley moves left at 4.0 m s⁻¹. What is their total momentum, right positive?",
+          "options": ["2.0 kg m s⁻¹", "10 kg m s⁻¹", "−2.0 kg m s⁻¹"],
+          "answer": 0,
+          "right": "Right. 2.0 × 3.0 + 1.0 × (−4.0) = 6.0 − 4.0 = 2.0 kg m s⁻¹, to the right.",
+          "wrong": "Not quite. The left-moving trolley's momentum is negative. Add the two with their signs."
         }
       ]
     },
     {
-      "heading": "Force as rate of change of momentum",
+      "heading": "Force changes momentum",
+      "stop": { "emoji": "💥", "word": "Rate of change" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A resultant force changes an object's momentum. The bigger the force, the faster the momentum changes."
+          "text": "This is Newton's second law in its full form. The resultant force on an object equals the rate at which its momentum changes."
         },
         {
           "type": "equation",
           "label": "Force as rate of change of momentum",
-          "formula": "F = Δp / Δt = Δ(mv) / Δt",
+          "formula": "F = Δp ÷ Δt",
           "arrows": [
-            {
-              "point": "F",
-              "label": "Resultant force (N)"
-            },
-            {
-              "point": "Δp",
-              "label": "Change in momentum (kg m/s)"
-            },
-            {
-              "point": "Δt",
-              "in": "Δp / Δt",
-              "label": "Time taken (s)"
-            }
+            { "point": "F", "label": "Resultant force (N)" },
+            { "point": "Δp", "label": "Change in momentum (kg m s⁻¹)" },
+            { "point": "Δt", "label": "Time taken (s)" }
           ]
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "This is Newton's second law in its general form.",
-            "If the mass is constant, Δ(mv) = mΔv. Then F = mΔv / Δt = **ma**.",
-            "So F = ma is a special case of F = Δp / Δt, for a constant mass.",
-            "The force is in the same direction as the change in momentum."
+            { "lead": "Write Δp", "text": "Δp = Δ(mv). If the mass stays constant, Δ(mv) = mΔv." },
+            { "lead": "Divide", "text": "F = mΔv ÷ Δt, and Δv ÷ Δt is the acceleration." },
+            { "lead": "So", "text": "**F = ma** is the special case of F = Δp ÷ Δt when the mass is constant." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Resultant force = rate of change of momentum.",
-            "F = ma is the special case where the mass stays constant."
+            "A **0.40 kg** football is kicked from rest to **25 m s⁻¹**. The kick lasts **0.010 s**. Find the average force.",
+            "Δp = 0.40 × 25 − 0 = 10 kg m s⁻¹",
+            "F = Δp ÷ Δt = 10 ÷ 0.010 = **1000 N**"
           ]
+        },
+        { "type": "subheading", "text": "When it bounces back" },
+        {
+          "type": "paragraph",
+          "text": "If an object reverses, its velocity changes sign. The change in momentum is then bigger than either momentum on its own."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A **0.20 kg** ball hits a wall at **8.0 m s⁻¹** and bounces back at **6.0 m s⁻¹**. Contact lasts **0.050 s**.",
+            "Towards the wall is positive: u = +8.0, v = −6.0",
+            "Δp = 0.20 × (−6.0 − 8.0) = −2.8 kg m s⁻¹",
+            "F = −2.8 ÷ 0.050 = −56 N: **56 N** away from the wall"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the average force on a ball that hits a wall and bounces straight back.",
+            "question": "A ball of mass {m} kg hits a wall at {u} m s⁻¹ and bounces straight back at {v} m s⁻¹. It is in contact with the wall for {t} s. Find the average force on the ball.",
+            "variables": [
+              { "id": "m", "min": 0.05, "max": 0.5, "step": 0.05 },
+              { "id": "u", "min": 5, "max": 20, "step": 1 },
+              { "id": "v", "min": 2, "max": 15, "step": 1 },
+              { "id": "t", "min": 0.01, "max": 0.1, "step": 0.01 }
+            ],
+            "answer": { "formula": "m * (u + v) / t", "unit": "N", "decimals": 1, "tolerance_percent": 2 },
+            "working": [
+              "The velocity reverses, so Δv = {u} + {v}",
+              "Δp = {m} × ({u} + {v})",
+              "F = Δp ÷ Δt = {m} × ({u} + {v}) ÷ {t} = {answer} N"
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🚿", "lead": "A stream of fluid:", "text": "F = (mass hitting per second) × change in velocity. A hose sends 2.0 kg of water per second at 15 m s⁻¹ onto a wall: F = 2.0 × 15 = 30 N." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Taking Δv = 8.0 − 6.0 for a bounce", "right": "The direction reverses: Δv = 8.0 + 6.0" },
+            { "wrong": "Using F = ma when the mass changes", "right": "Use F = Δp ÷ Δt" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A gas atom hits a wall at speed v and rebounds at the same speed. What is the size of its change in momentum?",
+          "options": ["0", "mv", "2mv"],
+          "answer": 2,
+          "right": "Right. From +mv to −mv is a change of 2mv.",
+          "wrong": "Not quite. Momentum is a vector. What is −mv minus +mv?"
         }
       ]
     },
     {
-      "heading": "Impulse and force–time graphs",
+      "heading": "Impulse",
+      "stop": { "emoji": "🥊", "word": "Force × time" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Rearranging F = Δp / Δt gives the impulse of a force."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Impulse",
-              "meaning": "The force multiplied by the time it acts. It equals the change in momentum."
-            }
-          ]
+          "text": "Multiply both sides of F = Δp ÷ Δt by Δt. You get the **impulse**, and it equals the change in momentum."
         },
         {
           "type": "equation",
           "label": "Impulse",
           "formula": "impulse = FΔt = Δp",
           "arrows": [
-            {
-              "point": "F",
-              "label": "Constant force (N)"
-            },
-            {
-              "point": "Δt",
-              "label": "Time the force acts (s)"
-            },
-            {
-              "point": "Δp",
-              "label": "Change in momentum (N s)"
-            }
+            { "point": "F", "label": "Constant force (N)" },
+            { "point": "Δt", "label": "Time the force acts (s)" },
+            { "point": "Δp", "label": "Change in momentum (N s)" }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "On a force–time graph, the **area under the line** is the impulse.",
-            "The area is therefore the change in momentum.",
-            "For a force that changes with time, split the area into rectangles and triangles, or count squares.",
-            "For a curved graph, estimate the area, for example by counting squares."
+            "A force of **40 N** acts on a **2.0 kg** trolley, at rest, for **0.25 s**.",
+            "Impulse = 40 × 0.25 = 10 N s, so Δp = 10 kg m s⁻¹",
+            "v = Δp ÷ m = 10 ÷ 2.0 = **5.0 m s⁻¹**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For the same change in momentum, a **longer contact time** means a **smaller average force**. A short contact time means a big one."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider showing a car stopping in a crash. Changing the contact time changes the average force while the change in momentum stays the same.",
+            "alt": "A car is stopped in a crash. Change the mass, speed and contact time. The change in momentum depends only on mass and speed; the average force falls as the contact time rises.",
             "inputs": [
-              {
-                "id": "m",
-                "label": "Mass of car",
-                "unit": "kg",
-                "min": 800,
-                "max": 2000,
-                "step": 100,
-                "value": 1200
-              },
-              {
-                "id": "v",
-                "label": "Speed before impact",
-                "unit": "m/s",
-                "min": 5,
-                "max": 30,
-                "step": 1,
-                "value": 15
-              },
-              {
-                "id": "t",
-                "label": "Contact time",
-                "unit": "s",
-                "min": 0.05,
-                "max": 0.6,
-                "step": 0.05,
-                "value": 0.1
-              }
+              { "id": "m", "label": "Mass of car", "unit": "kg", "min": 800, "max": 2000, "step": 100, "value": 1200 },
+              { "id": "v", "label": "Speed before impact", "unit": "m s⁻¹", "min": 5, "max": 30, "step": 1, "value": 15 },
+              { "id": "t", "label": "Contact time", "unit": "s", "min": 0.05, "max": 0.6, "step": 0.05, "value": 0.1 }
             ],
             "outputs": [
-              {
-                "label": "Change in momentum",
-                "unit": "kg m/s",
-                "formula": "m * v",
-                "decimals": 0
-              },
-              {
-                "label": "Average force",
-                "unit": "N",
-                "formula": "m * v / t",
-                "decimals": 0
-              }
+              { "label": "Change in momentum", "unit": "kg m s⁻¹", "formula": "m * v", "decimals": 0 },
+              { "label": "Average force", "unit": "N", "formula": "m * v / t", "decimals": 0 }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "For the same change in momentum, a **longer contact time** gives a smaller average force.",
-            "Crumple zones, air bags, padding and packaging all lengthen the contact time.",
-            "A kicked football is the opposite case: a short contact time means a large force."
+            { "emoji": "🚗", "lead": "Crumple zones, air bags, seat belts:", "text": "make the stop take longer, so the force on people is smaller." },
+            { "emoji": "📦", "lead": "Packaging:", "text": "squashes on impact, so a fragile item stops over a longer time." },
+            { "emoji": "⚽", "lead": "A kick or a golf swing:", "text": "a short contact time gives a large force." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "tip",
+          "text": "Mark schemes want the chain: the change in momentum is the same, the time is longer, so the force (rate of change of momentum) is smaller. \"It cushions the blow\" earns nothing."
+        },
+        {
+          "type": "quick-check",
+          "q": "An air bag inflates in a crash. Which quantity does it increase?",
+          "options": ["The driver's change in momentum", "The time taken to stop the driver", "The force on the driver"],
+          "answer": 1,
+          "right": "Right. The change in momentum is fixed. A longer time means a smaller force.",
+          "wrong": "Not quite. The driver goes from the same speed to rest either way. What can the air bag change?"
+        }
+      ]
+    },
+    {
+      "heading": "Force–time graphs",
+      "stop": { "emoji": "📈", "word": "Area is impulse" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Real forces rarely stay constant. On a graph of force against time, the **area under the line** is FΔt, the impulse, which is the change in momentum."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A golf club hitting a ball",
+            "alt": "A force–time graph shaped like a triangle. The force rises steadily from 0 to 1200 N at 2.0 ms, then falls steadily back to 0 at 4.0 ms.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "t in ms", "min": 0, "max": 5, "step": 1 },
+              "y": { "title": "F in N", "min": 0, "max": 1400, "step": 200 },
+              "series": [{ "name": "force", "points": [[0, 0], [2, 1200], [4, 0]] }]
+            }
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            "Impulse = FΔt = change in momentum.",
-            "The area under a force–time graph is the impulse.",
-            "A longer contact time reduces the force for the same change in momentum."
+            "The ball has a mass of **0.048 kg** and starts at rest. Find its speed as it leaves the club.",
+            "Area of the triangle = ½ × 4.0 × 10⁻³ × 1200 = 2.4 N s",
+            "Δp = 2.4 kg m s⁻¹, so v = 2.4 ÷ 0.048 = **50 m s⁻¹**"
           ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Straight-line graphs: split the area into rectangles and triangles.",
+            "Curved graphs: **estimate** the area by counting squares, then multiply by the impulse one square stands for.",
+            "Read the time axis carefully: ms means × 10⁻³ s."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A force–time graph is a rectangle: 50 N for 0.20 s. What is the change in momentum?",
+          "options": ["10 N s", "250 N s", "0.004 N s"],
+          "answer": 0,
+          "right": "Right. Area = 50 × 0.20 = 10 N s, which is the change in momentum.",
+          "wrong": "Not quite. Find the area of the rectangle: height × width."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A 0.15 kg ball is moving at 20 m/s. Calculate its momentum.",
-      "a": "p = mv = 0.15 × 20 = 3.0 kg m/s, in the direction of motion.",
-      "marks": 2
+      "q": "A 0.15 kg ball moves at 20 m s⁻¹. Calculate its momentum.",
+      "a": "p = mv = 0.15 × 20 = 3.0 kg m s⁻¹, in the direction of motion.",
+      "marks": 2,
+      "points": ["p = mv = 0.15 × 20", "p = **3.0 kg m s⁻¹** (or N s)"]
     },
     {
-      "q": "A force of 40 N acts on a trolley for 0.25 s. State the impulse and the change in momentum of the trolley.",
-      "a": "Impulse = FΔt = 40 × 0.25 = 10 N s. The change in momentum is equal to the impulse, 10 kg m/s.",
-      "marks": 2
+      "q": "Show that N s and kg m s⁻¹ are the same unit.",
+      "a": "1 N = 1 kg m s⁻², so 1 N s = 1 kg m s⁻² × s = 1 kg m s⁻¹.",
+      "marks": 1,
+      "points": ["1 N = 1 kg m s⁻², so **N s = kg m s⁻²** × s = kg m s⁻¹"]
+    },
+    {
+      "q": "A 0.060 kg ball hits a wall at 20 m s⁻¹ and bounces straight back at 15 m s⁻¹. It is in contact for 0.025 s. Find the average force on it.",
+      "a": "Δp = 0.060 × (20 + 15) = 2.1 kg m s⁻¹. F = 2.1 ÷ 0.025 = 84 N, away from the wall.",
+      "marks": 3,
+      "points": ["Velocity reverses: Δv = 20 + 15 = 35 m s⁻¹", "Δp = 0.060 × 35 = 2.1 kg m s⁻¹", "F = 2.1 ÷ 0.025 = **84 N**"]
     },
     {
       "q": "Explain, using momentum, why an air bag reduces the force on a driver in a crash.",
-      "a": "The driver's momentum changes by the same amount to reach zero. The air bag increases the time over which this happens. Force = rate of change of momentum, so the average force is smaller.",
-      "marks": 3
+      "a": "The driver's change in momentum is the same, from moving to rest. The air bag makes it happen over a longer time. Force is the rate of change of momentum, so the force is smaller.",
+      "marks": 3,
+      "points": ["The **change in momentum** is the same.", "The air bag **increases the time** it takes.", "F = Δp ÷ Δt, so the **force is smaller**."]
+    },
+    {
+      "q": "Explain why F = ma is a special case of F = Δp ÷ Δt.",
+      "a": "Δp = Δ(mv). If m is constant, Δ(mv) = mΔv, so F = mΔv ÷ Δt = ma. It only holds when the mass doesn't change.",
+      "marks": 2,
+      "points": ["For constant mass, Δ(mv) = **mΔv**", "So F = mΔv ÷ Δt = **ma**"]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.4.1.6"],
+      "worked_example": {
+        "exemplar_id": "5600df48-5d80-4f1a-b9c6-e1b2aaa6f42a",
+        "source": "AQA jun 2019, Paper 1, Q05.5",
+        "question": "Safety barriers are used on motorways to stop vehicles crossing from one carriageway to the other. The standard test of a safety barrier uses a vehicle that contains dummies.\n\nThe steel safety barrier deforms during the collision. A different safety barrier uses a solid concrete wall which does not deform. The same standard test is carried out on the concrete wall.\n\n**Discuss which type of barrier would cause less damage to the dummies in the test.**",
+        "marks": 2,
+        "think": [
+          "The vehicle has the same change in momentum whichever barrier it hits.",
+          "A barrier that deforms makes the collision last longer.",
+          "Force = rate of change of momentum. Longer time, smaller force."
+        ],
+        "answer_points": [
+          "The steel barrier deforms, which **increases the contact time**.",
+          "Impulse = FΔt = change in momentum is the same, so the **force on the dummies is smaller**. The steel barrier causes less damage."
+        ],
+        "tip": "An energy argument works too: the barrier deforms, so the stopping distance is longer, and work done = Fs gives a smaller force."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Conservation of momentum",
+          "stop": { "emoji": "🎱", "word": "Total stays the same" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "When objects collide or push apart, the forces between them are equal and opposite and last the same time. So their impulses cancel."
+            },
+            {
+              "type": "definitions",
               "items": [
-                "Quantitative questions can use forces that **vary with time**. Find the impulse from the area under the force–time graph.",
-                "Impact forces depend on contact times. Examples are kicking a football, crumple zones and packaging.",
-                "Be ready to discuss momentum and ethical transport design. Lengthening the stopping time of a vehicle reduces the force on its passengers.",
-                "Elastic and inelastic collisions and explosions are covered in the note on conservation of momentum."
+                { "term": "Conservation of momentum", "meaning": "With no external force, the total momentum of a system stays the same." },
+                { "term": "Elastic collision", "meaning": "Total kinetic energy is the same before and after." },
+                { "term": "Inelastic collision", "meaning": "Some kinetic energy is transferred to other stores, such as heat and sound." },
+                { "term": "Explosion", "meaning": "Objects at rest push apart. Total momentum is zero before and after." }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A **2.0 kg** trolley at **3.0 m s⁻¹** hits a stationary **1.0 kg** trolley. They stick together.",
+                "Momentum before = 2.0 × 3.0 = 6.0 kg m s⁻¹",
+                "After: 3.0 × v = 6.0, so v = **2.0 m s⁻¹**",
+                "Kinetic energy: ½ × 2.0 × 3.0² = 9.0 J before, ½ × 3.0 × 2.0² = 6.0 J after. So it is **inelastic**."
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "⛸️", "lead": "An explosion:", "text": "a 60 kg skater and a 40 kg skater push apart from rest. If the 40 kg one moves at 3.0 m s⁻¹, the other moves at 120 ÷ 60 = 2.0 m s⁻¹ the other way." },
+                { "emoji": "🚙", "lead": "Transport design:", "text": "crumple zones, barriers and air bags don't change a crash's momentum change. They spread it over a longer time, so people feel a smaller force." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Two trucks moving towards each other collide and join. Which is always true, with no external forces?",
+              "options": ["Total momentum is conserved", "Total kinetic energy is conserved", "Both trucks stop"],
+              "answer": 0,
+              "right": "Right. Momentum is always conserved. Joining up means kinetic energy is lost: it is inelastic.",
+              "wrong": "Not quite. Which quantity is conserved in every collision, elastic or not?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 2.21", "EDEX 6.97"]
+      "spec_codes": ["EDEX 2.21", "EDEX 6.97"],
+      "worked_example": {
+        "exemplar_id": "0fd50eb3-7d06-45ea-bb21-cb3ffeedf43e",
+        "source": "EDEXCEL jun 2025, Paper 1, Q16(a)(i)",
+        "question": "Curling is a sport played on ice. Players slide stones made of granite along the ice. Each stone has a mass of 18 kg.\n\nStone A is moving with a velocity of 2.1 m s⁻¹. Stone B is initially stationary.\n\n**Show that the momentum of A is about 40 N s.**",
+        "marks": 2,
+        "think": [
+          "Momentum is mass × velocity.",
+          "It's a \"show that\", so write the substitution and give the answer to more figures than the question does."
+        ],
+        "answer_points": [
+          "Uses p = mv: p = 18 × 2.1",
+          "p = **37.8 N s**, which is about 40 N s"
+        ],
+        "tip": "In a \"show that\", writing just 40 N s earns nothing. Give the unrounded value, 37.8 N s."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 3.1.3", "CAIE 3.1.4"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "You must be able to **define** momentum: the product of mass and velocity.",
-                "You must be able to **define** force: the rate of change of momentum.",
-                "Use both definitions to solve problems, not only to state them."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "7331d252-bd23-4cc1-8386-d61c0d7e83cc",
+        "source": "CAMBRIDGE jun 2025, Paper 22, Q4(b)(ii)",
+        "question": "A small ball is dropped from rest and falls vertically downwards. The ball collides with the ground and bounces back vertically upwards.\n\nThe ball has mass 0.25 kg and is in contact with the ground for a time of 0.18 s. Just before the ball hits the ground, it has speed 5.2 m s⁻¹. Just after it leaves the ground, it has speed 3.6 m s⁻¹.\n\nAir resistance acting on the ball is negligible.\n\n**Determine the average force on the ball during the collision with the ground.**",
+        "marks": 2,
+        "think": [
+          "The ball reverses, so its change in velocity is 5.2 + 3.6, not 5.2 − 3.6.",
+          "Change in momentum = 0.25 × 8.8.",
+          "Divide by the contact time: F = Δp ÷ Δt."
+        ],
+        "answer_points": [
+          "Uses F = Δp ÷ Δt: Δp = 0.25 × (3.6 + 5.2) = 2.2 kg m s⁻¹",
+          "F = 2.2 ÷ 0.18 = **12 N**"
+        ],
+        "tip": "Subtracting the speeds, 5.2 − 3.6, is the usual slip. Momentum is a vector, so a reversal adds the two."
+      }
     },
     "ocr_alevel": {
       "spec_codes": ["OCR 3.5.1b", "OCR 3.5.1c", "OCR 3.5.1d", "OCR 3.5.1e"],
+      "worked_example": {
+        "exemplar_id": "02a0d531-9d1c-4cdc-a0bc-67e829271dfd",
+        "source": "OCR nov 2020, Paper 1, Q21(b)(i)",
+        "question": "A kiln used to harden ceramics has a sealed chamber full of argon.\n\nA single atom of argon is travelling horizontally towards a vertical side X of the chamber. The initial speed of this atom is 990 m s⁻¹. After the collision, it rebounds at the same speed.\n\nMass of argon atom = 6.6 × 10⁻²⁶ kg\n\n**Calculate the change in momentum Δp of this atom.**",
+        "marks": 2,
+        "think": [
+          "Find the momentum before: p = mv.",
+          "The atom rebounds at the same speed, so its momentum goes from +p to −p.",
+          "The size of the change is 2p."
+        ],
+        "answer_points": [
+          "p = 6.6 × 10⁻²⁶ × 990 = 6.5 × 10⁻²³ kg m s⁻¹",
+          "Δp = 2 × 6.6 × 10⁻²⁶ × 990 = **1.3 × 10⁻²² kg m s⁻¹**"
+        ],
+        "tip": "The sign of the answer is ignored, but forgetting the factor of 2 loses the final mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Impulse from data",
+          "stop": { "emoji": "🧮", "word": "Strip by strip" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "A data-logger gives you force readings at equal time steps. A spreadsheet can turn them into an impulse by adding up thin strips of area."
+            },
+            {
+              "type": "steps",
               "items": [
-                "Be able to **estimate the area** under a non-linear force–time graph, for example by counting squares.",
-                "A spreadsheet can find the impulse from force–time data. Multiply each force by its time interval, then add the results.",
-                "Know that F = ma is a special case of net force = Δp / Δt."
+                { "lead": "Columns", "text": "Put time in one column and force in the next." },
+                { "lead": "Strips", "text": "For each step, find the mean of the two forces at its ends." },
+                { "lead": "Areas", "text": "Multiply each mean force by the time step, Δt." },
+                { "lead": "Add", "text": "Sum the strips. The total is the impulse.", "why": "Smaller time steps make the estimate closer to the true area." }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Forces every **1.0 ms**: 0, 300, 800, 500, 0 N.",
+                "Mean force of each strip: 150, 550, 650, 250 N",
+                "Impulse = (150 + 550 + 650 + 250) × 0.0010 = **1.6 N s**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "How could you make a spreadsheet's estimate of impulse more accurate?",
+              "options": ["Use a shorter time step", "Use fewer readings", "Use only the biggest force"],
+              "answer": 0,
+              "right": "Right. Thinner strips follow the curve more closely.",
+              "wrong": "Not quite. Each strip is an approximation. How would you make each one fit the curve better?"
             }
           ]
         }
@@ -298,8 +481,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "c09c795f-6693-4997-8490-0ea47d321168",
       "f09bc19d-23e2-4dc2-b9f8-88b1e8b7ac35",
@@ -311,8 +494,11 @@
       "1a324e45-e1ab-48a9-ac14-579290895d3e",
       "1ba28219-995d-44a3-881c-ac209520fe2d"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "5600df48-5d80-4f1a-b9c6-e1b2aaa6f42a",
+      "0fd50eb3-7d06-45ea-bb21-cb3ffeedf43e",
+      "7331d252-bd23-4cc1-8386-d61c0d7e83cc",
+      "02a0d531-9d1c-4cdc-a0bc-67e829271dfd"
+    ]
   }
 }

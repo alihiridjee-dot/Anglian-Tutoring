@@ -3,33 +3,52 @@
   "concept_id": "aphys-004",
   "subject": "physics",
   "title": "Measuring instruments and techniques",
-  "key_idea": "Pick the instrument whose resolution suits the size of the quantity, and read it with care. Callipers and micrometers measure small lengths, light gates time without reaction time, and an oscilloscope shows a changing voltage you read in divisions.",
+  "key_idea": "Read every instrument to its resolution, and with care. On an oscilloscope, count divisions and multiply by the settings: the time-base gives the period and so the frequency, and the y-gain gives the amplitude, measured from the centre to a peak.",
   "sections": [
     {
       "heading": "Start here",
-      "stop": { "emoji": "🧭", "word": "The big picture" },
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every practical mark starts with a good reading. This note shows you which instrument to pick, how to read it, and the tricks that make a reading more accurate."
+          "text": "Every practical mark starts with a good reading. This note shows you how to read an instrument well, and how to read an oscilloscope screen to find a signal's frequency and amplitude."
         },
         {
           "type": "paragraph",
-          "text": "Examiners ask you to name the instrument, read its scale, and say how you would make the reading better. Those are the three skills on this road."
+          "text": "Examiners ask you to read a scale or a screen, and to say how you would make the reading better. Those are the skills on this road."
         },
         {
           "type": "definitions",
           "items": [
-            { "term": "Resolution", "meaning": "The smallest change an instrument can show, such as 1 mm on a metre rule." },
-            { "term": "Zero error", "meaning": "A reading an instrument gives when it should read zero." },
-            { "term": "Parallax error", "meaning": "A wrong reading from looking at a scale at an angle." },
-            { "term": "Interpolate", "meaning": "Estimate a reading between two marks on a scale." }
+            {
+              "term": "Resolution",
+              "meaning": "The smallest change an instrument can show, such as 1 mm on a metre rule."
+            },
+            {
+              "term": "Division",
+              "meaning": "The gap between two neighbouring marks on a scale, or one square on a screen's grid."
+            },
+            {
+              "term": "Period",
+              "meaning": "The time for one whole cycle of a wave, T, in seconds."
+            },
+            {
+              "term": "Amplitude",
+              "meaning": "The biggest displacement from the centre line, measured from the centre to a peak."
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "A metre rule is marked every millimetre. What is its resolution?",
-          "options": ["1 cm", "1 mm", "0.01 mm"],
+          "options": [
+            "1 cm",
+            "1 mm",
+            "0.01 mm"
+          ],
           "answer": 1,
           "right": "Right. The smallest step it shows is 1 mm.",
           "wrong": "Not quite. What is the gap between its smallest marks?"
@@ -37,219 +56,31 @@
       ]
     },
     {
-      "heading": "Reading a scale",
-      "stop": { "emoji": "👀", "word": "Read it right" },
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "This stop covers reading analogue scales and digital displays, and writing the result down properly."
-        },
-        {
-          "type": "rows",
-          "items": [
-            { "emoji": "📏", "lead": "Analogue:", "text": "a pointer or level against a scale. Rulers, thermometers, protractors, newton-meters, pressure gauges and measuring cylinders." },
-            { "emoji": "🔢", "lead": "Digital:", "text": "a number on a display. Timers, balances for mass, and **multimeters** for current, voltage and resistance." },
-            { "emoji": "↔️", "lead": "Interpolate:", "text": "on an analogue scale, judge the reading to about **half** the smallest division." },
-            { "emoji": "👁️", "lead": "Eye level:", "text": "look at right angles to the scale to avoid parallax error." }
-          ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "figure",
-            "title": "Reading between the marks",
-            "alt": "A thermometer scale from 0 to 40 °C with a mark every 1 °C. The liquid level sits halfway between the 23 and 24 °C marks, so it reads 23.5 °C.",
-            "brief": {
-              "kind": "scale-reading",
-              "instrument": "thermometer",
-              "min": 0,
-              "max": 40,
-              "step": 10,
-              "minor": 10,
-              "readings": [23.5],
-              "unit": "°C"
-            }
-          }
-        },
-        {
-          "type": "paragraph",
-          "text": "The marks are 1 °C apart and the level sits halfway between 23 and 24. You record **23.5 °C**: half a division is the best you can judge."
-        },
-        { "type": "subheading", "text": "Writing it down" },
-        {
-          "type": "list",
-          "items": [
-            "Give every reading its **unit**, with the right symbol: mm, s, V, A, Ω, °C, N.",
-            "Put the unit in the column heading of a table, such as d / mm, not beside each number.",
-            "Record each reading to the instrument's resolution. A rule marked in mm gives 23.0 cm, not 23 cm.",
-            "On a multimeter, choose the range that gives the most digits without going off scale."
-          ]
-        },
-        {
-          "type": "quick-check",
-          "q": "A newton-meter has marks every 0.2 N. To about what resolution can you read it?",
-          "options": ["0.1 N", "0.2 N", "1 N"],
-          "answer": 0,
-          "right": "Right. You can judge to about half a division: 0.1 N.",
-          "wrong": "Not quite. You can read between the marks. How far?"
-        }
-      ]
-    },
-    {
-      "heading": "Measuring small lengths",
-      "stop": { "emoji": "🔩", "word": "Callipers, micrometers" },
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A ruler is too coarse for a wire or a thin sheet. This stop shows the two instruments that measure small lengths, and how to read them."
-        },
-        {
-          "type": "table",
-          "columns": ["Instrument", "Good for", "Resolution"],
-          "rows": [
-            ["Metre rule or tape", "lengths from a few cm to metres", "1 mm"],
-            ["Vernier or digital callipers", "diameters and widths of a few mm to 15 cm", "0.1 mm or 0.01 mm"],
-            ["Micrometer", "wire diameters and thin sheets, up to about 25 mm", "0.01 mm"]
-          ]
-        },
-        { "type": "subheading", "text": "Reading a vernier" },
-        {
-          "type": "worked",
-          "items": [
-            "The vernier's zero sits just past **23 mm** on the main scale.",
-            "Find the one vernier mark that lines up exactly with a main-scale mark: it is mark **6**.",
-            "Each vernier mark adds 0.1 mm, so the reading = 23 + 6 × 0.1 = **23.6 mm**"
-          ]
-        },
-        { "type": "subheading", "text": "Reading a micrometer" },
-        {
-          "type": "worked",
-          "items": [
-            "The sleeve shows **5.5 mm**: the last half-millimetre mark you can see.",
-            "The thimble line against the sleeve's line is **28**. Each thimble mark is 0.01 mm.",
-            "Reading = 5.5 + 28 × 0.01 = **5.78 mm**"
-          ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "trail",
-            "alt": "Measuring a wire's diameter in four stages: check the zero, close with the ratchet, measure in several places, then take the mean.",
-            "stops": [
-              { "emoji": "0️⃣", "label": "Zero", "word": "Close it empty" },
-              { "emoji": "🔧", "label": "Ratchet", "word": "Same light grip" },
-              { "emoji": "🔁", "label": "Repeat", "word": "Along and across" },
-              { "emoji": "➗", "label": "Mean", "word": "Then subtract zero" }
-            ]
-          }
-        },
-        {
-          "type": "steps",
-          "items": [
-            { "lead": "Check the zero", "text": "Close the jaws with nothing between them and note the reading. That is the zero error." },
-            { "lead": "Use the ratchet", "text": "Turn the ratchet, not the thimble, until it clicks.", "why": "It closes with the same small force each time, so the wire is not squashed." },
-            { "lead": "Repeat", "text": "Measure at several places along the wire, and at right angles at each place.", "why": "A wire is not perfectly round or even, so a mean is more accurate." },
-            { "lead": "Correct", "text": "Take the mean, then subtract the zero error." }
-          ]
-        },
-        {
-          "type": "worked",
-          "items": [
-            "Closed with nothing in it, the micrometer reads **+0.03 mm**.",
-            "The mean reading on a wire is 0.41 mm.",
-            "True diameter = 0.41 − 0.03 = **0.38 mm**",
-            "If the zero error were −0.02 mm, you would add: 0.41 + 0.02 = 0.43 mm."
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Adding a positive zero error", "right": "Subtract it: reading − zero error" },
-            { "wrong": "Reading the sleeve's whole mm and missing the half-mm mark", "right": "Check for a half mark before you add the thimble" },
-            { "wrong": "Measuring the wire once", "right": "Measure several places and directions, then average" }
-          ]
-        },
-        {
-          "type": "quick-check",
-          "q": "A micrometer reads −0.01 mm when closed. It reads 1.24 mm on a wire. What is the diameter?",
-          "options": ["1.23 mm", "1.24 mm", "1.25 mm"],
-          "answer": 2,
-          "right": "Right. 1.24 − (−0.01) = 1.25 mm.",
-          "wrong": "Not quite. Take away the zero error. What is taking away a negative?"
-        }
-      ]
-    },
-    {
-      "heading": "Timing and lining up",
-      "stop": { "emoji": "⏱️", "word": "Time it well" },
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "This stop covers stopwatches, light gates, and simple tricks that make timing and positions more accurate."
-        },
-        {
-          "type": "rows",
-          "items": [
-            { "emoji": "⏱️", "lead": "Stopwatch:", "text": "reads to 0.01 s, but your **reaction time**, about 0.2 s, is the bigger error." },
-            { "emoji": "🚦", "lead": "Light gate:", "text": "a timer starts and stops as an object cuts a light beam, so there is no reaction time." },
-            { "emoji": "📍", "lead": "Fiducial marker:", "text": "a fixed pin or mark at the centre of a swing. Start and stop the watch as the bob passes it." },
-            { "emoji": "📐", "lead": "Set square and plumb line:", "text": "check that a rule is vertical, or at right angles to a bench." }
-          ]
-        },
-        { "type": "subheading", "text": "Time many swings" },
-        {
-          "type": "paragraph",
-          "text": "Your reaction time adds about the same error to any timing. Time a long run of swings and that error becomes a small fraction of the whole."
-        },
-        {
-          "type": "worked",
-          "items": [
-            "A pendulum makes **20** swings in **32.4 s**.",
-            "Period T = 32.4 ÷ 20 = **1.62 s**",
-            "For one swing, 0.2 s is 0.2 ÷ 1.62 × 100 = 12% of the time.",
-            "For 20 swings, 0.2 s is 0.2 ÷ 32.4 × 100 = **0.62%** of the time."
-          ]
-        },
-        { "type": "subheading", "text": "Speed from a light gate" },
-        {
-          "type": "worked",
-          "items": [
-            "A card **5.0 cm** wide on a trolley blocks a light gate for **0.020 s**.",
-            "Change to metres: 5.0 cm = 0.050 m",
-            "v = width ÷ time = 0.050 ÷ 0.020 = **2.5 m s⁻¹**"
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Two gates, or one gate and a double card, give two speeds. The change in speed ÷ time between them gives the acceleration.",
-            "A light gate gives an average speed over the card's width, so use a narrow card."
-          ]
-        },
-        {
-          "type": "quick-check",
-          "q": "Why time 20 swings rather than one?",
-          "options": ["It makes the pendulum swing faster", "Reaction time becomes a smaller part of the time measured", "The stopwatch has a better resolution"],
-          "answer": 1,
-          "right": "Right. The same 0.2 s is a much smaller percentage of a long time.",
-          "wrong": "Not quite. Does your reaction time grow when you time more swings?"
-        }
-      ]
-    },
-    {
       "heading": "The oscilloscope",
-      "stop": { "emoji": "📺", "word": "Count the squares" },
+      "stop": {
+        "emoji": "📺",
+        "word": "Count the squares"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An **oscilloscope** draws a voltage against time. You count squares on its screen, called divisions, and multiply by the settings."
+          "text": "An **oscilloscope** (a cathode-ray oscilloscope, or CRO) draws a voltage against time. You count squares on its screen, called divisions, and multiply by the settings."
         },
         {
           "type": "definitions",
           "items": [
-            { "term": "Time-base", "meaning": "The time one horizontal division stands for, such as 2 ms/div." },
-            { "term": "Y-gain", "meaning": "The voltage one vertical division stands for, such as 1 V/div. Also called volts/division." },
-            { "term": "Signal generator", "meaning": "A supply that makes an alternating voltage of a frequency you set." }
+            {
+              "term": "Time-base",
+              "meaning": "The time one horizontal division stands for, such as 2 ms/div."
+            },
+            {
+              "term": "Y-gain",
+              "meaning": "The voltage one vertical division stands for, such as 1 V/div. Also called volts/division."
+            },
+            {
+              "term": "Signal generator",
+              "meaning": "A supply that makes an alternating voltage of a frequency you set."
+            }
           ]
         },
         {
@@ -260,8 +91,18 @@
             "alt": "A sine wave of voltage against time. Time runs from 0 to 20 ms in steps of 2 ms, one step per division. Voltage runs from −4 V to 4 V, one volt per division. The peaks are at 3 V and one cycle lasts 8 ms.",
             "brief": {
               "kind": "wave",
-              "x": { "title": "time in ms", "min": 0, "max": 20, "step": 2 },
-              "y": { "title": "voltage in V", "min": -4, "max": 4, "step": 1 },
+              "x": {
+                "title": "time in ms",
+                "min": 0,
+                "max": 20,
+                "step": 2
+              },
+              "y": {
+                "title": "voltage in V",
+                "min": -4,
+                "max": 4,
+                "step": 1
+              },
               "amplitude": 3,
               "wavelength": 8
             }
@@ -271,18 +112,33 @@
           "type": "equation",
           "label": "Period",
           "formula": "T = horizontal divisions × time-base",
-          "arrows": [{ "point": "T", "label": "Period: one whole cycle (s)" }]
+          "arrows": [
+            {
+              "point": "T",
+              "label": "Period: one whole cycle (s)"
+            }
+          ]
         },
         {
           "type": "equation",
           "label": "Frequency",
           "formula": "f = 1 ÷ T",
           "arrows": [
-            { "point": "f", "label": "Frequency (Hz)" },
-            { "point": "T", "label": "Period (s)" }
+            {
+              "point": "f",
+              "label": "Frequency (Hz)"
+            },
+            {
+              "point": "T",
+              "label": "Period (s)"
+            }
           ]
         },
-        { "type": "equation", "label": "Amplitude", "formula": "amplitude = divisions from centre to peak × y-gain" },
+        {
+          "type": "equation",
+          "label": "Amplitude",
+          "formula": "amplitude = divisions from centre to peak × y-gain"
+        },
         {
           "type": "worked",
           "items": [
@@ -298,32 +154,98 @@
             "kind": "slider",
             "alt": "An interactive. Change the oscilloscope settings and the trace to see the period, frequency and amplitude.",
             "inputs": [
-              { "id": "cyc", "label": "Divisions for one cycle", "min": 2, "max": 8, "step": 1, "value": 4 },
-              { "id": "tb", "label": "Time-base", "unit": "ms/div", "min": 0.5, "max": 10, "step": 0.5, "value": 2 },
-              { "id": "pk", "label": "Divisions from centre to a peak", "min": 1, "max": 4, "step": 0.5, "value": 3 },
-              { "id": "yg", "label": "Y-gain", "unit": "V/div", "min": 0.5, "max": 5, "step": 0.5, "value": 1 }
+              {
+                "id": "cyc",
+                "label": "Divisions for one cycle",
+                "min": 2,
+                "max": 8,
+                "step": 1,
+                "value": 4
+              },
+              {
+                "id": "tb",
+                "label": "Time-base",
+                "unit": "ms/div",
+                "min": 0.5,
+                "max": 10,
+                "step": 0.5,
+                "value": 2
+              },
+              {
+                "id": "pk",
+                "label": "Divisions from centre to a peak",
+                "min": 1,
+                "max": 4,
+                "step": 0.5,
+                "value": 3
+              },
+              {
+                "id": "yg",
+                "label": "Y-gain",
+                "unit": "V/div",
+                "min": 0.5,
+                "max": 5,
+                "step": 0.5,
+                "value": 1
+              }
             ],
             "outputs": [
-              { "label": "Period", "unit": "ms", "formula": "cyc * tb", "decimals": 1 },
-              { "label": "Frequency", "unit": "Hz", "formula": "1000 / (cyc * tb)", "decimals": 1 },
-              { "label": "Amplitude", "unit": "V", "formula": "pk * yg", "decimals": 1 }
+              {
+                "label": "Period",
+                "unit": "ms",
+                "formula": "cyc * tb",
+                "decimals": 1
+              },
+              {
+                "label": "Frequency",
+                "unit": "Hz",
+                "formula": "1000 / (cyc * tb)",
+                "decimals": 1
+              },
+              {
+                "label": "Amplitude",
+                "unit": "V",
+                "formula": "pk * yg",
+                "decimals": 1
+              }
             ]
           }
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "➖", "lead": "Flat horizontal line:", "text": "the time-base is on but there is no signal." },
-            { "emoji": "❘", "lead": "Vertical line:", "text": "an alternating signal is applied but the time-base is off." },
-            { "emoji": "🔍", "lead": "Best settings:", "text": "pick the time-base and y-gain that make the trace fill most of the screen." }
+            {
+              "emoji": "➖",
+              "lead": "Flat horizontal line:",
+              "text": "the time-base is on but there is no signal."
+            },
+            {
+              "emoji": "↕️",
+              "lead": "Vertical line:",
+              "text": "an alternating signal is applied but the time-base is off."
+            },
+            {
+              "emoji": "🔍",
+              "lead": "Best settings:",
+              "text": "pick the time-base and y-gain that make the trace fill most of the screen."
+            }
           ]
         },
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Using f = 1 ÷ T with T in ms", "right": "Change ms to s first, or the answer is 1000 times too small" },
-            { "wrong": "Calling the peak-to-peak height the amplitude", "right": "Halve it: amplitude is centre to peak" },
-            { "wrong": "Counting divisions for half a cycle", "right": "Count a whole cycle: peak to the next peak" }
+            {
+              "wrong": "Using f = 1 ÷ T with T in ms",
+              "right": "Change ms to s first, or the answer is 1000 times too small"
+            },
+            {
+              "wrong": "Calling the peak-to-peak height the amplitude",
+              "right": "Halve it: amplitude is centre to peak"
+            },
+            {
+              "wrong": "Counting divisions for half a cycle",
+              "right": "Count a whole cycle: peak to the next peak"
+            }
           ]
         },
         {
@@ -333,17 +255,40 @@
             "alt": "Find a signal's frequency from its oscilloscope trace.",
             "question": "One cycle of a trace covers {d} divisions. The time-base is {tb} ms/div. What is the frequency?",
             "variables": [
-              { "id": "d", "min": 2, "max": 8, "step": 1 },
-              { "id": "tb", "min": 1, "max": 5, "step": 1 }
+              {
+                "id": "d",
+                "min": 2,
+                "max": 8,
+                "step": 1
+              },
+              {
+                "id": "tb",
+                "min": 1,
+                "max": 5,
+                "step": 1
+              }
             ],
-            "answer": { "formula": "1000 / (d * tb)", "unit": "Hz", "decimals": 0, "tolerance_percent": 2 },
-            "working": ["T = {d} × {tb} ms. Change ms to s by dividing by 1000.", "f = 1 ÷ T", "f = {answer} Hz"]
+            "answer": {
+              "formula": "1000 / (d * tb)",
+              "unit": "Hz",
+              "decimals": 0,
+              "tolerance_percent": 2
+            },
+            "working": [
+              "T = {d} × {tb} ms. Change ms to s by dividing by 1000.",
+              "f = 1 ÷ T",
+              "f = {answer} Hz"
+            ]
           }
         },
         {
           "type": "quick-check",
           "q": "A trace is 5.0 divisions from peak to peak. The y-gain is 2 V/div. What is the amplitude?",
-          "options": ["2.5 V", "5.0 V", "10 V"],
+          "options": [
+            "2.5 V",
+            "5.0 V",
+            "10 V"
+          ],
           "answer": 1,
           "right": "Right. Centre to peak is 2.5 divisions, and 2.5 × 2 = 5.0 V.",
           "wrong": "Not quite. Amplitude is from the centre, not peak to peak."
@@ -353,40 +298,57 @@
   ],
   "checks": [
     {
-      "q": "A micrometer's sleeve shows 2.5 mm and its thimble reads 34. Its zero error is +0.02 mm. What is the true reading?",
-      "a": "2.5 + 34 × 0.01 = 2.84 mm. Take off the zero error: 2.84 − 0.02 = 2.82 mm.",
-      "marks": 2,
-      "points": ["Reading = 2.5 + 34 × 0.01 = 2.84 mm", "Subtracts the zero error: **2.82 mm**"]
+      "q": "A digital timer shows 12.47 s. What is its resolution?",
+      "a": "0.01 s, the smallest step its last digit can change by.",
+      "marks": 1,
+      "points": [
+        "**0.01 s**"
+      ]
     },
     {
-      "q": "Explain why timing 20 swings of a pendulum gives a more accurate period than timing one.",
-      "a": "Reaction time adds about the same error to any timing. Over 20 swings it is a much smaller fraction of the time, and dividing by 20 shares it out.",
-      "marks": 2,
-      "points": ["Reaction time error is about the **same size** for any timing.", "It is a much **smaller percentage** of the longer time."]
+      "q": "What does the time-base setting of an oscilloscope tell you?",
+      "a": "The time that one horizontal division of the screen stands for, such as 5 ms/div.",
+      "marks": 1,
+      "points": [
+        "The **time per horizontal division**"
+      ]
     },
     {
       "q": "One cycle of a trace covers 5.0 divisions. The time-base is 0.5 ms/div. Calculate the frequency.",
       "a": "T = 5.0 × 0.5 = 2.5 ms = 0.0025 s. f = 1 ÷ 0.0025 = 400 Hz.",
       "marks": 2,
-      "points": ["T = 5.0 × 0.5 = 2.5 ms = 0.0025 s", "f = 1 ÷ T = **400 Hz**"]
+      "points": [
+        "T = 5.0 × 0.5 = 2.5 ms = 0.0025 s",
+        "f = 1 ÷ T = **400 Hz**"
+      ]
     },
     {
       "q": "A trace is 4.4 divisions from peak to peak, with a y-gain of 2 V/div. What is the amplitude of the signal?",
       "a": "Peak to peak = 4.4 × 2 = 8.8 V. Amplitude is half of that: 4.4 V.",
       "marks": 2,
-      "points": ["Peak to peak = 4.4 × 2 = 8.8 V", "Halves it: amplitude = **4.4 V**"]
+      "points": [
+        "Peak to peak = 4.4 × 2 = 8.8 V",
+        "Halves it: amplitude = **4.4 V**"
+      ]
     },
     {
-      "q": "A card 4.0 cm wide blocks a light gate for 0.016 s. Find its speed, and say why a light gate is better than a stopwatch here.",
-      "a": "v = 0.040 ÷ 0.016 = 2.5 m s⁻¹. The gate starts and stops the timer itself, so there is no reaction time.",
+      "q": "Across 10 divisions, a trace shows 2.5 complete cycles. The time-base is 5 ms/div. Calculate the frequency.",
+      "a": "One cycle = 10 ÷ 2.5 = 4 divisions. T = 4 × 5 = 20 ms = 0.020 s. f = 1 ÷ 0.020 = 50 Hz.",
       "marks": 3,
-      "points": ["Changes 4.0 cm to 0.040 m", "v = 0.040 ÷ 0.016 = **2.5 m s⁻¹**", "No **reaction time** error, which would be large next to 0.016 s."]
+      "points": [
+        "One cycle = 10 ÷ 2.5 = 4 divisions",
+        "T = 4 × 5 = 20 ms = 0.020 s",
+        "f = 1 ÷ T = **50 Hz**"
+      ]
     },
     {
-      "q": "A thermometer is marked every 1 °C. To what resolution should you record a reading from it?",
-      "a": "To about 0.5 °C, half the smallest division.",
-      "marks": 1,
-      "points": ["**0.5 °C**: half the smallest division."]
+      "q": "Explain why you pick oscilloscope settings that make the trace fill most of the screen.",
+      "a": "The trace then covers more divisions. Your reading error, about the same size each time, is then a smaller percentage of the reading.",
+      "marks": 2,
+      "points": [
+        "The trace covers **more divisions**",
+        "So the reading error is a **smaller percentage** of the measurement"
+      ]
     }
   ],
   "boards": {
@@ -427,8 +389,353 @@
       },
       "extra": [
         {
+          "heading": "Reading a scale",
+          "stop": {
+            "emoji": "👀",
+            "word": "Read it right"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This stop covers reading analogue scales and digital displays, and writing the result down properly."
+            },
+            {
+              "type": "definitions",
+              "items": [
+                {
+                  "term": "Zero error",
+                  "meaning": "A reading an instrument gives when it should read zero."
+                },
+                {
+                  "term": "Parallax error",
+                  "meaning": "A wrong reading from looking at a scale at an angle."
+                },
+                {
+                  "term": "Interpolate",
+                  "meaning": "Estimate a reading between two marks on a scale."
+                }
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "📏",
+                  "lead": "Analogue:",
+                  "text": "a pointer or level against a scale. Rulers, thermometers, protractors, newton-meters, pressure gauges and measuring cylinders."
+                },
+                {
+                  "emoji": "🔢",
+                  "lead": "Digital:",
+                  "text": "a number on a display. Timers, balances for mass, and **multimeters** for current, voltage and resistance."
+                },
+                {
+                  "emoji": "↔️",
+                  "lead": "Interpolate:",
+                  "text": "on an analogue scale, judge the reading to about **half** the smallest division."
+                },
+                {
+                  "emoji": "👁️",
+                  "lead": "Eye level:",
+                  "text": "look at right angles to the scale to avoid parallax error."
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Reading between the marks",
+                "alt": "A thermometer scale from 0 to 40 °C with a mark every 1 °C. The liquid level sits halfway between the 23 and 24 °C marks, so it reads 23.5 °C.",
+                "brief": {
+                  "kind": "scale-reading",
+                  "instrument": "thermometer",
+                  "min": 0,
+                  "max": 40,
+                  "step": 10,
+                  "minor": 10,
+                  "readings": [
+                    23.5
+                  ],
+                  "unit": "°C"
+                }
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "The marks are 1 °C apart and the level sits halfway between 23 and 24. You record **23.5 °C**: half a division is the best you can judge."
+            },
+            {
+              "type": "subheading",
+              "text": "Writing it down"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Give every reading its **unit**, with the right symbol: mm, s, V, A, Ω, °C, N.",
+                "Put the unit in the column heading of a table, such as d / mm, not beside each number.",
+                "Record each reading to the instrument's resolution. A rule marked in mm gives 23.0 cm, not 23 cm.",
+                "On a multimeter, choose the range that gives the most digits without going off scale."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A newton-meter has marks every 0.2 N. To about what precision can you read it?",
+              "options": [
+                "0.1 N",
+                "0.2 N",
+                "1 N"
+              ],
+              "answer": 0,
+              "right": "Right. You can judge to about half a division: 0.1 N.",
+              "wrong": "Not quite. You can read between the marks. How far?"
+            }
+          ]
+        },
+        {
+          "heading": "Measuring small lengths",
+          "stop": {
+            "emoji": "🔩",
+            "word": "Callipers, micrometers"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A ruler is too coarse for a wire or a thin sheet. This stop shows the two instruments that measure small lengths, and how to read them."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Instrument",
+                "Good for",
+                "Resolution"
+              ],
+              "rows": [
+                [
+                  "Metre rule or tape",
+                  "lengths from a few cm to metres",
+                  "1 mm"
+                ],
+                [
+                  "Vernier or digital callipers",
+                  "diameters and widths of a few mm to 15 cm",
+                  "0.1 mm or 0.01 mm"
+                ],
+                [
+                  "Micrometer",
+                  "wire diameters and thin sheets, up to about 25 mm",
+                  "0.01 mm"
+                ]
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Reading a vernier"
+            },
+            {
+              "type": "worked",
+              "items": [
+                "The vernier's zero sits just past **23 mm** on the main scale.",
+                "Find the one vernier mark that lines up exactly with a main-scale mark: it is mark **6**.",
+                "Each vernier mark adds 0.1 mm, so the reading = 23 + 6 × 0.1 = **23.6 mm**"
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Reading a micrometer"
+            },
+            {
+              "type": "worked",
+              "items": [
+                "The sleeve shows **5.5 mm**: the last half-millimetre mark you can see.",
+                "The thimble line against the sleeve's line is **28**. Each thimble mark is 0.01 mm.",
+                "Reading = 5.5 + 28 × 0.01 = **5.78 mm**"
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Measuring a wire's diameter in four stages: check the zero, close with the ratchet, measure in several places, then take the mean.",
+                "stops": [
+                  {
+                    "emoji": "0️⃣",
+                    "label": "Zero",
+                    "word": "Close it empty"
+                  },
+                  {
+                    "emoji": "🔧",
+                    "label": "Ratchet",
+                    "word": "Same light grip"
+                  },
+                  {
+                    "emoji": "🔁",
+                    "label": "Repeat",
+                    "word": "Along and across"
+                  },
+                  {
+                    "emoji": "➗",
+                    "label": "Mean",
+                    "word": "Then subtract zero"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Check the zero",
+                  "text": "Close the jaws with nothing between them and note the reading. That is the zero error."
+                },
+                {
+                  "lead": "Use the ratchet",
+                  "text": "Turn the ratchet, not the thimble, until it clicks.",
+                  "why": "It closes with the same small force each time, so the wire is not squashed."
+                },
+                {
+                  "lead": "Repeat",
+                  "text": "Measure at several places along the wire, and at right angles at each place.",
+                  "why": "A wire is not perfectly round or even, so a mean is more accurate."
+                },
+                {
+                  "lead": "Correct",
+                  "text": "Take the mean, then subtract the zero error."
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Closed with nothing in it, the micrometer reads **+0.03 mm**.",
+                "The mean reading on a wire is 0.41 mm.",
+                "True diameter = 0.41 − 0.03 = **0.38 mm**",
+                "If the zero error were −0.02 mm, you would add: 0.41 + 0.02 = 0.43 mm."
+              ]
+            },
+            {
+              "type": "mistakes",
+              "items": [
+                {
+                  "wrong": "Adding a positive zero error",
+                  "right": "Subtract it: reading − zero error"
+                },
+                {
+                  "wrong": "Reading the sleeve's whole mm and missing the half-mm mark",
+                  "right": "Check for a half mark before you add the thimble"
+                },
+                {
+                  "wrong": "Measuring the wire once",
+                  "right": "Measure several places and directions, then average"
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A micrometer reads −0.01 mm when closed. It reads 1.24 mm on a wire. What is the diameter?",
+              "options": [
+                "1.23 mm",
+                "1.24 mm",
+                "1.25 mm"
+              ],
+              "answer": 2,
+              "right": "Right. 1.24 − (−0.01) = 1.25 mm.",
+              "wrong": "Not quite. Take away the zero error. What is taking away a negative?"
+            }
+          ]
+        },
+        {
+          "heading": "Timing and lining up",
+          "stop": {
+            "emoji": "⏱️",
+            "word": "Time it well"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This stop covers stopwatches, light gates, and simple tricks that make timing and positions more accurate."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "⏱️",
+                  "lead": "Stopwatch:",
+                  "text": "reads to 0.01 s, but your **reaction time**, about 0.2 s, is the bigger error."
+                },
+                {
+                  "emoji": "🚦",
+                  "lead": "Light gate:",
+                  "text": "a timer starts and stops as an object cuts a light beam, so there is no reaction time."
+                },
+                {
+                  "emoji": "📍",
+                  "lead": "Fiducial marker:",
+                  "text": "a fixed pin or mark at the centre of a swing. Start and stop the watch as the bob passes it."
+                },
+                {
+                  "emoji": "📐",
+                  "lead": "Set square and plumb line:",
+                  "text": "check that a rule is vertical, or at right angles to a bench."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Time many swings"
+            },
+            {
+              "type": "paragraph",
+              "text": "Your reaction time adds about the same error to any timing. Time a long run of swings and that error becomes a small fraction of the whole."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A pendulum makes **20** swings in **32.4 s**.",
+                "Period T = 32.4 ÷ 20 = **1.62 s**",
+                "For one swing, 0.2 s is 0.2 ÷ 1.62 × 100 = 12% of the time.",
+                "For 20 swings, 0.2 s is 0.2 ÷ 32.4 × 100 = **0.62%** of the time."
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Speed from a light gate"
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A card **5.0 cm** wide on a trolley blocks a light gate for **0.020 s**.",
+                "Change to metres: 5.0 cm = 0.050 m",
+                "v = width ÷ time = 0.050 ÷ 0.020 = **2.5 m s⁻¹**"
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                "Two gates, or one gate and a double card, give two speeds. The change in speed ÷ time between them gives the acceleration.",
+                "A light gate gives an average speed over the card's width, so use a narrow card."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why time 20 swings rather than one?",
+              "options": [
+                "It makes the pendulum swing faster",
+                "Reaction time becomes a smaller part of the time measured",
+                "The stopwatch has a better resolution"
+              ],
+              "answer": 1,
+              "right": "Right. The same 0.2 s is a much smaller percentage of a long time.",
+              "wrong": "Not quite. Does your reaction time grow when you time more swings?"
+            }
+          ]
+        },
+        {
           "heading": "Building and checking circuits",
-          "stop": { "emoji": "🔌", "word": "Wire it safely" },
+          "stop": {
+            "emoji": "🔌",
+            "word": "Wire it safely"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -437,29 +744,63 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🔁", "lead": "Ammeter in series:", "text": "it measures the current through the component, so the current must flow through it." },
-                { "emoji": "🔀", "lead": "Voltmeter in parallel:", "text": "connect it across the component it measures." },
-                { "emoji": "➕", "lead": "Polarity:", "text": "meters, diodes, LEDs and electrolytic capacitors work only one way round. Join their + side towards the supply's + terminal." },
-                { "emoji": "💡", "lead": "Protect:", "text": "put a resistor in series with an LED, so too much current can't flow." }
+                {
+                  "emoji": "🔁",
+                  "lead": "Ammeter in series:",
+                  "text": "it measures the current through the component, so the current must flow through it."
+                },
+                {
+                  "emoji": "🔀",
+                  "lead": "Voltmeter in parallel:",
+                  "text": "connect it across the component it measures."
+                },
+                {
+                  "emoji": "➕",
+                  "lead": "Polarity:",
+                  "text": "meters, diodes, LEDs and electrolytic capacitors work only one way round. Join their + side towards the supply's + terminal."
+                },
+                {
+                  "emoji": "💡",
+                  "lead": "Protect:",
+                  "text": "put a resistor in series with an LED, so too much current can't flow."
+                }
               ]
             },
             {
               "type": "steps",
               "items": [
-                { "lead": "Build in loops", "text": "Wire the main series loop first, then add each parallel part, such as the voltmeter." },
-                { "lead": "Start low", "text": "Set the supply to a low voltage, or the variable resistor to its largest value, before switching on.", "why": "It protects components and meters if a wire is in the wrong place." },
-                { "lead": "Check", "text": "Switch on and check each meter gives a sensible, non-zero reading that changes when you adjust the circuit." },
-                { "lead": "Switch off between readings", "text": "Turn the current off when you are not reading.", "why": "A wire heats up and its resistance changes." }
+                {
+                  "lead": "Build in loops",
+                  "text": "Wire the main series loop first, then add each parallel part, such as the voltmeter."
+                },
+                {
+                  "lead": "Start low",
+                  "text": "Set the supply to a low voltage, or the variable resistor to its largest value, before switching on.",
+                  "why": "It protects components and meters if a wire is in the wrong place."
+                },
+                {
+                  "lead": "Check",
+                  "text": "Switch on and check each meter gives a sensible, non-zero reading that changes when you adjust the circuit."
+                },
+                {
+                  "lead": "Switch off between readings",
+                  "text": "Turn the current off when you are not reading.",
+                  "why": "A wire heats up and its resistance changes."
+                }
               ]
             },
             {
-              "type": "tip",
+              "type": "paragraph",
               "text": "To make the voltage across a component go all the way down to 0 V, design it with a **potential divider**, not just a series variable resistor."
             },
             {
               "type": "quick-check",
               "q": "An ammeter is wired in parallel with a lamp by mistake. Why is this a problem?",
-              "options": ["It reads the voltage instead", "Its tiny resistance takes almost all the current, which can damage it", "Nothing changes"],
+              "options": [
+                "It reads the voltage instead",
+                "Its tiny resistance takes almost all the current, which can damage it",
+                "Nothing changes"
+              ],
               "answer": 1,
               "right": "Right. An ammeter has a very low resistance, so it short-circuits the lamp.",
               "wrong": "Not quite. Think about how small an ammeter's resistance is."
@@ -468,20 +809,42 @@
         },
         {
           "heading": "Waves, light, data and radiation",
-          "stop": { "emoji": "📡", "word": "Beyond the bench" },
+          "stop": {
+            "emoji": "📡",
+            "word": "Beyond the bench"
+          },
           "blocks": [
             {
               "type": "paragraph",
               "text": "This stop covers the other apparatus you must be able to use: wave sources, lasers, data loggers and radiation detectors."
             },
-            { "type": "subheading", "text": "Making and measuring waves" },
+            {
+              "type": "subheading",
+              "text": "Making and measuring waves"
+            },
             {
               "type": "rows",
               "items": [
-                { "emoji": "🔊", "lead": "Sound:", "text": "a signal generator drives a loudspeaker at a set frequency. A microphone joined to an oscilloscope shows the wave." },
-                { "emoji": "🌊", "lead": "Ripple tank:", "text": "a vibrating bar makes water waves. A strobe freezes them so you can measure the wavelength." },
-                { "emoji": "〰️", "lead": "Vibration transducer:", "text": "a signal generator drives it to shake a string and make stationary waves." },
-                { "emoji": "📶", "lead": "Microwaves:", "text": "a transmitter and a metal reflector make a stationary wave. A probe finds nodes, which are half a wavelength apart." }
+                {
+                  "emoji": "🔊",
+                  "lead": "Sound:",
+                  "text": "a signal generator drives a loudspeaker at a set frequency. A microphone joined to an oscilloscope shows the wave."
+                },
+                {
+                  "emoji": "🌊",
+                  "lead": "Ripple tank:",
+                  "text": "a vibrating bar makes water waves. A strobe freezes them so you can measure the wavelength."
+                },
+                {
+                  "emoji": "〰️",
+                  "lead": "Vibration transducer:",
+                  "text": "a signal generator drives it to shake a string and make stationary waves."
+                },
+                {
+                  "emoji": "📶",
+                  "lead": "Microwaves:",
+                  "text": "a transmitter and a metal reflector make a stationary wave. A probe finds nodes, which are half a wavelength apart."
+                }
               ]
             },
             {
@@ -492,16 +855,32 @@
                 "Measuring 10 waves, not one, makes the percentage uncertainty in λ smaller."
               ]
             },
-            { "type": "subheading", "text": "Lasers and light" },
+            {
+              "type": "subheading",
+              "text": "Lasers and light"
+            },
             {
               "type": "equation",
               "label": "Diffraction grating",
               "formula": "d sin θ = nλ",
               "arrows": [
-                { "point": "d", "label": "Line spacing (m)" },
-                { "point": "θ", "label": "Angle from the central maximum" },
-                { "point": "n", "in": "nλ", "label": "Order of the maximum" },
-                { "point": "λ", "label": "Wavelength (m)" }
+                {
+                  "point": "d",
+                  "label": "Line spacing (m)"
+                },
+                {
+                  "point": "θ",
+                  "label": "Angle from the central maximum"
+                },
+                {
+                  "point": "n",
+                  "in": "nλ",
+                  "label": "Order of the maximum"
+                },
+                {
+                  "point": "λ",
+                  "label": "Wavelength (m)"
+                }
               ]
             },
             {
@@ -516,11 +895,15 @@
               "type": "list",
               "items": [
                 "Find θ from distances: measure grating to screen, D, and centre to the maximum, x. Then tan θ = x ÷ D.",
+                "Measure θ for several orders n. Plot d sin θ against n: the gradient is λ.",
                 "Use a big distance D, so x is large and its percentage uncertainty is small.",
                 "**Laser safety**: never look along the beam, remove shiny surfaces, and point it away from people."
               ]
             },
-            { "type": "subheading", "text": "Data loggers and software" },
+            {
+              "type": "subheading",
+              "text": "Data loggers and software"
+            },
             {
               "type": "list",
               "items": [
@@ -529,13 +912,26 @@
                 "Software or a spreadsheet can calculate values, plot graphs and model what should happen."
               ]
             },
-            { "type": "subheading", "text": "Ionising radiation" },
+            {
+              "type": "subheading",
+              "text": "Ionising radiation"
+            },
             {
               "type": "steps",
               "items": [
-                { "lead": "Background first", "text": "With no source near, count with a **GM tube** and counter for a fixed time. That is the background count." },
-                { "lead": "Count the source", "text": "Count with the source in place, over the same time, and repeat." },
-                { "lead": "Correct", "text": "Subtract the background from every count.", "why": "Background radiation is always there, so the source's own count is the difference." }
+                {
+                  "lead": "Background first",
+                  "text": "With no source near, count with a **GM tube** and counter for a fixed time. That is the background count."
+                },
+                {
+                  "lead": "Count the source",
+                  "text": "Count with the source in place, over the same time, and repeat."
+                },
+                {
+                  "lead": "Correct",
+                  "text": "Subtract the background from every count.",
+                  "why": "Background radiation is always there, so the source's own count is the difference."
+                }
               ]
             },
             {
@@ -557,7 +953,11 @@
             {
               "type": "quick-check",
               "q": "Why do you measure the background count before using a radioactive source?",
-              "options": ["To warm up the GM tube", "So you can subtract it and leave only the source's count", "To check the source is safe"],
+              "options": [
+                "To warm up the GM tube",
+                "So you can subtract it and leave only the source's count",
+                "To check the source is safe"
+              ],
               "answer": 1,
               "right": "Right. The tube always picks up some background, so you take it off.",
               "wrong": "Not quite. What would the tube count if the source were not there?"
@@ -567,7 +967,9 @@
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 7.1.3"]
+      "spec_codes": [
+        "CAIE 7.1.3"
+      ]
     }
   },
   "meta": {
@@ -591,6 +993,10 @@
       "246bafb8-b267-41f7-8f5b-c17c985c3e8a",
       "658f3137-b4db-41c9-85da-00325265b814"
     ],
-    "exemplar_ids": ["3fa753a1-e36b-4f6f-b8c1-798d1feaa95d"]
+    "exemplar_ids": [
+      "3fa753a1-e36b-4f6f-b8c1-798d1feaa95d"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }
