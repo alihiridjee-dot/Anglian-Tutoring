@@ -6295,3 +6295,939 @@ html[data-tour="dock"] [data-guide="page-content"] {
     transform: none;
   }
 }
+
+/* ════════════════════════════════════════════════════════════════════════════
+   THE NOTE ROAD — a revision note drawn as stops down the page (NoteRoad)
+   Each section is a round stop on a dotted line; the stop you are reading
+   fills in and takes a highlighter ring. Figures are drawn from the note's own
+   numbers. Every animation has a resting place for reduced motion.
+   ════════════════════════════════════════════════════════════════════════════ */
+.nr-page {
+  --nr-blue: var(--phys);
+  --nr-amber: oklch(0.75 0.16 70);
+  --nr-good: var(--success);
+  --nr-bad: var(--destructive);
+  --nr-deep: var(--primary-deep);
+  --nr-ink: color-mix(in oklab, var(--tint) 72%, var(--primary-deep));
+  --nr-wash: color-mix(in oklab, var(--tint) 9%, var(--card));
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+.nr-big {
+  margin-top: 1.5rem;
+  background: var(--nr-wash);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.25rem 1.2rem;
+}
+.nr-big h2 {
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+.nr-big p {
+  margin-top: 0.3rem;
+  font-size: 1.125rem;
+}
+.nr-road {
+  position: relative;
+  --rd: 3.75rem;
+  margin-top: 2.25rem;
+}
+.nr-road::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--rd) / 2 - 2px);
+  top: 2rem;
+  bottom: 2.5rem;
+  width: 4px;
+  background: radial-gradient(
+      circle,
+      color-mix(in oklab, var(--tint) 35%, var(--edge)) 2px,
+      transparent 2.4px
+    )
+    0 0 / 4px 14px repeat-y;
+}
+.nr-sec {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--rd) minmax(0, 1fr);
+  gap: 1.25rem;
+  padding-bottom: 3.5rem;
+}
+.nr-dot {
+  position: sticky;
+  top: 6rem;
+  align-self: start;
+  display: grid;
+  place-items: center;
+  width: var(--rd);
+  height: var(--rd);
+  border-radius: 999px;
+  font-size: calc(var(--rd) * 0.44);
+  line-height: 1;
+  background: color-mix(in oklab, var(--tint) 14%, var(--card));
+  border: 2px solid color-mix(in oklab, var(--tint) 35%, var(--edge));
+  outline: 0 solid var(--pop);
+  outline-offset: 4px;
+  transition:
+    transform 0.3s cubic-bezier(0.3, 1.6, 0.5, 1),
+    background 0.2s,
+    outline-width 0.2s;
+}
+.nr-sec.is-past .nr-dot,
+.nr-sec.is-here .nr-dot {
+  background: var(--tint);
+  border-color: color-mix(in oklab, var(--tint) 55%, black);
+  box-shadow: 0 5px 0 0 color-mix(in oklab, var(--tint) 45%, black);
+}
+.nr-sec.is-here .nr-dot {
+  transform: scale(1.1);
+  outline-width: 5px;
+}
+.nr-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  min-width: 0;
+  padding-top: 0.55rem;
+}
+.nr-title {
+  font-size: clamp(1.6rem, 4.5vw, 2rem);
+  font-weight: 800;
+  line-height: 1.15;
+}
+.nr-h3 {
+  margin-top: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+.nr-finish {
+  align-items: flex-start;
+}
+.nr-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 1.1rem;
+  border-radius: 0.875rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.nr-btn[aria-pressed="true"] {
+  background: var(--pop);
+  color: var(--pop-ink);
+  border-color: color-mix(in oklab, var(--pop) 60%, var(--pop-ink));
+}
+.nr-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+.nr-row {
+  display: grid;
+  grid-template-columns: 2.75rem minmax(0, 1fr);
+  gap: 0.9rem;
+  align-items: start;
+}
+.nr-row > div {
+  padding-top: 0.35rem;
+  min-width: 0;
+}
+.nr-ico {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 999px;
+  font-size: 1.3rem;
+  line-height: 1;
+  background: color-mix(in oklab, var(--tint) 13%, var(--card));
+}
+.nr-tip .nr-ico {
+  background: var(--pop);
+}
+.nr-analogy,
+.nr-qc {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background: var(--nr-wash);
+  border-radius: var(--radius);
+  padding: 1.2rem 1.25rem 1.35rem;
+}
+.nr-analogy h3,
+.nr-qc h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+.nr-qc .nr-btn {
+  background: var(--card);
+}
+.nr-qc .nr-btn[data-state="right"] {
+  background: var(--nr-good);
+  color: white;
+  border-color: color-mix(in oklab, var(--nr-good) 60%, black);
+  opacity: 1;
+}
+.nr-qc .nr-btn[data-state="wrong"] {
+  background: color-mix(in oklab, var(--nr-bad) 14%, var(--card));
+  color: color-mix(in oklab, var(--nr-bad) 70%, var(--nr-deep));
+  border-color: color-mix(in oklab, var(--nr-bad) 40%, var(--edge));
+}
+.nr-pop {
+  animation: nr-pop 0.4s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+@keyframes nr-pop {
+  from {
+    transform: scale(0.94);
+    opacity: 0.3;
+  }
+}
+.nr-words {
+  display: grid;
+  gap: 0.55rem 1.5rem;
+}
+.nr-words dt {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: var(--nr-ink);
+}
+.nr-words dd {
+  margin: 0 0 0.4rem;
+}
+@media (min-width: 640px) {
+  .nr-words {
+    grid-template-columns: 11rem minmax(0, 1fr);
+  }
+  .nr-words dd {
+    margin: 0;
+  }
+}
+.nr-dots {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.nr-dots li {
+  position: relative;
+  padding-left: 1.4rem;
+}
+.nr-dots li::before {
+  content: "";
+  position: absolute;
+  left: 0.15rem;
+  top: 0.66em;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 999px;
+  background: var(--tint);
+}
+.nr-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+.nr-steps li.has-pic {
+  display: grid;
+  grid-template-columns: 5.25rem minmax(0, 1fr);
+  gap: 1.1rem;
+  align-items: start;
+}
+.nr-step-pic {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.nr-step-lead {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.25rem;
+}
+.nr-step-lead h4 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.25rem;
+}
+.nr-num {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1rem;
+  color: var(--nr-ink);
+  background: var(--card);
+  border: 2px solid color-mix(in oklab, var(--tint) 40%, var(--edge));
+  box-shadow: 0 2px 0 0 color-mix(in oklab, var(--tint) 25%, transparent);
+}
+.nr-worked {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.nr-worked li {
+  display: grid;
+  grid-template-columns: 2.1rem minmax(0, 1fr);
+  gap: 0.85rem;
+  align-items: start;
+}
+.nr-worked li > div {
+  padding-top: 0.12rem;
+  min-width: 0;
+}
+.nr-eq {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem 0.85rem;
+  background: var(--nr-wash);
+  border-radius: var(--radius);
+  padding: 1.2rem 1rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.2rem;
+  line-height: 1.3;
+  text-align: center;
+}
+.nr-frac {
+  display: inline-grid;
+  min-width: 0;
+}
+.nr-frac > span:first-child {
+  border-bottom: 2.5px solid var(--foreground);
+  padding: 0 0.5rem 0.3rem;
+}
+.nr-frac > span:last-child {
+  padding: 0.3rem 0.5rem 0;
+}
+.nr-mist {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.nr-mist-row {
+  display: grid;
+  gap: 0.5rem 1.25rem;
+}
+@media (min-width: 640px) {
+  .nr-mist-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.nr-mark {
+  display: grid;
+  grid-template-columns: 1.9rem minmax(0, 1fr);
+  gap: 0.6rem;
+  align-items: start;
+}
+.nr-mark i {
+  display: grid;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 999px;
+  font-style: normal;
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: white;
+}
+.nr-mark.is-no i {
+  background: var(--nr-bad);
+}
+.nr-mark.is-ok i {
+  background: var(--nr-good);
+}
+.nr-tally {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.nr-tally b {
+  display: grid;
+  place-items: center;
+  width: 1.85rem;
+  height: 1.85rem;
+  border-radius: 999px;
+  background: var(--tint);
+  color: white;
+  font-family: var(--font-display);
+}
+.nr-fig {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  min-width: 0;
+  padding: 1.1rem 1.1rem 1.25rem;
+}
+.nr-fig h3 {
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+.nr-fig-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-inline: auto;
+  overflow: visible;
+}
+.nr-plate {
+  max-width: 27rem;
+}
+.nr-chart {
+  max-width: 32rem;
+}
+.nr-wide {
+  max-width: 34rem;
+}
+.nr-readout {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.3rem;
+  line-height: 1.35;
+}
+.nr-readout b {
+  background: linear-gradient(
+    transparent 55%,
+    color-mix(in oklab, var(--pop) 75%, transparent) 55%
+  );
+  padding: 0 0.15rem;
+}
+.nr-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.5rem;
+}
+.nr-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+.nr-legend i {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+.nr-key-mobile {
+  background: color-mix(in oklab, var(--nr-blue) 30%, var(--card));
+}
+.nr-key-solid {
+  background: color-mix(in oklab, var(--tint) 45%, var(--card));
+}
+.nr-key-np {
+  background: var(--nr-amber);
+}
+.nr-key-pol {
+  background: var(--tint);
+}
+.nr-column-row {
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+}
+.nr-column {
+  width: 6.5rem;
+  height: auto;
+}
+.nr-trail {
+  --dot: 3.6rem;
+  margin: 0.5rem 0 0;
+}
+.nr-trail .point-stop-label {
+  font-size: 1.05rem;
+}
+.nr-trail .point-stop-word {
+  font-size: 0.875rem;
+  line-height: 1.3;
+}
+.nr-exam-q {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding: 1.15rem 1.25rem 1.25rem;
+}
+.nr-cards {
+  display: grid;
+  gap: 1rem;
+}
+@media (min-width: 720px) {
+  .nr-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.nr-flip {
+  display: block;
+  width: 100%;
+  padding: 0;
+  text-align: left;
+  background: none;
+  border: 0;
+  perspective: 1200px;
+  cursor: pointer;
+}
+.nr-flip-in {
+  display: grid;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.55s cubic-bezier(0.3, 1.25, 0.5, 1);
+}
+.nr-flip[aria-pressed="true"] .nr-flip-in {
+  transform: rotateY(180deg);
+}
+.nr-face {
+  grid-area: 1 / 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-height: 100%;
+  padding: 1.1rem 1.15rem 1.15rem;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.nr-back {
+  transform: rotateY(180deg);
+  background: color-mix(in oklab, var(--nr-good) 8%, var(--card));
+}
+.nr-turn {
+  margin-top: auto;
+  font-weight: 700;
+  color: var(--nr-ink);
+}
+.nr-flip:focus-visible {
+  outline: 3px solid var(--foreground);
+  outline-offset: 4px;
+  border-radius: var(--radius);
+}
+
+/* SVG paint, all from tokens */
+.nr-s-plate {
+  fill: var(--card);
+  stroke: color-mix(in oklab, var(--foreground) 38%, transparent);
+  stroke-width: 1.5;
+}
+.nr-s-wet {
+  fill: color-mix(in oklab, var(--nr-blue) 11%, transparent);
+}
+.nr-s-solvent {
+  fill: color-mix(in oklab, var(--nr-blue) 30%, var(--card));
+}
+.nr-s-glass {
+  fill: none;
+  stroke: color-mix(in oklab, var(--foreground) 45%, transparent);
+  stroke-width: 2;
+}
+.nr-s-lid {
+  stroke: var(--foreground);
+  stroke-width: 3.5;
+  stroke-linecap: round;
+}
+.nr-s-pencil {
+  fill: none;
+  stroke: color-mix(in oklab, var(--foreground) 72%, transparent);
+  stroke-width: 1.6;
+}
+.nr-s-spot {
+  fill: color-mix(in oklab, var(--tint) 70%, var(--nr-deep));
+}
+.nr-s-ghost {
+  fill: none;
+  stroke: color-mix(in oklab, var(--tint) 40%, transparent);
+  stroke-width: 1.4;
+  stroke-dasharray: 2 2;
+}
+.nr-s-uv {
+  fill: color-mix(in oklab, var(--nr-good) 24%, var(--card));
+  stroke: color-mix(in oklab, var(--foreground) 38%, transparent);
+  stroke-width: 1.5;
+}
+.nr-s-dark {
+  fill: color-mix(in oklab, var(--nr-deep) 80%, black);
+}
+.nr-s-lamp {
+  fill: var(--nr-deep);
+}
+.nr-s-ray {
+  stroke: color-mix(in oklab, var(--tint) 55%, transparent);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+}
+.nr-s-sel {
+  fill: none;
+  stroke: var(--pop);
+  stroke-width: 4;
+}
+.nr-s-guide {
+  fill: none;
+  stroke: color-mix(in oklab, var(--tint) 50%, transparent);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 5;
+}
+.nr-s-dim {
+  fill: none;
+  stroke: var(--foreground);
+  stroke-width: 1.6;
+}
+.nr-s-arrow {
+  fill: var(--foreground);
+}
+.nr-s-text {
+  fill: var(--foreground);
+  font: 600 16px var(--font-sans, inherit);
+}
+.nr-s-small {
+  fill: var(--foreground);
+  font: 600 15px var(--font-sans, inherit);
+}
+.nr-s-bold {
+  fill: var(--foreground);
+  font: 800 18px var(--font-display);
+}
+.nr-s-axis {
+  fill: none;
+  stroke: var(--foreground);
+  stroke-width: 1.5;
+}
+.nr-s-curve {
+  fill: color-mix(in oklab, var(--tint) 12%, transparent);
+  stroke: var(--tint);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+.nr-s-peak {
+  fill: color-mix(in oklab, var(--pop) 80%, transparent);
+}
+.nr-s-hit {
+  fill: transparent;
+  cursor: pointer;
+}
+.nr-s-shop {
+  fill: color-mix(in oklab, var(--tint) 12%, var(--card));
+  stroke: color-mix(in oklab, var(--tint) 30%, transparent);
+  stroke-width: 1.5;
+}
+.nr-s-belt {
+  fill: color-mix(in oklab, var(--nr-blue) 14%, var(--card));
+}
+.nr-s-belt-line {
+  fill: none;
+  stroke: color-mix(in oklab, var(--nr-blue) 55%, var(--card));
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-dasharray: 1 16;
+  animation: nr-belt 0.9s linear infinite;
+}
+@keyframes nr-belt {
+  to {
+    stroke-dashoffset: -17;
+  }
+}
+.nr-s-mobile {
+  fill: color-mix(in oklab, var(--nr-blue) 9%, var(--card));
+}
+.nr-s-solid {
+  fill: color-mix(in oklab, var(--tint) 16%, var(--card));
+}
+.nr-s-oh {
+  stroke: color-mix(in oklab, var(--tint) 60%, var(--nr-deep));
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.nr-s-ohdot {
+  fill: color-mix(in oklab, var(--tint) 60%, var(--nr-deep));
+}
+.nr-s-flow {
+  fill: none;
+  stroke: color-mix(in oklab, var(--nr-blue) 50%, var(--card));
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 10 14;
+  animation: nr-flow 1.1s linear infinite;
+}
+@keyframes nr-flow {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+.nr-s-np {
+  fill: var(--nr-amber);
+  stroke: color-mix(in oklab, var(--nr-amber) 60%, black);
+  stroke-width: 1.5;
+}
+.nr-s-pol {
+  fill: var(--tint);
+  stroke: color-mix(in oklab, var(--tint) 60%, black);
+  stroke-width: 1.5;
+}
+.nr-s-f2 {
+  fill: var(--nr-blue);
+  stroke: color-mix(in oklab, var(--nr-blue) 60%, black);
+  stroke-width: 1.5;
+}
+.nr-s-pack {
+  fill: color-mix(in oklab, var(--foreground) 6%, var(--card));
+  stroke: color-mix(in oklab, var(--foreground) 45%, transparent);
+  stroke-width: 2;
+}
+.nr-s-band-a,
+.nr-s-drop {
+  fill: color-mix(in oklab, var(--nr-amber) 80%, var(--card));
+}
+.nr-s-band-b {
+  fill: color-mix(in oklab, var(--tint) 70%, var(--card));
+}
+
+/* The animated parts: friends on the walkway, molecules over the silica,
+   bands down the column. */
+.nr-mv {
+  transform-box: view-box;
+}
+.nr-fr1 {
+  transform: translate(360px, 92px);
+  animation: nr-fr1 9s ease-in-out infinite;
+}
+.nr-fr2 {
+  transform: translate(253px, 92px);
+  animation: nr-fr2 9s ease-in-out infinite;
+}
+.nr-fr3 {
+  transform: translate(100px, 46px);
+  animation: nr-fr3 9s ease-in-out infinite;
+}
+@keyframes nr-fr1 {
+  0% {
+    transform: translate(47px, 92px);
+  }
+  40%,
+  100% {
+    transform: translate(360px, 92px);
+  }
+}
+@keyframes nr-fr2 {
+  0% {
+    transform: translate(33px, 92px);
+  }
+  22% {
+    transform: translate(200px, 92px);
+  }
+  26%,
+  44% {
+    transform: translate(200px, 46px);
+  }
+  48% {
+    transform: translate(200px, 92px);
+  }
+  72%,
+  100% {
+    transform: translate(340px, 92px);
+  }
+}
+@keyframes nr-fr3 {
+  0% {
+    transform: translate(20px, 92px);
+  }
+  9% {
+    transform: translate(100px, 92px);
+  }
+  12%,
+  22% {
+    transform: translate(100px, 46px);
+  }
+  25% {
+    transform: translate(100px, 92px);
+  }
+  33% {
+    transform: translate(200px, 92px);
+  }
+  36%,
+  46% {
+    transform: translate(200px, 46px);
+  }
+  49% {
+    transform: translate(200px, 92px);
+  }
+  57% {
+    transform: translate(300px, 92px);
+  }
+  60%,
+  70% {
+    transform: translate(300px, 46px);
+  }
+  73% {
+    transform: translate(300px, 92px);
+  }
+  84%,
+  100% {
+    transform: translate(320px, 92px);
+  }
+}
+.nr-np {
+  transform: translate(var(--x), var(--y));
+  animation: nr-np 3.4s linear infinite;
+}
+@keyframes nr-np {
+  from {
+    transform: translate(-20px, var(--y));
+  }
+  to {
+    transform: translate(420px, var(--y));
+  }
+}
+.nr-pol {
+  transform: translate(var(--x), 116px);
+  animation: nr-pol 10s ease-in-out infinite;
+}
+@keyframes nr-pol {
+  0% {
+    transform: translate(-20px, 104px);
+  }
+  10% {
+    transform: translate(80px, 104px);
+  }
+  13%,
+  27% {
+    transform: translate(80px, 116px);
+  }
+  30% {
+    transform: translate(80px, 104px);
+  }
+  38% {
+    transform: translate(173px, 104px);
+  }
+  41%,
+  55% {
+    transform: translate(173px, 116px);
+  }
+  58% {
+    transform: translate(173px, 104px);
+  }
+  66% {
+    transform: translate(267px, 104px);
+  }
+  69%,
+  83% {
+    transform: translate(267px, 116px);
+  }
+  86% {
+    transform: translate(267px, 104px);
+  }
+  100% {
+    transform: translate(420px, 104px);
+  }
+}
+.nr-band-a {
+  transform: translate(0, 110px);
+  animation: nr-band-a 7s ease-in-out infinite;
+}
+.nr-band-b {
+  transform: translate(0, 72px);
+  animation: nr-band-b 7s ease-in-out infinite;
+}
+@keyframes nr-band-a {
+  0% {
+    transform: translate(0, 28px);
+  }
+  70%,
+  100% {
+    transform: translate(0, 140px);
+  }
+}
+@keyframes nr-band-b {
+  0% {
+    transform: translate(0, 28px);
+  }
+  70%,
+  100% {
+    transform: translate(0, 88px);
+  }
+}
+.nr-drop {
+  animation: nr-drop 1.4s ease-in infinite;
+}
+@keyframes nr-drop {
+  0% {
+    transform: translate(0, 0);
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(0, 26px);
+    opacity: 0;
+  }
+}
+
+/* A phone: the same road, narrower, and the drawings' words bigger. */
+@media (max-width: 599px) {
+  .nr-road {
+    --rd: 2.4rem;
+  }
+  .nr-sec {
+    gap: 0.7rem;
+  }
+  .nr-body {
+    padding-top: 0.2rem;
+  }
+  .nr-fig,
+  .nr-exam-q {
+    padding: 0.95rem 0.8rem 1.05rem;
+  }
+  .nr-plate .nr-s-text {
+    font-size: 18px;
+  }
+  .nr-plate .nr-s-small {
+    font-size: 17px;
+  }
+  .nr-plate .nr-s-bold {
+    font-size: 19px;
+  }
+  .nr-chart .nr-s-text {
+    font-size: 19px;
+  }
+  .nr-chart .nr-s-small {
+    font-size: 20px;
+  }
+  .nr-chart .nr-s-bold {
+    font-size: 22px;
+  }
+  .nr-steps li.has-pic {
+    grid-template-columns: 3.75rem minmax(0, 1fr);
+    gap: 0.8rem;
+  }
+  .nr-eq {
+    font-size: 1.05rem;
+  }
+  .nr-readout {
+    font-size: 1.15rem;
+  }
+  .nr-trail {
+    --dot: 2.9rem;
+  }
+  .nr-trail .point-stop-label {
+    font-size: 0.85rem;
+  }
+  .nr-trail .point-stop-word {
+    font-size: 0.75rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nr-page *,
+  .nr-page *::before,
+  .nr-page *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

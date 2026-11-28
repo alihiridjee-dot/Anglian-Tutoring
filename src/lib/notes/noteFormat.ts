@@ -110,9 +110,53 @@ export type NoteBlock =
     }
   /** The two to four things to take away from a section. */
   | { type: "key-points"; items: string[] }
-  | { type: "steps"; items: { lead: string; text: string }[] }
+  /** Numbered steps. On a road note a step can say why it is done, beside a small picture of it. */
+  | { type: "steps"; items: { lead: string; text: string; why?: string; picture?: StepPicture }[] }
   | { type: "table"; columns: string[]; rows: string[][] }
-  | { type: "diagram"; diagram: NoteDiagram };
+  | { type: "diagram"; diagram: NoteDiagram }
+  /** Rows that each start with an emoji: a bold lead, then the rest of the line. */
+  | { type: "rows"; items: EmojiRow[] }
+  /** One thing the mark schemes reward or take away, said plainly. */
+  | { type: "tip"; text: string }
+  /** What students get wrong, each beside what to do instead. */
+  | { type: "mistakes"; items: { wrong: string; right: string }[] }
+  /** A word equation written as a fraction: lhs = top ÷ bottom, then rhs if given ("× 100"). */
+  | { type: "fraction"; lhs: string; top: string; bottom: string; rhs?: string }
+  /** A calculation worked one numbered line at a time. */
+  | { type: "worked"; items: string[] }
+  /** One question with tappable answers, marked on the spot. `answer` is an index into `options`. */
+  | {
+      type: "quick-check";
+      q: string;
+      options: string[];
+      answer: number;
+      right: string;
+      wrong: string;
+    }
+  /** Something everyday that works the same way, with what each part of it stands for. */
+  | { type: "analogy"; text: string; animation?: NoteAnimation; map: EmojiRow[] };
+
+/** A row led by an emoji: "⏩ **The walkway** is the mobile phase." */
+export interface EmojiRow {
+  emoji: string;
+  lead: string;
+  text: string;
+}
+
+/** The small drawings a step can sit beside. The app draws them. */
+export const STEP_PICTURES = ["tlc-spot", "tlc-develop", "tlc-stop", "tlc-show"] as const;
+export type StepPicture = (typeof STEP_PICTURES)[number];
+
+/** The looping animations a note can show. The app draws them. */
+export const NOTE_ANIMATIONS = ["walkway", "two-pulls", "column"] as const;
+export type NoteAnimation = (typeof NOTE_ANIMATIONS)[number];
+
+/** A section of a note. On a road note every section is a stop: an emoji and a few words. */
+export interface NoteSection {
+  heading: string;
+  stop?: { emoji: string; word: string };
+  blocks: NoteBlock[];
+}
 
 /**
  * An arrow from a short label to one part of an equation's formula, so the
@@ -433,7 +477,57 @@ export interface FigureDiagram {
   brief: { kind: string; [field: string]: unknown };
 }
 
+/**
+ * A TLC plate drawn to scale from its distances (cm, from the baseline). The
+ * first lane is the mixture; the rest are standards. "run" lets the solvent
+ * climb and then says which standards the mixture holds; "measure" picks a
+ * spot of the mixture and works out its Rf. Every number shown is worked out
+ * from these distances, so the picture and the words can't disagree.
+ */
+export interface TlcDiagram {
+  kind: "tlc";
+  alt: string;
+  title: string;
+  mode: "run" | "measure";
+  front: number;
+  lanes: { name: string; spots: number[] }[];
+}
+
+/**
+ * A gas chromatogram drawn from its peaks: each a retention time (min) and an
+ * area. Tap a peak to see its share of the mixture, worked out from the areas.
+ * `width` is how wide every peak is (min); the peaks must not overlap.
+ */
+export interface ChromatogramDiagram {
+  kind: "chromatogram";
+  alt: string;
+  title: string;
+  tmax: number;
+  width: number;
+  peaks: { name: string; t: number; area: number }[];
+}
+
+/** A looping animation from the app's own set, with an optional sentence beside it. */
+export interface AnimationDiagram {
+  kind: "animation";
+  alt: string;
+  title?: string;
+  animation: NoteAnimation;
+  text?: string;
+}
+
+/** A process as round stops on a dotted line, nothing to press: Inject → Column → Detector. */
+export interface TrailDiagram {
+  kind: "trail";
+  alt: string;
+  stops: { emoji: string; label: string; word: string }[];
+}
+
 export type NoteDiagram =
+  | TlcDiagram
+  | ChromatogramDiagram
+  | AnimationDiagram
+  | TrailDiagram
   | FigureDiagram
   | LineGraphDiagram
   | FlowDiagram
@@ -545,6 +639,8 @@ export interface NoteCheck {
   q: string;
   a: string;
   marks?: number;
+  /** The answer as its marking points, one per line, for the back of a road note's card. */
+  points?: string[];
 }
 
 export interface WorkedExample {
@@ -557,6 +653,8 @@ export interface WorkedExample {
   answer_points: string[];
   /** One sentence on how the marks are awarded, if it helps. */
   tip?: string;
+  /** On a road note: how to think the question through, one numbered line at a time. */
+  think?: string[];
 }
 
 export interface BoardLayer {
@@ -566,7 +664,7 @@ export interface BoardLayer {
   mistakes?: { wrong: string; right: string }[];
   worked_example?: WorkedExample;
   /** Board-only content that the shared note doesn't cover. */
-  extra?: { heading: string; blocks: NoteBlock[] }[];
+  extra?: NoteSection[];
 }
 
 export interface Note {
@@ -575,7 +673,7 @@ export interface Note {
   subject: "biology" | "chemistry" | "physics";
   title: string;
   key_idea: string;
-  sections: { heading: string; blocks: NoteBlock[] }[];
+  sections: NoteSection[];
   checks: NoteCheck[];
   boards: Partial<Record<NoteBoard, BoardLayer>>;
   meta: {
@@ -692,6 +790,12 @@ function checkBlock(b: unknown, at: string, errs: string[]) {
         !block.items.every((s) => isStr(s?.lead) && isStr(s?.text))
       )
         errs.push(`${at}: steps need 2+ items with lead and text`);
+      else
+        block.items.forEach((s, k) => {
+          if (s.why != null && !isStr(s.why)) errs.push(`${at}.items[${k}]: why must be text`);
+          if (s.picture != null && !(STEP_PICTURES as readonly string[]).includes(s.picture))
+            errs.push(`${at}.items[${k}]: picture must be one of ${STEP_PICTURES.join(", ")}`);
+        });
       break;
     case "table":
       if (!isStrArr(block.columns, 2)) errs.push(`${at}: table needs 2+ columns`);
@@ -707,14 +811,105 @@ function checkBlock(b: unknown, at: string, errs: string[]) {
     case "diagram":
       checkDiagram(block.diagram, `${at}.diagram`, errs);
       break;
+    case "rows":
+      if (!Array.isArray(block.items) || block.items.length < 1 || !block.items.every(isRow))
+        errs.push(`${at}: every row needs an emoji, a lead and text`);
+      break;
+    case "tip":
+      if (!isStr(block.text)) errs.push(`${at}: tip needs text`);
+      break;
+    case "mistakes":
+      if (
+        !Array.isArray(block.items) ||
+        block.items.length < 1 ||
+        !block.items.every((m) => isStr(m?.wrong) && isStr(m?.right))
+      )
+        errs.push(`${at}: every mistake needs wrong and right`);
+      break;
+    case "fraction":
+      if (!isStr(block.lhs) || !isStr(block.top) || !isStr(block.bottom))
+        errs.push(`${at}: fraction needs lhs, top and bottom`);
+      if (block.rhs != null && !isStr(block.rhs)) errs.push(`${at}: fraction rhs must be text`);
+      break;
+    case "worked":
+      if (!isStrArr(block.items, 2)) errs.push(`${at}: worked needs 2+ lines`);
+      break;
+    case "quick-check":
+      if (!isStr(block.q) || !isStr(block.right) || !isStr(block.wrong))
+        errs.push(`${at}: quick-check needs q, right and wrong`);
+      if (!isStrArr(block.options, 2) || block.options.length > 4)
+        errs.push(`${at}: quick-check needs 2–4 options`);
+      else if (new Set(block.options).size !== block.options.length)
+        errs.push(`${at}: quick-check options must all be different`);
+      else if (
+        !Number.isInteger(block.answer) ||
+        block.answer < 0 ||
+        block.answer >= block.options.length
+      )
+        errs.push(`${at}: quick-check answer must be an index into options`);
+      break;
+    case "analogy":
+      if (!isStr(block.text)) errs.push(`${at}: analogy needs text`);
+      if (!Array.isArray(block.map) || block.map.length < 2 || block.map.length > 4)
+        errs.push(`${at}: analogy needs 2–4 map rows`);
+      else if (!block.map.every(isRow))
+        errs.push(`${at}: every map row needs emoji, lead and text`);
+      if (
+        block.animation != null &&
+        !(NOTE_ANIMATIONS as readonly string[]).includes(block.animation)
+      )
+        errs.push(`${at}: animation must be one of ${NOTE_ANIMATIONS.join(", ")}`);
+      break;
     default:
       errs.push(`${at}: unknown block type ${JSON.stringify((block as { type?: unknown })?.type)}`);
   }
 }
 
+const isRow = (r: EmojiRow) => isStr(r?.emoji) && isStr(r?.lead) && isStr(r?.text);
+
 function checkDiagram(d: NoteDiagram, at: string, errs: string[]) {
   if (!isStr(d?.alt)) errs.push(`${at}: needs alt text`);
-  if (d?.kind === "figure") {
+  // tlc and chromatogram numbers are held to noteMaths.ts; here, only their shape.
+  if (d?.kind === "tlc") {
+    if (!isStr(d.title)) errs.push(`${at}: tlc needs a title`);
+    if (!["run", "measure"].includes(d.mode)) errs.push(`${at}: tlc mode must be run or measure`);
+    if (
+      !Array.isArray(d.lanes) ||
+      d.lanes.length < 2 ||
+      d.lanes.length > 5 ||
+      !d.lanes.every(
+        (l) =>
+          isStr(l?.name) &&
+          Array.isArray(l.spots) &&
+          l.spots.length >= 1 &&
+          l.spots.length <= 4 &&
+          l.spots.every(Number.isFinite),
+      )
+    )
+      errs.push(`${at}: tlc needs 2–5 lanes, each a name and 1–4 spot distances`);
+  } else if (d?.kind === "chromatogram") {
+    if (!isStr(d.title)) errs.push(`${at}: chromatogram needs a title`);
+    if (
+      !Array.isArray(d.peaks) ||
+      d.peaks.length < 2 ||
+      d.peaks.length > 5 ||
+      !d.peaks.every((p) => isStr(p?.name) && Number.isFinite(p.t) && Number.isFinite(p.area))
+    )
+      errs.push(`${at}: chromatogram needs 2–5 peaks, each a name, t and area`);
+  } else if (d?.kind === "animation") {
+    if (!(NOTE_ANIMATIONS as readonly string[]).includes(d.animation))
+      errs.push(`${at}: animation must be one of ${NOTE_ANIMATIONS.join(", ")}`);
+    if (d.title != null && !isStr(d.title)) errs.push(`${at}: animation title must be text`);
+    if (d.text != null && !isStr(d.text)) errs.push(`${at}: animation text must be text`);
+  } else if (d?.kind === "trail") {
+    if (
+      !Array.isArray(d.stops) ||
+      d.stops.length < 2 ||
+      d.stops.length > 6 ||
+      !d.stops.every((p) => isStr(p?.emoji) && isStr(p?.label) && isStr(p?.word))
+    )
+      errs.push(`${at}: trail needs 2–6 stops, each an emoji, label and word`);
+  } else if (d?.kind === "figure") {
     // Shape only here; noteFigures.ts draws it and holds it to the figure checker.
     if (!d.brief || typeof d.brief !== "object" || !isStr(d.brief.kind))
       errs.push(`${at}: figure needs a brief with a kind`);
@@ -1020,6 +1215,39 @@ function checkSlider(d: SliderDiagram, at: string, errs: string[]) {
   } else errs.push(`${at}: unknown scene ${JSON.stringify((sc as { kind?: unknown }).kind)}`);
 }
 
+/** Most words under a road stop: "Measure, divide". */
+export const MAX_STOP_WORDS = 4;
+
+/** Whether a note is drawn as a road: its sections are stops on a dotted line. */
+export function isRoadNote(note: Pick<Note, "sections">): boolean {
+  return note.sections.length > 0 && note.sections.every((s) => s.stop);
+}
+
+/** A road note is a road all the way: every section, and every layer's extra section, is a stop. */
+function checkRoad(note: Note, errs: string[]) {
+  const layers = Object.entries(note?.boards ?? {});
+  const all = [
+    ...(note?.sections ?? []).map((s, i) => ({ s, at: `sections[${i}]` })),
+    ...layers.flatMap(([b, l]) =>
+      (l?.extra ?? []).map((s, i) => ({ s, at: `boards.${b}.extra[${i}]` })),
+    ),
+  ];
+  if (!all.some(({ s }) => s?.stop)) return;
+  for (const { s, at } of all) {
+    if (!s?.stop) errs.push(`${at}: on a road note every section needs a stop`);
+    else if (!isStr(s.stop.emoji) || !isStr(s.stop.word))
+      errs.push(`${at}: stop needs an emoji and a word`);
+    else if (words(s.stop.word) > MAX_STOP_WORDS)
+      errs.push(`${at}: stop word "${s.stop.word}" is over ${MAX_STOP_WORDS} words`);
+  }
+  for (const [b, l] of layers)
+    if (l?.worked_example?.think != null && !isStrArr(l.worked_example.think, 2))
+      errs.push(`boards.${b}: worked_example.think needs 2+ lines`);
+  (note?.checks ?? []).forEach((c, i) => {
+    if (c?.points != null && !isStrArr(c.points)) errs.push(`checks[${i}]: points must be text`);
+  });
+}
+
 export function validateNote(n: unknown): string[] {
   const errs: string[] = [];
   const note = n as Note;
@@ -1077,6 +1305,7 @@ export function validateNote(n: unknown): string[] {
       s.blocks.forEach((blk, j) => checkBlock(blk, `boards.${b}.extra[${i}].blocks[${j}]`, errs)),
     );
   }
+  checkRoad(note, errs);
   if (!["draft", "approved"].includes(note?.meta?.status))
     errs.push("meta.status must be draft or approved");
   if (isStr(note?.key_idea) && words(note.key_idea) > 50)

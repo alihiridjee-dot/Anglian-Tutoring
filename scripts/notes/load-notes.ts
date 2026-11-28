@@ -23,6 +23,7 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { noteFigureProblems } from "../../src/lib/notes/noteFigures";
+import { noteMathsProblems } from "../../src/lib/notes/noteMaths";
 import { validateNote, type Note } from "../../src/lib/notes/noteFormat";
 import { loadConceptMap } from "./conceptMap";
 
@@ -143,8 +144,8 @@ for (const f of files) {
   const id = f.replace(/\.json$/, "");
   if (only && !only.has(id)) continue;
   const note: Note = JSON.parse(readFileSync(join(dir, f), "utf8"));
-  // A figure that does not draw and pass its check never goes live.
-  const errs = [...validateNote(note), ...noteFigureProblems(note)];
+  // A figure that does not draw and pass its check, or a sum that is wrong, never goes live.
+  const errs = [...validateNote(note), ...noteFigureProblems(note), ...noteMathsProblems(note)];
   if (!map.concepts.some((c) => c.id === note.concept_id))
     errs.push(`concept ${note.concept_id} is not in the map`);
   else if (!scopedIds.includes(note.concept_id)) continue;
