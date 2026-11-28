@@ -82,6 +82,18 @@ one that is wrong. Add where a picture genuinely helps:
 - `practice` for every equation students must apply. `slider`, `predictor`,
   `sequence`, `sort` and `explorer` as WRITING_GUIDE says.
 
+**Molecules come from SMILES.** Draw every organic molecule, every covalent
+dot-and-cross diagram and every ionic compound from its SMILES, never as text
+art or a hand-placed drawing. Run
+`bun run scripts/notes/smiles-figure.ts <kind> "<SMILES>" "<alt text>"` with the
+kind `skeletal-formula`, `dot-and-cross` or `ionic-bonding`. It prints a checked
+`diagram` block to paste into `blocks` as it stands, so never edit its atoms or
+bonds by hand. Write SMILES with stereo marks where they matter: `C/C=C/C` for
+E, `C/C=C\C` for Z, `@` and `@@` for chiral centres. Organic notes need a
+structure for every compound they name in a reaction or mechanism step that a
+student must draw or recognise. A grid of skeletal formulae is several figures
+in one stop.
+
 `tlc` and `chromatogram` are only for chromatography. The `animation` kinds
 (walkway, two-pulls, column) and step `picture`s are chromatography drawings,
 so don't use them elsewhere. Aim for 2 to 5 pictures in a note.
