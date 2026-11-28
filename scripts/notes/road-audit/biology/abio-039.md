@@ -10,3 +10,13 @@
 - **Mark scheme slips**: nothing warns that schemes refuse "amino acids are formed", or an active site for a protein that is not an enzyme.
 - **Hard for a beginner**: silent, missense, nonsense and frame shift arrive in a block with no everyday picture. No trail from base change to lost function.
 - **Format**: no stops, key-points used, extras headed "Detail this course asks for", checks lack marking points, and no worked examples though every course has usable questions.
+
+## Check
+
+- Worked through every predictor option on AAA GCC UUU GGG (silent AAG, missense GAC Asp, nonsense UAA, deletion AAG CCU UUG, insertion AAA GGC CUU UGG, three-base deletion AAA UUU GGG), the cat-sentence frame shift, the inversion sum (GAT TCC AGG to GAG ACC TTG) and the GCU/GCA quick check. All right.
+- Worked examples match their pack questions; answer points and tips follow each scheme, including the two max-3 groups on the deletion question.
+- Changed: "deleting three removes exactly one amino acid" over-generalised (three bases spanning two triplets also change one). The row, the mistake and check 2 now say the frame is kept.
+- Changed: the quick check on older people restaged a past question's ageing reason. It now compares skin and nerve cells.
+- Changed: the recessive-allele quick check reused a past answer. It now asks which mutation is most likely neutral.
+- Changed: the active-site tip said "one scheme"; two schemes in the pack refuse it, so it now says schemes and names haemoglobin.
+- Every audit line is fixed in the note. Signed.

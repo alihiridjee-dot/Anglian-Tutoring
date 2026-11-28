@@ -527,10 +527,10 @@
                 ]
               },
               {
-                "label": "Kaon K⁰",
+                "label": "Kaon K⁻",
                 "results": [
-                  "d s̄",
-                  "0",
+                  "s ū",
+                  "−1",
                   "Meson"
                 ]
               }
@@ -562,15 +562,15 @@
         },
         {
           "type": "quick-check",
-          "q": "A meson is made of u and s̄. What is its charge?",
+          "q": "A meson is made of s and ū. What is its charge?",
           "options": [
             "−1",
             "0",
             "+1"
           ],
-          "answer": 2,
-          "right": "Right. +⅔ + ⅓ = +1. It is the K⁺.",
-          "wrong": "Not quite. The anti-strange quark is +⅓e."
+          "answer": 0,
+          "right": "Right. −⅓ − ⅔ = −1. It is the K⁻.",
+          "wrong": "Not quite. The anti-up quark is −⅔e."
         }
       ]
     }
@@ -688,7 +688,7 @@
                   "Strangeness S",
                   "s̄ quark",
                   "s quark",
-                  "Only in strong interactions"
+                  "In strong interactions; in weak ones it can change by 1"
                 ]
               ]
             },
@@ -698,7 +698,7 @@
                 {
                   "emoji": "🧲",
                   "lead": "Strange particles",
-                  "text": "are made by the strong interaction, which conserves S, so they are always made in **pairs**: one with S = +1 and one with S = −1."
+                  "text": "are made by the strong interaction, which conserves S. Starting from S = 0, they are made in **pairs** whose strangeness adds to zero, such as +1 and −1."
                 },
                 {
                   "emoji": "⏳",
@@ -730,6 +730,15 @@
                 "Baryon number: 0 + 1 = 0 + 1, conserved",
                 "Strangeness: 0 + 0 = +1 + (−1), conserved",
                 "So **yes**: a strange pair is made"
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Check the lepton numbers in neutron decay, n → p + e⁻ + ν̄ₑ.",
+                "Baryon number: 1 = 1 + 0 + 0, conserved",
+                "Electron lepton number: 0 = 0 + 1 + (−1), conserved",
+                "So it must be an **antineutrino**: a neutrino would make the right side 0 + 1 + 1 = 2"
               ]
             },
             {
@@ -912,6 +921,8 @@
       "51ccc4f0-f296-4009-9749-0ec9a38b7a83",
       "b3df49a4-cc59-4dfc-831b-8b2fcb83caf0",
       "f06f4110-8f73-4d41-b454-8df0c027af71"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

@@ -3,207 +3,231 @@
   "concept_id": "chem-006",
   "subject": "chemistry",
   "title": "Relative atomic mass",
-  "key_idea": "The **relative atomic mass** (Ar) of an element is an average that takes account of the abundance of its isotopes. That is why some relative atomic masses are not whole numbers. Add up each mass number times its percentage and divide by 100.",
+  "key_idea": "Most elements are a mix of isotopes. The **relative atomic mass** (Aᵣ) is the average mass of their atoms, taking account of how common each isotope is. That is why many Aᵣ values are not whole numbers.",
   "sections": [
     {
-      "heading": "Why relative atomic mass is an average",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A sample of an element usually contains a mixture of isotopes. Ar is an average over all the atoms in the sample."
+          "text": "A sample of an element usually holds more than one isotope. Each isotope has its own mass. The relative atomic mass is one number for the whole mix."
         },
         {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Relative atomic mass (Ar)",
-              "meaning": "An average value for the atoms of an element, taking account of the abundance of its isotopes."
-            },
-            {
-              "term": "Percentage abundance",
-              "meaning": "The percentage of the atoms in a sample that are a particular isotope."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Isotopes have different mass numbers, so the average is rarely a whole number.",
-            "Chlorine has two isotopes, chlorine-35 and chlorine-37. Its Ar is 35.5.",
-            "The Ar is closer to the mass number of the more abundant isotope.",
-            "If two isotopes are equally abundant, the Ar is halfway between their mass numbers."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Ar is an average that takes account of isotope abundance.",
-            "Ar is not always a whole number because isotopes have different masses.",
-            "The Ar is nearest to the mass number of the most abundant isotope."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Calculating relative atomic mass (Edexcel: Higher tier)",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Multiply each mass number by its percentage abundance, add the results and divide by 100."
-        },
-        {
-          "type": "equation",
-          "label": "Relative atomic mass",
-          "formula": "Ar = [(mass number × percentage of isotope 1) + (mass number × percentage of isotope 2)] ÷ 100",
-          "where": [
-            "Add a term for each extra isotope.",
-            "The percentages must add up to 100.",
-            "Ar has no units."
+          "type": "analogy",
+          "text": "A class has 15 pupils aged 15 and 5 aged 16. The average age is not 15.5. It is nearer 15, because most pupils are 15.",
+          "map": [
+            { "emoji": "🎂", "lead": "Each age", "text": "is an isotope's **mass number**." },
+            { "emoji": "👥", "lead": "How many pupils have it", "text": "is the isotope's **abundance**." },
+            { "emoji": "⚖️", "lead": "The class average", "text": "is the **relative atomic mass**." }
           ]
         },
         {
           "type": "subheading",
-          "text": "Worked example: chlorine"
+          "text": "Key words"
         },
         {
-          "type": "steps",
+          "type": "definitions",
           "items": [
-            {
-              "lead": "Data.",
-              "text": "Chlorine-35 is 75% of the atoms. Chlorine-37 is 25%."
-            },
-            {
-              "lead": "Multiply.",
-              "text": "35 × 75 = 2625. 37 × 25 = 925."
-            },
-            {
-              "lead": "Add.",
-              "text": "2625 + 925 = 3550."
-            },
-            {
-              "lead": "Divide by 100.",
-              "text": "3550 ÷ 100 = 35.5."
-            }
+            { "term": "Relative atomic mass (Aᵣ)", "meaning": "The average mass of the atoms of an element, taking account of the abundance of each isotope." },
+            { "term": "Percentage abundance", "meaning": "The percentage of the atoms in a sample that are one isotope." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why are many relative atomic masses not whole numbers?",
+          "options": [
+            "They are an average over isotopes with different masses",
+            "Electrons add a little mass to each atom",
+            "Some protons are heavier than others"
+          ],
+          "answer": 0,
+          "right": "Yes. Each isotope has a whole mass number, but the average of a mix need not be whole.",
+          "wrong": "Not quite. Think about atoms of one element having different numbers of neutrons."
+        }
+      ]
+    },
+    {
+      "heading": "What the average is compared with",
+      "stop": { "emoji": "📏", "word": "Carbon-12 sets the scale" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Atoms are far too light to weigh in grams, so their masses are compared with one standard atom."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🎯", "lead": "The standard:", "text": "an atom of **carbon-12** is given a mass of exactly 12." },
+            { "emoji": "⚖️", "lead": "Aᵣ:", "text": "the average mass of an element's isotopes compared with **1/12 of the mass** of a carbon-12 atom." },
+            { "emoji": "🔢", "lead": "No units:", "text": "it is a comparison, so Aᵣ has no unit." }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Which isotope wins"
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Isotopes of chlorine",
-            "alt": "A bar chart of percentage abundance: 75% of chlorine atoms are chlorine-35 and 25% are chlorine-37, so the relative atomic mass, 35.5, is closer to 35.",
+            "title": "Isotopes of rubidium",
+            "alt": "A bar chart of percentage abundance: 72% of rubidium atoms are rubidium-85 and 28% are rubidium-87, so the relative atomic mass is closer to 85.",
             "brief": {
               "kind": "bar-chart",
-              "x": {
-                "title": "isotope",
-                "categories": ["chlorine-35", "chlorine-37"]
-              },
-              "y": {
-                "title": "percentage of atoms",
-                "min": 0,
-                "max": 100,
-                "step": 10
-              },
-              "series": [
-                {
-                  "name": "abundance",
-                  "values": [75, 25]
-                }
-              ]
+              "x": { "title": "isotope", "categories": ["rubidium-85", "rubidium-87"] },
+              "y": { "title": "percentage of atoms", "min": 0, "max": 100, "step": 10 },
+              "series": [{ "name": "abundance", "values": [72, 28] }]
             }
           }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧲", "lead": "Closer to the common one:", "text": "Aᵣ always sits nearer the mass of the **most abundant** isotope." },
+            { "emoji": "↔️", "lead": "Equal amounts:", "text": "two isotopes at 50% each give an Aᵣ exactly halfway between them." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An element is 90% of an isotope of mass 50 and 10% of an isotope of mass 52. Which is its Aᵣ?",
+          "options": ["50.2", "51.0", "51.8"],
+          "answer": 0,
+          "right": "Right. Most atoms have mass 50, so the average is just above 50.",
+          "wrong": "Not quite. Which isotope makes up most of the atoms?"
+        }
+      ]
+    },
+    {
+      "heading": "Calculating relative atomic mass",
+      "stop": { "emoji": "🧮", "word": "Multiply, add, divide" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows the calculation. On some courses it is set only on Higher tier or Supplement papers."
+        },
+        {
+          "type": "equation",
+          "label": "Relative atomic mass",
+          "formula": "Aᵣ = total of (mass number × % abundance) ÷ 100",
+          "arrows": [
+            { "point": "mass number", "label": "Of each isotope" },
+            { "point": "% abundance", "label": "Percentage of atoms that isotope" }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The method in four steps: multiply each mass number by its percentage, add the results, divide by 100, then round.",
+            "stops": [
+              { "emoji": "✖️", "label": "Multiply", "word": "Mass × %" },
+              { "emoji": "➕", "label": "Add", "word": "Every isotope" },
+              { "emoji": "➗", "label": "Divide", "word": "By 100" },
+              { "emoji": "🎯", "label": "Round", "word": "Last of all" }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Two isotopes"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Rubidium is 72% rubidium-85 and 28% rubidium-87. Find Aᵣ to 1 decimal place.",
+            "85 × 72 = 6120.",
+            "87 × 28 = 2436.",
+            "6120 + 2436 = 8556.",
+            "8556 ÷ 100 = 85.56.",
+            "To 1 decimal place, Aᵣ = 85.6."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Three isotopes"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A sample of an element is 6% mass 54, 92% mass 56 and 2% mass 57. Find Aᵣ to 1 decimal place.",
+            "54 × 6 = 324. 56 × 92 = 5152. 57 × 2 = 114.",
+            "324 + 5152 + 114 = 5590.",
+            "5590 ÷ 100 = 55.9."
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise calculating a relative atomic mass from two isotopes and their percentage abundances.",
-            "question": "A sample of an element has two isotopes. **{P}%** of the atoms have mass number 35 and the rest have mass number 37. Calculate the relative atomic mass (Ar) to 1 decimal place.",
-            "variables": [
-              {
-                "id": "P",
-                "min": 60,
-                "max": 90,
-                "step": 1
-              }
-            ],
-            "answer": {
-              "formula": "(35 * P + 37 * (100 - P)) / 100",
-              "decimals": 1
-            },
+            "alt": "Practise calculating a relative atomic mass from two isotopes of mass 107 and 109 and their percentage abundances. The numbers change each time.",
+            "question": "A sample of silver has two isotopes. {P}% of the atoms have mass 107 and the rest have mass 109. Calculate the relative atomic mass to 1 decimal place.",
+            "variables": [{ "id": "P", "min": 40, "max": 60, "step": 1 }],
+            "answer": { "formula": "(107 * P + 109 * (100 - P)) / 100", "decimals": 1 },
             "working": [
-              "The atoms with mass number 37 make up the rest: (100 − {P})%",
-              "Ar = [(35 × {P}) + (37 × (100 − {P}))] ÷ 100",
-              "Ar = **{answer}**"
+              "The mass 109 atoms are the rest: (100 − {P})%",
+              "Aᵣ = [(107 × {P}) + (109 × (100 − {P}))] ÷ 100",
+              "Aᵣ = {answer}"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Multiply each mass number by its percentage, add them up, then divide by 100.",
-            "Use all the isotopes in the data, even one with a tiny abundance.",
-            "Give the answer to the number of decimal places asked for."
+            { "wrong": "Adding the mass numbers and dividing by 2", "right": "That ignores abundance. **Multiply** each mass by its percentage first." },
+            { "wrong": "Leaving out an isotope with a tiny percentage", "right": "Use **every** isotope in the data." },
+            { "wrong": "Forgetting to divide by 100", "right": "Check your answer lies **between** the smallest and largest mass." }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Keep every digit until the last line, then round to what the question asks. One mark scheme takes a mark for rounding early."
+        },
+        {
+          "type": "quick-check",
+          "q": "Nitrogen is 99.6% nitrogen-14 and 0.4% nitrogen-15. What is its Aᵣ to 1 decimal place?",
+          "options": ["14.0", "14.5", "14.4"],
+          "answer": 0,
+          "right": "Right. 1394.4 + 6 = 1400.4, and 1400.4 ÷ 100 = 14.004, which is 14.0.",
+          "wrong": "Not quite. Multiply each mass by its percentage, add, then divide by 100."
         }
       ]
     },
     {
-      "heading": "Using relative atomic masses",
+      "heading": "From atoms to formulas",
+      "stop": { "emoji": "🧱", "word": "Add up the atoms" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Relative atomic masses are used to find the relative formula mass of a compound. A later topic covers this in full."
+          "text": "Relative atomic masses are used to find the mass of a compound. A later topic uses this a lot."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Relative formula mass (Mr)",
-              "meaning": "The sum of the relative atomic masses (Ar) of all the atoms in the formula. For a molecule it is called relative molecular mass."
-            }
+            { "term": "Relative formula mass (Mᵣ)", "meaning": "The sum of the relative atomic masses of all the atoms in a formula. For a molecule it is also called the relative molecular mass." }
           ]
-        },
-        {
-          "type": "equation",
-          "label": "Relative formula mass",
-          "formula": "Mr = sum of the Ar of all the atoms in the formula",
-          "where": ["Multiply the Ar by the number of atoms of that element."]
         },
         {
           "type": "equation",
           "label": "Brackets in a formula",
-          "formula": "Ca(OH)₂",
-          "arrows": [
-            {
-              "point": "₂",
-              "label": "Multiplies everything inside the bracket"
-            }
+          "formula": "Mg(OH)₂",
+          "arrows": [{ "point": "₂", "label": "Doubles everything in the bracket" }]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Find Mᵣ of Mg(OH)₂. Aᵣ: Mg = 24, O = 16, H = 1.",
+            "Atoms: 1 Mg, 2 O and 2 H.",
+            "24 + (2 × 16) + (2 × 1) = 58."
           ]
         },
         {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Atoms.",
-              "text": "Calcium hydroxide, Ca(OH)₂, has 1 Ca, 2 O and 2 H."
-            },
-            {
-              "lead": "Add the Ar.",
-              "text": "Ca = 40, O = 16, H = 1."
-            },
-            {
-              "lead": "Total.",
-              "text": "40 + (2 × 16) + (2 × 1) = 74."
-            }
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Mr is the sum of the Ar values of all the atoms in the formula.",
-            "Count the atoms carefully, including those inside brackets."
-          ]
+          "type": "quick-check",
+          "q": "What is the Mᵣ of CO₂? (Aᵣ: C = 12, O = 16)",
+          "options": ["44", "28", "76"],
+          "answer": 0,
+          "right": "Yes. 12 + (2 × 16) = 44.",
+          "wrong": "Not quite. How many oxygen atoms are in CO₂?"
         }
       ]
     }
@@ -211,18 +235,33 @@
   "checks": [
     {
       "q": "Explain why the relative atomic mass of an element is often not a whole number.",
-      "a": "The element has isotopes with different mass numbers. The relative atomic mass is an average that takes account of their abundances.",
-      "marks": 2
+      "a": "The element is a mixture of isotopes with different masses. Aᵣ is an average that takes account of how abundant each isotope is.",
+      "marks": 2,
+      "points": ["The element has **isotopes** with different masses.", "Aᵣ is an **average** weighted by their abundance."]
     },
     {
-      "q": "(Edexcel: Higher tier) An element has two isotopes: mass number 10 (20% of atoms) and mass number 11 (80%). Calculate its relative atomic mass.",
-      "a": "(10 × 20 + 11 × 80) ÷ 100 = 1080 ÷ 100 = 10.8.",
-      "marks": 2
+      "q": "An element is 37% of an isotope of mass 191 and 63% of an isotope of mass 193. Calculate its Aᵣ to 1 decimal place.",
+      "a": "(191 × 37) + (193 × 63) = 7067 + 12159 = 19226. 19226 ÷ 100 = 192.26, so Aᵣ = 192.3.",
+      "marks": 3,
+      "points": ["(191 × 37) + (193 × 63) = 19226.", "19226 ÷ 100 = 192.26.", "**192.3**."]
     },
     {
-      "q": "Calculate the relative formula mass of MgCl₂ (Ar: Mg = 24, Cl = 35.5).",
-      "a": "24 + (2 × 35.5) = 95.",
-      "marks": 2
+      "q": "A sample of element Q is 15% mass 92, 10% mass 94 and 75% mass 96. Calculate its Aᵣ to 1 decimal place.",
+      "a": "(92 × 15) + (94 × 10) + (96 × 75) = 1380 + 940 + 7200 = 9520. 9520 ÷ 100 = 95.2.",
+      "marks": 2,
+      "points": ["1380 + 940 + 7200 = 9520.", "9520 ÷ 100 = **95.2**."]
+    },
+    {
+      "q": "Describe what is meant by relative atomic mass.",
+      "a": "The average mass of the isotopes of an element compared with 1/12 of the mass of an atom of carbon-12.",
+      "marks": 2,
+      "points": ["The **average** mass of the isotopes of an element.", "Compared with **1/12** of the mass of a carbon-12 atom."]
+    },
+    {
+      "q": "Calculate the Mᵣ of Na₂SO₄. (Aᵣ: Na = 23, S = 32, O = 16)",
+      "a": "(2 × 23) + 32 + (4 × 16) = 46 + 32 + 64 = 142.",
+      "marks": 2,
+      "points": ["(2 × 23) + 32 + (4 × 16).", "**142**."]
     }
   ],
   "boards": {
@@ -231,14 +270,19 @@
       "worked_example": {
         "exemplar_id": "213633f5-e881-4842-9dbb-9328f0370945",
         "source": "AQA jun 2022, Paper 1 (H), Q05.5",
-        "question": "Table 1 shows information about the three isotopes of neon.\n\nMass number 20: percentage abundance 90.48%\nMass number 21: percentage abundance 0.27%\nMass number 22: percentage abundance 9.25%\n\nCalculate the relative atomic mass (Ar) of neon.\n\nGive your answer to 3 significant figures.",
+        "question": "The table shows information about the three isotopes of neon.\n\nMass number 20: percentage abundance 90.48%\n\nMass number 21: percentage abundance 0.27%\n\nMass number 22: percentage abundance 9.25%\n\n**Calculate the relative atomic mass (Aᵣ) of neon.**\n\nGive your answer to 3 significant figures.",
         "marks": 3,
-        "answer_points": [
-          "Ar = [(90.48 × 20) + (0.27 × 21) + (9.25 × 22)] ÷ 100",
-          "= 20.1877",
-          "= 20.2 (3 significant figures)"
+        "think": [
+          "Multiply each mass number by its percentage. Use all three, even the 0.27%.",
+          "Add the three results and divide by 100.",
+          "Only then round to 3 significant figures."
         ],
-        "tip": "Marks are for the correct set-up, the unrounded answer and the correct rounding. A correctly rounded answer from an incorrect calculation using all the values also scores the last mark."
+        "answer_points": [
+          "Aᵣ = [(90.48 × 20) + (0.27 × 21) + (9.25 × 22)] ÷ 100.",
+          "= 2018.77 ÷ 100 = 20.1877.",
+          "= **20.2** to 3 significant figures."
+        ],
+        "tip": "A correctly rounded answer from a wrong sum still gets the last mark, as long as it used every value in the table."
       }
     },
     "edexcel": {
@@ -246,15 +290,20 @@
       "worked_example": {
         "exemplar_id": "daf52afb-e42b-4e4e-ad4a-d9ce87064c04",
         "source": "EDEXCEL jun 2019, Paper 2 (H), Q6(c)",
-        "question": "Lithium has two naturally occurring isotopes, lithium-6 and lithium-7.\nA sample of lithium contains\n7.59% of lithium-6\n92.41% of lithium-7.\n\nCalculate the relative atomic mass of lithium in this sample.\nGive your answer to two decimal places.\nYou must show your working.",
+        "question": "Lithium has two naturally occurring isotopes, lithium-6 and lithium-7.\n\nA sample of lithium contains 7.59% of lithium-6 and 92.41% of lithium-7.\n\n**Calculate the relative atomic mass of lithium in this sample.**\n\nGive your answer to two decimal places. You must show your working.",
         "marks": 4,
-        "answer_points": [
-          "7.59 × 6 = 45.54",
-          "92.41 × 7 = 646.87",
-          "(45.54 + 646.87) ÷ 100 = 6.9241",
-          "Relative atomic mass = 6.92"
+        "think": [
+          "Multiply each mass by its percentage.",
+          "Add the two results, then divide by 100.",
+          "Round to two decimal places only at the end."
         ],
-        "tip": "The correct answer of 6.92 scores 4 marks with or without working. If it is wrong, each step of working can still score."
+        "answer_points": [
+          "7.59 × 6 = 45.54.",
+          "92.41 × 7 = 646.87.",
+          "(45.54 + 646.87) ÷ 100 = 6.9241.",
+          "= **6.92**."
+        ],
+        "tip": "Rounding too early loses a mark, though only once."
       }
     },
     "ocr": {
@@ -262,35 +311,51 @@
       "worked_example": {
         "exemplar_id": "b9e9f9bc-0a7b-4a08-bf6d-f178809b63cb",
         "source": "OCR jun 2024, Paper 3, Q17(d)",
-        "question": "Calculate the relative formula mass of a (C₂H₅)₂O molecule.\n\nRelative atomic mass (Ar): C = 12.0   H = 1.0   O = 16.0",
+        "question": "**Calculate the relative formula mass of a (C₂H₅)₂O molecule.**\n\nRelative atomic mass (Aᵣ): C = 12.0   H = 1.0   O = 16.0",
         "marks": 3,
-        "answer_points": [
-          "Carbon: 4 × 12.0 = 48.0 (or 2 × 12.0 = 24.0 for one group).",
-          "Hydrogen: 10 × 1.0 = 10.0 (or 5 × 1.0 = 5.0 for one group).",
-          "Total: 48.0 + 10.0 + 16.0 = 74.0"
+        "think": [
+          "The 2 outside the bracket doubles C₂H₅: 4 carbon atoms and 10 hydrogen atoms.",
+          "There is 1 oxygen atom.",
+          "Add the masses of all the atoms."
         ],
-        "tip": "A correct answer of 74 scores all 3 marks. Units are ignored."
+        "answer_points": [
+          "Carbon: 4 × 12.0 = 48.0.",
+          "Hydrogen: 10 × 1.0 = 10.0.",
+          "48.0 + 10.0 + 16.0 = **74.0**."
+        ],
+        "tip": "Units are ignored, so don't worry about leaving them off."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Masses in a balanced equation",
+          "stop": { "emoji": "⚖️", "word": "Count the big numbers" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "If every atom of an element in a formula is one named isotope, use that isotope's mass number in place of the element's Ar."
+              "text": "Your course also asks for relative formula masses in a balanced equation. The big number in front multiplies the whole formula."
             },
             {
-              "type": "steps",
+              "type": "equation",
+              "label": "A balanced equation",
+              "formula": "2H₂ + O₂ → 2H₂O",
+              "arrows": [{ "point": "2", "in": "2H₂O", "label": "Two whole water molecules" }]
+            },
+            {
+              "type": "worked",
               "items": [
-                {
-                  "lead": "Replace.",
-                  "text": "In MgSO₄ with every sulfur atom as sulfur-33, use 33 for sulfur."
-                },
-                {
-                  "lead": "Add.",
-                  "text": "With Ar: O = 16 and Mg = 24.3, Mr = 24.3 + 33 + (4 × 16) = 121.3."
-                }
+                "Aᵣ: H = 1, O = 16.",
+                "Left side: 2 × (2 × 1) = 4, and O₂ = 2 × 16 = 32. 4 + 32 = 36.",
+                "Right side: H₂O = (2 × 1) + 16 = 18. 2 × 18 = 36.",
+                "Both sides total 36, so mass is conserved."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "What is the total relative formula mass of 3CO₂? (Aᵣ: C = 12, O = 16)",
+              "options": ["132", "44", "76"],
+              "answer": 0,
+              "right": "Yes. One CO₂ is 44, and 3 × 44 = 132.",
+              "wrong": "Not quite. Find Mᵣ of one CO₂, then use the big number."
             }
           ]
         }
@@ -301,22 +366,41 @@
       "worked_example": {
         "exemplar_id": "17ecd6ea-d41e-4d76-940e-daed14f0ab0a",
         "source": "CAMBRIDGE jun 2025, Paper 41, Q2(b)(ii)",
-        "question": "A sample of potassium contains two isotopes.\nThe isotope with relative mass 39 has a percentage abundance of 90.\nThe isotope with relative mass 41 has a percentage abundance of 10.\nCalculate the relative atomic mass of this sample of potassium to one decimal place.",
+        "question": "Atoms of the same element are known as isotopes.\n\nThe table shows the relative masses and the percentage abundances of the two isotopes in a sample of potassium.\n\nRelative mass 39: percentage abundance 90\n\nRelative mass 41: percentage abundance 10\n\n**Calculate the relative atomic mass of this sample of potassium to one decimal place.**",
         "marks": 2,
-        "answer_points": ["(41 × 10) + (39 × 90) = 3920", "3920 ÷ 100 = 39.2"],
-        "tip": "One mark for the sum of mass number × abundance and one for dividing by 100."
+        "think": [
+          "(Supplement) Multiply each relative mass by its percentage and add.",
+          "Divide the total by 100."
+        ],
+        "answer_points": ["(41 × 10) + (39 × 90) = 3920.", "3920 ÷ 100 = **39.2**."],
+        "tip": "The first mark is for the total, so write it down before you divide."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Abundance as a ratio",
+          "stop": { "emoji": "🍰", "word": "Share by the total" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "(Supplement) Sometimes the abundances come as a ratio, not as percentages. Then divide by the total of the ratio, not by 100."
+            },
+            {
+              "type": "worked",
               "items": [
-                "Relative atomic mass is the average mass of the isotopes of an element compared with 1/12th of the mass of an atom of carbon-12.",
-                "The carbon-12 atom is the standard: every relative mass is compared with it.",
-                "(Supplement) Calculate the relative atomic mass from the relative masses and abundances of the isotopes, as in the method above."
+                "Silver-107 and silver-109 are in the ratio 13 : 12. Find Aᵣ to 1 decimal place.",
+                "107 × 13 = 1391. 109 × 12 = 1308.",
+                "1391 + 1308 = 2699.",
+                "The ratio total is 13 + 12 = 25.",
+                "2699 ÷ 25 = 107.96, which is 108.0 to 1 decimal place."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "(Supplement) Two isotopes of mass 50 and 53 are in the ratio 1 : 2. What is Aᵣ?",
+              "options": ["52.0", "51.5", "156.0"],
+              "answer": 0,
+              "right": "Right. (50 × 1) + (53 × 2) = 156, and 156 ÷ 3 = 52.0.",
+              "wrong": "Not quite. Divide by the ratio total, 1 + 2."
             }
           ]
         }
@@ -325,21 +409,29 @@
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 1.17", "IGCSE 1.16"],
       "worked_example": {
-        "exemplar_id": "c174a6dd-1dfc-4243-aae1-824d4dce489d",
-        "source": "EDEXCEL jun 2023, Paper 1 (C), Q7(b)",
-        "question": "A sample of bromine contains two isotopes.\nBr-79 has a relative abundance of 52.8%.\nBr-81 has a relative abundance of 47.2%.\nCalculate the relative atomic mass (Ar) of this sample of bromine.\nGive your answer to three significant figures.",
-        "marks": 3,
-        "answer_points": ["79 × 52.8 + 81 × 47.2 = 7994.4", "7994.4 ÷ 100 = 79.944", "Ar = 79.9"],
-        "tip": "Use the mass numbers 79 and 81 in the calculation. A correct answer with no working still scores full marks."
+        "exemplar_id": "b24f5971-13e6-4d54-a582-d93a2940e34f",
+        "source": "EDEXCEL jun 2024, Paper 1 (C), Q3(c)",
+        "question": "A sample of element Z contains three isotopes. The table shows the numbers of particles in the nucleus of each isotope and the percentage abundance of each isotope.\n\nIsotope 1: 12 protons, 12 neutrons, abundance 79.0%\n\nIsotope 2: 12 protons, 13 neutrons, abundance 10.0%\n\nIsotope 3: 12 protons, 14 neutrons, abundance 11.0%\n\n**Use the information in the table to calculate the relative atomic mass (Aᵣ) of element Z.**\n\nGive your answer to one decimal place.",
+        "marks": 4,
+        "think": [
+          "First find each mass number: protons + neutrons.",
+          "Multiply each mass number by its percentage and add.",
+          "Divide by 100, then round to one decimal place."
+        ],
+        "answer_points": [
+          "Mass numbers: 24, 25 and 26.",
+          "(79.0 × 24) + (10.0 × 25) + (11.0 × 26) = 2432.",
+          "2432 ÷ 100 = 24.32.",
+          "= **24.3**."
+        ],
+        "tip": "Use the mass numbers, not the numbers of neutrons. A sum using only the neutrons loses one mark."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "ffcbba5f-5d65-44a1-8f17-dc14dc2cdd8a",
       "2fed23ea-b382-4f32-a280-93f5e364838b",
@@ -355,7 +447,7 @@
       "daf52afb-e42b-4e4e-ad4a-d9ce87064c04",
       "b9e9f9bc-0a7b-4a08-bf6d-f178809b63cb",
       "17ecd6ea-d41e-4d76-940e-daed14f0ab0a",
-      "c174a6dd-1dfc-4243-aae1-824d4dce489d"
+      "b24f5971-13e6-4d54-a582-d93a2940e34f"
     ]
   }
 }

@@ -3,11 +3,14 @@
   "concept_id": "abio-040",
   "subject": "biology",
   "title": "Control of gene expression",
-  "key_idea": "Cells switch genes on and off so they make only the proteins they need. In bacteria, the **lac operon** is switched on when lactose is present. In eukaryotes, **transcription factors** bind to DNA and raise or lower transcription; hormones such as oestrogen and gibberellin act through them.",
+  "key_idea": "Cells switch genes on and off so they make only the proteins they need. In bacteria, the **lac operon** is switched on when lactose is present. In eukaryotes, **transcription factors** bind to DNA and raise or lower transcription; hormones such as oestrogen act through them.",
   "sections": [
     {
       "heading": "Start here",
-      "stop": { "emoji": "🧭", "word": "The big picture" },
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -17,27 +20,65 @@
           "type": "analogy",
           "text": "Think of a house where every room has the same light switches. The kitchen turns on the cooker light, the bedroom turns on the reading lamp. The wiring is the same everywhere; what differs is which switches are on.",
           "map": [
-            { "emoji": "🏠", "lead": "The wiring", "text": "is the **genome**, the same in every cell." },
-            { "emoji": "💡", "lead": "Each light", "text": "is a **gene** that can be expressed." },
-            { "emoji": "🎚️", "lead": "The switches", "text": "are **transcription factors** and repressors." },
-            { "emoji": "🛋️", "lead": "Different rooms", "text": "are **specialised cells** using different genes." }
+            {
+              "emoji": "🏠",
+              "lead": "The wiring",
+              "text": "is the **genome**, the same in every cell."
+            },
+            {
+              "emoji": "💡",
+              "lead": "Each light",
+              "text": "is a **gene** that can be expressed."
+            },
+            {
+              "emoji": "🎚️",
+              "lead": "The switches",
+              "text": "are **transcription factors** and repressors."
+            },
+            {
+              "emoji": "🛋️",
+              "lead": "Different rooms",
+              "text": "are **specialised cells** using different genes."
+            }
           ]
         },
-        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
         {
           "type": "definitions",
           "items": [
-            { "term": "Gene expression", "meaning": "A gene being transcribed and translated to make its protein." },
-            { "term": "Promoter", "meaning": "A DNA sequence just before a gene, where RNA polymerase binds to start transcription." },
-            { "term": "Transcription factor", "meaning": "A protein that binds to DNA and increases or decreases the rate of transcription of a gene." },
-            { "term": "Repressor", "meaning": "A protein that stops a gene being transcribed." },
-            { "term": "Differential gene expression", "meaning": "Different cells expressing different genes, so they make different proteins." }
+            {
+              "term": "Gene expression",
+              "meaning": "A gene being transcribed and translated to make its protein."
+            },
+            {
+              "term": "Promoter",
+              "meaning": "A DNA sequence just before a gene, where RNA polymerase binds to start transcription."
+            },
+            {
+              "term": "Transcription factor",
+              "meaning": "A protein that binds to DNA and increases or decreases the rate of transcription of a gene."
+            },
+            {
+              "term": "Repressor",
+              "meaning": "A protein that stops a gene being transcribed."
+            },
+            {
+              "term": "Differential gene expression",
+              "meaning": "Different cells expressing different genes, so they make different proteins."
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "Why does a muscle cell make myosin when a skin cell doesn't?",
-          "options": ["The myosin gene is switched on in the muscle cell", "Only muscle cells have the myosin gene", "Skin cells destroy their myosin gene"],
+          "options": [
+            "The myosin gene is switched on in the muscle cell",
+            "Only muscle cells have the myosin gene",
+            "Skin cells destroy their myosin gene"
+          ],
           "answer": 0,
           "right": "Right. Both cells have the gene; only the muscle cell expresses it.",
           "wrong": "Not quite. Remember the same wiring is in every room."
@@ -46,7 +87,10 @@
     },
     {
       "heading": "The lac operon",
-      "stop": { "emoji": "🦠", "word": "Lactose flips the switch" },
+      "stop": {
+        "emoji": "🦠",
+        "word": "Lactose flips the switch"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -55,36 +99,99 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Operon", "meaning": "A group of structural genes with one promoter and one operator, switched on and off together." },
-            { "term": "Structural gene", "meaning": "A gene coding for a protein with a job in the cell, such as an enzyme." },
-            { "term": "Regulatory gene", "meaning": "A gene coding for a protein, such as a repressor, that controls other genes." },
-            { "term": "Operator", "meaning": "A DNA sequence next to the promoter where the repressor binds." }
+            {
+              "term": "Operon",
+              "meaning": "A group of structural genes with one promoter and one operator, switched on and off together."
+            },
+            {
+              "term": "Structural gene",
+              "meaning": "A gene coding for a protein with a job in the cell, such as an enzyme."
+            },
+            {
+              "term": "Regulatory gene",
+              "meaning": "A gene coding for a protein, such as a repressor, that controls other genes."
+            },
+            {
+              "term": "Operator",
+              "meaning": "A DNA sequence next to the promoter where the repressor binds."
+            }
           ]
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🎛️", "lead": "lacI:", "text": "the regulatory gene. It is **always expressed** and codes for the **lac repressor**." },
-            { "emoji": "🧲", "lead": "Promoter:", "text": "where RNA polymerase binds." },
-            { "emoji": "🚧", "lead": "Operator:", "text": "where the repressor binds, blocking RNA polymerase." },
-            { "emoji": "✂️", "lead": "lacZ:", "text": "codes for **β-galactosidase**, which hydrolyses lactose to glucose and galactose." },
-            { "emoji": "🚪", "lead": "lacY:", "text": "codes for **lactose permease**, which lets lactose into the cell." },
-            { "emoji": "🧪", "lead": "lacA:", "text": "codes for a third enzyme, a transacetylase." }
+            {
+              "emoji": "🎛️",
+              "lead": "lacI:",
+              "text": "the regulatory gene. It is **always expressed** and codes for the **lac repressor**."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "Promoter:",
+              "text": "where RNA polymerase binds."
+            },
+            {
+              "emoji": "🚧",
+              "lead": "Operator:",
+              "text": "where the repressor binds, blocking RNA polymerase."
+            },
+            {
+              "emoji": "✂️",
+              "lead": "lacZ:",
+              "text": "codes for **β-galactosidase**, which hydrolyses lactose to glucose and galactose."
+            },
+            {
+              "emoji": "🚪",
+              "lead": "lacY:",
+              "text": "codes for **lactose permease**, which lets lactose into the cell."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "lacA:",
+              "text": "codes for a third enzyme, a transacetylase."
+            }
           ]
         },
-        { "type": "subheading", "text": "Switching it on" },
+        {
+          "type": "subheading",
+          "text": "Switching it on"
+        },
         {
           "type": "diagram",
           "diagram": {
             "kind": "trail",
             "alt": "When lactose is present it binds the repressor, the repressor changes shape and leaves the operator, RNA polymerase binds the promoter, the structural genes are transcribed and the enzymes digest lactose.",
             "stops": [
-              { "emoji": "🥛", "label": "Lactose arrives", "word": "Enters the cell" },
-              { "emoji": "🔗", "label": "Binds repressor", "word": "Shape changes" },
-              { "emoji": "🚧", "label": "Repressor lets go", "word": "Operator is free" },
-              { "emoji": "🧲", "label": "RNA polymerase binds", "word": "At the promoter" },
-              { "emoji": "📝", "label": "Transcription", "word": "Structural genes copied" },
-              { "emoji": "✂️", "label": "Enzymes made", "word": "Lactose digested" }
+              {
+                "emoji": "🥛",
+                "label": "Lactose arrives",
+                "word": "Enters the cell"
+              },
+              {
+                "emoji": "🔗",
+                "label": "Binds repressor",
+                "word": "Shape changes"
+              },
+              {
+                "emoji": "🚧",
+                "label": "Repressor lets go",
+                "word": "Operator is free"
+              },
+              {
+                "emoji": "🧲",
+                "label": "RNA polymerase binds",
+                "word": "At the promoter"
+              },
+              {
+                "emoji": "📝",
+                "label": "Transcription",
+                "word": "Structural genes copied"
+              },
+              {
+                "emoji": "✂️",
+                "label": "Enzymes made",
+                "word": "Lactose digested"
+              }
             ]
           }
         },
@@ -94,20 +201,57 @@
             "kind": "predictor",
             "alt": "Pick the conditions in the bacterium and see what the repressor, RNA polymerase and lactose enzymes do.",
             "prompt": "Pick the conditions in the bacterium",
-            "result_labels": ["Repressor", "RNA polymerase", "Lactose enzymes"],
+            "result_labels": [
+              "Repressor",
+              "RNA polymerase",
+              "Lactose enzymes"
+            ],
             "options": [
-              { "label": "No lactose", "results": ["Bound to the operator", "Blocked from the promoter", "Not made"], "explanation": "No energy or amino acids are wasted on enzymes that have nothing to digest." },
-              { "label": "Lactose present", "results": ["Bound to lactose, off the operator", "Binds the promoter and transcribes", "Made"], "explanation": "Lactose is the **inducer**: it switches the genes on." },
-              { "label": "Lactose all used up", "results": ["Free of lactose, back on the operator", "Blocked again", "No longer made"], "explanation": "With no lactose left to bind it, the repressor returns to its first shape." }
+              {
+                "label": "No lactose",
+                "results": [
+                  "Bound to the operator",
+                  "Blocked from the promoter",
+                  "Not made"
+                ],
+                "explanation": "No energy or amino acids are wasted on enzymes that have nothing to digest."
+              },
+              {
+                "label": "Lactose present",
+                "results": [
+                  "Bound to lactose, off the operator",
+                  "Binds the promoter and transcribes",
+                  "Made"
+                ],
+                "explanation": "Lactose is the **inducer**: it switches the genes on."
+              },
+              {
+                "label": "Lactose all used up",
+                "results": [
+                  "Free of lactose, back on the operator",
+                  "Blocked again",
+                  "No longer made"
+                ],
+                "explanation": "With no lactose left to bind it, the repressor returns to its first shape."
+              }
             ]
           }
         },
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Lactose binds to the operator", "right": "Lactose binds to the repressor, which then leaves the operator" },
-            { "wrong": "The repressor is made only when lactose is absent", "right": "lacI is always expressed. Lactose changes the repressor's shape" },
-            { "wrong": "Lactose is digested by the repressor", "right": "It is digested by β-galactosidase, coded by lacZ" }
+            {
+              "wrong": "Lactose binds to the operator",
+              "right": "Lactose binds to the repressor, which then leaves the operator"
+            },
+            {
+              "wrong": "The repressor is made only when lactose is absent",
+              "right": "lacI is always expressed. Lactose changes the repressor's shape"
+            },
+            {
+              "wrong": "Lactose is digested by the repressor",
+              "right": "It is digested by β-galactosidase, coded by lacZ"
+            }
           ]
         },
         {
@@ -117,7 +261,12 @@
         {
           "type": "quick-check",
           "q": "Which part of the lac operon does the repressor bind to?",
-          "options": ["The operator", "The promoter", "lacZ", "lacI"],
+          "options": [
+            "The operator",
+            "The promoter",
+            "lacZ",
+            "lacI"
+          ],
           "answer": 0,
           "right": "Right. Bound there, it stops RNA polymerase transcribing the structural genes.",
           "wrong": "Not quite. The promoter is where RNA polymerase binds. What sits next to it?"
@@ -126,7 +275,10 @@
     },
     {
       "heading": "Transcription factors",
-      "stop": { "emoji": "🎚️", "word": "On, off, louder" },
+      "stop": {
+        "emoji": "🎚️",
+        "word": "On, off, louder"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -135,10 +287,26 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🎯", "lead": "Specific:", "text": "each transcription factor has a shape **complementary** to one base sequence, often in a gene's **promoter**." },
-            { "emoji": "🔊", "lead": "Activators:", "text": "help **RNA polymerase** bind to the promoter, so the rate of transcription **increases**." },
-            { "emoji": "🔇", "lead": "Repressors:", "text": "stop RNA polymerase binding, so the rate **decreases**." },
-            { "emoji": "🚪", "lead": "Moving in:", "text": "many are made in the cytoplasm. A gene is switched on or off when its factor **moves into the nucleus**." }
+            {
+              "emoji": "🎯",
+              "lead": "Specific:",
+              "text": "each transcription factor has a shape **complementary** to one base sequence, often in a gene's **promoter**."
+            },
+            {
+              "emoji": "🔊",
+              "lead": "Activators:",
+              "text": "help **RNA polymerase** bind to the promoter, so the rate of transcription **increases**."
+            },
+            {
+              "emoji": "🔇",
+              "lead": "Repressors:",
+              "text": "stop RNA polymerase binding, so the rate **decreases**."
+            },
+            {
+              "emoji": "🚪",
+              "lead": "Moving in:",
+              "text": "many are made in the cytoplasm. A gene is switched on or off when its factor **moves into the nucleus**."
+            }
           ]
         },
         {
@@ -148,18 +316,28 @@
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Transcription factors are enzymes", "right": "They are proteins that bind DNA; they don't catalyse a reaction on it" },
-            { "wrong": "A transcription factor binds to the mRNA", "right": "It binds to DNA, before transcription starts" }
+            {
+              "wrong": "Transcription factors are enzymes",
+              "right": "They are proteins that bind DNA; they don't catalyse a reaction on it"
+            },
+            {
+              "wrong": "A transcription factor binds to the mRNA",
+              "right": "It binds to DNA, before transcription starts"
+            }
           ]
         },
         {
           "type": "tip",
-          "text": "One mark scheme ignores a factor that just \"binds to bases\" or \"binds to the gene\". Say it binds to the **promoter** and stimulates **RNA polymerase**."
+          "text": "Say the factor binds to the **promoter** and stimulates **RNA polymerase**: schemes credit both. One scheme ignores a factor that just \"binds to bases\"."
         },
         {
           "type": "quick-check",
           "q": "An activator is made in the cytoplasm but cannot enter the nucleus. What happens to its target gene?",
-          "options": ["It is not switched on", "It is transcribed faster", "It is translated without being transcribed"],
+          "options": [
+            "It is not switched on",
+            "It is transcribed faster",
+            "It is translated without being transcribed"
+          ],
           "answer": 0,
           "right": "Right. The factor has to reach the DNA to help RNA polymerase bind.",
           "wrong": "Not quite. Where does the factor need to be to work?"
@@ -168,7 +346,10 @@
     },
     {
       "heading": "Oestrogen switches genes on",
-      "stop": { "emoji": "💊", "word": "Hormone meets factor" },
+      "stop": {
+        "emoji": "💊",
+        "word": "Hormone meets factor"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -177,11 +358,27 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Diffuse in", "text": "Oestrogen diffuses through the phospholipid bilayer of the cell surface membrane.", "why": "It is lipid-soluble, so it needs no channel or carrier." },
-            { "lead": "Bind", "text": "In the cytoplasm, it binds to a receptor site on a specific transcription factor. Their shapes are **complementary**." },
-            { "lead": "Change shape", "text": "The transcription factor changes shape and an inhibitor molecule is released from it." },
-            { "lead": "Enter the nucleus", "text": "The oestrogen–factor complex moves into the nucleus through a nuclear pore." },
-            { "lead": "Switch on", "text": "It binds to the promoter of a target gene and stimulates RNA polymerase, so the gene is **transcribed**." }
+            {
+              "lead": "Diffuse in",
+              "text": "Oestrogen diffuses through the phospholipid bilayer of the cell surface membrane.",
+              "why": "It is lipid-soluble, so it needs no channel or carrier."
+            },
+            {
+              "lead": "Bind",
+              "text": "In the cytoplasm, it binds to a receptor site on a specific transcription factor. Their shapes are **complementary**."
+            },
+            {
+              "lead": "Change shape",
+              "text": "The transcription factor changes shape and an inhibitor molecule is released from it."
+            },
+            {
+              "lead": "Enter the nucleus",
+              "text": "The oestrogen–factor complex moves into the nucleus through a nuclear pore."
+            },
+            {
+              "lead": "Switch on",
+              "text": "It binds to the promoter of a target gene and stimulates RNA polymerase, so the gene is **transcribed**."
+            }
           ]
         },
         {
@@ -190,11 +387,31 @@
             "kind": "trail",
             "alt": "Oestrogen diffuses into the cell, binds a transcription factor, the factor changes shape and releases an inhibitor, the complex enters the nucleus and switches on transcription.",
             "stops": [
-              { "emoji": "🫧", "label": "Diffuses in", "word": "Through the bilayer" },
-              { "emoji": "🔗", "label": "Binds the factor", "word": "Complementary shapes" },
-              { "emoji": "🔓", "label": "Inhibitor released", "word": "Factor changes shape" },
-              { "emoji": "🚪", "label": "Into the nucleus", "word": "Through a pore" },
-              { "emoji": "📝", "label": "Gene on", "word": "RNA polymerase binds" }
+              {
+                "emoji": "🫧",
+                "label": "Diffuses in",
+                "word": "Through the bilayer"
+              },
+              {
+                "emoji": "🔗",
+                "label": "Binds the factor",
+                "word": "Complementary shapes"
+              },
+              {
+                "emoji": "🔓",
+                "label": "Inhibitor released",
+                "word": "Factor changes shape"
+              },
+              {
+                "emoji": "🚪",
+                "label": "Into the nucleus",
+                "word": "Through a pore"
+              },
+              {
+                "emoji": "📝",
+                "label": "Gene on",
+                "word": "RNA polymerase binds"
+              }
             ]
           }
         },
@@ -212,65 +429,14 @@
         {
           "type": "quick-check",
           "q": "Why can oestrogen pass straight through the cell surface membrane?",
-          "options": ["It is a lipid-soluble steroid", "It is a small protein", "It is pumped in by active transport"],
+          "options": [
+            "It is a lipid-soluble steroid",
+            "It is a small protein",
+            "It is pumped in by active transport"
+          ],
           "answer": 0,
           "right": "Right. It dissolves in the phospholipid bilayer.",
           "wrong": "Not quite. What kind of molecule is a steroid?"
-        }
-      ]
-    },
-    {
-      "heading": "Gibberellin and DELLA proteins",
-      "stop": { "emoji": "🌱", "word": "Remove the brake" },
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "This stop covers how the plant hormone **gibberellin** switches on growth genes. It works by removing a brake: proteins called **DELLA proteins**."
-        },
-        {
-          "type": "rows",
-          "items": [
-            { "emoji": "🛑", "lead": "No gibberellin:", "text": "DELLA proteins **bind to a transcription factor** (called PIF). The factor cannot bind to the promoter, so RNA polymerase can't bind and the genes stay off." },
-            { "emoji": "🌱", "lead": "Gibberellin arrives:", "text": "it binds to its **receptor** (GID1) in the cell." },
-            { "emoji": "🗑️", "lead": "DELLA destroyed:", "text": "the gibberellin–receptor complex binds DELLA, which is then **broken down**." },
-            { "emoji": "📝", "lead": "Genes on:", "text": "the freed transcription factor binds to the promoter, and the genes are transcribed." }
-          ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "trail",
-            "alt": "Gibberellin binds its receptor, the complex causes DELLA to be broken down, the transcription factor is freed, binds the promoter and growth genes are transcribed.",
-            "stops": [
-              { "emoji": "🌱", "label": "Gibberellin", "word": "Binds its receptor" },
-              { "emoji": "🗑️", "label": "DELLA", "word": "Broken down" },
-              { "emoji": "🔓", "label": "Factor freed", "word": "No longer held" },
-              { "emoji": "🧲", "label": "Promoter", "word": "Factor and RNA polymerase bind" },
-              { "emoji": "📏", "label": "Growth", "word": "Genes transcribed" }
-            ]
-          }
-        },
-        {
-          "type": "list",
-          "items": [
-            "In stems, the genes switched on make proteins that loosen cell walls, so cells take in water and elongate.",
-            "In a germinating cereal seed, gibberellin switches on the gene for **amylase**, which breaks down the starch store."
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            { "wrong": "Gibberellin binds to DNA and switches the gene on", "right": "It binds a receptor; that leads to DELLA being broken down" },
-            { "wrong": "DELLA proteins bind to the gene", "right": "They bind the transcription factor, stopping it reaching the promoter" }
-          ]
-        },
-        {
-          "type": "quick-check",
-          "q": "A plant makes plenty of gibberellin, but its DELLA proteins can't be broken down. What happens to its growth genes?",
-          "options": ["They stay switched off", "They are switched on all the time", "They are transcribed but never translated"],
-          "answer": 0,
-          "right": "Right. DELLA keeps holding the transcription factor, so the brake stays on.",
-          "wrong": "Not quite. What does DELLA do to the transcription factor?"
         }
       ]
     }
@@ -280,36 +446,59 @@
       "q": "A mutation in the operator of the lac operon means the repressor can no longer bind to it. Predict and explain the effect on the lactose enzymes.",
       "a": "They are made all the time, even with no lactose. The repressor can't block RNA polymerase, so it always binds the promoter and transcribes the structural genes.",
       "marks": 2,
-      "points": ["Enzymes made **all the time**, with or without lactose.", "Repressor can't bind, so **RNA polymerase** always transcribes the structural genes."]
+      "points": [
+        "Enzymes made **all the time**, with or without lactose.",
+        "Repressor can't bind, so **RNA polymerase** always transcribes the structural genes."
+      ]
     },
     {
       "q": "A mutation in lacI gives a repressor that binds to the operator but cannot bind to lactose. Explain why the bacterium cannot use lactose.",
       "a": "Lactose can't bind the repressor, so the repressor doesn't change shape and stays on the operator. RNA polymerase is blocked from transcribing the structural genes, so β-galactosidase and permease are never made.",
       "marks": 3,
-      "points": ["Repressor **stays on the operator** even with lactose.", "RNA polymerase **can't transcribe** the structural genes.", "No **β-galactosidase** (or permease) is made."]
+      "points": [
+        "Repressor **stays on the operator** even with lactose.",
+        "RNA polymerase **can't transcribe** the structural genes.",
+        "No **β-galactosidase** (or permease) is made."
+      ]
     },
     {
       "q": "Lactose is added to a culture of E. coli. Over the next 30 minutes, β-galactosidase activity rises from 4 to 260 units. Calculate the mean rate of increase, and explain why the activity rose.",
       "a": "(260 − 4) ÷ 30 = 8.5 units per minute, to 2 significant figures. Lactose bound the repressor, which left the operator, so the structural genes were transcribed and more β-galactosidase was made.",
       "marks": 3,
-      "points": ["256 ÷ 30 = **8.5** units per minute.", "Lactose binds the repressor; it leaves the **operator**.", "lacZ is **transcribed** and translated, so more enzyme."]
+      "points": [
+        "256 ÷ 30 = **8.5** units per minute.",
+        "Lactose binds the repressor; it leaves the **operator**.",
+        "lacZ is **transcribed** and translated, so more enzyme."
+      ]
     },
     {
       "q": "Explain how oestrogen switches on a target gene in a cell.",
       "a": "Oestrogen is lipid-soluble, so it diffuses through the membrane. It binds to a complementary receptor site on a transcription factor, which changes shape and releases an inhibitor. The complex enters the nucleus, binds to the promoter and stimulates RNA polymerase, so the gene is transcribed.",
       "marks": 3,
-      "points": ["Diffuses in; binds a **transcription factor**.", "Factor changes shape; complex **enters the nucleus**.", "Binds the **promoter**; RNA polymerase transcribes the gene."]
+      "points": [
+        "Diffuses in; binds a **transcription factor**.",
+        "Factor changes shape; complex **enters the nucleus**.",
+        "Binds the **promoter**; RNA polymerase transcribes the gene."
+      ]
     },
     {
-      "q": "Explain how gibberellin leads to amylase being made in a germinating cereal seed.",
-      "a": "Gibberellin binds to its receptor. The complex causes DELLA proteins to be broken down. DELLA had been holding a transcription factor; now free, the factor binds the promoter of the amylase gene, which is transcribed and translated.",
+      "q": "A transcription factor that activates gene X is made in both liver and kidney cells. It can enter the nucleus only in liver cells. Explain why the protein coded by gene X is found only in liver cells.",
+      "a": "In liver cells the factor moves into the nucleus and binds to the promoter of gene X. This helps RNA polymerase bind, so gene X is transcribed and its mRNA is translated. In kidney cells the factor stays in the cytoplasm, so gene X is not transcribed.",
       "marks": 3,
-      "points": ["Gibberellin binds a **receptor**; **DELLA** is broken down.", "The **transcription factor** is released.", "It binds the promoter, so the **amylase gene** is transcribed."]
+      "points": [
+        "Liver: the factor enters the nucleus and binds the **promoter** of gene X.",
+        "**RNA polymerase** binds, so gene X is transcribed; the mRNA is translated.",
+        "Kidney: the factor can't reach the DNA, so **no transcription**."
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.8.2.2a", "AQA 3.8.2.2e", "AQA 3.8.2.2b"],
+      "spec_codes": [
+        "AQA 3.8.2.2a",
+        "AQA 3.8.2.2e",
+        "AQA 3.8.2.2b"
+      ],
       "worked_example": {
         "exemplar_id": "f8b7738d-11be-49d2-b734-659253fe78e2",
         "source": "AQA jun 2021, Paper 3, Q06.2",
@@ -331,7 +520,10 @@
       "extra": [
         {
           "heading": "RNA interference",
-          "stop": { "emoji": "✂️", "word": "Silence the message" },
+          "stop": {
+            "emoji": "✂️",
+            "word": "Silence the message"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -340,10 +532,23 @@
             {
               "type": "steps",
               "items": [
-                { "lead": "Small RNA", "text": "A short double-stranded RNA is made, or brought in. It is cut into small pieces (siRNA)." },
-                { "lead": "Into a complex", "text": "One strand joins a protein complex." },
-                { "lead": "Find the target", "text": "The strand's bases are **complementary** to part of one mRNA, so it binds there by base pairing." },
-                { "lead": "Stop translation", "text": "The complex **cuts the mRNA** into pieces, or the bound RNA stops ribosomes reading it.", "why": "Either way, no polypeptide is made, though the gene was transcribed." }
+                {
+                  "lead": "Small RNA",
+                  "text": "A short double-stranded RNA is made, or brought in. It is cut into small pieces (siRNA)."
+                },
+                {
+                  "lead": "Into a complex",
+                  "text": "One strand joins a protein complex."
+                },
+                {
+                  "lead": "Find the target",
+                  "text": "The strand's bases are **complementary** to part of one mRNA, so it binds there by base pairing."
+                },
+                {
+                  "lead": "Stop translation",
+                  "text": "The complex **cuts the mRNA** into pieces, or the bound RNA stops ribosomes reading it.",
+                  "why": "Either way, no polypeptide is made, though the gene was transcribed."
+                }
               ]
             },
             {
@@ -356,7 +561,11 @@
             {
               "type": "quick-check",
               "q": "Why does an siRNA silence only one gene?",
-              "options": ["Its bases are complementary to that gene's mRNA only", "It binds to that gene's promoter", "It destroys every mRNA in the cell"],
+              "options": [
+                "Its bases are complementary to that gene's mRNA only",
+                "It binds to that gene's promoter",
+                "It destroys every mRNA in the cell"
+              ],
               "answer": 0,
               "right": "Right. Base pairing makes it specific to one mRNA.",
               "wrong": "Not quite. RNAi acts after transcription. What does the small RNA pair with?"
@@ -366,7 +575,10 @@
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 3.12", "EDEX 7.16"],
+      "spec_codes": [
+        "EDEX 3.12",
+        "EDEX 7.16"
+      ],
       "worked_example": {
         "exemplar_id": "c6d37164-b4b8-4d0e-b7df-8883abebc5e7",
         "source": "EDEXCEL jun 2023, Paper 2, Q2(b)(ii)",
@@ -388,7 +600,10 @@
       "extra": [
         {
           "heading": "How cells become specialised",
-          "stop": { "emoji": "🧫", "word": "Same genes, new jobs" },
+          "stop": {
+            "emoji": "🧫",
+            "word": "Same genes, new jobs"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -400,11 +615,31 @@
                 "kind": "trail",
                 "alt": "A stimulus reaches a stem cell, some genes are switched on and others off, active mRNA is made and translated, and the proteins give the cell its structure and function.",
                 "stops": [
-                  { "emoji": "📡", "label": "Stimulus", "word": "A chemical signal arrives" },
-                  { "emoji": "🎚️", "label": "Genes on and off", "word": "Via transcription factors" },
-                  { "emoji": "📝", "label": "Active mRNA", "word": "From switched-on genes" },
-                  { "emoji": "🔗", "label": "Proteins", "word": "Made by translation" },
-                  { "emoji": "💪", "label": "Specialised cell", "word": "Structure and function set" }
+                  {
+                    "emoji": "📡",
+                    "label": "Stimulus",
+                    "word": "A chemical signal arrives"
+                  },
+                  {
+                    "emoji": "🎚️",
+                    "label": "Genes on and off",
+                    "word": "Via transcription factors"
+                  },
+                  {
+                    "emoji": "📝",
+                    "label": "Active mRNA",
+                    "word": "From switched-on genes"
+                  },
+                  {
+                    "emoji": "🔗",
+                    "label": "Proteins",
+                    "word": "Made by translation"
+                  },
+                  {
+                    "emoji": "💪",
+                    "label": "Specialised cell",
+                    "word": "Structure and function set"
+                  }
                 ]
               }
             },
@@ -419,7 +654,11 @@
             {
               "type": "quick-check",
               "q": "A heart cell and a liver cell from one person have the same DNA. Why do they make different proteins?",
-              "options": ["Different signals switch on different genes in each", "One of them has lost some genes", "They read the genetic code differently"],
+              "options": [
+                "Different signals switch on different genes in each",
+                "One of them has lost some genes",
+                "They read the genetic code differently"
+              ],
               "answer": 0,
               "right": "Right. Same genes, different ones expressed.",
               "wrong": "Not quite. Do the two cells have different genes?"
@@ -429,7 +668,12 @@
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 16.3.1", "CAIE 16.3.2", "CAIE 16.3.3", "CAIE 16.3.4"],
+      "spec_codes": [
+        "CAIE 16.3.1",
+        "CAIE 16.3.2",
+        "CAIE 16.3.3",
+        "CAIE 16.3.4"
+      ],
       "worked_example": {
         "exemplar_id": "9c2eea82-b855-444c-aa79-475152f6d537",
         "source": "CAMBRIDGE jun 2023, Paper 43, Q3(a)(ii)",
@@ -453,24 +697,58 @@
       },
       "extra": [
         {
-          "heading": "Inducible and repressible enzymes",
-          "stop": { "emoji": "🔀", "word": "Two kinds of switch" },
+          "heading": "Enzyme switches and DELLA proteins",
+          "stop": {
+            "emoji": "🔀",
+            "word": "Two more switches"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course also asks for the difference between two kinds of enzyme control in bacteria."
+              "text": "Your course also asks about two more kinds of gene control: inducible and repressible enzymes in bacteria, and how gibberellin switches on genes in plants."
+            },
+            {
+              "type": "subheading",
+              "text": "Inducible and repressible enzymes"
             },
             {
               "type": "diagram",
               "diagram": {
                 "kind": "compare",
                 "alt": "Inducible and repressible enzymes compared: their usual state, what changes it, an example and why it helps the cell.",
-                "items": ["Inducible enzyme", "Repressible enzyme"],
+                "items": [
+                  "Inducible enzyme",
+                  "Repressible enzyme"
+                ],
                 "rows": [
-                  { "feature": "Usual state", "values": ["Not made", "Made all the time"] },
-                  { "feature": "Changed by", "values": ["Its substrate appearing, which switches it on", "Its end product building up, which switches it off"] },
-                  { "feature": "Example", "values": ["β-galactosidase in the lac operon", "Enzymes that make the amino acid tryptophan"] },
-                  { "feature": "Why it helps", "values": ["No enzyme is wasted when there's no substrate", "A needed product keeps being made until there is enough"] }
+                  {
+                    "feature": "Usual state",
+                    "values": [
+                      "Not made",
+                      "Made all the time"
+                    ]
+                  },
+                  {
+                    "feature": "Changed by",
+                    "values": [
+                      "Its substrate appearing, which switches it on",
+                      "Its end product building up, which switches it off"
+                    ]
+                  },
+                  {
+                    "feature": "Example",
+                    "values": [
+                      "β-galactosidase in the lac operon",
+                      "Enzymes that make the amino acid tryptophan"
+                    ]
+                  },
+                  {
+                    "feature": "Why it helps",
+                    "values": [
+                      "No enzyme is wasted when there's no substrate",
+                      "A needed product keeps being made until there is enough"
+                    ]
+                  }
                 ]
               }
             },
@@ -484,17 +762,122 @@
             {
               "type": "quick-check",
               "q": "An enzyme is made only when its substrate is present. What kind of enzyme is it?",
-              "options": ["Inducible", "Repressible", "Structural"],
+              "options": [
+                "Inducible",
+                "Repressible",
+                "Structural"
+              ],
               "answer": 0,
               "right": "Right. The substrate induces its production, like lactose and β-galactosidase.",
               "wrong": "Not quite. A repressible enzyme is made until something switches it off."
+            },
+            {
+              "type": "subheading",
+              "text": "Gibberellin and DELLA proteins"
+            },
+            {
+              "type": "paragraph",
+              "text": "This part covers how the plant hormone **gibberellin** switches on growth genes. It works by removing a brake: proteins called **DELLA proteins**."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🛑",
+                  "lead": "No gibberellin:",
+                  "text": "DELLA proteins **bind to a transcription factor** (called PIF). The factor cannot bind to the promoter, so RNA polymerase can't bind and the genes stay off."
+                },
+                {
+                  "emoji": "🌱",
+                  "lead": "Gibberellin arrives:",
+                  "text": "it binds to its **receptor** (GID1) in the cell."
+                },
+                {
+                  "emoji": "🗑️",
+                  "lead": "DELLA destroyed:",
+                  "text": "the gibberellin–receptor complex binds DELLA, which is then **broken down**."
+                },
+                {
+                  "emoji": "📝",
+                  "lead": "Genes on:",
+                  "text": "the freed transcription factor binds to the promoter, and the genes are transcribed."
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Gibberellin binds its receptor, the complex causes DELLA to be broken down, the transcription factor is freed, binds the promoter and growth genes are transcribed.",
+                "stops": [
+                  {
+                    "emoji": "🌱",
+                    "label": "Gibberellin",
+                    "word": "Binds its receptor"
+                  },
+                  {
+                    "emoji": "🗑️",
+                    "label": "DELLA",
+                    "word": "Broken down"
+                  },
+                  {
+                    "emoji": "🔓",
+                    "label": "Factor freed",
+                    "word": "No longer held"
+                  },
+                  {
+                    "emoji": "🧲",
+                    "label": "Promoter",
+                    "word": "Factor and RNA polymerase bind"
+                  },
+                  {
+                    "emoji": "📏",
+                    "label": "Growth",
+                    "word": "Genes transcribed"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "list",
+              "items": [
+                "In stems, the genes switched on make proteins that loosen cell walls, so cells take in water and elongate.",
+                "In a germinating cereal seed, gibberellin switches on the gene for **amylase**, which breaks down the starch store."
+              ]
+            },
+            {
+              "type": "mistakes",
+              "items": [
+                {
+                  "wrong": "Gibberellin binds to DNA and switches the gene on",
+                  "right": "It binds a receptor; that leads to DELLA being broken down"
+                },
+                {
+                  "wrong": "DELLA proteins bind to the gene",
+                  "right": "They bind the transcription factor, stopping it reaching the promoter"
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A plant makes plenty of gibberellin, but its DELLA proteins can't be broken down. What happens to its growth genes?",
+              "options": [
+                "They stay switched off",
+                "They are switched on all the time",
+                "They are transcribed but never translated"
+              ],
+              "answer": 0,
+              "right": "Right. DELLA keeps holding the transcription factor, so the brake stays on.",
+              "wrong": "Not quite. What does DELLA do to the transcription factor?"
             }
           ]
         }
       ]
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 6.1.1b"],
+      "spec_codes": [
+        "OCR 6.1.1b"
+      ],
       "worked_example": {
         "exemplar_id": "4cbf89ba-46f4-4761-9724-8dec8da07bde",
         "source": "OCR jun 2025, Paper 3, Q4(b)",
@@ -514,7 +897,10 @@
       "extra": [
         {
           "heading": "Three levels of control",
-          "stop": { "emoji": "🪜", "word": "Three places to act" },
+          "stop": {
+            "emoji": "🪜",
+            "word": "Three places to act"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -523,9 +909,21 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "1️⃣", "lead": "Transcriptional:", "text": "deciding whether a gene is transcribed. The lac operon and transcription factors work here." },
-                { "emoji": "2️⃣", "lead": "Post-transcriptional:", "text": "editing the **primary mRNA**. Introns are removed and exons joined to make mature mRNA. A cap and a poly-A tail may be added." },
-                { "emoji": "3️⃣", "lead": "Post-translational:", "text": "switching a finished protein on. **Cyclic AMP (cAMP)** binds to a protein such as **protein kinase A**, changing its shape so it becomes active." }
+                {
+                  "emoji": "1️⃣",
+                  "lead": "Transcriptional:",
+                  "text": "deciding whether a gene is transcribed. The lac operon and transcription factors work here."
+                },
+                {
+                  "emoji": "2️⃣",
+                  "lead": "Post-transcriptional:",
+                  "text": "editing the **primary mRNA**. Introns are removed and exons joined to make mature mRNA. A cap and a poly-A tail may be added."
+                },
+                {
+                  "emoji": "3️⃣",
+                  "lead": "Post-translational:",
+                  "text": "switching a finished protein on. **Cyclic AMP (cAMP)** binds to a protein such as **protein kinase A**, changing its shape so it becomes active."
+                }
               ]
             },
             {
@@ -541,21 +939,47 @@
                 "kind": "sort",
                 "alt": "Sort each event into transcriptional, post-transcriptional or post-translational control.",
                 "prompt": "At which level does each one control gene expression?",
-                "groups": ["Transcriptional", "Post-transcriptional", "Post-translational"],
+                "groups": [
+                  "Transcriptional",
+                  "Post-transcriptional",
+                  "Post-translational"
+                ],
                 "items": [
-                  { "text": "A transcription factor binds to a promoter", "group": 0 },
-                  { "text": "Lactose switches on the lac operon", "group": 0 },
-                  { "text": "Exons are joined into mature mRNA", "group": 1 },
-                  { "text": "A cap and a tail are added to the mRNA", "group": 1 },
-                  { "text": "cAMP binds protein kinase A and activates it", "group": 2 },
-                  { "text": "A finished enzyme is activated by a phosphate group", "group": 2 }
+                  {
+                    "text": "A transcription factor binds to a promoter",
+                    "group": 0
+                  },
+                  {
+                    "text": "Lactose switches on the lac operon",
+                    "group": 0
+                  },
+                  {
+                    "text": "Exons are joined into mature mRNA",
+                    "group": 1
+                  },
+                  {
+                    "text": "A cap and a tail are added to the mRNA",
+                    "group": 1
+                  },
+                  {
+                    "text": "cAMP binds protein kinase A and activates it",
+                    "group": 2
+                  },
+                  {
+                    "text": "A finished enzyme is activated by a phosphate group",
+                    "group": 2
+                  }
                 ]
               }
             },
             {
               "type": "quick-check",
               "q": "How does cAMP activate protein kinase A?",
-              "options": ["It binds to it and changes its shape", "It is joined into its amino acid chain", "It switches on the gene for it"],
+              "options": [
+                "It binds to it and changes its shape",
+                "It is joined into its amino acid chain",
+                "It switches on the gene for it"
+              ],
               "answer": 0,
               "right": "Right. Binding changes the enzyme's shape, so it becomes active.",
               "wrong": "Not quite. The protein is already made. What can change it now?"
@@ -585,6 +1009,8 @@
       "c6d37164-b4b8-4d0e-b7df-8883abebc5e7",
       "9c2eea82-b855-444c-aa79-475152f6d537",
       "4cbf89ba-46f4-4761-9724-8dec8da07bde"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

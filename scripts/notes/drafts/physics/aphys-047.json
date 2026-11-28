@@ -3,336 +3,616 @@
   "concept_id": "aphys-047",
   "subject": "physics",
   "title": "Conservation laws and particle equations",
-  "key_idea": "In every particle interaction, charge, baryon number and lepton number are conserved, along with energy and momentum. Add each quantity before and after to test whether an equation is possible. In β decay, one quark changes flavour through the weak interaction.",
+  "key_idea": "In every particle interaction, charge, baryon number, lepton number, energy and momentum are the same before and after. Add each one on both sides to test an equation. In β decay, one quark changes flavour by the weak interaction.",
   "sections": [
     {
-      "heading": "Quantities that are conserved",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An interaction can only happen if certain quantities are the same before and after. Each one is found by adding the values for every particle."
+          "text": "Particles can collide, decay and turn into other particles. But not anything can happen. A few quantities must add up to the same total before and after, and that rule tells you which equations are possible."
+        },
+        {
+          "type": "analogy",
+          "text": "At a bureau de change you can swap a £20 note for coins, or coins for notes. The pieces change completely. What never changes is the total value you walk away with.",
+          "map": [
+            { "emoji": "💷", "lead": "The notes and coins", "text": "are the **particles**. They can all change." },
+            { "emoji": "🧮", "lead": "The total value", "text": "is a **conserved quantity**, such as charge or baryon number." },
+            { "emoji": "🚫", "lead": "A swap that loses money", "text": "is an **interaction that cannot happen**." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Conserved", "meaning": "The total before an interaction equals the total after it." },
+            { "term": "Baryon number, B", "meaning": "+1 for a baryon, −1 for an antibaryon, 0 for everything else." },
+            { "term": "Lepton number, L", "meaning": "+1 for a lepton, −1 for an antilepton, 0 for everything else." },
+            { "term": "Quark flavour", "meaning": "Which kind of quark it is: up, down, strange and so on." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In an interaction, which of these must be the same before and after?",
+          "options": ["The number of particles", "The total charge", "The total kinetic energy"],
+          "answer": 1,
+          "right": "Right. Particles can appear and vanish, and kinetic energy can become mass, but total charge never changes.",
+          "wrong": "Not quite. Particles can be created and destroyed. What is never created or destroyed?"
+        }
+      ]
+    },
+    {
+      "heading": "The numbers you add",
+      "stop": { "emoji": "🔢", "word": "Three numbers" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every particle carries a charge, a baryon number and a lepton number. Learn these values: the exam expects them for the common particles and gives data for any others."
         },
         {
           "type": "table",
-          "columns": [
-            "Quantity",
-            "Particles",
-            "Antiparticles"
-          ],
+          "columns": ["Particle", "Charge Q", "Baryon number B", "Lepton number L"],
           "rows": [
-            [
-              "Charge",
-              "Its own charge",
-              "Opposite charge"
-            ],
-            [
-              "Baryon number",
-              "Baryons +1, all other particles 0",
-              "Antibaryons −1"
-            ],
-            [
-              "Lepton number",
-              "Leptons +1, all other particles 0",
-              "Antileptons −1"
+            ["Proton p", "+1", "+1", "0"],
+            ["Neutron n", "0", "+1", "0"],
+            ["Antiproton p̄", "−1", "−1", "0"],
+            ["Electron e⁻", "−1", "0", "+1"],
+            ["Positron e⁺", "+1", "0", "−1"],
+            ["Electron neutrino νₑ", "0", "0", "+1"],
+            ["Electron antineutrino ν̄ₑ", "0", "0", "−1"],
+            ["Muon μ⁻", "−1", "0", "+1"],
+            ["Pion π⁺, π⁰, π⁻", "+1, 0, −1", "0", "0"],
+            ["Photon γ", "0", "0", "0"]
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧩", "lead": "Quarks", "text": "have B = +⅓ and antiquarks B = −⅓. So three quarks give a baryon B = +1, and a quark with an antiquark gives a meson B = 0." },
+            { "emoji": "🔄", "lead": "An antiparticle", "text": "has the opposite Q, B and L to its particle." },
+            { "emoji": "⚡", "lead": "Energy", "text": "is conserved, counting rest-mass energy. Mass can turn into energy, and energy into mass." },
+            { "emoji": "🎱", "lead": "Momentum", "text": "is conserved too. So a particle at rest can never decay into just one particle: it would have to stay at rest, with no way to carry off the energy released." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort quantities into those that are always conserved in a particle interaction and those that can change.",
+            "prompt": "Is each one always conserved, or can it change?",
+            "groups": ["Always conserved", "Can change"],
+            "items": [
+              { "text": "Charge", "group": 0 },
+              { "text": "Baryon number", "group": 0 },
+              { "text": "Lepton number", "group": 0 },
+              { "text": "Total energy", "group": 0 },
+              { "text": "Momentum", "group": 0 },
+              { "text": "Number of particles", "group": 1 },
+              { "text": "Total kinetic energy", "group": 1 },
+              { "text": "Total rest mass", "group": 1 },
+              { "text": "Number of up quarks", "group": 1 }
             ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "A pion has baryon number 1", "right": "Mesons have B = 0: +⅓ − ⅓" },
+            { "wrong": "A positron has lepton number +1", "right": "It is an antilepton: L = −1" },
+            { "wrong": "A neutron has B = 0 because it is neutral", "right": "Charge and baryon number are separate: n has Q = 0, B = +1" }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "**Charge**, **baryon number** and **lepton number** are conserved in every interaction.",
-            "Nucleon number and charge are conserved in nuclear processes.",
-            "**Energy** and **momentum** are conserved. Mass can become energy and energy can become mass.",
-            "Quarks have baryon number +⅓ and antiquarks −⅓, so a baryon has baryon number +1."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Charge, baryon number and lepton number must be equal before and after.",
-            "Energy and momentum are always conserved."
-          ]
+          "type": "quick-check",
+          "q": "What is the lepton number of an electron antineutrino?",
+          "options": ["+1", "0", "−1"],
+          "answer": 2,
+          "right": "Right. It is an antilepton, so L = −1.",
+          "wrong": "Not quite. Is it a lepton or an antilepton?"
         }
       ]
     },
     {
       "heading": "Testing a particle equation",
+      "stop": { "emoji": "⚖️", "word": "Add both sides" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "To decide whether an interaction is possible, add each quantity on both sides of the equation."
+          "text": "To decide whether an interaction can happen, add each quantity on the left and on the right. One quantity that doesn't match is enough to rule it out."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "List",
-              "text": "Write down the charge, baryon number and lepton number of every particle."
-            },
-            {
-              "lead": "Add",
-              "text": "Add each quantity on the left, then on the right."
-            },
-            {
-              "lead": "Compare",
-              "text": "If any quantity differs, the interaction cannot happen."
-            }
+            { "lead": "Write", "text": "Write Q, B and L under every particle." },
+            { "lead": "Add", "text": "Add each quantity on the left, then on the right.", "why": "Writing each sum out, such as 0 = −1 + 1, is what earns the marks." },
+            { "lead": "Compare", "text": "If any total differs, the interaction cannot happen. Say which quantity fails." }
           ]
         },
+        { "type": "subheading", "text": "One that works" },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Neutron decay, n → p + e⁻ + ν̄: charge 0 = +1 − 1 + 0, baryon number 1 = 1, lepton number 0 = 0 + 1 − 1. It is allowed.",
-            "If the antineutrino is left out, the lepton number changes from 0 to +1, so the equation is not allowed.",
-            "An antineutrino (not a neutrino) is emitted in β⁻ decay, to balance the electron's lepton number."
+            "Test the muon decay μ⁻ → e⁻ + ν̄ₑ + ν_μ.",
+            "Charge: −1 = −1 + 0 + 0, conserved",
+            "Baryon number: 0 = 0 + 0 + 0, conserved",
+            "Lepton number: +1 = +1 + (−1) + 1, conserved",
+            "So the decay **is possible**"
+          ]
+        },
+        { "type": "subheading", "text": "One that fails" },
+        {
+          "type": "worked",
+          "items": [
+            "Test p + p → p + π⁺ + π⁰.",
+            "Charge: +1 + 1 = +1 + 1 + 0, conserved",
+            "Baryon number: 1 + 1 = 2 on the left, but 1 + 0 + 0 = 1 on the right",
+            "Baryon number is **not conserved**, so it cannot happen"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "A predictor activity. Choose an interaction and see whether charge, baryon number and lepton number are conserved, and whether it is possible.",
+            "alt": "A predictor activity. Choose an interaction and see its totals of charge, baryon number and lepton number before and after, and whether it can happen.",
             "prompt": "Choose an interaction to test.",
-            "result_labels": [
-              "Charge",
-              "Baryon number",
-              "Lepton number",
-              "Possible?"
-            ],
+            "result_labels": ["Charge", "Baryon number", "Lepton number", "Possible?"],
             "options": [
-              {
-                "label": "n → p + e⁻ + ν̄",
-                "results": [
-                  "0 → 0",
-                  "1 → 1",
-                  "0 → 0",
-                  "Yes"
-                ]
-              },
-              {
-                "label": "n → p + e⁻",
-                "results": [
-                  "0 → 0",
-                  "1 → 1",
-                  "0 → +1",
-                  "No: lepton number changes"
-                ]
-              },
-              {
-                "label": "p + ν̄ → n + e⁺",
-                "results": [
-                  "+1 → +1",
-                  "1 → 1",
-                  "−1 → −1",
-                  "Yes"
-                ]
-              },
-              {
-                "label": "p + p → p + p + p̄",
-                "results": [
-                  "+2 → +1",
-                  "2 → 1",
-                  "0 → 0",
-                  "No: charge and baryon number change"
-                ]
-              },
-              {
-                "label": "π⁺ → μ⁺ + ν_μ",
-                "results": [
-                  "+1 → +1",
-                  "0 → 0",
-                  "0 → 0",
-                  "Yes"
-                ]
-              },
-              {
-                "label": "e⁻ + e⁺ → γ + γ",
-                "results": [
-                  "0 → 0",
-                  "0 → 0",
-                  "0 → 0",
-                  "Yes"
-                ]
-              }
+              { "label": "ν̄ₑ + p → n + e⁺", "results": ["+1 → +1", "1 → 1", "−1 → −1", "Yes"] },
+              { "label": "p + p → p + n + e⁺", "results": ["+2 → +2", "2 → 2", "0 → −1", "No: lepton number changes"] },
+              { "label": "p + p → p + n + e⁺ + νₑ", "results": ["+2 → +2", "2 → 2", "0 → 0", "Yes"] },
+              { "label": "p + n → p + p", "results": ["+1 → +2", "2 → 2", "0 → 0", "No: charge changes"] },
+              { "label": "p + p̄ → π⁺ + π⁻ + π⁰", "results": ["0 → 0", "0 → 0", "0 → 0", "Yes"] },
+              { "label": "νₑ + n → p + e⁻", "results": ["0 → 0", "1 → 1", "+1 → +1", "Yes"] }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Add each quantity before and after. Any difference means the interaction is not possible.",
-            "An electron needs an antineutrino to balance lepton number."
-          ]
+          "type": "tip",
+          "text": "Write each sum with a value for every particle, such as 0 = +1 + (−1). Mark schemes give the marks for these sums, not for the word \"conserved\" on its own."
+        },
+        {
+          "type": "quick-check",
+          "q": "Charge and baryon number balance in an equation, but lepton number goes from 0 to +1. Can it happen?",
+          "options": ["Yes, two out of three is enough", "No, every quantity must balance"],
+          "answer": 1,
+          "right": "Right. One quantity that fails rules it out.",
+          "wrong": "Not quite. How many of the laws can an interaction break?"
         }
       ]
     },
     {
-      "heading": "Beta decay as a change of quark",
+      "heading": "Beta decay as a quark change",
+      "stop": { "emoji": "🔄", "word": "One quark flips" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Beta decay happens through the weak interaction. It changes one quark into another quark of a different flavour inside a nucleon."
+          "text": "In beta decay, one quark inside a nucleon changes flavour. Only the **weak interaction** can change a quark's flavour, and it is the only one that acts on neutrinos too."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "β⁻ decay as a trail: a neutron, udd, has one down quark turn into an up quark, giving a proton, uud, while an electron and an electron antineutrino leave.",
+            "stops": [
+              { "emoji": "⚪", "label": "Neutron", "word": "u d d" },
+              { "emoji": "🔄", "label": "d → u", "word": "Weak interaction" },
+              { "emoji": "🔴", "label": "Proton", "word": "u u d" },
+              { "emoji": "💨", "label": "e⁻ and ν̄ₑ", "word": "Leave the nucleus" }
+            ]
+          }
+        },
+        {
+          "type": "equation",
+          "label": "β⁻ decay",
+          "formula": "d → u + e⁻ + ν̄ₑ",
+          "arrows": [
+            { "point": "d", "label": "Down quark, −⅓e" },
+            { "point": "u", "label": "Up quark, +⅔e" },
+            { "point": "e⁻", "label": "Electron, the β⁻ particle" },
+            { "point": "ν̄ₑ", "label": "Electron antineutrino" }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "β⁺ decay",
+          "formula": "u → d + e⁺ + νₑ",
+          "arrows": [
+            { "point": "e⁺", "label": "Positron, the β⁺ particle" },
+            { "point": "νₑ", "label": "Electron neutrino" }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Show that charge is conserved in each.",
+            "β⁻: left −⅓. Right +⅔ − 1 + 0 = −⅓. Balanced.",
+            "β⁺: left +⅔. Right −⅓ + 1 + 0 = +⅔. Balanced."
+          ]
         },
         {
           "type": "table",
-          "columns": [
-            "Decay",
-            "Nucleon change",
-            "Quark change",
-            "Particles emitted"
-          ],
+          "columns": ["Decay", "Nucleon change", "Quark change", "Leptons emitted"],
           "rows": [
-            [
-              "β⁻",
-              "neutron → proton",
-              "d → u",
-              "electron and electron antineutrino"
-            ],
-            [
-              "β⁺",
-              "proton → neutron",
-              "u → d",
-              "positron and electron neutrino"
-            ]
+            ["β⁻", "n → p (udd → uud)", "d → u", "electron and electron antineutrino"],
+            ["β⁺", "p → n (uud → udd)", "u → d", "positron and electron neutrino"]
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "β⁻ decay: d → u + e⁻ + ν̄. Charge: −⅓ → +⅔ − 1 = −⅓ (balanced).",
-            "β⁺ decay: u → d + e⁺ + ν. Charge: +⅔ → −⅓ + 1 = +⅔ (balanced).",
-            "The neutron is udd and becomes uud, which is a proton.",
-            "The proton is uud and becomes udd, which is a neutron.",
-            "β⁺ decay happens inside a proton-rich nucleus. A free proton does not decay this way."
+            { "emoji": "⚖️", "lead": "Why the neutrino:", "text": "the e⁻ has L = +1, so an antineutrino (L = −1) keeps lepton number at 0. The e⁺ has L = −1, so it comes with a neutrino." },
+            { "emoji": "🏋️", "lead": "β⁺ needs a nucleus:", "text": "a neutron is heavier than a proton, so a free proton has too little energy to decay. Inside a proton-rich nucleus, the nucleus supplies it." }
           ]
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "β⁻ decay of a nucleus: the proton number goes up by 1 and the nucleon number stays the same.",
-            "β⁺ decay of a nucleus: the proton number goes down by 1 and the nucleon number stays the same."
+            { "wrong": "β⁻ decay gives a neutrino", "right": "β⁻ gives an antineutrino; β⁺ gives a neutrino" },
+            { "wrong": "In β⁻ decay a neutron splits into a proton and an electron", "right": "A d quark changes into a u quark; the electron is created" },
+            { "wrong": "β decay is the strong interaction", "right": "A quark changes flavour, so it is weak" }
           ]
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "A nucleon changes from uud to udd. Which particles leave with it?",
+          "options": ["An electron and an antineutrino", "A positron and a neutrino", "An electron and a neutrino"],
+          "answer": 1,
+          "right": "Right. uud to udd is a proton becoming a neutron: β⁺ decay.",
+          "wrong": "Not quite. Is that a proton becoming a neutron, or the other way?"
+        }
+      ]
+    },
+    {
+      "heading": "Beta decay of a nucleus",
+      "stop": { "emoji": "☢️", "word": "Numbers on nuclei" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A nuclear equation puts two numbers on every particle. The top one is the **nucleon number** A and the bottom one is the **proton number** Z, which for a particle is its charge."
+        },
+        {
+          "type": "rows",
           "items": [
-            "β⁻ decay: d → u + e⁻ + ν̄. β⁺ decay: u → d + e⁺ + ν.",
-            "Balance charge on each side of a quark equation."
+            { "emoji": "➖", "lead": "Electron:", "text": "⁰₋₁e, or ⁰₋₁β." },
+            { "emoji": "➕", "lead": "Positron:", "text": "⁰₊₁e, or ⁰₊₁β." },
+            { "emoji": "👻", "lead": "Neutrino or antineutrino:", "text": "⁰₀νₑ or ⁰₀ν̄ₑ." },
+            { "emoji": "🧮", "lead": "Conserved:", "text": "the top numbers add to the same total on both sides, and so do the bottom numbers. That is nucleon number and charge being conserved." }
           ]
+        },
+        {
+          "type": "table",
+          "columns": ["What changes", "β⁻", "β⁺"],
+          "rows": [
+            ["Nucleon number A", "Stays the same", "Stays the same"],
+            ["Proton number Z", "Goes up by 1", "Goes down by 1"],
+            ["Happens in", "Neutron-rich nuclei", "Proton-rich nuclei"]
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Sodium-24 (²⁴₁₁Na) is a β⁻ emitter and becomes magnesium.",
+            "²⁴₁₁Na → ²⁴₁₂Mg + ⁰₋₁e + ⁰₀ν̄ₑ",
+            "Top: 24 = 24 + 0 + 0. Bottom: 11 = 12 + (−1) + 0.",
+            "Carbon-11 (¹¹₆C) is a β⁺ emitter and becomes boron.",
+            "¹¹₆C → ¹¹₅B + ⁰₊₁e + ⁰₀νₑ",
+            "Top: 11 = 11 + 0 + 0. Bottom: 6 = 5 + 1 + 0."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Write a positron as e⁺, ⁰₊₁e or β⁺. One mark scheme refuses a bare e, because that reads as an electron."
+        },
+        {
+          "type": "quick-check",
+          "q": "A nucleus with Z = 53 decays by β⁻ emission. What is Z for the new nucleus?",
+          "options": ["52", "53", "54"],
+          "answer": 2,
+          "right": "Right. A neutron became a proton, so Z goes up by 1.",
+          "wrong": "Not quite. In β⁻ decay, does the nucleus gain or lose a proton?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why the neutron decay n → p + e⁻ is not allowed, and write the equation that is.",
-      "a": "Lepton number is 0 before and +1 after, so it is not conserved. The correct equation is n → p + e⁻ + ν̄, in which the antineutrino has lepton number −1.",
-      "marks": 3
+      "q": "Use conservation laws to explain why p + p → p + p + n cannot happen.",
+      "a": "Charge is +2 on both sides, but baryon number is 2 before and 3 after, so baryon number is not conserved.",
+      "marks": 2,
+      "points": ["Charge: +1 + 1 = +1 + 1 + 0, conserved", "Baryon number: 1 + 1 = 2 but 1 + 1 + 1 = 3, **not conserved**"]
     },
     {
-      "q": "Write the quark equation for β⁺ decay and show that charge is conserved.",
-      "a": "u → d + e⁺ + ν. Charge before = +⅔; after = −⅓ + 1 + 0 = +⅔.",
-      "marks": 3
+      "q": "Show that νₑ + n → p + e⁻ conserves charge, baryon number and lepton number.",
+      "a": "Charge: 0 + 0 = +1 + (−1). Baryon number: 0 + 1 = 1 + 0. Lepton number: +1 + 0 = 0 + 1.",
+      "marks": 3,
+      "points": ["Charge: 0 + 0 = +1 + (−1)", "Baryon number: 0 + 1 = 1 + 0", "Lepton number: +1 + 0 = 0 + 1"]
     },
     {
-      "q": "State the change in quark composition when a neutron undergoes β⁻ decay.",
-      "a": "A down quark changes into an up quark, so udd becomes uud (a proton).",
-      "marks": 2
+      "q": "In β⁺ decay a positron is emitted. Use lepton number to explain why a neutrino must be emitted too.",
+      "a": "Lepton number is 0 before. The positron has L = −1, so a neutrino with L = +1 is needed to make the total 0 after.",
+      "marks": 2,
+      "points": ["Positron L = −1, and L = 0 before", "Neutrino L = +1 keeps the total at **0**"]
+    },
+    {
+      "q": "Strontium-90 (⁹⁰₃₈Sr) decays by β⁻ emission to yttrium (Y). Write the nuclear equation.",
+      "a": "⁹⁰₃₈Sr → ⁹⁰₃₉Y + ⁰₋₁e + ⁰₀ν̄ₑ",
+      "marks": 2,
+      "points": ["⁹⁰₃₉Y and ⁰₋₁e", "+ ⁰₀ν̄ₑ (an antineutrino)"]
+    },
+    {
+      "q": "A free proton at rest cannot decay into a neutron, a positron and a neutrino, even though charge, baryon number and lepton number all balance. Explain why.",
+      "a": "The neutron alone has more rest mass than the proton. The proton has no kinetic energy to make up the difference, so energy would not be conserved.",
+      "marks": 2,
+      "points": ["The products have **more rest mass** than the proton", "So **energy** would not be conserved"]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.2.1.7"
-      ],
+      "spec_codes": ["AQA 3.2.1.7"],
+      "worked_example": {
+        "exemplar_id": "cb12aa91-b055-457a-a947-e35d20bee205",
+        "source": "AQA jun 2021, Paper 1, Q01.3",
+        "question": "Cosmic rays are high-energy particles that come from space. Most of these particles are protons. There are other particles in cosmic rays, including atomic nuclei.\n\nA pion (π⁺) and a kaon (K⁺) are produced when cosmic rays interact with the upper atmosphere.\n\nThe π⁺ decays to produce a positron and an electron neutrino.\n\n**Show how the conservation laws apply to this decay.**",
+        "marks": 2,
+        "think": [
+          "Write the equation first: π⁺ → e⁺ + νₑ.",
+          "Put Q, B and L under each particle. The pion is a meson, so B = 0 and L = 0.",
+          "Add each one on both sides and write the sums."
+        ],
+        "answer_points": [
+          "π⁺ → e⁺ + νₑ, and charge: +1 = +1 + 0",
+          "Baryon number: 0 = 0 + 0, **and** lepton number: 0 = −1 + 1"
+        ],
+        "tip": "The second mark needs both baryon number and lepton number. Show the sums: they are the evidence."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Strangeness and two lepton numbers",
+          "stop": { "emoji": "🔢", "word": "Two more rules" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course adds two refinements to the rules. Electron and muon lepton numbers are counted separately, and strangeness is conserved only sometimes."
+            },
+            {
+              "type": "rows",
               "items": [
-                "**Strangeness** is also conserved in strong interactions. In weak interactions it can change by 0, +1 or −1.",
-                "Strange particles are always produced in pairs, so that total strangeness stays zero.",
-                "Example: K⁺ → π⁺ + π⁰ has strangeness +1 → 0. The change of 1 is allowed because it is a weak decay.",
-                "Data for particles outside those on the course is given in the question.",
-                "Energy and momentum are conserved in all interactions."
+                { "emoji": "⚡", "lead": "Electron lepton number Lₑ:", "text": "+1 for e⁻ and νₑ, −1 for e⁺ and ν̄ₑ." },
+                { "emoji": "🌀", "lead": "Muon lepton number L_μ:", "text": "+1 for μ⁻ and ν_μ, −1 for μ⁺ and ν̄_μ. Lₑ and L_μ are each conserved on their own." },
+                { "emoji": "🧲", "lead": "Strangeness S:", "text": "−1 for each s quark, +1 for each s̄. It is conserved in **strong** interactions." },
+                { "emoji": "⏳", "lead": "In weak interactions,", "text": "S can change by 0, +1 or −1." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "That is why strange particles are made in pairs: a strong interaction starts with S = 0, so one product needs S = +1 and another S = −1."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Can K⁻ + p → Λ⁰ + π⁰ happen by the strong interaction? K⁻ is sū and Λ⁰ is uds.",
+                "Charge: −1 + 1 = 0 + 0, conserved",
+                "Baryon number: 0 + 1 = 1 + 0, conserved",
+                "Strangeness: −1 + 0 = −1 + 0, conserved",
+                "So **yes**"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Now p + p → p + Λ⁰ + π⁺. Charge and baryon number balance, but S goes from 0 to −1. A strong interaction cannot do that. Swap the π⁺ for a K⁺ (S = +1) and it works."
+            },
+            {
+              "type": "quick-check",
+              "q": "A decay changes strangeness from −1 to 0. Which interaction is it?",
+              "options": ["Strong", "Weak", "Neither: it can't happen"],
+              "answer": 1,
+              "right": "Right. S changed by 1, which only the weak interaction allows.",
+              "wrong": "Not quite. Which interaction lets S change by 1?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 8.135",
-        "EDEX 8.142",
-        "EDEX 8.143"
-      ],
+      "spec_codes": ["EDEX 8.135", "EDEX 8.142", "EDEX 8.143"],
+      "worked_example": {
+        "exemplar_id": "3a7d8db6-3b7e-4090-9d07-d33b6f03697e",
+        "source": "EDEXCEL nov 2021, Paper 1, Q16(b)",
+        "question": "A bubble chamber photograph shows tracks made by a proton and a pion. The proton and pion were both created by the decay of a lambda particle. No other particles were produced.\n\nThe lambda particle consists of up, down and strange quarks.\n\n**Explain how the conservation of charge, baryon number and lepton number apply to the decay of the lambda particle.**",
+        "marks": 3,
+        "think": [
+          "uds has charge +⅔ − ⅓ − ⅓ = 0, and three quarks make a baryon, B = 1.",
+          "The proton is +1, so for charge to stay 0 the pion must be −1.",
+          "The proton is a baryon and the pion is a meson. No leptons appear anywhere."
+        ],
+        "answer_points": [
+          "Charge: 0 = +1 + (−1), the proton +1 and the pion −1",
+          "Baryon number: 1 = 1 + 0, the proton 1 and the pion 0",
+          "Lepton number: 0 = 0 + 0, as no leptons are involved"
+        ],
+        "tip": "Say which value belongs to which particle. A bare 0 = 0 for each law does not show you know them."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Energy, momentum and tracks",
+          "stop": { "emoji": "🫧", "word": "Read the tracks" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Use conservation of charge, energy and momentum to interpret particle tracks in a magnetic field."
+              "text": "Your course uses energy and momentum to read particle events. Masses are given in MeV/c², so a mass converts straight into an energy in MeV."
             },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "📉", "lead": "A decay:", "text": "the products have less rest mass than the parent. The missing mass becomes their kinetic energy, by ΔE = c²Δm." },
+                { "emoji": "📈", "lead": "A collision that creates particles:", "text": "the extra rest mass must come from kinetic energy. Momentum is conserved too, so the products keep some kinetic energy." },
+                { "emoji": "💥", "lead": "Head-on beams:", "text": "equal and opposite momenta add to zero, so almost all the kinetic energy can become new mass." }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A K⁰ (498 MeV/c²) at rest decays into π⁺ + π⁻ (140 MeV/c² each). Find the kinetic energy released.",
+                "Mass after: 2 × 140 = 280 MeV/c²",
+                "Mass lost: 498 − 280 = 218 MeV/c²",
+                "Kinetic energy shared by the pions: **218 MeV**"
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "A practice calculation. A neutral particle at rest decays into two charged pions: find the kinetic energy released.",
+                "question": "A neutral particle of rest mass {M} MeV/c² is at rest. It decays into a π⁺ and a π⁻, each of rest mass 140 MeV/c². Calculate the total kinetic energy of the pions.",
+                "variables": [{ "id": "M", "min": 300, "max": 1000, "step": 10 }],
+                "answer": { "formula": "M - 280", "unit": "MeV", "decimals": 0 },
+                "working": [
+                  "Rest mass after = 2 × 140 = 280 MeV/c²",
+                  "Kinetic energy = {M} − 280 = {answer} MeV"
+                ]
+              }
+            },
+            { "type": "subheading", "text": "Reading tracks in a magnetic field" },
             {
               "type": "list",
               "items": [
-                "Oppositely charged particles curve in opposite directions.",
-                "A neutral particle leaves no track.",
-                "A track with a smaller radius has less momentum, because r = p / BQ.",
-                "A pair created from a photon appears as two tracks curving apart from one point, with equal and opposite charges.",
-                "A track that spirals inwards is a particle losing energy.",
-                "If the tracks of the decay products do not balance the momentum, a neutral particle that left no track carried it away."
+                "Charged particles curve. **Opposite charges curve opposite ways.**",
+                "A neutral particle leaves **no track**. A track that starts from nowhere was made by a neutral particle decaying there.",
+                "A tighter curve means **less momentum**, since r = p ÷ BQ.",
+                "A track that spirals inwards is a particle losing energy as it goes.",
+                "If the visible tracks don't balance momentum, a neutral particle carried the rest away."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Two tracks start from the same point in empty space and curve in opposite directions. What can you say?",
+              "options": [
+                "A neutral particle decayed into two oppositely charged ones",
+                "Two charged particles collided",
+                "A photon was absorbed"
+              ],
+              "answer": 0,
+              "right": "Right. Nothing came in on a track, so the parent was neutral, and the opposite curves mean opposite charges.",
+              "wrong": "Not quite. No track leads to that point. What does that say about the parent?"
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 11.1.6",
-        "CAIE 11.1.9",
-        "CAIE 11.2.5"
-      ],
+      "spec_codes": ["CAIE 11.1.6", "CAIE 11.1.9", "CAIE 11.2.5"],
+      "worked_example": {
+        "exemplar_id": "0a219c53-e4da-4d0e-bfa1-eaa437a01b8b",
+        "source": "CAMBRIDGE jun 2025, Paper 21, Q7(a)",
+        "question": "Nitrogen-12 (¹²₇N) is an unstable isotope of nitrogen that decays by the emission of radiation to carbon-12 (¹²₆C).\n\n**Complete the full nuclear equation for the decay, including all the particles involved.**\n\n¹²₇N →",
+        "marks": 3,
+        "think": [
+          "A stays 12 but Z falls from 7 to 6, so a proton became a neutron: β⁺ decay.",
+          "β⁺ decay emits a positron, ⁰₊₁β, and an electron neutrino.",
+          "Check: top 12 = 12 + 0 + 0, bottom 7 = 6 + 1 + 0."
+        ],
+        "answer_points": [
+          "¹²₇N → ¹²₆C + ⁰₊₁β⁺ (the β⁺ shown)",
+          "+ νₑ (a neutrino shown)",
+          "Every symbol, nucleon number and proton number correct"
+        ],
+        "tip": "The β⁺, the neutrino and the numbers each earn a mark of their own. An antineutrino here would lose the neutrino mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Alpha decay and decay chains",
+          "stop": { "emoji": "⛓️", "word": "Count the steps" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Nucleon number and charge are conserved in alpha decay too. An α-particle is ⁴₂α, so the nucleus loses 4 from A and 2 from Z."
+            },
+            {
+              "type": "worked",
               "items": [
-                "Nucleon number and charge are conserved in nuclear processes.",
-                "Alpha decay: the nucleon number falls by 4 and the proton number by 2.",
-                "An electron antineutrino is produced in β⁻ decay and an electron neutrino in β⁺ decay."
+                "Radium-226 decays by α emission: ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂α",
+                "Top: 226 = 222 + 4. Bottom: 88 = 86 + 2."
               ]
+            },
+            { "type": "subheading", "text": "How many of each in a chain" },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "α count", "text": "Only α changes A. Divide the drop in A by 4." },
+                { "lead": "Z from the α's", "text": "Each α lowers Z by 2." },
+                { "lead": "β⁻ count", "text": "Each β⁻ raises Z by 1. The gap between that and the real Z is the number of β⁻." }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "²³⁸₉₂U decays in stages to ²²⁶₈₈Ra. How many α and β⁻?",
+                "Drop in A: 238 − 226 = 12, and 12 ÷ 4 = 3, so **3 α**",
+                "Z after 3 α: 92 − 3 × 2 = 86",
+                "Real Z is 88: 88 − 86 = 2, so **2 β⁻**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which quantities are conserved in an alpha decay?",
+              "options": ["Nucleon number and charge", "Number of nuclei", "Kinetic energy"],
+              "answer": 0,
+              "right": "Right. Momentum and total energy are conserved too.",
+              "wrong": "Not quite. Check the top and bottom numbers in the radium equation."
             }
           ]
         }
       ]
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 6.4.2h",
-        "OCR 6.4.2i",
-        "OCR 6.4.2j",
-        "OCR 6.4.2k",
-        "OCR 6.4.2l"
-      ],
+      "spec_codes": ["OCR 6.4.2h", "OCR 6.4.2i", "OCR 6.4.2j", "OCR 6.4.2k", "OCR 6.4.2l"],
+      "worked_example": {
+        "exemplar_id": "ddb2b702-82e2-4672-9ac4-837702a4ac91",
+        "source": "OCR jun 2022, Paper 3, Q3(a)",
+        "question": "In beta-plus decay, a proton decays into three other particles.\n\n**Write a nuclear equation for this process.**",
+        "marks": 2,
+        "think": [
+          "β⁺: a proton becomes a neutron.",
+          "Charge +1 must stay +1, and lepton number 0 must stay 0: a positron and a neutrino.",
+          "If you add A and Z, check the tops and bottoms both add up."
+        ],
+        "answer_points": [
+          "p → n (or u → d)",
+          "+ e⁺ + νₑ: a positron and an electron neutrino, so ¹₁p → ¹₀n + ⁰₊₁e + ⁰₀ν"
+        ],
+        "tip": "An antineutrino loses the second mark. Nucleon and proton numbers are optional, but any you give must be right."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Other hadron decays as quark changes",
+          "stop": { "emoji": "🧩", "word": "Quarks in, quarks out" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Any hadron decay can be read as quarks changing. Write the quarks before and after, then find which one changed flavour."
+            },
+            {
+              "type": "worked",
               "items": [
-                "β⁻ decay is written d → u + ⁰₋₁e + ν̄ and β⁺ decay is u → d + ⁰₊₁e + ν.",
-                "Check the charge on each side of a quark equation, using +⅔ for u and −⅓ for d.",
-                "Other hadron decays can also be written as quark changes. Add the quark charges to check them."
+                "The Σ⁻ (d d s) decays: Σ⁻ → n + π⁻",
+                "Before: d d s. After: the neutron u d d, and the π⁻ ū d.",
+                "The u and ū were made as a pair. Take them away: before d d s, after d d d.",
+                "So one **s quark changed into a d quark**",
+                "Charge check: −⅓ − ⅓ − ⅓ = −1 before; 0 + (−1) = −1 after"
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "A flavour change means the weak interaction, just as in β decay."
+            },
+            {
+              "type": "quick-check",
+              "q": "A hadron's quarks change from u d s to u d d. Which quark changed, and what into?",
+              "options": ["u into d", "s into d", "d into s"],
+              "answer": 1,
+              "right": "Right. The u and one d are untouched; the s became a d.",
+              "wrong": "Not quite. Cross off the quarks that appear on both sides."
             }
           ]
         }
@@ -341,8 +621,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "2f3aed0f-b4e0-4f70-90ab-b27965180cfd",
       "2e4e7306-9c6c-4fd9-aed4-5dcd7988cb66",
@@ -357,8 +637,11 @@
       "ab32905c-84da-4b5c-9be2-d1c2e4219d4b",
       "6515e4c7-b539-4a2a-bacc-6403fb5390f7"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "cb12aa91-b055-457a-a947-e35d20bee205",
+      "3a7d8db6-3b7e-4090-9d07-d33b6f03697e",
+      "0a219c53-e4da-4d0e-bfa1-eaa437a01b8b",
+      "ddb2b702-82e2-4672-9ac4-837702a4ac91"
+    ]
   }
 }

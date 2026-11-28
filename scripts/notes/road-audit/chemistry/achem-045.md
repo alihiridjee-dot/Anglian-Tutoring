@@ -9,3 +9,14 @@
 - **Hard for a beginner**: no picture of the colours at each end point; "self-indicating" and "titre" arrive with no lead-in; no picture of the calculation route.
 - **Maths**: the practice is right but has no tolerance; the checks have no marking points and only one calculation.
 - **Road**: no stops, three key-points blocks, a table where rows read better, no quick checks, no worked examples, extras headed "Detail this course asks for".
+
+## Check
+
+- Every audit line ticked off: end point now the colour change, dm⁻³ units, a worked purity sum, a bromate(V) system read from its electrons, unknown-oxidation-number steps, standard solution and rough then concordant titres, excess acid, the iodine route worked (bleach), ethanedioate moved to the Cambridge extra, the colour predictor and route trail, practice tolerance, marking points.
+- Worked every mole ratio and step again: Fe²⁺ 0.0642, bleach 0.970, purity 95.7%, bromate 0.0874, mean titre 24.175, checks 0.0252 and +4, ethanedioate standardisation 0.0415. All right.
+- Brass came out at 29.3% copper, far below any real brass; changed the sample to 0.680 g so the answer is a realistic 64.6%.
+- The unknown-oxidation-number steps only said to add electrons lost; added "or − electrons gained" so they also work when the unknown is reduced.
+- The Fe²⁺ practice gives 0.0450 and 0.0840 mol dm⁻³ at its ends, inside its 1% tolerance.
+- The OCR worked example (gluconate in one tablet, 301 mg) and the Cambridge one (iron in one tablet, ×6 from 150.0 cm³, 778 mg) each match their own pack question and scheme. No shared stop restages either: the shared iron sums use a plain Fe²⁺ solution and an ammonium iron(II) sulfate purity.
+- Tips checked against the schemes: the mean-of-all-titres error, the 602 mg and 37.7 mg slips costing one mark each, +4 with no working scoring only the last mark, and both Cambridge scaling routes.
+- No check or quick check reuses a pack question. Validator passes. Signed.

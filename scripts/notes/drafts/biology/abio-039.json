@@ -7,7 +7,10 @@
   "sections": [
     {
       "heading": "Start here",
-      "stop": { "emoji": "🧭", "word": "The big picture" },
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -17,28 +20,69 @@
           "type": "analogy",
           "text": "Read a sentence of three-letter words: THE CAT ATE THE RAT. Swap one letter and one word changes: THE CAT ATE THE HAT. Lose one letter and every word after it turns to nonsense: THE ATA TET HER AT.",
           "map": [
-            { "emoji": "🔤", "lead": "The letters", "text": "are the **bases** in the gene." },
-            { "emoji": "📝", "lead": "Each three-letter word", "text": "is a **triplet**, coding for one amino acid." },
-            { "emoji": "🔁", "lead": "Swapping a letter", "text": "is a **substitution**: one triplet changes." },
-            { "emoji": "🧩", "lead": "Losing a letter", "text": "is a **deletion**: every later triplet is read wrongly, a **frame shift**." }
+            {
+              "emoji": "🔤",
+              "lead": "The letters",
+              "text": "are the **bases** in the gene."
+            },
+            {
+              "emoji": "📝",
+              "lead": "Each three-letter word",
+              "text": "is a **triplet**, coding for one amino acid."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Swapping a letter",
+              "text": "is a **substitution**: one triplet changes."
+            },
+            {
+              "emoji": "🧩",
+              "lead": "Losing a letter",
+              "text": "is a **deletion**: every later triplet is read wrongly, a **frame shift**."
+            }
           ]
         },
-        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
         {
           "type": "definitions",
           "items": [
-            { "term": "Gene mutation", "meaning": "A change in the sequence of base pairs in a DNA molecule, which may result in an altered polypeptide." },
-            { "term": "Substitution", "meaning": "One base is replaced by a different base." },
-            { "term": "Insertion", "meaning": "One or more extra bases are added. Also called addition." },
-            { "term": "Deletion", "meaning": "One or more bases are lost." },
-            { "term": "Frame shift", "meaning": "Every triplet after the mutation is read differently, because the groups of three have moved." },
-            { "term": "Mutagenic agent", "meaning": "Something that increases the rate of mutation, such as ionising radiation." }
+            {
+              "term": "Gene mutation",
+              "meaning": "A change in the sequence of base pairs in a DNA molecule, which may result in an altered polypeptide."
+            },
+            {
+              "term": "Substitution",
+              "meaning": "One base is replaced by a different base."
+            },
+            {
+              "term": "Insertion",
+              "meaning": "One or more extra bases are added. Also called addition."
+            },
+            {
+              "term": "Deletion",
+              "meaning": "One or more bases are lost."
+            },
+            {
+              "term": "Frame shift",
+              "meaning": "Every triplet after the mutation is read differently, because the groups of three have moved."
+            },
+            {
+              "term": "Mutagenic agent",
+              "meaning": "Something that increases the rate of mutation, such as ionising radiation."
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "Which change makes every word after it nonsense in the cat sentence?",
-          "options": ["Losing a letter", "Swapping one letter for another", "Swapping a whole word for another real word"],
+          "options": [
+            "Losing a letter",
+            "Swapping one letter for another",
+            "Swapping a whole word for another real word"
+          ],
           "answer": 0,
           "right": "Right. Losing a letter moves every later group of three along.",
           "wrong": "Not quite. Which change moves where every later word starts?"
@@ -47,7 +91,10 @@
     },
     {
       "heading": "How mutations happen",
-      "stop": { "emoji": "🎲", "word": "Errors and mutagens" },
+      "stop": {
+        "emoji": "🎲",
+        "word": "Errors and mutagens"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -56,10 +103,26 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "📠", "lead": "Copying errors:", "text": "mutations arise **spontaneously** during **DNA replication**, when a wrong nucleotide is paired or one is missed or added." },
-            { "emoji": "☢️", "lead": "Mutagenic agents:", "text": "ionising radiation, ultraviolet light and some chemicals, such as those in tobacco smoke, **damage DNA** or its bases. They raise the mutation rate." },
-            { "emoji": "🔢", "lead": "More divisions:", "text": "each cell division copies the DNA again. More divisions over a lifetime mean more chances of an error." },
-            { "emoji": "🆕", "lead": "New alleles:", "text": "a mutation in a gene makes a **new allele** of that gene." }
+            {
+              "emoji": "📠",
+              "lead": "Copying errors:",
+              "text": "mutations arise **spontaneously** during **DNA replication**, when a wrong nucleotide is paired or one is missed or added."
+            },
+            {
+              "emoji": "☢️",
+              "lead": "Mutagenic agents:",
+              "text": "ionising radiation, ultraviolet light and some chemicals, such as those in tobacco smoke, **damage DNA** or its bases. They raise the mutation rate."
+            },
+            {
+              "emoji": "🔢",
+              "lead": "More divisions:",
+              "text": "each cell division copies the DNA again. More divisions over a lifetime mean more chances of an error."
+            },
+            {
+              "emoji": "🆕",
+              "lead": "New alleles:",
+              "text": "a mutation in a gene makes a **new allele** of that gene."
+            }
           ]
         },
         {
@@ -68,17 +131,24 @@
         },
         {
           "type": "quick-check",
-          "q": "Why are older people more likely to carry new mutations in their body cells?",
-          "options": ["Their cells have divided more times, so DNA has been copied more often", "Old DNA has fewer bases", "Mutations only happen after a certain age"],
+          "q": "Skin cells divide far more often than nerve cells. Why are new mutations more likely in skin cells?",
+          "options": [
+            "They copy their DNA more often, so there are more chances of an error",
+            "Their DNA has fewer bases",
+            "Nerve cells have no DNA"
+          ],
           "answer": 0,
-          "right": "Right. Every copy is another chance of an error, and exposure to mutagens adds up too.",
-          "wrong": "Not quite. When do most mutations happen?"
+          "right": "Right. Every round of DNA replication is another chance of a copying error.",
+          "wrong": "Not quite. When do most spontaneous mutations happen?"
         }
       ]
     },
     {
       "heading": "Substitution",
-      "stop": { "emoji": "🔁", "word": "One triplet changes" },
+      "stop": {
+        "emoji": "🔁",
+        "word": "One triplet changes"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -87,22 +157,44 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🤫", "lead": "Silent:", "text": "the new triplet codes for the **same amino acid**, because the code is **degenerate**. The polypeptide is unchanged." },
-            { "emoji": "🔄", "lead": "Missense:", "text": "the new triplet codes for a **different amino acid**. One amino acid in the chain changes." },
-            { "emoji": "🛑", "lead": "Nonsense:", "text": "the new triplet is a **stop** triplet. Translation ends early, giving a shorter polypeptide." }
+            {
+              "emoji": "🤫",
+              "lead": "Silent:",
+              "text": "the new triplet codes for the **same amino acid**, because the code is **degenerate**. The polypeptide is unchanged."
+            },
+            {
+              "emoji": "🔄",
+              "lead": "Missense:",
+              "text": "the new triplet codes for a **different amino acid**. One amino acid in the chain changes."
+            },
+            {
+              "emoji": "🛑",
+              "lead": "Nonsense:",
+              "text": "the new triplet is a **stop** triplet. Translation ends early, giving a shorter polypeptide."
+            }
           ]
         },
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "A substitution always changes the protein", "right": "The code is degenerate, so the amino acid may stay the same" },
-            { "wrong": "A substitution changes every amino acid after it", "right": "It changes one triplet only. That's a frame shift, from an insertion or deletion" }
+            {
+              "wrong": "A substitution always changes the protein",
+              "right": "The code is degenerate, so the amino acid may stay the same"
+            },
+            {
+              "wrong": "A substitution changes every amino acid after it",
+              "right": "It changes one triplet only. That's a frame shift, from an insertion or deletion"
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "A substitution changes the mRNA codon GCU to GCA. Both code for alanine. What is the effect?",
-          "options": ["None: the polypeptide is unchanged", "One amino acid changes", "The chain stops early"],
+          "options": [
+            "None: the polypeptide is unchanged",
+            "One amino acid changes",
+            "The chain stops early"
+          ],
           "answer": 0,
           "right": "Right. A silent mutation: the code is degenerate.",
           "wrong": "Not quite. Do the two codons code for different amino acids?"
@@ -111,7 +203,10 @@
     },
     {
       "heading": "Insertion and deletion",
-      "stop": { "emoji": "🧱", "word": "The frame shifts" },
+      "stop": {
+        "emoji": "🧱",
+        "word": "The frame shifts"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -120,8 +215,16 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "➕", "lead": "One or two bases:", "text": "every triplet after the mutation changes. This **frame shift** can change every amino acid **downstream**, or bring in an early stop codon." },
-            { "emoji": "3️⃣", "lead": "Three bases (or a multiple):", "text": "whole triplets are added or lost. One or more amino acids are added or missing, but the rest of the chain is read normally." }
+            {
+              "emoji": "➕",
+              "lead": "One or two bases:",
+              "text": "every triplet after the mutation changes. This **frame shift** can change every amino acid **downstream**, or bring in an early stop codon."
+            },
+            {
+              "emoji": "3️⃣",
+              "lead": "Three bases (or a multiple):",
+              "text": "the frame is kept. One or more amino acids are added or missing (and one may change if the bases spanned two triplets), but the rest of the chain is read normally."
+            }
           ]
         },
         {
@@ -130,28 +233,90 @@
             "kind": "predictor",
             "alt": "Pick a change to the DNA of a gene and see the new mRNA, the amino acids and the effect.",
             "prompt": "Pick a change to the DNA. Each is shown on the mRNA made from it, which normally reads AAA GCC UUU GGG: Lys, Ala, Phe, Gly.",
-            "result_labels": ["New mRNA", "Amino acids", "Effect"],
+            "result_labels": [
+              "New mRNA",
+              "Amino acids",
+              "Effect"
+            ],
             "options": [
-              { "label": "Substitution: A to G in the third base", "results": ["AAG GCC UUU GGG", "Lys, Ala, Phe, Gly", "None: silent"], "explanation": "AAA and AAG both code for lysine. The code is degenerate." },
-              { "label": "Substitution: C to A in the fifth base", "results": ["AAA GAC UUU GGG", "Lys, Asp, Phe, Gly", "One amino acid changed: missense"], "explanation": "Only one triplet changes, so only one amino acid does." },
-              { "label": "Substitution: A to U in the first base", "results": ["UAA GCC UUU GGG", "None: stop at once", "Chain ends early: nonsense"], "explanation": "UAA is a stop codon, so translation ends there." },
-              { "label": "Deletion of the first base", "results": ["AAG CCU UUG GG…", "Lys, Pro, Leu…", "Frame shift"], "explanation": "Every later group of three has moved along by one base." },
-              { "label": "Insertion of a G after the third base", "results": ["AAA GGC CUU UGG G…", "Lys, Gly, Leu, Trp…", "Frame shift"], "explanation": "The first triplet is untouched; every one after it changes." },
-              { "label": "Deletion of bases 4 to 6", "results": ["AAA UUU GGG", "Lys, Phe, Gly", "One amino acid lost, frame kept"], "explanation": "A whole triplet went, so the rest is read normally." }
+              {
+                "label": "Substitution: A to G in the third base",
+                "results": [
+                  "AAG GCC UUU GGG",
+                  "Lys, Ala, Phe, Gly",
+                  "None: silent"
+                ],
+                "explanation": "AAA and AAG both code for lysine. The code is degenerate."
+              },
+              {
+                "label": "Substitution: C to A in the fifth base",
+                "results": [
+                  "AAA GAC UUU GGG",
+                  "Lys, Asp, Phe, Gly",
+                  "One amino acid changed: missense"
+                ],
+                "explanation": "Only one triplet changes, so only one amino acid does."
+              },
+              {
+                "label": "Substitution: A to U in the first base",
+                "results": [
+                  "UAA GCC UUU GGG",
+                  "None: stop at once",
+                  "Chain ends early: nonsense"
+                ],
+                "explanation": "UAA is a stop codon, so translation ends there."
+              },
+              {
+                "label": "Deletion of the first base",
+                "results": [
+                  "AAG CCU UUG GG…",
+                  "Lys, Pro, Leu…",
+                  "Frame shift"
+                ],
+                "explanation": "Every later group of three has moved along by one base."
+              },
+              {
+                "label": "Insertion of a G after the third base",
+                "results": [
+                  "AAA GGC CUU UGG G…",
+                  "Lys, Gly, Leu, Trp…",
+                  "Frame shift"
+                ],
+                "explanation": "The first triplet is untouched; every one after it changes."
+              },
+              {
+                "label": "Deletion of bases 4 to 6",
+                "results": [
+                  "AAA UUU GGG",
+                  "Lys, Phe, Gly",
+                  "One amino acid lost, frame kept"
+                ],
+                "explanation": "A whole triplet went, so the rest is read normally."
+              }
             ]
           }
         },
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "A deletion removes one amino acid", "right": "Deleting one base shifts the frame; only deleting three removes exactly one amino acid" },
-            { "wrong": "A frame shift changes the triplets before the mutation", "right": "Triplets before it are read normally. Only those after it change" }
+            {
+              "wrong": "A deletion removes one amino acid",
+              "right": "Deleting one base shifts the frame. Deleting three keeps the frame, so the rest of the chain is read normally"
+            },
+            {
+              "wrong": "A frame shift changes the triplets before the mutation",
+              "right": "Triplets before it are read normally. Only those after it change"
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "Why does deleting one base usually do more harm than substituting one?",
-          "options": ["It changes every triplet after it, not just one", "It removes a whole gene", "It always makes a stop codon at once"],
+          "options": [
+            "It changes every triplet after it, not just one",
+            "It removes a whole gene",
+            "It always makes a stop codon at once"
+          ],
           "answer": 0,
           "right": "Right. A frame shift can change many amino acids.",
           "wrong": "Not quite. Think about the cat sentence with one letter lost."
@@ -160,7 +325,10 @@
     },
     {
       "heading": "From base to protein",
-      "stop": { "emoji": "🧶", "word": "Shape and function" },
+      "stop": {
+        "emoji": "🧶",
+        "word": "Shape and function"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -172,12 +340,36 @@
             "kind": "trail",
             "alt": "A change in the DNA base sequence changes the mRNA codons, then the amino acid sequence, then the bonds, then the tertiary structure and so the protein's function.",
             "stops": [
-              { "emoji": "🧬", "label": "Bases", "word": "DNA triplet changes" },
-              { "emoji": "📝", "label": "Codons", "word": "mRNA changes" },
-              { "emoji": "🔗", "label": "Primary structure", "word": "Amino acid sequence changes" },
-              { "emoji": "🧲", "label": "Bonds", "word": "Hydrogen, ionic, disulfide" },
-              { "emoji": "🧶", "label": "Shape", "word": "Tertiary structure changes" },
-              { "emoji": "⚙️", "label": "Function", "word": "Protein may not work" }
+              {
+                "emoji": "🧬",
+                "label": "Bases",
+                "word": "DNA triplet changes"
+              },
+              {
+                "emoji": "📝",
+                "label": "Codons",
+                "word": "mRNA changes"
+              },
+              {
+                "emoji": "🔗",
+                "label": "Primary structure",
+                "word": "Amino acid sequence changes"
+              },
+              {
+                "emoji": "🧲",
+                "label": "Bonds",
+                "word": "Hydrogen, ionic, disulfide"
+              },
+              {
+                "emoji": "🧶",
+                "label": "Shape",
+                "word": "Tertiary structure changes"
+              },
+              {
+                "emoji": "⚙️",
+                "label": "Function",
+                "word": "Protein may not work"
+              }
             ]
           }
         },
@@ -192,12 +384,16 @@
         },
         {
           "type": "tip",
-          "text": "Some mark schemes refuse \"amino acids are formed\": they are **joined in a different sequence**. For a protein that isn't an enzyme, one scheme refuses an active site; say **tertiary structure**."
+          "text": "Some mark schemes refuse \"amino acids are formed\": they are **joined in a different sequence**. For a protein that isn't an enzyme, such as haemoglobin, schemes refuse an active site; say **tertiary structure**."
         },
         {
           "type": "quick-check",
           "q": "A mutation changes one amino acid deep inside an enzyme, far from the active site. The enzyme still works. Why might this be?",
-          "options": ["The tertiary structure and active site shape barely changed", "The enzyme has no R groups", "Enzymes can't be affected by mutations"],
+          "options": [
+            "The tertiary structure and active site shape barely changed",
+            "The enzyme has no R groups",
+            "Enzymes can't be affected by mutations"
+          ],
           "answer": 0,
           "right": "Right. If the folding barely changes, the active site still fits the substrate.",
           "wrong": "Not quite. What has to change for the enzyme to stop working?"
@@ -206,7 +402,10 @@
     },
     {
       "heading": "Harmful, neutral or beneficial",
-      "stop": { "emoji": "⚖️", "word": "Does it matter?" },
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Does it matter?"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -215,9 +414,21 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "⚠️", "lead": "Harmful:", "text": "the protein is not made or doesn't work. A faulty enzyme or channel can cause a genetic disease, such as cystic fibrosis." },
-            { "emoji": "😐", "lead": "Neutral:", "text": "no effect on the phenotype. The mutation is **silent**, lies in an **intron**, changes an amino acid without changing the tertiary structure, or gives a **recessive** allele hidden by a dominant one." },
-            { "emoji": "🌟", "lead": "Beneficial:", "text": "the changed protein works better or does something useful, such as an enzyme that breaks down an antibiotic. The organism is more likely to **survive and reproduce**." }
+            {
+              "emoji": "⚠️",
+              "lead": "Harmful:",
+              "text": "the protein is not made or doesn't work. A faulty enzyme or channel can cause a genetic disease, such as cystic fibrosis."
+            },
+            {
+              "emoji": "😐",
+              "lead": "Neutral:",
+              "text": "no effect on the phenotype. The mutation is **silent**, lies in an **intron**, changes an amino acid without changing the tertiary structure, or gives a **recessive** allele hidden by a dominant one."
+            },
+            {
+              "emoji": "🌟",
+              "lead": "Beneficial:",
+              "text": "the changed protein works better or does something useful, such as an enzyme that breaks down an antibiotic. The organism is more likely to **survive and reproduce**."
+            }
           ]
         },
         {
@@ -226,24 +437,50 @@
             "kind": "sort",
             "alt": "Sort each mutation into harmful, neutral or beneficial.",
             "prompt": "Is each mutation harmful, neutral or beneficial?",
-            "groups": ["Harmful", "Neutral", "Beneficial"],
+            "groups": [
+              "Harmful",
+              "Neutral",
+              "Beneficial"
+            ],
             "items": [
-              { "text": "A channel protein misfolds and never reaches the membrane", "group": 0 },
-              { "text": "A stop codon appears near the start of an enzyme's gene", "group": 0 },
-              { "text": "A base changes inside an intron", "group": 1 },
-              { "text": "A new codon codes for the same amino acid", "group": 1 },
-              { "text": "A bacterium's enzyme now breaks down an antibiotic", "group": 2 },
-              { "text": "An insect's target protein no longer binds an insecticide", "group": 2 }
+              {
+                "text": "A channel protein misfolds and never reaches the membrane",
+                "group": 0
+              },
+              {
+                "text": "A stop codon appears near the start of an enzyme's gene",
+                "group": 0
+              },
+              {
+                "text": "A base changes inside an intron",
+                "group": 1
+              },
+              {
+                "text": "A new codon codes for the same amino acid",
+                "group": 1
+              },
+              {
+                "text": "A bacterium's enzyme now breaks down an antibiotic",
+                "group": 2
+              },
+              {
+                "text": "An insect's target protein no longer binds an insecticide",
+                "group": 2
+              }
             ]
           }
         },
         {
           "type": "quick-check",
-          "q": "A mutation makes a new recessive allele. A person with one copy shows no change. Why?",
-          "options": ["The dominant allele still makes working protein", "Recessive alleles are never transcribed", "The mutation must be silent"],
+          "q": "Which of these mutations is most likely to be neutral?",
+          "options": [
+            "A substitution that gives a new codon for the same amino acid",
+            "A deletion of one base near the start of a gene",
+            "A substitution that makes a stop codon near the start of a gene"
+          ],
           "answer": 0,
-          "right": "Right. One normal allele makes enough working protein.",
-          "wrong": "Not quite. What does the other allele still do?"
+          "right": "Right. The code is degenerate, so the amino acid sequence is unchanged.",
+          "wrong": "Not quite. Which change leaves the amino acid sequence the same?"
         }
       ]
     }
@@ -253,36 +490,56 @@
       "q": "A base substitution happens inside an intron of a gene. Explain why the polypeptide is not changed.",
       "a": "Introns don't code for amino acids. They are removed from the pre-mRNA before translation, so the codons in the mature mRNA, and the amino acid sequence, are unchanged.",
       "marks": 2,
-      "points": ["Introns are **non-coding**.", "They are **removed** before translation, so the amino acid sequence is the same."]
+      "points": [
+        "Introns are **non-coding**.",
+        "They are **removed** before translation, so the amino acid sequence is the same."
+      ]
     },
     {
       "q": "Explain why deleting three neighbouring base pairs from a gene usually has a smaller effect on the polypeptide than deleting one base pair.",
-      "a": "Deleting one base causes a frame shift: every triplet after it changes, so many amino acids may change. Deleting three removes one whole triplet, so only one amino acid is lost and the rest of the code is read normally.",
+      "a": "Deleting one base causes a frame shift: every triplet after it changes, so many amino acids may change, or an early stop codon appears. Deleting three keeps the reading frame: one amino acid is lost (and perhaps one changed), and the rest of the code is read normally.",
       "marks": 3,
-      "points": ["One base: **frame shift**, every later triplet changes.", "Many amino acids change, or an early **stop** codon.", "Three bases: one **triplet lost**, the rest read normally."]
+      "points": [
+        "One base: **frame shift**, every later triplet changes.",
+        "Many amino acids change, or an early **stop** codon.",
+        "Three bases: the **frame is kept**; about one amino acid lost, the rest read normally."
+      ]
     },
     {
       "q": "After a substitution, the mRNA codon UGG becomes UGA. UGA is a stop codon. Suggest the effect on the protein.",
       "a": "Translation stops at UGA, so the polypeptide is shorter than normal. It lacks the amino acids after that point, so it probably folds wrongly and doesn't work.",
       "marks": 2,
-      "points": ["Translation **stops early**: a shorter polypeptide.", "Wrong tertiary structure, so the protein probably **doesn't function**."]
+      "points": [
+        "Translation **stops early**: a shorter polypeptide.",
+        "Wrong tertiary structure, so the protein probably **doesn't function**."
+      ]
     },
     {
       "q": "State what is meant by a mutagenic agent, and give two examples.",
       "a": "Something that increases the rate of gene mutation. Examples: ionising radiation such as X-rays, ultraviolet light, and chemicals such as those in tobacco smoke.",
       "marks": 2,
-      "points": ["**Increases the rate** of mutation.", "Two of: **ionising radiation**, **UV light**, a named mutagenic chemical."]
+      "points": [
+        "**Increases the rate** of mutation.",
+        "Two of: **ionising radiation**, **UV light**, a named mutagenic chemical."
+      ]
     },
     {
       "q": "A missense mutation changes one amino acid in an enzyme, yet the enzyme works normally. Suggest two reasons.",
       "a": "The new amino acid may have an R group like the old one, so it forms the same bonds. Or it may be far from the active site, so the tertiary structure and active site keep their shape.",
       "marks": 2,
-      "points": ["Similar **R group**, so the same bonds form.", "Change away from the **active site**: tertiary structure unchanged."]
+      "points": [
+        "Similar **R group**, so the same bonds form.",
+        "Change away from the **active site**: tertiary structure unchanged."
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.4.3a", "AQA 3.8.1a", "AQA 3.8.1b"],
+      "spec_codes": [
+        "AQA 3.4.3a",
+        "AQA 3.8.1a",
+        "AQA 3.8.1b"
+      ],
       "worked_example": {
         "exemplar_id": "9e4d79b4-2442-4b43-9dcc-0d515cf8d701",
         "source": "AQA jun 2020, Paper 1, Q10.3",
@@ -307,7 +564,10 @@
       "extra": [
         {
           "heading": "Other kinds of gene mutation",
-          "stop": { "emoji": "🔀", "word": "Flip, copy, move" },
+          "stop": {
+            "emoji": "🔀",
+            "word": "Flip, copy, move"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -316,9 +576,21 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🔃", "lead": "Inversion:", "text": "a section of bases is cut out and put back **reversed**. The triplets in that section change." },
-                { "emoji": "📑", "lead": "Duplication:", "text": "a section of bases is **repeated**. Extra triplets are added, and the frame shifts unless the section is a multiple of three." },
-                { "emoji": "🚚", "lead": "Translocation:", "text": "a section of bases **moves** to another place in the DNA, often on another chromosome. Genes at both sites can be disrupted." }
+                {
+                  "emoji": "🔃",
+                  "lead": "Inversion:",
+                  "text": "a section of bases is cut out and put back **reversed**. The triplets in that section change."
+                },
+                {
+                  "emoji": "📑",
+                  "lead": "Duplication:",
+                  "text": "a section of bases is **repeated**. Extra triplets are added, and the frame shifts unless the section is a multiple of three."
+                },
+                {
+                  "emoji": "🚚",
+                  "lead": "Translocation:",
+                  "text": "a section of bases **moves** to another place in the DNA, often on another chromosome. Genes at both sites can be disrupted."
+                }
               ]
             },
             {
@@ -332,7 +604,11 @@
             {
               "type": "quick-check",
               "q": "A section of a gene is reversed. Which mutation is this?",
-              "options": ["Inversion", "Duplication", "Translocation"],
+              "options": [
+                "Inversion",
+                "Duplication",
+                "Translocation"
+              ],
               "answer": 0,
               "right": "Right. Inversion turns a section round.",
               "wrong": "Not quite. Nothing was copied or moved elsewhere."
@@ -342,7 +618,9 @@
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 2.12"],
+      "spec_codes": [
+        "EDEX 2.12"
+      ],
       "worked_example": {
         "exemplar_id": "300865fe-e216-44e0-969e-c7e51de163e9",
         "source": "EDEXCEL jun 2022, Paper 1, Q5(a)",
@@ -365,7 +643,10 @@
       "extra": [
         {
           "heading": "Cystic fibrosis",
-          "stop": { "emoji": "🫁", "word": "One gene, many mutations" },
+          "stop": {
+            "emoji": "🫁",
+            "word": "One gene, many mutations"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -377,26 +658,62 @@
                 "kind": "trail",
                 "alt": "In cystic fibrosis, a mutation in the CFTR gene gives a faulty channel, chloride ions stay in the cell, water doesn't follow, and mucus becomes thick and sticky.",
                 "stops": [
-                  { "emoji": "🧬", "label": "Mutation", "word": "In the CFTR gene" },
-                  { "emoji": "🚪", "label": "Faulty channel", "word": "Missing or not working" },
-                  { "emoji": "🧂", "label": "Chloride stays in", "word": "Not secreted" },
-                  { "emoji": "💧", "label": "Water stays in", "word": "No osmosis out" },
-                  { "emoji": "🫁", "label": "Thick mucus", "word": "Sticky, hard to clear" }
+                  {
+                    "emoji": "🧬",
+                    "label": "Mutation",
+                    "word": "In the CFTR gene"
+                  },
+                  {
+                    "emoji": "🚪",
+                    "label": "Faulty channel",
+                    "word": "Missing or not working"
+                  },
+                  {
+                    "emoji": "🧂",
+                    "label": "Chloride stays in",
+                    "word": "Not secreted"
+                  },
+                  {
+                    "emoji": "💧",
+                    "label": "Water stays in",
+                    "word": "No osmosis out"
+                  },
+                  {
+                    "emoji": "🫁",
+                    "label": "Thick mucus",
+                    "word": "Sticky, hard to clear"
+                  }
                 ]
               }
             },
             {
               "type": "rows",
               "items": [
-                { "emoji": "3️⃣", "lead": "The commonest mutation:", "text": "a deletion of three bases removes one amino acid. The protein folds wrongly, is broken down, and never reaches the membrane." },
-                { "emoji": "🛑", "lead": "Others:", "text": "substitutions, insertions and deletions at other places in the gene. Some bring in an early stop codon; some give a channel that opens poorly." },
-                { "emoji": "📊", "lead": "Different severity:", "text": "different mutations damage the protein in different ways, so some people have milder symptoms than others." }
+                {
+                  "emoji": "3️⃣",
+                  "lead": "The commonest mutation:",
+                  "text": "a deletion of three bases removes one amino acid. The protein folds wrongly, is broken down, and never reaches the membrane."
+                },
+                {
+                  "emoji": "🛑",
+                  "lead": "Others:",
+                  "text": "substitutions, insertions and deletions at other places in the gene. Some bring in an early stop codon; some give a channel that opens poorly."
+                },
+                {
+                  "emoji": "📊",
+                  "lead": "Different severity:",
+                  "text": "different mutations damage the protein in different ways, so some people have milder symptoms than others."
+                }
               ]
             },
             {
               "type": "quick-check",
               "q": "Why does a faulty CFTR protein make mucus thick?",
-              "options": ["Chloride ions aren't secreted, so less water moves out by osmosis", "The protein makes extra mucus", "Water is pumped into the cells"],
+              "options": [
+                "Chloride ions aren't secreted, so less water moves out by osmosis",
+                "The protein makes extra mucus",
+                "Water is pumped into the cells"
+              ],
               "answer": 0,
               "right": "Right. Without chloride leaving, water doesn't follow, so the mucus stays dry and sticky.",
               "wrong": "Not quite. What does the channel normally let out of the cell?"
@@ -406,7 +723,10 @@
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 6.2.6", "CAIE 6.2.7"],
+      "spec_codes": [
+        "CAIE 6.2.6",
+        "CAIE 6.2.7"
+      ],
       "worked_example": {
         "exemplar_id": "53253a1a-d538-4e24-8c02-d7444f40314e",
         "source": "CAMBRIDGE nov 2024, Paper 21, Q4(c)",
@@ -429,7 +749,9 @@
       }
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 6.1.1a"],
+      "spec_codes": [
+        "OCR 6.1.1a"
+      ],
       "worked_example": {
         "exemplar_id": "a78bb2ac-178d-4d3f-ba4b-3b0ef674bdab",
         "source": "OCR jun 2019, Paper 2, Q17(b)(ii)",
@@ -465,6 +787,8 @@
       "300865fe-e216-44e0-969e-c7e51de163e9",
       "53253a1a-d538-4e24-8c02-d7444f40314e",
       "a78bb2ac-178d-4d3f-ba4b-3b0ef674bdab"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

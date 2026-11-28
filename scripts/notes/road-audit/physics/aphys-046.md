@@ -9,3 +9,15 @@
 - **Gap, OCR 6.4.2f**: the proton and neutron charge sums are only in a table cell; the method of adding quark charges is never shown as steps.
 - **Wrong science (minor)**: the neutron decay line writes ν̄ without the electron subscript.
 - **Hard for a beginner**: "fundamental", "flavour" and "quantum number" are used before they are defined, and there is no picture comparing hadrons with leptons.
+
+## Check
+
+- The hadron predictor listed "Kaon K⁰" twice; the second is now K⁻ (s ū, −1), which the audit asked for.
+- A quick check used the u s̄ meson, the exact example of a past multiple-choice question in the pack. It now asks for the charge of s ū (−1, the K⁻).
+- The strangeness row said S is conserved "only in strong interactions"; it now says conserved in strong interactions and able to change by 1 in weak ones.
+- "Strange particles are always made as +1 and −1" over-generalised; it now says that from S = 0 they are made in pairs whose strangeness adds to zero.
+- The audit asked for a worked check of a reaction with lepton number: added neutron decay (Lₑ 0 = 0 + 1 − 1), showing why it must be an antineutrino.
+- Checked every quark sum, the table of compositions (K⁰ d s̄, K̄⁰ s d̄, K⁻ s ū, π⁰), the π⁻ + p → K⁰ + Λ⁰ worked check, the sort and all checks.
+- All four worked examples match their pack questions and schemes; the tips are right (OCR ignores mass; AQA gives no MP1 for another quantum number).
+- Every audit line is fixed and every primary spec point is covered.
+- Signed.

@@ -9,3 +9,14 @@
 - **Hard for a beginner**: s is used before it is introduced; units are said to come "by putting units in" with no worked case; no picture at all.
 - **Maths**: Ksp to solubility is described in a sentence but never worked through with a cube root; the old checks have no marking points.
 - **Road**: no stops, three key-points blocks, a table where rows read better, no quick checks, no worked example, no tip.
+
+## Check
+
+- Every audit line ticked off: dynamic equilibrium trail, sparingly soluble defined, AₘBₙ expression, 27s⁴ and 108s⁵, pH route, common ion precipitate and pH, units in mol² dm⁻⁶ form.
+- Worked every sum: Ag₂CrO₄ 1.10 × 10⁻¹², Mn(OH)₂ 2.51 × 10⁻¹³, CaF₂ 1.67 × 10⁻² g dm⁻³, AgCl in NaCl 3.6 × 10⁻⁹, BaSO₄ checks. All right; Ksp values are realistic for the salts named.
+- Both practices and the slider give the right answer at both ends of their ranges; the slider's ratio formula equals c ÷ √Ksp.
+- Shared tip overclaimed that every scheme gives the units mark as error carried forward; only one does. Reworded to say the units earn a separate mark.
+- Added a quick check that turns g dm⁻³ into mol dm⁻³ by dividing by Mᵣ, since only the multiplying direction was worked.
+- Worked example matches its pack question and scheme (M1 expression, 1.10 × 10⁻¹¹ to at least 2 s.f., units with error carried forward).
+- No check, quick check or worked sum copies a pack question's salt, numbers or wording.
+- Validator passes. Signed.

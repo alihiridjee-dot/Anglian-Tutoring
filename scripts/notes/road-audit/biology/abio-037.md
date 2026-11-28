@@ -11,3 +11,13 @@
 - **Hard for a beginner**: base, codon and polypeptide are used before they are explained. No picture of gene to polypeptide, and no picture of the DNA types side by side.
 - **Maths**: no calculation at all, though bases-to-amino-acids sums are common. Add a worked sum and a practice.
 - **Format**: no stops, key-points used, extras headed "Detail this course asks for", checks lack marking points, and no worked examples though every course has usable questions.
+
+## Check
+
+- Every audit line is fixed in the note: start codon codes for methionine, 16 versus 64, the gene-to-polypeptide trail, start and stop shared, why genes are longer, plasmids and the double-helix warning, AQA-only points in the AQA extra, stops and marking points.
+- Worked through every codon reading (AUG UUC GGA GGC CAU UAA; the 33-base CFTR sequence gives I K E N I I F G V S Y), the 732 and 1158 base sums, the 9-base overlap count (3 versus 7) and the practice at both ends (300 gives 99, 1500 gives 499): all right.
+- Checks, quick checks and worked sums compared with every pack question: none copies one.
+- Worked examples match their pack questions, and the answer points and tips follow each scheme.
+- Changed: the plasmid row for mitochondria and chloroplasts now says "Usually none", not "None", which over-generalised.
+- Changed: the repeated ✂️ on the first-amino-acid row is now 🥇, so the two rows look different.
+- Signed.
