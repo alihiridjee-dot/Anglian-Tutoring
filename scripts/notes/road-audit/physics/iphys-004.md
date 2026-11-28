@@ -10,3 +10,11 @@
 - **Road**: no stops, uses `table` and `key-points`, no quick checks, one picture.
 - **Maths**: no sums. A long steel bridge growing by a few centimetres is the right size; keep any figure realistic.
 - **Meta**: old `checked_by` and `checked_at` must go.
+
+## Check
+
+- Every audit line is fixed: the lid's metal expands more than the glass, bimetallic trail with the outside-of-curve rule, liquid overflow, Supplement on the heading, paragraphs, quick check, check 5 and worked example, kinetic store explained, particle figure, stops and quick checks, old sign-off removed.
+- "Constant pressure" was still not explained in a way a beginner could use. The definition now says the gas is free to grow, and the gases row says what happens in a rigid box instead.
+- Checks and quick checks compared with every pack question, multiple choice included: none copies one. The old copied checks are gone.
+- Science checked: brass and copper expand more than steel and iron, a bridge growing a few centimetres is realistic, mass is unchanged on heating. No sums in the note to work.
+- Worked example matches its pack question and both scheme marks; its tip follows the scheme's "or words to that effect". Signed.

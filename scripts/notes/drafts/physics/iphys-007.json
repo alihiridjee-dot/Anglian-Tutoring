@@ -7,7 +7,10 @@
   "sections": [
     {
       "heading": "Start here",
-      "stop": { "emoji": "🧭", "word": "The big picture" },
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -29,22 +32,47 @@
             }
           ]
         },
-        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
         {
           "type": "definitions",
           "items": [
-            { "term": "Conduction", "meaning": "Thermal energy passing through a material without the material moving." },
-            { "term": "Convection", "meaning": "Thermal energy carried by a moving liquid or gas." },
-            { "term": "Thermal conductor", "meaning": "A material that lets thermal energy through well, such as copper." },
-            { "term": "Thermal insulator", "meaning": "A material that lets thermal energy through badly, such as wood, plastic or air." },
-            { "term": "Density", "meaning": "How much mass is packed into each cubic metre. Less dense things rise in a fluid." },
-            { "term": "Fluid", "meaning": "A liquid or a gas: anything that can flow." }
+            {
+              "term": "Conduction",
+              "meaning": "Thermal energy passing through a material without the material moving."
+            },
+            {
+              "term": "Convection",
+              "meaning": "Thermal energy carried by a moving liquid or gas."
+            },
+            {
+              "term": "Thermal conductor",
+              "meaning": "A material that lets thermal energy through well, such as copper."
+            },
+            {
+              "term": "Thermal insulator",
+              "meaning": "A material that lets thermal energy through badly, such as wood, plastic or air."
+            },
+            {
+              "term": "Density",
+              "meaning": "How much mass is packed into each cubic metre. Less dense things rise in a fluid."
+            },
+            {
+              "term": "Fluid",
+              "meaning": "A liquid or a gas: anything that can flow."
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "Warm water rises from the bottom of a heated pan to the top. Which way is energy moving?",
-          "options": ["Conduction", "Convection", "Neither"],
+          "options": [
+            "Conduction",
+            "Convection",
+            "Neither"
+          ],
           "answer": 1,
           "right": "Right. The warm water itself moves and carries the energy up.",
           "wrong": "Not quite. Is the water staying put, or moving and taking the energy with it?"
@@ -53,7 +81,10 @@
     },
     {
       "heading": "Conductors and insulators",
-      "stop": { "emoji": "🥄", "word": "Test the rods" },
+      "stop": {
+        "emoji": "🥄",
+        "word": "Test the rods"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -62,12 +93,51 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🥇", "lead": "Good conductors:", "text": "**metals**, such as copper, aluminium and steel." },
-            { "emoji": "🧤", "lead": "Insulators:", "text": "wood, plastic, wool, and **air**, especially air trapped in foam or fibres." },
-            { "emoji": "🪟", "lead": "In between (Supplement):", "text": "many solids, such as glass, conduct better than insulators but **less well than good conductors**." }
+            {
+              "emoji": "🥇",
+              "lead": "Good conductors:",
+              "text": "**metals**, such as copper, aluminium and steel."
+            },
+            {
+              "emoji": "🧤",
+              "lead": "Insulators:",
+              "text": "wood, plastic, wool, and **air**, especially air trapped in foam or fibres."
+            },
+            {
+              "emoji": "🪟",
+              "lead": "In between (Supplement):",
+              "text": "many solids, such as glass, conduct better than insulators but **less well than good conductors**."
+            }
           ]
         },
-        { "type": "subheading", "text": "Comparing rods" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Materials from worst to best thermal conductor: insulators such as wood and plastic, then (Supplement) in-between solids such as glass and brick, then good conductors, the metals.",
+            "stops": [
+              {
+                "emoji": "🧤",
+                "label": "Insulators",
+                "word": "Wood, plastic, air"
+              },
+              {
+                "emoji": "🪟",
+                "label": "In between",
+                "word": "Glass (Supplement)"
+              },
+              {
+                "emoji": "🥇",
+                "label": "Good conductors",
+                "word": "Metals"
+              }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Comparing rods"
+        },
         {
           "type": "steps",
           "items": [
@@ -99,16 +169,43 @@
             "alt": "A bar chart of the time for a wax-fixed pin to drop on four metal rods. Copper 35 s, zinc 85 s, brass 110 s, steel 240 s.",
             "brief": {
               "kind": "bar-chart",
-              "x": { "title": "rod", "categories": ["copper", "zinc", "brass", "steel"] },
-              "y": { "title": "time for pin to drop in s", "min": 0, "max": 250, "step": 50 },
-              "series": [{ "name": "time", "values": [35, 85, 110, 240] }]
+              "x": {
+                "title": "rod",
+                "categories": [
+                  "copper",
+                  "zinc",
+                  "brass",
+                  "steel"
+                ]
+              },
+              "y": {
+                "title": "time for pin to drop in s",
+                "min": 0,
+                "max": 250,
+                "step": 50
+              },
+              "series": [
+                {
+                  "name": "time",
+                  "values": [
+                    35,
+                    85,
+                    110,
+                    240
+                  ]
+                }
+              ]
             }
           }
         },
         {
           "type": "quick-check",
           "q": "In the bar chart, which rod is the best thermal conductor?",
-          "options": ["Copper", "Steel", "Brass"],
+          "options": [
+            "Copper",
+            "Steel",
+            "Brass"
+          ],
           "answer": 0,
           "right": "Yes. Its pin dropped first, after 35 s, so energy reached it fastest.",
           "wrong": "Not quite. The best conductor gets energy to the wax in the shortest time."
@@ -117,7 +214,10 @@
     },
     {
       "heading": "How materials conduct (Supplement)",
-      "stop": { "emoji": "🔗", "word": "Shake and carry" },
+      "stop": {
+        "emoji": "🔗",
+        "word": "Shake and carry"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -126,8 +226,14 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Lattice", "meaning": "The regular pattern that the particles of a solid are held in." },
-            { "term": "Free (delocalised) electrons", "meaning": "Electrons in a metal that are not tied to one atom and can move through the whole metal." }
+            {
+              "term": "Lattice",
+              "meaning": "The regular pattern that the particles of a solid are held in."
+            },
+            {
+              "term": "Free (delocalised) electrons",
+              "meaning": "Electrons in a metal that are not tied to one atom and can move through the whole metal."
+            }
           ]
         },
         {
@@ -150,22 +256,52 @@
           "diagram": {
             "kind": "compare",
             "alt": "A metal compared with wood: how each conducts and how well.",
-            "items": ["Metal, such as copper", "Wood or plastic"],
+            "items": [
+              "Metal, such as copper",
+              "Wood or plastic"
+            ],
             "rows": [
-              { "feature": "Lattice vibrations", "values": ["Yes", "Yes"] },
-              { "feature": "Free electrons", "values": ["Yes, they carry energy far and fast", "None"] },
-              { "feature": "Result", "values": ["Good conductor", "Insulator"] }
+              {
+                "feature": "Lattice vibrations",
+                "values": [
+                  "Yes",
+                  "Yes"
+                ]
+              },
+              {
+                "feature": "Free electrons",
+                "values": [
+                  "Yes, they carry energy far and fast",
+                  "None"
+                ]
+              },
+              {
+                "feature": "Result",
+                "values": [
+                  "Good conductor",
+                  "Insulator"
+                ]
+              }
             ]
           }
         },
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Heat travels along the metal", "right": "Free electrons carry energy and collide with ions" },
-            { "wrong": "The particles move to the cold end", "right": "In a solid the particles vibrate in place; only electrons travel" }
+            {
+              "wrong": "Only free electrons conduct in a metal",
+              "right": "Lattice vibrations conduct too; electrons add a faster way"
+            },
+            {
+              "wrong": "The particles move to the cold end",
+              "right": "In a solid the particles vibrate in place; only electrons travel"
+            }
           ]
         },
-        { "type": "subheading", "text": "Gases and most liquids" },
+        {
+          "type": "subheading",
+          "text": "Gases and most liquids"
+        },
         {
           "type": "list",
           "items": [
@@ -190,7 +326,10 @@
     },
     {
       "heading": "Convection",
-      "stop": { "emoji": "🌀", "word": "Rise and sink" },
+      "stop": {
+        "emoji": "🌀",
+        "word": "Rise and sink"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -199,11 +338,26 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Heat", "text": "The liquid or gas near the heater is warmed. Its particles move faster." },
-            { "lead": "Expand", "text": "The warm fluid **expands**: its particles move further apart." },
-            { "lead": "Less dense", "text": "The same mass now takes up more space, so the warm fluid is **less dense** than the fluid around it." },
-            { "lead": "Rise", "text": "The less dense fluid **rises**." },
-            { "lead": "Replace", "text": "Cooler, denser fluid **sinks** to take its place. It is heated in turn, and the cycle repeats." }
+            {
+              "lead": "Heat",
+              "text": "The liquid or gas near the heater is warmed. Its particles move faster."
+            },
+            {
+              "lead": "Expand",
+              "text": "The warm fluid **expands**: its particles move further apart."
+            },
+            {
+              "lead": "Less dense",
+              "text": "The same mass now takes up more space, so the warm fluid is **less dense** than the fluid around it."
+            },
+            {
+              "lead": "Rise",
+              "text": "The less dense fluid **rises**."
+            },
+            {
+              "lead": "Replace",
+              "text": "Cooler, denser fluid **sinks** to take its place. It is heated in turn, and the cycle repeats."
+            }
           ]
         },
         {
@@ -227,9 +381,12 @@
         },
         {
           "type": "tip",
-          "text": "It is the air or water that expands and becomes less dense. One mark scheme refuses \"the particles expand\" and \"the particles become less dense\"."
+          "text": "It is the air or water that expands and becomes less dense. Some mark schemes refuse \"the particles expand\" and \"the particles become less dense\"."
         },
-        { "type": "subheading", "text": "Seeing convection" },
+        {
+          "type": "subheading",
+          "text": "Seeing convection"
+        },
         {
           "type": "rows",
           "items": [
@@ -261,7 +418,10 @@
     },
     {
       "heading": "Conduction and convection at home",
-      "stop": { "emoji": "🏠", "word": "Pans and rooms" },
+      "stop": {
+        "emoji": "🏠",
+        "word": "Pans and rooms"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -292,7 +452,10 @@
             }
           ]
         },
-        { "type": "subheading", "text": "More than one at once (Supplement)" },
+        {
+          "type": "subheading",
+          "text": "More than one at once (Supplement)"
+        },
         {
           "type": "rows",
           "items": [
@@ -314,14 +477,35 @@
             "kind": "sort",
             "alt": "A sorting activity. Everyday examples of energy transfer are sorted into conduction and convection.",
             "prompt": "Sort each example by the main way thermal energy moves.",
-            "groups": ["Conduction", "Convection"],
+            "groups": [
+              "Conduction",
+              "Convection"
+            ],
             "items": [
-              { "text": "A metal spoon in hot soup gets a hot handle", "group": 0 },
-              { "text": "Energy passing through the base of a pan", "group": 0 },
-              { "text": "A hot drink warming the wall of a metal mug", "group": 0 },
-              { "text": "Warm air rising from a heater", "group": 1 },
-              { "text": "Hot water rising to the top of a kettle", "group": 1 },
-              { "text": "Smoke rising up a chimney", "group": 1 }
+              {
+                "text": "A metal spoon in hot soup gets a hot handle",
+                "group": 0
+              },
+              {
+                "text": "Energy passing through the base of a pan",
+                "group": 0
+              },
+              {
+                "text": "A hot drink warming the wall of a metal mug",
+                "group": 0
+              },
+              {
+                "text": "Warm air rising from a heater",
+                "group": 1
+              },
+              {
+                "text": "Hot water rising to the top of a kettle",
+                "group": 1
+              },
+              {
+                "text": "Smoke rising up a chimney",
+                "group": 1
+              }
             ]
           }
         },
@@ -382,12 +566,23 @@
       "q": "Why can't convection happen in a solid?",
       "a": "The particles in a solid can't flow from place to place, so warm material can't rise.",
       "marks": 1,
-      "points": ["A solid **can't flow**, so no warm material can move."]
+      "points": [
+        "A solid **can't flow**, so no warm material can move."
+      ]
     }
   ],
   "boards": {
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 2.3.1.1", "CAIE 2.3.1.2S", "CAIE 2.3.1.3S", "CAIE 2.3.1.4S", "CAIE 2.3.2.1", "CAIE 2.3.2.2", "CAIE 2.3.4.1", "CAIE 2.3.4.2S"],
+      "spec_codes": [
+        "CAIE 2.3.1.1",
+        "CAIE 2.3.1.2S",
+        "CAIE 2.3.1.3S",
+        "CAIE 2.3.1.4S",
+        "CAIE 2.3.2.1",
+        "CAIE 2.3.2.2",
+        "CAIE 2.3.4.1",
+        "CAIE 2.3.4.2S"
+      ],
       "worked_example": {
         "exemplar_id": "22db2a56-d145-41cc-989e-ddc4947773f6",
         "source": "CAMBRIDGE jun 2024, Paper 43, Q5(a)",
@@ -408,7 +603,11 @@
       }
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 4.6", "IGCSE 4.7", "IGCSE 4.9"],
+      "spec_codes": [
+        "IGCSE 4.6",
+        "IGCSE 4.7",
+        "IGCSE 4.9"
+      ],
       "worked_example": {
         "exemplar_id": "ad71bac3-015a-4ebb-9008-efa0e0349b2a",
         "source": "EDEXCEL jan 2021, Paper 1 (P), Q10(b)",
@@ -432,7 +631,10 @@
       "extra": [
         {
           "heading": "Radiation, and testing all three",
-          "stop": { "emoji": "🌞", "word": "Waves, no particles" },
+          "stop": {
+            "emoji": "🌞",
+            "word": "Waves, no particles"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -441,24 +643,52 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🌈", "lead": "Radiation", "text": "is thermal energy carried by **infrared waves**." },
-                { "emoji": "🌌", "lead": "No particles needed:", "text": "it can cross a vacuum. That is how energy reaches us from the Sun." },
-                { "emoji": "🖤", "lead": "Dull black surfaces", "text": "are the **best emitters** and best absorbers of infrared." },
-                { "emoji": "🪞", "lead": "Shiny silver surfaces", "text": "are the **worst emitters** and worst absorbers. They reflect infrared." }
+                {
+                  "emoji": "🌈",
+                  "lead": "Radiation",
+                  "text": "is thermal energy carried by **infrared waves**."
+                },
+                {
+                  "emoji": "🌌",
+                  "lead": "No particles needed:",
+                  "text": "it can cross a vacuum. That is how energy reaches us from the Sun."
+                },
+                {
+                  "emoji": "🖤",
+                  "lead": "Dull black surfaces",
+                  "text": "are the **best emitters** and best absorbers of infrared."
+                },
+                {
+                  "emoji": "🪞",
+                  "lead": "Shiny silver surfaces",
+                  "text": "are the **worst emitters** and worst absorbers. They reflect infrared."
+                }
               ]
             },
-            { "type": "subheading", "text": "Comparing surfaces" },
+            {
+              "type": "subheading",
+              "text": "Comparing surfaces"
+            },
             {
               "type": "steps",
               "items": [
-                { "lead": "Set up", "text": "Take two identical cans, one painted dull black and one shiny silver." },
+                {
+                  "lead": "Set up",
+                  "text": "Take two identical cans, one painted dull black and one shiny silver."
+                },
                 {
                   "lead": "Fill",
                   "text": "Pour the **same volume** of hot water, at the **same starting temperature**, into each.",
                   "why": "Then only the surface is different."
                 },
-                { "lead": "Measure", "text": "Read a thermometer in each can every minute for ten minutes." },
-                { "lead": "Compare", "text": "The can whose water cools faster is the better emitter: the dull black one." }
+                {
+                  "lead": "Measure",
+                  "text": "Read a thermometer in each can every minute for ten minutes."
+                },
+                {
+                  "lead": "Compare",
+                  "text": "The can whose water cools faster is the better emitter: the dull black one."
+                }
               ]
             },
             {
@@ -468,7 +698,11 @@
             {
               "type": "quick-check",
               "q": "Which can of hot water cools faster?",
-              "options": ["The dull black can", "The shiny silver can", "Both the same"],
+              "options": [
+                "The dull black can",
+                "The shiny silver can",
+                "Both the same"
+              ],
               "answer": 0,
               "right": "Right. Dull black surfaces emit infrared best, so the water loses energy faster.",
               "wrong": "Not quite. Shiny surfaces reflect infrared. Which surface gives out more?"
@@ -495,6 +729,11 @@
       "d11ec1e1-8ff6-460c-aa24-e7b77c9a7640",
       "24575967-25a2-4c9c-8a9b-7926e94c2f4b"
     ],
-    "exemplar_ids": ["22db2a56-d145-41cc-989e-ddc4947773f6", "ad71bac3-015a-4ebb-9008-efa0e0349b2a"]
+    "exemplar_ids": [
+      "22db2a56-d145-41cc-989e-ddc4947773f6",
+      "ad71bac3-015a-4ebb-9008-efa0e0349b2a"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

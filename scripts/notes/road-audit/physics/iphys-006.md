@@ -10,3 +10,11 @@
 - **Worked example**: the pack question is right, but its command sentence is not bold, it has no `think` lines and the tip is generic.
 - **Road**: no stops, uses `key-points` and a table, one predictor only, no quick checks.
 - **Meta**: old `checked_by` and `checked_at` must go until the road check signs it.
+
+## Check
+
+- Stop 4 tip told students to answer about the named process only; one scheme in the pack credits either side of each difference, so the tip now says that.
+- Check 1 restaged the pack's "in terms of the water particles" evaporation questions; it now asks which particles leave a puddle and from where.
+- Key idea: dropped "anything touching it cools too", which is Supplement (2.2.3.8S) and was unmarked.
+- Worked example matches its pack question (the figure given as words) and its answer points follow the scheme; wet-bulb figure, predictor and trail checked.
+- Every audit line is fixed; Supplement marks sit only on 2.2.3.6S to 2.2.3.8S content. Signed.

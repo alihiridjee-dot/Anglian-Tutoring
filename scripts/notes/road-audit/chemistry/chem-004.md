@@ -9,3 +9,13 @@
 - **Gap, EDEX 1.2 / CAIE 2.2.1**: "electrons in shells" has no picture. An electron-shell figure is added.
 - **Hard for a beginner**: no stop opens with what it covers in plain words; standard form for nanometres is shown only in a table, with no worked conversion.
 - **Format**: no stops, key-points in both sections, extras headed "Detail this course asks for", checks lack marking points.
+
+## Check
+
+- Mass number: the line said only "protons plus neutrons". The iodine-127 worked question also needs the number after a name read as the mass number, and neutrons found by taking away the protons. The row now shows both with carbon-14 (14 − 6 = 8 neutrons). That is enough for both worked questions that need it.
+- Copied: the size trail was proton, atom, molecule, nanoparticle, the exact answer of the Edexcel worked question. Now nucleus, atom, small molecule, nanoparticle, each with its size.
+- Tip on the electron's mass now says "some mark schemes" refuse 0, as two schemes in the pack do; none accepts it.
+- Every other audit line ticked off: AQA extra gone, nucleus size shared, OCR estimate in its extra with its own numbers, electron-shell figure, worked nm conversion.
+- Worked all sums: 25 nm = 2.5 × 10⁻⁸ m, 40 nm = 4 × 10⁻⁸ m, 3.0 × 10⁻³ ÷ 2 × 10⁻¹⁰ = 1.5 × 10⁷, 1.0 mm gives 5 × 10⁶, 0.115 ÷ 2 × 10⁻¹⁰ = 5.75 × 10⁸, 10 000 times smaller, 7 orders of magnitude. All right.
+- Worked examples match their questions and schemes. Checks compared with every pack question: none copied.
+- Signed.

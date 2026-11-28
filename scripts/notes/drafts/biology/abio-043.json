@@ -3,269 +3,344 @@
   "concept_id": "abio-043",
   "subject": "biology",
   "title": "Monohybrid inheritance",
-  "key_idea": "A gene has different forms called alleles. The genotype is the alleles an organism carries; the phenotype is how they show, together with the environment. Alleles can be dominant, recessive or codominant, and a genetic diagram predicts the offspring of a cross.",
+  "key_idea": "A gene can have several **alleles**, but a diploid organism carries two at each locus. The **genotype** is those alleles; the **phenotype** is how they are expressed, with the environment. Alleles are dominant, recessive or codominant, and a genetic diagram predicts the offspring of a cross.",
   "sections": [
     {
-      "heading": "Genetic terms",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every genetics question uses the same vocabulary. This section defines it."
+          "text": "Why does a child have its father's eye colour but its mother's blood group? Each parent passes on one copy of every gene. This note shows how to track one gene from parents to offspring and predict what you will see."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of a recipe for bread. There are several versions of the recipe, and you are handed two cards, one from each parent. The loaf you bake depends on the cards and on your oven.",
+          "map": [
+            { "emoji": "📜", "lead": "The recipe", "text": "is the **gene**: what to make." },
+            { "emoji": "🃏", "lead": "Each version of it", "text": "is an **allele**." },
+            { "emoji": "✋", "lead": "Your two cards", "text": "are your **genotype**." },
+            { "emoji": "🍞", "lead": "The loaf, oven and all", "text": "is your **phenotype**: genotype plus environment." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Gene", "meaning": "A base sequence of DNA at a fixed place on a chromosome that codes for a polypeptide or a functional RNA." },
+            { "term": "Locus", "meaning": "The position of a gene on a chromosome." },
+            { "term": "Allele", "meaning": "A different form of the same gene. A gene can have many alleles." },
+            { "term": "Genotype", "meaning": "The genetic constitution of an organism: the alleles it has." },
+            { "term": "Phenotype", "meaning": "The expression of the genotype and its interaction with the environment." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Two plants have the same genotype for height, but one is much shorter. Why?",
+          "options": [
+            "Phenotype also depends on the environment",
+            "Their alleles must be different",
+            "One plant has lost a locus"
+          ],
+          "answer": 0,
+          "right": "Right. Light, water or nutrients can change how a genotype shows.",
+          "wrong": "Not quite. Phenotype isn't set by the genotype alone."
+        }
+      ]
+    },
+    {
+      "heading": "Two alleles at each locus",
+      "stop": { "emoji": "🧦", "word": "Pairs of alleles" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why you have two alleles of each gene and how they decide the phenotype. A **diploid** cell has two copies of each chromosome, one from each parent, so two alleles at each locus."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Gene",
-              "meaning": "A length of DNA at a particular place on a chromosome that codes for a polypeptide."
-            },
-            {
-              "term": "Locus",
-              "meaning": "The position of a gene on a chromosome."
-            },
-            {
-              "term": "Allele",
-              "meaning": "One of the different forms of a gene. There may be many alleles of one gene."
-            },
-            {
-              "term": "Genotype",
-              "meaning": "The genetic constitution of an organism: the alleles it carries."
-            },
-            {
-              "term": "Phenotype",
-              "meaning": "The expression of the genotype and its interaction with the environment."
-            },
-            {
-              "term": "Homozygous",
-              "meaning": "Having two identical alleles at a locus in a diploid organism."
-            },
-            {
-              "term": "Heterozygous",
-              "meaning": "Having two different alleles at a locus in a diploid organism."
-            }
+            { "term": "Homozygous", "meaning": "Both alleles at a locus are the same, e.g. AA or aa." },
+            { "term": "Heterozygous", "meaning": "The two alleles at a locus are different, e.g. Aa." },
+            { "term": "Dominant", "meaning": "An allele expressed in the phenotype even when only one copy is present." },
+            { "term": "Recessive", "meaning": "An allele expressed only when no dominant allele is present: homozygous recessive." },
+            { "term": "Carrier", "meaning": "A heterozygous person who has a recessive allele for a condition but does not show it." }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "A diploid organism has two copies of each chromosome, so it has two alleles at each locus. One comes from each parent."
-        },
-        {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Genotype is the alleles; phenotype is how they are expressed.",
-            "Homozygous means two identical alleles; heterozygous means two different alleles.",
-            "A gene can have more than two alleles in a population, but one individual carries only two."
+            { "emoji": "🔠", "lead": "Notation:", "text": "use one letter for the gene, a capital for the dominant allele and lower case for the recessive one." },
+            { "emoji": "🎭", "lead": "Masking:", "text": "in Aa, the dominant allele's protein is made and decides the phenotype, so Aa looks the same as AA." },
+            { "emoji": "🔬", "lead": "Why recessive alleles hide:", "text": "a recessive allele often codes for a protein that doesn't work. One working allele usually makes enough protein." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each description into genotype or phenotype.",
+            "prompt": "Genotype or phenotype?",
+            "groups": ["Genotype", "Phenotype"],
+            "items": [
+              { "text": "Hh", "group": 0 },
+              { "text": "Homozygous recessive", "group": 0 },
+              { "text": "Iᴬi", "group": 0 },
+              { "text": "Blood group A", "group": 1 },
+              { "text": "Curly hair", "group": 1 },
+              { "text": "Height of 1.7 m", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "A dominant allele is the most common one", "right": "Dominant means expressed with one copy; it can be rare" },
+            { "wrong": "Recessive genes", "right": "Recessive alleles: dominance is a property of alleles, not genes" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A heterozygous person shows the dominant phenotype. Why?",
+          "options": [
+            "One dominant allele is enough to be expressed",
+            "The recessive allele has been removed",
+            "Heterozygous people have two dominant alleles"
+          ],
+          "answer": 0,
+          "right": "Right. The recessive allele is still there, just masked.",
+          "wrong": "Not quite. What does heterozygous mean?"
         }
       ]
     },
     {
-      "heading": "Dominant, recessive and codominant alleles",
+      "heading": "Codominance and multiple alleles",
+      "stop": { "emoji": "🩸", "word": "Both show, many forms" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Alleles differ in how they show in a heterozygote. There are three patterns."
+          "text": "This stop covers alleles that don't follow the simple dominant and recessive pattern, and genes with more than two alleles."
         },
-        {
-          "type": "list",
-          "items": [
-            "A **dominant** allele is expressed in the phenotype when only one copy is present.",
-            "A **recessive** allele is expressed only when two copies are present, so there is no dominant allele to mask it.",
-            "**Codominant** alleles are both expressed in the phenotype of a heterozygote. Neither masks the other."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Multiple alleles: the ABO blood groups"
-        },
+        { "type": "subheading", "text": "Codominance" },
         {
           "type": "paragraph",
-          "text": "The ABO gene has three alleles: Iᴬ, Iᴮ and i. Iᴬ and Iᴮ are codominant. Both are dominant to i."
+          "text": "**Codominant** alleles are both expressed in the phenotype of a heterozygote. Neither masks the other. Write them as one capital letter with different superscripts."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🐄", "lead": "Cattle coat:", "text": "Cᴿ gives red hairs and Cᵂ gives white hairs." },
+            { "emoji": "🟥", "lead": "CᴿCᴿ:", "text": "red coat." },
+            { "emoji": "⬜", "lead": "CᵂCᵂ:", "text": "white coat." },
+            { "emoji": "🎨", "lead": "CᴿCᵂ:", "text": "roan, with red and white hairs mixed. Both alleles show." }
+          ]
+        },
+        { "type": "subheading", "text": "Multiple alleles: ABO blood groups" },
+        {
+          "type": "paragraph",
+          "text": "A gene can have more than two alleles in a population, but each person still has only two. The ABO gene has three: Iᴬ and Iᴮ are codominant, and both are dominant to i."
         },
         {
           "type": "table",
-          "columns": [
-            "Phenotype (blood group)",
-            "Possible genotypes"
-          ],
+          "columns": ["Blood group", "Possible genotypes"],
           "rows": [
-            [
-              "A",
-              "IᴬIᴬ or Iᴬi"
-            ],
-            [
-              "B",
-              "IᴮIᴮ or Iᴮi"
-            ],
-            [
-              "AB",
-              "IᴬIᴮ (both expressed)"
-            ],
-            [
-              "O",
-              "ii"
-            ]
+            ["A", "IᴬIᴬ or Iᴬi"],
+            ["B", "IᴮIᴮ or Iᴮi"],
+            ["AB", "IᴬIᴮ: both alleles expressed"],
+            ["O", "ii"]
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Dominant: expressed with one copy. Recessive: needs two copies.",
-            "Codominant alleles are both expressed in a heterozygote.",
-            "ABO shows multiple alleles and codominance together."
-          ]
+          "type": "quick-check",
+          "q": "A man is blood group O and his partner is blood group AB. Which blood groups could their children have?",
+          "options": [
+            "A or B",
+            "AB or O",
+            "A, B, AB or O"
+          ],
+          "answer": 0,
+          "right": "Right. Every child gets i from him and Iᴬ or Iᴮ from her: Iᴬi or Iᴮi.",
+          "wrong": "Not quite. Write each parent's gametes first."
         }
       ]
     },
     {
-      "heading": "Monohybrid crosses and genetic diagrams",
+      "heading": "Genetic diagrams",
+      "stop": { "emoji": "📝", "word": "Parents to offspring" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A monohybrid cross follows one gene. A fully labelled genetic diagram shows the parents, their gametes, the offspring genotypes and the offspring phenotypes."
+          "text": "This stop covers how to set out a cross so an examiner can follow it. Each gamete carries **one allele** of each gene, because meiosis separates the two copies."
         },
         {
-          "type": "steps",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The stages of a genetic diagram: parental phenotypes, parental genotypes, gametes, offspring genotypes, offspring phenotypes and ratio.",
+            "stops": [
+              { "emoji": "👪", "label": "Parents", "word": "Phenotypes, genotypes" },
+              { "emoji": "⭕", "label": "Gametes", "word": "One allele each" },
+              { "emoji": "🔲", "label": "Punnett square", "word": "Every pairing" },
+              { "emoji": "🧒", "label": "Offspring", "word": "Genotypes, phenotypes" },
+              { "emoji": "⚖️", "label": "Ratio", "word": "Or probability" }
+            ]
+          }
+        },
+        {
+          "type": "definitions",
           "items": [
-            {
-              "lead": "Parental phenotypes and genotypes.",
-              "text": "Choose a letter for each allele. Write the genotype of each parent."
-            },
-            {
-              "lead": "Gametes.",
-              "text": "Each gamete carries one allele, because meiosis separates the pair. Write the gametes in circles."
-            },
-            {
-              "lead": "Offspring genotypes.",
-              "text": "Join each gamete from one parent to each gamete from the other, for example in a Punnett square."
-            },
-            {
-              "lead": "Offspring phenotypes.",
-              "text": "Say what each genotype looks like. Give the ratio, or the probability, of each phenotype."
-            }
+            { "term": "Monohybrid cross", "meaning": "A cross that follows the inheritance of one gene." },
+            { "term": "F1", "meaning": "The first filial generation: offspring of the first cross." },
+            { "term": "F2", "meaning": "The second generation: offspring of crossing F1 individuals together." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Use the cross below to see the ratios for yourself."
+          "text": "Try it below. Two pure-breeding parents, RR and rr, give an F1 that is all Rr. Crossing two F1 plants gives the F2."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "punnett",
             "alt": "A Punnett square tool. Choose a genotype for each parent, with R for round seeds and r for wrinkled seeds, and see the offspring genotypes and phenotypes.",
-            "alleles": {
-              "dominant": "R",
-              "recessive": "r"
-            },
-            "phenotypes": {
-              "dominant": "Round seeds",
-              "recessive": "Wrinkled seeds"
-            },
-            "parent_options": [
-              [
-                "RR",
-                "Rr",
-                "rr"
-              ],
-              [
-                "RR",
-                "Rr",
-                "rr"
-              ]
-            ],
-            "parent_labels": [
-              "Parent 1",
-              "Parent 2"
-            ]
+            "alleles": { "dominant": "R", "recessive": "r" },
+            "phenotypes": { "dominant": "Round seeds", "recessive": "Wrinkled seeds" },
+            "parent_options": [["RR", "Rr", "rr"], ["RR", "Rr", "rr"]],
+            "parent_labels": ["Parent 1", "Parent 2"]
           }
         },
         {
           "type": "table",
-          "columns": [
-            "Cross",
-            "Offspring genotypes",
-            "Offspring phenotypes"
-          ],
+          "columns": ["Cross", "Offspring genotypes", "Offspring phenotypes"],
           "rows": [
-            [
-              "Heterozygous × heterozygous (Rr × Rr)",
-              "1 RR : 2 Rr : 1 rr",
-              "3 dominant : 1 recessive"
-            ],
-            [
-              "Heterozygous × homozygous recessive (Rr × rr)",
-              "1 Rr : 1 rr",
-              "1 dominant : 1 recessive"
-            ],
-            [
-              "Homozygous dominant × anything",
-              "All carry at least one R",
-              "All dominant"
-            ],
-            [
-              "Codominant heterozygotes (IᴬIᴮ × IᴬIᴮ)",
-              "1 IᴬIᴬ : 2 IᴬIᴮ : 1 IᴮIᴮ",
-              "1 A : 2 AB : 1 B"
-            ]
+            ["Rr × Rr", "1 RR : 2 Rr : 1 rr", "3 dominant : 1 recessive"],
+            ["Rr × rr", "1 Rr : 1 rr", "1 dominant : 1 recessive"],
+            ["RR × any", "All have at least one R", "All dominant"],
+            ["CᴿCᵂ × CᴿCᵂ", "1 CᴿCᴿ : 2 CᴿCᵂ : 1 CᵂCᵂ", "1 red : 2 roan : 1 white"]
           ]
+        },
+        { "type": "subheading", "text": "From a ratio to numbers" },
+        {
+          "type": "worked",
+          "items": [
+            "Two heterozygous plants produce 320 seeds. How many wrinkled seeds do you expect?",
+            "Rr × Rr gives 3 round : 1 wrinkled, so 1 in 4 is wrinkled.",
+            "Wrinkled = 320 ÷ 4 = 80.",
+            "Round = 320 − 80 = 240."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out the expected number of offspring with the recessive phenotype from a cross between two heterozygotes, with new numbers each time.",
+            "question": "Two heterozygous parents (Aa × Aa) have {n} offspring. How many do you expect to show the recessive phenotype?",
+            "variables": [{ "id": "n", "min": 40, "max": 400, "step": 4 }],
+            "answer": { "formula": "n / 4", "decimals": 0 },
+            "working": [
+              "Aa × Aa gives 1 AA : 2 Aa : 1 aa, so 1 in 4 is recessive",
+              "{n} ÷ 4 = {answer}"
+            ]
+          }
         },
         {
           "type": "paragraph",
-          "text": "These ratios are probabilities. Real offspring numbers are rarely exactly in the ratio, because fertilisation is random."
+          "text": "Ratios are probabilities. Real numbers rarely match exactly, because which gametes fuse is random, and small samples wander further from the ratio."
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Parents, gametes, offspring genotypes, offspring phenotypes: label every stage.",
-            "Heterozygous × heterozygous gives 3 : 1 for a dominant and recessive pair.",
-            "Ratios are probabilities, not guarantees."
+            { "wrong": "Writing gametes as Rr", "right": "A gamete has one allele: R or r" },
+            { "wrong": "Listing genotypes and phenotypes separately", "right": "Link each phenotype to its genotype" },
+            { "wrong": "A 3 : 1 ratio means 3 of every 4 offspring will be dominant", "right": "It is a probability; real counts vary" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes accept your own letters for the alleles, and genotypes in any order. Each phenotype must still match its genotype, and the ratio must be of phenotypes when that is what the question asks."
+        },
+        {
+          "type": "quick-check",
+          "q": "A heterozygous animal is crossed with a homozygous recessive one. What is the chance an offspring shows the recessive phenotype?",
+          "options": ["0.5", "0.25", "0.75", "0"],
+          "answer": 0,
+          "right": "Right. Aa × aa gives 1 Aa : 1 aa.",
+          "wrong": "Not quite. Draw the gametes: what can each parent pass on?"
         }
       ]
     },
     {
       "heading": "The test cross",
+      "stop": { "emoji": "🔍", "word": "Find hidden alleles" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An organism with the dominant phenotype could be homozygous or heterozygous. A **test cross** finds out which."
+          "text": "This stop covers how to find the genotype of an organism with the dominant phenotype. It could be homozygous or heterozygous, and both look the same."
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "Cross the organism of unknown genotype with a homozygous recessive organism.",
-            "If any offspring show the recessive phenotype, the unknown parent was heterozygous. The expected ratio is 1 : 1.",
-            "If all the offspring show the dominant phenotype, the unknown parent was probably homozygous dominant.",
-            "A large number of offspring is needed to be confident the parent was homozygous."
+            { "lead": "Cross", "text": "Cross it with a **homozygous recessive** organism.", "why": "That parent can only give recessive alleles, so the offspring show whatever the unknown parent passed on." },
+            { "lead": "If it is AA", "text": "AA × aa: every offspring is Aa, so all show the dominant phenotype." },
+            { "lead": "If it is Aa", "text": "Aa × aa: about half are Aa and half aa, a **1 : 1** ratio." },
+            { "lead": "Decide", "text": "Any recessive offspring means the parent is heterozygous. All dominant suggests homozygous, more strongly the more offspring there are." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Test cross: unknown dominant phenotype × homozygous recessive.",
-            "Any recessive offspring means the parent was heterozygous.",
-            "Only dominant offspring suggests homozygous, more strongly with more offspring."
-          ]
+          "type": "quick-check",
+          "q": "A rough-coated guinea pig is crossed with a smooth-coated one (smooth is recessive). Of 12 young, 5 are smooth. What is the rough parent's genotype?",
+          "options": ["Heterozygous", "Homozygous dominant", "Homozygous recessive"],
+          "answer": 0,
+          "right": "Right. Smooth young got a recessive allele from each parent, so the rough parent carries one.",
+          "wrong": "Not quite. Where did the smooth young get their alleles from?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Distinguish between genotype and phenotype.",
-      "a": "Genotype is the alleles an organism carries (its genetic constitution). Phenotype is the expression of the genotype and its interaction with the environment.",
-      "marks": 2
+      "q": "Explain what is meant by codominant alleles.",
+      "a": "Both alleles are expressed in the phenotype of a heterozygote; neither is masked by the other.",
+      "marks": 2,
+      "points": [
+        "**Both** alleles expressed in the phenotype.",
+        "In a **heterozygote**; neither masks the other."
+      ]
     },
     {
-      "q": "A woman with blood group A (genotype Iᴬi) and a man with blood group B (genotype Iᴮi) have a child. State the possible blood groups of the child and the probability of blood group O.",
-      "a": "Gametes: Iᴬ or i from the mother, Iᴮ or i from the father. Offspring: IᴬIᴮ (AB), Iᴬi (A), Iᴮi (B), ii (O), each equally likely. Possible groups A, B, AB and O. Probability of O = 1 in 4 (25%).",
-      "marks": 4
+      "q": "A woman with genotype IᴬIᴮ and a man with genotype Iᴮi have children. Use a genetic diagram to give the possible blood groups and their ratio.",
+      "a": "Gametes Iᴬ, Iᴮ and Iᴮ, i. Offspring IᴬIᴮ, Iᴬi, IᴮIᴮ, Iᴮi. Blood groups AB, A, B, B: 1 AB : 1 A : 2 B.",
+      "marks": 3,
+      "points": [
+        "Gametes **Iᴬ, Iᴮ** and **Iᴮ, i**.",
+        "Offspring IᴬIᴮ, Iᴬi, IᴮIᴮ, Iᴮi.",
+        "**1 AB : 1 A : 2 B**, linked to the genotypes."
+      ]
     },
     {
-      "q": "A plant with the dominant phenotype is crossed with a homozygous recessive plant. The offspring are 52 with the dominant phenotype and 48 with the recessive phenotype. State the genotype of the first plant and explain your answer.",
-      "a": "It is heterozygous. The offspring are in a ratio of about 1 : 1. Recessive offspring must have received a recessive allele from each parent, so the first plant carried one recessive allele. If it were homozygous dominant, all the offspring would show the dominant phenotype.",
-      "marks": 3
+      "q": "Two heterozygous plants are crossed and produce 360 offspring. Calculate how many you expect to show the recessive phenotype.",
+      "a": "1 in 4 is homozygous recessive: 360 ÷ 4 = 90.",
+      "marks": 1,
+      "points": [
+        "**90**."
+      ]
+    },
+    {
+      "q": "A breeder test crosses an animal with the dominant phenotype. All 30 offspring show the dominant phenotype. State its likely genotype and explain why the breeder can't be certain.",
+      "a": "Probably homozygous dominant, because no offspring got a recessive allele from it. A heterozygote could, by chance, pass on only its dominant allele to every offspring.",
+      "marks": 2,
+      "points": [
+        "Probably **homozygous dominant**.",
+        "A heterozygote could pass on only the dominant allele **by chance**."
+      ]
+    },
+    {
+      "q": "A gene has five alleles in a population. Explain why one person carries at most two of them.",
+      "a": "Humans are diploid: there are two copies of each chromosome, so two loci for the gene, one inherited from each parent.",
+      "marks": 2,
+      "points": [
+        "**Diploid**: two copies of each chromosome.",
+        "One **locus** on each, one allele from each parent."
+      ]
     }
   ],
   "boards": {
@@ -276,92 +351,170 @@
         "AQA 3.7.1c",
         "AQA 3.7.1d",
         "AQA 3.7.1e"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "ef313389-a878-41d2-bb47-4db457aff0c1",
+        "source": "AQA jun 2024, Paper 2, Q04.1",
+        "question": "In fruit flies, a gene for body colour has a dominant allele for grey body, G, and a recessive allele for black body, g.\n\n**Explain how you would determine if the genotype of a grey fly is homozygous or heterozygous for body colour.**",
+        "marks": 2,
+        "think": [
+          "Which fly would you cross it with, so the offspring show what it passes on?",
+          "What would black offspring tell you, and what would all grey offspring tell you?"
+        ],
+        "answer_points": [
+          "Cross it with a **black (gg)**, homozygous recessive fly.",
+          "Any black offspring: the grey fly is **heterozygous (Gg)**. All grey offspring: it is **homozygous (GG)**."
+        ],
+        "tip": "Crossing with a heterozygous fly is also accepted. So is sequencing its DNA and comparing it with the known alleles."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 2.13"
-      ],
+      "spec_codes": ["EDEX 2.13"],
+      "worked_example": {
+        "exemplar_id": "0af5c8ca-063b-4079-abe8-09ebc3be0f43",
+        "source": "EDEXCEL jun 2023, Paper 2, Q7(b)(iii)",
+        "question": "Some people can have a recessive genetic condition of the eye due to a non-functional gene. Genetically modified viruses can be used to treat these people by introducing a functional version of the gene into the cells of the eye.\n\n**Explain why a person successfully treated using a genetically modified virus may still have a child with this recessive condition.**",
+        "marks": 3,
+        "think": [
+          "Which cells did the virus change, and which did it not?",
+          "Which allele will the person's gametes carry?",
+          "What must the child get from the other parent to have the condition?"
+        ],
+        "answer_points": [
+          "Only the **eye cells** were modified, not the **gametes**.",
+          "The person's gametes still carry the **recessive allele**.",
+          "The partner may also pass on a recessive allele, for example as a **carrier**."
+        ],
+        "tip": "Any three. A new mutation in the child's gene is also credited."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Incomplete dominance and pedigrees",
+          "stop": { "emoji": "🌳", "word": "Reading family trees" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Incomplete dominance"
+              "type": "paragraph",
+              "text": "Your course also asks about **incomplete dominance** and how to read a pedigree diagram for one gene."
             },
+            { "type": "subheading", "text": "Incomplete dominance" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🐓", "lead": "A blend:", "text": "neither allele is fully dominant, so the heterozygote has a phenotype **in between** the two homozygotes." },
+                { "emoji": "🪶", "lead": "Example:", "text": "in some chickens, black × white gives all blue-grey birds. Crossing two blue-grey birds gives 1 black : 2 blue-grey : 1 white." },
+                { "emoji": "🎨", "lead": "Not codominance:", "text": "with codominance both alleles show separately, like red and white hairs in a roan coat. Incomplete dominance gives a new, intermediate shade." }
+              ]
+            },
+            { "type": "subheading", "text": "Pedigree diagrams" },
             {
               "type": "paragraph",
-              "text": "With **incomplete dominance** neither allele is fully dominant. The heterozygote has a phenotype between the two homozygotes."
+              "text": "Squares are males, circles are females and shaded symbols are affected. A horizontal line joins parents, and a vertical line leads to their children."
             },
             {
-              "type": "list",
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "A family with a recessive condition",
+                "alt": "A pedigree. Unaffected parents 1 (male) and 2 (female) have three children: 3, an affected male, and 4 and 5, unaffected females. Female 4 and unaffected male 6 have two children: 7, an unaffected male, and 8, an affected female.",
+                "brief": {
+                  "kind": "family-tree",
+                  "people": [
+                    { "id": "1", "sex": "male", "affected": false, "carrier": false },
+                    { "id": "2", "sex": "female", "affected": false, "carrier": false },
+                    { "id": "3", "sex": "male", "affected": true, "carrier": false },
+                    { "id": "4", "sex": "female", "affected": false, "carrier": false },
+                    { "id": "5", "sex": "female", "affected": false, "carrier": false },
+                    { "id": "6", "sex": "male", "affected": false, "carrier": false },
+                    { "id": "7", "sex": "male", "affected": false, "carrier": false },
+                    { "id": "8", "sex": "female", "affected": true, "carrier": false }
+                  ],
+                  "couples": [
+                    { "parents": ["1", "2"], "children": ["3", "4", "5"] },
+                    { "parents": ["6", "4"], "children": ["7", "8"] }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "steps",
               "items": [
-                "Example: a red-flowered plant crossed with a white-flowered plant gives all pink offspring.",
-                "Crossing two pink plants gives 1 red : 2 pink : 1 white.",
-                "This differs from codominance, where both alleles are seen separately in the heterozygote."
+                { "lead": "Dominant or recessive?", "text": "Unaffected 1 and 2 have an affected son, 3. He must have got the allele from them, though neither shows it, so it is **recessive**." },
+                { "lead": "Known genotypes", "text": "Using N and n: 3 and 8 are nn. Their parents (1, 2, 4 and 6) must all be **Nn**." },
+                { "lead": "Unknown genotypes", "text": "5 and 7 are unaffected but could be NN or Nn. Say they could be either." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Pedigree diagrams"
-            },
-            {
-              "type": "paragraph",
-              "text": "A pedigree shows who in a family has a trait. Squares are males, circles are females and shaded symbols are affected."
-            },
-            {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Two unaffected parents with an affected child: the trait is recessive, and both parents are heterozygous carriers.",
-                "Two affected parents with an unaffected child: the trait is dominant, and both parents are heterozygous.",
-                "An affected child needs the affected allele from a parent, so check each parent in turn.",
-                "Give the genotype of each person where it can be worked out, and say which individuals could be either."
+                { "emoji": "🔎", "lead": "Recessive clue:", "text": "two unaffected parents have an affected child." },
+                { "emoji": "🔎", "lead": "Dominant clue:", "text": "two affected parents have an unaffected child, so both are heterozygous." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In the pedigree, what is the chance that the next child of 4 and 6 is affected?",
+              "options": ["0.25", "0.5", "0", "1"],
+              "answer": 0,
+              "right": "Right. Nn × Nn gives a 1 in 4 chance of nn.",
+              "wrong": "Not quite. Both are carriers. Draw the Punnett square."
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 16.2.1",
-        "CAIE 16.2.2",
-        "CAIE 16.2.4"
-      ],
+      "spec_codes": ["CAIE 16.2.1", "CAIE 16.2.2", "CAIE 16.2.4"],
+      "worked_example": {
+        "exemplar_id": "8b03b1da-d251-4340-b934-73f84b8d6984",
+        "source": "CAMBRIDGE jun 2024, Paper 42, Q3(b)",
+        "question": "The tortoise beetle has several different colour patterns. A gene, L, controls colour pattern. Gene L has four different alleles: Lⱽ, Lᵀ, Lᴿ and Lʳ.\n\nThe five colour patterns and their genotypes are:\n\nrufipennis: LᴿLᴿ, LᴿLⱽ, LᴿLʳ\n\ndfm-a: LᵀLᵀ, LᵀLⱽ, LᵀLʳ\n\ndfm-b: LᵀLᴿ\n\nveraguensis: LⱽLⱽ, LⱽLʳ\n\nmetallic: LʳLʳ\n\nA tortoise beetle with dfm-b phenotype was crossed with another tortoise beetle with dfm-b phenotype.\n\n**Construct a genetic diagram to show the results of this cross, including the ratio of offspring phenotypes.**",
+        "marks": 4,
+        "think": [
+          "dfm-b has only one genotype. What is it?",
+          "Which two gametes can each parent make?",
+          "Combine them, then look up each offspring's phenotype."
+        ],
+        "answer_points": [
+          "Parental genotypes **LᵀLᴿ × LᵀLᴿ**; gametes **Lᵀ, Lᴿ** from each.",
+          "Offspring genotypes **LᵀLᵀ, LᵀLᴿ, LᵀLᴿ, LᴿLᴿ**.",
+          "Phenotypes dfm-a, dfm-b, dfm-b, rufipennis, each linked to its genotype.",
+          "Ratio **1 dfm-a : 2 dfm-b : 1 rufipennis**."
+        ],
+        "tip": "Phenotypes must be linked to their genotypes. Correct descriptions of the phenotypes are accepted in place of the names."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Genes that travel together",
+          "stop": { "emoji": "🔗", "word": "Linked genes" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks you to explain the term **linkage**. The next note uses it in crosses with two genes."
+            },
             {
               "type": "definitions",
               "items": [
-                {
-                  "term": "F1",
-                  "meaning": "The first filial generation: the offspring of the parental cross."
-                },
-                {
-                  "term": "F2",
-                  "meaning": "The second filial generation: the offspring when F1 individuals are crossed with each other."
-                },
-                {
-                  "term": "Linkage",
-                  "meaning": "Genes on the same chromosome that tend to be inherited together."
-                },
-                {
-                  "term": "Test cross",
-                  "meaning": "A cross between an organism of unknown genotype and a homozygous recessive organism."
-                }
+                { "term": "Linkage", "meaning": "Two or more genes with loci on the same chromosome, so they tend to be inherited together." }
               ]
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Pure-breeding parents (RR × rr) give an F1 that is all Rr.",
-                "Crossing F1 with F1 gives an F2 of 3 dominant : 1 recessive.",
-                "Genetic diagrams must also cope with codominance, multiple alleles and sex linkage, using the same four stages.",
-                "Dihybrid crosses and sex linkage are covered in the next note."
+                { "emoji": "🚃", "lead": "Same chromosome:", "text": "linked genes go into the same gamete unless **crossing over** in meiosis separates them." },
+                { "emoji": "📏", "lead": "Closer means tighter:", "text": "the closer two loci are, the less often crossing over falls between them." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why are linked genes usually inherited together?",
+              "options": [
+                "Their loci are on the same chromosome",
+                "They code for the same protein",
+                "They are always dominant"
+              ],
+              "answer": 0,
+              "right": "Right. The chromosome goes into a gamete as one unit unless crossing over splits them.",
+              "wrong": "Not quite. Think about where the two loci are."
             }
           ]
         }
@@ -370,8 +523,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "37920a76-350f-4b47-a419-d402492e8d8e",
       "fa7650ab-50a2-40f0-9718-3b271f09d07c",
@@ -383,8 +536,10 @@
       "626d1e4f-72f7-44ef-8281-327ea8f08103",
       "1ab3b617-a8d4-413f-9893-6cd02c12a362"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "ef313389-a878-41d2-bb47-4db457aff0c1",
+      "0af5c8ca-063b-4079-abe8-09ebc3be0f43",
+      "8b03b1da-d251-4340-b934-73f84b8d6984"
+    ]
   }
 }

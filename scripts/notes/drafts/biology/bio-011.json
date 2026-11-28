@@ -7,7 +7,10 @@
   "sections": [
     {
       "heading": "Start here",
-      "stop": { "emoji": "🧭", "word": "The big picture" },
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -17,18 +20,43 @@
           "type": "analogy",
           "text": "Spray perfume in one corner of a still room. Soon you can smell it everywhere. The perfume particles spread out until they are even.",
           "map": [
-            { "emoji": "🌸", "lead": "Perfume particles:", "text": "the particles of a gas or a dissolved substance." },
-            { "emoji": "📍", "lead": "The corner you sprayed:", "text": "a region of higher concentration." },
-            { "emoji": "🏠", "lead": "The rest of the room:", "text": "a region of lower concentration." },
-            { "emoji": "👃", "lead": "Smell everywhere:", "text": "the concentrations are now equal, so there is no more net movement." }
+            {
+              "emoji": "🌸",
+              "lead": "Perfume particles:",
+              "text": "the particles of a gas or a dissolved substance."
+            },
+            {
+              "emoji": "📍",
+              "lead": "The corner you sprayed:",
+              "text": "a region of higher concentration."
+            },
+            {
+              "emoji": "🏠",
+              "lead": "The rest of the room:",
+              "text": "a region of lower concentration."
+            },
+            {
+              "emoji": "👃",
+              "lead": "Smell everywhere:",
+              "text": "the concentrations are now equal, so there is no more net movement."
+            }
           ]
         },
         {
           "type": "definitions",
           "items": [
-            { "term": "Concentration", "meaning": "How many particles of a substance are in a given space." },
-            { "term": "Concentration gradient", "meaning": "The difference in concentration between two regions." },
-            { "term": "Diffusion", "meaning": "The **net movement** of particles from a region of higher concentration to a region of lower concentration, as a result of their random movement." }
+            {
+              "term": "Concentration",
+              "meaning": "How many particles of a substance are in a given space."
+            },
+            {
+              "term": "Concentration gradient",
+              "meaning": "The difference in concentration between two regions."
+            },
+            {
+              "term": "Diffusion",
+              "meaning": "The **net movement** of particles from a region of higher concentration to a region of lower concentration, as a result of their random movement."
+            }
           ]
         },
         {
@@ -47,7 +75,10 @@
     },
     {
       "heading": "How diffusion works",
-      "stop": { "emoji": "🎲", "word": "Random but downhill" },
+      "stop": {
+        "emoji": "🎲",
+        "word": "Random but downhill"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -56,10 +87,26 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🎲", "lead": "Random movement:", "text": "particles move about at random. The energy comes from their own **kinetic energy**." },
-            { "emoji": "⬇️", "lead": "Net movement:", "text": "where there are more particles, more of them move away than come back. So overall they move **down** the concentration gradient." },
-            { "emoji": "⚖️", "lead": "It evens out:", "text": "once the concentrations are equal, particles still move, but there is no net movement." },
-            { "emoji": "🚪", "lead": "Across membranes:", "text": "small molecules such as oxygen can diffuse through the **cell membrane**." }
+            {
+              "emoji": "🎲",
+              "lead": "Random movement:",
+              "text": "particles move about at random. The energy comes from their own **kinetic energy**."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Net movement:",
+              "text": "where there are more particles, more of them move away than come back. So overall they move **down** the concentration gradient."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "It evens out:",
+              "text": "once the concentrations are equal, particles still move, but there is no net movement."
+            },
+            {
+              "emoji": "🚪",
+              "lead": "Across membranes:",
+              "text": "small molecules such as oxygen can diffuse through the **cell membrane**."
+            }
           ]
         },
         {
@@ -68,13 +115,38 @@
             "kind": "slider",
             "alt": "Set the concentration on each side of a membrane and watch particles diffuse. The bigger the difference, the steeper the gradient.",
             "inputs": [
-              { "id": "left", "label": "Concentration on the left", "unit": "particles", "min": 0, "max": 20, "step": 1, "value": 16 },
-              { "id": "right", "label": "Concentration on the right", "unit": "particles", "min": 0, "max": 20, "step": 1, "value": 4 }
+              {
+                "id": "left",
+                "label": "Concentration on the left",
+                "unit": "particles",
+                "min": 0,
+                "max": 20,
+                "step": 1,
+                "value": 16
+              },
+              {
+                "id": "right",
+                "label": "Concentration on the right",
+                "unit": "particles",
+                "min": 0,
+                "max": 20,
+                "step": 1,
+                "value": 4
+              }
             ],
             "outputs": [
-              { "label": "Concentration difference", "unit": "particles", "formula": "abs(left - right)", "decimals": 0 }
+              {
+                "label": "Concentration difference",
+                "unit": "particles",
+                "formula": "abs(left - right)",
+                "decimals": 0
+              }
             ],
-            "scene": { "kind": "diffusion", "left": "left", "right": "right" }
+            "scene": {
+              "kind": "diffusion",
+              "left": "left",
+              "right": "right"
+            }
           }
         },
         {
@@ -83,12 +155,27 @@
         },
         {
           "type": "table",
-          "columns": ["Substance", "Where it diffuses"],
+          "columns": [
+            "Substance",
+            "Where it diffuses"
+          ],
           "rows": [
-            ["Oxygen", "From the air in the lungs into the blood, then into cells for respiration"],
-            ["Carbon dioxide", "Out of cells into the blood, then into the air in the lungs"],
-            ["Urea", "Out of cells into the blood plasma, to be excreted by the kidneys"],
-            ["Dissolved food, such as glucose", "From the blood into cells"]
+            [
+              "Oxygen",
+              "From the air in the lungs into the blood, then into cells for respiration"
+            ],
+            [
+              "Carbon dioxide",
+              "Out of cells into the blood, then into the air in the lungs"
+            ],
+            [
+              "Urea",
+              "Out of cells into the blood plasma, to be excreted by the kidneys"
+            ],
+            [
+              "Dissolved food, such as glucose",
+              "From the blood into cells"
+            ]
           ]
         },
         {
@@ -97,17 +184,41 @@
         },
         {
           "type": "table",
-          "columns": ["Process", "What moves", "Which way", "Energy from respiration?"],
+          "columns": [
+            "Process",
+            "What moves",
+            "Which way",
+            "Energy from respiration?"
+          ],
           "rows": [
-            ["Diffusion", "Particles of a gas or dissolved substance", "Down a concentration gradient", "No"],
-            ["Osmosis", "Water only, through a partially permeable membrane", "From a dilute to a more concentrated solution", "No"],
-            ["Active transport", "Particles such as mineral ions", "**Against** a concentration gradient", "Yes"]
+            [
+              "Diffusion",
+              "Particles of a gas or dissolved substance",
+              "Down a concentration gradient",
+              "No"
+            ],
+            [
+              "Osmosis",
+              "Water only, through a partially permeable membrane",
+              "From a dilute to a more concentrated solution",
+              "No"
+            ],
+            [
+              "Active transport",
+              "Particles such as mineral ions",
+              "**Against** a concentration gradient",
+              "Yes"
+            ]
           ]
         },
         {
           "type": "quick-check",
           "q": "Glucose moves into a gut cell where its concentration is already higher than outside. Which process is this?",
-          "options": ["Active transport", "Diffusion", "Osmosis"],
+          "options": [
+            "Active transport",
+            "Diffusion",
+            "Osmosis"
+          ],
           "answer": 0,
           "right": "Yes. Moving against a concentration gradient needs energy, so it is active transport.",
           "wrong": "Not quite. Is the glucose moving down or against its concentration gradient?"
@@ -116,7 +227,10 @@
     },
     {
       "heading": "What speeds diffusion up",
-      "stop": { "emoji": "⏩", "word": "Four factors" },
+      "stop": {
+        "emoji": "⏩",
+        "word": "Four factors"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -125,10 +239,26 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "📉", "lead": "Steeper concentration gradient:", "text": "a bigger difference means more particles move down it than back up, so the net rate is faster." },
-            { "emoji": "🌡️", "lead": "Higher temperature:", "text": "particles have more kinetic energy and **move faster**." },
-            { "emoji": "🗺️", "lead": "Larger surface area:", "text": "more particles can cross the membrane at the same time." },
-            { "emoji": "📏", "lead": "Shorter distance:", "text": "a **thinner** membrane means particles have less far to travel." }
+            {
+              "emoji": "📉",
+              "lead": "Steeper concentration gradient:",
+              "text": "a bigger difference means more particles move down it than back up, so the net rate is faster."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "Higher temperature:",
+              "text": "particles have more kinetic energy and **move faster**."
+            },
+            {
+              "emoji": "🗺️",
+              "lead": "Larger surface area:",
+              "text": "more particles can cross the membrane at the same time."
+            },
+            {
+              "emoji": "📏",
+              "lead": "Shorter distance:",
+              "text": "a **thinner** membrane means particles have less far to travel."
+            }
           ]
         },
         {
@@ -137,21 +267,59 @@
             "kind": "slider",
             "alt": "Move the sliders for surface area, concentration difference and membrane thickness to see how the rate of diffusion compares between settings.",
             "inputs": [
-              { "id": "sa", "label": "Surface area", "unit": "units", "min": 1, "max": 20, "step": 1, "value": 5 },
-              { "id": "cd", "label": "Concentration difference", "unit": "units", "min": 1, "max": 10, "step": 1, "value": 4 },
-              { "id": "th", "label": "Membrane thickness", "unit": "units", "min": 1, "max": 10, "step": 1, "value": 2 }
+              {
+                "id": "sa",
+                "label": "Surface area",
+                "unit": "units",
+                "min": 1,
+                "max": 20,
+                "step": 1,
+                "value": 5
+              },
+              {
+                "id": "cd",
+                "label": "Concentration difference",
+                "unit": "units",
+                "min": 1,
+                "max": 10,
+                "step": 1,
+                "value": 4
+              },
+              {
+                "id": "th",
+                "label": "Membrane thickness",
+                "unit": "units",
+                "min": 1,
+                "max": 10,
+                "step": 1,
+                "value": 2
+              }
             ],
             "outputs": [
-              { "label": "Rate of diffusion, to compare settings", "unit": "arbitrary units", "formula": "sa * cd / th", "decimals": 1 }
+              {
+                "label": "Rate of diffusion, to compare settings",
+                "unit": "arbitrary units",
+                "formula": "sa * cd / th",
+                "decimals": 1
+              }
             ]
           }
         },
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Particles move \"from a concentration gradient\"", "right": "They move **down** a concentration gradient, from higher to lower" },
-            { "wrong": "Heat gives particles energy to diffuse, so cold stops diffusion", "right": "Cold slows diffusion; particles still move" },
-            { "wrong": "A thicker membrane speeds diffusion up", "right": "Thicker means a longer distance, so slower" }
+            {
+              "wrong": "Particles move \"from a concentration gradient\"",
+              "right": "They move **down** a concentration gradient, from higher to lower"
+            },
+            {
+              "wrong": "Heat gives particles energy to diffuse, so cold stops diffusion",
+              "right": "Cold slows diffusion; particles still move"
+            },
+            {
+              "wrong": "A thicker membrane speeds diffusion up",
+              "right": "Thicker means a longer distance, so slower"
+            }
           ]
         },
         {
@@ -170,7 +338,10 @@
     },
     {
       "heading": "Size and exchange surfaces",
-      "stop": { "emoji": "🧊", "word": "Surface for volume" },
+      "stop": {
+        "emoji": "🧊",
+        "word": "Surface for volume"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -181,10 +352,20 @@
           "label": "Surface area to volume ratio",
           "formula": "SA : V = surface area ÷ volume",
           "arrows": [
-            { "point": "surface area", "in": "= surface area", "label": "Surface area (cm²)" },
-            { "point": "volume", "in": "÷ volume", "label": "Volume (cm³)" }
+            {
+              "point": "surface area",
+              "in": "= surface area",
+              "label": "Surface area (cm²)"
+            },
+            {
+              "point": "volume",
+              "in": "÷ volume",
+              "label": "Volume (cm³)"
+            }
           ],
-          "where": ["For a cube of side s: surface area = 6 × s², volume = s³."]
+          "where": [
+            "For a cube of side s: surface area = 6 × s², volume = s³."
+          ]
         },
         {
           "type": "worked",
@@ -202,19 +383,39 @@
             "kind": "practice",
             "alt": "Calculate the surface area to volume ratio of a cube.",
             "question": "A cube has sides of {s} cm. Calculate its surface area to volume ratio. Give it as n : 1.",
-            "variables": [{ "id": "s", "min": 2, "max": 6, "step": 1 }],
-            "answer": { "formula": "6 * s * s / (s * s * s)", "unit": ": 1", "decimals": 1, "tolerance_percent": 2 },
+            "variables": [
+              {
+                "id": "s",
+                "min": 2,
+                "max": 6,
+                "step": 1
+              }
+            ],
+            "answer": {
+              "formula": "6 * s * s / (s * s * s)",
+              "unit": ": 1",
+              "decimals": 1,
+              "tolerance_percent": 2
+            },
             "working": [
               "Surface area = 6 × {s} × {s} cm², and volume = {s} × {s} × {s} cm³.",
-              "SA : V = surface area ÷ volume = {answer} : 1."
+              "SA : V = surface area ÷ volume = {answer}."
             ]
           }
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🦠", "lead": "Single-celled organisms:", "text": "have a **large** SA : V, so diffusion across their surface is enough." },
-            { "emoji": "🐘", "lead": "Large organisms:", "text": "have a **small** SA : V. Diffusion through the outside is too slow, so they need **exchange surfaces** and a transport system." }
+            {
+              "emoji": "🦠",
+              "lead": "Single-celled organisms:",
+              "text": "have a **large** SA : V, so diffusion across their surface is enough."
+            },
+            {
+              "emoji": "🐘",
+              "lead": "Large organisms:",
+              "text": "have a **small** SA : V. Diffusion through the outside is too slow, so they need **exchange surfaces** and a transport system."
+            }
           ]
         },
         {
@@ -224,10 +425,26 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🗺️", "lead": "Large surface area:", "text": "alveoli in the lungs, villi in the small intestine, gill filaments, root hairs, and flat leaves." },
-            { "emoji": "📄", "lead": "Thin:", "text": "often one cell thick, for a **short diffusion path**." },
-            { "emoji": "🩸", "lead": "Good blood supply (animals):", "text": "carries substances away, keeping the gradient steep." },
-            { "emoji": "🌬️", "lead": "Ventilated (for gas exchange):", "text": "breathing brings in fresh air, so oxygen stays high in the alveoli." }
+            {
+              "emoji": "🗺️",
+              "lead": "Large surface area:",
+              "text": "alveoli in the lungs, villi in the small intestine, gill filaments, root hairs, and flat leaves."
+            },
+            {
+              "emoji": "📄",
+              "lead": "Thin:",
+              "text": "often one cell thick, for a **short diffusion path**."
+            },
+            {
+              "emoji": "🩸",
+              "lead": "Good blood supply (animals):",
+              "text": "carries substances away, keeping the gradient steep."
+            },
+            {
+              "emoji": "🌬️",
+              "lead": "Ventilated (for gas exchange):",
+              "text": "breathing brings in fresh air, so oxygen stays high in the alveoli."
+            }
           ]
         },
         {
@@ -246,7 +463,10 @@
     },
     {
       "heading": "Investigating diffusion",
-      "stop": { "emoji": "🧪", "word": "Watch the colour go" },
+      "stop": {
+        "emoji": "🧪",
+        "word": "Watch the colour go"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -255,10 +475,23 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Change one thing", "text": "Cut agar cubes of three sizes, for example 1.5 cm, 2 cm and 3 cm sides." },
-            { "lead": "Keep the rest the same", "text": "Use the same acid, at the same concentration, volume and temperature.", "why": "Then only the cube size can affect the result." },
-            { "lead": "Measure", "text": "Time how long each cube takes to go completely colourless." },
-            { "lead": "Repeat", "text": "Do each size three times and find a mean." }
+            {
+              "lead": "Change one thing",
+              "text": "Cut agar cubes of three sizes, for example 1.5 cm, 2 cm and 3 cm sides."
+            },
+            {
+              "lead": "Keep the rest the same",
+              "text": "Use the same acid, at the same concentration, volume and temperature.",
+              "why": "Then only the cube size can affect the result."
+            },
+            {
+              "lead": "Measure",
+              "text": "Time how long each cube takes to go completely colourless."
+            },
+            {
+              "lead": "Repeat",
+              "text": "Do each size three times and find a mean."
+            }
           ]
         },
         {
@@ -270,8 +503,15 @@
           "label": "Rate of diffusion",
           "formula": "rate = distance ÷ time",
           "arrows": [
-            { "point": "distance", "label": "Distance diffused (mm)" },
-            { "point": "time", "in": "÷ time", "label": "Time (s)" }
+            {
+              "point": "distance",
+              "label": "Distance diffused (mm)"
+            },
+            {
+              "point": "time",
+              "in": "÷ time",
+              "label": "Time (s)"
+            }
           ]
         },
         {
@@ -301,36 +541,54 @@
       "q": "A drop of ink is put into a beaker of still water. After an hour the water is evenly coloured. Explain why, in terms of particles.",
       "a": "The ink particles move at random. There is a net movement from where they are more concentrated to where they are less concentrated, until the concentration is even.",
       "marks": 2,
-      "points": ["The particles move **randomly**.", "Net movement from **higher to lower** concentration, down the gradient."]
+      "points": [
+        "The particles move **randomly**.",
+        "Net movement from **higher to lower** concentration, down the gradient."
+      ]
     },
     {
       "q": "Explain why diffusion is faster at a higher temperature.",
       "a": "The particles have more kinetic energy, so they move faster.",
       "marks": 2,
-      "points": ["Particles have more **kinetic energy**.", "So they **move faster**, and cross more quickly."]
+      "points": [
+        "Particles have more **kinetic energy**.",
+        "So they **move faster**, and cross more quickly."
+      ]
     },
     {
       "q": "A cube has sides of 4 cm. Calculate its surface area to volume ratio.",
       "a": "Surface area = 6 × 4 × 4 = 96 cm². Volume = 4 × 4 × 4 = 64 cm³. 96 ÷ 64 = 1.5, so 1.5 : 1.",
       "marks": 2,
-      "points": ["Surface area **96 cm²** and volume **64 cm³**.", "Ratio = **1.5 : 1**."]
+      "points": [
+        "Surface area **96 cm²** and volume **64 cm³**.",
+        "Ratio = **1.5 : 1**."
+      ]
     },
     {
       "q": "Explain why a single-celled organism can get enough oxygen by diffusion alone, but a large animal cannot.",
       "a": "A single cell has a large surface area to volume ratio and a short distance to its centre. A large animal has a small ratio, so it needs exchange surfaces and a transport system.",
       "marks": 2,
-      "points": ["A single cell has a **large** SA : V, so diffusion meets its needs.", "A large animal has a **small** SA : V, so it needs exchange surfaces or a transport system."]
+      "points": [
+        "A single cell has a **large** SA : V, so diffusion meets its needs.",
+        "A large animal has a **small** SA : V, so it needs exchange surfaces or a transport system."
+      ]
     },
     {
       "q": "Give two differences between diffusion and active transport.",
       "a": "Diffusion is down a concentration gradient; active transport is against it. Diffusion needs no energy from respiration; active transport does.",
       "marks": 2,
-      "points": ["Diffusion goes **down** a gradient; active transport goes **against** it.", "Active transport needs **energy** from respiration; diffusion doesn't."]
+      "points": [
+        "Diffusion goes **down** a gradient; active transport goes **against** it.",
+        "Active transport needs **energy** from respiration; diffusion doesn't."
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 1.10", "AQA T 4.1.3.1"],
+      "spec_codes": [
+        "AQA 1.10",
+        "AQA T 4.1.3.1"
+      ],
       "worked_example": {
         "exemplar_id": "e2b9b2d7-2120-4eb2-b68e-4504c96dacd4",
         "source": "AQA jun 2019, Paper 1 (H), Q07.4",
@@ -352,7 +610,10 @@
       }
     },
     "edexcel": {
-      "spec_codes": ["EDEX 8.4B", "EDEX 1.15"],
+      "spec_codes": [
+        "EDEX 8.4B",
+        "EDEX 1.15"
+      ],
       "worked_example": {
         "exemplar_id": "d86138a0-8ff7-4c18-8956-c12f8a5478e5",
         "source": "EDEXCEL jun 2019, Paper 2 (H), Q9(c)",
@@ -374,26 +635,42 @@
       "extra": [
         {
           "heading": "Fick's law",
-          "stop": { "emoji": "🔗", "word": "Three factors combined" },
+          "stop": {
+            "emoji": "🔗",
+            "word": "Three factors combined"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your course asks you to combine three factors into one law. The four-factor slider in this note uses it."
+              "text": "Your course asks you to combine three factors into one law. The rate slider in the stop on what speeds diffusion up uses it."
             },
             {
               "type": "equation",
               "label": "Fick's law",
               "formula": "rate of diffusion ∝ (surface area × concentration difference) ÷ thickness of membrane",
               "arrows": [
-                { "point": "∝", "label": "Is proportional to" },
-                { "point": "surface area × concentration difference", "label": "Double either: the rate doubles" },
-                { "point": "thickness of membrane", "label": "Double it: the rate halves" }
+                {
+                  "point": "∝",
+                  "label": "Is proportional to"
+                },
+                {
+                  "point": "surface area × concentration difference",
+                  "label": "Double either: the rate doubles"
+                },
+                {
+                  "point": "thickness of membrane",
+                  "label": "Double it: the rate halves"
+                }
               ]
             },
             {
               "type": "quick-check",
               "q": "The surface area doubles and the membrane gets twice as thick. What happens to the rate?",
-              "options": ["It stays the same", "It doubles", "It goes up four times"],
+              "options": [
+                "It stays the same",
+                "It doubles",
+                "It goes up four times"
+              ],
               "answer": 0,
               "right": "Right. Doubling the area doubles the rate, and doubling the thickness halves it again.",
               "wrong": "Not quite. One change doubles the rate. What does the other do to it?"
@@ -403,7 +680,9 @@
       ]
     },
     "ocr": {
-      "spec_codes": ["OCR 2.1a"],
+      "spec_codes": [
+        "OCR 2.1a"
+      ],
       "worked_example": {
         "exemplar_id": "6cb3c97d-5aba-49e2-9a9b-5c0a2b635ce5",
         "source": "OCR jun 2024, Paper 3, Q18(b)",
@@ -423,7 +702,14 @@
       }
     },
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 3.1.1", "CAIE 3.1.2", "CAIE 3.1.3", "CAIE 3.1.4", "CAIE 3.1.5", "CAIE 16.4.9S"],
+      "spec_codes": [
+        "CAIE 3.1.1",
+        "CAIE 3.1.2",
+        "CAIE 3.1.3",
+        "CAIE 3.1.4",
+        "CAIE 3.1.5",
+        "CAIE 16.4.9S"
+      ],
       "worked_example": {
         "exemplar_id": "39f8b205-8608-4a46-9a40-385225bd74d5",
         "source": "CAMBRIDGE mar 2025, Paper 42, Q1(a)(i)",
@@ -443,7 +729,10 @@
       "extra": [
         {
           "heading": "Diffusion in the placenta",
-          "stop": { "emoji": "🤰", "word": "Mother to fetus" },
+          "stop": {
+            "emoji": "🤰",
+            "word": "Mother to fetus"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -452,9 +741,21 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "➡️", "lead": "Mother to fetus:", "text": "oxygen and dissolved nutrients, such as glucose and amino acids." },
-                { "emoji": "⬅️", "lead": "Fetus to mother:", "text": "carbon dioxide and excretory products, such as **urea**." },
-                { "emoji": "🪢", "lead": "Umbilical cord:", "text": "carries the fetus's blood to and from the placenta. The two bloods never mix." }
+                {
+                  "emoji": "➡️",
+                  "lead": "Mother to fetus:",
+                  "text": "oxygen and dissolved nutrients, such as glucose and amino acids."
+                },
+                {
+                  "emoji": "⬅️",
+                  "lead": "Fetus to mother:",
+                  "text": "carbon dioxide and excretory products, such as **urea**."
+                },
+                {
+                  "emoji": "🪢",
+                  "lead": "Umbilical cord:",
+                  "text": "carries the fetus's blood to and from the placenta. The two bloods never mix."
+                }
               ]
             },
             {
@@ -474,7 +775,12 @@
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 2.15", "IGCSE 2.16", "IGCSE 2.40B", "IGCSE 2.17"],
+      "spec_codes": [
+        "IGCSE 2.15",
+        "IGCSE 2.16",
+        "IGCSE 2.40B",
+        "IGCSE 2.17"
+      ],
       "worked_example": {
         "exemplar_id": "8a5175a0-5ef5-4ace-a49e-9d2db13d429f",
         "source": "EDEXCEL jun 2023, Paper 1 (B), Q3(b)",
@@ -490,7 +796,7 @@
           "Surface area = 6 × 0.053 × 0.053 = **0.016854 mm²**.",
           "Ratio = 0.016854 ÷ 0.000148877 = **113 : 1**."
         ],
-        "tip": "One mark each for the volume, the surface area and the ratio. 110 : 1 is also accepted."
+        "tip": "A correct ratio on its own scores all three marks. Divide the unrounded values; 110 : 1 is also accepted."
       }
     }
   },
@@ -517,6 +823,8 @@
       "6cb3c97d-5aba-49e2-9a9b-5c0a2b635ce5",
       "39f8b205-8608-4a46-9a40-385225bd74d5",
       "8a5175a0-5ef5-4ace-a49e-9d2db13d429f"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

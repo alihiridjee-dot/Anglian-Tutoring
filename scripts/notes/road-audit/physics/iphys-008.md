@@ -9,3 +9,11 @@
 - **Worked example**: it says "a low-frequency sound", which is not in the question; the command sentence is not bold, and there are no `think` lines.
 - **Road**: no stops, uses `key-points`, no quick checks, one picture.
 - **Meta**: old `checked_by` and `checked_at` must go until the road check signs it.
+
+## Check
+
+- Worked example replaced: the violin question needs the frequency worked out in an earlier part, which is in neither pack, and the writer's "lower frequencies" reworded it. It is now the same set-up's first part (name the wave effect), given accurately with the figure described in words; scheme: diffraction.
+- The worked sum restaged the violin question's doorway-and-two-frequencies context; it now compares 170 Hz and 3400 Hz through a 2.0 m fence gap (340 ÷ 170 = 2.0 m, 340 ÷ 3400 = 0.10 m).
+- Stop 4's paragraph on wavelength against the size of doors and buildings is gap-size content (3.1.9S); now marked (Supplement).
+- Refraction definition now covers a change of water depth, which is how the ripple tank shows it.
+- Explorer, predictor, sort, compare and all checks checked; none copies a pack question, and every audit line is fixed. Signed.

@@ -10,3 +10,13 @@
 - **Worked example**: none, though the pack has a clear 1-mark question on what causes a pollen grain to move.
 - **Road**: no stops, uses `key-points`, no quick checks.
 - **Meta**: old `checked_by` and `checked_at` must go until the road check signs it.
+
+## Check
+
+- Removed the worked example: every question in the pack and the full pack is a 1-mark multiple choice with its options missing and a letter for a scheme, so none is usable.
+- Key idea: dropped "fast, light", which is Supplement content (2.1.2.8S), from the unmarked summary.
+- Copied context: the sequence restaged the pack's pollen-in-water question; it now explains a dust speck in air.
+- Copied context: the Supplement check on a heavy pollen grain in water is now a smoke speck in air.
+- Copied example: "pollen grains in water" in the rows and the sort is now fat droplets in diluted milk; the "pollen molecules" quick check is now "ash molecules".
+- Quick check option "all drift one way" echoed a pack statement; replaced with a steady drift towards the light.
+- Every audit line is fixed; science, Supplement marks and road rules checked. Signed.

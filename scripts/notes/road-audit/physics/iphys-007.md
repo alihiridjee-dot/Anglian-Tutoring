@@ -12,3 +12,12 @@
 - **Worked examples**: right questions, but command sentences not bold, no `think` lines, generic tips.
 - **Road**: no stops, uses `key-points`, no quick checks.
 - **Meta**: old `checked_by` and `checked_at` must go until the road check signs it.
+
+## Check
+
+- CAIE 2.3.1.4S audit line was still one sentence with no picture: added a trail from insulators through in-between solids (Supplement) to metals.
+- A mistakes row called "heat travels along the metal" wrong, though it is true; replaced with the real slip that only electrons conduct in a metal.
+- Convection tip said one scheme refuses "the particles expand"; two schemes in the pack do, so it now says some schemes.
+- Both worked examples match their pack questions (figures given as words) and follow their schemes; bar chart order matches real conductivities.
+- Checks and quick checks use new contexts (spoon, soup, trapped air, kettle); none copies a pack question.
+- Every audit line is fixed; Supplement marks sit only on 2.3.1.2S to 2.3.1.4S and 2.3.4.2S content. Signed.

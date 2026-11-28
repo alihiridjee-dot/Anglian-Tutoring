@@ -10,3 +10,13 @@
 - **Worked examples**: Edexcel question lacks its set-up and a bold command; neither has `think` lines.
 - **Road**: no stops, uses `key-points` and a `table`, no quick checks.
 - **Meta**: old `checked_by` and `checked_at` must go.
+
+## Check
+
+- Every audit line is fixed: centre of mass named, lamina method and stability moved to the Cambridge extra, turning effect of the weight added, reasons on the lamina steps, ship and transmitter gone from the teaching rows, forces figure and toppling trail, stops and quick checks, old sign-off removed.
+- The stability quick check (heavy books on a top shelf) restaged the past ship question with a new object, as the audit warned about the bus. Now a wide-base versus narrow-base lamp, with G at the same height.
+- Check 4 (a uniform metre rule's centre at 50 cm) restaged the past metre-ruler questions and their answer: removed.
+- Check 3 and the hula-hoop quick check taught a ring's centre outside the material, which no spec point asks for: replaced with why one weight arrow is enough and a rectangle's centre. Ring row removed.
+- The stability tip ("top-heavy explains nothing") was not from a scheme: now says what the scheme credits (G no longer above the base, or a turning effect that tips it).
+- Added a line explaining "the line down from G" before the rows that use it.
+- Worked the numbers: 15 cm tile, 25 N brick, 300 N forces figure. Sequence has one right order; sort groups are right. No Supplement points here. Signed.
