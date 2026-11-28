@@ -33,7 +33,22 @@ function blockText(block: NoteBlock): string[] {
       return block.items.map((s, i) => `${i + 1}. ${plain(s.lead)} ${plain(s.text)}`);
     case "table":
       return [block.columns.join(" | "), ...block.rows.map((r) => r.map(plain).join(" | "))];
-    // A picture has no words worth sending.
+    case "rows":
+      return block.items.map((r) => `- ${plain(r.lead)} ${plain(r.text)}`);
+    case "analogy":
+      return [plain(block.text), ...block.map.map((r) => `- ${plain(r.lead)} ${plain(r.text)}`)];
+    case "tip":
+      return [`Exam tip: ${plain(block.text)}`];
+    case "mistakes":
+      return block.items.map((m) => `- Not "${plain(m.wrong)}": ${plain(m.right)}`);
+    case "fraction":
+      return [
+        `${plain(block.lhs)} ${plain(block.top)} ÷ ${plain(block.bottom)} ${block.rhs ?? ""}`.trim(),
+      ];
+    case "worked":
+      return block.items.map((x, i) => `${i + 1}. ${plain(x)}`);
+    // A picture, or a question to answer, has no words worth sending.
+    case "quick-check":
     case "diagram":
       return [];
   }

@@ -10,6 +10,7 @@ import { evaluate, parseFormula } from "@/lib/notes/formula";
 import { Explorer, Practice, Punnett, Sequence, Sort } from "@/components/notes/NoteInteractives";
 import { ParticlesScene, RoadScene, WaveScene } from "@/components/notes/NoteScenes";
 import { ZoomableFigure } from "@/components/notes/ZoomableFigure";
+import { RoadBlock, RoadDiagram, RoadNote } from "@/components/notes/NoteRoad";
 import { LabelledFormula } from "@/components/notes/LabelledFormula";
 import { CANVAS_WIDTH } from "@/lib/figures/figure";
 import { drawNoteFigure } from "@/lib/notes/noteFigures";
@@ -29,6 +30,7 @@ import {
   enzymeFactor,
   headingIds,
   inlineRuns,
+  isRoadNote,
   resultDecimals,
   sliderDecimals,
   type CompareDiagram,
@@ -695,6 +697,8 @@ function Figure({ d }: { d: FigureDiagram }) {
 }
 
 function Diagram({ d }: { d: NoteDiagram }) {
+  if (d.kind === "tlc" || d.kind === "chromatogram" || d.kind === "animation" || d.kind === "trail")
+    return <RoadDiagram d={d} />;
   if (d.kind === "figure") return <Figure d={d} />;
   if (d.kind === "line-graph") return <LineGraph d={d} />;
   if (d.kind === "flow") return <Flow d={d} />;
@@ -824,6 +828,9 @@ function Block({ b }: { b: NoteBlock }) {
       return <Table columns={b.columns} rows={b.rows} />;
     case "diagram":
       return <Diagram d={b.diagram} />;
+    // The pieces written for road notes (a tip, a quick check) look the same anywhere.
+    default:
+      return <RoadBlock b={b} fallback={() => null} />;
   }
 }
 
@@ -908,6 +915,20 @@ export function NoteView({
       )}
     </span>
   );
+  // A road note is drawn as stops down the page; its course line is the same.
+  if (isRoadNote(note)) {
+    const practice = codes.map((c) => codeLinks?.get(c)).find(Boolean);
+    return (
+      <RoadNote
+        note={note}
+        board={board}
+        course={eyebrow}
+        practice={practice}
+        fallback={(b) => <Block b={b} />}
+      />
+    );
+  }
+
   // Every section in reading order, each with its own anchor: a layer can
   // repeat a heading, and two sections must never share an id.
   const extra = layer?.extra ?? [];

@@ -3,104 +3,323 @@
   "concept_id": "achem-093",
   "subject": "chemistry",
   "title": "Chromatography",
-  "key_idea": "Chromatography separates a mixture because its components are shared differently between a stationary and a mobile phase. Rf values in TLC and retention times in GC identify the components.",
+  "key_idea": "Chromatography splits a mixture into the substances in it. Each substance is pulled two ways: a moving phase carries it along, and a phase that stays still holds it back. The more it is held back, the less far it gets.",
   "sections": [
     {
-      "heading": "How chromatography separates",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Chromatography separates the components of a mixture. This section covers the two phases and why substances separate."
+          "text": "You have a mixture and you want to know what's in it. It might be a drug sample, an ink, or the product of a reaction you've just done. Chromatography splits the mixture up so you can identify each substance in it."
         },
+        {
+          "type": "analogy",
+          "animation": "walkway",
+          "text": "Friends step onto a moving walkway. It carries everyone forward at the same speed. There are shops along the side, and some friends keep stepping off to look. The friend who never stops reaches the end first. The one who loves shopping gets there last.",
+          "map": [
+            {
+              "emoji": "⏩",
+              "lead": "The walkway",
+              "text": "is the **mobile phase**. It moves and carries things along."
+            },
+            {
+              "emoji": "🛍️",
+              "lead": "The shops",
+              "text": "are the **stationary phase**. They stay still and hold things back."
+            },
+            {
+              "emoji": "🧑‍🤝‍🧑",
+              "lead": "The friends",
+              "text": "are the **substances** in your mixture. They start together and end up spread out."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Stationary phase",
-              "meaning": "The phase that stays in place. It is a solid, or a liquid held on a solid support."
+              "meaning": "The part that stays still. A solid, or a liquid held on a solid."
             },
             {
               "term": "Mobile phase",
-              "meaning": "The phase that moves through or over the stationary phase, carrying the mixture with it. It is a liquid solvent or a gas."
+              "meaning": "The part that moves. A liquid solvent or a gas. It carries the mixture with it."
             },
             {
               "term": "Retention",
-              "meaning": "How strongly a substance is held back by the stationary phase."
+              "meaning": "How strongly the stationary phase holds a substance back."
+            },
+            {
+              "term": "Chromatogram",
+              "meaning": "What you read at the end: the dried plate with its spots, or the graph a machine draws."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "The two kinds every course asks about" },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧫",
+              "lead": "Thin-layer chromatography (TLC).",
+              "text": "A plate coated with a thin layer of solid. A solvent creeps up the plate."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "Gas chromatography (GC).",
+              "text": "A long, thin, heated column. A gas pushes the vaporised sample through it."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Each component of the mixture is shared between the mobile and the stationary phase.",
-            "A component that is **more soluble in the mobile phase** moves faster and further.",
-            "A component that is **held more strongly by the stationary phase** moves more slowly.",
-            "Different components have different balances between the two phases, so they separate."
-          ]
+          "type": "paragraph",
+          "text": "They look different, but both work the same way."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Separation depends on the balance between solubility in the mobile phase and retention by the stationary phase.",
-            "The more strongly a substance is held, the slower it travels."
-          ]
+          "type": "quick-check",
+          "q": "In TLC, which phase is the solvent?",
+          "options": ["The stationary phase", "The mobile phase"],
+          "answer": 1,
+          "right": "Right. The solvent moves up the plate and carries the mixture with it.",
+          "wrong": "Not quite. Which part moves?"
         }
       ]
     },
     {
-      "heading": "Thin-layer chromatography",
+      "heading": "Why things separate",
+      "stop": { "emoji": "⚖️", "word": "Two pulls" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In thin-layer chromatography (TLC), a plate coated with a thin layer of solid is the stationary phase. This section covers how a plate is used and read."
+          "text": "Every substance in the mixture is pulled two ways at once. The mobile phase tries to carry it along. The stationary phase tries to hold it back. How far it gets depends on which pull is stronger."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "animation",
+            "animation": "two-pulls",
+            "title": "Two pulls on every substance",
+            "alt": "Two molecules ride a solvent over a polar surface. The non-polar one is carried straight along. The polar one keeps sticking to the surface, so it falls behind."
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🏃",
+              "lead": "More soluble in the mobile phase:",
+              "text": "it spends more time being carried, so it moves **faster and further**."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "Held more strongly by the stationary phase:",
+              "text": "it spends more time stuck, so it moves **slower and not as far**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each substance in a mixture strikes a different balance between the two phases. That's why they spread out."
+        },
+        { "type": "subheading", "text": "At A-level, the pull is about polarity" },
+        {
+          "type": "list",
+          "items": [
+            "TLC plates are usually coated with **silica** or **alumina** (aluminium oxide). Their surfaces are covered in O–H groups, so the stationary phase is **polar**.",
+            "A **polar** substance is strongly attracted to that surface, often by hydrogen bonds. It is held back and travels a short way.",
+            "A **non-polar** substance is barely held. In a non-polar solvent such as hexane it dissolves well and is carried a long way.",
+            "Change to a **more polar solvent** and polar substances dissolve in it better. They travel further, so their Rf values go up."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Write **solubility in the mobile phase** and **retention by the stationary phase**, or say a substance is **more attracted to** one phase. Never write that it **reacts with** or **bonds to** a phase: mark schemes give no mark for that."
+        },
+        {
+          "type": "quick-check",
+          "q": "A substance is held very strongly by the plate. Will it travel far or a short way?",
+          "options": ["Far", "A short way"],
+          "answer": 1,
+          "right": "Yes. Held tightly means it spends most of its time stuck, so it doesn't get far.",
+          "wrong": "Not quite. Think of the friend who loves shopping."
+        }
+      ]
+    },
+    {
+      "heading": "Running a TLC plate",
+      "stop": { "emoji": "🧫", "word": "Run a plate" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "You'll run a TLC plate in the lab, and exam questions ask about each step and why you do it."
         },
         {
           "type": "steps",
           "items": [
             {
+              "picture": "tlc-spot",
               "lead": "Spot",
-              "text": "Draw a pencil line (the baseline) near the bottom of the plate and put a small spot of each sample on it."
+              "text": "Hold the plate by its edges. Draw a pencil line about 1 cm from the bottom: this is the **baseline**. Put a tiny spot of each sample on it, spaced out.",
+              "why": "Pencil is graphite, which doesn't dissolve in the solvent. Ink would dissolve and make spots of its own."
             },
             {
+              "picture": "tlc-develop",
               "lead": "Develop",
-              "text": "Stand the plate in a shallow layer of solvent, below the baseline, in a covered container."
+              "text": "Stand the plate in a beaker with a shallow layer of solvent. The solvent must sit **below the baseline**. Put the lid on.",
+              "why": "Solvent above the baseline would wash your samples off into the beaker. The lid keeps the air full of solvent vapour, so the solvent doesn't evaporate off the plate as it climbs."
             },
             {
+              "picture": "tlc-stop",
               "lead": "Stop",
-              "text": "Remove the plate when the solvent is near the top and mark the solvent front straight away."
+              "text": "When the solvent is near the top, lift the plate out and draw a pencil line where the solvent reached. This is the **solvent front**.",
+              "why": "The solvent dries in seconds, and then you can't see where it got to. You need that line to work out Rf."
             },
             {
+              "picture": "tlc-show",
               "lead": "Show",
-              "text": "If the spots are colourless, make them visible with UV light or a chemical developing agent."
+              "text": "Most spots are colourless. Look at the plate under **UV light**, or use a **developing agent** such as iodine, and draw round each spot in pencil.",
+              "why": "The plate has a substance in it that glows under UV. The spots block the glow, so they show up dark."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Pencil is used because it does not dissolve in the solvent.",
-            "A lid keeps the air saturated with solvent vapour, so the solvent front moves evenly."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "tlc",
+            "mode": "run",
+            "title": "Run the plate",
+            "alt": "A TLC plate with four lanes: an unknown mixture and standards A, B and C. The solvent climbs 8.0 cm. The unknown splits into two spots, level with A and C.",
+            "front": 8.0,
+            "lanes": [
+              { "name": "Unknown", "spots": [6.0, 2.4] },
+              { "name": "A", "spots": [6.0] },
+              { "name": "B", "spots": [4.0] },
+              { "name": "C", "spots": [2.4] }
+            ]
+          }
         },
         {
-          "type": "equation",
-          "label": "Rf value",
-          "formula": "Rf = distance moved by the spot ÷ distance moved by the solvent front",
-          "arrows": [
-            {
-              "point": "Rf",
-              "label": "No units, always between 0 and 1"
-            }
+          "type": "tip",
+          "text": "**Solvent below the baseline** has been asked as a 1-mark question on its own. Learn the reason for every step: the exam asks for them."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is the baseline drawn in pencil, not pen?",
+          "options": [
+            "Pencil is easier to rub out",
+            "Pencil doesn't dissolve in the solvent",
+            "Pen lines are too thick"
           ],
-          "where": ["Both distances are measured from the baseline, in the same units"]
+          "answer": 1,
+          "right": "Right. Ink would dissolve in the solvent and separate into spots of its own.",
+          "wrong": "Not quite. Think about what the solvent does as it climbs past the line."
+        }
+      ]
+    },
+    {
+      "heading": "Working out Rf",
+      "stop": { "emoji": "📏", "word": "Measure, divide" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Rf compares how far a spot moved with how far the solvent moved. A substance always gives the same Rf with the same solvent, the same kind of plate and the same temperature. That's how you identify it."
         },
         {
-          "type": "list",
+          "type": "fraction",
+          "lhs": "Rf =",
+          "top": "distance moved by the spot",
+          "bottom": "distance moved by the solvent front"
+        },
+        {
+          "type": "rows",
           "items": [
-            "The same compound gives the same Rf value under the same conditions.",
-            "Compare Rf values with standards run on the same plate to identify the components.",
-            "A compound with a **higher Rf** is more soluble in the solvent, or held less strongly by the plate, than one with a lower Rf.",
-            "If a sample gives two spots, it is a mixture of at least two compounds."
+            {
+              "emoji": "📐",
+              "lead": "Measure both from the baseline,",
+              "text": "in the same units."
+            },
+            { "emoji": "🎯", "lead": "Rf has no units", "text": "and is always between 0 and 1." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "tlc",
+            "mode": "measure",
+            "title": "Measure a spot",
+            "alt": "The same TLC plate with a ruler. The solvent front is 8.0 cm above the baseline. The unknown's upper spot is 6.0 cm up and its lower spot is 2.4 cm up.",
+            "front": 8.0,
+            "lanes": [
+              { "name": "Unknown", "spots": [6.0, 2.4] },
+              { "name": "A", "spots": [6.0] },
+              { "name": "B", "spots": [4.0] },
+              { "name": "C", "spots": [2.4] }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Step by step" },
+        {
+          "type": "worked",
+          "items": [
+            "Measure from the baseline to the **centre** of the spot: **6.0 cm**",
+            "Measure from the baseline to the solvent front: **8.0 cm**",
+            "Divide the spot by the solvent front: 6.0 ÷ 8.0 = 0.75",
+            "Write it to 2 decimal places with no unit: Rf = **0.75**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The lower spot works the same way: 2.4 ÷ 8.0 = 0.30."
+        },
+        { "type": "subheading", "text": "Naming what's in the unknown" },
+        {
+          "type": "paragraph",
+          "text": "On the same plate, standard A also gives 0.75 and standard C gives 0.30. So the unknown contains A and C."
+        },
+        {
+          "type": "paragraph",
+          "text": "Always run the standards on the same plate as the unknown. Rf changes if the solvent, the plate or the temperature changes, and running them side by side keeps all of that the same."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⬆️",
+              "lead": "High Rf, close to 1:",
+              "text": "held weakly by the plate, or very soluble in the solvent."
+            },
+            { "emoji": "⬇️", "lead": "Low Rf, close to 0:", "text": "held strongly by the plate." },
+            {
+              "emoji": "✌️",
+              "lead": "Two spots from one sample:",
+              "text": "it is a mixture of at least two substances."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Following a reaction" },
+        {
+          "type": "paragraph",
+          "text": "Take a small sample of the reaction mixture every few minutes. Spot each one beside the starting material and the product. When the starting material's spot has gone, the reaction has finished."
+        },
+        { "type": "subheading", "text": "Don't get caught out" },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Measuring from the bottom of the plate",
+              "right": "Measure from the baseline"
+            },
+            {
+              "wrong": "Measuring to the top of the spot",
+              "right": "Measure to the centre of the spot"
+            },
+            {
+              "wrong": "8.0 ÷ 6.0 = 1.33",
+              "right": "Over 1 means you divided the wrong way round"
+            },
+            { "wrong": "Rf = 0.75 cm", "right": "Rf has no units" }
           ]
         },
         {
@@ -110,52 +329,45 @@
             "alt": "Calculate an Rf value from two distances measured on a TLC plate.",
             "question": "A spot moves {a} cm from the baseline. The solvent front moves {b} cm. Calculate the Rf value.",
             "variables": [
-              {
-                "id": "a",
-                "min": 1,
-                "max": 5.5,
-                "step": 0.5
-              },
-              {
-                "id": "b",
-                "min": 6,
-                "max": 9,
-                "step": 0.5
-              }
+              { "id": "a", "min": 1, "max": 5.5, "step": 0.5 },
+              { "id": "b", "min": 6, "max": 9, "step": 0.5 }
             ],
-            "answer": {
-              "formula": "a / b",
-              "decimals": 2
-            },
+            "answer": { "formula": "a / b", "decimals": 2 },
             "working": [
               "Rf = distance moved by spot ÷ distance moved by solvent front",
               "Rf = {a} ÷ {b} = {answer}"
             ]
           }
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Rf = distance moved by spot ÷ distance moved by solvent front.",
-            "Match the Rf values with standards to identify a substance."
-          ]
         }
       ]
     },
     {
-      "heading": "Column and gas chromatography",
+      "heading": "Gas chromatography",
+      "stop": { "emoji": "🔥", "word": "Peaks over time" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Column chromatography packs the stationary phase into a tube, and the mobile phase flows through it. This section covers gas chromatography, GC, which separates volatile substances."
+          "text": "TLC is quick, but it can't easily tell you how much of each substance there is. Gas chromatography (GC) can. It works for substances that turn into a gas easily."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Inside a GC machine: the sample is injected and vaporised, carried through a hot coiled column, and each substance is recorded by a detector as it comes out.",
+            "stops": [
+              { "emoji": "💉", "label": "Inject", "word": "Vaporised" },
+              { "emoji": "🌀", "label": "Column", "word": "Hot and coiled" },
+              { "emoji": "📈", "label": "Detector", "word": "Draws a peak" }
+            ]
+          }
         },
         {
           "type": "list",
           "items": [
-            "In **GC**, the stationary phase is a high-boiling-point liquid or solid held in a long column. The mobile phase is an unreactive carrier gas such as helium or nitrogen.",
-            "The sample is vaporised and carried through the heated column.",
-            "Each component leaves the column at its own **retention time**, the time from injection to the peak.",
-            "A detector at the end records a peak for each component."
+            "A tiny sample is injected and **vaporised**.",
+            "An unreactive **carrier gas**, such as helium or nitrogen, pushes it through a long, thin, coiled column. This gas is the mobile phase.",
+            "The column holds a solid, or a liquid with a high boiling point held on a solid. This is the stationary phase. An oven keeps the column hot so everything stays a gas.",
+            "Each substance leaves the column at its own time. A **detector** at the end draws a peak as it arrives."
           ]
         },
         {
@@ -163,66 +375,150 @@
           "items": [
             {
               "term": "Retention time",
-              "meaning": "The time a substance takes to pass through the column. It is the same under the same conditions."
+              "meaning": "The time from injecting the sample to that substance's peak. It is GC's version of Rf: the same substance gives the same retention time under the same conditions."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "chromatogram",
+            "title": "Tap a peak",
+            "alt": "A gas chromatogram with three peaks. P comes out at 2.0 minutes with area 20, Q at 3.5 minutes with area 50, and R at 5.5 minutes with area 30.",
+            "tmax": 7,
+            "width": 0.15,
+            "peaks": [
+              { "name": "P", "t": 2.0, "area": 20 },
+              { "name": "Q", "t": 3.5, "area": 50 },
+              { "name": "R", "t": 5.5, "area": 30 }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Reading a gas chromatogram" },
+        {
+          "type": "rows",
           "items": [
-            "Compare retention times with those of known standards to identify the components.",
-            "The **area under each peak** is proportional to the amount of that component, so it shows the proportion of each in the mixture.",
-            "The percentage composition of a component is its peak area as a percentage of the total peak area.",
-            "A longer retention time means the component interacts more strongly with the stationary phase."
+            {
+              "emoji": "⏱️",
+              "lead": "Where a peak is:",
+              "text": "its retention time tells you **which substance** it is. Compare it with standards run under the same conditions."
+            },
+            {
+              "emoji": "⛰️",
+              "lead": "How big a peak is:",
+              "text": "the area under it tells you **how much** of that substance there is."
+            },
+            {
+              "emoji": "🐢",
+              "lead": "A longer retention time:",
+              "text": "the substance interacts more strongly with the stationary phase, so it is held in the column longer."
+            }
           ]
         },
         {
-          "type": "equation",
-          "label": "Percentage composition from a chromatogram",
-          "formula": "% of component = (peak area of component ÷ total peak area) × 100",
-          "where": ["Peak areas are in the same units"]
+          "type": "fraction",
+          "lhs": "% of a substance =",
+          "top": "its peak area",
+          "bottom": "total area of all the peaks",
+          "rhs": "× 100"
         },
         {
           "type": "paragraph",
-          "text": "GC can be linked to a mass spectrometer (GC–MS). The chromatograph separates the components, and each is then identified from its mass spectrum."
+          "text": "In the chromatogram above, Q is 50 ÷ (20 + 50 + 30) × 100 = 50% of the mixture."
+        },
+        { "type": "subheading", "text": "GC–MS" },
+        {
+          "type": "paragraph",
+          "text": "Join GC to a mass spectrometer and each substance goes straight from the column into it. GC separates the mixture, and each substance's mass spectrum identifies it: its molecular ion peak gives its M_r."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Retention time identifies a component; peak area gives how much there is.",
-            "GC–MS separates the mixture, then identifies each component."
-          ]
+          "type": "paragraph",
+          "text": "Forensic labs, drug testing in sport and checks for pollutants in water all use GC–MS."
+        },
+        {
+          "type": "quick-check",
+          "q": "Peak X has a retention time of 4 minutes and peak Y of 9 minutes. Which substance is held more strongly by the stationary phase?",
+          "options": ["X", "Y"],
+          "answer": 1,
+          "right": "Yes. Y spent longer in the column, so the stationary phase held it back more.",
+          "wrong": "Not quite. The one held back more takes longer to come out."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A spot travels 3.6 cm and the solvent front travels 7.2 cm. Calculate the Rf value.",
-      "a": "Rf = 3.6 ÷ 7.2 = 0.50.",
-      "marks": 2
+      "q": "What decides how far a spot travels up a TLC plate?",
+      "a": "The balance between how soluble it is in the mobile phase and how strongly the stationary phase holds it.",
+      "marks": 1,
+      "points": [
+        "The balance between its **solubility in the mobile phase** and its **retention by the stationary phase**."
+      ]
     },
     {
-      "q": "Explain why two amino acids with different Rf values separate on a TLC plate.",
-      "a": "They are shared differently between the stationary phase and the solvent. The one that is more soluble in the solvent, or held less strongly by the plate, moves further and has a higher Rf.",
-      "marks": 3
+      "q": "You stand a TLC plate in a beaker of solvent and put the lid on. What must be true of the solvent's level?",
+      "a": "It must be below the baseline.",
+      "marks": 1,
+      "points": ["The solvent must be **below the baseline**, or it washes the samples off."]
     },
     {
-      "q": "A gas chromatogram has two peaks with areas of 30 and 90. Calculate the percentage of the first component.",
-      "a": "30 ÷ (30 + 90) × 100 = 25%.",
-      "marks": 2
+      "q": "A spot travels 3.6 cm and the solvent front travels 7.2 cm. Work out the Rf value.",
+      "a": "Rf = 3.6 ÷ 7.2 = 0.50",
+      "marks": 1,
+      "points": ["Rf = 3.6 ÷ 7.2 = **0.50**"]
+    },
+    {
+      "q": "A gas chromatogram has two peaks with areas of 30 and 90. What percentage of the mixture is the first substance?",
+      "a": "30 ÷ (30 + 90) × 100 = 25%",
+      "marks": 1,
+      "points": ["30 ÷ (30 + 90) × 100 = **25%**"]
+    },
+    {
+      "q": "Cyclohexene is mixed with some cyclohexanol and run on a silica plate with hexane as the solvent. Which travels further, and why?",
+      "a": "Cyclohexene. It is less polar, so it is held less by the polar silica and dissolves better in the hexane. Cyclohexanol's O–H group hydrogen bonds to the silica.",
+      "marks": 2,
+      "points": [
+        "Cyclohexene travels further: it is **less polar** than cyclohexanol.",
+        "It is held less by the polar silica and **dissolves better in the hexane**. Cyclohexanol's O–H group hydrogen bonds to the silica."
+      ]
+    },
+    {
+      "q": "The plate is run again with a more polar solvent. What happens to the Rf of a polar compound, and why?",
+      "a": "It goes up. The polar compound is more attracted to the more polar solvent, so it is carried further.",
+      "marks": 2,
+      "points": [
+        "Its Rf **goes up**.",
+        "The polar compound is **more attracted to the more polar solvent**, so it is carried further."
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
       "spec_codes": ["OCR 6.3.1a", "OCR 6.3.1b"],
+      "worked_example": {
+        "exemplar_id": "d68b6145-230d-4f24-8389-1a343dde2555",
+        "source": "OCR A-level Chemistry, Paper 2, Q20(c)",
+        "question": "Cyclohexanone can be made in the lab by oxidising cyclohexanol.\n\nA student monitors the course of this reaction using thin-layer chromatography (TLC).\n\n**Outline how TLC could be used to monitor the course of the reaction.**",
+        "marks": 2,
+        "think": [
+          "Monitoring means watching it change over time, so you need **more than one** sample.",
+          "To see what's in each sample, run it beside the substances you expect: **cyclohexanol** and **cyclohexanone**.",
+          "When the cyclohexanol spot has gone, the reaction has finished."
+        ],
+        "answer_points": [
+          "Take samples from the reaction mixture **at regular intervals**.",
+          "Spot each one on a TLC plate **alongside cyclohexanol and cyclohexanone**, and compare their Rf values."
+        ],
+        "tip": "The solvent and how you see the spots get no marks here. The marks are for sampling over time and running known compounds beside the samples."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Calibration curves",
+          "stop": { "emoji": "📈", "word": "Area to concentration" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A calibration curve turns peak areas into concentrations."
+              "text": "Peak areas tell you the proportions in a mixture. To find an actual concentration, you need a calibration curve."
             },
             {
               "type": "steps",
@@ -233,21 +529,33 @@
                 },
                 {
                   "lead": "Run",
-                  "text": "Run each standard under the same conditions and record the peak area."
+                  "text": "Run each one under the same conditions and record its peak area."
                 },
                 {
                   "lead": "Plot",
-                  "text": "Plot peak area against concentration to give the calibration curve."
+                  "text": "Plot peak area against concentration. This line is the calibration curve."
                 },
                 {
                   "lead": "Read",
-                  "text": "Read the concentration of the unknown from the curve, using its peak area."
+                  "text": "Run the unknown, find its peak area on the curve, and read off its concentration."
                 }
               ]
             },
             {
               "type": "paragraph",
-              "text": "This is called an external calibration, as the standards are run separately. Peak integration values are given in the exam."
+              "text": "This is an **external** calibration, because the standards are run separately from the unknown. In the exam, the peak areas (the peak integration values) are given to you."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why must each standard be run under the same conditions as the unknown?",
+              "options": [
+                "So the peaks come out the same size",
+                "So a peak area means the same concentration every time",
+                "So the run is quicker"
+              ],
+              "answer": 1,
+              "right": "Right. Change the conditions and the same concentration could give a different peak area.",
+              "wrong": "Not quite. The curve links area to concentration. What would break that link?"
             }
           ]
         }
@@ -255,17 +563,56 @@
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 19C.6", "EDEX 19C.7", "EDEX 19C.8"],
+      "worked_example": {
+        "exemplar_id": "a56fa947-b382-4167-91a1-1045a2774d7e",
+        "source": "Edexcel A-level Chemistry, June 2018, Paper 2, Q3(a)(iii)",
+        "question": "A tripeptide is hydrolysed and the sample is placed on a thin-layer chromatography (TLC) plate. Samples of amino acids that might be present are placed on the same plate.\n\n**Give two reasons why different amino acids have different Rf values.**",
+        "marks": 2,
+        "think": [
+          "Two marks, two reasons: there are **two phases**, so give one reason for each.",
+          "The stationary phase: how strongly each amino acid is **held by the plate**.",
+          "The mobile phase: how well each amino acid **dissolves in the solvent**."
+        ],
+        "answer_points": [
+          "They have different **solubility in the mobile phase** (the solvent).",
+          "They are held to **different extents by the stationary phase** (the plate)."
+        ],
+        "tip": "Never say an amino acid reacts with the stationary phase: that gets no mark. Molecular size gets no mark either."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "HPLC",
+          "stop": { "emoji": "💧", "word": "Liquid under pressure" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "High performance liquid chromatography (HPLC) is like GC, but the mobile phase is a liquid. The liquid is forced through a column of tiny solid particles under **high pressure**."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "animation",
+                "animation": "column",
+                "title": "Down a column",
+                "alt": "A mixture is added to the top of a packed column. As the liquid flows down, it splits into two bands. The one held less comes out of the bottom first.",
+                "text": "The substance held least by the stationary phase reaches the bottom first."
+              }
+            },
             {
               "type": "list",
               "items": [
-                "**HPLC**, high performance liquid chromatography, is a type of column chromatography. A liquid is forced through the column under high pressure.",
-                "GC and HPLC separate substances because they have different retention times in the column.",
-                "Either can be used together with mass spectrometry in forensics, and in drug testing in sport."
+                "**HPLC** and **GC** are both kinds of **column chromatography**: the stationary phase is packed into a tube.",
+                "They separate substances because each one has a **different retention time** in the column.",
+                "Either can be joined to a **mass spectrometer**, which identifies each substance as it comes out. This is used in **forensics** and in **drug testing in sport**."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In HPLC, what is the mobile phase?",
+              "options": ["A gas", "A liquid", "A solid"],
+              "answer": 1,
+              "right": "Right. The L in HPLC is for liquid, forced through the column under pressure.",
+              "wrong": "Not quite. What does the L in HPLC stand for?"
             }
           ]
         }
@@ -273,17 +620,61 @@
     },
     "aqa_alevel": {
       "spec_codes": ["AQA 3.3.16"],
+      "worked_example": {
+        "exemplar_id": "f4bfdbb0-f5b8-44cb-979e-4b3b27263757",
+        "source": "AQA A-level Chemistry, June 2017, Paper 2, Q08.6",
+        "question": "A TLC plate is coated with a solid that contains polar bonds. Hexane is used as the solvent.\n\n1,2-Dinitrobenzene and 1,4-dinitrobenzene are run on this plate. The Rf value of 1,4-dinitrobenzene is greater than that of 1,2-dinitrobenzene.\n\n**Deduce the relative polarities of 1,2-dinitrobenzene and 1,4-dinitrobenzene and explain why 1,4-dinitrobenzene has the greater Rf value.**",
+        "marks": 2,
+        "think": [
+          "Find the two phases. The plate has polar bonds, so the stationary phase is **polar**. Hexane is **non-polar**.",
+          "A greater Rf means 1,4- travelled further, so the polar plate held it **less**.",
+          "Held less by a polar plate means less polar. So 1,4- is the **less polar** one.",
+          "Check it makes sense. In 1,4- the two NO₂ groups point in opposite directions, so their dipoles cancel. In 1,2- they sit side by side and don't."
+        ],
+        "answer_points": [
+          "1,2-Dinitrobenzene is **more polar** than 1,4-dinitrobenzene.",
+          "1,4-Dinitrobenzene is **less attracted to the polar stationary phase**, or more soluble in the hexane, so it travels further."
+        ],
+        "tip": "The second mark only counts if the first one is right. Get the polarity the right way round before you explain it."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Column chromatography",
+          "stop": { "emoji": "🧪", "word": "Down a column" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Column chromatography (CC) works like TLC, but in a glass tube. The tube is packed with a solid, such as silica, and a solvent runs **down** through it."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "animation",
+                "animation": "column",
+                "title": "Down a column",
+                "alt": "A mixture is added to the top of a packed column. As the solvent flows down, it splits into two bands. The one held less comes out of the bottom first.",
+                "text": "The substance held least by the solid comes out of the bottom first."
+              }
+            },
             {
               "type": "list",
               "items": [
-                "**Column chromatography (CC)**: a column is packed with a solid and a solvent moves down it.",
-                "**Gas chromatography (GC)**: the column holds a solid, or a solid coated with a liquid. A gas is passed through it under pressure at a high temperature.",
-                "Separation by TLC is a required practical. Spots can be seen under UV light or after a developing agent, and an Rf value is calculated for each."
+                "The mixture goes on top and the solvent carries it down. Each substance comes out of the bottom at a different time.",
+                "You can **collect each substance** in its own flask as it comes out. TLC can't do that.",
+                "The time a substance takes to come out is its retention time. Retention times and Rf values both identify substances."
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Running a TLC plate is **required practical 12**, so expect questions on every step of it."
+            },
+            {
+              "type": "quick-check",
+              "q": "A column is packed with silica, and hexane runs through it. Which comes out first?",
+              "options": ["A polar substance", "A non-polar substance"],
+              "answer": 1,
+              "right": "Yes. The polar silica barely holds it, and it dissolves well in the hexane.",
+              "wrong": "Not quite. Silica is polar. Which one does it hold back?"
             }
           ]
         }
@@ -298,18 +689,59 @@
         "CAIE 37.2.2",
         "CAIE 37.2.3"
       ],
+      "worked_example": {
+        "exemplar_id": "cca937f1-8622-49e1-a8c5-c04b6a225ba8",
+        "source": "Cambridge A-level Chemistry, 2023, Paper 42, Q8(c)(iii)",
+        "question": "An impure sample of lactic acid contains pentan-3-one as the only contaminant. The mixture is analysed using gas/liquid chromatography.\n\n**Describe how the percentage composition of the mixture can be determined from the gas/liquid chromatogram.**",
+        "marks": 1,
+        "think": [
+          "Each substance gives one peak, and the **area** of a peak shows how much of that substance there is.",
+          "A percentage is a part out of the whole, so divide one peak's area by the **total area of all the peaks**, then multiply by 100."
+        ],
+        "answer_points": [
+          "Divide the **area of each peak** by the **total area of all the peaks**, and multiply by 100."
+        ],
+        "tip": "Say area, not height. A tall thin peak can hold less than a short wide one."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The phases on your course",
+          "stop": { "emoji": "🎯", "word": "Named phases" },
           "blocks": [
+            {
+              "type": "definitions",
+              "items": [
+                {
+                  "term": "TLC stationary phase",
+                  "meaning": "A solid such as **aluminium oxide**, on a solid support."
+                },
+                { "term": "TLC mobile phase", "meaning": "A polar or non-polar solvent." },
+                {
+                  "term": "GLC stationary phase",
+                  "meaning": "A **non-polar liquid with a high boiling point**, on a solid support."
+                },
+                { "term": "GLC mobile phase", "meaning": "An **unreactive gas**." }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Gas/liquid chromatography (GLC) is the gas chromatography on your course: its stationary phase is a liquid."
+            },
             {
               "type": "list",
               "items": [
-                "For TLC, the stationary phase is a solid such as aluminium oxide on a solid support. The mobile phase is a polar or non-polar solvent.",
-                "The **baseline** is where the sample is spotted, and the **solvent front** is how far the solvent has travelled.",
-                "In gas–liquid chromatography, the stationary phase is a high-boiling-point non-polar liquid on a solid support. The mobile phase is an unreactive gas.",
-                "A polar compound is held more by a polar stationary phase and moves less far. A non-polar compound is more soluble in a non-polar solvent and moves further."
+                "Explain an Rf value by the substance's **interaction with the stationary phase** and its **relative solubility in the mobile phase**.",
+                "Explain a retention time by the substance's **interaction with the stationary phase**: the more it interacts, the longer it is held in the column.",
+                "A polar compound is held more by a polar stationary phase, so it moves less far. A non-polar compound dissolves better in a non-polar solvent and moves further."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In GLC, what is the mobile phase?",
+              "options": ["A non-polar liquid", "An unreactive gas", "Aluminium oxide"],
+              "answer": 1,
+              "right": "Right. The liquid stays put on its support. The gas carries the sample through.",
+              "wrong": "Not quite. In GLC the liquid is the part that stays still."
             }
           ]
         }
@@ -318,8 +750,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "b9ea47d5-6bb2-4d50-8a2d-e3678625d92b",
       "a31341e4-e5c9-4cb3-8e17-c1b3235b6c4e",
@@ -334,8 +766,13 @@
       "eb16ee5d-0f45-4d6f-b728-a69142439904",
       "4a6a5998-220b-4cf2-9c4d-0746383022d0"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "f4bfdbb0-f5b8-44cb-979e-4b3b27263757",
+      "a56fa947-b382-4167-91a1-1045a2774d7e",
+      "d68b6145-230d-4f24-8389-1a343dde2555",
+      "cca937f1-8622-49e1-a8c5-c04b6a225ba8"
+    ],
+    "checked_by": "opus-5-5-road-rewrite-check-2026-11-28 (spec + mark-scheme check, figure maths checked by noteMaths)",
+    "checked_at": "2026-11-28"
   }
 }
