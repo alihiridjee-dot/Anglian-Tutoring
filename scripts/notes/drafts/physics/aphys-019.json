@@ -330,12 +330,12 @@
           "items": [
             { "wrong": "Reading the rule from above or below", "right": "Read it at eye level, level with the pointer" },
             { "wrong": "Recording results to different numbers of decimal places", "right": "Record every reading to the same precision" },
-            { "wrong": "Adding so much load that the spring deforms plastically", "right": "Stop before the readings stop matching on unloading" }
+            { "wrong": "Adding so much load that the spring deforms plastically", "right": "Keep the loads small enough that the unloading readings match the loading ones" }
           ]
         },
         {
           "type": "tip",
-          "text": "When a question asks for more accurate extensions, mark schemes give a mark for each improvement: a **pointer**, **eye-level** readings, a **vertical** rule, and a **mean** of loading and unloading readings."
+          "text": "When a question asks for more accurate extensions, give different kinds of improvement: a **pointer** or **eye-level** readings, a **vertical** rule close to the spring, and a **mean** of loading and unloading readings. Some schemes count a pointer and eye-level readings as one mark."
         },
         {
           "type": "quick-check",
@@ -415,7 +415,16 @@
                 { "emoji": "✏️", "lead": "Notation:", "text": "you will see Hooke's law written F = kΔL, where ΔL is the extension, and energy stored = ½FΔL." },
                 { "emoji": "🍷", "lead": "Brittle materials,", "text": "like glass and cast iron, give a straight line that stops suddenly at **fracture**. There is almost no plastic deformation." },
                 { "emoji": "🪝", "lead": "Ductile metals,", "text": "like copper, have a long plastic region after the elastic limit before they break." },
-                { "emoji": "⚖️", "lead": "Density:", "text": "ρ = m ÷ V, in kg m⁻³, is another bulk property of solids. The note on density covers it." }
+                { "emoji": "⚖️", "lead": "Density:", "text": "ρ = m ÷ V, in kg m⁻³, is another bulk property of solids." }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "An aluminium block is **0.020 m × 0.050 m × 0.10 m** and has a mass of **0.27 kg**. Find its density.",
+                "V = 0.020 × 0.050 × 0.10 = 1.0 × 10⁻⁴ m³",
+                "ρ = m ÷ V = 0.27 ÷ (1.0 × 10⁻⁴) = **2700 kg m⁻³**",
+                "Use the mass in kg, not the weight in N"
               ]
             },
             { "type": "subheading", "text": "Designing safer transport" },
@@ -554,7 +563,7 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🟤", "lead": "Rubber band:", "text": "a curved graph, so it does **not** obey Hooke's law. The unloading curve lies below the loading curve, but it ends close to zero extension." },
+                { "emoji": "🟤", "lead": "Rubber band:", "text": "a curved graph, so it does **not** obey Hooke's law. The unloading curve lies below the loading curve and ends at or near zero extension. Any extension left at zero force is plastic deformation." },
                 { "emoji": "🔥", "lead": "The area between the curves", "text": "is energy transferred to thermal energy in the rubber during one load and unload." },
                 { "emoji": "🛍️", "lead": "Polythene strip:", "text": "stretches elastically at first, then plastically. It thins and stays much longer when unloaded." },
                 { "emoji": "🧲", "lead": "Metal spring:", "text": "a straight line through the origin, within its limit of proportionality." }
@@ -562,7 +571,7 @@
             },
             {
               "type": "quick-check",
-              "q": "A rubber cord is loaded and unloaded. At zero force it is 0.05 m longer than at the start. What does this show?",
+              "q": "A polythene strip is loaded and unloaded. At zero force it is 3 cm longer than at the start. What does this show?",
               "options": ["It obeyed Hooke's law", "It deformed plastically", "It was compressed"],
               "answer": 1,
               "right": "Right. A permanent extension after unloading means plastic deformation.",
@@ -577,6 +586,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "432f44e0-b3f0-4745-963e-e95e81fd7361",
       "0b146b12-0021-4c07-a6d5-84a8b696d9b0",

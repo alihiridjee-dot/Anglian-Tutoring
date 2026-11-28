@@ -11,3 +11,12 @@
 - **Hard for a beginner**: "dipole" is used before it is explained, and the step from "dipoles have a direction" to "they cancel" has no picture.
 - **Maths**: no differences are worked out, so the continuum has no numbers on it.
 - **Road**: no stops, uses key-points, no quick checks, no worked examples, three checks with no marking points.
+
+## Check
+
+- No change needed to the content. Checked every Pauling value (Period 3 bars 1.2 to 3.0, Group 17 4.0 to 2.5, C 2.5, H 2.1, N 3.0, O 3.5, Na 0.9, Mg 1.2) and every difference (0.9, 0.4, 2.1, 2.3, 1.4, 1.5, 0.5): all right.
+- The sort is right: H₂O, NH₃, HCl, CHCl₃ and PCl₃ polar; CO₂, CCl₄, BF₃, CH₄ and SF₆ non-polar.
+- Tips hold against every scheme: "charges cancel" is ignored or refused by three schemes and accepted by none; leaving out carbon is penalised in the water scheme; "C is more electronegative" is refused; two of three trend points earn one mark.
+- All four worked examples match their pack questions and schemes; the checks and quick checks are my own wording and correct.
+- Every audit line is fixed and every primary point of every course is covered.
+- Signed.

@@ -3,224 +3,475 @@
   "concept_id": "achem-022",
   "subject": "chemistry",
   "title": "Born-Haber cycles and lattice enthalpy",
-  "key_idea": "**Lattice enthalpy** measures the strength of the ionic bonding in a giant lattice. It cannot be measured directly, so it is found with a **Born–Haber cycle**, an application of Hess's law. If the experimental value differs from the value for a perfect ionic model, the compound has some covalent character.",
+  "key_idea": "**Lattice enthalpy** is the energy change when 1 mol of an ionic solid forms from its gaseous ions. It measures how strong the ionic bonding is. You can't measure it directly, so you find it from a **Born–Haber cycle**, which is Hess's law.",
   "sections": [
     {
-      "heading": "Lattice enthalpy and the energy terms",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In an ionic solid, oppositely charged ions attract each other in a giant lattice. The energy released when the lattice forms shows how strong that attraction is."
+          "text": "In an ionic solid, positive and negative ions attract each other in a **giant lattice**. Lattice enthalpy tells you how much energy that attraction is worth, so it compares ionic bond strength between compounds."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nobody can make gaseous ions and slam them into a crystal to measure the heat. So you go round a cycle of steps that can be measured, and Hess's law gives the missing one."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Lattice enthalpy of formation",
-              "meaning": "The enthalpy change when 1 mol of an ionic lattice forms from its gaseous ions. It is always exothermic."
+              "term": "Lattice enthalpy, ΔLEH",
+              "meaning": "The enthalpy change when **1 mol of an ionic compound** forms from its **gaseous ions**. Always exothermic."
             },
             {
-              "term": "Lattice enthalpy of dissociation",
-              "meaning": "The enthalpy change when 1 mol of an ionic lattice breaks up into its gaseous ions. It is the same size with the opposite sign."
+              "term": "Born–Haber cycle",
+              "meaning": "An enthalpy cycle linking the elements to the ionic solid by two routes: directly, and through gaseous atoms and ions."
             },
             {
-              "term": "Enthalpy change of atomisation, ΔatH",
-              "meaning": "The enthalpy change when 1 mol of gaseous atoms forms from an element in its standard state."
-            },
-            {
-              "term": "First ionisation energy",
-              "meaning": "The energy change when 1 mol of electrons is removed from 1 mol of gaseous atoms, forming 1 mol of gaseous 1+ ions."
-            },
-            {
-              "term": "First electron affinity",
-              "meaning": "The enthalpy change when 1 mol of electrons is added to 1 mol of gaseous atoms, forming 1 mol of gaseous 1− ions."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Atomisation is endothermic, because bonds are broken. For a diatomic element such as Cl₂, atomisation is half the bond enthalpy, because only 1 mol of atoms forms: ½Cl₂(g) → Cl(g).",
-            "Ionisation energies are endothermic. Removing a second electron takes more energy than the first.",
-            "The first electron affinity is usually exothermic, because the incoming electron is attracted by the nucleus.",
-            "The second electron affinity is endothermic. Adding an electron to a negative ion needs energy to overcome repulsion, as in O⁻(g) + e⁻ → O²⁻(g).",
-            "The more negative the lattice enthalpy of formation, the stronger the ionic bonding."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Lattice enthalpy of formation: 1 mol of lattice from gaseous ions, exothermic.",
-            "It is a measure of the strength of ionic bonding.",
-            "Know all of the energy terms, including atomisation and electron affinity."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Born–Haber cycles",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A Born–Haber cycle compares two routes from the elements to the ionic solid. One is the direct route, formation. The other goes through gaseous atoms and ions."
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Elements in their standard states.",
-              "text": "Start with Na(s) and ½Cl₂(g)."
-            },
-            {
-              "lead": "Atomise.",
-              "text": "Make gaseous atoms: Na(g) and Cl(g). Both steps are endothermic (arrows up)."
-            },
-            {
-              "lead": "Ionise the metal.",
-              "text": "Na(g) → Na⁺(g) + e⁻. Endothermic (up)."
-            },
-            {
-              "lead": "Add an electron to the non-metal.",
-              "text": "Cl(g) + e⁻ → Cl⁻(g). Exothermic (down)."
-            },
-            {
-              "lead": "Form the lattice.",
-              "text": "Na⁺(g) + Cl⁻(g) → NaCl(s). Exothermic (down). This is the lattice enthalpy."
+              "term": "Enthalpy change of formation, ΔfH",
+              "meaning": "The enthalpy change when 1 mol of a compound forms from its elements in their standard states."
             }
           ]
         },
         {
           "type": "equation",
-          "label": "Born–Haber cycle (Hess's law)",
-          "formula": "ΔfH = ΔatH(metal) + ΔatH(non-metal) + ionisation energy + electron affinity + lattice enthalpy of formation",
-          "where": [
-            "all terms in kJ mol⁻¹",
-            "each term is multiplied by the moles needed to make 1 mol of the compound"
+          "label": "Lattice enthalpy of sodium chloride",
+          "formula": "Na⁺(g) + Cl⁻(g) → NaCl(s)",
+          "arrows": [
+            {
+              "point": "(g)",
+              "in": "Na⁺(g)",
+              "label": "Gaseous ions in"
+            },
+            {
+              "point": "(s)",
+              "label": "1 mol of solid out"
+            }
           ]
         },
         {
-          "type": "table",
-          "columns": [
-            "Step for NaCl",
-            "Enthalpy change / kJ mol⁻¹"
+          "type": "tip",
+          "text": "Say 1 mol of the ionic compound forms from its gaseous ions. \"One mole of gaseous ions\" gets no mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which equation shows the lattice enthalpy of MgCl₂?",
+          "options": [
+            "Mg(s) + Cl₂(g) → MgCl₂(s)",
+            "Mg²⁺(g) + 2Cl⁻(g) → MgCl₂(s)",
+            "Mg²⁺(aq) + 2Cl⁻(aq) → MgCl₂(s)"
           ],
-          "rows": [
-            [
-              "Atomisation of Na(s)",
-              "+107"
-            ],
-            [
-              "Atomisation of ½Cl₂(g)",
-              "+122"
-            ],
-            [
-              "First ionisation energy of Na",
-              "+496"
-            ],
-            [
-              "First electron affinity of Cl",
-              "−349"
-            ],
-            [
-              "Formation of NaCl(s)",
-              "−411"
-            ],
-            [
-              "Lattice enthalpy of formation",
-              "−787"
+          "answer": 1,
+          "right": "Yes. Gaseous ions in, 1 mol of solid lattice out.",
+          "wrong": "Not quite. Lattice enthalpy starts from ions, and they must be gaseous."
+        }
+      ]
+    },
+    {
+      "heading": "The steps in a cycle",
+      "stop": {
+        "emoji": "🧩",
+        "word": "Every step named"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A cycle is built from a few kinds of step. Learn each one with its equation, because the state symbols are part of the definition."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⚛️",
+              "lead": "Atomisation, ΔatH:",
+              "text": "1 mol of **gaseous atoms** from the element in its standard state. Na(s) → Na(g); ½Cl₂(g) → Cl(g). Endothermic."
+            },
+            {
+              "emoji": "⚡",
+              "lead": "First ionisation energy:",
+              "text": "1 mol of electrons removed from 1 mol of gaseous atoms. Na(g) → Na⁺(g) + e⁻. Endothermic."
+            },
+            {
+              "emoji": "✌️",
+              "lead": "Second ionisation energy:",
+              "text": "Mg⁺(g) → Mg²⁺(g) + e⁻. Bigger again: the electron leaves a positive ion."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "First electron affinity:",
+              "text": "1 mol of electrons added to 1 mol of gaseous atoms. Cl(g) + e⁻ → Cl⁻(g). **Exothermic**."
+            },
+            {
+              "emoji": "🔙",
+              "lead": "Second electron affinity:",
+              "text": "O⁻(g) + e⁻ → O²⁻(g). **Endothermic**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why the two electron affinities differ: the first electron is pulled in by the **nucleus** of a neutral atom. The second is pushed away by the **repulsion** of an ion that is already negative, so energy must go in."
+        },
+        {
+          "type": "paragraph",
+          "text": "From chlorine to iodine, the first electron affinity gets less exothermic. The atoms are bigger and more shielded, so the added electron is held less strongly, even though the nuclear charge rises."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Halving an atomisation value",
+              "right": "Atomisation already makes 1 mol of atoms; use it as it is"
+            },
+            {
+              "wrong": "Using a bond enthalpy for one atom",
+              "right": "Breaking Cl₂ gives 2 mol of atoms, so halve the bond enthalpy"
+            },
+            {
+              "wrong": "Giving the second electron affinity a minus sign",
+              "right": "It is positive: the electron is repelled"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which step is exothermic?",
+          "options": [
+            "Na(s) → Na(g)",
+            "Cl(g) + e⁻ → Cl⁻(g)",
+            "O⁻(g) + e⁻ → O²⁻(g)"
+          ],
+          "answer": 1,
+          "right": "Right. A neutral chlorine atom attracts the electron, so energy is released.",
+          "wrong": "Not quite. Which step has the nucleus attracting an electron, with nothing pushing it away?"
+        }
+      ]
+    },
+    {
+      "heading": "Building the cycle",
+      "stop": {
+        "emoji": "🪜",
+        "word": "Up, then down"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Start at the elements. Climb up to gaseous ions, then drop to the solid. The long way round must equal the direct route, ΔfH."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The Born–Haber route for sodium chloride: atomise sodium, atomise chlorine, ionise sodium, add an electron to chlorine, then form the lattice.",
+            "stops": [
+              {
+                "emoji": "🧱",
+                "label": "Atomise Na",
+                "word": "Na(g)"
+              },
+              {
+                "emoji": "💨",
+                "label": "Atomise Cl",
+                "word": "Cl(g)"
+              },
+              {
+                "emoji": "⚡",
+                "label": "Ionise Na",
+                "word": "Na⁺(g)"
+              },
+              {
+                "emoji": "🧲",
+                "label": "Add e⁻ to Cl",
+                "word": "Cl⁻(g)"
+              },
+              {
+                "emoji": "🧊",
+                "label": "Lattice",
+                "word": "NaCl(s)"
+              }
             ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⬆️",
+              "lead": "Up arrows:",
+              "text": "endothermic steps: atomisation, ionisation, a second electron affinity."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Down arrows:",
+              "text": "exothermic steps: a first electron affinity, lattice enthalpy."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Born–Haber cycle for NaCl",
+          "formula": "ΔfH = ΔatH(Na) + ΔatH(Cl) + IE₁(Na) + EA₁(Cl) + ΔLEH",
+          "arrows": [
+            {
+              "point": "ΔfH",
+              "label": "Direct route"
+            },
+            {
+              "point": "ΔLEH",
+              "label": "Lattice enthalpy: usually the unknown"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "NaCl. ΔfH −411, ΔatH(Na) +107, ΔatH(Cl) +122, IE₁(Na) +496, EA₁(Cl) −349 kJ mol⁻¹.",
+            "Up the steps: 107 + 122 + 496 + (−349) = 376",
+            "−411 = 376 + ΔLEH",
+            "ΔLEH = −411 − 376 = **−787 kJ mol⁻¹**"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In a Born–Haber cycle, which way does the lattice enthalpy arrow point?",
+          "options": [
+            "Up",
+            "Down"
+          ],
+          "answer": 1,
+          "right": "Yes. Forming the lattice releases energy, so it goes down.",
+          "wrong": "Not quite. Is forming the lattice from gaseous ions exothermic or endothermic?"
+        }
+      ]
+    },
+    {
+      "heading": "Bigger charges",
+      "stop": {
+        "emoji": "✖️",
+        "word": "Count every step"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "With a 2+ ion, two chlorides, or an oxide, there are more steps and some are doubled. Write each term with its multiple before you add."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "2️⃣",
+              "lead": "A 2+ cation:",
+              "text": "add the first **and** second ionisation energies."
+            },
+            {
+              "emoji": "👯",
+              "lead": "Two anions, as in CaCl₂:",
+              "text": "atomisation and electron affinity of Cl, each **× 2**."
+            },
+            {
+              "emoji": "🅾️",
+              "lead": "An O²⁻ or S²⁻ anion:",
+              "text": "add the first **and** second electron affinities."
+            },
+            {
+              "emoji": "👬",
+              "lead": "Two cations, as in Na₂O:",
+              "text": "atomisation and first ionisation energy of Na, each **× 2**."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Calcium chloride"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "ΔfH −796, ΔatH(Ca) +178, IE₁ +590, IE₂ +1145, ΔatH(Cl) +122, EA₁(Cl) −349.",
+            "Two Cl: 2 × 122 = 244 and 2 × (−349) = −698",
+            "Steps up: 178 + 590 + 1145 + 244 + (−698) = 1459",
+            "ΔLEH = −796 − 1459 = **−2255 kJ mol⁻¹**"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Calcium oxide"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "ΔfH −635, ΔatH(Ca) +178, IE₁ +590, IE₂ +1145, ΔatH(O) +249, EA₁(O) −141, EA₂(O) +798.",
+            "Steps up: 178 + 590 + 1145 + 249 + (−141) + 798 = 2819",
+            "ΔLEH = −635 − 2819 = **−3454 kJ mol⁻¹**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise using a Born–Haber cycle for sodium chloride to find the lattice enthalpy of formation.",
-            "question": "For NaCl: ΔfH = −{f}, atomisation of Na = +107, atomisation of ½Cl₂ = +122, first ionisation energy of Na = +{ie}, first electron affinity of Cl = −{ea}, all in kJ mol⁻¹. Calculate the lattice enthalpy of formation.",
+            "alt": "Practise using a Born–Haber cycle for calcium fluoride, with two fluoride ions, to find its lattice enthalpy.",
+            "question": "CaF₂: ΔfH **−{f}**, ΔatH(Ca) +178, IE₁(Ca) +590, IE₂(Ca) +1145, ΔatH(F) +79, EA₁(F) **−{ea}**, all in kJ mol⁻¹. Calculate the lattice enthalpy.",
             "variables": [
               {
                 "id": "f",
-                "min": 405,
-                "max": 415,
-                "step": 1
-              },
-              {
-                "id": "ie",
-                "min": 490,
-                "max": 500,
+                "min": 1210,
+                "max": 1230,
                 "step": 1
               },
               {
                 "id": "ea",
-                "min": 345,
-                "max": 352,
+                "min": 322,
+                "max": 333,
                 "step": 1
               }
             ],
             "answer": {
-              "formula": "-f - 107 - 122 - ie + ea",
+              "formula": "-f - 178 - 590 - 1145 - 2 * 79 + 2 * ea",
               "unit": "kJ mol⁻¹",
               "decimals": 0
             },
             "working": [
-              "Lattice enthalpy = ΔfH − (atomisation of Na + atomisation of Cl + ionisation energy + electron affinity)",
-              "= −{f} − (107 + 122 + {ie} − {ea})",
-              "= **{answer}** kJ mol⁻¹"
+              "Two F: 2 × 79 = 158, and 2 × (−{ea})",
+              "Steps up: 178 + 590 + 1145 + 158 − 2 × {ea}",
+              "ΔLEH = −{f} − (2071 − 2 × {ea}) = **{answer}** kJ mol⁻¹"
             ]
           }
         },
         {
-          "type": "list",
-          "items": [
-            "To find a different unknown, such as the electron affinity, rearrange the same cycle.",
-            "For MgCl₂ the cycle needs two Cl atoms, two electron affinities of Cl, and both the first and second ionisation energies of Mg.",
-            "For a Group 16 anion such as O²⁻, the cycle needs the first and second electron affinities."
-          ]
+          "type": "paragraph",
+          "text": "The same cycle finds any one missing term. Put in every value you know, with its sign and multiple, and solve for the unknown. If it is doubled, halve at the end."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Draw the cycle with endothermic steps up and exothermic steps down.",
-            "Multiply every term by the moles needed in the formula of the compound.",
-            "The sum of the indirect route equals ΔfH."
-          ]
+          "type": "tip",
+          "text": "Most lost marks are one slip: a missing × 2, a halved atomisation, or the wrong sign on the answer. Each one costs a mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "In the cycle for MgF₂, how many times does the electron affinity of fluorine appear?",
+          "options": [
+            "Once",
+            "Twice",
+            "Not at all"
+          ],
+          "answer": 1,
+          "right": "Right. Two F⁻ ions, so two lots of the first electron affinity.",
+          "wrong": "Not quite. How many fluoride ions are in MgF₂?"
         }
       ]
     },
     {
-      "heading": "Lattice enthalpy, ionic size and covalent character",
+      "heading": "What makes it bigger",
+      "stop": {
+        "emoji": "📐",
+        "word": "Charge and size"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The size of the lattice enthalpy depends on the ions. A theoretical value comes from a perfect ionic model, which treats ions as perfect spheres with charges at the centre."
+          "text": "A more exothermic lattice enthalpy means stronger ionic bonding. Two things decide it: the charges on the ions and how close they can get."
         },
         {
-          "type": "table",
-          "columns": [
-            "Change",
-            "Effect on the size of the lattice enthalpy",
-            "Reason"
-          ],
-          "rows": [
-            [
-              "Higher ionic charge",
-              "More exothermic",
-              "Stronger attraction between ions"
-            ],
-            [
-              "Larger ionic radius",
-              "Less exothermic",
-              "Charges are further apart, so the attraction is weaker"
-            ]
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔋",
+              "lead": "Higher charge:",
+              "text": "stronger attraction, so **more exothermic**. MgO is far bigger than NaCl."
+            },
+            {
+              "emoji": "🔬",
+              "lead": "Smaller ions:",
+              "text": "the charges sit closer together, so the attraction is stronger and **more exothermic**."
+            }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Sodium halides: bigger anion, smaller lattice enthalpy",
+            "alt": "A bar chart of the size of the lattice enthalpy: NaF 923, NaCl 787, NaBr 747 and NaI 704 kJ per mole. The bars fall as the halide ion gets larger.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "compound",
+                "categories": [
+                  "NaF",
+                  "NaCl",
+                  "NaBr",
+                  "NaI"
+                ]
+              },
+              "y": {
+                "title": "size in kJ mol⁻¹",
+                "min": 0,
+                "max": 1000,
+                "step": 200
+              },
+              "series": [
+                {
+                  "name": "lattice enthalpy",
+                  "values": [
+                    923,
+                    787,
+                    747,
+                    704
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "All four have the same charges, 1+ and 1−. From F⁻ to I⁻ the anion gets bigger, the ions sit further apart, and less energy is released."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which has the more exothermic lattice enthalpy: LiF or KF?",
+          "options": [
+            "LiF",
+            "KF",
+            "They are the same"
+          ],
+          "answer": 0,
+          "right": "Yes. Li⁺ is smaller than K⁺, so the ions are closer and attract more strongly.",
+          "wrong": "Not quite. The charges match, so compare the sizes of the cations."
+        }
+      ]
+    },
+    {
+      "heading": "Ionic, or a bit covalent",
+      "stop": {
+        "emoji": "🎨",
+        "word": "Distorted ions"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A lattice enthalpy can also be worked out from theory. The **perfect ionic model** treats the ions as perfect spheres with their charge at the centre."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Example: MgO has a much more exothermic lattice enthalpy than NaCl, because Mg²⁺ and O²⁻ have a higher charge and are smaller.",
-            "The experimental value comes from a Born–Haber cycle. It uses real data.",
-            "If the experimental and theoretical values agree closely, the compound is close to a perfect ionic model. It is almost entirely ionic.",
-            "If the experimental value is more exothermic than the theoretical value, the compound has some covalent character, which adds to the bonding."
+            {
+              "emoji": "🤝",
+              "lead": "Values agree:",
+              "text": "the compound fits the model. It is close to **100% ionic**."
+            },
+            {
+              "emoji": "📈",
+              "lead": "Born–Haber value more exothermic:",
+              "text": "the bonding is stronger than ions alone. It has some **covalent character**."
+            }
           ]
         },
         {
@@ -228,44 +479,90 @@
           "items": [
             {
               "term": "Polarisation",
-              "meaning": "The distortion of the electron cloud of an anion by a nearby cation, which moves charge towards the cation and adds covalent character."
+              "meaning": "A cation distorts the electron cloud of a nearby anion, pulling electron density between them. This gives the ionic bond some covalent character."
             },
             {
               "term": "Polarising power",
-              "meaning": "How strongly a cation distorts an anion. It is greater for a small cation with a large charge."
+              "meaning": "How strongly a cation distorts an anion. Greatest for a **small cation with a high charge**."
             },
             {
               "term": "Polarisability",
-              "meaning": "How easily an anion's electron cloud can be distorted. It is greater for a large anion with a large charge."
+              "meaning": "How easily an anion is distorted. Greatest for a **large anion**, especially one with a high charge."
             }
           ]
         },
         {
-          "type": "key-points",
+          "type": "list",
           "items": [
-            "Higher charge and smaller ions give a more exothermic lattice enthalpy.",
-            "A gap between experimental and theoretical values shows covalent character.",
-            "Small, highly charged cations and large anions polarise most."
+            "A small 2+ ion such as Mg²⁺ next to a large I⁻ ion: strong distortion, a big gap between the two values.",
+            "A large 1+ ion such as K⁺ next to a small F⁻ ion: little distortion, the values almost agree."
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Name the ions every time: \"the magnesium ion polarises the iodide ion\". Leaving out \"ion\" can cost a mark, and calling the compound covalent earns nothing."
+        },
+        {
+          "type": "quick-check",
+          "q": "The Born–Haber value for a compound is much more exothermic than the perfect ionic model. What does this show?",
+          "options": [
+            "The compound is purely ionic",
+            "The ionic bonding has some covalent character",
+            "The data are wrong"
+          ],
+          "answer": 1,
+          "right": "Right. Distorted anions share some electron density, which adds extra bonding.",
+          "wrong": "Not quite. What does a perfect ionic model leave out?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Define the lattice enthalpy of formation of sodium chloride.",
-      "a": "The enthalpy change when 1 mol of solid NaCl forms from its gaseous ions, Na⁺(g) and Cl⁻(g).",
-      "marks": 2
+      "q": "Define the term lattice enthalpy.",
+      "a": "The enthalpy change when 1 mol of an ionic compound forms from its gaseous ions.",
+      "marks": 2,
+      "points": [
+        "Enthalpy change when **1 mol** of an ionic compound (lattice) forms.",
+        "From its **gaseous ions**."
+      ]
     },
     {
-      "q": "Explain why the lattice enthalpy of MgO is more exothermic than that of NaCl.",
-      "a": "Mg²⁺ and O²⁻ have a higher charge than Na⁺ and Cl⁻ and are smaller, so the attraction between the ions is stronger.",
-      "marks": 2
+      "q": "Calculate the lattice enthalpy of LiCl. ΔfH −409, ΔatH(Li) +159, IE₁(Li) +520, ΔatH(Cl) +122, EA₁(Cl) −349 kJ mol⁻¹.",
+      "a": "ΔLEH = −409 − (159 + 520 + 122 − 349) = −409 − 452 = −861 kJ mol⁻¹.",
+      "marks": 2,
+      "points": [
+        "ΔLEH = −409 − (159 + 520 + 122 − 349).",
+        "**−861 kJ mol⁻¹**."
+      ]
     },
     {
-      "q": "The lattice enthalpy of silver iodide from a Born–Haber cycle is more exothermic than the value from a perfect ionic model. Explain what this shows.",
-      "a": "The compound has some covalent character. The large I⁻ ion is polarised by the Ag⁺ ion, so there is extra bonding beyond purely ionic attraction.",
-      "marks": 2
+      "q": "Use these data for NaBr to find the first electron affinity of bromine: ΔfH −361, ΔatH(Na) +107, IE₁(Na) +496, ΔatH(Br) +112, ΔLEH −747 kJ mol⁻¹.",
+      "a": "−361 = 107 + 496 + 112 + EA − 747, so EA = −361 − 107 − 496 − 112 + 747 = −329 kJ mol⁻¹.",
+      "marks": 2,
+      "points": [
+        "−361 = 107 + 496 + 112 + EA + (−747).",
+        "EA₁(Br) = **−329 kJ mol⁻¹**."
+      ]
+    },
+    {
+      "q": "Explain why the first electron affinity of sulfur is exothermic but the second is endothermic.",
+      "a": "The first electron is attracted by the nucleus of the neutral sulfur atom, so energy is released. The second is added to a negative S⁻ ion, which repels it, so energy must be put in.",
+      "marks": 3,
+      "points": [
+        "First: **attraction** between the nucleus and the added electron.",
+        "Second: **repulsion**…",
+        "…between the **negative ion** and the added electron."
+      ]
+    },
+    {
+      "q": "Explain why the lattice enthalpy of MgO is much more exothermic than that of NaF.",
+      "a": "Mg²⁺ and O²⁻ have twice the charges of Na⁺ and F⁻, and the ions are similar in size or smaller, so the attraction between them is much stronger.",
+      "marks": 2,
+      "points": [
+        "Mg²⁺ and O²⁻ have **higher charges**.",
+        "So **stronger attraction** between the ions."
+      ]
     }
   ],
   "boards": {
@@ -274,20 +571,22 @@
         "OCR 5.2.1a",
         "OCR 5.2.1b"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Lattice enthalpy must be defined as the formation of 1 mol of ionic lattice from gaseous ions.",
-                "Cycles are for simple ionic solids such as NaCl and MgCl₂. Know definitions for first ionisation energy and enthalpy change of formation only."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "d3a95982-268b-4e23-8b60-6f3ef47c5503",
+        "source": "OCR jun 2019, Paper 1, Q16(d)(ii)",
+        "question": "Enthalpy changes involving potassium, oxygen and potassium oxide, K₂O, in kJ mol⁻¹:\n\nformation of potassium oxide −363; 1st electron affinity of oxygen −141; 2nd electron affinity of oxygen +790; 1st ionisation energy of potassium +419; atomisation of oxygen +249; atomisation of potassium +89.\n\n**Calculate the lattice enthalpy of potassium oxide.**",
+        "marks": 2,
+        "think": [
+          "K₂O has two K⁺ ions: atomise and ionise potassium twice each.",
+          "One O²⁻ ion: atomise oxygen once, then both electron affinities.",
+          "ΔLEH = ΔfH − (all the steps up)."
+        ],
+        "answer_points": [
+          "−363 − (2 × 89 + 249 + 2 × 419 − 141 + 790) = −363 − 1914.",
+          "= **−2277 kJ mol⁻¹**."
+        ],
+        "tip": "One slip, such as a missing × 2 or a wrong sign, still earns one of the two marks."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": [
@@ -300,38 +599,128 @@
         "EDEX 13A.7",
         "EDEX 13A.8"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Lattice energy is defined as the energy change when 1 mol of an ionic solid forms from its gaseous ions.",
-                "Compare the experimental value from the Born–Haber cycle with the theoretical value from electrostatic theory to show how covalent the bonding is.",
-                "Polarising power of a cation depends on its radius and charge. Polarisability of an anion depends on its radius and charge."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "717d292d-2774-4d78-9bcd-fe1a77b75f28",
+        "source": "EDEXCEL nov 2021, Paper 1, Q9(a)(ii)",
+        "question": "The theoretical and experimental lattice energy values of two compounds, in kJ mol⁻¹:\n\nmagnesium iodide: theoretical −1944, experimental −2327\n\nbarium iodide: theoretical −1831, experimental −1877\n\n**Explain why there is a significant difference in the lattice energy values for magnesium iodide.**",
+        "marks": 4,
+        "think": [
+          "Start with the cation: Mg²⁺ is small and has a 2+ charge.",
+          "Then the anion: I⁻ is large, so it is easy to distort.",
+          "Link them: polarisation gives covalent character, which the ionic model leaves out."
+        ],
+        "answer_points": [
+          "The **magnesium ion is small** and highly charged.",
+          "The **iodide ion** has a **large ionic radius**.",
+          "The iodide ion is **polarised** by the magnesium ion.",
+          "So the bonding has some **covalent character**."
+        ],
+        "tip": "Write \"ion\" each time; a missing \"ion\" is penalised once. Saying magnesium iodide is covalent earns nothing."
+      }
     },
     "aqa_alevel": {
       "spec_codes": [
         "AQA 3.1.8.1"
       ],
+      "worked_example": {
+        "exemplar_id": "5228883a-52b0-4c1b-ad74-733091cc2846",
+        "source": "AQA jun 2020, Paper 1, Q01.1",
+        "question": "Thermodynamic data, in kJ mol⁻¹:\n\nfirst ionisation energy of strontium +548; second ionisation energy of strontium +1060; enthalpy of atomisation of chlorine +121; enthalpy of atomisation of strontium +164; enthalpy of formation of strontium chloride −828; enthalpy of lattice formation of strontium chloride −2112.\n\n**Use these data to calculate a value for the electron affinity of chlorine.**",
+        "marks": 3,
+        "think": [
+          "SrCl₂: two Cl atoms, so atomisation and electron affinity of Cl each appear twice.",
+          "Write the whole cycle as one equation with 2 × EA as the unknown.",
+          "Solve for 2 × EA, then halve."
+        ],
+        "answer_points": [
+          "−828 = 164 + (2 × 121) + 548 + 1060 + (2 × EA) + (−2112).",
+          "2 × EA = **−730**.",
+          "EA = **−365 kJ mol⁻¹**."
+        ],
+        "tip": "The last mark is for halving: there are two chlorine atoms."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Dissociation, bond enthalpy and solution cycles",
+          "stop": {
+            "emoji": "💧",
+            "word": "Other ways round"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Lattice enthalpy can be given either way round. State which one you mean, because the signs are opposite."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Lattice enthalpy can be defined either as the enthalpy of lattice dissociation or the enthalpy of lattice formation. State which one you are using.",
-                "Define enthalpy of formation, ionisation energy, enthalpy of atomisation, bond enthalpy and electron affinity. Bond enthalpy is the enthalpy change when 1 mol of a bond is broken in gaseous molecules. In a cycle for a diatomic element, atomisation is half the bond enthalpy.",
-                "Construct cycles to calculate a lattice enthalpy or one of the other enthalpy changes.",
-                "Compare the lattice enthalpy from a Born–Haber cycle with the one from a perfect ionic model as evidence for covalent character."
+                {
+                  "emoji": "🧊",
+                  "lead": "Lattice formation:",
+                  "text": "gaseous ions → 1 mol of solid. Exothermic, such as −787 kJ mol⁻¹ for NaCl."
+                },
+                {
+                  "emoji": "💥",
+                  "lead": "Lattice dissociation:",
+                  "text": "1 mol of solid → gaseous ions. Endothermic, +787 kJ mol⁻¹ for NaCl."
+                },
+                {
+                  "emoji": "🔗",
+                  "lead": "Bond dissociation enthalpy:",
+                  "text": "O₂(g) → 2O(g) makes 2 mol of atoms. For one O atom in a cycle, use ½ × the bond enthalpy: ½ × 496 = 248."
+                }
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "Dissolving: a cycle with hydration"
+            },
+            {
+              "type": "definitions",
+              "items": [
+                {
+                  "term": "Enthalpy of hydration",
+                  "meaning": "The enthalpy change when 1 mol of gaseous ions dissolves in water to form aqueous ions."
+                }
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "Enthalpy of solution from a cycle",
+              "formula": "ΔsolH = ΔLdissH + ΣΔhydH",
+              "arrows": [
+                {
+                  "point": "ΔLdissH",
+                  "label": "Lattice dissociation (positive)"
+                },
+                {
+                  "point": "ΣΔhydH",
+                  "label": "Hydration of every ion (negative)"
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "KBr: ΔLdissH +679, ΔhydH(K⁺) −340, ΔhydH(Br⁻) −315 kJ mol⁻¹.",
+                "ΔsolH = 679 + (−340) + (−315) = **+24 kJ mol⁻¹**"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "With two of one ion, such as CaCl₂, multiply that hydration enthalpy by 2. The note on solution and hydration takes this further."
+            },
+            {
+              "type": "quick-check",
+              "q": "The lattice formation enthalpy of KCl is −711 kJ mol⁻¹. What is its lattice dissociation enthalpy?",
+              "options": [
+                "−711 kJ mol⁻¹",
+                "+711 kJ mol⁻¹",
+                "+355.5 kJ mol⁻¹"
+              ],
+              "answer": 1,
+              "right": "Yes. The same size, the opposite direction, so the opposite sign.",
+              "wrong": "Not quite. Dissociation is formation run backwards."
             }
           ]
         }
@@ -345,19 +734,73 @@
         "CAIE 23.1.4",
         "CAIE 23.1.5"
       ],
+      "worked_example": {
+        "exemplar_id": "29f22fed-82f0-430a-a601-efb9fa20fdd7",
+        "source": "CAMBRIDGE jun 2024, Paper 42, Q1(d)(ii)",
+        "question": "Energy changes, in kJ mol⁻¹:\n\nstandard enthalpy change of atomisation of potassium +89; first ionisation energy of potassium +419; second ionisation energy of potassium +3070; standard enthalpy change of atomisation of sulfur +279; S–S bond energy +265; first ionisation energy of sulfur +1000; second ionisation energy of sulfur +2260; first electron affinity of sulfur −200; second electron affinity of sulfur +640; standard enthalpy change of formation of K₂S(s) −381.\n\n**Calculate the lattice energy, ΔHlatt, of K₂S(s) using relevant data from this list. Show your working.**",
+        "marks": 2,
+        "think": [
+          "K₂S holds K⁺ and S²⁻. Potassium only loses one electron, so its second ionisation energy is not needed. Sulfur's ionisation energies and the S–S bond are not needed either.",
+          "Use six values: ΔfH, atomisation and IE₁ of K (each × 2), atomisation of S, and both electron affinities of S.",
+          "ΔHlatt = ΔfH − (all the steps up)."
+        ],
+        "answer_points": [
+          "Only the six right values, with × 2 only on potassium: −381 = (2 × 89) + (2 × 419) + 279 + (−200) + 640 + ΔHlatt.",
+          "ΔHlatt = **−2116 kJ mol⁻¹**."
+        ],
+        "tip": "The first mark needs only the six correct values, with × 2 used only on potassium."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "What sets an electron affinity",
+          "stop": {
+            "emoji": "🎯",
+            "word": "Pull on the electron"
+          },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A first electron affinity is the pull of the nucleus on the incoming electron. Three things set it."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "➕",
+                  "lead": "Nuclear charge:",
+                  "text": "more protons pull harder, so it is more exothermic."
+                },
+                {
+                  "emoji": "📏",
+                  "lead": "Atomic radius:",
+                  "text": "a bigger atom puts the electron further away, so it is less exothermic."
+                },
+                {
+                  "emoji": "🛡️",
+                  "lead": "Shielding:",
+                  "text": "more inner shells screen the nucleus, so it is less exothermic."
+                }
+              ]
+            },
             {
               "type": "list",
               "items": [
-                "Cycles are limited to +1 and +2 cations and −1 and −2 anions.",
-                "Electron affinity depends on the nuclear charge, the atomic radius and the shielding of the added electron. Explain these factors.",
-                "Down Group 17, the electron affinity becomes less exothermic because the atoms are larger and the added electron is further from the nucleus and more shielded.",
-                "Fluorine is the exception in Group 17. Its atom is so small that the added electron is repelled by the electrons already close by, so its electron affinity is less exothermic than that of chlorine.",
-                "For Group 16, the first electron affinity is exothermic and the second is endothermic. The first electron affinity of oxygen is less exothermic than that of sulfur for the same reason, and it then becomes less exothermic down the group."
+                "Down Groups 16 and 17, radius and shielding win over nuclear charge, so EA₁ gets **less exothermic** from Cl to I and from S to Te.",
+                "Fluorine and oxygen are the exceptions. Their atoms are so small that the added electron is **repelled** by the electrons already crowded round it. So F is less exothermic than Cl, and O than S.",
+                "In Group 16, EA₁ is exothermic but EA₂ is endothermic, because the second electron is added to a negative ion."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is the first electron affinity of fluorine less exothermic than that of chlorine?",
+              "options": [
+                "Fluorine has fewer protons, so it attracts less",
+                "The F atom is so small that its electrons repel the added one",
+                "Fluorine is more shielded"
+              ],
+              "answer": 1,
+              "right": "Right. Crowding in the small atom outweighs the closer nucleus.",
+              "wrong": "Not quite. Think about how much room there is in a very small atom."
             }
           ]
         }
@@ -366,8 +809,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "ef86c4de-a06d-4f2c-badd-6dffd5ddfb1a",
       "29032b1a-6eb0-4f58-aa62-1ddd67b28e7d",
@@ -386,8 +829,13 @@
       "ebaacfb7-3b0e-4160-bf38-8a3a7ea53353",
       "7eefc288-6863-47f2-b82a-8845304e31ce"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "d3a95982-268b-4e23-8b60-6f3ef47c5503",
+      "717d292d-2774-4d78-9bcd-fe1a77b75f28",
+      "5228883a-52b0-4c1b-ad74-733091cc2846",
+      "29f22fed-82f0-430a-a601-efb9fa20fdd7"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

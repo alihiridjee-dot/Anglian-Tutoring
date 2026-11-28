@@ -8,3 +8,12 @@
 - **Misplaced**: conventional current is OCR-only but sits in the shared stop. AQA's V = W ÷ Q and R = V ÷ I are a bare list with no example.
 - **Hard for a beginner**: no stops, no quick checks, four `key-points` blocks; nothing explains how a lamp lights at once when electrons crawl.
 - **Maths**: checks are right (120 C, 7.5 × 10²⁰ electrons) and the practice question's formula is right.
+
+## Check
+
+- Worked every number by hand: 45 C and 2.8 × 10²⁰ electrons; 2.5e is not a whole number; copper drift 1.5 × 10⁻⁴ m s⁻¹; checks 144 C, 9.0 × 10²⁰, 1.25e and 1.8 × 10⁻⁴ m s⁻¹; worked examples 0.04Q, 0.24 m s⁻¹ and 1.1 × 10⁻⁴ m s⁻¹; the AQA extra's 15 Ω and 27 J. All right.
+- Slider units check out (10²⁸ × 10⁻⁶ × 10⁻¹⁹ gives mm s⁻¹), and both ends give real values (0.003 to 2.1 mm s⁻¹). The n values for silver, copper and aluminium are right. The practice range gives 1.2 to 300 C.
+- Tips match their schemes: Edexcel's max 1 for "resistance falls", OCR's full substitution and 2 s.f. first, Cambridge's first mark for the lamp B current, OCR's "not N for n".
+- The AQA worked example is a 1-mark question; the other AQA questions need P = IV or a circuit figure, so it stays.
+- No check copies a past paper. Every audit line is fixed. Nothing needed changing.
+- Signed.

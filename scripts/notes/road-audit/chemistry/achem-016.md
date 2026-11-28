@@ -10,3 +10,12 @@
 - **Hard for a beginner**: the three forces are packed into one wide table before dipoles or lone pairs are explained, and London forces get no step-by-step picture.
 - **Maths**: no real boiling points anywhere, so trends (alkanes, hydrogen halides, Group 16 hydrides) are only told, never seen.
 - **Road**: no stops, uses key-points and a table, no quick checks, no worked examples, three checks with no marking points.
+
+## Check
+
+- The first check was the past-paper question "explain how London forces arise", the same one used as a worked example; replaced with my own argon question.
+- Three quick checks restaged past-paper questions: the forces in propanal (now ethanal), why (CH₃)₃N can't hydrogen bond, which gave away the worked example (now methoxyethane), and why oxygen barely dissolves (now hexane and water).
+- The amine worked-example tip stated a rule its scheme doesn't state ("more electrons loses the mark") and said van der Waals' was ignored "here", which this scheme never says; reworded to what the schemes do say.
+- Checked every boiling point (alkanes 112 to 342 K, methylpropane 261 K, ethanol 351 K, HF 293, HCl 188, HBr 206, HI 238 K, H₂S 213, H₂Se 232, H₂Te 271 K) and electron count (34, 106, 26, 54, 18, 10): all right. Hydrogen bond counts (two per water, one per HF or NH₃) and the sort are right.
+- All four worked examples match their pack questions and schemes; every audit line is fixed and every primary point is covered.
+- Signed.

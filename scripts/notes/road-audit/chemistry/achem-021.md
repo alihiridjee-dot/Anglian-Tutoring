@@ -10,3 +10,12 @@
 - **Hard for a beginner**: no picture of the energy taken in versus given out; "Σ" is used with no explanation.
 - **Maths**: the practice changes only the Cl–Cl and H–Cl values, so it never practises multiplying by a bond count.
 - **Road**: no stops, key-points, no quick checks, no worked examples, three checks with no marking points.
+
+## Check
+
+- Start-here quick check reworded: it copied the "why are bond enthalpies always positive" question two schemes in the pack ask.
+- Practice ranges narrowed (C–C 346–349, C–H 411–415) so no setting reproduces a past paper's hydrogenation numbers; both ends checked (−139 to −114 before, still always negative).
+- Bond-count quick check moved from methane combustion (three pack questions) to ethane.
+- Vaporisation worked sum moved off H₂ + ½O₂ → H₂O(g), which a pack question asks; now ethene combustion, 2 mol of water condensed, every line reworked (−1318, then −1406).
+- Check 5 moved from liquid ethanol (a pack question's context) to methanol.
+- Worked examples, other checks and every sum reworked by hand: all correct. Every audit line is fixed. Signed.

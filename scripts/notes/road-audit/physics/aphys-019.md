@@ -8,3 +8,14 @@
 - **Misplaced**: the spring practical sits in the OCR extra, yet Edexcel's questions ask for it too. Spring energy turning into kinetic and gravitational energy sits in the AQA extra, yet Cambridge and OCR questions use it. Yield point is Edexcel-only but sits in the shared list. The Cambridge extra only repeats the shared content.
 - **Hard for a beginner**: no stops, no quick checks, no worked numbers in any shared section; three `key-points` blocks; the graph is a shape with no force scale.
 - **Maths**: checks are right (75 N m⁻¹, 0.36 J) and the slider uses the real equation, but units are written N/m instead of N m⁻¹. AQA's density point gets no equation or example.
+
+## Check
+
+- The practical tip said schemes give a mark for each improvement, but one Edexcel scheme counts a pointer and eye-level readings as the same mark. It now says so.
+- The OCR quick check used the past paper's 0.05 m permanent extension of a rubber cord; it is now a polythene strip left 3 cm longer.
+- The rubber-band row said the unloading curve ends near zero; the OCR scheme credits plastic deformation for a cord left longer. The row now says any leftover extension is plastic.
+- The plastic-deformation mistake told students to stop "before" a change they can't see coming; it now says to keep loads small enough that unloading readings match.
+- AQA density had an equation but no example; added a worked density sum (2700 kg m⁻³).
+- Worked every sum, the graph (k = 4000 N m⁻¹, parallel unloading to 2 mm), the practice range (5 to 500 N m⁻¹), the slider ends and all four worked examples against their schemes: right.
+- Every audit line is fixed.
+- Signed.

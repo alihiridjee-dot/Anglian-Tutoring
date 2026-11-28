@@ -8,3 +8,10 @@
 - **Hard for a beginner**: ileum, epithelial cell and emulsify are used before they are explained; co-transport is a dense list with no sequence picture; the absorption table squeezes three mechanisms into two columns.
 - **Maths**: no numbers anywhere. Emulsification's effect on surface area is asserted, never shown. Rebuild sums checked: 1000 × 0.01 = 10; 8 droplets give twice the area (cube root of 8 is 2); 27 droplets give three times.
 - **Format**: no stops, key-points and a table used, checks have no marks or points, no worked example although the course has usable questions.
+
+## Check
+
+- Check 5 moved from lactase to sucrase: it repeated the lactase quick check in the carbohydrate stop.
+- Both tips checked against every scheme: "faster digestion" is ignored by the emulsification scheme, and only one scheme refuses facilitated diffusion (the others ignore it), as the tip says.
+- Surface-area sums and slider checked at both ends (1 droplet gives 1×, 1000 give 10× area and 0.10× diameter); 27 droplets give 3×.
+- No check or quick check copies a pack question or its numbers. Worked example matches its question and scheme. Every audit line is fixed. Signed.

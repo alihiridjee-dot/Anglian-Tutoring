@@ -10,3 +10,12 @@
 - **Hard for a beginner**: two wide four-column tables carry most of the content; "lattice", "giant" and "macromolecular" are never defined before use.
 - **Maths**: no melting points appear, so "high" and "low" have no scale; the Period 3 pattern is never shown.
 - **Road**: no stops, uses key-points and tables, no quick checks, no worked examples, three checks with no marking points.
+
+## Check
+
+- Two checks copied past-paper questions: SiO₂ (over 1700 °C) against liquid SiCl₄, and iodine vaporising on gentle heating. Replaced with my own diamond-against-methane and dry-ice questions.
+- Four quick checks restaged past-paper questions or numbers: iodine turning to vapour (now bromine boiling), the conditions for magnesium bromide to conduct (now calcium chloride), London forces in solid ethane (now methane), and a solid melting at 1074 K, sodium chloride's value in a past paper (now 1250 K).
+- The SiO₂ worked-example tip said "giant" alone gets no mark; another scheme in the pack accepts "giant (covalent lattice)", so the tip now says this scheme refuses it.
+- Checked every melting point (NaCl 801 °C, Na 371, Mg 923, Al 933, Si 1683, P 317, S 392 K), the diamond, graphite and graphene comparison (4 or 3 bonds, 109.5° or 120°) and the predictor rows: all right. The free-electrons, free-ions and intermolecular-forces-in-SiO₂ tips hold.
+- All four worked examples match their pack questions and schemes; every audit line is fixed and every primary point is covered.
+- Signed.

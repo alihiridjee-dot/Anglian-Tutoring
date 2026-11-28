@@ -3,283 +3,578 @@
   "concept_id": "achem-023",
   "subject": "chemistry",
   "title": "Enthalpies of solution and hydration",
-  "key_idea": "When an ionic solid dissolves, the lattice breaks up into gaseous ions and the ions are then hydrated. The **enthalpy change of solution** equals the energy to break the lattice plus the **enthalpies of hydration** of the ions. Highly charged, small ions give large lattice and hydration enthalpies.",
+  "key_idea": "Dissolving an ionic solid is two steps: break the lattice into gaseous ions (endothermic), then hydrate the ions (exothermic). So **ΔsolH = lattice dissociation + ΣΔhydH**. Small, highly charged ions give the most exothermic lattice and hydration enthalpies.",
   "sections": [
     {
-      "heading": "Solution and hydration",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Dissolving has two stages. Energy is needed to separate the ions. Energy is released when water molecules bond to them."
+          "text": "Drop salt into water and it vanishes. The ions have left the solid and are now surrounded by water molecules. This note follows the energy in and out as that happens, so you can calculate it and explain it."
         },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Enthalpy change of solution, ΔsolH",
-              "meaning": "The enthalpy change when 1 mol of a solute dissolves completely in a solvent, so that the ions no longer interact."
-            },
-            {
-              "term": "Enthalpy change of hydration, ΔhydH",
-              "meaning": "The enthalpy change when 1 mol of gaseous ions dissolves in water to form 1 mol of aqueous ions."
-            },
-            {
-              "term": "Lattice enthalpy of dissociation",
-              "meaning": "The enthalpy change when 1 mol of ionic lattice breaks up into gaseous ions. It is endothermic."
-            }
+            { "term": "Ionic lattice", "meaning": "A giant 3D grid of positive and negative ions held by strong attraction." },
+            { "term": "Gaseous ions", "meaning": "Ions so far apart that they no longer attract each other at all." },
+            { "term": "Aqueous ion", "meaning": "An ion in water, surrounded by water molecules. Written with (aq)." },
+            { "term": "Hydration", "meaning": "Water molecules gathering round an ion and being attracted to it." },
+            { "term": "Charge density", "meaning": "How much charge an ion has for its size. Small and highly charged means high charge density." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Hydration is exothermic. Polar water molecules are attracted to the ions: the δ− oxygen to cations and the δ+ hydrogens to anions.",
-            "Breaking the lattice is endothermic. It is the opposite of lattice formation.",
-            "Dissolving can be endothermic or exothermic overall, depending on which of the two is bigger.",
-            "A solid is more soluble when ΔsolH is exothermic or only slightly endothermic. Entropy also matters (see Entropy)."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Hydration of gaseous ions is exothermic.",
-            "Breaking the lattice is endothermic.",
-            "ΔsolH is the net effect of the two."
-          ]
+          "type": "quick-check",
+          "q": "What does (aq) after an ion tell you?",
+          "options": ["It is in a solid lattice", "It is surrounded by water molecules", "It is a gas"],
+          "answer": 1,
+          "right": "Right. Aqueous means in water: the ion is hydrated.",
+          "wrong": "Not quite. Aqua is Latin for water."
         }
       ]
     },
     {
-      "heading": "The enthalpy cycle for solution",
+      "heading": "The two enthalpy changes",
+      "stop": { "emoji": "📖", "word": "Words that score" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The cycle links the solid and the aqueous ions by two routes. The direct route is dissolving. The other goes through gaseous ions."
+          "text": "This stop gives the two definitions you must learn, with an equation for each."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Enthalpy change of solution, ΔsolH", "meaning": "The enthalpy change when **1 mol of a solute dissolves** in water to give a very dilute (infinitely dilute) solution." },
+            { "term": "Enthalpy change of hydration, ΔhydH", "meaning": "The enthalpy change when **1 mol of gaseous ions** dissolves in water to form 1 mol of aqueous ions." }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Solution of sodium chloride",
+          "formula": "NaCl(s) + aq → Na⁺(aq) + Cl⁻(aq)",
+          "arrows": [
+            { "point": "NaCl(s)", "label": "Starts as the solid" },
+            { "point": "Na⁺(aq)", "label": "Ends as aqueous ions" }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Hydration of a sodium ion",
+          "formula": "Na⁺(g) + aq → Na⁺(aq)",
+          "arrows": [
+            { "point": "Na⁺(g)", "label": "Starts as a gaseous ion" },
+            { "point": "Na⁺(aq)", "label": "One mole of aqueous ions" }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The difference is where you start. Solution starts from the **solid**. Hydration starts from **gaseous ions**, already pulled apart, and is for one kind of ion at a time."
+        },
+        { "type": "subheading", "text": "Lattice enthalpy, both ways round" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧊", "lead": "Lattice formation:", "text": "gaseous ions → 1 mol of solid. **Exothermic**, such as −787 kJ mol⁻¹ for NaCl. Often just called lattice enthalpy or lattice energy." },
+            { "emoji": "💥", "lead": "Lattice dissociation:", "text": "1 mol of solid → gaseous ions. **Endothermic**, +787 kJ mol⁻¹ for NaCl. Same size, opposite sign." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Starting the solution definition from gaseous ions", "right": "Solution starts from the solid; only hydration starts from gaseous ions" },
+            { "wrong": "Writing 1 mol of water or 1 mol of solution", "right": "It is 1 mol of solute, or 1 mol of gaseous ions" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which equation shows an enthalpy change of hydration?",
+          "options": ["KBr(s) + aq → K⁺(aq) + Br⁻(aq)", "Br⁻(g) + aq → Br⁻(aq)", "K⁺(g) + Br⁻(g) → KBr(s)"],
+          "answer": 1,
+          "right": "Yes. One mole of gaseous ions becomes aqueous ions.",
+          "wrong": "Not quite. Hydration starts from ions that are already gaseous."
+        }
+      ]
+    },
+    {
+      "heading": "Why the energy goes in and out",
+      "stop": { "emoji": "💧", "word": "Water meets ions" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Water is polar. Its oxygen is δ− and its hydrogens are δ+. Each end is attracted to an ion of the opposite charge."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "➕", "lead": "Round a cation, such as Na⁺:", "text": "the water molecules turn their **δ− oxygen** (and its lone pairs) towards the ion." },
+            { "emoji": "➖", "lead": "Round an anion, such as Cl⁻:", "text": "the water molecules turn their **δ+ hydrogens** towards the ion." },
+            { "emoji": "🔥", "lead": "Hydration is exothermic:", "text": "new attractions form between the ion and water, so energy is released." },
+            { "emoji": "🧊", "lead": "Breaking the lattice is endothermic:", "text": "energy is needed to pull the oppositely charged ions apart." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "ΔsolH is the balance of the two. It is small, and can be either sign, because it is the difference between two **large** numbers."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each change into exothermic or endothermic.",
+            "prompt": "Is this change exothermic or endothermic?",
+            "groups": ["Exothermic", "Endothermic"],
+            "items": [
+              { "text": "Na⁺(g) + aq → Na⁺(aq)", "group": 0 },
+              { "text": "Cl⁻(g) + aq → Cl⁻(aq)", "group": 0 },
+              { "text": "Ca²⁺(g) + 2Cl⁻(g) → CaCl₂(s)", "group": 0 },
+              { "text": "NaCl(s) → Na⁺(g) + Cl⁻(g)", "group": 1 },
+              { "text": "A salt dissolves and the water gets colder", "group": 1 },
+              { "text": "A salt dissolves and the water gets warmer", "group": 0 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Which part of a water molecule faces a Cl⁻ ion?",
+          "options": ["The oxygen atom", "The hydrogen atoms"],
+          "answer": 1,
+          "right": "Right. The δ+ hydrogens are attracted to the negative ion.",
+          "wrong": "Not quite. Opposite charges attract. Which end of water is δ+?"
+        }
+      ]
+    },
+    {
+      "heading": "The solution cycle",
+      "stop": { "emoji": "🔄", "word": "Two routes, one answer" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hess's law says the enthalpy change is the same whichever route you take. So you can get from the solid to the aqueous ions directly, or by going through the gaseous ions."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The indirect route for dissolving sodium chloride: the solid breaks into gaseous ions, then the gaseous ions are hydrated to give aqueous ions.",
+            "stops": [
+              { "emoji": "🧊", "label": "Solid", "word": "NaCl(s)" },
+              { "emoji": "💥", "label": "Break lattice", "word": "Na⁺(g) + Cl⁻(g)" },
+              { "emoji": "💧", "label": "Hydrate ions", "word": "Na⁺(aq) + Cl⁻(aq)" }
+            ]
+          }
         },
         {
           "type": "equation",
           "label": "Enthalpy change of solution",
-          "formula": "ΔsolH = −(lattice enthalpy of formation) + ΣΔhydH(ions)",
+          "formula": "ΔsolH = ΔLdissH + ΣΔhydH",
           "arrows": [
-            {
-              "point": "ΔsolH",
-              "label": "Enthalpy change of solution (kJ mol⁻¹)"
-            },
-            {
-              "point": "−(lattice enthalpy of formation)",
-              "label": "Minus a negative value: a positive term"
-            },
-            {
-              "point": "ΣΔhydH(ions)",
-              "label": "Both ions, each × its moles"
-            }
+            { "point": "ΔLdissH", "label": "Lattice dissociation (positive)" },
+            { "point": "ΣΔhydH", "label": "Every ion's hydration (negative)" }
+          ],
+          "where": ["If you are given lattice formation (negative), change its sign first."]
+        },
+        { "type": "subheading", "text": "Sodium chloride" },
+        {
+          "type": "worked",
+          "items": [
+            "Lattice dissociation of NaCl = +787 kJ mol⁻¹. ΔhydH(Na⁺) = −406, ΔhydH(Cl⁻) = −364 kJ mol⁻¹.",
+            "ΔsolH = 787 + (−406) + (−364)",
+            "ΔsolH = **+17 kJ mol⁻¹**: slightly endothermic."
           ]
         },
+        { "type": "subheading", "text": "Strontium chloride, SrCl₂" },
         {
-          "type": "steps",
+          "type": "paragraph",
+          "text": "One formula unit holds **two** Cl⁻ ions. So you hydrate two moles of Cl⁻, and that hydration enthalpy is doubled."
+        },
+        {
+          "type": "worked",
           "items": [
-            {
-              "lead": "Draw the cycle.",
-              "text": "Put the solid, NaCl(s), on the left and the aqueous ions, Na⁺(aq) + Cl⁻(aq), on the right. Put the gaseous ions below."
-            },
-            {
-              "lead": "Label the arrows.",
-              "text": "Solid to gaseous ions: +787 (lattice dissociation). Gaseous ions to aqueous ions: the two hydration enthalpies."
-            },
-            {
-              "lead": "Add them up.",
-              "text": "Na⁺ hydration is −406 kJ mol⁻¹ and Cl⁻ hydration is −364 kJ mol⁻¹. ΔsolH = 787 − 406 − 364 = +17 kJ mol⁻¹."
-            }
+            "Lattice formation of SrCl₂ = −2156 kJ mol⁻¹, so lattice dissociation = +2156.",
+            "ΔhydH(Sr²⁺) = −1483, ΔhydH(Cl⁻) = −364 kJ mol⁻¹.",
+            "ΔsolH = 2156 + (−1483) + 2 × (−364)",
+            "ΔsolH = 2156 − 1483 − 728 = **−55 kJ mol⁻¹**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise calculating the enthalpy change of solution of sodium chloride from the lattice enthalpy and the hydration enthalpies.",
-            "question": "For NaCl: lattice enthalpy of dissociation = +{d} kJ mol⁻¹, ΔhydH of Na⁺ = −{c} kJ mol⁻¹, ΔhydH of Cl⁻ = −{a} kJ mol⁻¹. Calculate ΔsolH.",
+            "alt": "Practise calculating the enthalpy change of solution of strontium chloride from its lattice enthalpy and the hydration enthalpies.",
+            "question": "SrCl₂: lattice enthalpy of formation −{L} kJ mol⁻¹, ΔhydH(Sr²⁺) −{c} kJ mol⁻¹, ΔhydH(Cl⁻) −364 kJ mol⁻¹. Calculate ΔsolH.",
             "variables": [
-              {
-                "id": "d",
-                "min": 785,
-                "max": 790,
-                "step": 1
-              },
-              {
-                "id": "c",
-                "min": 400,
-                "max": 410,
-                "step": 1
-              },
-              {
-                "id": "a",
-                "min": 360,
-                "max": 367,
-                "step": 1
-              }
+              { "id": "L", "min": 2140, "max": 2170, "step": 5 },
+              { "id": "c", "min": 1470, "max": 1500, "step": 5 }
             ],
-            "answer": {
-              "formula": "d - c - a",
-              "unit": "kJ mol⁻¹",
-              "decimals": 0
-            },
+            "answer": { "formula": "L - c - 728", "unit": "kJ mol⁻¹", "decimals": 0 },
             "working": [
-              "ΔsolH = lattice dissociation + hydration of Na⁺ + hydration of Cl⁻",
-              "= {d} − {c} − {a}",
-              "= **{answer}** kJ mol⁻¹"
+              "Lattice dissociation = +{L}: flip the sign of formation.",
+              "Two Cl⁻ ions: 2 × (−364) = −728.",
+              "ΔsolH = {L} − {c} − 728 = **{answer}** kJ mol⁻¹"
             ]
+          }
+        },
+        { "type": "subheading", "text": "As an energy level diagram" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Top level", "text": "The gaseous ions, Na⁺(g) + Cl⁻(g), sit highest." },
+            { "lead": "Lower levels", "text": "The solid, NaCl(s), and the aqueous ions, Na⁺(aq) + Cl⁻(aq), sit far below." },
+            { "lead": "Arrows", "text": "Draw lattice dissociation **up** from the solid to the gaseous ions, then hydration **down** to the aqueous ions.", "why": "Up is endothermic, down is exothermic." },
+            { "lead": "Solution arrow", "text": "Join the solid to the aqueous ions. If ΔsolH is endothermic, the aqueous ions sit a little above the solid." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Using the hydration of Cl⁻ once for SrCl₂", "right": "Multiply by the number of each ion in the formula" },
+            { "wrong": "Adding lattice formation (negative) straight in", "right": "Breaking the lattice is dissociation: use the positive value" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "For MgBr₂, how many times do you use ΔhydH(Br⁻) in the cycle?",
+          "options": ["Once", "Twice", "Three times"],
+          "answer": 1,
+          "right": "Right. There are two Br⁻ ions in each MgBr₂.",
+          "wrong": "Not quite. Count the bromide ions in the formula."
+        }
+      ]
+    },
+    {
+      "heading": "Finding a missing value",
+      "stop": { "emoji": "🧩", "word": "Rearrange the cycle" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Questions often give ΔsolH and ask for a hydration enthalpy or a lattice energy. Write the cycle equation first, put in the numbers you know, then solve."
+        },
+        { "type": "subheading", "text": "A hydration enthalpy: Br⁻ from NaBr" },
+        {
+          "type": "worked",
+          "items": [
+            "ΔsolH(NaBr) = −1, lattice dissociation = +747, ΔhydH(Na⁺) = −406 kJ mol⁻¹.",
+            "ΔsolH = ΔLdissH + ΔhydH(Na⁺) + ΔhydH(Br⁻)",
+            "−1 = 747 + (−406) + ΔhydH(Br⁻)",
+            "ΔhydH(Br⁻) = −1 − 747 + 406 = **−342 kJ mol⁻¹**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If the ion appears twice in the formula, solve for 2 × ΔhydH first. Then divide by 2 at the end."
+        },
+        { "type": "subheading", "text": "A lattice energy: LiCl" },
+        {
+          "type": "worked",
+          "items": [
+            "ΔsolH(LiCl) = −37, ΔhydH(Li⁺) = −519, ΔhydH(Cl⁻) = −364 kJ mol⁻¹.",
+            "Lattice formation = ΣΔhydH − ΔsolH",
+            "= (−519) + (−364) − (−37)",
+            "= −883 + 37 = **−846 kJ mol⁻¹**"
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "A data table often mixes Born–Haber values with solution values. Pick out only ΔsolH, the lattice term and the hydration enthalpies. A mark can be given just for choosing those."
+        },
+        {
+          "type": "quick-check",
+          "q": "ΔsolH of KF is −18 kJ mol⁻¹. The hydration enthalpies add up to −828 kJ mol⁻¹. What is the lattice formation enthalpy?",
+          "options": ["−846 kJ mol⁻¹", "−810 kJ mol⁻¹", "+810 kJ mol⁻¹"],
+          "answer": 1,
+          "right": "Right. −828 − (−18) = −810 kJ mol⁻¹.",
+          "wrong": "Not quite. Lattice formation = ΣΔhydH − ΔsolH. Watch the minus of a minus."
+        }
+      ]
+    },
+    {
+      "heading": "Charge and size",
+      "stop": { "emoji": "📏", "word": "Small and highly charged" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Both lattice and hydration enthalpies come from attraction to an ion's charge. So the same two things set how exothermic each one is."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⚡", "lead": "Higher ionic charge:", "text": "a stronger attraction to the oppositely charged ions or to water, so **more exothermic**." },
+            { "emoji": "🔬", "lead": "Smaller ionic radius:", "text": "the other ions, or water molecules, get **closer** to the charge, so the attraction is stronger and **more exothermic**." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Hydration enthalpies: charge matters most",
+            "alt": "A bar chart of the size of the hydration enthalpy: Li⁺ 519, Na⁺ 406, K⁺ 322, Mg²⁺ 1920, Ca²⁺ 1650 and Sr²⁺ 1480 kJ per mole. Each group falls as the ion gets bigger, and the 2+ ions are far bigger than the 1+ ions.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": { "title": "ion", "categories": ["Li⁺", "Na⁺", "K⁺", "Mg²⁺", "Ca²⁺", "Sr²⁺"] },
+              "y": { "title": "size in kJ mol⁻¹", "min": 0, "max": 2000, "step": 500 },
+              "series": [{ "name": "hydration enthalpy", "values": [519, 406, 322, 1920, 1650, 1480] }]
+            }
           }
         },
         {
           "type": "list",
           "items": [
-            "Energy level diagrams show the same information: the gaseous ions at the top, the solid and aqueous ions below, and arrows for each step.",
-            "To find a missing term, such as a hydration enthalpy, rearrange the cycle.",
-            "For a compound with a 2+ ion or two anions, such as MgCl₂, multiply by the number of moles of each ion."
+            "Down a group, the ions get **bigger** with the same charge, so hydration gets less exothermic: Li⁺ → Na⁺ → K⁺.",
+            "Across Na⁺, Mg²⁺, Al³⁺ the charge rises and the ion shrinks, so hydration gets far more exothermic.",
+            "Lattice enthalpy follows the same rules. NaCl's lattice enthalpy is more exothermic than KCl's, because the smaller Na⁺ ion gets closer to Cl⁻."
           ]
         },
         {
-          "type": "key-points",
+          "type": "tip",
+          "text": "Compare the **ions**: \"Na⁺ is a smaller ion than K⁺\". Several mark schemes give no mark for \"atomic radius\", and some give none for \"charge density\" alone, so say size and charge."
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "ΔsolH = lattice dissociation + hydration of the ions.",
-            "Multiply each hydration enthalpy by the number of ions in the formula.",
-            "Check the sign of lattice enthalpy: formation is negative, dissociation positive."
+            { "wrong": "\"The hydration enthalpy is bigger\"", "right": "Say more exothermic or more negative, so the direction is clear" },
+            { "wrong": "\"The ion forms hydrogen bonds with water\"", "right": "Say the ion attracts the polar water molecules more strongly" },
+            { "wrong": "\"Mg has a greater attraction\"", "right": "Name the attraction: between Mg²⁺ and Cl⁻, or between Mg²⁺ and water" }
           ]
+        },
+        { "type": "subheading", "text": "Why solubility is hard to predict" },
+        {
+          "type": "paragraph",
+          "text": "Make the ions bigger and both terms get less exothermic. ΔsolH is the small difference between them, so its direction depends on **which one changes more**."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⬇️", "lead": "Group 2 hydroxides:", "text": "OH⁻ is small, so the lattice enthalpy falls faster than the hydration enthalpy down the group. ΔsolH gets more exothermic, so they get **more soluble**." },
+            { "emoji": "⬆️", "lead": "Group 2 sulfates:", "text": "SO₄²⁻ is large, so the lattice enthalpy hardly changes, but hydration of the cation falls. ΔsolH gets less exothermic, so they get **less soluble**." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Entropy also affects whether a solid dissolves. That is in the note on entropy."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which ion has the most exothermic hydration enthalpy?",
+          "options": ["K⁺", "Ca²⁺", "Mg²⁺"],
+          "answer": 2,
+          "right": "Yes. Mg²⁺ has a 2+ charge and is the smallest of the three.",
+          "wrong": "Not quite. Look for the highest charge on the smallest ion."
         }
       ]
     },
     {
-      "heading": "Effect of ionic charge and radius",
+      "heading": "Measuring ΔsolH",
+      "stop": { "emoji": "🌡️", "word": "Measure, then divide" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Both the lattice enthalpy and the hydration enthalpy depend on the charge and size of the ions in the same way. The attraction is stronger when the ions have a higher charge density."
+          "text": "You can also find ΔsolH directly: dissolve a known mass of solid in water and measure the temperature change."
         },
         {
-          "type": "table",
-          "columns": ["Ion property", "Lattice enthalpy", "Hydration enthalpy"],
-          "rows": [
-            [
-              "Higher ionic charge",
-              "More exothermic: stronger attraction between ions",
-              "More exothermic: stronger attraction to water molecules"
-            ],
-            [
-              "Larger ionic radius",
-              "Less exothermic: charges further apart",
-              "Less exothermic: water molecules are further from the charge"
-            ]
-          ]
-        },
-        {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "Mg²⁺ has a much more exothermic hydration enthalpy than Na⁺, because it has twice the charge and is smaller.",
-            "Down Group 2 and Group 1 the cations get larger, so both the lattice and hydration enthalpies become less exothermic.",
-            "Solubility trends come from how fast each of these two changes with ionic size."
+            { "lead": "Weigh", "text": "Weigh the solid accurately, and measure a known mass or volume of water into a polystyrene cup." },
+            { "lead": "Start temperature", "text": "Record the water's temperature until it is steady." },
+            { "lead": "Dissolve", "text": "Add the solid, stir, and record the highest or lowest temperature.", "why": "Stirring makes it dissolve fully and evenly." },
+            { "lead": "Energy", "text": "Work out q = mcΔT, with m the mass of the solution and c = 4.18 J g⁻¹ K⁻¹." },
+            { "lead": "Divide", "text": "Divide q by the moles of solid. Give a **+** sign if the temperature fell, **−** if it rose." }
+          ]
+        },
+        { "type": "subheading", "text": "Potassium chloride" },
+        {
+          "type": "worked",
+          "items": [
+            "3.73 g of KCl dissolves to give 53.73 g of solution. The temperature falls by 3.8 °C.",
+            "q = 53.73 × 4.18 × 3.8 = 853.447 J = 0.853447 kJ",
+            "n(KCl) = 3.73 ÷ 74.6 = 0.0500 mol",
+            "ΔsolH = 0.853447 ÷ 0.0500 = 17.07, so **+17.1 kJ mol⁻¹** (the water cooled)"
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "High charge and small size give the largest enthalpies.",
-            "The trend applies to both lattice and hydration enthalpies.",
-            "ΔsolH depends on the difference between the two large numbers."
+            { "wrong": "Using the mass of solid for m in mcΔT", "right": "m is the mass of the solution being heated or cooled" },
+            { "wrong": "Leaving q in J and dividing", "right": "Change J to kJ before giving kJ mol⁻¹" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A salt dissolves and the temperature rises. What is the sign of ΔsolH?",
+          "options": ["Positive", "Negative"],
+          "answer": 1,
+          "right": "Right. The solution warmed, so energy was released: exothermic.",
+          "wrong": "Not quite. Heat given out to the water means the reaction lost energy."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Define the enthalpy change of hydration.",
-      "a": "The enthalpy change when 1 mol of gaseous ions dissolves in water to form 1 mol of aqueous ions.",
-      "marks": 2
+      "q": "Define the enthalpy change of solution.",
+      "a": "The enthalpy change when 1 mol of a solute dissolves completely in water to give a very dilute solution.",
+      "marks": 2,
+      "points": ["**1 mol of solute** (ionic solid) dissolves.", "In water, to give a very (infinitely) dilute solution."]
     },
     {
-      "q": "The lattice enthalpy of dissociation of MgCl₂ is +2526 kJ mol⁻¹. The hydration enthalpies are Mg²⁺ −1920 and Cl⁻ −364 kJ mol⁻¹. Calculate ΔsolH.",
-      "a": "ΔsolH = +2526 + (−1920) + 2 × (−364) = 2526 − 1920 − 728 = −122 kJ mol⁻¹.",
-      "marks": 3
+      "q": "For BaCl₂, ΔsolH = −13 kJ mol⁻¹, the lattice enthalpy of dissociation is +2056 kJ mol⁻¹ and ΔhydH(Cl⁻) = −364 kJ mol⁻¹. Calculate ΔhydH(Ba²⁺).",
+      "a": "−13 = 2056 + ΔhydH(Ba²⁺) + 2 × (−364), so ΔhydH(Ba²⁺) = −13 − 2056 + 728 = −1341 kJ mol⁻¹.",
+      "marks": 3,
+      "points": ["ΔsolH = ΔLdissH + ΔhydH(Ba²⁺) + 2ΔhydH(Cl⁻).", "Uses **2 × (−364)** = −728.", "ΔhydH(Ba²⁺) = **−1341 kJ mol⁻¹**."]
     },
     {
-      "q": "Explain why the hydration enthalpy of Mg²⁺ is more exothermic than that of Ca²⁺.",
-      "a": "Mg²⁺ is smaller than Ca²⁺ with the same charge, so its charge density is higher and it attracts water molecules more strongly.",
-      "marks": 2
+      "q": "A Sr²⁺ ion is larger than a Na⁺ ion, yet its hydration enthalpy is much more exothermic. Explain why.",
+      "a": "Sr²⁺ has twice the charge of Na⁺. The greater charge attracts the δ− oxygens of water molecules much more strongly, and this outweighs its larger size.",
+      "marks": 2,
+      "points": ["Sr²⁺ has a **higher charge** (2+ against 1+).", "So a **stronger attraction** to water molecules, which outweighs the larger radius."]
+    },
+    {
+      "q": "Describe how water molecules arrange themselves round a K⁺ ion and round a Br⁻ ion.",
+      "a": "Round K⁺, the water molecules point their δ− oxygen atoms towards the ion. Round Br⁻, they point their δ+ hydrogen atoms towards the ion.",
+      "marks": 2,
+      "points": ["K⁺: the **δ− oxygen** faces the ion.", "Br⁻: the **δ+ hydrogens** face the ion."]
+    },
+    {
+      "q": "Explain why the lattice enthalpy of KF is more exothermic than that of KBr.",
+      "a": "F⁻ is a smaller ion than Br⁻, so it gets closer to K⁺. The attraction between the oppositely charged ions is stronger.",
+      "marks": 2,
+      "points": ["**F⁻ is a smaller ion** than Br⁻.", "Stronger attraction between K⁺ and the halide ion."]
+    },
+    {
+      "q": "2.50 g of NH₄Cl (M = 53.5 g mol⁻¹) dissolves to give 52.5 g of solution, and the temperature falls by 3.1 °C. Calculate ΔsolH. Use c = 4.18 J g⁻¹ K⁻¹.",
+      "a": "q = 52.5 × 4.18 × 3.1 = 680.295 J. n = 2.50 ÷ 53.5 = 0.046729 mol. ΔsolH = 0.680295 ÷ 0.046729 = +14.6 kJ mol⁻¹.",
+      "marks": 3,
+      "points": ["q = 680.295 J (0.680 kJ).", "n = 0.0467 mol.", "ΔsolH = **+14.6 kJ mol⁻¹** (positive: the water cooled)."]
     }
   ],
   "boards": {
     "ocr_alevel": {
       "spec_codes": ["OCR 5.2.1c", "OCR 5.2.1d", "OCR 5.2.1e"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Definitions are required for enthalpy change of solution and enthalpy change of hydration. Details of infinite dilution are not required.",
-                "Use simple ionic solids such as NaCl and MgCl₂ for the cycles and calculations."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "51794a6b-8245-40d5-9edc-5bea866ce09e",
+        "source": "OCR nov 2021, Paper 1, Q16(c)(iv)",
+        "question": "The enthalpy changes of solution of the magnesium halides show a trend from MgF₂ to MgI₂.\n\n**Explain why it is difficult to predict whether the enthalpy change of solution becomes more exothermic or less exothermic down the group from MgF₂ to MgI₂.**",
+        "marks": 4,
+        "think": [
+          "What changes down the group? The halide ion gets bigger.",
+          "A bigger halide ion is attracted less to Mg²⁺, so the lattice enthalpy is less exothermic.",
+          "It is also attracted less to water, so its hydration enthalpy is less exothermic.",
+          "ΔsolH depends on both, and you can't tell which changes more."
+        ],
+        "answer_points": [
+          "The **halide ion gets larger** down the group.",
+          "The **lattice enthalpy is less exothermic**: the halide ion is attracted less to Mg²⁺.",
+          "The **hydration enthalpy is less exothermic**: the halide ion is attracted less to water.",
+          "It is hard to tell whether the lattice or the hydration enthalpy has the **bigger effect**."
+        ],
+        "tip": "Talk about the ionic radius, never the atomic radius. \"Less negative\" is accepted as well as \"less exothermic\", but just \"smaller\" is ignored."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 13A.9", "EDEX 13A.10", "EDEX 13A.11"],
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Two meanings of hydration",
+          "stop": { "emoji": "🫧", "word": "Ions or crystals" },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "Use energy cycles and energy level diagrams to calculate ΔsolH, ΔhydH and lattice energy.",
-                "Give the effect of ionic charge and radius on the values of lattice energy and enthalpy change of hydration."
+              "type": "paragraph",
+              "text": "\"Hydration\" can also mean a solid salt taking in its **water of crystallisation**. That is a different change from hydrating gaseous ions."
+            },
+            {
+              "type": "equation",
+              "label": "Hydrating a salt",
+              "formula": "CuSO₄(s) + 5H₂O(l) → CuSO₄·5H₂O(s)",
+              "arrows": [
+                { "point": "CuSO₄(s)", "label": "Anhydrous solid" },
+                { "point": "CuSO₄·5H₂O(s)", "label": "Hydrated solid" }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "You can't measure this directly. Instead, measure ΔsolH for the anhydrous salt and for the hydrated salt. Both dissolve to the same solution, so the enthalpy of hydrating the salt = ΔsolH(anhydrous) − ΔsolH(hydrated)."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "ΔsolH(CuSO₄) = −66.5 and ΔsolH(CuSO₄·5H₂O) = +11.7 kJ mol⁻¹.",
+                "Hydrating the salt = −66.5 − (+11.7) = **−78.2 kJ mol⁻¹**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Anhydrous salt X has ΔsolH = −40 kJ mol⁻¹. Its hydrated form has ΔsolH = +10 kJ mol⁻¹. What is the enthalpy change for hydrating anhydrous X?",
+              "options": ["−30 kJ mol⁻¹", "−50 kJ mol⁻¹", "+50 kJ mol⁻¹"],
+              "answer": 1,
+              "right": "Right. −40 − (+10) = −50 kJ mol⁻¹.",
+              "wrong": "Not quite. Go anhydrous → solution, then back from the solution to the hydrated solid."
             }
           ]
         }
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "45e9809c-ed81-4269-ba31-8ae30af0ba55",
+        "source": "EDEXCEL nov 2021, Paper 1, Q9(c)",
+        "question": "An energy cycle links Ca²⁺(g) + 2Br⁻(g), CaBr₂(s) and Ca²⁺(aq) + 2Br⁻(aq).\n\nEnthalpy change of solution of CaBr₂ = −73 kJ mol⁻¹. Enthalpy change of hydration of Ca²⁺ = −1577 kJ mol⁻¹. Enthalpy change of hydration of Br⁻ = −336 kJ mol⁻¹.\n\n**Calculate the lattice energy of calcium bromide.**",
+        "marks": 2,
+        "think": [
+          "Lattice energy goes from gaseous ions to the solid, so it is the formation direction.",
+          "Gaseous ions → aqueous ions directly is ΣΔhydH. The other way round is lattice energy, then ΔsolH.",
+          "So lattice energy = ΣΔhydH − ΔsolH, with two Br⁻ ions."
+        ],
+        "answer_points": [
+          "Hess's law: lattice energy = ΔhydH(Ca²⁺) + 2ΔhydH(Br⁻) − ΔsolH = −1577 + 2 × (−336) − (−73).",
+          "Lattice energy = **−2176 kJ mol⁻¹**."
+        ],
+        "tip": "Using −336 only once gives −1840 and loses a mark. A positive answer, +2176, also loses one."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 23.2.1", "CAIE 23.2.2", "CAIE 23.2.3", "CAIE 23.2.4"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Use the symbols ΔHhyd and ΔHsol.",
-                "Explain, in qualitative terms, how ionic charge and ionic radius change the size of an enthalpy change of hydration."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "ef375ef9-ada2-4b43-8621-a4677e736f40",
+        "source": "CAMBRIDGE nov 2024, Paper 42, Q2(b)(iii)",
+        "question": "The data, in kJ mol⁻¹, are: enthalpy change of solution of MgCl₂ −155; enthalpy change of formation of MgCl₂ −642; first ionisation energy of Mg +736; second ionisation energy of Mg +1450; electron affinity of Cl −349; enthalpy change of hydration of Mg²⁺ −1920; enthalpy change of hydration of Cl⁻ −364.\n\n**Calculate a value for the lattice energy of magnesium chloride, ΔHlatt MgCl₂(s), by selecting and using appropriate data.**",
+        "marks": 3,
+        "think": [
+          "There is no atomisation data, so a Born–Haber cycle won't work. Use the solution cycle.",
+          "Pick ΔHsol, ΔHhyd(Mg²⁺) and ΔHhyd(Cl⁻) only.",
+          "MgCl₂ has two Cl⁻, so double that hydration enthalpy.",
+          "ΔHlatt = ΣΔHhyd − ΔHsol."
+        ],
+        "answer_points": [
+          "Selects **155, 1920 and 364** only.",
+          "Uses **2 × 364** for the two chloride ions.",
+          "ΔHlatt = −1920 + 2 × (−364) − (−155) = **−2493 kJ mol⁻¹**."
+        ],
+        "tip": "The first mark is for choosing only the three solution-cycle values. The Born–Haber values in the table are there to tempt you."
+      }
     },
     "aqa_alevel": {
       "spec_codes": ["AQA 3.1.8.1"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Define the enthalpy of hydration.",
-                "Use cycles to calculate enthalpies of solution for ionic compounds from lattice enthalpies and enthalpies of hydration, as part of Born–Haber work."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "1524b598-b03a-4038-8d2f-f918c90517ce",
+        "source": "AQA jun 2020, Paper 1, Q01.5",
+        "question": "Calcium bromide dissolves in water. Enthalpy of solution of calcium bromide = −110 kJ mol⁻¹. Enthalpy of lattice formation of calcium bromide = −2176 kJ mol⁻¹. Enthalpy of hydration of calcium ions = −1650 kJ mol⁻¹.\n\n**Use the data to calculate the enthalpy of hydration, in kJ mol⁻¹, of bromide ions.**",
+        "marks": 3,
+        "think": [
+          "Write the cycle: ΔsolH = lattice dissociation + ΔhydH(Ca²⁺) + 2ΔhydH(Br⁻).",
+          "Lattice dissociation is +2176: flip the sign of formation.",
+          "Solve for 2ΔhydH(Br⁻), then halve it."
+        ],
+        "answer_points": [
+          "ΔsolH = ΔLdissH + ΔhydH(Ca²⁺) + 2ΔhydH(Br⁻), so −110 = 2176 + (−1650) + 2ΔhydH(Br⁻).",
+          "2ΔhydH(Br⁻) = **−636**.",
+          "ΔhydH(Br⁻) = **−318 kJ mol⁻¹**."
+        ],
+        "tip": "Forgetting to halve (−636) or losing the sign (+318) still earns 2 marks. Only −318 earns all 3."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "f5b71f51-09e2-46cf-9136-64fe0f60fe6b",
       "daad7e28-164d-4eab-8769-a6e9fda7eb40",
@@ -292,8 +587,11 @@
       "40dfc349-4a15-4a3c-9905-4d0c9c8f15d7",
       "309b2edf-cbe1-421e-989e-b717b1557534"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "51794a6b-8245-40d5-9edc-5bea866ce09e",
+      "45e9809c-ed81-4269-ba31-8ae30af0ba55",
+      "ef375ef9-ada2-4b43-8621-a4677e736f40",
+      "1524b598-b03a-4038-8d2f-f918c90517ce"
+    ]
   }
 }
