@@ -3,121 +3,132 @@
   "concept_id": "aphys-016",
   "subject": "physics",
   "title": "Work, kinetic and potential energy",
-  "key_idea": "Work done is the energy transferred by a force. It equals force × distance moved in the direction of the force. Energy is never created or destroyed, so work done changes kinetic energy and gravitational potential energy by the same amount.",
+  "key_idea": "Work done is the energy a force transfers: force × distance moved in the direction of the force. Energy is never created or destroyed. So potential energy lost equals kinetic energy gained plus the work done against resistive forces.",
   "sections": [
     {
-      "heading": "Work done by a force",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A force does work when it moves something. This section covers the size of the work and its link to energy."
+          "text": "Energy is what lets things happen: a ball fly, a car climb, brakes get hot. You can't create it or destroy it. You can only move it from one store to another, and forces doing **work** are how it moves."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of energy as money held in several bank accounts. Money moves between accounts when you make a payment, but the bank never prints any or burns any. Add up every account and the total is always the same.",
+          "map": [
+            { "emoji": "🏦", "lead": "The accounts", "text": "are the energy **stores**: kinetic, gravitational potential, thermal, elastic, chemical." },
+            { "emoji": "💸", "lead": "A payment", "text": "is **work done** by a force: it moves energy from one store to another." },
+            { "emoji": "🟰", "lead": "The total never changing", "text": "is the **conservation of energy**." }
+          ]
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Work done",
-              "meaning": "The energy transferred when a force moves an object. It is force × displacement in the direction of the force."
-            },
-            {
-              "term": "Joule (J)",
-              "meaning": "The unit of work and energy. One joule is the work done when a force of 1 N moves an object 1 m in the direction of the force."
-            }
+            { "term": "Work done", "meaning": "The energy transferred when a force moves the point it acts on." },
+            { "term": "Joule (J)", "meaning": "The work done when a force of 1 N moves its point of application 1 m in the direction of the force. 1 J = 1 N m." },
+            { "term": "Isolated system", "meaning": "A group of objects that no energy enters or leaves." },
+            { "term": "Dissipated", "meaning": "Spread out to the surroundings, usually as thermal energy, where it is no longer useful." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A force of 1 N pushes a box 1 m along its line. How much work does it do?",
+          "options": ["1 W", "1 J", "1 N"],
+          "answer": 1,
+          "right": "Right. 1 N × 1 m = 1 J, which is 1 N m.",
+          "wrong": "Not quite. Work is an energy. What is the unit of energy?"
+        }
+      ]
+    },
+    {
+      "heading": "Work done by a force",
+      "stop": { "emoji": "💪", "word": "Along the motion" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Only the part of a force along the movement does work. A force at an angle has to be resolved first."
         },
         {
           "type": "equation",
           "label": "Work done",
           "formula": "W = Fs cos θ",
           "arrows": [
-            {
-              "point": "W",
-              "label": "Work done (J)"
-            },
-            {
-              "point": "F",
-              "label": "Force (N)"
-            },
-            {
-              "point": "s",
-              "in": "Fs",
-              "label": "Displacement (m)"
-            },
-            {
-              "point": "θ",
-              "label": "Angle between force and displacement"
-            }
+            { "point": "W", "label": "Work done (J)" },
+            { "point": "F", "label": "Force (N)" },
+            { "point": "s", "in": "Fs", "label": "Distance moved (m)" },
+            { "point": "θ", "label": "Angle between force and movement" }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Only the component of the force **along the movement** does work: F cos θ.",
-            "If the force is along the movement, θ = 0° and W = Fs.",
-            "If the force is at 90° to the movement, W = 0. A force at right angles does no work.",
-            "The energy transferred to an object is equal to the work done on it."
+            { "emoji": "➡️", "lead": "Force along the movement:", "text": "θ = 0°, cos θ = 1, so W = Fs." },
+            { "emoji": "⤴️", "lead": "Force at an angle:", "text": "only the component **F cos θ** along the movement does work." },
+            { "emoji": "⬆️", "lead": "Force at 90° to the movement:", "text": "cos 90° = 0, so it does **no work**." },
+            { "emoji": "🔄", "lead": "Work = energy transferred.", "text": "The work a force does on an object equals the energy it gives that object." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Work done = Fs cos θ, in joules.",
-            "Only the component of force along the displacement does work.",
-            "Energy transferred = work done."
+            "A rope pulls a sledge **12 m** along level snow with a force of **80 N** at **30°** above the horizontal.",
+            "W = Fs cos θ = 80 × 12 × cos 30°",
+            "W = 960 × 0.866 = **831 J**"
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort forces into those that do work and those that do no work.",
+            "prompt": "Does the force do work on the object?",
+            "groups": ["Does work", "Does no work"],
+            "items": [
+              { "text": "Your pull on a suitcase you drag along", "group": 0 },
+              { "text": "The weight of a falling apple", "group": 0 },
+              { "text": "Friction on a box sliding to a stop", "group": 0 },
+              { "text": "A crane lifting a load at steady speed", "group": 0 },
+              { "text": "The weight of a car on a level road", "group": 1 },
+              { "text": "The floor's push up on a box sliding along it", "group": 1 },
+              { "text": "Your hands holding a bag still overhead", "group": 1 },
+              { "text": "A string pulling a ball round in a circle", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Multiplying the force by the distance whatever its direction", "right": "Use only the component along the movement, F cos θ" },
+            { "wrong": "Using sin θ for an angle measured from the movement", "right": "The angle is from the movement, so it is cos θ" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You carry a heavy bag along a level corridor at steady speed. How much work does your upward push do on the bag?",
+          "options": ["mg × the distance", "Zero", "It depends on your speed"],
+          "answer": 1,
+          "right": "Right. The push is at 90° to the movement, so cos θ = 0.",
+          "wrong": "Not quite. What is the angle between your push and the way the bag moves?"
         }
       ]
     },
     {
-      "heading": "Conservation of energy",
+      "heading": "Kinetic and potential energy",
+      "stop": { "emoji": "🎢", "word": "Moving and raised" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Energy can be transferred from one form to another, but the total stays the same."
-        },
-        {
-          "type": "list",
-          "items": [
-            "The **principle of conservation of energy**: energy cannot be created or destroyed. It can only be transferred from one form to another.",
-            "The total energy of a closed system is constant.",
-            "Common forms include kinetic, gravitational potential, elastic, thermal, chemical and electrical energy.",
-            "Work done by a force is one way of transferring energy.",
-            "Not all energy ends up as useful energy. Some is transferred to the surroundings as thermal energy."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Total energy is conserved.",
-            "Energy is transferred between forms, for example by work done."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Kinetic and gravitational potential energy",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Moving objects have kinetic energy. Raised objects have gravitational potential energy."
+          "text": "Two stores turn up in almost every energy question. A moving object has **kinetic energy**. A raised object has **gravitational potential energy**."
         },
         {
           "type": "equation",
           "label": "Kinetic energy",
           "formula": "Eₖ = ½mv²",
           "arrows": [
-            {
-              "point": "Eₖ",
-              "label": "Kinetic energy (J)"
-            },
-            {
-              "point": "m",
-              "label": "Mass (kg)"
-            },
-            {
-              "point": "v",
-              "label": "Speed (m/s)"
-            }
+            { "point": "Eₖ", "label": "Kinetic energy (J)" },
+            { "point": "m", "label": "Mass (kg)" },
+            { "point": "v", "label": "Speed (m s⁻¹)" }
           ]
         },
         {
@@ -125,98 +136,51 @@
           "label": "Change in gravitational potential energy",
           "formula": "ΔEₚ = mgΔh",
           "arrows": [
-            {
-              "point": "ΔEₚ",
-              "label": "Change in potential energy (J)"
-            },
-            {
-              "point": "m",
-              "label": "Mass (kg)"
-            },
-            {
-              "point": "g",
-              "label": "Field strength: 9.81 N/kg near Earth"
-            },
-            {
-              "point": "Δh",
-              "label": "Change in height (m)"
-            }
+            { "point": "ΔEₚ", "label": "Change in potential energy (J)" },
+            { "point": "g", "label": "9.81 N kg⁻¹ near Earth" },
+            { "point": "Δh", "label": "Change in height (m)" }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "The formula for ΔEₚ holds in a uniform gravitational field, so for heights that are small compared with the radius of the Earth."
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "slider",
-            "alt": "A slider showing an object falling from a height. The gravitational potential energy lost equals the kinetic energy gained, so the speed at the bottom depends on the height.",
-            "inputs": [
-              {
-                "id": "m",
-                "label": "Mass",
-                "unit": "kg",
-                "min": 0.5,
-                "max": 10,
-                "step": 0.5,
-                "value": 2
-              },
-              {
-                "id": "h",
-                "label": "Height fallen",
-                "unit": "m",
-                "min": 1,
-                "max": 50,
-                "step": 1,
-                "value": 10
-              }
-            ],
-            "outputs": [
-              {
-                "label": "Gravitational potential energy lost",
-                "unit": "J",
-                "formula": "m * 9.81 * h",
-                "decimals": 1
-              },
-              {
-                "label": "Kinetic energy gained (no air resistance)",
-                "unit": "J",
-                "formula": "m * 9.81 * h",
-                "decimals": 1
-              },
-              {
-                "label": "Speed at the bottom",
-                "unit": "m/s",
-                "formula": "sqrt(2 * 9.81 * h)",
-                "decimals": 1
-              }
-            ]
-          }
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "When an object falls with no resistive forces, potential energy lost = kinetic energy gained.",
-            "Equating them gives ½mv² = mgΔh, so v = √(2gΔh). The mass cancels.",
-            "When an object rises, kinetic energy is transferred to gravitational potential energy."
+            { "emoji": "🌍", "lead": "mgΔh needs a uniform field:", "text": "g must stay the same, so the height change is small compared with the Earth's radius." },
+            { "emoji": "✖️", "lead": "Double the speed,", "text": "and the kinetic energy is **four times** as big, because v is squared." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Eₖ = ½mv² and ΔEₚ = mgΔh.",
-            "Without resistive forces, potential energy lost equals kinetic energy gained."
+            "A **1200 kg** car speeds up from **10 m s⁻¹** to **20 m s⁻¹**. Find the gain in kinetic energy.",
+            "Before: ½ × 1200 × 10² = 60 000 J",
+            "After: ½ × 1200 × 20² = 240 000 J",
+            "Gain = 240 000 − 60 000 = **1.8 × 10⁵ J**"
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Working out ½m(Δv)², here ½ × 1200 × 10²", "right": "Find each kinetic energy, then subtract: ½mv² − ½mu²" },
+            { "wrong": "Using the mass in grams", "right": "Mass must be in kg for an answer in joules" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A 50 kg climber goes 12 m up a wall. What is her gain in gravitational potential energy?",
+          "options": ["600 J", "5900 J", "59 000 J"],
+          "answer": 1,
+          "right": "Right. 50 × 9.81 × 12 = 5886 J, about 5900 J.",
+          "wrong": "Not quite. Multiply mass, g and the height."
         }
       ]
     },
     {
       "heading": "Where the formulae come from",
+      "stop": { "emoji": "📜", "word": "Derive them" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Both formulae follow from W = Fs and the equations of motion."
+          "text": "You need to derive both formulae from W = Fs. Each energy is just the work a force did to put it there."
         },
         {
           "type": "subheading",
@@ -225,18 +189,9 @@
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Lift",
-              "text": "Lift a mass m slowly through a height Δh. The lifting force equals the weight, F = mg."
-            },
-            {
-              "lead": "Work",
-              "text": "Work done = Fs = mg × Δh."
-            },
-            {
-              "lead": "Store",
-              "text": "This work is stored as gravitational potential energy, so ΔEₚ = mgΔh."
-            }
+            { "lead": "Lift at steady speed", "text": "The lifting force equals the weight, F = mg." },
+            { "lead": "Work done", "text": "It moves up through Δh, so W = Fs = mgΔh." },
+            { "lead": "Stored", "text": "That work becomes potential energy: ΔEₚ = mgΔh.", "why": "F = mg is constant only in a uniform field." }
           ]
         },
         {
@@ -246,104 +201,311 @@
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Accelerate",
-              "text": "A constant resultant force F accelerates a mass m from rest to speed v over a distance s. F = ma."
-            },
-            {
-              "lead": "Motion",
-              "text": "From the equations of motion, v² = 2as, so s = v² / 2a."
-            },
-            {
-              "lead": "Work",
-              "text": "Work done = Fs = ma × v² / 2a = ½mv²."
-            },
-            {
-              "lead": "Store",
-              "text": "This work becomes kinetic energy, so Eₖ = ½mv²."
-            }
+            { "lead": "Push from rest", "text": "A constant resultant force F gives mass m an acceleration a, so W = Fs = mas." },
+            { "lead": "Equation of motion", "text": "From rest, v² = 2as, so as = v² ÷ 2." },
+            { "lead": "Substitute", "text": "W = m × v² ÷ 2 = ½mv², which is the kinetic energy gained." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "tip",
+          "text": "A derivation scores in three steps: W = Fs (or mas), an equation of motion such as v² = 2as, and then the substitution that ends with ½mv². Show each one."
+        },
+        {
+          "type": "quick-check",
+          "q": "In deriving Eₖ = ½mv², which equation replaces s?",
+          "options": ["v = u + at", "v² = u² + 2as with u = 0", "F = mg"],
+          "answer": 1,
+          "right": "Right. With u = 0 it gives s = v² ÷ 2a, which cancels the a.",
+          "wrong": "Not quite. You need an equation with s and v but not t."
+        }
+      ]
+    },
+    {
+      "heading": "Conservation of energy",
+      "stop": { "emoji": "♻️", "word": "The total stays" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Energy cannot be created or destroyed, only transferred. So the total energy of an isolated system stays constant. Use it by setting the total before equal to the total after."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A ball thrown up and caught: kinetic energy at the throw, gravitational potential energy at the top, then kinetic energy again on the way down, ignoring air resistance.",
+            "stops": [
+              { "emoji": "🤾", "label": "Throw", "word": "All kinetic" },
+              { "emoji": "⬆️", "label": "Rising", "word": "Kinetic to potential" },
+              { "emoji": "🔝", "label": "Top", "word": "All potential" },
+              { "emoji": "⬇️", "label": "Falling", "word": "Potential to kinetic" }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "With no air resistance, potential energy lost equals kinetic energy gained: mgΔh = ½mv². The mass cancels, so every object dropped from the same height lands at the same speed."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "slider",
+            "alt": "A slider for an object dropped from rest. Changing the mass and the height changes the potential energy it turns into kinetic energy, but only the height changes the speed at the bottom.",
+            "inputs": [
+              { "id": "m", "label": "Mass", "unit": "kg", "min": 0.5, "max": 10, "step": 0.5, "value": 2 },
+              { "id": "h", "label": "Height fallen", "unit": "m", "min": 1, "max": 50, "step": 1, "value": 10 }
+            ],
+            "outputs": [
+              { "label": "Potential energy turned to kinetic", "unit": "J", "formula": "m * 9.81 * h", "decimals": 1 },
+              { "label": "Speed at the bottom, √(2gh)", "unit": "m s⁻¹", "formula": "sqrt(2 * 9.81 * h)", "decimals": 1 }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "When it is already moving"
+        },
+        {
+          "type": "worked",
           "items": [
-            "ΔEₚ = mgΔh comes from W = Fs with F = mg.",
-            "Eₖ = ½mv² comes from W = Fs with F = ma and v² = 2as."
+            "A ball is thrown at **4.0 m s⁻¹** from the top of a **5.0 m** wall. Ignore air resistance. Find its speed at the ground.",
+            "Kinetic energy at the start + potential energy lost = kinetic energy at the end",
+            "½mu² + mgΔh = ½mv², so v² = u² + 2gΔh",
+            "v² = 4.0² + 2 × 9.81 × 5.0 = 114.1",
+            "v = √114.1 = **10.7 m s⁻¹**, whichever way it was thrown"
           ]
+        },
+        {
+          "type": "tip",
+          "text": "If the object is moving at the start, the schemes' equation is **initial kinetic energy + potential energy lost = final kinetic energy**. Leaving out the starting kinetic energy loses the method mark."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the speed of a ball dropped from rest at the moment it hits the ground.",
+            "question": "A ball is dropped from rest from a height of {h} m. Ignoring air resistance, find its speed just before it hits the ground. Use g = 9.81 N kg⁻¹.",
+            "variables": [{ "id": "h", "min": 1, "max": 20, "step": 0.5 }],
+            "answer": { "formula": "sqrt(2 * 9.81 * h)", "unit": "m s⁻¹", "decimals": 1 },
+            "working": ["mgΔh = ½mv², so v = √(2gΔh)", "v = √(2 × 9.81 × {h})", "v = {answer} m s⁻¹"]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A 1 kg ball and a 5 kg ball slide down the same frictionless ramp from rest. Which is faster at the bottom?",
+          "options": ["The 1 kg ball", "The 5 kg ball", "They are just as fast"],
+          "answer": 2,
+          "right": "Right. In mgΔh = ½mv² the mass cancels, so v = √(2gΔh) for both.",
+          "wrong": "Not quite. Write mgΔh = ½mv². What happens to m?"
+        }
+      ]
+    },
+    {
+      "heading": "Work against resistive forces",
+      "stop": { "emoji": "🛑", "word": "Where it goes" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Real objects feel friction and air resistance. The work done against them is energy dissipated, mostly as thermal energy. It is still in the total, just no longer kinetic or potential."
+        },
+        {
+          "type": "equation",
+          "label": "Energy with resistive forces",
+          "formula": "mgΔh = ½mv² + Fs",
+          "arrows": [
+            { "point": "mgΔh", "label": "Potential energy lost (J)" },
+            { "point": "½mv²", "label": "Kinetic energy gained (J)" },
+            { "point": "Fs", "label": "Work against resistance (J)" }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A **60 kg** skier starts from rest and drops **20 m** in height along **150 m** of slope. She reaches **15 m s⁻¹**. Find the average resistive force.",
+            "Potential energy lost: 60 × 9.81 × 20 = 11 772 J",
+            "Kinetic energy gained: ½ × 60 × 15² = 6750 J",
+            "Work against resistance: 11 772 − 6750 = 5022 J",
+            "Force = 5022 ÷ 150 = **33 N**, using the distance along the slope"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🚗", "lead": "Braking to a stop:", "text": "the braking force × stopping distance = the kinetic energy lost. A 1500 kg car at 20 m s⁻¹ stopping in 40 m needs 300 000 ÷ 40 = 7500 N." },
+            { "emoji": "🔥", "lead": "Say where the heat goes:", "text": "into the brakes, the tyres, the road or the air, whichever is doing the slowing." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the speed of a trolley at the bottom of a ramp when some energy is lost to friction.",
+            "question": "A {m} kg trolley rolls from rest down a ramp, dropping {h} m in height. {W} J of work is done against friction. Find its speed at the bottom. Use g = 9.81 N kg⁻¹.",
+            "variables": [
+              { "id": "m", "min": 1, "max": 3, "step": 0.5 },
+              { "id": "h", "min": 0.5, "max": 1, "step": 0.1 },
+              { "id": "W", "min": 1, "max": 4, "step": 0.5 }
+            ],
+            "answer": { "formula": "sqrt(2 * (m * 9.81 * h - W) / m)", "unit": "m s⁻¹", "decimals": 2 },
+            "working": [
+              "Potential energy lost = {m} × 9.81 × {h}",
+              "Kinetic energy = potential energy lost − {W}",
+              "v = √(2 × kinetic energy ÷ {m}) = {answer} m s⁻¹"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Dividing the lost energy by the drop in height", "right": "Divide by the distance the force acts along, here the slope" },
+            { "wrong": "Saying the energy is destroyed", "right": "It is transferred to thermal energy in named surroundings" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "When you describe energy going to thermal energy, name what gets hotter: the gravel, the brakes, the air. One mark scheme gives the mark only when you do."
+        },
+        {
+          "type": "quick-check",
+          "q": "A ball falls 10 m with air resistance. Compared with mgΔh, its kinetic energy at the bottom is:",
+          "options": ["Larger", "The same", "Smaller"],
+          "answer": 2,
+          "right": "Right. Part of the potential energy did work against air resistance.",
+          "wrong": "Not quite. Where else could some of the potential energy have gone?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A rope pulls a sledge 12 m along level ground with a force of 80 N at 30° above the horizontal. Calculate the work done by the rope.",
-      "a": "W = Fs cos θ = 80 × 12 × cos 30° = 830 J (831 J).",
-      "marks": 2
+      "q": "Define the joule.",
+      "a": "The work done when a force of 1 N moves its point of application 1 m in the direction of the force.",
+      "marks": 1,
+      "points": ["Work done when **1 N** moves its point of application **1 m in the direction of the force**"]
     },
     {
-      "q": "A 0.40 kg ball is dropped from a height of 5.0 m. Ignoring air resistance, calculate its speed just before it hits the ground.",
-      "a": "mgΔh = ½mv². v = √(2gΔh) = √(2 × 9.81 × 5.0) = 9.9 m/s.",
-      "marks": 3
+      "q": "A crate is pulled 15 m across a floor by a rope with a tension of 60 N at 40° to the horizontal. Find the work done by the rope.",
+      "a": "W = Fs cos θ = 60 × 15 × cos 40° = 690 J.",
+      "marks": 2,
+      "points": ["Uses the component along the floor: W = 60 × 15 × cos 40°", "W = **690 J**"]
     },
     {
-      "q": "Show that the work done in lifting a mass m through a height Δh at constant speed is mgΔh.",
-      "a": "At constant speed the lifting force equals the weight, F = mg. Work done = force × distance moved in the direction of the force = mg × Δh.",
-      "marks": 2
+      "q": "A constant resultant force speeds a trolley of mass m up from rest to speed v. Starting from the work the force does, derive the trolley's kinetic energy.",
+      "a": "W = Fs = mas. From rest, v² = 2as, so as = v²/2. So W = ½mv², which is the kinetic energy gained.",
+      "marks": 3,
+      "points": ["W = Fs = mas", "v² = 2as, so as = v² ÷ 2", "W = **½mv²**"]
+    },
+    {
+      "q": "A stone is thrown downwards at 3.0 m s⁻¹ from a cliff 8.0 m high. Ignoring air resistance, find its speed as it hits the sea.",
+      "a": "½mu² + mgΔh = ½mv², so v² = 3.0² + 2 × 9.81 × 8.0 = 166, and v = 12.9 m s⁻¹.",
+      "marks": 2,
+      "points": ["Initial kinetic energy + potential energy lost = final kinetic energy", "v = **12.9 m s⁻¹**"]
+    },
+    {
+      "q": "A cyclist and bike of total mass 80 kg freewheel from rest down a hill. They drop 10 m in height over 200 m of road and reach 12 m s⁻¹. Find the average resistive force.",
+      "a": "Potential energy lost = 7848 J. Kinetic energy gained = 5760 J. Work against resistance = 2088 J. Force = 2088 ÷ 200 = 10 N.",
+      "marks": 3,
+      "points": ["Potential energy lost = 80 × 9.81 × 10 = 7848 J; kinetic energy = ½ × 80 × 12² = 5760 J", "Work against resistance = 2088 J", "Force = 2088 ÷ 200 = **10 N**"]
+    },
+    {
+      "q": "Explain why two balls of different mass, dropped from the same height, hit the ground at the same speed when there is no air resistance.",
+      "a": "Potential energy lost equals kinetic energy gained, mgΔh = ½mv². The mass cancels, so v = √(2gΔh) depends only on the height.",
+      "marks": 2,
+      "points": ["mgΔh = ½mv²", "**Mass cancels**, so v = √(2gΔh) is the same for both"]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.4.1.8"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Be ready to use energy conservation both in calculations and in explanations, with work done against resistive forces."
-            },
-            {
-              "type": "list",
-              "items": [
-                "If a resistive force R acts over a distance s, the energy transferred to thermal energy is Rs.",
-                "For a falling object with air resistance: potential energy lost = kinetic energy gained + work done against resistive forces.",
-                "A common method is to find the work done against resistance from the energy that is missing: mgΔh − ½mv²."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "d5988ac4-6674-4cbb-b7e7-e97c13698b98",
+        "source": "AQA jun 2024, Paper 1, Q05.2",
+        "question": "A model cable system is used to transfer supplies across a river. A pulley P of negligible mass runs along a cable between two posts, A and B. An object O of weight 350 N is attached to P.\n\nP, with O attached, is released from rest at A. P and O move along the cable to B. The change in height of the centre of mass of O between A and B is 4.5 m. The distance travelled along the cable is 18 m. The speed of O when it reaches B is 6.5 m s⁻¹.\n\n**Calculate the average resistive force on O and P as they move from A to B.**",
+        "marks": 5,
+        "think": [
+          "You are given a weight, so find the mass first: m = 350 ÷ g.",
+          "Potential energy lost − kinetic energy gained = work done against the resistive force.",
+          "That work is force × distance along the cable, so divide by 18 m, not 4.5 m."
+        ],
+        "answer_points": [
+          "m = 350 ÷ 9.81 = 35.7 kg",
+          "Kinetic energy at B = ½ × 35.7 × 6.5² = 754 J",
+          "Potential energy lost = 350 × 4.5 = 1575 J",
+          "Work done against resistance = 1575 − 754 = 821 J",
+          "Average force = 821 ÷ 18 = **46 N**"
+        ],
+        "tip": "Each energy earns its own mark: the mass, the kinetic energy at B, the potential energy lost, their difference, then the division by the 18 m along the cable."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 2.25", "EDEX 2.26", "EDEX 2.27", "EDEX 2.28"]
+      "spec_codes": ["EDEX 2.25", "EDEX 2.26", "EDEX 2.27", "EDEX 2.28"],
+      "worked_example": {
+        "exemplar_id": "e9dec6e2-baf3-49ad-bd33-a2a2d97e0f32",
+        "source": "EDEXCEL jun 2024, Paper 3, Q8(a)",
+        "question": "A student investigated the behaviour of a pendulum. The student used a spring gun to fire a small sphere of modelling clay at the wooden pendulum bob. The clay stuck to the pendulum bob, which swung to one side.\n\n**Describe how the principle of energy conservation and the principle of momentum conservation apply to this situation.**\n\nConsider the situation from the instant the spring gun is released to the instant the bob reaches its maximum height.",
+        "marks": 6,
+        "think": [
+          "Take it in time order: the spring fires, the clay hits, the bob swings up.",
+          "Say which energy store empties and which fills at each stage.",
+          "In the hit, momentum is conserved but kinetic energy is not, because the clay sticks."
+        ],
+        "answer_points": [
+          "The elastic potential energy of the spring is transferred to kinetic energy of the clay.",
+          "The moving clay has momentum before it hits the bob.",
+          "Momentum is **conserved** when the clay hits the bob.",
+          "Kinetic energy is transferred from the clay to the bob.",
+          "The collision is **inelastic**: kinetic energy is not conserved, and some is transferred to thermal energy.",
+          "At the maximum height, all the kinetic energy after the collision has become gravitational potential energy."
+        ],
+        "tip": "Up to four marks are for the physics points and two for a linked, logical answer. Going through the stages in order earns both."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 5.1.1",
-        "CAIE 5.1.2",
-        "CAIE 5.2.1",
-        "CAIE 5.2.2",
-        "CAIE 5.2.3",
-        "CAIE 5.2.4"
-      ]
+      "spec_codes": ["CAIE 5.1.1", "CAIE 5.1.2", "CAIE 5.2.1", "CAIE 5.2.2", "CAIE 5.2.3", "CAIE 5.2.4"],
+      "worked_example": {
+        "exemplar_id": "0571a8f9-6f80-4d17-b807-9f06656ed169",
+        "source": "CAMBRIDGE mar 2024, Paper 22, Q2(b)",
+        "question": "An Olympic diver stands on a platform above a pool of water. When the diver is on the platform his centre of gravity is a vertical height of 9.0 m above the surface of the water. The diver jumps from the platform with a velocity of 5.9 m s⁻¹ at an angle of 60° to the horizontal. Air resistance is negligible.\n\nWhen the diver hits the surface of the water, his centre of gravity is a vertical height of 1.2 m above the surface of the water.\n\n**Calculate the speed of the diver at the instant he hits the surface of the water.**",
+        "marks": 3,
+        "think": [
+          "Energy doesn't care about direction, so the 60° doesn't matter for the speed.",
+          "His centre of gravity falls 9.0 − 1.2 = 7.8 m.",
+          "Initial kinetic energy + potential energy lost = final kinetic energy. The mass cancels."
+        ],
+        "answer_points": [
+          "½mv² = ½mu² + mgΔh",
+          "v² = 5.9² + 2 × 9.81 × 7.8 = 188",
+          "v = **14 m s⁻¹**"
+        ],
+        "tip": "The height is the drop of the centre of gravity, 7.8 m, not 9.0 m. Resolving the velocity into components and using suvat also gets full marks."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 3.3.1a",
-        "OCR 3.3.1b",
-        "OCR 3.3.1c",
-        "OCR 3.3.1d",
-        "OCR 3.3.1e",
-        "OCR 3.3.2a",
-        "OCR 3.3.2b",
-        "OCR 3.3.2c"
-      ]
+      "spec_codes": ["OCR 3.3.1a", "OCR 3.3.1b", "OCR 3.3.1c", "OCR 3.3.1d", "OCR 3.3.1e", "OCR 3.3.2a", "OCR 3.3.2b", "OCR 3.3.2c"],
+      "worked_example": {
+        "exemplar_id": "62234389-c2cb-408b-9b6d-a0a616bdd5dd",
+        "source": "OCR nov 2020, Paper 1, Q16(d)",
+        "question": "A truck pulls a car up a slope at a constant speed, using a steel tow bar. The slope is at 10° to the horizontal. The mass of the car is 1100 kg. The total frictional force on the car as it travels up the slope is 300 N.\n\nThe force provided by the tow bar, along the slope, is 2200 N.\n\nThe car travels from A to B. The vertical distance between A and B is 120 m.\n\n**Calculate the work done by the force provided by the tow bar as the car travels from A to B.**",
+        "marks": 3,
+        "think": [
+          "Work is force × distance moved along the force. The force is along the slope.",
+          "120 m is the height, not the distance along the slope. Use sin 10° to find the slope length.",
+          "Then multiply by the 2200 N."
+        ],
+        "answer_points": [
+          "Distance along the slope = 120 ÷ sin 10° = 691 m",
+          "Work done = 2200 × 691",
+          "Work done = **1.5 × 10⁶ J**"
+        ],
+        "tip": "The first mark is for the distance along the slope. Using the 120 m height as the distance loses it."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "3b76dcdc-4b5e-4862-bd02-f30202e8b4f3",
       "ae4c6011-f834-4831-bf5a-be133a380e83",
@@ -365,8 +527,11 @@
       "ca2c4c67-5ec7-4945-ad41-d72389e67496",
       "fac5fa44-82e8-4d20-836b-cac44a292942"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "d5988ac4-6674-4cbb-b7e7-e97c13698b98",
+      "e9dec6e2-baf3-49ad-bd33-a2a2d97e0f32",
+      "0571a8f9-6f80-4d17-b807-9f06656ed169",
+      "62234389-c2cb-408b-9b6d-a0a616bdd5dd"
+    ]
   }
 }

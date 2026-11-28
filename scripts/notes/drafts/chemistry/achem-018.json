@@ -3,69 +3,121 @@
   "concept_id": "achem-018",
   "subject": "chemistry",
   "title": "Enthalpy changes and standard conditions",
-  "key_idea": "An **enthalpy change**, ΔH, is the heat energy change of a reaction at constant pressure. It is negative if the reaction is exothermic and positive if it is endothermic. Standard enthalpy changes are measured under standard conditions so that values can be compared.",
+  "key_idea": "An **enthalpy change**, ΔH, is the heat energy change at constant pressure. It is negative for an **exothermic** reaction and positive for an **endothermic** one. Standard values are measured at 100 kPa and a stated temperature, usually 298 K, so they can be compared.",
   "sections": [
     {
-      "heading": "Enthalpy change and its sign",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every reaction involves an energy change with the surroundings. This section covers what enthalpy change means and how its sign tells you the direction of the heat flow."
+          "text": "Every reaction moves heat between the chemicals and everything around them. Enthalpy change measures how much heat, and which way. It lets you compare fuels, design reactions and predict temperature changes."
         },
+        {
+          "type": "analogy",
+          "text": "Think of a bank account. You can't easily count the total in it, but you can see every payment in or out. A payment out is written as a minus.",
+          "map": [
+            { "emoji": "🏦", "lead": "The account", "text": "is the **system**: the chemicals reacting." },
+            { "emoji": "💸", "lead": "Money going out", "text": "is heat given out: **exothermic**, ΔH negative." },
+            { "emoji": "💰", "lead": "Money coming in", "text": "is heat taken in: **endothermic**, ΔH positive." },
+            { "emoji": "🧾", "lead": "The statement", "text": "shows only the **change**, just as you measure ΔH, never H itself." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Enthalpy change, ΔH",
-              "meaning": "The heat energy change measured at constant pressure."
-            },
-            {
-              "term": "Exothermic",
-              "meaning": "A reaction that gives out heat to the surroundings. The temperature of the surroundings rises."
-            },
-            {
-              "term": "Endothermic",
-              "meaning": "A reaction that takes in heat from the surroundings. The temperature of the surroundings falls."
-            }
+            { "term": "System", "meaning": "The chemicals that are reacting." },
+            { "term": "Surroundings", "meaning": "Everything else: the water, the container, the air." },
+            { "term": "Enthalpy change, ΔH", "meaning": "The heat energy change measured at constant pressure, in kJ mol⁻¹." },
+            { "term": "Exothermic", "meaning": "Heat is given out to the surroundings. ΔH is negative." },
+            { "term": "Endothermic", "meaning": "Heat is taken in from the surroundings. ΔH is positive." }
           ]
         },
         {
-          "type": "table",
-          "columns": [
-            "Feature",
-            "Exothermic",
-            "Endothermic"
-          ],
-          "rows": [
-            [
-              "Sign of ΔH",
-              "Negative",
-              "Positive"
-            ],
-            [
-              "Enthalpy of products compared with reactants",
-              "Products are lower",
-              "Products are higher"
-            ],
-            [
-              "Heat flow",
-              "Out to the surroundings",
-              "In from the surroundings"
-            ],
-            [
-              "Example",
-              "Combustion, neutralisation",
-              "Thermal decomposition of calcium carbonate"
-            ]
+          "type": "quick-check",
+          "q": "A reaction has ΔH = −120 kJ mol⁻¹. What does that tell you?",
+          "options": ["It takes in heat", "It gives out heat", "It needs no activation energy"],
+          "answer": 1,
+          "right": "Right. A negative ΔH means heat leaves the system: exothermic.",
+          "wrong": "Not quite. In the bank account, what does a minus mean?"
+        }
+      ]
+    },
+    {
+      "heading": "Exothermic and endothermic",
+      "stop": { "emoji": "🔥", "word": "Heat out, heat in" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The sign of ΔH tells you which way heat moves. You can feel it as a temperature change in the surroundings."
+        },
+        {
+          "type": "equation",
+          "label": "Enthalpy change",
+          "formula": "ΔH = H(products) − H(reactants)",
+          "arrows": [
+            { "point": "ΔH", "label": "Enthalpy change (kJ mol⁻¹)" },
+            { "point": "H(products)", "label": "Enthalpy of products" },
+            { "point": "H(reactants)", "label": "Enthalpy of reactants" }
           ]
         },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔥", "lead": "Exothermic:", "text": "products are lower in enthalpy, so ΔH is **negative**. The surroundings **warm up**. Combustion, neutralisation, respiration." },
+            { "emoji": "🧊", "lead": "Endothermic:", "text": "products are higher in enthalpy, so ΔH is **positive**. The surroundings **cool down**. Decomposing calcium carbonate, photosynthesis, dissolving ammonium nitrate." }
+          ]
+        },
+        { "type": "subheading", "text": "Why the sign comes out that way" },
         {
           "type": "list",
           "items": [
-            "ΔH = enthalpy of products − enthalpy of reactants.",
-            "Measuring at constant pressure means the heat measured is the enthalpy change itself.",
-            "The units of ΔH are kJ mol⁻¹: kilojoules for the amounts shown in the balanced equation."
+            "Breaking bonds **takes in** energy. Making bonds **gives out** energy.",
+            "If making the new bonds gives out more energy than breaking the old ones took in, the reaction is exothermic.",
+            "If breaking takes in more than making gives out, it is endothermic."
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Link all three: energy, breaking and making. \"More energy is released making bonds than is needed to break bonds\" scores; \"more bonds are made than broken\" is ignored."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort processes into exothermic and endothermic.",
+            "prompt": "Is the change exothermic or endothermic?",
+            "groups": ["Exothermic", "Endothermic"],
+            "items": [
+              { "text": "Burning methane", "group": 0 },
+              { "text": "Neutralising an acid", "group": 0 },
+              { "text": "Making a bond", "group": 0 },
+              { "text": "Respiration", "group": 0 },
+              { "text": "Breaking a bond", "group": 1 },
+              { "text": "Decomposing CaCO₃", "group": 1 },
+              { "text": "Photosynthesis", "group": 1 },
+              { "text": "Boiling water", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A salt dissolves in water and the temperature falls. What is the sign of ΔH?",
+          "options": ["Negative", "Positive", "Zero"],
+          "answer": 1,
+          "right": "Yes. Heat was taken from the water, so the process is endothermic.",
+          "wrong": "Not quite. The surroundings got colder. Where did their heat go?"
+        }
+      ]
+    },
+    {
+      "heading": "Enthalpy profile diagrams",
+      "stop": { "emoji": "⛰️", "word": "Over the hill" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An enthalpy profile shows the enthalpy of the reactants and products, and the energy barrier between them. Pick each type and look at the shape."
         },
         {
           "type": "diagram",
@@ -73,272 +125,381 @@
             "kind": "predictor",
             "alt": "Pick exothermic or endothermic to see its reaction profile, the sign of ΔH and what happens to the temperature of the surroundings.",
             "prompt": "Pick a type of reaction",
-            "result_labels": [
-              "Sign of ΔH",
-              "Products compared with reactants",
-              "Temperature of the surroundings"
-            ],
+            "result_labels": ["Sign of ΔH", "Products compared with reactants", "Temperature of the surroundings"],
             "options": [
               {
                 "label": "Exothermic",
-                "results": [
-                  "Negative",
-                  "Lower in enthalpy",
-                  "Rises"
-                ],
+                "results": ["Negative", "Lower in enthalpy", "Rises"],
                 "explanation": "Heat is given out to the surroundings, so the products have less enthalpy than the reactants.",
-                "scene": {
-                  "kind": "energy-profile",
-                  "direction": "exothermic"
-                }
+                "scene": { "kind": "energy-profile", "direction": "exothermic" }
               },
               {
                 "label": "Endothermic",
-                "results": [
-                  "Positive",
-                  "Higher in enthalpy",
-                  "Falls"
-                ],
+                "results": ["Positive", "Higher in enthalpy", "Falls"],
                 "explanation": "Heat is taken in from the surroundings, so the products have more enthalpy than the reactants.",
-                "scene": {
-                  "kind": "energy-profile",
-                  "direction": "endothermic"
-                }
+                "scene": { "kind": "energy-profile", "direction": "endothermic" }
               }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "definitions",
           "items": [
-            "ΔH is the heat change at constant pressure.",
-            "Exothermic: ΔH is negative and the surroundings warm up.",
-            "Endothermic: ΔH is positive and the surroundings cool down."
+            { "term": "Activation energy, Eₐ", "meaning": "The minimum energy needed for a reaction to take place." }
           ]
-        }
-      ]
-    },
-    {
-      "heading": "Enthalpy diagrams and activation energy",
-      "blocks": [
+        },
         {
           "type": "paragraph",
-          "text": "An enthalpy diagram plots enthalpy up the vertical axis. It shows how the enthalpy of the products compares with the reactants, and how much energy the reaction needs to get started."
+          "text": "Bonds must start to break before new ones form, and that costs energy. So every reaction, exothermic or endothermic, has a hill to climb first."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Draw the axes.",
-              "text": "Enthalpy goes on the vertical axis. The horizontal axis is the progress of the reaction."
-            },
-            {
-              "lead": "Mark the reactants.",
-              "text": "Draw a level line for the reactants and label it with the formulae and state symbols."
-            },
-            {
-              "lead": "Mark the products.",
-              "text": "Exothermic: draw the products lower. Endothermic: draw them higher."
-            },
-            {
-              "lead": "Show ΔH.",
-              "text": "Draw an arrow between the two levels. Point it down for exothermic and up for endothermic. Label it ΔH with its sign."
-            },
-            {
-              "lead": "Show the activation energy.",
-              "text": "Draw a curve that rises above the reactants and then falls to the products. Mark the climb from the reactants as the activation energy, Eₐ."
-            }
+            { "lead": "Axes", "text": "Enthalpy up the side. Progress of reaction along the bottom." },
+            { "lead": "Two levels", "text": "A line for the reactants and one for the products, labelled with formulae. Products lower for exothermic, higher for endothermic." },
+            { "lead": "ΔH", "text": "An arrow from the reactant level to the product level: **down** for exothermic, **up** for endothermic." },
+            { "lead": "The hill", "text": "A curve rising from the reactants and falling to the products. Eₐ is the arrow from the **reactants up to the peak**." }
           ]
         },
         {
-          "type": "definitions",
+          "type": "mistakes",
           "items": [
-            {
-              "term": "Activation energy, Eₐ",
-              "meaning": "The minimum energy that colliding particles need for a reaction to take place."
-            }
+            { "wrong": "Measuring Eₐ from the products up", "right": "Eₐ always starts at the **reactants**" },
+            { "wrong": "Drawing the ΔH arrow pointing up for an exothermic reaction", "right": "It points from reactants to products: down" }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Bonds in the reactants must start to break before new bonds form. This needs energy, which is the activation energy.",
-            "The peak of the curve is the transition state. Its height above the reactants is Eₐ.",
-            "Eₐ is the same idea for exothermic and endothermic reactions. A high Eₐ means a slow reaction at a given temperature.",
-            "ΔH and Eₐ are different quantities: ΔH is the overall change, Eₐ is the energy barrier."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Exothermic profile: products below reactants. Endothermic profile: products above.",
-            "Activation energy is the minimum energy needed for a reaction to occur.",
-            "Eₐ is measured from the reactants up to the top of the curve."
-          ]
+          "type": "quick-check",
+          "q": "On a profile, where is the activation energy measured from?",
+          "options": ["The products to the peak", "The reactants to the peak", "The reactants to the products"],
+          "answer": 1,
+          "right": "Right. It is the climb the reactants must make before they can react.",
+          "wrong": "Not quite. The last option is ΔH. Who has to climb the hill?"
         }
       ]
     },
     {
-      "heading": "Standard conditions and types of enthalpy change",
+      "heading": "Standard conditions",
+      "stop": { "emoji": "📏", "word": "A fair comparison" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Enthalpy changes depend on temperature, pressure and state. Standard conditions fix these so values can be compared. The symbol ⦵ shows that standard conditions apply."
+          "text": "ΔH changes with pressure, temperature and the states of substances. To compare values, everyone measures under the same **standard conditions**."
+        },
+        {
+          "type": "equation",
+          "label": "A standard enthalpy change",
+          "formula": "ΔcH⦵₂₉₈",
+          "arrows": [
+            { "point": "c", "label": "Which change: here combustion" },
+            { "point": "⦵", "label": "Standard conditions" },
+            { "point": "₂₉₈", "label": "Temperature: 298 K" }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🎈", "lead": "Pressure:", "text": "**100 kPa** (1 bar)." },
+            { "emoji": "🌡️", "lead": "Temperature:", "text": "a **stated temperature**, usually **298 K** (25 °C)." },
+            { "emoji": "🧪", "lead": "Standard states:", "text": "each substance in its normal state under those conditions: H₂O(l), O₂(g), C(s, graphite), Na(s)." }
+          ]
+        },
+        { "type": "subheading", "text": "Why constant pressure" },
+        {
+          "type": "paragraph",
+          "text": "Enthalpy change is defined at **constant pressure**. A bomb calorimeter is sealed at fixed volume, so its pressure changes during the reaction. The heat it measures is therefore not an enthalpy change."
+        },
+        {
+          "type": "tip",
+          "text": "Give 100 kPa (or 1 bar) and a stated temperature, such as 298 K. One scheme refuses 1 atm."
+        },
+        {
+          "type": "quick-check",
+          "q": "What is the standard state of water at 298 K?",
+          "options": ["H₂O(g)", "H₂O(l)", "H₂O(s)"],
+          "answer": 1,
+          "right": "Yes. At 25 °C and 100 kPa, water is a liquid.",
+          "wrong": "Not quite. What state is water in at room temperature?"
+        }
+      ]
+    },
+    {
+      "heading": "Four named enthalpy changes",
+      "stop": { "emoji": "📖", "word": "Name the change" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each named change fixes **what** reacts and **how much**. Learn the definitions word for word, then write the equation to match."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Standard conditions",
-              "meaning": "A pressure of 100 kPa and a stated temperature, usually 298 K."
-            },
-            {
-              "term": "Standard state",
-              "meaning": "The physical state of a substance under standard conditions, such as H₂O(l) or O₂(g)."
-            },
-            {
-              "term": "Standard enthalpy change of reaction, ΔrH⦵",
-              "meaning": "The enthalpy change when the amounts shown in the balanced equation react, with everything in its standard state."
-            },
-            {
-              "term": "Standard enthalpy change of formation, ΔfH⦵",
-              "meaning": "The enthalpy change when 1 mol of a compound forms from its elements, with all substances in their standard states."
-            },
-            {
-              "term": "Standard enthalpy change of combustion, ΔcH⦵",
-              "meaning": "The enthalpy change when 1 mol of a substance burns completely in oxygen, with all substances in their standard states."
-            },
-            {
-              "term": "Standard enthalpy change of neutralisation, ΔneutH⦵",
-              "meaning": "The enthalpy change when an acid and an alkali react to form 1 mol of water, with all substances in their standard states."
-            }
+            { "term": "Standard enthalpy change of reaction, ΔrH⦵", "meaning": "The enthalpy change when the amounts in a stated equation react, under standard conditions, all in their standard states." },
+            { "term": "Standard enthalpy change of formation, ΔfH⦵", "meaning": "The enthalpy change when **1 mol of a compound** is formed from its **elements**, under standard conditions, all in their standard states." },
+            { "term": "Standard enthalpy change of combustion, ΔcH⦵", "meaning": "The enthalpy change when **1 mol of a substance** burns **completely in oxygen**, under standard conditions, all in their standard states." },
+            { "term": "Standard enthalpy change of neutralisation, ΔneutH⦵", "meaning": "The enthalpy change when an acid and an alkali react to form **1 mol of water**, under standard conditions." }
+          ]
+        },
+        { "type": "subheading", "text": "Writing the equations" },
+        {
+          "type": "equation",
+          "label": "Formation of water",
+          "formula": "H₂(g) + ½O₂(g) → H₂O(l)",
+          "arrows": [
+            { "point": "½", "label": "Fractions are fine" },
+            { "point": "O₂", "label": "Elements as they really are" },
+            { "point": "(l)", "label": "Standard state at 298 K" }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Combustion of methanol",
+          "formula": "CH₃OH(l) + 1½O₂(g) → CO₂(g) + 2H₂O(l)",
+          "arrows": [
+            { "point": "CH₃OH(l)", "label": "Exactly 1 mol of fuel" },
+            { "point": "1½O₂(g)", "label": "Enough oxygen to burn it completely" }
           ]
         },
         {
           "type": "list",
           "items": [
-            "The enthalpy of formation of an element in its standard state is zero.",
-            "Formation equations make 1 mol of the compound, so fractions are allowed: ½O₂ is fine.",
+            "ΔfH⦵ of an **element** in its standard state is **zero**: nothing has to happen to make it.",
             "Combustion is always exothermic, so ΔcH⦵ is always negative.",
-            "Neutralisation is exothermic. For a strong acid and strong alkali it is close to −57 kJ mol⁻¹, because the reaction is H⁺ + OH⁻ → H₂O."
+            "A strong acid and a strong alkali give about −57 kJ mol⁻¹, because each is just H⁺(aq) + OH⁻(aq) → H₂O(l). A weak acid gives a less negative value, as some energy goes into breaking it up into ions."
           ]
         },
         {
-          "type": "table",
-          "columns": [
-            "Enthalpy change",
-            "Example equation"
-          ],
-          "rows": [
-            [
-              "Formation of methane",
-              "C(s) + 2H₂(g) → CH₄(g)"
-            ],
-            [
-              "Combustion of methane",
-              "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)"
-            ],
-            [
-              "Neutralisation",
-              "½H₂SO₄(aq) + NaOH(aq) → ½Na₂SO₄(aq) + H₂O(l)"
-            ]
-          ]
-        },
-        {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Standard conditions: 100 kPa and a stated temperature, usually 298 K.",
-            "Formation: 1 mol of compound from its elements. Combustion: 1 mol burned completely. Neutralisation: 1 mol of water formed.",
-            "Always include state symbols in enthalpy equations."
+            { "wrong": "2CH₃OH(l) + 3O₂(g) → 2CO₂(g) + 4H₂O(l) for ΔcH⦵", "right": "Halve it: the definition is for **1 mol** of fuel" },
+            { "wrong": "2Al(s) + 3O(g) → Al₂O₃(s)", "right": "Oxygen's standard state is **O₂(g)**: 2Al(s) + 1½O₂(g) → Al₂O₃(s)" },
+            { "wrong": "Leaving out state symbols", "right": "They show the standard states, so every species needs one" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "For formation, end with **\"from its elements in their standard states\"**: that is a mark of its own. For combustion, multiples of the equation get no mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which equation matches ΔfH⦵ of barium chloride?",
+          "options": [
+            "Ba²⁺(aq) + 2Cl⁻(aq) → BaCl₂(s)",
+            "Ba(s) + Cl₂(g) → BaCl₂(s)",
+            "Ba(s) + 2Cl(g) → BaCl₂(s)"
+          ],
+          "answer": 1,
+          "right": "Right. 1 mol of compound from its elements in their standard states.",
+          "wrong": "Not quite. Start from the elements as they are at 298 K."
+        }
+      ]
+    },
+    {
+      "heading": "Using enthalpy values",
+      "stop": { "emoji": "🧮", "word": "Scale it up" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A ΔH value is per mole of the amounts in its equation. To find the heat for any amount, work out the moles and multiply."
+        },
+        {
+          "type": "equation",
+          "label": "Heat for any amount",
+          "formula": "energy = n × ΔH",
+          "arrows": [
+            { "point": "energy", "label": "Heat transferred (kJ)" },
+            { "point": "n", "in": "= n ×", "label": "Amount (mol)" },
+            { "point": "ΔH", "label": "Enthalpy change (kJ mol⁻¹)" }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "ΔcH⦵ of methane is −890 kJ mol⁻¹, and 8.0 g of methane (M = 16.0 g mol⁻¹) burns",
+            "Moles: 8.0 ÷ 16.0 = 0.50 mol",
+            "Energy: 0.50 × 890 = 445 kJ, so **445 kJ is released**"
+          ]
+        },
+        { "type": "subheading", "text": "From a reaction to a named change" },
+        {
+          "type": "worked",
+          "items": [
+            "H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l) has ΔrH = −114 kJ mol⁻¹",
+            "That equation forms **2 mol** of water",
+            "ΔneutH = −114 ÷ 2 = −57 kJ mol⁻¹, per mole of water"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the heat released when a mass of methane burns, from its enthalpy change of combustion.",
+            "question": "{m} g of methane (M = 16.0 g mol⁻¹) burns completely. ΔcH⦵ of methane is −890 kJ mol⁻¹. How much heat, in kJ, is released?",
+            "variables": [{ "id": "m", "min": 2, "max": 40, "step": 1 }],
+            "answer": { "formula": "m / 16 * 890", "unit": "kJ", "decimals": 0, "tolerance_percent": 1 },
+            "working": ["Moles: n = {m} ÷ 16.0", "Energy = n × 890", "= {answer} kJ released"]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "ΔcH⦵ of ethanol is −1367 kJ mol⁻¹. How much heat do 2.0 mol of ethanol release?",
+          "options": ["683.5 kJ", "1367 kJ", "2734 kJ"],
+          "answer": 2,
+          "right": "Yes. 2.0 × 1367 = 2734 kJ.",
+          "wrong": "Not quite. The value is per mole. How many moles are there?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Define the standard enthalpy change of formation of carbon dioxide and write the equation for it.",
-      "a": "The enthalpy change when 1 mol of CO₂(g) forms from its elements, carbon and oxygen, with all substances in their standard states. C(s) + O₂(g) → CO₂(g).",
-      "marks": 3
+      "q": "State the meaning of the term enthalpy change.",
+      "a": "The heat energy change measured at constant pressure.",
+      "marks": 1,
+      "points": ["**Heat** energy change at **constant pressure**."]
     },
     {
-      "q": "A reaction has ΔH = +45 kJ mol⁻¹. State what happens to the temperature of the surroundings and sketch the enthalpy profile.",
-      "a": "The reaction is endothermic, so the surroundings cool down. The products are drawn higher than the reactants, with a curve rising above both and the activation energy marked from the reactants.",
-      "marks": 3
+      "q": "Define the standard enthalpy change of combustion.",
+      "a": "The enthalpy change when 1 mol of a substance burns completely in oxygen, under standard conditions, with all substances in their standard states.",
+      "marks": 2,
+      "points": ["**1 mol** of a substance burns **completely in oxygen**.", "Under **standard conditions**, all in standard states."]
     },
     {
-      "q": "Explain why the enthalpy of formation of oxygen gas, O₂(g), is zero.",
-      "a": "Oxygen is an element in its standard state, so no reaction is needed to form it from its elements and there is no enthalpy change.",
-      "marks": 2
+      "q": "Write the equation, with state symbols, for the standard enthalpy change of formation of carbon dioxide. Explain why ΔfH⦵ of O₂(g) is zero.",
+      "a": "C(s) + O₂(g) → CO₂(g). O₂(g) is already an element in its standard state, so no change is needed to form it.",
+      "marks": 2,
+      "points": ["**C(s) + O₂(g) → CO₂(g)**.", "O₂(g) is an **element in its standard state**, so ΔfH⦵ = 0."]
+    },
+    {
+      "q": "Give the standard conditions used for standard enthalpy changes.",
+      "a": "A pressure of 100 kPa and a stated temperature, usually 298 K.",
+      "marks": 1,
+      "points": ["**100 kPa** and a **stated temperature** (usually 298 K)."]
+    },
+    {
+      "q": "Explain, in terms of bonds, why a reaction is exothermic.",
+      "a": "More energy is released when the new bonds form than is needed to break the bonds in the reactants.",
+      "marks": 1,
+      "points": ["Energy **released making bonds** is greater than energy **needed breaking bonds**."]
+    },
+    {
+      "q": "ΔcH⦵ of hydrogen is −286 kJ mol⁻¹. Calculate the heat released when 5.0 g of hydrogen gas (M = 2.0 g mol⁻¹) burns.",
+      "a": "n = 5.0 ÷ 2.0 = 2.5 mol. Energy = 2.5 × 286 = 715 kJ released.",
+      "marks": 2,
+      "points": ["n(H₂) = 5.0 ÷ 2.0 = **2.5 mol**.", "2.5 × 286 = **715 kJ** released."]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 3.2.1a",
-        "OCR 3.2.1b",
-        "OCR 3.2.1c",
-        "OCR 3.2.1d"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Definitions are required for the enthalpy changes of formation, combustion and neutralisation only. For reaction, know that it goes with the stated equation.",
-                "Use the symbols ΔrH, ΔfH, ΔcH and ΔneutH."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["OCR 3.2.1a", "OCR 3.2.1b", "OCR 3.2.1c", "OCR 3.2.1d"],
+      "worked_example": {
+        "exemplar_id": "81c9ca50-87f0-4651-8804-566237f8757f",
+        "source": "OCR jun 2024, Paper 3, Q2(a)(iii)",
+        "question": "This question is about different areas of chemistry.\n\nHydrogen gas is being considered as a household fuel to replace methane.\n\nThe enthalpy change of formation, ΔfH, for H₂O(l) is –285.8 kJ mol⁻¹.\n\n**Determine the energy released when 60.0 m³ of hydrogen is used as a household fuel at RTP.**\n\nGive your answer to 3 significant figures and in standard form.",
+        "marks": 2,
+        "think": [
+          "Forming water from hydrogen is the same reaction as burning hydrogen, so 285.8 kJ is released per mole of H₂.",
+          "Convert m³ to dm³: 60.0 m³ = 60.0 × 10³ dm³. At RTP, 1 mol of gas is 24.0 dm³.",
+          "n(H₂) = 60 000 ÷ 24.0 = 2500 mol, then multiply by 285.8."
+        ],
+        "answer_points": [
+          "n(H₂) = 60.0 × 10³ ÷ 24.0 = **2500 mol**.",
+          "Energy = 2500 × 285.8 = 714 500 kJ = **7.15 × 10⁵ kJ** (3 s.f., standard form)."
+        ],
+        "tip": "Both 3 significant figures and standard form are needed for the second mark. The sign is ignored, so + or – is fine."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 8.1",
-        "EDEX 8.2",
-        "EDEX 8.3",
-        "EDEX 8.4"
-      ],
+      "spec_codes": ["EDEX 8.1", "EDEX 8.2", "EDEX 8.3", "EDEX 8.4"],
+      "worked_example": {
+        "exemplar_id": "e89edccd-9a14-40fd-b67c-bde57d449faa",
+        "source": "EDEXCEL jun 2017, Paper 3, Q4(b)",
+        "question": "This question is about the enthalpy change of combustion of methanol.\n\n**Write the equation that represents the reaction that occurs when the standard enthalpy change of combustion of methanol, CH₃OH(l), is measured.** Include state symbols.",
+        "marks": 2,
+        "think": [
+          "Start with exactly **1 mol** of CH₃OH(l).",
+          "Complete combustion gives CO₂ and H₂O. Balance C, then H, then O: 1½O₂ is needed.",
+          "Add standard states at 298 K: O₂ and CO₂ are gases, water is a liquid."
+        ],
+        "answer_points": [
+          "CH₃OH(l) + 1½O₂(g) → CO₂(g) + 2H₂O(l), **balanced for 1 mol** of methanol.",
+          "**State symbols** all correct, with water as H₂O(l)."
+        ],
+        "tip": "Doubling the equation to avoid the fraction loses the first mark: the change is for one mole of methanol."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Level diagrams and profiles",
+          "stop": { "emoji": "📊", "word": "Two kinds of diagram" },
           "blocks": [
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "An enthalpy level diagram shows only the levels of reactants and products, with ΔH between them. It does not show activation energy.",
-                "A reaction profile diagram adds the curve between the levels, so it does show activation energy.",
-                "Define standard enthalpy change of reaction as well as formation, combustion and neutralisation."
+                { "emoji": "📊", "lead": "Enthalpy level diagram:", "text": "just the reactant and product levels, with a ΔH arrow and its sign between them. **No** activation energy." },
+                { "emoji": "⛰️", "lead": "Reaction profile diagram:", "text": "adds the curve between the levels, so it **does** show the activation energy." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which diagram shows activation energy?",
+              "options": ["An enthalpy level diagram", "A reaction profile diagram", "Both"],
+              "answer": 1,
+              "right": "Right. Only the profile has the hill between the levels.",
+              "wrong": "Not quite. Which one draws the curve between the levels?"
             }
           ]
         }
       ]
     },
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.1.4.1"
-      ]
+      "spec_codes": ["AQA 3.1.4.1"],
+      "worked_example": {
+        "exemplar_id": "ab804d19-2004-49ec-8847-c4a05c778335",
+        "source": "AQA jun 2023, Paper 3, Q05.1",
+        "question": "The molar enthalpy of vaporisation (ΔH_vap) of a liquid is the enthalpy change when one mole of liquid is converted to vapour at its boiling point.\n\nA student heats 500 cm³ of water to 100 °C, then boils it with a 2.4 kW heater for 100 s. The loss in mass is 103 g.\n\n**Calculate ΔH_vap for water.** [1 kW = 1 kJ s⁻¹]",
+        "marks": 3,
+        "think": [
+          "Energy in: 2.4 kJ every second for 100 s, so 2.4 × 100 = 240 kJ.",
+          "Water boiled away: 103 g, and M(H₂O) = 18.0, so 103 ÷ 18.0 = 5.722 mol.",
+          "Per mole: 240 ÷ 5.722 = 41.9. Boiling takes heat in, so the sign is positive."
+        ],
+        "answer_points": [
+          "Energy transferred = 2.4 × 100 = **240 kJ**.",
+          "Amount of water vaporised = 103 ÷ 18.0 = **5.72 mol**.",
+          "ΔH_vap = 240 ÷ 5.722 = **+41.9 kJ mol⁻¹**."
+        ],
+        "tip": "A negative answer loses the last mark: vaporising water is endothermic."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 5.1.1",
-        "CAIE 5.1.2",
-        "CAIE 5.1.3"
-      ],
+      "spec_codes": ["CAIE 5.1.1", "CAIE 5.1.2", "CAIE 5.1.3"],
+      "worked_example": {
+        "exemplar_id": "32072d2b-afb6-47bc-9450-4f23bfd68a9d",
+        "source": "CAMBRIDGE jun 2024, Paper 21, Q4(a)",
+        "question": "**Define enthalpy change of formation.**",
+        "marks": 2,
+        "think": [
+          "How much: one mole of the compound.",
+          "From what: its elements.",
+          "In what form: their standard states."
+        ],
+        "answer_points": [
+          "The enthalpy change when **one mole of a compound** is formed",
+          "from its **elements in their standard states**."
+        ],
+        "tip": "The second mark needs both \"elements\" and \"standard states\"."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Conditions and symbols",
+          "stop": { "emoji": "🏷️", "word": "101 kPa, ΔHf" },
           "blocks": [
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "This course takes standard conditions as 298 K and 101 kPa, shown by ⦵.",
-                "A reaction pathway diagram should show both the enthalpy change of the reaction and the activation energy.",
-                "Use the symbols ΔHr, ΔHf, ΔHc and ΔHneut."
+                { "emoji": "🎈", "lead": "Standard conditions:", "text": "this course takes them as **298 K and 101 kPa**, shown by ⦵." },
+                { "emoji": "🏷️", "lead": "Symbols:", "text": "write the type after the H: **ΔHr, ΔHf, ΔHc, ΔHneut**." },
+                { "emoji": "⛰️", "lead": "Reaction pathway diagram:", "text": "this course's name for the profile. Show both ΔH and Eₐ on it." }
               ]
             }
           ]
@@ -348,8 +509,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "610b0c59-7ddb-4e6e-812e-5433da828c2d",
       "64552414-57d3-42dd-8fe3-60394a590a36",
@@ -364,8 +525,11 @@
       "90b20f0c-cffb-4f3b-aa89-0b09b49efa51",
       "2d83fa63-81bf-4614-b8a6-f6f77280786d"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "81c9ca50-87f0-4651-8804-566237f8757f",
+      "e89edccd-9a14-40fd-b67c-bde57d449faa",
+      "ab804d19-2004-49ec-8847-c4a05c778335",
+      "32072d2b-afb6-47bc-9450-4f23bfd68a9d"
+    ]
   }
 }

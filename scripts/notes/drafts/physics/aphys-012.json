@@ -119,8 +119,8 @@
             "x": { "label": "Time", "min": 0, "max": 10, "ticks": [0, 2, 4, 6, 8, 10], "unit": "s" },
             "y": { "label": "Velocity" },
             "series": [
-              { "name": "No drag", "points": [[0, 0], [2, 0.2], [4, 0.4], [6, 0.6], [8, 0.8], [10, 1]] },
-              { "name": "With drag", "points": [[0, 0], [1, 0.2], [2, 0.36], [3, 0.48], [4, 0.57], [6, 0.68], [8, 0.72], [10, 0.72]] }
+              { "name": "No drag", "points": [[0, 0], [1, 0.2], [2, 0.4], [3, 0.6], [4, 0.8]] },
+              { "name": "With drag", "points": [[0, 0], [1, 0.19], [2, 0.34], [3, 0.46], [4, 0.55], [6, 0.66], [8, 0.71], [10, 0.72]] }
             ],
             "markers": [{ "x": 8, "label": "Terminal velocity" }]
           }
@@ -336,11 +336,11 @@
         ],
         "answer_points": [
           "Upthrust = 918 × 1.41 × 10⁻⁸ × 9.81 = 1.27 × 10⁻⁴ N",
-          "Weight = 1.10 × 10⁻⁴ × 9.81 = 1.08 × 10⁻³ N, so drag = 1.08 × 10⁻³ − 1.27 × 10⁻⁴ = 9.53 × 10⁻⁴ N",
-          "Uses F = 6πηrv: η = 9.53 × 10⁻⁴ ÷ (6π × 1.50 × 10⁻³ × 0.849)",
+          "Weight = 1.10 × 10⁻⁴ × 9.81 = 1.079 × 10⁻³ N, so drag = 1.079 × 10⁻³ − 1.27 × 10⁻⁴ = 9.52 × 10⁻⁴ N",
+          "Uses F = 6πηrv: η = 9.52 × 10⁻⁴ ÷ (6π × 1.50 × 10⁻³ × 0.849)",
           "η = 3.97 × 10⁻² Pa s, so it is **sunflower oil**"
         ],
-        "tip": "Leave out the upthrust and η comes out too big to match the right oil. The mark scheme gives a mark for using upthrust = weight of liquid displaced."
+        "tip": "Leave out the upthrust and η comes out at about 0.045 Pa s, which points to corn oil: the wrong answer. The mark scheme gives a mark for using upthrust = weight of liquid displaced."
       },
       "extra": [
         {
@@ -388,7 +388,7 @@
                   { "id": "v", "min": 0.02, "max": 0.2, "step": 0.02 },
                   { "id": "n", "min": 0.2, "max": 1.4, "step": 0.2 }
                 ],
-                "answer": { "formula": "6 * 3.14159 * n * r * 0.001 * v * 1000", "unit": "mN", "decimals": 2 },
+                "answer": { "formula": "6 * 3.14159 * n * r * 0.001 * v * 1000", "unit": "mN", "decimals": 3 },
                 "working": ["F = 6πηrv", "r = {r} mm = {r} × 10⁻³ m", "F = 6π × {n} × {r} × 10⁻³ × {v} N = {answer} mN"]
               }
             },
@@ -409,6 +409,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "11af4435-8aa7-47de-a77d-78d2bad35e05",
       "f8ac7172-98ce-46fb-a9d9-94bde1f5c20d",

@@ -3,14 +3,96 @@
   "concept_id": "achem-019",
   "subject": "chemistry",
   "title": "Calorimetry",
-  "key_idea": "In calorimetry you measure a temperature change and use **q = mcΔT** to find the heat energy transferred. Dividing by the moles that reacted, and fixing the sign, gives ΔH in kJ mol⁻¹. Heat loss to the surroundings is the main source of error.",
+  "key_idea": "A reaction heats or cools a known mass of water. Measure the temperature change and use **q = mcΔT** for the energy. Divide by the moles that reacted and add a sign to get **ΔH in kJ mol⁻¹**. Heat loss makes the measured value too small.",
   "sections": [
     {
-      "heading": "Finding the heat energy transferred",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A calorimeter holds a known mass of liquid, usually water or a solution. The heat from the reaction changes that liquid's temperature, and the change tells you the energy transferred."
+          "text": "Calorimetry is how you measure an enthalpy change in the lab. A reaction gives heat to some water, or takes heat from it. The water's temperature change tells you how much energy moved."
+        },
+        {
+          "type": "analogy",
+          "text": "Pour a kettle of hot water into a bath. A small bath warms a lot and a big bath warms a little. From the size of the bath and how much it warmed, you can tell how much energy the kettle brought.",
+          "map": [
+            {
+              "emoji": "🫖",
+              "lead": "The kettle",
+              "text": "is the **reaction** giving out heat."
+            },
+            {
+              "emoji": "🛁",
+              "lead": "The bath water",
+              "text": "is the **water or solution** in the calorimeter, mass m."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "How much it warmed",
+              "text": "is the **temperature change**, ΔT."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Calorimeter",
+              "meaning": "The container the reaction heats or cools: a polystyrene cup, or a copper can over a flame."
+            },
+            {
+              "term": "Specific heat capacity, c",
+              "meaning": "The energy to raise 1 g of a substance by 1 K. For water it is 4.18 J g⁻¹ K⁻¹."
+            },
+            {
+              "term": "Enthalpy change, ΔH",
+              "meaning": "The heat energy change at constant pressure, given per mole in kJ mol⁻¹."
+            },
+            {
+              "term": "Exothermic",
+              "meaning": "Gives out heat. The water warms and ΔH is **negative**."
+            },
+            {
+              "term": "Endothermic",
+              "meaning": "Takes in heat. The water cools and ΔH is **positive**."
+            },
+            {
+              "term": "Limiting reactant",
+              "meaning": "The reactant that is used up first. The other one is in excess."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A solid dissolves in water and the temperature falls. What is the sign of ΔH?",
+          "options": [
+            "Negative",
+            "Positive"
+          ],
+          "answer": 1,
+          "right": "Yes. The water lost heat to the dissolving, so the change is endothermic.",
+          "wrong": "Not quite. Did the reaction give heat to the water or take heat from it?"
+        }
+      ]
+    },
+    {
+      "heading": "Finding the heat energy",
+      "stop": {
+        "emoji": "🔥",
+        "word": "Warm the water"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop finds q, the heat that went into or out of the water. Three things decide it: how much water, what it is, and how far its temperature moved."
         },
         {
           "type": "equation",
@@ -19,7 +101,7 @@
           "arrows": [
             {
               "point": "q",
-              "label": "Heat energy transferred (J)"
+              "label": "Heat energy (J)"
             },
             {
               "point": "m",
@@ -31,88 +113,247 @@
             },
             {
               "point": "ΔT",
-              "label": "Temperature change (K or °C)"
+              "label": "Temperature change (K)"
             }
           ],
-          "where": ["c = 4.18 J g⁻¹ K⁻¹ for water and dilute solutions"]
-        },
-        {
-          "type": "list",
-          "items": [
-            "m is the mass of the water or solution being heated, not the mass of the reactants. For a dilute solution, take 1.00 cm³ as 1.00 g.",
-            "A temperature change of 1 °C is the same size as a change of 1 K.",
-            "In a combustion experiment, the liquid being heated is the water above the burner. The fuel is what burns.",
-            "Convert q to kJ by dividing by 1000."
+          "where": [
+            "c is given in the question: 4.18 J g⁻¹ K⁻¹ for water and dilute solutions"
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "q = mcΔT gives the energy transferred in J.",
-            "m is the mass of liquid whose temperature changes.",
-            "Divide by 1000 to convert J to kJ."
+            {
+              "emoji": "💧",
+              "lead": "m is the liquid, not the reactant.",
+              "text": "It is the mass of water or solution whose temperature changes."
+            },
+            {
+              "emoji": "➕",
+              "lead": "Two solutions mixed?",
+              "text": "Add both volumes. 25.0 cm³ + 25.0 cm³ is 50.0 g, since 1.00 cm³ has a mass of 1.00 g."
+            },
+            {
+              "emoji": "🧂",
+              "lead": "A solid added to water?",
+              "text": "Use the mass of liquid the question gives. Don't add the solid's mass unless you are told the mass of the final solution."
+            },
+            {
+              "emoji": "📏",
+              "lead": "1 °C = 1 K.",
+              "text": "A change of 8 °C is a change of 8 K, so ΔT needs no conversion."
+            },
+            {
+              "emoji": "🔀",
+              "lead": "J to kJ:",
+              "text": "q comes out in J. Divide by 1000 for kJ."
+            }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "25.0 cm³ of acid is mixed with 25.0 cm³ of alkali. The temperature rises by 8.0 °C.",
+            "m = 25.0 + 25.0 = 50.0 g",
+            "q = 50.0 × 4.18 × 8.0 = 1672 J",
+            "q = 1672 ÷ 1000 = **1.672 kJ**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Using the volume of just one solution",
+              "right": "Add both volumes when two solutions are mixed"
+            },
+            {
+              "wrong": "Putting the mass of fuel burned in as m",
+              "right": "m is the water being heated; the fuel's mass gives the moles"
+            },
+            {
+              "wrong": "Using the final temperature as ΔT",
+              "right": "ΔT is the change: highest (or lowest) minus the start"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "40.0 cm³ of one solution is mixed with 60.0 cm³ of another. What is m in q = mcΔT?",
+          "options": [
+            "40.0 g",
+            "60.0 g",
+            "100.0 g"
+          ],
+          "answer": 2,
+          "right": "Right. Both solutions warm up, so their masses add.",
+          "wrong": "Not quite. Which liquid changes temperature after mixing?"
         }
       ]
     },
     {
-      "heading": "From q to ΔH in kJ mol⁻¹",
+      "heading": "From q to ΔH",
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Per mole, with sign"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "q is the energy for the amounts you used. ΔH is per mole, so you divide by the moles that reacted. The sign comes from the direction of the temperature change."
+          "text": "q is the heat for the amounts in your cup. ΔH is per mole, so you divide by the moles that reacted. Then you add the sign."
         },
         {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Find q.",
-              "text": "Use q = mcΔT. Convert to kJ."
-            },
-            {
-              "lead": "Find the moles.",
-              "text": "Use the limiting reactant, or the mass of fuel burned divided by its molar mass."
-            },
-            {
-              "lead": "Divide.",
-              "text": "Energy per mole = q ÷ moles."
-            },
-            {
-              "lead": "Add the sign.",
-              "text": "Temperature rise: exothermic, so ΔH is negative. Temperature fall: endothermic, so ΔH is positive."
-            }
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "From readings to ΔH: find ΔT, work out q, change it to kJ, divide by the moles, then add the sign.",
+            "stops": [
+              {
+                "emoji": "🌡️",
+                "label": "ΔT",
+                "word": "Read the change"
+              },
+              {
+                "emoji": "✖️",
+                "label": "q",
+                "word": "m × c × ΔT"
+              },
+              {
+                "emoji": "🔢",
+                "label": "kJ",
+                "word": "Divide by 1000"
+              },
+              {
+                "emoji": "➗",
+                "label": "Per mole",
+                "word": "Divide by n"
+              },
+              {
+                "emoji": "➖",
+                "label": "Sign",
+                "word": "Rise means minus"
+              }
+            ]
+          }
         },
         {
           "type": "equation",
           "label": "Molar enthalpy change",
-          "formula": "ΔH = −q ÷ n",
+          "formula": "ΔH = −mcΔT ÷ n",
           "arrows": [
             {
               "point": "ΔH",
               "label": "Enthalpy change (kJ mol⁻¹)"
             },
             {
-              "point": "q",
-              "label": "Heat from mcΔT (kJ)"
+              "point": "−",
+              "label": "Minus: a rise gives a negative ΔH"
             },
             {
               "point": "n",
-              "label": "Moles of the substance that reacted"
+              "label": "Moles of the reactant used up (mol)"
             }
           ],
-          "where": ["use the temperature rise as positive in q"]
+          "where": [
+            "Take ΔT as a rise (positive) or a fall (negative), and give mcΔT in kJ"
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Find q",
+              "text": "Use q = mcΔT, then divide by 1000 for kJ."
+            },
+            {
+              "lead": "Find n",
+              "text": "Moles of the limiting reactant: concentration × volume ÷ 1000, or mass ÷ Mᵣ.",
+              "why": "The reactant in excess doesn't all react, so its moles overstate what reacted."
+            },
+            {
+              "lead": "Divide",
+              "text": "q ÷ n gives the energy per mole in kJ mol⁻¹."
+            },
+            {
+              "lead": "Add the sign",
+              "text": "Temperature rose: write −. Temperature fell: write +.",
+              "why": "A missing or wrong sign loses a mark in most schemes."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "A neutralisation"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "25.0 cm³ of 2.00 mol dm⁻³ HCl and 25.0 cm³ of 2.00 mol dm⁻³ NaOH warm by 13.2 °C.",
+            "q = 50.0 × 4.18 × 13.2 = 2758.8 J = 2.7588 kJ",
+            "n(HCl) = 25.0 × 2.00 ÷ 1000 = 0.0500 mol",
+            "2.7588 ÷ 0.0500 = 55.176",
+            "ΔH = **−55.2 kJ mol⁻¹**, rounded only at the end"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "A combustion"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Burning 0.600 g of propan-1-ol (Mᵣ = 60.0) warms 200 g of water by 21.5 °C.",
+            "q = 200 × 4.18 × 21.5 = 17974 J = 17.974 kJ",
+            "n = 0.600 ÷ 60.0 = 0.0100 mol",
+            "17.974 ÷ 0.0100 = 1797.4",
+            "ΔcH = **−1.80 × 10³ kJ mol⁻¹**"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Per mole of water"
+        },
+        {
+          "type": "paragraph",
+          "text": "An enthalpy change of neutralisation is per mole of **water formed**. A diprotic acid such as H₂SO₄ makes two moles of water per mole of acid, so double its moles."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "20.0 cm³ of 1.00 mol dm⁻³ H₂SO₄ with 60.0 cm³ of 1.00 mol dm⁻³ NaOH (an excess) warms by 6.8 °C.",
+            "q = 80.0 × 4.18 × 6.8 = 2273.92 J = 2.27392 kJ",
+            "n(H₂SO₄) = 20.0 × 1.00 ÷ 1000 = 0.0200 mol, so n(H₂O) = 2 × 0.0200 = 0.0400 mol",
+            "2.27392 ÷ 0.0400 = 56.848",
+            "ΔneutH = **−56.8 kJ mol⁻¹**"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "A temperature fall"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "5.00 g of NH₄Cl (Mᵣ = 53.5) dissolves in 50.0 g of water. The temperature falls by 6.4 °C.",
+            "q = 50.0 × 4.18 × 6.4 = 1337.6 J = 1.3376 kJ",
+            "n = 5.00 ÷ 53.5 = 0.093458 mol",
+            "1.3376 ÷ 0.093458 = 14.312",
+            "ΔsolH = **+14.3 kJ mol⁻¹**: the water cooled, so it is endothermic"
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Divide by the moles of the reactant that is used up. Mark schemes give no mark for dividing by the moles of a reactant in excess."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise calculating the enthalpy change in kJ per mole from a mass of solution, a temperature rise and the moles that reacted.",
-            "question": "**{m} g** of solution rises in temperature by **{dT} °C** when **{n} mol** of a reactant reacts. Calculate ΔH in kJ mol⁻¹. Use c = 4.18 J g⁻¹ K⁻¹.",
+            "alt": "Practise working out ΔH in kJ per mole from a mass of solution, a temperature rise and the moles that reacted.",
+            "question": "**{m} g** of solution warms by **{dT} °C** when **{n} mol** of the limiting reactant reacts. Calculate ΔH in kJ mol⁻¹. Use c = 4.18 J g⁻¹ K⁻¹.",
             "variables": [
               {
                 "id": "m",
-                "min": 25,
+                "min": 50,
                 "max": 100,
                 "step": 25
               },
@@ -135,156 +376,547 @@
               "decimals": 1
             },
             "working": [
-              "q = {m} × 4.18 × {dT} = mcΔT in J, so divide by 1000 to give kJ",
-              "ΔH = −q ÷ n = −q ÷ {n}",
-              "ΔH = **{answer}** kJ mol⁻¹ (negative, because the temperature rose)"
+              "q = {m} × 4.18 × {dT} in J; divide by 1000 for kJ",
+              "Divide q in kJ by {n} mol",
+              "The temperature rose, so ΔH = **{answer}** kJ mol⁻¹"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "ΔH = −q ÷ n, with q in kJ.",
-            "Temperature rise gives a negative ΔH. Temperature fall gives a positive ΔH.",
-            "Give both the sign and the units in the final answer."
-          ]
+          "type": "quick-check",
+          "q": "An acid is mixed with an excess of alkali. Whose moles do you divide q by?",
+          "options": [
+            "The alkali's",
+            "The acid's",
+            "Both added together"
+          ],
+          "answer": 1,
+          "right": "Yes. The acid is used up, so its moles are the moles that reacted.",
+          "wrong": "Not quite. Which reactant runs out?"
         }
       ]
     },
     {
-      "heading": "Experiments, errors and assumptions",
+      "heading": "Working backwards",
+      "stop": {
+        "emoji": "🔁",
+        "word": "From ΔH to ΔT"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Two kinds of experiment are common. In both, some heat is lost or gained, so the measured ΔH is not exact."
+          "text": "Some questions give you ΔH and ask for the temperature change or the final temperature. Run the same steps in reverse."
         },
         {
-          "type": "table",
-          "columns": ["Experiment", "Method", "Main errors"],
-          "rows": [
-            [
-              "Reaction in solution (neutralisation, displacement, dissolving)",
-              "Mix measured volumes in an insulated cup with a lid. Take the temperature before and after mixing and use the maximum change.",
-              "Heat lost to the surroundings. Heat absorbed by the cup and thermometer. Slow mixing."
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Find n",
+              "text": "Moles of the limiting reactant."
+            },
+            {
+              "lead": "Find q",
+              "text": "q = n × ΔH, ignoring the sign. Multiply by 1000 for J."
+            },
+            {
+              "lead": "Find ΔT",
+              "text": "ΔT = q ÷ (m × c)."
+            },
+            {
+              "lead": "Final temperature",
+              "text": "Add ΔT to the start for an exothermic change. Take it away for an endothermic one."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Excess zinc is added to 50.0 cm³ of 0.500 mol dm⁻³ CuSO₄ at 20.0 °C. ΔH = −217 kJ mol⁻¹.",
+            "n(CuSO₄) = 50.0 × 0.500 ÷ 1000 = 0.0250 mol",
+            "q = 0.0250 × 217 = 5.425 kJ = 5425 J",
+            "ΔT = 5425 ÷ (50.0 × 4.18) = 25.957 K",
+            "Final temperature = 20.0 + 25.957 = **46.0 °C**"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An endothermic reaction gives ΔT = 4.0 K. The solution started at 21.0 °C. What is its final temperature?",
+          "options": [
+            "25.0 °C",
+            "17.0 °C",
+            "4.0 °C"
+          ],
+          "answer": 1,
+          "right": "Right. Endothermic means the solution cools, so take ΔT away.",
+          "wrong": "Not quite. Does an endothermic change warm the solution or cool it?"
+        }
+      ]
+    },
+    {
+      "heading": "Doing the experiments",
+      "stop": {
+        "emoji": "🧪",
+        "word": "Three set-ups"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "There are three kinds of experiment. Two measure a change directly. The third finds a change you can't measure, from two you can."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🥤",
+              "lead": "Mixing in a cup.",
+              "text": "Neutralising, displacing or dissolving in a **polystyrene cup with a lid**. Polystyrene insulates and takes in little heat."
+            },
+            {
+              "emoji": "🕯️",
+              "lead": "Burning a fuel.",
+              "text": "A spirit burner heats water in a **copper can**. Weigh the burner before and after to get the mass of fuel burned."
+            },
+            {
+              "emoji": "🔄",
+              "lead": "Indirect.",
+              "text": "Some changes, such as heating CaCO₃ to CaO, can't be measured. Measure two reactions with acid instead, then combine them with **Hess's law**."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps of finding an enthalpy change of combustion with a spirit burner in order.",
+            "prompt": "Put the spirit burner method in order.",
+            "steps": [
+              "Measure 100 cm³ of water into a copper can and record its temperature",
+              "Weigh the spirit burner with its fuel and cap",
+              "Light the burner under the can, inside a draught shield",
+              "Stir the water until it has warmed by about 20 °C",
+              "Put the flame out and record the highest temperature",
+              "Reweigh the burner straight away"
             ],
-            [
-              "Combustion of a fuel such as an alcohol",
-              "Burn the fuel in a spirit burner under a metal can of water. Weigh the burner before and after and record the water temperature rise.",
-              "Heat lost to the air. Incomplete combustion. Heat absorbed by the can. Evaporation of the fuel."
+            "free": [
+              [
+                0,
+                1
+              ]
             ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Finding the true ΔT"
+        },
+        {
+          "type": "paragraph",
+          "text": "The highest reading is too low, because the cup loses heat while the reaction is still going. A graph corrects this."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Before",
+              "text": "Record the temperature every 30 s for a few minutes."
+            },
+            {
+              "lead": "Mix",
+              "text": "Add the second reactant at a set time, such as 3 minutes, and stir."
+            },
+            {
+              "lead": "After",
+              "text": "Keep recording every 30 s for several more minutes."
+            },
+            {
+              "lead": "Plot and extrapolate",
+              "text": "Draw a best-fit line through each set of points. Extend the cooling line back to the time of mixing.",
+              "why": "This gives the temperature the mixture would have reached with no heat loss."
+            },
+            {
+              "lead": "Read ΔT",
+              "text": "ΔT is the gap between the two lines at the time of mixing."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Extrapolating back to the time of mixing",
+            "alt": "A graph of temperature against time. Before mixing the readings stay at 20.0 °C. Mixing is at 3 minutes. Afterwards the readings rise to 27.2 °C at 4 minutes, then fall slowly. The cooling line, extended back to 3 minutes, reaches 27.6 °C, so ΔT is 7.6 K.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in min",
+                "min": 0,
+                "max": 8,
+                "step": 1
+              },
+              "y": {
+                "title": "temperature in °C",
+                "min": 18,
+                "max": 30,
+                "step": 2
+              },
+              "series": [
+                {
+                  "name": "before mixing",
+                  "points": [
+                    [
+                      0,
+                      20.0
+                    ],
+                    [
+                      0.5,
+                      20.0
+                    ],
+                    [
+                      1,
+                      20.0
+                    ],
+                    [
+                      1.5,
+                      20.0
+                    ],
+                    [
+                      2,
+                      20.0
+                    ],
+                    [
+                      2.5,
+                      20.0
+                    ]
+                  ]
+                },
+                {
+                  "name": "after mixing",
+                  "points": [
+                    [
+                      3.5,
+                      26.2
+                    ],
+                    [
+                      4,
+                      27.2
+                    ],
+                    [
+                      4.5,
+                      27.0
+                    ],
+                    [
+                      5,
+                      26.8
+                    ],
+                    [
+                      5.5,
+                      26.6
+                    ],
+                    [
+                      6,
+                      26.4
+                    ],
+                    [
+                      6.5,
+                      26.2
+                    ],
+                    [
+                      7,
+                      26.0
+                    ],
+                    [
+                      7.5,
+                      25.8
+                    ],
+                    [
+                      8,
+                      25.6
+                    ]
+                  ]
+                }
+              ],
+              "lines": [
+                {
+                  "from": [
+                    3,
+                    27.6
+                  ],
+                  "to": [
+                    8,
+                    25.6
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Here the cooling line meets the time of mixing at 27.6 °C. So ΔT = 27.6 − 20.0 = 7.6 K, more than the highest reading suggests."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why extend the cooling line back to the time of mixing?",
+          "options": [
+            "To find the temperature with no heat loss",
+            "To find when the reaction stopped",
+            "To make the graph look neater"
+          ],
+          "answer": 0,
+          "right": "Yes. Heat leaks out while the reaction runs, so the highest reading is too low.",
+          "wrong": "Not quite. What happens to some of the heat before the top reading is taken?"
+        }
+      ]
+    },
+    {
+      "heading": "Errors and assumptions",
+      "stop": {
+        "emoji": "🎯",
+        "word": "Why it's off"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A calorimetry value is nearly always smaller than the data book value. Know why, what you assumed, and how to do better."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "💨",
+              "lead": "Heat lost to the surroundings.",
+              "text": "The water warms less, so ΔH comes out **less exothermic**. The biggest error, worst in combustion."
+            },
+            {
+              "emoji": "🕳️",
+              "lead": "Incomplete combustion.",
+              "text": "Some fuel burns to CO or soot, releasing less energy."
+            },
+            {
+              "emoji": "♨️",
+              "lead": "Evaporation.",
+              "text": "Fuel lost from the wick counts as burned, so n is too big."
+            },
+            {
+              "emoji": "🥫",
+              "lead": "The apparatus warms too.",
+              "text": "The can or cup takes in heat that q = mcΔT ignores."
+            }
           ]
         },
         {
           "type": "list",
           "items": [
-            "Assumptions made in the calculation: all the heat goes into the liquid, the liquid has the specific heat capacity of water, and its density is 1.00 g cm⁻³.",
-            "Heat loss makes the measured temperature change too small. The measured value of ΔH is then less exothermic than the true value.",
-            "To reduce heat loss, use insulation and a lid, stir, and (for combustion) use a draught shield and keep the flame close to the can.",
-            "A cooling-curve extrapolation back to the time of mixing gives a better value of ΔT than the highest reading."
+            "**Assumptions**: all the heat goes into the liquid; the solution has the same c and density as water; the reaction is complete.",
+            "**Improvements**: a lid and insulation, a draught shield, the flame close to the can, stirring, and the graph method for ΔT.",
+            "A bigger ΔT gives a smaller **percentage uncertainty** in the temperature reading."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Heat loss is the main error, and it makes the temperature change too small.",
-            "Combustion experiments also lose heat through incomplete combustion.",
-            "Insulation, a lid, stirring and a draught shield all reduce the error."
-          ]
+          "type": "tip",
+          "text": "Name the cause: heat lost to the surroundings. One scheme ignores \"there was no lid\" given as the reason on its own, though a lid is credited as an improvement."
+        },
+        {
+          "type": "quick-check",
+          "q": "A student's ΔcH for ethanol is −1020 kJ mol⁻¹. The data book says −1367. Which reason explains this?",
+          "options": [
+            "Heat was lost to the air",
+            "Too much ethanol burned",
+            "The thermometer read too high"
+          ],
+          "answer": 0,
+          "right": "Right. Lost heat means a smaller temperature rise, so a less exothermic ΔH.",
+          "wrong": "Not quite. Which error makes the water warm by less than it should?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "50.0 cm³ of 1.00 mol dm⁻³ HCl is mixed with 50.0 cm³ of 1.00 mol dm⁻³ NaOH. The temperature rises by 6.8 °C. Calculate ΔH for the neutralisation in kJ mol⁻¹. (c = 4.18 J g⁻¹ K⁻¹, 1.00 cm³ has a mass of 1.00 g.)",
-      "a": "q = 100 × 4.18 × 6.8 = 2842 J = 2.842 kJ. Moles of water = 0.0500 mol. ΔH = −2.842 ÷ 0.0500 = −56.8 kJ mol⁻¹.",
-      "marks": 4
+      "q": "In q = mcΔT, state what m stands for in an experiment that burns a fuel under a can of water.",
+      "a": "The mass of the water being heated, not the mass of the fuel.",
+      "marks": 1,
+      "points": [
+        "The mass of the **water** heated (not the fuel)."
+      ]
     },
     {
-      "q": "A student burns 0.46 g of ethanol (Mᵣ = 46) and heats 200 g of water by 14.0 °C. Calculate the enthalpy change of combustion in kJ mol⁻¹. (c = 4.18 J g⁻¹ K⁻¹)",
-      "a": "q = 200 × 4.18 × 14.0 = 11 704 J = 11.7 kJ. Moles = 0.46 ÷ 46 = 0.010 mol. ΔH = −11.7 ÷ 0.010 = −1170 kJ mol⁻¹.",
-      "marks": 4
+      "q": "Burning 0.370 g of butan-1-ol (Mᵣ = 74.0) warms 100 g of water by 22.0 °C. Calculate ΔcH in kJ mol⁻¹. (c = 4.18 J g⁻¹ K⁻¹)",
+      "a": "q = 100 × 4.18 × 22.0 = 9196 J = 9.196 kJ. n = 0.370 ÷ 74.0 = 0.00500 mol. 9.196 ÷ 0.00500 = 1839.2, so ΔcH = −1840 kJ mol⁻¹.",
+      "marks": 3,
+      "points": [
+        "q = 100 × 4.18 × 22.0 = **9196 J**.",
+        "n = 0.370 ÷ 74.0 = **0.00500 mol**.",
+        "ΔcH = **−1840 kJ mol⁻¹**, with the minus sign."
+      ]
     },
     {
-      "q": "Explain why the value of ΔcH found in a spirit burner experiment is less exothermic than the data book value.",
-      "a": "Heat is lost to the surroundings and to the apparatus, and combustion may be incomplete, so the temperature rise of the water is smaller than it should be.",
-      "marks": 2
+      "q": "3.00 g of KNO₃ (Mᵣ = 101.1) dissolves in 40.0 g of water and the temperature falls by 6.0 °C. Calculate ΔsolH in kJ mol⁻¹. (c = 4.18 J g⁻¹ K⁻¹)",
+      "a": "q = 40.0 × 4.18 × 6.0 = 1003.2 J = 1.0032 kJ. n = 3.00 ÷ 101.1 = 0.029674 mol. 1.0032 ÷ 0.029674 = 33.808, so ΔsolH = +33.8 kJ mol⁻¹.",
+      "marks": 3,
+      "points": [
+        "q = 40.0 × 4.18 × 6.0 = **1003.2 J**.",
+        "n = 3.00 ÷ 101.1 = **0.029674 mol**.",
+        "ΔsolH = **+33.8 kJ mol⁻¹**: positive, because the water cooled."
+      ]
+    },
+    {
+      "q": "Give two reasons why ΔcH measured with a spirit burner is less exothermic than the data book value.",
+      "a": "Heat is lost to the surroundings, and combustion is incomplete. Heat taken in by the can, or fuel evaporating, also count.",
+      "marks": 2,
+      "points": [
+        "**Heat lost** to the surroundings.",
+        "**Incomplete combustion**, or heat taken in by the can, or evaporation of the fuel."
+      ]
+    },
+    {
+      "q": "Explain how plotting temperature against time gives a more accurate ΔT than the highest reading.",
+      "a": "Readings are taken before and after mixing. The cooling line is extrapolated back to the time of mixing, which allows for heat lost while the reaction was happening.",
+      "marks": 2,
+      "points": [
+        "Extrapolate the cooling line **back to the time of mixing**.",
+        "This **allows for heat lost** before the highest reading."
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 3.2.1e", "OCR 3.2.1h"],
+      "spec_codes": [
+        "OCR 3.2.1e",
+        "OCR 3.2.1h"
+      ],
+      "worked_example": {
+        "exemplar_id": "fed7a06b-328e-4358-b3d1-6439197cfab4",
+        "source": "OCR jun 2018, Paper 3, Q5(a)",
+        "question": "Aqueous succinic acid, (CH₂COOH)₂, can be neutralised by aqueous sodium hydroxide:\n\n(CH₂COOH)₂(aq) + 2NaOH(aq) → (CH₂COONa)₂(aq) + 2H₂O(l)\n\nA student adds 50.0 cm³ of 1.00 mol dm⁻³ NaOH(aq), an excess, to 50.0 cm³ of 0.400 mol dm⁻³ succinic acid in a polystyrene cup and stirs. The initial temperature of both solutions is 21.5 °C. The maximum temperature of the mixture is 26.5 °C.\n\n**Calculate a value for the enthalpy change of neutralisation, ΔneutH, in kJ mol⁻¹.**\n\nAssume that the density of all solutions and the specific heat capacity, c, of the reaction mixture are the same as for water.",
+        "marks": 4,
+        "think": [
+          "NaOH is in excess, so the acid is used up: 50.0 × 0.400 ÷ 1000 = 0.0200 mol.",
+          "Both solutions warm, so m = 100.0 g and q = 100.0 × 4.18 × 5.0.",
+          "Each acid molecule makes 2 H₂O, and ΔneutH is per mole of water, so halve the energy per mole of acid."
+        ],
+        "answer_points": [
+          "n(succinic acid) = 50.0 × 0.400 ÷ 1000 = **0.0200 mol**.",
+          "Energy = 100.0 × 4.18 × 5.0 = **2090 J** (2.090 kJ).",
+          "Per mole of acid: 2.090 ÷ 0.0200 = **104.5 kJ**.",
+          "ΔneutH = 104.5 ÷ 2 = **−52.3 kJ mol⁻¹** (3 significant figures and a minus sign)."
+        ],
+        "tip": "Using 50 g and forgetting to halve gives the right number by luck, but only half the marks. Fewer than 3 significant figures loses the last mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Weighing the cup",
+          "stop": {
+            "emoji": "⚖️",
+            "word": "Mass by difference"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "In some methods you weigh the solid's bottle and the cup, before and after. Both masses come by difference. Then m is the mass of the **final solution**, solid included."
+            },
+            {
+              "type": "worked",
               "items": [
-                "Know the techniques and procedures for finding enthalpy changes directly (calorimetry) and indirectly (by Hess's law from other enthalpy changes, such as combustion and formation).",
-                "Calculate an enthalpy change directly from experimental results using q = mcΔT."
+                "Bottle + MgSO₄ 14.62 g, empty bottle 11.62 g: 14.62 − 11.62 = 3.00 g of MgSO₄",
+                "Cup + final solution 74.15 g, empty cup 22.40 g: 74.15 − 22.40 = 51.75 g of solution",
+                "q = 51.75 × 4.18 × 10.5 = 2271.3 J = 2.2713 kJ",
+                "n(MgSO₄) = 3.00 ÷ 120.4 = 0.024917 mol",
+                "2.2713 ÷ 0.024917 = 91.15, so ΔsolH = **−91.2 kJ mol⁻¹** (the temperature rose)"
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The same method feeds an indirect change. Measure two enthalpy changes of solution, or two reactions with acid, then link them in a Hess cycle."
+            },
+            {
+              "type": "quick-check",
+              "q": "The cup weighs 21.80 g. With the final solution it weighs 73.30 g. What is m?",
+              "options": [
+                "51.50 g",
+                "73.30 g",
+                "95.10 g"
+              ],
+              "answer": 0,
+              "right": "Yes. 73.30 − 21.80 = 51.50 g of solution.",
+              "wrong": "Not quite. Take the empty cup away from the full one."
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 8.5", "EDEX 8.6"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Be ready to evaluate sources of error and the assumptions made in the experiment.",
-                "Expect three set-ups: substances mixed in an insulated container, enthalpy of combustion measured with a series of alcohols in a spirit burner, and a change that cannot be measured directly. The last is solved with Hess's law."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "EDEX 8.5",
+        "EDEX 8.6"
+      ],
+      "worked_example": {
+        "exemplar_id": "7f5f8577-1f8d-4032-950e-654cc911ff1f",
+        "source": "EDEXCEL jun 2019, Paper 1, Q3(a)(ii)",
+        "question": "The standard molar enthalpy change of neutralisation is the enthalpy change when an acid and an alkali react to form one mole of water.\n\nCH₃CH₂COOH(aq) + NaOH(aq) → CH₃CH₂COO⁻Na⁺(aq) + H₂O(l)\n\n50.0 cm³ of 1.00 mol dm⁻³ sodium hydroxide was placed in a polystyrene cup. 50.0 cm³ of 1.00 mol dm⁻³ propanoic acid was added and mixed thoroughly. The maximum temperature rise was 6.5 °C.\n\n**Calculate the enthalpy change of neutralisation for propanoic acid, in kJ mol⁻¹, giving your answer to the nearest whole number.**\n\nAssume the density of the mixture = 1.00 g cm⁻³ and its specific heat capacity = 4.18 J g⁻¹ °C⁻¹.",
+        "marks": 3,
+        "think": [
+          "Both solutions warm, so m = 100 g.",
+          "Each reactant is 50.0 × 1.00 ÷ 1000 = 0.0500 mol, which makes 0.0500 mol of water.",
+          "Divide q in kJ by 0.0500, then round to a whole number and add the sign."
+        ],
+        "answer_points": [
+          "Q = 100 × 4.18 × 6.5 = **2717 J** (2.717 kJ).",
+          "ΔH = 2.717 ÷ 0.0500 = **54.34 kJ mol⁻¹**.",
+          "**−54 kJ mol⁻¹**: a whole number with a minus sign."
+        ],
+        "tip": "The last mark needs both the minus sign and the whole number the question asks for."
+      }
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.1.4.2"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "You do not need to recall the specific heat capacity of a substance. It is given in the question.",
-                "This is a required practical: the measurement of an enthalpy change. Be ready to describe the method and use the results in related calculations."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "AQA 3.1.4.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "8474f203-e170-4425-8133-bc29baac6dfd",
+        "source": "AQA jun 2018, Paper 2, Q03.4",
+        "question": "A student carried out an experiment to determine the enthalpy of combustion of ethanol.\n\nCombustion of 457 mg of ethanol increased the temperature of 150 g of water from 25.1 °C to 40.2 °C.\n\n**Calculate a value, in kJ mol⁻¹, for the enthalpy of combustion of ethanol in this experiment. Give your answer to the appropriate number of significant figures.**\n\n(The specific heat capacity of water is 4.18 J K⁻¹ g⁻¹)",
+        "marks": 3,
+        "think": [
+          "ΔT = 40.2 − 25.1 = 15.1 K, and m is the 150 g of water.",
+          "457 mg is 0.457 g, and ethanol's Mᵣ is 46.0.",
+          "Divide q in kJ by the moles, keep every figure until the end, then give 3 significant figures and a minus sign."
+        ],
+        "answer_points": [
+          "q = 150 × 4.18 × 15.1 = **9467.7 J** (9.4677 kJ).",
+          "n = 0.457 ÷ 46.0 = **0.00993 mol** (9.93 × 10⁻³).",
+          "ΔH = 9.4677 ÷ 0.0099348 = 953.0, so **−953 kJ mol⁻¹**."
+        ],
+        "tip": "The last mark needs the minus sign. Using 457 instead of 0.457 g, or leaving q in J, gives an answer 1000 times out."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 5.1.7"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The two relationships to use are q = mcΔT and ΔH = −mcΔT ÷ n, with n the moles of the reactant.",
-                "Use the combined form directly: it gives the sign as well, because the minus is built in."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "CAIE 5.1.7"
+      ],
+      "worked_example": {
+        "exemplar_id": "644b9594-5716-4dca-a2c3-6bbbf4a5a958",
+        "source": "CAMBRIDGE jun 2023, Paper 21, Q2(b)(ii)",
+        "question": "A neutralisation reaction occurs when NaOH(aq) is added to H₂SO₄(aq).\n\n2NaOH(aq) + H₂SO₄(aq) → Na₂SO₄(aq) + 2H₂O(l)\n\n100 cm³ of 1.00 mol dm⁻³ NaOH(aq) is added to 75 cm³ of 1.00 mol dm⁻³ H₂SO₄(aq) in a polystyrene cup and stirred. Both solutions start at 20.0 °C. The maximum temperature of the mixture is 27.8 °C.\n\n**Calculate ΔHneut using these results. Include units in your answer.**\n\nAssume that the specific heat capacity of the final solution is 4.18 J g⁻¹ K⁻¹, that 1.00 cm³ of it has a mass of 1.00 g, that there is no heat loss, and that H₂SO₄ is fully dissociated.",
+        "marks": 3,
+        "think": [
+          "Both solutions warm: m = 100 + 75 = 175 g, and ΔT = 27.8 − 20.0 = 7.8 K.",
+          "0.100 mol NaOH needs only 0.0500 mol of H₂SO₄, so NaOH is used up and makes 0.100 mol of water.",
+          "Divide by 0.100 mol of water, then give the sign and the units."
+        ],
+        "answer_points": [
+          "m = **175 g** and ΔT = **7.8 K**.",
+          "q = 175 × 4.18 × 7.8 = **5705.7 J**.",
+          "ΔHneut = −5705.7 ÷ 0.100 = **−57.1 kJ mol⁻¹** (or −57 100 J mol⁻¹)."
+        ],
+        "tip": "The last mark needs a unit and a minus sign with the value."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "92f5b7c4-e5a0-4433-b583-bd6e83deaba9",
       "893f1ce9-910c-47c3-88e1-8f2b4c7a4444",
@@ -293,8 +925,11 @@
       "f21ee263-f52e-4f21-8dac-8ff01d4167b5",
       "1e8d2fed-0abc-4c7e-9f9e-554529cc65dc"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "fed7a06b-328e-4358-b3d1-6439197cfab4",
+      "7f5f8577-1f8d-4032-950e-654cc911ff1f",
+      "8474f203-e170-4425-8133-bc29baac6dfd",
+      "644b9594-5716-4dca-a2c3-6bbbf4a5a958"
+    ]
   }
 }

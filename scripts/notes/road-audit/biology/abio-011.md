@@ -9,3 +9,13 @@
 - **Hard for a beginner**: chromatid, centromere and spindle are used before they are explained; the stage table is dense; there is no picture of a tumour forming.
 - **Maths**: the formulas are right but there is no worked example of a mitotic index or of time spent in mitosis. Rebuild sums checked: 20 ÷ 160 = 0.125, 16 × 60 = 960, 0.125 × 960 = 120 min; 18 ÷ 150 = 0.12; 8000 ÷ 400 = 20 μm.
 - **Format**: no stops, key-points and a table used, extras headed "Detail this course asks for", no worked examples though every course has usable questions.
+
+## Check
+
+- Science, coverage and every audit line checked against all four courses' specs and schemes: right. G₀, oncogenes, tumour suppressor genes, apoptosis, the centromere's role, spindle drugs, the acid step and a shared mitotic index are all taught.
+- Worked example (time in mitosis): the answer multiplied the rounded 0.129 by 900. It now works from 16 ÷ 124 × 900 = 116.1, then rounds to 116 minutes at the end, as its own tip says.
+- Mitotic index practice gave 2 decimal places, so 10 ÷ 400 = 0.025 showed as a rounded 0.03. Now 3 decimal places, right at both ends (0.025 to 0.400).
+- Swapped symbol icons (➖, ↔️, ⭕, and the 1️⃣ 2️⃣ 3️⃣ keycaps) for picture emoji.
+- "Plant cells have no centrioles" now says flowering plant cells, matching the cell structure note.
+- Other sums checked (0.125 and 120 min, 0.12, 20 μm): right. Worked example answers and tips follow their schemes.
+- Signed.

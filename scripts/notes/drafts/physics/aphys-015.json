@@ -122,7 +122,7 @@
               { "id": "m1", "label": "Mass of trolley 1", "unit": "kg", "min": 0.5, "max": 3, "step": 0.5, "value": 2 },
               { "id": "u1", "label": "Velocity of trolley 1", "unit": "m s⁻¹", "min": 1, "max": 6, "step": 0.5, "value": 3 },
               { "id": "m2", "label": "Mass of trolley 2", "unit": "kg", "min": 0.5, "max": 3, "step": 0.5, "value": 1 },
-              { "id": "u2", "label": "Velocity of trolley 2", "unit": "m s⁻¹", "min": -3, "max": 3, "step": 0.5, "value": 0 }
+              { "id": "u2", "label": "Velocity of trolley 2 (minus: towards trolley 1)", "unit": "m s⁻¹", "min": -3, "max": 0, "step": 0.5, "value": 0 }
             ],
             "outputs": [
               { "label": "Velocity after (stuck together)", "unit": "m s⁻¹", "formula": "(m1 * u1 + m2 * u2) / (m1 + m2)", "decimals": 2 },
@@ -334,18 +334,18 @@
         },
         {
           "type": "quick-check",
-          "q": "A steel block replaces the wooden one, and the pellet bounces back off it. Does the block rise higher or less high?",
-          "options": ["Higher", "Less high", "The same"],
+          "q": "A lump of putty and a rubber ball, of equal mass and speed, are each thrown at a hanging sandbag. The putty sticks; the rubber ball bounces straight back. Which makes the sandbag swing higher?",
+          "options": ["The rubber ball", "The putty", "Both the same"],
           "answer": 0,
-          "right": "Right. A pellet that bounces back changes its momentum more, so the block gains more momentum and more kinetic energy.",
-          "wrong": "Not quite. Compare the pellet's change in momentum when it stops with when it bounces back."
+          "right": "Right. A ball that bounces back changes its momentum more, so the sandbag gains more momentum and more kinetic energy.",
+          "wrong": "Not quite. Compare each thrown object's change in momentum: stopping, or bouncing back."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the principle of conservation of momentum.",
+      "q": "A friend says that momentum is always conserved. Write the principle properly, including the condition your friend left out.",
       "a": "The total momentum of a system stays constant, provided no resultant external force acts on it.",
       "marks": 2,
       "points": ["Total momentum before = total momentum after (or stays constant)", "Provided **no resultant external force** acts (an isolated system)"]
@@ -391,9 +391,9 @@
         "answer_points": [
           "Energy at the top: Eₚ = mgΔh = 2.465 × 9.81 × 0.55 = 13.3 J",
           "This was the kinetic energy just after: ½ × 2.465 × v² = 13.3 J, so v = 3.285 m s⁻¹",
-          "Momentum: 0.065 × u = 2.465 × 3.285, so u = 124.6 m s⁻¹",
-          "Kinetic energy of the projectile before: ½ × 0.065 × 124.6² = 504.6 J",
-          "Energy dissipated = 504.6 − 13.3 = **491 J**, about 490 J"
+          "Momentum: 0.065 × u = 2.465 × 3.285, so u = 124.58 m s⁻¹ (keep this unrounded)",
+          "Kinetic energy of the projectile before: ½ × 0.065 × 124.58² = 504.4 J",
+          "Energy dissipated = 504.4 − 13.3 = **491 J**, about 490 J"
         ],
         "tip": "There is a mark for each link in the chain: the rise, the speed after, p = mv, momentum conserved, the projectile's kinetic energy, then 490 J."
       },
@@ -552,6 +552,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "4bd768db-5e44-47e1-bff9-c73955b7af47",
       "3ea7b469-0a84-4dbb-a546-e230da95189e",

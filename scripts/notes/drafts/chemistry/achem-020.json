@@ -3,189 +3,317 @@
   "concept_id": "achem-020",
   "subject": "chemistry",
   "title": "Hess's law and enthalpy cycles",
-  "key_idea": "**Hess's law** says the enthalpy change of a reaction is the same whichever route is taken, because energy is conserved. So an enthalpy change that cannot be measured directly can be found by going round an enthalpy cycle using formation or combustion data.",
+  "key_idea": "**Hess's law**: the enthalpy change of a reaction is the same whichever route you take, as long as you start and finish in the same place. So you can find a ΔH you can't measure by going the long way round an **enthalpy cycle**.",
   "sections": [
     {
-      "heading": "Hess's law and enthalpy cycles",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Some reactions are too slow, too dangerous or too incomplete to measure. Hess's law lets you work out their ΔH from other values that can be measured."
+          "text": "Many enthalpy changes can't be measured. Graphite doesn't turn into methane on demand, and heated limestone can't be kept at a steady temperature. Hess's law lets you work them out from changes that can be measured."
         },
+        {
+          "type": "analogy",
+          "text": "Walk from the bottom of a hill to the top. Take the steep path or the long zigzag: you climb the same height either way. Height only depends on where you start and where you finish.",
+          "map": [
+            { "emoji": "🏕️", "lead": "The bottom and the top", "text": "are the **reactants** and the **products**." },
+            { "emoji": "🧗", "lead": "The steep path", "text": "is the **direct route**, the ΔH you want." },
+            { "emoji": "🥾", "lead": "The zigzag", "text": "is the **indirect route**, through other substances." },
+            { "emoji": "⛰️", "lead": "The height climbed", "text": "is the **enthalpy change**: the same by either route." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Hess's law",
-              "meaning": "The total enthalpy change for a reaction is independent of the route taken, provided the starting and finishing conditions are the same."
-            },
-            {
-              "term": "Enthalpy cycle",
-              "meaning": "A diagram with the direct route on one side and an indirect route, through other substances, on the other."
-            }
+            { "term": "Hess's law", "meaning": "The enthalpy change of a reaction is the same whichever route is taken, provided the initial and final conditions are the same." },
+            { "term": "Enthalpy cycle", "meaning": "A diagram linking reactants and products by two routes, each arrow labelled with its ΔH." },
+            { "term": "Enthalpy change of formation, ΔfH", "meaning": "The enthalpy change when 1 mol of a compound forms from its elements in their standard states." },
+            { "term": "Enthalpy change of combustion, ΔcH", "meaning": "The enthalpy change when 1 mol of a substance burns completely in oxygen." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Hess's law is the conservation of energy applied to chemical change. Energy cannot be created or destroyed.",
-            "Direct route: reactants to products, with ΔrH.",
-            "Indirect route: reactants to a common set of substances, then on to the products.",
-            "Both routes start and end at the same place, so their total enthalpy changes are equal."
-          ]
+          "type": "paragraph",
+          "text": "Hess's law is **conservation of energy**. If two routes gave different ΔH values, you could go out one way and back the other, and make energy from nothing."
         },
         {
-          "type": "subheading",
-          "text": "Working round any cycle"
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Draw the cycle.",
-              "text": "Put the balanced equation along the top, with reactants on the left and products on the right."
-            },
-            {
-              "lead": "Add the third corner.",
-              "text": "Use the elements (for formation data) or the combustion products (for combustion data)."
-            },
-            {
-              "lead": "Label the arrows.",
-              "text": "Each arrow carries its ΔH, multiplied by the number of moles in the equation."
-            },
-            {
-              "lead": "Follow the arrows.",
-              "text": "Going with an arrow adds its ΔH. Going against an arrow reverses its sign."
-            },
-            {
-              "lead": "Set the routes equal.",
-              "text": "Direct route = indirect route. Solve for the unknown."
-            }
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Hess's law: the enthalpy change is the same by any route.",
-            "Follow an arrow: add its ΔH. Go against it: change the sign.",
-            "Multiply each ΔH by the moles in the balanced equation."
-          ]
+          "type": "quick-check",
+          "q": "Route 1 from A to B has ΔH = −120 kJ mol⁻¹. Route 2 goes from A to C to B. What is the total ΔH for route 2?",
+          "options": ["−120 kJ mol⁻¹", "+120 kJ mol⁻¹", "It depends on C"],
+          "answer": 0,
+          "right": "Right. Same start, same finish, so the same enthalpy change.",
+          "wrong": "Not quite. Does the height of a hill depend on the path you climb?"
         }
       ]
     },
     {
-      "heading": "Using enthalpies of formation and combustion",
+      "heading": "Going round a cycle",
+      "stop": { "emoji": "🔄", "word": "Follow the arrows" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The two common cycles give a pair of ready-made equations. Each is a sum of products minus a sum of reactants, but the order is reversed for combustion."
+          "text": "This stop is the one rule for any cycle. Once you have it, every Hess question is the same sum."
         },
         {
-          "type": "equation",
-          "label": "Using enthalpies of formation",
-          "formula": "ΔrH = ΣΔfH(products) − ΣΔfH(reactants)",
-          "arrows": [
-            {
-              "point": "ΔrH",
-              "label": "Enthalpy change of reaction (kJ mol⁻¹)"
-            },
-            {
-              "point": "ΣΔfH",
-              "in": "ΣΔfH(products)",
-              "label": "Sum of (moles × ΔfH)"
-            }
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Using enthalpies of combustion",
-          "formula": "ΔrH = ΣΔcH(reactants) − ΣΔcH(products)",
-          "arrows": [
-            {
-              "point": "ΣΔcH",
-              "in": "ΣΔcH(reactants)",
-              "label": "Sum of (moles × ΔcH)"
-            }
-          ]
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Formation cycle: the reactants break down into elements, then the elements build the products. The arrow into the elements is reversed, hence the minus sign.",
-            "Combustion cycle: reactants and products both burn to the same oxides. The arrow from the products is reversed, hence the minus sign.",
-            "ΔfH of an element in its standard state is zero, so leave it out of the sum."
+            { "emoji": "➡️", "lead": "With an arrow:", "text": "**add** its ΔH." },
+            { "emoji": "⬅️", "lead": "Against an arrow:", "text": "**change its sign**, then add." },
+            { "emoji": "✖️", "lead": "More than one mole:", "text": "multiply the ΔH by the number in the balanced equation." },
+            { "emoji": "🟰", "lead": "Two routes, one answer:", "text": "set the direct route equal to the indirect route and solve." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Using a cycle: write the equation along the top, add the third corner, label every arrow with its multiple, then go round the long way.",
+            "stops": [
+              { "emoji": "✍️", "label": "Equation", "word": "Along the top" },
+              { "emoji": "🔻", "label": "Corner", "word": "Elements or oxides" },
+              { "emoji": "🏷️", "label": "Label", "word": "ΔH × moles" },
+              { "emoji": "🔁", "label": "Go round", "word": "Long way" }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Adding equations" },
+        {
+          "type": "paragraph",
+          "text": "You can do the same thing without a drawing. Reverse, double or halve the equations you are given until they add up to the one you want. Do the same to each ΔH."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Want: C(s) + ½O₂(g) → CO(g)",
+            "Given: C(s) + O₂(g) → CO₂(g), ΔH = −394 kJ mol⁻¹",
+            "Given: CO(g) + ½O₂(g) → CO₂(g), ΔH = −283 kJ mol⁻¹",
+            "Keep the first. Reverse the second: CO₂(g) → CO(g) + ½O₂(g), ΔH = +283",
+            "Add them: ΔH = −394 + 283 = **−111 kJ mol⁻¹**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Reversing an equation but keeping its sign", "right": "A reversed equation has the opposite sign" },
+            { "wrong": "Using ΔH once when the equation has 2 mol", "right": "Multiply by the number in the equation" },
+            { "wrong": "Dropping a value from the sum", "right": "Every species with a ΔH appears in the working" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A → B has ΔH = −50 kJ mol⁻¹. What is ΔH for 2B → 2A?",
+          "options": ["−100 kJ mol⁻¹", "+50 kJ mol⁻¹", "+100 kJ mol⁻¹"],
+          "answer": 2,
+          "right": "Yes. Reversing flips the sign, and doubling doubles it.",
+          "wrong": "Not quite. Two changes: the direction and the number of moles."
+        }
+      ]
+    },
+    {
+      "heading": "Using enthalpies of formation",
+      "stop": { "emoji": "🧱", "word": "Down to elements" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Here the third corner is the **elements**. Every compound can be made from its elements, so formation data fit any reaction."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A formation cycle",
+            "alt": "An enthalpy cycle. Arrow A goes from CaCO₃(s) to CaO(s) + CO₂(g). Arrow B goes up from the elements Ca(s) + C(s) + 1½O₂(g) to CaCO₃(s). Arrow C goes up from the elements to CaO(s) + CO₂(g).",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [["CaCO₃(s)", "CaO(s) + CO₂(g)"], ["Ca(s) + C(s) + 1½O₂(g)"]],
+              "arrows": [
+                { "from": "CaCO₃(s)", "to": "CaO(s) + CO₂(g)", "letter": "A" },
+                { "from": "Ca(s) + C(s) + 1½O₂(g)", "to": "CaCO₃(s)", "letter": "B" },
+                { "from": "Ca(s) + C(s) + 1½O₂(g)", "to": "CaO(s) + CO₂(g)", "letter": "C" }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🅰️", "lead": "A", "text": "is the ΔrH you want." },
+            { "emoji": "🅱️", "lead": "B", "text": "is ΔfH(CaCO₃). Going from CaCO₃ to the elements is **against** B, so it counts as −B." },
+            { "emoji": "©️", "lead": "C", "text": "is ΔfH(CaO) + ΔfH(CO₂), followed **with** the arrow." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Worked example, using formation data: CaCO₃(s) → CaO(s) + CO₂(g), with ΔfH of −1207, −635 and −394 kJ mol⁻¹."
+          "text": "Round the long way, A = −B + C. That always gives the same pattern, so you can use it as a formula."
         },
         {
-          "type": "steps",
+          "type": "equation",
+          "label": "From enthalpies of formation",
+          "formula": "ΔrH = ΣΔfH(products) − ΣΔfH(reactants)",
+          "arrows": [
+            { "point": "Σ", "in": "ΣΔfH(products)", "label": "Sum of moles × ΔfH" },
+            { "point": "(reactants)", "label": "Subtracted: that arrow is reversed" }
+          ],
+          "where": ["ΔfH of an element in its standard state is 0, so O₂(g) and Fe(s) drop out"]
+        },
+        {
+          "type": "worked",
           "items": [
-            {
-              "lead": "Products.",
-              "text": "ΣΔfH(products) = (−635) + (−394) = −1029 kJ mol⁻¹."
-            },
-            {
-              "lead": "Reactants.",
-              "text": "ΣΔfH(reactants) = −1207 kJ mol⁻¹."
-            },
-            {
-              "lead": "Subtract.",
-              "text": "ΔrH = −1029 − (−1207) = +178 kJ mol⁻¹. The reaction is endothermic."
-            }
+            "CaCO₃(s) → CaO(s) + CO₂(g). ΔfH: CaCO₃ −1207, CaO −635, CO₂ −394 kJ mol⁻¹.",
+            "Products: (−635) + (−394) = −1029",
+            "Reactants: −1207",
+            "ΔrH = −1029 − (−1207) = **+178 kJ mol⁻¹**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise using enthalpies of formation to find an enthalpy change of reaction for the decomposition of calcium carbonate.",
-            "question": "CaCO₃(s) → CaO(s) + CO₂(g). The enthalpies of formation are CaCO₃ −{a} kJ mol⁻¹, CaO −{b} kJ mol⁻¹ and CO₂ −{c} kJ mol⁻¹. Calculate ΔrH.",
+            "alt": "Practise finding the enthalpy change of combustion of propane from enthalpies of formation.",
+            "question": "C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l). ΔfH: C₃H₈ **−{a}**, CO₂ **−{b}**, H₂O **−{c}** kJ mol⁻¹. Calculate ΔcH of propane.",
             "variables": [
-              {
-                "id": "a",
-                "min": 1200,
-                "max": 1215,
-                "step": 1
-              },
-              {
-                "id": "b",
-                "min": 630,
-                "max": 640,
-                "step": 1
-              },
-              {
-                "id": "c",
-                "min": 390,
-                "max": 395,
-                "step": 1
-              }
+              { "id": "a", "min": 100, "max": 110, "step": 1 },
+              { "id": "b", "min": 390, "max": 395, "step": 1 },
+              { "id": "c", "min": 284, "max": 288, "step": 1 }
             ],
-            "answer": {
-              "formula": "a - b - c",
-              "unit": "kJ mol⁻¹",
-              "decimals": 0
-            },
+            "answer": { "formula": "a - 3 * b - 4 * c", "unit": "kJ mol⁻¹", "decimals": 0 },
             "working": [
-              "ΣΔfH(products) = −{b} + −{c}",
-              "ΣΔfH(reactants) = −{a}",
-              "ΔrH = products − reactants = **{answer}** kJ mol⁻¹"
+              "Products: 3 × (−{b}) + 4 × (−{c})",
+              "Reactants: −{a}. O₂ is an element, so it counts as 0",
+              "ΔcH = products − reactants = **{answer}** kJ mol⁻¹"
             ]
           }
         },
         {
-          "type": "paragraph",
-          "text": "The same method works for an unfamiliar cycle. Label every arrow, then follow the two routes between the same pair of corners."
+          "type": "tip",
+          "text": "Check the sign of your final answer. Across the schemes, the right number with the wrong sign loses a mark."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Formation: ΔrH = Σproducts − Σreactants.",
-            "Combustion: ΔrH = Σreactants − Σproducts.",
-            "Multiply by moles, and leave out elements (ΔfH = 0)."
+          "type": "quick-check",
+          "q": "Why does O₂(g) add nothing to a sum of enthalpies of formation?",
+          "options": [
+            "It is a gas",
+            "It is an element in its standard state, so its ΔfH is 0",
+            "It is in excess"
+          ],
+          "answer": 1,
+          "right": "Right. Making O₂ from O₂ is no change at all.",
+          "wrong": "Not quite. What does it take to form oxygen from its elements?"
+        }
+      ]
+    },
+    {
+      "heading": "Using enthalpies of combustion",
+      "stop": { "emoji": "🔥", "word": "Up in smoke" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Here the third corner is the **combustion products**. It suits fuels: they are easy to burn, but hard to make from their elements."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A combustion cycle",
+            "alt": "An enthalpy cycle. Arrow A goes from C(s) + 2H₂(g) + 2O₂(g) to CH₄(g) + 2O₂(g). Arrow B goes down from the elements to CO₂(g) + 2H₂O(l). Arrow C goes down from CH₄(g) + 2O₂(g) to CO₂(g) + 2H₂O(l).",
+            "brief": {
+              "kind": "flow-diagram",
+              "rows": [["C(s) + 2H₂(g) + 2O₂(g)", "CH₄(g) + 2O₂(g)"], ["CO₂(g) + 2H₂O(l)"]],
+              "arrows": [
+                { "from": "C(s) + 2H₂(g) + 2O₂(g)", "to": "CH₄(g) + 2O₂(g)", "letter": "A" },
+                { "from": "C(s) + 2H₂(g) + 2O₂(g)", "to": "CO₂(g) + 2H₂O(l)", "letter": "B" },
+                { "from": "CH₄(g) + 2O₂(g)", "to": "CO₂(g) + 2H₂O(l)", "letter": "C" }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Now both burning arrows point **down**. Going from the elements to methane the long way, you follow B, then go against C. So A = B − C."
+        },
+        {
+          "type": "equation",
+          "label": "From enthalpies of combustion",
+          "formula": "ΔrH = ΣΔcH(reactants) − ΣΔcH(products)",
+          "arrows": [
+            { "point": "(reactants)", "label": "Reactants first this time" },
+            { "point": "(products)", "label": "Subtracted: that arrow is reversed" }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Find ΔfH of CH₄. ΔcH: C −394, H₂ −286, CH₄ −890 kJ mol⁻¹.",
+            "Reactants: 2 × (−286) = −572, so −394 + (−572) = −966",
+            "Products: −890",
+            "ΔfH = −966 − (−890) = **−76 kJ mol⁻¹**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each formula by which data it uses: formation or combustion.",
+            "prompt": "Which data does each one go with?",
+            "groups": ["Formation data", "Combustion data"],
+            "items": [
+              { "text": "Products minus reactants", "group": 0 },
+              { "text": "Reactants minus products", "group": 1 },
+              { "text": "Third corner: elements", "group": 0 },
+              { "text": "Third corner: CO₂ and H₂O", "group": 1 },
+              { "text": "Arrows point up from the corner", "group": 0 },
+              { "text": "Arrows point down to the corner", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "With combustion data, which sum do you subtract?",
+          "options": ["The reactants'", "The products'"],
+          "answer": 1,
+          "right": "Yes. ΔrH = ΣΔcH(reactants) − ΣΔcH(products).",
+          "wrong": "Not quite. Which way do the burning arrows point, and which one do you go against?"
+        }
+      ]
+    },
+    {
+      "heading": "Changes you can't measure",
+      "stop": { "emoji": "🧪", "word": "Two experiments, one cycle" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Some changes can't be measured in a cup. You measure two that can, and link them in a cycle. Both measured reactions must lead to the **same products**."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🌡️", "lead": "Heating a solid.", "text": "Decomposing CaCO₃ needs heat put in, so you can't tell the reaction's own temperature change. Both CaCO₃ and CaO react with acid instead." },
+            { "emoji": "💧", "lead": "Hydrating a salt.", "text": "Anhydrous salt plus water to the hydrated salt is too slow to follow. Both salts dissolve to the same solution instead." }
+          ]
+        },
+        { "type": "subheading", "text": "Through a common solution" },
+        {
+          "type": "worked",
+          "items": [
+            "Want: CaCO₃(s) → CaO(s) + CO₂(g)",
+            "ΔH₁: CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g) = −15.0 kJ mol⁻¹",
+            "ΔH₂: CaO(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) = −193.0 kJ mol⁻¹",
+            "Go with ΔH₁ to the solution, then against ΔH₂ back to CaO",
+            "ΔrH = −15.0 − (−193.0) = **+178.0 kJ mol⁻¹**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This is the same +178 kJ mol⁻¹ that formation data gave. Two routes, one answer: Hess's law at work."
+        },
+        {
+          "type": "quick-check",
+          "q": "Salt X dissolves with ΔH = −20 kJ mol⁻¹. Its hydrate dissolves to the same solution with ΔH = +10 kJ mol⁻¹. What is ΔH for X turning into its hydrate?",
+          "options": ["−30 kJ mol⁻¹", "−10 kJ mol⁻¹", "+30 kJ mol⁻¹"],
+          "answer": 0,
+          "right": "Right. With the first arrow, against the second: −20 − (+10) = −30.",
+          "wrong": "Not quite. Go from X to the solution, then back up to the hydrate."
         }
       ]
     }
@@ -193,56 +321,149 @@
   "checks": [
     {
       "q": "State Hess's law.",
-      "a": "The enthalpy change for a reaction is the same whichever route is taken, provided the initial and final conditions are the same.",
-      "marks": 1
+      "a": "The enthalpy change of a reaction is the same whichever route is taken, provided the initial and final conditions are the same.",
+      "marks": 2,
+      "points": ["The enthalpy change is **independent of the route** taken.", "Provided the **initial and final conditions** are the same."]
     },
     {
-      "q": "Calculate ΔrH for C₂H₄(g) + H₂(g) → C₂H₆(g), given ΔcH of C₂H₄ = −1411, H₂ = −286 and C₂H₆ = −1560 kJ mol⁻¹.",
-      "a": "ΔrH = Σ ΔcH(reactants) − Σ ΔcH(products) = (−1411 + −286) − (−1560) = −137 kJ mol⁻¹.",
-      "marks": 2
+      "q": "Calculate ΔrH for Fe₂O₃(s) + 2Al(s) → Al₂O₃(s) + 2Fe(s). ΔfH: Fe₂O₃ −824, Al₂O₃ −1676 kJ mol⁻¹.",
+      "a": "Al and Fe are elements, so their ΔfH is 0. ΔrH = −1676 − (−824) = −852 kJ mol⁻¹.",
+      "marks": 2,
+      "points": ["Elements have **ΔfH = 0**; ΔrH = −1676 − (−824).", "**−852 kJ mol⁻¹**."]
     },
     {
-      "q": "Explain why ΔfH of oxygen, O₂(g), is left out when ΔrH is calculated from enthalpies of formation.",
-      "a": "Oxygen is an element in its standard state, so its enthalpy of formation is zero and adds nothing to the sum.",
-      "marks": 1
+      "q": "Calculate ΔrH for C₂H₄(g) + H₂(g) → C₂H₆(g). ΔcH: C₂H₄ −1411, H₂ −286, C₂H₆ −1560 kJ mol⁻¹.",
+      "a": "ΔrH = ΣΔcH(reactants) − ΣΔcH(products) = (−1411 + −286) − (−1560) = −137 kJ mol⁻¹.",
+      "marks": 2,
+      "points": ["ΔrH = (−1411 + −286) − (−1560): **reactants minus products**.", "**−137 kJ mol⁻¹**."]
+    },
+    {
+      "q": "ΔsolH of Na₂SO₄(s) is −2.4 kJ mol⁻¹ and of Na₂SO₄·10H₂O(s) is +78.5 kJ mol⁻¹. Calculate ΔH for Na₂SO₄(s) + 10H₂O(l) → Na₂SO₄·10H₂O(s).",
+      "a": "Both dissolve to the same solution. ΔH = −2.4 − (+78.5) = −80.9 kJ mol⁻¹.",
+      "marks": 2,
+      "points": ["ΔH = ΔsolH(anhydrous) − ΔsolH(hydrate) = −2.4 − (+78.5).", "**−80.9 kJ mol⁻¹**."]
+    },
+    {
+      "q": "Explain why ΔH for the thermal decomposition of CaCO₃ can't be measured directly.",
+      "a": "The solid must be heated, so the temperature change isn't due to the reaction alone; it is also hard to tell when the reaction is complete.",
+      "marks": 1,
+      "points": ["Heat must be **supplied**, so the temperature change isn't just from the reaction (or hard to tell when it is complete)."]
     }
   ],
   "boards": {
     "ocr_alevel": {
       "spec_codes": ["OCR 3.2.1g"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "A definition of Hess's law is not required, but you must apply it. Unfamiliar enthalpy cycles are supplied in the question.",
-                "Use the principle of conservation of energy to find enthalpy changes from a cycle you are given."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "46e2d0eb-1435-4f0a-805d-dcfa45c76b1a",
+        "source": "OCR jun 2019, Paper 1, Q19(a)(iii)",
+        "question": "Sulfur dioxide can be made from the combustion of hydrogen sulfide, H₂S:\n\n2H₂S(g) + 3O₂(g) → 2SO₂(g) + 2H₂O(l)   ΔrH = −1125 kJ mol⁻¹\n\nThe standard enthalpy changes of combustion of S(s) and H₂(g) are −296.8 and −285.8 kJ mol⁻¹.\n\n**Calculate the standard enthalpy change of formation, ΔfH, of hydrogen sulfide using the enthalpy change for this reaction and the enthalpy changes of combustion.**",
+        "marks": 3,
+        "think": [
+          "Formation: 2S + 2H₂ → 2H₂S. Burn both sides to the same 2SO₂ + 2H₂O.",
+          "The elements burn: 2 × (−296.8) + 2 × (−285.8) = −1165.2.",
+          "Go up from the elements to 2H₂S, then burn it: 2ΔfH + (−1125) = −1165.2. Halve for 1 mol."
+        ],
+        "answer_points": [
+          "Both values doubled: 2 × (−296.8) + 2 × (−285.8) = **−1165.2**.",
+          "2ΔfH = −1165.2 − (−1125) = **−40.2**.",
+          "ΔfH(H₂S) = **−20.1 kJ mol⁻¹** (−20 accepted)."
+        ],
+        "tip": "The third mark is for halving. The equation makes 2 mol of H₂S, and ΔfH is for 1 mol."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 8.7", "EDEX 8.8"]
+      "spec_codes": ["EDEX 8.7", "EDEX 8.8"],
+      "worked_example": {
+        "exemplar_id": "6ea3eea5-761a-47ec-aeb9-2446186f4314",
+        "source": "EDEXCEL jun 2023, Paper 3, Q4(b)",
+        "question": "The enthalpy changes of solution for anhydrous and hydrated magnesium sulfate were found by experiment:\n\nMgSO₄(s) + aq → MgSO₄(aq)   ΔrH = −63.2 kJ mol⁻¹\n\nMgSO₄·7H₂O(s) + aq → MgSO₄(aq)   ΔrH = +15.7 kJ mol⁻¹\n\n**Calculate, using Hess's law, the enthalpy change for the hydration of anhydrous magnesium sulfate. Include a sign and units in your answer.**\n\nMgSO₄(s) + 7H₂O(l) → MgSO₄·7H₂O(s)",
+        "marks": 2,
+        "think": [
+          "Both salts dissolve to the same MgSO₄(aq): that is the third corner.",
+          "Go from MgSO₄(s) down to the solution: −63.2.",
+          "Then up to the hydrate, against its arrow: −(+15.7)."
+        ],
+        "answer_points": [
+          "ΔrH = −63.2 − (+15.7).",
+          "**−78.9 kJ mol⁻¹**, with sign and units."
+        ],
+        "tip": "Give the sign and the unit. A value in J mol⁻¹ is fine if the unit says so."
+      }
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.1.4.3"]
+      "spec_codes": ["AQA 3.1.4.3"],
+      "worked_example": {
+        "exemplar_id": "c0ab0fb5-577c-4b36-a7c4-f2649572b68b",
+        "source": "AQA jun 2023, Paper 2, Q08.7",
+        "question": "Carbon dioxide can be reacted with steam to make ethanol:\n\n2CO₂(g) + 3H₂O(g) → C₂H₅OH(g) + 3O₂(g)\n\nStandard enthalpies of formation, in kJ mol⁻¹: CO₂(g) −394, O₂(g) 0, C₂H₅OH(g) −235, H₂O(g) −242.\n\n**Use these data to calculate a standard enthalpy change value for this reaction.**",
+        "marks": 2,
+        "think": [
+          "Formation data, so products minus reactants.",
+          "Products: −235 (O₂ is 0). Reactants: 2 × (−394) + 3 × (−242).",
+          "Subtract with care: taking away a negative adds."
+        ],
+        "answer_points": [
+          "ΔH = −235 − (2 × −394) − (3 × −242).",
+          "= **+1279 kJ mol⁻¹**."
+        ],
+        "tip": "Show the expression with every multiple. That alone earns the first mark."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 5.2.1", "CAIE 5.2.2"],
+      "worked_example": {
+        "exemplar_id": "2f37efe6-23e1-4775-964d-3b37f8c0a922",
+        "source": "CAMBRIDGE nov 2023, Paper 22, Q3(b)(ii)",
+        "question": "H₃PO₄ forms in this reaction:\n\n4H₃PO₃ → 3H₃PO₄ + PH₃\n\nEnthalpy changes of formation, in kJ mol⁻¹: H₃PO₃ −972, H₃PO₄ −1281, PH₃ +9.\n\n**Use these data to calculate the enthalpy change, ΔHr, of the reaction.**",
+        "marks": 2,
+        "think": [
+          "Formation data: products minus reactants.",
+          "Products: 3 × (−1281) + 9. Reactants: 4 × (−972).",
+          "Keep every multiple from the equation."
+        ],
+        "answer_points": [
+          "ΔHr = 9 + 3 × (−1281) − 4 × (−972), with the right multiple on all three.",
+          "= **+54 kJ mol⁻¹**."
+        ],
+        "tip": "One mark is for the right expression with the right multiples on every value, and one is for working it out."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Cycles with bond energies",
+          "stop": { "emoji": "🔗", "word": "Through gaseous atoms" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "A cycle can also run through **gaseous atoms**. Breaking bonds to make atoms takes in energy. Making bonds from atoms gives it out."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Construct simple energy cycles yourself, and use them to find enthalpy changes that cannot be found by direct experiment.",
-                "Cycles can use bond energy data as well as formation and combustion data."
+                { "emoji": "🔨", "lead": "Up to atoms:", "text": "add the bond energies of the bonds broken (positive)." },
+                { "emoji": "🧲", "lead": "Down from atoms:", "text": "subtract the bond energies of the bonds made." }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "N₂(g) + 3H₂(g) → 2NH₃(g). Bond energies: N≡N 945, H–H 436, N–H 391 kJ mol⁻¹.",
+                "Broken: 945 + 3 × 436 = 2253",
+                "Made: 6 × 391 = 2346",
+                "ΔH = 2253 − 2346 = −93 for 2 mol NH₃",
+                "ΔfH(NH₃) = −93 ÷ 2 = **−46.5 kJ mol⁻¹**"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Run it the other way to find a bond energy you don't know: put the known ΔH in the cycle and solve for the missing bond."
+            },
+            {
+              "type": "quick-check",
+              "q": "In a bond-energy cycle, what sign does the step from molecules up to gaseous atoms have?",
+              "options": ["Positive", "Negative"],
+              "answer": 0,
+              "right": "Yes. Breaking bonds always takes in energy.",
+              "wrong": "Not quite. Does it take energy to pull atoms apart?"
             }
           ]
         }
@@ -251,8 +472,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "d98d69c8-2aa9-4ced-a75a-413c1ba19262",
       "826ae47e-0d22-4f9c-a9b1-4a292046af3d",
@@ -261,8 +482,11 @@
       "f0292c24-9746-450b-8b05-5abd783cf4d7",
       "5e56b670-50b2-4b39-8f1e-6e1f0a7d655c"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "46e2d0eb-1435-4f0a-805d-dcfa45c76b1a",
+      "6ea3eea5-761a-47ec-aeb9-2446186f4314",
+      "c0ab0fb5-577c-4b36-a7c4-f2649572b68b",
+      "2f37efe6-23e1-4775-964d-3b37f8c0a922"
+    ]
   }
 }

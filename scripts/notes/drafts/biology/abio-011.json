@@ -157,7 +157,7 @@
           "type": "rows",
           "items": [
             { "emoji": "🐾", "lead": "Animal cells:", "text": "the cell surface membrane pinches in at the equator until the cell splits in two." },
-            { "emoji": "🌿", "lead": "Plant cells:", "text": "vesicles gather at the equator and form a **cell plate**, which becomes a new cell wall. Plant cells have no centrioles." }
+            { "emoji": "🌿", "lead": "Plant cells:", "text": "vesicles gather at the equator and form a **cell plate**, which becomes a new cell wall. Flowering plant cells have no centrioles." }
           ]
         },
         {
@@ -205,8 +205,8 @@
           "items": [
             { "emoji": "⚪", "lead": "Interphase:", "text": "a clear nucleus with a nucleolus; no separate chromosomes." },
             { "emoji": "🧶", "lead": "Prophase:", "text": "thick, visible chromosomes; no clear nuclear envelope." },
-            { "emoji": "➖", "lead": "Metaphase:", "text": "chromosomes in a line across the middle of the cell." },
-            { "emoji": "↔️", "lead": "Anaphase:", "text": "two V-shaped groups of chromatids moving apart." },
+            { "emoji": "📏", "lead": "Metaphase:", "text": "chromosomes in a line across the middle of the cell." },
+            { "emoji": "✌️", "lead": "Anaphase:", "text": "two V-shaped groups of chromatids moving apart." },
             { "emoji": "⚫", "lead": "Telophase:", "text": "two tight groups at opposite ends, often with new nuclear envelopes." }
           ]
         },
@@ -240,7 +240,7 @@
               { "id": "m", "min": 10, "max": 40, "step": 2 },
               { "id": "t", "min": 100, "max": 400, "step": 20 }
             ],
-            "answer": { "formula": "m / t", "decimals": 2, "tolerance_percent": 3 },
+            "answer": { "formula": "m / t", "decimals": 3, "tolerance_percent": 3 },
             "working": [
               "Mitotic index = cells with visible chromosomes ÷ total cells.",
               "= {m} ÷ {t}",
@@ -406,7 +406,7 @@
                 "kind": "trail",
                 "alt": "Binary fission: the circular DNA and plasmids replicate, then the cytoplasm divides to make two daughter cells.",
                 "stops": [
-                  { "emoji": "⭕", "label": "Copy DNA", "word": "Circular DNA" },
+                  { "emoji": "🧬", "label": "Copy DNA", "word": "Circular DNA" },
                   { "emoji": "🔵", "label": "Copy plasmids", "word": "Any number" },
                   { "emoji": "✂️", "label": "Divide", "word": "Cytoplasm splits" }
                 ]
@@ -470,12 +470,12 @@
         "marks": 2,
         "think": [
           "The fraction of cells in mitosis equals the fraction of the cycle spent in mitosis.",
-          "Fraction: 16 ÷ 124 = 0.129.",
+          "Fraction: 16 ÷ 124 = 0.129. Keep the unrounded value in your calculator.",
           "Cycle in minutes: 15 × 60 = 900. Multiply, then round to 3 significant figures."
         ],
         "answer_points": [
           "Proportion in mitosis: 16 ÷ 124 = **0.129**.",
-          "Time: 0.129 × 900 minutes = **116 minutes**."
+          "Time: 16 ÷ 124 × 900 = 116.1 minutes, so **116 minutes** to 3 significant figures."
         ],
         "tip": "Give minutes to 3 significant figures. An answer in hours, or the proportion alone, earns only one mark."
       },
@@ -491,9 +491,9 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "1️⃣", "lead": "G₁ checkpoint", "text": "checks cell size, nutrients and whether the DNA is damaged. Pass, and the cell enters S. Fail, and it may enter G₀." },
-                { "emoji": "2️⃣", "lead": "G₂ checkpoint", "text": "checks cell size, that all the DNA has been replicated, and that it isn't damaged." },
-                { "emoji": "3️⃣", "lead": "Spindle checkpoint", "text": "in metaphase, checks every chromosome is attached to the spindle before anaphase starts." }
+                { "emoji": "🔍", "lead": "G₁ checkpoint", "text": "checks cell size, nutrients and whether the DNA is damaged. Pass, and the cell enters S. Fail, and it may enter G₀." },
+                { "emoji": "📋", "lead": "G₂ checkpoint", "text": "checks cell size, that all the DNA has been replicated, and that it isn't damaged." },
+                { "emoji": "🎯", "lead": "Spindle checkpoint", "text": "in metaphase, checks every chromosome is attached to the spindle before anaphase starts." }
               ]
             },
             {
@@ -598,6 +598,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "c6b5d0c4-6aa0-4931-ae47-13a0c1352675",
       "b4bbeb2c-6f40-4d5c-af51-b81631a1908f",

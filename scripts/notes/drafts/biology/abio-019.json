@@ -3,260 +3,441 @@
   "concept_id": "abio-019",
   "subject": "biology",
   "title": "Gas exchange in fish, insects and plants",
-  "key_idea": "Each type of organism has an exchange surface suited to its size and habitat. Fish use gills with countercurrent flow, insects use tracheae, and plants use stomata. Land organisms must also limit water loss.",
+  "key_idea": "Every organism needs a large, thin exchange surface with a steep gradient. Fish pump water over gills and use countercurrent flow. Insects pipe air straight to their cells through tracheoles. On land, letting gases in also lets water out.",
   "sections": [
     {
-      "heading": "Gas exchange in single-celled organisms",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers the simplest case, which the other systems are compared with."
+          "text": "A single-celled organism has a large surface area to volume ratio. Gases diffuse across its cell-surface membrane fast enough. Bigger organisms solve the same problem in different ways, to suit where they live."
         },
+        { "type": "subheading", "text": "Key words" },
         {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "A single-celled organism has a large surface area to volume ratio.",
-            "Oxygen diffuses across the cell surface membrane and into the cytoplasm. Carbon dioxide diffuses out.",
-            "The diffusion distance is short, so no special system is needed."
+            { "term": "Ventilation", "meaning": "Moving air or water over an exchange surface, to keep the gradient steep." },
+            { "term": "Gill lamellae", "meaning": "Thin plates on each gill filament, with a rich supply of capillaries. Gas exchange happens here." },
+            { "term": "Countercurrent flow", "meaning": "Blood and water flowing in opposite directions across the lamellae." },
+            { "term": "Tracheoles", "meaning": "The finest tubes of an insect's tracheal system. They reach the cells, and gas exchange happens across them." },
+            { "term": "Spiracles", "meaning": "Pores along an insect's body that open and close to let air into the tracheae." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Single-celled organisms exchange gases across their body surface.",
-            "A large SA:V ratio and a short distance make this enough."
-          ]
+          "type": "quick-check",
+          "q": "Why does a single-celled organism need no gas exchange system?",
+          "options": [
+            "Its large SA:V and short diffusion pathway make diffusion fast enough",
+            "It doesn't respire",
+            "It has a small SA:V"
+          ],
+          "answer": 0,
+          "right": "Right. Gases cross its surface and reach every part quickly.",
+          "wrong": "Not quite. Think about how much surface it has for its size, and how far gases go."
         }
       ]
     },
     {
       "heading": "Bony fish",
+      "stop": { "emoji": "🐟", "word": "Gills and countercurrent" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Water contains much less oxygen than air, so fish need an efficient gill system."
+          "text": "This stop covers how a fish gets oxygen from water, which holds far less oxygen than air."
         },
+        { "type": "subheading", "text": "The gills" },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
-            {
-              "term": "Gill filament",
-              "meaning": "A thin, flat structure that projects from the gill arch. There are many on each gill."
-            },
-            {
-              "term": "Gill lamella",
-              "meaning": "A fold on a gill filament, which has a large surface area and a rich blood supply. Also called a gill plate."
-            },
-            {
-              "term": "Operculum",
-              "meaning": "A bony flap that covers the gills."
-            },
-            {
-              "term": "Countercurrent flow",
-              "meaning": "Blood and water flow in opposite directions across the lamellae."
-            }
+            { "emoji": "🪮", "lead": "Many filaments:", "text": "each gill has many thin **gill filaments**, stacked in rows." },
+            { "emoji": "📑", "lead": "Many lamellae:", "text": "each filament is covered in many **lamellae**, so the surface area is huge." },
+            { "emoji": "📄", "lead": "Thin:", "text": "the lamellae are thin, so water and blood are very close: a **short diffusion pathway**." },
+            { "emoji": "🩸", "lead": "Rich blood supply:", "text": "capillaries in each lamella carry oxygen away, keeping the gradient steep." }
           ]
         },
+        { "type": "subheading", "text": "Pumping water over the gills" },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "How a bony fish moves water over its gills",
-            "prompt": "Put the steps of water entering the gills in the right order.",
+            "alt": "How a bony fish moves water over its gills.",
+            "prompt": "Put the steps of ventilation in a bony fish in order.",
             "steps": [
               "The mouth opens and the operculum closes",
-              "The floor of the buccal cavity is lowered, so its volume increases",
-              "Pressure in the buccal cavity falls, so water flows in",
-              "The mouth closes and the floor of the buccal cavity is raised",
-              "Pressure rises, so water is forced over the gills and the operculum opens"
+              "The floor of the buccal cavity lowers, so its volume increases",
+              "The pressure in the buccal cavity falls, so water flows in",
+              "The mouth closes and the floor of the buccal cavity rises",
+              "The pressure rises, forcing water over the gills; the operculum opens and water leaves"
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Why countercurrent flow is efficient"
+          "type": "paragraph",
+          "text": "The **operculum** is the bony flap covering the gills. It closes while water comes in and opens to let it out. Oxygen diffuses into the blood fastest while water is being forced across the gills."
+        },
+        { "type": "subheading", "text": "Countercurrent flow" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Oxygen along a gill lamella",
+            "alt": "Oxygen saturation against distance along a lamella. Water enters at 0 with 100% and falls to 30% at the far end. Blood enters at the far end with 10% and rises to 90% where the water comes in. At every point the water is higher than the blood.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "distance along lamella in %", "min": 0, "max": 100, "step": 20 },
+              "y": { "title": "oxygen saturation in %", "min": 0, "max": 100, "step": 20 },
+              "series": [
+                { "name": "water", "points": [[0, 100], [50, 65], [100, 30]] },
+                { "name": "blood", "points": [[0, 90], [50, 50], [100, 10]] }
+              ]
+            }
+          }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Water flows over the lamellae in one direction, and blood flows through them in the opposite direction.",
-            "The blood always meets water with a higher oxygen concentration than itself.",
-            "A diffusion gradient is kept along the whole length of the lamella, so oxygen diffuses in all the way along.",
-            "With parallel flow, the two would reach equilibrium partway along and exchange would stop. Countercurrent flow keeps exchange going along the whole length, so far more oxygen is absorbed."
+            { "emoji": "↔️", "lead": "Opposite ways:", "text": "water enters at one end of the lamella; blood enters at the other." },
+            {
+              "emoji": "📉",
+              "lead": "Always a gradient:",
+              "text": "blood always meets water with **more oxygen** than itself, so a diffusion gradient is kept along the **whole length**."
+            },
+            { "emoji": "🎯", "lead": "Result:", "text": "the blood leaves about 90% saturated, and the fish takes most of the oxygen from the water." },
+            {
+              "emoji": "⚖️",
+              "lead": "Parallel flow, for contrast:",
+              "text": "if both flowed the same way, they would reach **equilibrium** at about 50% partway along, and diffusion would stop."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Gills have many filaments, each with many lamellae, giving a large surface area.",
-            "The buccal cavity and operculum pump water over the gills.",
-            "Countercurrent flow keeps a gradient along the whole lamella."
+            "Water reaches the gills with 9.0 mg/dm³ of oxygen and leaves with 1.8 mg/dm³.",
+            "Oxygen removed = 9.0 − 1.8 = 7.2 mg/dm³.",
+            "Percentage removed = (9.0 − 1.8) ÷ 9.0 × 100 = 80%."
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Countercurrent makes the blood and water reach equilibrium", "right": "It stops them reaching equilibrium" },
+            { "wrong": "Water flows through the lamellae", "right": "Water flows over the lamellae; blood flows through their capillaries" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Give both points: blood and water flow in **opposite directions**, and a diffusion gradient is kept along the **whole length** of the lamella."
+        },
+        {
+          "type": "quick-check",
+          "q": "With countercurrent flow, why does oxygen keep diffusing into the blood along the whole lamella?",
+          "options": [
+            "The water next to the blood always has more oxygen than the blood",
+            "The blood moves faster than the water",
+            "The lamella gets thinner along its length"
+          ],
+          "answer": 0,
+          "right": "Yes. The gradient never disappears, so diffusion never stops.",
+          "wrong": "Not quite. Look at the graph: which line is always on top?"
         }
       ]
     },
     {
       "heading": "Insects",
+      "stop": { "emoji": "🦗", "word": "Tubes to every cell" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Insects have an exoskeleton, which is waterproof but also gas-tight. Air reaches the cells through a network of tubes."
+          "text": "This stop covers how an insect takes air straight to its cells, with no blood involved."
         },
         {
-          "type": "list",
-          "items": [
-            "**Spiracles** are small holes along the thorax and abdomen. They open and close, which controls gas exchange and water loss.",
-            "**Tracheae** are tubes strengthened with rings, which carry air into the body.",
-            "**Tracheoles** are very small branches that reach individual cells. Their ends contain tracheal fluid.",
-            "Oxygen diffuses down the tracheae and tracheoles, in the gas phase. This is fast, because diffusion is faster in air than in water."
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "During activity, cells respire more, and the tracheal fluid is withdrawn into the cells by osmosis. More of the tracheoles are filled with air, and oxygen reaches cells faster.",
-            "Movements of the thorax and abdomen change body volume. This pumps air in and out of the tracheae.",
-            "Carbon dioxide leaves by the reverse route."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Air enters through spiracles and passes along tracheae to tracheoles.",
-            "Tracheoles supply cells directly, and gas exchange occurs across their wall and fluid.",
-            "Abdominal and thoracic movements ventilate the system."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Leaves of dicotyledonous plants",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Plants take in carbon dioxide for photosynthesis and release oxygen. The leaf is the main exchange surface."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Stomata** are pores, mostly on the underside of the leaf. Gases enter and leave through them.",
-            "**Guard cells** open and close each stoma.",
-            "The **mesophyll** is the tissue inside the leaf. Spongy mesophyll cells have air spaces between them.",
-            "Gases diffuse through the air spaces to reach the cell surfaces. The large surface area of the mesophyll cells makes exchange fast.",
-            "Cells in the leaf are close to the stomata, so the diffusion distance is short."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Gases enter and leave through stomata and diffuse through air spaces in the mesophyll.",
-            "Mesophyll cells have a large surface area and are close to the air.",
-            "Guard cells control the size of the stomata."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Limiting water loss",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "An exchange surface that lets gases in also lets water out. Land organisms balance these two needs."
-        },
-        {
-          "type": "table",
-          "columns": [
-            "Organism",
-            "How water loss is limited",
-            "The compromise"
-          ],
-          "rows": [
-            [
-              "Insect",
-              "Waterproof waxy cuticle. Spiracles close. Hairs around the spiracles trap humid air.",
-              "Spiracles must open for gas exchange, so some water is lost."
-            ],
-            [
-              "Xerophytic plant",
-              "Thick waxy cuticle. Sunken stomata, rolled leaves and hairs trap humid air. Reduced leaf surface area.",
-              "Stomata must open for photosynthesis, so some water is lost."
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Air enters an insect through a spiracle, travels along a trachea, then a tracheole, and oxygen diffuses into a respiring cell.",
+            "stops": [
+              { "emoji": "🕳️", "label": "Spiracle", "word": "Opens and closes" },
+              { "emoji": "🚇", "label": "Trachea", "word": "Held open by chitin" },
+              { "emoji": "🌿", "label": "Tracheole", "word": "Thin and branched" },
+              { "emoji": "💪", "label": "Cell", "word": "Oxygen diffuses in" }
             ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🕳️", "lead": "Spiracles:", "text": "pores along the thorax and abdomen. Valves open them for gas exchange and close them to save water." },
+            {
+              "emoji": "🚇",
+              "lead": "Tracheae:",
+              "text": "air-filled tubes held open by rings of **chitin**. Gases move along them, but no exchange happens across their walls."
+            },
+            {
+              "emoji": "🌿",
+              "lead": "Tracheoles:",
+              "text": "**highly branched**, with **thin walls**, running right into tissues and muscle fibres. A large surface area and a short diffusion pathway to each cell."
+            },
+            {
+              "emoji": "💨",
+              "lead": "Air all the way:",
+              "text": "oxygen diffuses through air, which is much faster than through water. So no blood is needed to carry it."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Tracheal fluid and ventilation" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "At rest", "text": "The ends of the tracheoles hold watery **tracheal fluid**. Oxygen dissolves in it and diffuses into the cells." },
+            {
+              "lead": "Working hard",
+              "text": "Flight muscles respire anaerobically too. **Lactate** builds up and lowers the water potential of the muscle cells."
+            },
+            {
+              "lead": "Fluid moves",
+              "text": "Water leaves the tracheoles into the cells by **osmosis**.",
+              "why": "Air now reaches further, and more surface is exposed, so oxygen diffuses in faster."
+            },
+            {
+              "lead": "Pumping",
+              "text": "Movements of the thorax and abdomen change the body's volume. This squeezes air in and out of the tracheae.",
+              "why": "Fresh air keeps the oxygen and carbon dioxide gradients steep."
+            }
           ]
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Trapped humid air reduces the water potential gradient between the leaf and the air, so less water evaporates.",
-            "A smaller surface area reduces water loss, but it also reduces the surface for gas exchange."
+            { "wrong": "Gas exchange happens in the tracheae", "right": "It happens at the tracheoles, next to the cells" },
+            { "wrong": "Blood carries oxygen to an insect's cells", "right": "Tracheoles deliver oxygen straight to the cells" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Gas exchange and water loss are opposing needs.",
-            "Adaptations reduce water loss while keeping some exchange."
-          ]
+          "type": "tip",
+          "text": "For a large surface area, say **many, branched tracheoles**. Mark schemes ignore \"many spiracles\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does tracheal fluid move out of the tracheoles during flight?",
+          "options": [
+            "Lactate lowers the water potential of the muscle cells, so water leaves by osmosis",
+            "The spiracles close",
+            "The fluid evaporates in the heat"
+          ],
+          "answer": 0,
+          "right": "Right. With the fluid gone, air reaches the cells and oxygen diffuses in faster.",
+          "wrong": "Not quite. Think about what builds up in hard-working muscle, and what that does to water potential."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain how countercurrent flow in a fish gill increases the uptake of oxygen.",
-      "a": "Blood flows through the lamellae in the opposite direction to the water. The blood always meets water with a higher concentration of oxygen than itself. A concentration gradient is maintained along the whole length of the lamella, so more oxygen diffuses into the blood."
+      "q": "Explain how the countercurrent principle allows efficient oxygen uptake in a fish's gills.",
+      "a": "Blood and water flow in opposite directions, so the blood always meets water with a higher oxygen concentration. A diffusion gradient is kept along the whole length of the lamella.",
+      "marks": 2,
+      "points": ["Blood and water flow in **opposite directions**.", "A **diffusion gradient** is kept along the **whole length** of the lamella."]
     },
     {
-      "q": "Describe the pathway taken by oxygen from the air to the cells of an insect.",
-      "a": "Oxygen enters through a spiracle, passes along the trachea and then into the tracheoles. It diffuses across the tracheole wall, or through the tracheal fluid, into the cells."
+      "q": "Describe how a bony fish moves water into its mouth.",
+      "a": "The mouth opens and the operculum closes. The floor of the buccal cavity lowers, so its volume increases and its pressure falls. Water flows in.",
+      "marks": 3,
+      "points": [
+        "Mouth opens; **operculum** closes.",
+        "Floor of the **buccal cavity** lowers, so its volume increases.",
+        "Pressure falls, so water flows in."
+      ]
     },
     {
-      "q": "Explain why a xerophytic plant has sunken stomata.",
-      "a": "The sunken stomata trap a layer of humid air next to the stomata. This reduces the water potential gradient between the leaf and the air, so less water vapour diffuses out."
+      "q": "Water enters a fish's gills with 8.0 mg/dm³ of oxygen and leaves with 2.0 mg/dm³. Calculate the percentage of oxygen removed.",
+      "a": "(8.0 − 2.0) ÷ 8.0 × 100 = 75%.",
+      "marks": 2,
+      "points": ["(8.0 − 2.0) ÷ 8.0 × 100.", "**75%**."]
+    },
+    {
+      "q": "Give two ways tracheoles are adapted for efficient gas exchange.",
+      "a": "Any two: thin walls, so a short diffusion distance; highly branched, so a large surface area; they run into the tissues, so oxygen diffuses straight into cells.",
+      "marks": 2,
+      "points": ["**Thin walls**: short diffusion distance.", "**Highly branched** or reach into tissues: large surface area, short pathway."]
+    },
+    {
+      "q": "Explain why an insect's tracheal system lets oxygen reach its cells without blood.",
+      "a": "The tracheae and tracheoles are filled with air, and oxygen diffuses much faster in air than in water. The tracheoles reach right to the cells.",
+      "marks": 2,
+      "points": ["Tubes are **full of air**: diffusion is faster in air.", "Tracheoles **reach the cells** directly."]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.3.2a",
-        "AQA 3.3.2b"
-      ],
+      "spec_codes": ["AQA 3.3.2a", "AQA 3.3.2b"],
+      "worked_example": {
+        "exemplar_id": "4bf033aa-7194-4fd6-8d71-adc1f8698940",
+        "source": "AQA jun 2017, Paper 1, Q09.1",
+        "question": "The adult damselfly uses a tracheal system for gas exchange.\n\n**Explain three ways in which an insect's tracheal system is adapted for efficient gas exchange.**",
+        "marks": 3,
+        "think": [
+          "For each feature, give the **feature** and **why** it helps.",
+          "Think about the tracheoles: their walls, and how many there are.",
+          "Then the tracheae (full of air), the tracheal fluid, and body movements."
+        ],
+        "answer_points": [
+          "Tracheoles have **thin walls**, so a short diffusion distance to the cells.",
+          "Tracheoles are **highly branched**, so a large surface area and a short distance to every cell.",
+          "Tracheae are tubes **full of air**, so diffusion into the tissues is fast.",
+          "**Fluid** at the ends of the tracheoles moves into the tissues during exercise, so air reaches further and diffusion is faster.",
+          "Body movements **pump air**, keeping the concentration gradients steep."
+        ],
+        "tip": "Any mention of blood caps the answer at 2 marks, and \"thin membranes\" on their own earn nothing."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Leaves and saving water",
+          "stop": { "emoji": "🌵", "word": "Gas in, water out" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This course also covers the gross structure and ventilation of the human system, which are in the previous note. Lung disease and its causes are covered here."
+              "text": "Your course also asks how a leaf exchanges gases, and how insects and plants on land balance gas exchange against water loss."
+            },
+            { "type": "subheading", "text": "The leaf of a dicotyledonous plant" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🔘", "lead": "Many stomata:", "text": "pores, mostly in the lower epidermis, that let gases diffuse in and out. **Guard cells** open and close them." },
+                { "emoji": "🧽", "lead": "Air spaces:", "text": "the **spongy mesophyll** is full of air spaces, so gases reach every cell." },
+                { "emoji": "📐", "lead": "Large surface area:", "text": "the many mesophyll cells give a large area of cell membrane for diffusion." },
+                { "emoji": "📄", "lead": "Thin leaf:", "text": "a short diffusion pathway, and a large SA:V for the whole leaf." }
+              ]
             },
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "In dry soil, the stomata close to save water. Less carbon dioxide gets in, so there is less photosynthesis and the plant grows slowly."
+            },
+            { "type": "subheading", "text": "The compromise" },
+            {
+              "type": "rows",
               "items": [
-                "Interpret information on the effects of lung disease on gas exchange and ventilation. Thicker or scarred alveolar walls increase the diffusion distance. Loss of elasticity reduces the volume of air moved. Narrowed airways reduce the flow of air.",
-                "Interpret data on the effects of pollution and smoking on the incidence of lung disease.",
-                "Analyse and interpret data on risk factors and the incidence of disease. Recognise correlations and causal relationships. A correlation does not prove one factor causes the other.",
-                "Evaluate how experimental data led to statutory restrictions on risk factors."
+                {
+                  "emoji": "🐜",
+                  "lead": "Insects:",
+                  "text": "a small SA:V and a waterproof, waxy **cuticle**. Spiracles close when the insect is resting, and hairs round them trap moist air. But they must open for gas exchange."
+                },
+                {
+                  "emoji": "🌵",
+                  "lead": "Xerophytes:",
+                  "text": "plants of dry places have a thick waxy cuticle, fewer stomata, **sunken stomata**, hairs and rolled leaves. Needle-shaped leaves cut the surface area."
+                },
+                {
+                  "emoji": "💧",
+                  "lead": "Why it works:",
+                  "text": "trapped moist air lowers the water potential gradient from the leaf to the air, so less water vapour diffuses out."
+                },
+                {
+                  "emoji": "⚖️",
+                  "lead": "The cost:",
+                  "text": "anything that cuts water loss, such as closed pores or a smaller surface, also cuts gas exchange."
+                }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "sort",
+                "alt": "A sorting activity. Features are sorted into those that help gas exchange and those that cut water loss.",
+                "prompt": "Sort each feature by what it does.",
+                "groups": ["Helps gas exchange", "Cuts water loss"],
+                "items": [
+                  { "text": "Many stomata", "group": 0 },
+                  { "text": "Air spaces in mesophyll", "group": 0 },
+                  { "text": "Thin leaf", "group": 0 },
+                  { "text": "Highly branched tracheoles", "group": 0 },
+                  { "text": "Thick waxy cuticle", "group": 1 },
+                  { "text": "Sunken stomata", "group": 1 },
+                  { "text": "Rolled leaves", "group": 1 },
+                  { "text": "Spiracles closed at rest", "group": 1 }
+                ]
+              }
+            },
+            {
+              "type": "tip",
+              "text": "In dry soil, say **less** photosynthesis. \"No photosynthesis\" is refused."
+            },
+            {
+              "type": "quick-check",
+              "q": "How do sunken stomata reduce water loss?",
+              "options": [
+                "They trap moist air, lowering the water potential gradient",
+                "They stop carbon dioxide entering",
+                "They make the cuticle thicker"
+              ],
+              "answer": 0,
+              "right": "Right. Less of a gradient means less water vapour diffuses out.",
+              "wrong": "Not quite. Think about the air in the pit above the stoma."
             }
           ]
         }
       ]
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 3.1.1f",
-        "OCR 3.1.1g"
-      ],
+      "spec_codes": ["OCR 3.1.1f", "OCR 3.1.1g"],
+      "worked_example": {
+        "exemplar_id": "dc06fd89-3d12-4465-b83f-6636904829e5",
+        "source": "OCR jun 2017, Paper 3, Q7(a)(i)",
+        "question": "Many organisms have evolved specialised gas exchange surfaces. One feature of these structures is their large surface area to volume ratio.\n\n**Describe how the structures of the insect tracheal system and fish gills provide a large surface area for gas exchange.**",
+        "marks": 2,
+        "think": [
+          "Give one point for **insects** and one for **fish**.",
+          "Insects: what is there a lot of, and how is it shaped?",
+          "Fish: what is each gill made of, and how many?"
+        ],
+        "answer_points": [
+          "Insects: **many, branched** tracheae and tracheoles.",
+          "Fish: **many** gill filaments, covered in many lamellae."
+        ],
+        "tip": "\"Many spiracles\" earns nothing. Folding earns the fish mark only if you say it makes more lamellae."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Dissecting and drawing",
+          "stop": { "emoji": "✏️", "word": "Open, look, draw" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks you to dissect and draw the gas exchange system of a bony fish or an insect."
+            },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Hold", "text": "Pin the fish or insect to a dissecting board, rather than holding it in your hand." },
+                {
+                  "lead": "Fish gills",
+                  "text": "Cut away the **operculum** to expose the gills. Remove one gill arch and look at its filaments under a hand lens or microscope."
+                },
+                {
+                  "lead": "Insect tracheae",
+                  "text": "Open the abdomen of a large insect, such as a locust, under water. The air-filled tracheae show up silvery. Mount a piece on a slide to see the chitin rings."
+                },
+                { "lead": "Safety", "text": "Cut away from yourself with a sharp scalpel, and wash your hands afterwards." }
+              ]
+            },
+            { "type": "subheading", "text": "Drawing rules" },
             {
               "type": "list",
               "items": [
-                "For bony fish, know the changes in volume of the buccal cavity and the functions of the operculum, gill filaments and gill lamellae.",
-                "For insects, know the spiracles, trachea, thoracic and abdominal movements to change body volume, and exchange with tracheal fluid.",
-                "Dissect, examine and draw the gas exchange system of a bony fish and/or an insect trachea. Use a sharp scalpel, work on a dissecting board and draw what you see with labels."
+                "Use a sharp pencil and plain paper. Make the drawing large, filling at least half the space.",
+                "Draw **continuous lines** with **no shading**, keeping parts in the right proportions.",
+                "Use ruled label lines that don't cross, with labels outside the drawing.",
+                "Give a title, and the magnification or a scale bar."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A student can't see the gills clearly after cutting the fish open along its belly. What would help most?",
+              "options": ["Remove the operculum to expose the gills", "Use a bigger scalpel", "Shade the drawing"],
+              "answer": 0,
+              "right": "Yes. The gills sit right under the operculum.",
+              "wrong": "Not quite. What covers the gills on the side of the head?"
             }
           ]
         }
@@ -264,17 +445,15 @@
     }
   },
   "meta": {
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11",
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "8135e0a6-0548-4f35-a1a8-b8e05f53b192",
       "1b83cbd0-54b9-40df-81cc-aa6daf8298df",
       "faa6d21c-71da-4ef6-a06e-bd922656fd8d",
       "fcb9c9b5-da0b-45f2-be60-4ff230ca9996"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": ["4bf033aa-7194-4fd6-8d71-adc1f8698940", "dc06fd89-3d12-4465-b83f-6636904829e5"]
   }
 }

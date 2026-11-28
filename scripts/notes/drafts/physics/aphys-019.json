@@ -3,188 +3,183 @@
   "concept_id": "aphys-019",
   "subject": "physics",
   "title": "Hooke's law and elastic strain energy",
-  "key_idea": "Within the limit of proportionality, the extension of a spring or wire is directly proportional to the force applied: F = kx. Past the elastic limit the deformation is plastic. The area under a force–extension graph is the work done, which is stored as elastic energy ½Fx.",
+  "key_idea": "Within the limit of proportionality, extension is directly proportional to force: F = kx. Past the elastic limit, deformation is plastic and permanent. The area under a force–extension graph is the work done. On the straight part, the energy stored is ½Fx = ½kx².",
   "sections": [
     {
-      "heading": "Deformation and Hooke's law",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Forces can stretch or squash a material. This section covers how the extension depends on the force."
+          "text": "Pull a spring and it gets longer. Push it and it gets shorter. This note is about how far it changes for each newton, and the energy it stores."
         },
+        {
+          "type": "paragraph",
+          "text": "Springs, wires, ropes and car suspensions all follow the same rules. In this topic forces and changes in length act along one line only."
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Tensile force",
-              "meaning": "A force that stretches an object."
-            },
-            {
-              "term": "Compressive force",
-              "meaning": "A force that squashes an object."
-            },
-            {
-              "term": "Extension",
-              "meaning": "The increase in length of an object under a tensile force."
-            },
-            {
-              "term": "Compression",
-              "meaning": "The decrease in length of an object under a compressive force."
-            },
-            {
-              "term": "Load",
-              "meaning": "The force applied to an object, such as the weight hung on a spring."
-            }
+            { "term": "Tensile force", "meaning": "A pair of forces that stretches an object." },
+            { "term": "Compressive force", "meaning": "A pair of forces that squashes an object." },
+            { "term": "Load", "meaning": "The force applied to the object, such as the weight hung on a spring." },
+            { "term": "Extension", "meaning": "The increase in length: stretched length minus original length." },
+            { "term": "Compression", "meaning": "The decrease in length when the object is squashed." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A spring is 12.0 cm long. With a load on it, it is 15.5 cm long. What is its extension?",
+          "options": ["15.5 cm", "3.5 cm", "27.5 cm"],
+          "answer": 1,
+          "right": "Right. Extension is the change in length: 15.5 − 12.0 = 3.5 cm.",
+          "wrong": "Not quite. Extension is how much longer it got, not its new length."
+        }
+      ]
+    },
+    {
+      "heading": "Hooke's law",
+      "stop": { "emoji": "📏", "word": "Double force, double stretch" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop gives the law that links force and extension, and the constant that says how stiff a spring is."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Hooke's law**: the extension of a spring or wire is directly proportional to the force applied, provided the **limit of proportionality** is not exceeded. It works the same way for compression."
         },
         {
           "type": "equation",
           "label": "Hooke's law",
           "formula": "F = kx",
           "arrows": [
-            {
-              "point": "F",
-              "label": "Force applied (N)"
-            },
-            {
-              "point": "k",
-              "label": "Force constant (N/m)"
-            },
-            {
-              "point": "x",
-              "label": "Extension or compression (m)"
-            }
-          ],
-          "where": ["k is also called the spring constant or stiffness."]
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Hooke's law**: the extension of a material is directly proportional to the force applied, up to the limit of proportionality.",
-            "The constant k is the force per unit extension: k = F / x.",
-            "A large k means a stiff spring. It needs a large force for each metre of extension.",
-            "The law works for compression as well as extension.",
-            "In this topic, forces and deformations are in one dimension."
+            { "point": "F", "label": "Force applied (N)" },
+            { "point": "k", "label": "Force constant (N m⁻¹)" },
+            { "point": "x", "label": "Extension or compression (m)" }
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Hooke's law: F = kx, while the extension is proportional to the force.",
-            "k is the force constant, in N/m. A stiffer spring has a larger k."
+            { "emoji": "🔧", "lead": "k is the force per metre of extension:", "text": "k = F ÷ x. It is also called the **spring constant** or the **stiffness**." },
+            { "emoji": "🧱", "lead": "A large k", "text": "means a stiff spring. It needs a big force for each metre of stretch." },
+            { "emoji": "📊", "lead": "Does it obey the law?", "text": "Work out F ÷ x for each reading. If it stays the same, force is proportional to extension." }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A spring stretches by **0.040 m** when a load of **6.0 N** hangs on it. Find k, then the extension with a 9.0 N load.",
+            "k = F ÷ x = 6.0 ÷ 0.040 = **150 N m⁻¹**",
+            "x = F ÷ k = 9.0 ÷ 150 = **0.060 m**",
+            "Check with F ∝ x: 9.0 N is 1.5 times 6.0 N, so the extension is 1.5 × 0.040 = 0.060 m"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the force constant of a spring from a load and its extension in centimetres.",
+            "question": "A spring stretches by {x} cm when a load of {F} N hangs on it. Calculate its force constant in N m⁻¹.",
+            "variables": [
+              { "id": "F", "min": 1, "max": 10, "step": 0.5 },
+              { "id": "x", "min": 2, "max": 20, "step": 1 }
+            ],
+            "answer": { "formula": "F / (x / 100)", "unit": "N m⁻¹", "decimals": 0 },
+            "working": ["x = {x} cm = {x} ÷ 100 m", "k = F ÷ x = {F} ÷ ({x} ÷ 100)", "k = {answer} N m⁻¹"]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Using the stretched length as x", "right": "x is the change in length" },
+            { "wrong": "Leaving x in cm", "right": "Change it to metres to get k in N m⁻¹" },
+            { "wrong": "Using the mass in kg as F", "right": "The force is the weight: F = mg" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Loads of 2.0 N, 4.0 N and 6.0 N stretch a band by 1.0 cm, 2.0 cm and 3.4 cm. Where does it stop obeying Hooke's law?",
+          "options": ["Between 2.0 N and 4.0 N", "Between 4.0 N and 6.0 N", "It obeys it all the way"],
+          "answer": 1,
+          "right": "Right. F ÷ x is 2.0 N cm⁻¹ for the first two loads, but about 1.8 N cm⁻¹ for 6.0 N.",
+          "wrong": "Not quite. Work out F ÷ x for each load. Where does it change?"
         }
       ]
     },
     {
       "heading": "Force–extension graphs",
+      "stop": { "emoji": "📈", "word": "Straight, then bending" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A force–extension graph shows how a material behaves as the load increases."
+          "text": "This stop reads the graph of force against extension for a metal wire, from a straight start to permanent stretching."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "A force–extension graph for a metal wire. The line is straight up to the limit of proportionality, curves slightly up to the elastic limit, then flattens as the wire deforms plastically.",
-            "x": {
-              "label": "Extension",
-              "min": 0,
-              "max": 10,
-              "ticks": [0, 2, 4, 6, 8, 10],
-              "unit": "mm"
-            },
-            "y": {
-              "label": "Force"
-            },
-            "series": [
-              {
-                "name": "Metal wire",
-                "points": [
-                  [0, 0],
-                  [2, 0.25],
-                  [4, 0.5],
-                  [5, 0.58],
-                  [6, 0.64],
-                  [8, 0.74],
-                  [10, 0.8]
-                ]
-              }
-            ],
-            "markers": [
-              {
-                "x": 4,
-                "label": "Limit of proportionality"
-              },
-              {
-                "x": 5,
-                "label": "Elastic limit"
-              }
-            ],
-            "bands": [
-              {
-                "from": 5,
-                "to": 10,
-                "label": "Plastic deformation"
-              }
-            ]
+            "kind": "figure",
+            "title": "Loading and unloading a metal wire",
+            "alt": "Force against extension for a metal wire. The loading line is straight up to 16 N at 4 mm, then curves and flattens, reaching 24 N at 8 mm. The unloading line from there is straight and parallel to the first part, reaching zero force at 2 mm: a permanent extension.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "extension in mm", "min": 0, "max": 10, "step": 1 },
+              "y": { "title": "force in N", "min": 0, "max": 30, "step": 5 },
+              "series": [
+                { "name": "loading", "curve": true, "points": [[0, 0], [1, 4], [2, 8], [3, 12], [4, 16], [5, 19], [6, 21.5], [7, 23], [8, 24]] },
+                { "name": "unloading", "points": [[2, 0], [8, 24]] }
+              ]
+            }
           }
         },
         {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "The **limit of proportionality** is the point beyond which the graph is no longer a straight line through the origin.",
-            "The **elastic limit** is the point beyond which the material does not return to its original length when the force is removed.",
-            "The **yield point** is where the material starts to stretch a lot for a small increase in force.",
-            "The gradient of the straight part is the force constant k."
+            { "term": "Limit of proportionality", "meaning": "The point after which force and extension are no longer proportional: the line stops being straight." },
+            { "term": "Elastic limit", "meaning": "The largest force after which the object still returns to its original length when the force is removed." },
+            { "term": "Elastic deformation", "meaning": "A change in shape that disappears when the force is removed." },
+            { "term": "Plastic deformation", "meaning": "A permanent change in shape that stays when the force is removed." }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Behaviour", "What happens", "When the force is removed"],
-          "rows": [
-            [
-              "Elastic deformation",
-              "The material stretches and the atoms move back to their places.",
-              "It returns to its original length."
-            ],
-            [
-              "Plastic deformation",
-              "Layers of atoms slide past each other.",
-              "It stays permanently stretched."
-            ]
+          "type": "rows",
+          "items": [
+            { "emoji": "📐", "lead": "Straight part:", "text": "obeys Hooke's law. Its gradient is k. On this graph k = 16 ÷ 0.004 = 4000 N m⁻¹." },
+            { "emoji": "↩️", "lead": "Elastic limit,", "text": "here at about 5 mm. It is usually just past the limit of proportionality." },
+            { "emoji": "🫠", "lead": "Past the elastic limit:", "text": "the deformation is plastic. Unload it and the line comes down **parallel** to the straight part, leaving a **permanent extension** (2 mm here)." },
+            { "emoji": "🗜️", "lead": "Compression:", "text": "a force–compression graph has the same shape, with compression along the x-axis." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "A **brittle** material, such as glass, breaks without much plastic deformation.",
-            "Its force–extension graph is a straight line that stops suddenly at fracture."
-          ]
+          "type": "tip",
+          "text": "Mark schemes want k as the **gradient of force against extension**. If extension is on the y-axis instead, k is **1 ÷ gradient**."
         },
         {
-          "type": "key-points",
-          "items": [
-            "The straight part of the graph obeys Hooke's law.",
-            "Beyond the elastic limit the deformation is plastic and permanent."
-          ]
+          "type": "quick-check",
+          "q": "A wire is loaded past its elastic limit, then unloaded. What does the graph show at zero force?",
+          "options": ["Zero extension", "A permanent extension", "A compression"],
+          "answer": 1,
+          "right": "Right. The deformation was plastic, so the wire stays longer.",
+          "wrong": "Not quite. What does plastic deformation mean once the force is gone?"
         }
       ]
     },
     {
-      "heading": "Elastic strain energy",
+      "heading": "Energy stored in a stretch",
+      "stop": { "emoji": "🔋", "word": "Area under graph" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Stretching a material needs work. Within the elastic limit this work is stored as elastic potential energy."
+          "text": "This stop finds the work done to stretch something, and the energy it stores."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The **area under a force–extension graph** is the work done in stretching the material.",
-            "If the material is within its elastic limit, this work is stored as elastic strain energy.",
-            "For a straight line from the origin, the area is a triangle: ½ × base × height."
+            { "emoji": "🟦", "lead": "Work done", "text": "= **area under the force–extension graph**. This is true for any shape of graph." },
+            { "emoji": "🔺", "lead": "On the straight part", "text": "the area is a triangle: ½ × force × extension." },
+            { "emoji": "♻️", "lead": "Deformed elastically,", "text": "the work done is stored as **elastic potential energy**, also called elastic strain energy." }
           ]
         },
         {
@@ -192,119 +187,253 @@
           "label": "Elastic potential energy",
           "formula": "E = ½Fx = ½kx²",
           "arrows": [
-            {
-              "point": "E",
-              "label": "Elastic potential energy (J)"
-            },
-            {
-              "point": "F",
-              "label": "Force at maximum extension (N)"
-            },
-            {
-              "point": "x",
-              "in": "Fx",
-              "label": "Extension (m)"
-            }
+            { "point": "E", "label": "Elastic potential energy (J)" },
+            { "point": "F", "label": "Force at that extension (N)" },
+            { "point": "x", "in": "Fx", "label": "Extension or compression (m)" },
+            { "point": "k", "label": "Force constant (N m⁻¹)" }
+          ],
+          "where": ["Use it only within the limit of proportionality."]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The spring with **k = 150 N m⁻¹** is stretched by **0.060 m**. Find the energy stored.",
+            "F = kx = 150 × 0.060 = 9.0 N",
+            "E = ½Fx = 0.5 × 9.0 × 0.060 = **0.27 J**",
+            "Or E = ½kx² = 0.5 × 150 × 0.0036 = 0.27 J"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider for a spring obeying Hooke's law. It shows the force and the elastic energy stored for a chosen force constant and extension.",
+            "alt": "Change the force constant and extension of a spring. The force is k times x, and the energy stored is half k x squared.",
             "inputs": [
-              {
-                "id": "k",
-                "label": "Force constant",
-                "unit": "N/m",
-                "min": 10,
-                "max": 500,
-                "step": 10,
-                "value": 100
-              },
-              {
-                "id": "x",
-                "label": "Extension",
-                "unit": "m",
-                "min": 0.01,
-                "max": 0.2,
-                "step": 0.01,
-                "value": 0.05
-              }
+              { "id": "k", "label": "Force constant", "unit": "N m⁻¹", "min": 20, "max": 500, "step": 10, "value": 150 },
+              { "id": "x", "label": "Extension", "unit": "m", "min": 0.02, "max": 0.2, "step": 0.01, "value": 0.06 }
             ],
             "outputs": [
-              {
-                "label": "Force",
-                "unit": "N",
-                "formula": "k * x",
-                "decimals": 2
-              },
-              {
-                "label": "Elastic energy stored",
-                "unit": "J",
-                "formula": "0.5 * k * x * x",
-                "decimals": 3
-              }
+              { "label": "Force, F = kx", "unit": "N", "formula": "k * x", "decimals": 2 },
+              { "label": "Energy stored, E = ½kx²", "unit": "J", "formula": "0.5 * k * x * x", "decimals": 3 }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "Double the extension and the force doubles, but the energy is **four times** as big. The energy goes with x²."
+        },
+        {
+          "type": "subheading",
+          "text": "When the graph is curved"
+        },
+        {
+          "type": "worked",
           "items": [
-            "Doubling the extension doubles the force but makes the energy **four times** as large.",
-            "For a graph that is not a straight line, estimate the area, for example by counting squares.",
-            "When a stretched spring is released, the stored energy is transferred to kinetic energy and, if it rises, gravitational potential energy.",
-            "If the material is stretched beyond the elastic limit, some of the work done is not stored. It is transferred as thermal energy as the layers of atoms slide."
+            "On a curved graph, count the squares under the line. Each square here is **0.50 N** by **0.010 m**.",
+            "One square stands for 0.50 × 0.010 = 0.0050 J",
+            "Count about **46** squares, joining up part squares",
+            "Energy ≈ 46 × 0.0050 = **0.23 J**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Energy stored = area under the force–extension graph = ½Fx = ½kx².",
-            "Energy stored is proportional to the extension squared."
+            { "emoji": "🔥", "lead": "Past the elastic limit,", "text": "not all the work done is stored. Some becomes **thermal energy** as the material deforms plastically." }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes credit **energy stored depends on x²**. Saying only that it depends on x earns nothing."
+        },
+        {
+          "type": "quick-check",
+          "q": "A spring obeys Hooke's law. Its extension is tripled. What happens to the energy stored?",
+          "options": ["It triples", "It is 6 times bigger", "It is 9 times bigger"],
+          "answer": 2,
+          "right": "Right. E = ½kx², and 3² = 9.",
+          "wrong": "Not quite. The energy goes with x squared."
+        }
+      ]
+    },
+    {
+      "heading": "From spring to motion",
+      "stop": { "emoji": "🚀", "word": "Store, release, move" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop follows the stored energy when a spring is let go. Energy is conserved, so it reappears as kinetic and gravitational potential energy."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A compressed spring stores elastic potential energy. When released it pushes a ball, giving it kinetic energy. As the ball rises, kinetic energy becomes gravitational potential energy.",
+            "stops": [
+              { "emoji": "🗜️", "label": "Compressed", "word": "½kx² stored" },
+              { "emoji": "💨", "label": "Released", "word": "½mv² gained" },
+              { "emoji": "⛰️", "label": "Rising", "word": "mgΔh gained" }
+            ]
+          }
+        },
+        {
+          "type": "equation",
+          "label": "Energy conserved",
+          "formula": "½kx² = ½mv² + mgΔh",
+          "arrows": [
+            { "point": "m", "in": "½mv²", "label": "Mass of the object (kg)" },
+            { "point": "v", "label": "Speed (m s⁻¹)" },
+            { "point": "Δh", "label": "Height gained (m)" }
+          ],
+          "where": ["This assumes no energy is lost to air resistance or heating."]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A spring with **k = 250 N m⁻¹** is compressed by **0.040 m**. It fires a **0.020 kg** ball. Find the launch speed.",
+            "E = ½kx² = 0.5 × 250 × 0.0016 = 0.20 J",
+            "All of it becomes kinetic energy: ½mv² = 0.20 J",
+            "v² = 2 × 0.20 ÷ 0.020 = 20, so v = **4.5 m s⁻¹**",
+            "Fired straight up, it would rise Δh = 0.20 ÷ (0.020 × 9.81) = **1.0 m**"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The same spring is compressed twice as far. How does the ball's launch speed change?",
+          "options": ["It doubles", "It is four times bigger", "It stays the same"],
+          "answer": 0,
+          "right": "Right. The energy is four times bigger, and v goes with the square root of energy: √4 = 2.",
+          "wrong": "Not quite. Energy goes with x², and kinetic energy goes with v². What does that make v?"
+        }
+      ]
+    },
+    {
+      "heading": "Investigating a spring",
+      "stop": { "emoji": "🔬", "word": "Load, measure, plot" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop is the lab method for finding the force constant of a spring, wire or elastic cord."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Set up", "text": "Hang the spring from a clamp. Fix a metre rule beside it, close to the spring." },
+            { "lead": "Check", "text": "Make sure the rule is vertical, with a set square or a plumb line.", "why": "A tilted rule gives the wrong lengths." },
+            { "lead": "Point", "text": "Fix a pointer to the bottom of the spring and record its position with no load." },
+            { "lead": "Load", "text": "Add masses one at a time. Find each force from W = mg, and read the pointer at eye level.", "why": "Eye level avoids parallax error." },
+            { "lead": "Unload", "text": "Read the pointer again as you take the masses off. Use the mean for each load.", "why": "This also shows whether the spring went past its elastic limit." },
+            { "lead": "Plot", "text": "Extension = reading − unloaded reading. Plot force against extension. k is the gradient of the straight part." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Reading the rule from above or below", "right": "Read it at eye level, level with the pointer" },
+            { "wrong": "Recording results to different numbers of decimal places", "right": "Record every reading to the same precision" },
+            { "wrong": "Adding so much load that the spring deforms plastically", "right": "Stop before the readings stop matching on unloading" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "When a question asks for more accurate extensions, mark schemes give a mark for each improvement: a **pointer**, **eye-level** readings, a **vertical** rule, and a **mean** of loading and unloading readings."
+        },
+        {
+          "type": "quick-check",
+          "q": "A student plots force against extension. The straight line has a gradient of 25 N m⁻¹. What is k?",
+          "options": ["25 N m⁻¹", "0.04 N m⁻¹", "You need the original length first"],
+          "answer": 0,
+          "right": "Right. On a force–extension graph, k is the gradient.",
+          "wrong": "Not quite. k = F ÷ x. Which quantity is on which axis?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A spring extends by 0.080 m when a 6.0 N load is hung from it. Calculate the force constant of the spring.",
-      "a": "k = F / x = 6.0 / 0.080 = 75 N/m.",
-      "marks": 2
+      "q": "State Hooke's law.",
+      "a": "The extension of a spring or wire is directly proportional to the force applied, provided the limit of proportionality is not exceeded.",
+      "marks": 2,
+      "points": ["Extension is **directly proportional** to the force applied.", "Provided the **limit of proportionality** is not exceeded."]
     },
     {
-      "q": "Calculate the energy stored in a spring of force constant 200 N/m when it is extended by 0.060 m, within its limit of proportionality.",
-      "a": "E = ½kx² = ½ × 200 × 0.060² = 0.36 J.",
-      "marks": 2
+      "q": "A load of 9.0 N stretches a spring by 0.12 m, within its limit of proportionality. Find its force constant and the energy it stores.",
+      "a": "k = 9.0 ÷ 0.12 = 75 N m⁻¹. E = ½Fx = ½ × 9.0 × 0.12 = 0.54 J.",
+      "marks": 3,
+      "points": ["k = F ÷ x = 9.0 ÷ 0.12", "k = **75 N m⁻¹**", "E = ½ × 9.0 × 0.12 = **0.54 J**"]
     },
     {
-      "q": "Explain the difference between the limit of proportionality and the elastic limit on a force–extension graph.",
-      "a": "Up to the limit of proportionality, force is directly proportional to extension (a straight line through the origin). The elastic limit is the point beyond which the material does not return to its original length when the force is removed.",
-      "marks": 3
+      "q": "Explain the difference between the limit of proportionality and the elastic limit.",
+      "a": "Up to the limit of proportionality, force is proportional to extension. Up to the elastic limit, the object returns to its original length when the force is removed; past it the deformation is plastic.",
+      "marks": 2,
+      "points": ["Limit of proportionality: the last point where force is **proportional** to extension.", "Elastic limit: past it, the object **does not return** to its original length (plastic deformation)."]
+    },
+    {
+      "q": "A spring of force constant 400 N m⁻¹ is compressed by 0.050 m and launches a 0.025 kg ball horizontally. Find the ball's launch speed, assuming no energy is lost.",
+      "a": "E = ½ × 400 × 0.050² = 0.50 J. ½ × 0.025 × v² = 0.50, so v² = 40 and v = 6.3 m s⁻¹.",
+      "marks": 3,
+      "points": ["E = ½kx² = 0.50 J", "½mv² = 0.50 J, so v² = 40", "v = **6.3 m s⁻¹**"]
+    },
+    {
+      "q": "A wire is stretched past its elastic limit. Explain why the energy it gives back when unloaded is less than the work done to stretch it.",
+      "a": "The wire deforms plastically. Some of the work done is transferred to thermal energy, and the wire keeps a permanent extension, so not all the work is stored.",
+      "marks": 2,
+      "points": ["The deformation is **plastic**, so the wire stays permanently stretched.", "Some of the work done becomes **thermal energy**, not stored energy."]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.4.2.1"],
+      "worked_example": {
+        "exemplar_id": "01c1710a-30f3-439a-891d-e38e38efba6b",
+        "source": "AQA jun 2020, Paper 3 (A), Q02.3",
+        "question": "A student investigates how a beam bends. The beam rests horizontally on two rigid supports 80 cm apart. A travelling microscope measures the vertical deflection s of the middle of the beam.\n\nThe mass m hung from the beam is increased in steps of 0.050 kg up to 0.450 kg, and s is recorded each time. Further values of s are recorded as m is decreased in 0.050 kg steps to zero.\n\nStudent B does the experiment with a thinner beam, of the same width and made from the same material.\n\n**Discuss one possible advantage and one possible disadvantage of using the thinner beam.**",
+        "marks": 3,
+        "think": [
+          "A thinner beam is less stiff. What does the same load do to s?",
+          "How does a bigger reading change its percentage uncertainty?",
+          "Bending more, what might the beam go past? What would that do to the results?"
+        ],
+        "answer_points": [
+          "Advantage: the same load gives a **larger deflection** s.",
+          "So the **percentage uncertainty** in s is smaller.",
+          "Disadvantage: the beam may go past its **elastic limit** and deform plastically, so the graph is no longer straight (or the beam may break or slip off the supports)."
+        ],
+        "tip": "This mark scheme gives no mark for \"more accurate\" or \"more precise\". It also gives nothing for passing the limit of proportionality: say it may pass the elastic limit and be permanently deformed."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Brittle breaks and crumple zones",
+          "stop": { "emoji": "🚗", "word": "Snap or crumple" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop links force–extension graphs to how materials break, and to how cars are designed to protect people."
+            },
+            {
+              "type": "rows",
               "items": [
-                "The spring constant is also called the **stiffness**. Write Hooke's law as F = kΔL, where ΔL is the extension.",
-                "Know the density equation ρ = m / V as part of the bulk properties of solids. It is covered in the note on density, pressure and upthrust.",
-                "Link **fracture** and **brittle behaviour** to force–extension graphs. A brittle material breaks with almost no plastic deformation.",
-                "Use energy conservation with elastic strain energy. For a spring that launches an object, ½kx² = ½mv² + mgΔh when the spring energy is transferred to kinetic and gravitational potential energy.",
-                "Energy needed to deform a material is the energy transferred by the work done on it.",
-                "Discuss energy conservation in the context of ethical transport design. Energy absorbed by a deforming structure, such as a crumple zone, is not available to injure the passengers."
+                { "emoji": "✏️", "lead": "Notation:", "text": "you will see Hooke's law written F = kΔL, where ΔL is the extension, and energy stored = ½FΔL." },
+                { "emoji": "🍷", "lead": "Brittle materials,", "text": "like glass and cast iron, give a straight line that stops suddenly at **fracture**. There is almost no plastic deformation." },
+                { "emoji": "🪝", "lead": "Ductile metals,", "text": "like copper, have a long plastic region after the elastic limit before they break." },
+                { "emoji": "⚖️", "lead": "Density:", "text": "ρ = m ÷ V, in kg m⁻³, is another bulk property of solids. The note on density covers it." }
+              ]
+            },
+            { "type": "subheading", "text": "Designing safer transport" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "💥", "lead": "Crumple zones", "text": "deform plastically in a crash. The car's kinetic energy is transferred as **work done to deform** the metal." },
+                { "emoji": "🧍", "lead": "So less energy", "text": "is left to reach the passengers, and they are less likely to be hurt." },
+                { "emoji": "🎗️", "lead": "Seat belts", "text": "stretch a little, so the energy is absorbed over a longer distance and the force on the body is smaller." }
               ]
             },
             {
-              "type": "paragraph",
-              "text": "Stress, strain, breaking stress and stress–strain curves are covered in the note on the Young modulus."
+              "type": "quick-check",
+              "q": "Why is a car's crumple zone designed to deform plastically, not elastically?",
+              "options": ["So the energy is not given back as the car bounces", "So the car is lighter", "So the car stores more elastic energy"],
+              "answer": 0,
+              "right": "Right. Elastic deformation would give the energy back. Plastic deformation keeps it as work done to deform the metal.",
+              "wrong": "Not quite. What does an elastic material do with its stored energy when the force is removed?"
             }
           ]
         }
@@ -312,103 +441,132 @@
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 4.53", "EDEX 4.55", "EDEX 4.58"],
+      "worked_example": {
+        "exemplar_id": "a4f72b7e-f208-497d-81f0-3b72f615120d",
+        "source": "EDEXCEL jun 2023, Paper 2, Q16(b)(i)",
+        "question": "The suspension system in a car includes a spring attached to each wheel.\n\nThe car, of mass 1100 kg, is stationary. Each spring is compressed by 152 mm due to a quarter of the weight of the car. Each spring is well within both the limit of proportionality and the elastic limit.\n\n**Show that the stiffness of each spring is about 18 000 N m⁻¹.**",
+        "marks": 3,
+        "think": [
+          "Each spring holds up a quarter of the car: what is that mass, and its weight?",
+          "Hooke's law: ΔF = kΔx, with Δx in metres.",
+          "Rearrange for k and compare with 18 000 N m⁻¹."
+        ],
+        "answer_points": [
+          "Weight on each spring: W = mg = 275 × 9.81 = 2697.75 N",
+          "ΔF = kΔx, so k = 2697.75 ÷ 0.152",
+          "k = **17 700 N m⁻¹** (3 s.f.), which is about 18 000 N m⁻¹"
+        ],
+        "tip": "In a \"show that\" question, give your answer to more figures than the value in the question: 17 700, not 18 000."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Stiffness, yield and springs together",
+          "stop": { "emoji": "🔩", "word": "Yield and combine" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop adds the yield point, and what happens to stiffness when you join springs."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Write Hooke's law as ΔF = kΔx, where k is the **stiffness** of the object.",
-                "Be able to draw and interpret force–**compression** graphs as well as force–extension graphs.",
-                "Know the terms limit of proportionality, elastic limit, yield point, elastic deformation and plastic deformation, and apply them to graphs.",
-                "Estimate the energy for **non-linear** graphs by finding the area under the curve, for example by counting squares.",
-                "For a linear graph, ΔEₑₗ = ½FΔx."
+                { "emoji": "✏️", "lead": "Notation:", "text": "Hooke's law is written ΔF = kΔx, where k is the **stiffness**, and ΔEₑₗ = ½FΔx." },
+                { "emoji": "🪨", "lead": "Yield point:", "text": "the point where the material suddenly stretches a lot for little or no extra force. Plastic flow begins." }
               ]
+            },
+            { "type": "subheading", "text": "Springs in parallel and in series" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "⏸️", "lead": "Two identical springs in parallel:", "text": "they share the force, so each stretches half as far. The pair is **twice as stiff**: 2k." },
+                { "emoji": "🔗", "lead": "Two identical springs in series:", "text": "each carries the whole force, so the total extension doubles. The pair is **half as stiff**: k ÷ 2." },
+                { "emoji": "⚡", "lead": "Not like resistors:", "text": "resistors in parallel give a smaller total, but springs in parallel give a bigger stiffness." }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Two springs each of stiffness **40 N m⁻¹** hold a **2.0 N** load. Compare parallel and series.",
+                "Parallel: k = 2 × 40 = 80 N m⁻¹, so Δx = 2.0 ÷ 80 = **0.025 m**",
+                "Series: k = 40 ÷ 2 = 20 N m⁻¹, so Δx = 2.0 ÷ 20 = **0.10 m**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Three identical springs of stiffness k hang side by side and share a load. What is their combined stiffness?",
+              "options": ["k ÷ 3", "k", "3k"],
+              "answer": 2,
+              "right": "Right. Each takes a third of the force and stretches a third as far, so the stiffness is 3k.",
+              "wrong": "Not quite. Side by side, they share the force. Does the extension go up or down?"
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 6.1.1",
-        "CAIE 6.1.2",
-        "CAIE 6.1.3",
-        "CAIE 6.1.4",
-        "CAIE 6.2.1",
-        "CAIE 6.2.2",
-        "CAIE 6.2.3",
-        "CAIE 6.2.4"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Use the terms **load**, **extension**, **compression** and **limit of proportionality** correctly.",
-                "Write the spring constant as k = F / x.",
-                "The formula E = ½Fx = ½kx² applies to a material deformed **within its limit of proportionality**. Beyond it, find the energy from the area under the graph.",
-                "Deformation is caused by tensile or compressive forces, taken in one dimension only."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["CAIE 6.1.1", "CAIE 6.1.2", "CAIE 6.1.3", "CAIE 6.1.4", "CAIE 6.2.1", "CAIE 6.2.2", "CAIE 6.2.3", "CAIE 6.2.4"],
+      "worked_example": {
+        "exemplar_id": "6d0e5440-e801-4d8d-bf26-59d7bf3013ec",
+        "source": "CAMBRIDGE nov 2023, Paper 22, Q3(a)",
+        "question": "A vertical rod is fixed to the horizontal surface of a table. A spring of mass 7.5 g can slide along the full length of the rod.\n\nThe spring is first pushed against the table so that it has an initial compression of 2.1 cm. It is then suddenly released, so that it leaves the table with a kinetic energy of 0.048 J and moves up the rod.\n\nAssume that the spring obeys Hooke's law and that the initial elastic potential energy of the compressed spring equals its kinetic energy as it leaves the table. Air resistance is negligible.\n\n**By using the initial elastic potential energy of the compressed spring, calculate its spring constant.**",
+        "marks": 2,
+        "think": [
+          "The stored energy equals the kinetic energy: 0.048 J.",
+          "Use E = ½kx², with x in metres: 2.1 × 10⁻² m.",
+          "Rearrange for k = 2E ÷ x²."
+        ],
+        "answer_points": [
+          "E = ½kx², so 0.048 = ½ × k × (2.1 × 10⁻²)²",
+          "k = 2 × 0.048 ÷ (2.1 × 10⁻²)² = **220 N m⁻¹**"
+        ],
+        "tip": "The mark scheme works with x = 2.1 × 10⁻² m. Square x, not just the 2.1, and keep it in metres."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 3.4.1a",
-        "OCR 3.4.1b",
-        "OCR 3.4.1c",
-        "OCR 3.4.1d",
-        "OCR 3.4.2a",
-        "OCR 3.4.2b",
-        "OCR 3.4.2f"
-      ],
+      "spec_codes": ["OCR 3.4.1a", "OCR 3.4.1b", "OCR 3.4.1c", "OCR 3.4.1d", "OCR 3.4.2a", "OCR 3.4.2b", "OCR 3.4.2f"],
+      "worked_example": {
+        "exemplar_id": "f95dc4b9-ef57-4a88-acdf-4c70e9951103",
+        "source": "OCR jun 2022, Paper 1, Q16(a)",
+        "question": "**Describe how an experiment can be carried out to determine the force constant of an elastic cord in the laboratory by plotting a suitable graph.**\n\nYou may assume that the cord obeys Hooke's law.",
+        "marks": 4,
+        "think": [
+          "How will you apply known forces to the cord?",
+          "What do you measure for each force, and how do you get the extension?",
+          "Which graph do you plot, and which feature of it is k?"
+        ],
+        "answer_points": [
+          "Hang known masses on the cord (weight = mg), or pull it with a newtonmeter to different tensions.",
+          "Measure the length each time and find the **extension** = length − original length.",
+          "Plot a graph of **force against extension**.",
+          "The force constant is the **gradient** of the graph."
+        ],
+        "tip": "If you plot extension on the y-axis instead, say that k is 1 ÷ gradient: the scheme only credits that."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Rubber bands and polythene",
+          "stop": { "emoji": "🎈", "word": "Curves and loops" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "You should know how to investigate the force–extension behaviour of springs, rubber bands and polythene strips."
+              "text": "The same method works for a rubber band or a polythene strip. Their graphs are not straight, which is the point of testing them."
             },
             {
-              "type": "steps",
+              "type": "rows",
               "items": [
-                {
-                  "lead": "Set up",
-                  "text": "Clamp the spring, band or strip firmly. Measure its original length with a ruler."
-                },
-                {
-                  "lead": "Load",
-                  "text": "Add masses one at a time. Calculate the force from F = mg."
-                },
-                {
-                  "lead": "Measure",
-                  "text": "Measure the new length each time, with the ruler at eye level. The extension is the new length minus the original length."
-                },
-                {
-                  "lead": "Unload",
-                  "text": "Remove the masses one at a time and measure again."
-                },
-                {
-                  "lead": "Plot",
-                  "text": "Plot force against extension and look for a straight line, then the area under it."
-                }
+                { "emoji": "🟤", "lead": "Rubber band:", "text": "a curved graph, so it does **not** obey Hooke's law. The unloading curve lies below the loading curve, but it ends close to zero extension." },
+                { "emoji": "🔥", "lead": "The area between the curves", "text": "is energy transferred to thermal energy in the rubber during one load and unload." },
+                { "emoji": "🛍️", "lead": "Polythene strip:", "text": "stretches elastically at first, then plastically. It thins and stays much longer when unloaded." },
+                { "emoji": "🧲", "lead": "Metal spring:", "text": "a straight line through the origin, within its limit of proportionality." }
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "A **spring** gives a straight line through the origin within its limit of proportionality.",
-                "A **rubber band** does not obey Hooke's law. Its graph is a curve, and the unloading curve lies below the loading curve.",
-                "A **polythene strip** extends elastically at first, then stretches plastically and stays longer when unloaded.",
-                "Compare materials by how far their graphs obey Hooke's law and whether they return to their original length."
-              ]
+              "type": "quick-check",
+              "q": "A rubber cord is loaded and unloaded. At zero force it is 0.05 m longer than at the start. What does this show?",
+              "options": ["It obeyed Hooke's law", "It deformed plastically", "It was compressed"],
+              "answer": 1,
+              "right": "Right. A permanent extension after unloading means plastic deformation.",
+              "wrong": "Not quite. What kind of deformation leaves an object longer once the force is gone?"
             }
           ]
         }
@@ -417,8 +575,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "432f44e0-b3f0-4745-963e-e95e81fd7361",
       "0b146b12-0021-4c07-a6d5-84a8b696d9b0",
@@ -440,8 +598,11 @@
       "e1a1ff0f-96f1-4557-8561-28106081899a",
       "88b66291-88ec-454c-9394-5f660bbce571"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "01c1710a-30f3-439a-891d-e38e38efba6b",
+      "a4f72b7e-f208-497d-81f0-3b72f615120d",
+      "6d0e5440-e801-4d8d-bf26-59d7bf3013ec",
+      "f95dc4b9-ef57-4a88-acdf-4c70e9951103"
+    ]
   }
 }

@@ -59,7 +59,7 @@
           "type": "rows",
           "items": [
             { "emoji": "➡️", "lead": "Pick a positive direction.", "text": "Momentum the other way is **negative**." },
-            { "emoji": "🟰", "lead": "Units:", "text": "kg m s⁻¹, which is the same as **N s**, because 1 N = 1 kg m s⁻²." },
+            { "emoji": "📐", "lead": "Units:", "text": "kg m s⁻¹, which is the same as **N s**, because 1 N = 1 kg m s⁻²." },
             { "emoji": "⚖️", "lead": "Heavy and slow, or light and fast,", "text": "can have the same momentum." }
           ]
         },
@@ -136,8 +136,8 @@
             "question": "A ball of mass {m} kg hits a wall at {u} m s⁻¹ and bounces straight back at {v} m s⁻¹. It is in contact with the wall for {t} s. Find the average force on the ball.",
             "variables": [
               { "id": "m", "min": 0.05, "max": 0.5, "step": 0.05 },
-              { "id": "u", "min": 5, "max": 20, "step": 1 },
-              { "id": "v", "min": 2, "max": 15, "step": 1 },
+              { "id": "u", "min": 10, "max": 20, "step": 1 },
+              { "id": "v", "min": 2, "max": 9, "step": 1 },
               { "id": "t", "min": 0.01, "max": 0.1, "step": 0.01 }
             ],
             "answer": { "formula": "m * (u + v) / t", "unit": "N", "decimals": 1, "tolerance_percent": 2 },
@@ -151,7 +151,7 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🚿", "lead": "A stream of fluid:", "text": "F = (mass hitting per second) × change in velocity. A hose sends 2.0 kg of water per second at 15 m s⁻¹ onto a wall: F = 2.0 × 15 = 30 N." }
+            { "emoji": "🚿", "lead": "A stream of fluid:", "text": "F = (mass hitting per second) × change in velocity. A hose sends 2.0 kg of water per second at 15 m s⁻¹ onto a wall, where it stops dead: F = 2.0 × 15 = 30 N." }
           ]
         },
         {
@@ -299,7 +299,7 @@
       "q": "Show that N s and kg m s⁻¹ are the same unit.",
       "a": "1 N = 1 kg m s⁻², so 1 N s = 1 kg m s⁻² × s = 1 kg m s⁻¹.",
       "marks": 1,
-      "points": ["1 N = 1 kg m s⁻², so **N s = kg m s⁻²** × s = kg m s⁻¹"]
+      "points": ["1 N = 1 kg m s⁻², so N s = kg m s⁻² × s = **kg m s⁻¹**"]
     },
     {
       "q": "A 0.060 kg ball hits a wall at 20 m s⁻¹ and bounces straight back at 15 m s⁻¹. It is in contact for 0.025 s. Find the average force on it.",
@@ -400,7 +400,7 @@
           "Uses p = mv: p = 18 × 2.1",
           "p = **37.8 N s**, which is about 40 N s"
         ],
-        "tip": "In a \"show that\", writing just 40 N s earns nothing. Give the unrounded value, 37.8 N s."
+        "tip": "The second mark is for the value itself, 38 N s or 37.8 N s. In a \"show that\", always give more figures than the 40 in the question."
       }
     },
     "cambridge_alevel": {
@@ -483,6 +483,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "c09c795f-6693-4997-8490-0ea47d321168",
       "f09bc19d-23e2-4dc2-b9f8-88b1e8b7ac35",

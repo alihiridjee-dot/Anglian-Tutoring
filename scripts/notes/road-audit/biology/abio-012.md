@@ -10,3 +10,10 @@
 - **Hard for a beginner**: chromatid, centromere, allele and locus are used before they are explained. The stage table is dense, and mitosis versus prophase I similarities (OCR questions) aren't stated.
 - **Maths**: 2²³ "over 8 million" is right (8,388,608). The practice range is sensible. No worked example of 2ⁿ.
 - **Format**: no stops, key-points and tables used, extras headed "Detail this course asks for", no worked examples though every course has usable questions.
+
+## Check
+
+- Every audit line is fixed: eight stages in the sequence, telophase I and plant cells taught, non-disjunction explained, chiasmata and bivalents named with a trail, flagellum and haploid nucleus in the sperm rows, life-cycle trail, prophase similarities, a 2ⁿ worked example.
+- Random fertilisation tip: no longer implies "random mating" is refused, since two schemes in the pack accept it.
+- Check 1, 2 and 4 and the asexual-reproduction quick check were near copies of pack questions; rewritten in my own words.
+- Science, sums (2⁴ = 16, 2⁶ = 64, 2²³ ≈ 8.4 million, 2¹⁰ = 1024), practice range (n = 2 gives 4, n = 12 gives 4096) and all four worked examples checked against their schemes. Signed.

@@ -3,307 +3,372 @@
   "concept_id": "aphys-021",
   "subject": "physics",
   "title": "Required practicals: mechanics and materials",
-  "key_idea": "These practicals measure g from a falling object, the Young modulus of a wire, and, for some courses, viscosity, force and change of momentum, and collisions. Each one needs a clear method, a graph with a useful gradient, and a sensible estimate of the uncertainty.",
+  "key_idea": "These practicals measure g from a falling object and the Young modulus of a wire, and for some courses viscosity, force and momentum, and collisions. Each needs a clear method, a graph with a useful gradient, and an honest estimate of uncertainty.",
   "sections": [
     {
-      "heading": "Measuring the acceleration of free fall",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Drop an object from a measured height and time the fall. A free-falling object accelerates at g."
+          "text": "Exam papers ask you to describe these experiments, explain each step, and handle the numbers they produce. This note takes you through them one at a time."
+        },
+        {
+          "type": "paragraph",
+          "text": "The same few ideas come up again and again: repeat and average, plot a graph, use its gradient, and say how big the uncertainty is."
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Random error", "meaning": "Readings scatter either side of the true value. Repeating and averaging reduces it." },
+            { "term": "Systematic error", "meaning": "Every reading is off by the same amount or in the same direction. Repeating does not help." },
+            { "term": "Uncertainty", "meaning": "The range within which the true value is likely to lie." },
+            { "term": "Anomalous result", "meaning": "A reading clearly outside the pattern of the others." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A timer always starts 20 ms late. What kind of error is this?",
+          "options": ["Random", "Systematic", "Anomalous"],
+          "answer": 1,
+          "right": "Right. It shifts every reading the same way, so repeating won't remove it.",
+          "wrong": "Not quite. Does the error change from reading to reading, or is it the same every time?"
+        }
+      ]
+    },
+    {
+      "heading": "Measuring g in free fall",
+      "stop": { "emoji": "⬇️", "word": "Drop and time" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop times an object falling from rest through different heights, then finds g from a graph."
         },
         {
           "type": "equation",
           "label": "Distance fallen from rest",
           "formula": "s = ½gt²",
           "arrows": [
-            {
-              "point": "s",
-              "label": "Distance fallen (m)"
-            },
-            {
-              "point": "g",
-              "label": "Acceleration of free fall (m/s²)"
-            },
-            {
-              "point": "t",
-              "label": "Time of fall (s)"
-            }
+            { "point": "s", "label": "Height fallen (m)" },
+            { "point": "g", "label": "Acceleration of free fall (m s⁻²)" },
+            { "point": "t", "label": "Time of fall (s)" }
           ]
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Set up",
-              "text": "Hold a small dense ball with an electromagnet at the top. Place a trapdoor switch, linked to a timer, on the floor below."
-            },
-            {
-              "lead": "Height",
-              "text": "Measure the height s from the bottom of the ball to the trapdoor with a metre rule or tape."
-            },
-            {
-              "lead": "Release",
-              "text": "Switch off the electromagnet. The timer starts at the same moment and stops when the ball hits the trapdoor."
-            },
-            {
-              "lead": "Repeat",
-              "text": "Repeat each height several times and take the mean time. Then change the height."
-            },
-            {
-              "lead": "Plot",
-              "text": "Plot s against t². The graph is a straight line through the origin with gradient g/2."
-            },
-            {
-              "lead": "Calculate",
-              "text": "g = 2 × gradient."
+            { "lead": "Set up", "text": "Hold a small steel ball with an electromagnet. Put a trapdoor switch below. Both connect to an electronic timer." },
+            { "lead": "Height", "text": "Measure s from the **bottom of the ball** to the trapdoor with a metre rule.", "why": "That is the distance the ball actually falls before it hits." },
+            { "lead": "Release", "text": "Switch off the magnet: the timer starts. It stops when the ball opens the trapdoor." },
+            { "lead": "Repeat", "text": "Take three or more times for each height and use the mean. Then change the height." },
+            { "lead": "Plot", "text": "Plot s against t². It is a straight line through the origin with gradient g ÷ 2, so **g = 2 × gradient**." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Height against time squared",
+            "alt": "A scatter graph of height fallen against time squared. Seven points from 0.10 s² to 0.40 s² lie close to a straight line of best fit through the origin, reaching 1.96 m at 0.40 s².",
+            "brief": {
+              "kind": "scatter",
+              "x": { "title": "t² in s²", "min": 0, "max": 0.4, "step": 0.1 },
+              "y": { "title": "height in m", "min": 0, "max": 2, "step": 0.5 },
+              "series": [
+                { "name": "results", "points": [[0.1, 0.5], [0.15, 0.73], [0.2, 0.99], [0.25, 1.22], [0.3, 1.48], [0.35, 1.71], [0.4, 1.96]] }
+              ],
+              "lines": [{ "from": [0, 0], "to": [0.4, 1.96] }]
             }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Use the line of best fit, not one point: it passes through (0, 0) and (0.40, 1.96).",
+            "Gradient = 1.96 ÷ 0.40 = 4.9 m s⁻²",
+            "g = 2 × 4.9 = **9.8 m s⁻²**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider for a ball dropped from a chosen height. It shows the time recorded and the value of g calculated from it, and how a small delay in the timing lowers the calculated g.",
+            "alt": "Choose a drop height and a timing delay. See the time the timer records, and how a delay that makes the time too long makes the calculated g too low.",
             "inputs": [
-              {
-                "id": "s",
-                "label": "Height of drop",
-                "unit": "m",
-                "min": 0.5,
-                "max": 2,
-                "step": 0.1,
-                "value": 1
-              },
-              {
-                "id": "d",
-                "label": "Delay in timing (timer reads too long)",
-                "unit": "ms",
-                "min": 0,
-                "max": 30,
-                "step": 1,
-                "value": 0
-              }
+              { "id": "s", "label": "Height of drop", "unit": "m", "min": 0.5, "max": 2, "step": 0.1, "value": 1 },
+              { "id": "d", "label": "Delay in timing (timer reads too long)", "unit": "ms", "min": 0, "max": 30, "step": 1, "value": 0 }
             ],
             "outputs": [
-              {
-                "label": "Time recorded",
-                "unit": "s",
-                "formula": "sqrt(2 * s / 9.81) + d / 1000",
-                "decimals": 3
-              },
-              {
-                "label": "g calculated",
-                "unit": "m/s²",
-                "formula": "2 * s / ((sqrt(2 * s / 9.81) + d / 1000) * (sqrt(2 * s / 9.81) + d / 1000))",
-                "decimals": 2
-              }
+              { "label": "Time recorded", "unit": "s", "formula": "sqrt(2 * s / 9.81) + d / 1000", "decimals": 3 },
+              { "label": "g calculated", "unit": "m s⁻²", "formula": "2 * s / ((sqrt(2 * s / 9.81) + d / 1000) * (sqrt(2 * s / 9.81) + d / 1000))", "decimals": 2 }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Use a small, dense ball so that air resistance is small.",
-            "Using several heights and a graph is better than one height, because it averages random errors and shows up anomalous results.",
-            "The time is squared, so a percentage uncertainty in t is **doubled** in g.",
-            "A delay in the switch or timer is a systematic error. It makes the calculated g too low. Plotting √s against t gives a straight line with gradient √(g/2), and the delay shows as an intercept."
+            { "emoji": "🧲", "lead": "Magnet lets go late:", "text": "the timer runs too long, a **systematic** error, so g comes out too low." },
+            { "emoji": "⚪", "lead": "Small, dense ball:", "text": "air resistance is tiny compared with its weight." },
+            { "emoji": "📉", "lead": "Many heights and a graph:", "text": "averages out random error and shows up anomalous points." }
+          ]
+        },
+        { "type": "subheading", "text": "With a light gate" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔦", "lead": "Drop a short cylinder", "text": "through a light gate a measured height h below its start. The data logger times how long it blocks the beam." },
+            { "emoji": "➗", "lead": "Speed at the gate", "text": "= length of the cylinder ÷ time to pass. Then v² = 2gh, so **g = v² ÷ 2h**." },
+            { "emoji": "⏱️", "lead": "Why not a stopwatch?", "text": "The cylinder is fast, so it passes in a few milliseconds. Human reaction time would swamp that." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Time the fall from rest over different heights.",
-            "Plot s against t². The gradient is g/2."
+            "A **0.020 m** cylinder falls **0.80 m** and blocks the gate for **5.05 ms**.",
+            "v = 0.020 ÷ 5.05 × 10⁻³ = 3.96 m s⁻¹",
+            "g = v² ÷ 2h = 3.96² ÷ 1.60 = **9.80 m s⁻²**"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You plot s against t² and the gradient is 4.75 m s⁻². What is g?",
+          "options": ["4.75 m s⁻²", "9.50 m s⁻²", "2.38 m s⁻²"],
+          "answer": 1,
+          "right": "Right. s = ½gt², so the gradient is g ÷ 2 and g = 2 × 4.75.",
+          "wrong": "Not quite. Compare s = ½gt² with y = mx. What is the gradient m?"
         }
       ]
     },
     {
-      "heading": "Measuring the Young modulus of a wire",
+      "heading": "Handling the numbers",
+      "stop": { "emoji": "📊", "word": "Mean, range, percent" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Stretch a long, thin wire with known loads. Measure the extension and the wire's diameter."
+          "text": "This stop turns repeated readings into a mean and a percentage uncertainty."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Set up",
-              "text": "Fix a long thin wire to a firm support. Hang a weight hanger on the other end and mark a point on the wire next to a ruler."
-            },
-            {
-              "lead": "Measure",
-              "text": "Measure the original length L with a metre rule. Measure the diameter d at several places with a micrometer."
-            },
-            {
-              "lead": "Load",
-              "text": "Add equal masses. After each, record the new position of the marker. Extension = new length − original length."
-            },
-            {
-              "lead": "Graph",
-              "text": "Plot force F against extension ΔL. The straight part has gradient F/ΔL."
-            },
-            {
-              "lead": "Calculate",
-              "text": "E = gradient × L / A, where A = πd² / 4."
-            }
+            { "lead": "Mean", "text": "Add the readings and divide by how many there are." },
+            { "lead": "Uncertainty", "text": "Take **half the range**: (largest − smallest) ÷ 2." },
+            { "lead": "Percentage", "text": "Uncertainty ÷ mean × 100%." },
+            { "lead": "Squared?", "text": "If a quantity is squared in the equation, **double** its percentage uncertainty." }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Measure the diameter in several places and in two directions, and take the mean. The area depends on d², so d is the biggest source of uncertainty.",
-            "Use loads that stay within the limit of proportionality, so that the wire is not permanently stretched.",
-            "Hang a small initial load first, so that the wire is straight before the first reading.",
-            "A long wire gives a larger extension that is easier to measure."
+            "Four drop times: **0.452 s, 0.448 s, 0.455 s, 0.449 s**.",
+            "Mean = (0.452 + 0.448 + 0.455 + 0.449) ÷ 4 = 0.451 s",
+            "Half the range = (0.455 − 0.448) ÷ 2 = 0.0035 s",
+            "Percentage = 0.0035 ÷ 0.451 × 100 = 0.78%, about **0.8%**",
+            "g = 2s ÷ t² uses t², so its uncertainty from t is 2 × 0.78 = **1.6%**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Measure L, the diameter and the extension for a range of loads.",
-            "E = gradient of the force–extension graph × L / A."
+            { "wrong": "Leaving out a reading that only looks a bit different", "right": "Only drop a reading clearly outside the others" },
+            { "wrong": "Using the whole range as the uncertainty", "right": "Use half the range" },
+            { "wrong": "Giving 0.776% as the answer", "right": "Give a percentage uncertainty to 1 or 2 significant figures" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Times of 2.31 s, 2.29 s, 2.30 s and 2.72 s are taken for the same drop. Which should you leave out of the mean?",
+          "options": ["None of them", "2.29 s", "2.72 s"],
+          "answer": 2,
+          "right": "Right. 2.72 s is far outside the others, which agree to within 0.02 s.",
+          "wrong": "Not quite. Which reading is clearly outside the spread of the rest?"
+        }
+      ]
+    },
+    {
+      "heading": "The Young modulus of a wire",
+      "stop": { "emoji": "🧵", "word": "Load, read, gradient" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop measures how much a long metal wire stretches under known loads, then finds E. The note on the Young modulus has the equations."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Set up", "text": "Hang two identical long wires from a firm beam: a **test wire** with masses, and a **reference wire** with a fixed load. A vernier scale joins them." },
+            { "lead": "Straighten", "text": "Start with a small load on the test wire so it hangs straight." },
+            { "lead": "Measure", "text": "Measure L with a metre rule or tape. Measure d with a micrometer at several places, and take the mean." },
+            { "lead": "Load", "text": "Add equal masses and read the extension on the vernier each time. Repeat as you unload." },
+            { "lead": "Calculate", "text": "Plot force against extension. E = gradient × L ÷ A, with A = πd² ÷ 4." }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📏", "lead": "Thin wire:", "text": "a small area, so a **large stress** for each load." },
+            { "emoji": "🧶", "lead": "Long wire:", "text": "a **large extension** for that stress. A bigger extension has a smaller percentage uncertainty." },
+            { "emoji": "🪞", "lead": "Reference wire:", "text": "if the beam sags or the room warms, both wires move together, so the vernier still reads only the extension." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps of the Young modulus experiment in order.",
+            "prompt": "Put these steps for finding the Young modulus of a wire in order.",
+            "steps": [
+              "Hang a small load so the wire is straight",
+              "Measure the original length and the diameter",
+              "Add a mass and read the extension",
+              "Repeat for more masses, then unload",
+              "Plot force against extension",
+              "E = gradient × L ÷ A"
+            ],
+            "free": [[0, 1]]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is the reference wire made of the same metal as the test wire?",
+          "options": ["So both expand equally if the temperature changes", "So the test wire is stronger", "So the loads can be shared"],
+          "answer": 0,
+          "right": "Right. Any temperature change moves both wires equally, so it doesn't show on the vernier.",
+          "wrong": "Not quite. The reference wire carries no extra load. What else could change its length?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "In an experiment to find g, a ball is dropped from several heights s and the time t is measured. State the graph you would plot and how g is found.",
-      "a": "Plot s against t². The graph is a straight line through the origin with gradient g/2, so g = 2 × gradient.",
-      "marks": 2
+      "q": "A ball is dropped from several heights s and each time of fall t is measured. State the graph you would plot and how you get g from it.",
+      "a": "Plot s against t². It is a straight line through the origin with gradient g ÷ 2, so g = 2 × gradient.",
+      "marks": 2,
+      "points": ["Plot **s against t²**.", "**g = 2 × gradient**."]
     },
     {
-      "q": "Explain why the diameter of a wire must be measured carefully in an experiment to find the Young modulus.",
-      "a": "The area A is proportional to d², so a given percentage uncertainty in d gives double that percentage uncertainty in A and in E. The diameter is therefore usually the largest source of uncertainty.",
-      "marks": 3
+      "q": "A 3.0 cm cylinder falls 0.82 m from rest and blocks a light gate for 7.5 ms. Calculate g.",
+      "a": "v = 0.030 ÷ 7.5 × 10⁻³ = 4.0 m s⁻¹. g = v² ÷ 2h = 16 ÷ 1.64 = 9.8 m s⁻².",
+      "marks": 3,
+      "points": ["v = length ÷ time = **4.0 m s⁻¹**", "v² = 2gh, so g = v² ÷ 2h", "g = 16 ÷ 1.64 = **9.8 m s⁻²**"]
     },
     {
-      "q": "Give two ways to improve the accuracy of an experiment to find the Young modulus of a wire.",
-      "a": "Any two from: use a longer wire so the extension is larger; measure the diameter at several places and take a mean; use a micrometer for the diameter; use a range of loads and a graph; stay within the limit of proportionality.",
-      "marks": 2
+      "q": "Repeated times are 1.21 s, 1.25 s, 1.23 s and 1.19 s. Calculate the percentage uncertainty in the mean time.",
+      "a": "Mean = 4.88 ÷ 4 = 1.22 s. Half the range = (1.25 − 1.19) ÷ 2 = 0.03 s. Percentage = 0.03 ÷ 1.22 × 100 = 2.5%.",
+      "marks": 3,
+      "points": ["Mean = **1.22 s**", "Uncertainty = half the range = **0.03 s**", "0.03 ÷ 1.22 × 100 = **2.5%**"]
+    },
+    {
+      "q": "Explain why the wire in a Young modulus experiment should be long and thin.",
+      "a": "A thin wire has a small area, so each load gives a large stress. A long wire gives a large extension for that stress. A large extension has a smaller percentage uncertainty.",
+      "marks": 3,
+      "points": ["Thin: a **large stress** for a given load.", "Long: a **large extension**.", "So the **percentage uncertainty** in the extension is smaller."]
+    },
+    {
+      "q": "The electromagnet in a free-fall experiment lets go of the ball a little after the timer starts. Explain the effect on the value of g.",
+      "a": "The recorded time is longer than the real time of fall. Since g = 2s ÷ t², the value of g calculated is too small.",
+      "marks": 2,
+      "points": ["The recorded time is **too long**.", "g = 2s ÷ t², so g is **too small** (a systematic error)."]
     }
   ],
   "boards": {
     "edexcel_alevel": {
       "spec_codes": ["EDEX 2.19", "EDEX 4.52", "EDEX 4.57", "EDEX 6.98", "EDEX 6.100"],
+      "worked_example": {
+        "exemplar_id": "cc95c042-5346-4a6b-ba49-874a8351eac3",
+        "source": "EDEXCEL jun 2025, Paper 3, Q12(a)(ii)",
+        "question": "In an experiment to determine the acceleration of free fall, g, a metal cylinder was dropped from rest down a glass tube. A light gate close to the outside of the tube was connected to a data logger. The data logger recorded the time t taken for the cylinder to pass the gate.\n\nThe student recorded these times: 7.85 ms, 7.81 ms, 7.79 ms, 7.80 ms.\n\n**Calculate the percentage uncertainty in the mean time t_mean.**",
+        "marks": 3,
+        "think": [
+          "Find the mean of all four times.",
+          "Take half the range as the uncertainty.",
+          "Divide by the mean and multiply by 100%, then round sensibly."
+        ],
+        "answer_points": [
+          "Mean = (7.85 + 7.81 + 7.79 + 7.80) ÷ 4 = 7.81 ms",
+          "Uncertainty = half the range = (7.85 − 7.79) ÷ 2 = 0.03 ms",
+          "Percentage = 0.03 ÷ 7.81 × 100 = **0.4%**"
+        ],
+        "tip": "The last mark needs the percentage to 1 or 2 significant figures: 0.4% or 0.38%. Using the reading furthest from the mean instead, 0.5%, is also accepted."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Viscosity, momentum and collisions",
+          "stop": { "emoji": "🍯", "word": "Three more practicals" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Viscosity of a liquid with a falling ball"
+              "type": "paragraph",
+              "text": "This stop covers three more practicals: a falling ball in a liquid, a trolley pulled by a force, and spheres colliding on a table."
             },
+            { "type": "subheading", "text": "Viscosity by falling ball" },
             {
               "type": "steps",
               "items": [
-                {
-                  "lead": "Set up",
-                  "text": "Fill a tall transparent tube with the liquid. Mark two lines well below the surface, far enough down that the ball has reached terminal velocity."
-                },
-                {
-                  "lead": "Measure",
-                  "text": "Measure the distance between the marks. Measure the ball's diameter with a micrometer."
-                },
-                {
-                  "lead": "Time",
-                  "text": "Drop the ball and time it between the marks with a stopwatch. Repeat and take a mean."
-                },
-                {
-                  "lead": "Speed",
-                  "text": "Terminal velocity v = distance ÷ time."
-                }
+                { "lead": "Set up", "text": "Fill a tall tube with the liquid. Put two marks well below the surface.", "why": "The ball must reach terminal velocity before the first mark." },
+                { "lead": "Measure", "text": "Measure the distance between the marks, and the ball's diameter with a micrometer." },
+                { "lead": "Time", "text": "Drop the ball in the centre and time it between the marks. Repeat and take a mean." },
+                { "lead": "Speed", "text": "Terminal velocity v = distance ÷ mean time." }
               ]
             },
             {
               "type": "equation",
               "label": "Viscosity from terminal velocity",
-              "formula": "η = 2r²(ρₛ − ρₗ)g / (9v)",
+              "formula": "η = 2r²(ρₛ − ρₗ)g ÷ 9v",
               "arrows": [
-                {
-                  "point": "η",
-                  "label": "Viscosity of the liquid (Pa s)"
-                },
-                {
-                  "point": "ρₛ",
-                  "label": "Density of the ball (kg/m³)"
-                },
-                {
-                  "point": "ρₗ",
-                  "label": "Density of the liquid (kg/m³)"
-                },
-                {
-                  "point": "v",
-                  "label": "Terminal velocity (m/s)"
-                }
+                { "point": "η", "label": "Viscosity of the liquid (Pa s)" },
+                { "point": "ρₛ", "label": "Density of the ball (kg m⁻³)" },
+                { "point": "ρₗ", "label": "Density of the liquid (kg m⁻³)" },
+                { "point": "v", "in": "9v", "label": "Terminal velocity (m s⁻¹)" }
               ],
-              "where": ["r = radius of the ball, in m"]
+              "where": ["r is the radius of the ball, in m. It comes from weight = upthrust + 6πηrv."]
             },
             {
-              "type": "list",
+              "type": "worked",
               "items": [
-                "At terminal velocity the weight equals the upthrust plus the viscous drag.",
-                "Use balls of different radius and plot v against r². The graph is a straight line through the origin.",
-                "Viscosity falls as the temperature rises, so keep the temperature constant and record it."
+                "A steel ball (**7800 kg m⁻³**) of radius **2.0 mm** falls through oil (**900 kg m⁻³**) at **0.050 m s⁻¹**.",
+                "η = 2 × (2.0 × 10⁻³)² × 9.81 × 6900 ÷ (9 × 0.050) = **1.2 Pa s**",
+                "Keep the temperature constant and record it: viscosity falls as a liquid warms."
               ]
             },
-            {
-              "type": "subheading",
-              "text": "Force and change of momentum"
-            },
+            { "type": "subheading", "text": "Force and change of momentum" },
             {
               "type": "steps",
               "items": [
-                {
-                  "lead": "Set up",
-                  "text": "Pull a trolley along a track with a string over a pulley and a hanging mass. Put light gates on the track."
-                },
-                {
-                  "lead": "Measure",
-                  "text": "Record the speeds at the gates and the time between them. Δp = m(v − u), where m is the total mass of trolley and hanger."
-                },
-                {
-                  "lead": "Vary",
-                  "text": "Change the force by moving masses from the trolley to the hanger so the total mass stays the same."
-                },
-                {
-                  "lead": "Plot",
-                  "text": "Plot the force against Δp/Δt. The graph is a straight line through the origin with gradient 1, showing F = Δp/Δt."
-                }
+                { "lead": "Set up", "text": "A trolley on a track is pulled by a string over a pulley to a hanging mass. Two light gates measure its speed." },
+                { "lead": "Friction", "text": "Tilt the track until the trolley rolls at a steady speed with nothing pulling it.", "why": "Then the hanging weight is the only resultant force." },
+                { "lead": "Measure", "text": "Find Δp = m(v − u) and the time Δt between the gates. m is the trolley plus the hanging mass." },
+                { "lead": "Vary", "text": "Move masses from the trolley to the hanger, so the force changes but the total mass does not." },
+                { "lead": "Plot", "text": "Force against Δp ÷ Δt gives a straight line through the origin with gradient 1: F = Δp ÷ Δt." }
               ]
             },
+            { "type": "subheading", "text": "Collisions filmed and analysed" },
             {
-              "type": "subheading",
-              "text": "Collisions between small spheres using ICT"
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Film the collision from directly above with a ruler in view, use software to track each ball's position frame by frame, then compare total momentum and kinetic energy before and after.",
+                "stops": [
+                  { "emoji": "🎥", "label": "Film", "word": "From above" },
+                  { "emoji": "💻", "label": "Track", "word": "Frame by frame" },
+                  { "emoji": "⚖️", "label": "Compare", "word": "Before and after" }
+                ]
+              }
             },
             {
-              "type": "steps",
+              "type": "rows",
               "items": [
-                {
-                  "lead": "Record",
-                  "text": "Film a collision of two ball bearings on a table top from above, with a ruler in view and a known frame rate."
-                },
-                {
-                  "lead": "Analyse",
-                  "text": "Use software to find the position of each ball in every frame. The software gives the velocity from the change in position over the frame time."
-                },
-                {
-                  "lead": "Compare",
-                  "text": "Calculate the total momentum and total kinetic energy before and after the collision."
-                }
+                { "emoji": "📐", "lead": "Velocity", "text": "= distance moved between frames ÷ time between frames. The ruler in shot sets the scale." },
+                { "emoji": "🎱", "lead": "Momentum", "text": "is conserved if the total is the same before and after. In two dimensions, check each component." },
+                { "emoji": "💥", "lead": "Kinetic energy", "text": "the same before and after means the collision is elastic." }
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "If total momentum is the same, momentum has been conserved. Resolve into components for a two-dimensional collision.",
-                "If total kinetic energy is the same, the collision is elastic.",
-                "The camera must be directly above, and the table level, so that the velocities are measured correctly."
-              ]
+              "type": "quick-check",
+              "q": "In the falling-ball practical, why are the timing marks put well below the surface?",
+              "options": ["So the ball is at terminal velocity", "So the liquid is warmer there", "So the ball is easier to see"],
+              "answer": 0,
+              "right": "Right. The ball speeds up at first. It must be at constant speed before you time it.",
+              "wrong": "Not quite. What is the ball doing just after it is dropped?"
             }
           ]
         }
@@ -315,8 +380,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "90771a79-dd21-43c5-a200-6990e148e227",
       "89f72a52-ca61-4f49-ab6e-d0f970e6264d",
@@ -326,8 +391,6 @@
       "1dbeccf0-4d05-4aef-b2d0-c73947f5dd04",
       "382f34b5-662b-41ff-ad56-977a48b978ad"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": ["cc95c042-5346-4a6b-ba49-874a8351eac3"]
   }
 }

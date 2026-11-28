@@ -11,3 +11,14 @@
 - **Hard for a beginner**: cation and anion size are explained in one line each with no numbers, so the scale of the change is invisible.
 - **Maths**: no real melting points or radii anywhere; the MgO and NaCl comparison gives no values.
 - **Road**: no stops, uses key-points and a table, no quick checks, no worked examples, and only three checks with no marking points.
+
+## Check
+
+- The isoelectronic quick check (S²⁻, Cl⁻, K⁺, Ca²⁺, which is largest) copied a past-paper question; replaced with my own O²⁻ against Mg²⁺ question.
+- The bond-strength tip said schemes ignore "one fewer shell" and nuclear attraction in general; Cambridge credits both when explaining radius. Scoped the tip to bond strength, where the schemes do refuse them.
+- "Mg loses its whole 3s shell" now says it loses both 3s electrons, so the third shell goes.
+- Removed the claim that schemes accept both ways of drawing the cation; no scheme in the pack says so.
+- Checked melting points (NaF 993 to NaI 661, MgO 2852 °C), ionic radii and every formula and charge: all right. The sort and both bar charts are right.
+- All four worked examples match their pack questions and schemes; the checks are my own wording and correct.
+- Every audit line is fixed.
+- Signed.

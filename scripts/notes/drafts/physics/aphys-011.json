@@ -289,7 +289,7 @@
             "stops": [
               { "emoji": "🛩️", "label": "Jump", "word": "Only weight, a = g" },
               { "emoji": "💨", "label": "Speeding up", "word": "Drag grows, a falls" },
-              { "emoji": "➖", "label": "Terminal", "word": "Drag = weight, a = 0" },
+              { "emoji": "⚖️", "label": "Terminal", "word": "Drag = weight, a = 0" },
               { "emoji": "🪂", "label": "Chute opens", "word": "Drag > weight, slows" },
               { "emoji": "🐢", "label": "New terminal", "word": "Slower, a = 0" }
             ]
@@ -305,7 +305,7 @@
           "type": "steps",
           "items": [
             { "lead": "Speed rises", "text": "so the drag rises." },
-            { "lead": "Resultant falls", "text": "Weight and upthrust stay the same, so ΣF = weight − drag gets smaller." },
+            { "lead": "Resultant falls", "text": "Weight and upthrust stay the same, so ΣF = weight − upthrust − drag gets smaller." },
             { "lead": "Acceleration falls", "text": "a = ΣF ÷ m, so a gets smaller as the speed rises.", "why": "Mark schemes want all three links in order." },
             { "lead": "Terminal", "text": "When drag balances the weight, ΣF = 0 and a = 0. The velocity is now constant." }
           ]
@@ -478,8 +478,8 @@
         ],
         "answer_points": [
           "s = ½(u + v)t with v = 0: 7.80 = ½ × u × 5.2, so u = 3.0 m s⁻¹",
-          "a = (0 − 3.0) ÷ 5.2 = −0.58 m s⁻²",
-          "F = ma = 28.0 × 0.58",
+          "a = (0 − 3.0) ÷ 5.2 = −0.577 m s⁻²",
+          "F = ma = 28.0 × 0.577 = 16.2 N",
           "Resistive force = **16 N**"
         ],
         "tip": "Mark schemes also accept the area and gradient of a v–t graph, or an energy route. Every route starts by finding the initial speed."
@@ -499,7 +499,7 @@
         ],
         "answer_points": [
           "ΣF = 68 × 9.81 − 1800 = −1133 N",
-          "a = ΣF ÷ m = 1133 ÷ 68 = **17 m s⁻²**",
+          "a = ΣF ÷ m = −1133 ÷ 68 = −16.7 m s⁻², so the size is **17 m s⁻²**",
           "Direction: **upwards**"
         ],
         "tip": "The direction earns its own mark. She is still moving down, but the resultant force, and so the acceleration, is upwards."
@@ -568,6 +568,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "65da9b92-fae3-49d3-884d-31210531b0a4",
       "f85034ed-ebbd-443a-b862-4e1035ecfeee",

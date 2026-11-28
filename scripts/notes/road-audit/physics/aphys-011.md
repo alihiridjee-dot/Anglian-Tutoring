@@ -10,3 +10,13 @@
 - **Hard for a beginner**: the second law uses "rate of change of momentum" before momentum is explained. "Resolve" and "extended rigid body" are used without meaning. There is no picture of a free-body diagram.
 - **Format**: `key-points` blocks, no stops, no quick checks, no worked examples. Units written m/s² rather than m s⁻².
 - **Maths**: the sums that are there (1800 ÷ 1200 = 1.5) are right, and the practice formula is the real equation.
+
+## Check
+
+- Science, coverage and every audit line checked against all four courses' specs and schemes: right. Same-type third law, 1 N = 1 kg m s⁻², two-dimensional motion worked, upward accelerations, terminal velocity in order and the rocket example are all there.
+- Cyclist worked example rounded the acceleration to 0.58 and then multiplied, with no result shown. It now carries 0.577 through to 16.2 N, then gives 16 N.
+- Skydiver worked example dropped the sign of the resultant. It now shows −1133 ÷ 68 = −16.7 m s⁻², then the size 17 m s⁻² and the direction.
+- Terminal velocity steps said ΣF = weight − drag right after naming upthrust; now weight − upthrust − drag.
+- Swapped the ➖ icon in the skydive trail for ⚖️.
+- Every other sum worked through (667 N, 110 N, 1.5, 1.19, 3.6, 7.3 m s⁻², 1050 N, 4.0 N, the puck's 4.2 m s⁻² at 45°): right. Lift figure matches its numbers; the practice gives positive answers across its ranges.
+- Signed.

@@ -10,3 +10,14 @@
 - **Hard for a beginner**: no dot-and-cross picture anywhere; "empty orbital" is used without explanation; lone pairs are defined but never shown.
 - **Maths**: the single, double and triple bond comparison has no lengths or energies, so the size of the effect is hidden.
 - **Road**: no stops, uses key-points, no quick checks, no worked examples, and three checks with no marking points.
+
+## Check
+
+- The first quick check and the "define a covalent bond" check copied past-paper questions; both reworded as my own.
+- The "why are all average bond enthalpies positive" check copied a past-paper question; replaced with a wrong-sign C–H question of my own.
+- The dative quick check used the pack's BF₃ + NH₃ question; replaced with AlCl₃ + Cl⁻ → AlCl₄⁻.
+- "Down Group 17 the bonds get weaker" is false for F–F; now says from Cl–Cl to I–I, which is what the chart shows.
+- The OCR tip said "any mention of ionic bonds" gets no mark; the scheme refuses calling them ionic bonds, so it now says that.
+- Worked the SO₂ pair count (10 electrons), 944 ÷ 485 = 1.95 and every bond length and enthalpy: all right. The sort is right.
+- All four worked examples match their pack questions and schemes. Every audit line is fixed.
+- Signed.

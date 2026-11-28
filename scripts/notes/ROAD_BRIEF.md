@@ -43,7 +43,8 @@ The rebuild must fix every line of the audit.
 **Stops.** Every section is a stop: `"stop": {"emoji": "…", "word": "…"}`. The
 word is 4 words at most ("Measure, divide"). Use a different, fitting emoji for
 each stop. Every icon (stops, rows, trails) is a real emoji, never a symbol
-such as ⇅ or ⬡, which may not show on a phone. Headings are plain ("Why things separate"). Shared sections: usually
+such as ⇅ or ⬡, which may not show on a phone. Keycap numbers (1️⃣) and arrow
+emoji (⬆️ ➡️) are real emoji and are fine. Headings are plain ("Why things separate"). Shared sections: usually
 4 to 6 stops. Don't write the exam stop: the page adds it from the worked
 example and the checks.
 
@@ -102,7 +103,7 @@ course with nothing extra has no `extra`.
   them. No board, year or paper anywhere a student reads. A course with no
   usable question gets no worked example: never invent one.
 - `checks` (shared): 4 to 6 questions in your own words, never a copied exam
-  question. Mix recall, explain and calculate. Each has `q`, `a`, `marks`
+  question or a past paper's numbers. The same goes for every `quick-check`. Mix recall, explain and calculate. Each has `q`, `a`, `marks`
   (1 to 3) and `points`, its marking points one per line.
 
 **Rules the validator holds you to.**
