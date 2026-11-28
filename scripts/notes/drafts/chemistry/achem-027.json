@@ -1,685 +1,1094 @@
 {
-  "format": 1,
-  "concept_id": "achem-027",
-  "subject": "chemistry",
-  "title": "The Maxwell-Boltzmann distribution and temperature",
-  "key_idea": "Molecules in a gas have a spread of energies, shown by the Maxwell–Boltzmann distribution. Only molecules with at least the **activation energy** can react when they collide. A small rise in temperature greatly increases that proportion, so the rate rises sharply.",
-  "sections": [
+ "format": 1,
+ "concept_id": "achem-027",
+ "subject": "chemistry",
+ "title": "The Maxwell-Boltzmann distribution and temperature",
+ "key_idea": "Molecules in a gas have a spread of energies, shown by the Maxwell–Boltzmann distribution. Only molecules with at least the **activation energy** can react when they collide. A small rise in temperature greatly increases that proportion, so the rate rises sharply.",
+ "sections": [
+  {
+   "heading": "Start here",
+   "stop": {
+    "emoji": "🧭",
+    "word": "The big picture"
+   },
+   "blocks": [
     {
-      "heading": "Start here",
-      "stop": { "emoji": "🧭", "word": "The big picture" },
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Molecules only react if they collide with enough energy. In any gas, a few molecules are fast, a few are slow, and most are in between. This note draws that spread as a curve and uses it to explain why heating speeds reactions up."
-        },
-        {
-          "type": "analogy",
-          "text": "Picture a high-jump bar and a crowd of people all trying to clear it. A few jump very high, most jump a medium height, and some barely leave the ground. Only the ones who jump high enough get over.",
-          "map": [
-            {
-              "emoji": "🧑‍🤝‍🧑",
-              "lead": "The crowd",
-              "text": "is the **molecules** in the gas, each with its own energy."
-            },
-            {
-              "emoji": "🚧",
-              "lead": "The bar",
-              "text": "is the **activation energy**. It stays at the same height."
-            },
-            {
-              "emoji": "🏅",
-              "lead": "Clearing the bar",
-              "text": "is a collision that leads to a **reaction**."
-            }
-          ]
-        },
-        { "type": "subheading", "text": "Key words" },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Activation energy, Eₐ",
-              "meaning": "The **minimum energy** colliding particles need for a reaction to happen."
-            },
-            {
-              "term": "Maxwell–Boltzmann distribution",
-              "meaning": "A curve showing how many molecules of a gas have each energy, at one temperature."
-            },
-            {
-              "term": "Successful collision",
-              "meaning": "A collision with energy at least equal to Eₐ, so the particles react. Also called an effective collision."
-            }
-          ]
-        },
-        {
-          "type": "quick-check",
-          "q": "Two molecules collide, but their energy is less than the activation energy. What happens?",
-          "options": [
-            "They react slowly",
-            "They bounce apart without reacting",
-            "They lower the activation energy"
-          ],
-          "answer": 1,
-          "right": "Yes. Below Eₐ the collision is not successful, so nothing changes.",
-          "wrong": "Not quite. Eₐ is the minimum energy needed. What if they don't reach it?"
-        }
-      ]
+     "type": "paragraph",
+     "text": "Molecules only react if they collide with enough energy. In any gas, a few molecules are fast, a few are slow, and most are in between. This note draws that spread as a curve and uses it to explain why heating speeds reactions up."
     },
     {
-      "heading": "Reading the curve",
-      "stop": { "emoji": "📈", "word": "A spread of energies" },
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Here is the curve for one gas at one temperature. Energy goes along the bottom, and the number of molecules with that energy goes up the side."
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "line-graph",
-            "alt": "A Maxwell–Boltzmann curve. It starts at the origin, rises to a peak at low energy, then falls in a long tail that gets close to the energy axis but never meets it. A line marks the activation energy far out in the tail, and the small region beyond it is the molecules with enough energy to react.",
-            "x": { "label": "Energy", "min": 0, "max": 10, "ticks": [0, 2, 4, 6, 8, 10] },
-            "y": { "label": "Number of molecules" },
-            "series": [
-              {
-                "name": "One temperature",
-                "points": [
-                  [0, 0],
-                  [0.5, 0.48],
-                  [1, 0.74],
-                  [1.5, 0.87],
-                  [2, 0.9],
-                  [2.5, 0.88],
-                  [3, 0.82],
-                  [3.5, 0.74],
-                  [4, 0.66],
-                  [5, 0.5],
-                  [6, 0.37],
-                  [7, 0.26],
-                  [8, 0.18],
-                  [9, 0.12],
-                  [10, 0.08]
-                ]
-              }
-            ],
-            "markers": [{ "x": 7, "label": "Eₐ" }],
-            "bands": [{ "from": 7, "to": 10, "label": "Enough energy to react" }]
-          }
-        },
-        {
-          "type": "rows",
-          "items": [
-            {
-              "emoji": "0️⃣",
-              "lead": "Starts at the origin:",
-              "text": "no molecules have zero energy."
-            },
-            {
-              "emoji": "⛰️",
-              "lead": "The peak:",
-              "text": "the **most probable energy**, the energy more molecules have than any other. The mean energy is a little to its right."
-            },
-            {
-              "emoji": "〰️",
-              "lead": "The long tail:",
-              "text": "it gets closer and closer to the energy axis but **never touches it**. There is no maximum energy."
-            },
-            {
-              "emoji": "🟦",
-              "lead": "Area under the curve:",
-              "text": "the **total number of molecules**."
-            },
-            {
-              "emoji": "✅",
-              "lead": "Area to the right of Eₐ:",
-              "text": "the molecules with enough energy to react. For most reactions it is a small part of the whole."
-            }
-          ]
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Starting the curve partway up the y axis",
-              "right": "Start it at the origin"
-            },
-            {
-              "wrong": "Letting the tail land on the energy axis",
-              "right": "Keep it just above the axis, never touching"
-            },
-            {
-              "wrong": "Drawing a symmetrical hump",
-              "right": "Peak early, then a long, slow tail to the right"
-            }
-          ]
-        },
-        {
-          "type": "quick-check",
-          "q": "On the curve, where are the molecules that can react when they collide?",
-          "options": [
-            "Under the peak",
-            "In the area to the right of Eₐ",
-            "In the area to the left of Eₐ"
-          ],
-          "answer": 1,
-          "right": "Right. Only molecules with energy at least Eₐ can react.",
-          "wrong": "Not quite. Which molecules have at least the minimum energy?"
-        }
-      ]
-    },
-    {
-      "heading": "A hotter gas",
-      "stop": { "emoji": "🔥", "word": "Lower, wider, right" },
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Heat the same gas and the curve changes shape. The number of molecules stays the same, so the area under the curve does too."
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "line-graph",
-            "alt": "Two Maxwell–Boltzmann curves for the same gas, both starting at the origin. The lower temperature curve has a taller peak at lower energy. The higher temperature curve has a lower peak further right and a higher tail. Beyond the activation energy the higher temperature curve is well above the lower one.",
-            "x": { "label": "Energy", "min": 0, "max": 10, "ticks": [0, 2, 4, 6, 8, 10] },
-            "y": { "label": "Number of molecules" },
-            "series": [
-              {
-                "name": "Lower temperature",
-                "points": [
-                  [0, 0],
-                  [0.5, 0.48],
-                  [1, 0.74],
-                  [1.5, 0.87],
-                  [2, 0.9],
-                  [2.5, 0.88],
-                  [3, 0.82],
-                  [3.5, 0.74],
-                  [4, 0.66],
-                  [5, 0.5],
-                  [6, 0.37],
-                  [7, 0.26],
-                  [8, 0.18],
-                  [9, 0.12],
-                  [10, 0.08]
-                ]
-              },
-              {
-                "name": "Higher temperature",
-                "points": [
-                  [0, 0],
-                  [0.5, 0.26],
-                  [1, 0.44],
-                  [1.5, 0.55],
-                  [2, 0.61],
-                  [2.5, 0.64],
-                  [3, 0.64],
-                  [3.5, 0.63],
-                  [4, 0.6],
-                  [5, 0.52],
-                  [6, 0.44],
-                  [7, 0.36],
-                  [8, 0.29],
-                  [9, 0.23],
-                  [10, 0.18]
-                ]
-              }
-            ],
-            "markers": [{ "x": 7, "label": "Eₐ" }]
-          }
-        },
-        {
-          "type": "rows",
-          "items": [
-            {
-              "emoji": "➡️",
-              "lead": "Peak moves right:",
-              "text": "the most probable energy and the mean energy both go up."
-            },
-            {
-              "emoji": "⬇️",
-              "lead": "Peak gets lower:",
-              "text": "the same molecules are spread over a wider range of energies."
-            },
-            {
-              "emoji": "⬆️",
-              "lead": "Tail gets higher:",
-              "text": "a **greater proportion** of molecules have energy of at least Eₐ."
-            },
-            {
-              "emoji": "📌",
-              "lead": "Eₐ stays put:",
-              "text": "heating does not change the activation energy."
-            }
-          ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "sort",
-            "alt": "Sort features of the Maxwell–Boltzmann curve into those that change when a gas is heated and those that stay the same.",
-            "prompt": "The gas is heated. Does each one change or stay the same?",
-            "groups": ["Changes", "Stays the same"],
-            "items": [
-              { "text": "Height of the peak", "group": 0 },
-              { "text": "Most probable energy", "group": 0 },
-              { "text": "Proportion of molecules with at least Eₐ", "group": 0 },
-              { "text": "Mean energy", "group": 0 },
-              { "text": "Total area under the curve", "group": 1 },
-              { "text": "Activation energy", "group": 1 },
-              { "text": "Where the curve starts", "group": 1 }
-            ]
-          }
-        },
-        {
-          "type": "mistakes",
-          "items": [
-            {
-              "wrong": "Drawing the hotter peak taller",
-              "right": "The hotter peak is lower and further right"
-            },
-            {
-              "wrong": "Drawing the hotter curve with more area",
-              "right": "Same molecules, so the same area"
-            },
-            {
-              "wrong": "Saying heating lowers the activation energy",
-              "right": "Eₐ is fixed; more molecules reach it"
-            }
-          ]
-        },
-        {
-          "type": "tip",
-          "text": "Say the activation energy falls and you can lose the mark, even if the rest is right. Heating moves the molecules, not the Eₐ line."
-        },
-        {
-          "type": "quick-check",
-          "q": "A gas is cooled. What happens to the peak of its curve?",
-          "options": [
-            "It gets taller and moves left",
-            "It gets lower and moves right",
-            "It stays where it is"
-          ],
-          "answer": 0,
-          "right": "Yes. Cooling is heating in reverse: the energies bunch up at lower values.",
-          "wrong": "Not quite. Heating makes the peak lower and moves it right. Cooling does the opposite."
-        }
-      ]
-    },
-    {
-      "heading": "Why rate rises so fast",
-      "stop": { "emoji": "⚡", "word": "Small rise, big effect" },
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Heating does two things. Both raise the number of successful collisions each second, but one matters far more."
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "trail",
-            "alt": "Heating a reaction: molecules gain energy, a greater proportion reach the activation energy, they also collide more often, so successful collisions happen more often and the rate rises.",
-            "stops": [
-              { "emoji": "🔥", "label": "Heat", "word": "More energy" },
-              { "emoji": "🎯", "label": "Over Eₐ", "word": "Greater proportion" },
-              { "emoji": "💥", "label": "Collisions", "word": "More often" },
-              { "emoji": "✅", "label": "Successful ones", "word": "More per second" },
-              { "emoji": "🚀", "label": "Rate", "word": "Faster" }
-            ]
-          }
-        },
-        {
-          "type": "rows",
-          "items": [
-            {
-              "emoji": "🎯",
-              "lead": "The big effect:",
-              "text": "a much **greater proportion of molecules** have energy of at least Eₐ, so a greater proportion of collisions succeed."
-            },
-            {
-              "emoji": "💨",
-              "lead": "The small effect:",
-              "text": "the molecules move faster, so they **collide more often**."
-            },
-            {
-              "emoji": "🚀",
-              "lead": "Together:",
-              "text": "a higher **frequency of successful collisions**, so a faster rate."
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Why a few degrees matter"
-        },
-        {
-          "type": "paragraph",
-          "text": "Eₐ usually sits far out in the tail, where there are few molecules. Heating from 350 K to 360 K raises the mean energy by only about 10 ÷ 350 × 100 = 2.9%."
-        },
-        {
-          "type": "paragraph",
-          "text": "But the tail is so thin that this small shift can double the number of molecules beyond Eₐ. That is why a small temperature rise gives a large rise in rate."
-        },
-        {
-          "type": "tip",
-          "text": "The marks are for more molecules with energy at least Eₐ, and for **more frequent successful collisions**. \"More collisions\" alone misses the point."
-        },
-        {
-          "type": "quick-check",
-          "q": "Why does a 10 K rise often roughly double a rate, when the molecules barely speed up?",
-          "options": [
-            "The activation energy halves",
-            "The area beyond Eₐ grows a lot, because Eₐ is in the thin tail",
-            "The total number of molecules doubles"
-          ],
-          "answer": 1,
-          "right": "Right. A small shift of the curve adds a lot of area where it was thin.",
-          "wrong": "Not quite. Eₐ and the number of molecules stay the same. Look at the tail."
-        }
-      ]
-    }
-  ],
-  "checks": [
-    {
-      "q": "State what is meant by the activation energy of a reaction.",
-      "a": "The minimum energy that colliding particles need for a reaction to happen.",
-      "marks": 1,
-      "points": ["**Minimum energy** needed by colliding particles for a reaction."]
-    },
-    {
-      "q": "On a Maxwell–Boltzmann distribution, what does the area to the right of the activation energy stand for?",
-      "a": "The number of molecules with energy equal to or greater than the activation energy, so able to react on collision.",
-      "marks": 1,
-      "points": ["Number of molecules with **energy ≥ Eₐ**."]
-    },
-    {
-      "q": "Explain why the curve for a gas at a higher temperature has a lower peak.",
-      "a": "The number of molecules is the same, so the area under the curve is the same. The energies are spread over a wider range, so fewer molecules have the most probable energy.",
-      "marks": 2,
-      "points": [
-        "Same number of molecules, so the **area is the same**.",
-        "Energies **spread over a wider range**, so the peak is lower."
-      ]
-    },
-    {
-      "q": "In a rate experiment a cross disappears after 64 s at 25 °C and after 16 s at 45 °C. How many times faster is the reaction at 45 °C?",
-      "a": "Rate is proportional to 1 ÷ time, so the ratio is 64 ÷ 16 = 4. The reaction is 4 times faster.",
-      "marks": 2,
-      "points": [
-        "Rate ∝ **1 ÷ time**, so ratio = 64 ÷ 16.",
-        "**4 times** faster."
-      ]
-    },
-    {
-      "q": "A reaction mixture is cooled. Use the Maxwell–Boltzmann distribution and collisions to explain why the rate falls.",
-      "a": "The curve shifts to lower energies, so a smaller proportion of molecules have energy at least Eₐ. Molecules also move more slowly and collide less often. So successful collisions happen less often.",
-      "marks": 3,
-      "points": [
-        "Smaller **proportion of molecules with energy ≥ Eₐ** (less area beyond Eₐ).",
-        "Molecules collide **less often**.",
-        "Lower **frequency of successful collisions**."
-      ]
-    }
-  ],
-  "boards": {
-    "ocr_alevel": {
-      "spec_codes": ["OCR 3.2.2f", "OCR 3.2.2g"],
-      "worked_example": {
-        "exemplar_id": "34814096-afbe-4d0f-93be-fca65f7c742d",
-        "source": "OCR jun 2018, Paper 1, Q14",
-        "question": "Three statements about reaction rate:\n\n1. The activation energy is less.\n\n2. Collisions between molecules are more frequent.\n\n3. A greater proportion of molecules have energy greater than the activation energy.\n\n**Which statement(s) explain(s) why reaction rates increase as temperature increases?**",
-        "marks": 1,
-        "think": [
-          "Heating never changes Eₐ, so statement 1 is wrong.",
-          "Faster molecules collide more often: statement 2 is right.",
-          "The curve shifts right, so more molecules pass Eₐ: statement 3 is right."
-        ],
-        "answer_points": ["Statements **2 and 3 only**."],
-        "tip": "Watch for an option that says the activation energy changes with temperature. It never does."
+     "type": "analogy",
+     "text": "Picture a high-jump bar and a crowd of people all trying to clear it. A few jump very high, most jump a medium height, and some barely leave the ground. Only the ones who jump high enough get over.",
+     "map": [
+      {
+       "emoji": "🧑‍🤝‍🧑",
+       "lead": "The crowd",
+       "text": "is the **molecules** in the gas, each with its own energy."
       },
-      "extra": [
-        {
-          "heading": "A catalyst on the same curve",
-          "stop": { "emoji": "🧪", "word": "Move the line" },
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "A catalyst gives a different route with a lower activation energy. On the Boltzmann curve, that moves the Eₐ line to the left. The curve itself does not change."
-            },
-            {
-              "type": "diagram",
-              "diagram": {
-                "kind": "line-graph",
-                "alt": "One Maxwell–Boltzmann curve with two activation energy lines. The catalysed Eₐ is further left, so more of the area under the curve lies beyond it than beyond the uncatalysed Eₐ.",
-                "x": { "label": "Energy", "min": 0, "max": 10, "ticks": [0, 2, 4, 6, 8, 10] },
-                "y": { "label": "Number of molecules" },
-                "series": [
-                  {
-                    "name": "One temperature",
-                    "points": [
-                      [0, 0],
-                      [0.5, 0.48],
-                      [1, 0.74],
-                      [1.5, 0.87],
-                      [2, 0.9],
-                      [2.5, 0.88],
-                      [3, 0.82],
-                      [3.5, 0.74],
-                      [4, 0.66],
-                      [5, 0.5],
-                      [6, 0.37],
-                      [7, 0.26],
-                      [8, 0.18],
-                      [9, 0.12],
-                      [10, 0.08]
-                    ]
-                  }
-                ],
-                "markers": [
-                  { "x": 5, "label": "Eₐ with catalyst" },
-                  { "x": 7, "label": "Eₐ without" }
-                ]
-              }
-            },
-            {
-              "type": "rows",
-              "items": [
-                {
-                  "emoji": "🌡️",
-                  "lead": "Temperature rise:",
-                  "text": "the curve changes shape; the Eₐ line stays put."
-                },
-                {
-                  "emoji": "🧪",
-                  "lead": "Catalyst:",
-                  "text": "the curve stays put; the Eₐ line moves left."
-                },
-                {
-                  "emoji": "🚀",
-                  "lead": "Either way:",
-                  "text": "a greater proportion of molecules have energy of at least Eₐ, so the rate rises."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "A catalyst is not used up by the overall reaction. The catalysts note covers how they work and why industry uses them."
-            },
-            {
-              "type": "quick-check",
-              "q": "A catalyst is added at constant temperature. What happens to the Boltzmann curve?",
-              "options": ["It moves right", "It does not change", "It gets taller"],
-              "answer": 1,
-              "right": "Yes. Only the Eₐ line moves, to lower energy.",
-              "wrong": "Not quite. The temperature is the same, so are the molecules' energies any different?"
-            }
-          ]
-        }
-      ]
-    },
-    "edexcel_alevel": {
-      "spec_codes": ["EDEX 9.4"],
-      "worked_example": {
-        "exemplar_id": "7225ca2e-c269-4cfb-9481-cbcfc485790e",
-        "source": "EDEXCEL jun 2023, Paper 3, Q8(b)(ii)",
-        "question": "This question is about reaction kinetics.\n\n**Explain why a temperature rise from 298 K to 308 K results in a large increase in the rate of reaction.** Refer to the Maxwell–Boltzmann distribution in your answer.",
-        "marks": 2,
-        "think": [
-          "Picture the hotter curve: lower peak, further right, higher tail.",
-          "Look at the area to the right of Eₐ: it has grown a lot.",
-          "Turn that into a proportion of particles that can react."
-        ],
-        "answer_points": [
-          "The **area under the curve to the right of Eₐ** has increased substantially.",
-          "So a **greater proportion of particles** have energy greater than the activation energy."
-        ],
-        "tip": "A shaded sketch can earn the first mark. Any mention of the activation energy decreasing loses the second."
-      }
-    },
-    "aqa_alevel": {
-      "spec_codes": ["AQA 3.1.5.2", "AQA 3.1.5.3"],
-      "worked_example": {
-        "exemplar_id": "d0826d95-20a9-4729-bed6-c061c9b8c86b",
-        "source": "AQA sample null, Paper 2, Q01.4",
-        "question": "The rate equation for a reaction is rate = k[E].\n\n**Explain qualitatively why raising the temperature by 10 °C has a much greater effect on the rate of the reaction than doubling the concentration of E.**",
-        "marks": 3,
-        "think": [
-          "Start from what any reaction needs: molecules with energy of at least Eₐ.",
-          "Heating shifts the curve, so the area beyond Eₐ grows a lot.",
-          "Doubling [E] doubles the number of molecules, so it only doubles the number beyond Eₐ."
-        ],
-        "answer_points": [
-          "Reaction happens when molecules have **energy ≥ Eₐ**.",
-          "Raising the temperature by 10 °C gives **many more molecules** with this energy.",
-          "Doubling [E] **only doubles** the number with this energy."
-        ],
-        "tip": "Make the comparison: one mark is for saying doubling the concentration only doubles the number of molecules with enough energy."
+      {
+       "emoji": "🚧",
+       "lead": "The bar",
+       "text": "is the **activation energy**. It stays at the same height."
       },
-      "extra": [
-        {
-          "heading": "Rate and the temperature practical",
-          "stop": { "emoji": "🌡️", "word": "Time it, flip it" },
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "You need to say what rate means, and how to measure the effect of temperature on it."
-            },
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Rate of reaction",
-                  "meaning": "The **change in concentration** of a reactant or product **per unit time**, in mol dm⁻³ s⁻¹."
-                }
-              ]
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Measure out.",
-                  "text": "Use the same volume and concentration of each solution every time, such as sodium thiosulfate and hydrochloric acid.",
-                  "why": "Only the temperature may change, or the test is not fair."
-                },
-                {
-                  "lead": "Warm.",
-                  "text": "Put both solutions in a water bath until they reach the chosen temperature. Check it with a thermometer."
-                },
-                {
-                  "lead": "Mix and time.",
-                  "text": "Mix over a cross drawn on paper and start a stopwatch. Stop it when the cross can no longer be seen."
-                },
-                {
-                  "lead": "Repeat.",
-                  "text": "Do the same at four or five other temperatures."
-                },
-                {
-                  "lead": "Work out rates.",
-                  "text": "The same amount of reaction happens each time, so rate is proportional to 1 ÷ time.",
-                  "why": "A shorter time means a faster rate."
-                }
-              ]
-            },
-            {
-              "type": "worked",
-              "items": [
-                "At 20 °C the cross vanishes in 125 s; at 45 °C in 40 s.",
-                "Rate at 20 °C ∝ 1 ÷ 125 = 0.008 s⁻¹",
-                "Rate at 45 °C ∝ 1 ÷ 40 = 0.025 s⁻¹",
-                "Ratio: 0.025 ÷ 0.008 = 3.125, so about **3.1 times faster**"
-              ]
-            },
-            {
-              "type": "diagram",
-              "diagram": {
-                "kind": "practice",
-                "alt": "Practise comparing two rates from the times a cross takes to disappear at two temperatures.",
-                "question": "A cross vanishes after **{t1} s** at 20 °C and after **{t2} s** at 50 °C. How many times faster is the reaction at 50 °C?",
-                "variables": [
-                  { "id": "t1", "min": 80, "max": 140, "step": 2 },
-                  { "id": "t2", "min": 12, "max": 30, "step": 1 }
-                ],
-                "answer": { "formula": "t1 / t2", "decimals": 1 },
-                "working": [
-                  "Rate ∝ 1 ÷ time, so the ratio of rates is the ratio of times flipped.",
-                  "Ratio = {t1} ÷ {t2} = **{answer}** times faster"
-                ]
-              }
-            },
-            {
-              "type": "quick-check",
-              "q": "Why can you use 1 ÷ time as the rate in this practical?",
-              "options": [
-                "The same amount of reaction happens in every run",
-                "The temperature is the same in every run",
-                "The reaction always takes one second"
-              ],
-              "answer": 0,
-              "right": "Right. Fixed amount ÷ time, so rate goes as 1 ÷ time.",
-              "wrong": "Not quite. What is kept the same each time the cross disappears?"
-            }
-          ]
-        }
-      ]
-    },
-    "cambridge_alevel": {
-      "spec_codes": ["CAIE 8.2.2", "CAIE 8.2.3"],
-      "worked_example": {
-        "exemplar_id": "5c0b87d5-debe-42a8-85eb-80bccf231b8d",
-        "source": "CAMBRIDGE jun 2025, Paper 21, Q3(a)(ii)",
-        "question": "Hexene reacts with hydrogen gas to produce hexane.\n\nC₆H₁₂(l) + H₂(g) → C₆H₁₄(l)\n\n**Explain why increasing the temperature increases the rate of this reaction.**",
-        "marks": 2,
-        "think": [
-          "Heating shifts the Boltzmann curve to higher energies.",
-          "So more molecules have at least the activation energy.",
-          "Turn that into collisions: successful ones happen more often."
-        ],
-        "answer_points": [
-          "A **greater proportion of molecules** have energy ≥ Eₐ.",
-          "Increase in the **frequency of successful collisions**."
-        ],
-        "tip": "The second mark needs successful (or effective) collisions happening more often, not just more collisions."
+      {
+       "emoji": "🏅",
+       "lead": "Clearing the bar",
+       "text": "is a collision that leads to a **reaction**."
       }
+     ]
+    },
+    {
+     "type": "subheading",
+     "text": "Key words"
+    },
+    {
+     "type": "definitions",
+     "items": [
+      {
+       "term": "Activation energy, Eₐ",
+       "meaning": "The **minimum energy** colliding particles need for a reaction to happen."
+      },
+      {
+       "term": "Maxwell–Boltzmann distribution",
+       "meaning": "A curve showing how many molecules of a gas have each energy, at one temperature."
+      },
+      {
+       "term": "Successful collision",
+       "meaning": "A collision with energy at least equal to Eₐ, so the particles react. Also called an effective collision."
+      }
+     ]
+    },
+    {
+     "type": "quick-check",
+     "q": "Two molecules collide, but their energy is less than the activation energy. What happens?",
+     "options": [
+      "They react slowly",
+      "They bounce apart without reacting",
+      "They lower the activation energy"
+     ],
+     "answer": 1,
+     "right": "Yes. Below Eₐ the collision is not successful, so nothing changes.",
+     "wrong": "Not quite. Eₐ is the minimum energy needed. What if they don't reach it?"
     }
+   ]
   },
-  "meta": {
-    "status": "draft",
-    "written_by": "claude-opus-5-5-road-2026-11-28",
-    "written_at": "2026-11-28",
-    "spec_point_ids": [
-      "22004eae-2aed-4bac-ad5d-1ef590b351c7",
-      "181c66c6-928d-40c2-816b-6acb82578150",
-      "a0fe2fb3-b174-4fec-b769-ff419366f4d7",
-      "8ed30013-ebc4-4c3a-8927-b3b6181dbbe9",
-      "51774642-c14a-4b22-b75e-454b78cc99d0",
-      "592a2caf-3212-40bd-9da6-20dcc49ce218",
-      "1bfdf8f4-6552-4068-a6d8-808b1ee46f04"
-    ],
-    "exemplar_ids": [
-      "34814096-afbe-4d0f-93be-fca65f7c742d",
-      "7225ca2e-c269-4cfb-9481-cbcfc485790e",
-      "d0826d95-20a9-4729-bed6-c061c9b8c86b",
-      "5c0b87d5-debe-42a8-85eb-80bccf231b8d"
-    ]
+  {
+   "heading": "Reading the curve",
+   "stop": {
+    "emoji": "📈",
+    "word": "A spread of energies"
+   },
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Here is the curve for one gas at one temperature. Energy goes along the bottom, and the number of molecules with that energy goes up the side."
+    },
+    {
+     "type": "diagram",
+     "diagram": {
+      "kind": "line-graph",
+      "alt": "A Maxwell–Boltzmann curve. It starts at the origin, rises to a peak at low energy, then falls in a long tail that gets close to the energy axis but never meets it. A line marks the activation energy far out in the tail, and the small region beyond it is the molecules with enough energy to react.",
+      "x": {
+       "label": "Energy",
+       "min": 0,
+       "max": 10,
+       "ticks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+       ]
+      },
+      "y": {
+       "label": "Number of molecules"
+      },
+      "series": [
+       {
+        "name": "One temperature",
+        "points": [
+         [
+          0,
+          0.0
+         ],
+         [
+          0.25,
+          0.71
+         ],
+         [
+          0.5,
+          0.858
+         ],
+         [
+          0.75,
+          0.899
+         ],
+         [
+          1,
+          0.888
+         ],
+         [
+          1.25,
+          0.849
+         ],
+         [
+          1.5,
+          0.796
+         ],
+         [
+          1.75,
+          0.735
+         ],
+         [
+          2,
+          0.672
+         ],
+         [
+          2.5,
+          0.55
+         ],
+         [
+          3,
+          0.441
+         ],
+         [
+          3.5,
+          0.348
+         ],
+         [
+          4,
+          0.272
+         ],
+         [
+          5,
+          0.163
+         ],
+         [
+          6,
+          0.096
+         ],
+         [
+          7,
+          0.055
+         ],
+         [
+          8,
+          0.032
+         ],
+         [
+          9,
+          0.018
+         ],
+         [
+          10,
+          0.01
+         ]
+        ]
+       }
+      ],
+      "markers": [
+       {
+        "x": 7,
+        "label": "Eₐ"
+       }
+      ],
+      "bands": [
+       {
+        "from": 7,
+        "to": 10,
+        "label": "Enough energy to react"
+       }
+      ]
+     }
+    },
+    {
+     "type": "rows",
+     "items": [
+      {
+       "emoji": "0️⃣",
+       "lead": "Starts at the origin:",
+       "text": "no molecules have zero energy."
+      },
+      {
+       "emoji": "⛰️",
+       "lead": "The peak:",
+       "text": "the **most probable energy**, the energy more molecules have than any other. The mean energy is a little to its right."
+      },
+      {
+       "emoji": "〰️",
+       "lead": "The long tail:",
+       "text": "it gets closer and closer to the energy axis but **never touches it**. There is no maximum energy."
+      },
+      {
+       "emoji": "🟦",
+       "lead": "Area under the curve:",
+       "text": "the **total number of molecules**."
+      },
+      {
+       "emoji": "✅",
+       "lead": "Area to the right of Eₐ:",
+       "text": "the molecules with enough energy to react. For most reactions it is a small part of the whole."
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "items": [
+      {
+       "wrong": "Starting the curve partway up the y axis",
+       "right": "Start it at the origin"
+      },
+      {
+       "wrong": "Letting the tail land on the energy axis",
+       "right": "Keep it just above the axis, never touching"
+      },
+      {
+       "wrong": "Drawing a symmetrical hump",
+       "right": "Peak early, then a long, slow tail to the right"
+      }
+     ]
+    },
+    {
+     "type": "quick-check",
+     "q": "On the curve, where are the molecules that can react when they collide?",
+     "options": [
+      "Under the peak",
+      "In the area to the right of Eₐ",
+      "In the area to the left of Eₐ"
+     ],
+     "answer": 1,
+     "right": "Right. Only molecules with energy at least Eₐ can react.",
+     "wrong": "Not quite. Which molecules have at least the minimum energy?"
+    }
+   ]
+  },
+  {
+   "heading": "A hotter gas",
+   "stop": {
+    "emoji": "🔥",
+    "word": "Lower, wider, right"
+   },
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Heat the same gas and the curve changes shape. The number of molecules stays the same, so the area under the curve does too."
+    },
+    {
+     "type": "diagram",
+     "diagram": {
+      "kind": "line-graph",
+      "alt": "Two Maxwell–Boltzmann curves for the same gas, both starting at the origin. The lower temperature curve has a taller peak at lower energy. The higher temperature curve has a lower peak further right and a higher tail. Beyond the activation energy the higher temperature curve is well above the lower one.",
+      "x": {
+       "label": "Energy",
+       "min": 0,
+       "max": 10,
+       "ticks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+       ]
+      },
+      "y": {
+       "label": "Number of molecules"
+      },
+      "series": [
+       {
+        "name": "Lower temperature",
+        "points": [
+         [
+          0,
+          0.0
+         ],
+         [
+          0.25,
+          0.71
+         ],
+         [
+          0.5,
+          0.858
+         ],
+         [
+          0.75,
+          0.899
+         ],
+         [
+          1,
+          0.888
+         ],
+         [
+          1.25,
+          0.849
+         ],
+         [
+          1.5,
+          0.796
+         ],
+         [
+          1.75,
+          0.735
+         ],
+         [
+          2,
+          0.672
+         ],
+         [
+          2.5,
+          0.55
+         ],
+         [
+          3,
+          0.441
+         ],
+         [
+          3.5,
+          0.348
+         ],
+         [
+          4,
+          0.272
+         ],
+         [
+          5,
+          0.163
+         ],
+         [
+          6,
+          0.096
+         ],
+         [
+          7,
+          0.055
+         ],
+         [
+          8,
+          0.032
+         ],
+         [
+          9,
+          0.018
+         ],
+         [
+          10,
+          0.01
+         ]
+        ]
+       },
+       {
+        "name": "Higher temperature",
+        "points": [
+         [
+          0,
+          0.0
+         ],
+         [
+          0.25,
+          0.459
+         ],
+         [
+          0.5,
+          0.58
+         ],
+         [
+          0.75,
+          0.634
+         ],
+         [
+          1,
+          0.653
+         ],
+         [
+          1.25,
+          0.652
+         ],
+         [
+          1.5,
+          0.637
+         ],
+         [
+          1.75,
+          0.614
+         ],
+         [
+          2,
+          0.586
+         ],
+         [
+          2.5,
+          0.522
+         ],
+         [
+          3,
+          0.456
+         ],
+         [
+          3.5,
+          0.392
+         ],
+         [
+          4,
+          0.334
+         ],
+         [
+          5,
+          0.237
+         ],
+         [
+          6,
+          0.165
+         ],
+         [
+          7,
+          0.113
+         ],
+         [
+          8,
+          0.077
+         ],
+         [
+          9,
+          0.052
+         ],
+         [
+          10,
+          0.035
+         ]
+        ]
+       }
+      ],
+      "markers": [
+       {
+        "x": 7,
+        "label": "Eₐ"
+       }
+      ]
+     }
+    },
+    {
+     "type": "rows",
+     "items": [
+      {
+       "emoji": "➡️",
+       "lead": "Peak moves right:",
+       "text": "the most probable energy and the mean energy both go up."
+      },
+      {
+       "emoji": "⬇️",
+       "lead": "Peak gets lower:",
+       "text": "the same molecules are spread over a wider range of energies."
+      },
+      {
+       "emoji": "⬆️",
+       "lead": "Tail gets higher:",
+       "text": "a **greater proportion** of molecules have energy of at least Eₐ."
+      },
+      {
+       "emoji": "📌",
+       "lead": "Eₐ stays put:",
+       "text": "heating does not change the activation energy."
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "diagram": {
+      "kind": "sort",
+      "alt": "Sort features of the Maxwell–Boltzmann curve into those that change when a gas is heated and those that stay the same.",
+      "prompt": "The gas is heated. Does each one change or stay the same?",
+      "groups": [
+       "Changes",
+       "Stays the same"
+      ],
+      "items": [
+       {
+        "text": "Height of the peak",
+        "group": 0
+       },
+       {
+        "text": "Most probable energy",
+        "group": 0
+       },
+       {
+        "text": "Proportion of molecules with at least Eₐ",
+        "group": 0
+       },
+       {
+        "text": "Mean energy",
+        "group": 0
+       },
+       {
+        "text": "Total area under the curve",
+        "group": 1
+       },
+       {
+        "text": "Activation energy",
+        "group": 1
+       },
+       {
+        "text": "Where the curve starts",
+        "group": 1
+       }
+      ]
+     }
+    },
+    {
+     "type": "mistakes",
+     "items": [
+      {
+       "wrong": "Drawing the hotter peak taller",
+       "right": "The hotter peak is lower and further right"
+      },
+      {
+       "wrong": "Drawing the hotter curve with more area",
+       "right": "Same molecules, so the same area"
+      },
+      {
+       "wrong": "Saying heating lowers the activation energy",
+       "right": "Eₐ is fixed; more molecules reach it"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": "Say the activation energy falls and you can lose the mark, even if the rest is right. Heating moves the molecules, not the Eₐ line."
+    },
+    {
+     "type": "quick-check",
+     "q": "Curves are drawn for the same sample of gas at 300 K and at 400 K. Which has the larger area under it?",
+     "options": [
+      "The 300 K curve",
+      "The 400 K curve",
+      "Neither: the areas are equal"
+     ],
+     "answer": 2,
+     "right": "Right. The area is the number of molecules, and heating doesn't add any.",
+     "wrong": "Not quite. What does the area under the curve stand for?"
+    }
+   ]
+  },
+  {
+   "heading": "Why rate rises so fast",
+   "stop": {
+    "emoji": "⚡",
+    "word": "Small rise, big effect"
+   },
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Heating does two things. Both raise the number of successful collisions each second, but one matters far more."
+    },
+    {
+     "type": "diagram",
+     "diagram": {
+      "kind": "trail",
+      "alt": "Heating a reaction: molecules gain energy, a greater proportion reach the activation energy, they also collide more often, so successful collisions happen more often and the rate rises.",
+      "stops": [
+       {
+        "emoji": "🔥",
+        "label": "Heat",
+        "word": "More energy"
+       },
+       {
+        "emoji": "🎯",
+        "label": "Over Eₐ",
+        "word": "Greater proportion"
+       },
+       {
+        "emoji": "💥",
+        "label": "Collisions",
+        "word": "More often"
+       },
+       {
+        "emoji": "✅",
+        "label": "Successful ones",
+        "word": "More per second"
+       },
+       {
+        "emoji": "🚀",
+        "label": "Rate",
+        "word": "Faster"
+       }
+      ]
+     }
+    },
+    {
+     "type": "rows",
+     "items": [
+      {
+       "emoji": "🎯",
+       "lead": "The big effect:",
+       "text": "a much **greater proportion of molecules** have energy of at least Eₐ, so a greater proportion of collisions succeed."
+      },
+      {
+       "emoji": "💨",
+       "lead": "The small effect:",
+       "text": "the molecules move faster, so they **collide more often**."
+      },
+      {
+       "emoji": "🚀",
+       "lead": "Together:",
+       "text": "a higher **frequency of successful collisions**, so a faster rate."
+      }
+     ]
+    },
+    {
+     "type": "subheading",
+     "text": "Why a few degrees matter"
+    },
+    {
+     "type": "paragraph",
+     "text": "Eₐ usually sits far out in the tail, where there are few molecules. Heating from 350 K to 360 K raises the mean energy by only about 10 ÷ 350 × 100 = 2.9%."
+    },
+    {
+     "type": "paragraph",
+     "text": "But the tail is so thin that this small shift can double the number of molecules beyond Eₐ. That is why a small temperature rise gives a large rise in rate."
+    },
+    {
+     "type": "tip",
+     "text": "The marks are for more molecules with energy at least Eₐ, and for **more frequent successful collisions**. \"More collisions\" alone misses the point."
+    },
+    {
+     "type": "quick-check",
+     "q": "Why does a 10 K rise often roughly double a rate, when the molecules barely speed up?",
+     "options": [
+      "The activation energy halves",
+      "The area beyond Eₐ grows a lot, because Eₐ is in the thin tail",
+      "The total number of molecules doubles"
+     ],
+     "answer": 1,
+     "right": "Right. A small shift of the curve adds a lot of area where it was thin.",
+     "wrong": "Not quite. Eₐ and the number of molecules stay the same. Look at the tail."
+    }
+   ]
   }
+ ],
+ "checks": [
+  {
+   "q": "State what is meant by the activation energy of a reaction.",
+   "a": "The minimum energy that colliding particles need for a reaction to happen.",
+   "marks": 1,
+   "points": [
+    "**Minimum energy** needed by colliding particles for a reaction."
+   ]
+  },
+  {
+   "q": "On a Maxwell–Boltzmann distribution, what does the area to the right of the activation energy stand for?",
+   "a": "The number of molecules with energy equal to or greater than the activation energy, so able to react on collision.",
+   "marks": 1,
+   "points": [
+    "Number of molecules with **energy ≥ Eₐ**."
+   ]
+  },
+  {
+   "q": "Explain why the curve for a gas at a higher temperature has a lower peak.",
+   "a": "The number of molecules is the same, so the area under the curve is the same. The energies are spread over a wider range, so fewer molecules have the most probable energy.",
+   "marks": 2,
+   "points": [
+    "Same number of molecules, so the **area is the same**.",
+    "Energies **spread over a wider range**, so the peak is lower."
+   ]
+  },
+  {
+   "q": "In a rate experiment a cross disappears after 64 s at 25 °C and after 16 s at 45 °C. How many times faster is the reaction at 45 °C?",
+   "a": "Rate is proportional to 1 ÷ time, so the ratio is 64 ÷ 16 = 4. The reaction is 4 times faster.",
+   "marks": 2,
+   "points": [
+    "Rate ∝ **1 ÷ time**, so ratio = 64 ÷ 16.",
+    "**4 times** faster."
+   ]
+  },
+  {
+   "q": "A reaction mixture is cooled. Use the Maxwell–Boltzmann distribution and collisions to explain why the rate falls.",
+   "a": "The curve shifts to lower energies, so a smaller proportion of molecules have energy at least Eₐ. Molecules also move more slowly and collide less often. So successful collisions happen less often.",
+   "marks": 3,
+   "points": [
+    "Smaller **proportion of molecules with energy ≥ Eₐ** (less area beyond Eₐ).",
+    "Molecules collide **less often**.",
+    "Lower **frequency of successful collisions**."
+   ]
+  }
+ ],
+ "boards": {
+  "ocr_alevel": {
+   "spec_codes": [
+    "OCR 3.2.2f",
+    "OCR 3.2.2g"
+   ],
+   "worked_example": {
+    "exemplar_id": "34814096-afbe-4d0f-93be-fca65f7c742d",
+    "source": "OCR jun 2018, Paper 1, Q14",
+    "question": "Three statements about reaction rate:\n\n1. The activation energy is less.\n\n2. Collisions between molecules are more frequent.\n\n3. A greater proportion of molecules have energy greater than the activation energy.\n\n**Which statement(s) explain(s) why reaction rates increase as temperature increases?**",
+    "marks": 1,
+    "think": [
+     "Heating never changes Eₐ, so statement 1 is wrong.",
+     "Faster molecules collide more often: statement 2 is right.",
+     "The curve shifts right, so more molecules pass Eₐ: statement 3 is right."
+    ],
+    "answer_points": [
+     "Statements **2 and 3 only**."
+    ],
+    "tip": "Watch for an option that says the activation energy changes with temperature. It never does."
+   },
+   "extra": [
+    {
+     "heading": "A catalyst on the same curve",
+     "stop": {
+      "emoji": "🧪",
+      "word": "Move the line"
+     },
+     "blocks": [
+      {
+       "type": "paragraph",
+       "text": "A catalyst gives a different route with a lower activation energy. On the Boltzmann curve, that moves the Eₐ line to the left. The curve itself does not change."
+      },
+      {
+       "type": "diagram",
+       "diagram": {
+        "kind": "line-graph",
+        "alt": "One Maxwell–Boltzmann curve with two activation energy lines. The catalysed Eₐ is further left, so more of the area under the curve lies beyond it than beyond the uncatalysed Eₐ.",
+        "x": {
+         "label": "Energy",
+         "min": 0,
+         "max": 10,
+         "ticks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+         ]
+        },
+        "y": {
+         "label": "Number of molecules"
+        },
+        "series": [
+         {
+          "name": "One temperature",
+          "points": [
+           [
+            0,
+            0.0
+           ],
+           [
+            0.25,
+            0.71
+           ],
+           [
+            0.5,
+            0.858
+           ],
+           [
+            0.75,
+            0.899
+           ],
+           [
+            1,
+            0.888
+           ],
+           [
+            1.25,
+            0.849
+           ],
+           [
+            1.5,
+            0.796
+           ],
+           [
+            1.75,
+            0.735
+           ],
+           [
+            2,
+            0.672
+           ],
+           [
+            2.5,
+            0.55
+           ],
+           [
+            3,
+            0.441
+           ],
+           [
+            3.5,
+            0.348
+           ],
+           [
+            4,
+            0.272
+           ],
+           [
+            5,
+            0.163
+           ],
+           [
+            6,
+            0.096
+           ],
+           [
+            7,
+            0.055
+           ],
+           [
+            8,
+            0.032
+           ],
+           [
+            9,
+            0.018
+           ],
+           [
+            10,
+            0.01
+           ]
+          ]
+         }
+        ],
+        "markers": [
+         {
+          "x": 5,
+          "label": "Eₐ with catalyst"
+         },
+         {
+          "x": 7,
+          "label": "Eₐ without"
+         }
+        ]
+       }
+      },
+      {
+       "type": "rows",
+       "items": [
+        {
+         "emoji": "🌡️",
+         "lead": "Temperature rise:",
+         "text": "the curve changes shape; the Eₐ line stays put."
+        },
+        {
+         "emoji": "🧪",
+         "lead": "Catalyst:",
+         "text": "the curve stays put; the Eₐ line moves left."
+        },
+        {
+         "emoji": "🚀",
+         "lead": "Either way:",
+         "text": "a greater proportion of molecules have energy of at least Eₐ, so the rate rises."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "text": "A catalyst is not used up by the overall reaction. The catalysts note covers how they work and why industry uses them."
+      },
+      {
+       "type": "quick-check",
+       "q": "A catalyst is added at constant temperature. What happens to the Boltzmann curve?",
+       "options": [
+        "It moves right",
+        "It does not change",
+        "It gets taller"
+       ],
+       "answer": 1,
+       "right": "Yes. Only the Eₐ line moves, to lower energy.",
+       "wrong": "Not quite. The temperature is the same, so are the molecules' energies any different?"
+      }
+     ]
+    }
+   ]
+  },
+  "edexcel_alevel": {
+   "spec_codes": [
+    "EDEX 9.4"
+   ],
+   "worked_example": {
+    "exemplar_id": "7225ca2e-c269-4cfb-9481-cbcfc485790e",
+    "source": "EDEXCEL jun 2023, Paper 3, Q8(b)(ii)",
+    "question": "This question is about reaction kinetics.\n\n**Explain why a temperature rise from 298 K to 308 K results in a large increase in the rate of reaction.** Refer to the Maxwell–Boltzmann distribution in your answer.",
+    "marks": 2,
+    "think": [
+     "Picture the hotter curve: lower peak, further right, higher tail.",
+     "Look at the area to the right of Eₐ: it has grown a lot.",
+     "Turn that into a proportion of particles that can react."
+    ],
+    "answer_points": [
+     "The **area under the curve to the right of Eₐ** has increased substantially.",
+     "So a **greater proportion of particles** have energy greater than the activation energy."
+    ],
+    "tip": "A shaded sketch can earn the first mark. Any mention of the activation energy decreasing loses the second."
+   }
+  },
+  "aqa_alevel": {
+   "spec_codes": [
+    "AQA 3.1.5.2",
+    "AQA 3.1.5.3"
+   ],
+   "worked_example": {
+    "exemplar_id": "d0826d95-20a9-4729-bed6-c061c9b8c86b",
+    "source": "AQA sample null, Paper 2, Q01.4",
+    "question": "The rate equation for a reaction is rate = k[E].\n\n**Explain qualitatively why raising the temperature by 10 °C has a much greater effect on the rate of the reaction than doubling the concentration of E.**",
+    "marks": 3,
+    "think": [
+     "Start from what any reaction needs: molecules with energy of at least Eₐ.",
+     "Heating shifts the curve, so the area beyond Eₐ grows a lot.",
+     "Doubling [E] doubles the number of molecules, so it only doubles the number beyond Eₐ."
+    ],
+    "answer_points": [
+     "Reaction happens when molecules have **energy ≥ Eₐ**.",
+     "Raising the temperature by 10 °C gives **many more molecules** with this energy.",
+     "Doubling [E] **only doubles** the number with this energy."
+    ],
+    "tip": "Make the comparison: one mark is for saying doubling the concentration only doubles the number of molecules with enough energy."
+   },
+   "extra": [
+    {
+     "heading": "Rate and the temperature practical",
+     "stop": {
+      "emoji": "🌡️",
+      "word": "Time it, flip it"
+     },
+     "blocks": [
+      {
+       "type": "paragraph",
+       "text": "You need to say what rate means, and how to measure the effect of temperature on it."
+      },
+      {
+       "type": "definitions",
+       "items": [
+        {
+         "term": "Rate of reaction",
+         "meaning": "The **change in concentration** of a reactant or product **per unit time**, in mol dm⁻³ s⁻¹."
+        }
+       ]
+      },
+      {
+       "type": "steps",
+       "items": [
+        {
+         "lead": "Measure out.",
+         "text": "Use the same volume and concentration of each solution every time, such as sodium thiosulfate and hydrochloric acid.",
+         "why": "Only the temperature may change, or the test is not fair."
+        },
+        {
+         "lead": "Warm.",
+         "text": "Put both solutions in a water bath until they reach the chosen temperature. Check it with a thermometer."
+        },
+        {
+         "lead": "Mix and time.",
+         "text": "Mix over a cross drawn on paper and start a stopwatch. Stop it when the cross can no longer be seen."
+        },
+        {
+         "lead": "Repeat.",
+         "text": "Do the same at four or five other temperatures."
+        },
+        {
+         "lead": "Work out rates.",
+         "text": "The same amount of reaction happens each time, so rate is proportional to 1 ÷ time.",
+         "why": "A shorter time means a faster rate."
+        }
+       ]
+      },
+      {
+       "type": "worked",
+       "items": [
+        "At 20 °C the cross vanishes in 125 s; at 45 °C in 40 s.",
+        "Rate at 20 °C ∝ 1 ÷ 125 = 0.008 s⁻¹",
+        "Rate at 45 °C ∝ 1 ÷ 40 = 0.025 s⁻¹",
+        "Ratio: 0.025 ÷ 0.008 = 3.125, so about **3.1 times faster**"
+       ]
+      },
+      {
+       "type": "diagram",
+       "diagram": {
+        "kind": "practice",
+        "alt": "Practise comparing two rates from the times a cross takes to disappear at two temperatures.",
+        "question": "A cross vanishes after **{t1} s** at 20 °C and after **{t2} s** at 50 °C. How many times faster is the reaction at 50 °C?",
+        "variables": [
+         {
+          "id": "t1",
+          "min": 80,
+          "max": 140,
+          "step": 2
+         },
+         {
+          "id": "t2",
+          "min": 12,
+          "max": 30,
+          "step": 1
+         }
+        ],
+        "answer": {
+         "formula": "t1 / t2",
+         "decimals": 1
+        },
+        "working": [
+         "Rate ∝ 1 ÷ time, so the ratio of rates is the ratio of times flipped.",
+         "Ratio = {t1} ÷ {t2} = **{answer}** times faster"
+        ]
+       }
+      },
+      {
+       "type": "quick-check",
+       "q": "Why can you use 1 ÷ time as the rate in this practical?",
+       "options": [
+        "The same amount of reaction happens in every run",
+        "The temperature is the same in every run",
+        "The reaction always takes one second"
+       ],
+       "answer": 0,
+       "right": "Right. Fixed amount ÷ time, so rate goes as 1 ÷ time.",
+       "wrong": "Not quite. What is kept the same each time the cross disappears?"
+      }
+     ]
+    }
+   ]
+  },
+  "cambridge_alevel": {
+   "spec_codes": [
+    "CAIE 8.2.2",
+    "CAIE 8.2.3"
+   ],
+   "worked_example": {
+    "exemplar_id": "5c0b87d5-debe-42a8-85eb-80bccf231b8d",
+    "source": "CAMBRIDGE jun 2025, Paper 21, Q3(a)(ii)",
+    "question": "Hexene reacts with hydrogen gas to produce hexane.\n\nC₆H₁₂(l) + H₂(g) → C₆H₁₄(l)\n\n**Explain why increasing the temperature increases the rate of this reaction.**",
+    "marks": 2,
+    "think": [
+     "Heating shifts the Boltzmann curve to higher energies.",
+     "So more molecules have at least the activation energy.",
+     "Turn that into collisions: successful ones happen more often."
+    ],
+    "answer_points": [
+     "A **greater proportion of molecules** have energy ≥ Eₐ.",
+     "Increase in the **frequency of successful collisions**."
+    ],
+    "tip": "The second mark needs successful (or effective) collisions happening more often, not just more collisions."
+   }
+  }
+ },
+ "meta": {
+  "status": "draft",
+  "written_by": "claude-opus-5-5-road-2026-11-28",
+  "written_at": "2026-11-28",
+  "spec_point_ids": [
+   "22004eae-2aed-4bac-ad5d-1ef590b351c7",
+   "181c66c6-928d-40c2-816b-6acb82578150",
+   "a0fe2fb3-b174-4fec-b769-ff419366f4d7",
+   "8ed30013-ebc4-4c3a-8927-b3b6181dbbe9",
+   "51774642-c14a-4b22-b75e-454b78cc99d0",
+   "592a2caf-3212-40bd-9da6-20dcc49ce218",
+   "1bfdf8f4-6552-4068-a6d8-808b1ee46f04"
+  ],
+  "exemplar_ids": [
+   "34814096-afbe-4d0f-93be-fca65f7c742d",
+   "7225ca2e-c269-4cfb-9481-cbcfc485790e",
+   "d0826d95-20a9-4729-bed6-c061c9b8c86b",
+   "5c0b87d5-debe-42a8-85eb-80bccf231b8d"
+  ],
+  "checked_by": "opus-5-5-road-check",
+  "checked_at": "2026-11-28"
+ }
 }

@@ -446,7 +446,7 @@
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Change the amplitude, frequency and wavelength of a wave on a rope to see its speed and period. Amplitude changes neither.",
+            "alt": "Change the amplitude, the frequency and the wave speed on a rope to see the wavelength and the period. The speed is set by the rope, the frequency by whatever shakes it. Amplitude changes neither.",
             "inputs": [
               {
                 "id": "A",
@@ -467,21 +467,21 @@
                 "value": 10
               },
               {
-                "id": "lam",
-                "label": "Wavelength",
-                "unit": "m",
-                "min": 0.1,
-                "max": 2,
-                "step": 0.1,
-                "value": 0.5
+                "id": "v",
+                "label": "Wave speed on the rope",
+                "unit": "m s⁻¹",
+                "min": 5,
+                "max": 50,
+                "step": 1,
+                "value": 20
               }
             ],
             "outputs": [
               {
-                "label": "Wave speed",
-                "unit": "m s⁻¹",
-                "formula": "f * lam",
-                "decimals": 1
+                "label": "Wavelength",
+                "unit": "m",
+                "formula": "v / f",
+                "decimals": 2
               },
               {
                 "label": "Period",
@@ -754,7 +754,7 @@
             },
             {
               "emoji": "📍",
-              "lead": "On the graph,",
+              "lead": "On a displacement–distance graph,",
               "text": "a compression is where the curve crosses zero going from positive to negative. A rarefaction is where it crosses going from negative to positive."
             },
             {
@@ -861,9 +861,9 @@
         {
           "type": "worked",
           "items": [
-            "A sensor of area **4.0 cm²** faces a beam of light and receives **0.060 W**. Find the intensity.",
-            "A = 4.0 cm² = 4.0 × 10⁻⁴ m²",
-            "I = P ÷ A = 0.060 ÷ (4.0 × 10⁻⁴) = **150 W m⁻²**"
+            "Sound carrying **12 mW** passes straight through an open window of area **0.80 m²**, at right angles to it. Find the intensity.",
+            "P = 12 mW = 0.012 W",
+            "I = P ÷ A = 0.012 ÷ 0.80 = **0.015 W m⁻²**"
           ]
         },
         {
@@ -1324,6 +1324,8 @@
       "9fb6e3eb-cf2f-4172-8664-290a611b466a",
       "3b5a65c3-f3cd-4ab3-beb4-8daed901f283",
       "816e77ca-6e95-45bb-a1e3-77ac23b48424"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

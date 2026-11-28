@@ -10,3 +10,12 @@
 - **Hard for a beginner**: the Boltzmann section has no picture; "phase" is never explained.
 - **Maths**: no worked profile numbers (catalysed Eₐ, reverse Eₐ).
 - **Road**: no stops, four key-points blocks, no quick checks, checks lack marking points, no worked examples.
+
+## Check
+
+- Every audit line is fixed. The Fe²⁺ route, the profile numbers, adsorption stages, phase and both-rates-rise are all taught. The sort no longer uses the pack's examples.
+- Equilibrium quick check replaced: "a catalyst is added to a mixture at equilibrium, what happens?" restaged two past multiple-choice questions. The new one asks about the yield after a faster approach.
+- OCR extra quick check replaced: "how does a catalyst lower CO₂ emissions?" repeated a past question and the worked example on the same page. It now tests the toxicity trade-off.
+- Boltzmann curve redrawn from the real energy distribution, the same curve as the Boltzmann note, so its tail sits low and thin beyond Eₐ.
+- Sums checked: 240 − 140 = 100, 140 + 90 = 230, 180 − 75 = 105, 105 + 60 = 165. The Fe²⁺ half-steps balance and add to the overall equation.
+- Tips checked: "reduces costs" alone is ignored by one scheme, absorption is refused, and lower pressure and carbon footprint are accepted. Signed.

@@ -10,3 +10,13 @@
 - **Hard for a beginner**: "frequency" and "effective" are defined but not pictured; two tables and a list carry the teaching, with no graph of concentration against time.
 - **Maths**: the practice formula is right but its unit is wrong; the checks have no marking points.
 - **Road**: no stops, key-points used, no quick checks, no worked examples.
+
+## Check
+
+- Every audit line is fixed (units now mol dm⁻³ s⁻¹ throughout, both failure reasons, slowing as reactants are used up, methods in detail, tangent and 1/t worked, Edexcel extra).
+- Tangent sum was wrong for its own graph: the worked lines read 0.68 mol dm⁻³ at 0 s, but the plotted tangent starts at 0.85. Now 0.85 ÷ 49 = 0.0173 mol dm⁻³ s⁻¹, and the graph's y label carries the unit.
+- Collision-theory quick check replaced: a gas mixture at room temperature that doesn't react copied a past multiple-choice question.
+- Measuring quick check replaced: iced water quenching restaged two past questions word for word in idea. The new one asks which method suits a very light gas.
+- Check 6 moved off calcium carbonate and acid, which was a past question's set-up.
+- "Large excess keeps its concentration constant" now adds "or, for a solid, its surface area", as one scheme only credits surface area for a solid in excess.
+- Other sums checked: 0.36 ÷ 120, 0.054 ÷ 180, 1 ÷ 50, 1 ÷ 40, 0.135 ÷ 1800; graph points follow one halving every 20 s. Signed.

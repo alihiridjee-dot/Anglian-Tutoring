@@ -3,50 +3,289 @@
   "concept_id": "aphys-031",
   "subject": "physics",
   "title": "Electromagnetic spectrum and polarisation",
-  "key_idea": "Electromagnetic waves are transverse and travel at c in free space. Their wavelengths run from radio waves to gamma rays. Only transverse waves can be plane-polarised, so polarisation is evidence that light is transverse.",
+  "key_idea": "Electromagnetic waves are transverse and all travel at c in free space, from long radio waves to short gamma rays. Only transverse waves can be plane-polarised, so polarisation shows that light is transverse.",
   "sections": [
     {
-      "heading": "The electromagnetic spectrum",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Electromagnetic waves are oscillating electric and magnetic fields. They need no medium, so they cross a vacuum."
+          "text": "Radio, light and X-rays look nothing alike, but they are the same kind of wave. They differ only in wavelength. A polarising filter can pick out one direction of their oscillation, and that tells you what kind of wave they are."
         },
         {
-          "type": "list",
-          "items": [
-            "All electromagnetic waves are transverse.",
-            "All travel at the same speed in free space: c = 3.00 × 10⁸ m/s.",
-            "All can be reflected, refracted, diffracted and polarised.",
-            "They differ in wavelength and frequency, so they differ in how they are produced, absorbed and used.",
-            "For every region v = fλ gives c = fλ, so a shorter wavelength means a higher frequency."
+          "type": "analogy",
+          "text": "Shake a rope that passes through a gap in a garden fence. Shake it up and down, along the gap, and the wave gets through. Shake it side to side and the fence stops it.",
+          "map": [
+            {
+              "emoji": "🪢",
+              "lead": "The rope",
+              "text": "carries a **transverse** wave: it moves across the way the wave travels."
+            },
+            {
+              "emoji": "🚧",
+              "lead": "The gap in the fence",
+              "text": "is a **polarising filter**. It lets through only one direction of shaking."
+            },
+            {
+              "emoji": "↕️",
+              "lead": "The wave beyond the fence",
+              "text": "is **plane-polarised**: it shakes in one direction only."
+            }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Region", "Approximate wavelength in free space"],
-          "rows": [
-            ["Radio waves", "Greater than about 10⁻¹ m (up to 10³ m and beyond)"],
-            ["Microwaves", "About 10⁻³ m to 10⁻¹ m"],
-            ["Infrared", "About 7 × 10⁻⁷ m to 10⁻³ m"],
-            ["Visible light", "About 4 × 10⁻⁷ m to 7 × 10⁻⁷ m"],
-            ["Ultraviolet", "About 10⁻⁸ m to 4 × 10⁻⁷ m"],
-            ["X-rays", "About 10⁻¹³ m to 10⁻⁸ m"],
-            ["Gamma rays", "Less than about 10⁻¹⁰ m"]
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Transverse wave",
+              "meaning": "The oscillations are at right angles to the direction the wave travels."
+            },
+            {
+              "term": "Longitudinal wave",
+              "meaning": "The oscillations are along the direction the wave travels, as in sound."
+            },
+            {
+              "term": "Electromagnetic wave",
+              "meaning": "Electric and magnetic fields oscillating together. It needs no medium."
+            },
+            {
+              "term": "Free space",
+              "meaning": "A vacuum. Air is close enough for most questions."
+            }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "A rope is shaken side to side, and the gap in the fence is upright. What happens to the wave at the fence?",
+          "options": [
+            "It passes through",
+            "It is stopped",
+            "It turns upright"
+          ],
+          "answer": 1,
+          "right": "Right. The gap only lets through shaking along its own direction.",
+          "wrong": "Not quite. Which direction of shaking fits through an upright gap?"
+        }
+      ]
+    },
+    {
+      "heading": "One family of waves",
+      "stop": {
+        "emoji": "🌈",
+        "word": "Same speed, different λ"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every electromagnetic wave shares the same basic properties. Only the wavelength, and so the frequency, changes from one region to the next."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Visible light is the range 400 nm to 700 nm. The eye detects violet at the short end and red at the long end.",
-            "Regions overlap at their edges; the boundaries are approximate."
+            {
+              "emoji": "〰️",
+              "lead": "All transverse:",
+              "text": "the electric and magnetic fields oscillate at right angles to the direction of travel."
+            },
+            {
+              "emoji": "🚀",
+              "lead": "All at c in free space:",
+              "text": "c = 3.00 × 10⁸ m s⁻¹. In a material such as glass they are **slower**."
+            },
+            {
+              "emoji": "🌌",
+              "lead": "No medium needed:",
+              "text": "they cross a vacuum, which is how sunlight reaches us."
+            },
+            {
+              "emoji": "🔀",
+              "lead": "Same behaviour:",
+              "text": "all can be reflected, refracted, diffracted and polarised, and all show interference."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "The wave equation in free space",
+          "formula": "c = fλ",
+          "arrows": [
+            {
+              "point": "c",
+              "label": "Speed of light (m s⁻¹)"
+            },
+            {
+              "point": "f",
+              "label": "Frequency (Hz)"
+            },
+            {
+              "point": "λ",
+              "label": "Wavelength (m)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Because c is fixed, a shorter wavelength always means a higher frequency."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Ultraviolet light has a wavelength of **250 nm** in a vacuum. Find its frequency.",
+            "λ = 250 nm = 250 × 10⁻⁹ m",
+            "f = c ÷ λ = 3.00 × 10⁸ ÷ (250 × 10⁻⁹)",
+            "f = **1.2 × 10¹⁵ Hz**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the frequency of visible light from its wavelength in a vacuum.",
+            "question": "Light of wavelength {L} nm travels through a vacuum. Calculate its frequency, in units of 10¹⁴ Hz.",
+            "variables": [
+              {
+                "id": "L",
+                "min": 400,
+                "max": 700,
+                "step": 10
+              }
+            ],
+            "answer": {
+              "formula": "3000 / L",
+              "unit": "× 10¹⁴ Hz",
+              "decimals": 2
+            },
+            "working": [
+              "f = c ÷ λ",
+              "f = 3.00 × 10⁸ ÷ ({L} × 10⁻⁹)",
+              "f = {answer} × 10¹⁴ Hz"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Leaving λ in nm",
+              "right": "1 nm = 10⁻⁹ m"
+            },
+            {
+              "wrong": "Mixing up prefixes",
+              "right": "1 MHz = 10⁶ Hz, 1 GHz = 10⁹ Hz, 1 THz = 10¹² Hz"
+            },
+            {
+              "wrong": "\"Light travels at c in glass too\"",
+              "right": "c is the speed in free space only. It is slower in glass"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "X-rays and radio waves set off together across the same stretch of vacuum. Which arrives first?",
+          "options": [
+            "The X-rays",
+            "The radio waves",
+            "They arrive together"
+          ],
+          "answer": 2,
+          "right": "Right. Every electromagnetic wave travels at c in a vacuum.",
+          "wrong": "Not quite. Does the speed in a vacuum depend on the wavelength?"
+        }
+      ]
+    },
+    {
+      "heading": "The spectrum in order",
+      "stop": {
+        "emoji": "📻",
+        "word": "Radio to gamma"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The regions run from the longest wavelength to the shortest. You need the order, and a rough wavelength for each one."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The electromagnetic spectrum",
+            "alt": "The seven regions in order from radio waves on the left to gamma rays on the right, with an arrow pointing right labelled increasing frequency.",
+            "brief": {
+              "kind": "em-spectrum",
+              "regions": [
+                "radio waves",
+                "microwaves",
+                "infrared",
+                "visible light",
+                "ultraviolet",
+                "X-rays",
+                "gamma rays"
+              ],
+              "blanks": [],
+              "arrow": {
+                "label": "increasing frequency",
+                "points": "right"
+              }
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📻",
+              "lead": "Radio waves:",
+              "text": "longer than about 10⁻¹ m, up to kilometres."
+            },
+            {
+              "emoji": "📡",
+              "lead": "Microwaves:",
+              "text": "about 10⁻³ m to 10⁻¹ m."
+            },
+            {
+              "emoji": "♨️",
+              "lead": "Infrared:",
+              "text": "about 7 × 10⁻⁷ m to 10⁻³ m."
+            },
+            {
+              "emoji": "👁️",
+              "lead": "Visible light:",
+              "text": "**400 nm to 700 nm**, violet at the short end and red at the long end."
+            },
+            {
+              "emoji": "🧴",
+              "lead": "Ultraviolet:",
+              "text": "about 10⁻⁸ m to 4 × 10⁻⁷ m."
+            },
+            {
+              "emoji": "🦴",
+              "lead": "X-rays:",
+              "text": "about 10⁻¹³ m to 10⁻⁸ m."
+            },
+            {
+              "emoji": "☢️",
+              "lead": "Gamma rays:",
+              "text": "shorter than about 10⁻¹⁰ m. They overlap with X-rays; gamma rays come from nuclei."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The edges of the regions are not sharp. Learn the order of magnitude of each, not exact limits."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "sequence",
-            "alt": "A sequencing activity. Put the regions of the electromagnetic spectrum in order of increasing wavelength.",
+            "alt": "Put the regions of the electromagnetic spectrum in order of wavelength.",
             "prompt": "Put these regions in order from the shortest wavelength to the longest.",
             "steps": [
               "Gamma rays",
@@ -60,96 +299,341 @@
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "All electromagnetic waves are transverse and travel at c in free space.",
-            "Visible light runs from 400 nm to 700 nm; gamma rays are the shortest, radio the longest."
-          ]
+          "type": "quick-check",
+          "q": "Which of these wavelengths in a vacuum can the human eye see?",
+          "options": [
+            "50 nm",
+            "550 nm",
+            "5 μm"
+          ],
+          "answer": 1,
+          "right": "Right. 550 nm is inside 400 to 700 nm: it is green light.",
+          "wrong": "Not quite. Visible light runs from 400 nm to 700 nm."
         }
       ]
     },
     {
       "heading": "Plane polarisation",
+      "stop": {
+        "emoji": "🕶️",
+        "word": "One plane only"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A transverse wave can oscillate in any direction at right angles to its travel. Polarisation restricts it to one direction."
+          "text": "A transverse wave can oscillate in any direction at right angles to its travel. Polarising it keeps just one of those directions."
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Plane-polarised wave",
-              "meaning": "A transverse wave in which the oscillations are all in one plane."
-            },
-            {
               "term": "Unpolarised wave",
-              "meaning": "A transverse wave whose oscillations are in many planes at right angles to its travel."
+              "meaning": "Oscillates in many directions, all at right angles to its direction of travel."
             },
             {
-              "term": "Polariser",
-              "meaning": "A filter that lets through only the oscillations in one plane."
+              "term": "Plane-polarised wave",
+              "meaning": "Oscillates in **one direction only**, at right angles to its direction of travel."
+            },
+            {
+              "term": "Polarising filter",
+              "meaning": "Lets through only the oscillation along its transmission axis."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "In a plane-polarised wave, every oscillation lies in one plane. That plane contains the direction of travel."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Unpolarised light passes a first filter and leaves plane-polarised. A second filter turned through 90 degrees then lets no light through.",
+            "stops": [
+              {
+                "emoji": "💡",
+                "label": "Unpolarised light",
+                "word": "Many directions"
+              },
+              {
+                "emoji": "🪟",
+                "label": "First filter",
+                "word": "Keeps one"
+              },
+              {
+                "emoji": "↕️",
+                "label": "Polarised light",
+                "word": "One plane"
+              },
+              {
+                "emoji": "🔄",
+                "label": "Second filter at 90°",
+                "word": "Blocks it"
+              },
+              {
+                "emoji": "🌑",
+                "label": "Beyond",
+                "word": "Dark"
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "A polarising filter transmits only the component of the oscillation parallel to its transmission direction.",
-            "Two filters with transmission directions at right angles ('crossed') let no light through.",
-            "Rotating one of two filters in a beam changes the transmitted intensity. It falls from maximum to zero over 90° and is back at maximum after 180°.",
-            "Only transverse waves can be polarised. Sound cannot, because its oscillation is along its travel."
+            {
+              "emoji": "〰️",
+              "lead": "Only transverse waves",
+              "text": "can be polarised. A longitudinal wave oscillates along its travel, so there is no sideways direction to pick out."
+            },
+            {
+              "emoji": "🔬",
+              "lead": "So it is evidence:",
+              "text": "light can be polarised, which shows that light is a **transverse** wave."
+            },
+            {
+              "emoji": "🌊",
+              "lead": "Glare:",
+              "text": "light reflected off water or glass is partly polarised. Polarising sunglasses cut it down."
+            }
           ]
         },
         {
-          "type": "list",
+          "type": "tip",
+          "text": "Define it fully: the oscillations are in **one direction**, and that direction is **at right angles to the direction of travel**. Saying only \"in one plane\" earns one of the two marks."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each wave by whether it can be plane-polarised.",
+            "prompt": "Can each of these waves be plane-polarised?",
+            "groups": [
+              "Can be polarised",
+              "Can't be polarised"
+            ],
+            "items": [
+              {
+                "text": "Visible light",
+                "group": 0
+              },
+              {
+                "text": "Microwaves",
+                "group": 0
+              },
+              {
+                "text": "Radio waves",
+                "group": 0
+              },
+              {
+                "text": "X-rays",
+                "group": 0
+              },
+              {
+                "text": "A wave on a rope shaken sideways",
+                "group": 0
+              },
+              {
+                "text": "Sound in air",
+                "group": 1
+              },
+              {
+                "text": "Ultrasound",
+                "group": 1
+              },
+              {
+                "text": "Compressions along a slinky",
+                "group": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Unpolarised light passes through one polarising filter. What comes out?",
+          "options": [
+            "Light oscillating in one direction",
+            "No light at all",
+            "Unpolarised light, only dimmer"
+          ],
+          "answer": 0,
+          "right": "Right. The filter keeps only the oscillation along its axis, so the light is now plane-polarised.",
+          "wrong": "Not quite. Think of the rope beyond the fence."
+        }
+      ]
+    },
+    {
+      "heading": "Two filters",
+      "stop": {
+        "emoji": "🔄",
+        "word": "Turn and dim"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Put a second filter after the first and turn it. What matters is the **angle between** the two transmission axes."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Polarisation is therefore evidence that light is a transverse wave.",
-            "Light reflected from water or glass is partly polarised, which is why polarising sunglasses reduce glare.",
-            "A metal grille polarises microwaves. A grille with its bars parallel to the electric field does not transmit the wave. Turned through 90°, it does.",
-            "Polaroid is a plastic that polarises light."
+            {
+              "emoji": "☀️",
+              "lead": "Axes parallel (0°):",
+              "text": "the polarised light passes the second filter: brightest."
+            },
+            {
+              "emoji": "🌗",
+              "lead": "Turning towards 90°:",
+              "text": "less and less gets through."
+            },
+            {
+              "emoji": "🌑",
+              "lead": "Axes crossed (90°):",
+              "text": "no light gets through."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Turned through 180°:",
+              "text": "the axes are parallel again, so it is brightest again."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "Turn both filters by the same angle and nothing changes, because the angle between them stays the same. Over one full turn of one filter, the light is brightest twice and dark twice."
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Plane-polarised means oscillating in one plane only.",
-            "Only transverse waves polarise, so polarisation shows that light is transverse."
+            {
+              "wrong": "\"Crossed filters absorb all the light because they are thick\"",
+              "right": "The first leaves one direction; the second's axis is at 90° to it"
+            },
+            {
+              "wrong": "Using each filter's angle on its own",
+              "right": "Use the angle between the two axes"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Two filters start crossed, so no light gets through. You turn the second one through 90°. What do you see?",
+          "options": [
+            "Still dark",
+            "Brightest",
+            "Half as bright"
+          ],
+          "answer": 1,
+          "right": "Right. The axes are now parallel, so the polarised light passes straight through.",
+          "wrong": "Not quite. What is the angle between the axes now?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State two properties that all electromagnetic waves share.",
-      "a": "Any two of: they are transverse; they travel at the same speed in a vacuum (3.00 × 10⁸ m/s); they need no medium; they can be reflected, refracted, diffracted and polarised.",
-      "marks": 2
+      "q": "Give two properties that X-rays and radio waves share when they travel through a vacuum.",
+      "a": "Any two of: both are transverse; both travel at 3.00 × 10⁸ m s⁻¹; both need no medium; both can be reflected, refracted, diffracted and polarised.",
+      "marks": 2,
+      "points": [
+        "One shared property, such as **transverse** or **speed c**: 1 mark",
+        "A second, such as **no medium needed** or **can be polarised**: 1 mark"
+      ]
     },
     {
-      "q": "Visible light has wavelengths from 400 nm to 700 nm. Calculate the frequency of light of wavelength 500 nm.",
-      "a": "f = c / λ = 3.00 × 10⁸ / 500 × 10⁻⁹ = 6.0 × 10¹⁴ Hz.",
-      "marks": 2
+      "q": "A radio station broadcasts at 98.5 MHz. Calculate the wavelength of its waves in air.",
+      "a": "λ = c ÷ f = 3.00 × 10⁸ ÷ (98.5 × 10⁶) = 3.05 m.",
+      "marks": 2,
+      "points": [
+        "f = 98.5 × 10⁶ Hz and λ = c ÷ f",
+        "λ = **3.05 m**"
+      ]
     },
     {
-      "q": "Explain why sound waves cannot be polarised but light can.",
-      "a": "Polarisation restricts oscillations to one plane at right angles to travel. Light is transverse so it can be restricted; sound is longitudinal and its oscillation is along the direction of travel, so there is no plane to restrict.",
-      "marks": 3
+      "q": "A wave has a frequency of 6.0 × 10¹⁶ Hz in a vacuum. Calculate its wavelength and name its region of the spectrum.",
+      "a": "λ = 3.00 × 10⁸ ÷ (6.0 × 10¹⁶) = 5.0 × 10⁻⁹ m. This is in the X-ray region, near the ultraviolet end.",
+      "marks": 2,
+      "points": [
+        "λ = **5.0 × 10⁻⁹ m**",
+        "Region: **X-rays** (allow ultraviolet, at the boundary)"
+      ]
+    },
+    {
+      "q": "Two polarising filters are crossed, and no light passes through. Explain why.",
+      "a": "The first filter lets through only the oscillation along its axis, so the light leaving it is plane-polarised. The second filter's axis is at 90° to that direction, so it transmits none of it.",
+      "marks": 2,
+      "points": [
+        "The first filter leaves the light **plane-polarised**, oscillating in one direction.",
+        "The second filter's axis is **at 90°** to that direction, so nothing is transmitted."
+      ]
+    },
+    {
+      "q": "Light travels more slowly in glass than in air. Does this break the rule that all electromagnetic waves travel at c?",
+      "a": "No. The rule is that all electromagnetic waves travel at c in free space. In a material they are slower.",
+      "marks": 1,
+      "points": [
+        "c is the speed in **free space** (a vacuum) only."
+      ]
     }
   ],
   "boards": {
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 5.82"]
+      "spec_codes": [
+        "EDEX 5.82"
+      ],
+      "worked_example": {
+        "exemplar_id": "f91ac0d9-8769-4bdb-b243-ef468caf9adb",
+        "source": "EDEXCEL nov 2021, Paper 2, Q19(b)",
+        "question": "An octopus can detect the orientation of polarised light.\n\n**State what is meant by polarised light.**",
+        "marks": 2,
+        "think": [
+          "Two marks, so two ideas.",
+          "Say the oscillations are in one direction only.",
+          "Then say where that direction lies: at right angles to the direction of travel."
+        ],
+        "answer_points": [
+          "The oscillations are in **one direction only** (one plane).",
+          "That direction is **perpendicular to the direction of travel** (or: the plane includes the direction of travel)."
+        ],
+        "tip": "Either pairing earns both marks: one plane that includes the direction of travel, or one direction at right angles to it."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 7.4.1", "CAIE 7.4.2", "CAIE 7.4.3", "CAIE 7.5.1", "CAIE 7.5.2"],
+      "spec_codes": [
+        "CAIE 7.4.1",
+        "CAIE 7.4.2",
+        "CAIE 7.4.3",
+        "CAIE 7.5.1",
+        "CAIE 7.5.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "4b58bfbe-5d44-479d-913e-b630555ee966",
+        "source": "CAMBRIDGE nov 2023, Paper 22, Q5(a)(ii)",
+        "question": "A beam of vertically polarised light is incident normally on a polarising filter.\n\nThe intensity of the light in the incident beam is 7.6 W m⁻². When the transmission axis of the filter is at angle θ to the vertical, the light intensity of the transmitted beam is 4.2 W m⁻².\n\n**Calculate angle θ.**",
+        "marks": 2,
+        "think": [
+          "The light is vertically polarised, so θ is the angle between its plane and the filter's axis.",
+          "Write Malus's law with the numbers in.",
+          "Find cos²θ, square-root it, then take the inverse cosine."
+        ],
+        "answer_points": [
+          "4.2 = 7.6 cos²θ",
+          "cos²θ = 4.2 ÷ 7.6 = 0.5526, so cos θ = 0.7434",
+          "θ = **42°**"
+        ],
+        "tip": "The first mark is for Malus's law with the two intensities in it. Write that line before you rearrange."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Malus's law",
+          "stop": {
+            "emoji": "📐",
+            "word": "I = I₀ cos²θ"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Malus's law gives the intensity of plane-polarised light after it passes through a polarising filter."
+              "text": "Malus's law tells you how much plane-polarised light a filter lets through, at any angle."
             },
             {
               "type": "equation",
@@ -159,46 +643,315 @@
                 {
                   "point": "I",
                   "in": "I =",
-                  "label": "Transmitted intensity (W/m²)"
+                  "label": "Transmitted intensity (W m⁻²)"
                 },
                 {
                   "point": "I₀",
-                  "label": "Intensity of polarised light entering (W/m²)"
+                  "label": "Incident polarised intensity (W m⁻²)"
                 },
                 {
                   "point": "θ",
-                  "label": "Angle to the filter's transmission direction"
+                  "label": "Angle: light's plane to filter's axis"
                 }
               ]
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "At θ = 0° all the intensity is transmitted. At θ = 90° none is transmitted.",
-                "For θ = 60°, cos² 60° = 0.25, so I = 0.25 I₀.",
-                "For a series of filters, apply the law at each filter in turn, using the new plane of polarisation each time.",
-                "Calculating the effect of a filter on unpolarised light is not required."
+                {
+                  "emoji": "🎯",
+                  "lead": "θ is measured",
+                  "text": "from the plane of polarisation of the light **arriving at that filter** to the filter's transmission axis."
+                },
+                {
+                  "emoji": "☀️",
+                  "lead": "θ = 0°:",
+                  "text": "cos² 0° = 1, so all of I₀ gets through."
+                },
+                {
+                  "emoji": "🌑",
+                  "lead": "θ = 90°:",
+                  "text": "cos² 90° = 0, so none gets through."
+                },
+                {
+                  "emoji": "📶",
+                  "lead": "Amplitude:",
+                  "text": "intensity ∝ amplitude², so the amplitude goes as cos θ, not cos²θ."
+                }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Fraction transmitted against angle",
+                "alt": "I ÷ I₀ against θ from 0 to 180 degrees. It is 1 at 0°, 0.75 at 30°, 0.5 at 45°, 0.25 at 60°, 0 at 90°, then rises back through 0.25, 0.5 and 0.75 to 1 at 180°.",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": {
+                    "title": "angle θ in °",
+                    "min": 0,
+                    "max": 180,
+                    "step": 30
+                  },
+                  "y": {
+                    "title": "I ÷ I₀",
+                    "min": 0,
+                    "max": 1,
+                    "step": 0.25
+                  },
+                  "series": [
+                    {
+                      "name": "transmitted",
+                      "curve": true,
+                      "points": [
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          30,
+                          0.75
+                        ],
+                        [
+                          45,
+                          0.5
+                        ],
+                        [
+                          60,
+                          0.25
+                        ],
+                        [
+                          90,
+                          0
+                        ],
+                        [
+                          120,
+                          0.25
+                        ],
+                        [
+                          135,
+                          0.5
+                        ],
+                        [
+                          150,
+                          0.75
+                        ],
+                        [
+                          180,
+                          1
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "subheading",
+              "text": "Through two filters"
+            },
+            {
+              "type": "paragraph",
+              "text": "Apply the law at each filter in turn. After each filter, the light is polarised along that filter's axis."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Polarised light of intensity **12 W m⁻²** passes two filters. The first filter's axis is **30°** from the light's plane of polarisation. The second's axis is turned a further **45°** round. Find the intensity after both.",
+                "First filter: θ = 30°, so I₁ = 12 × cos² 30° = 12 × 0.75 = 9.0 W m⁻²",
+                "The light leaving it is polarised along the first filter's axis.",
+                "Second filter: θ = 45° to that new plane, so I₂ = 9.0 × cos² 45° = 9.0 × 0.5 = 4.5 W m⁻²",
+                "I₂ = **4.5 W m⁻²**"
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "slider",
+                "alt": "Choose the incident intensity and the angle to see how much polarised light one filter transmits.",
+                "inputs": [
+                  {
+                    "id": "I0",
+                    "label": "Incident intensity",
+                    "unit": "W m⁻²",
+                    "min": 1,
+                    "max": 20,
+                    "step": 1,
+                    "value": 10
+                  },
+                  {
+                    "id": "c2",
+                    "label": "Angle θ",
+                    "choices": [
+                      {
+                        "label": "0°",
+                        "value": 1
+                      },
+                      {
+                        "label": "30°",
+                        "value": 0.75
+                      },
+                      {
+                        "label": "45°",
+                        "value": 0.5
+                      },
+                      {
+                        "label": "60°",
+                        "value": 0.25
+                      },
+                      {
+                        "label": "90°",
+                        "value": 0
+                      }
+                    ]
+                  }
+                ],
+                "outputs": [
+                  {
+                    "label": "Transmitted intensity",
+                    "unit": "W m⁻²",
+                    "formula": "I0 * c2",
+                    "decimals": 2
+                  }
+                ]
+              }
+            },
+            {
+              "type": "mistakes",
+              "items": [
+                {
+                  "wrong": "Using each filter's angle to the vertical",
+                  "right": "Use the angle to the light arriving at that filter"
+                },
+                {
+                  "wrong": "I = I₀ cos θ",
+                  "right": "Square the cosine for intensity"
+                },
+                {
+                  "wrong": "Calculator in radians",
+                  "right": "Set it to degrees"
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Polarised light meets a filter whose axis is at 60° to its plane. What fraction of the amplitude gets through?",
+              "options": [
+                "0.25",
+                "0.50",
+                "0.87"
+              ],
+              "answer": 1,
+              "right": "Right. Amplitude goes as cos θ, and cos 60° = 0.50. The intensity is 0.25 of I₀.",
+              "wrong": "Not quite. Intensity goes as cos²θ, but amplitude goes as the square root of intensity."
             }
           ]
         }
       ]
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 4.4.1f", "OCR 4.4.2a", "OCR 4.4.2b", "OCR 4.4.2c"],
+      "spec_codes": [
+        "OCR 4.4.1f",
+        "OCR 4.4.2a",
+        "OCR 4.4.2b",
+        "OCR 4.4.2c"
+      ],
+      "worked_example": {
+        "exemplar_id": "bb7c0201-0cc5-45cb-bca6-37bbb86658e5",
+        "source": "OCR jun 2025, Paper 2, Q20(c)",
+        "question": "Visible light can be plane polarised.\n\n**Explain why sound waves cannot be plane polarised.**",
+        "marks": 3,
+        "think": [
+          "Start with what polarisation means: one direction of oscillation, at right angles to the travel.",
+          "Say what kind of wave sound is.",
+          "Say which way sound oscillates, and why that leaves nothing to restrict."
+        ],
+        "answer_points": [
+          "Polarisation means the oscillations are in **one direction only**, perpendicular to the direction of travel.",
+          "Sound waves are **longitudinal**.",
+          "Their oscillations are **parallel to the direction of travel**, so they can't be restricted to one perpendicular direction."
+        ],
+        "tip": "\"Vibrates\" is accepted in place of \"oscillates\". The first mark needs the direction to be perpendicular to the travel, not just \"one plane\"."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Showing wave effects",
+          "stop": {
+            "emoji": "🌊",
+            "word": "Ripple tank and grille"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Reflection, refraction and diffraction happen with every kind of wave. Polarisation happens only with transverse ones. Here is how you show them in the lab."
+            },
+            {
+              "type": "subheading",
+              "text": "In a ripple tank"
+            },
+            {
+              "type": "steps",
               "items": [
-                "Reflection, refraction, polarisation and diffraction can be shown with all waves, including water waves, sound, light and microwaves.",
-                "In a ripple tank, a flat dipper makes plane waves; barriers show reflection, a submerged block (shallower water) shows refraction and a gap shows diffraction.",
-                "Diffraction effects become significant when the wavelength is comparable to the gap width.",
-                "With microwaves, a metal grille between a transmitter and a receiver shows polarisation: the signal changes as the grille is rotated.",
-                "With light, rotate one polarising filter in front of another and watch the brightness change."
+                {
+                  "lead": "Make waves",
+                  "text": "A vibrating straight dipper makes plane waves. A lamp above casts bright and dark lines on paper below.",
+                  "why": "The shadows let you see the wavefronts and measure the wavelength."
+                },
+                {
+                  "lead": "Reflection",
+                  "text": "Put a straight barrier at an angle. The waves bounce off with the angle of reflection equal to the angle of incidence."
+                },
+                {
+                  "lead": "Refraction",
+                  "text": "Lay a glass plate in the tank to make shallower water. The waves slow down there, their wavelength shortens, and they change direction if they meet the edge at an angle."
+                },
+                {
+                  "lead": "Diffraction",
+                  "text": "Make a gap with two barriers. The waves spread out beyond it.",
+                  "why": "The spreading is greatest when the gap is about the same size as the wavelength."
+                }
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "Polarisation with microwaves and light"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "📡",
+                  "lead": "Microwaves:",
+                  "text": "a transmitter sends polarised microwaves to a receiver. Put a **metal grille** between them and rotate it. The signal changes from strongest to weakest every 90°."
+                },
+                {
+                  "emoji": "🧲",
+                  "lead": "Why the grille works:",
+                  "text": "with its rods parallel to the wave's electric field, the field drives currents in the rods and the wave is absorbed. Turned through 90°, it passes."
+                },
+                {
+                  "emoji": "🔦",
+                  "lead": "Light:",
+                  "text": "look through a **polarising filter** and rotate it. If the brightness changes, the light reaching it is plane-polarised."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "To describe showing that light is polarised, the marks go to two things: using a polarising filter, and the brightness changing as you rotate it."
+            },
+            {
+              "type": "quick-check",
+              "q": "Water waves of wavelength 2 cm meet a gap 30 cm wide. What happens beyond the gap?",
+              "options": [
+                "They spread out a lot",
+                "They pass through with little spreading",
+                "They are reflected back"
+              ],
+              "answer": 1,
+              "right": "Right. The gap is much wider than the wavelength, so diffraction is small.",
+              "wrong": "Not quite. Spreading is biggest when the gap is about one wavelength wide."
             }
           ]
         }
@@ -207,8 +960,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "36978e46-be03-4c9f-ab71-b2a81ec1db2f",
       "10b81db7-fd15-4879-bac5-675394a09636",
@@ -221,8 +974,10 @@
       "b629c983-ee32-42cb-97b5-b44f75007076",
       "2867d8a5-c227-41ed-8d31-3358a6cd7425"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "f91ac0d9-8769-4bdb-b243-ef468caf9adb",
+      "4b58bfbe-5d44-479d-913e-b630555ee966",
+      "bb7c0201-0cc5-45cb-bca6-37bbb86658e5"
+    ]
   }
 }

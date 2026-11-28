@@ -10,3 +10,11 @@
 - **Hard for a beginner**: mark schemes disagree on wording a student will use ("active transport of sucrose" is credited by one scheme and refused by another; water moving "down a concentration gradient" is ignored). The note warns of neither.
 - **Maths**: none. A tracer question needs rate = distance ÷ time; the rebuild adds it with a worked sum (60 ÷ 0.75 = 80 cm per hour) and a practice with realistic phloem speeds.
 - **Format**: no stops, key-points used, extras headed "Detail this course asks for", checks lack marking points, no worked examples though every course has usable questions.
+
+## Check
+
+- Audit complete (10 lines, every heading covered); every line is fixed in the note.
+- Practice slider: shortest time raised from 0.5 to 0.75 hours, so the fastest rate is 120 cm per hour instead of an unrealistic 180.
+- Tips checked against every scheme: "active transport of sucrose" is refused by one scheme and credited by two others; "down a concentration gradient" ignored and "lowers the water potential gradient" refused, as stated.
+- Worked sums (45 ÷ 60 = 0.75; 60 ÷ 0.75 = 80; 42 ÷ 0.6 = 70) correct; checks and quick checks are not copies of pack questions.
+- Three worked examples match their pack questions and schemes. Signed.

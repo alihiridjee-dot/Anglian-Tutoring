@@ -122,8 +122,8 @@
             "alt": "Find a wire's resistivity from the gradient of its resistance–length graph and its diameter.",
             "question": "A graph of R against L has a gradient of {g} Ω m⁻¹. The wire's diameter is {d} mm. Calculate the resistivity, in units of 10⁻⁷ Ω m.",
             "variables": [
-              { "id": "g", "min": 2, "max": 20, "step": 0.5 },
-              { "id": "d", "min": 0.2, "max": 0.5, "step": 0.01 }
+              { "id": "g", "min": 2, "max": 10, "step": 0.5 },
+              { "id": "d", "min": 0.2, "max": 0.4, "step": 0.01 }
             ],
             "answer": { "formula": "g * 3.14159265 * (d / 1000) ^ 2 / 4 * 10000000", "unit": "× 10⁻⁷ Ω m", "decimals": 2, "tolerance_percent": 1 },
             "working": ["A = π × ({d} × 10⁻³)² ÷ 4", "ρ = gradient × A = {g} × A", "ρ = {answer} × 10⁻⁷ Ω m"]
@@ -173,7 +173,7 @@
           "items": [
             { "emoji": "📍", "lead": "y-intercept:", "text": "the **e.m.f.** E, the terminal p.d. when no current flows." },
             { "emoji": "↘️", "lead": "Gradient:", "text": "**−r**, so the internal resistance is minus the gradient." },
-            { "emoji": "⏱️", "lead": "Slow changes:", "text": "to see how r changes as a cell runs down over hours, a **data logger** records V and I automatically over the long time needed." }
+            { "emoji": "⏱️", "lead": "Slow changes:", "text": "a **data logger** records V and I automatically, so it suits readings that must be taken over many hours, or changes too fast to read by eye." }
           ]
         },
         {
@@ -225,12 +225,12 @@
           "diagram": {
             "kind": "figure",
             "title": "A thermistor calibration curve",
-            "alt": "Output p.d. across the fixed resistor against temperature. The curve rises from 0.8 V at 0 °C through 1.7 V at 20 °C, 2.8 V at 40 °C and 3.6 V at 60 °C to 4.1 V at 80 °C, getting less steep as it rises.",
+            "alt": "Output p.d. across the fixed resistor against temperature. The curve rises from 0.8 V at 0 °C through 2.0 V at 20 °C, 2.9 V at 40 °C and 3.6 V at 60 °C to 4.1 V at 80 °C, getting less steep as it rises.",
             "brief": {
               "kind": "line-graph",
               "x": { "title": "temperature in °C", "min": 0, "max": 80, "step": 20 },
               "y": { "title": "output p.d. in V", "min": 0, "max": 5, "step": 1 },
-              "series": [{ "name": "output p.d.", "curve": true, "points": [[0, 0.8], [20, 1.7], [40, 2.8], [60, 3.6], [80, 4.1]] }]
+              "series": [{ "name": "output p.d.", "curve": true, "points": [[0, 0.8], [20, 2.0], [40, 2.9], [60, 3.6], [80, 4.1]] }]
             }
           }
         },
@@ -239,8 +239,8 @@
           "items": [
             "Use the curve above. The heater must switch off at **50 °C**. What p.d. should the switching circuit act at?",
             "Go up from 50 °C on the x-axis to the curve",
-            "Read across: halfway between 2.8 V at 40 °C and 3.6 V at 60 °C",
-            "Switch at about **3.2 V**"
+            "Read across: the curve is between 2.9 V at 40 °C and 3.6 V at 60 °C, a little above halfway because it bends",
+            "Switch at about **3.3 V**"
           ]
         },
         {
@@ -337,6 +337,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "0c266f4f-c0dd-490f-a5b0-112801d1a821",
       "8f51043c-daad-45a0-9555-b17a4062f76b",

@@ -7,7 +7,10 @@
   "sections": [
     {
       "heading": "Start here",
-      "stop": { "emoji": "🧭", "word": "The big picture" },
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -17,24 +20,52 @@
           "type": "analogy",
           "text": "Think of a tug of war. One team is enthalpy, the other is entropy. Temperature is how hard the entropy team can pull: the hotter it is, the stronger they get. The rope moves towards whichever team wins.",
           "map": [
-            { "emoji": "🔥", "lead": "The enthalpy team", "text": "is **ΔH**. Its pull doesn't change much with temperature." },
-            { "emoji": "🌡️", "lead": "The entropy team", "text": "is **TΔS**. It pulls harder as T rises." },
-            { "emoji": "🪢", "lead": "Where the rope goes", "text": "is **ΔG**: negative means the reaction can go." }
+            {
+              "emoji": "🔥",
+              "lead": "The enthalpy team",
+              "text": "is **ΔH**. Its pull doesn't change much with temperature."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "The entropy team",
+              "text": "is **TΔS**. It pulls harder as T rises."
+            },
+            {
+              "emoji": "🪢",
+              "lead": "Where the rope goes",
+              "text": "is **ΔG**: negative means the reaction can go."
+            }
           ]
         },
-        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
         {
           "type": "definitions",
           "items": [
-            { "term": "Feasible", "meaning": "Able to happen on its own, without a continuous input of energy. Also called spontaneous." },
-            { "term": "Gibbs free energy change, ΔG", "meaning": "The quantity whose sign says whether a reaction is feasible, in kJ mol⁻¹." },
-            { "term": "Kelvin, K", "meaning": "The temperature scale for T. Add 273 to a temperature in °C." }
+            {
+              "term": "Feasible",
+              "meaning": "Able to happen on its own, without a continuous input of energy. Also called spontaneous."
+            },
+            {
+              "term": "Gibbs free energy change, ΔG",
+              "meaning": "The quantity whose sign says whether a reaction is feasible, in kJ mol⁻¹."
+            },
+            {
+              "term": "Kelvin, K",
+              "meaning": "The temperature scale for T. Add 273 to a temperature in °C."
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "Which two quantities does the Gibbs equation combine?",
-          "options": ["Enthalpy change and entropy change", "Rate and activation energy", "Mass and temperature"],
+          "options": [
+            "Enthalpy change and entropy change",
+            "Rate and activation energy",
+            "Mass and temperature"
+          ],
           "answer": 0,
           "right": "Right. ΔH and ΔS, with T deciding how much ΔS counts.",
           "wrong": "Not quite. ΔG is about whether a reaction can happen, not how fast."
@@ -43,7 +74,10 @@
     },
     {
       "heading": "The Gibbs equation",
-      "stop": { "emoji": "⚖️", "word": "Balance two drivers" },
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Balance two drivers"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -54,22 +88,51 @@
           "label": "Gibbs free energy change",
           "formula": "ΔG = ΔH − TΔS",
           "arrows": [
-            { "point": "ΔG", "label": "Free energy change (kJ mol⁻¹)" },
-            { "point": "ΔH", "label": "Enthalpy change (kJ mol⁻¹)" },
-            { "point": "T", "label": "Temperature (K)" },
-            { "point": "ΔS", "label": "Entropy change (kJ K⁻¹ mol⁻¹)" }
+            {
+              "point": "ΔG",
+              "label": "Free energy change (kJ mol⁻¹)"
+            },
+            {
+              "point": "ΔH",
+              "label": "Enthalpy change (kJ mol⁻¹)"
+            },
+            {
+              "point": "T",
+              "label": "Temperature (K)"
+            },
+            {
+              "point": "ΔS",
+              "label": "Entropy change (kJ K⁻¹ mol⁻¹)"
+            }
           ],
-          "where": ["ΔS is usually given in J K⁻¹ mol⁻¹: divide by 1000 first."]
+          "where": [
+            "ΔS is usually given in J K⁻¹ mol⁻¹: divide by 1000 first."
+          ]
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "✅", "lead": "ΔG negative:", "text": "the reaction is **feasible**." },
-            { "emoji": "⚖️", "lead": "ΔG = 0:", "text": "the changeover point. The reaction is just feasible, and goes either way." },
-            { "emoji": "❌", "lead": "ΔG positive:", "text": "the reaction is **not feasible** at that temperature." }
+            {
+              "emoji": "✅",
+              "lead": "ΔG negative:",
+              "text": "the reaction is **feasible**."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "ΔG = 0:",
+              "text": "the changeover point. The reaction is just feasible, and goes either way."
+            },
+            {
+              "emoji": "❌",
+              "lead": "ΔG positive:",
+              "text": "the reaction is **not feasible** at that temperature."
+            }
           ]
         },
-        { "type": "subheading", "text": "Nitrogen dioxide forming N₂O₄ at 298 K" },
+        {
+          "type": "subheading",
+          "text": "Nitrogen dioxide forming N₂O₄ at 298 K"
+        },
         {
           "type": "worked",
           "items": [
@@ -86,11 +149,30 @@
             "alt": "Practise calculating the free energy change from the enthalpy change, the entropy change and the temperature.",
             "question": "A reaction has ΔH = **{h} kJ mol⁻¹** and ΔS = **{s} J K⁻¹ mol⁻¹**. Calculate ΔG at **{T} K**.",
             "variables": [
-              { "id": "h", "min": -150, "max": 150, "step": 10 },
-              { "id": "s", "min": -200, "max": 200, "step": 10 },
-              { "id": "T", "min": 250, "max": 1000, "step": 50 }
+              {
+                "id": "h",
+                "min": -150,
+                "max": 150,
+                "step": 10
+              },
+              {
+                "id": "s",
+                "min": -200,
+                "max": 200,
+                "step": 10
+              },
+              {
+                "id": "T",
+                "min": 250,
+                "max": 1000,
+                "step": 50
+              }
             ],
-            "answer": { "formula": "h - T*s/1000", "unit": "kJ mol⁻¹", "decimals": 1 },
+            "answer": {
+              "formula": "h - T*s/1000",
+              "unit": "kJ mol⁻¹",
+              "decimals": 1
+            },
             "working": [
               "ΔS = {s} ÷ 1000 kJ K⁻¹ mol⁻¹",
               "ΔG = ΔH − TΔS = {h} − ({T} × {s} ÷ 1000)",
@@ -101,9 +183,18 @@
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Using ΔS in J with ΔH in kJ", "right": "Divide ΔS by 1000, or multiply ΔH by 1000" },
-            { "wrong": "Putting T in °C", "right": "Add 273: 25 °C is 298 K" },
-            { "wrong": "Losing the minus of a minus", "right": "Write the brackets in: −57.2 − (298 × −0.1758)" }
+            {
+              "wrong": "Using ΔS in J with ΔH in kJ",
+              "right": "Divide ΔS by 1000, or multiply ΔH by 1000"
+            },
+            {
+              "wrong": "Putting T in °C",
+              "right": "Add 273: 25 °C is 298 K"
+            },
+            {
+              "wrong": "Losing the minus of a minus",
+              "right": "Write the brackets in: −57.2 − (298 × −0.1758)"
+            }
           ]
         },
         {
@@ -113,7 +204,11 @@
         {
           "type": "quick-check",
           "q": "A reaction has ΔH = −20 kJ mol⁻¹ and ΔS = +50 J K⁻¹ mol⁻¹. Is it feasible at 300 K?",
-          "options": ["Yes: ΔG = −35 kJ mol⁻¹", "No: ΔG = +15 kJ mol⁻¹", "Yes: ΔG = −15020 kJ mol⁻¹"],
+          "options": [
+            "Yes: ΔG = −35 kJ mol⁻¹",
+            "No: ΔG = +15 kJ mol⁻¹",
+            "Yes: ΔG = −15020 kJ mol⁻¹"
+          ],
           "answer": 0,
           "right": "Right. −20 − (300 × 0.050) = −35 kJ mol⁻¹.",
           "wrong": "Not quite. Change ΔS to kJ first, then take TΔS away from ΔH."
@@ -122,7 +217,10 @@
     },
     {
       "heading": "Temperature and feasibility",
-      "stop": { "emoji": "🌡️", "word": "When it flips" },
+      "stop": {
+        "emoji": "🌡️",
+        "word": "When it flips"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -131,10 +229,26 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🟢", "lead": "ΔH negative, ΔS positive:", "text": "both help. ΔG is negative at **every** temperature." },
-            { "emoji": "🔴", "lead": "ΔH positive, ΔS negative:", "text": "both hinder. ΔG is positive at **every** temperature." },
-            { "emoji": "❄️", "lead": "ΔH negative, ΔS negative:", "text": "feasible only at **low** temperature, where ΔH outweighs TΔS." },
-            { "emoji": "🔥", "lead": "ΔH positive, ΔS positive:", "text": "feasible only at **high** temperature, where TΔS outweighs ΔH." }
+            {
+              "emoji": "🟢",
+              "lead": "ΔH negative, ΔS positive:",
+              "text": "both help. ΔG is negative at **every** temperature."
+            },
+            {
+              "emoji": "🔴",
+              "lead": "ΔH positive, ΔS negative:",
+              "text": "both hinder. ΔG is positive at **every** temperature."
+            },
+            {
+              "emoji": "❄️",
+              "lead": "ΔH negative, ΔS negative:",
+              "text": "feasible only at **low** temperature, where ΔH outweighs TΔS."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "ΔH positive, ΔS positive:",
+              "text": "feasible only at **high** temperature, where TΔS outweighs ΔH."
+            }
           ]
         },
         {
@@ -143,16 +257,48 @@
             "kind": "slider",
             "alt": "Move the enthalpy change, entropy change and temperature to see the free energy change.",
             "inputs": [
-              { "id": "dH", "label": "Enthalpy change, ΔH", "unit": "kJ mol⁻¹", "min": -100, "max": 200, "step": 5, "value": 120 },
-              { "id": "dS", "label": "Entropy change, ΔS", "unit": "J K⁻¹ mol⁻¹", "min": -200, "max": 300, "step": 10, "value": 150 },
-              { "id": "T", "label": "Temperature, T", "unit": "K", "min": 100, "max": 2000, "step": 50, "value": 300 }
+              {
+                "id": "dH",
+                "label": "Enthalpy change, ΔH",
+                "unit": "kJ mol⁻¹",
+                "min": -100,
+                "max": 200,
+                "step": 5,
+                "value": 120
+              },
+              {
+                "id": "dS",
+                "label": "Entropy change, ΔS",
+                "unit": "J K⁻¹ mol⁻¹",
+                "min": -200,
+                "max": 300,
+                "step": 10,
+                "value": 150
+              },
+              {
+                "id": "T",
+                "label": "Temperature, T",
+                "unit": "K",
+                "min": 100,
+                "max": 2000,
+                "step": 50,
+                "value": 300
+              }
             ],
             "outputs": [
-              { "label": "ΔG = ΔH − TΔS", "unit": "kJ mol⁻¹", "formula": "dH - T * dS / 1000", "decimals": 1 }
+              {
+                "label": "ΔG = ΔH − TΔS",
+                "unit": "kJ mol⁻¹",
+                "formula": "dH - T * dS / 1000",
+                "decimals": 1
+              }
             ]
           }
         },
-        { "type": "subheading", "text": "ΔG against temperature" },
+        {
+          "type": "subheading",
+          "text": "ΔG against temperature"
+        },
         {
           "type": "paragraph",
           "text": "Plot ΔG against T and you get a straight line. It meets the ΔG axis at **ΔH**, and its gradient is **−ΔS**. Where it crosses zero, the reaction changes over."
@@ -162,14 +308,60 @@
           "diagram": {
             "kind": "line-graph",
             "alt": "ΔG against temperature for a reaction with ΔH = +120 kJ mol⁻¹ and ΔS = +150 J K⁻¹ mol⁻¹. The line starts at +120 and falls, crossing zero at 800 K. Above 800 K, ΔG is negative and the reaction is feasible.",
-            "x": { "label": "Temperature", "min": 0, "max": 1200, "ticks": [0, 400, 800, 1200], "unit": "K" },
-            "y": { "label": "ΔG", "zero": 0.4 },
-            "series": [{ "name": "ΔH = +120, ΔS = +150", "points": [[0, 1], [800, 0.4], [1200, 0.1]] }],
-            "markers": [{ "x": 800, "label": "ΔG = 0" }],
-            "bands": [{ "from": 800, "to": 1200, "label": "Feasible" }]
+            "x": {
+              "label": "Temperature",
+              "min": 0,
+              "max": 1200,
+              "ticks": [
+                0,
+                400,
+                800,
+                1200
+              ],
+              "unit": "K"
+            },
+            "y": {
+              "label": "ΔG",
+              "zero": 0.4
+            },
+            "series": [
+              {
+                "name": "ΔH = +120, ΔS = +150",
+                "points": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    800,
+                    0.4
+                  ],
+                  [
+                    1200,
+                    0.1
+                  ]
+                ]
+              }
+            ],
+            "markers": [
+              {
+                "x": 800,
+                "label": "ΔG = 0"
+              }
+            ],
+            "bands": [
+              {
+                "from": 800,
+                "to": 1200,
+                "label": "Feasible"
+              }
+            ]
           }
         },
-        { "type": "subheading", "text": "The changeover temperature" },
+        {
+          "type": "subheading",
+          "text": "The changeover temperature"
+        },
         {
           "type": "equation",
           "label": "Temperature where ΔG = 0",
@@ -191,10 +383,24 @@
             "alt": "Practise finding the temperature at which an endothermic reaction becomes feasible.",
             "question": "A reaction has ΔH = **+{h} kJ mol⁻¹** and ΔS = **+{s} J K⁻¹ mol⁻¹**. Calculate the lowest temperature, in K, at which it is feasible.",
             "variables": [
-              { "id": "h", "min": 100, "max": 200, "step": 10 },
-              { "id": "s", "min": 100, "max": 250, "step": 10 }
+              {
+                "id": "h",
+                "min": 100,
+                "max": 200,
+                "step": 10
+              },
+              {
+                "id": "s",
+                "min": 100,
+                "max": 250,
+                "step": 10
+              }
             ],
-            "answer": { "formula": "h * 1000 / s", "unit": "K", "decimals": 0 },
+            "answer": {
+              "formula": "h * 1000 / s",
+              "unit": "K",
+              "decimals": 0
+            },
             "working": [
               "ΔG = 0 when T = ΔH ÷ ΔS",
               "T = ({h} × 1000) ÷ {s}",
@@ -205,7 +411,11 @@
         {
           "type": "quick-check",
           "q": "A reaction has a negative ΔH and a negative ΔS. What happens to its feasibility as you heat it?",
-          "options": ["It becomes more feasible", "It becomes less feasible", "It doesn't change"],
+          "options": [
+            "It becomes more feasible",
+            "It becomes less feasible",
+            "It doesn't change"
+          ],
           "answer": 1,
           "right": "Yes. −TΔS is positive and grows with T, so ΔG becomes less negative, then positive.",
           "wrong": "Not quite. With ΔS negative, what sign is −TΔS, and what does a bigger T do to it?"
@@ -214,7 +424,10 @@
     },
     {
       "heading": "Rearranging the equation",
-      "stop": { "emoji": "🔁", "word": "Find the missing one" },
+      "stop": {
+        "emoji": "🔁",
+        "word": "Find the missing one"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -223,8 +436,16 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔥", "lead": "Find ΔH:", "text": "ΔH = ΔG + TΔS" },
-            { "emoji": "🎲", "lead": "Find ΔS:", "text": "ΔS = (ΔH − ΔG) ÷ T" }
+            {
+              "emoji": "🔥",
+              "lead": "Find ΔH:",
+              "text": "ΔH = ΔG + TΔS"
+            },
+            {
+              "emoji": "🎲",
+              "lead": "Find ΔS:",
+              "text": "ΔS = (ΔH − ΔG) ÷ T"
+            }
           ]
         },
         {
@@ -238,12 +459,24 @@
         },
         {
           "type": "paragraph",
-          "text": "Once you have ΔS, you can go one step further: use products minus reactants to find the standard entropy of one substance."
+          "text": "Once you have ΔS, you can go one step further: use **products minus reactants** to find the standard entropy of one substance."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Say the reaction is A(g) + B(g) → AB(g), with S(A) = 150 and S(B) = 200 J K⁻¹ mol⁻¹.",
+            "ΔS = S(AB) − (150 + 200) = −100",
+            "S(AB) = 350 − 100 = **250 J K⁻¹ mol⁻¹**"
+          ]
         },
         {
           "type": "quick-check",
           "q": "At 400 K, a reaction has ΔG = −10 kJ mol⁻¹ and ΔS = +25 J K⁻¹ mol⁻¹. What is ΔH?",
-          "options": ["0 kJ mol⁻¹", "−20 kJ mol⁻¹", "+9990 kJ mol⁻¹"],
+          "options": [
+            "0 kJ mol⁻¹",
+            "−20 kJ mol⁻¹",
+            "+9990 kJ mol⁻¹"
+          ],
           "answer": 0,
           "right": "Right. ΔH = ΔG + TΔS = −10 + (400 × 0.025) = 0.",
           "wrong": "Not quite. Use ΔH = ΔG + TΔS, with ΔS in kJ."
@@ -252,7 +485,10 @@
     },
     {
       "heading": "Feasible is not fast",
-      "stop": { "emoji": "🐢", "word": "Kinetics can block" },
+      "stop": {
+        "emoji": "🐢",
+        "word": "Kinetics can block"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -261,22 +497,45 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Activation energy, Ea", "meaning": "The minimum energy colliding particles need to react." }
+            {
+              "term": "Activation energy, Ea",
+              "meaning": "The minimum energy colliding particles need to react."
+            }
           ]
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "⛰️", "lead": "High activation energy:", "text": "very few collisions have enough energy, so the rate is **too slow** to notice, even though ΔG is negative." },
-            { "emoji": "💎", "lead": "Example:", "text": "diamond turning into graphite has a negative ΔG, but at room temperature it is far too slow to see." },
-            { "emoji": "⚡", "lead": "A catalyst:", "text": "lowers the activation energy and speeds the reaction up. It does not change ΔG." },
-            { "emoji": "📋", "lead": "Standard values:", "text": "ΔG from data tables is for standard conditions. Different concentrations or pressures can change the real answer." }
+            {
+              "emoji": "⛰️",
+              "lead": "High activation energy:",
+              "text": "very few collisions have enough energy, so the rate is **too slow** to notice, even though ΔG is negative."
+            },
+            {
+              "emoji": "💎",
+              "lead": "Example:",
+              "text": "diamond turning into graphite has a negative ΔG, but at room temperature it is far too slow to see."
+            },
+            {
+              "emoji": "⚡",
+              "lead": "A catalyst:",
+              "text": "lowers the activation energy and speeds the reaction up. It does not change ΔG."
+            },
+            {
+              "emoji": "📋",
+              "lead": "Standard values:",
+              "text": "ΔG from data tables is for standard conditions. Different concentrations or pressures can change the real answer."
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "Methane and oxygen have a very negative ΔG for burning, yet a mixture sits unchanged at room temperature. Why?",
-          "options": ["ΔG is positive at room temperature", "The activation energy is high, so the rate is tiny", "The entropy change is zero"],
+          "options": [
+            "ΔG is positive at room temperature",
+            "The activation energy is high, so the rate is tiny",
+            "The entropy change is zero"
+          ],
           "answer": 1,
           "right": "Yes. It is feasible, but it needs a spark to get over the activation energy.",
           "wrong": "Not quite. ΔG says it can happen. What decides how fast?"
@@ -289,42 +548,65 @@
       "q": "State the Gibbs equation and the condition for a reaction to be feasible.",
       "a": "ΔG = ΔH − TΔS. A reaction is feasible when ΔG is negative (zero is the changeover point).",
       "marks": 2,
-      "points": ["**ΔG = ΔH − TΔS**.", "Feasible when **ΔG is negative** (or zero)."]
+      "points": [
+        "**ΔG = ΔH − TΔS**.",
+        "Feasible when **ΔG is negative** (or zero)."
+      ]
     },
     {
       "q": "For H₂O(l) → H₂O(g), ΔH = +44.0 kJ mol⁻¹ and ΔS = +118.9 J K⁻¹ mol⁻¹. Calculate ΔG at 298 K and say whether water boils at this temperature.",
       "a": "ΔG = 44.0 − (298 × 0.1189) = 44.0 − 35.4322 = +8.57 kJ mol⁻¹. ΔG is positive, so boiling is not feasible at 298 K.",
       "marks": 3,
-      "points": ["ΔS = 0.1189 kJ K⁻¹ mol⁻¹ and ΔG = 44.0 − (298 × 0.1189).", "ΔG = **+8.57 kJ mol⁻¹**.", "Positive, so **not feasible** at 298 K."]
+      "points": [
+        "ΔS = 0.1189 kJ K⁻¹ mol⁻¹ and ΔG = 44.0 − (298 × 0.1189).",
+        "ΔG = **+8.57 kJ mol⁻¹**.",
+        "Positive, so **not feasible** at 298 K."
+      ]
     },
     {
       "q": "A reaction has ΔH = +92.0 kJ mol⁻¹ and ΔS = +200 J K⁻¹ mol⁻¹. Calculate the lowest temperature, in °C, at which it is feasible.",
       "a": "T = ΔH ÷ ΔS = 92.0 ÷ 0.200 = 460 K. 460 − 273 = 187 °C.",
       "marks": 2,
-      "points": ["T = 92.0 ÷ 0.200 = **460 K**.", "460 − 273 = **187 °C**."]
+      "points": [
+        "T = 92.0 ÷ 0.200 = **460 K**.",
+        "460 − 273 = **187 °C**."
+      ]
     },
     {
-      "q": "An exothermic reaction has a negative entropy change. Explain how increasing the temperature affects its feasibility.",
-      "a": "As T rises, −TΔS becomes more positive, so ΔG becomes less negative and then positive. The reaction becomes less feasible, and is not feasible above T = ΔH ÷ ΔS.",
+      "q": "An endothermic reaction has a positive entropy change. Explain how increasing the temperature affects its feasibility.",
+      "a": "As T rises, TΔS gets bigger, so −TΔS becomes more negative. ΔG becomes less positive and then negative. The reaction becomes more feasible, and is feasible above T = ΔH ÷ ΔS.",
       "marks": 2,
-      "points": ["**−TΔS becomes more positive** as T rises.", "So **ΔG becomes less negative** (then positive): less feasible."]
+      "points": [
+        "**TΔS gets bigger** as T rises, so −TΔS is more negative.",
+        "So **ΔG becomes less positive** (then negative): more feasible."
+      ]
     },
     {
       "q": "Explain why a reaction with a negative ΔG may not happen at room temperature.",
       "a": "ΔG only shows that the reaction is thermodynamically feasible. If the activation energy is high, the rate is too slow to observe.",
       "marks": 2,
-      "points": ["ΔG says nothing about the **rate**.", "A **high activation energy** makes the reaction too slow."]
+      "points": [
+        "ΔG says nothing about the **rate**.",
+        "A **high activation energy** makes the reaction too slow."
+      ]
     },
     {
       "q": "At 500 K a reaction has ΔG = −30.0 kJ mol⁻¹ and ΔS = +40.0 J K⁻¹ mol⁻¹. Calculate ΔH.",
       "a": "ΔH = ΔG + TΔS = −30.0 + (500 × 0.0400) = −30.0 + 20.0 = −10.0 kJ mol⁻¹.",
       "marks": 2,
-      "points": ["ΔH = ΔG + TΔS, with ΔS = 0.0400 kJ K⁻¹ mol⁻¹.", "ΔH = **−10.0 kJ mol⁻¹**."]
+      "points": [
+        "ΔH = ΔG + TΔS, with ΔS = 0.0400 kJ K⁻¹ mol⁻¹.",
+        "ΔH = **−10.0 kJ mol⁻¹**."
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 5.2.2d", "OCR 5.2.2e", "OCR 5.2.2f"],
+      "spec_codes": [
+        "OCR 5.2.2d",
+        "OCR 5.2.2e",
+        "OCR 5.2.2f"
+      ],
       "worked_example": {
         "exemplar_id": "88c1aafe-053a-45d9-a957-91066117a991",
         "source": "OCR jun 2017, Paper 1, Q18(b)(iii)",
@@ -344,11 +626,20 @@
       }
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 13B.18", "EDEX 13B.19", "EDEX 13B.20", "EDEX 13B.21", "EDEX 13B.22"],
+      "spec_codes": [
+        "EDEX 13B.18",
+        "EDEX 13B.19",
+        "EDEX 13B.20",
+        "EDEX 13B.21",
+        "EDEX 13B.22"
+      ],
       "extra": [
         {
           "heading": "Free energy and the equilibrium constant",
-          "stop": { "emoji": "📈", "word": "ΔG and K" },
+          "stop": {
+            "emoji": "📈",
+            "word": "ΔG and K"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -359,17 +650,38 @@
               "label": "Free energy and K",
               "formula": "ΔG = −RT ln K",
               "arrows": [
-                { "point": "ΔG", "label": "In J mol⁻¹ here, not kJ" },
-                { "point": "R", "label": "Gas constant, 8.31 J K⁻¹ mol⁻¹" },
-                { "point": "K", "label": "Equilibrium constant" }
+                {
+                  "point": "ΔG",
+                  "label": "In J mol⁻¹ here, not kJ"
+                },
+                {
+                  "point": "R",
+                  "label": "Gas constant, 8.31 J K⁻¹ mol⁻¹"
+                },
+                {
+                  "point": "K",
+                  "label": "Equilibrium constant"
+                }
               ]
             },
             {
               "type": "rows",
               "items": [
-                { "emoji": "✅", "lead": "ΔG negative:", "text": "ln K is positive, so **K > 1**. The products are favoured." },
-                { "emoji": "⚖️", "lead": "ΔG = 0:", "text": "ln K = 0, so K = 1." },
-                { "emoji": "❌", "lead": "ΔG positive:", "text": "ln K is negative, so **K < 1**. The reactants are favoured." }
+                {
+                  "emoji": "✅",
+                  "lead": "ΔG negative:",
+                  "text": "ln K is positive, so **K > 1**. The products are favoured."
+                },
+                {
+                  "emoji": "⚖️",
+                  "lead": "ΔG = 0:",
+                  "text": "ln K = 0, so K = 1."
+                },
+                {
+                  "emoji": "❌",
+                  "lead": "ΔG positive:",
+                  "text": "ln K is negative, so **K < 1**. The reactants are favoured."
+                }
               ]
             },
             {
@@ -386,8 +698,18 @@
                 "kind": "practice",
                 "alt": "Practise finding ln K from the free energy change at 298 K.",
                 "question": "A reaction has ΔG = **{g} kJ mol⁻¹** at 298 K. Calculate ln K. Use R = 8.31 J K⁻¹ mol⁻¹.",
-                "variables": [{ "id": "g", "min": -60, "max": 60, "step": 5 }],
-                "answer": { "formula": "-g*1000/(8.31*298)", "decimals": 2 },
+                "variables": [
+                  {
+                    "id": "g",
+                    "min": -60,
+                    "max": 60,
+                    "step": 5
+                  }
+                ],
+                "answer": {
+                  "formula": "-g*1000/(8.31*298)",
+                  "decimals": 2
+                },
                 "working": [
                   "ΔG = {g} × 1000 J mol⁻¹",
                   "ln K = −ΔG ÷ RT = −({g} × 1000) ÷ (8.31 × 298)",
@@ -395,7 +717,10 @@
                 ]
               }
             },
-            { "type": "subheading", "text": "Using the total entropy instead" },
+            {
+              "type": "subheading",
+              "text": "Using the total entropy instead"
+            },
             {
               "type": "paragraph",
               "text": "ΔG and ΔStotal give the same verdict, because ΔStotal = −ΔG ÷ T. A negative ΔG is a positive ΔStotal. Mark schemes accept either method, including setting ΔStotal = 0 to find a minimum temperature."
@@ -403,7 +728,11 @@
             {
               "type": "quick-check",
               "q": "A reaction has ΔG = +15 kJ mol⁻¹. What can you say about K?",
-              "options": ["K > 1", "K = 1", "K < 1"],
+              "options": [
+                "K > 1",
+                "K = 1",
+                "K < 1"
+              ],
               "answer": 2,
               "right": "Right. Positive ΔG gives a negative ln K, so K is less than 1.",
               "wrong": "Not quite. ln K = −ΔG ÷ RT. What sign does that give?"
@@ -430,7 +759,9 @@
       }
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.1.8.2"],
+      "spec_codes": [
+        "AQA 3.1.8.2"
+      ],
       "worked_example": {
         "exemplar_id": "e0ff44d9-d76a-4747-aef4-74b033a090e2",
         "source": "AQA jun 2024, Paper 1, Q08.8",
@@ -450,7 +781,12 @@
       }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 23.4.1", "CAIE 23.4.2", "CAIE 23.4.3", "CAIE 23.4.4"],
+      "spec_codes": [
+        "CAIE 23.4.1",
+        "CAIE 23.4.2",
+        "CAIE 23.4.3",
+        "CAIE 23.4.4"
+      ],
       "worked_example": {
         "exemplar_id": "1f0ba05d-0ada-4290-89ff-87b4e996ea16",
         "source": "CAMBRIDGE jun 2025, Paper 42, Q3(d)",
@@ -493,6 +829,8 @@
       "9a49f986-16ae-4c11-a56f-05d84bb798d5",
       "e0ff44d9-d76a-4747-aef4-74b033a090e2",
       "1f0ba05d-0ada-4290-89ff-87b4e996ea16"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

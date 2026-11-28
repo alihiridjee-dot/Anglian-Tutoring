@@ -175,22 +175,22 @@
           "columns": ["Run", "[P] / mol dm⁻³", "[Q] / mol dm⁻³", "Initial rate / mol dm⁻³ s⁻¹"],
           "rows": [
             ["1", "0.050", "0.10", "1.2 × 10⁻⁴"],
-            ["2", "0.150", "0.10", "3.6 × 10⁻⁴"],
-            ["3", "0.100", "0.20", "9.6 × 10⁻⁴"]
+            ["2", "0.050", "0.40", "4.8 × 10⁻⁴"],
+            ["3", "0.150", "0.20", "2.16 × 10⁻³"]
           ]
         },
         {
           "type": "worked",
           "items": [
-            "Runs 1 and 2: [P] × 3, [Q] the same, rate × 3. So **first order in P**.",
-            "Runs 1 and 3: [P] × 2 and [Q] × 2, rate × 8.",
-            "P alone gives × 2, so Q gives 8 ÷ 2 = 4. [Q] × 2 gives rate × 4, so **second order in Q**.",
-            "rate = k[P][Q]², overall order 3."
+            "Runs 1 and 2: [Q] × 4, [P] the same, rate × 4. So **first order in Q**.",
+            "Runs 1 and 3: [P] × 3 and [Q] × 2, rate × 18.",
+            "Q alone gives × 2, so P gives 18 ÷ 2 = 9. [P] × 3 gives rate × 9, so **second order in P**.",
+            "rate = k[P]²[Q], overall order 3."
           ]
         },
         {
           "type": "tip",
-          "text": "When asked to explain, give for each order the runs you compared, the concentration factor and the rate factor. The explanation marks need all three."
+          "text": "Mark schemes credit each order only with its evidence: the factor the concentration changed by and the factor the rate changed by. Say which runs you compared so the examiner can follow you."
         },
         {
           "type": "quick-check",
@@ -213,10 +213,10 @@
         {
           "type": "worked",
           "items": [
-            "rate = k[P][Q]², so k = rate ÷ ([P][Q]²)",
-            "Run 1: k = 1.2 × 10⁻⁴ ÷ (0.050 × 0.10²)",
-            "0.050 × 0.10² = 5.0 × 10⁻⁴",
-            "k = (1.2 × 10⁻⁴) ÷ (5.0 × 10⁻⁴) = **0.24**"
+            "rate = k[P]²[Q], so k = rate ÷ ([P]²[Q])",
+            "Run 1: k = 1.2 × 10⁻⁴ ÷ (0.050² × 0.10)",
+            "0.050² × 0.10 = 2.5 × 10⁻⁴",
+            "k = (1.2 × 10⁻⁴) ÷ (2.5 × 10⁻⁴) = **0.48**"
           ]
         },
         {
@@ -236,7 +236,7 @@
             },
             {
               "lead": "Flip the powers.",
-              "text": "k = 0.24 **dm⁶ mol⁻² s⁻¹**."
+              "text": "k = 0.48 **dm⁶ mol⁻² s⁻¹**."
             }
           ]
         },
@@ -260,7 +260,17 @@
         },
         {
           "type": "paragraph",
-          "text": "With k known, you can find a rate for any concentrations. For [P] = 0.080 and [Q] = 0.25 mol dm⁻³: rate = 0.24 × 0.080 × 0.25² = 0.0012 mol dm⁻³ s⁻¹."
+          "text": "With k known, you can find a rate for any concentrations, or turn the equation round to find a missing concentration."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "New rate: [P] = 0.080 and [Q] = 0.25 mol dm⁻³.",
+            "rate = 0.48 × 0.080² × 0.25 = **0.000768** mol dm⁻³ s⁻¹",
+            "Missing concentration: rate = 1.2 × 10⁻³ mol dm⁻³ s⁻¹ with [Q] = 0.10 mol dm⁻³.",
+            "[P]² = 1.2 × 10⁻³ ÷ (0.48 × 0.10) = 0.025",
+            "[P] = square root of 0.025 = **0.158** mol dm⁻³"
+          ]
         },
         {
           "type": "diagram",
@@ -284,8 +294,8 @@
           "type": "mistakes",
           "items": [
             {
-              "wrong": "k = [P][Q]² ÷ rate",
-              "right": "k = rate ÷ ([P][Q]²)"
+              "wrong": "k = [P]²[Q] ÷ rate",
+              "right": "k = rate ÷ ([P]²[Q])"
             },
             {
               "wrong": "Forgetting to square the second-order concentration",
@@ -430,7 +440,7 @@
         "think": [
           "Write the rate equation from the three orders; Z can be left out.",
           "Rearrange for k before putting in numbers.",
-          "Use run 1, give k to 3 significant figures, then cancel the units."
+          "Use run 1, give k to 2 or 3 significant figures, then cancel the units."
         ],
         "answer_points": [
           "**rate = k[X][Y]²** ([Z]⁰ may be shown).",
@@ -690,6 +700,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "f9a23e9a-f80d-4674-bab8-14006a186fcf",
       "5833d644-3521-4de2-9bc8-c8d85b8ba47e",

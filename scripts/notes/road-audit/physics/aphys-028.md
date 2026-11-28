@@ -8,3 +8,10 @@
 - **Misplaced**: the warning that E is not energy, field strength or Young modulus is OCR wording; it fits as one shared row. The 1/I method is OCR-only and belongs in its extra.
 - **Hard for a beginner**: no stops, no quick checks, three `key-points` blocks; "lost volts" is defined but never shown as a number; the V–I graph is a shape with no values.
 - **Maths**: checks are right (0.50 A and 1.2 V; 1.6 V and 0.20 Ω) and the slider uses the real equations, but there is no `practice` for E = I(R + r), and one check reuses a past paper's 2.4 Ω resistor.
+
+## Check
+
+- The first check ("distinguish e.m.f. from p.d. in terms of energy") was a past question's wording. Rewritten around a torch battery and bulb, with the same two marking points.
+- Worked through every sum (540 J, 4.5 V, 1.0 A, 4.0 V, 0.50 V, 0.60 Ω, 3.0 A and 3.0 V, the graph's 1.55 V and 0.50 Ω, 2.0 V and 0.80 Ω, every check and all four worked examples): all correct.
+- Slider and practice ranges give a positive terminal p.d. below E at both ends; the V–I graph matches its worked gradient.
+- Every audit line is fixed (protective resistor, warming, worked sums, parallel trail, disadvantages and the high-voltage supply, 1/I line in the OCR extra); tips agree with every scheme in the pack.
