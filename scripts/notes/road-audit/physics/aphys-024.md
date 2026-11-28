@@ -8,3 +8,11 @@
 - **Misplaced**: ideal meters and either axis for I or V are AQA-only but sit in the shared stop. The OCR practical is rightly in OCR's extra, under a heading the brief now forbids.
 - **Hard for a beginner**: no stops, no quick checks, `key-points` everywhere. "Gradient is 1 ÷ R" comes with no graph to point at.
 - **Maths**: the check sums are right (8.0 Ω and 11 Ω). There is no practice for R = V ÷ I. Checks have no marking points.
+
+## Check
+
+- The Ohm's law quick check restaged the LED "straight above a threshold" question used as a worked example. Replaced with a pick-the-graph check.
+- The lamp quick check copied a past question (resistance as the current falls). Replaced with "which change raises the resistance".
+- The LED protective-resistor worked sum restaged a past question's set-up and unknown. Now it finds the current from a given resistor (7.0 ÷ 330 = 21 mA).
+- The Ohm's law tip said schemes need "both parts"; one scheme also accepts "directly proportional". Reworded to name both.
+- Worked examples, figures (lamp 12 Ω and 15 Ω, resistor 10 Ω) and the practice range re-worked by hand: right. Every audit line is fixed. Signed.

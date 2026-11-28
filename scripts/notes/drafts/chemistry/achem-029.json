@@ -3,322 +3,476 @@
   "concept_id": "achem-029",
   "subject": "chemistry",
   "title": "Rate equations and orders",
-  "key_idea": "A rate equation links the rate to the concentrations of reactants: rate = k[A]ᵐ[B]ⁿ. The orders m and n are found by experiment, not from the balanced equation. The rate constant k has units that depend on the overall order.",
+  "key_idea": "A **rate equation**, rate = k[A]ᵐ[B]ⁿ, links the rate to the concentrations of the reactants. The orders m and n are 0, 1 or 2 and come only from experiments. k is the **rate constant**; its units depend on the overall order.",
   "sections": [
     {
-      "heading": "Rate equations and orders",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A rate equation shows how the rate depends on concentration. This section covers the terms and how to write one."
+          "text": "Some reactants speed a reaction up a lot when you add more of them. Others make no difference at all. A rate equation says exactly how much each concentration matters."
         },
+        {
+          "type": "equation",
+          "label": "The rate equation",
+          "formula": "rate = k[A]ᵐ[B]ⁿ",
+          "arrows": [
+            { "point": "k", "label": "Rate constant" },
+            { "point": "[A]", "label": "Concentration of A (mol dm⁻³)" },
+            { "point": "ᵐ", "label": "Order with respect to A" },
+            { "point": "ⁿ", "label": "Order with respect to B" }
+          ],
+          "where": ["rate is in mol dm⁻³ s⁻¹"]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Rate equation",
-              "meaning": "An equation that links the rate of reaction to the concentrations of the reactants."
+              "term": "Rate of reaction",
+              "meaning": "The change in concentration of a reactant or product per unit time."
             },
             {
-              "term": "Order of reaction",
-              "meaning": "The power to which the concentration of a reactant is raised in the rate equation."
+              "term": "Order with respect to a reactant",
+              "meaning": "The **power** its concentration is raised to in the rate equation."
             },
             {
               "term": "Overall order",
-              "meaning": "The sum of the orders with respect to each reactant."
+              "meaning": "The **sum** of the orders, m + n."
             },
             {
               "term": "Rate constant, k",
-              "meaning": "The constant in the rate equation. It is fixed at a given temperature."
+              "meaning": "The constant of proportionality in the rate equation. Fixed at one temperature."
             }
           ]
         },
         {
-          "type": "equation",
-          "label": "Rate equation",
-          "formula": "rate = k[A]ᵐ[B]ⁿ",
-          "arrows": [
-            {
-              "point": "k",
-              "label": "Rate constant"
-            },
-            {
-              "point": "[A]",
-              "label": "Concentration of A (mol/dm³)"
-            },
-            {
-              "point": "ᵐ",
-              "label": "Order for A: 0, 1 or 2"
-            },
-            {
-              "point": "[B]ⁿ",
-              "label": "Concentration and order of B"
-            }
-          ],
-          "where": ["rate in mol/dm³/s"]
-        },
-        {
-          "type": "list",
-          "items": [
-            "The orders are found **by experiment**. They cannot be read from the coefficients in the balanced equation.",
-            "Only reactants (and sometimes catalysts) appear in the rate equation. Products usually do not.",
-            "A reactant with order 0 does not appear, because [A]⁰ = 1."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Orders come from experiments, not from the balanced equation.",
-            "Overall order is the sum of the individual orders.",
-            "The orders are 0, 1 or 2."
-          ]
+          "type": "quick-check",
+          "q": "rate = k[A]²[B]. What is the overall order?",
+          "options": ["2", "3", "1"],
+          "answer": 1,
+          "right": "Yes. Add the powers: 2 + 1 = 3.",
+          "wrong": "Not quite. The overall order is the sum of the powers. B has a power of 1."
         }
       ]
     },
     {
       "heading": "What each order means",
+      "stop": { "emoji": "🔢", "word": "Zero, one or two" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The order tells you how the rate changes when a concentration changes. This section covers the three orders."
+          "text": "The order tells you what happens to the rate when you change that one concentration."
         },
         {
-          "type": "table",
-          "columns": ["Order", "Doubling the concentration", "Effect on rate"],
-          "rows": [
-            ["0", "Rate is unchanged", "Rate does not depend on [A]"],
-            ["1", "Rate doubles", "Rate is proportional to [A]"],
-            ["2", "Rate quadruples", "Rate is proportional to [A]²"]
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "0️⃣",
+              "lead": "Zero order:",
+              "text": "changing [A] has **no effect**. [A]⁰ = 1, so A is left out of the rate equation."
+            },
+            {
+              "emoji": "1️⃣",
+              "lead": "First order:",
+              "text": "rate ∝ [A]. Double [A] and the rate doubles; triple it and the rate triples."
+            },
+            {
+              "emoji": "2️⃣",
+              "lead": "Second order:",
+              "text": "rate ∝ [A]². Double [A] and the rate goes up 4 times; triple it and it goes up 9 times."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Choose the order and a factor by which the concentration is multiplied, and see how many times faster the rate becomes.",
+            "alt": "Choose the order and the factor a concentration is multiplied by, and see how many times faster the rate becomes.",
             "inputs": [
               {
                 "id": "order",
                 "label": "Order with respect to A",
                 "choices": [
-                  {
-                    "label": "Zero",
-                    "value": 0
-                  },
-                  {
-                    "label": "First",
-                    "value": 1
-                  },
-                  {
-                    "label": "Second",
-                    "value": 2
-                  }
+                  { "label": "Zero", "value": 0 },
+                  { "label": "First", "value": 1 },
+                  { "label": "Second", "value": 2 }
                 ]
               },
-              {
-                "id": "factor",
-                "label": "Concentration is multiplied by",
-                "min": 1,
-                "max": 4,
-                "step": 0.5,
-                "value": 2
-              }
+              { "id": "factor", "label": "Concentration is multiplied by", "min": 1, "max": 4, "step": 0.5, "value": 2 }
             ],
-            "outputs": [
-              {
-                "label": "Rate is multiplied by",
-                "formula": "factor ^ order",
-                "decimals": 2
-              }
-            ]
+            "outputs": [{ "label": "Rate is multiplied by", "formula": "factor ^ order", "decimals": 2 }]
           }
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "Orders come **only from experiments**. The numbers in the balanced equation don't tell you them."
+        },
+        {
+          "type": "paragraph",
+          "text": "For example, 2-bromo-2-methylpropane reacts with hydroxide ions one to one, yet rate = k[(CH₃)₃CBr]. The reaction is zero order with respect to OH⁻."
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Order 1: rate is multiplied by the same factor.",
-            "Order 2: rate is multiplied by the factor squared."
+            {
+              "wrong": "Using the balancing numbers as the orders",
+              "right": "Orders come from rate data"
+            },
+            {
+              "wrong": "Writing a zero-order reactant as [B]",
+              "right": "Leave it out, or write [B]⁰"
+            },
+            {
+              "wrong": "Thinking second order means the rate doubles",
+              "right": "It goes up by the factor squared"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A reaction is second order in C. [C] is halved. What happens to the rate?",
+          "options": ["It halves", "It falls to a quarter", "It stays the same"],
+          "answer": 1,
+          "right": "Right. (½)² = ¼.",
+          "wrong": "Not quite. Second order: square the factor the concentration changed by."
         }
       ]
     },
     {
-      "heading": "Finding orders from initial-rate data",
+      "heading": "Orders from initial rates",
+      "stop": { "emoji": "🔍", "word": "Compare two runs" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The initial rate is measured in separate experiments with different starting concentrations. This section covers how to read the orders from the results."
-        },
-        {
-          "type": "paragraph",
-          "text": "Compare two experiments where only one concentration changes. The change in rate shows the order."
-        },
-        {
-          "type": "table",
-          "columns": ["Experiment", "[A] / mol/dm³", "[B] / mol/dm³", "Initial rate / mol/dm³/s"],
-          "rows": [
-            ["1", "0.10", "0.10", "2.0 × 10⁻⁴"],
-            ["2", "0.20", "0.10", "4.0 × 10⁻⁴"],
-            ["3", "0.20", "0.20", "1.6 × 10⁻³"]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Experiments 1 and 2: [A] doubles and the rate doubles, so the reaction is first order in A.",
-            "Experiments 2 and 3: [B] doubles and the rate increases four times, so it is second order in B.",
-            "The rate equation is rate = k[A][B]². The overall order is 3."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Change one concentration at a time and compare the rates.",
-            "Rate × 2 for concentration × 2 means order 1; rate × 4 means order 2; no change means order 0."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "The rate constant and its units",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Once the rate equation is known, k is found by rearranging it. This section covers the calculation and the units."
+          "text": "In the initial-rates method you do several runs with different starting concentrations, and measure the rate right at the start of each."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Rearrange.",
-              "text": "For rate = k[A][B]², k = rate ÷ ([A][B]²)."
+              "lead": "Pick two runs",
+              "text": "where only one concentration changes.",
+              "why": "Then the change in rate is caused by that reactant alone."
             },
             {
-              "lead": "Substitute.",
-              "text": "Use any one experiment, such as experiment 1: k = 2.0 × 10⁻⁴ ÷ (0.10 × 0.10²) = 0.20."
+              "lead": "Find both factors.",
+              "text": "How many times did the concentration change? How many times did the rate change?"
             },
             {
-              "lead": "Find the units.",
-              "text": "Put the units of rate and concentration into the rearranged equation and cancel."
+              "lead": "Match them.",
+              "text": "Same factor: first order. Factor squared: second order. Rate unchanged: zero order."
+            },
+            {
+              "lead": "If two change at once,",
+              "text": "take out the effect of the order you already know, and see what is left."
             }
           ]
         },
         {
           "type": "table",
-          "columns": ["Overall order", "Units of k"],
+          "columns": ["Run", "[P] / mol dm⁻³", "[Q] / mol dm⁻³", "Initial rate / mol dm⁻³ s⁻¹"],
           "rows": [
-            ["0", "mol dm⁻³ s⁻¹"],
-            ["1", "s⁻¹"],
-            ["2", "dm³ mol⁻¹ s⁻¹"],
-            ["3", "dm⁶ mol⁻² s⁻¹"]
+            ["1", "0.050", "0.10", "1.2 × 10⁻⁴"],
+            ["2", "0.150", "0.10", "3.6 × 10⁻⁴"],
+            ["3", "0.100", "0.20", "9.6 × 10⁻⁴"]
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Runs 1 and 2: [P] × 3, [Q] the same, rate × 3. So **first order in P**.",
+            "Runs 1 and 3: [P] × 2 and [Q] × 2, rate × 8.",
+            "P alone gives × 2, so Q gives 8 ÷ 2 = 4. [Q] × 2 gives rate × 4, so **second order in Q**.",
+            "rate = k[P][Q]², overall order 3."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "When asked to explain, give for each order the runs you compared, the concentration factor and the rate factor. The explanation marks need all three."
+        },
+        {
+          "type": "quick-check",
+          "q": "Between two runs, [X] is multiplied by 4 and the rate is multiplied by 4. What is the order in X?",
+          "options": ["Zero", "First", "Second"],
+          "answer": 1,
+          "right": "Yes. The rate changes by the same factor as the concentration.",
+          "wrong": "Not quite. Second order would give 4² = 16."
+        }
+      ]
+    },
+    {
+      "heading": "The rate constant",
+      "stop": { "emoji": "🔑", "word": "Find k, find units" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Once you know the rate equation, rearrange it for k and put in any one run's numbers."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "rate = k[P][Q]², so k = rate ÷ ([P][Q]²)",
+            "Run 1: k = 1.2 × 10⁻⁴ ÷ (0.050 × 0.10²)",
+            "0.050 × 0.10² = 5.0 × 10⁻⁴",
+            "k = (1.2 × 10⁻⁴) ÷ (5.0 × 10⁻⁴) = **0.24**"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Units of k"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Write units in.",
+              "text": "k = (mol dm⁻³ s⁻¹) ÷ (mol dm⁻³)³, one lot of mol dm⁻³ for each power."
+            },
+            {
+              "lead": "Cancel.",
+              "text": "One mol dm⁻³ cancels, leaving 1 ÷ (mol dm⁻³)² × s⁻¹."
+            },
+            {
+              "lead": "Flip the powers.",
+              "text": "k = 0.24 **dm⁶ mol⁻² s⁻¹**."
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "0️⃣", "lead": "Overall order 0:", "text": "mol dm⁻³ s⁻¹" },
+            { "emoji": "1️⃣", "lead": "Overall order 1:", "text": "s⁻¹" },
+            { "emoji": "2️⃣", "lead": "Overall order 2:", "text": "dm³ mol⁻¹ s⁻¹" },
+            { "emoji": "3️⃣", "lead": "Overall order 3:", "text": "dm⁶ mol⁻² s⁻¹" },
+            { "emoji": "4️⃣", "lead": "Overall order 4:", "text": "dm⁹ mol⁻³ s⁻¹" }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each extra order adds dm³ mol⁻¹. So the units of k also tell you the overall order."
+        },
+        {
+          "type": "subheading",
+          "text": "Using the rate equation"
+        },
+        {
+          "type": "paragraph",
+          "text": "With k known, you can find a rate for any concentrations. For [P] = 0.080 and [Q] = 0.25 mol dm⁻³: rate = 0.24 × 0.080 × 0.25² = 0.0012 mol dm⁻³ s⁻¹."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A calculation of a rate constant for a reaction that is first order in A and first order in B, with new numbers each time.",
-            "question": "For a reaction with rate = k[A][B], the rate is {rate} mol/dm³/s when [A] = {a} mol/dm³ and [B] = {b} mol/dm³. Calculate k.",
+            "alt": "Practise calculating a rate constant for a reaction that is second order in one reactant.",
+            "question": "rate = k[D]². When [D] = **{d}** mol dm⁻³ the initial rate is **{r} × 10⁻³** mol dm⁻³ s⁻¹. Calculate k.",
             "variables": [
-              {
-                "id": "rate",
-                "min": 0.002,
-                "max": 0.02,
-                "step": 0.002
-              },
-              {
-                "id": "a",
-                "min": 0.1,
-                "max": 0.5,
-                "step": 0.1
-              },
-              {
-                "id": "b",
-                "min": 0.1,
-                "max": 0.5,
-                "step": 0.1
-              }
+              { "id": "d", "min": 0.1, "max": 0.2, "step": 0.02 },
+              { "id": "r", "min": 2, "max": 8, "step": 0.5 }
             ],
-            "answer": {
-              "formula": "rate / (a * b)",
-              "unit": "dm³ mol⁻¹ s⁻¹",
-              "decimals": 3
-            },
-            "working": ["k = rate ÷ ([A][B])", "k = {rate} ÷ ({a} × {b}) = {answer} dm³ mol⁻¹ s⁻¹"]
+            "answer": { "formula": "r * 0.001 / (d * d)", "unit": "dm³ mol⁻¹ s⁻¹", "decimals": 3, "tolerance_percent": 1 },
+            "working": [
+              "k = rate ÷ [D]²",
+              "k = {r} × 10⁻³ ÷ {d}²",
+              "k = **{answer}** dm³ mol⁻¹ s⁻¹"
+            ]
           }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "k = [P][Q]² ÷ rate",
+              "right": "k = rate ÷ ([P][Q]²)"
+            },
+            {
+              "wrong": "Forgetting to square the second-order concentration",
+              "right": "Write the powers in before you press any keys"
+            },
+            {
+              "wrong": "Giving k with no units",
+              "right": "Units are a separate mark: always work them out"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "A rearrangement upside down loses the method mark. Write k = rate ÷ (…) before putting in numbers."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which change alters the value of k?",
+          "options": ["Doubling [P]", "Raising the temperature", "Halving [Q]"],
+          "answer": 1,
+          "right": "Right. k is fixed at one temperature; concentrations change the rate, not k.",
+          "wrong": "Not quite. Changing a concentration changes the rate. What else could change k itself?"
+        }
+      ]
+    },
+    {
+      "heading": "More terms you'll meet",
+      "stop": { "emoji": "📚", "word": "Three more words" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Three more terms go with rate equations. The next notes use them in full."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Half-life, t½",
+              "meaning": "The time for the concentration of a reactant to fall to **half** its value. Constant for a first-order reaction."
+            },
+            {
+              "term": "Rate-determining step",
+              "meaning": "The **slowest step** in a mechanism. Only species in it, or before it, appear in the rate equation."
+            },
+            {
+              "term": "Intermediate",
+              "meaning": "A species made in one step of a mechanism and used up in a later one."
+            }
+          ]
         },
         {
           "type": "list",
           "items": [
-            "k is constant at a fixed temperature. A catalyst, or a rise in temperature, changes it.",
-            "A rise in temperature increases k, and so the rate. The Arrhenius equation (see its own note) explains how."
+            "k changes with temperature: a higher temperature gives a larger k.",
+            "Changing a concentration does not change k; it changes the rate."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Rearrange the rate equation for k.",
-            "The units of k depend on the overall order."
-          ]
+          "type": "quick-check",
+          "q": "A reactant is zero order. What does that suggest about the rate-determining step?",
+          "options": [
+            "The reactant is in the rate-determining step",
+            "The reactant only reacts after the rate-determining step",
+            "The reaction has no rate-determining step"
+          ],
+          "answer": 1,
+          "right": "Yes. It isn't in the slow step, so its concentration doesn't affect the rate.",
+          "wrong": "Not quite. Only species in or before the slowest step appear in the rate equation."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Define the term order of reaction.",
-      "a": "The power to which the concentration of a reactant is raised in the rate equation (how the rate depends on that concentration).",
-      "marks": 1
+      "q": "Define the term order of reaction with respect to a reactant.",
+      "a": "The power to which the concentration of that reactant is raised in the rate equation.",
+      "marks": 1,
+      "points": ["The **power** of the reactant's **concentration** in the rate equation."]
     },
     {
-      "q": "The rate of a reaction is unchanged when the concentration of X doubles, and doubles when the concentration of Y doubles. Write the rate equation.",
-      "a": "rate = k[Y]. The order with respect to X is 0, so X does not appear.",
-      "marks": 2
+      "q": "rate = k[G]²[H]. Give the overall order and the units of k. The rate is in mol dm⁻³ s⁻¹.",
+      "a": "Overall order 3. k = rate ÷ [G]²[H], so units are (mol dm⁻³ s⁻¹) ÷ (mol dm⁻³)³ = dm⁶ mol⁻² s⁻¹.",
+      "marks": 2,
+      "points": ["Overall order **3**.", "k in **dm⁶ mol⁻² s⁻¹**."]
     },
     {
-      "q": "A reaction has rate = k[A]²[B]. When [A] = 0.20 mol/dm³ and [B] = 0.10 mol/dm³ the rate is 3.2 × 10⁻³ mol/dm³/s. Calculate k and give its units.",
-      "a": "k = rate ÷ ([A]²[B]) = 3.2 × 10⁻³ ÷ (0.20² × 0.10) = 0.80. Units: dm⁶ mol⁻² s⁻¹.",
-      "marks": 3
+      "q": "In run 1, [S] = 0.020 and [T] = 0.10 mol dm⁻³. In run 2, [S] = 0.060 and [T] = 0.10. In run 3, [S] = 0.020 and [T] = 0.30. The rates are 5.0 × 10⁻⁵, 5.0 × 10⁻⁵ and 4.5 × 10⁻⁴ mol dm⁻³ s⁻¹. Deduce the rate equation.",
+      "a": "Runs 1 and 2: [S] × 3, rate unchanged, so zero order in S. Runs 1 and 3: [T] × 3, rate × 9, so second order in T. rate = k[T]².",
+      "marks": 3,
+      "points": [
+        "[S] × 3, rate unchanged: **zero order in S**.",
+        "[T] × 3, rate × 9: **second order in T**.",
+        "**rate = k[T]²**."
+      ]
+    },
+    {
+      "q": "rate = k[P][Q]². [P] is halved and [Q] is tripled. By what factor does the rate change?",
+      "a": "0.5 × 3² = 0.5 × 9 = 4.5. The rate goes up 4.5 times.",
+      "marks": 2,
+      "points": ["Factor = 0.5 × 3².", "Rate × **4.5**."]
+    },
+    {
+      "q": "Explain why the orders of a reaction cannot be found from its balanced equation.",
+      "a": "The rate depends on the slowest step of the mechanism, not on the overall equation, so the orders must be found by experiment.",
+      "marks": 2,
+      "points": [
+        "Rate depends on the **rate-determining step** of the mechanism.",
+        "So orders must be **found by experiment**."
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
       "spec_codes": ["OCR 5.1.1a", "OCR 5.1.1b", "OCR 5.1.1c"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Know the terms in 5.1.1a, including half-life and rate-determining step, which are covered in the next notes."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Interpret initial-rate data to find the order for each reactant.",
-                "Integrated forms of rate equations are not required."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "a8192971-b3a0-4f9f-940d-f7d85226bb01",
+        "source": "OCR jun 2025, Paper 1, Q18(b)",
+        "question": "Nitrogen monoxide reacts with oxygen: 2NO(g) + O₂(g) → 2NO₂(g)\n\nResults at a constant temperature:\n\nExperiment 1: [NO] 0.040, [O₂] 0.035 mol dm⁻³, rate 7.45 × 10⁻⁴ mol dm⁻³ s⁻¹\n\nExperiment 2: [NO] 0.040, [O₂] 0.070 mol dm⁻³, rate 1.49 × 10⁻³ mol dm⁻³ s⁻¹\n\nExperiment 3: [NO] 0.060, [O₂] 0.035 mol dm⁻³, rate 1.68 × 10⁻³ mol dm⁻³ s⁻¹\n\n**Determine the orders with respect to NO and O₂. Explain your reasoning. Determine the rate equation and calculate the rate constant, k, including units.**",
+        "marks": 5,
+        "think": [
+          "Experiments 1 and 2: only [O₂] changes. Compare the factors.",
+          "Experiments 1 and 3: only [NO] changes, by 1.5. Is the rate factor 1.5 or 1.5²?",
+          "Rearrange for k, use one experiment, then cancel the units."
+        ],
+        "answer_points": [
+          "[O₂] × 2, rate × 2: **first order** with respect to O₂.",
+          "[NO] × 1.5, rate × 2.25: **second order** with respect to NO.",
+          "**rate = k[NO]²[O₂]**.",
+          "k = 7.45 × 10⁻⁴ ÷ (0.040² × 0.035) = **13.3**.",
+          "Units: **dm⁶ mol⁻² s⁻¹**."
+        ],
+        "tip": "k to 2 significant figures or more is accepted. A wrong order still earns follow-on marks for k and units that fit it."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 16.1", "EDEX 16.2", "EDEX 16.7"],
+      "worked_example": {
+        "exemplar_id": "b1dde576-0079-4fa2-acfd-0cf01f8f8790",
+        "source": "EDEXCEL jun 2017, Paper 2, Q9(b)(ii)",
+        "question": "The initial rates method was used to investigate the orders with respect to reactants X, Y and Z. Initial concentrations in mol dm⁻³, rates in mol dm⁻³ s⁻¹:\n\nRun 1: X 0.00100, Y 0.00300, Z 0.00600, rate 2.17 × 10⁻⁶\n\nRun 2: X 0.00100, Y 0.00600, Z 0.00600, rate 8.68 × 10⁻⁶\n\nRun 3: X 0.00050, Y 0.00600, Z 0.00600, rate 4.34 × 10⁻⁶\n\nRun 4: X 0.00300, Y 0.00300, Z 0.00300, rate 6.51 × 10⁻⁶\n\nThe reaction is first order in X, second order in Y and zero order in Z.\n\n**Give the rate equation for the reaction and hence calculate the rate constant, k, to an appropriate number of significant figures. Include units in your answer.**",
+        "marks": 4,
+        "think": [
+          "Write the rate equation from the three orders; Z can be left out.",
+          "Rearrange for k before putting in numbers.",
+          "Use run 1, give k to 3 significant figures, then cancel the units."
+        ],
+        "answer_points": [
+          "**rate = k[X][Y]²** ([Z]⁰ may be shown).",
+          "k = rate ÷ ([X][Y]²).",
+          "k = 2.17 × 10⁻⁶ ÷ (0.00100 × 0.00300²) = **241**.",
+          "Units: **dm⁶ mol⁻² s⁻¹**."
+        ],
+        "tip": "Any run can be used. A wrong rearrangement gets no follow-on marks for the value."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Two more terms",
+          "stop": { "emoji": "🧪", "word": "Eₐ and catalysts" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The terms for this course also include activation energy and heterogeneous and homogeneous catalysts. They are covered in earlier notes."
+              "text": "Your list of rate terms also includes these. The notes on temperature and on catalysts teach them in full."
             },
             {
-              "type": "list",
+              "type": "definitions",
               "items": [
-                "Be able to determine and use rate equations of the form rate = k[A]ᵐ[B]ⁿ.",
-                "Deduce an order from initial-rate data."
+                {
+                  "term": "Activation energy, Eₐ",
+                  "meaning": "The minimum energy colliding particles need for a reaction to happen."
+                },
+                {
+                  "term": "Homogeneous catalyst",
+                  "meaning": "A catalyst in the **same phase** as the reactants."
+                },
+                {
+                  "term": "Heterogeneous catalyst",
+                  "meaning": "A catalyst in a **different phase** from the reactants."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "H⁺(aq) appears in a rate equation for a reaction between aqueous reactants, but is not used up. What is it?",
+              "options": ["A homogeneous catalyst", "A heterogeneous catalyst", "An intermediate"],
+              "answer": 0,
+              "right": "Right. Not used up, same phase as the reactants.",
+              "wrong": "Not quite. It is regenerated, and it is aqueous like the reactants."
             }
           ]
         }
@@ -326,20 +480,116 @@
     },
     "aqa_alevel": {
       "spec_codes": ["AQA 3.1.9.1"],
+      "worked_example": {
+        "exemplar_id": "1fca2d69-a503-433d-ba1e-2efa740b479b",
+        "source": "AQA jun 2017, Paper 2, Q03.1",
+        "question": "The rate equation for the reaction between compounds C and D is rate = k[C][D].\n\nIn one experiment at 25 °C, the initial rate is 3.1 × 10⁻³ mol dm⁻³ s⁻¹ when the initial concentration of C is 0.48 mol dm⁻³ and of D is 0.23 mol dm⁻³.\n\n**Calculate a value for the rate constant at this temperature and give its units.**",
+        "marks": 3,
+        "think": [
+          "Rearrange: k = rate ÷ ([C][D]).",
+          "Put the numbers in and give at least 2 significant figures.",
+          "Overall order 2, so cancel to dm³ mol⁻¹ s⁻¹."
+        ],
+        "answer_points": [
+          "k = 3.1 × 10⁻³ ÷ (0.48 × 0.23).",
+          "k = **2.8 × 10⁻²**.",
+          "Units: **mol⁻¹ dm³ s⁻¹**."
+        ],
+        "tip": "The units mark is separate, and the units can be written in any order."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "k and temperature",
+          "stop": { "emoji": "🌡️", "word": "The Arrhenius equation" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Know that k varies with temperature according to the Arrhenius equation, covered in its own note."
+              "text": "k is only constant at one temperature. A higher temperature gives a much larger k, because a greater proportion of molecules have at least Eₐ."
             },
             {
-              "type": "list",
-              "items": [
-                "Explain the qualitative effect of temperature on k: k increases as T increases.",
-                "Equations and the gas constant are given when needed."
+              "type": "equation",
+              "label": "The Arrhenius equation",
+              "formula": "k = Ae^(−Eₐ/RT)",
+              "arrows": [
+                { "point": "A", "label": "Arrhenius constant" },
+                { "point": "Eₐ", "label": "Activation energy (J mol⁻¹)" },
+                { "point": "R", "label": "Gas constant, 8.31 J K⁻¹ mol⁻¹" },
+                { "point": "T", "label": "Temperature (K)" }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A = 4.0 × 10¹⁰ s⁻¹, Eₐ = 75 kJ mol⁻¹ = 75 000 J mol⁻¹, T = 320 K.",
+                "Eₐ ÷ RT = 75 000 ÷ (8.31 × 320) = 28.204",
+                "e^(−28.204) = 5.639 × 10⁻¹³",
+                "k = 4.0 × 10¹⁰ × 5.639 × 10⁻¹³ = **2.26 × 10⁻² s⁻¹**",
+                "At 330 K the same sum gives 5.30 × 10⁻² s⁻¹: a 10 K rise more than doubles k."
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "The straight-line form"
+            },
+            {
+              "type": "equation",
+              "label": "Arrhenius equation, log form",
+              "formula": "ln k = −Eₐ/R × 1/T + ln A"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "📉",
+                  "lead": "Plot:",
+                  "text": "ln k up the side against 1/T along the bottom. You get a straight line."
+                },
+                {
+                  "emoji": "📐",
+                  "lead": "Gradient:",
+                  "text": "**−Eₐ/R**, so Eₐ = −gradient × R."
+                },
+                {
+                  "emoji": "📍",
+                  "lead": "Intercept:",
+                  "text": "ln A, where 1/T = 0."
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Practise finding the activation energy from the gradient of a graph of ln k against 1/T.",
+                "question": "A graph of ln k against 1/T has a gradient of **−{g} K**. R = 8.31 J K⁻¹ mol⁻¹. Calculate Eₐ in kJ mol⁻¹.",
+                "variables": [{ "id": "g", "min": 5000, "max": 12000, "step": 250 }],
+                "answer": { "formula": "g * 8.31 / 1000", "unit": "kJ mol⁻¹", "decimals": 1 },
+                "working": [
+                  "Gradient = −Eₐ/R, so Eₐ = {g} × 8.31 J mol⁻¹",
+                  "Divide by 1000: Eₐ = **{answer}** kJ mol⁻¹"
+                ]
+              }
+            },
+            {
+              "type": "mistakes",
+              "items": [
+                {
+                  "wrong": "Using Eₐ in kJ with R in J",
+                  "right": "Turn Eₐ into J mol⁻¹ first"
+                },
+                {
+                  "wrong": "Using the temperature in °C",
+                  "right": "Always use kelvin"
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A catalyst lowers Eₐ. What happens to the gradient of the ln k against 1/T line?",
+              "options": ["It gets steeper", "It gets less steep", "It stays the same"],
+              "answer": 1,
+              "right": "Yes. Gradient = −Eₐ/R, so a smaller Eₐ gives a shallower line.",
+              "wrong": "Not quite. The gradient is −Eₐ/R. What happens to it if Eₐ is smaller?"
             }
           ]
         }
@@ -347,20 +597,89 @@
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 26.1.1", "CAIE 26.1.2", "CAIE 26.1.4"],
+      "worked_example": {
+        "exemplar_id": "81a8ce60-bd8a-4148-b861-b68492552645",
+        "source": "CAMBRIDGE jun 2024, Paper 42, Q5(a)(i)",
+        "question": "Nitrosyl chloride forms from nitrogen monoxide and chlorine: 2NO + Cl₂ → 2NOCl\n\nInitial rates, in mol dm⁻³ min⁻¹:\n\nExperiment 1: [NO] 0.0250, [Cl₂] 0.0150 mol dm⁻³, rate 3.68 × 10⁻²\n\nExperiment 2: [NO] 0.0750, [Cl₂] 0.0150 mol dm⁻³, rate 3.32 × 10⁻¹\n\nExperiment 3: [NO] 0.0500, [Cl₂] 0.0600 mol dm⁻³, rate 5.89 × 10⁻¹\n\n**Use the data to deduce the rate equation for this reaction. Explain your reasoning.**",
+        "marks": 3,
+        "think": [
+          "Experiments 1 and 2: only [NO] changes, by 3. The rate changes by 9.",
+          "Experiments 1 and 3: both change. Take out the effect of NO first.",
+          "[NO] × 2 alone gives × 4, so what does [Cl₂] × 4 give?"
+        ],
+        "answer_points": [
+          "[NO] × 3, rate × 9: **second order** with respect to NO.",
+          "[NO] × 2 and [Cl₂] × 4, rate × 16: **first order** with respect to Cl₂.",
+          "**rate = k[NO]²[Cl₂]**."
+        ],
+        "tip": "Each order needs its numbers: the concentration factor, the rate factor, then the order."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Orders from graphs",
+          "stop": { "emoji": "📊", "word": "Read the shape" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Be able to construct a rate equation and calculate an initial rate from concentration data."
+              "text": "You can also find an order from a graph, or from half-lives. The rate graphs note shows how to draw and measure them."
             },
             {
-              "type": "list",
+              "type": "diagram",
+              "diagram": {
+                "kind": "line-graph",
+                "alt": "Rate against concentration for three orders. Zero order is a flat line. First order is a straight line through the origin. Second order is a curve through the origin that gets steeper.",
+                "x": { "label": "Concentration of A", "min": 0, "max": 1, "ticks": [0, 0.25, 0.5, 0.75, 1] },
+                "y": { "label": "Initial rate" },
+                "series": [
+                  { "name": "Zero order", "points": [[0, 0.45], [0.25, 0.45], [0.5, 0.45], [0.75, 0.45], [1, 0.45]] },
+                  { "name": "First order", "points": [[0, 0], [0.25, 0.225], [0.5, 0.45], [0.75, 0.675], [1, 0.9]] },
+                  { "name": "Second order", "points": [[0, 0], [0.25, 0.056], [0.5, 0.225], [0.75, 0.506], [1, 0.9]] }
+                ]
+              }
+            },
+            {
+              "type": "rows",
               "items": [
-                "Deduce orders from initial-rate data, from concentration–time graphs and by the half-life method.",
-                "Calculate k using the initial rates and the rate equation, or using k = 0.693 ÷ t½ for a first-order reaction."
+                {
+                  "emoji": "➖",
+                  "lead": "Zero order:",
+                  "text": "rate–concentration is flat; concentration–time is a straight line going down."
+                },
+                {
+                  "emoji": "📏",
+                  "lead": "First order:",
+                  "text": "rate–concentration is a straight line through the origin; concentration–time is a curve with a **constant half-life**."
+                },
+                {
+                  "emoji": "⤴️",
+                  "lead": "Second order:",
+                  "text": "rate–concentration is a curve getting steeper; on concentration–time, each half-life is longer than the last."
+                }
               ]
+            },
+            {
+              "type": "equation",
+              "label": "Rate constant from half-life (first order)",
+              "formula": "k = 0.693 / t½",
+              "arrows": [
+                { "point": "k", "label": "Rate constant (s⁻¹)" },
+                { "point": "t½", "label": "Half-life (s)" }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A first-order reaction has t½ = 45 s.",
+                "k = 0.693 ÷ 45 = **0.0154 s⁻¹**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "On a concentration–time graph, [A] falls from 0.80 to 0.40 in 30 s and from 0.40 to 0.20 in another 30 s. What is the order in A?",
+              "options": ["Zero", "First", "Second"],
+              "answer": 1,
+              "right": "Right. A constant half-life means first order.",
+              "wrong": "Not quite. Compare the two half-lives. Are they the same?"
             }
           ]
         }
@@ -369,8 +688,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "f9a23e9a-f80d-4674-bab8-14006a186fcf",
       "5833d644-3521-4de2-9bc8-c8d85b8ba47e",
@@ -383,8 +702,11 @@
       "cd972dab-9ad3-4e0d-a584-b972659641c6",
       "e51c6408-1a96-4606-a688-bf6ee245532b"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "a8192971-b3a0-4f9f-940d-f7d85226bb01",
+      "b1dde576-0079-4fa2-acfd-0cf01f8f8790",
+      "1fca2d69-a503-433d-ba1e-2efa740b479b",
+      "81a8ce60-bd8a-4148-b861-b68492552645"
+    ]
   }
 }

@@ -3,160 +3,331 @@
   "concept_id": "achem-028",
   "subject": "chemistry",
   "title": "Catalysts",
-  "key_idea": "A catalyst speeds up a reaction without being used up. It gives an alternative route with a lower activation energy. More molecules then have enough energy to react, so more collisions are effective.",
+  "key_idea": "A **catalyst** speeds up a reaction without being used up. It gives an alternative route with a **lower activation energy**. At the same temperature, a greater proportion of molecules then have enough energy to react, so successful collisions happen more often.",
   "sections": [
     {
-      "heading": "How a catalyst works",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A catalyst changes the route of a reaction, not its start or end point. This section covers what it does and why the rate rises."
+          "text": "Many useful reactions are far too slow on their own. A catalyst makes them fast enough to use, often at a lower temperature. Most industrial processes depend on one."
         },
+        {
+          "type": "analogy",
+          "text": "Two towns sit either side of a high mountain. The old road climbs right over the top. A tunnel lets you go through at a much lower height. You start and finish in the same places, but far more drivers manage the trip.",
+          "map": [
+            {
+              "emoji": "⛰️",
+              "lead": "The mountain pass",
+              "text": "is the **uncatalysed route**, with a high activation energy."
+            },
+            {
+              "emoji": "🚇",
+              "lead": "The tunnel",
+              "text": "is the **catalysed route**: a different path with a lower barrier."
+            },
+            {
+              "emoji": "🏘️",
+              "lead": "The two towns",
+              "text": "are the reactants and products. Their energies do not change, so neither does ΔH."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Catalyst",
-              "meaning": "A substance that increases the rate of a reaction without being changed in chemical composition or amount."
+              "meaning": "A substance that increases the rate of a reaction without being changed in **chemical composition or amount** at the end."
             },
             {
               "term": "Catalysis",
-              "meaning": "The speeding up of a reaction by a catalyst."
+              "meaning": "Speeding up a reaction with a catalyst."
+            },
+            {
+              "term": "Activation energy, Eₐ",
+              "meaning": "The minimum energy colliding particles need to react."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The catalyst provides an **alternative reaction route**, with a different mechanism.",
-            "The new route has a **lower activation energy**.",
-            "More collisions have energy of at least the new, lower Eₐ, so more are effective.",
-            "The catalyst is not used up. It is regenerated at the end of the reaction.",
-            "It does not change the enthalpy change, or the position of equilibrium."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A catalyst gives an alternative route with a lower Eₐ.",
-            "It is not used up overall.",
-            "It does not change the reactants, products or enthalpy change."
-          ]
+          "type": "quick-check",
+          "q": "Which is true of a catalyst?",
+          "options": [
+            "It is used up as the reaction goes",
+            "It is present unchanged at the end",
+            "It makes the reaction more exothermic"
+          ],
+          "answer": 1,
+          "right": "Yes. It takes part, but it is regenerated, so the same amount is left.",
+          "wrong": "Not quite. Look at the definition: what is true of the catalyst at the end?"
         }
       ]
     },
     {
-      "heading": "Reaction profiles",
+      "heading": "A different route",
+      "stop": { "emoji": "🔀", "word": "New mechanism" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A reaction profile shows the energy along the reaction pathway. This section covers how to draw it with and without a catalyst."
+          "text": "A catalyst does not just push the old reaction harder. It takes part, giving a **different mechanism** with a lower activation energy, and is made again at the end."
+        },
+        {
+          "type": "subheading",
+          "text": "An example in solution"
+        },
+        {
+          "type": "paragraph",
+          "text": "Peroxodisulfate ions oxidise iodide ions slowly, because two negative ions repel each other. Aqueous Fe²⁺ ions speed it up in two steps."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "predictor",
-            "alt": "Pick the uncatalysed or the catalysed reaction and see its reaction profile, activation energy, enthalpy change and rate.",
-            "prompt": "Pick a reaction",
-            "result_labels": [
-              "Activation energy",
-              "Enthalpy change",
-              "Rate"
-            ],
-            "options": [
-              {
-                "label": "Uncatalysed",
-                "results": [
-                  "High: one tall peak",
-                  "Same for both",
-                  "Slower"
-                ],
-                "explanation": "The reactants must climb the whole energy barrier.",
-                "scene": {
-                  "kind": "energy-profile",
-                  "direction": "exothermic",
-                  "catalyst": false
-                }
-              },
-              {
-                "label": "Catalysed",
-                "results": [
-                  "Lower: a lower peak on a new route",
-                  "Same for both",
-                  "Faster"
-                ],
-                "explanation": "The lower route has a smaller barrier. The reactants and products are at the same energy as before.",
-                "scene": {
-                  "kind": "energy-profile",
-                  "direction": "exothermic",
-                  "catalyst": true
-                }
-              }
+            "kind": "trail",
+            "alt": "Fe²⁺ catalysis: Fe²⁺ reduces peroxodisulfate and becomes Fe³⁺, then Fe³⁺ oxidises iodide and becomes Fe²⁺ again.",
+            "stops": [
+              { "emoji": "🟢", "label": "Start", "word": "Fe²⁺" },
+              { "emoji": "1️⃣", "label": "Meets S₂O₈²⁻", "word": "Fe²⁺ → Fe³⁺" },
+              { "emoji": "2️⃣", "label": "Meets I⁻", "word": "Fe³⁺ → Fe²⁺" },
+              { "emoji": "🔁", "label": "Regenerated", "word": "Fe²⁺ again" }
             ]
           }
         },
         {
           "type": "list",
           "items": [
-            "Draw the same reactant and product levels for both reactions.",
-            "Draw the uncatalysed route as a higher peak.",
-            "Draw the catalysed route as a lower peak, and label both activation energies.",
-            "The enthalpy change, ΔH, is the same for both."
+            "Step 1: S₂O₈²⁻ + 2Fe²⁺ → 2SO₄²⁻ + 2Fe³⁺",
+            "Step 2: 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂",
+            "Add them and Fe²⁺ cancels: S₂O₈²⁻ + 2I⁻ → 2SO₄²⁻ + I₂",
+            "Each step is between oppositely charged ions, so each has a lower Eₐ."
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Both profiles start and finish at the same levels.",
-            "The catalysed peak is lower.",
-            "ΔH does not change."
+            {
+              "wrong": "\"A catalyst doesn't take part in the reaction\"",
+              "right": "It takes part, then is regenerated"
+            },
+            {
+              "wrong": "\"A catalyst gives the particles more energy\"",
+              "right": "It lowers the energy they need"
+            },
+            {
+              "wrong": "\"A catalyst changes ΔH\"",
+              "right": "Reactants and products are the same, so ΔH is the same"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In a two-step catalysed route, how can you tell which species is the catalyst?",
+          "options": [
+            "It appears only in the products of step 2",
+            "It is used in one step and made again in another",
+            "It is the species with the largest charge"
+          ],
+          "answer": 1,
+          "right": "Right. It cancels out of the overall equation.",
+          "wrong": "Not quite. A catalyst is not used up overall. What does that mean for the two steps?"
         }
       ]
     },
     {
-      "heading": "Catalysts and the Maxwell–Boltzmann distribution",
+      "heading": "Reaction profiles",
+      "stop": { "emoji": "⛰️", "word": "A lower hump" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The distribution of energies explains why a lower Eₐ gives a faster rate. This section covers how to show it."
+          "text": "A reaction profile shows energy along the route from reactants to products. With a catalyst, the start and finish stay the same; only the hump is lower."
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick the uncatalysed or the catalysed reaction and see its reaction profile, activation energy, enthalpy change and rate.",
+            "prompt": "Pick a route",
+            "result_labels": ["Activation energy", "Enthalpy change", "Rate"],
+            "options": [
+              {
+                "label": "Uncatalysed",
+                "results": ["High: one tall hump", "Same for both", "Slower"],
+                "explanation": "The reactants must climb the whole energy barrier.",
+                "scene": { "kind": "energy-profile", "direction": "exothermic", "catalyst": false }
+              },
+              {
+                "label": "Catalysed",
+                "results": ["Lower: a lower hump on a new route", "Same for both", "Faster"],
+                "explanation": "The new route has a smaller barrier. The reactants and products are at the same energy as before.",
+                "scene": { "kind": "energy-profile", "direction": "exothermic", "catalyst": true }
+              }
+            ]
+          }
+        },
+        {
+          "type": "steps",
           "items": [
-            "Draw one Maxwell–Boltzmann curve at one temperature.",
-            "Mark the uncatalysed Eₐ and a second, lower Eₐ for the catalysed route.",
-            "The area to the right of the lower Eₐ is bigger.",
-            "A greater proportion of molecules has enough energy to react, so the rate increases.",
-            "The curve itself does not change, because the temperature is the same."
+            {
+              "lead": "Axes.",
+              "text": "Energy (or enthalpy) up the side, progress of reaction along the bottom."
+            },
+            {
+              "lead": "Levels.",
+              "text": "Draw reactants and products once. An exothermic reaction has products lower."
+            },
+            {
+              "lead": "Two humps.",
+              "text": "Draw the uncatalysed hump high and the catalysed hump lower, both joining the same levels."
+            },
+            {
+              "lead": "Label.",
+              "text": "Arrow Eₐ from the reactants to the top of each hump, and ΔH from reactants to products.",
+              "why": "Eₐ is measured from the reactants, not from zero."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "The curve stays the same. Only Eₐ moves to the left.",
-            "A larger area lies beyond the lower Eₐ."
+            "Uncatalysed Eₐ = +240 kJ mol⁻¹; catalysed Eₐ = +140 kJ mol⁻¹; ΔH = −90 kJ mol⁻¹.",
+            "The catalyst lowers Eₐ by 240 − 140 = 100 kJ mol⁻¹",
+            "ΔH is −90 kJ mol⁻¹ on both routes",
+            "Reverse Eₐ, catalysed: 140 + 90 = **230 kJ mol⁻¹**"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A catalyst lowers the forward Eₐ by 50 kJ mol⁻¹. What happens to the reverse Eₐ?",
+          "options": [
+            "It also falls by 50 kJ mol⁻¹",
+            "It rises by 50 kJ mol⁻¹",
+            "It does not change"
+          ],
+          "answer": 0,
+          "right": "Yes. Both directions go over the same lower hump.",
+          "wrong": "Not quite. The product level stays put. How far is it now to the top of the hump?"
         }
       ]
     },
     {
-      "heading": "Homogeneous and heterogeneous catalysts",
+      "heading": "Catalysts on the Boltzmann curve",
+      "stop": { "emoji": "📈", "word": "Move the line" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Catalysts are grouped by their phase compared with the reactants. This section covers the two types and why catalysts matter in industry."
+          "text": "At a fixed temperature, the molecules' energies don't change, so the Boltzmann curve stays the same. The catalyst moves the Eₐ line to the left."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "One Maxwell–Boltzmann curve with two activation energy lines. The catalysed Eₐ is further left, so more of the area under the curve lies beyond it than beyond the uncatalysed Eₐ.",
+            "x": { "label": "Energy", "min": 0, "max": 10, "ticks": [0, 2, 4, 6, 8, 10] },
+            "y": { "label": "Number of molecules" },
+            "series": [
+              {
+                "name": "One temperature",
+                "points": [
+                  [0, 0],
+                  [0.5, 0.48],
+                  [1, 0.74],
+                  [1.5, 0.87],
+                  [2, 0.9],
+                  [2.5, 0.88],
+                  [3, 0.82],
+                  [3.5, 0.74],
+                  [4, 0.66],
+                  [5, 0.5],
+                  [6, 0.37],
+                  [7, 0.26],
+                  [8, 0.18],
+                  [9, 0.12],
+                  [10, 0.08]
+                ]
+              }
+            ],
+            "markers": [
+              { "x": 4.5, "label": "Eₐ with catalyst" },
+              { "x": 7, "label": "Eₐ without" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📌",
+              "lead": "The curve:",
+              "text": "unchanged, because the temperature is the same."
+            },
+            {
+              "emoji": "⬅️",
+              "lead": "The Eₐ line:",
+              "text": "moves left, to lower energy."
+            },
+            {
+              "emoji": "🟦",
+              "lead": "Area beyond Eₐ:",
+              "text": "bigger, so a **greater proportion of molecules** have enough energy to react."
+            },
+            {
+              "emoji": "🚀",
+              "lead": "So:",
+              "text": "a higher **frequency of successful collisions**, and a faster rate."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Drawing a new curve for the catalysed reaction",
+              "right": "One curve, two Eₐ lines"
+            },
+            {
+              "wrong": "\"More collisions happen\"",
+              "right": "A greater proportion of collisions succeed"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Name the area: the area under the curve beyond the lower Eₐ is larger. Then link it to more frequent successful collisions."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does a catalyst not make molecules collide more often?",
+          "options": [
+            "The temperature, and so the molecules' speeds, are unchanged",
+            "The catalyst slows the molecules down",
+            "Collisions only happen on the catalyst"
+          ],
+          "answer": 0,
+          "right": "Right. Same temperature, same speeds; only a greater proportion of collisions succeed.",
+          "wrong": "Not quite. What sets how fast molecules move?"
+        }
+      ]
+    },
+    {
+      "heading": "Same phase or different",
+      "stop": { "emoji": "🧪", "word": "Homo or hetero" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Catalysts are sorted by their physical state, or **phase**, compared with the reactants: solid, liquid, gas or aqueous solution."
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Homogeneous catalyst",
-              "meaning": "A catalyst in the same phase as the reactants."
+              "meaning": "In the **same phase** as the reactants, such as Fe²⁺(aq) with aqueous ions."
             },
             {
               "term": "Heterogeneous catalyst",
-              "meaning": "A catalyst in a different phase from the reactants, usually a solid with gaseous or liquid reactants."
+              "meaning": "In a **different phase** from the reactants, usually a solid with gases or liquids."
             }
           ]
         },
@@ -164,169 +335,330 @@
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "A sorting activity: decide whether each catalyst is homogeneous or heterogeneous.",
-            "prompt": "Sort each catalyst into the correct group.",
-            "groups": [
-              "Homogeneous",
-              "Heterogeneous"
-            ],
+            "alt": "Sort each catalyst into homogeneous or heterogeneous by comparing its state with the reactants' states.",
+            "prompt": "Compare the catalyst's state with the reactants'. Which type is it?",
+            "groups": ["Homogeneous", "Heterogeneous"],
             "items": [
-              {
-                "text": "Iron in the Haber process",
-                "group": 1
-              },
-              {
-                "text": "Aqueous H⁺ ions catalysing the formation of an ester",
-                "group": 0
-              },
-              {
-                "text": "Platinum in a catalytic converter",
-                "group": 1
-              },
-              {
-                "text": "Aqueous Fe²⁺ ions in a reaction between aqueous ions",
-                "group": 0
-              },
-              {
-                "text": "Vanadium(V) oxide in the contact process",
-                "group": 1
-              }
+              { "text": "Fe²⁺(aq) with S₂O₈²⁻(aq) and I⁻(aq)", "group": 0 },
+              { "text": "Cl atoms (g) breaking down ozone (g)", "group": 0 },
+              { "text": "H₂SO₄(l) with ethanoic acid (l) and ethanol (l)", "group": 0 },
+              { "text": "Iron (s) with N₂(g) and H₂(g)", "group": 1 },
+              { "text": "Zeolite (s) with alkane vapour (g) in cracking", "group": 1 },
+              { "text": "Al₂O₃ (s) with ethanol vapour (g)", "group": 1 }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "tip",
+          "text": "To classify, give both states: \"the catalyst is a solid and the reactants are gases\". The mark needs that reason, not just the type's name."
+        },
+        {
+          "type": "quick-check",
+          "q": "Solid nickel catalyses the reaction of hydrogen gas with a liquid oil. What type of catalyst is nickel?",
+          "options": ["Homogeneous", "Heterogeneous"],
+          "answer": 1,
+          "right": "Yes. A solid with a gas and a liquid: a different phase.",
+          "wrong": "Not quite. Compare nickel's state with the reactants' states."
+        }
+      ]
+    },
+    {
+      "heading": "Why industry uses them",
+      "stop": { "emoji": "🏭", "word": "Cheaper, faster" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Catalysts are worth a lot to industry, even expensive ones such as platinum."
+        },
+        {
+          "type": "rows",
           "items": [
-            "A **heterogeneous** catalyst gives a surface on which gas-phase reactants adsorb and react. A larger surface area is more effective.",
-            "A solid catalyst is easy to separate from the products.",
-            "Catalysts allow lower temperatures and pressures, which reduces energy demand.",
-            "Less energy from burning fossil fuels means lower CO₂ emissions.",
-            "Catalysts often let a reaction use fewer steps or less waste, which makes the process cheaper."
+            {
+              "emoji": "🌡️",
+              "lead": "Lower temperature:",
+              "text": "the same rate is reached with less heating, so **lower energy and fuel costs**."
+            },
+            {
+              "emoji": "⏱️",
+              "lead": "Faster rate:",
+              "text": "more product each hour from the same plant."
+            },
+            {
+              "emoji": "♻️",
+              "lead": "Not used up:",
+              "text": "one batch of catalyst works for a long time."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Equilibrium:",
+              "text": "a catalyst speeds up the forward and reverse reactions equally. Equilibrium is reached sooner, but its **position does not change**."
+            }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Some catalysts are toxic or hazardous, such as some heavy metal compounds. The benefits to the environment are weighed against this.",
-            "Catalysts can be poisoned by impurities, and some are expensive."
-          ]
+          "type": "paragraph",
+          "text": "For an exothermic reaction, a lower temperature also gives a higher equilibrium yield. The catalyst keeps the rate high enough at that temperature."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Same phase: homogeneous. Different phase: heterogeneous.",
-            "Catalysts reduce energy use, costs and CO₂ emissions.",
-            "Toxicity of some catalysts must be weighed against these benefits."
-          ]
+          "type": "tip",
+          "text": "Link the lower temperature to a lower energy or fuel cost. One mark scheme gives nothing for \"it reduces costs\" on its own."
+        },
+        {
+          "type": "quick-check",
+          "q": "A catalyst is added to a mixture at equilibrium. What happens?",
+          "options": [
+            "Only the forward rate rises",
+            "Both rates rise equally; the position stays the same",
+            "The position moves to the right"
+          ],
+          "answer": 1,
+          "right": "Right. Both directions use the same lower hump.",
+          "wrong": "Not quite. Does the lower hump help only one direction?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain how a catalyst increases the rate of a reaction.",
-      "a": "It provides an alternative reaction route with a lower activation energy. A greater proportion of collisions have energy of at least the lower activation energy, so more collisions are effective.",
-      "marks": 3
+      "q": "Define the term catalyst.",
+      "a": "A substance that increases the rate of a reaction without being changed in chemical composition or amount.",
+      "marks": 2,
+      "points": [
+        "**Increases the rate** of a reaction.",
+        "**Not changed** in composition or amount (not used up)."
+      ]
     },
     {
-      "q": "State what a catalyst changes and what it does not change in a reaction profile.",
-      "a": "It lowers the activation energy (the peak). It does not change the energy of the reactants or products, so the enthalpy change is the same.",
-      "marks": 2
+      "q": "A reaction has Eₐ = +180 kJ mol⁻¹ and ΔH = −60 kJ mol⁻¹. A catalyst lowers Eₐ by 75 kJ mol⁻¹. State the catalysed Eₐ, the catalysed ΔH, and the catalysed Eₐ for the reverse reaction.",
+      "a": "Catalysed Eₐ = 180 − 75 = +105 kJ mol⁻¹. ΔH is unchanged at −60 kJ mol⁻¹. Reverse Eₐ = 105 + 60 = +165 kJ mol⁻¹.",
+      "marks": 3,
+      "points": [
+        "Eₐ = **+105 kJ mol⁻¹**.",
+        "ΔH = **−60 kJ mol⁻¹** (unchanged).",
+        "Reverse Eₐ = **+165 kJ mol⁻¹**."
+      ]
     },
     {
-      "q": "Explain the difference between a homogeneous and a heterogeneous catalyst, with an example of each.",
-      "a": "A homogeneous catalyst is in the same phase as the reactants, for example aqueous H⁺ ions. A heterogeneous catalyst is in a different phase, for example solid iron in the Haber process.",
-      "marks": 4
+      "q": "At one temperature, 2% of molecules have energy above the uncatalysed Eₐ and 15% have energy above the catalysed Eₐ. Explain what this means for the rate.",
+      "a": "A much greater proportion of molecules can react when they collide, so successful collisions are more frequent and the rate is higher.",
+      "marks": 2,
+      "points": [
+        "Greater **proportion of molecules with E ≥ Eₐ**.",
+        "More **frequent successful collisions**, so faster rate."
+      ]
+    },
+    {
+      "q": "Fe³⁺(aq) ions catalyse a reaction between I⁻(aq) and S₂O₈²⁻(aq). Classify the catalyst and give a reason.",
+      "a": "Homogeneous, because the catalyst and the reactants are all in the same phase, aqueous solution.",
+      "marks": 1,
+      "points": ["**Homogeneous**: catalyst and reactants are all **aqueous**, the same phase."]
+    },
+    {
+      "q": "State the effect of a catalyst on the position of an equilibrium and on the time taken to reach it.",
+      "a": "The position does not change. Equilibrium is reached in less time, because the forward and reverse rates increase equally.",
+      "marks": 2,
+      "points": [
+        "**Position unchanged**.",
+        "Reached **sooner**: forward and reverse rates rise equally."
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 3.2.2c",
-        "OCR 3.2.2d"
-      ],
+      "spec_codes": ["OCR 3.2.2c", "OCR 3.2.2d"],
+      "worked_example": {
+        "exemplar_id": "b26eb870-4858-4df0-9e50-4e51cc798988",
+        "source": "OCR nov 2020, Paper 1, Q17(b)",
+        "question": "Methanol can be made industrially from carbon monoxide and hydrogen:\n\nCO(g) + 2H₂(g) ⇌ CH₃OH(g) ΔH = −91 kJ mol⁻¹\n\nA catalyst is used in this process.\n\n**State two ways that the use of catalysts helps chemical companies to make their processes more sustainable and less harmful to the environment.**",
+        "marks": 2,
+        "think": [
+          "What does a catalyst let the company change about the conditions?",
+          "Lower temperature means less energy is needed.",
+          "Less energy means less fuel burnt, so what happens to CO₂?"
+        ],
+        "answer_points": [
+          "The reaction can run at a **lower temperature**, so the energy demand is lower.",
+          "Less fossil fuel is burnt, so **less CO₂** is released."
+        ],
+        "tip": "Lower pressure is accepted in place of lower temperature, and a smaller carbon footprint in place of less fuel burnt."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Sustainability, weighed up",
+          "stop": { "emoji": "🌍", "word": "Greener, with care" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Know the sustainability benefits of catalysts and weigh them against toxicity."
+              "text": "Catalysts make processes more sustainable. You also need to weigh that against the harm some catalysts can do."
             },
             {
-              "type": "list",
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Why catalysts cut emissions: lower temperature, less energy needed, less fossil fuel burnt, less carbon dioxide released.",
+                "stops": [
+                  { "emoji": "🌡️", "label": "Lower temperature", "word": "Less heating" },
+                  { "emoji": "🔋", "label": "Energy demand", "word": "Falls" },
+                  { "emoji": "⛽", "label": "Fossil fuels", "word": "Less burnt" },
+                  { "emoji": "🌍", "label": "CO₂ emissions", "word": "Lower" }
+                ]
+              }
+            },
+            {
+              "type": "rows",
               "items": [
-                "Lower temperatures mean less energy from fossil fuels and so less CO₂.",
-                "Details of the catalysed processes are not required."
+                {
+                  "emoji": "♻️",
+                  "lead": "Other gains:",
+                  "text": "a catalyst can open a new route with fewer steps, less waste or a higher atom economy, and it can be reused."
+                },
+                {
+                  "emoji": "☠️",
+                  "lead": "The catch:",
+                  "text": "some catalysts are **toxic**, such as some heavy metal compounds. Making, using and disposing of them safely has a cost."
+                },
+                {
+                  "emoji": "⚖️",
+                  "lead": "Weigh it:",
+                  "text": "the benefit to the environment is set against that toxicity."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "How does a catalyst lower CO₂ emissions from a process?",
+              "options": [
+                "It absorbs the CO₂",
+                "It allows a lower temperature, so less fossil fuel is burnt",
+                "It changes ΔH so less heat is made"
+              ],
+              "answer": 1,
+              "right": "Yes. Less heating, less fuel, less CO₂.",
+              "wrong": "Not quite. Where does most of the CO₂ from a chemical plant come from?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 9.5",
-        "EDEX 9.6",
-        "EDEX 9.7",
-        "EDEX 9.8",
-        "EDEX 9.9"
-      ],
+      "spec_codes": ["EDEX 9.5", "EDEX 9.6", "EDEX 9.7", "EDEX 9.8", "EDEX 9.9"],
+      "worked_example": {
+        "exemplar_id": "f6163f4f-fb22-4034-8582-1f4b52c88fb6",
+        "source": "EDEXCEL jun 2019, Paper 3, Q6(c)(iv)",
+        "question": "Tungsten wire catalyses the decomposition of ammonia.\n\n2NH₃(g) → N₂(g) + 3H₂(g)\n\n**Describe the stages in the catalytic decomposition of ammonia by tungsten.**",
+        "marks": 3,
+        "think": [
+          "Tungsten is a solid and ammonia is a gas: this is surface catalysis.",
+          "Three stages: on to the surface, bonds break, products off the surface.",
+          "Name the bonds and the products."
+        ],
+        "answer_points": [
+          "**Adsorption** of ammonia onto the surface of the tungsten.",
+          "**N–H bonds** in ammonia weaken and break.",
+          "**Desorption** of nitrogen and hydrogen from the surface."
+        ],
+        "tip": "Write adsorption, not absorption: absorption gets no mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "How a solid surface works",
+          "stop": { "emoji": "🧲", "word": "On, react, off" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Know the use of a solid (heterogeneous) catalyst in gas-phase industrial reactions, and the economic benefits."
+              "text": "Many industrial reactions use gases and a solid catalyst. The solid provides a **surface** where the reaction happens."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Surface catalysis: reactant gases adsorb onto the solid, bonds weaken, the new substance forms, then the product desorbs from the surface.",
+                "stops": [
+                  { "emoji": "🧲", "label": "Adsorption", "word": "Gas sticks on" },
+                  { "emoji": "🪢", "label": "Bonds", "word": "Weaken, break" },
+                  { "emoji": "⚗️", "label": "Reaction", "word": "New bonds" },
+                  { "emoji": "🎈", "label": "Desorption", "word": "Product leaves" }
+                ]
+              }
+            },
+            {
+              "type": "definitions",
+              "items": [
+                {
+                  "term": "Adsorption",
+                  "meaning": "Reactant molecules attach to the **surface** of the solid. Not absorption, which means soaking right in."
+                },
+                {
+                  "term": "Desorption",
+                  "meaning": "Product molecules leave the surface, freeing it for more reactant."
+                }
+              ]
             },
             {
               "type": "list",
               "items": [
-                "Gas molecules adsorb onto the surface of the solid, react, then leave the surface.",
-                "The surface provides the place for the reaction and a lower Eₐ route.",
-                "A lower temperature or pressure cuts fuel and plant costs, and a faster rate raises output."
+                "In the Haber process, N₂ and H₂ adsorb onto iron. Their bonds weaken, N–H bonds form, and NH₃ desorbs.",
+                "Holding the molecules on the surface weakens their bonds and brings them close together, which lowers Eₐ.",
+                "A bigger surface area gives more places to react, so solid catalysts are used as powders, pellets or thin coatings on a mesh."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why are solid catalysts often spread thinly over a honeycomb support?",
+              "options": [
+                "To give a large surface area for adsorption",
+                "To keep the catalyst cool",
+                "So the gases dissolve in the catalyst"
+              ],
+              "answer": 0,
+              "right": "Right. More surface, more places for gas molecules to react, and less costly metal used.",
+              "wrong": "Not quite. Where on a solid catalyst does the reaction happen?"
             }
           ]
         }
       ]
     },
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.1.5.5"
-      ]
+      "spec_codes": ["AQA 3.1.5.5"],
+      "worked_example": {
+        "exemplar_id": "4ca5d882-08f0-44c8-b430-5d94ebc6951f",
+        "source": "AQA jun 2024, Paper 3, Q01.4",
+        "question": "Aspirin is made from 2-hydroxybenzenecarboxylic acid by reaction with excess ethanoic anhydride. A few drops of concentrated phosphoric acid are added, and the flask is heated to 85 °C for 10 minutes.\n\n**Suggest the role of the concentrated phosphoric acid.**",
+        "marks": 1,
+        "think": [
+          "Only a few drops are added, so it isn't a main reactant.",
+          "It isn't in the product either.",
+          "A small amount that speeds the reaction up is a catalyst."
+        ],
+        "answer_points": ["**Catalyst**: it speeds up the reaction (lowers Eₐ)."],
+        "tip": "\"Speeds up the reaction\" and \"lowers the activation energy\" are also accepted."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 8.3.1",
-        "CAIE 26.2.1"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Be ready to construct and interpret reaction pathway diagrams, and to explain catalysis using the Boltzmann distribution."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Draw the catalysed and uncatalysed pathways on one set of axes.",
-                "Label Eₐ for each pathway.",
-                "State that the catalysed reaction has a different mechanism."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["CAIE 8.3.1", "CAIE 26.2.1"],
+      "worked_example": {
+        "exemplar_id": "26e7fda1-7029-4492-83be-7d7b0d307bc7",
+        "source": "CAMBRIDGE jun 2025, Paper 43, Q2(c)",
+        "question": "Sulfur dioxide, SO₂, reacts very slowly with oxygen in the atmosphere, forming sulfur trioxide, SO₃. This reaction is much faster in the presence of NO.\n\n**Explain the role of NO in this process.** Include chemical equations in your answer.",
+        "marks": 3,
+        "think": [
+          "Everything here is a gas, so NO is in the same phase as the reactants.",
+          "Step 1: NO is oxidised by O₂.",
+          "Step 2: the product oxidises SO₂ and gives NO back."
+        ],
+        "answer_points": [
+          "NO is a **homogeneous catalyst**: it is regenerated.",
+          "2NO + O₂ → 2NO₂",
+          "NO₂ + SO₂ → NO + SO₃"
+        ],
+        "tip": "Show NO used in one equation and made again in the other: that is what proves it is a catalyst."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "37d94771-916e-4d53-b6b3-ba7aa602776c",
       "97022152-728d-49df-926a-d107105a15a2",
@@ -339,8 +671,11 @@
       "7dee8875-652a-4343-833e-fb5b060bd8a2",
       "d84a9026-a5d7-4445-83be-946ae6ff8a30"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "b26eb870-4858-4df0-9e50-4e51cc798988",
+      "f6163f4f-fb22-4034-8582-1f4b52c88fb6",
+      "4ca5d882-08f0-44c8-b430-5d94ebc6951f",
+      "26e7fda1-7029-4492-83be-7d7b0d307bc7"
+    ]
   }
 }

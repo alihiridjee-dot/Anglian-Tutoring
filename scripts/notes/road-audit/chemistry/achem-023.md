@@ -12,3 +12,13 @@
 - **Hard for a beginner**: "gaseous ions" and "charge density" are used unexplained; no picture of how water molecules face a cation and an anion.
 - **Maths**: the sums are right (787 − 406 − 364 = +17; 2526 − 1920 − 728 = −122). The practice only varies NaCl over a few kJ, and the checks have no marking points.
 - **Road**: no stops, key-points used, no quick checks, no worked examples.
+
+## Check
+
+- A trend row restaged a past question's exact ions (Na⁺, Mg²⁺, Al³⁺). Replaced with Na⁺ against Ca²⁺: same size, twice the charge, about four times the hydration enthalpy.
+- The group-trend row used the same three ions as a past question (Li⁺ to K⁺). Now Mg²⁺ to Sr²⁺, which the bar chart also shows.
+- The lattice example (NaCl against KCl) was a past multiple-choice answer. Replaced with MgO against NaF (charge doubled, similar size).
+- The charge-and-size quick check reused a past question's ions (K⁺, Ca²⁺). Now Na⁺, Li⁺ and Mg²⁺.
+- The tip said "some" schemes refuse "charge density" alone; only one in the pack ignores it, and three others accept it. Reworded to say exactly that.
+- Every sum re-worked: +17, −55, −342, −846, −810, −1341, −78.2 kJ mol⁻¹, the KCl and NH₄Cl calorimetry (+17.1, +14.6, Mᵣ 74.6 and 53.5), and the worked examples (−2176, −2493, −318). The practice range gives −88 to −28 kJ mol⁻¹, all realistic. The bar chart labels match its values.
+- Every audit line is fixed. The water-around-ions picture is taught in rows plus a quick check and a check, which is enough. Signed.

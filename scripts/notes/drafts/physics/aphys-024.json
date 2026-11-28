@@ -7,7 +7,10 @@
   "sections": [
     {
       "heading": "Start here",
-      "stop": { "emoji": "🧭", "word": "The big picture" },
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -17,7 +20,10 @@
           "type": "paragraph",
           "text": "Exam questions ask you to sketch these graphs, read them, and explain their shapes."
         },
-        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
         {
           "type": "definitions",
           "items": [
@@ -25,7 +31,10 @@
               "term": "Resistance",
               "meaning": "The p.d. across a component divided by the current through it."
             },
-            { "term": "Ohm (Ω)", "meaning": "The unit of resistance: one volt per ampere." },
+            {
+              "term": "Ohm (Ω)",
+              "meaning": "The unit of resistance: one volt per ampere."
+            },
             {
               "term": "I–V characteristic",
               "meaning": "A graph of current against p.d. for one component."
@@ -39,7 +48,11 @@
         {
           "type": "quick-check",
           "q": "A component has 6.0 V across it and 2.0 A through it. What is its resistance?",
-          "options": ["3.0 Ω", "12 Ω", "0.33 Ω"],
+          "options": [
+            "3.0 Ω",
+            "12 Ω",
+            "0.33 Ω"
+          ],
           "answer": 0,
           "right": "Right. R = V ÷ I = 6.0 ÷ 2.0 = 3.0 Ω.",
           "wrong": "Not quite. Resistance is p.d. divided by current."
@@ -48,7 +61,10 @@
     },
     {
       "heading": "Working out resistance",
-      "stop": { "emoji": "🧱", "word": "Volts per amp" },
+      "stop": {
+        "emoji": "🧱",
+        "word": "Volts per amp"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -59,9 +75,18 @@
           "label": "Resistance",
           "formula": "R = V ÷ I",
           "arrows": [
-            { "point": "R", "label": "Resistance (Ω)" },
-            { "point": "V", "label": "P.d. across the component (V)" },
-            { "point": "I", "label": "Current through it (A)" }
+            {
+              "point": "R",
+              "label": "Resistance (Ω)"
+            },
+            {
+              "point": "V",
+              "label": "P.d. across the component (V)"
+            },
+            {
+              "point": "I",
+              "label": "Current through it (A)"
+            }
           ]
         },
         {
@@ -75,7 +100,10 @@
             "V = IR = 0.20 × 47 = **9.4 V**"
           ]
         },
-        { "type": "subheading", "text": "In a series circuit" },
+        {
+          "type": "subheading",
+          "text": "In a series circuit"
+        },
         {
           "type": "paragraph",
           "text": "Use the p.d. across **that** component, not the supply. In series, the supply's p.d. is shared, so take away the p.d. across the other parts."
@@ -95,18 +123,42 @@
             "alt": "Calculate a resistance from a potential difference and a current.",
             "question": "A component has a p.d. of {V} V across it and a current of {I} A through it. Calculate its resistance.",
             "variables": [
-              { "id": "V", "min": 1.5, "max": 12, "step": 1.5 },
-              { "id": "I", "min": 0.1, "max": 2, "step": 0.1 }
+              {
+                "id": "V",
+                "min": 1.5,
+                "max": 12,
+                "step": 1.5
+              },
+              {
+                "id": "I",
+                "min": 0.1,
+                "max": 2,
+                "step": 0.1
+              }
             ],
-            "answer": { "formula": "V / I", "unit": "Ω", "decimals": 1 },
-            "working": ["R = V ÷ I", "R = {V} ÷ {I}", "R = {answer} Ω"]
+            "answer": {
+              "formula": "V / I",
+              "unit": "Ω",
+              "decimals": 1
+            },
+            "working": [
+              "R = V ÷ I",
+              "R = {V} ÷ {I}",
+              "R = {answer} Ω"
+            ]
           }
         },
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "R = I ÷ V", "right": "P.d. on top: R = V ÷ I" },
-            { "wrong": "Using a current in mA as if it were in A", "right": "20 mA = 0.020 A" },
+            {
+              "wrong": "R = I ÷ V",
+              "right": "P.d. on top: R = V ÷ I"
+            },
+            {
+              "wrong": "Using a current in mA as if it were in A",
+              "right": "20 mA = 0.020 A"
+            },
             {
               "wrong": "Using the supply p.d. for one part of a series circuit",
               "right": "Use the p.d. across that part only"
@@ -116,7 +168,11 @@
         {
           "type": "quick-check",
           "q": "A 150 Ω resistor carries 40 mA. What is the p.d. across it?",
-          "options": ["6.0 V", "6000 V", "3.75 V"],
+          "options": [
+            "6.0 V",
+            "6000 V",
+            "3.75 V"
+          ],
           "answer": 0,
           "right": "Right. V = IR = 0.040 × 150 = 6.0 V.",
           "wrong": "Not quite. Change 40 mA to amps first."
@@ -125,7 +181,10 @@
     },
     {
       "heading": "Ohm's law",
-      "stop": { "emoji": "📏", "word": "Straight through zero" },
+      "stop": {
+        "emoji": "📏",
+        "word": "Straight through zero"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -160,11 +219,17 @@
             }
           ]
         },
-        { "type": "subheading", "text": "Is it ohmic? Test the data" },
+        {
+          "type": "subheading",
+          "text": "Is it ohmic? Test the data"
+        },
         {
           "type": "steps",
           "items": [
-            { "lead": "Divide", "text": "Work out V ÷ I for at least two rows of data." },
+            {
+              "lead": "Divide",
+              "text": "Work out V ÷ I for at least two rows of data."
+            },
             {
               "lead": "Compare",
               "text": "If V ÷ I is the same each time, the resistance is constant and the component is ohmic.",
@@ -174,21 +239,28 @@
         },
         {
           "type": "tip",
-          "text": "Mark schemes want both parts: a straight line **and** through the origin. A straight section that would miss the origin doesn't show Ohm's law."
+          "text": "The mark is for a straight line **through the origin**, or for I **directly proportional** to V. A straight section that misses the origin doesn't show Ohm's law."
         },
         {
           "type": "quick-check",
-          "q": "Part of an I–V graph is a straight line, but extending it would cross the V axis at 1.8 V. Does that part obey Ohm's law?",
-          "options": ["Yes, it is straight", "No, it doesn't pass through the origin"],
-          "answer": 1,
-          "right": "Right. V ÷ I changes along that line, so I is not proportional to V.",
-          "wrong": "Not quite. Direct proportion needs a straight line through the origin."
+          "q": "Which I–V graph shows a component obeying Ohm's law?",
+          "options": [
+            "A straight line through the origin",
+            "A straight line that starts at 0.5 V",
+            "A curve through the origin"
+          ],
+          "answer": 0,
+          "right": "Right. Only then is V ÷ I the same at every point.",
+          "wrong": "Not quite. Work out V ÷ I at two points on it. Is it the same?"
         }
       ]
     },
     {
       "heading": "Resistors and filament lamps",
-      "stop": { "emoji": "💡", "word": "Hotter means harder" },
+      "stop": {
+        "emoji": "💡",
+        "word": "Hotter means harder"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -202,23 +274,72 @@
             "alt": "Current against p.d. from −6 V to 6 V. A 10 Ω resistor gives a straight line through the origin, reaching 0.6 A at 6 V. A filament lamp gives an S-shaped curve through the origin that flattens: 0.22 A at 2 V, 0.34 A at 4 V and 0.40 A at 6 V, and the same in reverse.",
             "brief": {
               "kind": "line-graph",
-              "x": { "title": "p.d. in V", "min": -6, "max": 6, "step": 2 },
-              "y": { "title": "current in A", "min": -0.6, "max": 0.6, "step": 0.2 },
+              "x": {
+                "title": "p.d. in V",
+                "min": -6,
+                "max": 6,
+                "step": 2
+              },
+              "y": {
+                "title": "current in A",
+                "min": -0.6,
+                "max": 0.6,
+                "step": 0.2
+              },
               "series": [
-                { "name": "resistor", "points": [[-6, -0.6], [6, 0.6]] },
+                {
+                  "name": "resistor",
+                  "points": [
+                    [
+                      -6,
+                      -0.6
+                    ],
+                    [
+                      6,
+                      0.6
+                    ]
+                  ]
+                },
                 {
                   "name": "filament lamp",
                   "curve": true,
                   "points": [
-                    [-6, -0.4],
-                    [-4, -0.34],
-                    [-2, -0.22],
-                    [-1, -0.13],
-                    [0, 0],
-                    [1, 0.13],
-                    [2, 0.22],
-                    [4, 0.34],
-                    [6, 0.4]
+                    [
+                      -6,
+                      -0.4
+                    ],
+                    [
+                      -4,
+                      -0.34
+                    ],
+                    [
+                      -2,
+                      -0.22
+                    ],
+                    [
+                      -1,
+                      -0.13
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0.13
+                    ],
+                    [
+                      2,
+                      0.22
+                    ],
+                    [
+                      4,
+                      0.34
+                    ],
+                    [
+                      6,
+                      0.4
+                    ]
                   ]
                 }
               ]
@@ -240,7 +361,10 @@
             }
           ]
         },
-        { "type": "subheading", "text": "Why the lamp curves" },
+        {
+          "type": "subheading",
+          "text": "Why the lamp curves"
+        },
         {
           "type": "steps",
           "items": [
@@ -262,7 +386,10 @@
             }
           ]
         },
-        { "type": "subheading", "text": "Reading R from a curve" },
+        {
+          "type": "subheading",
+          "text": "Reading R from a curve"
+        },
         {
           "type": "worked",
           "items": [
@@ -290,17 +417,24 @@
         },
         {
           "type": "quick-check",
-          "q": "The current in a filament lamp is turned down. What happens to its resistance?",
-          "options": ["It increases", "It decreases", "It stays the same"],
-          "answer": 1,
-          "right": "Right. Less current means a cooler filament, so its resistance falls.",
-          "wrong": "Not quite. What happens to the filament's temperature?"
+          "q": "Which change makes a filament lamp's resistance bigger?",
+          "options": [
+            "Raising the p.d. across it",
+            "Reversing the p.d. across it",
+            "Lowering the current"
+          ],
+          "answer": 0,
+          "right": "Right. More p.d. drives more current, so the filament gets hotter.",
+          "wrong": "Not quite. Which change makes the filament hotter?"
         }
       ]
     },
     {
       "heading": "Diodes, LEDs and thermistors",
-      "stop": { "emoji": "🚦", "word": "One way, warm up" },
+      "stop": {
+        "emoji": "🚦",
+        "word": "One way, warm up"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -314,13 +448,52 @@
             "alt": "Current in mA against p.d. from −1.0 V to 1.0 V for a silicon diode. The current is zero for all reverse p.d.s and for forward p.d.s up to about 0.5 V. Above that it rises steeply: 5 mA at 0.6 V, 20 mA at 0.7 V and 40 mA at 0.75 V.",
             "brief": {
               "kind": "line-graph",
-              "x": { "title": "p.d. in V", "min": -1, "max": 1, "step": 1 },
-              "y": { "title": "current in mA", "min": 0, "max": 40, "step": 10 },
+              "x": {
+                "title": "p.d. in V",
+                "min": -1,
+                "max": 1,
+                "step": 1
+              },
+              "y": {
+                "title": "current in mA",
+                "min": 0,
+                "max": 40,
+                "step": 10
+              },
               "series": [
                 {
                   "name": "diode",
                   "curve": true,
-                  "points": [[-1, 0], [0, 0], [0.45, 0], [0.55, 1.5], [0.6, 5], [0.7, 20], [0.75, 40]]
+                  "points": [
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.45,
+                      0
+                    ],
+                    [
+                      0.55,
+                      1.5
+                    ],
+                    [
+                      0.6,
+                      5
+                    ],
+                    [
+                      0.7,
+                      20
+                    ],
+                    [
+                      0.75,
+                      40
+                    ]
+                  ]
                 }
               ]
             }
@@ -351,7 +524,10 @@
             }
           ]
         },
-        { "type": "subheading", "text": "Protecting an LED" },
+        {
+          "type": "subheading",
+          "text": "Protecting an LED"
+        },
         {
           "type": "paragraph",
           "text": "Above the threshold, a tiny rise in p.d. gives a huge rise in current. So a diode or LED is put in series with a **protective resistor** that takes the rest of the supply's p.d."
@@ -359,9 +535,10 @@
         {
           "type": "worked",
           "items": [
-            "An LED needs 2.1 V and 15 mA. The supply is 6.0 V.",
-            "P.d. across the resistor = 6.0 − 2.1 = 3.9 V",
-            "R = 3.9 ÷ 0.015 = **260 Ω**"
+            "An LED is in series with a 330 Ω resistor and a 9.0 V battery. The LED has 2.0 V across it.",
+            "P.d. across the resistor = 9.0 − 2.0 = 7.0 V",
+            "I = V ÷ R = 7.0 ÷ 330 = 0.021 A = **21 mA**",
+            "The same current flows through the LED."
           ]
         },
         {
@@ -370,15 +547,27 @@
             "kind": "predictor",
             "alt": "Pick a component to see what its I–V graph looks like and how its resistance changes.",
             "prompt": "Pick a component.",
-            "result_labels": ["I–V graph", "Resistance as the p.d. rises", "Obeys Ohm's law?"],
+            "result_labels": [
+              "I–V graph",
+              "Resistance as the p.d. rises",
+              "Obeys Ohm's law?"
+            ],
             "options": [
               {
                 "label": "Resistor at constant temperature",
-                "results": ["Straight line through the origin", "Stays constant", "Yes"]
+                "results": [
+                  "Straight line through the origin",
+                  "Stays constant",
+                  "Yes"
+                ]
               },
               {
                 "label": "Filament lamp",
-                "results": ["Curve that flattens", "Increases, as the filament gets hotter", "No"]
+                "results": [
+                  "Curve that flattens",
+                  "Increases, as the filament gets hotter",
+                  "No"
+                ]
               },
               {
                 "label": "Semiconductor diode",
@@ -402,7 +591,10 @@
         {
           "type": "quick-check",
           "q": "A diode is connected the wrong way round to a 3 V cell. What current flows?",
-          "options": ["Almost none", "A large current"],
+          "options": [
+            "Almost none",
+            "A large current"
+          ],
           "answer": 0,
           "right": "Right. In reverse a diode has a very high resistance.",
           "wrong": "Not quite. Which way does a diode let current through?"
@@ -434,13 +626,18 @@
       "q": "A component carries 0.25 A at 3.0 V and 0.50 A at 9.0 V. Is it ohmic? Show your working.",
       "a": "R = 3.0 ÷ 0.25 = 12 Ω and R = 9.0 ÷ 0.50 = 18 Ω. The resistance changes, so it is not ohmic.",
       "marks": 2,
-      "points": ["3.0 ÷ 0.25 = 12 Ω and 9.0 ÷ 0.50 = 18 Ω", "The resistance changes, so it is **not ohmic**."]
+      "points": [
+        "3.0 ÷ 0.25 = 12 Ω and 9.0 ÷ 0.50 = 18 Ω",
+        "The resistance changes, so it is **not ohmic**."
+      ]
     },
     {
       "q": "A current of 0.15 A flows through a 68 Ω resistor. Calculate the p.d. across it.",
       "a": "V = IR = 0.15 × 68 = 10.2 V, about 10 V.",
       "marks": 1,
-      "points": ["V = 0.15 × 68 = **10 V** (10.2 V)"]
+      "points": [
+        "V = 0.15 × 68 = **10 V** (10.2 V)"
+      ]
     },
     {
       "q": "Describe the I–V characteristic of a semiconductor diode.",
@@ -454,11 +651,16 @@
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.5.1.2"],
+      "spec_codes": [
+        "AQA 3.5.1.2"
+      ],
       "extra": [
         {
           "heading": "Meters and swapped axes",
-          "stop": { "emoji": "🔄", "word": "Check the axes" },
+          "stop": {
+            "emoji": "🔄",
+            "word": "Check the axes"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -487,7 +689,10 @@
             {
               "type": "quick-check",
               "q": "A graph has V up the side and I along the bottom. A resistor gives a straight line through the origin with gradient 20 V A⁻¹. What is its resistance?",
-              "options": ["20 Ω", "0.05 Ω"],
+              "options": [
+                "20 Ω",
+                "0.05 Ω"
+              ],
               "answer": 0,
               "right": "Right. With V up the side, the gradient is V ÷ I, which is R.",
               "wrong": "Not quite. Which quantity is on top in the gradient here?"
@@ -497,7 +702,10 @@
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 3.33", "EDEX 3.38"],
+      "spec_codes": [
+        "EDEX 3.33",
+        "EDEX 3.38"
+      ],
       "worked_example": {
         "exemplar_id": "ecb681e7-4e13-42ad-974e-fafa17b0341b",
         "source": "EDEXCEL jun 2017, Paper 3, Q8(b)(i)",
@@ -516,7 +724,13 @@
       }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 9.3.1", "CAIE 9.3.2", "CAIE 9.3.3", "CAIE 9.3.4", "CAIE 9.3.5"],
+      "spec_codes": [
+        "CAIE 9.3.1",
+        "CAIE 9.3.2",
+        "CAIE 9.3.3",
+        "CAIE 9.3.4",
+        "CAIE 9.3.5"
+      ],
       "worked_example": {
         "exemplar_id": "983b08df-1ef4-4f7d-86e2-ac0f8b1fea5f",
         "source": "CAMBRIDGE jun 2024, Paper 22, Q5(b)(i)",
@@ -527,12 +741,19 @@
           "So the p.d. across X is 9.0 − 4.0 = 5.0 V.",
           "The same current flows through both, so R = V ÷ I for X."
         ],
-        "answer_points": ["R = V ÷ I = (9.0 − 4.0) ÷ (1.1 × 10⁻²)", "R = **450 Ω**"],
+        "answer_points": [
+          "R = V ÷ I = (9.0 − 4.0) ÷ (1.1 × 10⁻²)",
+          "R = **450 Ω**"
+        ],
         "tip": "Use the p.d. across X only. Dividing the full 9.0 V by the current gives the total resistance, not X's."
       }
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 4.2.3a", "OCR 4.2.3b", "OCR 4.2.3c"],
+      "spec_codes": [
+        "OCR 4.2.3a",
+        "OCR 4.2.3b",
+        "OCR 4.2.3c"
+      ],
       "worked_example": {
         "exemplar_id": "63209fc3-cbe7-413e-88c9-8d2a789ee73b",
         "source": "OCR jun 2024, Paper 2, Q16(c)",
@@ -553,7 +774,10 @@
       "extra": [
         {
           "heading": "Investigating I–V characteristics",
-          "stop": { "emoji": "🔬", "word": "Measure, then plot" },
+          "stop": {
+            "emoji": "🔬",
+            "word": "Measure, then plot"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -589,7 +813,10 @@
             {
               "type": "quick-check",
               "q": "Why use a potential divider rather than a variable resistor in series?",
-              "options": ["It lets the p.d. go all the way down to zero", "It makes the current bigger"],
+              "options": [
+                "It lets the p.d. go all the way down to zero",
+                "It makes the current bigger"
+              ],
               "answer": 0,
               "right": "Right. A series variable resistor can never bring the p.d. across the component to zero.",
               "wrong": "Not quite. Think about the smallest p.d. each set-up can give."
@@ -620,6 +847,8 @@
       "ecb681e7-4e13-42ad-974e-fafa17b0341b",
       "983b08df-1ef4-4f7d-86e2-ac0f8b1fea5f",
       "63209fc3-cbe7-413e-88c9-8d2a789ee73b"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

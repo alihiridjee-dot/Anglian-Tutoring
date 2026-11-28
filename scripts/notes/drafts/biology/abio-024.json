@@ -3,492 +3,619 @@
   "concept_id": "abio-024",
   "subject": "biology",
   "title": "Haemoglobin and gas transport",
-  "key_idea": "**Haemoglobin** in red blood cells binds oxygen where oxygen is plentiful and releases it where oxygen is scarce. Its binding changes with the partial pressure of oxygen and of carbon dioxide. Most carbon dioxide travels as hydrogencarbonate ions.",
+  "key_idea": "**Haemoglobin** loads oxygen where the partial pressure of oxygen is high and unloads it where it is low. Its S-shaped curve comes from cooperative binding. More carbon dioxide lowers its affinity, so active tissues get more oxygen. Most carbon dioxide travels as hydrogencarbonate ions.",
   "sections": [
     {
-      "heading": "Haemoglobin and oxygen",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Oxygen is not very soluble in plasma, so red blood cells carry most of it. Each cell is packed with haemoglobin."
+          "text": "Oxygen dissolves poorly in plasma, so red blood cells carry almost all of it, bound to **haemoglobin**. The same cells help carry carbon dioxide back to the lungs."
         },
+        {
+          "type": "analogy",
+          "text": "A delivery van fills up at the warehouse, where there are plenty of parcels. It drives round town and drops parcels at the shops that have run low. A shop that is very busy waves it down and takes even more.",
+          "map": [
+            { "emoji": "🚚", "lead": "The van", "text": "is **haemoglobin**, carrying oxygen." },
+            { "emoji": "🏭", "lead": "The warehouse", "text": "is the lungs, where oxygen is plentiful." },
+            { "emoji": "🏪", "lead": "The shops", "text": "are respiring tissues, where oxygen is low." },
+            { "emoji": "🏃", "lead": "The busy shop", "text": "is a working muscle, whose carbon dioxide makes haemoglobin give up more." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Haemoglobin",
-              "meaning": "A protein with four polypeptide chains. Each chain has a haem group containing one iron ion that can bind one oxygen molecule."
-            },
-            {
-              "term": "Oxyhaemoglobin",
-              "meaning": "Haemoglobin combined with oxygen. The binding is reversible."
-            },
-            {
-              "term": "Partial pressure of oxygen (pO₂)",
-              "meaning": "A measure of how much oxygen is present. It is measured in kPa."
-            },
-            {
-              "term": "Affinity",
-              "meaning": "How strongly haemoglobin binds oxygen."
-            }
+            { "term": "Partial pressure of oxygen (pO₂)", "meaning": "How much oxygen is present, measured in kPa. High in the lungs, low in respiring tissue." },
+            { "term": "Percentage saturation", "meaning": "How much of the haemoglobin's oxygen-carrying capacity is in use." },
+            { "term": "Affinity", "meaning": "How strongly haemoglobin binds oxygen." },
+            { "term": "Loading", "meaning": "Oxygen binding to haemoglobin, also called association." },
+            { "term": "Unloading", "meaning": "Oxygen leaving haemoglobin, also called dissociation." }
           ]
         },
+        { "type": "subheading", "text": "A cell built to carry gases" },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "One haemoglobin molecule can carry up to four oxygen molecules, which is eight oxygen atoms.",
-            "**Loading** happens in the lungs, where pO₂ is high. Oxygen binds to haemoglobin to form oxyhaemoglobin.",
-            "**Unloading** happens in respiring tissues, where pO₂ is low. Oxyhaemoglobin releases its oxygen.",
-            "Haemoglobin is partly saturated in tissues, so it keeps some oxygen in reserve for when demand rises."
+            { "emoji": "🍩", "lead": "Biconcave:", "text": "a large surface area for its volume, and a short diffusion distance to the haemoglobin inside." },
+            { "emoji": "🚫", "lead": "No nucleus or mitochondria:", "text": "more room for haemoglobin, and the cell uses none of the oxygen it carries." },
+            { "emoji": "🧪", "lead": "Carbonic anhydrase:", "text": "an enzyme inside the cell that speeds up the reaction of carbon dioxide with water." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "The oxygen dissociation curve"
-        },
-        {
-          "type": "paragraph",
-          "text": "The oxygen dissociation curve plots the percentage saturation of haemoglobin against pO₂. It is S-shaped because of **cooperative binding**."
-        },
-        {
-          "type": "list",
-          "items": [
-            "At low pO₂, the first oxygen binds slowly. The haemoglobin molecule is in a shape that is hard for oxygen to enter. The curve is shallow.",
-            "Once the first oxygen binds, the molecule changes shape. This makes it easier for the second and third oxygen molecules to bind. The curve rises steeply.",
-            "The fourth oxygen binds less easily, because few binding sites are left. The curve flattens as haemoglobin becomes nearly saturated."
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "In the lungs, pO₂ is high. The curve is flat here, so haemoglobin is almost fully saturated even if pO₂ falls a little.",
-            "In respiring tissues, pO₂ is low. The curve is steep here, so a small fall in pO₂ makes haemoglobin unload a lot of oxygen."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Haemoglobin loads oxygen at high pO₂ in the lungs and unloads it at low pO₂ in the tissues.",
-            "The S-shaped curve is due to cooperative binding: each oxygen that binds makes the next one easier to bind.",
-            "The steep part of the curve means a small drop in pO₂ releases a lot of oxygen."
-          ]
+          "type": "quick-check",
+          "q": "Why do red blood cells carry almost all the oxygen in blood?",
+          "options": [
+            "Oxygen dissolves poorly in plasma, but binds to haemoglobin",
+            "Plasma contains no water",
+            "Red blood cells make oxygen"
+          ],
+          "answer": 0,
+          "right": "Right. Without haemoglobin, blood would carry only a tiny amount of oxygen.",
+          "wrong": "Not quite. Think about how well oxygen dissolves in water."
         }
       ]
     },
     {
-      "heading": "Shifts in the curve",
+      "heading": "Haemoglobin and oxygen",
+      "stop": { "emoji": "🩸", "word": "Load and unload" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The curve moves when conditions change. A shift to the right means lower affinity for oxygen. A shift to the left means higher affinity."
+          "text": "This stop covers what haemoglobin is and how it picks oxygen up and lets it go."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧬", "lead": "Four chains:", "text": "haemoglobin is a protein made of four polypeptide chains, two α and two β." },
+            { "emoji": "🔴", "lead": "Four haem groups:", "text": "each chain holds one **haem group** with an iron ion, Fe²⁺, at its centre." },
+            { "emoji": "4️⃣", "lead": "Four oxygens:", "text": "each haem binds one oxygen molecule, so one haemoglobin carries up to four O₂." }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Loading and unloading",
+          "formula": "Hb + 4O₂ ⇌ HbO₈",
+          "arrows": [
+            { "point": "Hb", "in": "Hb +", "label": "Haemoglobin" },
+            { "point": "4O₂", "label": "Four oxygen molecules, one per haem" },
+            { "point": "⇌", "label": "Reversible: it loads and unloads" },
+            { "point": "HbO₈", "label": "Oxyhaemoglobin" }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "A graph of percentage saturation of haemoglobin with oxygen against partial pressure of oxygen. Three S-shaped curves are shown. The adult curve is in the middle. The curve at high carbon dioxide is to the right of it. The fetal haemoglobin curve is to the left of it.",
-            "x": {
-              "label": "Partial pressure of oxygen",
-              "min": 0,
-              "max": 14,
-              "ticks": [
-                0,
-                2,
-                4,
-                6,
-                8,
-                10,
-                12,
-                14
-              ],
-              "unit": "kPa"
-            },
-            "y": {
-              "label": "Saturation of haemoglobin with oxygen"
-            },
-            "series": [
-              {
-                "name": "Adult haemoglobin",
-                "points": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    1,
-                    0.07
-                  ],
-                  [
-                    2,
-                    0.2
-                  ],
-                  [
-                    3,
-                    0.4
-                  ],
-                  [
-                    4,
-                    0.62
-                  ],
-                  [
-                    5,
-                    0.75
-                  ],
-                  [
-                    6,
-                    0.85
-                  ],
-                  [
-                    8,
-                    0.93
-                  ],
-                  [
-                    10,
-                    0.96
-                  ],
-                  [
-                    12,
-                    0.98
-                  ],
-                  [
-                    14,
-                    0.99
-                  ]
-                ]
-              },
-              {
-                "name": "Adult, high carbon dioxide",
-                "points": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    1,
-                    0.04
-                  ],
-                  [
-                    2,
-                    0.12
-                  ],
-                  [
-                    3,
-                    0.26
-                  ],
-                  [
-                    4,
-                    0.42
-                  ],
-                  [
-                    5,
-                    0.57
-                  ],
-                  [
-                    6,
-                    0.7
-                  ],
-                  [
-                    8,
-                    0.86
-                  ],
-                  [
-                    10,
-                    0.93
-                  ],
-                  [
-                    12,
-                    0.96
-                  ],
-                  [
-                    14,
-                    0.98
-                  ]
-                ]
-              },
-              {
-                "name": "Fetal haemoglobin",
-                "points": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    1,
-                    0.15
-                  ],
-                  [
-                    2,
-                    0.4
-                  ],
-                  [
-                    3,
-                    0.62
-                  ],
-                  [
-                    4,
-                    0.78
-                  ],
-                  [
-                    5,
-                    0.88
-                  ],
-                  [
-                    6,
-                    0.93
-                  ],
-                  [
-                    8,
-                    0.97
-                  ],
-                  [
-                    10,
-                    0.99
-                  ],
-                  [
-                    12,
-                    0.995
-                  ],
-                  [
-                    14,
-                    1
-                  ]
-                ]
-              }
+            "kind": "trail",
+            "alt": "Oxygen loads onto haemoglobin in the lungs, travels in the blood, and unloads in respiring tissue.",
+            "stops": [
+              { "emoji": "🫁", "label": "Lungs", "word": "High pO₂: loads" },
+              { "emoji": "🩸", "label": "Blood", "word": "Carried as oxyhaemoglobin" },
+              { "emoji": "💪", "label": "Tissue", "word": "Low pO₂: unloads" }
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "The Bohr shift"
+          "type": "quick-check",
+          "q": "How many oxygen molecules can one haemoglobin molecule carry?",
+          "options": ["Four", "One", "Eight"],
+          "answer": 0,
+          "right": "Yes. One per haem group, and there are four chains.",
+          "wrong": "Not quite. Count the haem groups."
+        }
+      ]
+    },
+    {
+      "heading": "The dissociation curve",
+      "stop": { "emoji": "📈", "word": "The S-shaped curve" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the oxygen dissociation curve: how saturated haemoglobin is at each pO₂, and why the curve is S-shaped."
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The oxygen dissociation curve of adult haemoglobin",
+            "alt": "Percentage saturation of haemoglobin against partial pressure of oxygen. The curve is S-shaped: shallow below 1 kPa, steep from 1 to 6 kPa, passing 50% near 3.5 kPa, then flattening at 98% by 12 kPa.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "pO₂ in kPa", "min": 0, "max": 14, "step": 2 },
+              "y": { "title": "saturation in %", "min": 0, "max": 100, "step": 20 },
+              "series": [
+                {
+                  "name": "adult haemoglobin",
+                  "points": [[0, 0], [1, 8], [2, 25], [3, 43], [4, 60], [5, 73], [6, 82], [8, 92], [10, 96], [12, 98], [14, 99]]
+                }
+              ]
+            }
+          }
+        },
+        { "type": "subheading", "text": "Why it is S-shaped" },
+        {
+          "type": "steps",
           "items": [
-            "Respiring tissues make carbon dioxide. This lowers the pH of the blood, because carbon dioxide forms an acid.",
-            "Higher carbon dioxide concentration makes haemoglobin release oxygen more easily. The curve shifts to the **right**. This is the **Bohr shift**.",
-            "It is useful because active tissues respire more and need more oxygen. They make more carbon dioxide, so haemoglobin unloads more oxygen exactly where it is needed.",
-            "In the lungs, carbon dioxide leaves the blood. The curve shifts back to the left, so haemoglobin loads oxygen more easily."
+            { "lead": "First oxygen", "text": "At low pO₂ the first oxygen binds with difficulty, because the haem groups are tucked away. The curve starts shallow." },
+            {
+              "lead": "Shape change",
+              "text": "That binding changes the **tertiary and quaternary structure** of haemoglobin. This uncovers another haem group.",
+              "why": "This is **cooperative binding**: each oxygen makes the next easier to bind, so the curve rises steeply."
+            },
+            { "lead": "Last oxygen", "text": "With most haem groups full, it is harder for the last oxygen to find a free one. The curve flattens near 100%." }
+          ]
+        },
+        { "type": "subheading", "text": "Why the shape matters" },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🫁",
+              "lead": "Lungs, flat part:",
+              "text": "pO₂ is high, so haemoglobin is nearly **fully saturated**. Even if pO₂ drops a little, it still loads almost fully."
+            },
+            {
+              "emoji": "💪",
+              "lead": "Tissues, steep part:",
+              "text": "pO₂ is low, so a **small fall in pO₂** makes haemoglobin unload a lot of oxygen."
+            },
+            { "emoji": "🛟", "lead": "A reserve:", "text": "in resting tissue haemoglobin keeps much of its oxygen, ready for when demand rises." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Fetal haemoglobin"
+          "type": "worked",
+          "items": [
+            "Read the curve: 98% saturated in the lungs (12 kPa), 73% in resting tissue (5 kPa).",
+            "Fall in saturation = 98 − 73 = 25 percentage points.",
+            "Share of its oxygen unloaded = 25 ÷ 98 × 100 = 25.5%."
+          ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Practice: work out the percentage of its oxygen that haemoglobin unloads, from its saturation in the lungs and in a muscle.",
+            "question": "Haemoglobin leaves the lungs {a}% saturated. In a muscle it is {b}% saturated. What percentage of the oxygen it carried has it unloaded?",
+            "variables": [
+              { "id": "a", "min": 95, "max": 99, "step": 1 },
+              { "id": "b", "min": 20, "max": 75, "step": 1 }
+            ],
+            "answer": { "formula": "(a - b) / a * 100", "unit": "%", "decimals": 1, "tolerance_percent": 1 },
+            "working": ["Fall in saturation = {a} − {b} percentage points.", "Divide by the starting saturation, {a}, and multiply by 100: {answer}%."]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Fetal haemoglobin has a higher affinity for oxygen than adult haemoglobin. Its curve is to the **left**.",
-            "In the placenta, the fetal blood has a lower pO₂ than the mother's blood. Fetal haemoglobin takes up oxygen from maternal haemoglobin, which releases it.",
-            "Fetal haemoglobin stays saturated at a lower pO₂, so the fetus gets enough oxygen."
+            { "wrong": "The second oxygen binds to the active site", "right": "It binds to another haem group; haemoglobin is not an enzyme" },
+            { "wrong": "Saying binding \"changes shape\" and stopping there", "right": "Say it changes the tertiary or quaternary structure and uncovers another haem group" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "One mark scheme refuses \"active site\" for where oxygen binds. Say **haem group** or **binding site**."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does a small fall in pO₂ in respiring tissue release a lot of oxygen?",
+          "options": [
+            "The curve is steep at low pO₂",
+            "The curve is flat at low pO₂",
+            "Haemoglobin is fully saturated in tissue"
+          ],
+          "answer": 0,
+          "right": "Right. On the steep part, saturation drops a lot for a small change in pO₂.",
+          "wrong": "Not quite. Look at the curve between 1 and 6 kPa."
+        }
+      ]
+    },
+    {
+      "heading": "The Bohr shift",
+      "stop": { "emoji": "➡️", "word": "Shift to the right" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how carbon dioxide lowers haemoglobin's affinity for oxygen, and why that helps active tissue."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "More carbon dioxide shifts the curve right",
+            "alt": "Two S-shaped curves of saturation against partial pressure of oxygen. The high carbon dioxide curve lies to the right of the normal one. At 3 kPa the normal curve is at 43% and the high carbon dioxide curve at 28%.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "pO₂ in kPa", "min": 0, "max": 14, "step": 2 },
+              "y": { "title": "saturation in %", "min": 0, "max": 100, "step": 20 },
+              "series": [
+                {
+                  "name": "normal CO₂",
+                  "points": [[0, 0], [1, 8], [2, 25], [3, 43], [4, 60], [5, 73], [6, 82], [8, 92], [10, 96], [12, 98], [14, 99]]
+                },
+                {
+                  "name": "high CO₂",
+                  "points": [[0, 0], [1, 4], [2, 14], [3, 28], [4, 43], [5, 57], [6, 68], [8, 84], [10, 92], [12, 96], [14, 98]]
+                }
+              ]
+            }
+          }
+        },
+        { "type": "subheading", "text": "How carbon dioxide does it" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "More CO₂", "text": "Active tissue respires more, so more carbon dioxide diffuses into the red blood cells." },
+            { "lead": "More acid", "text": "**Carbonic anhydrase** catalyses its reaction with water, making carbonic acid, which splits into H⁺ and HCO₃⁻." },
+            {
+              "lead": "H⁺ binds",
+              "text": "H⁺ ions bind to haemoglobin, forming **haemoglobinic acid**.",
+              "why": "This changes haemoglobin's tertiary structure and lowers its affinity for oxygen."
+            },
+            { "lead": "More oxygen out", "text": "Haemoglobin unloads **more** oxygen at the same pO₂. The curve has shifted right." }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🏃", "lead": "Why it helps:", "text": "the tissues working hardest make the most CO₂, so they get the most oxygen. More **aerobic respiration**, and anaerobic respiration is delayed." },
+            { "emoji": "🫁", "lead": "In the lungs:", "text": "CO₂ diffuses out, the curve shifts back left, and haemoglobin loads oxygen easily again." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Haemoglobin leaves the lungs 98% saturated. A working muscle has a pO₂ of 3 kPa.",
+            "Normal curve at 3 kPa: 43%. High CO₂ curve at 3 kPa: 28%.",
+            "Extra oxygen released by the shift = 43 − 28 = 15 percentage points.",
+            "Share of its oxygen unloaded with the shift = (98 − 28) ÷ 98 × 100 = 71.4%."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "A predictor: choose a situation and see how the oxygen dissociation curve shifts and what happens to oxygen.",
-            "prompt": "Pick a situation",
-            "result_labels": [
-              "Position of the curve",
-              "Affinity for oxygen",
-              "Effect on oxygen"
-            ],
+            "alt": "A predictor: choose a place in the body and see the carbon dioxide level, haemoglobin's affinity for oxygen and what haemoglobin does there.",
+            "prompt": "Pick a place in the body",
+            "result_labels": ["Carbon dioxide", "Affinity for oxygen", "What haemoglobin does"],
             "options": [
-              {
-                "label": "Lungs: low carbon dioxide, high pO₂",
-                "results": [
-                  "Left of the exercising-muscle curve",
-                  "Higher affinity",
-                  "Haemoglobin loads oxygen and becomes almost saturated"
-                ]
-              },
-              {
-                "label": "Resting tissue",
-                "results": [
-                  "Normal adult curve",
-                  "Medium affinity",
-                  "Some oxygen is unloaded and some is kept in reserve"
-                ]
-              },
-              {
-                "label": "Exercising muscle: high carbon dioxide",
-                "results": [
-                  "Shifted to the right (Bohr shift)",
-                  "Lower affinity",
-                  "More oxygen is unloaded at the same pO₂"
-                ]
-              },
-              {
-                "label": "Fetus in the placenta",
-                "results": [
-                  "Fetal curve, to the left of the adult curve",
-                  "Higher affinity",
-                  "Fetal haemoglobin takes oxygen from maternal blood"
-                ]
-              }
+              { "label": "Lungs", "results": ["Low", "Higher: curve to the left", "Loads oxygen until nearly saturated"] },
+              { "label": "Resting muscle", "results": ["Moderate", "Normal", "Unloads some oxygen and keeps a reserve"] },
+              { "label": "Exercising muscle", "results": ["High", "Lower: curve shifted right", "Unloads more oxygen at the same pO₂"] }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "More carbon dioxide shifts the curve right (Bohr shift), so more oxygen is released to active tissues.",
-            "Fetal haemoglobin has a curve to the left, so it takes oxygen from the mother's blood in the placenta."
-          ]
+          "type": "tip",
+          "text": "One mark scheme caps your marks if you never write **more**, and another looks for it at least once: more CO₂, more H⁺, more oxygen released."
+        },
+        {
+          "type": "quick-check",
+          "q": "What does a shift of the curve to the right mean?",
+          "options": [
+            "Lower affinity: haemoglobin releases oxygen more readily",
+            "Higher affinity: haemoglobin holds oxygen more tightly",
+            "Haemoglobin carries more oxygen in total"
+          ],
+          "answer": 0,
+          "right": "Yes. At any pO₂, haemoglobin is less saturated, so more oxygen has been released.",
+          "wrong": "Not quite. At the same pO₂, is the right-hand curve higher or lower?"
         }
       ]
     },
     {
       "heading": "Carrying carbon dioxide",
+      "stop": { "emoji": "💨", "word": "Three ways back" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Carbon dioxide made in tissues travels to the lungs in three ways. Most of it leaves the red blood cells as hydrogencarbonate ions."
+          "text": "This stop covers how carbon dioxide gets from respiring tissue to the lungs."
         },
         {
-          "type": "table",
-          "columns": [
-            "Form",
-            "Share of the carbon dioxide",
-            "Where"
-          ],
-          "rows": [
-            [
-              "Hydrogencarbonate ions (HCO₃⁻)",
-              "Most of it",
-              "Made in red blood cells, then carried in the plasma"
-            ],
-            [
-              "Carbaminohaemoglobin",
-              "A smaller share",
-              "Carbon dioxide bound to the polypeptide chains of haemoglobin"
-            ],
-            [
-              "Dissolved in plasma",
-              "A small share",
-              "Carbon dioxide dissolved directly"
+          "type": "rows",
+          "items": [
+            { "emoji": "🥇", "lead": "Hydrogencarbonate ions:", "text": "most of it. Made in red blood cells, then carried dissolved in the plasma." },
+            {
+              "emoji": "🩸",
+              "lead": "Carbaminohaemoglobin:",
+              "text": "some CO₂ binds to the terminal **amine groups** (–NH₂) of haemoglobin's polypeptide chains."
+            },
+            { "emoji": "💧", "lead": "Dissolved:", "text": "a small amount dissolves straight into the plasma." }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Inside a red blood cell",
+          "formula": "CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻",
+          "arrows": [
+            { "point": "⇌", "in": "H₂O ⇌", "label": "Speeded up by carbonic anhydrase" },
+            { "point": "H₂CO₃", "label": "Carbonic acid" },
+            { "point": "H⁺", "label": "Binds to haemoglobin" },
+            { "point": "HCO₃⁻", "label": "Hydrogencarbonate: leaves for the plasma" }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "How a red blood cell in respiring tissue deals with carbon dioxide.",
+            "prompt": "Put the steps in a red blood cell in respiring tissue in order.",
+            "steps": [
+              "Carbon dioxide diffuses into the red blood cell",
+              "Carbonic anhydrase catalyses CO₂ + H₂O to carbonic acid",
+              "Carbonic acid dissociates into H⁺ and HCO₃⁻",
+              "HCO₃⁻ leaves through a transport protein as Cl⁻ comes in",
+              "HCO₃⁻ is carried in the plasma to the lungs"
             ]
-          ]
+          }
         },
+        { "type": "subheading", "text": "The chloride shift" },
         {
-          "type": "subheading",
-          "text": "In the tissues"
-        },
-        {
-          "type": "steps",
+          "type": "rows",
           "items": [
             {
-              "lead": "Carbon dioxide diffuses in.",
-              "text": "It moves from the respiring tissue into the red blood cell."
+              "emoji": "🔄",
+              "lead": "The swap:",
+              "text": "a transport protein in the membrane lets HCO₃⁻ out and **chloride ions** (Cl⁻) in, one for one."
             },
-            {
-              "lead": "Carbonic anhydrase.",
-              "text": "This enzyme speeds up CO₂ + H₂O ⇌ H₂CO₃. The carbonic acid then dissociates into H⁺ and HCO₃⁻."
-            },
-            {
-              "lead": "Hydrogencarbonate leaves.",
-              "text": "HCO₃⁻ diffuses out of the cell into the plasma."
-            },
-            {
-              "lead": "Chloride shift.",
-              "text": "Chloride ions move into the red blood cell to balance the charge lost when HCO₃⁻ left."
-            },
-            {
-              "lead": "Haemoglobinic acid.",
-              "text": "The H⁺ ions bind to haemoglobin, forming haemoglobinic acid. This makes haemoglobin a buffer, so the pH of the cell does not fall much. It also makes haemoglobin release oxygen."
-            }
+            { "emoji": "⚖️", "lead": "Why it matters:", "text": "the cell stays **electrically neutral**, so HCO₃⁻ can keep leaving and more CO₂ can be turned into it." },
+            { "emoji": "🛡️", "lead": "The H⁺ left behind:", "text": "binds to haemoglobin as haemoglobinic acid. Haemoglobin acts as a **buffer**, so the cell's pH stays steady." }
           ]
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "In the lungs it all runs backwards. HCO₃⁻ comes back in, joins H⁺ to make carbonic acid, and CO₂ forms and diffuses into the alveoli. Carbaminohaemoglobin releases its CO₂ there too."
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Some CO₂ also binds directly to the amine groups of haemoglobin to form **carbaminohaemoglobin**.",
-            "In the lungs, the reactions go in reverse. HCO₃⁻ re-enters the red blood cell, combines with H⁺ and forms CO₂, which diffuses out into the alveoli."
+            { "wrong": "CO₂ binds to the haem group", "right": "It binds to the amine groups of the polypeptide chains" },
+            { "wrong": "In respiring tissue, chloride ions leave the red blood cell", "right": "There they move in, as hydrogencarbonate ions move out. Only in the lungs does it reverse" },
+            { "wrong": "Carbaminohaemoglobin and carboxyhaemoglobin are the same", "right": "Carboxyhaemoglobin carries carbon monoxide, not CO₂" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Most CO₂ is carried as hydrogencarbonate ions, made in red blood cells using carbonic anhydrase.",
-            "The chloride shift keeps the charge balanced when HCO₃⁻ leaves the red blood cell.",
-            "Haemoglobin binds H⁺ and acts as a buffer."
-          ]
+          "type": "quick-check",
+          "q": "Why do chloride ions move into a red blood cell in respiring tissue?",
+          "options": [
+            "To balance the negative charge lost as HCO₃⁻ leaves",
+            "To carry oxygen to the tissue",
+            "To speed up carbonic anhydrase"
+          ],
+          "answer": 0,
+          "right": "Right. One negative ion out, one negative ion in.",
+          "wrong": "Not quite. Think about which negative ion is leaving the cell."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why the oxygen dissociation curve is S-shaped.",
-      "a": "The first oxygen molecule binds with difficulty, so the curve starts shallow. Binding changes the shape of the haemoglobin, which makes it easier for further oxygen molecules to bind, so the curve becomes steep. As most sites fill, it is harder to find a free site, so the curve flattens.",
-      "marks": 3
+      "q": "Name the enzyme in red blood cells that speeds up the reaction between carbon dioxide and water. Name the two ions formed when the product dissociates.",
+      "a": "Carbonic anhydrase. Carbonic acid dissociates into hydrogen ions (H⁺) and hydrogencarbonate ions (HCO₃⁻).",
+      "marks": 2,
+      "points": ["**Carbonic anhydrase**.", "**H⁺** and **HCO₃⁻**."]
     },
     {
-      "q": "Explain the advantage of the Bohr shift for a muscle during exercise.",
-      "a": "Active muscle respires more and makes more carbon dioxide. Higher carbon dioxide shifts the curve to the right, so haemoglobin has a lower affinity for oxygen. More oxygen is unloaded at the same pO₂, which supplies the muscle.",
-      "marks": 3
+      "q": "State what is meant when the oxygen dissociation curve shifts to the right.",
+      "a": "Haemoglobin has a lower affinity for oxygen, so at any pO₂ it is less saturated and releases oxygen more readily.",
+      "marks": 1,
+      "points": ["**Lower affinity** for oxygen: less saturated at the same pO₂, unloads more readily."]
     },
     {
-      "q": "Describe the role of carbonic anhydrase and the chloride shift in transporting carbon dioxide.",
-      "a": "Carbonic anhydrase catalyses the reaction between carbon dioxide and water to make carbonic acid, which dissociates into H⁺ and hydrogencarbonate ions. Hydrogencarbonate ions leave the red blood cell. Chloride ions move in to keep the charge balanced.",
-      "marks": 3
+      "q": "Explain why the steep part of the oxygen dissociation curve is important in respiring tissue.",
+      "a": "The pO₂ in respiring tissue falls on the steep part of the curve. So a small fall in pO₂ makes haemoglobin unload a large amount of oxygen for respiration.",
+      "marks": 2,
+      "points": ["Tissue pO₂ is on the **steep** part of the curve.", "A **small fall in pO₂** unloads **a lot** of oxygen."]
+    },
+    {
+      "q": "Haemoglobin leaves the lungs 96% saturated and is 36% saturated in a working muscle. Calculate the percentage of its oxygen it has unloaded.",
+      "a": "(96 − 36) ÷ 96 × 100 = 62.5%.",
+      "marks": 2,
+      "points": ["(96 − 36) ÷ 96 × 100.", "**62.5%**."]
+    },
+    {
+      "q": "Describe the chloride shift and explain why it matters.",
+      "a": "Hydrogencarbonate ions leave the red blood cell through a transport protein and chloride ions move in. This keeps the cell electrically neutral, so hydrogencarbonate can keep leaving and more carbon dioxide can be carried.",
+      "marks": 3,
+      "points": [
+        "**HCO₃⁻ out**, **Cl⁻ in**, through a transport protein.",
+        "Keeps the cell **electrically neutral** / balances the charge.",
+        "So more HCO₃⁻ can form and leave: **more CO₂ carried**."
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.3.4.1a",
-        "AQA 3.3.4.1b",
-        "AQA 3.3.4.1c"
-      ],
+      "spec_codes": ["AQA 3.3.4.1a", "AQA 3.3.4.1b", "AQA 3.3.4.1c"],
+      "worked_example": {
+        "exemplar_id": "7bd3e674-9e8c-4ef7-8321-20260c651f1f",
+        "source": "AQA jun 2018, Paper 3, Q04.1",
+        "question": "Binding of one molecule of oxygen to haemoglobin makes it easier for a second oxygen molecule to bind.\n\n**Explain why.**",
+        "marks": 2,
+        "think": [
+          "What happens to the **structure** of haemoglobin when the first oxygen binds?",
+          "What does that change **uncover** for the next oxygen?"
+        ],
+        "answer_points": [
+          "Binding of the first oxygen changes the **tertiary or quaternary structure** of haemoglobin.",
+          "This **uncovers another haem group** (binding site) for the next oxygen."
+        ],
+        "tip": "\"Active site\" is refused, and \"positive cooperativity\" on its own earns nothing."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Haemoglobins in other animals",
+          "stop": { "emoji": "🦙", "word": "Suited to the place" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks you to see haemoglobin as one of a family, and how different animals' haemoglobins suit where they live."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Haemoglobin is a protein with a **quaternary structure**: four polypeptide chains held together in one molecule.",
-                "Different animals have haemoglobins with different oxygen transport properties that suit their environment.",
-                "Animals at high altitude or in low-oxygen habitats have haemoglobin with a higher affinity, so the curve is to the left.",
-                "Very active animals, with a high metabolic rate, may have haemoglobin with a lower affinity, so the curve is to the right and oxygen unloads more easily."
+                { "emoji": "🧬", "lead": "Quaternary structure:", "text": "haemoglobin is made of more than one polypeptide chain, so it has a **quaternary structure**." },
+                { "emoji": "👪", "lead": "A family:", "text": "the **haemoglobins** are a group of chemically similar molecules, found in many different organisms." },
+                {
+                  "emoji": "🏔️",
+                  "lead": "Little oxygen around:",
+                  "text": "animals at high altitude or in low-oxygen mud have a **higher affinity**. Their curve is to the left, so they still load oxygen at a low pO₂."
+                },
+                {
+                  "emoji": "🐭",
+                  "lead": "Fast metabolism:",
+                  "text": "small, very active animals have a **lower affinity**. Their curve is to the right, so oxygen unloads more readily for respiration."
+                }
               ]
+            },
+            {
+              "type": "tip",
+              "text": "For a lower affinity, say oxygen is **unloaded** more readily. One mark scheme refuses \"loaded more readily\" here."
+            },
+            {
+              "type": "quick-check",
+              "q": "A worm lives in mud with very little oxygen. Where would you expect its curve to lie?",
+              "options": [
+                "To the left of a human's: higher affinity",
+                "To the right of a human's: lower affinity",
+                "Exactly on top of a human's"
+              ],
+              "answer": 0,
+              "right": "Right. A higher affinity lets its haemoglobin load oxygen at a low pO₂.",
+              "wrong": "Not quite. Where is oxygen scarce for this animal: at loading or at unloading?"
             }
           ]
         }
       ]
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 3.1.2i",
-        "OCR 3.1.2j"
+      "spec_codes": ["OCR 3.1.2i", "OCR 3.1.2j"],
+      "worked_example": {
+        "exemplar_id": "a3e18625-f41b-4050-952d-98bebf08a85f",
+        "source": "OCR jun 2023, Paper 1, Q16(c)(ii)",
+        "question": "During pregnancy the mother's body undergoes several physiological changes to support the developing fetus. One change is an increase in oxygen uptake by the mother. This is partly due to an increase in the mother's metabolic rate and partly to supply the developing fetus.\n\n**Explain how the different affinities of maternal and fetal haemoglobin enable transfer of oxygen from the maternal circulation to the fetus.**",
+        "marks": 3,
+        "think": [
+          "Which haemoglobin has the **higher affinity** at the same pO₂?",
+          "Is pO₂ in the placenta high or low, and what does maternal haemoglobin do there?",
+          "Where does that oxygen go, and why can fetal haemoglobin take it?"
+        ],
+        "answer_points": [
+          "At the same pO₂, fetal haemoglobin has a **higher affinity** for oxygen.",
+          "The pO₂ in the placenta is **low**.",
+          "So oxygen **dissociates** from maternal haemoglobin.",
+          "It **diffuses** from the maternal blood to the fetal blood.",
+          "Fetal haemoglobin becomes **more saturated** at this lower pO₂."
+        ],
+        "tip": "Any three points earn the marks; \"Hb\" is fine for haemoglobin."
+      },
+      "extra": [
+        {
+          "heading": "Fetal haemoglobin",
+          "stop": { "emoji": "👶", "word": "Higher affinity" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks how a fetus gets oxygen from its mother's blood, which never mixes with its own."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Fetal and adult haemoglobin",
+                "alt": "Two S-shaped curves of saturation against partial pressure of oxygen. The fetal curve lies to the left of the adult curve. At 3 kPa fetal haemoglobin is 62% saturated and adult haemoglobin 43%.",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": { "title": "pO₂ in kPa", "min": 0, "max": 14, "step": 2 },
+                  "y": { "title": "saturation in %", "min": 0, "max": 100, "step": 20 },
+                  "series": [
+                    {
+                      "name": "fetal haemoglobin",
+                      "points": [[0, 0], [1, 15], [2, 40], [3, 62], [4, 77], [5, 86], [6, 91], [8, 96], [10, 98], [12, 99], [14, 100]]
+                    },
+                    {
+                      "name": "adult haemoglobin",
+                      "points": [[0, 0], [1, 8], [2, 25], [3, 43], [4, 60], [5, 73], [6, 82], [8, 92], [10, 96], [12, 98], [14, 99]]
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "⬅️", "lead": "Curve to the left:", "text": "at the same pO₂, fetal haemoglobin has a **higher affinity** for oxygen than adult haemoglobin." },
+                { "emoji": "🏠", "lead": "In the placenta:", "text": "the pO₂ is **low**, so the mother's haemoglobin unloads oxygen." },
+                { "emoji": "➡️", "lead": "Across to the fetus:", "text": "the oxygen diffuses into the fetal blood, where fetal haemoglobin loads it even at this low pO₂." },
+                { "emoji": "📉", "lead": "Gradient kept:", "text": "fetal haemoglobin keeps taking oxygen away, so the concentration gradient stays steep." }
+              ]
+            },
+            {
+              "type": "mistakes",
+              "items": [
+                { "wrong": "Maternal and fetal blood mix in the placenta", "right": "They stay separate; oxygen diffuses between them" },
+                { "wrong": "Fetal haemoglobin has a lower affinity, so it releases oxygen to the fetus", "right": "It has a higher affinity, so it can take oxygen from maternal haemoglobin" }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "At 3 kPa on the graph, which haemoglobin is more saturated?",
+              "options": ["Fetal", "Adult", "They are the same"],
+              "answer": 0,
+              "right": "Yes. 62% against 43%, so oxygen moves from the mother's haemoglobin to the fetus's.",
+              "wrong": "Not quite. Read both curves at 3 kPa."
+            }
+          ]
+        }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 8.2.1",
-        "CAIE 8.2.2",
-        "CAIE 8.2.3",
-        "CAIE 8.2.4",
-        "CAIE 8.2.5",
-        "CAIE 8.2.6"
-      ],
+      "spec_codes": ["CAIE 8.2.1", "CAIE 8.2.2", "CAIE 8.2.3", "CAIE 8.2.4", "CAIE 8.2.5", "CAIE 8.2.6"],
+      "worked_example": {
+        "exemplar_id": "e85ed982-ce34-4c9e-9dbf-41eb38aec7b8",
+        "source": "CAMBRIDGE jun 2023, Paper 23, Q3(b)(i)",
+        "question": "Blood contains white blood cells and red blood cells. Carbonic anhydrase is an enzyme found in red blood cells.\n\n**Describe how carbonic anhydrase is involved in the release of oxygen from red blood cells at respiring tissues.**",
+        "marks": 4,
+        "think": [
+          "Start with what the enzyme **catalyses** and what it makes.",
+          "Follow the **H⁺** ion: where does it go?",
+          "Finish with what that does to haemoglobin's **structure** and its oxygen."
+        ],
+        "answer_points": [
+          "Carbonic anhydrase **catalyses** the reaction between CO₂ and H₂O.",
+          "This forms **carbonic acid**, H₂CO₃.",
+          "Carbonic acid dissociates into **H⁺** and HCO₃⁻.",
+          "H⁺ binds to haemoglobin to form **haemoglobinic acid**.",
+          "This **releases oxygen** from haemoglobin.",
+          "Because H⁺ changes the **tertiary structure** of haemoglobin."
+        ],
+        "tip": "Any four points earn the marks. Follow the chain all the way to the oxygen leaving."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "What the plasma does",
+          "stop": { "emoji": "🧪", "word": "The plasma's part" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Plasma and the importance of the shifts"
+              "type": "paragraph",
+              "text": "Your course also asks what the plasma itself does in carrying carbon dioxide."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "A small amount of carbon dioxide dissolves in plasma. Most of the hydrogencarbonate ions made in red blood cells are carried in the plasma.",
-                "The chloride shift matters because it lets hydrogencarbonate ions leave the red blood cell and keeps the cell electrically neutral. This lets more CO₂ be carried.",
-                "At the pO₂ in the lungs, the curve is flat. Haemoglobin is almost fully saturated, so the blood carries a lot of oxygen.",
-                "At the pO₂ in respiring tissues, the curve is steep. Haemoglobin unloads much of its oxygen."
+                { "emoji": "🚌", "lead": "Carries hydrogencarbonate:", "text": "most of the HCO₃⁻ made in red blood cells is carried **in solution** in the plasma to the lungs." },
+                { "emoji": "💧", "lead": "Dissolves some CO₂:", "text": "a small amount of carbon dioxide travels dissolved in the plasma." },
+                { "emoji": "🔄", "lead": "Supplies chloride:", "text": "the Cl⁻ that moves into red blood cells in the chloride shift comes from the plasma." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Where are most hydrogencarbonate ions carried to the lungs?",
+              "options": ["In solution in the plasma", "Bound to haem groups", "Inside white blood cells"],
+              "answer": 0,
+              "right": "Right. They are made in red blood cells, then leave for the plasma.",
+              "wrong": "Not quite. Where do they go after the chloride shift?"
             }
           ]
         }
@@ -496,11 +623,9 @@
     }
   },
   "meta": {
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11",
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "7c2799d6-82e6-4bec-9be3-7e92e509abe4",
       "f462f748-fc3c-492d-8ebb-7f95fadaed74",
@@ -514,6 +639,8 @@
       "30025c4a-9238-4b61-9394-f812d3117791",
       "7583724a-3d11-434b-b914-8962f3020494"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": ["7bd3e674-9e8c-4ef7-8321-20260c651f1f", "a3e18625-f41b-4050-952d-98bebf08a85f", "e85ed982-ce34-4c9e-9dbf-41eb38aec7b8"],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

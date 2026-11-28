@@ -7,7 +7,10 @@
   "sections": [
     {
       "heading": "Start here",
-      "stop": { "emoji": "🧭", "word": "The big picture" },
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -17,12 +20,27 @@
           "type": "analogy",
           "text": "Picture people leaving a stadium through a corridor. A longer corridor takes longer to get through. A wider one lets more through at once. A corridor full of jostling crowds is slower still.",
           "map": [
-            { "emoji": "📏", "lead": "The corridor's length", "text": "is the wire's **length**: longer means more resistance." },
-            { "emoji": "↔️", "lead": "Its width", "text": "is the **cross-sectional area**: wider means less resistance." },
-            { "emoji": "🧱", "lead": "How crowded it is", "text": "is the **material**: its resistivity." }
+            {
+              "emoji": "📏",
+              "lead": "The corridor's length",
+              "text": "is the wire's **length**: longer means more resistance."
+            },
+            {
+              "emoji": "↔️",
+              "lead": "Its width",
+              "text": "is the **cross-sectional area**: wider means less resistance."
+            },
+            {
+              "emoji": "🧱",
+              "lead": "How crowded it is",
+              "text": "is the **material**: its resistivity."
+            }
           ]
         },
-        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
         {
           "type": "definitions",
           "items": [
@@ -47,7 +65,11 @@
         {
           "type": "quick-check",
           "q": "Two copper wires have the same thickness. One is twice as long. How does its resistance compare?",
-          "options": ["Half as big", "The same", "Twice as big"],
+          "options": [
+            "Half as big",
+            "The same",
+            "Twice as big"
+          ],
           "answer": 2,
           "right": "Right. Resistance is proportional to length.",
           "wrong": "Not quite. Think of the longer corridor."
@@ -56,7 +78,10 @@
     },
     {
       "heading": "Resistivity",
-      "stop": { "emoji": "🧵", "word": "Length, area, material" },
+      "stop": {
+        "emoji": "🧵",
+        "word": "Length, area, material"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -67,17 +92,37 @@
           "label": "Resistance of a uniform conductor",
           "formula": "R = ρL ÷ A",
           "arrows": [
-            { "point": "R", "label": "Resistance (Ω)" },
-            { "point": "ρ", "label": "Resistivity (Ω m)" },
-            { "point": "L", "label": "Length (m)" },
-            { "point": "A", "label": "Cross-sectional area (m²)" }
+            {
+              "point": "R",
+              "label": "Resistance (Ω)"
+            },
+            {
+              "point": "ρ",
+              "label": "Resistivity (Ω m)"
+            },
+            {
+              "point": "L",
+              "label": "Length (m)"
+            },
+            {
+              "point": "A",
+              "label": "Cross-sectional area (m²)"
+            }
           ]
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "📏", "lead": "R ∝ L:", "text": "double the length and you double the resistance." },
-            { "emoji": "⭕", "lead": "R ∝ 1 ÷ A:", "text": "double the area and you halve the resistance." },
+            {
+              "emoji": "📏",
+              "lead": "R ∝ L:",
+              "text": "double the length and you double the resistance."
+            },
+            {
+              "emoji": "⭕",
+              "lead": "R ∝ 1 ÷ A:",
+              "text": "double the area and you halve the resistance."
+            },
             {
               "emoji": "🔍",
               "lead": "A round wire:",
@@ -105,12 +150,29 @@
                 "id": "rho",
                 "label": "Material (ρ in 10⁻⁸ Ω m)",
                 "choices": [
-                  { "label": "Copper: 1.7", "value": 1.7 },
-                  { "label": "Constantan: 49", "value": 49 },
-                  { "label": "Nichrome: 110", "value": 110 }
+                  {
+                    "label": "Copper: 1.7",
+                    "value": 1.7
+                  },
+                  {
+                    "label": "Constantan: 49",
+                    "value": 49
+                  },
+                  {
+                    "label": "Nichrome: 110",
+                    "value": 110
+                  }
                 ]
               },
-              { "id": "L", "label": "Length", "unit": "m", "min": 0.5, "max": 5, "step": 0.5, "value": 2 },
+              {
+                "id": "L",
+                "label": "Length",
+                "unit": "m",
+                "min": 0.5,
+                "max": 5,
+                "step": 0.5,
+                "value": 2
+              },
               {
                 "id": "A",
                 "label": "Cross-sectional area",
@@ -121,7 +183,14 @@
                 "value": 0.5
               }
             ],
-            "outputs": [{ "label": "Resistance", "unit": "Ω", "formula": "rho * L / (A * 100)", "decimals": 3 }]
+            "outputs": [
+              {
+                "label": "Resistance",
+                "unit": "Ω",
+                "formula": "rho * L / (A * 100)",
+                "decimals": 3
+              }
+            ]
           }
         },
         {
@@ -131,26 +200,62 @@
             "alt": "Calculate the resistance of a metal wire from its resistivity, length and cross-sectional area.",
             "question": "A metal wire has resistivity {p} × 10⁻⁷ Ω m, length {L} m and cross-sectional area {A} × 10⁻⁷ m². Calculate its resistance.",
             "variables": [
-              { "id": "p", "min": 1, "max": 11, "step": 1 },
-              { "id": "L", "min": 0.5, "max": 3, "step": 0.5 },
-              { "id": "A", "min": 1, "max": 5, "step": 0.5 }
+              {
+                "id": "p",
+                "min": 1,
+                "max": 11,
+                "step": 1
+              },
+              {
+                "id": "L",
+                "min": 0.5,
+                "max": 3,
+                "step": 0.5
+              },
+              {
+                "id": "A",
+                "min": 1,
+                "max": 5,
+                "step": 0.5
+              }
             ],
-            "answer": { "formula": "p * L / A", "unit": "Ω", "decimals": 2 },
-            "working": ["R = ρL ÷ A", "R = ({p} × 10⁻⁷ × {L}) ÷ ({A} × 10⁻⁷)", "R = {answer} Ω"]
+            "answer": {
+              "formula": "p * L / A",
+              "unit": "Ω",
+              "decimals": 2
+            },
+            "working": [
+              "R = ρL ÷ A",
+              "R = ({p} × 10⁻⁷ × {L}) ÷ ({A} × 10⁻⁷)",
+              "R = {answer} Ω"
+            ]
           }
         },
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "A = πd²", "right": "Halve the diameter first: A = π(d ÷ 2)²" },
-            { "wrong": "Leaving the area in mm²", "right": "1 mm² = 10⁻⁶ m²" },
-            { "wrong": "Resistivity in Ω m⁻¹ or Ω", "right": "The unit is Ω m" }
+            {
+              "wrong": "A = πd²",
+              "right": "Halve the diameter first: A = π(d ÷ 2)²"
+            },
+            {
+              "wrong": "Leaving the area in mm²",
+              "right": "1 mm² = 10⁻⁶ m²"
+            },
+            {
+              "wrong": "Resistivity in Ω m⁻¹ or Ω",
+              "right": "The unit is Ω m"
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "A wire is replaced by one of the same material and length, but half the diameter. What happens to its resistance?",
-          "options": ["It doubles", "It becomes four times bigger", "It halves"],
+          "options": [
+            "It doubles",
+            "It becomes four times bigger",
+            "It halves"
+          ],
           "answer": 1,
           "right": "Right. Half the diameter gives a quarter of the area, so four times the resistance.",
           "wrong": "Not quite. The area depends on the diameter squared."
@@ -159,7 +264,10 @@
     },
     {
       "heading": "Measuring resistivity",
-      "stop": { "emoji": "🔬", "word": "Micrometer and graph" },
+      "stop": {
+        "emoji": "🔬",
+        "word": "Micrometer and graph"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -201,15 +309,57 @@
             "alt": "Resistance against length for a wire 0.36 mm in diameter. Five points from 0.2 m to 1.0 m lie close to a straight line of best fit through the origin, rising to 4.0 Ω at 1.0 m.",
             "brief": {
               "kind": "scatter",
-              "x": { "title": "length in m", "min": 0, "max": 1, "step": 0.2 },
-              "y": { "title": "resistance in Ω", "min": 0, "max": 5, "step": 1 },
+              "x": {
+                "title": "length in m",
+                "min": 0,
+                "max": 1,
+                "step": 0.2
+              },
+              "y": {
+                "title": "resistance in Ω",
+                "min": 0,
+                "max": 5,
+                "step": 1
+              },
               "series": [
                 {
                   "name": "wire",
-                  "points": [[0.2, 0.85], [0.4, 1.55], [0.6, 2.45], [0.8, 3.15], [1, 4.05]]
+                  "points": [
+                    [
+                      0.2,
+                      0.85
+                    ],
+                    [
+                      0.4,
+                      1.55
+                    ],
+                    [
+                      0.6,
+                      2.45
+                    ],
+                    [
+                      0.8,
+                      3.15
+                    ],
+                    [
+                      1,
+                      4.05
+                    ]
+                  ]
                 }
               ],
-              "lines": [{ "from": [0, 0], "to": [1, 4] }]
+              "lines": [
+                {
+                  "from": [
+                    0,
+                    0
+                  ],
+                  "to": [
+                    1,
+                    4
+                  ]
+                }
+              ]
             }
           }
         },
@@ -229,7 +379,10 @@
         {
           "type": "quick-check",
           "q": "The micrometer reads 0.02 mm when it is fully closed. You don't correct for it. Is your value of ρ too big or too small?",
-          "options": ["Too big", "Too small"],
+          "options": [
+            "Too big",
+            "Too small"
+          ],
           "answer": 0,
           "right": "Right. Every diameter reads too big, so A is too big, and ρ = gradient × A comes out too big.",
           "wrong": "Not quite. What does the zero error do to the area you work out?"
@@ -238,7 +391,10 @@
     },
     {
       "heading": "Resistance and temperature",
-      "stop": { "emoji": "🌡️", "word": "Vibrations or carriers" },
+      "stop": {
+        "emoji": "🌡️",
+        "word": "Vibrations or carriers"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -264,12 +420,39 @@
           "diagram": {
             "kind": "compare",
             "alt": "How heating affects a metal and an NTC thermistor.",
-            "items": ["Metal", "NTC thermistor"],
+            "items": [
+              "Metal",
+              "NTC thermistor"
+            ],
             "rows": [
-              { "feature": "Lattice vibrations", "values": ["Increase", "Increase"] },
-              { "feature": "Conduction electrons", "values": ["About the same", "Many more"] },
-              { "feature": "Which effect wins", "values": ["Vibrations", "More carriers"] },
-              { "feature": "Resistivity when heated", "values": ["Rises", "Falls a lot"] }
+              {
+                "feature": "Lattice vibrations",
+                "values": [
+                  "Increase",
+                  "Increase"
+                ]
+              },
+              {
+                "feature": "Conduction electrons",
+                "values": [
+                  "About the same",
+                  "Many more"
+                ]
+              },
+              {
+                "feature": "Which effect wins",
+                "values": [
+                  "Vibrations",
+                  "More carriers"
+                ]
+              },
+              {
+                "feature": "Resistivity when heated",
+                "values": [
+                  "Rises",
+                  "Falls a lot"
+                ]
+              }
             ]
           }
         },
@@ -281,13 +464,48 @@
             "alt": "Resistance in kΩ against temperature in °C for an NTC thermistor. The resistance falls steeply at first and then levels off: 33.6 kΩ at 0 °C, 12.5 kΩ at 20 °C, 5.3 kΩ at 40 °C, 2.5 kΩ at 60 °C, 1.3 kΩ at 80 °C and 0.7 kΩ at 100 °C.",
             "brief": {
               "kind": "line-graph",
-              "x": { "title": "temperature in °C", "min": 0, "max": 100, "step": 20 },
-              "y": { "title": "resistance in kΩ", "min": 0, "max": 35, "step": 5 },
+              "x": {
+                "title": "temperature in °C",
+                "min": 0,
+                "max": 100,
+                "step": 20
+              },
+              "y": {
+                "title": "resistance in kΩ",
+                "min": 0,
+                "max": 35,
+                "step": 5
+              },
               "series": [
                 {
                   "name": "thermistor",
                   "curve": true,
-                  "points": [[0, 33.6], [20, 12.5], [40, 5.3], [60, 2.5], [80, 1.3], [100, 0.7]]
+                  "points": [
+                    [
+                      0,
+                      33.6
+                    ],
+                    [
+                      20,
+                      12.5
+                    ],
+                    [
+                      40,
+                      5.3
+                    ],
+                    [
+                      60,
+                      2.5
+                    ],
+                    [
+                      80,
+                      1.3
+                    ],
+                    [
+                      100,
+                      0.7
+                    ]
+                  ]
                 }
               ]
             }
@@ -316,7 +534,11 @@
         {
           "type": "quick-check",
           "q": "Using the graph, roughly what is the thermistor's resistance at 40 °C?",
-          "options": ["About 5 kΩ", "About 12 kΩ", "About 25 kΩ"],
+          "options": [
+            "About 5 kΩ",
+            "About 12 kΩ",
+            "About 25 kΩ"
+          ],
           "answer": 0,
           "right": "Right. The curve passes about 5.3 kΩ at 40 °C.",
           "wrong": "Not quite. Go up from 40 °C to the curve, then across."
@@ -325,7 +547,10 @@
     },
     {
       "heading": "Light-dependent resistors",
-      "stop": { "emoji": "🔆", "word": "Light frees electrons" },
+      "stop": {
+        "emoji": "🔆",
+        "word": "Light frees electrons"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -337,10 +562,26 @@
             "kind": "trail",
             "alt": "Why an LDR's current rises in brighter light: more light, more electrons freed, more charge carriers, a lower resistance and a bigger current.",
             "stops": [
-              { "emoji": "💡", "label": "Brighter light", "word": "More photons" },
-              { "emoji": "🔓", "label": "Electrons freed", "word": "More carriers" },
-              { "emoji": "⬇️", "label": "Resistance", "word": "Falls" },
-              { "emoji": "⬆️", "label": "Current", "word": "Rises" }
+              {
+                "emoji": "💡",
+                "label": "Brighter light",
+                "word": "More photons"
+              },
+              {
+                "emoji": "🔓",
+                "label": "Electrons freed",
+                "word": "More carriers"
+              },
+              {
+                "emoji": "⬇️",
+                "label": "Resistance",
+                "word": "Falls"
+              },
+              {
+                "emoji": "⬆️",
+                "label": "Current",
+                "word": "Rises"
+              }
             ]
           }
         },
@@ -363,26 +604,57 @@
             "kind": "sort",
             "alt": "Sort each change by whether it makes the resistance go up or down.",
             "prompt": "Does each change make the resistance go up or down?",
-            "groups": ["Resistance goes up", "Resistance goes down"],
+            "groups": [
+              "Resistance goes up",
+              "Resistance goes down"
+            ],
             "items": [
-              { "text": "A metal wire is heated", "group": 0 },
-              { "text": "An NTC thermistor is heated", "group": 1 },
-              { "text": "Brighter light falls on an LDR", "group": 1 },
-              { "text": "An LDR is covered up", "group": 0 },
-              { "text": "A wire is made longer", "group": 0 },
-              { "text": "A thicker wire of the same metal is used", "group": 1 },
-              { "text": "An NTC thermistor is cooled", "group": 0 },
-              { "text": "A wire is swapped for copper, which has a lower resistivity", "group": 1 }
+              {
+                "text": "A metal wire is heated",
+                "group": 0
+              },
+              {
+                "text": "An NTC thermistor is heated",
+                "group": 1
+              },
+              {
+                "text": "Brighter light falls on an LDR",
+                "group": 1
+              },
+              {
+                "text": "An LDR is covered up",
+                "group": 0
+              },
+              {
+                "text": "A wire is made longer",
+                "group": 0
+              },
+              {
+                "text": "A thicker wire of the same metal is used",
+                "group": 1
+              },
+              {
+                "text": "An NTC thermistor is cooled",
+                "group": 0
+              },
+              {
+                "text": "A wire is swapped for copper, which has a lower resistivity",
+                "group": 1
+              }
             ]
           }
         },
         {
           "type": "quick-check",
-          "q": "An LDR is connected across a cell. The room lights go off. What happens to the current?",
-          "options": ["It goes up", "It goes down"],
-          "answer": 1,
-          "right": "Right. Less light frees fewer carriers, so the resistance rises and the current falls.",
-          "wrong": "Not quite. What happens to the number of free electrons in the dark?"
+          "q": "Light frees more conduction electrons in an LDR. Which quantity in I = nAvq has gone up?",
+          "options": [
+            "n",
+            "A",
+            "q"
+          ],
+          "answer": 0,
+          "right": "Right. n is the number of charge carriers per unit volume. More carriers give more current at the same p.d.",
+          "wrong": "Not quite. Which symbol counts the charge carriers?"
         }
       ]
     }
@@ -392,13 +664,19 @@
       "q": "A wire has resistance 8.0 Ω. A second wire of the same metal is three times as long and has twice the diameter. Calculate its resistance.",
       "a": "Three times the length triples R. Twice the diameter makes A four times bigger, which divides R by 4. R = 8.0 × 3 ÷ 4 = 6.0 Ω.",
       "marks": 2,
-      "points": ["Length × 3 and area × 4", "R = 8.0 × 3 ÷ 4 = **6.0 Ω**"]
+      "points": [
+        "Length × 3 and area × 4",
+        "R = 8.0 × 3 ÷ 4 = **6.0 Ω**"
+      ]
     },
     {
       "q": "A copper cable is 25 m long with a cross-sectional area of 1.5 mm². The resistivity of copper is 1.7 × 10⁻⁸ Ω m. Calculate its resistance.",
       "a": "A = 1.5 × 10⁻⁶ m². R = ρL ÷ A = 1.7 × 10⁻⁸ × 25 ÷ (1.5 × 10⁻⁶) = 0.28 Ω.",
       "marks": 2,
-      "points": ["Area in m²: 1.5 × 10⁻⁶ m²", "R = **0.28 Ω**"]
+      "points": [
+        "Area in m²: 1.5 × 10⁻⁶ m²",
+        "R = **0.28 Ω**"
+      ]
     },
     {
       "q": "Explain why a metal's resistance rises, but an NTC thermistor's falls, when each is heated.",
@@ -411,21 +689,28 @@
       ]
     },
     {
-      "q": "Explain why the current in an LDR rises when brighter light falls on it.",
-      "a": "Light frees more electrons, so the number of conduction electrons per unit volume increases. Since I = nAvq, the current increases.",
+      "q": "An LDR and a metal wire, both at the same temperature, are moved into brighter light. Explain why only the LDR's resistance changes.",
+      "a": "In the LDR, light frees more conduction electrons, so the number of charge carriers per unit volume rises and its resistance falls. The metal already has a huge number of free electrons, and light changes neither that number noticeably nor the lattice vibrations, so its resistance stays the same.",
       "marks": 2,
-      "points": ["More **conduction electrons** are freed by the light.", "I = nAvq, so the **current increases** (resistance falls)."]
+      "points": [
+        "LDR: light frees **more conduction electrons**, so its resistance **falls**.",
+        "Metal: the number of free electrons barely changes and the **lattice vibrations** don't change, so R stays the same."
+      ]
     },
     {
       "q": "In a resistivity experiment, what is the gradient of a graph of R against L?",
       "a": "ρ ÷ A, so the resistivity is the gradient multiplied by the cross-sectional area.",
       "marks": 1,
-      "points": ["Gradient = **ρ ÷ A**, so ρ = gradient × A."]
+      "points": [
+        "Gradient = **ρ ÷ A**, so ρ = gradient × A."
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.5.1.3"],
+      "spec_codes": [
+        "AQA 3.5.1.3"
+      ],
       "worked_example": {
         "exemplar_id": "53362092-cbc6-4362-a185-5bc8f0692f39",
         "source": "AQA jun 2022, Paper 1, Q04.3",
@@ -441,12 +726,15 @@
           "ρ = RA ÷ L = 9.0 × 2.835 × 10⁻⁸ ÷ 5.0 = 5.103 × 10⁻⁸ Ω m",
           "ρ = **5.1 × 10⁻⁸ Ω m**"
         ],
-        "tip": "The first mark is for working out the area. Show it as a separate line, so you keep that mark even if a power of ten slips later."
+        "tip": "The first mark is for working out the area, so show it as its own line. A power-of-ten slip still earns the first two marks, but not the answer mark."
       },
       "extra": [
         {
           "heading": "Superconductors",
-          "stop": { "emoji": "🧊", "word": "Zero resistance" },
+          "stop": {
+            "emoji": "🧊",
+            "word": "Zero resistance"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -488,7 +776,10 @@
             {
               "type": "quick-check",
               "q": "A superconducting cable warms just above its critical temperature. What happens?",
-              "options": ["It keeps zero resistance", "It gains resistance and starts heating up"],
+              "options": [
+                "It keeps zero resistance",
+                "It gains resistance and starts heating up"
+              ],
               "answer": 1,
               "right": "Right. Above the critical temperature it has resistance again, like an ordinary conductor.",
               "wrong": "Not quite. Zero resistivity only holds at and below the critical temperature."
@@ -498,7 +789,11 @@
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 3.39", "EDEX 3.47", "EDEX 3.48"],
+      "spec_codes": [
+        "EDEX 3.39",
+        "EDEX 3.47",
+        "EDEX 3.48"
+      ],
       "worked_example": {
         "exemplar_id": "d64572d4-d0b3-40d9-98fb-3577610bcd00",
         "source": "EDEXCEL jun 2024, Paper 3, Q9(b)",
@@ -518,7 +813,11 @@
       }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 9.3.6", "CAIE 9.3.7", "CAIE 9.3.8"],
+      "spec_codes": [
+        "CAIE 9.3.6",
+        "CAIE 9.3.7",
+        "CAIE 9.3.8"
+      ],
       "worked_example": {
         "exemplar_id": "9a0b0dab-8c50-4712-a2b7-53e24f84109b",
         "source": "CAMBRIDGE jun 2024, Paper 22, Q3(c)(i)",
@@ -538,7 +837,12 @@
       }
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 4.2.3d", "OCR 4.2.4a", "OCR 4.2.4b", "OCR 4.2.4c"],
+      "spec_codes": [
+        "OCR 4.2.3d",
+        "OCR 4.2.4a",
+        "OCR 4.2.4b",
+        "OCR 4.2.4c"
+      ],
       "worked_example": {
         "exemplar_id": "eee68b32-c3fe-4dff-9dee-4dfd69e7c11d",
         "source": "OCR nov 2020, Paper 2, Q23(b)(ii)",
@@ -580,6 +884,8 @@
       "d64572d4-d0b3-40d9-98fb-3577610bcd00",
       "9a0b0dab-8c50-4712-a2b7-53e24f84109b",
       "eee68b32-c3fe-4dff-9dee-4dfd69e7c11d"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

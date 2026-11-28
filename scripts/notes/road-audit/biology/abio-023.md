@@ -9,3 +9,13 @@
 - **Misplaced**: the abnormal rhythms are taught in the shared stop but restated in the OCR extra; ECG content is needed by two courses and stays shared.
 - **Maths**: heart rate from an ECG is given as an equation but never worked. Rebuild sums checked: 1.05 − 0.30 = 0.75 s, 60 ÷ 0.75 = 80; 60 ÷ 0.5 = 120; 120 × 110 = 13 200.
 - **Format**: no stops, key-points and three tables, extras headed "Detail this course asks for", checks lack marking points, no worked examples though every course has usable questions.
+
+## Check
+
+- The AVN quick check asked what happens with no AVN delay, which restages a past question (an extra pathway bypassing the AVN). Replaced with why the non-conducting layer is there.
+- A check restaged the past drug questions (a drug blocking receptors in the sympathetic pathway). Replaced with a recall check: the vagus releases acetylcholine, so the SAN fires less often.
+- Fibrillation row said no P waves or QRS complexes for every case; now says no clear P waves in atrial fibrillation, and no clear QRS in ventricular fibrillation.
+- Audit lines checked as fixed: the wave reaches the apex first; the atria-contract and wave-reaches-AVN steps are free to swap in the sequence; transmitters, the cardiac centre, falling CO₂, the SAN as effector, ventilation route, the pulse practical and an ECG figure are all there.
+- ECG figure (R peaks 0.30 s and 1.05 s, so 80 bpm), practice range (0.4 to 1.2 s gives 150 to 50 bpm), cardiac output practice and 120 × 110 = 13 200 worked by hand: right.
+- Tips checked against every scheme ("signals", "messages", "an impulse", "nerve impulses"); worked examples match their pack questions and schemes.
+- Signed.

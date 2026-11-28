@@ -3,301 +3,579 @@
   "concept_id": "aphys-027",
   "subject": "physics",
   "title": "Potential dividers and potentiometers",
-  "key_idea": "A potential divider is two resistors in series that share a supply p.d. in proportion to their resistances. Replacing one with a thermistor or LDR makes the output depend on temperature or light. A potentiometer is a uniform wire along which the potential falls steadily, used to compare p.d.s.",
+  "key_idea": "Resistors in series carry the same current, so they share the supply p.d. in proportion to their resistances: Vout = R₂ ÷ (R₁ + R₂) × Vin. A thermistor or LDR makes the share depend on temperature or light. Along a uniform wire, p.d. is proportional to length.",
   "sections": [
     {
-      "heading": "The potential divider",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Two resistors in series carry the same current, so the supply p.d. is shared in the ratio of their resistances. Taking the output across one of them gives a fraction of the input."
+          "text": "A supply gives one fixed p.d., but a circuit often needs a smaller one, or one that changes with light or temperature. A **potential divider** does this with nothing more than resistors in series."
+        },
+        {
+          "type": "paragraph",
+          "text": "It is inside volume knobs, light-sensing street lamps and thermostats. This note shows how to work out its output, and how a long wire can do the same job."
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Potential difference (p.d.)", "meaning": "The energy transferred per unit charge between two points, in volts." },
+            { "term": "Potential divider", "meaning": "Two or more resistors in series across a supply, sharing its p.d." },
+            { "term": "Output p.d. (Vout)", "meaning": "The p.d. taken across one of the resistors." },
+            { "term": "Thermistor", "meaning": "A resistor whose resistance falls as its temperature rises (NTC)." },
+            { "term": "Light-dependent resistor (LDR)", "meaning": "A resistor whose resistance falls as the light on it gets brighter." },
+            { "term": "Potentiometer", "meaning": "A resistor or uniform wire with a sliding contact, so the output p.d. can be varied smoothly." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Two identical resistors are in series across a 10 V supply. What is the p.d. across each?",
+          "options": ["10 V", "5 V", "20 V"],
+          "answer": 1,
+          "right": "Right. Equal resistors take equal shares, so each has half of 10 V.",
+          "wrong": "Not quite. The two p.d.s in series must add up to the supply."
+        }
+      ]
+    },
+    {
+      "heading": "Sharing the supply p.d.",
+      "stop": { "emoji": "⚖️", "word": "Bigger resistor, bigger share" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows why resistors in series share the p.d. by resistance, and gives the equation for the output."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔁", "lead": "Same current:", "text": "in series, the same current I flows through R₁ and R₂." },
+            { "emoji": "📐", "lead": "V = IR for each:", "text": "with the same I, the p.d. across each resistor is **proportional to its resistance**." },
+            { "emoji": "➕", "lead": "They add up:", "text": "the two p.d.s add up to the supply p.d., Vin." }
+          ]
         },
         {
           "type": "equation",
           "label": "Potential divider",
-          "formula": "Vout = R₂ / (R₁ + R₂) × Vin",
+          "formula": "Vout = R₂ ÷ (R₁ + R₂) × Vin",
           "arrows": [
-            {
-              "point": "Vout",
-              "label": "Output p.d., across R₂ (V)"
-            },
-            {
-              "point": "Vin",
-              "label": "Supply p.d. across both (V)"
-            }
-          ],
-          "where": ["R₁, R₂ = resistances in series (Ω)"]
+            { "point": "Vout", "label": "Output p.d. across R₂ (V)" },
+            { "point": "R₂", "in": "R₂ ÷", "label": "Resistor the output is across (Ω)" },
+            { "point": "R₁", "label": "The other resistor (Ω)" },
+            { "point": "Vin", "label": "Supply p.d. across both (V)" }
+          ]
         },
         {
           "type": "equation",
           "label": "Ratio of the p.d.s",
-          "formula": "V₁ / V₂ = R₁ / R₂"
+          "formula": "V₁ ÷ V₂ = R₁ ÷ R₂",
+          "arrows": [
+            { "point": "V₁", "label": "p.d. across R₁ (V)" },
+            { "point": "V₂", "label": "p.d. across R₂ (V)" }
+          ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Current",
-              "text": "The same current flows through both: I = Vin / (R₁ + R₂)."
-            },
-            {
-              "lead": "Output",
-              "text": "Vout = I R₂ = R₂ Vin / (R₁ + R₂)."
-            }
+            "A **4.7 kΩ** resistor R₁ and a **3.3 kΩ** resistor R₂ are in series across a **12 V** supply. Find the p.d. across each.",
+            "Total resistance = 4.7 + 3.3 = 8.0 kΩ",
+            "Vout = 3.3 ÷ 8.0 × 12 = **4.95 V** across R₂",
+            "V₁ = 12 − 4.95 = **7.05 V** across R₁",
+            "Check the ratio: 7.05 ÷ 4.95 = 1.42, and 4.7 ÷ 3.3 = 1.42"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Change the supply p.d. and the two resistances to see the output p.d. across the second resistor.",
+            "alt": "Change the supply p.d. and the two resistances to see the p.d. across each resistor. The two always add up to the supply.",
             "inputs": [
-              {
-                "id": "Vin",
-                "label": "Supply p.d.",
-                "unit": "V",
-                "min": 1,
-                "max": 12,
-                "step": 1,
-                "value": 9
-              },
-              {
-                "id": "R1",
-                "label": "R₁",
-                "unit": "kΩ",
-                "min": 1,
-                "max": 20,
-                "step": 1,
-                "value": 10
-              },
-              {
-                "id": "R2",
-                "label": "R₂",
-                "unit": "kΩ",
-                "min": 1,
-                "max": 20,
-                "step": 1,
-                "value": 5
-              }
+              { "id": "Vin", "label": "Supply p.d.", "unit": "V", "min": 1, "max": 12, "step": 1, "value": 9 },
+              { "id": "R1", "label": "R₁", "unit": "kΩ", "min": 1, "max": 20, "step": 1, "value": 10 },
+              { "id": "R2", "label": "R₂", "unit": "kΩ", "min": 1, "max": 20, "step": 1, "value": 5 }
             ],
             "outputs": [
-              {
-                "label": "Output p.d. across R₂",
-                "unit": "V",
-                "formula": "R2 / (R1 + R2) * Vin",
-                "decimals": 2
-              },
-              {
-                "label": "p.d. across R₁",
-                "unit": "V",
-                "formula": "R1 / (R1 + R2) * Vin",
-                "decimals": 2
-              }
+              { "label": "Output p.d. across R₂", "unit": "V", "formula": "R2 / (R1 + R2) * Vin", "decimals": 2, "bar": true },
+              { "label": "p.d. across R₁", "unit": "V", "formula": "R1 / (R1 + R2) * Vin", "decimals": 2, "bar": true }
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Supplying a constant or variable p.d."
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out the output p.d. of a potential divider from the supply and the two resistances.",
+            "question": "R₁ = {R1} kΩ and R₂ = {R2} kΩ are in series across a {Vin} V supply. Calculate the p.d. across R₂.",
+            "variables": [
+              { "id": "Vin", "min": 3, "max": 15, "step": 1 },
+              { "id": "R1", "min": 1, "max": 22, "step": 1 },
+              { "id": "R2", "min": 1, "max": 22, "step": 1 }
+            ],
+            "answer": { "formula": "R2 / (R1 + R2) * Vin", "unit": "V", "decimals": 2 },
+            "working": ["Total resistance = {R1} + {R2} kΩ", "Vout = {R2} ÷ ({R1} + {R2}) × {Vin}", "Vout = {answer} V"]
+          }
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Two fixed resistors give a **constant** output p.d., smaller than the supply.",
-            "A **variable resistor** connected across the supply, with the output taken from the sliding contact, gives a p.d. that can be varied smoothly from zero to the full supply.",
-            "Connecting a load across the output lowers the output p.d., because the load is in parallel with R₂."
+            { "wrong": "Putting R₁ on top when the output is across R₂", "right": "The top line is the resistor the output is across" },
+            { "wrong": "Mixing kΩ and Ω in one sum", "right": "Put both resistances in the same unit first" },
+            { "wrong": "An output bigger than the supply", "right": "Vout is always a fraction of Vin: check it" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Vout = R₂ / (R₁ + R₂) × Vin, and V₁ / V₂ = R₁ / R₂.",
-            "The larger resistor takes the larger share of the p.d.",
-            "A load across the output reduces Vout."
-          ]
+          "type": "quick-check",
+          "q": "R₁ = 2.0 kΩ and R₂ = 8.0 kΩ are in series across 10 V. What is the p.d. across R₂?",
+          "options": ["2.0 V", "8.0 V", "5.0 V"],
+          "answer": 1,
+          "right": "Right. R₂ is 8.0 of the 10.0 kΩ, so it takes 8.0 ÷ 10.0 × 10 = 8.0 V.",
+          "wrong": "Not quite. The bigger resistor takes the bigger share. What fraction of the total is R₂?"
         }
       ]
     },
     {
-      "heading": "Thermistors and LDRs in potential dividers",
+      "heading": "Finding a resistance",
+      "stop": { "emoji": "🔎", "word": "Work it backwards" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Replace one resistor with a sensor and the output p.d. now depends on temperature or light."
+          "text": "This stop runs the equation the other way: from the p.d.s you want, or measure, to a resistance."
         },
-        {
-          "type": "table",
-          "columns": [
-            "Condition",
-            "Sensor resistance",
-            "p.d. across the sensor",
-            "p.d. across the fixed resistor"
-          ],
-          "rows": [
-            ["Hotter (thermistor) or brighter (LDR)", "Falls", "Falls", "Rises"],
-            ["Cooler (thermistor) or darker (LDR)", "Rises", "Rises", "Falls"]
-          ]
-        },
+        { "type": "subheading", "text": "Choosing a resistor for an output" },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Sensor changes",
-              "text": "A rise in temperature lowers the resistance of an NTC thermistor."
-            },
-            {
-              "lead": "Share changes",
-              "text": "A smaller share of the supply p.d. is across the thermistor."
-            },
-            {
-              "lead": "Output changes",
-              "text": "A larger share is across the fixed resistor, so its p.d. rises."
-            }
+            { "lead": "Split the supply", "text": "Find the p.d. each resistor must take. They add up to Vin." },
+            { "lead": "Use the ratio", "text": "V₁ ÷ V₂ = R₁ ÷ R₂, so R₂ = R₁ × V₂ ÷ V₁." },
+            { "lead": "Check", "text": "Put R₂ back into the divider equation and see that it gives the output you wanted." }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "The output can drive a switching circuit, for example to turn a heater off when a room is warm enough.",
-            "Swapping the positions of the sensor and the fixed resistor reverses the direction of the change.",
-            "A variable resistor in place of the fixed one sets the temperature or light level at which the circuit switches."
+            "A **15 V** supply must give **5.0 V** across R₂. R₁ is **10 kΩ**. Find R₂.",
+            "V₁ = 15 − 5.0 = 10 V",
+            "R₂ = R₁ × V₂ ÷ V₁ = 10 × 5.0 ÷ 10 = **5.0 kΩ**",
+            "Check: 5.0 ÷ (10 + 5.0) × 15 = 5.0 V"
+          ]
+        },
+        { "type": "subheading", "text": "Measuring an unknown resistance" },
+        {
+          "type": "paragraph",
+          "text": "Put the unknown in series with a known resistor and measure the p.d. across the unknown. The same ratio gives its resistance."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "An unknown resistor is in series with a **47 Ω** resistor across **4.5 V**. The p.d. across the unknown is **1.5 V**.",
+            "p.d. across the 47 Ω resistor = 4.5 − 1.5 = 3.0 V",
+            "R = 47 × 1.5 ÷ 3.0 = **23.5 Ω**",
+            "Or by current: I = 3.0 ÷ 47 = 0.06383 A, and R = 1.5 ÷ 0.06383 = 23.5 Ω"
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "The p.d. across a resistor rises when its share of the total resistance rises.",
-            "A sensor's resistance falls with heat or light, so its share of the p.d. falls."
-          ]
+          "type": "quick-check",
+          "q": "A 9.0 V supply must give 3.0 V across R₂, with R₁ = 6.0 kΩ. What is R₂?",
+          "options": ["2.0 kΩ", "3.0 kΩ", "12 kΩ"],
+          "answer": 1,
+          "right": "Right. R₁ takes 6.0 V and R₂ takes 3.0 V, so R₂ = 6.0 × 3.0 ÷ 6.0 = 3.0 kΩ.",
+          "wrong": "Not quite. First find the p.d. across R₁, then use V₁ ÷ V₂ = R₁ ÷ R₂."
         }
       ]
     },
     {
-      "heading": "Potential along a wire and the potentiometer",
+      "heading": "A fixed or a variable output",
+      "stop": { "emoji": "🎚️", "word": "Slide to vary" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A uniform wire carrying a steady current has the same resistance per unit length. The p.d. between two points on it is proportional to the distance between them."
+          "text": "This stop shows how a divider supplies a constant p.d. or one you can turn up and down, and what happens when you connect something to the output."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A driver cell sends a steady current through a long uniform wire.",
-            "The potential falls at a constant rate along the wire, so a graph of potential against distance is a straight line.",
-            "A sliding contact therefore picks off any p.d. from zero to the p.d. across the whole wire.",
-            "This arrangement is a potentiometer, which is a potential divider with a continuously variable ratio."
+            { "emoji": "🧱", "lead": "Two fixed resistors", "text": "give a **constant** output, a set fraction of the supply." },
+            { "emoji": "🎛️", "lead": "A variable resistor with a sliding contact", "text": "across the supply works as a **potentiometer**. Take the output between one end and the slider, and it varies smoothly from **zero to the full supply**." },
+            { "emoji": "🚫", "lead": "A variable resistor in series", "text": "with a component cannot bring its p.d. down to zero. The potentiometer can." }
+          ]
+        },
+        { "type": "subheading", "text": "Connecting a load" },
+        {
+          "type": "paragraph",
+          "text": "A **load** is whatever the output drives, such as a lamp or a meter. It sits in parallel with R₂, so R₂'s part of the circuit now has a smaller resistance."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "R₁ = R₂ = **10 kΩ** across **12 V**. With nothing connected, Vout = 6.0 V. Now a **10 kΩ** load is connected across R₂.",
+            "R₂ and the load in parallel: 1 ÷ (1 ÷ 10 + 1 ÷ 10) = 5.0 kΩ",
+            "Vout = 5.0 ÷ (10 + 5.0) × 12 = **4.0 V**",
+            "The output falls. It falls less if the load's resistance is much bigger than R₂."
           ]
         },
         {
-          "type": "subheading",
-          "text": "Comparing p.d.s by a null method"
+          "type": "quick-check",
+          "q": "A voltmeter with a fairly low resistance is connected across R₂. What happens to the reading compared with the true Vout?",
+          "options": ["It reads too high", "It reads too low", "It reads the same"],
+          "answer": 1,
+          "right": "Right. The meter is a load in parallel with R₂, so it lowers the p.d. it is measuring.",
+          "wrong": "Not quite. What does a resistor in parallel do to the resistance of that part of the circuit?"
+        }
+      ]
+    },
+    {
+      "heading": "Sensors in a divider",
+      "stop": { "emoji": "🌡️", "word": "Sensing heat and light" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop swaps one resistor for a thermistor or an LDR, so the output p.d. depends on **temperature** or **light intensity**."
         },
         {
-          "type": "steps",
+          "type": "rows",
           "items": [
-            {
-              "lead": "Connect",
-              "text": "Join the source to be measured, in series with a galvanometer, between one end of the wire and a sliding contact."
-            },
-            {
-              "lead": "Find the balance",
-              "text": "Slide the contact until the galvanometer reads zero. Measure the length L from the end of the wire."
-            },
-            {
-              "lead": "Repeat",
-              "text": "Replace the source with a second one and find its balance length."
-            },
-            {
-              "lead": "Compare",
-              "text": "The two p.d.s are in the ratio of the balance lengths: V₁ / V₂ = L₁ / L₂."
+            { "emoji": "🔥", "lead": "Warmer thermistor:", "text": "its resistance falls." },
+            { "emoji": "💡", "lead": "Brighter light on an LDR:", "text": "its resistance falls. In darkness it is very large, so it takes almost all of the supply p.d." },
+            { "emoji": "↕️", "lead": "The rule:", "text": "a component whose resistance falls takes a **smaller share** of the p.d., so the other resistor takes a larger share." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A thermistor warms up. Its resistance falls, so the total resistance falls and the current rises. The p.d. across the fixed resistor rises and the p.d. across the thermistor falls.",
+            "stops": [
+              { "emoji": "🔥", "label": "Warmer", "word": "thermistor R falls" },
+              { "emoji": "📉", "label": "Total R", "word": "falls" },
+              { "emoji": "⚡", "label": "Current", "word": "rises" },
+              { "emoji": "📈", "label": "Fixed resistor", "word": "V = IR rises" },
+              { "emoji": "🌡️", "label": "Thermistor", "word": "Vin − V falls" }
+            ]
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A thermistor is in series with a **1.5 kΩ** resistor across **5.0 V**. The thermistor is **3.5 kΩ** when cold and **1.0 kΩ** when warm. Find the p.d. across the fixed resistor each time.",
+            "Cold: 1.5 ÷ (1.5 + 3.5) × 5.0 = **1.5 V**",
+            "Warm: 1.5 ÷ (1.5 + 1.0) × 5.0 = **3.0 V**",
+            "The current doubles from 1.0 mA to 2.0 mA, so the power in the fixed resistor rises too"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔀", "lead": "Swap the two parts", "text": "and the output changes the other way. Take it across the sensor to get a p.d. that rises when it is cold or dark." },
+            { "emoji": "🎛️", "lead": "Use a variable resistor", "text": "in place of the fixed one to set the temperature or light level at which a circuit switches on." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Saying the thermistor's p.d. rises because the current rises", "right": "Its resistance fell more: its share falls" },
+            { "wrong": "\"The resistance changes\" with no direction", "right": "Say which way: it falls when warmer or brighter" },
+            { "wrong": "Forgetting the other component", "right": "The two p.d.s still add up to the supply" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "When a question says to explain **by reference to the current**, the marks go to each link in turn: the **total resistance**, then the **current**, then the **p.d.**"
+        },
+        {
+          "type": "quick-check",
+          "q": "A thermistor and a fixed resistor are in series. The output is taken across the thermistor. The room gets colder. What happens to the output?",
+          "options": ["It rises", "It falls", "It stays the same"],
+          "answer": 0,
+          "right": "Right. Colder means a bigger thermistor resistance, so it takes a bigger share of the supply.",
+          "wrong": "Not quite. Which way does a thermistor's resistance go when it cools?"
+        }
+      ]
+    },
+    {
+      "heading": "Potential along a wire",
+      "stop": { "emoji": "📏", "word": "Steady fall" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how the potential changes along a uniform wire carrying a current, and how a sliding contact on it makes a potentiometer."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧵", "lead": "Uniform wire:", "text": "the same material and cross-section all along, so from R = ρL ÷ A its resistance is **proportional to length**." },
+            { "emoji": "🔁", "lead": "Same current", "text": "flows through every part, so V = IR makes the p.d. **proportional to length** too." },
+            { "emoji": "📈", "lead": "A straight line:", "text": "potential against distance along the wire is a straight line." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Potential along a uniform wire",
+            "alt": "Potential against distance along a 100 cm uniform wire with 1.6 V across it. The line is straight, from 0 V at one end to 1.6 V at the other.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "distance along wire in cm", "min": 0, "max": 100, "step": 20 },
+              "y": { "title": "potential in V", "min": 0, "max": 2, "step": 0.4 },
+              "series": [{ "name": "potential", "points": [[0, 0], [100, 1.6]] }]
             }
+          }
+        },
+        {
+          "type": "equation",
+          "label": "p.d. picked off a uniform wire",
+          "formula": "V = V₀ × l ÷ L",
+          "arrows": [
+            { "point": "V", "in": "V =", "label": "p.d. from end to contact (V)" },
+            { "point": "V₀", "label": "p.d. across the whole wire (V)" },
+            { "point": "l", "label": "Length to the contact (m)" },
+            { "point": "L", "label": "Whole length of the wire (m)" }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "At balance the galvanometer shows zero current, so the source delivers no current and there are no lost volts.",
-            "A null method compares quantities by finding a point of zero reading, which makes it very accurate. The galvanometer only needs to detect zero, not to be calibrated.",
-            "The driver cell must give a larger p.d. across the whole wire than any p.d. being compared, and the cells must face the same way."
+            "A **100 cm** uniform wire has **1.6 V** across it. Find the p.d. between one end and a contact **35 cm** along.",
+            "V = V₀ × l ÷ L = 1.6 × 35 ÷ 100",
+            "V = **0.56 V**",
+            "Read it off the graph: at 35 cm the line is at 0.56 V"
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "On a uniform wire, p.d. is proportional to length.",
-            "At balance there is no current through the galvanometer, so V₁ / V₂ = L₁ / L₂."
-          ]
+          "type": "paragraph",
+          "text": "A sliding contact on the wire picks off any p.d. from zero to V₀. That makes it a **potentiometer**: a potential divider whose ratio you can change smoothly. A track with a slider works the same way."
+        },
+        {
+          "type": "quick-check",
+          "q": "A uniform wire has 4.5 V across it. A contact sits exactly halfway along. What p.d. does it pick off?",
+          "options": ["2.25 V", "4.5 V", "9.0 V"],
+          "answer": 0,
+          "right": "Right. Half the length has half the resistance, so half the p.d.",
+          "wrong": "Not quite. The p.d. is proportional to the length up to the contact."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A 6.0 kΩ resistor and a 3.0 kΩ resistor are in series across a 12 V supply. Calculate the p.d. across the 3.0 kΩ resistor.",
-      "a": "Vout = 3.0 ÷ (6.0 + 3.0) × 12 = 4.0 V.",
-      "marks": 2
+      "q": "Explain why two resistors in series share the supply p.d. in proportion to their resistances.",
+      "a": "The same current flows through both. From V = IR, the p.d. across each is then proportional to its resistance.",
+      "marks": 2,
+      "points": ["The **same current** flows through both resistors.", "V = IR, so with the same I, **V is proportional to R**."]
     },
     {
-      "q": "A thermistor is in series with a fixed resistor across a battery. Explain how the p.d. across the fixed resistor changes as the thermistor is warmed.",
-      "a": "Its resistance falls, so the total resistance falls and the current rises. The thermistor takes a smaller share of the supply p.d. and the fixed resistor takes a larger share, so its p.d. rises.",
-      "marks": 3
+      "q": "A 2.2 kΩ resistor and a 6.8 kΩ resistor are in series across an 18 V supply. Calculate the p.d. across the 6.8 kΩ resistor.",
+      "a": "V = 6.8 ÷ (2.2 + 6.8) × 18 = 13.6 V.",
+      "marks": 2,
+      "points": ["V = 6.8 ÷ 9.0 × 18", "V = **13.6 V**"]
     },
     {
-      "q": "A cell of e.m.f. 1.50 V balances at 62.0 cm on a potentiometer wire. A second cell balances at 41.0 cm. Calculate its e.m.f.",
-      "a": "E₂ / E₁ = L₂ / L₁, so E₂ = 1.50 × 41.0 ÷ 62.0 = 0.99 V.",
-      "marks": 2
+      "q": "A 24 V supply is connected across R₁ = 3.0 kΩ in series with R₂. Calculate R₂ so that the p.d. across it is 8.0 V.",
+      "a": "The p.d. across R₁ is 16 V. R₂ = 3.0 × 8.0 ÷ 16 = 1.5 kΩ.",
+      "marks": 2,
+      "points": ["p.d. across R₁ = 24 − 8.0 = 16 V", "R₂ = 3.0 × 8.0 ÷ 16 = **1.5 kΩ**"]
+    },
+    {
+      "q": "A circuit must give an output p.d. that rises as it gets darker. It uses an LDR in series with a fixed resistor. State across which component the output should be taken, and explain why.",
+      "a": "Across the LDR. As it gets darker the LDR's resistance rises, so it takes a larger share of the supply p.d.",
+      "marks": 3,
+      "points": ["Take the output **across the LDR**.", "Darker: the LDR's **resistance increases**.", "So it takes a **larger share** of the supply p.d."]
+    },
+    {
+      "q": "A uniform wire 1.20 m long has 3.0 V across it. Calculate the p.d. between one end and a point 0.40 m along it.",
+      "a": "V = 3.0 × 0.40 ÷ 1.20 = 1.0 V.",
+      "marks": 2,
+      "points": ["p.d. is proportional to length: V = 3.0 × 0.40 ÷ 1.20", "V = **1.0 V**"]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.5.1.5"],
+      "spec_codes": ["AQA 3.5.1.5"]
+    },
+    "edexcel_alevel": {
+      "spec_codes": ["EDEX 3.42", "EDEX 3.43", "EDEX 3.44"],
+      "worked_example": {
+        "exemplar_id": "b75ae57f-4d49-4f53-a5e8-1e100ce8ac85",
+        "source": "EDEXCEL jun 2022, Paper 1, Q18(b)(i)",
+        "question": "A potential divider circuit may contain a component known as a potentiometer. One type of potentiometer is a track with terminals X and Y at either end. A sliding contact, connected to a terminal Z, can move along the track. The track is 115 mm long and 5.0 mm wide.\n\nThe potentiometer monitors the displacement of a moving tool on a machine. The tool is attached to the sliding contact. The potentiometer is connected to a resistor of resistance R, and a potential difference is applied. The tool moves through a maximum displacement of 60 mm from end X, giving a maximum potential difference of 5.0 V between Z and X.\n\n**Show that the potential difference between X and Y is about 10 V.**",
+        "marks": 2,
+        "think": [
+          "The track is uniform, so the p.d. along it is proportional to length.",
+          "5.0 V is across 60 mm. The whole track is 115 mm.",
+          "Scale up by the ratio of the lengths."
+        ],
+        "answer_points": [
+          "Use the ratio of lengths: p.d. across XY = 115 ÷ 60 × 5.0",
+          "p.d. across XY = **9.6 V**, which is about 10 V"
+        ],
+        "tip": "In a \"show that\" question, give more figures than the question does: 9.6 V, not 10 V. The width of the track plays no part."
+      }
+    },
+    "cambridge_alevel": {
+      "spec_codes": ["CAIE 10.3.1", "CAIE 10.3.2", "CAIE 10.3.3", "CAIE 10.3.4"],
+      "worked_example": {
+        "exemplar_id": "3304a403-e479-4b8e-82ed-314f91538319",
+        "source": "CAMBRIDGE jun 2024, Paper 22, Q5(b)(iii)",
+        "question": "A battery of electromotive force (e.m.f.) 9.0 V and negligible internal resistance is connected in series with a variable resistor X and a thermistor Y.\n\nThe resistance of X is increased. The temperature of Y remains at 190 °C.\n\n**By reference to the current in the circuit, state and explain the effect of this change, if any, on the potential difference across Y.**",
+        "marks": 3,
+        "think": [
+          "Y's temperature is fixed, so its resistance does not change.",
+          "X goes up, so the total resistance goes up. What does that do to the current?",
+          "The p.d. across Y is I × R of Y, with R of Y unchanged."
+        ],
+        "answer_points": [
+          "The resistance of X increases, so the **total resistance increases**.",
+          "So the **current decreases**.",
+          "So the **p.d. across Y decreases**."
+        ],
+        "tip": "The question asks you to use the current, so give the total resistance, then the current, then the p.d. A bare \"Y's share goes down\" skips the current mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Comparing p.d.s with a null method",
+          "stop": { "emoji": "🎯", "word": "Balance at zero" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop uses a potentiometer wire to measure or compare p.d.s, with a galvanometer showing when the circuit balances."
+            },
+            {
+              "type": "definitions",
               "items": [
-                "Examples must include variable resistors, thermistors and LDRs in the divider.",
-                "The use of the potentiometer as a measuring instrument is not required."
+                { "term": "Driver cell", "meaning": "The cell that sends a steady current along the potentiometer wire." },
+                { "term": "Galvanometer", "meaning": "A sensitive centre-zero meter that shows small currents either way." },
+                { "term": "Null method", "meaning": "A measurement made by adjusting until a meter reads zero." },
+                { "term": "Balance length", "meaning": "The length of wire from the end to the contact when the galvanometer reads zero." }
               ]
+            },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Connect", "text": "Join the test cell and the galvanometer between one end of the wire and a sliding contact, positive terminals facing the same way.", "why": "Otherwise the two p.d.s add instead of opposing, and there is no balance point." },
+                { "lead": "Slide", "text": "Move the contact until the galvanometer reads zero, and measure the balance length." },
+                { "lead": "Read off", "text": "Zero current means zero p.d. across the galvanometer, so the p.d. along the wire up to the contact equals the test cell's p.d." }
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🔋", "lead": "It gives the e.m.f.:", "text": "at balance no current flows through the test cell, so no p.d. is lost across its internal resistance." },
+                { "emoji": "🎯", "lead": "It is accurate:", "text": "the galvanometer only has to show zero. It does not need to be calibrated." },
+                { "emoji": "📏", "lead": "Driver p.d. must be bigger:", "text": "the p.d. across the whole wire must be larger than the p.d. being measured." }
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "Comparing two p.d.s",
+              "formula": "E₁ ÷ E₂ = l₁ ÷ l₂",
+              "arrows": [
+                { "point": "E₁", "label": "e.m.f. of the first cell (V)" },
+                { "point": "E₂", "label": "e.m.f. of the second cell (V)" },
+                { "point": "l₁", "label": "Balance length for the first (m)" },
+                { "point": "l₂", "label": "Balance length for the second (m)" }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A standard cell of e.m.f. **1.018 V** balances at **50.9 cm**. A second cell balances at **68.3 cm** on the same wire. Find its e.m.f.",
+                "E₂ = E₁ × l₂ ÷ l₁ = 1.018 × 68.3 ÷ 50.9",
+                "E₂ = **1.37 V**"
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Find a cell's e.m.f. from its balance length on a 100 cm potentiometer wire.",
+                "question": "A 100.0 cm potentiometer wire has {V0} V across it. A cell balances at {l} cm. Calculate its e.m.f.",
+                "variables": [
+                  { "id": "V0", "min": 1.5, "max": 3, "step": 0.1 },
+                  { "id": "l", "min": 20, "max": 95, "step": 0.5 }
+                ],
+                "answer": { "formula": "V0 * l / 100", "unit": "V", "decimals": 2 },
+                "working": ["p.d. is proportional to length", "E = {V0} × {l} ÷ 100.0", "E = {answer} V"]
+              }
+            },
+            { "type": "subheading", "text": "What moves the balance point" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "⬇️", "lead": "Less p.d. across the wire", "text": "means less p.d. per metre, so you need a **longer** length to balance the same cell." },
+                { "emoji": "🧱", "lead": "This happens when", "text": "the driver cell has internal resistance, a bigger resistor is put in series with the wire, or the driver cell runs down." },
+                { "emoji": "⬆️", "lead": "More p.d. across the wire", "text": "means a **shorter** balance length: the contact moves towards the end the test cell is joined to." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "The driver cell runs down, so the p.d. across the wire falls. What happens to the balance length for the same test cell?",
+              "options": ["It gets longer", "It gets shorter", "It stays the same"],
+              "answer": 0,
+              "right": "Right. Each centimetre now has less p.d., so more wire is needed to match the test cell.",
+              "wrong": "Not quite. Think about the p.d. per centimetre of wire."
             }
           ]
         }
       ]
     },
-    "edexcel_alevel": {
-      "spec_codes": ["EDEX 3.42", "EDEX 3.43", "EDEX 3.44"]
-    },
-    "cambridge_alevel": {
-      "spec_codes": ["CAIE 10.3.1", "CAIE 10.3.2", "CAIE 10.3.3", "CAIE 10.3.4"]
-    },
     "ocr_alevel": {
       "spec_codes": ["OCR 4.3.3a", "OCR 4.3.3b", "OCR 4.3.3c"],
+      "worked_example": {
+        "exemplar_id": "2a8e967d-a3c0-438a-9b5f-372b84e53719",
+        "source": "OCR jun 2025, Paper 2, Q23(b)(i)",
+        "question": "A student uses a potential divider to find the resistance of a wire. The resistance R of a length of the wire is given in terms of the p.d. V across it by R = 33V ÷ (3.0 − V).\n\nThe student records the voltmeter reading V for different lengths l of the wire:\n\nl = 40 cm: V = 320 mV, R = 3.94 Ω\nl = 50 cm: V = 390 mV, R = ?\nl = 60 cm: V = 456 mV, R = 5.92 Ω\nl = 70 cm: V = 519 mV, R = ?\nl = 80 cm: V = 579 mV, R = 7.89 Ω\n\n**Use the expression to complete the two missing R values.**",
+        "marks": 2,
+        "think": [
+          "V is in millivolts. The 3.0 in the expression is in volts, so change V to volts first.",
+          "Put each V into R = 33V ÷ (3.0 − V).",
+          "Give each answer to the same decimal places as the rest of the column."
+        ],
+        "answer_points": [
+          "50 cm: R = 33 × 0.390 ÷ (3.0 − 0.390) = **4.93 Ω**; 70 cm: R = 33 × 0.519 ÷ (3.0 − 0.519) = **6.90 Ω**",
+          "Both given to **2 decimal places**, like the rest of the column."
+        ],
+        "tip": "The second mark is for giving both to 2 decimal places, as the column does. It is given even if the values are wrong, so write 6.90, not 6.9."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Investigating and designing a sensor circuit",
+          "stop": { "emoji": "🧪", "word": "Test, then design" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "You must know how to investigate and design a sensor circuit."
+              "text": "This stop is the practical: measure how a sensor divider's output changes, then choose the fixed resistor for a job."
             },
             {
               "type": "steps",
               "items": [
-                {
-                  "lead": "Build",
-                  "text": "Connect a thermistor or LDR in series with a fixed resistor across a supply, with a voltmeter across one of them."
-                },
-                {
-                  "lead": "Vary the input",
-                  "text": "Change the temperature (using a water bath and thermometer) or the light level, and record Vout each time."
-                },
-                {
-                  "lead": "Design",
-                  "text": "Choose the fixed resistor so that Vout crosses the switching p.d. at the temperature or light level you want, using Vout = R₂ / (R₁ + R₂) × Vin."
-                }
+                { "lead": "Build", "text": "Put a thermistor or LDR in series with a fixed resistor across a supply. Connect a voltmeter across one of them." },
+                { "lead": "Vary", "text": "Put the thermistor in a water bath and read a thermometer, or move a lamp to change the light on the LDR.", "why": "Stir the water and wait, so the thermistor is at the thermometer's temperature." },
+                { "lead": "Record", "text": "Read Vout at each temperature or light level, and plot Vout against it." },
+                { "lead": "Design", "text": "Choose the fixed resistor so that Vout reaches the p.d. that switches the next device at the level you want." }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A **5.0 V** supply. The output across the fixed resistor must reach **3.0 V** at 40 °C, where the thermistor is **2.0 kΩ**. Find the fixed resistor.",
+                "p.d. across the thermistor = 5.0 − 3.0 = 2.0 V",
+                "R = 2.0 × 3.0 ÷ 2.0 = **3.0 kΩ**"
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🙈", "lead": "Keep the output away from the sensor:", "text": "a lamp or LED switched on by an LDR circuit must not shine on the LDR, or it switches itself off again." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In the design above, the fixed resistor is swapped for a bigger one. At what temperature does Vout now reach 3.0 V?",
+              "options": ["A lower temperature", "A higher temperature", "Still 40 °C"],
+              "answer": 0,
+              "right": "Right. A bigger fixed resistor reaches 3.0 V while the thermistor's resistance is still bigger, which happens when it is colder.",
+              "wrong": "Not quite. To keep the same share, the thermistor must grow too. When is its resistance bigger?"
             }
           ]
         }
@@ -306,8 +584,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "f8e2b87b-1137-467a-9670-e4a0076917bc",
       "f301b15e-a585-4464-805b-15dcb516b578",
@@ -321,8 +599,10 @@
       "05ae0e30-502a-4aeb-9ad2-a7a5ecfe3c98",
       "d5655145-5853-4c59-9274-c368567f6cd8"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "b75ae57f-4d49-4f53-a5e8-1e100ce8ac85",
+      "3304a403-e479-4b8e-82ed-314f91538319",
+      "2a8e967d-a3c0-438a-9b5f-372b84e53719"
+    ]
   }
 }

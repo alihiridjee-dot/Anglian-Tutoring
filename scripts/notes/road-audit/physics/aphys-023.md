@@ -9,3 +9,12 @@
 - **Misplaced**: nothing course-only sits in the shared stops. AQA's point here is not primary; its layer keeps its code and gets a power-and-current example.
 - **Hard for a beginner**: no picture of what "energy per coulomb" means, no stops, no quick checks, four `key-points` blocks. Checks have no marking points.
 - **Maths**: the slider's formula is right (1.87 × 10⁷ m s⁻¹ at 1000 V) and the checks are right (2.96 × 10⁷ m s⁻¹, 6.4p). No figure shows P rising with I², so "double the current, four times the power" is never seen.
+
+## Check
+
+- The "show that" tip used a past paper's own answer (4.5 Ω for "about 5 Ω"). Rewritten with new numbers, and narrowed to values given as "about": one scheme accepts the same 2 significant figures when the value is stated exactly.
+- Analogy row: power is the energy dropped each second, not the number of loads arriving; reworded.
+- Worked every sum by hand: 540 ÷ 45 = 12 V; 9.0 × 200 = 1800 J; 0.50 × 120 × 6.0 = 360 J; 3000 V electron 3.2 × 10⁷ m s⁻¹; 1800 V check 2.5 × 10⁷ m s⁻¹; 230² ÷ 24 = 2204 W both ways; 2.0 × 0.75 × 30 = 45p; kettle 6.4p; 380 × 5.5 × 0.45 = 940.5 W, 12.8 h; 9.6 × 330 = 3168 J; 12² ÷ 40 = 3.6 Ω; 3 × 1.5 ÷ 12 = 0.375 A.
+- Slider checked at both ends (100 V: 0.59 × 10⁷ m s⁻¹; 5000 V: 4.19 × 10⁷ m s⁻¹) and both practice ranges: right. P–I² figure matches P = I² × 4.0.
+- Checks and quick checks compared with every pack question: none copied. Worked examples match their pack questions and schemes. Every audit line fixed.
+- Signed.

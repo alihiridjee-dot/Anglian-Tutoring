@@ -3,329 +3,470 @@
   "concept_id": "aphys-028",
   "subject": "physics",
   "title": "E.m.f. and internal resistance",
-  "key_idea": "The e.m.f. of a source is the energy it gives to each coulomb of charge driven round a complete circuit. The source has internal resistance, so some of that energy is lost inside it. The terminal p.d. is the e.m.f. minus the lost volts: V = E − Ir.",
+  "key_idea": "The e.m.f. of a source is the energy it transfers to each coulomb driven round a complete circuit. A real source has internal resistance, so some of that energy is lost inside it. The terminal p.d. is the e.m.f. minus the lost volts: V = E − Ir.",
   "sections": [
     {
-      "heading": "E.m.f. and potential difference",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "E.m.f. and p.d. are both measured in volts, but they describe energy changing in opposite directions."
+          "text": "A battery labelled 1.5 V gives less than 1.5 V to a circuit once a current flows. Some of its energy is used up inside the battery itself."
         },
+        {
+          "type": "paragraph",
+          "text": "This note explains why, and how to work out what the circuit really gets. It also shows the lab method for measuring a cell's e.m.f. and its internal resistance."
+        },
+        {
+          "type": "analogy",
+          "text": "A ski lift carries each skier up the mountain. On the way down, the skiers lose that height on the slopes. But the lift station has a bumpy path inside, and every skier loses a little height there before reaching the slopes.",
+          "map": [
+            { "emoji": "🚡", "lead": "The lift", "text": "is the **e.m.f.**: energy given to each unit of charge." },
+            { "emoji": "⛷️", "lead": "The slopes", "text": "are the components outside: the **terminal p.d.**" },
+            { "emoji": "🪨", "lead": "The bumpy path inside", "text": "is the **internal resistance**, where some energy is lost." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Electromotive force (e.m.f.), E",
-              "meaning": "The energy transferred to each unit of charge by a source, as it drives the charge round a complete circuit. Energy changes from chemical (or other) to electrical."
-            },
-            {
-              "term": "Potential difference (p.d.), V",
-              "meaning": "The energy transferred from electrical to other forms per unit charge, as charge moves through a component."
-            }
+            { "term": "Electromotive force (e.m.f.), E", "meaning": "The energy transferred to each unit of charge by a source, in driving it round a complete circuit." },
+            { "term": "Potential difference (p.d.), V", "meaning": "The energy transferred from electrical to other forms per unit charge, as charge passes through a component." },
+            { "term": "Internal resistance, r", "meaning": "The resistance of the source itself. It transfers energy as thermal energy inside the source." },
+            { "term": "Terminal p.d.", "meaning": "The p.d. across the source's terminals while it delivers a current." },
+            { "term": "Lost volts", "meaning": "The p.d. across the internal resistance, Ir." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Where is the energy for the lost volts transferred?",
+          "options": ["In the external resistor", "Inside the source, as thermal energy", "Nowhere: it is stored"],
+          "answer": 1,
+          "right": "Right. The lost volts are across the internal resistance, so the source itself warms up.",
+          "wrong": "Not quite. Which resistance are the lost volts across?"
+        }
+      ]
+    },
+    {
+      "heading": "E.m.f. and p.d.",
+      "stop": { "emoji": "🔋", "word": "Energy in, energy out" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop separates e.m.f. from p.d. Both are energy per unit charge, in volts, but the energy goes in opposite directions."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⬆️", "lead": "E.m.f.:", "text": "charge **gains** energy in the source. Chemical (or other) energy becomes electrical energy." },
+            { "emoji": "⬇️", "lead": "p.d.:", "text": "charge **loses** energy in a component. Electrical energy becomes thermal, light or other forms." },
+            { "emoji": "🔤", "lead": "The symbol E", "text": "here means e.m.f., also written ε. Don't mix it up with energy, electric field strength or the Young modulus." }
           ]
         },
         {
           "type": "equation",
           "label": "E.m.f.",
-          "formula": "E = W / Q",
+          "formula": "E = W ÷ Q",
           "arrows": [
-            {
-              "point": "E",
-              "label": "E.m.f. (V)"
-            },
-            {
-              "point": "W",
-              "label": "Energy given by the source (J)"
-            },
-            {
-              "point": "Q",
-              "label": "Charge (C)"
-            }
+            { "point": "E", "label": "E.m.f. (V)" },
+            { "point": "W", "label": "Energy transferred by the source (J)" },
+            { "point": "Q", "label": "Charge driven round (C)" }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "E.m.f. is energy **gained** by the charge in the source. p.d. is energy **lost** by the charge in a component.",
-            "The symbol E here is the e.m.f. It is not energy, electric field strength or Young modulus, which share the same letter. Some books use ε.",
-            "An e.m.f. is measured with a high-resistance voltmeter across the source when no current is drawn."
+            "A battery of e.m.f. **4.5 V** drives **120 C** of charge round a circuit. How much energy does it transfer?",
+            "W = EQ = 4.5 × 120",
+            "W = **540 J**"
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "E.m.f. is energy supplied per unit charge by the source.",
-            "p.d. is energy transferred per unit charge in a component.",
-            "Both are measured in volts."
-          ]
+          "type": "quick-check",
+          "q": "A source transfers 18 J to 4.0 C of charge. What is its e.m.f.?",
+          "options": ["0.22 V", "4.5 V", "72 V"],
+          "answer": 1,
+          "right": "Right. E = W ÷ Q = 18 ÷ 4.0 = 4.5 V.",
+          "wrong": "Not quite. E.m.f. is energy per unit charge."
         }
       ]
     },
     {
-      "heading": "Internal resistance and terminal p.d.",
+      "heading": "Terminal p.d. and lost volts",
+      "stop": { "emoji": "🔌", "word": "Some lost inside" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every real source has resistance inside it. Charge flowing through the source transfers some energy there as well as in the circuit."
+          "text": "This stop treats a real source as an e.m.f. in series with its internal resistance, and gives the equations that link them."
         },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
-            {
-              "term": "Internal resistance, r",
-              "meaning": "The resistance of the source itself, which transfers energy inside the source as thermal energy."
-            },
-            {
-              "term": "Terminal p.d., V",
-              "meaning": "The p.d. across the terminals of the source when it supplies a current. It is the p.d. across the external circuit."
-            },
-            {
-              "term": "Lost volts",
-              "meaning": "The p.d. across the internal resistance, equal to Ir. Energy per unit charge wasted inside the source."
-            }
+            { "emoji": "🔁", "lead": "One current:", "text": "the same current I flows through the external resistance R and the internal resistance r." },
+            { "emoji": "➕", "lead": "Energy is conserved:", "text": "the e.m.f. is shared between the p.d. outside, IR, and the lost volts inside, Ir." }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "The whole circuit",
+          "formula": "E = I(R + r)",
+          "arrows": [
+            { "point": "E", "label": "E.m.f. (V)" },
+            { "point": "I", "label": "Current (A)" },
+            { "point": "R", "label": "External resistance (Ω)" },
+            { "point": "r", "label": "Internal resistance (Ω)" }
           ]
         },
         {
           "type": "equation",
           "label": "Terminal p.d.",
-          "formula": "E = V + I r",
-          "arrows": [
-            {
-              "point": "E",
-              "label": "E.m.f. (V)"
-            },
-            {
-              "point": "V",
-              "label": "Terminal p.d. (V)"
-            },
-            {
-              "point": "I",
-              "label": "Current (A)"
-            },
-            {
-              "point": "r",
-              "label": "Internal resistance (Ω)"
-            }
+          "formula": "V = E − Ir",
+          "arrows": [{ "point": "V", "label": "Terminal p.d., equal to IR (V)" }]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A cell has e.m.f. **4.5 V** and internal resistance **0.50 Ω**. It is connected to a **4.0 Ω** resistor. Find the current, the terminal p.d. and the lost volts.",
+            "I = E ÷ (R + r) = 4.5 ÷ (4.0 + 0.50) = **1.0 A**",
+            "V = IR = 1.0 × 4.0 = **4.0 V**",
+            "Lost volts = Ir = 1.0 × 0.50 = **0.50 V**",
+            "Check: 4.0 + 0.50 = 4.5 V, the e.m.f."
+          ]
+        },
+        { "type": "subheading", "text": "Finding the internal resistance" },
+        {
+          "type": "worked",
+          "items": [
+            "A battery of e.m.f. **9.0 V** has a terminal p.d. of **8.1 V** while it delivers **1.5 A**. Find r.",
+            "Lost volts = E − V = 9.0 − 8.1 = 0.9 V",
+            "r = 0.9 ÷ 1.5 = **0.60 Ω**"
           ]
         },
         {
-          "type": "equation",
-          "label": "Current in a circuit with internal resistance",
-          "formula": "E = I (R + r)",
-          "arrows": [
-            {
-              "point": "R",
-              "label": "External resistance (Ω)"
-            }
-          ],
-          "where": ["R + r = total resistance of the circuit (Ω)"]
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the terminal p.d. of a cell from its e.m.f., its internal resistance and the external resistance.",
+            "question": "A source of e.m.f. {E} V and internal resistance {r} Ω is connected to a {R} Ω resistor. Calculate the terminal p.d.",
+            "variables": [
+              { "id": "E", "min": 1.5, "max": 12, "step": 0.5 },
+              { "id": "r", "min": 0.1, "max": 2, "step": 0.1 },
+              { "id": "R", "min": 1, "max": 20, "step": 1 }
+            ],
+            "answer": { "formula": "E * R / (R + r)", "unit": "V", "decimals": 2 },
+            "working": ["I = E ÷ (R + r) = {E} ÷ ({R} + {r})", "V = IR = {E} × {R} ÷ ({R} + {r})", "V = {answer} V"]
+          }
         },
         {
-          "type": "steps",
+          "type": "mistakes",
           "items": [
-            {
-              "lead": "Whole circuit",
-              "text": "By conservation of energy, E = IR + Ir, because the e.m.f. drives the current through both resistances."
-            },
-            {
-              "lead": "Terminal p.d.",
-              "text": "V = IR is the p.d. across the external circuit, so E = V + Ir."
-            },
-            {
-              "lead": "Rearrange",
-              "text": "V = E − Ir."
-            }
+            { "wrong": "Using I = E ÷ R", "right": "Add r: I = E ÷ (R + r)" },
+            { "wrong": "Calling the terminal p.d. the e.m.f.", "right": "They are equal only when no current flows" },
+            { "wrong": "Finding r as V ÷ I", "right": "V ÷ I gives R. Use the lost volts: r = (E − V) ÷ I" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A source of e.m.f. 6.0 V and internal resistance 1.0 Ω drives 2.0 A. What is the terminal p.d.?",
+          "options": ["6.0 V", "4.0 V", "8.0 V"],
+          "answer": 1,
+          "right": "Right. V = E − Ir = 6.0 − 2.0 × 1.0 = 4.0 V.",
+          "wrong": "Not quite. Take the lost volts away from the e.m.f."
+        }
+      ]
+    },
+    {
+      "heading": "When the current changes",
+      "stop": { "emoji": "🎚️", "word": "More current, less p.d." },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop follows what happens to the terminal p.d. when you change the circuit outside the source."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The external resistance is made smaller, for example by adding a resistor in parallel. The total resistance falls, the current rises, the lost volts rise, and the terminal p.d. falls.",
+            "stops": [
+              { "emoji": "🔀", "label": "Less R outside", "word": "e.g. add in parallel" },
+              { "emoji": "📉", "label": "Total R + r", "word": "falls" },
+              { "emoji": "⚡", "label": "Current", "word": "rises" },
+              { "emoji": "🔥", "label": "Lost volts Ir", "word": "rise" },
+              { "emoji": "🔋", "label": "Terminal p.d.", "word": "E − Ir falls" }
+            ]
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The **4.5 V**, **0.50 Ω** cell is now connected to a **1.0 Ω** resistor instead of 4.0 Ω.",
+            "I = 4.5 ÷ (1.0 + 0.50) = **3.0 A**",
+            "V = 4.5 − 3.0 × 0.50 = **3.0 V**",
+            "The current tripled, and the terminal p.d. fell from 4.0 V to 3.0 V"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Change the e.m.f., internal resistance and load resistance to see the current, terminal p.d. and lost volts.",
+            "alt": "Change the e.m.f., internal resistance and external resistance to see the current, terminal p.d. and lost volts. The terminal p.d. and lost volts always add up to the e.m.f.",
             "inputs": [
-              {
-                "id": "E",
-                "label": "E.m.f.",
-                "unit": "V",
-                "min": 1,
-                "max": 12,
-                "step": 0.5,
-                "value": 6
-              },
-              {
-                "id": "r",
-                "label": "Internal resistance",
-                "unit": "Ω",
-                "min": 0.1,
-                "max": 5,
-                "step": 0.1,
-                "value": 1
-              },
-              {
-                "id": "R",
-                "label": "External resistance",
-                "unit": "Ω",
-                "min": 1,
-                "max": 20,
-                "step": 1,
-                "value": 5
-              }
+              { "id": "E", "label": "E.m.f.", "unit": "V", "min": 1, "max": 12, "step": 0.5, "value": 6 },
+              { "id": "r", "label": "Internal resistance", "unit": "Ω", "min": 0.1, "max": 5, "step": 0.1, "value": 1 },
+              { "id": "R", "label": "External resistance", "unit": "Ω", "min": 1, "max": 20, "step": 1, "value": 5 }
             ],
             "outputs": [
-              {
-                "label": "Current",
-                "unit": "A",
-                "formula": "E / (R + r)",
-                "decimals": 2
-              },
-              {
-                "label": "Terminal p.d.",
-                "unit": "V",
-                "formula": "E * R / (R + r)",
-                "decimals": 2
-              },
-              {
-                "label": "Lost volts",
-                "unit": "V",
-                "formula": "E * r / (R + r)",
-                "decimals": 2
-              }
+              { "label": "Current", "unit": "A", "formula": "E / (R + r)", "decimals": 2 },
+              { "label": "Terminal p.d.", "unit": "V", "formula": "E * R / (R + r)", "decimals": 2, "bar": true },
+              { "label": "Lost volts", "unit": "V", "formula": "E * r / (R + r)", "decimals": 2, "bar": true }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "With no current, there are no lost volts, so the terminal p.d. equals the e.m.f.",
-            "As the current increases, Ir increases, so the terminal p.d. falls.",
-            "A low external resistance draws a large current and a large drop in terminal p.d.",
-            "A source with a large internal resistance cannot supply a large current."
+            { "emoji": "0️⃣", "lead": "No current:", "text": "no lost volts, so the terminal p.d. **equals the e.m.f.** A very high-resistance voltmeter across the source reads almost exactly E." },
+            { "emoji": "💥", "lead": "Short circuit:", "text": "R = 0, so the current is E ÷ r, the largest the source can give. All the e.m.f. is lost inside." },
+            { "emoji": "🚗", "lead": "Large currents need a small r:", "text": "a car's starter motor draws a big current, so its battery must have a very low internal resistance." }
+          ]
+        },
+        { "type": "subheading", "text": "Why a large internal resistance matters" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔥", "lead": "Energy wasted:", "text": "more energy is transferred to heat inside the source, so it is less efficient and runs down sooner." },
+            { "emoji": "📉", "lead": "Less to the circuit:", "text": "the terminal p.d. and the current are smaller, so less power reaches the load." },
+            { "emoji": "🛡️", "lead": "Sometimes on purpose:", "text": "a high-voltage lab supply has a huge internal resistance. If anything draws current, the lost volts are large and the current stays safely small." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "V = E − Ir, and E = I(R + r).",
-            "Terminal p.d. equals e.m.f. only when no current is drawn.",
-            "Lost volts Ir increase with current."
-          ]
+          "type": "tip",
+          "text": "Mark schemes accept **lost volts** for the p.d. across the internal resistance. When you use V = E − Ir to explain a change, make V the subject."
+        },
+        {
+          "type": "quick-check",
+          "q": "The external resistance connected to a cell is increased. What happens to the terminal p.d.?",
+          "options": ["It rises", "It falls", "It stays the same"],
+          "answer": 0,
+          "right": "Right. The current falls, so the lost volts Ir fall, and V = E − Ir rises towards E.",
+          "wrong": "Not quite. Start with the current. Then what happens to Ir?"
         }
       ]
     },
     {
-      "heading": "Measuring e.m.f. and internal resistance",
+      "heading": "Measuring E and r",
+      "stop": { "emoji": "🔬", "word": "Vary, measure, plot" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Vary the current in a cell and measure how its terminal p.d. changes."
+          "text": "This stop is the practical: change the current from a cell, measure its terminal p.d. each time, and read E and r from a graph."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Circuit",
-              "text": "Connect the cell in series with an ammeter and a variable resistor. Connect a voltmeter across the cell terminals."
-            },
-            {
-              "lead": "Vary I",
-              "text": "Change the variable resistor to alter the current. Record V and I for at least six settings."
-            },
-            {
-              "lead": "Keep it brief",
-              "text": "Switch the circuit off between readings so the cell does not run down or warm up."
-            },
-            {
-              "lead": "Graph",
-              "text": "Plot V (y-axis) against I (x-axis). Draw a line of best fit."
-            }
+            { "lead": "Set up", "text": "Connect the cell in series with an ammeter, a variable resistor and a small fixed resistor. Put a voltmeter across the cell's terminals.", "why": "The fixed resistor stops the current getting too big if the variable resistor is set to zero." },
+            { "lead": "Vary", "text": "Change the variable resistor and record V and I for at least six settings." },
+            { "lead": "Switch off", "text": "Open the switch between readings.", "why": "A large current warms the cell, which changes its internal resistance and runs it down." },
+            { "lead": "Plot", "text": "Plot V on the y-axis against I on the x-axis and draw a line of best fit." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "Graph of terminal p.d. against current for a cell. It is a straight line sloping down. The y-intercept is the e.m.f. and the gradient is minus the internal resistance.",
-            "x": {
-              "label": "Current, I",
-              "min": 0,
-              "max": 5,
-              "ticks": [0, 1, 2, 3, 4, 5],
-              "unit": "A"
-            },
-            "y": {
-              "label": "Terminal p.d., V"
-            },
-            "series": [
-              {
-                "name": "V = E − Ir",
-                "points": [
-                  [0, 0.9],
-                  [5, 0.3]
-                ]
-              }
-            ],
-            "markers": [
-              {
-                "x": 0,
-                "label": "y-intercept = E"
-              }
-            ]
+            "kind": "figure",
+            "title": "Terminal p.d. against current",
+            "alt": "Terminal p.d. against current for a cell. A straight line slopes down from 1.55 V at zero current to 0.95 V at 1.2 A. The y-intercept is the e.m.f. and the gradient is minus the internal resistance.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "current in A", "min": 0, "max": 1.2, "step": 0.2 },
+              "y": { "title": "terminal p.d. in V", "min": 0, "max": 2, "step": 0.4 },
+              "series": [{ "name": "V = E − Ir", "points": [[0, 1.55], [1.2, 0.95]] }]
+            }
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Compare V = E − Ir with y = c + mx: the **y-intercept** is E.",
-            "The **gradient** is −r, so r is the size of the gradient.",
-            "The x-intercept is the short-circuit current, E / r."
+            { "emoji": "📐", "lead": "Match it to y = mx + c:", "text": "V = −rI + E. So the **y-intercept is E** and the **gradient is −r**." },
+            { "emoji": "↘️", "lead": "The line slopes down,", "text": "so the gradient is negative and r is its size." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Plot V against I: intercept = E, gradient = −r.",
-            "Switch off between readings to avoid heating the cell."
+            "Read the graph above. Find E and r.",
+            "E = y-intercept = **1.55 V**",
+            "Gradient = (0.95 − 1.55) ÷ (1.2 − 0) = −0.50 Ω",
+            "r = −gradient = **0.50 Ω**"
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Write r as **minus the gradient**, or the size of the gradient. The schemes word it that way, because the gradient itself is negative."
+        },
+        {
+          "type": "quick-check",
+          "q": "A V–I line for a battery meets the V axis at 3.0 V and has a gradient of −1.5 Ω. What is r?",
+          "options": ["3.0 Ω", "1.5 Ω", "−1.5 Ω"],
+          "answer": 1,
+          "right": "Right. r is minus the gradient: 1.5 Ω. The 3.0 V intercept is the e.m.f.",
+          "wrong": "Not quite. A resistance can't be negative. Which feature of the line is −r?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the difference between e.m.f. and potential difference in terms of energy.",
-      "a": "E.m.f. is the energy transferred to each unit of charge by the source, from chemical to electrical. p.d. is the energy transferred from electrical to other forms per unit charge in a component.",
-      "marks": 2
+      "q": "Distinguish between e.m.f. and potential difference in terms of energy.",
+      "a": "E.m.f. is the energy transferred to each unit of charge by the source, from chemical or other forms to electrical. p.d. is the energy transferred per unit charge from electrical to other forms in a component.",
+      "marks": 2,
+      "points": ["E.m.f.: energy per unit charge transferred **to electrical** energy, in the source.", "p.d.: energy per unit charge transferred **from electrical** energy to other forms, in a component."]
     },
     {
-      "q": "A cell of e.m.f. 1.50 V and internal resistance 0.60 Ω is connected to a 2.4 Ω resistor. Calculate the current and the terminal p.d.",
-      "a": "I = E ÷ (R + r) = 1.50 ÷ 3.0 = 0.50 A. V = IR = 0.50 × 2.4 = 1.2 V.",
-      "marks": 3
+      "q": "A battery of e.m.f. 3.0 V and internal resistance 1.2 Ω is connected to a 3.8 Ω resistor. Calculate the current and the terminal p.d.",
+      "a": "I = 3.0 ÷ (3.8 + 1.2) = 0.60 A. V = IR = 0.60 × 3.8 = 2.28 V.",
+      "marks": 3,
+      "points": ["I = E ÷ (R + r) = 3.0 ÷ 5.0", "I = **0.60 A**", "V = 0.60 × 3.8 = **2.28 V**"]
     },
     {
-      "q": "A graph of terminal p.d. against current for a cell is a straight line through (0, 1.6 V) and (2.0 A, 1.2 V). Find the e.m.f. and internal resistance.",
-      "a": "E is the y-intercept: 1.6 V. r is minus the gradient: (1.6 − 1.2) ÷ 2.0 = 0.20 Ω.",
-      "marks": 3
+      "q": "A graph of terminal p.d. against current for a battery is a straight line through (0, 6.2 V) and (2.5 A, 5.2 V). Find the e.m.f. and the internal resistance.",
+      "a": "E is the y-intercept, 6.2 V. The gradient is (5.2 − 6.2) ÷ 2.5 = −0.40 Ω, so r = 0.40 Ω.",
+      "marks": 3,
+      "points": ["E = y-intercept = **6.2 V**", "Gradient = (5.2 − 6.2) ÷ 2.5 = −0.40 Ω", "r = −gradient = **0.40 Ω**"]
+    },
+    {
+      "q": "Explain why the terminal p.d. of a cell falls when it delivers a larger current.",
+      "a": "The lost volts across the internal resistance are Ir, so they rise with the current. The terminal p.d. is E − Ir and E is fixed, so it falls.",
+      "marks": 2,
+      "points": ["The **lost volts Ir increase** with the current.", "V = E − Ir with E fixed, so the **terminal p.d. falls**."]
+    },
+    {
+      "q": "A 12.0 V battery with internal resistance 0.25 Ω delivers a current of 4.0 A. Calculate the terminal p.d. and the power wasted inside the battery.",
+      "a": "V = 12.0 − 4.0 × 0.25 = 11.0 V. Power wasted = I²r = 4.0² × 0.25 = 4.0 W.",
+      "marks": 3,
+      "points": ["V = E − Ir = 12.0 − 1.0", "V = **11.0 V**", "P = I²r = 16 × 0.25 = **4.0 W**"]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.5.1.6"]
+      "spec_codes": ["AQA 3.5.1.6"],
+      "worked_example": {
+        "exemplar_id": "62929683-d6aa-4216-8236-79957960f4cb",
+        "source": "AQA jun 2017, Paper 1, Q04.1",
+        "question": "An engineer wants to use solar cells to provide energy for a filament lamp in a road sign.\n\nThe engineer first investigates the emf and internal resistance of a solar cell under typical operating conditions. The engineer finds how the potential difference across the solar cell varies with current, and plots a graph of the results.\n\nFrom the graph, the engineer deduces that a single solar cell produces an emf of 0.70 V and has an internal resistance of 8.0 Ω.\n\n**Explain how the engineer uses the graph to obtain the values for the emf and internal resistance of the solar cell.**",
+        "marks": 2,
+        "think": [
+          "The graph is p.d. on the y-axis against current on the x-axis.",
+          "Rearrange V = E − Ir to match y = mx + c.",
+          "Which feature gives E, and which gives r?"
+        ],
+        "answer_points": [
+          "The emf is the **intercept on the p.d. (y) axis**.",
+          "The internal resistance is **minus the gradient** (the size of the gradient)."
+        ],
+        "tip": "Say \"minus the gradient\" or \"the magnitude of the gradient\". The gradient on its own is negative, and a resistance is not."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 3.45"]
+      "spec_codes": ["EDEX 3.45"],
+      "worked_example": {
+        "exemplar_id": "bac5adfd-c701-4a64-803a-737a7c8a0061",
+        "source": "EDEXCEL nov 2021, Paper 1, Q14(a)",
+        "question": "A challenge is to complete a three thousand kilometre route with a vehicle powered only by the Sun.\n\nOne of the solar panels has an e.m.f. of 8.2 V when in sunlight. The terminal potential difference is 5.5 V when a current of 0.45 A is drawn from the solar panel.\n\n**Calculate the internal resistance of the solar panel in these conditions.**",
+        "marks": 3,
+        "think": [
+          "The difference between the e.m.f. and the terminal p.d. is the lost volts.",
+          "The lost volts are across r, with the same current 0.45 A.",
+          "Use R = V ÷ I for the internal resistance."
+        ],
+        "answer_points": [
+          "p.d. across the internal resistance = 8.2 − 5.5 = 2.7 V",
+          "r = V ÷ I = 2.7 ÷ 0.45",
+          "r = **6.0 Ω**"
+        ],
+        "tip": "The first mark is for the p.d. across the internal resistance, 8.2 − 5.5. Dividing 5.5 by 0.45 gives the external resistance, not r."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 10.1.3", "CAIE 10.1.4", "CAIE 10.1.5"]
+      "spec_codes": ["CAIE 10.1.3", "CAIE 10.1.4", "CAIE 10.1.5"],
+      "worked_example": {
+        "exemplar_id": "57126df8-16d4-435a-9284-9c379bd33ef3",
+        "source": "CAMBRIDGE jun 2024, Paper 21, Q6(c)",
+        "question": "A cell with internal resistance r is connected to two resistors of resistances R₁ and R₂ in series. The total resistance of the external circuit is R₁ + R₂.\n\nThe electromotive force (e.m.f.) of the cell is 1.50 V. The values of R₁ and R₂ are 10 Ω and 15 Ω respectively. The terminal p.d. of the cell is 1.35 V.\n\n**Calculate the internal resistance r of the cell.**",
+        "marks": 3,
+        "think": [
+          "The terminal p.d. is across the external 25 Ω, so it gives the current.",
+          "The lost volts are E − V.",
+          "Divide the lost volts by the current to get r."
+        ],
+        "answer_points": [
+          "Current I = 1.35 ÷ (10 + 15) = 0.054 A",
+          "r = (E − V) ÷ I = (1.50 − 1.35) ÷ 0.054",
+          "r = **2.8 Ω**"
+        ],
+        "tip": "The scheme also credits the potential-divider route: the lost volts and the terminal p.d. are in the ratio r ÷ 25. Either way, the current comes from the terminal p.d. and the external resistance."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 4.2.2b", "OCR 4.2.2c", "OCR 4.3.2a", "OCR 4.3.2b", "OCR 4.3.2c"]
+      "spec_codes": ["OCR 4.2.2b", "OCR 4.2.2c", "OCR 4.3.2a", "OCR 4.3.2b", "OCR 4.3.2c"],
+      "worked_example": {
+        "exemplar_id": "4e8acb2d-443c-4cee-824b-558b6d61f7eb",
+        "source": "OCR jun 2022, Paper 2, Q18(c)(i)",
+        "question": "A battery is connected to a variable resistor made from a length of wire. The resistance of the variable resistor is R.\n\nThe battery has electromotive force (e.m.f.) E and internal resistance r. The current in the circuit is I.\n\nA student uses the circuit to determine r.\n\n**Show that 1/I = R/E + r/E.**",
+        "marks": 2,
+        "think": [
+          "Start from the whole circuit: E = I(R + r).",
+          "Divide both sides by I, then by E.",
+          "Split the fraction into two terms."
+        ],
+        "answer_points": [
+          "E = I(R + r) (or E = V + Ir with V = IR)",
+          "So 1/I = (R + r)/E, which is **1/I = R/E + r/E**"
+        ],
+        "tip": "This is a \"show that\": the second mark needs at least one clear line of algebra between E = I(R + r) and the given result."
+      },
+      "extra": [
+        {
+          "heading": "A straight line from 1/I and R",
+          "stop": { "emoji": "📈", "word": "Gradient and intercept" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "If you can vary a known resistance R but have only an ammeter, plot 1/I against R. The equation 1/I = R/E + r/E is a straight line."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "📐", "lead": "Gradient:", "text": "1/E, so **E = 1 ÷ gradient**." },
+                { "emoji": "📍", "lead": "y-intercept:", "text": "r/E, so **r = intercept ÷ gradient**, or intercept × E." }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A graph of 1/I against R has a gradient of **0.50 A⁻¹ Ω⁻¹** and a y-intercept of **0.40 A⁻¹**. Find E and r.",
+                "E = 1 ÷ 0.50 = **2.0 V**",
+                "r = 0.40 × 2.0 = **0.80 Ω**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "On a 1/I against R graph, the internal resistance of the battery increases but E stays the same. What changes?",
+              "options": ["The gradient", "The y-intercept", "Neither"],
+              "answer": 1,
+              "right": "Right. The gradient is 1/E, which is fixed. The intercept r/E gets bigger.",
+              "wrong": "Not quite. Which term in 1/I = R/E + r/E contains r?"
+            }
+          ]
+        }
+      ]
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "1703f45c-560c-45c8-853c-cbda8072f7e2",
       "c60bd08f-c9d0-48a3-a475-c621405c9442",
@@ -338,8 +479,11 @@
       "82491680-f3ae-4f88-9ce1-12fe6bf6d86b",
       "3c76158e-b1f7-4ac9-88f3-3d300f761d67"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "62929683-d6aa-4216-8236-79957960f4cb",
+      "bac5adfd-c701-4a64-803a-737a7c8a0061",
+      "57126df8-16d4-435a-9284-9c379bd33ef3",
+      "4e8acb2d-443c-4cee-824b-558b6d61f7eb"
+    ]
   }
 }

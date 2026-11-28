@@ -11,3 +11,14 @@
 - **Hard for a beginner**: "partial pressure" and "affinity" are used before the curve is shown, and the old curve is a bare shape with no real percentages to read.
 - **Maths**: no sums. The rebuild adds curves with real values (adult about 50% at 3.5 kPa, high CO₂ to the right, fetal to the left), worked unloading sums (25 ÷ 98 × 100 = 25.5%, 70 ÷ 98 × 100 = 71.4%) and a practice with saturations that never let the muscle exceed the lungs.
 - **Format**: no stops, key-points and a table used, checks lack points, no worked examples though all three courses have usable questions, old checked_by left on.
+
+## Check
+
+- Every audit line is fixed; all three worked examples match their pack questions and schemes; checks and quick checks copy no past question.
+- Adult curve alt text now says it passes 50% near 3.5 kPa, matching its plotted points (43% at 3, 60% at 4).
+- The Bohr figure's normal series is named "normal CO₂", so it matches the "normal curve" read in the worked lines.
+- Carbonic anhydrase step now says it catalyses the reaction of CO₂ with water, as the schemes word it.
+- The "more" tip said several schemes cap marks; only one caps, another looks for "more" once. Reworded.
+- The chloride mistake row is now limited to respiring tissue: in the lungs chloride ions do leave.
+- Worked sums (25 ÷ 98, 70 ÷ 98, 60 ÷ 96) and the practice ends (95/75 gives 21.1%, 99/20 gives 79.8%) all checked.
+- Signed.

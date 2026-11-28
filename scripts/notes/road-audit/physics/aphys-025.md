@@ -8,3 +8,11 @@
 - **Misplaced**: superconductivity rightly sits in AQA's extra, but under a forbidden heading, with "critical field is not assessed" shown to students. Superconductors' difficulty (keeping them cold) is missing.
 - **Hard for a beginner**: no stops, no quick checks, `key-points` in every section. Resistivity is defined before the student sees why length and area matter.
 - **Maths**: the slider's formula is right (ρ in 10⁻⁸ Ω m and A in mm² give R = ρL ÷ 100A) and the check is right (3.0 Ω). Checks have no marking points.
+
+## Check
+
+- The LDR quick check restaged a past question (LDR across a cell, light changed, what happens to the current). Replaced with "which quantity in I = nAvq went up".
+- The LDR check was the worked example's question in other words. Replaced with an LDR-versus-metal-wire contrast in brighter light.
+- The resistivity worked example's tip said a separate area line protects that mark from a power-of-ten slip; the scheme allows power-of-ten slips in its first two marks anyway. Reworded to match.
+- All sums re-worked by hand: 1.0 × 10⁻⁶ Ω m, 4.1 × 10⁻⁷ Ω m from the graph, 0.28 Ω, 6.0 Ω, and the four worked examples (5.1 × 10⁻⁸, 2.3 × 10⁻⁴ m, 1.9 × 10¹² Ω m). Slider and practice ranges give sensible values at both ends. Thermistor curve matches a real 10 kΩ NTC.
+- Every audit line is fixed. Signed.

@@ -3,90 +3,114 @@
   "concept_id": "achem-026",
   "subject": "chemistry",
   "title": "Collision theory and measuring rates",
-  "key_idea": "A reaction happens only when particles collide with at least the activation energy. Most collisions are not effective. The rate rises when effective collisions become more frequent, and it is found by measuring how a quantity changes with time.",
+  "key_idea": "Particles react only when they collide with at least the **activation energy**, the right way round. Most collisions fail. Higher concentration or pressure makes collisions more frequent, so the rate rises. Rate is a change per unit time: from a graph, it is a **gradient**.",
   "sections": [
     {
-      "heading": "Collision theory and activation energy",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Particles must collide before they can react. This section covers which collisions lead to a reaction."
+          "text": "Some reactions are over in a flash; others take years. This note explains why, using collisions between particles. It also shows how to measure a rate and work it out from data."
         },
+        {
+          "type": "analogy",
+          "text": "Picture bumper cars, each carrying a skittle on its roof. Most bumps are gentle and the skittles stay up. Only a hard enough bump knocks one over. Put more cars in the same rink and bumps happen more often, so skittles fall faster.",
+          "map": [
+            { "emoji": "🚗", "lead": "The cars", "text": "are the reacting **particles**." },
+            { "emoji": "🎳", "lead": "A skittle falling", "text": "is a **reaction**: it needs a hard enough bump, the activation energy." },
+            { "emoji": "🏟️", "lead": "More cars in the same rink", "text": "is a higher **concentration**: more bumps every second." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Rate of reaction",
-              "meaning": "The change in the amount or concentration of a reactant or product per unit time."
-            },
-            {
-              "term": "Activation energy, Eₐ",
-              "meaning": "The minimum energy colliding particles must have for a collision to be effective."
-            },
-            {
-              "term": "Effective collision",
-              "meaning": "A collision with at least the activation energy, in which the bonds break and products form."
-            },
-            {
-              "term": "Non-effective collision",
-              "meaning": "A collision with less than the activation energy. The particles bounce apart unchanged."
-            },
-            {
-              "term": "Frequency of collisions",
-              "meaning": "The number of collisions per second."
-            }
+            { "term": "Rate of reaction", "meaning": "The change in concentration of a reactant or product per unit time, in **mol dm⁻³ s⁻¹**." },
+            { "term": "Frequency of collisions", "meaning": "How many collisions happen each second." },
+            { "term": "Concentration", "meaning": "The amount of a substance in each dm³: how crowded the particles are." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Most collisions do not lead to a reaction, because most particles do not have enough energy.",
-            "Bonds must be broken before new bonds can form. Breaking them needs energy.",
-            "Only particles with energy of at least Eₐ react when they collide.",
-            "The particles must also collide with a suitable orientation."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Reactions need collisions with energy of at least Eₐ.",
-            "Most collisions are non-effective.",
-            "Rate depends on the frequency of effective collisions."
-          ]
+          "type": "quick-check",
+          "q": "What are the units of rate when it is measured from concentration?",
+          "options": ["mol dm⁻³", "mol dm⁻³ s⁻¹", "s mol⁻¹"],
+          "answer": 1,
+          "right": "Right. A change in concentration divided by a time.",
+          "wrong": "Not quite. Rate is per unit time, so a per-second part is needed."
         }
       ]
     },
     {
-      "heading": "Concentration, pressure and surface area",
+      "heading": "Collision theory",
+      "stop": { "emoji": "💥", "word": "Hard enough, right way" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Changing a condition changes how often particles collide. This section covers three of those conditions."
+          "text": "This stop explains what has to happen in a collision for a reaction to take place."
         },
         {
-          "type": "table",
-          "columns": ["Change", "Effect on particles", "Effect on rate"],
-          "rows": [
-            [
-              "Higher concentration",
-              "More particles in each unit volume, so they are closer together.",
-              "More frequent collisions, so more effective collisions each second. Rate increases."
-            ],
-            [
-              "Higher gas pressure",
-              "The same gas particles squeezed into a smaller volume. This is a higher concentration.",
-              "More frequent collisions. Rate increases."
-            ],
-            [
-              "Larger surface area of a solid",
-              "More particles of the solid exposed to the other reactant.",
-              "More frequent collisions at the surface. Rate increases."
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "What happens in an effective collision: particles move, collide with enough energy and the right orientation, bonds break, and new bonds form.",
+            "stops": [
+              { "emoji": "🏃", "label": "Move", "word": "Particles approach" },
+              { "emoji": "💥", "label": "Collide", "word": "Energy ≥ Eₐ" },
+              { "emoji": "✂️", "label": "Break", "word": "Old bonds" },
+              { "emoji": "🔗", "label": "Make", "word": "New bonds" }
             ]
+          }
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Activation energy, Eₐ", "meaning": "The **minimum energy** required for a collision to be effective." },
+            { "term": "Effective collision", "meaning": "A collision with at least Eₐ, the right way round, that leads to a reaction." },
+            { "term": "Non-effective collision", "meaning": "A collision that doesn't lead to a reaction. The particles bounce apart unchanged." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "In each case the proportion of particles with energy of at least Eₐ is unchanged. Only the frequency of collisions changes. Temperature and catalysts change the energy factor and are covered in later notes."
+          "text": "Energy is needed to start breaking bonds in the reactants. That is why there is a minimum: below Eₐ, the bonds don't break."
+        },
+        { "type": "subheading", "text": "Why most collisions fail" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔋", "lead": "Not enough energy:", "text": "most particles have **less than Eₐ**, so most collisions can't break the bonds." },
+            { "emoji": "🧭", "lead": "Wrong orientation:", "text": "the particles must hit with the reacting parts facing each other." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Nitrogen and hydrogen can be mixed at room temperature and barely react. Why?",
+          "options": ["The particles never collide", "Their collisions don't have enough energy", "Their concentration is zero"],
+          "answer": 1,
+          "right": "Right. They collide all the time, but almost no collision reaches Eₐ.",
+          "wrong": "Not quite. Gas particles collide constantly. What else does a collision need?"
+        }
+      ]
+    },
+    {
+      "heading": "Concentration and pressure",
+      "stop": { "emoji": "🧪", "word": "More particles, more hits" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how crowding the particles changes the rate."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧪", "lead": "Higher concentration:", "text": "more particles in each dm³, so **more frequent collisions**. More effective collisions each second, so a faster rate." },
+            { "emoji": "🎈", "lead": "Higher gas pressure:", "text": "the same gas particles in a **smaller volume**. That is a higher concentration, so collisions are more frequent." },
+            { "emoji": "⏳", "lead": "As a reaction goes on:", "text": "reactants are used up, so their concentration falls. Collisions get less frequent, and the reaction slows." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Neither change gives the particles more energy. The fraction of collisions with at least Eₐ stays the same; there are just more collisions every second."
         },
         {
           "type": "diagram",
@@ -94,140 +118,161 @@
             "kind": "predictor",
             "alt": "Pick a change to a reaction and see its effect on collision frequency, on the fraction of particles with energy of at least the activation energy, and on the rate.",
             "prompt": "Pick a change to the reaction conditions",
-            "result_labels": [
-              "Frequency of collisions",
-              "Fraction of particles with energy ≥ Eₐ",
-              "Rate of reaction"
-            ],
+            "result_labels": ["Frequency of collisions", "Fraction of particles with energy ≥ Eₐ", "Rate of reaction"],
             "options": [
-              {
-                "label": "Increase the concentration",
-                "results": ["Increases", "Unchanged", "Increases"],
-                "explanation": "More particles in the same volume collide more often. Each particle still has the same chance of having enough energy."
-              },
-              {
-                "label": "Increase the pressure of a gas",
-                "results": ["Increases", "Unchanged", "Increases"],
-                "explanation": "The gas particles are closer together, so collisions are more frequent."
-              },
-              {
-                "label": "Use a powder instead of lumps",
-                "results": ["Increases", "Unchanged", "Increases"],
-                "explanation": "More of the solid is exposed, so more collisions happen at its surface."
-              },
-              {
-                "label": "Increase the temperature",
-                "results": ["Increases", "Increases", "Increases"],
-                "explanation": "Particles move faster and a larger fraction has energy of at least Eₐ. This second effect is the bigger one."
-              },
-              {
-                "label": "Add a catalyst",
-                "results": ["Unchanged", "Increases", "Increases"],
-                "explanation": "The catalyst lowers Eₐ, so a larger fraction of collisions is effective."
-              }
+              { "label": "Increase the concentration", "results": ["Increases", "Unchanged", "Increases"], "explanation": "More particles in the same volume collide more often. Each particle still has the same chance of having enough energy." },
+              { "label": "Increase the pressure of a gas", "results": ["Increases", "Unchanged", "Increases"], "explanation": "The gas particles are squeezed closer together, so collisions are more frequent." },
+              { "label": "Add more of the same solution", "results": ["Unchanged", "Unchanged", "Unchanged"], "explanation": "The concentration is the same, so the particles are no more crowded. The rate doesn't change." },
+              { "label": "Increase the temperature", "results": ["Increases", "Increases", "Increases"], "explanation": "Particles move faster and a larger fraction has at least Eₐ. This second effect is the bigger one." },
+              { "label": "Add a catalyst", "results": ["Unchanged", "Increases", "Increases"], "explanation": "The catalyst gives a route with a lower Eₐ, so a larger fraction of collisions is effective." }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Concentration and pressure change the frequency of collisions.",
-            "Gas pressure acts like concentration.",
-            "More frequent collisions give more effective collisions per second."
+            { "wrong": "\"There are more collisions\"", "right": "Say how often: more frequent collisions, or more collisions per second" },
+            { "wrong": "\"Higher concentration gives the particles more energy\"", "right": "Energy is unchanged; only the frequency of collisions rises" },
+            { "wrong": "\"The particles are further apart\" as the reaction slows", "right": "Say the concentration falls, so collisions are less frequent" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes credit the frequency of collisions. Words like \"chance\" or \"probability\" of colliding are ignored."
+        },
+        {
+          "type": "quick-check",
+          "q": "A gas mixture is let expand into a bigger container at the same temperature. What happens to the rate?",
+          "options": ["It increases", "It decreases", "It stays the same"],
+          "answer": 1,
+          "right": "Yes. The pressure, and so the concentration, falls. Collisions are less frequent.",
+          "wrong": "Not quite. The same particles now have more room. Are they more or less crowded?"
         }
       ]
     },
     {
-      "heading": "Measuring and calculating rate",
+      "heading": "Measuring a rate",
+      "stop": { "emoji": "⏱️", "word": "Follow one quantity" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Rate is found by following a quantity as it changes with time. This section covers the methods and the calculations."
+          "text": "To measure a rate, pick something that changes as the reaction goes, and record it against time."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "💨", "lead": "Gas volume:", "text": "collect the gas in a **gas syringe** and read the volume at set times." },
+            { "emoji": "⚖️", "lead": "Mass loss:", "text": "stand the flask on a **balance**. A cotton wool plug lets the gas out but keeps acid spray in. Works best for a heavy gas such as CO₂." },
+            { "emoji": "🎨", "lead": "Colour:", "text": "a **colorimeter** follows a coloured reactant or product, as its absorbance changes." },
+            { "emoji": "🧫", "lead": "Titration:", "text": "take samples at set times and **quench** each one in iced water, which dilutes and cools it. Then titrate." },
+            { "emoji": "⏲️", "lead": "Time for a fixed change:", "text": "time how long until a cross disappears under a cloudy precipitate, or a clock colour appears." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Keep everything else the same: temperature, volumes, and the size of any solid. Using a large excess of one reactant keeps its concentration almost constant, so only the other reactant affects the rate."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is a sample from a reaction mixture added to iced water before titrating?",
+          "options": ["To make the colour change clearer", "To slow the reaction almost to a stop", "To dissolve the solid"],
+          "answer": 1,
+          "right": "Right. Cooling and diluting both slow it, so the sample doesn't change while you titrate.",
+          "wrong": "Not quite. Think about what cold and extra water do to collisions."
+        }
+      ]
+    },
+    {
+      "heading": "Rate from data and graphs",
+      "stop": { "emoji": "📈", "word": "Gradients and tangents" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop turns measurements into a rate: an average over a time, the rate at one moment, or a rate from time taken."
         },
         {
           "type": "equation",
-          "label": "Mean rate of reaction",
+          "label": "Mean rate over a time",
           "formula": "mean rate = change in concentration ÷ time taken",
           "arrows": [
-            {
-              "point": "mean rate",
-              "label": "In mol/dm³/s"
-            },
-            {
-              "point": "change in concentration",
-              "label": "In mol/dm³"
-            },
-            {
-              "point": "time taken",
-              "label": "Seconds (s)"
-            }
+            { "point": "mean rate", "label": "mol dm⁻³ s⁻¹" },
+            { "point": "change in concentration", "label": "mol dm⁻³" },
+            { "point": "time taken", "label": "Seconds (s)" }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Methods"
-        },
-        {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "**Mass change**: a gas escapes from the flask, so the mass falls. Use a balance.",
-            "**Gas volume**: collect the gas in a gas syringe and read the volume at set times.",
-            "**Time taken**: time how long a fixed change takes, such as a mark disappearing. The rate is proportional to 1 ÷ time.",
-            "Concentration can also be followed by titration or colorimetry."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "From a graph"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Plot the quantity measured against time.",
-            "The rate at a time t is the **gradient of the tangent** to the curve at t.",
-            "The initial rate is the gradient of the tangent at time zero. It is the steepest part of the curve for a reactant used up.",
-            "A steeper gradient means a faster reaction."
+            "[HCl] falls from 1.00 to 0.64 mol dm⁻³ in 120 s.",
+            "Change in concentration = 1.00 − 0.64 = 0.36 mol dm⁻³",
+            "Mean rate = 0.36 ÷ 120 = **3.0 × 10⁻³ mol dm⁻³ s⁻¹**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A calculation of mean rate from a fall in concentration over a time, with new numbers each time.",
-            "question": "The concentration of a reactant falls by {drop} mol/dm³ in {t} s. Calculate the mean rate of reaction.",
+            "alt": "Practise calculating a mean rate of reaction from a fall in concentration over a time.",
+            "question": "The concentration of a reactant falls by **{drop} mol dm⁻³** in **{t} s**. Calculate the mean rate of reaction.",
             "variables": [
-              {
-                "id": "drop",
-                "min": 0.1,
-                "max": 0.5,
-                "step": 0.05
-              },
-              {
-                "id": "t",
-                "min": 10,
-                "max": 100,
-                "step": 10
-              }
+              { "id": "drop", "min": 0.1, "max": 0.5, "step": 0.05 },
+              { "id": "t", "min": 10, "max": 100, "step": 10 }
             ],
-            "answer": {
-              "formula": "drop / t",
-              "unit": "mol/dm³/s",
-              "decimals": 4
-            },
+            "answer": { "formula": "drop / t", "unit": "mol dm⁻³ s⁻¹", "decimals": 4 },
             "working": [
               "Mean rate = change in concentration ÷ time",
-              "Mean rate = {drop} ÷ {t} = {answer} mol/dm³/s"
+              "Mean rate = {drop} ÷ {t} = **{answer}** mol dm⁻³ s⁻¹"
             ]
           }
         },
+        { "type": "subheading", "text": "The rate at one moment" },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "Concentration of a reactant against time. The curve falls steeply at first, then levels off. A straight tangent touches the curve at 20 s and meets the time axis at about 49 s.",
+            "x": { "label": "Time", "min": 0, "max": 80, "ticks": [0, 20, 40, 60, 80], "unit": "s" },
+            "y": { "label": "Concentration" },
+            "series": [
+              { "name": "Reactant", "points": [[0, 1], [10, 0.707], [20, 0.5], [30, 0.354], [40, 0.25], [60, 0.125], [80, 0.062]] },
+              { "name": "Tangent at 20 s", "points": [[0, 0.847], [20, 0.5], [48.9, 0]] }
+            ],
+            "markers": [{ "x": 20, "label": "20 s" }]
+          }
+        },
+        {
+          "type": "steps",
           "items": [
-            "Rate is the change in a quantity per unit time.",
-            "At a given time, rate is the gradient of the tangent.",
-            "Mass, gas volume and time are the common measurements."
+            { "lead": "Draw a tangent", "text": "Lay a ruler so it just touches the curve at the time you want, without cutting it." },
+            { "lead": "Read two points", "text": "Pick two points far apart on the tangent line.", "why": "Far-apart points make the gradient more accurate." },
+            { "lead": "Gradient", "text": "Gradient = change in y ÷ change in x. The rate is its size." },
+            { "lead": "Initial rate", "text": "For the rate at the start, draw the tangent at t = 0, where the curve is steepest." }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The tangent at 20 s passes through (0 s, 0.68 mol dm⁻³) and (49 s, 0 mol dm⁻³).",
+            "Gradient = (0 − 0.68) ÷ (49 − 0) = −0.013878",
+            "Rate at 20 s = **0.0139 mol dm⁻³ s⁻¹**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The same method works for any quantity. From a gas volume graph, the rate comes out in cm³ s⁻¹; from a mass graph, in g s⁻¹."
+        },
+        { "type": "subheading", "text": "Rate from time taken" },
+        {
+          "type": "paragraph",
+          "text": "If you time how long a fixed change takes, the rate is proportional to **1 ÷ time**. A cross that vanishes in 50 s gives 1 ÷ 50 = 0.020 s⁻¹. Half the time means double the rate."
+        },
+        {
+          "type": "quick-check",
+          "q": "One run takes 40 s and another takes 80 s to reach the same point. How do their rates compare?",
+          "options": ["The 40 s run is twice as fast", "The 80 s run is twice as fast", "They are the same"],
+          "answer": 0,
+          "right": "Right. 1 ÷ 40 = 0.025 s⁻¹ is twice 1 ÷ 80.",
+          "wrong": "Not quite. Rate goes as 1 ÷ time. A shorter time means what?"
         }
       ]
     }
@@ -235,75 +280,155 @@
   "checks": [
     {
       "q": "Define activation energy.",
-      "a": "The minimum energy that colliding particles must have for a collision to be effective (to lead to a reaction).",
-      "marks": 1
+      "a": "The minimum energy required for a collision between particles to be effective, so that a reaction happens.",
+      "marks": 1,
+      "points": ["The **minimum energy** needed for a collision to lead to a reaction (be effective)."]
     },
     {
-      "q": "Explain why increasing the pressure of a gas increases the rate of a reaction.",
-      "a": "The same number of particles occupy a smaller volume, so the concentration is higher. The particles collide more frequently, so there are more effective collisions per second.",
-      "marks": 3
+      "q": "Explain why most collisions between reactant particles do not lead to a reaction.",
+      "a": "Most particles collide with less than the activation energy, so the bonds don't break. Some collisions also have the wrong orientation.",
+      "marks": 2,
+      "points": ["Most collisions have **energy less than Eₐ**.", "Or the particles collide with the **wrong orientation**."]
     },
     {
-      "q": "Explain how to find the rate of reaction at 40 s from a graph of gas volume against time.",
-      "a": "Draw a tangent to the curve at 40 s. Measure its gradient (change in volume ÷ change in time). The gradient is the rate at 40 s.",
-      "marks": 3
+      "q": "A mixture of gases reacts more slowly when the pressure is lowered at the same temperature. Explain why.",
+      "a": "Lower pressure means the same particles are in a larger volume, so the concentration is lower. Collisions are less frequent, so there are fewer effective collisions per second.",
+      "marks": 2,
+      "points": ["Lower pressure means a **lower concentration** (particles in a larger volume).", "**Less frequent collisions**, so fewer effective collisions per second."]
+    },
+    {
+      "q": "The concentration of a product rises from 0 to 0.054 mol dm⁻³ in the first 3.0 minutes. Calculate the mean rate in mol dm⁻³ s⁻¹.",
+      "a": "3.0 minutes = 180 s. Mean rate = 0.054 ÷ 180 = 3.0 × 10⁻⁴ mol dm⁻³ s⁻¹.",
+      "marks": 2,
+      "points": ["Time = **180 s**.", "Rate = 0.054 ÷ 180 = **3.0 × 10⁻⁴ mol dm⁻³ s⁻¹**."]
+    },
+    {
+      "q": "Describe how to find the initial rate of a reaction from a graph of concentration against time.",
+      "a": "Draw a tangent to the curve at time zero. Find its gradient, change in concentration ÷ change in time, using two points far apart. The size of the gradient is the initial rate.",
+      "marks": 2,
+      "points": ["Draw a **tangent at t = 0**.", "Initial rate = its **gradient** (change in concentration ÷ change in time)."]
+    },
+    {
+      "q": "Suggest two ways to follow the rate of the reaction between calcium carbonate and hydrochloric acid.",
+      "a": "Collect the carbon dioxide in a gas syringe and record its volume at intervals. Or stand the flask on a balance and record the loss in mass at intervals.",
+      "marks": 2,
+      "points": ["Measure the **volume of CO₂** with a gas syringe at set times.", "Measure the **loss in mass** on a balance at set times."]
     }
   ],
   "boards": {
     "ocr_alevel": {
       "spec_codes": ["OCR 3.2.2a", "OCR 3.2.2b", "OCR 3.2.2e"],
+      "worked_example": {
+        "exemplar_id": "760182e1-d293-432e-8e38-297f343af407",
+        "source": "OCR jun 2023, Paper 1, Q20(d)(ii)",
+        "question": "A student reacts an excess of magnesium with 25.0 cm³ of 0.500 mol dm⁻³ hydrochloric acid, HCl.\n\nThe student also reacts an excess of magnesium with 25.0 cm³ of 0.500 mol dm⁻³ ethanoic acid, CH₃COOH.\n\n**Explain why these two reactions of magnesium produce the same volume of gas but at different rates.**",
+        "marks": 3,
+        "think": [
+          "HCl is a strong acid and fully dissociates. Ethanoic acid is weak and only partly dissociates.",
+          "So [H⁺] is higher in HCl: more frequent collisions with magnesium, so a faster rate.",
+          "Both have the same moles of acid. As H⁺ is used up, more ethanoic acid dissociates, so the total H⁺, and gas, ends up the same."
+        ],
+        "answer_points": [
+          "HCl is a **strong acid** (completely dissociates); CH₃COOH is a **weak acid** (partially dissociates).",
+          "HCl has a **greater H⁺ concentration**, so **more frequent collisions** and a faster rate.",
+          "The **same moles of acid**: more CH₃COOH dissociates as H⁺ reacts, so the same total moles of H⁺ are released."
+        ],
+        "tip": "\"HCl is a stronger acid\" on its own is ignored. Say it completely dissociates."
+      }
+    },
+    "edexcel_alevel": {
+      "spec_codes": ["EDEX 9.1", "EDEX 9.2", "EDEX 9.3"],
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Surface area and temperature",
+          "stop": { "emoji": "🔥", "word": "Two more factors" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Be ready to describe the techniques used to investigate rate, including how mass, gas volume and time are measured."
+              "text": "Collision theory also explains these two factors."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Say what is measured, with what apparatus, and at what intervals.",
-                "State what is kept constant so the test is fair.",
-                "Say which graph is plotted and how the rate is read from it."
+                { "emoji": "🪨", "lead": "Larger surface area:", "text": "a powder exposes more particles of the solid than lumps do. **More frequent collisions** at the surface, so a faster rate." },
+                { "emoji": "🧮", "lead": "Same amount of solid:", "text": "a powder reacts faster but makes the **same final amount** of product, because the moles of solid are the same." },
+                { "emoji": "🌡️", "lead": "Higher temperature:", "text": "particles move faster, so they collide a bit more often. Far more important, a **greater proportion** of them have energy of at least Eₐ." },
+                { "emoji": "📈", "lead": "So:", "text": "a higher temperature gives many more effective collisions per second. A rise of 10 K can roughly double the rate." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The note on the Boltzmann distribution shows the spread of particle energies, and why a small rise in temperature makes such a difference."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does warming a reaction speed it up so much more than just the extra collisions explain?",
+              "options": ["The activation energy falls", "A greater proportion of collisions have at least Eₐ", "The concentration rises"],
+              "answer": 1,
+              "right": "Right. Eₐ stays the same; many more particles now have that much energy.",
+              "wrong": "Not quite. Temperature doesn't change Eₐ. What does it change about the particles?"
             }
           ]
         }
-      ]
-    },
-    "edexcel_alevel": {
-      "spec_codes": ["EDEX 9.1", "EDEX 9.2", "EDEX 9.3"]
+      ],
+      "worked_example": {
+        "exemplar_id": "fc2c72cb-9edd-49dd-bbfc-68372227339e",
+        "source": "EDEXCEL jun 2018, Paper 3, Q3(d)(iii)",
+        "question": "Students tried to identify a Group 2 carbonate by reacting a weighed sample of it with hydrochloric acid and measuring the volume of carbon dioxide produced.\n\nThe teacher noticed that Student 2 had used the Group 2 carbonate in powdered form rather than in lumps.\n\n**Explain how, if at all, this would affect the rate of reaction and the final volume of gas produced in the reaction.**",
+        "marks": 2,
+        "think": [
+          "A powder has a larger surface area than lumps, so collisions are more frequent: faster.",
+          "The mass, and so the moles, of carbonate is the same, so the same amount of CO₂ forms in the end."
+        ],
+        "answer_points": [
+          "The rate is **faster**, because the powder has a **greater surface area**.",
+          "**No effect** on the final volume of gas, because the **moles of carbonate are unchanged**."
+        ],
+        "tip": "Each mark needs both halves: the effect and its reason. A faster reaction losing more gas before the bung goes in is also accepted for the second mark."
+      }
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.1.5.1", "AQA 3.1.5.4"]
+      "spec_codes": ["AQA 3.1.5.1", "AQA 3.1.5.4"],
+      "worked_example": {
+        "exemplar_id": "a492e0a2-0ec2-4ac1-a91b-cf91d94d70b7",
+        "source": "AQA jun 2022, Paper 3, Q04.1",
+        "question": "Hydrogen peroxide solution decomposes to form water and oxygen, catalysed by manganese(IV) oxide.\n\n2H₂O₂(aq) → 2H₂O(l) + O₂(g)\n\nA student follows the reaction by collecting the oxygen in a gas syringe.\n\n**Explain why the reaction is fastest at the start.**",
+        "marks": 2,
+        "think": [
+          "At the start, none of the H₂O₂ has been used up, so its concentration is highest.",
+          "Highest concentration means the most frequent successful collisions."
+        ],
+        "answer_points": [
+          "The **concentration of H₂O₂ is highest** at the start.",
+          "So there are **more frequent successful collisions**."
+        ],
+        "tip": "The two ideas can be put the other way round: the concentration falls over time, so successful collisions get less frequent."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 8.1.1", "CAIE 8.1.2", "CAIE 8.1.3", "CAIE 8.2.1"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Use the terms precisely: frequency of collisions, effective collisions and non-effective collisions."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Explain a change in rate as a change in the frequency of effective collisions.",
-                "Use experimental data, such as a concentration change over a time, to calculate a rate."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "84d2d3fd-308c-4472-bd5b-a557e33692bf",
+        "source": "CAMBRIDGE nov 2024, Paper 42, Q1(a)(i)",
+        "question": "Reaction 1, X → 2Y, is first order with respect to X. Its half-life is 900 s at 20 °C, which means the concentration of X halves every 900 s.\n\nA solution of X with a concentration of 0.180 mol dm⁻³ is prepared at 20 °C.\n\n**Calculate the average rate of reaction 1 over the first 1800 s.**",
+        "marks": 2,
+        "think": [
+          "1800 s is two half-lives: 0.180 → 0.090 → 0.045 mol dm⁻³.",
+          "The change in concentration is 0.180 − 0.045 = 0.135 mol dm⁻³.",
+          "Average rate = change in concentration ÷ time."
+        ],
+        "answer_points": [
+          "Change in concentration = **0.135 mol dm⁻³**.",
+          "Average rate = 0.135 ÷ 1800 = **7.5 × 10⁻⁵ mol dm⁻³ s⁻¹**."
+        ],
+        "tip": "The first mark is for the change in concentration, 0.135, not the 0.045 that is left."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "d6fdc7ad-fccc-4d3d-9ee4-35876f76dfe9",
       "0f37accd-9fc5-49c9-be20-ac0358d8f9f2",
@@ -318,8 +443,11 @@
       "69ce99a1-3436-414b-93e1-ea141da81c95",
       "871aea58-3e0b-40d9-a9f3-4b0daaef9400"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "760182e1-d293-432e-8e38-297f343af407",
+      "fc2c72cb-9edd-49dd-bbfc-68372227339e",
+      "a492e0a2-0ec2-4ac1-a91b-cf91d94d70b7",
+      "84d2d3fd-308c-4472-bd5b-a557e33692bf"
+    ]
   }
 }

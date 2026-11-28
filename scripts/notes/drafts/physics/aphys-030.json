@@ -3,22 +3,89 @@
   "concept_id": "aphys-030",
   "subject": "physics",
   "title": "Progressive waves",
-  "key_idea": "A progressive wave carries energy from place to place while the medium only oscillates. Its speed is v = fλ, and its frequency is 1 / T. Transverse waves oscillate at right angles to travel; longitudinal waves oscillate along it.",
+  "key_idea": "A progressive wave transfers energy from place to place while the medium only oscillates. Its speed is v = fλ, and f = 1 ÷ T. Transverse waves oscillate at right angles to the energy transfer, longitudinal waves along it. Intensity is power per unit area, and goes with amplitude².",
   "sections": [
     {
-      "heading": "Describing a wave",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A progressive wave transfers energy from place to place without transferring matter. The particles of the medium, or the fields in an electromagnetic wave, only oscillate about a fixed position."
+          "text": "Sound, light, ripples and earthquakes are all waves. Each one carries **energy** from one place to another, but the material it passes through stays where it is."
         },
         {
-          "type": "list",
-          "items": [
-            "Waves on a rope or spring and ripples on water show wave motion you can watch.",
-            "Each point on the wave repeats the motion of the point before it, but a little later.",
-            "Energy travels along the wave. The medium does not travel with it."
+          "type": "paragraph",
+          "text": "This note gives the words and equations used to describe any wave. They come up again in every later waves topic."
+        },
+        {
+          "type": "analogy",
+          "text": "In a stadium wave, each fan stands up and sits down in turn. The wave races round the stadium, but every fan stays in their own seat.",
+          "map": [
+            {
+              "emoji": "🧍",
+              "lead": "Each fan",
+              "text": "is a **particle** of the medium. It only moves up and down about its seat."
+            },
+            {
+              "emoji": "🏟️",
+              "lead": "The wave going round",
+              "text": "is the **pattern**, carrying energy round the stadium."
+            },
+            {
+              "emoji": "⏱️",
+              "lead": "Each fan stands a moment after the one before,",
+              "text": "just as each point on a wave repeats the motion of its neighbour a little later."
+            }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Medium",
+              "meaning": "The material a wave passes through, such as air, water or a string."
+            },
+            {
+              "term": "Oscillation",
+              "meaning": "A repeated movement to and fro about a fixed rest position."
+            },
+            {
+              "term": "Progressive wave",
+              "meaning": "A wave that transfers energy from place to place without transferring matter."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A sound wave crosses a room. What travels across the room?",
+          "options": [
+            "The air molecules",
+            "Energy",
+            "Both"
+          ],
+          "answer": 1,
+          "right": "Right. The air molecules only oscillate about their own positions. The energy moves on.",
+          "wrong": "Not quite. Think of the stadium: do the fans leave their seats?"
+        }
+      ]
+    },
+    {
+      "heading": "Describing a wave",
+      "stop": {
+        "emoji": "📐",
+        "word": "Measure the wave"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop names the quantities that describe a wave, and shows where to read each one on the two kinds of wave graph."
         },
         {
           "type": "definitions",
@@ -32,31 +99,245 @@
               "meaning": "The maximum displacement from the rest position."
             },
             {
-              "term": "Wavelength (λ)",
-              "meaning": "The distance between two points at the same stage of the cycle on adjacent oscillations, such as crest to crest."
+              "term": "Wavelength, λ",
+              "meaning": "The distance between two neighbouring points at the same stage of the cycle, such as crest to crest."
             },
             {
-              "term": "Period (T)",
+              "term": "Period, T",
               "meaning": "The time for one complete oscillation of a point."
             },
             {
-              "term": "Frequency (f)",
+              "term": "Frequency, f",
               "meaning": "The number of complete oscillations per second, in hertz (Hz)."
             },
             {
-              "term": "Wave speed (v)",
+              "term": "Wave speed, v",
               "meaning": "The distance the wave pattern travels per second."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Displacement against distance",
+            "alt": "A snapshot of a wave on a rope: displacement against distance along the rope. It is a sine curve with amplitude 3.0 cm, repeating every 0.80 m, so the wavelength is 0.80 m.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "distance in m",
+                "min": 0,
+                "max": 1.6,
+                "step": 0.4
+              },
+              "y": {
+                "title": "displacement in cm",
+                "min": -4,
+                "max": 4,
+                "step": 1
+              },
+              "series": [
+                {
+                  "name": "displacement",
+                  "curve": true,
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.1,
+                      2.12
+                    ],
+                    [
+                      0.2,
+                      3
+                    ],
+                    [
+                      0.3,
+                      2.12
+                    ],
+                    [
+                      0.4,
+                      0
+                    ],
+                    [
+                      0.5,
+                      -2.12
+                    ],
+                    [
+                      0.6,
+                      -3
+                    ],
+                    [
+                      0.7,
+                      -2.12
+                    ],
+                    [
+                      0.8,
+                      0
+                    ],
+                    [
+                      0.9,
+                      2.12
+                    ],
+                    [
+                      1,
+                      3
+                    ],
+                    [
+                      1.1,
+                      2.12
+                    ],
+                    [
+                      1.2,
+                      0
+                    ],
+                    [
+                      1.3,
+                      -2.12
+                    ],
+                    [
+                      1.4,
+                      -3
+                    ],
+                    [
+                      1.5,
+                      -2.12
+                    ],
+                    [
+                      1.6,
+                      0
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Displacement against time",
+            "alt": "One point on the same rope, followed over time: displacement against time. It is a sine curve with amplitude 3.0 cm, repeating every 20 ms, so the period is 20 ms.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in ms",
+                "min": 0,
+                "max": 40,
+                "step": 10
+              },
+              "y": {
+                "title": "displacement in cm",
+                "min": -4,
+                "max": 4,
+                "step": 1
+              },
+              "series": [
+                {
+                  "name": "displacement",
+                  "curve": true,
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      2.5,
+                      2.12
+                    ],
+                    [
+                      5,
+                      3
+                    ],
+                    [
+                      7.5,
+                      2.12
+                    ],
+                    [
+                      10,
+                      0
+                    ],
+                    [
+                      12.5,
+                      -2.12
+                    ],
+                    [
+                      15,
+                      -3
+                    ],
+                    [
+                      17.5,
+                      -2.12
+                    ],
+                    [
+                      20,
+                      0
+                    ],
+                    [
+                      22.5,
+                      2.12
+                    ],
+                    [
+                      25,
+                      3
+                    ],
+                    [
+                      27.5,
+                      2.12
+                    ],
+                    [
+                      30,
+                      0
+                    ],
+                    [
+                      32.5,
+                      -2.12
+                    ],
+                    [
+                      35,
+                      -3
+                    ],
+                    [
+                      37.5,
+                      -2.12
+                    ],
+                    [
+                      40,
+                      0
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📸",
+              "lead": "Distance on the x-axis:",
+              "text": "a snapshot of the whole wave at one instant. One repeat is the **wavelength**: 0.80 m here."
             },
             {
-              "term": "Phase difference",
-              "meaning": "How far one point's oscillation is ahead of or behind another's, as an angle or a fraction of a cycle."
+              "emoji": "⏱️",
+              "lead": "Time on the x-axis:",
+              "text": "one point followed as time passes. One repeat is the **period**: 20 ms here."
+            },
+            {
+              "emoji": "↕️",
+              "lead": "Both graphs:",
+              "text": "the peak height is the **amplitude**, 3.0 cm, measured from the centre line, not trough to crest."
             }
           ]
         },
         {
           "type": "equation",
           "label": "Frequency and period",
-          "formula": "f = 1 / T",
+          "formula": "f = 1 ÷ T",
           "arrows": [
             {
               "point": "f",
@@ -69,46 +350,63 @@
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "A progressive wave carries energy, not matter.",
-            "Amplitude is a maximum displacement; wavelength is a distance; period is a time."
+            "Use the displacement–time graph. Find the frequency.",
+            "T = 20 ms = 0.020 s",
+            "f = 1 ÷ T = 1 ÷ 0.020 = **50 Hz**"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A point on a wave makes 10 complete oscillations in 4.0 s. What is its period?",
+          "options": [
+            "0.40 s",
+            "2.5 s",
+            "40 s"
+          ],
+          "answer": 0,
+          "right": "Right. One oscillation takes 4.0 ÷ 10 = 0.40 s. Its frequency is 2.5 Hz.",
+          "wrong": "Not quite. The period is the time for one oscillation."
         }
       ]
     },
     {
-      "heading": "The wave equation and phase",
+      "heading": "The wave equation",
+      "stop": {
+        "emoji": "🚀",
+        "word": "One wavelength per period"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The wave equation links speed, frequency and wavelength. It follows from the definitions."
+          "text": "This stop derives v = fλ from the definitions, then uses it for sound and for electromagnetic waves."
         },
         {
           "type": "steps",
           "items": [
             {
               "lead": "One period",
-              "text": "In one period T the wave pattern moves forward exactly one wavelength λ."
+              "text": "In one period T, each point makes one oscillation, and the pattern moves on exactly one wavelength λ."
             },
             {
               "lead": "Speed",
-              "text": "Speed = distance ÷ time = λ / T."
+              "text": "Speed = distance ÷ time = λ ÷ T."
             },
             {
               "lead": "Substitute",
-              "text": "Since f = 1 / T, the speed is v = fλ."
+              "text": "f = 1 ÷ T, so v = fλ."
             }
           ]
         },
         {
           "type": "equation",
-          "label": "Wave equation",
+          "label": "The wave equation",
           "formula": "v = fλ",
           "arrows": [
             {
               "point": "v",
-              "label": "Wave speed (m/s)"
+              "label": "Wave speed (m s⁻¹)"
             },
             {
               "point": "f",
@@ -121,27 +419,34 @@
           ]
         },
         {
-          "type": "paragraph",
-          "text": "For electromagnetic waves in a vacuum the speed is c, so c = fλ."
-        },
-        {
-          "type": "subheading",
-          "text": "Phase difference"
-        },
-        {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Points a whole number of wavelengths apart oscillate **in phase**: phase difference 0 or 2π rad (360°).",
-            "Points half a wavelength apart oscillate in **antiphase**: phase difference π rad (180°).",
-            "A separation of one-quarter of a wavelength gives a phase difference of π/2 rad (90°).",
-            "Phase difference = 2π × (separation ÷ λ) in radians, or the same fraction of a cycle."
+            "The rope wave has **λ = 0.80 m** and **f = 50 Hz**. Find its speed.",
+            "v = fλ = 50 × 0.80 = **40 m s⁻¹**",
+            "A sound of **512 Hz** travels at **343 m s⁻¹**. Find its wavelength.",
+            "λ = v ÷ f = 343 ÷ 512 = **0.670 m**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🌈",
+              "lead": "Electromagnetic waves",
+              "text": "all travel at the same speed in a vacuum: **c = 3.00 × 10⁸ m s⁻¹**. So c = fλ."
+            },
+            {
+              "emoji": "📻",
+              "lead": "For example,",
+              "text": "a radio station at 98.0 MHz has λ = 3.00 × 10⁸ ÷ (98.0 × 10⁶) = 3.06 m."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Change the amplitude, frequency and wavelength of a wave to see its speed and period.",
+            "alt": "Change the amplitude, frequency and wavelength of a wave on a rope to see its speed and period. Amplitude changes neither.",
             "inputs": [
               {
                 "id": "A",
@@ -174,7 +479,7 @@
             "outputs": [
               {
                 "label": "Wave speed",
-                "unit": "m/s",
+                "unit": "m s⁻¹",
                 "formula": "f * lam",
                 "decimals": 1
               },
@@ -193,182 +498,637 @@
           }
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the wavelength of a sound wave in air from its frequency and speed.",
+            "question": "A sound wave of frequency {f} Hz travels through air at {v} m s⁻¹. Calculate its wavelength.",
+            "variables": [
+              {
+                "id": "f",
+                "min": 100,
+                "max": 4000,
+                "step": 50
+              },
+              {
+                "id": "v",
+                "min": 330,
+                "max": 350,
+                "step": 1
+              }
+            ],
+            "answer": {
+              "formula": "v / f",
+              "unit": "m",
+              "decimals": 3
+            },
+            "working": [
+              "v = fλ, so λ = v ÷ f",
+              "λ = {v} ÷ {f}",
+              "λ = {answer} m"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "v = fλ and f = 1 / T.",
-            "In phase means a phase difference of 0 or 2π; antiphase means π."
+            {
+              "wrong": "Leaving MHz, GHz or nm as they are",
+              "right": "Change to Hz and m first: 1 MHz = 10⁶ Hz, 1 nm = 10⁻⁹ m"
+            },
+            {
+              "wrong": "Thinking a bigger amplitude makes a wave faster",
+              "right": "Speed depends on the medium, not the amplitude"
+            },
+            {
+              "wrong": "Writing λ = f ÷ v",
+              "right": "λ = v ÷ f: check that the units give metres"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Light of wavelength 5.0 × 10⁻⁷ m travels through a vacuum. What is its frequency?",
+          "options": [
+            "6.0 × 10¹⁴ Hz",
+            "1.5 × 10² Hz",
+            "1.7 × 10⁻¹⁵ Hz"
+          ],
+          "answer": 0,
+          "right": "Right. f = c ÷ λ = 3.00 × 10⁸ ÷ (5.0 × 10⁻⁷) = 6.0 × 10¹⁴ Hz.",
+          "wrong": "Not quite. Rearrange c = fλ for f, and divide."
         }
       ]
     },
     {
-      "heading": "Transverse and longitudinal waves",
+      "heading": "Phase difference",
+      "stop": {
+        "emoji": "🔄",
+        "word": "In step or not"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The two types differ in the direction of the oscillation compared with the direction the energy travels."
+          "text": "This stop compares the oscillations of two points on a wave: how far one is ahead of the other in its cycle."
         },
         {
-          "type": "table",
-          "columns": ["Feature", "Transverse", "Longitudinal"],
-          "rows": [
-            [
-              "Oscillation",
-              "At right angles to the direction of energy travel",
-              "Parallel to the direction of energy travel"
-            ],
-            ["Pattern", "Crests and troughs", "Compressions and rarefactions"],
-            [
-              "Examples",
-              "Waves on a string, electromagnetic waves, ripples",
-              "Sound, waves along a spring pushed and pulled"
-            ],
-            ["Can be polarised", "Yes", "No"]
-          ]
-        },
-        {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "In a longitudinal wave the medium is squeezed at a compression (high pressure) and spread out at a rarefaction (low pressure).",
-            "Particles move to and fro along the direction of travel. The pressure variation moves along with the wave.",
-            "In an electromagnetic wave the electric and magnetic fields oscillate at right angles to the direction of travel.",
-            "All electromagnetic waves travel at the same speed in a vacuum: c = 3.00 × 10⁸ m/s.",
-            "Where the pressure is at its maximum or minimum, the particles are at their rest positions: pressure and displacement are a quarter of a cycle out of phase."
+            {
+              "term": "Phase difference",
+              "meaning": "How far one oscillation is ahead of or behind another, as an angle or a fraction of a cycle."
+            },
+            {
+              "term": "In phase",
+              "meaning": "Moving in step: a phase difference of 0, 360° or 2π rad."
+            },
+            {
+              "term": "Antiphase",
+              "meaning": "Moving exactly opposite: a phase difference of 180° or π rad."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Transverse: oscillation at right angles to travel. Longitudinal: oscillation along travel.",
-            "Only transverse waves can be polarised."
+          "type": "equation",
+          "label": "Phase difference from separation",
+          "formula": "φ = 2πΔx ÷ λ",
+          "arrows": [
+            {
+              "point": "φ",
+              "label": "Phase difference (rad)"
+            },
+            {
+              "point": "Δx",
+              "label": "Distance between the points (m)"
+            },
+            {
+              "point": "λ",
+              "label": "Wavelength (m)"
+            }
+          ],
+          "where": [
+            "In degrees, use 360° in place of 2π. From a time graph, use Δt ÷ T in place of Δx ÷ λ."
           ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🟰",
+              "lead": "One whole λ apart:",
+              "text": "in phase, 2π rad."
+            },
+            {
+              "emoji": "↔️",
+              "lead": "Half a λ apart:",
+              "text": "antiphase, π rad."
+            },
+            {
+              "emoji": "🔹",
+              "lead": "A quarter of a λ apart:",
+              "text": "π ÷ 2 rad, or 90°."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "On the rope wave, **λ = 0.80 m**. Find the phase difference between two points **0.20 m** apart.",
+            "Fraction of a cycle = 0.20 ÷ 0.80 = 0.25",
+            "φ = 0.25 × 2π = **π ÷ 2 rad**, or 0.25 × 360° = **90°**"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Two points on a wave are three-quarters of a wavelength apart. What is the phase difference?",
+          "options": [
+            "90°",
+            "180°",
+            "270°"
+          ],
+          "answer": 2,
+          "right": "Right. 0.75 of a cycle is 0.75 × 360° = 270°, or 3π ÷ 2 rad.",
+          "wrong": "Not quite. Each whole wavelength is 360°. What is three-quarters of that?"
         }
       ]
     },
     {
-      "heading": "Graphs, the oscilloscope and intensity",
+      "heading": "Transverse and longitudinal",
+      "stop": {
+        "emoji": "↕️",
+        "word": "Across or along"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "There are two graphs of a wave, and they look the same but show different things. Check the x-axis."
+          "text": "This stop sorts waves by the direction of their oscillations, compared with the direction of energy transfer."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A displacement–distance graph is a snapshot of the whole wave at one instant. Its x-axis gives the wavelength.",
-            "A displacement–time graph follows one point as time passes. Its x-axis gives the period.",
-            "For a longitudinal wave, plot the displacement of the particles along the direction of travel. The graph has the same shape.",
-            "Zero displacement on a longitudinal wave graph is a particle at its rest position.",
-            "A stationary wave graph shows nodes, where the displacement is always zero, and loops that grow and shrink in height."
+            {
+              "emoji": "〰️",
+              "lead": "Transverse:",
+              "text": "the oscillations are **at right angles** to the direction of energy transfer. Waves on a string, and all electromagnetic waves, in which the electric and magnetic fields oscillate."
+            },
+            {
+              "emoji": "🔊",
+              "lead": "Longitudinal:",
+              "text": "the oscillations are **parallel** to the direction of energy transfer. Sound is longitudinal."
+            }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Finding frequency with an oscilloscope"
-        },
-        {
-          "type": "steps",
+          "type": "definitions",
           "items": [
             {
-              "lead": "Connect",
-              "text": "Connect the signal source to the oscilloscope and set the time base."
+              "term": "Compression",
+              "meaning": "A region where the particles are closest together, at a higher pressure."
             },
             {
-              "lead": "Measure",
-              "text": "Read the horizontal length of one cycle in divisions."
+              "term": "Rarefaction",
+              "meaning": "A region where the particles are furthest apart, at a lower pressure."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A longitudinal wave",
+            "alt": "Layers of air in a sound wave, drawn as vertical lines. They bunch together at compressions and spread out at rarefactions. Arrow C marks a compression, arrow R a rarefaction, and arrow W one wavelength from one compression to the next.",
+            "brief": {
+              "kind": "longitudinal-wave",
+              "arrows": [
+                {
+                  "shows": "compression",
+                  "letter": "C"
+                },
+                {
+                  "shows": "rarefaction",
+                  "letter": "R"
+                },
+                {
+                  "shows": "wavelength",
+                  "letter": "W"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🗜️",
+              "lead": "C,",
+              "text": "a compression: high pressure."
             },
             {
-              "lead": "Period",
-              "text": "Period = divisions × time base setting."
+              "emoji": "🎈",
+              "lead": "R,",
+              "text": "a rarefaction: low pressure."
             },
             {
-              "lead": "Frequency",
-              "text": "Calculate f = 1 / T."
+              "emoji": "📏",
+              "lead": "W,",
+              "text": "one wavelength, from one compression to the next."
             }
           ]
         },
         {
           "type": "subheading",
-          "text": "Intensity"
+          "text": "Graphing a longitudinal wave"
+        },
+        {
+          "type": "paragraph",
+          "text": "Plot each particle's displacement along the direction of travel, with positive meaning moved forwards. The graph is a sine curve, just like a transverse wave's."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🎯",
+              "lead": "At a compression,",
+              "text": "the particle itself has **zero displacement**. Those behind it moved forwards and those in front moved back, so they bunch round it."
+            },
+            {
+              "emoji": "📍",
+              "lead": "On the graph,",
+              "text": "a compression is where the curve crosses zero going from positive to negative. A rarefaction is where it crosses going from negative to positive."
+            },
+            {
+              "emoji": "⏳",
+              "lead": "So the pressure",
+              "text": "is greatest or least where the displacement is zero: they are a quarter of a cycle out of step."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort waves into transverse and longitudinal.",
+            "prompt": "Sort these waves by the direction of their oscillations.",
+            "groups": [
+              "Transverse",
+              "Longitudinal"
+            ],
+            "items": [
+              {
+                "text": "Light",
+                "group": 0
+              },
+              {
+                "text": "Microwaves",
+                "group": 0
+              },
+              {
+                "text": "A wave on a guitar string",
+                "group": 0
+              },
+              {
+                "text": "A slinky shaken from side to side",
+                "group": 0
+              },
+              {
+                "text": "Seismic S-waves",
+                "group": 0
+              },
+              {
+                "text": "Sound in air",
+                "group": 1
+              },
+              {
+                "text": "Ultrasound",
+                "group": 1
+              },
+              {
+                "text": "A slinky pushed and pulled along its length",
+                "group": 1
+              },
+              {
+                "text": "Seismic P-waves",
+                "group": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A sound wave travels from left to right. Which way do the air molecules oscillate?",
+          "options": [
+            "Up and down",
+            "Left and right",
+            "They don't move"
+          ],
+          "answer": 1,
+          "right": "Right. Sound is longitudinal, so the molecules oscillate along the direction of energy transfer.",
+          "wrong": "Not quite. Is sound transverse or longitudinal?"
+        }
+      ]
+    },
+    {
+      "heading": "Energy and intensity",
+      "stop": {
+        "emoji": "💡",
+        "word": "Power per area"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop measures how much energy a progressive wave carries through a surface each second."
         },
         {
           "type": "equation",
           "label": "Intensity",
-          "formula": "I = P / A",
+          "formula": "I = P ÷ A",
           "arrows": [
             {
               "point": "I",
-              "label": "Intensity (W/m²)"
+              "label": "Intensity (W m⁻²)"
             },
             {
               "point": "P",
-              "label": "Power of the wave (W)"
+              "label": "Power passing through (W)"
             },
             {
               "point": "A",
-              "label": "Area crossed, at right angles (m²)"
+              "label": "Area at right angles to travel (m²)"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Energy carried by a wave depends on the square of its amplitude, so intensity ∝ amplitude².",
-            "Doubling the amplitude makes the intensity four times greater."
+            "A sensor of area **4.0 cm²** faces a beam of light and receives **0.060 W**. Find the intensity.",
+            "A = 4.0 cm² = 4.0 × 10⁻⁴ m²",
+            "I = P ÷ A = 0.060 ÷ (4.0 × 10⁻⁴) = **150 W m⁻²**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Distance on the x-axis gives wavelength; time gives period.",
-            "Intensity = power ÷ area and I ∝ amplitude²."
+            {
+              "emoji": "📈",
+              "lead": "Intensity ∝ amplitude²:",
+              "text": "double the amplitude and the intensity is **four times** as big."
+            },
+            {
+              "emoji": "📉",
+              "lead": "Halve the amplitude:",
+              "text": "the intensity falls to a quarter."
+            },
+            {
+              "emoji": "🌐",
+              "lead": "Spreading out:",
+              "text": "from a point source, the power spreads over a growing sphere, so the intensity falls with distance."
+            }
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Using cm² as if it were m²",
+              "right": "1 cm² = 10⁻⁴ m²"
+            },
+            {
+              "wrong": "Intensity ∝ amplitude",
+              "right": "Intensity ∝ amplitude²"
+            },
+            {
+              "wrong": "Using an area tilted to the beam",
+              "right": "Use the area at right angles to the direction of travel"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The amplitude of a wave falls to a third of its value. What happens to its intensity?",
+          "options": [
+            "It falls to a third",
+            "It falls to a sixth",
+            "It falls to a ninth"
+          ],
+          "answer": 2,
+          "right": "Right. Intensity goes with amplitude², and (1 ÷ 3)² = 1 ÷ 9.",
+          "wrong": "Not quite. Intensity goes with the square of the amplitude."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A wave has a frequency of 250 Hz and a wavelength of 1.32 m. Calculate its speed.",
-      "a": "v = fλ = 250 × 1.32 = 330 m/s.",
-      "marks": 2
+      "q": "Describe the difference between a transverse wave and a longitudinal wave. Give one example of each.",
+      "a": "In a transverse wave the oscillations are at right angles to the direction of energy transfer, for example light. In a longitudinal wave they are parallel to it, for example sound.",
+      "marks": 3,
+      "points": [
+        "Transverse: oscillations **perpendicular** to the direction of energy transfer.",
+        "Longitudinal: oscillations **parallel** to the direction of energy transfer.",
+        "A correct example of each, such as light and sound."
+      ]
     },
     {
-      "q": "Two points on a wave are 0.15 m apart and the wavelength is 0.60 m. State the phase difference in radians.",
-      "a": "0.15 / 0.60 = ¼ of a cycle, so the phase difference is 2π/4 = π/2 rad (about 1.57 rad).",
-      "marks": 2
+      "q": "Water waves in a tank have a frequency of 2.5 Hz and a wavelength of 0.36 m. Calculate their speed.",
+      "a": "v = fλ = 2.5 × 0.36 = 0.90 m s⁻¹.",
+      "marks": 2,
+      "points": [
+        "v = fλ = 2.5 × 0.36",
+        "v = **0.90 m s⁻¹**"
+      ]
     },
     {
-      "q": "The amplitude of a wave is tripled. State and explain the change in intensity.",
-      "a": "Intensity is proportional to amplitude², so it increases by a factor of 9.",
-      "marks": 2
+      "q": "Use the definitions of speed, frequency and wavelength to derive v = fλ.",
+      "a": "In one period T the wave travels one wavelength λ, so v = λ ÷ T. Since f = 1 ÷ T, v = fλ.",
+      "marks": 2,
+      "points": [
+        "In one **period** the wave moves one **wavelength**, so v = λ ÷ T.",
+        "f = 1 ÷ T, so **v = fλ**."
+      ]
+    },
+    {
+      "q": "Two points on a wave of wavelength 1.2 m are 0.40 m apart. Calculate the phase difference between them, in radians.",
+      "a": "0.40 ÷ 1.2 = one third of a cycle, so φ = 2π ÷ 3 rad (2.1 rad, or 120°).",
+      "marks": 2,
+      "points": [
+        "Fraction of a cycle = 0.40 ÷ 1.2 = 1 ÷ 3",
+        "φ = **2π ÷ 3 rad** (2.1 rad)"
+      ]
+    },
+    {
+      "q": "A detector of area 1.5 cm² receives 3.0 mW from a wave. Calculate the intensity. The amplitude of the wave then halves. Calculate the new power received.",
+      "a": "I = 3.0 × 10⁻³ ÷ (1.5 × 10⁻⁴) = 20 W m⁻². Halving the amplitude quarters the intensity, so the power is 3.0 ÷ 4 = 0.75 mW.",
+      "marks": 3,
+      "points": [
+        "I = 3.0 × 10⁻³ ÷ (1.5 × 10⁻⁴) = **20 W m⁻²**",
+        "Intensity ∝ amplitude², so it falls to a quarter.",
+        "New power = **0.75 mW**"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.3.1.1", "AQA 3.3.1.2"],
+      "spec_codes": [
+        "AQA 3.3.1.1",
+        "AQA 3.3.1.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "69a11115-6f8b-40cd-a310-7fee46115952",
+        "source": "AQA jun 2025, Paper 1, Q02.1",
+        "question": "**State what is meant by a transverse wave.**",
+        "marks": 2,
+        "think": [
+          "Which way do the particles (or fields) oscillate?",
+          "Compared with what direction? Name the direction precisely."
+        ],
+        "answer_points": [
+          "The **oscillations** (of the particles or fields) are **at right angles**",
+          "to the direction of **energy transfer**."
+        ],
+        "tip": "This mark scheme does not accept \"vibrations\" for oscillations, or \"the direction of travel\" for the direction of energy transfer. The second mark needs the first."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Polarisation",
+          "stop": {
+            "emoji": "🕶️",
+            "word": "One plane only"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Polarisation is evidence that light and other electromagnetic waves are transverse. A polariser lets through only oscillations in one plane."
+              "text": "This stop shows how polarisation proves that a wave is transverse, and where polarisers are used."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Polaroid material is a polarising filter used in sunglasses and cameras.",
-                "A transmitting and a receiving aerial must be aligned to give the strongest signal when the signal is plane-polarised.",
-                "Malus's law is not needed for this course."
+                {
+                  "emoji": "🔀",
+                  "lead": "Unpolarised light",
+                  "text": "oscillates in many planes, all at right angles to its direction of travel."
+                },
+                {
+                  "emoji": "🕶️",
+                  "lead": "A polariser",
+                  "text": "lets through only oscillations in one plane. The light that comes out is **plane-polarised**."
+                },
+                {
+                  "emoji": "🧪",
+                  "lead": "The evidence:",
+                  "text": "only transverse waves can be polarised. A longitudinal wave oscillates along its direction of travel, so there is no plane to filter. Light can be polarised, so light is transverse."
+                }
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "😎",
+                  "lead": "Polaroid sunglasses",
+                  "text": "block light reflected off water and roads, which is partly polarised, so they cut glare."
+                },
+                {
+                  "emoji": "📡",
+                  "lead": "Aerials:",
+                  "text": "radio and TV signals are often plane-polarised. The receiving aerial must be lined up with the transmitter's plane to pick up the strongest signal."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Two polarising filters are held one behind the other. One is turned through 90°. What happens to the light coming through both?",
+              "options": [
+                "It gets brighter",
+                "It is blocked",
+                "Nothing changes"
+              ],
+              "answer": 1,
+              "right": "Right. The first filter passes one plane, and the second, at right angles, blocks that plane.",
+              "wrong": "Not quite. The first filter leaves light in one plane. What does a filter at 90° to that plane let through?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 5.59", "EDEX 5.60", "EDEX 5.61", "EDEX 5.62", "EDEX 5.63", "EDEX 5.70"]
+      "spec_codes": [
+        "EDEX 5.59",
+        "EDEX 5.60",
+        "EDEX 5.61",
+        "EDEX 5.62",
+        "EDEX 5.63",
+        "EDEX 5.70"
+      ],
+      "worked_example": {
+        "exemplar_id": "9fb6e3eb-cf2f-4172-8664-290a611b466a",
+        "source": "EDEXCEL jun 2025, Paper 1, Q13(b)(ii)",
+        "question": "Solar cells are being used in increasing numbers around the world.\n\nThe maximum power output from a solar cell is 1.84 W. The area of the solar cell is 104 cm².\n\nintensity of sunlight = 1000 W m⁻²\n\n**Determine the efficiency of the solar cell when operating at maximum power.**",
+        "marks": 3,
+        "think": [
+          "Use I = P ÷ A to find the power of the sunlight falling on the cell. Put the area in m².",
+          "Efficiency = useful power out ÷ power in.",
+          "Give it as a decimal or a percentage."
+        ],
+        "answer_points": [
+          "Power of sunlight = 1000 × 104 × 10⁻⁴ = 10.4 W (use of I = P ÷ A)",
+          "Efficiency = 1.84 ÷ 10.4 (use of efficiency = P out ÷ P in)",
+          "Efficiency = **0.18**, or **18%**"
+        ],
+        "tip": "104 cm² is 104 × 10⁻⁴ m², not 104 × 10⁻² m². Square the 10⁻² for each cm."
+      },
+      "extra": [
+        {
+          "heading": "Graphs of stationary waves",
+          "stop": {
+            "emoji": "🎸",
+            "word": "Nodes stay still"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You also need to read graphs of stationary waves, which are taught fully in their own note. Their shape differs from a progressive wave's."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "📍",
+                  "lead": "Nodes:",
+                  "text": "points where the displacement is **always zero**. Neighbouring nodes are half a wavelength apart."
+                },
+                {
+                  "emoji": "🔁",
+                  "lead": "Antinodes:",
+                  "text": "points halfway between nodes, where the oscillation is largest."
+                },
+                {
+                  "emoji": "🖼️",
+                  "lead": "On a graph,",
+                  "text": "a stationary wave is drawn as several snapshots on one set of axes: loops that grow and shrink, all crossing zero at the nodes."
+                },
+                {
+                  "emoji": "🚫",
+                  "lead": "No energy transfer:",
+                  "text": "unlike a progressive wave, the pattern does not move along, so it transfers no energy along the string."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A stationary wave graph shows nodes 0.25 m apart. What is the wavelength?",
+              "options": [
+                "0.25 m",
+                "0.50 m",
+                "1.0 m"
+              ],
+              "answer": 1,
+              "right": "Right. Neighbouring nodes are half a wavelength apart, so λ = 2 × 0.25 = 0.50 m.",
+              "wrong": "Not quite. How many wavelengths lie between two neighbouring nodes?"
+            }
+          ]
+        }
+      ]
     },
     "cambridge_alevel": {
       "spec_codes": [
@@ -381,17 +1141,65 @@
         "CAIE 7.2.1",
         "CAIE 7.2.2"
       ],
+      "worked_example": {
+        "exemplar_id": "3b5a65c3-f3cd-4ab3-beb4-8daed901f283",
+        "source": "CAMBRIDGE jun 2023, Paper 21, Q5(a)(ii)",
+        "question": "An electromagnetic wave in a vacuum has a wavelength of 8.4 × 10⁻⁶ m.\n\n**Calculate the frequency, in THz, of the wave.**",
+        "marks": 2,
+        "think": [
+          "In a vacuum it travels at c = 3.0 × 10⁸ m s⁻¹.",
+          "Rearrange c = fλ for f.",
+          "1 THz = 10¹² Hz."
+        ],
+        "answer_points": [
+          "c = fλ, so f = 3.0 × 10⁸ ÷ (8.4 × 10⁻⁶)",
+          "f = 3.6 × 10¹³ Hz = **36 THz**"
+        ],
+        "tip": "The question asks for THz, so convert at the end: divide the answer in Hz by 10¹²."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Seeing wave motion",
+          "stop": {
+            "emoji": "🌊",
+            "word": "Ropes, springs, ripples"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Three set-ups let you watch a wave move while the medium stays put."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Rope: moving one end up and down sends a wave along it. Each part of the rope moves up and down, not along the rope.",
-                "Spring: pushing and pulling one end along the spring sends compressions and rarefactions along it.",
-                "Ripple tank: a vibrating dipper makes ripples that spread out across the water. The water moves up and down while the pattern moves outwards."
+                {
+                  "emoji": "🪢",
+                  "lead": "Rope:",
+                  "text": "move one end up and down and a transverse wave runs along it. Each part of the rope only moves up and down."
+                },
+                {
+                  "emoji": "🌀",
+                  "lead": "Spring:",
+                  "text": "push and pull one end along its length and compressions and rarefactions run along it: a longitudinal wave."
+                },
+                {
+                  "emoji": "🌊",
+                  "lead": "Ripple tank:",
+                  "text": "a vibrating dipper makes ripples that spread across the water. The water bobs up and down while the pattern moves outwards."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A small cork floats in a ripple tank as ripples pass. What does the cork do?",
+              "options": [
+                "Moves out with the ripples",
+                "Bobs up and down in roughly one place",
+                "Stays completely still"
+              ],
+              "answer": 1,
+              "right": "Right. The water only oscillates about its rest position, so the cork does too.",
+              "wrong": "Not quite. Does a wave carry the medium along with it?"
             }
           ]
         }
@@ -406,16 +1214,77 @@
         "OCR 4.4.1e",
         "OCR 4.4.1g"
       ],
+      "worked_example": {
+        "exemplar_id": "816e77ca-6e95-45bb-a1e3-77ac23b48424",
+        "source": "OCR nov 2021, Paper 2, Q16(a)(ii)",
+        "question": "The normal frequency range of hearing for young people is from 20 Hz to 20 kHz.\n\n**Describe how you can use an oscilloscope, and other additional laboratory equipment, to determine the actual upper limit of the frequency range for a young person.**",
+        "marks": 3,
+        "think": [
+          "What makes a sound whose frequency you can change?",
+          "How do you find the limit with the young person?",
+          "How does the oscilloscope trace give the frequency?"
+        ],
+        "answer_points": [
+          "Connect a **signal generator** to a **loudspeaker**, with the oscilloscope across the signal generator.",
+          "**Increase the frequency** until the person can no longer hear the sound.",
+          "Read the period T from the trace and find the frequency using **f = 1/T**."
+        ],
+        "tip": "Write T for the period. This mark scheme does not allow a small t."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Finding frequency with an oscilloscope",
+          "stop": {
+            "emoji": "📺",
+            "word": "Count the squares"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "An oscilloscope draws a displacement–time graph of a signal. The time-base setting says how much time each horizontal square stands for."
+            },
+            {
+              "type": "steps",
               "items": [
-                "Use an oscilloscope to find a frequency: set the time base, read the cycle length in divisions, find T, then use f = 1 / T.",
-                "Measure several cycles across the screen and divide, to reduce the reading error."
+                {
+                  "lead": "Connect",
+                  "text": "Connect the signal, for example from a microphone or signal generator, and adjust the time base until a few cycles fill the screen."
+                },
+                {
+                  "lead": "Measure",
+                  "text": "Count the horizontal divisions across several whole cycles, then divide by the number of cycles.",
+                  "why": "Measuring several cycles makes the reading's percentage uncertainty smaller."
+                },
+                {
+                  "lead": "Period",
+                  "text": "T = divisions per cycle × time-base setting."
+                },
+                {
+                  "lead": "Frequency",
+                  "text": "f = 1 ÷ T."
+                }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Three cycles take **12.0 divisions**. The time base is **0.50 ms per division**.",
+                "One cycle = 12.0 ÷ 3 = 4.0 divisions",
+                "T = 4.0 × 0.50 = 2.0 ms = 0.0020 s",
+                "f = 1 ÷ 0.0020 = **500 Hz**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "One cycle spans 5.0 divisions at 2.0 ms per division. What is the frequency?",
+              "options": [
+                "10 Hz",
+                "100 Hz",
+                "400 Hz"
+              ],
+              "answer": 1,
+              "right": "Right. T = 5.0 × 2.0 = 10 ms = 0.010 s, so f = 1 ÷ 0.010 = 100 Hz.",
+              "wrong": "Not quite. Find T in seconds first, then use f = 1 ÷ T."
             }
           ]
         }
@@ -424,8 +1293,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "87acda70-cc7f-45f4-a645-7e3a1fd572d8",
       "f369fedc-d037-4370-95e6-6b78f176602e",
@@ -450,8 +1319,11 @@
       "c9ad4a91-db6a-4bdd-a004-d8725dd9ddc6",
       "84e95bc7-9e3e-4e29-a2cd-0f6b41fd8cd6"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "69a11115-6f8b-40cd-a310-7fee46115952",
+      "9fb6e3eb-cf2f-4172-8664-290a611b466a",
+      "3b5a65c3-f3cd-4ab3-beb4-8daed901f283",
+      "816e77ca-6e95-45bb-a1e3-77ac23b48424"
+    ]
   }
 }

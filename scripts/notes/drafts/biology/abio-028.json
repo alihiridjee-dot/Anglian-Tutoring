@@ -3,229 +3,488 @@
   "concept_id": "abio-028",
   "subject": "biology",
   "title": "Translocation in the phloem",
-  "key_idea": "**Translocation** is the movement of assimilates, mainly sucrose, in the phloem from **sources** to **sinks**. Companion cells use energy to load sucrose into the sieve tubes. Water follows by osmosis, and the pressure it builds drives **mass flow** towards the sink.",
+  "key_idea": "**Translocation** moves assimilates such as sucrose in the phloem from **sources** to **sinks**. Companion cells use ATP to load sucrose. Water follows by osmosis, hydrostatic pressure rises, and sap flows by **mass flow** to the sink, where sucrose is removed.",
   "sections": [
     {
-      "heading": "What is moved, and where",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Plants move dissolved substances in water. Mineral ions travel in the xylem, and organic compounds travel in the phloem."
+          "text": "A leaf makes sugar, but roots, buds and fruits need it too. The plant moves that sugar, dissolved in water, along the **phloem**. This movement is called **translocation**, and it needs energy."
         },
+        {
+          "type": "analogy",
+          "text": "Think of a bakery and its shops. The bakery makes the bread, vans carry it along the roads, and the shops sell it. A warehouse stocks up in one season and sends stock out in another.",
+          "map": [
+            { "emoji": "🥖", "lead": "The bakery", "text": "is a **source**, such as a photosynthesising leaf." },
+            { "emoji": "🚚", "lead": "The roads", "text": "are the **phloem sieve tubes**." },
+            { "emoji": "🏪", "lead": "The shops", "text": "are **sinks**, such as roots, growing shoots and fruits." },
+            { "emoji": "📦", "lead": "The warehouse", "text": "is a storage organ: a sink when it fills, a source when it empties." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Assimilates",
-              "meaning": "Organic substances made by the plant and carried in the phloem, such as sucrose and amino acids."
-            },
-            {
-              "term": "Source",
-              "meaning": "A part of the plant that loads assimilates into the phloem, such as a photosynthesising leaf or a storage organ in spring."
-            },
-            {
-              "term": "Sink",
-              "meaning": "A part of the plant that removes assimilates from the phloem to use or store them, such as roots, growing shoots, fruits and meristems."
-            }
+            { "term": "Translocation", "meaning": "The movement of assimilates in the phloem, from sources to sinks." },
+            { "term": "Assimilates", "meaning": "Organic substances the plant has made, such as sucrose and amino acids." },
+            { "term": "Sieve tube element", "meaning": "A living phloem cell with few organelles, joined end to end through sieve plates with pores." },
+            { "term": "Companion cell", "meaning": "The cell beside each sieve tube element, with many mitochondria. It loads assimilates into the sieve tube." },
+            { "term": "Water potential", "meaning": "How likely water is to move out of a solution. Water moves by osmosis from higher to lower water potential." }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Sucrose is the main sugar carried. It is soluble and does not react easily, so it is a good transport sugar.",
-            "A store such as a tuber can be a sink in summer, when it takes in sugars, and a source in spring, when it releases them.",
-            "Translocation can move in either direction, depending on where the sinks are, so it is not always upwards or downwards.",
-            "Translocation needs energy, so it is an active process."
+            { "emoji": "⬆️", "lead": "Xylem", "text": "carries water and most **mineral ions**, such as nitrate, up from the roots." },
+            { "emoji": "↔️", "lead": "Phloem", "text": "carries **sucrose and amino acids** dissolved in water, plus some mineral ions such as potassium, from sources to sinks, up or down." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Phloem carries sucrose and amino acids from sources to sinks.",
-            "Sources include leaves. Sinks include roots, growing shoots and stores.",
-            "Translocation can go in either direction and needs energy."
-          ]
+          "type": "quick-check",
+          "q": "Which tissue carries sucrose from a leaf to a root?",
+          "options": ["Phloem", "Xylem", "Both equally"],
+          "answer": 0,
+          "right": "Right. Sucrose travels in the phloem sieve tubes.",
+          "wrong": "Not quite. Think about which tissue carries what the plant has made."
         }
       ]
     },
     {
-      "heading": "Loading and mass flow",
+      "heading": "Sources and sinks",
+      "stop": { "emoji": "🍃", "word": "Where from, where to" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The **mass flow hypothesis** explains how phloem sap moves. Sucrose is loaded at the source, which creates a pressure that pushes sap towards the sink."
+          "text": "This stop covers where assimilates start and where they end up. A **source** loads them into the phloem. A **sink** takes them out to use or store."
         },
         {
-          "type": "subheading",
-          "text": "Loading at the source"
+          "type": "rows",
+          "items": [
+            { "emoji": "☀️", "lead": "Sources:", "text": "photosynthesising leaves, and storage organs such as tubers when they release their store." },
+            { "emoji": "🌱", "lead": "Sinks:", "text": "roots, **meristems** (growing tips), young leaves, fruits, seeds, and storage organs while they fill." },
+            { "emoji": "🍬", "lead": "Sucrose:", "text": "the main sugar carried. It is soluble, and it is less reactive than glucose, so cells along the way don't use it up." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sinks can be above or below a source, so sap can flow up the stem to a bud and down to a root at the same time, in different sieve tubes."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each plant part into source or sink.",
+            "prompt": "Is each one a source or a sink?",
+            "groups": ["Source", "Sink"],
+            "items": [
+              { "text": "A leaf photosynthesising in sunlight", "group": 0 },
+              { "text": "A growing root tip", "group": 1 },
+              { "text": "A ripening apple", "group": 1 },
+              { "text": "A tuber sending sugar to new shoots", "group": 0 },
+              { "text": "A tuber filling with starch", "group": 1 },
+              { "text": "A shoot meristem", "group": 1 },
+              { "text": "A seed's food store feeding its seedling", "group": 0 },
+              { "text": "A young leaf still unfolding", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A bulb sprouts in spring, using the food it stored last year. What is the bulb in spring?",
+          "options": ["A source", "A sink", "Neither"],
+          "answer": 0,
+          "right": "Right. It is sending assimilates out into the phloem.",
+          "wrong": "Not quite. Is the bulb sending sugar out or taking it in?"
+        }
+      ]
+    },
+    {
+      "heading": "Loading at the source",
+      "stop": { "emoji": "🔋", "word": "Pump, then cotransport" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how companion cells load sucrose against its concentration gradient. They don't pump sucrose itself. They pump **hydrogen ions (H⁺)**, then let them flow back, carrying sucrose with them."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Proton pump", "meaning": "A membrane protein that uses ATP to move H⁺ out of the cell: active transport." },
+            { "term": "Cotransporter", "meaning": "A membrane protein that lets H⁺ in only if a sucrose molecule comes in with it." },
+            { "term": "Apoplast", "meaning": "The cell walls and spaces between cells." },
+            { "term": "Plasmodesmata", "meaning": "Channels of cytoplasm through cell walls, joining one cell to the next." }
+          ]
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Proton pumps.",
-              "text": "Companion cells use ATP to pump H⁺ out of the cell into the surrounding cell walls. This builds up a high concentration of H⁺ outside."
-            },
-            {
-              "lead": "Cotransport.",
-              "text": "H⁺ flows back into the companion cell down its concentration gradient through a cotransporter protein. Sucrose is carried in with it against its gradient."
-            },
-            {
-              "lead": "Into the sieve tube.",
-              "text": "Sucrose passes from the companion cell into the sieve tube element through plasmodesmata."
-            }
+            { "lead": "Reach the companion cell", "text": "Sucrose made in the leaf cells moves to the companion cells, through plasmodesmata or along the cell walls." },
+            { "lead": "Pump H⁺ out", "text": "**Proton pumps** in the companion cell membrane use **ATP** to move H⁺ out into the cell walls.", "why": "This builds a high H⁺ concentration outside: a gradient that stores energy." },
+            { "lead": "H⁺ flows back", "text": "H⁺ diffuses back in, down its gradient, through a **cotransporter** protein. This is facilitated diffusion." },
+            { "lead": "Sucrose comes too", "text": "Each H⁺ carries a sucrose molecule in with it, **against** sucrose's concentration gradient.", "why": "So sucrose builds up in the companion cell far above its level in the leaf cells." },
+            { "lead": "Into the sieve tube", "text": "Sucrose **diffuses** from the companion cell into the sieve tube element through **plasmodesmata**." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Mass flow to the sink"
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Loading sucrose: the proton pump moves H⁺ out using ATP, the cotransporter brings H⁺ and sucrose back in, and sucrose diffuses through plasmodesmata into the sieve tube.",
+            "stops": [
+              { "emoji": "⚡", "label": "Proton pump", "word": "ATP moves H⁺ out" },
+              { "emoji": "🔁", "label": "Cotransporter", "word": "H⁺ and sucrose in" },
+              { "emoji": "🚪", "label": "Plasmodesmata", "word": "Into the sieve tube" }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Amino acids are loaded the same way, through their own cotransporters with H⁺."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "ATP pumps sucrose straight into the cell", "right": "ATP pumps H⁺ out. H⁺ flowing back in carries sucrose" },
+            { "wrong": "H⁺ is pumped into the sieve tube", "right": "H⁺ is pumped out of the companion cell, into the cell walls" },
+            { "wrong": "Sucrose moves into the companion cell down its gradient", "right": "It moves against its gradient. H⁺ moves down its gradient" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "One mark scheme refuses \"active transport of sucrose\", though another accepts it. The safe wording: H⁺ is **actively pumped out**, and sucrose is **cotransported** in with H⁺."
+        },
+        {
+          "type": "quick-check",
+          "q": "A drug stops the proton pumps in companion cells working. What happens to sucrose loading?",
+          "options": ["It stops, because there is no H⁺ gradient", "It speeds up, because H⁺ stays inside", "Nothing, because sucrose is not pumped"],
+          "answer": 0,
+          "right": "Right. With no H⁺ gradient, the cotransporter has nothing to drive it.",
+          "wrong": "Not quite. What powers the cotransporter?"
+        }
+      ]
+    },
+    {
+      "heading": "Mass flow",
+      "stop": { "emoji": "🌊", "word": "Pressure pushes sap" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the **mass flow hypothesis**: how loading at the source and removal at the sink make the sap flow. The whole solution moves together, much faster than diffusion could."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Water potential falls", "text": "Sucrose loaded into the sieve tube at the source lowers its **water potential**." },
+            { "lead": "Water enters", "text": "Water moves in from the nearby xylem by **osmosis**." },
+            { "lead": "Pressure rises", "text": "The extra volume raises the **hydrostatic pressure** in the sieve tube at the source." },
+            { "lead": "Pressure falls at the sink", "text": "At the sink, sucrose is removed. Water potential rises, water leaves by osmosis, and the pressure falls." },
+            { "lead": "Sap flows", "text": "Sap moves by mass flow **down the hydrostatic pressure gradient**, from source to sink, through the pores in the sieve plates." }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "An activity: put the stages of mass flow in the phloem in order.",
+            "alt": "Put the stages of mass flow in the phloem in order.",
             "prompt": "Put the stages of mass flow in order, from loading to unloading.",
             "steps": [
-              "Sucrose is actively loaded into the sieve tube at the source",
-              "The water potential of the sieve tube falls",
+              "Sucrose is loaded into the sieve tube at the source",
+              "The water potential in the sieve tube falls",
               "Water enters the sieve tube from the xylem by osmosis",
               "Hydrostatic pressure rises at the source",
-              "Sap flows along the sieve tube down the pressure gradient towards the sink",
-              "Sucrose leaves at the sink, water potential rises and water leaves, so pressure falls"
+              "Sap flows along the sieve tube down the pressure gradient",
+              "Sucrose is removed at the sink, water follows, and pressure there stays low"
             ]
           }
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Loading lowers the water potential in the sieve tube. Water moves in from the xylem by osmosis, so the **hydrostatic pressure** at the source rises.",
-            "At the sink, sucrose is removed and used or stored, for example as starch. Water potential rises and water moves out, so the pressure falls.",
-            "Sap moves by mass flow down this hydrostatic pressure gradient from source to sink. The sieve plates have pores, so the sap flows through."
+            { "wrong": "Sucrose diffuses from leaf to root", "right": "The sap moves by mass flow, all together, down a hydrostatic pressure gradient" },
+            { "wrong": "Sap always flows down the plant", "right": "It flows from source to sink, which can be up or down" },
+            { "wrong": "Water is pumped into the sieve tube", "right": "Water enters by osmosis, because loading lowered the water potential" }
           ]
         },
         {
-          "type": "key-points",
+          "type": "tip",
+          "text": "Say water enters by **osmosis** or down a water potential gradient. One mark scheme ignores \"down a concentration gradient\", and another refuses \"lowers the water potential gradient\". Some schemes need the word **hydrostatic** at least once."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is the hydrostatic pressure high in a sieve tube near a leaf?",
+          "options": ["Water has entered by osmosis after sucrose was loaded", "The companion cells pump water in", "The xylem pushes sap into it"],
+          "answer": 0,
+          "right": "Right. Loading lowers the water potential, water follows, and the volume rises.",
+          "wrong": "Not quite. What does loading sucrose do to the water potential?"
+        }
+      ]
+    },
+    {
+      "heading": "Unloading at the sink",
+      "stop": { "emoji": "📦", "word": "Unload and use" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers what happens at the end of the road. The sink must keep taking sucrose out, or the pressure gradient would vanish and the flow would stop."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Companion cells use proton pumps and cotransporter proteins to load sucrose actively.",
-            "Water enters the sieve tube by osmosis, building hydrostatic pressure at the source.",
-            "Sap flows by mass flow from high pressure at the source to low pressure at the sink."
+            { "emoji": "🚪", "lead": "Out of the sieve tube:", "text": "sucrose leaves into the sink cells by **active transport** or **facilitated diffusion**." },
+            { "emoji": "🔥", "lead": "Used:", "text": "sink cells respire it, or turn it into cellulose and other substances for growth." },
+            { "emoji": "🥔", "lead": "Stored:", "text": "storage cells convert it to **starch**, which is insoluble." },
+            { "emoji": "📉", "lead": "Kept low:", "text": "using or storing sucrose keeps its concentration in the sink low, so more keeps arriving." },
+            { "emoji": "💧", "lead": "Water follows:", "text": "the sieve tube's water potential rises, water leaves by osmosis, and the hydrostatic pressure falls." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Translocation is **energy-requiring**. ATP drives the proton pumps at the source and any active unloading at the sink. That is why companion cells are packed with mitochondria."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why do storage cells turn sucrose into starch?",
+          "options": ["To keep their sucrose concentration low, so unloading continues", "To raise the pressure at the sink", "So the starch can travel back in the phloem"],
+          "answer": 0,
+          "right": "Right. Starch is insoluble, so sucrose stays low in the cell and keeps coming in.",
+          "wrong": "Not quite. What would happen to unloading if sucrose built up in the sink?"
+        }
+      ]
+    },
+    {
+      "heading": "How we know: tracers and ringing",
+      "stop": { "emoji": "🔬", "word": "Tracers and rings" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers two experiments that show sugars travel in the phloem, and how to work out how fast they go."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "☢️", "lead": "Tracers:", "text": "a leaf is given CO₂ made with radioactive **¹⁴C**. Photosynthesis puts the ¹⁴C into sucrose. Later, a section of the stem is laid on X-ray film: the **autoradiograph** shows the label in the phloem, not the xylem." },
+            { "emoji": "💍", "lead": "Ringing:", "text": "a ring of outer tissue, including the phloem, is cut from a stem, leaving the xylem. Sugars build up and the stem swells **above** the ring. Below it, sugars stop arriving." },
+            { "emoji": "💡", "lead": "So:", "text": "the xylem was still there, yet the sugar stopped. Sugars must travel in the phloem." }
+          ]
+        },
+        { "type": "subheading", "text": "Speed of translocation" },
+        {
+          "type": "equation",
+          "label": "Rate of translocation",
+          "formula": "rate = distance ÷ time",
+          "arrows": [
+            { "point": "rate", "label": "Speed, such as cm per hour" },
+            { "point": "distance", "label": "How far the tracer moved (cm)" },
+            { "point": "time", "label": "Time it took (hours)" }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A tracer given to a leaf reaches a point on the stem 60 cm away after 45 minutes.",
+            "Time in hours = 45 ÷ 60 = 0.75 hours.",
+            "Rate = 60 ÷ 0.75 = 80 cm per hour."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out the rate of translocation from a tracer's distance and time, with new numbers each time.",
+            "question": "A radioactive tracer moves {d} cm along a stem in {t} hours. Calculate the rate of translocation in cm per hour.",
+            "variables": [
+              { "id": "d", "min": 30, "max": 90, "step": 5 },
+              { "id": "t", "min": 0.5, "max": 2, "step": 0.25 }
+            ],
+            "answer": { "formula": "d / t", "unit": "cm per hour", "decimals": 0 },
+            "working": [
+              "Rate = distance ÷ time",
+              "= {d} ÷ {t} = {answer} cm per hour"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A leaf is given ¹⁴CO₂. Where does an autoradiograph of the stem show the most label?",
+          "options": ["In the phloem", "In the xylem", "Spread evenly through the stem"],
+          "answer": 0,
+          "right": "Right. The ¹⁴C is in sucrose, which travels in the phloem.",
+          "wrong": "Not quite. Which molecule does the ¹⁴C end up in?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain how sucrose is loaded into the phloem at a source.",
-      "a": "Companion cells use ATP to pump hydrogen ions out into the cell wall. Hydrogen ions then move back in through cotransporter proteins, down their concentration gradient. Sucrose moves in with them against its gradient. Sucrose then passes through plasmodesmata into the sieve tube element.",
-      "marks": 4
+      "q": "Name the two membrane proteins a companion cell uses to load sucrose, and state what each one moves.",
+      "a": "A proton pump moves H⁺ out of the cell. A cotransporter moves H⁺ and sucrose into the cell together.",
+      "marks": 2,
+      "points": [
+        "**Proton pump** moves H⁺ out of the companion cell.",
+        "**Cotransporter** moves H⁺ and sucrose in together."
+      ]
     },
     {
-      "q": "Describe how mass flow moves sucrose from a leaf to a root.",
-      "a": "Sucrose loaded into the sieve tube lowers its water potential, so water enters from the xylem by osmosis. This raises the hydrostatic pressure at the leaf. Sucrose is removed at the root, so water leaves and the pressure is lower. Sap flows down the pressure gradient from leaf to root.",
-      "marks": 4
+      "q": "A poison stops companion cells making ATP. Explain why translocation from the leaves stops.",
+      "a": "The proton pumps need ATP, so no H⁺ gradient forms. Without it, no sucrose is cotransported in. The water potential in the sieve tube is not lowered, so water doesn't enter and no hydrostatic pressure builds to drive mass flow.",
+      "marks": 3,
+      "points": [
+        "No ATP for the **proton pumps**, so no H⁺ gradient.",
+        "No **cotransport** of sucrose into the companion cells.",
+        "Water potential not lowered, so no water enters and no **hydrostatic pressure** builds for mass flow."
+      ]
     },
     {
-      "q": "Explain why a storage root can be both a sink and a source.",
-      "a": "In summer it takes in sucrose and stores it as starch, so it is a sink. In spring, the starch is converted back to sucrose and loaded into the phloem to supply growing shoots, so it is a source.",
-      "marks": 2
+      "q": "A radioactive tracer fed to a leaf is detected 42 cm along the stem after 0.6 hours. Calculate the rate of translocation in cm per hour.",
+      "a": "42 ÷ 0.6 = 70 cm per hour.",
+      "marks": 1,
+      "points": [
+        "**70 cm per hour**."
+      ]
+    },
+    {
+      "q": "Explain why the hydrostatic pressure in a sieve tube is higher at a source than at a sink.",
+      "a": "At the source, sucrose is loaded, which lowers the water potential, so water enters by osmosis and the pressure rises. At the sink, sucrose is removed, so the water potential rises, water leaves and the pressure falls.",
+      "marks": 3,
+      "points": [
+        "Sucrose loaded at the source **lowers the water potential**.",
+        "Water enters by **osmosis**, raising the pressure.",
+        "At the sink sucrose is **removed**, water leaves, and the pressure falls."
+      ]
+    },
+    {
+      "q": "Explain why the cells of a growing root tip keep only a low concentration of sucrose.",
+      "a": "They use the sucrose in respiration or turn it into other substances, such as cellulose, for growth. This keeps the concentration low, so sucrose keeps being unloaded from the phloem.",
+      "marks": 2,
+      "points": [
+        "Sucrose is **used** in respiration or converted for growth.",
+        "Keeps a **gradient**, so unloading continues."
+      ]
+    },
+    {
+      "q": "Suggest why sucrose, rather than glucose, is the main sugar carried in the phloem.",
+      "a": "Sucrose is soluble, so it travels dissolved in the sap. It is less reactive than glucose, so cells along the way do not respire it before it reaches the sink.",
+      "marks": 2,
+      "points": [
+        "**Soluble**, so carried dissolved in the sap.",
+        "**Less reactive**, so not used up on the way."
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.3.4.2b"
-      ],
+      "spec_codes": ["AQA 3.3.4.2b"],
+      "worked_example": {
+        "exemplar_id": "85ce6614-75ee-48d6-b6f6-ae0fd55cf90b",
+        "source": "AQA sample null, Paper 1, Q09.1",
+        "question": "**Describe the mass flow hypothesis for the mechanism of translocation in plants.**",
+        "marks": 4,
+        "think": [
+          "Start at the source: how does sugar get in, and which cells do it?",
+          "Then say what that does to water potential, and how water moves.",
+          "Finish with the pressure, the flow, and what happens at the sink."
+        ],
+        "answer_points": [
+          "At the source, sugars are **actively transported** into the phloem.",
+          "By **companion cells**.",
+          "This **lowers the water potential** of the sieve tube, so water enters by **osmosis**.",
+          "The **pressure rises**, causing mass movement towards the sink.",
+          "At the sink, sugars are **used** in respiration or converted for storage, such as starch."
+        ],
+        "tip": "Any four of the five points score. Name the companion cells: they carry their own mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Weighing up mass flow",
+          "stop": { "emoji": "⚖️", "word": "For and against" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Evidence for and against mass flow"
+              "type": "paragraph",
+              "text": "Your course also asks you to judge the evidence for and against the mass flow hypothesis, and to tell a correlation from a cause."
             },
             {
-              "type": "table",
-              "columns": [
-                "Method",
-                "What it shows"
-              ],
-              "rows": [
-                [
-                  "Tracers",
-                  "A radioactive tracer, such as carbon-14 in carbon dioxide, is supplied to a leaf. It appears in sucrose in the phloem and then in the sinks. Autoradiography shows the tracer in the phloem and not in the xylem."
-                ],
-                [
-                  "Ringing",
-                  "A ring of bark, including the phloem, is removed from a stem. Sugars build up above the ring and the tissue swells. The region below the ring can die, which shows that sugars travel in the phloem."
-                ]
+              "type": "rows",
+              "items": [
+                { "emoji": "✅", "lead": "For:", "text": "sap oozes out when phloem is cut, so it is under **pressure**." },
+                { "emoji": "✅", "lead": "For:", "text": "sucrose concentration is higher in leaves than in roots, so there is a gradient from source to sink." },
+                { "emoji": "✅", "lead": "For:", "text": "metabolic poisons that stop ATP production stop translocation, so it needs energy." },
+                { "emoji": "❌", "lead": "Against:", "text": "the **sieve plates** should slow the flow a great deal, so their role is unclear." },
+                { "emoji": "❌", "lead": "Against:", "text": "different solutes move at different speeds, but mass flow should carry them together." },
+                { "emoji": "❌", "lead": "Against:", "text": "sucrose reaches different sinks at similar rates, not faster to the sink with the least sucrose." }
               ]
             },
+            { "type": "subheading", "text": "Correlation or cause" },
             {
               "type": "list",
               "items": [
-                "For the hypothesis: sap leaks from cut phloem, so it is under pressure. There is a hydrostatic pressure gradient from source to sink. Metabolic poisons stop translocation, so it needs energy. Sucrose concentration is higher at the source than the sink.",
-                "Against the hypothesis: sieve plates would be expected to resist flow. Not all solutes move at the same speed, but mass flow predicts that they would. Sucrose moves to many sinks, not only to the one with the lowest pressure.",
-                "Be careful to separate a correlation from a cause when you interpret tracer and ringing data."
+                "A **correlation** is two things changing together. Tracer appearing in a root as leaf sucrose falls is a correlation.",
+                "A **causal relationship** needs an experiment that changes one factor and controls the rest. Removing only the phloem and seeing sugar stop is stronger evidence of cause."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which observation is evidence against the mass flow hypothesis?",
+              "options": ["Two solutes in the same phloem travel at different speeds", "Sap oozes out of cut phloem", "Poisons that stop respiration stop translocation"],
+              "answer": 0,
+              "right": "Right. Mass flow moves the whole solution, so its solutes should travel together.",
+              "wrong": "Not quite. Which one doesn't fit a whole solution moving together?"
             }
           ]
         }
       ]
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 3.1.3f"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Translocation is an energy-requiring process. ATP is used for active loading at the source and to maintain the gradients.",
-                "Sucrose is the main assimilate. Meristems and roots are typical sinks.",
-                "At the sink, sucrose is converted into other substances, such as starch for storage, which keeps its concentration low so more sucrose can enter.",
-                "Active loading at the source and removal at the sink keep the hydrostatic pressure gradient in place."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["OCR 3.1.3f"],
+      "worked_example": {
+        "exemplar_id": "8e0a82cc-6da6-4240-b96f-f45a66d8d5ba",
+        "source": "OCR jun 2025, Paper 3, Q1(c)",
+        "question": "Carbohydrates produced in palisade cells are transported in phloem to sinks, such as roots.\n\n**Describe how carbohydrates move from palisade cells into companion cells in phloem.**",
+        "marks": 3,
+        "think": [
+          "Which carbohydrate is carried, and how does it get from cell to cell?",
+          "What does the companion cell pump, and which way?",
+          "How does sucrose then get into the companion cell?"
+        ],
+        "answer_points": [
+          "Carried as **sucrose**.",
+          "It moves between cells through **plasmodesmata** (symplast) or through the **cell walls** (apoplast).",
+          "H⁺ is **actively pumped out** of the companion cell.",
+          "Sucrose is **cotransported** with H⁺ into the companion cell.",
+          "This is **active loading**."
+        ],
+        "tip": "Any three score. This scheme refuses \"active transport of sucrose\": say H⁺ is pumped and sucrose is cotransported."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 7.2.1",
-        "CAIE 7.2.6",
-        "CAIE 7.2.7",
-        "CAIE 7.2.8"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Some mineral ions, such as nitrate and potassium, and organic compounds are carried dissolved in water.",
-                "Sucrose and amino acids are carried in the phloem from sources to sinks.",
-                "In the companion cell, the proton pump uses ATP to move H⁺ out. The cotransporter then moves H⁺ and sucrose into the cell together.",
-                "Mass flow occurs down a hydrostatic pressure gradient. It is faster than diffusion alone, and the sap moves as a bulk flow rather than particle by particle."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["CAIE 7.2.1", "CAIE 7.2.6", "CAIE 7.2.7", "CAIE 7.2.8"],
+      "worked_example": {
+        "exemplar_id": "613c430f-6b61-46a8-ae34-b18453a5b70a",
+        "source": "CAMBRIDGE nov 2023, Paper 23, Q5(b)",
+        "question": "In flowering plants, transport of assimilates occurs in phloem tissue between sources and sinks.\n\n**Describe and explain the mechanism that is responsible for the movement of phloem sap in sieve tubes.**",
+        "marks": 4,
+        "think": [
+          "Start with assimilates entering the sieve tube at the source.",
+          "Say what happens to water potential, then to water, then to pressure.",
+          "Name mass flow, and say what unloading does at the sink."
+        ],
+        "answer_points": [
+          "Assimilates enter the sieve tube from **companion cells** through **plasmodesmata**.",
+          "The **water potential** in the sieve tube at the source falls.",
+          "Water enters by **osmosis**.",
+          "**Hydrostatic pressure** builds up.",
+          "Sap moves by **mass flow**.",
+          "Unloading at a sink, as assimilates leave and water follows, **lowers the hydrostatic pressure** there."
+        ],
+        "tip": "Any four score. \"Lowers the water potential gradient\" is refused, and detail of what happens inside the companion cell earns nothing here."
+      }
     }
   },
   "meta": {
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11",
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "138519e7-09cf-4c6f-92e2-f2b83c7b1556",
       "3bab469e-bb0b-412e-8f76-f1f7d3471522",
@@ -234,6 +493,10 @@
       "436d41be-ae71-436b-8cdb-892f0ba14f4c",
       "a5c6d413-5c60-436d-b169-7e5210c9ccf4"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "85ce6614-75ee-48d6-b6f6-ae0fd55cf90b",
+      "8e0a82cc-6da6-4240-b96f-f45a66d8d5ba",
+      "613c430f-6b61-46a8-ae34-b18453a5b70a"
+    ]
   }
 }
