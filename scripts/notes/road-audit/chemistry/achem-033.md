@@ -11,3 +11,11 @@
 - **Hard for a beginner**: "moles of gas" is used without showing how to count them from the equation.
 - **Maths/checks**: the three checks have no marking points.
 - **Road**: no stops, key-points, tables, no quick checks.
+
+## Check
+
+- All audit lines are fixed: the muddled rate wording is gone, dilution, "K changes only with temperature", opposing changes, the two-part definition, the rate graph and mole counting are all taught.
+- Tested every predictor option for SO₂Cl₂ ⇌ SO₂ + Cl₂ (ΔH +67): all six directions and amounts are right; the sort, quick checks and checks give correct answers.
+- The opposing-changes example (higher temperature with higher pressure) was the exact pairing of an OCR question; replaced with cooling an endothermic reaction while adding reactant.
+- The Edexcel data sum "40 × 30 = 1200, against 72" had no units; it now counts mol of Z per 100 mol of X fed in.
+- Tips checked against every scheme: "concentrations equal" refused (AQA), "more atoms" refused (OCR), "expensive" ignored (OCR), "favours" ignored (AQA), "moves right" scores 0 (Edexcel). Signed.

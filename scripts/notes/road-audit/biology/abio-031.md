@@ -10,3 +10,11 @@
 - **Hard for a beginner**: three long step lists with no overview of the whole response; the sort of immune cells sits under autoimmune disease, away from the cells it tests.
 - **Maths**: none. The rebuild adds a check comparing primary and secondary antibody peaks (15 ÷ 0.6 = 25 times higher).
 - **Format**: no stops, key-points throughout, checks lack points, no worked examples though every course has usable questions, old checked_by left on.
+
+## Check
+
+- Audit lines all fixed: APC formation and lysozymes shared, helper T roles, antibody explorer with constant region and quaternary structure, monoclonal, B and T compared, lymphocyte maturation, self-tolerance, autoimmune and antigen variability moved to their courses, overview trail, worked examples, no key-points.
+- The note called plasma cells "also called B effector cells", but the Edexcel worked example (rightly, per its scheme) says B effector cells become plasma cells. The B cell steps and the comparison table now say effector cells develop into plasma cells, which fits every scheme.
+- Antibody graph put the primary peak four weeks after infection. Moved to about two weeks, which is the usual timing, with the alt text to match.
+- Checked the "active site" tip: two schemes reject it, none accepts it. Checked the lysosome tip against its scheme.
+- 15 ÷ 0.6 = 25 checked. No check or quick check copies a pack question. Signed.

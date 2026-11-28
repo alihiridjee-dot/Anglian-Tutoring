@@ -8,4 +8,4 @@
 - **Gap, CAIE 8.3.2, OCR 4.4.3e**: the four two-source set-ups are one-line bullets; how coherence is got in each, and what you move to find the pattern, is thin.
 - **Misplaced**: interference with sound and electromagnetic waves, white light fringes and the history of the nature of light are asked for by two or more courses but sit in the AQA and OCR extras. Laser safety and w = λD/s are AQA-only and belong there.
 - **Hard for a beginner**: no stops, no quick checks, five `key-points` blocks, a three-column table; "wavefront" is defined and never used; no picture of the double-slit set-up.
-- **Maths**: the practice and the 2.4 mm check are right, but no `practice` for phase difference and no sum shows a unit change from nm and mm.
+- **Maths**: the practice and the 2.4 mm check are right, but no worked sum anywhere shows the change from nm and mm to metres, or a phase difference in both degrees and radians.

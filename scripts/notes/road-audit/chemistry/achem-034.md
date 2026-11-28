@@ -10,3 +10,11 @@
 - **Hard for a beginner**: dynamic equilibrium, homogeneous, heterogeneous and the square brackets are used before they are explained; the change table is described in words, never drawn.
 - **Maths**: units are worked only for one case; no case where they cancel to dm³ mol⁻¹ or to nothing.
 - **Road**: no stops, three key-points blocks, a table as the only picture of Kc size, no quick checks, checks lack marking points, no worked examples; the AQA extra is headed "Detail this course asks for".
+
+## Check
+
+- Worked every sum: N₂O₄ table (Kc = 0.0667 mol dm⁻³), PCl₅ back-calculation (0.20 mol), COCl₂ check (8.33 dm³ mol⁻¹), [NO] = 6.32 × 10⁻³ mol dm⁻³, and the OCR (7.4), AQA (1.82 mol dm⁻³) and Cambridge (170 dm³ mol⁻¹) worked answers are right; every units line is right.
+- The audit's "Kc in terms of a letter" gap was taught only in the Edexcel worked example; added a shared worked example writing Kc for N₂O₄ ⇌ 2NO₂ in terms of x and V.
+- The practice showed answers to 3 decimal places with a 1% tolerance, so a shown answer such as 0.006 was marked wrong when typed; it now shows 4 decimal places.
+- The heterogeneous check used C(s) + H₂O(g), a past-paper equilibrium; replaced with 2C(s) + O₂(g) ⇌ 2CO(g) (not the Mond reaction, which a Kp past paper uses).
+- Tips checked against schemes: round brackets refused (Edexcel), 2 s.f. allowed with ECF (OCR), square brackets and the volume mark (AQA), the moles-first route (Cambridge). Signed.

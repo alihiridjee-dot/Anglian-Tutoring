@@ -11,3 +11,12 @@
 - **Hard for a beginner**: ln and e are used with no word on what they do; "pre-exponential factor" is never explained.
 - **Maths**: the practice gives a gradient and asks for Eₐ, the same set-up as three past questions in the pack; checks have no marking points, and one repeats that set-up.
 - **Road**: no stops, key-points, no quick checks.
+
+## Check
+
+- Worked every sum by hand: k at 310 K (9.08 × 10⁻³ s⁻¹), the plot gradient (−7000 K, 58.2 kJ mol⁻¹), ln A = 16.00, all five checks and the Edexcel and AQA worked answers are right; the slider gives ×1.91 at 310 K, 50 kJ mol⁻¹, as the text says.
+- The two-temperature worked example rounded the gradient to −8600 K and then used 8600.4; the line now shows −8600.4 K.
+- The audit's "ln and e explained" line was not fixed; added a row saying ln undoes e.
+- Tip said one scheme accepts Eₐ "within about 1 kJ mol⁻¹"; the AQA range is 66.3 to 67.1, so it now says a range under 1 kJ mol⁻¹ wide.
+- Maxwell–Boltzmann curves have equal areas and the hotter peak lower and to the right; the practice range (41.6 to 103.9 kJ mol⁻¹) is realistic.
+- No check or practice copies a pack question (the OCR gradient-to-Eₐ MCQs are not restaged). Tips match their schemes. Signed.
