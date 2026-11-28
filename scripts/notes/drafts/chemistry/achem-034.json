@@ -3,256 +3,632 @@
   "concept_id": "achem-034",
   "subject": "chemistry",
   "title": "The equilibrium constant Kc",
-  "key_idea": "Kc is the ratio of equilibrium concentrations of products to reactants, each raised to the power of its coefficient in the balanced equation. It is found by writing the expression, substituting equilibrium concentrations and working out the units. Its size shows how far a reaction goes.",
+  "key_idea": "**Kc** is products over reactants, each equilibrium concentration raised to the power of its number in the balanced equation. Find the equilibrium amounts, divide by the volume, then put them in. A large Kc means mostly products.",
   "sections": [
     {
-      "heading": "Writing a Kc expression",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Kc is deduced directly from the balanced equation for the reversible reaction. Square brackets mean concentration in mol dm⁻³."
+          "text": "A reversible reaction in a closed container settles into a mixture of reactants and products. Kc is one number that sums up that mixture. It lets you say how far the reaction goes, and work out how much of each substance is there."
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Dynamic equilibrium",
+              "meaning": "The forward and reverse reactions go at the **same rate**, so the concentrations stay constant."
+            },
+            {
+              "term": "[X]",
+              "meaning": "Square brackets mean the **concentration** of X, in mol dm⁻³."
+            },
+            {
+              "term": "Homogeneous equilibrium",
+              "meaning": "Every species is in the **same phase**, such as all gases or all in solution."
+            },
+            {
+              "term": "Heterogeneous equilibrium",
+              "meaning": "The species are in **different phases**, such as a solid with gases."
+            },
+            {
+              "term": "Equilibrium constant, Kc",
+              "meaning": "A number made from the equilibrium concentrations. It is fixed for a reaction at one temperature."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "At dynamic equilibrium, what is true of the forward and reverse reactions?",
+          "options": ["Both have stopped", "They go at the same rate", "The forward one is faster"],
+          "answer": 1,
+          "right": "Right. Both still happen, at the same rate, so nothing seems to change.",
+          "wrong": "Not quite. The word dynamic means things are still happening."
+        }
+      ]
+    },
+    {
+      "heading": "Writing a Kc expression",
+      "stop": { "emoji": "✍️", "word": "Top over bottom" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "You build the expression straight from the balanced equation. Products go on top, reactants underneath."
         },
         {
           "type": "equation",
           "label": "Kc for aA + bB ⇌ cC + dD",
           "formula": "Kc = [C]ᶜ[D]ᵈ / ([A]ᵃ[B]ᵇ)",
           "arrows": [
-            {
-              "point": "[C]",
-              "label": "Concentration at equilibrium"
-            },
-            {
-              "point": "ᶜ",
-              "label": "Power = its coefficient in the equation"
-            },
-            {
-              "point": "/",
-              "label": "Products on top, reactants below"
-            }
+            { "point": "[C]", "label": "Concentration at equilibrium (mol dm⁻³)" },
+            { "point": "ᶜ", "label": "Power = its number in the equation" },
+            { "point": "/", "label": "Products on top, reactants below" }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Equation: 2NO(g) + Cl₂(g) ⇌ 2NOCl(g)",
+            "Product on top, with its number as a power: [NOCl]²",
+            "Reactants below, multiplied: [NO]²[Cl₂]",
+            "Kc = **[NOCl]² ÷ ([NO]²[Cl₂])**"
           ]
         },
         {
           "type": "list",
           "items": [
-            "Use the equation exactly as written. Reversing it gives 1 ÷ Kc.",
-            "For a heterogeneous equilibrium, leave out solids and liquids, because their concentrations are constant.",
-            "Example: CaCO₃(s) ⇌ CaO(s) + CO₂(g) has Kc = [CO₂]."
+            "Use the equation exactly as it is written. Write it the other way round and you get 1 ÷ Kc.",
+            "Double every number in the equation and every power doubles, so Kc is squared."
           ]
         },
+        { "type": "subheading", "text": "Heterogeneous equilibria" },
         {
-          "type": "subheading",
-          "text": "Units of Kc"
-        },
-        {
-          "type": "steps",
+          "type": "rows",
           "items": [
             {
-              "lead": "Substitute",
-              "text": "Put mol dm⁻³ in place of each concentration in the expression."
+              "emoji": "🪨",
+              "lead": "Solids are left out.",
+              "text": "Their concentration can't change, so it is part of the constant."
             },
             {
-              "lead": "Cancel",
-              "text": "Cancel the units on top and bottom."
+              "emoji": "💧",
+              "lead": "A pure liquid beside gases or solutions is left out,",
+              "text": "for the same reason."
             },
             {
-              "lead": "Write",
-              "text": "What is left is the unit. If nothing is left, Kc has no units."
+              "emoji": "💨",
+              "lead": "Gases and aqueous species stay in.",
+              "text": "Their concentrations can change."
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "For N₂O₄ ⇌ 2NO₂, Kc = [NO₂]² ÷ [N₂O₄]. The units are (mol dm⁻³)² ÷ mol dm⁻³ = mol dm⁻³."
+          "text": "For CaCO₃(s) ⇌ CaO(s) + CO₂(g), both solids drop out, so **Kc = [CO₂]**."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Kc = products over reactants, each to the power of its coefficient.",
-            "Leave solids and liquids out of heterogeneous expressions.",
-            "Work out units by cancelling."
-          ]
+          "type": "paragraph",
+          "text": "When every species is a liquid, as in making an ester, they all stay in. The mixture is then homogeneous, and water counts like the rest."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort species into those that appear in a Kc expression and those that are left out.",
+            "prompt": "In the Kc expression, or left out?",
+            "groups": ["In the expression", "Left out"],
+            "items": [
+              { "text": "CO₂(g) over solid CaCO₃", "group": 0 },
+              { "text": "CaO(s)", "group": 1 },
+              { "text": "Cu²⁺(aq)", "group": 0 },
+              { "text": "Ag(s)", "group": 1 },
+              { "text": "H₂(g) over solid carbon", "group": 0 },
+              { "text": "C(s)", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "Use **square brackets** for concentrations. Some mark schemes give no mark for an expression written with round brackets."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which is the Kc expression for C(s) + 2H₂(g) ⇌ CH₄(g)?",
+          "options": ["[CH₄] ÷ ([C][H₂]²)", "[CH₄] ÷ [H₂]²", "[CH₄] ÷ 2[H₂]"],
+          "answer": 1,
+          "right": "Yes. Carbon is a solid, so it drops out, and the 2 becomes a power.",
+          "wrong": "Not quite. What happens to a solid, and where does the 2 go?"
         }
       ]
     },
     {
-      "heading": "Calculating Kc",
+      "heading": "Units of Kc",
+      "stop": { "emoji": "📐", "word": "Cancel the units" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Kc is calculated from equilibrium concentrations at constant temperature. If you are given moles, divide by the volume in dm³ first."
+          "text": "Kc has different units for different reactions. Work them out from the expression each time."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Swap in units.",
+              "text": "Write mol dm⁻³ in place of every concentration, with the same powers."
+            },
+            {
+              "lead": "Cancel.",
+              "text": "Cross out the same number of mol dm⁻³ from top and bottom."
+            },
+            {
+              "lead": "Tidy up.",
+              "text": "What is left is the unit. One left on the bottom flips to dm³ mol⁻¹. Nothing left means **no units**."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Kc = [NOCl]² ÷ ([NO]²[Cl₂])",
+            "Units = (mol dm⁻³)² ÷ ((mol dm⁻³)² × mol dm⁻³)",
+            "Two cancel, leaving 1 ÷ mol dm⁻³",
+            "Units = **dm³ mol⁻¹**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⬆️", "lead": "More powers on top:", "text": "units like mol dm⁻³." },
+            { "emoji": "⬇️", "lead": "More powers below:", "text": "units like dm³ mol⁻¹." },
+            { "emoji": "⚖️", "lead": "The same on both:", "text": "no units." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What are the units of Kc for 2N₂O(g) ⇌ 2N₂(g) + O₂(g)?",
+          "options": ["mol dm⁻³", "dm³ mol⁻¹", "No units"],
+          "answer": 0,
+          "right": "Right. Three powers on top, two below, so one mol dm⁻³ is left on top.",
+          "wrong": "Not quite. Count the powers on top and below, then cancel."
+        }
+      ]
+    },
+    {
+      "heading": "Calculating Kc from amounts",
+      "stop": { "emoji": "🧮", "word": "Start, change, equilibrium" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Questions rarely give you the equilibrium concentrations. You are given starting amounts and one equilibrium amount, and you work out the rest."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Five stages of a Kc calculation: starting moles, the change using the equation's ratio, equilibrium moles, divide by the volume, then put the concentrations into Kc.",
+            "stops": [
+              { "emoji": "🏁", "label": "Start", "word": "Moles at first" },
+              { "emoji": "🔄", "label": "Change", "word": "Use the ratio" },
+              { "emoji": "⚖️", "label": "Equilibrium", "word": "Moles left" },
+              { "emoji": "🫙", "label": "Divide", "word": "By the volume" },
+              { "emoji": "🎯", "label": "Kc", "word": "Put them in" }
+            ]
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Start.",
+              "text": "Write the moles of each species at the start. If you are given masses, divide by Mᵣ first."
+            },
+            {
+              "lead": "Change.",
+              "text": "Use the one equilibrium amount you know, and the numbers in the equation, to find how much of everything reacted or formed.",
+              "why": "The equation's ratio is the only link between the species."
+            },
+            {
+              "lead": "Equilibrium.",
+              "text": "Reactants: start minus what reacted. Products: start plus what formed."
+            },
+            {
+              "lead": "Divide by the volume",
+              "text": "in dm³ to get each concentration."
+            },
+            {
+              "lead": "Put them into Kc",
+              "text": "and work out the units."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "A worked example" },
+        {
+          "type": "paragraph",
+          "text": "0.80 mol of N₂O₄ is sealed in a 4.0 dm³ flask and heated. At equilibrium there is 0.40 mol of NO₂. N₂O₄(g) ⇌ 2NO₂(g)."
+        },
+        {
+          "type": "table",
+          "columns": ["Stage", "N₂O₄", "NO₂"],
+          "rows": [
+            ["Start / mol", "0.80", "0"],
+            ["Change / mol", "−0.20", "+0.40"],
+            ["Equilibrium / mol", "0.60", "0.40"],
+            ["Concentration / mol dm⁻³", "0.15", "0.10"]
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "2 NO₂ form from 1 N₂O₄, so N₂O₄ used = 0.40 ÷ 2 = 0.20 mol",
+            "N₂O₄ left = 0.80 − 0.20 = 0.60 mol",
+            "[N₂O₄] = 0.60 ÷ 4.0 = 0.15 mol dm⁻³ and [NO₂] = 0.40 ÷ 4.0 = 0.10 mol dm⁻³",
+            "Kc = [NO₂]² ÷ [N₂O₄] = 0.010 ÷ 0.15 = **0.0667 mol dm⁻³**"
+          ]
+        },
+        { "type": "subheading", "text": "When moles will do" },
+        {
+          "type": "paragraph",
+          "text": "Every concentration is moles ÷ V. If the powers on top add up to the same as the powers below, every V cancels. Then you can put the equilibrium moles straight in, and Kc has no units."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Putting the starting amounts into Kc",
+              "right": "Use the amounts at equilibrium"
+            },
+            {
+              "wrong": "Forgetting to divide by the volume",
+              "right": "Divide unless every V cancels"
+            },
+            {
+              "wrong": "Taking the same amount off every species",
+              "right": "Use the ratio in the equation"
+            }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise calculating Kc for H₂ + I₂ ⇌ 2HI from equilibrium concentrations.",
-            "question": "At equilibrium, H₂(g) + I₂(g) ⇌ 2HI(g) has [H₂] = **{h} mol dm⁻³**, [I₂] = **{i} mol dm⁻³** and [HI] = **{hi} mol dm⁻³**. Calculate Kc.",
+            "alt": "Practise calculating Kc for SO₂Cl₂(g) ⇌ SO₂(g) + Cl₂(g) from equilibrium concentrations.",
+            "question": "SO₂Cl₂(g) ⇌ SO₂(g) + Cl₂(g). At equilibrium [SO₂Cl₂] = **{s}**, [SO₂] = **{a}** and [Cl₂] = **{c}** mol dm⁻³. Calculate Kc.",
             "variables": [
-              {
-                "id": "h",
-                "min": 0.1,
-                "max": 0.3,
-                "step": 0.05
-              },
-              {
-                "id": "i",
-                "min": 0.1,
-                "max": 0.3,
-                "step": 0.05
-              },
-              {
-                "id": "hi",
-                "min": 0.4,
-                "max": 1.0,
-                "step": 0.1
-              }
+              { "id": "s", "min": 0.1, "max": 0.5, "step": 0.05 },
+              { "id": "a", "min": 0.05, "max": 0.3, "step": 0.05 },
+              { "id": "c", "min": 0.05, "max": 0.3, "step": 0.05 }
             ],
-            "answer": {
-              "formula": "hi * hi / (h * i)",
-              "decimals": 1
-            },
+            "answer": { "formula": "a * c / s", "unit": "mol dm⁻³", "decimals": 3, "tolerance_percent": 1 },
             "working": [
-              "Kc = [HI]² ÷ ([H₂][I₂])",
-              "Kc = {hi}² ÷ ({h} × {i})",
-              "Kc = **{answer}** (no units, because the powers cancel)"
+              "Kc = [SO₂][Cl₂] ÷ [SO₂Cl₂]",
+              "Kc = ({a} × {c}) ÷ {s}",
+              "Kc = **{answer}** mol dm⁻³"
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "From amounts to equilibrium concentrations"
+          "type": "quick-check",
+          "q": "For H₂(g) + Br₂(g) ⇌ 2HBr(g), can you use moles in place of concentrations?",
+          "options": ["Yes", "No"],
+          "answer": 0,
+          "right": "Yes. Two powers on top and two below, so the volumes cancel.",
+          "wrong": "Not quite. Add up the powers on top and below. Are they the same?"
+        }
+      ]
+    },
+    {
+      "heading": "Using Kc to find an amount",
+      "stop": { "emoji": "🔄", "word": "Run it backwards" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If you know Kc, you can find a missing equilibrium amount. Write the expression, rearrange it for the unknown, then put the numbers in."
         },
         {
           "type": "paragraph",
-          "text": "When you are given starting moles and one equilibrium amount, work out the rest from the equation, then divide by the volume."
+          "text": "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) has Kc = 0.040 mol dm⁻³ at one temperature. Pure PCl₅ is heated in a 2.0 dm³ flask. At equilibrium, 0.50 mol of PCl₅ is left. How many moles of PCl₃ are there?"
         },
         {
-          "type": "steps",
+          "type": "worked",
+          "items": [
+            "[PCl₅] = 0.50 ÷ 2.0 = 0.25 mol dm⁻³",
+            "PCl₃ and Cl₂ form 1 : 1 from pure PCl₅, so [PCl₃] = [Cl₂]",
+            "Kc = [PCl₃]² ÷ [PCl₅], so [PCl₃]² = 0.040 × 0.25 = 0.010",
+            "[PCl₃] = square root of 0.010 = 0.10 mol dm⁻³",
+            "Moles of PCl₃ = 0.10 × 2.0 = **0.20 mol**"
+          ]
+        },
+        {
+          "type": "mistakes",
           "items": [
             {
-              "lead": "Start",
-              "text": "0.50 mol N₂O₄ in 2.0 dm³ forms 0.20 mol NO₂ at equilibrium."
+              "wrong": "Stopping at [PCl₃]² = 0.010",
+              "right": "Take the square root"
             },
             {
-              "lead": "Change",
-              "text": "0.20 mol NO₂ needs 0.10 mol N₂O₄ (2 : 1), so 0.40 mol N₂O₄ is left."
+              "wrong": "Giving a concentration when moles were asked for",
+              "right": "Multiply by the volume at the end"
             },
             {
-              "lead": "Concentrations",
-              "text": "[N₂O₄] = 0.40 ÷ 2.0 = 0.20 mol dm⁻³. [NO₂] = 0.20 ÷ 2.0 = 0.10 mol dm⁻³."
-            },
-            {
-              "lead": "Kc",
-              "text": "Kc = 0.10² ÷ 0.20 = 0.050 mol dm⁻³."
+              "wrong": "Rearranging upside down",
+              "right": "Write the expression with Kc first"
             }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "To find an unknown equilibrium amount instead, rearrange the Kc expression for it."
+          "type": "tip",
+          "text": "Mark schemes give a mark for each stage: concentrations, the rearranged sum, then the final amount. Show every line so a slip early on still earns the later marks."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Convert moles to concentration by dividing by the volume in dm³.",
-            "Use a change table: start, change, equilibrium.",
-            "Kc can be used in reverse to find an unknown concentration."
-          ]
+          "type": "quick-check",
+          "q": "Kc = [Y]² ÷ [X]. You know Kc and [X]. What is your last step to find [Y]?",
+          "options": ["Divide by 2", "Take the square root", "Square it"],
+          "answer": 1,
+          "right": "Right. Kc × [X] gives [Y]², so take the square root.",
+          "wrong": "Not quite. Kc × [X] gives you [Y]². How do you undo a square?"
         }
       ]
     },
     {
       "heading": "What the size of Kc tells you",
+      "stop": { "emoji": "🔭", "word": "Big or small" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The magnitude of Kc gives a qualitative estimate of the position of equilibrium at that temperature."
+          "text": "Kc is products over reactants, so its size shows roughly where the equilibrium lies at that temperature."
         },
         {
-          "type": "table",
-          "columns": ["Size of Kc", "Position of equilibrium"],
-          "rows": [
-            ["Much greater than 1", "Far to the right: mostly products"],
-            ["Close to 1", "Significant amounts of both reactants and products"],
-            ["Much less than 1", "Far to the left: mostly reactants"]
-          ]
-        },
-        {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "A large Kc means the reaction goes almost to completion.",
-            "A small Kc means very little product forms."
+            {
+              "emoji": "➡️",
+              "lead": "Kc much bigger than 1:",
+              "text": "the position lies **far to the right**. The mixture is mostly products."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Kc close to 1:",
+              "text": "there are similar amounts of reactants and products."
+            },
+            {
+              "emoji": "⬅️",
+              "lead": "Kc much smaller than 1:",
+              "text": "the position lies **far to the left**. Very little product forms."
+            }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This is only an estimate. The powers in the expression mean a Kc of 1 does not always mean exactly equal amounts."
+        },
+        {
+          "type": "quick-check",
+          "q": "A reaction has Kc = 3 × 10¹⁵ at room temperature. What is in the equilibrium mixture?",
+          "options": ["Mostly reactants", "Mostly products", "About equal amounts"],
+          "answer": 1,
+          "right": "Yes. A huge Kc means the top of the fraction is much bigger than the bottom.",
+          "wrong": "Not quite. Kc is products over reactants. Which must be bigger?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Write the expression for Kc for 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) and state its units.",
-      "a": "Kc = [SO₃]² ÷ ([SO₂]²[O₂]). Units: mol⁻¹ dm³ (dm³ mol⁻¹).",
-      "marks": 2
+      "q": "Write the expression for Kc for 4NH₃(g) + 5O₂(g) ⇌ 4NO(g) + 6H₂O(g), and give its units.",
+      "a": "Kc = [NO]⁴[H₂O]⁶ ÷ ([NH₃]⁴[O₂]⁵). Ten powers on top and nine below, so the units are mol dm⁻³.",
+      "marks": 2,
+      "points": ["Kc = **[NO]⁴[H₂O]⁶ ÷ ([NH₃]⁴[O₂]⁵)**", "Units: **mol dm⁻³**"]
     },
     {
-      "q": "Write the expression for Kc for C(s) + CO₂(g) ⇌ 2CO(g).",
-      "a": "Kc = [CO]² ÷ [CO₂]. The solid carbon is left out.",
-      "marks": 2
+      "q": "Write the expression for Kc for C(s) + H₂O(g) ⇌ CO(g) + H₂(g).",
+      "a": "Kc = [CO][H₂] ÷ [H₂O]. Carbon is a solid, so it is left out.",
+      "marks": 1,
+      "points": ["Kc = **[CO][H₂] ÷ [H₂O]**, with no term for the solid carbon."]
     },
     {
-      "q": "In a 1.0 dm³ vessel at equilibrium there are 0.20 mol PCl₅, 0.40 mol PCl₃ and 0.40 mol Cl₂ in PCl₅ ⇌ PCl₃ + Cl₂. Calculate Kc, with units.",
-      "a": "Kc = [PCl₃][Cl₂] ÷ [PCl₅] = (0.40 × 0.40) ÷ 0.20 = 0.80 mol dm⁻³.",
-      "marks": 3
+      "q": "0.60 mol of CO and 0.50 mol of Cl₂ are sealed in a 5.0 dm³ vessel. At equilibrium there is 0.20 mol of COCl₂. CO(g) + Cl₂(g) ⇌ COCl₂(g). Calculate Kc and give its units.",
+      "a": "At equilibrium: CO 0.40 mol, Cl₂ 0.30 mol, COCl₂ 0.20 mol. Concentrations 0.080, 0.060 and 0.040 mol dm⁻³. Kc = 0.040 ÷ (0.080 × 0.060) = 8.33 dm³ mol⁻¹.",
+      "marks": 3,
+      "points": [
+        "Equilibrium moles: CO **0.40**, Cl₂ **0.30**, COCl₂ **0.20**.",
+        "Kc = 0.040 ÷ (0.080 × 0.060) = **8.33**",
+        "Units: **dm³ mol⁻¹**"
+      ]
+    },
+    {
+      "q": "At 600 K, N₂(g) + O₂(g) ⇌ 2NO(g) has Kc = 4.0 × 10⁻⁴. An equilibrium mixture has [N₂] = 0.50 and [O₂] = 0.20 mol dm⁻³. Calculate [NO].",
+      "a": "[NO]² = Kc × [N₂][O₂] = 4.0 × 10⁻⁴ × 0.10 = 4.0 × 10⁻⁵, so [NO] = 6.32 × 10⁻³ mol dm⁻³.",
+      "marks": 2,
+      "points": ["[NO]² = 4.0 × 10⁻⁴ × 0.50 × 0.20 = **4.0 × 10⁻⁵**", "[NO] = **6.32 × 10⁻³ mol dm⁻³**"]
+    },
+    {
+      "q": "A reaction has Kc = 2 × 10⁻⁹. Describe the equilibrium mixture.",
+      "a": "The position lies far to the left: the mixture is almost all reactants.",
+      "marks": 1,
+      "points": ["Lies **far to the left**: mostly **reactants**."]
     }
   ],
   "boards": {
     "ocr_alevel": {
       "spec_codes": ["OCR 3.2.3f", "OCR 3.2.3g", "OCR 5.1.2b", "OCR 5.1.2c"],
+      "worked_example": {
+        "exemplar_id": "0386dea9-0891-41d8-8763-17c29ace8a37",
+        "source": "OCR nov 2020, Paper 1, Q20(b)",
+        "question": "A student investigates the reaction between ethanoic acid, CH₃COOH(l), and methanol, CH₃OH(l), in the presence of an acid catalyst.\n\nCH₃COOH(l) + CH₃OH(l) ⇌ CH₃COOCH₃(l) + H₂O(l)\n\nThe student mixes 9.6 g of CH₃OH with 12.0 g of CH₃COOH and adds the acid catalyst. When the mixture reaches equilibrium, 0.030 mol of CH₃COOH remains.\n\n**Calculate Kc for this equilibrium.**",
+        "marks": 4,
+        "think": [
+          "Masses first: divide by Mᵣ. CH₃OH is 32.0 and CH₃COOH is 60.0.",
+          "Everything reacts 1 : 1, so the acid used up tells you how much of each changed.",
+          "Two powers on top and two below, so the volume cancels: use moles."
+        ],
+        "answer_points": [
+          "Start: CH₃OH = 9.6 ÷ 32.0 = **0.30 mol** and CH₃COOH = 12.0 ÷ 60.0 = **0.20 mol**.",
+          "Acid used = 0.20 − 0.030 = 0.17 mol, so CH₃OH left = 0.30 − 0.17 = **0.13 mol**.",
+          "Ester and water each = **0.17 mol**.",
+          "Kc = (0.17 × 0.17) ÷ (0.13 × 0.030) = **7.4**"
+        ],
+        "tip": "Two significant figures are enough at each step. A slip in the starting moles still earns the later marks if you carry it through correctly."
+      },
       "extra": [
         {
-          "heading": "Finding the quantities present at equilibrium",
+          "heading": "Measuring what's there",
+          "stop": { "emoji": "🔬", "word": "Freeze, then measure" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "To find Kc in the lab, you measure how much of one species is in the equilibrium mixture. Then you work out the rest from the equation."
+            },
+            {
+              "type": "steps",
               "items": [
-                "Take a small sample from the equilibrium mixture and stop the reaction at once, by cooling it rapidly or by adding it to ice-cold water.",
-                "Analyse the sample by titration. For example, titrate the acid in an ester equilibrium mixture with standard sodium hydroxide, using a suitable indicator.",
-                "Use the titre to find the moles of one species, then work out the others from the equation and the starting amounts.",
-                "Leave the mixture long enough to reach equilibrium before taking the sample."
+                {
+                  "lead": "Wait.",
+                  "text": "Leave the mixture in a sealed container at constant temperature until it reaches equilibrium.",
+                  "why": "Until then, the amounts are still changing."
+                },
+                {
+                  "lead": "Quench.",
+                  "text": "Take a sample and stop the reaction at once, by cooling it quickly or adding it to ice-cold water.",
+                  "why": "Otherwise the equilibrium shifts while you analyse it, and the amount you measure is wrong."
+                },
+                {
+                  "lead": "Titrate.",
+                  "text": "Find the amount of one species. In an ester equilibrium, titrate the acid with standard sodium hydroxide and phenolphthalein."
+                },
+                {
+                  "lead": "Correct.",
+                  "text": "Take off the acid catalyst's share of the titre, found by titrating the catalyst on its own."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "A coloured species can be measured with a colorimeter instead, without stopping the reaction."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why must a sample be cooled quickly before it is titrated?",
+              "options": [
+                "So the indicator works",
+                "So the equilibrium can't shift during the titration",
+                "So the volume stays the same"
+              ],
+              "answer": 1,
+              "right": "Right. Freezing the mixture keeps the amounts as they were at equilibrium.",
+              "wrong": "Not quite. What would the mixture do if it stayed warm while you added alkali?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 10.4"]
+      "spec_codes": ["EDEX 10.4"],
+      "worked_example": {
+        "exemplar_id": "e8595900-76f4-4f3f-8668-77e7490f8e53",
+        "source": "EDEXCEL jun 2017, Paper 3, Q9(a)(ii)",
+        "question": "The gas phase reaction between hydrogen and iodine is reversible.\n\nH₂(g) + I₂(g) ⇌ 2HI(g)\n\nThe starting concentration of both hydrogen and iodine was a mol dm⁻³, and 2y mol dm⁻³ of hydrogen iodide had formed once equilibrium had been established.\n\n**Write the Kc expression in terms of a and y.**",
+        "marks": 2,
+        "think": [
+          "2y of HI formed. The ratio is 1 : 1 : 2, so y of H₂ and y of I₂ were used.",
+          "Each reactant is now a − y.",
+          "Put these into Kc = [HI]² ÷ ([H₂][I₂])."
+        ],
+        "answer_points": [
+          "Top: **(2y)²**, which is 4y².",
+          "Bottom: **(a − y)²**, from (a − y)(a − y)."
+        ],
+        "tip": "4y², (2y)², (a − y)(a − y) and a² − 2ay + y² all get the marks, and square brackets are allowed."
+      }
     },
     "aqa_alevel": {
       "spec_codes": ["AQA 3.1.6.2"],
+      "worked_example": {
+        "exemplar_id": "bb9978f3-eef0-4a3e-a454-bf355a622c8e",
+        "source": "AQA jun 2024, Paper 2, Q02.2",
+        "question": "This question is about an equilibrium.\n\n2P(aq) + Q(aq) ⇌ R(aq) + 3S(aq)\n\nA 25.0 cm³ sample of a solution of P is added to a 20.0 cm³ sample of a solution of Q. The mixture is allowed to reach equilibrium.\n\nThe amounts in the equilibrium mixture are P = 0.0145 mol, Q = 0.0275 mol, R = 0.0115 mol and S = 0.0345 mol.\n\n**Give the expression for the equilibrium constant, Kc. Calculate the value of Kc and deduce its units.**",
+        "marks": 4,
+        "think": [
+          "The powers don't balance (4 on top, 3 below), so you must divide by the volume.",
+          "The total volume is 25.0 + 20.0 = 45.0 cm³ = 0.0450 dm³.",
+          "One mol dm⁻³ is left on top after cancelling."
+        ],
+        "answer_points": [
+          "Kc = **[R][S]³ ÷ ([P]²[Q])**",
+          "Each amount ÷ 0.045: (0.256 × 0.767³) ÷ (0.322² × 0.611)",
+          "Kc = **1.81 to 1.82**",
+          "Units: **mol dm⁻³**"
+        ],
+        "tip": "Square brackets are needed for the first mark. Leaving out the volume loses one mark, and the units can follow your own expression."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "What changes Kc",
+          "stop": { "emoji": "🌡️", "word": "Only temperature" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Kc stays the same for a reaction at one temperature, whatever you do to the concentrations."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Kc is worked out for homogeneous systems at constant temperature.",
-                "Its value is not changed by a change in concentration or by adding a catalyst.",
-                "You should be able to predict the qualitative effect of a change of temperature on Kc: it rises for an endothermic reaction and falls for an exothermic reaction as temperature increases."
+                {
+                  "emoji": "🧪",
+                  "lead": "Changing a concentration:",
+                  "text": "the position moves until the expression equals the **same Kc** again."
+                },
+                {
+                  "emoji": "⚡",
+                  "lead": "Adding a catalyst:",
+                  "text": "both reactions speed up equally, so Kc **does not change**."
+                },
+                {
+                  "emoji": "🔥",
+                  "lead": "Raising the temperature:",
+                  "text": "Kc **goes up** if the forward reaction is endothermic and **goes down** if it is exothermic."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "The forward reaction is exothermic. The temperature is lowered. What happens to Kc?",
+              "options": ["It goes up", "It goes down", "It stays the same"],
+              "answer": 0,
+              "right": "Yes. Cooling favours the exothermic direction, so more products and a bigger Kc.",
+              "wrong": "Not quite. Which direction does cooling favour?"
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 7.1.4", "CAIE 7.1.8"]
+      "spec_codes": ["CAIE 7.1.4", "CAIE 7.1.8"],
+      "worked_example": {
+        "exemplar_id": "c4a83a3f-01dc-460a-a75f-0a44c0176db5",
+        "source": "CAMBRIDGE jun 2024, Paper 22, Q3(b)(ii)",
+        "question": "Yellow Fe³⁺(aq) reacts reversibly with colourless SCN⁻(aq) to produce red FeSCN²⁺(aq).\n\nFe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq)\n\nKc = [FeSCN²⁺(aq)] ÷ ([Fe³⁺(aq)] × [SCN⁻(aq)])\n\n5.00 × 10⁻⁵ mol of Fe³⁺(aq) and 5.00 × 10⁻⁵ mol of SCN⁻(aq) are added together and allowed to reach equilibrium. The total volume of the mixture is 25.0 cm³. At equilibrium the concentration of FeSCN²⁺(aq) is 4.23 × 10⁻⁴ mol dm⁻³.\n\n**Calculate the equilibrium constant, Kc, for this reaction. Include the units in your answer.**",
+        "marks": 4,
+        "think": [
+          "Turn the starting moles into concentrations: divide by 0.0250 dm³.",
+          "Every FeSCN²⁺ formed used one Fe³⁺ and one SCN⁻, so take 4.23 × 10⁻⁴ off each.",
+          "One power on top, two below, so the units are dm³ mol⁻¹."
+        ],
+        "answer_points": [
+          "Starting [Fe³⁺] = [SCN⁻] = 5.00 × 10⁻⁵ ÷ 0.0250 = **0.00200 mol dm⁻³**",
+          "At equilibrium each is 0.00200 − 0.000423 = **0.001577 mol dm⁻³**",
+          "Kc = 0.000423 ÷ 0.001577² = **170**",
+          "Units: **dm³ mol⁻¹**"
+        ],
+        "tip": "You can work in moles first and divide by the volume at the end: both routes get full marks."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "24d21130-e4fa-4df8-a95e-c338febf3e25",
       "3b085fde-f534-4dbc-8eaa-adc32d9b30d0",
@@ -263,8 +639,11 @@
       "844e11f4-608b-4930-908a-22019bef13ed",
       "df03ebff-f3f1-48e6-bd4a-d4512af31351"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "0386dea9-0891-41d8-8763-17c29ace8a37",
+      "e8595900-76f4-4f3f-8668-77e7490f8e53",
+      "bb9978f3-eef0-4a3e-a454-bf355a622c8e",
+      "c4a83a3f-01dc-460a-a75f-0a44c0176db5"
+    ]
   }
 }

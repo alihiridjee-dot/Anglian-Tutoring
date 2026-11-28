@@ -3,474 +3,636 @@
   "concept_id": "abio-031",
   "subject": "biology",
   "title": "The specific immune response",
-  "key_idea": "Every cell carries surface molecules that identify it. Lymphocytes recognise foreign antigens and respond: T cells coordinate the response and kill infected cells, and B cells make antibodies. Memory cells remain afterwards, so a second infection is met faster and stronger.",
+  "key_idea": "Lymphocytes recognise one **antigen** each. T helper cells, activated by antigen-presenting cells, switch on killer T cells and B cells. B cells clone into plasma cells that make antibodies. **Memory cells** stay behind, so a second infection is beaten faster.",
   "sections": [
     {
-      "heading": "Antigens: self and non-self",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The immune system works by telling the body's own cells from everything else. The signal is the molecules on cell surfaces."
+          "text": "Phagocytes attack any pathogen, but some get past them. The specific response is aimed at one antigen at a time. It is slow the first time, and it remembers, so the next time it is fast."
         },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The specific immune response in order: a macrophage presents an antigen, a matching T helper cell is selected, it activates a matching B cell, plasma cells make antibodies, and memory cells remain.",
+            "stops": [
+              { "emoji": "🍽️", "label": "Macrophage", "word": "Presents antigen" },
+              { "emoji": "🎯", "label": "T helper cell", "word": "Selected and cloned" },
+              { "emoji": "🧬", "label": "B cell", "word": "Selected and cloned" },
+              { "emoji": "🏭", "label": "Plasma cells", "word": "Make antibodies" },
+              { "emoji": "🧠", "label": "Memory cells", "word": "Stay for years" }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Antigen",
-              "meaning": "A molecule, usually a protein, that triggers an immune response."
+              "meaning": "A molecule, usually a protein on a cell surface, that triggers an immune response."
             },
+            { "term": "Self antigen", "meaning": "An antigen on your own cells. It doesn't normally trigger a response." },
+            { "term": "Non-self antigen", "meaning": "A foreign antigen, such as one on a pathogen. It triggers a response." },
             {
-              "term": "Self antigen",
-              "meaning": "An antigen on the body's own cells. It does not trigger an immune response."
+              "term": "Lymphocyte",
+              "meaning": "A small white blood cell with a large nucleus. B and T lymphocytes carry receptors for one antigen."
             },
-            {
-              "term": "Non-self antigen",
-              "meaning": "An antigen that is foreign to the body, for example on a pathogen. It does trigger a response."
-            }
+            { "term": "Antibody", "meaning": "A protein made by plasma cells that binds to one specific antigen." }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Antigens let the immune system identify four kinds of target."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Pathogens, such as bacteria and viruses.",
-            "Cells from another organism of the same species, such as transplanted tissue.",
-            "Abnormal body cells, such as cancer cells and virus-infected cells.",
-            "Toxins released by pathogens."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Antigen variability makes some diseases hard to control. A pathogen with changing antigens is no longer recognised by memory cells, so people can be infected again and a vaccine may not protect."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Self antigens are tolerated; non-self antigens trigger a response.",
-            "Antigens identify pathogens, foreign cells, abnormal cells and toxins.",
-            "Antigen variability lets pathogens escape immunity."
-          ]
+          "type": "quick-check",
+          "q": "Why is this response called specific?",
+          "options": [
+            "Each lymphocyte responds to only one antigen",
+            "It only happens in one part of the body",
+            "It only attacks bacteria"
+          ],
+          "answer": 0,
+          "right": "Right. A lymphocyte's receptor fits one antigen shape.",
+          "wrong": "Not quite. Think about the receptor on each lymphocyte."
         }
       ]
     },
     {
-      "heading": "The cellular response: T lymphocytes",
+      "heading": "What antigens tell the body",
+      "stop": { "emoji": "🏷️", "word": "Self or foreign" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "T cells respond to antigens shown on the surface of other cells. This is the cellular response."
+          "text": "This stop covers how the molecules on cell surfaces let the immune system tell your cells from everything else."
+        },
+        {
+          "type": "paragraph",
+          "text": "Every cell carries proteins and other molecules on its surface that identify it. These let the immune system pick out four kinds of target."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🦠", "lead": "Pathogens:", "text": "bacteria, viruses and fungi have their own antigens." },
+            {
+              "emoji": "🫀",
+              "lead": "Cells from another person:",
+              "text": "a transplanted organ carries the donor's antigens, which differ from yours."
+            },
+            { "emoji": "⚠️", "lead": "Abnormal body cells:", "text": "cancer cells and virus-infected cells show changed or foreign antigens." },
+            { "emoji": "☠️", "lead": "Toxins:", "text": "poisons released by pathogens act as antigens too." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Lymphocytes whose receptors fit self antigens are destroyed while they mature, in the bone marrow and the **thymus**. So the ones released only respond to non-self antigens."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these would your immune system treat as non-self?",
+          "options": [
+            "A toxin released by a bacterium",
+            "One of your own red blood cells",
+            "Glucose in your blood"
+          ],
+          "answer": 0,
+          "right": "Right. Toxins are foreign molecules, so they act as antigens.",
+          "wrong": "Not quite. Which one comes from outside your body?"
+        }
+      ]
+    },
+    {
+      "heading": "The T cell response",
+      "stop": { "emoji": "🎯", "word": "Cellular response" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the cellular response: how T lymphocytes respond to antigens shown on the surface of other cells."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Antigen presentation.",
-              "text": "A macrophage engulfs a pathogen and displays its antigens on its surface. It is now an antigen-presenting cell."
+              "lead": "Engulf",
+              "text": "A macrophage engulfs a pathogen. Its phagosome fuses with a lysosome, and hydrolytic enzymes called **lysozymes** break the pathogen down."
             },
             {
-              "lead": "Selection.",
-              "text": "A T helper cell with a receptor complementary to that antigen binds to it."
+              "lead": "Present",
+              "text": "The macrophage puts fragments of the pathogen's antigens on its own cell surface membrane. It is now an **antigen-presenting cell**.",
+              "why": "Infected body cells and cancer cells present antigens in the same way."
             },
             {
-              "lead": "Clonal expansion.",
-              "text": "The T helper cell divides by mitosis to make many identical cells. Some become memory cells."
+              "lead": "Select",
+              "text": "A T helper cell whose receptor is complementary to that antigen binds to it. This is **clonal selection**."
+            },
+            { "lead": "Clone", "text": "The T helper cell divides by mitosis into many identical cells. This is **clonal expansion**." },
+            {
+              "lead": "Signal",
+              "text": "T helper cells release cytokines called interleukins. These stimulate cytotoxic T cells, B cells and phagocytes."
             },
             {
-              "lead": "Cell signalling.",
-              "text": "T helper cells release interleukins (cytokines). These stimulate B cells, killer T cells and phagocytes."
+              "lead": "Kill",
+              "text": "Cytotoxic (killer) T cells bind to body cells showing the antigen. They release **perforin**, which makes holes in the cell's membrane, and the cell dies."
             },
-            {
-              "lead": "Killing.",
-              "text": "Killer T cells (cytotoxic T cells) bind to infected cells and release substances that make the cell die."
-            }
+            { "lead": "Remember", "text": "Some of the clone become T memory cells, which stay in the body." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "tip",
+          "text": "Say the **phagosome** fuses with a lysosome. One mark scheme rejects \"the virus fuses with the lysosome\"."
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "T helper cells coordinate the response by releasing interleukins.",
-            "T killer cells destroy cells that show the antigen.",
-            "Each T cell has a receptor for only one antigen."
+            { "wrong": "Killer T cells engulf infected cells", "right": "They bind and release perforin; phagocytes do the engulfing" },
+            { "wrong": "T helper cells make antibodies", "right": "They release interleukins that activate B cells; plasma cells make antibodies" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What does a T helper cell do once it has been cloned?",
+          "options": [
+            "Releases interleukins that stimulate B cells, killer T cells and phagocytes",
+            "Kills infected body cells with perforin",
+            "Secretes antibodies into the blood"
+          ],
+          "answer": 0,
+          "right": "Right. It is the signaller that sets the rest of the response going.",
+          "wrong": "Not quite. Which cell is the helper? It helps others rather than killing."
         }
       ]
     },
     {
-      "heading": "The humoral response: B lymphocytes and antibodies",
+      "heading": "The B cell response",
+      "stop": { "emoji": "🏭", "word": "Humoral response" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "B cells respond to antigens by making antibodies. The antibodies are carried in blood and tissue fluid, which is why this is the humoral response."
+          "text": "This stop covers the humoral response: how B lymphocytes make antibodies that travel in the blood and tissue fluid."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Clonal selection.",
-              "text": "A B cell with a receptor complementary to the antigen binds to it. Only this B cell is selected."
+              "lead": "Receptors",
+              "text": "Each B cell has antibody molecules on its surface, all complementary to one antigen."
+            },
+            { "lead": "Select", "text": "A pathogen's antigen binds to the B cell with the matching receptor. Only that B cell is selected." },
+            { "lead": "Activate", "text": "Interleukins from a T helper cell that fits the same antigen activate the B cell." },
+            {
+              "lead": "Clone",
+              "text": "The B cell divides by mitosis. The clone differentiates into **plasma cells** (also called B effector cells) and B memory cells."
             },
             {
-              "lead": "Activation.",
-              "text": "Interleukins from T helper cells stimulate the selected B cell."
-            },
-            {
-              "lead": "Clonal expansion.",
-              "text": "The B cell divides by mitosis. The clone becomes plasma cells and memory cells."
-            },
-            {
-              "lead": "Antibody production.",
-              "text": "Plasma cells make and release large numbers of one type of antibody."
+              "lead": "Secrete",
+              "text": "Each plasma cell secretes huge numbers of one antibody. Because they come from one clone, these are **monoclonal antibodies**.",
+              "why": "Plasma cells are packed with rough endoplasmic reticulum to make the protein."
             }
           ]
         },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Antibody",
-              "meaning": "A protein made by plasma cells that binds to one specific antigen."
-            },
-            {
-              "term": "Plasma cell",
-              "meaning": "A B cell that has become an antibody factory. It has lots of rough endoplasmic reticulum."
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Antibody structure"
-        },
-        {
-          "type": "list",
-          "items": [
-            "An antibody is a protein with four polypeptide chains: two long (heavy) and two short (light).",
-            "The chains are held together by disulfide bonds.",
-            "Each antibody has two **antigen-binding sites** at the ends of the arms. The shape of the binding site is complementary to one antigen.",
-            "The variable regions form the binding site, so they differ between antibodies. The constant region is the same in a class of antibodies.",
-            "A flexible hinge lets the arms move apart to bind two antigens."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "What antibodies do"
-        },
-        {
-          "type": "paragraph",
-          "text": "An antibody binds to an antigen to form an antigen-antibody complex."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Agglutination**: antibodies link pathogens together in clumps, which phagocytes can engulf more easily.",
-            "**Opsonisation**: antibodies or opsonins coat the pathogen so that phagocytes recognise and engulf it.",
-            "**Neutralising toxins**: anti-toxins bind to toxins and stop them acting.",
-            "Phagocytes then destroy the clumped or coated bacteria."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Plasma cells make antibodies that match one antigen.",
-            "Antibodies have two binding sites and variable regions that give specificity.",
-            "Antibodies agglutinate pathogens, coat them for phagocytosis and neutralise toxins."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Primary and secondary responses",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "The first time a pathogen is met, the response is slow. Memory cells make later responses much faster."
-        },
+        { "type": "subheading", "text": "B cells and T cells side by side" },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "Antibody concentration in the blood after a first infection and a second infection with the same antigen. The first response rises slowly to a low peak. The second response rises faster and much higher.",
-            "x": {
-              "label": "Time",
-              "min": 0,
-              "max": 10,
-              "ticks": [
-                0,
-                2,
-                4,
-                6,
-                8,
-                10
-              ],
-              "unit": "weeks"
-            },
-            "y": {
-              "label": "Antibody concentration"
-            },
-            "series": [
+            "kind": "compare",
+            "alt": "B cells and T cells compared: where they mature, what they recognise, the cells they become and what those cells do.",
+            "items": ["B cells", "T cells"],
+            "rows": [
+              { "feature": "Mature in", "values": ["Bone marrow", "Thymus"] },
+              { "feature": "Recognise", "values": ["Antigen on a pathogen or free in fluid", "Antigen presented on a cell's membrane"] },
               {
-                "name": "Antibody concentration",
-                "points": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    1,
-                    0.02
-                  ],
-                  [
-                    2,
-                    0.1
-                  ],
-                  [
-                    3,
-                    0.3
-                  ],
-                  [
-                    4,
-                    0.35
-                  ],
-                  [
-                    5,
-                    0.25
-                  ],
-                  [
-                    6,
-                    0.1
-                  ],
-                  [
-                    6.3,
-                    0.1
-                  ],
-                  [
-                    6.8,
-                    0.5
-                  ],
-                  [
-                    7.3,
-                    0.95
-                  ],
-                  [
-                    8,
-                    0.8
-                  ],
-                  [
-                    9,
-                    0.55
-                  ],
-                  [
-                    10,
-                    0.4
-                  ]
-                ]
-              }
-            ],
-            "markers": [
-              {
-                "x": 0,
-                "label": "First infection"
+                "feature": "Become",
+                "values": ["Plasma (effector) cells and B memory cells", "T helper, T killer and T memory cells"]
               },
-              {
-                "x": 6.3,
-                "label": "Second infection"
-              }
+              { "feature": "Their weapon", "values": ["Antibodies in blood and tissue fluid", "Interleukins, and perforin from killer cells"] },
+              { "feature": "Response", "values": ["Humoral", "Cellular"] }
             ]
           }
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Primary response**: few B and T cells have the right receptors, so it takes days to clone enough cells. The person may feel ill. Antibody levels peak low.",
-            "Some of the clones become **memory cells**, which stay in the body for years.",
-            "**Secondary response**: memory cells divide rapidly to form plasma cells and more memory cells. Antibodies are made faster, in greater numbers and for longer.",
-            "The pathogen is usually destroyed before symptoms develop."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Memory cells are long-lived and carry the right receptor.",
-            "The secondary response is faster, larger and longer-lasting than the primary."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Autoimmune disease",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Sometimes the immune system fails to tell self from non-self."
-        },
-        {
-          "type": "list",
-          "items": [
-            "In an **autoimmune disease**, the immune system attacks the body's own cells because it treats self antigens as foreign.",
-            "Example: in rheumatoid arthritis the immune system attacks the tissue lining of the joints. This causes inflammation, pain and damage to the joint.",
-            "Treatment aims to reduce the immune response, for example with drugs that suppress it."
-          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "Sort the immune cells by what they do.",
+            "alt": "A sorting activity: match each job to a T helper cell, a T killer cell or a plasma cell.",
             "prompt": "Which cell does each job?",
-            "groups": [
-              "T helper cell",
-              "T killer cell",
-              "Plasma cell"
-            ],
+            "groups": ["T helper cell", "T killer cell", "Plasma cell"],
             "items": [
+              { "text": "Releases interleukins", "group": 0 },
+              { "text": "Stimulates phagocytes", "group": 0 },
+              { "text": "Activates B cells", "group": 0 },
+              { "text": "Releases perforin", "group": 1 },
+              { "text": "Destroys virus-infected cells", "group": 1 },
+              { "text": "Secretes one kind of antibody", "group": 2 },
+              { "text": "Full of rough endoplasmic reticulum", "group": 2 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why must a B cell be selected before it divides?",
+          "options": [
+            "Only the B cell with receptors matching the antigen makes useful antibodies",
+            "All B cells make the same antibody, so any one will do",
+            "B cells can only divide once"
+          ],
+          "answer": 0,
+          "right": "Right. Cloning the matching cell gives many plasma cells making the right antibody.",
+          "wrong": "Not quite. Do all B cells carry the same receptor?"
+        }
+      ]
+    },
+    {
+      "heading": "Antibodies",
+      "stop": { "emoji": "🔱", "word": "Y-shaped proteins" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how an antibody's structure suits its job, and what antibodies do once they bind."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "explorer",
+            "alt": "An antibody's parts: heavy and light chains, the variable region and antigen-binding sites, the constant region, disulfide bridges and the hinge.",
+            "prompt": "Tap a part of the antibody to see what it does.",
+            "parts": [
               {
-                "text": "Releases interleukins to stimulate B cells",
-                "group": 0
+                "name": "Heavy and light chains",
+                "detail": "Four polypeptide chains, two long and two short, make a Y shape. Having more than one chain gives it quaternary structure."
               },
               {
-                "text": "Binds to an infected body cell and kills it",
-                "group": 1
+                "name": "Variable region",
+                "detail": "The tip of each arm. Its amino acid sequence differs from one antibody to the next, so its shape does too."
               },
               {
-                "text": "Secretes large amounts of one antibody",
-                "group": 2
+                "name": "Antigen-binding site",
+                "detail": "Formed by the variable region, complementary to one antigen. There are two, so one antibody can hold two antigens."
               },
               {
-                "text": "Stimulates phagocytes and killer T cells",
-                "group": 0
+                "name": "Constant region",
+                "detail": "The same in all antibodies of a class. It binds to receptors on phagocytes."
               },
+              { "name": "Disulfide bridges", "detail": "Strong bonds that hold the four chains together." },
               {
-                "text": "Has a lot of rough endoplasmic reticulum",
-                "group": 2
-              },
-              {
-                "text": "Destroys virus-infected and cancer cells",
-                "group": 1
+                "name": "Hinge region",
+                "detail": "A flexible joint that lets the arms open wider or narrower to reach antigens different distances apart."
               }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "When an antibody binds its antigen it forms an **antigen-antibody complex**. That complex leads to the antigen being destroyed in three main ways."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Autoimmune disease is an immune attack on self cells.",
-            "Rheumatoid arthritis is an example."
+            {
+              "emoji": "🫧",
+              "lead": "Agglutination:",
+              "text": "with two binding sites, antibodies (agglutinins) link bacteria into clumps. Clumped bacteria can't spread, and phagocytes engulf them more easily."
+            },
+            {
+              "emoji": "📌",
+              "lead": "Opsonisation:",
+              "text": "antibodies acting as opsonins coat a pathogen. Phagocytes bind to the constant regions and engulf it faster."
+            },
+            {
+              "emoji": "🧯",
+              "lead": "Neutralising:",
+              "text": "anti-toxins bind to toxins and stop them acting. Antibodies can also block the part of a virus that binds to cells."
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Say the antigen fits the **antigen-binding site**. Mark schemes reject \"active site\" for an antibody."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why can one antibody help clump bacteria together?",
+          "options": [
+            "It has two antigen-binding sites, so it can hold two bacteria at once",
+            "It has a sticky constant region",
+            "It kills bacteria, and dead bacteria clump"
+          ],
+          "answer": 0,
+          "right": "Right. Many antibodies cross-linking many bacteria make a clump.",
+          "wrong": "Not quite. Count the binding sites on the Y."
+        }
+      ]
+    },
+    {
+      "heading": "Memory and the second response",
+      "stop": { "emoji": "🧠", "word": "Faster second time" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the primary and secondary responses, and why memory cells give long-term immunity."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "Antibody concentration after a first and a second infection with the same antigen. The first rises slowly to a low peak about four weeks later. The second rises within days to a much higher peak and falls more slowly.",
+            "x": { "label": "Time", "min": 0, "max": 10, "ticks": [0, 2, 4, 6, 8, 10], "unit": "weeks" },
+            "y": { "label": "Antibody concentration" },
+            "series": [
+              {
+                "name": "Antibody concentration",
+                "points": [[0, 0], [1, 0.02], [2, 0.1], [3, 0.3], [4, 0.35], [5, 0.25], [6, 0.1], [6.3, 0.1], [6.8, 0.5], [7.3, 0.95], [8, 0.85], [9, 0.7], [10, 0.6]]
+              }
+            ],
+            "markers": [
+              { "x": 0, "label": "First infection" },
+              { "x": 6.3, "label": "Second infection" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🐢",
+              "lead": "Primary response:",
+              "text": "very few lymphocytes fit the new antigen, so it takes days to select and clone them. Antibody levels rise slowly, and you may feel ill."
+            },
+            {
+              "emoji": "🧠",
+              "lead": "Memory cells:",
+              "text": "some of the B and T clones become **memory cells**. They live for years and circulate in the blood and lymph."
+            },
+            {
+              "emoji": "🐇",
+              "lead": "Secondary response:",
+              "text": "there are now many cells that fit the antigen, so it is met quickly. B memory cells divide into plasma cells, and T memory cells into killer and helper cells."
+            },
+            {
+              "emoji": "🛡️",
+              "lead": "Immunity:",
+              "text": "antibodies are made faster, in larger amounts, so the pathogen is destroyed before you feel ill."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Memory cells secrete antibodies",
+              "right": "B memory cells divide into plasma cells, and the plasma cells secrete antibodies"
+            },
+            {
+              "wrong": "You are immune because antibodies stay in your blood",
+              "right": "Antibody levels fall; it is the long-lived memory cells that stay"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is the secondary response so much faster?",
+          "options": [
+            "Many memory cells already fit the antigen, so no slow selection is needed",
+            "The pathogen is weaker the second time",
+            "Antibodies from the first infection are still at their peak"
+          ],
+          "answer": 0,
+          "right": "Right. The large pool of matching memory cells is ready to divide at once.",
+          "wrong": "Not quite. What is left over from the first response?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain what is meant by an antigen, and the difference between self and non-self antigens.",
-      "a": "An antigen is a molecule (usually a protein) on a cell surface that triggers an immune response. Self antigens are on the body's own cells and do not trigger a response. Non-self antigens are foreign, for example on pathogens, and do trigger a response.",
-      "marks": 3
+      "q": "Name the part of an antibody that binds to an antigen, and the bonds that hold its chains together.",
+      "a": "The antigen-binding site, formed by the variable region. Disulfide bridges hold the chains together.",
+      "marks": 2,
+      "points": ["**Antigen-binding site** / variable region.", "**Disulfide** bridges."]
     },
     {
-      "q": "Describe the roles of T helper cells and plasma cells in the immune response to a bacterium.",
-      "a": "T helper cells bind to antigens on antigen-presenting cells, divide, and release interleukins that stimulate B cells, killer T cells and phagocytes. B cells are stimulated, undergo clonal selection and clonal expansion, and become plasma cells. Plasma cells make and release large numbers of antibodies specific to the bacterial antigen.",
-      "marks": 5
+      "q": "A kidney from an unrelated donor is often rejected. Explain why, in terms of antigens.",
+      "a": "The donor's cells carry surface proteins that differ from the patient's, so they are non-self antigens. The patient's lymphocytes recognise them as foreign, and killer T cells and antibodies attack the kidney cells.",
+      "marks": 2,
+      "points": ["Donor cells carry **non-self antigens** / different surface proteins.", "Recognised by lymphocytes, so **killer T cells** / antibodies attack."]
     },
     {
-      "q": "Explain why the secondary immune response is faster than the primary response.",
-      "a": "Memory cells formed in the primary response remain in the body. When the same antigen is met again they divide rapidly to form plasma cells and more memory cells. Antibodies are produced faster, in larger amounts and the pathogen is destroyed before symptoms appear.",
-      "marks": 4
+      "q": "Explain why all the plasma cells made in response to one antigen secrete the same antibody.",
+      "a": "One B cell with a receptor complementary to the antigen is selected. It divides by mitosis, so every plasma cell in the clone is genetically identical and makes the same antibody, with the same variable region.",
+      "marks": 2,
+      "points": ["One B cell is **selected** for its matching receptor.", "It divides by **mitosis**, so the clone is identical and makes one antibody."]
+    },
+    {
+      "q": "After a first infection, antibody concentration peaks at 0.6 arbitrary units. After a second infection with the same pathogen it peaks at 15 arbitrary units. How many times higher is the second peak? Explain why the person doesn't feel ill the second time.",
+      "a": "15 ÷ 0.6 = 25 times higher. Memory cells from the first infection divide quickly into plasma cells, so antibodies are made so fast that the pathogen is destroyed before it causes symptoms.",
+      "marks": 3,
+      "points": [
+        "15 ÷ 0.6 = **25** times.",
+        "**Memory cells** divide quickly into plasma cells.",
+        "Pathogen destroyed **before symptoms** appear."
+      ]
+    },
+    {
+      "q": "Explain how a killer T cell recognises and destroys a virus-infected body cell.",
+      "a": "The infected cell displays viral antigens on its cell surface membrane. A killer T cell with a complementary receptor binds to them. It releases perforin, which makes holes in the cell's membrane, so the cell dies.",
+      "marks": 3,
+      "points": [
+        "Infected cell **displays viral antigens** on its membrane.",
+        "Killer T cell with a **complementary receptor** binds.",
+        "Releases **perforin**: holes in the membrane, cell dies."
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.2.4a",
-        "AQA 3.2.4b",
-        "AQA 3.2.4c",
-        "AQA 3.2.4d",
-        "AQA 3.2.4e"
-      ],
+      "spec_codes": ["AQA 3.2.4a", "AQA 3.2.4b", "AQA 3.2.4c", "AQA 3.2.4d", "AQA 3.2.4e"],
+      "worked_example": {
+        "exemplar_id": "4b19c4c0-8a3b-4eb8-ac53-7f6d695f9ed1",
+        "source": "AQA jun 2017, Paper 1, Q07.1",
+        "question": "**Describe how phagocytosis of a virus leads to presentation of its antigens.**",
+        "marks": 3,
+        "think": [
+          "The virus is inside a phagosome. What joins it?",
+          "What breaks the virus down?",
+          "Where do the pieces end up?"
+        ],
+        "answer_points": [
+          "The **phagosome fuses with a lysosome**.",
+          "The virus is destroyed by **lysozymes** (hydrolytic enzymes).",
+          "Antigens from the virus are **displayed on the cell membrane**."
+        ],
+        "tip": "Say the phagosome or vacuole fuses with the lysosome. \"The virus fuses with the lysosome\" is rejected."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "When antigens change",
+          "stop": { "emoji": "🔀", "word": "Antigen variability" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks how changing antigens affect disease and disease prevention."
+            },
+            {
+              "type": "steps",
               "items": [
-                "Phagocytosis of pathogens, then destruction of the ingested pathogens: lysosomes fuse with the phagosome and release lysozymes that break down the pathogen.",
-                "The role of other T cells is not required: learn T helper cells and T killer cells only.",
-                "Antigen-antibody complexes lead to destruction of the antigen, limited to agglutination and phagocytosis of bacterial cells.",
-                "Plasma cells and memory cells produce the primary and secondary responses."
+                { "lead": "Mutation", "text": "A mutation in a pathogen's genes changes the shape of one of its antigens." },
+                {
+                  "lead": "Not recognised",
+                  "text": "Memory cells and antibodies from an earlier infection are no longer **complementary** to the new antigen."
+                },
+                {
+                  "lead": "Ill again",
+                  "text": "There is no secondary response. A slow primary response starts again, so you can catch the disease again."
+                }
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🤧",
+                  "lead": "Influenza and colds:",
+                  "text": "their antigens change often, so people catch them again and again."
+                },
+                {
+                  "emoji": "💉",
+                  "lead": "Vaccines:",
+                  "text": "a flu vaccine has to be remade each year for the strains about. A pathogen with many strains, or one that changes fast, like HIV, is very hard to vaccinate against."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why can you catch a cold many times?",
+              "options": [
+                "The viruses' antigens keep changing, so memory cells don't fit them",
+                "Colds destroy your memory cells",
+                "Antibodies against colds can't be made"
+              ],
+              "answer": 0,
+              "right": "Right. Each new antigen shape needs a new primary response.",
+              "wrong": "Not quite. What must stay the same for a memory cell to recognise a pathogen?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 6.8",
-        "EDEX 6.9"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "B cells give B effector cells (plasma cells) and B memory cells.",
-                "T cells give T helper cells, T killer cells and T memory cells.",
-                "Macrophages and other antigen-presenting cells show antigens to T helper cells.",
-                "B effector cells make antibodies. T memory cells and B memory cells give a rapid response if the antigen returns."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["EDEX 6.8", "EDEX 6.9"],
+      "worked_example": {
+        "exemplar_id": "a9941ab3-f00c-48a1-8d2e-387094fc2241",
+        "source": "EDEXCEL jun 2024, Paper 1, Q9(a)(ii)",
+        "question": "Hepatitis C is a virus that can infect the liver.\n\nIndividuals infected with hepatitis C produce antibodies.\n\n**Describe how the activation of T helper cells leads to the production of antibodies.**",
+        "marks": 4,
+        "think": [
+          "What does an activated T helper cell release?",
+          "Which cells does that stimulate, and what do they become?",
+          "Which cells finally release the antibodies?"
+        ],
+        "answer_points": [
+          "Activated T helper cells release **cytokines**.",
+          "B cells are stimulated to produce **B effector cells**.",
+          "The B effector cells differentiate into **plasma cells**.",
+          "Plasma cells **release antibodies**."
+        ],
+        "tip": "Keep the chain in order, one cell at a time. \"Activated B cells\" is accepted for B effector cells."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 11.1.2",
-        "CAIE 11.1.3",
-        "CAIE 11.1.4",
-        "CAIE 11.2.1"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Describe the sequence of the primary response: macrophage, then T helper cell, then B cell and plasma cell, with T killer cells acting on infected cells.",
-                "Explain that memory cells give long-term immunity, because they persist and respond quickly if the same antigen is met again.",
-                "Relate antibody structure to function: the variable region gives specificity, the hinge gives flexibility, and the disulfide bonds hold the chains together."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["CAIE 11.1.2", "CAIE 11.1.3", "CAIE 11.1.4", "CAIE 11.2.1"],
+      "worked_example": {
+        "exemplar_id": "3ba0438d-168f-4f27-88cc-c37fbed1638b",
+        "source": "CAMBRIDGE mar 2025, Paper 22, Q4(a)(ii)",
+        "question": "Vaccination programmes are widely used to help control the spread of infectious diseases.\n\nA person was given an injection to give protection against infectious disease E. The person had not previously been infected with disease E. 26 days later, a second injection to give protection against disease E was given.\n\nThe concentration in the blood of the antibody specific to disease E was measured over a period of 60 days from the time of the first injection. The concentration of the antibody in the blood after the second injection was higher than the concentration after the first injection.\n\n**Explain why the concentration of the antibody in the blood was higher after the second injection than after the first injection.**",
+        "marks": 3,
+        "think": [
+          "What did the first injection leave behind?",
+          "How does that change the chance of meeting the antigen, and how many matching cells there are?",
+          "What does that mean for plasma cells and antibody production?"
+        ],
+        "answer_points": [
+          "**Memory cells** (B and T) are present from the primary response.",
+          "So there is a greater chance of memory cells meeting the antigen.",
+          "More lymphocytes with receptors **complementary** to the antigen.",
+          "More **plasma cells** are made.",
+          "Antibodies are produced **faster** and in larger amounts."
+        ],
+        "tip": "Any three points earn the marks. Name the memory cells: they are what makes the second response bigger."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 4.1.1f",
-        "OCR 4.1.1g",
-        "OCR 4.1.1h",
-        "OCR 4.1.1i",
-        "OCR 4.1.1k"
-      ],
+      "spec_codes": ["OCR 4.1.1f", "OCR 4.1.1g", "OCR 4.1.1h", "OCR 4.1.1i", "OCR 4.1.1k"],
+      "worked_example": {
+        "exemplar_id": "3a7ca3ae-f995-4c06-a758-827b696a26a9",
+        "source": "OCR sample null, Paper 2, Q16(b)(i)",
+        "question": "New infectious diseases can arise from mutations in the genomes of existing organisms. A mutated organism can either be non-pathogenic, or an animal pathogen that has mutated to be able to infect humans.\n\n**Outline the processes that lead to the production of antibodies against an unfamiliar bacterium.**",
+        "marks": 3,
+        "think": [
+          "What does each B cell carry on its surface, and how many antigens does it fit?",
+          "What happens to the B cell that fits?",
+          "What does it turn into, and what do those cells secrete?"
+        ],
+        "answer_points": [
+          "B cells carry **antigen receptors** (antibody) on their surface.",
+          "Each is specific to **only one antigen**.",
+          "The selected B cell divides by **mitosis** (clones).",
+          "It differentiates into **plasma cells**.",
+          "Plasma cells secrete antibodies complementary to the antigen."
+        ],
+        "tip": "Any three points earn the marks. Start with the receptor on the B cell, then follow it through."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "When the body attacks itself",
+          "stop": { "emoji": "🦴", "word": "Autoimmune disease" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks what an autoimmune disease is, with arthritis as the example."
+            },
+            {
+              "type": "definitions",
               "items": [
-                "Cell signalling uses **interleukins**, which pass messages between cells of the immune system.",
-                "Clonal selection picks the lymphocyte with a complementary receptor. Clonal expansion makes many copies of it by mitosis.",
-                "**Opsonins** bind to pathogens and help phagocytes to engulf them. **Agglutinins** clump pathogens together. **Anti-toxins** bind to and neutralise toxins.",
-                "T memory cells and B memory cells give long-term immunity.",
-                "An antibody is a glycoprotein of four chains with a variable region that differs between antibodies and a constant region that does not."
+                {
+                  "term": "Autoimmune disease",
+                  "meaning": "A disease in which the immune system fails to recognise a self antigen as self, and attacks the body's own tissue."
+                }
               ]
+            },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Mistaken", "text": "Lymphocytes treat an antigen on a healthy tissue as foreign." },
+                { "lead": "Attack", "text": "Antibodies are made against it, and killer T cells and phagocytes attack the tissue." },
+                { "lead": "Damage", "text": "The tissue is inflamed and slowly destroyed. The attack goes on, because the antigen never goes away." }
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🦴",
+                  "lead": "Rheumatoid arthritis:",
+                  "text": "the immune system attacks the membrane lining the joints. The joints swell and hurt, and cartilage and bone are worn away."
+                },
+                { "emoji": "🩺", "lead": "Others:", "text": "type 1 diabetes (insulin-making cells) and lupus (many tissues)." },
+                {
+                  "emoji": "💊",
+                  "lead": "Treatment:",
+                  "text": "there is no cure. Drugs that suppress the immune system, and anti-inflammatory drugs, ease the symptoms."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does an autoimmune disease usually last for life?",
+              "options": [
+                "The self antigen is always there, so the response never stops",
+                "The pathogen hides from the immune system",
+                "Memory cells are never made"
+              ],
+              "answer": 0,
+              "right": "Right. Unlike a pathogen, your own tissue can't be cleared away.",
+              "wrong": "Not quite. There is no pathogen here. What is being attacked?"
             }
           ]
         }
@@ -479,8 +641,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "97e376e5-3269-49b7-b648-a13972cb811b",
       "e4002289-5dc6-4144-bf4a-8502a2403080",
@@ -499,8 +661,11 @@
       "f92e14c4-07c9-4d62-b8fb-4dcccd770126",
       "576757b1-2b3e-4eb8-8cc1-5242a0821e10"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "4b19c4c0-8a3b-4eb8-ac53-7f6d695f9ed1",
+      "a9941ab3-f00c-48a1-8d2e-387094fc2241",
+      "3ba0438d-168f-4f27-88cc-c37fbed1638b",
+      "3a7ca3ae-f995-4c06-a758-827b696a26a9"
+    ]
   }
 }

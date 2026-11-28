@@ -3,21 +3,29 @@
   "concept_id": "bio-004",
   "subject": "biology",
   "title": "Growth and percentile charts",
-  "key_idea": "Animals grow by cell division and differentiation. Plants grow by cell division, cell elongation and differentiation. Percentile charts let a doctor compare a child's growth with other children of the same age and track it over time.",
+  "key_idea": "Animals grow by cell division and differentiation. Plants grow by cell division, cell elongation and differentiation. A percentile chart compares a child's growth with other children of the same age, and tracks it over time.",
   "sections": [
     {
-      "heading": "Growth in animals and plants",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Growth is an increase in size. This section covers the processes that make animals and plants grow."
+          "text": "Growth is a permanent increase in size. Animals and plants both grow by making more cells, but plants have one extra trick. Doctors check children are growing well using percentile charts."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Cell division",
-              "meaning": "One cell dividing by mitosis to make two, which increases the number of cells."
+              "meaning": "One cell dividing by **mitosis** into two. It increases the number of cells."
             },
             {
               "term": "Differentiation",
@@ -25,137 +33,356 @@
             },
             {
               "term": "Cell elongation",
-              "meaning": "Cells getting longer, which makes a plant grow in length."
+              "meaning": "Plant cells getting longer. It happens only in plants."
+            },
+            {
+              "term": "Percentile chart",
+              "meaning": "A graph of growth curves that shows how a child compares with others of the same age."
             }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Process", "Animals", "Plants"],
-          "rows": [
-            ["Cell division (mitosis)", "Yes", "Yes"],
-            ["Differentiation", "Yes", "Yes"],
-            ["Cell elongation", "No", "Yes"]
+          "type": "quick-check",
+          "q": "Which process happens in plant growth but not in animal growth?",
+          "options": [
+            "Cell elongation",
+            "Cell division",
+            "Differentiation"
+          ],
+          "answer": 0,
+          "right": "Right. Animals and plants both divide and differentiate. Only plant cells elongate.",
+          "wrong": "Not quite. Two of these happen in both. Which one is plants only?"
+        }
+      ]
+    },
+    {
+      "heading": "How animals and plants grow",
+      "stop": {
+        "emoji": "🌱",
+        "word": "Divide, stretch, specialise"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the processes behind growth, and where in a plant they happen."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "➗",
+              "lead": "Cell division:",
+              "text": "cells divide by **mitosis**, making more cells. Both animals and plants do this."
+            },
+            {
+              "emoji": "🎓",
+              "lead": "Differentiation:",
+              "text": "the new cells become specialised, such as muscle cells or xylem. Both animals and plants do this."
+            },
+            {
+              "emoji": "↕️",
+              "lead": "Cell elongation:",
+              "text": "plant cells take in water and get **longer**. This is how a shoot or root grows in length. Plants only."
+            }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Where plants grow"
+        },
+        {
+          "type": "paragraph",
+          "text": "New plant cells are made in **meristems**, at the tips of roots and shoots. Meristem cells are unspecialised and keep dividing all through the plant's life."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sort",
-            "alt": "Sort each statement into growth in both animals and plants, or growth in plants only.",
-            "prompt": "Which growth processes happen where?",
-            "groups": ["Animals and plants", "Plants only"],
-            "items": [
+            "kind": "trail",
+            "alt": "Growth behind a root tip in three zones: meristem cells divide by mitosis, then the new cells elongate, then they differentiate into specialised cells.",
+            "stops": [
               {
-                "text": "Cells divide by mitosis to make more cells",
-                "group": 0
+                "emoji": "➗",
+                "label": "Meristem",
+                "word": "Cells divide"
               },
               {
-                "text": "New specialised cells form from unspecialised cells",
-                "group": 0
+                "emoji": "↕️",
+                "label": "Elongation",
+                "word": "Cells get longer"
               },
               {
-                "text": "Cell division increases the number of cells",
-                "group": 0
-              },
-              {
-                "text": "Cells get longer after they have divided",
-                "group": 1
-              },
-              {
-                "text": "Cell elongation",
-                "group": 1
-              },
-              {
-                "text": "Differentiation",
-                "group": 0
+                "emoji": "🎓",
+                "label": "Differentiation",
+                "word": "Cells specialise"
               }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "A sorting activity: growth facts sorted into true of animals and plants, or true of plants only.",
+            "prompt": "Is each fact true of animals and plants, or plants only?",
+            "groups": [
+              "Animals and plants",
+              "Plants only"
+            ],
+            "items": [
+              {
+                "text": "Cells divide by mitosis",
+                "group": 0
+              },
+              {
+                "text": "New cells become specialised",
+                "group": 0
+              },
+              {
+                "text": "The number of cells increases",
+                "group": 0
+              },
+              {
+                "text": "Cells get longer after dividing",
+                "group": 1
+              },
+              {
+                "text": "New cells come from meristems",
+                "group": 1
+              },
+              {
+                "text": "Cells can differentiate all through life",
+                "group": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Animal growth needs cell division and differentiation.",
-            "Plant growth also needs cell elongation.",
-            "Cell elongation is not part of animal growth."
+            {
+              "wrong": "Animals grow by cell elongation",
+              "right": "Only plant cells elongate"
+            },
+            {
+              "wrong": "Meristem cells divide by meiosis",
+              "right": "They divide by mitosis"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Where are new cells made in a growing plant?",
+          "options": [
+            "In meristems at root and shoot tips",
+            "Evenly all over the plant",
+            "Only in the leaves"
+          ],
+          "answer": 0,
+          "right": "Yes. Meristems at the tips keep dividing, so roots and shoots grow longer.",
+          "wrong": "Not quite. Where do a root and a shoot get longer from?"
+        }
+      ]
+    },
+    {
+      "heading": "Measuring growth",
+      "stop": {
+        "emoji": "📏",
+        "word": "How much bigger"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how to measure growth, and how to work out a percentage increase."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📏",
+              "lead": "Length or height:",
+              "text": "quick and easy, for a child or a seedling."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Mass:",
+              "text": "measures all of the growth, not just upwards."
+            },
+            {
+              "emoji": "🍃",
+              "lead": "Number of leaves:",
+              "text": "a simple count for a growing plant."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Percentage increase",
+          "formula": "% increase = (new size − old size) ÷ old size × 100",
+          "arrows": [
+            {
+              "point": "(new size − old size)",
+              "label": "How much it grew"
+            },
+            {
+              "point": "old size",
+              "in": "÷ old size",
+              "label": "Size at the start"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A seedling grows from 3.0 cm to 4.2 cm in a week.",
+            "It grew 4.2 − 3.0 = 1.2 cm.",
+            "% increase = 1.2 ÷ 3.0 × 100 = 40%."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the percentage increase in height of a seedling.",
+            "question": "A seedling grows from {a} cm to {b} cm. Calculate the percentage increase in its height.",
+            "variables": [
+              {
+                "id": "a",
+                "min": 3,
+                "max": 4,
+                "step": 0.2
+              },
+              {
+                "id": "b",
+                "min": 4.4,
+                "max": 6,
+                "step": 0.2
+              }
+            ],
+            "answer": {
+              "formula": "(b - a) / a * 100",
+              "unit": "%",
+              "decimals": 0,
+              "tolerance_percent": 2
+            },
+            "working": [
+              "% increase = (new size − old size) ÷ old size × 100.",
+              "% increase = ({b} − {a}) ÷ {a} × 100 = {answer}%."
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why divide by the old size, not the new one?",
+          "options": [
+            "The increase is compared with where it started",
+            "The new size is always smaller",
+            "It makes the answer bigger"
+          ],
+          "answer": 0,
+          "right": "Right. A percentage increase is measured against the starting size.",
+          "wrong": "Not quite. Which size did the growth start from?"
         }
       ]
     },
     {
       "heading": "Percentile charts",
+      "stop": {
+        "emoji": "📈",
+        "word": "Follow the line"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A percentile chart is used to monitor height or weight over time and to compare a child with the standard growth pattern."
+          "text": "This stop covers how to read a percentile chart, and how a doctor uses one."
         },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
             {
-              "term": "Percentile",
-              "meaning": "A position out of 100. The 90th percentile means bigger than 90 out of 100 children of the same age."
+              "emoji": "💯",
+              "lead": "A percentile",
+              "text": "is a position out of 100. On the **90th percentile**, 90 out of every 100 children of that age are smaller."
             },
             {
-              "term": "Percentile chart",
-              "meaning": "A graph of growth curves, each labelled with a percentile, for a measurement such as height."
+              "emoji": "〰️",
+              "lead": "Each curve",
+              "text": "shows one percentile at every age. The **50th** is the middle: half are bigger, half smaller. It lies between the two lines on this chart."
             }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "A percentile chart showing height against age. Three curves rise steeply in early childhood and level off. The 97th percentile is the highest, the 50th percentile is in the middle and the 3rd percentile is the lowest.",
-            "x": {
-              "label": "Age",
-              "min": 0,
-              "max": 18,
-              "ticks": [0, 3, 6, 9, 12, 15, 18],
-              "unit": "years"
-            },
-            "y": {
-              "label": "Height"
-            },
-            "series": [
-              {
-                "name": "97th percentile",
-                "points": [
-                  [0, 0.3],
-                  [3, 0.55],
-                  [6, 0.7],
-                  [9, 0.8],
-                  [12, 0.88],
-                  [15, 0.97],
-                  [18, 1]
-                ]
+            "kind": "figure",
+            "title": "A height percentile chart",
+            "alt": "Height against age from 2 to 10 years, with two curves. The 90th percentile rises from 91 cm at 2 years to 145 cm at 10 years. The 10th percentile rises from 82 cm to 131 cm. The 50th percentile would lie between them.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "age in years",
+                "min": 2,
+                "max": 10,
+                "step": 2
               },
-              {
-                "name": "50th percentile",
-                "points": [
-                  [0, 0.27],
-                  [3, 0.5],
-                  [6, 0.63],
-                  [9, 0.72],
-                  [12, 0.8],
-                  [15, 0.88],
-                  [18, 0.9]
-                ]
+              "y": {
+                "title": "height in cm",
+                "min": 80,
+                "max": 150,
+                "step": 10
               },
-              {
-                "name": "3rd percentile",
-                "points": [
-                  [0, 0.24],
-                  [3, 0.45],
-                  [6, 0.56],
-                  [9, 0.64],
-                  [12, 0.7],
-                  [15, 0.78],
-                  [18, 0.82]
-                ]
-              }
-            ]
+              "series": [
+                {
+                  "name": "90th",
+                  "points": [
+                    [
+                      2,
+                      91
+                    ],
+                    [
+                      4,
+                      108
+                    ],
+                    [
+                      6,
+                      122
+                    ],
+                    [
+                      8,
+                      134
+                    ],
+                    [
+                      10,
+                      145
+                    ]
+                  ]
+                },
+                {
+                  "name": "10th",
+                  "points": [
+                    [
+                      2,
+                      82
+                    ],
+                    [
+                      4,
+                      98
+                    ],
+                    [
+                      6,
+                      110
+                    ],
+                    [
+                      8,
+                      121
+                    ],
+                    [
+                      10,
+                      131
+                    ]
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -166,79 +393,139 @@
           "type": "steps",
           "items": [
             {
-              "lead": "Measure.",
+              "lead": "Measure",
               "text": "Measure the child's height, mass or head circumference."
             },
             {
-              "lead": "Plot.",
-              "text": "Find the child's age on the chart and mark the measurement to find the percentile."
+              "lead": "Plot",
+              "text": "Mark it on the chart at the child's age, and read off the percentile."
             },
             {
-              "lead": "Compare.",
-              "text": "This compares the child with other children of the same age."
+              "lead": "Compare",
+              "text": "This compares the child with other children of the **same age**."
             },
             {
-              "lead": "Repeat.",
-              "text": "Measure again over time. Growth should stay on or around the same percentile."
+              "lead": "Repeat",
+              "text": "Measure again over months or years.",
+              "why": "Healthy growth stays on or near the same percentile line."
             }
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Percentile charts monitor growth over time.",
-            "They compare an individual with the standard growth pattern for their age.",
-            "A healthy child's measurements should follow along a percentile."
+            {
+              "emoji": "✅",
+              "lead": "Fine:",
+              "text": "a child on the 10th percentile who stays on it is growing as expected. They are just smaller."
+            },
+            {
+              "emoji": "⚠️",
+              "lead": "A worry:",
+              "text": "a child who **drops across** percentile lines, or sits below the lowest one, may not be growing properly."
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Say the child is compared with others **of the same age**, and measured more than once. Each idea earns its own mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "On the chart, a 6-year-old is 122 cm tall. Which percentile is that?",
+          "options": [
+            "90th",
+            "10th",
+            "Between the two lines"
+          ],
+          "answer": 0,
+          "right": "Yes. At 6 years the top curve is at 122 cm, so the child is on the 90th percentile.",
+          "wrong": "Not quite. Go up from 6 years and see which line sits at 122 cm."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Which process, other than cell division, is needed for the growth of an animal?",
-      "a": "Differentiation.",
-      "marks": 1
+      "q": "Name the process in which plant cells get longer.",
+      "a": "Cell elongation.",
+      "marks": 1,
+      "points": [
+        "**Cell elongation**."
+      ]
     },
     {
-      "q": "State one way that plant growth differs from animal growth.",
-      "a": "Plant cells also grow by cell elongation, which makes the cells longer.",
-      "marks": 1
+      "q": "Name the tissue at a root tip where new cells are made, and the type of cell division they use.",
+      "a": "The meristem. The cells divide by mitosis.",
+      "marks": 2,
+      "points": [
+        "**Meristem**.",
+        "**Mitosis**."
+      ]
     },
     {
-      "q": "A parent is worried that their child is not growing as expected. Describe how a doctor could check this.",
-      "a": "Measure the child's height or mass. Find the percentile on a percentile chart for their age. Repeat the measurements over time and check that they stay on or around the same percentile.",
-      "marks": 3
+      "q": "A plant was 12 cm tall. A month later it is 15 cm tall. Calculate the percentage increase in its height.",
+      "a": "15 − 12 = 3 cm. 3 ÷ 12 × 100 = 25%.",
+      "marks": 2,
+      "points": [
+        "Increase = 15 − 12 = 3 cm.",
+        "3 ÷ 12 × 100 = **25%**."
+      ]
+    },
+    {
+      "q": "A baby's mass is on the 75th percentile. What does this mean?",
+      "a": "75 out of every 100 babies of the same age have a lower mass.",
+      "marks": 1,
+      "points": [
+        "75 in 100 babies **of the same age** are lighter."
+      ]
+    },
+    {
+      "q": "A girl was on the 50th percentile for height at age 4 and on the 10th at age 8. Suggest why a doctor would want to check her.",
+      "a": "She has dropped across percentile lines. She is growing more slowly than most girls of her age.",
+      "marks": 2,
+      "points": [
+        "She has **dropped** across percentiles; she hasn't stayed on her line.",
+        "She is growing **more slowly** than expected for her age."
+      ]
     }
   ],
   "boards": {
     "edexcel": {
-      "spec_codes": ["EDEX 2.5", "EDEX 2.7"],
+      "spec_codes": [
+        "EDEX 2.5",
+        "EDEX 2.7"
+      ],
       "worked_example": {
         "exemplar_id": "3e5939cd-f83e-4fd1-a58e-c066b1c981e7",
         "source": "EDEXCEL jun 2024, Paper 1 (H), Q9(b)(ii)",
-        "question": "The production of more cells contributes to the growth of an animal. A parent is concerned that their child is not growing as much as other children. Describe how a doctor might determine if the child is growing as expected.",
+        "question": "The production of more cells contributes to the growth of an animal.\n\nA parent is concerned that their child is not growing as much as other children.\n\n**Describe how a doctor might determine if the child is growing as expected.**",
         "marks": 4,
-        "answer_points": [
-          "Measure the height, mass or head circumference.",
-          "Find the percentile.",
-          "For their age (compare with children of the same age).",
-          "Measurements should increase along a percentile, so repeat the measurements over time."
+        "think": [
+          "What could the doctor measure?",
+          "What chart would they use, and who is the child compared with?",
+          "Is one measurement enough to judge growth?"
         ],
-        "tip": "One mark each. Use a percentile chart and mention age and repeating over time."
+        "answer_points": [
+          "Measure the child's **height**, mass or head circumference.",
+          "Find the **percentile**, using a percentile chart.",
+          "Compare with children **of the same age**.",
+          "**Repeat** the measurements over time: they should rise along the same percentile."
+        ],
+        "tip": "Weight is accepted for mass. BMI is ignored."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-01",
-    "written_by": "Claude Sonnet 5.5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "6040771d-a07a-4ab4-b959-938c26572284",
       "7c8dcadf-538e-4a14-a9d1-adda7d7aa97f"
     ],
-    "exemplar_ids": ["3e5939cd-f83e-4fd1-a58e-c066b1c981e7"]
+    "exemplar_ids": [
+      "3e5939cd-f83e-4fd1-a58e-c066b1c981e7"
+    ]
   }
 }

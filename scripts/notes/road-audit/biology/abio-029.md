@@ -11,3 +11,11 @@
 - **Hard for a beginner**: five tables carry nearly everything; "helper T cell", "CD4" and "retrovirus" appear before they are explained; there is no picture of malaria's route.
 - **Maths**: none in the note. The rebuild adds a percentage fall in helper T cell count as a check, worked out in full.
 - **Format**: no stops, tables and key-points, checks lack points, no worked examples though every course has usable questions, old checked_by left on.
+
+## Check
+
+- Ticked every audit line against the note. Two were left part-done and are now fixed: the AIDS stop now says an HIV antibody test shows infection, not AIDS, and the Cambridge HIV control rows now include antiretroviral drugs and PrEP.
+- The pathogen comparison now names membrane-bound organelles beside the nucleus, so the four types can be told apart as the plant-pathogen questions need.
+- The potato worked example's answer points now give one point per mark (disease, then its matched pathogen type), as the scheme does.
+- The 80% helper T cell sum is right. Checks and quick checks share no wording, numbers or data with the pack's questions.
+- Science, tips and worked examples checked against every scheme in the pack: the envelope tip and the "viral RNA, not mRNA" tip match. Signed.

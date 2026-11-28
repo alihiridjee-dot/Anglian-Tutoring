@@ -3,368 +3,719 @@
   "concept_id": "achem-033",
   "subject": "chemistry",
   "title": "Dynamic equilibrium and Le Chatelier's principle",
-  "key_idea": "In a closed system a reversible reaction reaches dynamic equilibrium, where the forward and reverse rates are equal and concentrations stay constant. If a change is made, the position of equilibrium moves to minimise it. Industry chooses a compromise between yield and rate.",
+  "key_idea": "In a closed system a reversible reaction reaches **dynamic equilibrium**: forward and reverse rates are equal, so concentrations stay constant. Change the conditions and the position of equilibrium moves to minimise the change. Industry picks a compromise between yield and rate.",
   "sections": [
     {
-      "heading": "Reversible reactions and dynamic equilibrium",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Many reactions are reversible: products can turn back into reactants. In a closed system the reaction can reach a state of dynamic equilibrium."
+          "text": "Many reactions can run backwards as well as forwards. Left alone in a sealed container, they settle into a balance where both directions carry on at once. This note is about that balance and how to shift it."
         },
+        {
+          "type": "analogy",
+          "text": "A shopping centre has an up escalator and a down escalator. Once the number going up each minute equals the number coming down, the crowd on each floor stays the same size, even though people never stop moving.",
+          "map": [
+            {
+              "emoji": "⬆️",
+              "lead": "The up escalator",
+              "text": "is the **forward reaction**."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "The down escalator",
+              "text": "is the **reverse reaction**."
+            },
+            {
+              "emoji": "🧍",
+              "lead": "A steady crowd on each floor",
+              "text": "is **constant concentrations** of reactants and products."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Reversible reaction",
-              "meaning": "A reaction that can go in both directions, shown with the ⇌ sign."
+              "meaning": "A reaction that can go both ways, shown with ⇌."
             },
             {
               "term": "Closed system",
-              "meaning": "A system where no reactants or products can enter or leave."
+              "meaning": "Nothing can get in or out: no reactant added, no product escaping."
             },
             {
               "term": "Dynamic equilibrium",
-              "meaning": "The state where the rate of the forward reaction equals the rate of the reverse reaction."
+              "meaning": "Forward and reverse rates are **equal**, so concentrations stay **constant**."
             },
             {
               "term": "Position of equilibrium",
-              "meaning": "How far the reaction has gone: the relative amounts of reactants and products at equilibrium."
+              "meaning": "How much product there is compared with reactant once equilibrium is reached."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "Why must the system be closed for equilibrium to be reached?",
+          "options": [
+            "If a product escapes, the reverse reaction can't keep pace",
+            "Heat would escape from an open container",
+            "A closed container makes the reaction faster"
+          ],
+          "answer": 0,
+          "right": "Right. Lose a product and the reverse reaction slows, so the rates can never become equal.",
+          "wrong": "Not quite. Think about a gas product leaving an open flask."
+        }
+      ]
+    },
+    {
+      "heading": "Dynamic equilibrium",
+      "stop": { "emoji": "⚖️", "word": "Equal rates" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how equilibrium is reached, and what is and isn't true once it is."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "Rate against time for a reaction starting with only reactants. The forward rate starts high and falls; the reverse rate starts at zero and rises. They meet and then stay equal: that is equilibrium.",
+            "x": { "label": "Time", "min": 0, "max": 8, "ticks": [0, 2, 4, 6, 8] },
+            "y": { "label": "Rate" },
+            "series": [
+              {
+                "name": "Forward rate",
+                "points": [
+                  [0, 1],
+                  [1, 0.7],
+                  [2, 0.53],
+                  [3, 0.45],
+                  [4, 0.41],
+                  [5, 0.4],
+                  [6, 0.4],
+                  [8, 0.4]
+                ]
+              },
+              {
+                "name": "Reverse rate",
+                "points": [
+                  [0, 0],
+                  [1, 0.2],
+                  [2, 0.31],
+                  [3, 0.37],
+                  [4, 0.39],
+                  [5, 0.4],
+                  [6, 0.4],
+                  [8, 0.4]
+                ]
+              }
+            ],
+            "markers": [{ "x": 5, "label": "Equilibrium" }]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "The forward and reverse reactions are both still happening, so the equilibrium is dynamic.",
-            "The forward and reverse rates are equal.",
-            "Because the rates are equal, the concentrations of reactants and products stay constant.",
-            "A closed system is needed. If a product escapes, the reverse reaction cannot keep pace and equilibrium is never reached."
+            {
+              "emoji": "📉",
+              "lead": "At the start",
+              "text": "only reactants are there, so the forward rate is high. As they are used up, it falls."
+            },
+            {
+              "emoji": "📈",
+              "lead": "Meanwhile",
+              "text": "products build up, so the reverse rate rises."
+            },
+            {
+              "emoji": "🤝",
+              "lead": "At equilibrium",
+              "text": "the two rates are **equal**. Both reactions still happen."
+            },
+            {
+              "emoji": "🔒",
+              "lead": "So the concentrations",
+              "text": "stay **constant**. They are usually not equal to each other."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "At equilibrium the forward and reverse rates are equal.",
-            "Concentrations are constant, but both reactions continue.",
-            "Equilibrium needs a closed system."
+            {
+              "wrong": "The reactions have stopped",
+              "right": "Both carry on, at the same rate"
+            },
+            {
+              "wrong": "The concentrations are equal",
+              "right": "They are constant, not equal"
+            },
+            {
+              "wrong": "The rates are constant",
+              "right": "Forward and reverse rates are equal"
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Say the concentrations **stay constant**. \"The concentrations are equal\" earns nothing."
+        },
+        {
+          "type": "quick-check",
+          "q": "A mixture at equilibrium contains far more product than reactant. Which is true?",
+          "options": [
+            "The forward rate is bigger than the reverse rate",
+            "The forward and reverse rates are equal",
+            "The reverse reaction has stopped"
+          ],
+          "answer": 1,
+          "right": "Right. The position lies to the right, but the rates are still equal.",
+          "wrong": "Not quite. The amounts tell you the position, not which rate is bigger."
         }
       ]
     },
     {
       "heading": "Le Chatelier's principle",
+      "stop": { "emoji": "🔄", "word": "Oppose the change" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Le Chatelier's principle lets you predict how the position of equilibrium moves when a condition is changed."
+          "text": "Change something about a mixture at equilibrium and it responds. Le Chatelier's principle predicts which way."
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Le Chatelier's principle",
-              "meaning": "If a change is made to a system at dynamic equilibrium, the position of equilibrium moves to minimise the change."
+              "meaning": "If a change is made to a system at dynamic equilibrium, the **position of equilibrium moves** to **minimise the change**."
             }
           ]
         },
         {
-          "type": "table",
-          "columns": [
-            "Change",
-            "Position of equilibrium moves",
-            "Why"
-          ],
-          "rows": [
-            [
-              "Increase the concentration of a reactant",
-              "To the right (products)",
-              "To use up some of the added reactant."
-            ],
-            [
-              "Remove a product",
-              "To the right (products)",
-              "To replace some of the product removed."
-            ],
-            [
-              "Increase the pressure (gases)",
-              "To the side with fewer moles of gas",
-              "This lowers the pressure again."
-            ],
-            [
-              "Increase the temperature",
-              "In the endothermic direction",
-              "The reaction absorbs heat and so opposes the rise."
-            ],
-            [
-              "Decrease the temperature",
-              "In the exothermic direction",
-              "The reaction releases heat and so opposes the fall."
-            ]
+          "type": "tip",
+          "text": "A definition earns two marks: the position of equilibrium moves, and it moves to minimise the change."
+        },
+        { "type": "subheading", "text": "Changing a concentration" },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "➕",
+              "lead": "Add a reactant:",
+              "text": "the position moves **right**, using some of it up."
+            },
+            {
+              "emoji": "➖",
+              "lead": "Remove a product:",
+              "text": "the position moves **right**, making more to replace it."
+            },
+            {
+              "emoji": "🔙",
+              "lead": "Add a product, or remove a reactant:",
+              "text": "the position moves **left**."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "Another substance can do the removing:",
+              "text": "an acid added to a mixture that contains OH⁻ ions uses them up, just as if you had taken them out."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Adding water to a solution" },
+        {
+          "type": "equation",
+          "label": "Copper(II) ions and chloride ions",
+          "formula": "[Cu(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CuCl₄]²⁻ + 6H₂O",
+          "arrows": [
+            { "point": "[Cu(H₂O)₆]²⁺", "label": "Blue" },
+            { "point": "[CuCl₄]²⁻", "label": "Yellow" },
+            { "point": "6H₂O", "label": "The solvent: not counted" }
           ]
         },
         {
           "type": "paragraph",
-          "text": "If the number of moles of gas is the same on both sides, a change in pressure has no effect on the position."
+          "text": "Adding water lowers the concentration of every dissolved species. The position moves to the side with **more dissolved particles**, to raise the total again. Here that is the left: 5 particles against 1, so the solution turns bluer."
         },
         {
-          "type": "subheading",
-          "text": "A catalyst"
+          "type": "quick-check",
+          "q": "Concentrated hydrochloric acid is added to the copper mixture. Which way does the position move?",
+          "options": ["Left, so it looks bluer", "Right, so it looks more yellow-green", "It doesn't move"],
+          "answer": 1,
+          "right": "Right. Extra Cl⁻ is used up by moving right.",
+          "wrong": "Not quite. Which ion does hydrochloric acid add?"
+        }
+      ]
+    },
+    {
+      "heading": "Pressure, temperature and catalysts",
+      "stop": { "emoji": "🌡️", "word": "Gas, heat, catalyst" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the other three things you can change, and the one that changes nothing."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A catalyst speeds up the forward and the reverse reactions by the same amount.",
-            "So the position of equilibrium does not change.",
-            "It only makes equilibrium get reached faster."
+            {
+              "emoji": "🎈",
+              "lead": "Raise the pressure:",
+              "text": "the position moves to the side with **fewer moles of gas**, which lowers the pressure. Equal moles of gas on each side: no change."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "Raise the temperature:",
+              "text": "the position moves in the **endothermic** direction, taking in heat."
+            },
+            {
+              "emoji": "❄️",
+              "lead": "Lower the temperature:",
+              "text": "the position moves in the **exothermic** direction, giving out heat."
+            },
+            {
+              "emoji": "⚡",
+              "lead": "Add a catalyst:",
+              "text": "forward and reverse rates rise **by the same amount**. The position stays put; equilibrium is just reached sooner."
+            },
+            {
+              "emoji": "🔑",
+              "lead": "The equilibrium constant",
+              "text": "changes **only with temperature**. Concentration, pressure and catalysts leave it the same."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Count moles of gas",
+              "text": "Add up the balancing numbers of the (g) species on each side. Ignore solids, liquids and solutions."
+            },
+            {
+              "lead": "Read the sign of ΔH",
+              "text": "ΔH is for the forward reaction. Negative: forward is exothermic, so reverse is endothermic."
+            },
+            {
+              "lead": "Say which way and why",
+              "text": "Name the direction, then link it to the change it opposes."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Pick a change to the Haber process equilibrium and see which way the position moves, and what happens to the rate and the yield of ammonia.",
-            "prompt": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹. Pick a change.",
-            "result_labels": [
-              "Position of equilibrium",
-              "Yield of NH₃",
-              "Rate"
-            ],
+            "alt": "Pick a change to the equilibrium SO₂Cl₂(g) ⇌ SO₂(g) + Cl₂(g), ΔH = +67 kJ mol⁻¹, and see which way the position moves, what happens to the amount of SO₂Cl₂, and why.",
+            "prompt": "SO₂Cl₂(g) ⇌ SO₂(g) + Cl₂(g), ΔH = +67 kJ mol⁻¹. Pick a change.",
+            "result_labels": ["Position moves", "Amount of SO₂Cl₂", "Why"],
             "options": [
               {
-                "label": "Increase the temperature",
-                "results": [
-                  "Moves left (endothermic direction)",
-                  "Decreases",
-                  "Increases"
-                ],
-                "explanation": "The forward reaction is exothermic, so heating favours the reverse reaction."
+                "label": "Raise the temperature",
+                "results": ["Right", "Decreases", "The forward reaction is endothermic, so it takes in the extra heat."]
               },
               {
-                "label": "Increase the pressure",
-                "results": [
-                  "Moves right (4 mol gas to 2 mol gas)",
-                  "Increases",
-                  "Increases"
-                ],
-                "explanation": "The right-hand side has fewer moles of gas."
+                "label": "Lower the temperature",
+                "results": ["Left", "Increases", "The reverse reaction is exothermic, so it gives out heat."]
               },
               {
-                "label": "Remove NH₃ as it forms",
-                "results": [
-                  "Moves right",
-                  "Increases",
-                  "Decreases slightly as less product is present"
-                ],
-                "explanation": "The system replaces some of the ammonia removed."
+                "label": "Raise the pressure",
+                "results": ["Left", "Increases", "The left has 1 mol of gas and the right has 2."]
               },
               {
-                "label": "Add extra N₂",
-                "results": [
-                  "Moves right",
-                  "Increases",
-                  "Increases"
-                ],
-                "explanation": "The system uses up some of the added nitrogen."
+                "label": "Add more Cl₂",
+                "results": ["Left", "Increases", "Some of the added Cl₂ is used up."]
               },
               {
-                "label": "Add an iron catalyst",
-                "results": [
-                  "No change",
-                  "No change at equilibrium",
-                  "Increases"
-                ],
-                "explanation": "Both rates rise by the same amount, so equilibrium is reached sooner but sits in the same place."
+                "label": "Remove SO₂",
+                "results": ["Right", "Decreases", "More SO₂ forms to replace what was removed."]
+              },
+              {
+                "label": "Add a catalyst",
+                "results": ["No change", "No change", "Both rates rise equally, so equilibrium is simply reached sooner."]
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "The position moves to oppose any change made.",
-            "More pressure favours the side with fewer moles of gas.",
-            "More heat favours the endothermic direction.",
-            "A catalyst does not change the position."
-          ]
+          "type": "paragraph",
+          "text": "Two changes at once can pull opposite ways, such as a higher temperature and a higher pressure. Then you can't easily predict the result: you don't know which effect is bigger."
+        },
+        {
+          "type": "tip",
+          "text": "Count moles or molecules of gas, never atoms. One mark scheme refuses \"more atoms on the right\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "H₂(g) + I₂(g) ⇌ 2HI(g). The pressure is doubled. What happens to the position of equilibrium?",
+          "options": ["Moves right", "Moves left", "No change"],
+          "answer": 2,
+          "right": "Right. 2 mol of gas on each side, so pressure can't be lowered by moving either way.",
+          "wrong": "Not quite. Count the moles of gas on each side."
         }
       ]
     },
     {
-      "heading": "Industrial compromise",
+      "heading": "Industry's compromise",
+      "stop": { "emoji": "🏭", "word": "Yield versus rate" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The best conditions for a high yield are often poor for a fast rate, and the other way round. Industry chooses a compromise."
+          "text": "A factory wants plenty of product, made quickly, safely and cheaply. The conditions for the best yield are often slow or costly, so it settles on a **compromise**."
         },
         {
-          "type": "subheading",
-          "text": "The Haber process"
+          "type": "equation",
+          "label": "The Haber process",
+          "formula": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g)   ΔH = −92 kJ mol⁻¹",
+          "arrows": [
+            { "point": "N₂(g) + 3H₂(g)", "label": "4 mol of gas" },
+            { "point": "2NH₃(g)", "label": "2 mol of gas" }
+          ]
         },
         {
-          "type": "table",
-          "columns": [
-            "Condition",
-            "Effect on yield",
-            "Effect on rate",
-            "Choice made"
-          ],
-          "rows": [
-            [
-              "Temperature",
-              "Low temperature gives a higher yield (exothermic forward reaction).",
-              "Low temperature is too slow.",
-              "About 450 °C: a reasonable yield at an acceptable rate."
-            ],
-            [
-              "Pressure",
-              "High pressure gives a higher yield (fewer moles of gas on the right).",
-              "High pressure is faster.",
-              "About 200 atm: very high pressure needs costly equipment and is a safety risk."
-            ],
-            [
-              "Catalyst",
-              "No effect on the yield.",
-              "Greatly increases the rate.",
-              "Iron, so a lower temperature can be used."
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🌡️",
+              "lead": "About 450 °C:",
+              "text": "the forward reaction is exothermic, so a low temperature gives more ammonia, but far too slowly. 450 °C gives a reasonable yield at a reasonable rate."
+            },
+            {
+              "emoji": "🎈",
+              "lead": "About 200 atm:",
+              "text": "high pressure raises both yield and rate. Higher still would need thicker pipes, more energy for pumping, and bring greater safety risks."
+            },
+            {
+              "emoji": "⚙️",
+              "lead": "Iron catalyst:",
+              "text": "speeds up reaching equilibrium without changing the yield, so a lower temperature can be used."
+            },
+            {
+              "emoji": "♻️",
+              "lead": "Recycling:",
+              "text": "ammonia is cooled and liquefied out of the mixture, and unreacted N₂ and H₂ are sent round again."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each choice by whether it mainly helps the yield, mainly helps the rate, or helps both.",
+            "prompt": "For an exothermic reaction with fewer moles of gas on the right, what does each choice mainly help?",
+            "groups": ["Yield only", "Rate only", "Both"],
+            "items": [
+              { "text": "A lower temperature", "group": 0 },
+              { "text": "Removing product as it forms", "group": 0 },
+              { "text": "A higher temperature", "group": 1 },
+              { "text": "A catalyst", "group": 1 },
+              { "text": "A higher pressure", "group": 2 }
             ]
-          ]
+          }
         },
         {
-          "type": "list",
-          "items": [
-            "Unreacted nitrogen and hydrogen are recycled so little is wasted.",
-            "Ammonia is removed by cooling and liquefying it, so the position keeps moving right.",
-            "The conditions balance yield, rate, safety and cost."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Yield and rate pull in different directions, so a compromise is used.",
-            "Haber process: about 450 °C, about 200 atm, iron catalyst.",
-            "Cost and safety limit how high the pressure can go."
-          ]
+          "type": "quick-check",
+          "q": "Why isn't the Haber process run at a much lower temperature, which would give a higher yield?",
+          "options": [
+            "The rate would be too slow",
+            "Ammonia would not form at all",
+            "The iron catalyst would melt"
+          ],
+          "answer": 0,
+          "right": "Right. A high yield is no use if it takes far too long to make.",
+          "wrong": "Not quite. What does cooling do to the rate of any reaction?"
         }
       ]
     }
   ],
   "checks": [
     {
+      "q": "A sealed flask of coloured gases has kept the same colour for an hour. Explain why the reactions inside have not stopped.",
+      "a": "The system is in dynamic equilibrium. The forward and reverse reactions both continue at equal rates, so the concentrations, and the colour, stay constant.",
+      "marks": 2,
+      "points": [
+        "Forward and reverse reactions **both continue** at **equal rates**.",
+        "So the **concentrations stay constant**, and the colour does too."
+      ]
+    },
+    {
       "q": "Explain why a closed system is needed for a reaction to reach dynamic equilibrium.",
-      "a": "If reactants or products could escape, the forward and reverse rates could not become equal and the concentrations would not stay constant, so equilibrium could not be reached.",
-      "marks": 2
+      "a": "If a product could escape, the reverse reaction could not keep pace with the forward one. The rates could never become equal, so the concentrations would not stay constant.",
+      "marks": 2,
+      "points": [
+        "A substance **escaping** stops the reverse (or forward) rate keeping pace.",
+        "The rates never become **equal**, so equilibrium is not reached."
+      ]
     },
     {
-      "q": "For 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), ΔH is negative. State and explain the effect on the position of equilibrium of increasing the pressure.",
-      "a": "The position moves to the right. There are 3 mol of gas on the left and 2 mol on the right, so the system moves to the side with fewer moles of gas to reduce the pressure.",
-      "marks": 3
+      "q": "N₂(g) + O₂(g) ⇌ 2NO(g), ΔH = +181 kJ mol⁻¹. State and explain the effect on the equilibrium yield of NO of raising the temperature, and of raising the pressure.",
+      "a": "Raising the temperature increases the yield: the forward reaction is endothermic, so the position moves right to take in heat. Raising the pressure has no effect: there are 2 mol of gas on each side.",
+      "marks": 4,
+      "points": [
+        "Higher temperature: yield of NO **increases**.",
+        "The forward reaction is **endothermic**, so the position moves right to oppose the rise.",
+        "Higher pressure: **no change** in yield.",
+        "**2 mol of gas** on each side."
+      ]
     },
     {
-      "q": "Explain why a catalyst does not change the equilibrium yield, yet is used in the Haber process.",
-      "a": "A catalyst speeds up the forward and reverse reactions equally, so the position is unchanged. It allows equilibrium to be reached faster, so a lower temperature can be used.",
-      "marks": 3
+      "q": "Explain why a catalyst does not change the equilibrium yield, yet is still useful in industry.",
+      "a": "It increases the rates of the forward and reverse reactions by the same amount, so the position is unchanged. Equilibrium is reached faster, so the process can run at a lower temperature.",
+      "marks": 2,
+      "points": [
+        "Forward and reverse rates rise by **the same amount**, so the position is unchanged.",
+        "Equilibrium is reached **faster**, allowing a lower temperature."
+      ]
+    },
+    {
+      "q": "Hydrogen is made by CO(g) + H₂O(g) ⇌ CO₂(g) + H₂(g), ΔH = −41 kJ mol⁻¹. Explain why a moderate temperature of about 400 °C is used, rather than a low one.",
+      "a": "The forward reaction is exothermic, so a low temperature would give a higher equilibrium yield. But at a low temperature the rate is too slow, so a moderate temperature is a compromise between yield and rate.",
+      "marks": 3,
+      "points": [
+        "Forward reaction is **exothermic**, so low temperature gives a **higher yield**.",
+        "But low temperature gives a **slow rate**.",
+        "About 400 °C is a **compromise** between yield and rate."
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 3.2.3a",
-        "OCR 3.2.3b",
-        "OCR 3.2.3c",
-        "OCR 3.2.3d",
-        "OCR 3.2.3e"
-      ],
+      "spec_codes": ["OCR 3.2.3a", "OCR 3.2.3b", "OCR 3.2.3c", "OCR 3.2.3d", "OCR 3.2.3e"],
+      "worked_example": {
+        "exemplar_id": "e3ff14e9-82a3-4e48-a319-5e159d0473c9",
+        "source": "OCR jun 2017, Paper 1, Q20(a)",
+        "question": "Hydrogen gas is made industrially by reacting methane with steam:\n\nCH₄(g) + H₂O(g) ⇌ 3H₂(g) + CO(g)   ΔH = +210 kJ mol⁻¹\n\n**Explain, in terms of le Chatelier's principle, the conditions of pressure and temperature for a maximum yield of hydrogen, and explain why the operational conditions used by the chemical industry may be different.**",
+        "marks": 4,
+        "think": [
+          "Count moles of gas: 2 on the left, 4 on the right.",
+          "ΔH is positive, so the forward reaction is endothermic.",
+          "Then ask what each ideal condition costs in rate or energy."
+        ],
+        "answer_points": [
+          "**Low pressure** and **high temperature**.",
+          "Pressure: the right-hand side has **more moles of gas**.",
+          "Temperature: the forward reaction is **endothermic**.",
+          "Industry may differ: low pressure gives a **slow rate**, or a high temperature uses a **lot of energy**."
+        ],
+        "tip": "\"Expensive\" on its own earns nothing. Say what costs: a high temperature uses a lot of energy, or low pressure is slow."
+      },
       "extra": [
         {
-          "heading": "Investigating changes to the position of equilibrium",
+          "heading": "Investigating the position of equilibrium",
+          "stop": { "emoji": "🔬", "word": "Watch the colour" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The effects of concentration and temperature are investigated qualitatively, by watching a colour change in a sealed or small-scale mixture."
+              "text": "You can see a position of equilibrium move when the two sides are different colours. Copper(II) chloride solution works well: blue on the left, yellow on the right, green in between."
             },
             {
-              "type": "list",
+              "type": "steps",
               "items": [
-                "Concentration: Fe³⁺(aq) + SCN⁻(aq) ⇌ [Fe(SCN)]²⁺(aq). Add more Fe³⁺ or SCN⁻ and the red colour deepens, so the position moves right.",
-                "Temperature: [Co(H₂O)₆]²⁺ (pink) + 4Cl⁻ ⇌ [CoCl₄]²⁻ (blue) + 6H₂O. Heat the tubes in a water bath and the blue colour deepens, so the forward reaction is endothermic.",
-                "Change one variable at a time, and compare each tube with an unchanged control."
+                {
+                  "lead": "Share it out",
+                  "text": "Put the same volume of the green copper(II) chloride solution in several test tubes."
+                },
+                {
+                  "lead": "Keep a control",
+                  "text": "Leave one tube unchanged to compare the others against.",
+                  "why": "A colour change only means something beside an unchanged tube."
+                },
+                {
+                  "lead": "Change concentration",
+                  "text": "Add concentrated hydrochloric acid to one tube and water to another. Compare the colours."
+                },
+                {
+                  "lead": "Change temperature",
+                  "text": "Stand one tube in hot water and one in iced water. Compare each with the control."
+                }
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "💛",
+                  "lead": "More yellow-green:",
+                  "text": "the position has moved right, to [CuCl₄]²⁻."
+                },
+                {
+                  "emoji": "💙",
+                  "lead": "More blue:",
+                  "text": "the position has moved left, to [Cu(H₂O)₆]²⁺."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "The tube in hot water turns more yellow-green. What does that tell you about the forward reaction?",
+              "options": ["It is endothermic", "It is exothermic", "Nothing: heat only speeds it up"],
+              "answer": 0,
+              "right": "Right. Heating moves the position in the endothermic direction, and here that is to the right.",
+              "wrong": "Not quite. Which direction does a rise in temperature always favour?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 10.1",
-        "EDEX 10.2",
-        "EDEX 10.3"
-      ],
+      "spec_codes": ["EDEX 10.1", "EDEX 10.2", "EDEX 10.3"],
+      "worked_example": {
+        "exemplar_id": "4889dba3-fade-4830-a31e-991c008d6ab6",
+        "source": "EDEXCEL jun 2019, Paper 1, Q10(b)",
+        "question": "An equilibrium exists in aqueous solution between chromate(VI) ions and dichromate(VI) ions:\n\n2CrO₄²⁻(aq) + 2H⁺(aq) ⇌ Cr₂O₇²⁻(aq) + H₂O(l)\n\n**Explain any change in the position of equilibrium if a few drops of sodium hydroxide solution are added to this equilibrium system.**",
+        "marks": 2,
+        "think": [
+          "Sodium hydroxide adds OH⁻ ions. What do they react with?",
+          "OH⁻ neutralises H⁺, removing a reactant.",
+          "The position moves to replace it."
+        ],
+        "answer_points": [
+          "The position of equilibrium **shifts to the left**.",
+          "Hydroxide ions **react with H⁺ ions**, removing them from the equilibrium."
+        ],
+        "tip": "\"Moves to the right\" scores nothing at all, even with a good reason after it."
+      },
       "extra": [
         {
-          "heading": "Evaluating data on yield and rate",
+          "heading": "Choosing conditions from data",
+          "stop": { "emoji": "📊", "word": "Weigh the numbers" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "You may be given data on yield and rate, and asked to justify a set of conditions. Use the numbers to show why the compromise wins."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "X(g) + Y(g) ⇌ Z(g), ΔH negative",
+                "alt": "A bar chart of the equilibrium yield of Z at four temperatures: 72% at 200 °C, 51% at 300 °C, 30% at 400 °C and 14% at 500 °C. The yield falls as the temperature rises.",
+                "brief": {
+                  "kind": "bar-chart",
+                  "x": { "title": "temperature", "categories": ["200 °C", "300 °C", "400 °C", "500 °C"] },
+                  "y": { "title": "yield of Z in %", "min": 0, "max": 80, "step": 20 },
+                  "series": [{ "name": "yield", "values": [72, 51, 30, 14] }]
+                }
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "The time to reach equilibrium is 40 hours at 200 °C but only 1 hour at 400 °C."
+            },
+            {
+              "type": "worked",
               "items": [
-                "You may be given a table of yield at different temperatures and pressures.",
-                "Pick out where the yield is high, then say what that costs in rate, energy, equipment or safety.",
-                "Justify the conditions chosen as the best overall compromise, using numbers from the data."
+                "In 40 hours at 200 °C: one batch at 72%.",
+                "In 40 hours at 400 °C: 40 batches at 30% each, and unreacted X and Y are recycled.",
+                "40 × 30 = 1200, against 72: far more Z is made at 400 °C",
+                "500 °C would be faster still, but the yield of 14% is low and the energy cost high"
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does a factory accept the 30% yield at 400 °C?",
+              "options": [
+                "Each batch is made so much faster that more Z is made overall",
+                "A lower yield is safer",
+                "The equilibrium constant is bigger at 400 °C"
+              ],
+              "answer": 0,
+              "right": "Right. Yield per batch matters less than product per day.",
+              "wrong": "Not quite. Compare how much Z each temperature makes in the same time."
             }
           ]
         }
       ]
     },
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.1.6.1"
-      ]
+      "spec_codes": ["AQA 3.1.6.1"],
+      "worked_example": {
+        "exemplar_id": "4ce7a6ec-ffa2-4dd1-a6b9-8f461468e210",
+        "source": "AQA jun 2022, Paper 2, Q02.4",
+        "question": "Tetrafluoroethene is made from chlorodifluoromethane in this reversible reaction:\n\n2CHClF₂(g) ⇌ C₂F₄(g) + 2HCl(g)   ΔH = +128 kJ mol⁻¹\n\n**State and explain the effect of using a higher temperature on the equilibrium yield of tetrafluoroethene.**",
+        "marks": 3,
+        "think": [
+          "ΔH is positive, so the forward reaction is endothermic.",
+          "A rise in temperature is opposed by taking in heat.",
+          "So the position moves right, towards C₂F₄."
+        ],
+        "answer_points": [
+          "The yield **increases**.",
+          "The equilibrium shifts to **oppose the temperature increase**.",
+          "It moves in the **endothermic direction**, which is forward."
+        ],
+        "tip": "\"Favours\" is ignored on this scheme. Say the equilibrium shifts or moves, and why."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 7.1.1",
-        "CAIE 7.1.2",
-        "CAIE 7.1.3",
-        "CAIE 7.1.10"
-      ],
+      "spec_codes": ["CAIE 7.1.1", "CAIE 7.1.2", "CAIE 7.1.3", "CAIE 7.1.10"],
+      "worked_example": {
+        "exemplar_id": "3370534e-17bf-4dda-ab48-eec4652f8c8f",
+        "source": "CAMBRIDGE jun 2024, Paper 22, Q3(b)(i)",
+        "question": "Yellow Fe³⁺(aq) reacts reversibly with colourless SCN⁻(aq) to produce red FeSCN²⁺(aq):\n\nFe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq)\n\nAn equilibrium mixture contains all three ions. A few colourless crystals of soluble KSCN(s) are added. The mixture is then left until it reaches equilibrium again, at the same temperature.\n\n**Deduce the changes that occur, if any, in the equilibrium mixture after KSCN(s) is added compared to the original equilibrium mixture:**\n\n• change in appearance\n\n• change in relative concentration of Fe³⁺(aq)\n\n• change in value of the equilibrium constant, Kc",
+        "marks": 3,
+        "think": [
+          "KSCN adds SCN⁻, a reactant, so the position moves right.",
+          "More red product forms, and some Fe³⁺ is used up.",
+          "The temperature is the same, so Kc can't change."
+        ],
+        "answer_points": [
+          "Appearance: **darker red**.",
+          "Relative concentration of Fe³⁺: **decreases**.",
+          "Kc: **no change**."
+        ],
+        "tip": "Only a change in temperature changes Kc. Adding a reactant leaves it the same."
+      },
       "extra": [
         {
           "heading": "The Contact process",
+          "stop": { "emoji": "🧯", "word": "Making SO₃" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The Contact process makes sulfur trioxide for sulfuric acid: 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), ΔH = −196 kJ mol⁻¹."
+              "text": "The Contact process makes sulfur trioxide, on the way to sulfuric acid. Its conditions follow the same thinking as the Haber process."
             },
             {
-              "type": "table",
-              "columns": [
-                "Condition",
-                "Choice",
-                "Reason"
-              ],
-              "rows": [
-                [
-                  "Temperature",
-                  "About 450 °C",
-                  "Exothermic, so low temperature favours yield, but it would be too slow. 450 °C is a compromise."
-                ],
-                [
-                  "Pressure",
-                  "1 to 2 atm",
-                  "High pressure favours the right (3 mol to 2 mol), but the yield is already high and high pressure costs more."
-                ],
-                [
-                  "Catalyst",
-                  "Vanadium(V) oxide, V₂O₅",
-                  "Increases the rate without changing the position."
-                ]
+              "type": "equation",
+              "label": "The Contact process",
+              "formula": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g)   ΔH = −197 kJ mol⁻¹",
+              "arrows": [
+                { "point": "2SO₂(g) + O₂(g)", "label": "3 mol of gas" },
+                { "point": "2SO₃(g)", "label": "2 mol of gas" }
               ]
             },
             {
-              "type": "paragraph",
-              "text": "Both processes show why understanding dynamic equilibrium matters: the conditions are chosen using Le Chatelier's principle."
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🌡️",
+                  "lead": "About 450 °C:",
+                  "text": "exothermic, so cooler gives more SO₃, but too slowly. 450 °C is a compromise."
+                },
+                {
+                  "emoji": "🎈",
+                  "lead": "1 to 2 atm:",
+                  "text": "higher pressure would push the position right, but the conversion is already very high, so the extra cost isn't worth it."
+                },
+                {
+                  "emoji": "⚙️",
+                  "lead": "Vanadium(V) oxide, V₂O₅:",
+                  "text": "the catalyst. It raises the rate without moving the position."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does the Contact process use a pressure close to atmospheric?",
+              "options": [
+                "The conversion is already high, so high pressure isn't worth its cost",
+                "High pressure would move the position left",
+                "The catalyst only works at low pressure"
+              ],
+              "answer": 0,
+              "right": "Right. High pressure would help a little, but at a large cost.",
+              "wrong": "Not quite. Count the moles of gas, then think about what is gained."
             }
           ]
         }
@@ -373,8 +724,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "5e603f62-4409-421b-8da1-05c28a416501",
       "9ae83e2a-6ff2-4c78-a138-1be8220d94ad",
@@ -390,8 +741,11 @@
       "e96d8be1-105f-4f8f-bb42-3c0b7552cfeb",
       "1aa41bec-1fb2-477c-97d0-f91e7ae9a0d6"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "e3ff14e9-82a3-4e48-a319-5e159d0473c9",
+      "4889dba3-fade-4830-a31e-991c008d6ab6",
+      "4ce7a6ec-ffa2-4dd1-a6b9-8f461468e210",
+      "3370534e-17bf-4dda-ab48-eec4652f8c8f"
+    ]
   }
 }
