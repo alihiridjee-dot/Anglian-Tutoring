@@ -134,6 +134,25 @@ Validate with exactly
 and every "notation" line until it passes. Save each note as soon as it passes,
 then move on to the next.
 
+## GCSE and IGCSE road notes
+
+The same road, for a student aged 14 to 16 (ids `bio-`, `chem-`, `phys-`,
+`ibio-`, `ichem-`, `iphys-`). For these notes this section wins over the rest
+of the brief:
+
+- Depth, voice and vocabulary come from `WRITING_GUIDE.md`, never
+  `ALEVEL_BRIEF.md`. Teach to the spec and stop there; nothing from A-level.
+  The IGCSE layers also follow `IGCSE_BRIEF.md`.
+- Layers are keyed `aqa`, `edexcel`, `ocr`, `cambridge_igcse`, `edexcel_igcse`.
+  Each layer with spec points gets its own worked example and extra as above.
+- Higher-tier-only content stays in, with "(Higher tier)" at the start of the
+  sentence or in the stop's heading. Cambridge Supplement content is marked
+  "(Supplement)".
+- Shared stops: usually 3 to 5. Shorter sentences than A-level, and a picture or
+  a quick check in nearly every stop.
+- Worked examples: prefer 2 to 6 marks, but a clear 1- or 2-mark question is
+  fine where the pack has nothing longer.
+
 ## 3. Road check (the checker, a different agent)
 
 No person reviews a note before students see it, so this check is the review.
