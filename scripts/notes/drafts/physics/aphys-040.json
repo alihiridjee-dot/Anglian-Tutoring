@@ -3,137 +3,173 @@
   "concept_id": "aphys-040",
   "subject": "physics",
   "title": "The photoelectric effect",
-  "key_idea": "When light of high enough frequency hits a metal, it releases electrons. Each photon gives all its energy to one electron. The effect only makes sense if light comes in photons.",
+  "key_idea": "Radiation above a threshold frequency frees electrons from a metal. One photon gives all its energy to one electron: hf = φ + Eₖ(max). Brighter light frees more electrons, not faster ones. Only photons explain this.",
   "sections": [
     {
-      "heading": "What happens at the metal surface",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In the photoelectric effect, electromagnetic radiation shining on a metal surface releases electrons from it. The electrons released are called photoelectrons."
+          "text": "Shine ultraviolet on a clean metal and electrons fly off its surface. This is the **photoelectric effect**. The way it behaves can't be explained by waves, so it is the key evidence that light comes in photons."
         },
+        {
+          "type": "analogy",
+          "text": "Balls sit at the bottom of a ditch. Each player gets one kick at one ball. A kick that is too weak never gets a ball out, however many players there are. A strong kick gets the ball out, and what is left over sets how fast it rolls away.",
+          "map": [
+            { "emoji": "🦶", "lead": "Each kick", "text": "is one **photon**. Its strength is hf, set by the frequency." },
+            { "emoji": "⚽", "lead": "Each ball", "text": "is an electron. One kick moves one ball." },
+            { "emoji": "🕳️", "lead": "The ditch's depth", "text": "is the **work function**: the energy needed to get out." },
+            { "emoji": "👥", "lead": "More players", "text": "is a brighter beam. More balls get out, but none goes faster." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Photoelectric effect",
-              "meaning": "The emission of electrons from a metal surface when electromagnetic radiation of high enough frequency is incident on it."
-            },
-            {
-              "term": "Photoelectron",
-              "meaning": "An electron released from a metal surface by the absorption of a photon."
-            }
+            { "term": "Photoelectric effect", "meaning": "The emission of electrons from a metal surface when electromagnetic radiation falls on it." },
+            { "term": "Photoelectron", "meaning": "An electron released from the metal by absorbing a photon." },
+            { "term": "Work function (φ)", "meaning": "The minimum energy needed to remove an electron from the surface of the metal." },
+            { "term": "Threshold frequency (f₀)", "meaning": "The lowest frequency of radiation that can release electrons from that metal." },
+            { "term": "Intensity", "meaning": "The energy the radiation delivers per second per square metre." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Each photon is absorbed by just one electron, in a one-to-one interaction.",
-            "The electron takes all of the photon's energy.",
-            "Electrons near the surface escape most easily."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A simple demonstration uses a zinc plate on a gold-leaf electroscope."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Charge the plate negatively. The gold leaf rises because it is repelled by the plate.",
-            "Shine ultraviolet radiation on the zinc. The leaf falls as electrons are emitted and the charge leaks away.",
-            "Visible light does not make the leaf fall, however bright it is."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A photon is absorbed by a single electron, which can then leave the metal.",
-            "The emitted electrons are called photoelectrons."
-          ]
+          "type": "quick-check",
+          "q": "In the ditch picture, what does a brighter beam of the same colour do?",
+          "options": [
+            "Makes each kick stronger",
+            "Adds more kicks each second",
+            "Makes the ditch shallower"
+          ],
+          "answer": 1,
+          "right": "Right. Same frequency means the same photon energy. Brighter just means more photons each second.",
+          "wrong": "Not quite. The strength of a kick is set by frequency, not brightness."
         }
       ]
     },
     {
-      "heading": "Work function and threshold frequency",
+      "heading": "Seeing it happen",
+      "stop": { "emoji": "🔬", "word": "Zinc and electroscope" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An electron needs a minimum energy to escape the surface. If the photon energy is below this, no electron is emitted."
+          "text": "A simple demonstration uses a clean zinc plate on top of a gold-leaf electroscope."
         },
         {
-          "type": "definitions",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The electroscope demonstration: charge the zinc negatively, shine ultraviolet on it, electrons leave the zinc, the gold leaf falls.",
+            "stops": [
+              { "emoji": "➖", "label": "Charge", "word": "Zinc made negative" },
+              { "emoji": "🟣", "label": "Shine UV", "word": "Photons hit zinc" },
+              { "emoji": "⚡", "label": "Emission", "word": "Electrons leave" },
+              { "emoji": "🍂", "label": "Leaf falls", "word": "Charge lost" }
+            ]
+          }
+        },
+        {
+          "type": "steps",
           "items": [
-            {
-              "term": "Work function, φ",
-              "meaning": "The minimum energy needed to remove an electron from the surface of a metal."
-            },
-            {
-              "term": "Threshold frequency, f₀",
-              "meaning": "The minimum frequency of radiation that causes photoelectric emission from a metal."
-            }
+            { "lead": "Charge it", "text": "Give the zinc plate a negative charge. The leaf and the stem carry the same charge, so the leaf is pushed out from the stem." },
+            { "lead": "Shine ultraviolet", "text": "Shine ultraviolet on the zinc. The leaf falls at once.", "why": "Photons free electrons from the zinc, so the negative charge leaks away." },
+            { "lead": "Try visible light", "text": "With visible light instead, the leaf stays up.", "why": "Each visible photon has less energy than zinc's work function." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A coulombmeter under the zinc shows the same thing as a reading: the charge falls only while ultraviolet shines on it."
+        },
+        {
+          "type": "quick-check",
+          "q": "The zinc is charged positively instead, then lit with ultraviolet. Why does the leaf stay up?",
+          "options": [
+            "Ultraviolet photons can't reach a positive plate",
+            "Any electrons freed are pulled back by the positive plate",
+            "A positive plate has a higher threshold frequency"
+          ],
+          "answer": 1,
+          "right": "Right. Electrons may be released, but the positive charge attracts them straight back, so no charge is lost.",
+          "wrong": "Not quite. Think about which way a positive plate pulls an electron."
+        }
+      ]
+    },
+    {
+      "heading": "The threshold",
+      "stop": { "emoji": "🚪", "word": "One photon, one electron" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each photon is absorbed by one electron at the surface, in a **one-to-one** interaction. The electron gets all of that photon's energy, or none."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "❌", "lead": "hf less than φ:", "text": "no electron gets enough energy to escape. No emission, however intense the radiation." },
+            { "emoji": "✅", "lead": "hf at least φ:", "text": "electrons are emitted **straight away**, even in very dim radiation." },
+            { "emoji": "🔩", "lead": "Different metals:", "text": "each has its own φ, so its own threshold frequency." }
           ]
         },
         {
           "type": "equation",
-          "label": "Threshold frequency",
-          "formula": "hf₀ = φ",
+          "label": "At the threshold",
+          "formula": "φ = hf₀ = hc ÷ λ₀",
           "arrows": [
-            {
-              "point": "h",
-              "label": "Planck constant (J s)"
-            },
-            {
-              "point": "f₀",
-              "label": "Threshold frequency (Hz)"
-            },
-            {
-              "point": "φ",
-              "label": "Work function (J)"
-            }
+            { "point": "φ", "label": "Work function (J)" },
+            { "point": "f₀", "label": "Threshold frequency (Hz)" },
+            { "point": "λ₀", "label": "Threshold wavelength (m)" }
           ]
         },
         {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "If f < f₀, no photoelectrons are emitted. This is true however intense the radiation is.",
-            "If f > f₀, photoelectrons are emitted at once.",
-            "Different metals have different work functions, so different threshold frequencies."
+            { "term": "Threshold wavelength (λ₀)", "meaning": "The longest wavelength that can release electrons. Any longer, and nothing is emitted." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Photoelectric emission needs hf ≥ φ.",
-            "Below the threshold frequency there is no emission at any intensity."
+            "A metal has a work function of **2.90 eV**. Find its threshold frequency and threshold wavelength.",
+            "φ = 2.90 × 1.60 × 10⁻¹⁹ = 4.64 × 10⁻¹⁹ J",
+            "f₀ = φ ÷ h = (4.64 × 10⁻¹⁹) ÷ (6.63 × 10⁻³⁴) = **6.998 × 10¹⁴ Hz**",
+            "λ₀ = c ÷ f₀ = (3.00 × 10⁸) ÷ (6.998 × 10¹⁴) = 4.287 × 10⁻⁷ m = **429 nm**"
           ]
+        },
+        {
+          "type": "tip",
+          "text": "When you explain emission, say that one photon interacts with one electron. Mark schemes give a mark for that idea on its own."
+        },
+        {
+          "type": "quick-check",
+          "q": "Light of wavelength 520 nm falls on the metal above, with λ₀ = 429 nm. What happens?",
+          "options": [
+            "Electrons are emitted slowly",
+            "No electrons are emitted",
+            "Electrons are emitted if the light is bright enough"
+          ],
+          "answer": 1,
+          "right": "Right. 520 nm is longer than λ₀, so each photon has less energy than φ.",
+          "wrong": "Not quite. Is 520 nm longer or shorter than the threshold wavelength?"
         }
       ]
     },
     {
-      "heading": "Einstein's photoelectric equation",
+      "heading": "Einstein's equation",
+      "stop": { "emoji": "⚖️", "word": "Energy shared out" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Energy is conserved. The photon energy pays for the escape, and any energy left over becomes kinetic energy."
+          "text": "Energy is conserved. The photon's energy pays the work function to get the electron out. Whatever is left over is the electron's kinetic energy."
         },
         {
           "type": "equation",
           "label": "Photoelectric equation",
           "formula": "hf = φ + Eₖ(max)",
           "arrows": [
-            {
-              "point": "hf",
-              "label": "Energy of one photon (J)"
-            },
-            {
-              "point": "φ",
-              "label": "Work function (J)"
-            },
-            {
-              "point": "Eₖ(max)",
-              "label": "Photoelectron's maximum kinetic energy (J)"
-            }
+            { "point": "hf", "label": "Energy of one photon (J)" },
+            { "point": "φ", "label": "Work function (J)" },
+            { "point": "Eₖ(max)", "label": "Most kinetic energy an electron has (J)" }
           ]
         },
         {
@@ -141,272 +177,340 @@
           "label": "Maximum kinetic energy",
           "formula": "Eₖ(max) = ½mvₘₐₓ²",
           "arrows": [
-            {
-              "point": "m",
-              "in": "½m",
-              "label": "Electron mass, 9.11 × 10⁻³¹ kg"
-            },
-            {
-              "point": "vₘₐₓ",
-              "label": "Maximum speed (m/s)"
-            }
+            { "point": "m", "in": "½m", "label": "Electron mass, 9.11 × 10⁻³¹ kg" },
+            { "point": "vₘₐₓ", "label": "Fastest photoelectron's speed (m s⁻¹)" }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The kinetic energy is a maximum because electrons deeper in the metal lose some energy before they escape.",
-            "Eₖ(max) rises linearly with f. It is zero at the threshold frequency.",
-            "A graph of Eₖ(max) against f has gradient h and an x-intercept at f₀."
+            { "emoji": "🏁", "lead": "Why a maximum:", "text": "φ is the least energy needed. Electrons from deeper down use more energy getting out, so they leave slower. Photoelectrons have a **range** of kinetic energies." },
+            { "emoji": "📈", "lead": "Straight line:", "text": "Eₖ(max) = hf − φ. Plotted against f, the gradient is h and the line cuts the f-axis at f₀." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Ultraviolet of wavelength **250 nm** falls on the metal with φ = 4.64 × 10⁻¹⁹ J. Find the fastest electrons' speed.",
+            "hf = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (250 × 10⁻⁹) = 7.956 × 10⁻¹⁹ J",
+            "Eₖ(max) = 7.956 × 10⁻¹⁹ − 4.64 × 10⁻¹⁹ = 3.316 × 10⁻¹⁹ J",
+            "vₘₐₓ² = (2 × 3.316 × 10⁻¹⁹) ÷ (9.11 × 10⁻³¹) = 7.280 × 10¹¹",
+            "vₘₐₓ = **8.53 × 10⁵ m s⁻¹**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider for the photoelectric effect. Choose a metal and a frequency, then read the maximum kinetic energy of the photoelectrons.",
+            "alt": "Choose a metal and a frequency, then read the photon energy and the maximum kinetic energy of the photoelectrons. Below the threshold the kinetic energy stays at zero.",
             "inputs": [
-              {
-                "id": "f",
-                "label": "Frequency",
-                "unit": "× 10¹⁴ Hz",
-                "min": 3,
-                "max": 12,
-                "step": 0.5,
-                "value": 8
-              },
+              { "id": "f", "label": "Frequency", "unit": "× 10¹⁴ Hz", "min": 3, "max": 12, "step": 0.5, "value": 8 },
               {
                 "id": "w",
                 "label": "Metal (work function)",
                 "choices": [
-                  {
-                    "label": "Caesium, 2.1 eV",
-                    "value": 2.1
-                  },
-                  {
-                    "label": "Sodium, 2.3 eV",
-                    "value": 2.3
-                  },
-                  {
-                    "label": "Zinc, 4.3 eV",
-                    "value": 4.3
-                  }
+                  { "label": "Caesium, 2.1 eV", "value": 2.1 },
+                  { "label": "Sodium, 2.3 eV", "value": 2.3 },
+                  { "label": "Zinc, 4.3 eV", "value": 4.3 }
                 ]
               }
             ],
             "outputs": [
-              {
-                "label": "Photon energy",
-                "unit": "eV",
-                "formula": "0.414 * f",
-                "decimals": 2
-              },
-              {
-                "label": "Maximum kinetic energy",
-                "unit": "eV",
-                "formula": "max(0, 0.414 * f - w)",
-                "decimals": 2,
-                "bar": true
-              }
+              { "label": "Photon energy", "unit": "eV", "formula": "0.414 * f", "decimals": 2 },
+              { "label": "Maximum kinetic energy", "unit": "eV", "formula": "max(0, 0.414 * f - w)", "decimals": 2, "bar": true }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "A practice calculation. Given a wavelength and a work function in eV, find the maximum kinetic energy of the photoelectrons in eV.",
+            "question": "Radiation of wavelength {l} nm falls on a metal with a work function of {w} eV. Calculate the maximum kinetic energy of the photoelectrons in eV. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, e = 1.60 × 10⁻¹⁹ C)",
+            "variables": [
+              { "id": "l", "min": 200, "max": 340, "step": 10 },
+              { "id": "w", "min": 2, "max": 3.5, "step": 0.5 }
+            ],
+            "answer": { "formula": "1243.125 / l - w", "unit": "eV", "decimals": 2 },
+            "working": [
+              "hf = hc ÷ λ = (1.989 × 10⁻²⁵) ÷ ({l} × 10⁻⁹) J",
+              "Divide by 1.60 × 10⁻¹⁹ to get hf in eV",
+              "Eₖ(max) = hf − φ = {answer} eV"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "hf = φ + Eₖ(max).",
-            "Eₖ(max) depends on the frequency and the metal, not the intensity."
+            { "wrong": "Mixing eV and joules in one subtraction", "right": "Put hf and φ in the same unit first" },
+            { "wrong": "Using the proton mass in ½mv²", "right": "Use the electron mass, 9.11 × 10⁻³¹ kg" },
+            { "wrong": "Forgetting the square root", "right": "½mv² gives v², so take √ at the end" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The frequency of the radiation is raised, still above f₀. What happens to Eₖ(max)?",
+          "options": ["It rises", "It stays the same", "It falls"],
+          "answer": 0,
+          "right": "Right. Eₖ(max) = hf − φ, so a bigger hf leaves more over.",
+          "wrong": "Not quite. Look at hf = φ + Eₖ(max) with φ fixed."
         }
       ]
     },
     {
-      "heading": "Intensity and the particle model",
+      "heading": "Intensity and the photon model",
+      "stop": { "emoji": "💡", "word": "Brighter, not faster" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Intensity is the energy delivered per second per unit area. At a fixed frequency, more intensity means more photons each second."
+          "text": "At a fixed frequency, a more intense beam carries more photons each second. Each photon still has the same energy hf."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Each photon is absorbed by one electron, so doubling the photons per second doubles the electrons released per second.",
-            "The photoelectric current is therefore proportional to intensity, for frequency above the threshold.",
-            "Each photon still has the same energy, so Eₖ(max) does not change with intensity."
+            { "emoji": "🔢", "lead": "Rate of emission:", "text": "one photon frees one electron, so electrons per second, and the photoelectric current, are **proportional to intensity**, above f₀." },
+            { "emoji": "🚀", "lead": "Eₖ(max):", "text": "**independent of intensity**, because each photon's energy depends only on frequency." }
           ]
         },
+        { "type": "subheading", "text": "Why waves fail" },
         {
           "type": "paragraph",
-          "text": "The photoelectric effect is evidence for the particle nature of radiation. The wave model cannot explain it."
+          "text": "In the wave model, energy arrives smoothly and an electron could soak it up over time. So any frequency should free electrons in the end, and brighter light should give faster ones. Neither happens."
         },
         {
           "type": "table",
           "columns": ["Observation", "Wave model predicts", "Photon model explains"],
           "rows": [
-            [
-              "Threshold frequency",
-              "Any frequency works if the wave is intense enough",
-              "A photon below f₀ has too little energy for any one electron"
-            ],
-            [
-              "Emission is immediate",
-              "Electrons should take time to build up energy",
-              "One photon gives one electron all its energy at once"
-            ],
-            [
-              "Eₖ(max) independent of intensity",
-              "Brighter wave should give more energy",
-              "Brighter beam means more photons, not more energy per photon"
-            ]
+            ["A threshold frequency", "Any frequency works if you wait or make it brighter", "Below f₀, one photon has too little energy for one electron"],
+            ["Emission is immediate", "Electrons need time to build up energy", "One photon gives one electron all its energy at once"],
+            ["Eₖ(max) ignores intensity", "A brighter wave gives faster electrons", "Brighter means more photons, not more energy each"]
           ]
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "Why is the threshold frequency evidence for photons?",
+          "options": [
+            "Waves can't reach a metal surface",
+            "Energy arrives in packets set by frequency, and one electron takes one packet",
+            "Photons travel faster than waves"
+          ],
+          "answer": 1,
+          "right": "Right. If a packet is too small, piling up more packets doesn't help any single electron.",
+          "wrong": "Not quite. Think about why brightness can't make up for a low frequency."
+        }
+      ]
+    },
+    {
+      "heading": "Stopping potential",
+      "stop": { "emoji": "🛑", "word": "Stop the fastest" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Put the metal in a vacuum tube with a collecting plate, and measure the current as you change the p.d. between them. That measures Eₖ(max) directly."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Photoelectric current is proportional to intensity above f₀.",
-            "Eₖ(max) is independent of intensity.",
-            "The effect is evidence for photons."
+            { "emoji": "➕", "lead": "Collector positive:", "text": "every photoelectron is pulled across. The current levels off, set by how many are freed each second, so by the intensity." },
+            { "emoji": "➖", "lead": "Collector negative:", "text": "electrons lose kinetic energy crossing. Only those with enough get there, so the current falls as the p.d. grows more negative." },
+            { "emoji": "🛑", "lead": "Stopping potential Vₛ:", "text": "the p.d. that just stops even the fastest electrons. The current is zero." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "Current against p.d. for one frequency at two intensities. Both curves are zero at the stopping potential, −2.07 V, rise as the p.d. goes up, and level off for positive p.d. The brighter beam levels off at twice the current of the dimmer one.",
+            "x": { "label": "p.d. of collector", "unit": "V", "min": -3, "max": 4, "ticks": [-3, -2, -1, 0, 1, 2, 3, 4] },
+            "y": { "label": "Photoelectric current" },
+            "series": [
+              { "name": "Brighter", "points": [[-3, 0], [-2.07, 0], [-1.5, 0.3], [-1, 0.55], [-0.5, 0.8], [0, 0.92], [1, 1], [4, 1]] },
+              { "name": "Dimmer", "points": [[-3, 0], [-2.07, 0], [-1.5, 0.15], [-1, 0.275], [-0.5, 0.4], [0, 0.46], [1, 0.5], [4, 0.5]] }
+            ],
+            "markers": [{ "x": -2.07, "label": "−Vₛ" }]
+          }
+        },
+        {
+          "type": "equation",
+          "label": "Stopping potential",
+          "formula": "eVₛ = Eₖ(max)",
+          "arrows": [
+            { "point": "e", "label": "Electron charge, 1.60 × 10⁻¹⁹ C" },
+            { "point": "Vₛ", "label": "Stopping potential (V)" }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "For the 250 nm ultraviolet on our metal, Eₖ(max) = **3.316 × 10⁻¹⁹ J**. Find Vₛ.",
+            "Vₛ = (3.316 × 10⁻¹⁹) ÷ (1.60 × 10⁻¹⁹) = **2.07 V**"
+          ]
+        },
+        { "type": "subheading", "text": "Finding h from Vₛ" },
+        {
+          "type": "paragraph",
+          "text": "Divide hf = φ + eVₛ by e: Vₛ = (h/e)f − φ/e. That is y = mx + c, so Vₛ against f is a straight line."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Stopping potential against frequency",
+            "alt": "A graph of stopping potential in V against frequency in 10¹⁴ Hz for the metal with work function 2.90 eV. The points are (8, 0.40), (9, 0.85), (10, 1.23), (11, 1.67) and (12, 2.07). The line of best fit runs from (7, 0) to (12, 2.07): it cuts the frequency axis at the threshold, 7.0 × 10¹⁴ Hz.",
+            "brief": {
+              "kind": "scatter",
+              "x": { "title": "frequency in 10¹⁴ Hz", "min": 6, "max": 12, "step": 1 },
+              "y": { "title": "stopping potential in V", "min": 0, "max": 2.5, "step": 0.5 },
+              "series": [{ "name": "results", "points": [[8, 0.4], [9, 0.85], [10, 1.23], [11, 1.67], [12, 2.07]] }],
+              "lines": [{ "from": [7, 0], "to": [12, 2.07] }]
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Gradient = 2.07 ÷ (5.0 × 10¹⁴) = 4.14 × 10⁻¹⁵ V s",
+            "Gradient = h ÷ e, so h = 4.14 × 10⁻¹⁵ × 1.60 × 10⁻¹⁹ = **6.62 × 10⁻³⁴ J s**",
+            "The intercept on the f-axis is f₀ = **7.0 × 10¹⁴ Hz**"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The same radiation now falls on a metal with a bigger work function. What happens to Vₛ?",
+          "options": ["It gets bigger", "It stays the same", "It gets smaller"],
+          "answer": 2,
+          "right": "Right. More of hf goes on φ, so Eₖ(max) and Vₛ are smaller.",
+          "wrong": "Not quite. Use eVₛ = hf − φ with hf fixed."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why no electrons are emitted from a metal when the radiation is below the threshold frequency, however intense it is.",
-      "a": "Each photon is absorbed by one electron. Below the threshold frequency a photon's energy hf is less than the work function, so no electron can escape. More intensity means more photons, but each still has too little energy.",
-      "marks": 3
+      "q": "Define the work function of a metal.",
+      "a": "The minimum energy needed to remove an electron from the surface of the metal.",
+      "marks": 1,
+      "points": ["**Minimum energy** to remove an electron from the metal's **surface**"]
     },
     {
-      "q": "Light of frequency 8.0 × 10¹⁴ Hz hits a metal of work function 2.5 × 10⁻¹⁹ J. Calculate the maximum kinetic energy of the photoelectrons. (h = 6.63 × 10⁻³⁴ J s)",
-      "a": "hf = 6.63 × 10⁻³⁴ × 8.0 × 10¹⁴ = 5.3 × 10⁻¹⁹ J. Eₖ(max) = hf − φ = 5.3 × 10⁻¹⁹ − 2.5 × 10⁻¹⁹ = 2.8 × 10⁻¹⁹ J.",
-      "marks": 3
+      "q": "A metal has a work function of 3.20 eV. Calculate its threshold wavelength.",
+      "a": "φ = 3.20 × 1.60 × 10⁻¹⁹ = 5.12 × 10⁻¹⁹ J. λ₀ = hc ÷ φ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (5.12 × 10⁻¹⁹) = 3.88 × 10⁻⁷ m.",
+      "marks": 2,
+      "points": ["φ = 5.12 × 10⁻¹⁹ J", "λ₀ = hc ÷ φ = **3.88 × 10⁻⁷ m** (388 nm)"]
     },
     {
-      "q": "The intensity of the radiation is doubled at a fixed frequency above f₀. State the effect on the photoelectric current and on Eₖ(max).",
-      "a": "The photoelectric current doubles. Eₖ(max) is unchanged.",
-      "marks": 2
+      "q": "Radiation of frequency 1.30 × 10¹⁵ Hz falls on the metal in the last question. Calculate the stopping potential.",
+      "a": "hf = 6.63 × 10⁻³⁴ × 1.30 × 10¹⁵ = 8.619 × 10⁻¹⁹ J. Eₖ(max) = 8.619 × 10⁻¹⁹ − 5.12 × 10⁻¹⁹ = 3.499 × 10⁻¹⁹ J. Vₛ = (3.499 × 10⁻¹⁹) ÷ (1.60 × 10⁻¹⁹) = 2.19 V.",
+      "marks": 3,
+      "points": ["hf = 8.62 × 10⁻¹⁹ J", "Eₖ(max) = hf − φ = 3.50 × 10⁻¹⁹ J", "Vₛ = Eₖ(max) ÷ e = **2.19 V**"]
+    },
+    {
+      "q": "Explain why the maximum kinetic energy of photoelectrons does not depend on the intensity of the radiation.",
+      "a": "Each electron absorbs the energy of one photon. A photon's energy is hf, set only by frequency. More intensity means more photons per second, so more electrons, but each has the same maximum energy.",
+      "marks": 2,
+      "points": ["One photon gives its energy **hf** to one electron; hf depends only on **frequency**", "Intensity changes the **number** of photons per second, not the energy of each"]
+    },
+    {
+      "q": "Explain why photoelectrons leave a metal with a range of kinetic energies, up to a maximum.",
+      "a": "Every photon gives the same energy hf. Electrons at the surface need only the work function to escape, so they have the most kinetic energy. Electrons from deeper lose more energy getting out, so they are slower.",
+      "marks": 2,
+      "points": ["Surface electrons need only φ, so have **Eₖ(max)**", "Deeper electrons lose **extra energy** escaping, so have less"]
+    },
+    {
+      "q": "A graph of Eₖ(max) against frequency is a straight line. State what its gradient and its intercept on the frequency axis tell you.",
+      "a": "The gradient is the Planck constant h. The intercept on the frequency axis is the threshold frequency f₀.",
+      "marks": 2,
+      "points": ["Gradient = **h**", "f-axis intercept = **f₀**"]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.2.2.1"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "The kinetic energy of the fastest photoelectrons can be linked to a stopping potential."
-            },
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Stopping potential",
-                  "meaning": "The potential difference that just stops the fastest photoelectrons reaching the collector."
-                }
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "Stopping potential",
-              "formula": "Eₖ(max) = eVₛ",
-              "arrows": [
-                {
-                  "point": "e",
-                  "label": "Electron charge (C)"
-                },
-                {
-                  "point": "Vₛ",
-                  "label": "Stopping potential (V)"
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Raising the retarding potential until the current stops gives Vₛ.",
-                "The experimental method for finding the stopping potential is not required."
-              ]
-            },
-            {
-              "type": "key-points",
-              "items": [
-                "Stopping potential measures Eₖ(max): Eₖ(max) = eVₛ.",
-                "A larger stopping potential means faster photoelectrons."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "30e42908-3a4b-4da8-a063-679c358425f8",
+        "source": "AQA jun 2020, Paper 1, Q02.5",
+        "question": "An arrangement is used to investigate the photoelectric effect. A monochromatic light source of constant intensity shines on a photoemissive surface, and the current in a microammeter is measured as the potential difference of a variable supply is changed. The results are used to find the stopping potential.\n\nThe investigation is repeated with a different photoemissive surface that has a smaller value of the work function. The source of electromagnetic radiation is unchanged.\n\n**Discuss the effect that this change in surface has on the value of the stopping potential.**",
+        "marks": 3,
+        "think": [
+          "Link the stopping potential to the fastest electrons: eVₛ = Eₖ(max).",
+          "Use Eₖ(max) = hf − φ. The source is unchanged, so hf is fixed.",
+          "A smaller φ leaves more energy over."
+        ],
+        "answer_points": [
+          "The stopping potential measures the maximum kinetic energy of the photoelectrons: Eₖ(max) = eVₛ",
+          "Eₖ(max) = photon energy − work function, and the photon energy is unchanged",
+          "So a smaller work function gives a larger Eₖ(max), and the **stopping potential increases**"
+        ],
+        "tip": "Name the maximum kinetic energy. The scheme gives no first mark unless you say \"maximum\"."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 5.92", "EDEX 5.93", "EDEX 5.95"]
+      "spec_codes": ["EDEX 5.92", "EDEX 5.93", "EDEX 5.95"],
+      "worked_example": {
+        "exemplar_id": "d336529a-c097-4169-9dd1-7bf688353500",
+        "source": "EDEXCEL jun 2018, Paper 3, Q9(a)",
+        "question": "A student has been learning about the photoelectric effect.\n\nThe student was asked by his teacher to explain the photoelectric effect. He gave the following explanation:\n\n\"Light above a certain threshold is able to free electrons from a metal, because the light gives energy to electrons in the metal. Some of this energy is used to release the electrons from the metal and the rest becomes kinetic energy of the freed electron.\"\n\n**Discuss whether the student's answer fully explains the photoelectric effect.**",
+        "marks": 4,
+        "think": [
+          "Read each sentence and ask what is vague or missing.",
+          "\"Above a certain threshold\": a threshold of what?",
+          "\"The light gives energy\": in what form, and to how many electrons?"
+        ],
+        "answer_points": [
+          "The threshold is a minimum **frequency** (or a maximum wavelength)",
+          "Light is made of photons, each with energy **E = hf**",
+          "The energy needed to release an electron is the **work function**",
+          "**One photon is absorbed by one electron**"
+        ],
+        "tip": "Discuss the student's answer: say what each part leaves out. A list of facts on its own caps you at 3 marks."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 22.2.1", "CAIE 22.2.2", "CAIE 22.2.3", "CAIE 22.2.4", "CAIE 22.2.5"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "The threshold can also be stated as a wavelength. It is the longest wavelength that causes emission."
-            },
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Threshold wavelength, λ₀",
-                  "meaning": "The maximum wavelength of radiation that causes photoelectric emission."
-                }
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "Threshold wavelength",
-              "formula": "φ = hc/λ₀",
-              "arrows": [
-                {
-                  "point": "λ₀",
-                  "label": "Threshold wavelength (m)"
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Wavelength longer than λ₀ means no emission.",
-                "Wavelength shorter than λ₀ means emission."
-              ]
-            },
-            {
-              "type": "key-points",
-              "items": [
-                "Emission needs f ≥ f₀, or equivalently λ ≤ λ₀.",
-                "A long wavelength means low photon energy."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "b95272b0-a6dc-4942-9985-fd082f058624",
+        "source": "CAMBRIDGE nov 2024, Paper 41, Q8(b)(ii)",
+        "question": "A polished sheet of magnesium in a vacuum emits electrons when it is illuminated by ultraviolet radiation.\n\nFor emission of electrons to occur, the frequency of the ultraviolet radiation must be at least 8.8 × 10¹⁴ Hz.\n\n**For ultraviolet radiation with a frequency of 11 × 10¹⁴ Hz, calculate the maximum speed of the emitted electrons.**",
+        "marks": 3,
+        "think": [
+          "The minimum frequency is the threshold, so φ = hf₀.",
+          "Use hf = φ + ½mvₘₐₓ² with the electron mass.",
+          "Rearrange for v and take the square root."
+        ],
+        "answer_points": [
+          "hf = Φ + ½mvₘₐₓ², with Φ = hf₀ = 6.63 × 10⁻³⁴ × 8.8 × 10¹⁴ = 5.8 × 10⁻¹⁹ J",
+          "6.63 × 10⁻³⁴ × 11 × 10¹⁴ = 5.8 × 10⁻¹⁹ + ½ × 9.11 × 10⁻³¹ × vₘₐₓ²",
+          "vₘₐₓ = **5.7 × 10⁵ m s⁻¹**"
+        ],
+        "tip": "The first mark is for writing hf = Φ + ½mvₘₐₓ² down. Write the equation before you put any numbers in."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 4.5.2a",
-        "OCR 4.5.2b",
-        "OCR 4.5.2c",
-        "OCR 4.5.2d",
-        "OCR 4.5.2e",
-        "OCR 4.5.2f"
-      ]
+      "spec_codes": ["OCR 4.5.2a", "OCR 4.5.2b", "OCR 4.5.2c", "OCR 4.5.2d", "OCR 4.5.2e", "OCR 4.5.2f"],
+      "worked_example": {
+        "exemplar_id": "fe91cce8-aa8e-4e56-8e4c-c1e8f6ed73fa",
+        "source": "OCR jun 2017, Paper 2, Q19(a)",
+        "question": "Electromagnetic radiation is incident on a negatively charged zinc plate. Electrons are emitted from the surface of the plate when a weak intensity ultraviolet source is used. Electrons are not emitted at all when an intense visible light from a lamp is used.\n\n**Explain these observations.**",
+        "marks": 4,
+        "think": [
+          "Talk about photons, not \"light\" in general.",
+          "Say how photons and electrons interact.",
+          "Compare each photon's energy with the work function, and say what intensity changes."
+        ],
+        "answer_points": [
+          "The radiation is absorbed as **photons**",
+          "There is a **one-to-one** interaction between a photon and an electron",
+          "Photon energy depends on frequency (E = hf) and **not on intensity**; intensity is the rate of photons",
+          "An ultraviolet photon's energy is **greater than the work function** of zinc; a visible photon's is less"
+        ],
+        "tip": "Say \"photon\" in your first line. The first mark is simply for bringing photons into the explanation."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "27b335fe-5961-46f3-98a5-63e45a7b33ed",
       "8b88bfda-4ba6-4656-b1c5-162906e79c65",
@@ -424,8 +528,11 @@
       "aa62ac2a-f601-4fe6-ac05-673e2a4935ad",
       "ccb9af6c-2124-4832-b736-91c4e6b30701"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "30e42908-3a4b-4da8-a063-679c358425f8",
+      "d336529a-c097-4169-9dd1-7bf688353500",
+      "b95272b0-a6dc-4942-9985-fd082f058624",
+      "fe91cce8-aa8e-4e56-8e4c-c1e8f6ed73fa"
+    ]
   }
 }

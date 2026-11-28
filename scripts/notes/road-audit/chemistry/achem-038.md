@@ -10,3 +10,12 @@
 - **Maths**: the Cambridge weak-acid example uses ethanoic acid's Ka of 1.74 × 10⁻⁵, the value a pack scheme works with, and the third check restages a pack question's pure-water temperature and answer (pH 6.63). Both get new numbers.
 - **Checks**: three checks with no marking points.
 - **Road**: no stops, key-points in every section, a table, no quick checks or worked examples.
+
+## Check
+
+- Worked every sum by hand: pH scale, strong acid, Kw at 60 °C, KOH, Ba(OH)₂, NaOH mass, mixing, both weak-acid examples and all five checks are right.
+- The [OH⁻]-from-pH practice showed its answer to 3 decimal places, so at pH 12.05 the shown 0.011 sat 1.96% from the true value, at the edge of its 2% tolerance. It now shows 4 decimal places.
+- Every audit line is fixed: units, pH back to [H⁺], Group 2 bases, mixing, Kw from Kc, warm pure water, pictures, new weak-acid numbers, points on every check.
+- No check, quick check or worked sum copies a pack question's wording or numbers; the four worked examples match their pack questions and schemes.
+- Tips checked against every scheme: square brackets (Edexcel refuses round ones) and "acidic" scoring nothing for warm water both hold.
+- Signed.

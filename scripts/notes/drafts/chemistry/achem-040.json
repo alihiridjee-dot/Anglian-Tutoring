@@ -3,119 +3,543 @@
   "concept_id": "achem-040",
   "subject": "chemistry",
   "title": "pH titration curves and indicators",
-  "key_idea": "A pH curve plots pH against volume of base added. Its shape depends on whether the acid and base are strong or weak. An indicator is suitable when its colour change range lies within the steep part of the curve.",
+  "key_idea": "A pH curve plots pH against the volume of acid or base added. Whether the acid and base are strong or weak sets the start pH, the equivalence pH and the steep **vertical section**. An indicator works only if its colour change range lies within that steep part.",
   "sections": [
     {
-      "heading": "Shapes of pH curves",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers the four combinations of strong and weak acid with strong and weak base. Each curve is for a monoprotic acid and a monoprotic base."
+          "text": "In a titration you add a base to an acid, a little at a time. Measure the pH after each addition and plot it: that is a **pH curve**. Its shape shows how strong the acid and base are, and which indicator to use."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Equivalence point",
-              "meaning": "The point where the acid and base have reacted in exactly the amounts in the equation."
-            },
-            {
-              "term": "End point",
-              "meaning": "The point where the indicator changes colour."
+              "meaning": "Where the acid and base have reacted in exactly the amounts in the equation."
             },
             {
               "term": "Vertical section",
-              "meaning": "The steep rise in pH around the equivalence point, from one drop of titrant."
+              "meaning": "The steep part of the curve round the equivalence point, where a drop changes the pH a lot."
+            },
+            {
+              "term": "Indicator",
+              "meaning": "A weak acid, HIn, whose two forms have different colours."
+            },
+            {
+              "term": "End point",
+              "meaning": "Where the indicator changes colour. With the right indicator it matches the equivalence point."
+            },
+            {
+              "term": "Monoprotic",
+              "meaning": "An acid giving one H⁺, or a base taking one H⁺, per particle."
             }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "Two pH curves against volume of base added. The strong acid curve starts low, rises steeply at 25 cm³ and levels at high pH. The weak acid curve starts higher, rises gently, then rises steeply at 25 cm³.",
-            "x": {
-              "label": "Volume of base added",
-              "unit": "cm³",
-              "min": 0,
-              "max": 50,
-              "ticks": [0, 10, 20, 25, 30, 40, 50]
-            },
-            "y": {
-              "label": "pH (shape only)"
-            },
-            "series": [
+            "kind": "trail",
+            "alt": "Four stages of a pH titration: pH meter in the acid, base added from the burette in small portions, pH recorded after each one, then pH plotted against volume.",
+            "stops": [
               {
-                "name": "Strong acid + strong base",
-                "points": [
-                  [0, 0.08],
-                  [10, 0.12],
-                  [20, 0.2],
-                  [24, 0.3],
-                  [24.5, 0.35],
-                  [25, 0.5],
-                  [25.5, 0.8],
-                  [30, 0.9],
-                  [50, 0.95]
-                ]
+                "emoji": "🧪",
+                "label": "Acid in the flask",
+                "word": "pH meter in"
               },
               {
-                "name": "Weak acid + strong base",
-                "points": [
-                  [0, 0.25],
-                  [5, 0.38],
-                  [12.5, 0.45],
-                  [20, 0.52],
-                  [24.5, 0.6],
-                  [25, 0.68],
-                  [25.5, 0.82],
-                  [30, 0.9],
-                  [50, 0.95]
-                ]
-              }
-            ],
-            "markers": [
+                "emoji": "💧",
+                "label": "Add base",
+                "word": "Small portions"
+              },
               {
-                "x": 25,
-                "label": "Equivalence"
+                "emoji": "📝",
+                "label": "Record pH",
+                "word": "After each"
+              },
+              {
+                "emoji": "📈",
+                "label": "Plot the curve",
+                "word": "pH vs volume"
               }
             ]
           }
         },
         {
-          "type": "table",
-          "columns": ["Combination", "Start pH", "Vertical section", "pH at equivalence"],
-          "rows": [
-            ["Strong acid + strong base", "About 1", "About 3 to 11", "7"],
-            ["Weak acid + strong base", "About 3", "About 7 to 11", "Above 7, about 8.5 to 9"],
-            ["Strong acid + weak base", "About 1", "About 3 to 7", "Below 7, about 5"],
-            ["Weak acid + weak base", "About 3", "None, or very short", "About 7, no sharp change"]
+          "type": "quick-check",
+          "q": "What is the end point of a titration?",
+          "options": [
+            "Where the indicator changes colour",
+            "Where the acid and base have reacted in exact amounts",
+            "The last reading on the burette"
+          ],
+          "answer": 0,
+          "right": "Right. The end point is what you see. The equivalence point is the chemistry.",
+          "wrong": "Not quite. That is the equivalence point. The end point is what the indicator shows you."
+        }
+      ]
+    },
+    {
+      "heading": "Curves with a strong base",
+      "stop": {
+        "emoji": "📈",
+        "word": "Strong base added"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop compares a strong and a weak acid, each titrated with sodium hydroxide. Both runs below use 20.0 cm³ of 0.100 mol dm⁻³ acid and 0.100 mol dm⁻³ NaOH, so both reach equivalence at 20.0 cm³."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Adding NaOH to an acid",
+            "alt": "pH against volume of NaOH added, 0 to 40 cm³. The strong acid starts at pH 1.00 and rises slowly to 3.30 at 19.8 cm³, jumps through 7.00 at 20.0 cm³ to 10.70 at 20.2 cm³, then levels off near 12.5. The weak acid starts at pH 2.90, rises gently through 4.80 at 10.0 cm³ to 6.80 at 19.8 cm³, jumps through 8.75 at 20.0 cm³ to 10.70, then follows the same line as the strong acid.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "volume of NaOH in cm³",
+                "min": 0,
+                "max": 40,
+                "step": 5
+              },
+              "y": {
+                "title": "pH",
+                "min": 0,
+                "max": 14,
+                "step": 2
+              },
+              "series": [
+                {
+                  "name": "strong acid",
+                  "points": [
+                    [
+                      0,
+                      1.0
+                    ],
+                    [
+                      5,
+                      1.22
+                    ],
+                    [
+                      10,
+                      1.48
+                    ],
+                    [
+                      15,
+                      1.85
+                    ],
+                    [
+                      18,
+                      2.28
+                    ],
+                    [
+                      19,
+                      2.59
+                    ],
+                    [
+                      19.8,
+                      3.3
+                    ],
+                    [
+                      20,
+                      7.0
+                    ],
+                    [
+                      20.2,
+                      10.7
+                    ],
+                    [
+                      21,
+                      11.39
+                    ],
+                    [
+                      24,
+                      11.96
+                    ],
+                    [
+                      30,
+                      12.3
+                    ],
+                    [
+                      40,
+                      12.52
+                    ]
+                  ]
+                },
+                {
+                  "name": "weak acid",
+                  "points": [
+                    [
+                      0,
+                      2.9
+                    ],
+                    [
+                      2,
+                      3.85
+                    ],
+                    [
+                      5,
+                      4.32
+                    ],
+                    [
+                      10,
+                      4.8
+                    ],
+                    [
+                      15,
+                      5.28
+                    ],
+                    [
+                      18,
+                      5.75
+                    ],
+                    [
+                      19,
+                      6.08
+                    ],
+                    [
+                      19.8,
+                      6.8
+                    ],
+                    [
+                      20,
+                      8.75
+                    ],
+                    [
+                      20.2,
+                      10.7
+                    ],
+                    [
+                      21,
+                      11.39
+                    ],
+                    [
+                      24,
+                      11.96
+                    ],
+                    [
+                      30,
+                      12.3
+                    ],
+                    [
+                      40,
+                      12.52
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🏁",
+              "lead": "Start:",
+              "text": "the strong acid starts near pH 1. The weak acid starts higher, near pH 3, because it is only **partly dissociated**."
+            },
+            {
+              "emoji": "🐢",
+              "lead": "Before equivalence:",
+              "text": "the weak acid's curve rises gently. Its acid and salt resist the change in pH."
+            },
+            {
+              "emoji": "🧗",
+              "lead": "Vertical section:",
+              "text": "strong acid about pH 3 to 11. Weak acid shorter, about pH 7 to 11."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "Equivalence pH:",
+              "text": "7 for the strong acid. **Above 7** for the weak acid, because its salt's anion, A⁻, is a weak base."
+            },
+            {
+              "emoji": "🔚",
+              "lead": "After equivalence:",
+              "text": "the curves join and level off near the pH of the NaOH itself."
+            }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "A pH curve starts at pH 3.1 and has its equivalence point at pH 8.9. What was titrated?",
+          "options": [
+            "A strong acid with a strong base",
+            "A weak acid with a strong base",
+            "A strong acid with a weak base"
+          ],
+          "answer": 1,
+          "right": "Right. A start near 3 means a weak acid, and an equivalence pH above 7 means a strong base.",
+          "wrong": "Not quite. What does a high starting pH say about the acid?"
+        }
+      ]
+    },
+    {
+      "heading": "Curves with a weak base",
+      "stop": {
+        "emoji": "📉",
+        "word": "Weak base added"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop swaps the NaOH for ammonia, a weak base, at the same concentration. The acid side of each curve is unchanged. What changes is everything after equivalence."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Adding ammonia to an acid",
+            "alt": "pH against volume of ammonia added, 0 to 40 cm³. The strong acid starts at pH 1.00, rises to 3.30 at 19.8 cm³, jumps through 5.28 at 20.0 cm³ to 7.25 at 20.2 cm³, then rises slowly to 9.25 at 40 cm³. The weak acid starts at 2.90 and rises gently all the way, through 7.03 at 20.0 cm³, to 9.25, with no steep section.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "volume of NH₃ in cm³",
+                "min": 0,
+                "max": 40,
+                "step": 5
+              },
+              "y": {
+                "title": "pH",
+                "min": 0,
+                "max": 14,
+                "step": 2
+              },
+              "series": [
+                {
+                  "name": "strong acid",
+                  "points": [
+                    [
+                      0,
+                      1.0
+                    ],
+                    [
+                      5,
+                      1.22
+                    ],
+                    [
+                      10,
+                      1.48
+                    ],
+                    [
+                      15,
+                      1.85
+                    ],
+                    [
+                      18,
+                      2.28
+                    ],
+                    [
+                      19,
+                      2.59
+                    ],
+                    [
+                      19.8,
+                      3.3
+                    ],
+                    [
+                      20,
+                      5.28
+                    ],
+                    [
+                      20.2,
+                      7.25
+                    ],
+                    [
+                      21,
+                      7.95
+                    ],
+                    [
+                      24,
+                      8.55
+                    ],
+                    [
+                      30,
+                      8.95
+                    ],
+                    [
+                      40,
+                      9.25
+                    ]
+                  ]
+                },
+                {
+                  "name": "weak acid",
+                  "points": [
+                    [
+                      0,
+                      2.9
+                    ],
+                    [
+                      2,
+                      3.85
+                    ],
+                    [
+                      5,
+                      4.32
+                    ],
+                    [
+                      10,
+                      4.8
+                    ],
+                    [
+                      15,
+                      5.28
+                    ],
+                    [
+                      18,
+                      5.75
+                    ],
+                    [
+                      19,
+                      6.08
+                    ],
+                    [
+                      19.8,
+                      6.8
+                    ],
+                    [
+                      20,
+                      7.03
+                    ],
+                    [
+                      20.2,
+                      7.25
+                    ],
+                    [
+                      21,
+                      7.95
+                    ],
+                    [
+                      24,
+                      8.55
+                    ],
+                    [
+                      30,
+                      8.95
+                    ],
+                    [
+                      40,
+                      9.25
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "A weak acid starts at a higher pH, as it is only partly dissociated.",
-            "The equivalence pH is above 7 when the salt formed has a basic anion (weak acid + strong base). It is below 7 when the salt has an acidic cation (strong acid + weak base).",
-            "A weak acid + weak base curve has no sharp vertical section, so no indicator is suitable. A pH meter must be used."
+            {
+              "emoji": "🧗",
+              "lead": "Strong acid, weak base:",
+              "text": "vertical section about pH 3 to 7. Equivalence pH **below 7**, because NH₄⁺ in the salt is a weak acid."
+            },
+            {
+              "emoji": "🫠",
+              "lead": "Weak acid, weak base:",
+              "text": "**no vertical section** at all. The pH just drifts up through about 7."
+            },
+            {
+              "emoji": "🔚",
+              "lead": "After equivalence:",
+              "text": "both level off lower, near 9, because ammonia is a weak base."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Strong acid curves start low. Weak acid curves start higher.",
-            "The equivalence pH depends on which of the acid and base is strong.",
-            "Weak acid + weak base has no vertical section."
+            {
+              "wrong": "Putting every equivalence point at pH 7",
+              "right": "Only strong with strong is 7. Weak acid: above 7. Weak base: below 7"
+            },
+            {
+              "wrong": "Starting a weak acid's curve at pH 1",
+              "right": "It starts higher, around 3, because it is only partly dissociated"
+            },
+            {
+              "wrong": "Moving the equivalence volume when the acid is weak",
+              "right": "Same moles of acid need the same volume of base"
+            }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort four titrations by their pH at the equivalence point.",
+            "prompt": "Sort each titration by its pH at equivalence",
+            "groups": [
+              "Below 7",
+              "About 7",
+              "Above 7"
+            ],
+            "items": [
+              {
+                "text": "HCl with NH₃",
+                "group": 0
+              },
+              {
+                "text": "HNO₃ with NH₃",
+                "group": 0
+              },
+              {
+                "text": "HCl with NaOH",
+                "group": 1
+              },
+              {
+                "text": "HNO₃ with KOH",
+                "group": 1
+              },
+              {
+                "text": "CH₃COOH with NaOH",
+                "group": 2
+              },
+              {
+                "text": "HCOOH with KOH",
+                "group": 2
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Hydrochloric acid is titrated with aqueous ammonia. Which is true at the equivalence point?",
+          "options": [
+            "pH is below 7",
+            "pH is exactly 7",
+            "pH is above 7"
+          ],
+          "answer": 0,
+          "right": "Right. The salt NH₄Cl contains NH₄⁺, a weak acid, so the solution is slightly acidic.",
+          "wrong": "Not quite. Which partner is weak here, and what does its ion in the salt do?"
         }
       ]
     },
     {
       "heading": "Choosing an indicator",
+      "stop": {
+        "emoji": "🎨",
+        "word": "Match the steep part"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An indicator is itself a weak acid, written HIn. Its two forms have different colours."
+          "text": "This stop explains how an indicator works and how to pick one. An indicator is a weak acid, so it sets up an equilibrium like any other."
         },
         {
           "type": "equation",
@@ -128,84 +552,159 @@
             },
             {
               "point": "In⁻",
-              "label": "Conjugate base: a different colour"
+              "label": "Base form: another colour"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "In acid, the added H⁺ shifts the equilibrium left, so the HIn colour shows.",
-            "In alkali, OH⁻ removes H⁺, the equilibrium shifts right, and the In⁻ colour shows.",
-            "The colour changes over a narrow pH range, where both forms are present.",
-            "A suitable indicator changes colour completely within the vertical section of the curve."
+            {
+              "emoji": "🍋",
+              "lead": "Add acid:",
+              "text": "more H⁺ shifts the equilibrium **left**, so the HIn colour shows."
+            },
+            {
+              "emoji": "🧼",
+              "lead": "Add alkali:",
+              "text": "OH⁻ removes H⁺, so the equilibrium shifts **right** and the In⁻ colour shows."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "End point:",
+              "text": "**[HIn] = [In⁻]**, so you see a mix of the two colours."
+            }
           ]
         },
         {
-          "type": "table",
-          "columns": [
-            "Indicator",
-            "Colour change range (pH)",
-            "Colour in acid",
-            "Colour in alkali"
-          ],
-          "rows": [
-            ["Methyl orange", "3.1 to 4.4", "Red", "Yellow"],
-            ["Bromothymol blue", "6.0 to 7.6", "Yellow", "Blue"],
-            ["Phenolphthalein", "8.3 to 10.0", "Colourless", "Pink"]
+          "type": "subheading",
+          "text": "The rule for choosing"
+        },
+        {
+          "type": "paragraph",
+          "text": "An indicator changes colour over a range of about 2 pH units. Choose one whose whole range lies **within the vertical section**. Then a single drop at equivalence takes it right through its colour change."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔴",
+              "lead": "Methyl orange, pH 3.1 to 4.4:",
+              "text": "red in acid, yellow in alkali. Suits a strong acid."
+            },
+            {
+              "emoji": "🟠",
+              "lead": "Methyl red, pH 4.4 to 6.2:",
+              "text": "red in acid, yellow in alkali. Suits a strong acid with a weak base."
+            },
+            {
+              "emoji": "🩷",
+              "lead": "Phenolphthalein, pH 8.3 to 10.0:",
+              "text": "colourless in acid, pink in alkali. Suits a strong base."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "A predictor. Pick an acid and base combination to see the pH at equivalence and a suitable indicator.",
+            "alt": "A predictor. Pick an acid and base combination to see the vertical section, the pH at equivalence and a suitable indicator.",
             "prompt": "Pick the acid and base being titrated",
-            "result_labels": ["Vertical section", "pH at equivalence", "Suitable indicator"],
+            "result_labels": [
+              "Vertical section",
+              "pH at equivalence",
+              "Suitable indicator"
+            ],
             "options": [
               {
                 "label": "Strong acid + strong base",
                 "results": [
-                  "About 3 to 11",
+                  "About pH 3 to 11",
                   "7",
-                  "Methyl orange, bromothymol blue or phenolphthalein"
+                  "Methyl orange, methyl red or phenolphthalein"
                 ],
                 "explanation": "The vertical section is long, so all three change colour within it."
               },
               {
                 "label": "Weak acid + strong base",
-                "results": ["About 7 to 11", "About 8.5 to 9", "Phenolphthalein"],
-                "explanation": "Methyl orange changes colour before the vertical section, so it is not suitable."
+                "results": [
+                  "About pH 7 to 11",
+                  "Above 7, about 8.5 to 9",
+                  "Phenolphthalein"
+                ],
+                "explanation": "Methyl orange and methyl red would change colour before the vertical section."
               },
               {
                 "label": "Strong acid + weak base",
-                "results": ["About 3 to 7", "About 5", "Methyl orange"],
-                "explanation": "Phenolphthalein changes colour after the vertical section, so it is not suitable."
+                "results": [
+                  "About pH 3 to 7",
+                  "Below 7, about 5",
+                  "Methyl orange or methyl red"
+                ],
+                "explanation": "Phenolphthalein would change colour after the vertical section."
               },
               {
                 "label": "Weak acid + weak base",
-                "results": ["None, or very short", "About 7", "None. Use a pH meter."],
+                "results": [
+                  "None",
+                  "About 7",
+                  "None: use a pH meter"
+                ],
                 "explanation": "The pH changes too gradually for any indicator to give a sharp end point."
               }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "A weak-acid indicator HIn ⇌ H⁺ + In⁻ changes colour as the equilibrium shifts.",
-            "Choose an indicator whose range falls within the vertical section.",
-            "No indicator is suitable for a weak acid with a weak base."
+            {
+              "emoji": "🌈",
+              "lead": "Never universal indicator:",
+              "text": "it runs through many colours as the pH rises, so there is **no single sharp change** to spot."
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Explain a choice by saying the indicator's pH range lies within the **vertical section**, or matches the equivalence point. \"It changes colour at the end point\" on its own scores nothing."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which indicator suits a titration of hydrochloric acid with aqueous ammonia?",
+          "options": [
+            "Methyl red, pH 4.4 to 6.2",
+            "Phenolphthalein, pH 8.3 to 10.0",
+            "Alizarin yellow, pH 10.1 to 12.0"
+          ],
+          "answer": 0,
+          "right": "Right. The vertical section runs from about pH 3 to 7, and 4.4 to 6.2 sits inside it.",
+          "wrong": "Not quite. The weak base keeps the vertical section low. Which range fits between about 3 and 7?"
+        },
+        {
+          "type": "quick-check",
+          "q": "Bromothymol blue is yellow as HIn and blue as In⁻. What colour do you see at its end point?",
+          "options": [
+            "Green, a mix of yellow and blue",
+            "Yellow only",
+            "Blue only"
+          ],
+          "answer": 0,
+          "right": "Right. At the end point [HIn] = [In⁻], so both colours show at once.",
+          "wrong": "Not quite. At the end point, how do [HIn] and [In⁻] compare?"
         }
       ]
     },
     {
-      "heading": "Titration calculations",
+      "heading": "Reading a curve",
+      "stop": {
+        "emoji": "🔍",
+        "word": "Volumes and values"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A titration finds an unknown concentration. This section covers the calculation."
+          "text": "This stop takes numbers off a pH curve. The equivalence volume is in the **middle** of the vertical section, and with n = c × V it gives an unknown concentration."
         },
         {
           "type": "equation",
@@ -218,7 +717,7 @@
             },
             {
               "point": "c",
-              "label": "Concentration (mol/dm³)"
+              "label": "Concentration (mol dm⁻³)"
             },
             {
               "point": "V",
@@ -227,170 +726,379 @@
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Moles",
-              "text": "Find moles of the known solution from c × V, with V in dm³."
-            },
-            {
-              "lead": "Ratio",
-              "text": "Use the equation to find moles of the other reactant."
-            },
-            {
-              "lead": "Unknown",
-              "text": "Divide moles by volume in dm³ to find the concentration."
-            }
+            "25.0 cm³ of a monoprotic acid needs 17.60 cm³ of 0.125 mol dm⁻³ NaOH to reach the middle of the vertical section.",
+            "n(NaOH) = 0.125 × 0.01760 = 0.00220 mol",
+            "The ratio is 1 : 1, so n(acid) = 0.00220 mol",
+            "[acid] = 0.00220 ÷ 0.0250 = **0.0880 mol dm⁻³**"
           ]
         },
         {
           "type": "paragraph",
-          "text": "25.0 cm³ of NaOH needs 20.0 cm³ of 0.100 mol/dm³ HCl. n(HCl) = 0.00200 mol, which is 1 : 1, so [NaOH] = 0.00200 ÷ 0.0250 = 0.0800 mol/dm³."
+          "text": "Two acids of the same concentration and volume need the same volume of base, whether they are strong or weak. Only the start pH and the length of the vertical section differ."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Convert cm³ to dm³ by dividing by 1000.",
-            "Use the balanced equation for the mole ratio."
-          ]
+          "type": "quick-check",
+          "q": "On a curve, the vertical section runs from 16.8 to 17.2 cm³ of base added. What is the equivalence volume?",
+          "options": [
+            "17.0 cm³",
+            "16.8 cm³",
+            "17.2 cm³"
+          ],
+          "answer": 0,
+          "right": "Right. The equivalence point sits in the middle of the steep part.",
+          "wrong": "Not quite. Don't read it from the bottom or top of the steep part: take the middle."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Sketch the pH curve when 0.100 mol/dm³ ethanoic acid is titrated with 0.100 mol/dm³ sodium hydroxide, and state a suitable indicator.",
-      "a": "Starts at about pH 3. Rises gradually (buffer region), then a vertical section at the equivalence volume from about pH 7 to 11. Levels off at about pH 13. Phenolphthalein is suitable (changes colour within the vertical section).",
-      "marks": 4
+      "q": "State what is meant by the equivalence point and the end point of a titration.",
+      "a": "The equivalence point is where the acid and base have reacted in exactly the amounts in the equation. The end point is where the indicator changes colour.",
+      "marks": 2,
+      "points": [
+        "Equivalence: acid and base react in **exact amounts** from the equation.",
+        "End point: the **indicator changes colour**."
+      ]
     },
     {
-      "q": "Explain why methyl orange is not suitable for a weak acid with a strong base.",
-      "a": "Methyl orange changes colour at pH 3.1 to 4.4, which is before the vertical section; the colour change would happen well before the equivalence point.",
-      "marks": 2
+      "q": "Phenolphthalein, HIn, is colourless and its ion In⁻ is pink. Explain why a pink alkaline solution containing it turns colourless when excess acid is added.",
+      "a": "HIn ⇌ H⁺ + In⁻. Adding acid raises [H⁺], so the equilibrium shifts to the left. In⁻ turns into colourless HIn.",
+      "marks": 2,
+      "points": [
+        "**HIn ⇌ H⁺ + In⁻**; added H⁺ shifts the equilibrium **left**.",
+        "More **HIn**, which is colourless."
+      ]
     },
     {
-      "q": "Explain, using an equilibrium, why an indicator changes colour when alkali is added.",
-      "a": "HIn ⇌ H⁺ + In⁻. Alkali removes H⁺, so the equilibrium shifts right and the colour of In⁻ shows.",
-      "marks": 3
+      "q": "Describe the pH curve when 0.10 mol dm⁻³ nitric acid is titrated with 0.10 mol dm⁻³ aqueous ammonia.",
+      "a": "It starts at about pH 1 and rises slowly. There is a vertical section from about pH 3 to 7, with the equivalence point below 7. After it, the pH levels off at about 9.",
+      "marks": 3,
+      "points": [
+        "Starts at about **pH 1**.",
+        "Vertical section about **pH 3 to 7**; equivalence **below 7**.",
+        "Levels off at about **pH 9**."
+      ]
+    },
+    {
+      "q": "Choose an indicator for titrating methanoic acid with potassium hydroxide: methyl red (pH 4.4 to 6.2), thymolphthalein (pH 9.3 to 10.5) or methyl orange (pH 3.1 to 4.4). Explain your choice.",
+      "a": "Thymolphthalein. A weak acid with a strong base has a vertical section of about pH 7 to 11, and 9.3 to 10.5 lies within it.",
+      "marks": 2,
+      "points": [
+        "**Thymolphthalein**.",
+        "Its range lies **within the vertical section**, about pH 7 to 11."
+      ]
+    },
+    {
+      "q": "20.0 cm³ of a monoprotic acid reaches the middle of the vertical section after 23.40 cm³ of 0.0750 mol dm⁻³ NaOH. Calculate the concentration of the acid.",
+      "a": "n(NaOH) = 0.0750 × 0.02340 = 0.001755 mol = n(acid). [acid] = 0.001755 ÷ 0.0200 = 0.0878 mol dm⁻³.",
+      "marks": 2,
+      "points": [
+        "n(acid) = n(NaOH) = **1.755 × 10⁻³ mol**.",
+        "[acid] = **0.0878 mol dm⁻³**."
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 5.1.3n", "OCR 5.1.3o"],
+      "spec_codes": [
+        "OCR 5.1.3n",
+        "OCR 5.1.3o"
+      ],
+      "worked_example": {
+        "exemplar_id": "909d95fa-76ed-4daf-a8c3-4771516eb6e4",
+        "source": "OCR jun 2019, Paper 1, Q20(b)(v)",
+        "question": "This question is about weak acids. Their Ka values are:\n\npropanoic acid, C₂H₅COOH: Ka = 1.35 × 10⁻⁵ mol dm⁻³\n\nhydrocyanic acid, HCN: Ka = 6.17 × 10⁻¹⁰ mol dm⁻³\n\nA student adds a total of 45.0 cm³ of 0.100 mol dm⁻³ NaOH(aq) to 25.0 cm³ of 0.0800 mol dm⁻³ C₂H₅COOH(aq) and monitors the pH throughout. The student repeats the experiment starting with 25.0 cm³ of 0.0800 mol dm⁻³ HCN(aq) and adding a total of 45.0 cm³ of 0.100 mol dm⁻³ NaOH(aq).\n\n**Predict one similarity and one difference between the pH curve with C₂H₅COOH(aq) and the pH curve with HCN(aq).**",
+        "marks": 2,
+        "think": [
+          "Same moles of acid and the same NaOH, so the same volume reaches equivalence: 20 cm³.",
+          "After equivalence, both curves are just excess NaOH, so they match.",
+          "HCN has a far smaller Ka: it is weaker, so it starts higher and jumps less."
+        ],
+        "answer_points": [
+          "Similarity: the **same volume of NaOH (20 cm³)** is needed to reach the end point, or the curve after the end point is the same.",
+          "Difference: the HCN curve has a **higher starting pH**, or a **shorter vertical section**."
+        ],
+        "tip": "Don't say the end point is at the same pH: it isn't, and that loses the similarity mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Measuring pH with a pH meter",
+          "stop": {
+            "emoji": "🔌",
+            "word": "Use the meter"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Measuring pH with a pH meter"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Calibrate the meter with buffer solutions of known pH, such as pH 4, 7 and 10.",
-                "Rinse the probe with deionised water between solutions.",
-                "Stir the solution and wait for a steady reading before recording the pH.",
-                "In a titration, add the titrant in small portions and record pH against volume. Add smaller portions near the vertical section."
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Indicator colour in terms of equilibrium"
-            },
-            {
               "type": "paragraph",
-              "text": "Explain colour changes using HIn ⇌ H⁺ + In⁻. At the end point [HIn] = [In⁻], and the colour is a mix of the two."
+              "text": "This stop covers how to use a pH meter well, for a single reading or a whole titration curve."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "sequence",
+                "alt": "Put the steps for recording a pH curve with a pH meter in order.",
+                "prompt": "Put these steps in order",
+                "steps": [
+                  "Calibrate the meter with buffer solutions of known pH, such as 4.00 and 7.00",
+                  "Rinse the probe with deionised water",
+                  "Put the probe in the acid in the flask",
+                  "Add base from the burette in small portions, swirling",
+                  "Record the pH once the reading is steady after each addition",
+                  "Add the base dropwise near the vertical section"
+                ]
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🧽",
+                  "lead": "Rinse between solutions",
+                  "text": "so no traces carry over and change the reading."
+                },
+                {
+                  "emoji": "⏳",
+                  "lead": "Wait for a steady reading",
+                  "text": "before recording, and stir so the mixture is even."
+                },
+                {
+                  "emoji": "🔬",
+                  "lead": "Smaller portions near the jump",
+                  "text": "give enough points to draw the steep part."
+                }
+              ]
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 12.16", "EDEX 12.17", "EDEX 12.22", "EDEX 12.23"],
+      "spec_codes": [
+        "EDEX 12.16",
+        "EDEX 12.17",
+        "EDEX 12.22",
+        "EDEX 12.23"
+      ],
+      "worked_example": {
+        "exemplar_id": "da5555fc-5922-418a-b715-48203880b077",
+        "source": "EDEXCEL jun 2024, Paper 3, Q8(a)(i)",
+        "question": "This question is about acids and bases.\n\nA student devised a method to determine the acid dissociation constant, Ka, of ethanoic acid, CH₃COOH, using a solution of the acid of unknown concentration. The student's outline procedure is shown.\n\nStep 1: Titrate 25.0 cm³ of the ethanoic acid solution with a solution of ammonia of known concentration, using phenolphthalein to find the end-point.\n\nStep 2: Add a further 25.0 cm³ of the same ethanoic acid solution to the mixture from Step 1. This gives a solution where the acid has been half-neutralised.\n\nStep 3: Record the pH of the solution from Step 2.\n\n**Explain why this procedure would give invalid results.**",
+        "marks": 3,
+        "think": [
+          "Ethanoic acid is weak, and ammonia is a weak base.",
+          "A weak acid with a weak base has no steep section on its curve.",
+          "So no indicator can show a sharp end point."
+        ],
+        "answer_points": [
+          "It is a **weak acid** titrated with a **weak base**.",
+          "There is **no rapid change in pH** at the end point (no vertical section).",
+          "So the **end point cannot be determined**."
+        ],
+        "tip": "Saying phenolphthalein would not change colour sharply here also earns credit."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Buffer action, Ka and enthalpy",
+          "stop": {
+            "emoji": "🧪",
+            "word": "Half way, and heat"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "A weak acid-strong base curve: buffer action and Ka"
+              "type": "paragraph",
+              "text": "This stop uses the weak acid curve to show buffer action and find Ka. Then it explains why weak acids give out less heat when neutralised."
             },
             {
-              "type": "list",
-              "items": [
-                "The gently sloping region before the vertical section is a **buffer region**. The weak acid and its salt are both present, so added OH⁻ changes pH very little.",
-                "At half-equivalence, half the weak acid has been neutralised, so [HA] = [A⁻].",
-                "Then Ka = [H⁺][A⁻] ÷ [HA] = [H⁺], so pH = pKa at half the equivalence volume."
-              ]
+              "type": "subheading",
+              "text": "The buffer region"
             },
             {
               "type": "paragraph",
-              "text": "If the equivalence volume is 25.0 cm³, read the pH at 12.5 cm³ to get pKa."
+              "text": "Before equivalence, the flask holds both the weak acid HA and its salt A⁻. That mixture is a **buffer**, so added OH⁻ barely changes the pH. You see this as the gently sloping part of the curve."
+            },
+            {
+              "type": "subheading",
+              "text": "Ka at half-neutralisation"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Find half the equivalence volume",
+                  "text": "Here, 20.0 ÷ 2 = 10.0 cm³."
+                },
+                {
+                  "lead": "Half the acid has become A⁻",
+                  "text": "So [HA] = [A⁻]."
+                },
+                {
+                  "lead": "Cancel them in Ka",
+                  "text": "Ka = [H⁺][A⁻] ÷ [HA] = [H⁺], so **pH = pKa**."
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "On the weak acid curve, the pH at 10.0 cm³ is 4.80.",
+                "pKa = 4.80",
+                "Ka = 10⁻⁴·⁸⁰ = **1.58 × 10⁻⁵ mol dm⁻³**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A weak acid reaches equivalence at 30.0 cm³ of NaOH. The pH at 15.0 cm³ is 3.90. What is its pKa?",
+              "options": [
+                "3.90",
+                "7.80",
+                "1.95"
+              ],
+              "answer": 0,
+              "right": "Right. 15.0 cm³ is half way, where [HA] = [A⁻] and pH = pKa.",
+              "wrong": "Not quite. At half-neutralisation, Ka equals [H⁺]."
             },
             {
               "type": "subheading",
               "text": "Enthalpy of neutralisation"
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Strong acid + strong base gives about −57 kJ/mol, since the reaction is H⁺ + OH⁻ → H₂O.",
-                "A weak acid gives a less exothermic value, because energy is needed to dissociate the acid as the H⁺ is used up."
+                {
+                  "emoji": "💪",
+                  "lead": "Strong acid, strong base:",
+                  "text": "the reaction is just H⁺ + OH⁻ → H₂O, so the value is about the same, close to −57 kJ mol⁻¹, for every pair."
+                },
+                {
+                  "emoji": "🐢",
+                  "lead": "Weak acid:",
+                  "text": "it is only **partly dissociated**. Energy is used to finish dissociating it as its H⁺ is removed, so less heat is given out."
+                }
               ]
+            },
+            {
+              "type": "tip",
+              "text": "Say energy is needed to complete the dissociation of the weak acid. \"Less NaOH is needed\" scores nothing."
             }
           ]
         }
       ]
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.1.12.5"],
+      "spec_codes": [
+        "AQA 3.1.12.5"
+      ],
+      "worked_example": {
+        "exemplar_id": "78af5aa3-403d-4deb-bcf6-582a7bf81d8c",
+        "source": "AQA jun 2024, Paper 3, Q04.6",
+        "question": "0.100 mol dm⁻³ sodium hydroxide solution is added to 25.0 cm³ of 0.0800 mol dm⁻³ aqueous propanoic acid at 298 K.\n\nMethyl orange and universal indicator are not suitable indicators for the titration of solutions of propanoic acid with sodium hydroxide.\n\n**State the reason why each indicator is not suitable.**",
+        "marks": 2,
+        "think": [
+          "Weak acid with strong base: the vertical section is high, about pH 7 to 11.",
+          "Methyl orange changes at about 3 to 4, well below that.",
+          "Universal indicator has many colours, not one sharp change."
+        ],
+        "answer_points": [
+          "Methyl orange: its pH range **does not match the rapid pH change** at equivalence; it changes colour before the equivalence point.",
+          "Universal indicator: it shows a **range of colours**, with **no distinct colour change** at the end point."
+        ],
+        "tip": "Just saying it is a weak acid–strong base titration earns nothing: say where methyl orange changes."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Titration results and required practical 9",
+          "stop": {
+            "emoji": "📋",
+            "word": "Results and practical"
+          },
           "blocks": [
             {
+              "type": "paragraph",
+              "text": "This stop covers handling titration results, and the practical where you record pH curves yourself."
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Titre",
+                  "text": "Final burette reading minus initial reading."
+                },
+                {
+                  "lead": "Pick concordant titres",
+                  "text": "Those within **0.10 cm³** of each other. Leave out the rough titre."
+                },
+                {
+                  "lead": "Mean",
+                  "text": "Average only the concordant titres, then use n = c × V and the equation's ratio."
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Titres: rough 22.35, then 22.10, 22.15 and 22.20 cm³.",
+                "22.10, 22.15 and 22.20 are all within 0.10 cm³, so they are concordant",
+                "Mean = (22.10 + 22.15 + 22.20) ÷ 3 = **22.15 cm³**"
+              ]
+            },
+            {
               "type": "subheading",
-              "text": "Practical: weak acid with strong base, and strong acid with weak base"
+              "text": "Required practical 9"
             },
             {
               "type": "list",
               "items": [
-                "Record pH against volume of base added with a pH meter, taking smaller steps near the vertical section.",
-                "Plot the curve, read the equivalence volume from the middle of the vertical section, and use n = c × V.",
-                "Sketch and explain the shape of each of the four combinations."
+                "Titrate a weak acid with a strong base, and a strong acid with a weak base, using a calibrated pH meter.",
+                "Record pH against volume added, with smaller additions near the vertical section.",
+                "Plot each curve, and read the equivalence volume from the middle of the vertical section."
               ]
             },
             {
-              "type": "paragraph",
-              "text": "Use the curve to select an indicator whose colour change range falls within the vertical section."
+              "type": "quick-check",
+              "q": "Titres are 18.75 (rough), 18.40, 18.60 and 18.45 cm³. Which are concordant?",
+              "options": [
+                "18.40 and 18.45",
+                "18.40, 18.60 and 18.45",
+                "All four"
+              ],
+              "answer": 0,
+              "right": "Right. Only 18.40 and 18.45 are within 0.10 cm³. The mean is 18.43 cm³.",
+              "wrong": "Not quite. Concordant titres are within 0.10 cm³ of each other, and the rough one is never used."
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 7.2.9", "CAIE 7.2.10"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "You are asked to sketch the curves for strong and weak acids with strong and weak alkalis, and to select an indicator from data given.",
-                "pKa values are not used to select indicators."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "CAIE 7.2.9",
+        "CAIE 7.2.10"
+      ],
+      "worked_example": {
+        "exemplar_id": "7326eb74-643f-43df-bd48-b225915ab0da",
+        "source": "CAMBRIDGE mar 2025, Paper 52, Q2(b)",
+        "question": "An ester is hydrolysed by heating it under reflux with an equal molar amount of aqueous potassium hydroxide, KOH(aq). A few drops of an indicator are added to show whether a reaction has occurred. As the reaction proceeds, the KOH is used up and the indicator changes colour.\n\nThe table shows three indicators:\n\nthymolphthalein: colourless at pH 1.0, changes over pH 9.5–10.5, blue at pH 14.0\n\nmethyl orange: red at pH 1.0, changes over pH 3.0–4.5, yellow at pH 14.0\n\nbromocresol green: yellow at pH 1.0, changes over pH 4.0–5.5, blue at pH 14.0\n\n**Use the table to identify a suitable indicator. Explain your choice.**",
+        "marks": 2,
+        "think": [
+          "The mixture starts strongly alkaline, from the KOH.",
+          "As the KOH is used up, the pH falls, but the products keep it from becoming acidic.",
+          "So you need an indicator that changes in the alkaline range."
+        ],
+        "answer_points": [
+          "**Thymolphthalein**.",
+          "As the KOH is used up, the pH falls through its **colour change range**, 9.5 to 10.5; the other two change only in acid."
+        ],
+        "tip": "Name the indicator and link its range to the pH change of the mixture: the name alone earns one mark."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "4e89b1c0-74af-4afb-bd55-a5db9470a243",
       "923d8de6-d6ae-4edd-bfc7-04acd57680e9",
@@ -402,8 +1110,13 @@
       "45b99854-29ed-48d8-91bc-4f5660b89a44",
       "e0d72b00-ff71-4461-9f07-2b1991186271"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "909d95fa-76ed-4daf-a8c3-4771516eb6e4",
+      "da5555fc-5922-418a-b715-48203880b077",
+      "78af5aa3-403d-4deb-bcf6-582a7bf81d8c",
+      "7326eb74-643f-43df-bd48-b225915ab0da"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

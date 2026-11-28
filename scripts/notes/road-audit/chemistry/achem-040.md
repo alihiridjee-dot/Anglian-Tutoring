@@ -8,3 +8,13 @@
 - **Hard for a beginner**: no first stop or picture of a titration; "vertical section" used before the curves are shown.
 - **Maths**: the titration worked example has no reading from a curve; checks have no marking points.
 - **Road**: no stops, key-points, two tables, no quick checks or worked examples; extras headed "Detail this course asks for".
+
+## Check
+
+- Worked every curve point by hand for 20.0 cm³ of 0.100 mol dm⁻³ acid (weak acid pKa 4.80, NH₄⁺ pKa 9.25): starts 1.00 and 2.90; equivalence 7.00, 8.75, 5.28 and 7.03; vertical sections about 3.3–10.7, 6.8–10.7 and 3.3–7.25, with none for weak with weak. All match the figures, rows and predictor.
+- Every indicator sits inside its curve's vertical section: methyl orange and methyl red for strong acids, phenolphthalein and thymolphthalein for a strong base, and none for weak with weak.
+- The second indicator quick check restaged a pack question (an indicator in a yellow solution, then excess of a reagent). It now asks what colour bromothymol blue shows at its end point, which tests [HIn] = [In⁻].
+- Sums checked: both concentrations from titres, Ka at half-neutralisation (1.58 × 10⁻⁵), concordant means.
+- Every audit line is fixed: four curves with a pH scale, reasons for each equivalence pH, end point as [HIn] = [In⁻] in the shared stop, universal indicator, titre handling in the AQA extra, a first stop with a trail, reading a curve, points on every check.
+- Tips checked against the schemes: "changes colour at the end point" is ignored (OCR), "less NaOH" is refused (Edexcel), and naming the titration type alone is ignored (AQA).
+- Signed.

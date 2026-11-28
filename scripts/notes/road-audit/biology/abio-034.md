@@ -12,3 +12,14 @@
 - **Hard for a beginner**: peptidoglycan, selection pressure and plasmid are used without explanation; no picture of selection or of the trial phases.
 - **Maths**: none. Resistant bacteria multiply by doubling, so the rebuild adds a worked sum and a practice on cells after a number of generations.
 - **Format**: no stops, key-points used, extras headed "Detail this course asks for", checks lack marking points, no worked examples though every course has usable questions.
+
+## Check
+
+- History dates confirmed: penicillin found in 1928, wide use from the 1940s, which fits the course's "mid-20th century"; Withering's foxglove work in the 1700s is right.
+- C. difficile row confirmed: broad-spectrum drugs kill the gut bacteria that hold it back; no scheme in the pack says otherwise.
+- Every audit line is fixed in the note: resistance mechanisms, plasmids, transpeptidase and autolysins, the full list of steps, hospital codes, Withering, synthetic biology.
+- Pump row reworded: pumps remove the drug before it builds up, not "as fast as it enters".
+- Bactericidal definition now says penicillin weakens the wall, not destroys it, to match how penicillin acts.
+- Doubling sum (512), check (1024) and practice checked at both ends (4 to 2²⁴ bacteria, whole generations every time).
+- Worked examples match their pack questions and schemes; no check or quick check copies a pack question.
+- Signed.

@@ -3,96 +3,80 @@
   "concept_id": "chem-001",
   "subject": "chemistry",
   "title": "Atoms, elements, compounds and formulae",
-  "key_idea": "All substances are made of **atoms**. An **element** contains only one type of atom. A **compound** contains two or more elements chemically combined in fixed proportions. Symbols and formulae are the shorthand for them.",
+  "key_idea": "All substances are made of **atoms**. An **element** has only one type of atom. A **compound** has two or more elements chemically combined in fixed proportions. Symbols, formulae and equations are the shorthand chemists use for them.",
   "sections": [
     {
-      "heading": "Atoms, elements and compounds",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Everything is built from atoms. This section covers how atoms make up elements and compounds."
+          "text": "Everything around you is built from atoms. This note is about how atoms make elements, compounds and mixtures, and how you write them down in symbols."
         },
+        {
+          "type": "analogy",
+          "text": "Think of a box of toy bricks. Each brick is one atom. Bricks of one colour only make an element. Bricks of different colours clicked together make a compound. Loose bricks of different colours, not clicked together, are a mixture.",
+          "map": [
+            { "emoji": "🧱", "lead": "One brick", "text": "is one **atom**." },
+            { "emoji": "🟥", "lead": "All one colour", "text": "is an **element**." },
+            { "emoji": "🔗", "lead": "Different colours clicked together", "text": "are a **compound**." },
+            { "emoji": "🧺", "lead": "Different colours, loose in a box", "text": "are a **mixture**." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Atom",
-              "meaning": "The smallest part of an element that can exist."
-            },
-            {
-              "term": "Element",
-              "meaning": "A substance made of only one type of atom. There are about 100 different elements."
-            },
-            {
-              "term": "Compound",
-              "meaning": "A substance of two or more elements chemically combined in fixed proportions."
-            },
-            {
-              "term": "Chemical reaction",
-              "meaning": "A change that forms one or more new substances, often with a detectable energy change."
-            }
+            { "term": "Atom", "meaning": "The smallest part of an element that can exist." },
+            { "term": "Element", "meaning": "A substance made of only one type of atom." },
+            { "term": "Compound", "meaning": "Two or more elements chemically combined in fixed proportions." },
+            { "term": "Molecule", "meaning": "Two or more atoms joined by chemical bonds, such as O₂ or H₂O." },
+            { "term": "Mixture", "meaning": "Two or more substances that are not chemically combined." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Elements and compounds compared"
+          "type": "quick-check",
+          "q": "A gas is made only of nitrogen atoms, joined in pairs. What is it?",
+          "options": ["An element", "A compound", "A mixture"],
+          "answer": 0,
+          "right": "Right. Only one type of atom, so it is an element, even though the atoms are joined.",
+          "wrong": "Not quite. Count the types of atom, not the number of atoms."
+        }
+      ]
+    },
+    {
+      "heading": "Elements, compounds and mixtures",
+      "stop": { "emoji": "🧱", "word": "Sort the substance" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how to tell the three apart. Ask two questions: how many types of atom, and are they chemically joined?"
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Elements are shown in the periodic table.",
-            "Compounds are formed from elements by chemical reactions.",
-            "Compounds can only be separated back into elements by chemical reactions.",
-            "A compound has a fixed ratio of atoms. Water is always two hydrogen atoms for every one oxygen atom."
+            { "emoji": "🟦", "lead": "Element:", "text": "one type of atom only. There are about **100** elements, all shown in the periodic table." },
+            { "emoji": "🔗", "lead": "Compound:", "text": "different atoms **chemically joined** in a fixed ratio. Water is always two hydrogen atoms for every oxygen atom." },
+            { "emoji": "🧺", "lead": "Mixture:", "text": "different substances **not chemically joined**. Each part keeps its own properties, and the amounts can vary." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "A/B elements, C compound, D mixture",
+            "title": "Four boxes of particles",
             "alt": "Four boxes of particles: A is an element made of single atoms, B is an element made of molecules of two identical atoms, C is a compound whose molecules each have one black atom joined to two white atoms, and D is a mixture of two elements whose molecules are not joined to each other.",
             "brief": {
               "kind": "particle-diagram",
               "boxes": [
+                { "arrangement": "gas", "particles": [{ "atoms": ["shaded"], "count": 6 }] },
+                { "arrangement": "gas", "particles": [{ "atoms": ["white", "white"], "count": 5 }] },
+                { "arrangement": "gas", "particles": [{ "atoms": ["white", "black", "white"], "count": 5 }] },
                 {
                   "arrangement": "gas",
                   "particles": [
-                    {
-                      "atoms": ["shaded"],
-                      "count": 6
-                    }
-                  ]
-                },
-                {
-                  "arrangement": "gas",
-                  "particles": [
-                    {
-                      "atoms": ["white", "white"],
-                      "count": 5
-                    }
-                  ]
-                },
-                {
-                  "arrangement": "gas",
-                  "particles": [
-                    {
-                      "atoms": ["white", "black", "white"],
-                      "count": 5
-                    }
-                  ]
-                },
-                {
-                  "arrangement": "gas",
-                  "particles": [
-                    {
-                      "atoms": ["white", "white"],
-                      "count": 3
-                    },
-                    {
-                      "atoms": ["black", "black"],
-                      "count": 3
-                    }
+                    { "atoms": ["white", "white"], "count": 3 },
+                    { "atoms": ["black", "black"], "count": 3 }
                   ]
                 }
               ]
@@ -100,68 +84,50 @@
           }
         },
         {
+          "type": "quick-check",
+          "q": "Look at the four boxes. Which box shows a compound?",
+          "options": ["A", "B", "C", "D"],
+          "answer": 2,
+          "right": "Yes. Each particle in C has two types of atom joined together.",
+          "wrong": "Not quite. Find the box where different atoms are joined inside one particle."
+        },
+        { "type": "subheading", "text": "How compounds are made" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔥", "lead": "Made by reactions:", "text": "compounds form when elements react. A **chemical reaction** always makes a new substance, and often gives out or takes in energy." },
+            { "emoji": "✂️", "lead": "Split by reactions:", "text": "a compound can only be split back into its elements by another chemical reaction." },
+            { "emoji": "🔄", "lead": "New properties:", "text": "a compound behaves differently from its elements. Sodium is a soft metal and chlorine is a green gas, but sodium chloride is table salt." }
+          ]
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "Sort each substance into element or compound.",
-            "prompt": "Element or compound?",
-            "groups": ["Element", "Compound"],
+            "alt": "A sorting activity: substances sorted into element, compound or mixture.",
+            "prompt": "Element, compound or mixture?",
+            "groups": ["Element", "Compound", "Mixture"],
             "items": [
-              {
-                "text": "Oxygen, O₂",
-                "group": 0
-              },
-              {
-                "text": "Water, H₂O",
-                "group": 1
-              },
-              {
-                "text": "Iron, Fe",
-                "group": 0
-              },
-              {
-                "text": "Carbon dioxide, CO₂",
-                "group": 1
-              },
-              {
-                "text": "Sodium chloride, NaCl",
-                "group": 1
-              },
-              {
-                "text": "Chlorine, Cl₂",
-                "group": 0
-              },
-              {
-                "text": "Magnesium oxide, MgO",
-                "group": 1
-              },
-              {
-                "text": "Sodium, Na",
-                "group": 0
-              }
+              { "text": "Copper, Cu", "group": 0 },
+              { "text": "Nitrogen, N₂", "group": 0 },
+              { "text": "Glucose, C₆H₁₂O₆", "group": 1 },
+              { "text": "Sodium chloride, NaCl", "group": 1 },
+              { "text": "Methane, CH₄", "group": 1 },
+              { "text": "Sea water", "group": 2 },
+              { "text": "Salt dissolved in water", "group": 2 },
+              { "text": "Iron filings and sulfur powder, stirred together", "group": 2 }
             ]
           }
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "An element has one type of atom. A compound has two or more types, chemically combined.",
-            "Compounds are made by chemical reactions and can only be split by chemical reactions.",
-            "The atoms in a compound are in a fixed ratio."
-          ]
         }
       ]
     },
     {
       "heading": "Symbols and formulae",
+      "stop": { "emoji": "🔤", "word": "Letters and numbers" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Each element has a chemical symbol of one or two letters. The first letter is always a capital and the second is always lower case."
-        },
-        {
-          "type": "subheading",
-          "text": "The first 20 elements"
+          "text": "This stop covers how to write an element's symbol and read a formula. Each element has a symbol of one or two letters: a capital first, then a lower-case letter."
         },
         {
           "type": "table",
@@ -181,200 +147,299 @@
         },
         {
           "type": "paragraph",
-          "text": "The Group 1 and Group 7 elements are on the periodic table you are given in the exam, so use it to check symbols."
+          "text": "Those are the first 20 elements. For any other element, such as those in Groups 1 and 7, read the symbol off the periodic table you are given."
         },
         {
-          "type": "subheading",
-          "text": "Reading a formula"
+          "type": "quick-check",
+          "q": "Which of these stands for one atom of cobalt?",
+          "options": ["Co", "CO", "co"],
+          "answer": 0,
+          "right": "Right. Capital first, lower case second. CO is carbon and oxygen: carbon monoxide.",
+          "wrong": "Not quite. A symbol has one capital letter. Two capitals means two elements."
         },
+        { "type": "subheading", "text": "Reading a formula" },
         {
-          "type": "list",
-          "items": [
-            "A formula uses the symbols of the elements in the compound.",
-            "A small number after a symbol, written lower, says how many atoms of that element. No number means one atom.",
-            "A number after a bracket multiplies everything inside the bracket.",
-            "Some elements exist as molecules of two atoms: H₂, N₂, O₂, F₂, Cl₂, Br₂ and I₂."
+          "type": "equation",
+          "label": "Magnesium nitrate",
+          "formula": "Mg(NO₃)₂",
+          "arrows": [
+            { "point": "Mg", "label": "No small number: one atom" },
+            { "point": "₃", "label": "Three oxygen atoms in each bracket" },
+            { "point": "₂", "label": "Doubles everything in the bracket" }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Formula", "Name", "Atoms in one unit"],
-          "rows": [
-            ["H₂O", "water", "2 H, 1 O"],
-            ["CO₂", "carbon dioxide", "1 C, 2 O"],
-            ["NH₃", "ammonia", "1 N, 3 H"],
-            ["HCl", "hydrochloric acid", "1 H, 1 Cl"],
-            ["HNO₃", "nitric acid", "1 H, 1 N, 3 O"],
-            ["Ca(NO₃)₂", "calcium nitrate", "1 Ca, 2 N, 6 O"]
+          "type": "worked",
+          "items": [
+            "Magnesium: 1 atom",
+            "Nitrogen: 1 × 2 = 2 atoms",
+            "Oxygen: 3 × 2 = 6 atoms",
+            "Total: 1 + 2 + 6 = **9 atoms**, from **3 elements**"
           ]
         },
         {
-          "type": "subheading",
-          "text": "Naming a compound from its formula"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A name ending **-ide** usually means the compound has just those two elements: sodium chloride, NaCl.",
-            "A name ending **-ate** means the compound also has oxygen: copper sulfate, CuSO₄.",
-            "Name the metal first, then the non-metal."
+            { "emoji": "👯", "lead": "Some elements come in pairs:", "text": "H₂, N₂, O₂, F₂, Cl₂, Br₂ and I₂ are molecules of two atoms." },
+            { "emoji": "🔢", "lead": "Elements vs atoms:", "text": "count the **different symbols** for elements, and add up every atom for the total." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "How many atoms are in one unit of Al₂(SO₄)₃?",
+          "options": ["9", "12", "17"],
+          "answer": 2,
+          "right": "Yes. 2 aluminium, 3 sulfur and 12 oxygen make 17.",
+          "wrong": "Not quite. The 3 outside the bracket multiplies the S and the O₄ inside it."
+        },
+        { "type": "subheading", "text": "Naming a compound" },
+        {
+          "type": "rows",
           "items": [
-            "A symbol has a capital letter first, then a lower-case letter if there is a second.",
-            "In a formula, the small number says how many atoms. No number means one.",
-            "A number after a bracket multiplies every atom inside it."
+            { "emoji": "1️⃣", "lead": "Metal first:", "text": "name the metal, then the non-metal part. MgO is magnesium oxide." },
+            { "emoji": "🔚", "lead": "-ide:", "text": "usually just two elements, as in potassium bromide, KBr. Hydroxide, OH⁻, is the exception: it has oxygen and hydrogen." },
+            { "emoji": "💨", "lead": "-ate:", "text": "the compound also contains **oxygen**, as in copper sulfate, CuSO₄." },
+            { "emoji": "✌️", "lead": "mono- and di-:", "text": "give the number of the second atom in two non-metals: CO is carbon **monoxide**, SO₂ is sulfur **dioxide**." }
           ]
         }
       ]
     },
     {
-      "heading": "Showing reactions",
+      "heading": "Formulae from ions",
+      "stop": { "emoji": "🔋", "word": "Charges cancel" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Chemical reactions are written as word equations or as equations using symbols and formulae."
+          "text": "This stop covers the formula of an ionic compound. It is made of charged ions, and it has no overall charge, so the charges must cancel."
         },
         {
           "type": "equation",
-          "label": "A word equation",
-          "formula": "iron + chlorine → iron chloride",
+          "label": "An ion",
+          "formula": "Mg²⁺",
           "arrows": [
-            {
-              "point": "iron + chlorine",
-              "label": "Reactants"
-            },
-            {
-              "point": "iron chloride",
-              "label": "Products"
-            }
+            { "point": "Mg", "label": "The element" },
+            { "point": "²⁺", "label": "Charge, written top right" }
           ]
         },
         {
-          "type": "equation",
-          "label": "A symbol equation for the same reaction",
-          "formula": "2Fe + 3Cl₂ → 2FeCl₃",
-          "arrows": [
-            {
-              "point": "3",
-              "in": "3Cl₂",
-              "label": "Balancing number: you can change it"
-            },
-            {
-              "point": "₂",
-              "label": "Part of the formula: never change it"
-            }
+          "type": "rows",
+          "items": [
+            { "emoji": "➕", "lead": "Group 1 and 2 metals:", "text": "form 1+ and 2+ ions, such as Na⁺ and Ca²⁺. Aluminium forms Al³⁺." },
+            { "emoji": "➖", "lead": "Group 6 and 7 non-metals:", "text": "form 2− and 1− ions, such as O²⁻ and Cl⁻." },
+            { "emoji": "🔢", "lead": "Roman numerals:", "text": "give the metal's charge. Copper(II) is Cu²⁺, iron(II) is Fe²⁺." }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": ["Ion of more than one atom", "Formula"],
+          "rows": [
+            ["Ammonium", "NH₄⁺"],
+            ["Hydroxide", "OH⁻"],
+            ["Nitrate", "NO₃⁻"],
+            ["Carbonate", "CO₃²⁻"],
+            ["Sulfate", "SO₄²⁻"]
           ]
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Word equation.",
-              "text": "Write the names of the reactants and products."
-            },
-            {
-              "lead": "Formulae.",
-              "text": "Replace each name with its correct formula."
-            },
-            {
-              "lead": "Balance.",
-              "text": "Put numbers in front of formulae until each element has the same number of atoms on both sides."
-            }
+            { "lead": "Write the ions.", "text": "Aluminium oxide has Al³⁺ and O²⁻." },
+            { "lead": "Make the charges cancel.", "text": "Two Al³⁺ give 6+. Three O²⁻ give 6−." },
+            { "lead": "Write the numbers small.", "text": "The formula is **Al₂O₃**. Leave the charges out of the final formula." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "State symbols"
-        },
-        {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "(s) means solid and (l) means liquid.",
-            "(g) means gas. H₂O(g) is water vapour, also called steam.",
-            "(aq) means aqueous: dissolved in water."
+            "Magnesium hydroxide: Mg²⁺ and OH⁻",
+            "One Mg²⁺ is 2+, so it needs two OH⁻",
+            "More than one OH⁻ goes in a bracket: **Mg(OH)₂**"
           ]
         },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "MgOH₂ for magnesium hydroxide", "right": "Mg(OH)₂: the bracket doubles both O and H" },
+            { "wrong": "Writing the charges in the formula, Al₂³⁺O₃²⁻", "right": "Charges help you work it out, then drop them: Al₂O₃" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Iron(II) chloride is made of Fe²⁺ and Cl⁻ ions. What is its formula?",
+          "options": ["FeCl", "FeCl₂", "Fe₂Cl"],
+          "answer": 1,
+          "right": "Right. One 2+ ion needs two 1− ions to cancel.",
+          "wrong": "Not quite. How many 1− charges cancel one 2+ charge?"
+        }
+      ]
+    },
+    {
+      "heading": "Writing equations",
+      "stop": { "emoji": "⚖️", "word": "Balance both sides" },
+      "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) You also write half equations and ionic equations. Those are covered in later topics."
+          "text": "This stop covers writing a reaction as a word equation and as a balanced symbol equation. Atoms are never made or lost, so both sides must have the same atoms."
         },
         {
-          "type": "key-points",
-          "items": [
-            "A word equation uses names. A symbol equation uses formulae.",
-            "Balance an equation with big numbers in front of formulae, never by changing a formula."
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Writing an equation: write the names, swap each name for its formula, balance the atoms, then add state symbols.",
+            "stops": [
+              { "emoji": "📝", "label": "Names", "word": "Word equation" },
+              { "emoji": "🔤", "label": "Formulae", "word": "Swap each name" },
+              { "emoji": "⚖️", "label": "Balance", "word": "Same atoms each side" },
+              { "emoji": "💧", "label": "States", "word": "(s) (l) (g) (aq)" }
+            ]
+          }
+        },
+        {
+          "type": "equation",
+          "label": "Word equation",
+          "formula": "magnesium + oxygen → magnesium oxide",
+          "arrows": [
+            { "point": "magnesium + oxygen", "label": "Reactants" },
+            { "point": "magnesium oxide", "in": "→ magnesium oxide", "label": "Product" }
           ]
+        },
+        {
+          "type": "equation",
+          "label": "Symbol equation",
+          "formula": "2Mg + O₂ → 2MgO",
+          "arrows": [
+            { "point": "2", "in": "2MgO", "label": "Balancing number: you can change it" },
+            { "point": "₂", "label": "Part of the formula: never change it" }
+          ]
+        },
+        { "type": "subheading", "text": "Balancing, one element at a time" },
+        {
+          "type": "worked",
+          "items": [
+            "Nitrogen and hydrogen make ammonia: N₂ + H₂ → NH₃",
+            "Nitrogen: 2 on the left, 1 on the right. Put a 2 in front of NH₃: N₂ + H₂ → 2NH₃",
+            "Hydrogen: 2 × 3 = 6 on the right, so put a 3 in front of H₂: 3 × 2 = 6",
+            "Balanced: **N₂ + 3H₂ → 2NH₃**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Changing H₂O to H₂O₂ to get more oxygen", "right": "That is a different substance. Put a number in front instead" },
+            { "wrong": "Writing O for oxygen gas", "right": "Oxygen gas is O₂, a molecule of two atoms" }
+          ]
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "(s)", "meaning": "Solid." },
+            { "term": "(l)", "meaning": "Liquid. Water itself is H₂O(l)." },
+            { "term": "(g)", "meaning": "Gas. Steam is H₂O(g)." },
+            { "term": "(aq)", "meaning": "Aqueous: dissolved in water." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Sugar is stirred into water until it dissolves. Which state symbol does the sugar now get?",
+          "options": ["(s)", "(l)", "(aq)"],
+          "answer": 2,
+          "right": "Yes. Anything dissolved in water is aqueous, (aq).",
+          "wrong": "Not quite. It is no longer a solid, and it is not a pure liquid. What is it dissolved in?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe the difference between an element and a compound.",
-      "a": "An element contains only one type of atom. A compound contains two or more elements chemically combined in fixed proportions.",
-      "marks": 2
+      "q": "Explain the difference between a compound and a mixture.",
+      "a": "In a compound, the elements are chemically combined in fixed proportions. In a mixture, the substances are not chemically combined, so each keeps its own properties.",
+      "marks": 2,
+      "points": [
+        "Compound: elements **chemically combined** in fixed proportions.",
+        "Mixture: substances **not chemically combined**; each keeps its own properties."
+      ]
     },
     {
-      "q": "How many atoms of each element are there in one unit of Ca(NO₃)₂?",
-      "a": "1 calcium, 2 nitrogen and 6 oxygen.",
-      "marks": 2
+      "q": "Potassium carbonate is K₂CO₃. How many different elements, and how many atoms in total, are in one unit of it?",
+      "a": "3 elements: potassium, carbon and oxygen. 6 atoms: 2 + 1 + 3 = 6.",
+      "marks": 2,
+      "points": [
+        "**3** different elements.",
+        "**6** atoms in total."
+      ]
     },
     {
-      "q": "Name the elements with the symbols Na, Mg and Cl.",
-      "a": "Sodium, magnesium and chlorine.",
-      "marks": 1
+      "q": "Calcium chloride is made of Ca²⁺ and Cl⁻ ions. Write its formula.",
+      "a": "CaCl₂",
+      "marks": 1,
+      "points": ["**CaCl₂**: one 2+ ion cancels two 1− ions."]
+    },
+    {
+      "q": "Name the compound MgCO₃.",
+      "a": "Magnesium carbonate.",
+      "marks": 1,
+      "points": ["Magnesium **carbonate**."]
+    },
+    {
+      "q": "Aluminium burns in oxygen to make aluminium oxide. Balance the equation: Al + O₂ → Al₂O₃",
+      "a": "4Al + 3O₂ → 2Al₂O₃",
+      "marks": 2,
+      "points": [
+        "Correct formulae left unchanged.",
+        "Balanced: **4Al + 3O₂ → 2Al₂O₃**."
+      ]
+    },
+    {
+      "q": "A student balances an equation by changing CO to CO₂. Explain why this is wrong.",
+      "a": "Changing the small number changes the substance. CO₂ is a different compound from CO.",
+      "marks": 1,
+      "points": ["Changing a formula makes a **different substance**; only the numbers in front may change."]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.1.1.1", "AQA T 5.1.1.1"],
       "worked_example": {
-        "exemplar_id": "1df81e3f-4e63-4b21-baad-00202e75aeb5",
-        "source": "AQA jun 2019, Paper 2 (F), Q01.1",
-        "question": "This question is about gases. Match each substance to the description of the substance.\n\nSubstances: air, carbon dioxide, oxygen.\n\nDescriptions: compound, element, hydrocarbon, metal, mixture.",
+        "exemplar_id": "ad042274-dc1c-4cb7-8c1f-51aeac5ad2f7",
+        "source": "AQA jun 2023, Paper 1 (H), Q08.5",
+        "question": "This question is about elements in the periodic table.\n\nBarium (Ba) is an element in Group 2 of the periodic table. Barium reacts with hydrochloric acid.\n\n**Write a balanced symbol equation for the reaction between barium and hydrochloric acid.**",
         "marks": 3,
-        "answer_points": ["Air: mixture", "Carbon dioxide: compound", "Oxygen: element"],
-        "tip": "One mark for each correct match. Only one description can be chosen for each substance."
+        "think": [
+          "A metal and an acid make a salt and hydrogen.",
+          "Group 2 gives Ba²⁺; chloride is Cl⁻. So the salt is BaCl₂.",
+          "Hydrogen gas is H₂. Now count Cl and H on each side and balance."
+        ],
+        "answer_points": [
+          "The salt: **BaCl₂**.",
+          "The gas: **H₂**.",
+          "Balanced: **Ba + 2HCl → BaCl₂ + H₂**."
+        ],
+        "tip": "State symbols are ignored here. Any correct multiple of the balanced equation also scores."
       },
       "extra": [
         {
-          "heading": "Formulae of ionic compounds",
+          "heading": "Half and ionic equations (Higher tier)",
+          "stop": { "emoji": "⚡", "word": "Ions and electrons" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The charges in an ionic compound cancel, so its formula can be worked out from the charges on its ions."
+              "text": "(Higher tier) You also write two shorter kinds of equation. You will use them again in electrolysis and neutralisation."
             },
             {
-              "type": "steps",
+              "type": "rows",
               "items": [
-                {
-                  "lead": "Ions.",
-                  "text": "Aluminium sulfate contains Al³⁺ and SO₄²⁻."
-                },
-                {
-                  "lead": "Balance.",
-                  "text": "Two Al³⁺ give 6+. Three SO₄²⁻ give 6−."
-                },
-                {
-                  "lead": "Write.",
-                  "text": "The formula is Al₂(SO₄)₃. Use brackets round an ion with more than one atom when you need more than one of it."
-                }
+                { "emoji": "✂️", "lead": "Half equation:", "text": "shows electrons, e⁻, being gained or lost. Copper ions gaining electrons: Cu²⁺ + 2e⁻ → Cu." },
+                { "emoji": "🎯", "lead": "Ionic equation:", "text": "shows only the ions that change. Acid and alkali: H⁺(aq) + OH⁻(aq) → H₂O(l)." },
+                { "emoji": "⚖️", "lead": "Balance charge too:", "text": "the total charge is the same on both sides. In the half equation, 2+ and 2− make 0, the same as Cu." }
               ]
-            }
-          ]
-        },
-        {
-          "heading": "Names with mono- and di-",
-          "blocks": [
+            },
             {
-              "type": "list",
-              "items": [
-                "A compound of two non-metals can have a prefix that gives the number of atoms of the second element: **mono-** means one and **di-** means two.",
-                "CO is carbon monoxide, CO₂ is carbon dioxide and SO₂ is sulfur dioxide. SO₂ is not called sulfur oxide."
-              ]
+              "type": "quick-check",
+              "q": "In the half equation Cu²⁺ + 2e⁻ → Cu, what is e⁻?",
+              "options": ["An electron", "An element", "An ion of oxygen"],
+              "answer": 0,
+              "right": "Right. Each e⁻ is one electron, with a charge of 1−.",
+              "wrong": "Not quite. It carries a negative charge and is gained by the copper ion."
             }
           ]
         }
@@ -385,100 +450,92 @@
       "worked_example": {
         "exemplar_id": "7e567291-9c8d-4444-8f0d-dc65879f3e9b",
         "source": "EDEXCEL nov 2021, Paper 1 (F), Q1(a)(ii)",
-        "question": "Fertilisers contain compounds of different elements.\nThree of these elements have the symbols K, N and P.\nUse the periodic table to state the names of these three elements.",
+        "question": "Fertilisers contain compounds of different elements.\n\nThree of these elements have the symbols K, N and P.\n\n**Use the periodic table to state the names of these three elements.**",
         "marks": 2,
-        "answer_points": ["K: potassium", "N: nitrogen", "P: phosphorus"],
-        "tip": "All three correct scores 2 marks. One or two correct scores 1 mark."
-      },
-      "extra": [
-        {
-          "heading": "Formulae of ions",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The formula of an ion has its charge at the top right of the symbol, such as Na⁺ or O²⁻.",
-                "Group 1 metals form ions with a charge of 1+ and Group 2 metals form ions with a charge of 2+.",
-                "Group 6 non-metals form ions with a charge of 2− and Group 7 non-metals form ions with a charge of 1−."
-              ]
-            },
-            {
-              "type": "table",
-              "columns": ["Ion containing more than one atom", "Formula"],
-              "rows": [
-                ["Ammonium", "NH₄⁺"],
-                ["Hydroxide", "OH⁻"],
-                ["Nitrate", "NO₃⁻"],
-                ["Carbonate", "CO₃²⁻"],
-                ["Sulfate", "SO₄²⁻"]
-              ]
-            }
-          ]
-        }
-      ]
+        "think": [
+          "Find each symbol on the periodic table.",
+          "Some symbols don't match the English name, so check rather than guess."
+        ],
+        "answer_points": ["K: **potassium**.", "N: **nitrogen**.", "P: **phosphorus**."],
+        "tip": "All three right scores 2 marks; one or two right scores 1."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR C3.1a"],
       "worked_example": {
-        "exemplar_id": "24a7c2d1-db8b-4005-b003-6ecde11808be",
-        "source": "OCR nov 2021, Paper 1, Q16(a)",
-        "question": "A student investigates the reaction between acids and metals.\n\nThe table shows the names and formulae of the acids and metals the student investigates.\n\nZinc: Zn\nMagnesium: ______\nNitric acid: HNO₃\nHydrochloric acid: ______\n\nComplete the table.",
+        "exemplar_id": "c5e7e1e4-5cf3-4f55-967f-011f6abc409f",
+        "source": "OCR sample null, Paper 1, Q20(b)(i)",
+        "question": "Zinc nitrate, Zn(NO₃)₂, can be made by reacting zinc oxide, ZnO, with nitric acid, HNO₃.\n\nWater, H₂O, is also made.\n\n**Write a balanced symbol equation for this reaction.**",
         "marks": 2,
-        "answer_points": ["Magnesium: Mg", "Hydrochloric acid: HCl"],
-        "tip": "One mark for each correct formula."
-      },
-      "extra": [
-        {
-          "heading": "Formulae of ionic compounds",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "An ionic compound has no overall charge, so the positive and negative charges in its formula cancel."
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Ions.",
-                  "text": "Magnesium chloride contains Mg²⁺ and Cl⁻."
-                },
-                {
-                  "lead": "Balance.",
-                  "text": "One Mg²⁺ has a charge of 2+. It needs two Cl⁻ to give 2−."
-                },
-                {
-                  "lead": "Write.",
-                  "text": "The formula is MgCl₂. A symbol with no number after it means one ion."
-                }
-              ]
-            }
-          ]
-        }
-      ]
+        "think": [
+          "Put the formulae you are given in place: reactants left, products right.",
+          "Count N: there are 2 in Zn(NO₃)₂, so you need 2HNO₃.",
+          "Check H and O: 2 H on each side, 7 O on each side."
+        ],
+        "answer_points": [
+          "Correct formulae in the right places: ZnO + HNO₃ → Zn(NO₃)₂ + H₂O.",
+          "Balanced: **ZnO + 2HNO₃ → Zn(NO₃)₂ + H₂O**."
+        ],
+        "tip": "The balancing mark needs the right formulae first. Join formulae with +, never with \"and\"."
+      }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 2.1.1", "CAIE 3.1.1", "CAIE 3.1.3"],
       "worked_example": {
-        "exemplar_id": "0871b0c6-80e0-4f4d-9198-043c498acb6b",
-        "source": "CAMBRIDGE jun 2024, Paper 42, Q5(c)(i)",
-        "question": "Sulfur is a Group VI element.\nAn acid containing sulfur reacts with sodium hydroxide, NaOH, to form a salt and water. The salt has the formula Na₂SO₃.\nDeduce the formula of this acid.",
+        "exemplar_id": "3a04426b-dee8-4245-bc9c-1c984ff1e9bb",
+        "source": "CAMBRIDGE mar 2025, Paper 42, Q5(b)(iii)",
+        "question": "Manganese forms several oxides. The formulae of some of these oxides are MnO, Mn₂O₃, Mn₃O₄, MnO₂ and Mn₂O₇.\n\n**State the formula of manganese(II) oxide.**",
         "marks": 1,
-        "answer_points": ["H₂SO₃"],
-        "tip": "The two sodium ions in the salt replaced two hydrogen ions in the acid."
+        "think": [
+          "The (II) means the manganese ion is Mn²⁺.",
+          "Oxide is O²⁻. One of each cancels."
+        ],
+        "answer_points": ["**MnO**."],
+        "tip": "The Roman numeral is the metal ion's charge, not the number of metal atoms."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "From a picture to a formula",
+          "stop": { "emoji": "🔍", "word": "Count the atoms" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course asks you to work out a formula from a model or a drawing of a molecule. You don't need the dots and crosses yet: just count each type of atom."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "A molecule of methane: one carbon atom joined to four hydrogen atoms.",
+                "brief": {
+                  "kind": "dot-and-cross",
+                  "smiles": "C",
+                  "atoms": ["C", "H", "H", "H", "H"],
+                  "bonds": [
+                    { "atoms": [0, 1], "order": 1 },
+                    { "atoms": [0, 2], "order": 1 },
+                    { "atoms": [0, 3], "order": 1 },
+                    { "atoms": [0, 4], "order": 1 }
+                  ],
+                  "letter": null
+                }
+              }
+            },
+            {
+              "type": "steps",
               "items": [
-                "Deduce a formula from a diagram or model: count the atoms of each element in one unit, then write the symbols with those numbers.",
-                "A **mixture** contains two or more substances that are not chemically combined. Its parts keep their own properties and can be in any proportions.",
-                "A compound has different properties from the elements in it. A mixture keeps the properties of its parts.",
-                "Know the formulae of the compounds named in the course, for example HCl, H₂SO₄, NaOH, NH₃, CaCO₃, Na₂CO₃, Zn(NO₃)₂ and (NH₄)₂SO₄.",
-                "A Roman numeral in a name gives the charge on the metal ion. Iron(III) oxide is Fe₂O₃ and manganese(II) oxide is MnO."
+                { "lead": "Count each element.", "text": "The drawing has 1 carbon atom and 4 hydrogen atoms." },
+                { "lead": "Write the symbols.", "text": "Carbon first, then hydrogen." },
+                { "lead": "Add the numbers small.", "text": "Leave out a 1. The formula is **CH₄**." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A model of one molecule shows 2 nitrogen atoms joined to 4 hydrogen atoms. What is its formula?",
+              "options": ["N₂H₄", "NH₂", "2NH₄"],
+              "answer": 0,
+              "right": "Right. For a molecule, write the atoms it really has. Don't cancel them down.",
+              "wrong": "Not quite. Write exactly how many of each atom one molecule has."
             }
           ]
         }
@@ -489,51 +546,24 @@
       "worked_example": {
         "exemplar_id": "0f4ab28a-e9f0-4a14-9731-08bf484aed07",
         "source": "EDEXCEL jun 2024, Paper 1 (CR), Q3(b)",
-        "question": "This question is about elements, mixtures and compounds.\nExplain why silicon dioxide is a compound.",
+        "question": "This question is about elements, mixtures and compounds.\n\n**Explain why silicon dioxide is a compound.**",
         "marks": 2,
-        "answer_points": [
-          "It contains two different types of atom (silicon and oxygen)",
-          "The atoms are joined (bonded) together"
+        "think": [
+          "How many different elements are in silicon dioxide?",
+          "Are their atoms chemically joined, or just mixed?"
         ],
-        "tip": "One mark for two different elements and one for them being chemically joined."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Molecule",
-                  "meaning": "Two or more atoms joined together by chemical bonds, such as H₂, O₂ or H₂O."
-                },
-                {
-                  "term": "Mixture",
-                  "meaning": "Two or more substances that are not chemically combined. Each keeps its own properties."
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "To classify a substance, ask how many types of atom it has and whether they are chemically joined.",
-                "One type of atom only: an element.",
-                "Different atoms chemically joined in a fixed ratio: a compound.",
-                "Different substances not chemically joined: a mixture."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "It contains **two different elements**: silicon and oxygen.",
+          "Their atoms are **bonded** (chemically joined) together."
+        ],
+        "tip": "Saying the atoms are held by intermolecular forces or ionic bonds loses the second mark."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "efd2b452-8762-488c-b898-c995f2193a6d",
       "d3a3235b-5b08-49c0-bc09-2b020eb9c8c6",
@@ -546,10 +576,10 @@
       "3c378c51-dda0-4427-a046-af32422d347d"
     ],
     "exemplar_ids": [
-      "1df81e3f-4e63-4b21-baad-00202e75aeb5",
+      "ad042274-dc1c-4cb7-8c1f-51aeac5ad2f7",
       "7e567291-9c8d-4444-8f0d-dc65879f3e9b",
-      "24a7c2d1-db8b-4005-b003-6ecde11808be",
-      "0871b0c6-80e0-4f4d-9198-043c498acb6b",
+      "c5e7e1e4-5cf3-4f55-967f-011f6abc409f",
+      "3a04426b-dee8-4245-bc9c-1c984ff1e9bb",
       "0f4ab28a-e9f0-4a14-9731-08bf484aed07"
     ]
   }

@@ -9,3 +9,12 @@
 - **Hard for a beginner**: no picture of how dilution changes a strong and a weak acid differently; jargon ("degree of dissociation") defined but not used.
 - **Checks**: three checks without marking points; no worked examples.
 - **Road**: no stops, key-points in every section, a table, no quick checks; extras headed "Detail this course asks for".
+
+## Check
+
+- Worked every sum by hand: pKa conversions, lactic acid pH, the [H⁺] practice at both ends (1.73 and 6.36 × 10⁻³), Ka from pH and from a mass, the stronger-weak-acid quadratic (true [H⁺] 0.0100) and all five checks are right.
+- The dilution bar chart's weak-acid values are shortcut values (the ×100 point is 4.04 solved exactly), so the text under it now says the shortcut was used.
+- Every audit line is fixed: units, the full Ka expression, new numbers, working back, Ka from a mass, → against ⇌, the approximation limits moved to the OCR extra, and a picture and quick check in the Edexcel extra.
+- The expression tip holds: one AQA scheme refuses [H⁺]² ÷ [HA] when asked for the expression; the others accept it only inside a calculation.
+- No check or quick check copies a pack question; the three worked examples match their pack questions and schemes.
+- Signed.

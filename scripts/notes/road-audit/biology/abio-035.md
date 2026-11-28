@@ -10,3 +10,12 @@
 - **Hard for a beginner**: condensation, hydrolysis and pentose are used before they are explained; no picture of how purines and pyrimidines sort, and no practice.
 - **Maths**: none. Base-pairing sums (A = T, so G = C = (100 − 2 × A) ÷ 2) are added with a worked sum and a practice.
 - **Format**: no stops, key-points used, extras headed "Detail this course asks for", checks lack marking points, no worked examples though every course has usable questions.
+
+## Check
+
+- Every audit line is fixed in the note: 5′ and 3′ carbons, purine–pyrimidine width, hydrogen-bond counts, the purine sort, the full purification method with reasons, mRNA as codons, ATP and purification moved to their courses' extras.
+- Sums checked by hand: 31% A gives 19% G, 22% T gives 28% C, 5′-ACG-3′ has 8 hydrogen bonds, 5′-GATTC-3′ pairs with 3′-CTAAG-5′ by 12, and n nucleotides need n − 1 waters (29 and 119).
+- Practice checked at both ends: 15% A gives 35% G and 35% A gives 15% G, always a whole number.
+- Tips checked against every scheme: the misplaced phosphodiester bond and "proteins in DNA" are both refused by a scheme, and no other scheme accepts them.
+- Worked examples match their pack questions and schemes; no check or quick check copies a pack question or its numbers.
+- No changes needed. Signed.

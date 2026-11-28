@@ -3,365 +3,503 @@
   "concept_id": "achem-041",
   "subject": "chemistry",
   "title": "Buffer solutions",
-  "key_idea": "A buffer solution keeps its pH almost constant when small amounts of acid or alkali are added, or when it is diluted. An acidic buffer holds a weak acid and its conjugate base, and the pH is found from Ka and the ratio of the two.",
+  "key_idea": "A buffer keeps its pH almost steady when a little acid or alkali is added. An acidic buffer holds large amounts of a weak acid and its conjugate base. Its pH comes from **[H⁺] = Ka × [HA] ÷ [A⁻]**, so it depends on their ratio.",
   "sections": [
     {
-      "heading": "What a buffer is and how to make one",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A buffer needs a reservoir of both a weak acid and its conjugate base. This section covers the definition and two ways to make one."
+          "text": "Some solutions must keep a steady pH: your blood, a shampoo, a reaction in a lab. A buffer does that job. It soaks up small amounts of added acid or alkali, so the pH barely moves."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Buffer solution",
-              "meaning": "A solution that minimises changes in pH when small amounts of acid or base are added."
-            },
-            {
-              "term": "Acidic buffer",
-              "meaning": "A weak acid and its conjugate base, usually supplied as a salt."
-            },
-            {
-              "term": "Basic buffer",
-              "meaning": "A weak base and its conjugate acid, usually supplied as a salt."
-            }
+            { "term": "Buffer solution", "meaning": "A solution that **minimises** changes in pH when small amounts of acid or alkali are added." },
+            { "term": "Conjugate base", "meaning": "What a weak acid becomes when it loses H⁺: HA gives A⁻." },
+            { "term": "Acidic buffer", "meaning": "A weak acid and its conjugate base, often added as a salt such as CH₃COONa." },
+            { "term": "Basic buffer", "meaning": "A weak base and its conjugate acid, such as NH₃ and NH₄⁺." },
+            { "term": "Reservoir", "meaning": "A large store of one component, so a small addition hardly dents it." }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "It also keeps its pH approximately constant when diluted.",
-            "It works only for small additions. A large amount of acid or alkali uses up one component and the pH then changes."
+            { "emoji": "🛡️", "lead": "Resists, not prevents:", "text": "the pH still changes a little." },
+            { "emoji": "🥄", "lead": "Small amounts only:", "text": "add too much and one component runs out. Then the pH changes sharply." },
+            { "emoji": "💧", "lead": "Dilution too:", "text": "a buffer's pH stays almost the same when water is added." }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Method", "Example", "What is in the buffer"],
-          "rows": [
-            ["Weak acid + a salt of that acid", "CH₃COOH + CH₃COONa", "CH₃COOH and CH₃COO⁻"],
-            [
-              "Excess weak acid + strong alkali",
-              "Excess CH₃COOH + NaOH",
-              "Unreacted CH₃COOH and the CH₃COO⁻ formed"
-            ],
-            ["Weak base + a salt of that base", "NH₃ + NH₄Cl", "NH₃ and NH₄⁺"]
-          ]
+          "type": "quick-check",
+          "q": "Which best describes a buffer solution?",
+          "options": [
+            "A solution whose pH stays exactly the same whatever is added",
+            "A solution that minimises pH change when small amounts of acid or alkali are added",
+            "A solution that always has pH 7"
+          ],
+          "answer": 1,
+          "right": "Right. It resists change, for small additions only.",
+          "wrong": "Not quite. A buffer's pH does move a little, and it can be any pH."
+        }
+      ]
+    },
+    {
+      "heading": "Making a buffer",
+      "stop": { "emoji": "🧪", "word": "Acid plus partner" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows the mixtures that make a buffer. Every one holds a weak acid and its conjugate base together, or a weak base and its conjugate acid."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "With excess weak acid and alkali, the alkali reacts with some of the acid to make its salt. What is left over is the weak acid.",
-            "The pH is set by the ratio [acid] : [conjugate base], and this is chosen by the amounts mixed."
+            { "emoji": "1️⃣", "lead": "Weak acid + its salt:", "text": "for example CH₃COOH with CH₃COONa. The salt supplies plenty of CH₃COO⁻." },
+            { "emoji": "2️⃣", "lead": "Excess weak acid + a strong alkali:", "text": "for example excess CH₃COOH with NaOH. The NaOH turns some acid into CH₃COO⁻. The rest stays as CH₃COOH." },
+            { "emoji": "3️⃣", "lead": "Weak base + its salt:", "text": "for example NH₃ with NH₄Cl. This is a basic buffer." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "A buffer needs a weak acid and its conjugate base together.",
-            "It can be made from the acid and its salt, or from excess weak acid and alkali."
+          "type": "equation",
+          "label": "Partly neutralising a weak acid",
+          "formula": "CH₃COOH + NaOH → CH₃COONa + H₂O",
+          "arrows": [
+            { "point": "CH₃COOH", "label": "In excess: some is left" },
+            { "point": "CH₃COONa", "label": "Salt: the conjugate base" }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort six mixtures into those that form a buffer and those that do not.",
+            "prompt": "Does each mixture form a buffer?",
+            "groups": ["Buffer", "Not a buffer"],
+            "items": [
+              { "text": "CH₃COOH + CH₃COONa", "group": 0 },
+              { "text": "NH₃ + NH₄Cl", "group": 0 },
+              { "text": "Excess HCOOH + NaOH", "group": 0 },
+              { "text": "HCl + NaCl", "group": 1 },
+              { "text": "Excess NaOH + CH₃COOH", "group": 1 },
+              { "text": "HNO₃ + NaNO₃", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does a mixture of hydrochloric acid and sodium chloride not act as a buffer?",
+          "options": [
+            "HCl is a strong acid, so there is no weak acid equilibrium to shift",
+            "Sodium chloride is insoluble",
+            "The mixture has a pH above 7"
+          ],
+          "answer": 0,
+          "right": "Right. HCl is fully dissociated, and Cl⁻ won't take back H⁺, so nothing soaks up additions.",
+          "wrong": "Not quite. A buffer needs a weak acid and its conjugate base. Is HCl weak?"
         }
       ]
     },
     {
       "heading": "How a buffer works",
+      "stop": { "emoji": "🛡️", "word": "Soak up additions" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The two components are the weak acid and its conjugate base. Each removes one of the possible additions."
+          "text": "This stop explains, with equations, how a buffer removes what you add. Each component deals with one kind of addition."
         },
         {
           "type": "equation",
-          "label": "Acid buffer equilibrium",
-          "formula": "CH₃COOH(aq) ⇌ H⁺(aq) + CH₃COO⁻(aq)",
+          "label": "The buffer equilibrium",
+          "formula": "HA(aq) ⇌ H⁺(aq) + A⁻(aq)",
           "arrows": [
-            {
-              "point": "CH₃COOH",
-              "label": "Weak acid, in large amount"
-            },
-            {
-              "point": "CH₃COO⁻",
-              "label": "Conjugate base, from the salt"
-            }
+            { "point": "HA", "label": "Weak acid: large reservoir" },
+            { "point": "A⁻", "label": "Conjugate base: large reservoir" }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "**Acid added:** extra H⁺ reacts with the conjugate base. CH₃COO⁻ + H⁺ → CH₃COOH. The equilibrium shifts left, and [H⁺] hardly changes.",
-            "**Alkali added:** OH⁻ reacts with H⁺ to make water. The weak acid then dissociates to replace the H⁺ removed. The equilibrium shifts right, and [H⁺] hardly changes.",
-            "The ratio [CH₃COOH] : [CH₃COO⁻] changes only slightly, so the pH changes only slightly."
+            { "emoji": "🍋", "lead": "Acid added:", "text": "the conjugate base reacts with the extra H⁺. A⁻ + H⁺ → HA. The equilibrium shifts **left**." },
+            { "emoji": "🧼", "lead": "Alkali added:", "text": "OH⁻ reacts with H⁺: H⁺ + OH⁻ → H₂O. Then HA dissociates to replace it, so the equilibrium shifts **right**. Overall, HA + OH⁻ → A⁻ + H₂O." },
+            { "emoji": "⚖️", "lead": "Why the pH barely moves:", "text": "both reservoirs are large, so the **ratio [HA] : [A⁻]** hardly changes, and neither does [H⁺]." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "A sequencing activity. Put the steps of buffer action when acid is added into order.",
-            "prompt": "Put the steps in order when a little acid is added to an ethanoic acid buffer.",
+            "alt": "Put the steps of buffer action in order when a little acid is added to an ethanoic acid buffer.",
+            "prompt": "A little acid is added to a CH₃COOH / CH₃COO⁻ buffer. Put the steps in order.",
             "steps": [
-              "Acid is added, so [H⁺] rises",
+              "The added acid raises [H⁺]",
               "H⁺ reacts with CH₃COO⁻ to make CH₃COOH",
               "The equilibrium CH₃COOH ⇌ H⁺ + CH₃COO⁻ shifts left",
-              "[H⁺] returns to almost its original value",
+              "[H⁺] returns almost to its starting value",
               "The pH changes only very slightly"
             ]
           }
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "A basic buffer"
+        },
+        {
+          "type": "rows",
           "items": [
-            "A **basic buffer** such as NH₃ / NH₄⁺ works in the same way: NH₄⁺ gives up H⁺ when alkali is added, and NH₃ takes up H⁺ when acid is added.",
-            "The pair NH₃ / NH₄⁺ is a weak base with its conjugate acid."
+            { "emoji": "🍋", "lead": "Acid added:", "text": "NH₃ + H⁺ → NH₄⁺." },
+            { "emoji": "🧼", "lead": "Alkali added:", "text": "NH₄⁺ + OH⁻ → NH₃ + H₂O." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "Dilution changes [HA] and [A⁻] by the same factor. Their ratio stays the same, so the pH hardly changes."
+        },
+        {
+          "type": "tip",
+          "text": "Say the conjugate base **reacts with** or accepts the added H⁺, and that the ratio of acid to salt stays nearly constant. One mark scheme refuses \"the H⁺ ions neutralise the propanoate\"."
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "The conjugate base removes added H⁺. The weak acid replaces H⁺ removed by alkali.",
-            "The ratio of acid to base barely changes, so the pH barely changes."
+            { "wrong": "Saying the weak acid removes added H⁺", "right": "The conjugate base, A⁻, removes added H⁺" },
+            { "wrong": "Saying the pH stays exactly the same", "right": "It changes only slightly" },
+            { "wrong": "Leaving out the equations", "right": "Write A⁻ + H⁺ → HA and HA + OH⁻ → A⁻ + H₂O" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A little NaOH is added to an HA / A⁻ buffer. What happens?",
+          "options": [
+            "HA reacts with the OH⁻ to make A⁻ and water",
+            "A⁻ reacts with the OH⁻",
+            "The OH⁻ stays in solution and the pH rises sharply"
+          ],
+          "answer": 0,
+          "right": "Right. HA is the reservoir that removes OH⁻.",
+          "wrong": "Not quite. Which component can give up H⁺ to an OH⁻ ion?"
         }
       ]
     },
     {
-      "heading": "Calculating the pH of an acidic buffer",
+      "heading": "The pH of a buffer",
+      "stop": { "emoji": "🧮", "word": "Use the ratio" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The pH comes from Ka and the ratio of weak acid to conjugate base. The approximations are the same as for weak acids."
+          "text": "This stop works out a buffer's pH. Start from Ka = [H⁺][A⁻] ÷ [HA], but this time [H⁺] and [A⁻] are **not** equal, because the A⁻ comes mostly from the salt."
         },
         {
           "type": "equation",
-          "label": "Hydrogen ion concentration of a buffer",
+          "label": "H⁺ in a buffer",
           "formula": "[H⁺] = Ka × [HA] ÷ [A⁻]",
           "arrows": [
-            {
-              "point": "Ka",
-              "label": "Acid dissociation constant (mol/dm³)"
-            },
-            {
-              "point": "[HA]",
-              "label": "Concentration of weak acid (mol/dm³)"
-            },
-            {
-              "point": "[A⁻]",
-              "label": "Concentration of conjugate base (mol/dm³)"
-            }
+            { "point": "Ka", "label": "Units: mol dm⁻³" },
+            { "point": "[HA]", "label": "Weak acid in the buffer" },
+            { "point": "[A⁻]", "label": "Conjugate base in the buffer" }
+          ],
+          "where": ["So little HA dissociates that [HA] is the acid's concentration and [A⁻] is the salt's."]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A buffer holds 0.150 mol dm⁻³ HA and 0.0900 mol dm⁻³ NaA. Ka = 2.40 × 10⁻⁵ mol dm⁻³.",
+            "[H⁺] = 2.40 × 10⁻⁵ × 0.150 ÷ 0.0900 = 4.00 × 10⁻⁵ mol dm⁻³",
+            "pH = −log₁₀(4.00 × 10⁻⁵) = **4.40**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Both are in the same volume, so you can use moles instead of concentrations: the volume cancels. When [HA] = [A⁻], [H⁺] = Ka and **pH = pKa**."
+        },
+        {
+          "type": "subheading",
+          "text": "Made from excess acid and alkali"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "40.0 cm³ of 0.200 mol dm⁻³ HA (Ka = 2.40 × 10⁻⁵) is mixed with 25.0 cm³ of 0.200 mol dm⁻³ NaOH.",
+            "n(HA) = 0.200 × 0.0400 = 0.00800 mol; n(OH⁻) = 0.200 × 0.0250 = 0.00500 mol",
+            "A⁻ formed = 0.00500 mol; HA left = 0.00800 − 0.00500 = 0.00300 mol",
+            "[H⁺] = 2.40 × 10⁻⁵ × 0.00300 ÷ 0.00500 = 1.44 × 10⁻⁵ mol dm⁻³",
+            "pH = −log₁₀(1.44 × 10⁻⁵) = **4.84**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the hydrogen ion concentration of a buffer from Ka and the two concentrations, with new numbers each time.",
+            "question": "A buffer has Ka = {k} × 10⁻⁵ mol dm⁻³, [HA] = {a} mol dm⁻³ and [A⁻] = {b} mol dm⁻³. Calculate [H⁺], in units of 10⁻⁵ mol dm⁻³.",
+            "variables": [
+              { "id": "k", "min": 2, "max": 6, "step": 1 },
+              { "id": "a", "min": 0.1, "max": 0.5, "step": 0.1 },
+              { "id": "b", "min": 0.1, "max": 0.5, "step": 0.1 }
+            ],
+            "answer": { "formula": "k*a/b", "unit": "× 10⁻⁵ mol dm⁻³", "decimals": 2, "tolerance_percent": 1 },
+            "working": [
+              "[H⁺] = Ka × [HA] ÷ [A⁻] = {k} × 10⁻⁵ × {a} ÷ {b}",
+              "[H⁺] = **{answer}** × 10⁻⁵ mol dm⁻³",
+              "Then pH = −log₁₀[H⁺]."
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Using √(Ka × [HA]) for a buffer", "right": "That is for a weak acid alone. A buffer needs Ka × [HA] ÷ [A⁻]" },
+            { "wrong": "Using the starting moles of acid after adding NaOH", "right": "Subtract what the NaOH used up" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A buffer has equal concentrations of HA and A⁻. The acid's pKa is 4.65. What is the pH?",
+          "options": ["4.65", "9.30", "2.33"],
+          "answer": 0,
+          "right": "Right. [HA] ÷ [A⁻] = 1, so [H⁺] = Ka and pH = pKa.",
+          "wrong": "Not quite. Put [HA] = [A⁻] into the equation. What is left?"
+        }
+      ]
+    },
+    {
+      "heading": "Adding to a buffer, and designing one",
+      "stop": { "emoji": "➕", "word": "Shift the ratio" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop finds the new pH after a little acid or alkali goes in. Then it runs the sum backwards to build a buffer with a chosen pH."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Concentrations",
-              "text": "Find [HA] and [A⁻] in the mixture. Use moles divided by the total volume."
-            },
-            {
-              "lead": "[H⁺]",
-              "text": "Substitute into [H⁺] = Ka × [HA] ÷ [A⁻]."
-            },
-            {
-              "lead": "pH",
-              "text": "pH = −log₁₀[H⁺]."
-            }
+            { "lead": "Moles of HA and A⁻ in the buffer", "text": "Concentration × volume in dm³." },
+            { "lead": "Adjust them", "text": "Added OH⁻: HA goes **down** by that amount and A⁻ goes **up**. Added H⁺: the other way round." },
+            { "lead": "Use the new ratio", "text": "[H⁺] = Ka × n(HA) ÷ n(A⁻), then take −log₁₀." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "100 cm³ of buffer holds 0.0100 mol HA and 0.0100 mol A⁻. Ka = 3.00 × 10⁻⁵ mol dm⁻³.",
+            "Before: [H⁺] = Ka, so pH = −log₁₀(3.00 × 10⁻⁵) = 4.52",
+            "Add 0.00100 mol NaOH: HA = 0.00900 mol, A⁻ = 0.0110 mol",
+            "[H⁺] = 3.00 × 10⁻⁵ × 0.00900 ÷ 0.0110 = 2.4545 × 10⁻⁵ mol dm⁻³",
+            "pH = −log₁₀(2.4545 × 10⁻⁵) = **4.61**, a rise of only 0.09"
           ]
         },
         {
           "type": "paragraph",
-          "text": "A buffer with 0.100 mol/dm³ CH₃COOH and 0.200 mol/dm³ CH₃COO⁻ (Ka = 1.74 × 10⁻⁵): [H⁺] = 1.74 × 10⁻⁵ × 0.500 = 8.7 × 10⁻⁶ mol/dm³, pH = 5.06."
+          "text": "Add the same NaOH to 100 cm³ of pure water instead and [OH⁻] = 0.0100 mol dm⁻³. The pH jumps from 7 to **12.00**."
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "A buffer of a chosen pH"
+        },
+        {
+          "type": "worked",
           "items": [
-            "The [A⁻] is taken as the concentration of the salt, because the acid is only slightly dissociated.",
-            "To make a buffer of a chosen pH, find [H⁺] = 10^(−pH), then the ratio [A⁻] ÷ [HA] = Ka ÷ [H⁺].",
-            "When [HA] = [A⁻], [H⁺] = Ka and pH = pKa."
+            "Make 250 cm³ of buffer at pH 5.00 from 0.200 mol dm⁻³ HA (Ka = 2.40 × 10⁻⁵) and solid NaA (Mᵣ = 110.0).",
+            "[H⁺] = 10⁻⁵·⁰⁰ = 1.00 × 10⁻⁵ mol dm⁻³",
+            "[A⁻] = Ka × [HA] ÷ [H⁺] = 2.40 × 10⁻⁵ × 0.200 ÷ 1.00 × 10⁻⁵ = 0.480 mol dm⁻³",
+            "n(NaA) = 0.480 × 0.250 = 0.120 mol",
+            "Mass = 0.120 × 110.0 = **13.2 g**"
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "[H⁺] = Ka × [HA] ÷ [A⁻].",
-            "pH = pKa when the acid and its conjugate base have equal concentrations."
-          ]
+          "type": "tip",
+          "text": "Mark schemes also accept pH = pKa + log([A⁻] ÷ [HA]), the Henderson–Hasselbalch form. Using √(Ka × [HA]) here scores none of the pH marks."
+        },
+        {
+          "type": "quick-check",
+          "q": "A buffer holds 0.020 mol HA and 0.020 mol A⁻. A little HCl, 0.002 mol, is added. Which is now true?",
+          "options": ["n(HA) = 0.022 and n(A⁻) = 0.018", "n(HA) = 0.018 and n(A⁻) = 0.022", "Nothing changes"],
+          "answer": 0,
+          "right": "Right. A⁻ + H⁺ → HA, so A⁻ falls and HA rises by 0.002 mol. The pH falls slightly.",
+          "wrong": "Not quite. Added H⁺ reacts with A⁻. Which goes up and which goes down?"
         }
       ]
     },
     {
-      "heading": "Buffers in the body and in everyday life",
+      "heading": "Buffers at work",
+      "stop": { "emoji": "🩸", "word": "Blood and beyond" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Buffers hold the pH steady where a change would do harm."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Blood plasma is kept at pH 7.35 to 7.45 by the carbonic acid-hydrogencarbonate buffer, H₂CO₃ / HCO₃⁻.",
-            "Excess H⁺ reacts with HCO₃⁻ to form H₂CO₃, which breaks down to CO₂ and water. The CO₂ is breathed out.",
-            "Excess OH⁻ reacts with H⁺, and H₂CO₃ dissociates to replace the H⁺.",
-            "Buffers are also used in foods, shampoos and medicines, to keep the pH constant."
-          ]
+          "text": "This stop covers the buffer in your blood and other everyday uses. Blood plasma must stay between **pH 7.35 and 7.45**."
         },
         {
           "type": "equation",
-          "label": "Blood buffer",
+          "label": "The blood buffer",
           "formula": "H₂CO₃(aq) ⇌ H⁺(aq) + HCO₃⁻(aq)",
           "arrows": [
-            {
-              "point": "H₂CO₃",
-              "label": "Carbonic acid"
-            },
-            {
-              "point": "HCO₃⁻",
-              "label": "Hydrogencarbonate ion"
-            }
+            { "point": "H₂CO₃", "label": "Carbonic acid: the weak acid" },
+            { "point": "HCO₃⁻", "label": "Hydrogencarbonate: conjugate base" }
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "What happens to extra acid in the blood: hydrogencarbonate ions take up the extra H⁺ to form carbonic acid, which breaks down to carbon dioxide and water, and the carbon dioxide is breathed out.",
+            "stops": [
+              { "emoji": "🍋", "label": "Extra H⁺", "word": "Enters blood" },
+              { "emoji": "🤝", "label": "HCO₃⁻ + H⁺", "word": "Makes H₂CO₃" },
+              { "emoji": "🫧", "label": "H₂CO₃", "word": "To CO₂ + H₂O" },
+              { "emoji": "🫁", "label": "CO₂", "word": "Breathed out" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "Blood is kept near pH 7.4 by H₂CO₃ / HCO₃⁻.",
-            "Buffers are used wherever pH must stay constant."
+            { "emoji": "🍋", "lead": "Extra acid:", "text": "HCO₃⁻ + H⁺ → H₂CO₃. The equilibrium shifts left." },
+            { "emoji": "🧼", "lead": "Extra alkali:", "text": "H₂CO₃ + OH⁻ → HCO₃⁻ + H₂O. The equilibrium shifts right." },
+            { "emoji": "🧴", "lead": "Other uses:", "text": "shampoos, foods, medicines and biological experiments, and buffers of known pH to calibrate a pH meter." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Hard exercise adds lactic acid to the blood. Which species removes the extra H⁺?",
+          "options": ["HCO₃⁻", "H₂CO₃", "CO₂"],
+          "answer": 0,
+          "right": "Right. HCO₃⁻ is the conjugate base, so it takes up H⁺ to form H₂CO₃.",
+          "wrong": "Not quite. Extra acid is removed by the conjugate base. Which one is that?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain how a mixture of ethanoic acid and sodium ethanoate resists a change in pH when a small amount of hydrochloric acid is added.",
-      "a": "Ethanoate ions react with the added H⁺ to form ethanoic acid: CH₃COO⁻ + H⁺ → CH₃COOH. The equilibrium shifts left, so [H⁺] and pH hardly change.",
-      "marks": 3
+      "q": "State what a buffer solution does, and what an acidic buffer contains.",
+      "a": "It minimises changes in pH when small amounts of acid or alkali are added. An acidic buffer contains a weak acid and its conjugate base, for example as its salt.",
+      "marks": 2,
+      "points": ["**Minimises pH change** when small amounts of acid or alkali are added.", "A **weak acid** and its **conjugate base** (or salt)."]
     },
     {
-      "q": "Calculate the pH of a buffer containing 0.200 mol/dm³ CH₃COOH and 0.100 mol/dm³ CH₃COONa (Ka = 1.74 × 10⁻⁵ mol/dm³).",
-      "a": "[H⁺] = 1.74 × 10⁻⁵ × 0.200 ÷ 0.100 = 3.48 × 10⁻⁵ mol/dm³; pH = 4.46.",
-      "marks": 3
+      "q": "Write equations to show how a mixture of NH₃ and NH₄Cl removes small amounts of added acid and added alkali.",
+      "a": "Added acid: NH₃ + H⁺ → NH₄⁺. Added alkali: NH₄⁺ + OH⁻ → NH₃ + H₂O.",
+      "marks": 2,
+      "points": ["**NH₃ + H⁺ → NH₄⁺**.", "**NH₄⁺ + OH⁻ → NH₃ + H₂O**."]
     },
     {
-      "q": "State how a buffer is made from a weak acid and a strong alkali, and why the alkali must not be in excess.",
-      "a": "Add alkali to an excess of the weak acid. Some acid forms its salt and the rest stays as acid. If the alkali were in excess, no weak acid would remain to give a buffer.",
-      "marks": 3
+      "q": "500 cm³ of buffer holds 0.0400 mol of a weak acid HA (pKa = 4.20) and 0.0250 mol of NaA. Calculate its pH.",
+      "a": "Ka = 10⁻⁴·²⁰ = 6.31 × 10⁻⁵ mol dm⁻³. [H⁺] = 6.31 × 10⁻⁵ × 0.0400 ÷ 0.0250 = 1.01 × 10⁻⁴ mol dm⁻³. pH = 4.00.",
+      "marks": 3,
+      "points": ["Ka = **6.31 × 10⁻⁵** mol dm⁻³.", "[H⁺] = Ka × n(HA) ÷ n(A⁻) = **1.01 × 10⁻⁴** mol dm⁻³.", "pH = **4.00**."]
+    },
+    {
+      "q": "50.0 cm³ of 0.120 mol dm⁻³ weak acid HA (Ka = 7.00 × 10⁻⁵ mol dm⁻³) is mixed with 20.0 cm³ of 0.100 mol dm⁻³ NaOH. Calculate the pH of the buffer formed.",
+      "a": "n(HA) = 0.00600 mol; n(OH⁻) = 0.00200 mol. A⁻ = 0.00200 mol and HA left = 0.00400 mol. [H⁺] = 7.00 × 10⁻⁵ × 0.00400 ÷ 0.00200 = 1.40 × 10⁻⁴ mol dm⁻³, so pH = 3.85.",
+      "marks": 3,
+      "points": ["n(A⁻) = **0.00200 mol** and n(HA) left = **0.00400 mol**.", "[H⁺] = **1.40 × 10⁻⁴** mol dm⁻³.", "pH = **3.85**."]
+    },
+    {
+      "q": "Explain why the pH of a buffer hardly changes when it is diluted with water.",
+      "a": "Dilution lowers [HA] and [A⁻] by the same factor. Their ratio stays the same, so [H⁺] = Ka × [HA] ÷ [A⁻] stays almost the same.",
+      "marks": 2,
+      "points": ["[HA] and [A⁻] fall by the **same factor**.", "The **ratio** is unchanged, so [H⁺] and pH barely change."]
     }
   ],
   "boards": {
     "ocr_alevel": {
       "spec_codes": ["OCR 5.1.3i", "OCR 5.1.3j", "OCR 5.1.3k", "OCR 5.1.3l", "OCR 5.1.3m"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "The role of the conjugate pair in pH control must be explained, and the pH of a buffer must be calculated from Ka and the equilibrium concentrations of the conjugate pair."
-            },
-            {
-              "type": "list",
-              "items": [
-                "The blood buffer keeps plasma between pH 7.35 and 7.45.",
-                "In the blood buffer, H₂CO₃ is the weak acid and HCO₃⁻ is its conjugate base."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "28b538dc-75eb-45f5-b82d-ef1ece95654e",
+        "source": "OCR jun 2022, Paper 1, Q19(b)(ii)",
+        "question": "This question is about acids and buffer solutions.\n\nGlycolic acid, HOCH₂COOH (pKa = 3.83), is a weak monobasic acid used in some skincare products.\n\nA buffer solution is prepared by adding 60.0 cm³ of 0.750 mol dm⁻³ glycolic acid to 40.0 cm³ of 0.625 mol dm⁻³ potassium hydroxide, KOH.\n\n**Calculate the pH of the buffer solution that has been prepared. Give your answer to 2 decimal places.**",
+        "marks": 4,
+        "think": [
+          "Moles of acid and of KOH at the start.",
+          "KOH turns that many moles of acid into its salt. Subtract to find the acid left.",
+          "Ka = 10⁻³·⁸³, then [H⁺] = Ka × n(HA) ÷ n(A⁻)."
+        ],
+        "answer_points": [
+          "n(HOCH₂COOH) = 0.750 × 0.0600 = **0.0450 mol** and n(KOH) = 0.625 × 0.0400 = **0.0250 mol**.",
+          "In the buffer: n(HOCH₂COOH) = 0.0450 − 0.0250 = **0.0200 mol** and n(HOCH₂COO⁻) = **0.0250 mol**.",
+          "Ka = 10⁻³·⁸³ = **1.479 × 10⁻⁴** mol dm⁻³.",
+          "[H⁺] = 1.479 × 10⁻⁴ × 0.0200 ÷ 0.0250 = 1.183 × 10⁻⁴ mol dm⁻³, so pH = **3.93**."
+        ],
+        "tip": "Using the starting moles of acid, without taking away the KOH, gives 3.57 and loses a mark."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 12.18", "EDEX 12.19", "EDEX 12.20", "EDEX 12.21", "EDEX 12.24"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "subheading",
-              "text": "Preparing a buffer of a given pH"
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Find [H⁺]",
-                  "text": "[H⁺] = 10^(−pH)."
-                },
-                {
-                  "lead": "Find the ratio",
-                  "text": "[A⁻] ÷ [HA] = Ka ÷ [H⁺]."
-                },
-                {
-                  "lead": "Choose amounts",
-                  "text": "Choose concentrations or volumes of acid and salt in this ratio."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "For pH 4.46 with Ka = 1.74 × 10⁻⁵, [H⁺] = 3.5 × 10⁻⁵, so [A⁻] ÷ [HA] = 0.50. Use twice as much acid as salt."
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "4bf79789-6fe0-4ebf-a4c9-9bbb58f53668",
+        "source": "EDEXCEL jun 2025, Paper 3, Q8(d)(ii)",
+        "question": "This question is about weak acids.\n\nA solution containing propanoic acid and sodium propanoate forms a buffer.\n\n**Explain why there is no significant change in pH when a small amount of hydrochloric acid, HCl(aq), is added to this buffer.**",
+        "marks": 3,
+        "think": [
+          "The buffer holds a large store of propanoate ions, and of propanoic acid.",
+          "Propanoate ions accept the H⁺ from the HCl.",
+          "The amounts change so little that the acid : salt ratio, which sets the pH, stays nearly constant."
+        ],
+        "answer_points": [
+          "There is a **large reservoir** of propanoate ions (and of propanoic acid).",
+          "Propanoate ions **accept protons** from the HCl: CH₃CH₂COO⁻ + H⁺ → CH₃CH₂COOH.",
+          "The changes are small, so the **ratio of acid to salt stays nearly constant**, and the pH depends on this ratio."
+        ],
+        "tip": "Saying the equilibrium moves to the left, forming propanoic acid, is also credited. \"The H⁺ ions neutralise the propanoate\" is not."
+      }
     },
     "aqa_alevel": {
       "spec_codes": ["AQA 3.1.12.6"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Acidic buffers contain a weak acid and the salt of that weak acid.",
-                "Basic buffers contain a weak base and the salt of that weak base.",
-                "Calculation is required for acidic buffers; the action of basic buffers is explained qualitatively."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "2fc4412e-546d-4d62-818a-a2ee3d2e1b51",
+        "source": "AQA jun 2018, Paper 1, Q05.6",
+        "question": "Hydrochloric acid is a strong acid and ethanoic acid is a weak acid.\n\nA buffer solution contains 0.025 mol of sodium ethanoate dissolved in 500 cm³ of 0.0700 mol dm⁻³ ethanoic acid at 25 °C. A sample of 5.00 cm³ of 2.00 mol dm⁻³ hydrochloric acid is added to this buffer solution.\n\nFor ethanoic acid, Ka = 1.76 × 10⁻⁵ mol dm⁻³ at 25 °C.\n\n**Calculate the pH of the solution formed.**",
+        "marks": 5,
+        "think": [
+          "Moles of HCl added, and moles of ethanoic acid in 500 cm³.",
+          "Added H⁺ turns ethanoate into ethanoic acid: take it from one, add it to the other.",
+          "[H⁺] = Ka × n(acid) ÷ n(ethanoate), then −log, to 2 decimal places."
+        ],
+        "answer_points": [
+          "n(HCl) = **0.0100 mol** and n(CH₃COOH) = **0.0350 mol**.",
+          "n(CH₃COO⁻) = 0.025 − 0.0100 = **0.015 mol**.",
+          "n(CH₃COOH) = 0.0350 + 0.0100 = **0.045 mol**.",
+          "[H⁺] = 1.76 × 10⁻⁵ × 0.045 ÷ 0.015 = **5.28 × 10⁻⁵** mol dm⁻³.",
+          "pH = **4.28**."
+        ],
+        "tip": "The pH must be to 2 decimal places. Taking 0.0700 as the moles of acid gives 4.03 and loses two marks."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 25.1.5", "CAIE 25.1.6"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Explanations of buffer action must use chemical equations.",
-                "Uses of buffers include the role of HCO₃⁻ in controlling the pH of blood."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "382cad2e-c102-40ee-ac5b-020550b63d81",
+        "source": "CAMBRIDGE nov 2024, Paper 41, Q1(a)(iii)",
+        "question": "Disodium phosphate, (Na⁺)₂(HPO₄²⁻), reacts with an acid to form monosodium phosphate, Na⁺(H₂PO₄⁻).\n\n**Write two equations to show how a mixture of (Na⁺)₂(HPO₄²⁻) and Na⁺(H₂PO₄⁻) can act as a buffer solution.**",
+        "marks": 2,
+        "think": [
+          "H₂PO₄⁻ is the weak acid. HPO₄²⁻ is its conjugate base.",
+          "Added acid is taken up by the base form.",
+          "Added alkali is removed by the acid form."
+        ],
+        "answer_points": [
+          "Added acid: **HPO₄²⁻ + H⁺ → H₂PO₄⁻**.",
+          "Added alkali: **H₂PO₄⁻ + OH⁻ → HPO₄²⁻ + H₂O**."
+        ],
+        "tip": "Equations with the sodium ions, or with NaOH as the alkali, are also accepted."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
-    "spec_point_ids": [
-      "8281043c-1b2d-45f8-9142-d61f4856ca55",
-      "4eb998d4-7105-497d-9f12-a58f16dd882e",
-      "0b1d2e2f-d00c-4732-ae7d-48e6d9f4c143",
-      "505fc243-7af5-4721-b8e6-dc250f886737",
-      "b4ea3bbe-d4d9-48ce-8908-030abddc6d96",
-      "5cae2405-30d8-4dea-93c4-e0bc91cdcc12",
-      "d4f035d1-c09b-4408-a49f-42381de1c5b4",
-      "e3e93c61-7d45-465f-9c1a-b300030a8fbe",
-      "e0bb3705-ce39-40f2-992c-712503930ddc",
-      "ca66e1b4-b63e-4fd3-8f75-838faba81e46",
-      "54c4b67c-e3f8-48a5-b2c0-98ce26ae86b2",
-      "40dd51e8-864d-4fd3-91f5-4e3c3a337c9e",
-      "069d15a2-5314-4be4-ab95-116ad8c0e8df"
-    ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "spec_point_ids": ["8281043c-1b2d-45f8-9142-d61f4856ca55", "4eb998d4-7105-497d-9f12-a58f16dd882e", "0b1d2e2f-d00c-4732-ae7d-48e6d9f4c143", "505fc243-7af5-4721-b8e6-dc250f886737", "b4ea3bbe-d4d9-48ce-8908-030abddc6d96", "5cae2405-30d8-4dea-93c4-e0bc91cdcc12", "d4f035d1-c09b-4408-a49f-42381de1c5b4", "e3e93c61-7d45-465f-9c1a-b300030a8fbe", "e0bb3705-ce39-40f2-992c-712503930ddc", "ca66e1b4-b63e-4fd3-8f75-838faba81e46", "54c4b67c-e3f8-48a5-b2c0-98ce26ae86b2", "40dd51e8-864d-4fd3-91f5-4e3c3a337c9e", "069d15a2-5314-4be4-ab95-116ad8c0e8df"],
+    "exemplar_ids": [
+      "28b538dc-75eb-45f5-b82d-ef1ece95654e",
+      "4bf79789-6fe0-4ebf-a4c9-9bbb58f53668",
+      "2fc4412e-546d-4d62-818a-a2ee3d2e1b51",
+      "382cad2e-c102-40ee-ac5b-020550b63d81"
+    ]
   }
 }

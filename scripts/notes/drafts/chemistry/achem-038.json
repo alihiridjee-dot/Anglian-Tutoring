@@ -7,7 +7,10 @@
   "sections": [
     {
       "heading": "Start here",
-      "stop": { "emoji": "🧭", "word": "The big picture" },
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -20,27 +23,64 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "[H⁺]", "meaning": "The concentration of hydrogen ions, in mol dm⁻³. Square brackets always mean concentration." },
-            { "term": "pH", "meaning": "The negative logarithm to base 10 of the hydrogen ion concentration." },
-            { "term": "Dissociate", "meaning": "Split up into ions in water." },
-            { "term": "Strong acid", "meaning": "An acid that dissociates **completely** in water, such as HCl or HNO₃." },
-            { "term": "Monobasic", "meaning": "Gives one H⁺ per molecule of acid, like HCl." },
-            { "term": "Strong base", "meaning": "A base that dissociates completely to give OH⁻, such as NaOH." },
-            { "term": "Kw", "meaning": "The ionic product of water, [H⁺][OH⁻]. It is constant at a given temperature." }
+            {
+              "term": "[H⁺]",
+              "meaning": "The concentration of hydrogen ions, in mol dm⁻³. Square brackets always mean concentration."
+            },
+            {
+              "term": "pH",
+              "meaning": "The negative logarithm to base 10 of the hydrogen ion concentration."
+            },
+            {
+              "term": "Dissociate",
+              "meaning": "Split up into ions in water."
+            },
+            {
+              "term": "Strong acid",
+              "meaning": "An acid that dissociates **completely** in water, such as HCl or HNO₃."
+            },
+            {
+              "term": "Monobasic",
+              "meaning": "Gives one H⁺ per molecule of acid, like HCl."
+            },
+            {
+              "term": "Strong base",
+              "meaning": "A base that dissociates completely to give OH⁻, such as NaOH."
+            },
+            {
+              "term": "Kw",
+              "meaning": "The ionic product of water, [H⁺][OH⁻]. It is constant at a given temperature."
+            }
           ]
         },
         {
           "type": "rows",
           "items": [
-            { "emoji": "🍋", "lead": "Acids:", "text": "pH below 7 at 298 K. More H⁺ than OH⁻." },
-            { "emoji": "💧", "lead": "Pure water:", "text": "pH 7 at 298 K. Equal H⁺ and OH⁻." },
-            { "emoji": "🧼", "lead": "Alkalis:", "text": "pH above 7 at 298 K. More OH⁻ than H⁺." }
+            {
+              "emoji": "🍋",
+              "lead": "Acids:",
+              "text": "pH below 7 at 298 K. More H⁺ than OH⁻."
+            },
+            {
+              "emoji": "💧",
+              "lead": "Pure water:",
+              "text": "pH 7 at 298 K. Equal H⁺ and OH⁻."
+            },
+            {
+              "emoji": "🧼",
+              "lead": "Alkalis:",
+              "text": "pH above 7 at 298 K. More OH⁻ than H⁺."
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "A solution has pH 9 at 298 K. Which is true?",
-          "options": ["It is acidic", "It is neutral", "It is alkaline"],
+          "options": [
+            "It is acidic",
+            "It is neutral",
+            "It is alkaline"
+          ],
           "answer": 2,
           "right": "Right. Above 7 at 298 K means more OH⁻ than H⁺.",
           "wrong": "Not quite. Is 9 above or below the neutral value at 298 K?"
@@ -49,7 +89,10 @@
     },
     {
       "heading": "The pH scale",
-      "stop": { "emoji": "📏", "word": "Powers of ten" },
+      "stop": {
+        "emoji": "📏",
+        "word": "Powers of ten"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -60,8 +103,14 @@
           "label": "pH",
           "formula": "pH = −log₁₀[H⁺]",
           "arrows": [
-            { "point": "pH", "label": "No unit" },
-            { "point": "[H⁺]", "label": "H⁺ concentration (mol dm⁻³)" }
+            {
+              "point": "pH",
+              "label": "No unit"
+            },
+            {
+              "point": "[H⁺]",
+              "label": "H⁺ concentration (mol dm⁻³)"
+            }
           ]
         },
         {
@@ -72,9 +121,21 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔟", "lead": "One pH unit", "text": "is a **tenfold** change in [H⁺]. Two units is a hundredfold." },
-            { "emoji": "⬇️", "lead": "Lower pH", "text": "means **more** H⁺. The minus sign flips the scale." },
-            { "emoji": "🧮", "lead": "log₁₀ of a power of ten", "text": "is just the power. log₁₀(10⁻³) = −3, so [H⁺] = 10⁻³ mol dm⁻³ gives pH 3." }
+            {
+              "emoji": "🔟",
+              "lead": "One pH unit",
+              "text": "is a **tenfold** change in [H⁺]. Two units is a hundredfold."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Lower pH",
+              "text": "means **more** H⁺. The minus sign flips the scale."
+            },
+            {
+              "emoji": "🧮",
+              "lead": "log₁₀ of a power of ten",
+              "text": "is just the power. log₁₀(10⁻³) = −3, so [H⁺] = 10⁻³ mol dm⁻³ gives pH 3."
+            }
           ]
         },
         {
@@ -82,12 +143,32 @@
           "diagram": {
             "kind": "slider",
             "alt": "Move the pH from 0 to 14 to see the power of ten in the H⁺ and OH⁻ concentrations at 298 K. The two powers always add up to −14.",
-            "inputs": [{ "id": "p", "label": "pH at 298 K", "min": 0, "max": 14, "step": 1, "value": 3 }],
-            "outputs": [
-              { "label": "[H⁺] is 10 to the power", "formula": "0 - p", "decimals": 0 },
-              { "label": "[OH⁻] is 10 to the power", "formula": "p - 14", "decimals": 0 }
+            "inputs": [
+              {
+                "id": "p",
+                "label": "pH at 298 K",
+                "min": 0,
+                "max": 14,
+                "step": 1,
+                "value": 3
+              }
             ],
-            "scene": { "kind": "ph", "ph": "p" }
+            "outputs": [
+              {
+                "label": "[H⁺] is 10 to the power",
+                "formula": "0 - p",
+                "decimals": 0
+              },
+              {
+                "label": "[OH⁻] is 10 to the power",
+                "formula": "p - 14",
+                "decimals": 0
+              }
+            ],
+            "scene": {
+              "kind": "ph",
+              "ph": "p"
+            }
           }
         },
         {
@@ -113,10 +194,24 @@
             "alt": "A practice question comparing hydrogen ion concentrations at two pH values.",
             "question": "How many times greater is [H⁺] in a solution of pH {a} than in a solution of pH {b}?",
             "variables": [
-              { "id": "a", "min": 1, "max": 4, "step": 1 },
-              { "id": "b", "min": 5, "max": 9, "step": 1 }
+              {
+                "id": "a",
+                "min": 1,
+                "max": 4,
+                "step": 1
+              },
+              {
+                "id": "b",
+                "min": 5,
+                "max": 9,
+                "step": 1
+              }
             ],
-            "answer": { "formula": "10^(b-a)", "unit": "times", "decimals": 0 },
+            "answer": {
+              "formula": "10^(b-a)",
+              "unit": "times",
+              "decimals": 0
+            },
             "working": [
               "The difference in pH is {b} − {a}.",
               "Each pH unit is a factor of 10 in [H⁺].",
@@ -131,7 +226,11 @@
         {
           "type": "quick-check",
           "q": "Solution X has pH 2. Solution Y has pH 5. How does [H⁺] in X compare with Y?",
-          "options": ["3 times greater", "1000 times greater", "1000 times smaller"],
+          "options": [
+            "3 times greater",
+            "1000 times greater",
+            "1000 times smaller"
+          ],
           "answer": 1,
           "right": "Right. Three pH units is 10 × 10 × 10, and lower pH means more H⁺.",
           "wrong": "Not quite. Each pH unit is a factor of 10, not 1."
@@ -140,7 +239,10 @@
     },
     {
       "heading": "Strong acids",
-      "stop": { "emoji": "💪", "word": "All the H⁺" },
+      "stop": {
+        "emoji": "💪",
+        "word": "All the H⁺"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -151,8 +253,14 @@
           "label": "A strong acid in water",
           "formula": "HNO₃(aq) → H⁺(aq) + NO₃⁻(aq)",
           "arrows": [
-            { "point": "→", "label": "One way: fully dissociated" },
-            { "point": "H⁺", "label": "One H⁺ per acid: monobasic" }
+            {
+              "point": "→",
+              "label": "One way: fully dissociated"
+            },
+            {
+              "point": "H⁺",
+              "label": "One H⁺ per acid: monobasic"
+            }
           ]
         },
         {
@@ -179,21 +287,39 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "✌️", "lead": "Sulfuric acid, H₂SO₄:", "text": "when a question treats it as fully dissociated, each H₂SO₄ gives **two** H⁺. Double its concentration." },
-            { "emoji": "🫗", "lead": "Very dilute acids:", "text": "water makes its own H⁺, 10⁻⁷ mol dm⁻³ at 298 K. Once an acid is that dilute, you can't ignore it, so an acid's pH never goes above 7." }
+            {
+              "emoji": "✌️",
+              "lead": "Sulfuric acid, H₂SO₄:",
+              "text": "when a question treats it as fully dissociated, each H₂SO₄ gives **two** H⁺. Double its concentration."
+            },
+            {
+              "emoji": "🫗",
+              "lead": "Very dilute acids:",
+              "text": "water makes its own H⁺, 10⁻⁷ mol dm⁻³ at 298 K. Once an acid is that dilute, you can't ignore it, so an acid's pH never goes above 7."
+            }
           ]
         },
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Rounding [H⁺] before taking the log", "right": "Keep full figures and round only the pH, to 2 decimal places" },
-            { "wrong": "Thinking diluting ten times halves the pH", "right": "It raises the pH by exactly 1" }
+            {
+              "wrong": "Rounding [H⁺] before taking the log",
+              "right": "Keep full figures and round only the pH, to 2 decimal places"
+            },
+            {
+              "wrong": "Thinking diluting ten times halves the pH",
+              "right": "It raises the pH by exactly 1"
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "What is the pH of 0.0050 mol dm⁻³ hydrochloric acid?",
-          "options": ["5.00", "2.30", "1.70"],
+          "options": [
+            "5.00",
+            "2.30",
+            "1.70"
+          ],
           "answer": 1,
           "right": "Right. [H⁺] = 0.0050, and −log₁₀(0.0050) = 2.30.",
           "wrong": "Not quite. HCl is strong and monobasic, so [H⁺] is 0.0050. Now take −log₁₀."
@@ -202,7 +328,10 @@
     },
     {
       "heading": "Water and Kw",
-      "stop": { "emoji": "💧", "word": "Water splits too" },
+      "stop": {
+        "emoji": "💧",
+        "word": "Water splits too"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -213,7 +342,10 @@
           "label": "Dissociation of water",
           "formula": "H₂O(l) ⇌ H⁺(aq) + OH⁻(aq)",
           "arrows": [
-            { "point": "⇌", "label": "Equilibrium; forward is endothermic" }
+            {
+              "point": "⇌",
+              "label": "Equilibrium; forward is endothermic"
+            }
           ]
         },
         {
@@ -225,11 +357,22 @@
           "label": "Ionic product of water",
           "formula": "Kw = [H⁺][OH⁻]",
           "arrows": [
-            { "point": "Kw", "label": "Ionic product (mol² dm⁻⁶)" },
-            { "point": "[H⁺]", "label": "H⁺ concentration (mol dm⁻³)" },
-            { "point": "[OH⁻]", "label": "OH⁻ concentration (mol dm⁻³)" }
+            {
+              "point": "Kw",
+              "label": "Ionic product (mol² dm⁻⁶)"
+            },
+            {
+              "point": "[H⁺]",
+              "label": "H⁺ concentration (mol dm⁻³)"
+            },
+            {
+              "point": "[OH⁻]",
+              "label": "OH⁻ concentration (mol dm⁻³)"
+            }
           ],
-          "where": ["At 298 K, Kw = 1.00 × 10⁻¹⁴ mol² dm⁻⁶."]
+          "where": [
+            "At 298 K, Kw = 1.00 × 10⁻¹⁴ mol² dm⁻⁶."
+          ]
         },
         {
           "type": "subheading",
@@ -238,9 +381,21 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔥", "lead": "Warmer:", "text": "the forward reaction is endothermic, so the equilibrium shifts right. [H⁺] and [OH⁻] rise, so **Kw rises**." },
-            { "emoji": "⚖️", "lead": "Still neutral:", "text": "pure water always has **[H⁺] = [OH⁻]**, so it is neutral at every temperature." },
-            { "emoji": "📉", "lead": "But not pH 7:", "text": "in pure water [H⁺] = √Kw. A bigger Kw means more H⁺, so neutral pH falls below 7 when warm." }
+            {
+              "emoji": "🔥",
+              "lead": "Warmer:",
+              "text": "the forward reaction is endothermic, so the equilibrium shifts right. [H⁺] and [OH⁻] rise, so **Kw rises**."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Still neutral:",
+              "text": "pure water always has **[H⁺] = [OH⁻]**, so it is neutral at every temperature."
+            },
+            {
+              "emoji": "📉",
+              "lead": "But not pH 7:",
+              "text": "in pure water [H⁺] = √Kw. A bigger Kw means more H⁺, so neutral pH falls below 7 when warm."
+            }
           ]
         },
         {
@@ -251,9 +406,41 @@
             "alt": "The pH of pure water against temperature. It is 7.47 at 0 °C, 7.00 at 25 °C, 6.51 at 60 °C and 6.14 at 100 °C, falling smoothly as the water warms.",
             "brief": {
               "kind": "line-graph",
-              "x": { "title": "temperature in °C", "min": 0, "max": 100, "step": 20 },
-              "y": { "title": "pH of pure water", "min": 6, "max": 7.6, "step": 0.4 },
-              "series": [{ "name": "pure water", "points": [[0, 7.47], [25, 7.0], [60, 6.51], [100, 6.14]] }],
+              "x": {
+                "title": "temperature in °C",
+                "min": 0,
+                "max": 100,
+                "step": 20
+              },
+              "y": {
+                "title": "pH of pure water",
+                "min": 6,
+                "max": 7.6,
+                "step": 0.4
+              },
+              "series": [
+                {
+                  "name": "pure water",
+                  "points": [
+                    [
+                      0,
+                      7.47
+                    ],
+                    [
+                      25,
+                      7.0
+                    ],
+                    [
+                      60,
+                      6.51
+                    ],
+                    [
+                      100,
+                      6.14
+                    ]
+                  ]
+                }
+              ],
               "curve": true
             }
           }
@@ -287,7 +474,10 @@
     },
     {
       "heading": "Strong bases",
-      "stop": { "emoji": "🧼", "word": "Find OH⁻ first" },
+      "stop": {
+        "emoji": "🧼",
+        "word": "Find OH⁻ first"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -299,18 +489,40 @@
             "kind": "trail",
             "alt": "Three stages for the pH of a strong base: find the hydroxide ion concentration, divide Kw by it to get the hydrogen ion concentration, then take minus log.",
             "stops": [
-              { "emoji": "🧼", "label": "[OH⁻]", "word": "From the base" },
-              { "emoji": "➗", "label": "Kw ÷ [OH⁻]", "word": "Gives [H⁺]" },
-              { "emoji": "📏", "label": "−log₁₀[H⁺]", "word": "Gives pH" }
+              {
+                "emoji": "🧼",
+                "label": "[OH⁻]",
+                "word": "From the base"
+              },
+              {
+                "emoji": "➗",
+                "label": "Kw ÷ [OH⁻]",
+                "word": "Gives [H⁺]"
+              },
+              {
+                "emoji": "📏",
+                "label": "−log₁₀[H⁺]",
+                "word": "Gives pH"
+              }
             ]
           }
         },
         {
           "type": "steps",
           "items": [
-            { "lead": "Find [OH⁻]", "text": "NaOH and KOH give one OH⁻ each, so [OH⁻] = [base].", "why": "Group 2 hydroxides such as Ba(OH)₂ give **two** OH⁻, so double it." },
-            { "lead": "Find [H⁺]", "text": "[H⁺] = Kw ÷ [OH⁻], using Kw at the temperature in the question." },
-            { "lead": "Find pH", "text": "pH = −log₁₀[H⁺], to 2 decimal places." }
+            {
+              "lead": "Find [OH⁻]",
+              "text": "NaOH and KOH give one OH⁻ each, so [OH⁻] = [base].",
+              "why": "Group 2 hydroxides such as Ba(OH)₂ give **two** OH⁻, so double it."
+            },
+            {
+              "lead": "Find [H⁺]",
+              "text": "[H⁺] = Kw ÷ [OH⁻], using Kw at the temperature in the question."
+            },
+            {
+              "lead": "Find pH",
+              "text": "pH = −log₁₀[H⁺], to 2 decimal places."
+            }
           ]
         },
         {
@@ -355,8 +567,20 @@
             "kind": "practice",
             "alt": "Work out the hydroxide ion concentration of a NaOH solution from its pH at 298 K, with new numbers each time.",
             "question": "A NaOH solution has pH {p} at 298 K. Calculate [OH⁻].",
-            "variables": [{ "id": "p", "min": 12.05, "max": 13.95, "step": 0.1 }],
-            "answer": { "formula": "10^(p - 14)", "unit": "mol dm⁻³", "decimals": 3, "tolerance_percent": 2 },
+            "variables": [
+              {
+                "id": "p",
+                "min": 12.05,
+                "max": 13.95,
+                "step": 0.1
+              }
+            ],
+            "answer": {
+              "formula": "10^(p - 14)",
+              "unit": "mol dm⁻³",
+              "decimals": 4,
+              "tolerance_percent": 2
+            },
             "working": [
               "[H⁺] = 10^(−{p})",
               "[OH⁻] = Kw ÷ [H⁺] = 1.00 × 10⁻¹⁴ ÷ 10^(−{p})",
@@ -367,15 +591,28 @@
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Taking −log of [OH⁻] and calling it the pH", "right": "That is pOH. Use Kw to get [H⁺] first" },
-            { "wrong": "Forgetting to double [OH⁻] for Ba(OH)₂ or Sr(OH)₂", "right": "Group 2 hydroxides give two OH⁻ each" },
-            { "wrong": "Using 1.00 × 10⁻¹⁴ at every temperature", "right": "Use the Kw the question gives for its temperature" }
+            {
+              "wrong": "Taking −log of [OH⁻] and calling it the pH",
+              "right": "That is pOH. Use Kw to get [H⁺] first"
+            },
+            {
+              "wrong": "Forgetting to double [OH⁻] for Ba(OH)₂ or Sr(OH)₂",
+              "right": "Group 2 hydroxides give two OH⁻ each"
+            },
+            {
+              "wrong": "Using 1.00 × 10⁻¹⁴ at every temperature",
+              "right": "Use the Kw the question gives for its temperature"
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "What is the pH of 0.0050 mol dm⁻³ Ca(OH)₂ at 298 K, taking it as fully dissociated?",
-          "options": ["11.70", "12.00", "2.00"],
+          "options": [
+            "11.70",
+            "12.00",
+            "2.00"
+          ],
           "answer": 1,
           "right": "Right. [OH⁻] = 0.010, [H⁺] = 1.0 × 10⁻¹², so pH 12.00.",
           "wrong": "Not quite. Each Ca(OH)₂ gives two OH⁻, and a base has a pH above 7."
@@ -384,7 +621,10 @@
     },
     {
       "heading": "Mixing an acid with a base",
-      "stop": { "emoji": "⚖️", "word": "Find the excess" },
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Find the excess"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -393,10 +633,23 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Moles of each", "text": "Moles = concentration × volume in dm³. Double for H₂SO₄ or a Group 2 hydroxide." },
-            { "lead": "Subtract", "text": "Take the smaller from the larger. That is the excess H⁺ or OH⁻." },
-            { "lead": "Divide by the total volume", "text": "The excess is now spread through **both** solutions added together.", "why": "Using one volume, or moles instead of a concentration, loses a mark." },
-            { "lead": "Find pH", "text": "Excess H⁺: take −log₁₀. Excess OH⁻: use Kw first." }
+            {
+              "lead": "Moles of each",
+              "text": "Moles = concentration × volume in dm³. Double for H₂SO₄ or a Group 2 hydroxide."
+            },
+            {
+              "lead": "Subtract",
+              "text": "Take the smaller from the larger. That is the excess H⁺ or OH⁻."
+            },
+            {
+              "lead": "Divide by the total volume",
+              "text": "The excess is now spread through **both** solutions added together.",
+              "why": "Using one volume, or moles instead of a concentration, loses a mark."
+            },
+            {
+              "lead": "Find pH",
+              "text": "Excess H⁺: take −log₁₀. Excess OH⁻: use Kw first."
+            }
           ]
         },
         {
@@ -412,14 +665,24 @@
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Dividing the excess by only one of the volumes", "right": "Divide by the total volume of the mixture" },
-            { "wrong": "Putting moles straight into Kw or −log", "right": "Turn the excess into a concentration first" }
+            {
+              "wrong": "Dividing the excess by only one of the volumes",
+              "right": "Divide by the total volume of the mixture"
+            },
+            {
+              "wrong": "Putting moles straight into Kw or −log",
+              "right": "Turn the excess into a concentration first"
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "25.0 cm³ of 0.100 mol dm⁻³ NaOH is mixed with 10.0 cm³ of 0.100 mol dm⁻³ HCl at 298 K. What is the pH?",
-          "options": ["12.63", "11.18", "1.37"],
+          "options": [
+            "12.63",
+            "11.18",
+            "1.37"
+          ],
           "answer": 0,
           "right": "Right. Excess OH⁻ = 0.00150 mol in 35.0 cm³, so [OH⁻] = 0.0429 and pH = 12.63.",
           "wrong": "Not quite. Base is in excess, so the pH is above 7. Did you divide by the total volume?"
@@ -432,36 +695,56 @@
       "q": "Define pH, and write the expression for Kw with its units.",
       "a": "pH is the negative logarithm to base 10 of the hydrogen ion concentration: pH = −log₁₀[H⁺]. Kw = [H⁺][OH⁻], in mol² dm⁻⁶.",
       "marks": 2,
-      "points": ["pH = **−log₁₀[H⁺]**.", "Kw = **[H⁺][OH⁻]**, units **mol² dm⁻⁶**."]
+      "points": [
+        "pH = **−log₁₀[H⁺]**.",
+        "Kw = **[H⁺][OH⁻]**, units **mol² dm⁻⁶**."
+      ]
     },
     {
       "q": "Calculate the pH of 2.50 × 10⁻³ mol dm⁻³ nitric acid.",
       "a": "Nitric acid is strong and monobasic, so [H⁺] = 2.50 × 10⁻³ mol dm⁻³. pH = −log₁₀(2.50 × 10⁻³) = 2.60.",
       "marks": 1,
-      "points": ["pH = **2.60**."]
+      "points": [
+        "pH = **2.60**."
+      ]
     },
     {
       "q": "At 35 °C, Kw = 2.09 × 10⁻¹⁴ mol² dm⁻⁶. Calculate the pH of 0.00800 mol dm⁻³ Ba(OH)₂ at 35 °C. Give your answer to 2 decimal places.",
       "a": "[OH⁻] = 2 × 0.00800 = 0.0160 mol dm⁻³. [H⁺] = 2.09 × 10⁻¹⁴ ÷ 0.0160 = 1.306 × 10⁻¹² mol dm⁻³. pH = 11.88.",
       "marks": 3,
-      "points": ["[OH⁻] = **0.0160** mol dm⁻³.", "[H⁺] = 2.09 × 10⁻¹⁴ ÷ 0.0160 = **1.31 × 10⁻¹²** mol dm⁻³.", "pH = **11.88**."]
+      "points": [
+        "[OH⁻] = **0.0160** mol dm⁻³.",
+        "[H⁺] = 2.09 × 10⁻¹⁴ ÷ 0.0160 = **1.31 × 10⁻¹²** mol dm⁻³.",
+        "pH = **11.88**."
+      ]
     },
     {
       "q": "Explain why the value of Kw increases as temperature rises.",
       "a": "The dissociation of water is endothermic. A higher temperature shifts the equilibrium to the right, so [H⁺] and [OH⁻] both increase, and so does their product.",
       "marks": 2,
-      "points": ["Dissociation of water is **endothermic**.", "Equilibrium shifts **right**, so [H⁺] and [OH⁻] increase."]
+      "points": [
+        "Dissociation of water is **endothermic**.",
+        "Equilibrium shifts **right**, so [H⁺] and [OH⁻] increase."
+      ]
     },
     {
       "q": "40.0 cm³ of 0.0500 mol dm⁻³ H₂SO₄ is mixed with 35.0 cm³ of 0.100 mol dm⁻³ KOH. Treat the acid as fully dissociated. Calculate the pH of the mixture.",
       "a": "n(H⁺) = 2 × 0.0500 × 0.0400 = 0.00400 mol. n(OH⁻) = 0.100 × 0.0350 = 0.00350 mol. Excess H⁺ = 0.000500 mol in 75.0 cm³, so [H⁺] = 0.00667 mol dm⁻³ and pH = 2.18.",
       "marks": 3,
-      "points": ["n(H⁺) = **0.00400** mol and n(OH⁻) = **0.00350** mol.", "Excess H⁺ = 0.000500 mol; [H⁺] = 0.000500 ÷ 0.0750 = **0.00667** mol dm⁻³.", "pH = **2.18**."]
+      "points": [
+        "n(H⁺) = **0.00400** mol and n(OH⁻) = **0.00350** mol.",
+        "Excess H⁺ = 0.000500 mol; [H⁺] = 0.000500 ÷ 0.0750 = **0.00667** mol dm⁻³.",
+        "pH = **2.18**."
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 5.1.3d", "OCR 5.1.3e", "OCR 5.1.3f"],
+      "spec_codes": [
+        "OCR 5.1.3d",
+        "OCR 5.1.3e",
+        "OCR 5.1.3f"
+      ],
       "worked_example": {
         "exemplar_id": "d2e964da-ac89-4424-b7e9-68a66b716f5d",
         "source": "OCR jun 2018, Paper 1, Q19(b)",
@@ -482,7 +765,14 @@
       }
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 12.4", "EDEX 12.5", "EDEX 12.6", "EDEX 12.8", "EDEX 12.11", "EDEX 12.12"],
+      "spec_codes": [
+        "EDEX 12.4",
+        "EDEX 12.5",
+        "EDEX 12.6",
+        "EDEX 12.8",
+        "EDEX 12.11",
+        "EDEX 12.12"
+      ],
       "worked_example": {
         "exemplar_id": "f88e6c13-2d25-421a-b4b6-3ce21401443c",
         "source": "EDEXCEL jun 2024, Paper 3, Q8(c)",
@@ -504,7 +794,10 @@
       }
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.1.12.2", "AQA 3.1.12.3"],
+      "spec_codes": [
+        "AQA 3.1.12.2",
+        "AQA 3.1.12.3"
+      ],
       "worked_example": {
         "exemplar_id": "a280b006-bf5f-4c20-b5ba-ffeb6c238cb0",
         "source": "AQA jun 2021, Paper 1, Q06.3",
@@ -525,7 +818,11 @@
       }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 7.2.5", "CAIE 25.1.3", "CAIE 25.1.4"],
+      "spec_codes": [
+        "CAIE 7.2.5",
+        "CAIE 25.1.3",
+        "CAIE 25.1.4"
+      ],
       "worked_example": {
         "exemplar_id": "e968ecd8-a5fa-4843-aa8d-fee2ce82f6b0",
         "source": "CAMBRIDGE jun 2025, Paper 42, Q1(b)",
@@ -547,7 +844,10 @@
       "extra": [
         {
           "heading": "Weak acids, Ka and pKa",
-          "stop": { "emoji": "🐢", "word": "Only partly split" },
+          "stop": {
+            "emoji": "🐢",
+            "word": "Only partly split"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -558,8 +858,14 @@
               "label": "A weak acid in water",
               "formula": "HA(aq) ⇌ H⁺(aq) + A⁻(aq)",
               "arrows": [
-                { "point": "⇌", "label": "Equilibrium: only partly split" },
-                { "point": "A⁻", "label": "Conjugate base" }
+                {
+                  "point": "⇌",
+                  "label": "Equilibrium: only partly split"
+                },
+                {
+                  "point": "A⁻",
+                  "label": "Conjugate base"
+                }
               ]
             },
             {
@@ -567,23 +873,46 @@
               "label": "Acid dissociation constant",
               "formula": "Ka = [H⁺][A⁻] ÷ [HA]",
               "arrows": [
-                { "point": "Ka", "label": "Units: mol dm⁻³" },
-                { "point": "[HA]", "label": "Acid left at equilibrium" }
+                {
+                  "point": "Ka",
+                  "label": "Units: mol dm⁻³"
+                },
+                {
+                  "point": "[HA]",
+                  "label": "Acid left at equilibrium"
+                }
               ]
             },
             {
               "type": "equation",
               "label": "pKa",
               "formula": "pKa = −log₁₀Ka",
-              "arrows": [{ "point": "pKa", "label": "Smaller pKa: stronger acid" }],
-              "where": ["Going back: Ka = 10⁻ᵖᴷᵃ."]
+              "arrows": [
+                {
+                  "point": "pKa",
+                  "label": "Smaller pKa: stronger acid"
+                }
+              ],
+              "where": [
+                "Going back: Ka = 10⁻ᵖᴷᵃ."
+              ]
             },
             {
               "type": "steps",
               "items": [
-                { "lead": "Assume [H⁺] = [A⁻]", "text": "Each HA that splits gives one of each.", "why": "So the top of the Ka expression becomes [H⁺]²." },
-                { "lead": "Assume [HA] stays the same", "text": "So little splits that [HA] at equilibrium is the starting concentration." },
-                { "lead": "Solve", "text": "Ka = [H⁺]² ÷ [HA], so [H⁺] = √(Ka × [HA]). Then take −log₁₀." }
+                {
+                  "lead": "Assume [H⁺] = [A⁻]",
+                  "text": "Each HA that splits gives one of each.",
+                  "why": "So the top of the Ka expression becomes [H⁺]²."
+                },
+                {
+                  "lead": "Assume [HA] stays the same",
+                  "text": "So little splits that [HA] at equilibrium is the starting concentration."
+                },
+                {
+                  "lead": "Solve",
+                  "text": "Ka = [H⁺]² ÷ [HA], so [H⁺] = √(Ka × [HA]). Then take −log₁₀."
+                }
               ]
             },
             {
@@ -607,7 +936,11 @@
             {
               "type": "quick-check",
               "q": "Acid P has pKa 3.8. Acid Q has pKa 4.9. At the same concentration, which has the lower pH?",
-              "options": ["P", "Q", "They are the same"],
+              "options": [
+                "P",
+                "Q",
+                "They are the same"
+              ],
               "answer": 0,
               "right": "Right. A smaller pKa means a larger Ka, so P dissociates more and gives more H⁺.",
               "wrong": "Not quite. A smaller pKa means a stronger acid. Which gives more H⁺?"
@@ -642,6 +975,8 @@
       "f88e6c13-2d25-421a-b4b6-3ce21401443c",
       "a280b006-bf5f-4c20-b5ba-ffeb6c238cb0",
       "e968ecd8-a5fa-4843-aa8d-fee2ce82f6b0"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

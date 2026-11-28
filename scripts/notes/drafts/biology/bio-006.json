@@ -3,234 +3,321 @@
   "concept_id": "bio-006",
   "subject": "biology",
   "title": "Magnification calculations and units",
-  "key_idea": "Magnification links the size of an image to the real size of the object. To use the equation you must put both sizes in the same unit and convert between mm, µm and nm. Very small and very large numbers are written in standard form.",
+  "key_idea": "Magnification = image size ÷ real size. Put both sizes in the **same unit** first, stepping between mm, μm and nm by 1000. Write very small or very large answers in **standard form**.",
   "sections": [
     {
-      "heading": "Calculating magnification",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "One equation links magnification, image size and real size. This section covers rearranging it and using it."
+          "text": "Cells are tiny, so you only ever see them magnified. This note shows you how to work out how much bigger an image is, and how big the real thing is."
         },
         {
-          "type": "equation",
-          "label": "Magnification",
-          "formula": "magnification = size of image ÷ size of real object",
-          "arrows": [
-            {
-              "point": "size of image",
-              "label": "Measured on the picture or screen"
-            },
-            {
-              "point": "size of real object",
-              "label": "Actual size of the cell or structure"
-            }
-          ],
-          "where": ["Both sizes must be in the same unit.", "Magnification has no unit."]
-        },
-        {
-          "type": "subheading",
-          "text": "Rearranging"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Real size = image size ÷ magnification.",
-            "Image size = real size × magnification.",
-            "To find the real size from an image, divide. To find the image size from the real size, multiply."
+          "type": "analogy",
+          "text": "Your face is 20 cm tall. On a poster it is 60 cm tall. The poster face is 60 ÷ 20 = 3 times bigger.",
+          "map": [
+            { "emoji": "🖼️", "lead": "The poster face", "text": "is the **image**." },
+            { "emoji": "🙂", "lead": "Your real face", "text": "is the **real object**." },
+            { "emoji": "✖️", "lead": "3 times bigger", "text": "is the **magnification**." }
           ]
         },
         {
           "type": "subheading",
-          "text": "A worked calculation"
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Image size", "meaning": "How big the object looks in the picture or drawing." },
+            { "term": "Real size", "meaning": "How big the object actually is. Also called actual size." },
+            { "term": "Magnification", "meaning": "How many times bigger the image is than the real object." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A drawing of a seed is 5 times bigger than the real seed. What is the magnification?",
+          "options": ["×5", "×0.5", "5 mm"],
+          "answer": 0,
+          "right": "Right. Magnification is just a number of times, written ×5.",
+          "wrong": "Not quite. Magnification says how many times bigger, and it has no unit."
+        }
+      ]
+    },
+    {
+      "heading": "The magnification equation",
+      "stop": { "emoji": "🧮", "word": "Image ÷ real" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the one equation you need, and how to turn it round."
+        },
+        {
+          "type": "equation",
+          "label": "Magnification",
+          "formula": "magnification = image size ÷ real size",
+          "arrows": [
+            { "point": "image size", "label": "Measured on the picture" },
+            { "point": "real size", "label": "Same unit as the image size" }
+          ],
+          "where": ["Magnification has no unit."]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔍", "lead": "Want the magnification?", "text": "image size **÷** real size." },
+            { "emoji": "🐜", "lead": "Want the real size?", "text": "image size **÷** magnification. Real things are smaller, so divide." },
+            { "emoji": "🖼️", "lead": "Want the image size?", "text": "real size **×** magnification. Images are bigger, so multiply." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "An image of a cell is 45 mm long. The real cell is 0.15 mm long.",
+            "Both are in mm, so you can divide.",
+            "Magnification = 45 ÷ 0.15 = 300.",
+            "The magnification is ×300."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You know the image size and the magnification. How do you find the real size?",
+          "options": ["Image size ÷ magnification", "Image size × magnification", "Magnification ÷ image size"],
+          "answer": 0,
+          "right": "Yes. The real object is smaller than its image, so you divide.",
+          "wrong": "Not quite. Is the real object bigger or smaller than its image?"
+        }
+      ]
+    },
+    {
+      "heading": "Units and standard form",
+      "stop": { "emoji": "📏", "word": "mm, μm, nm" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the small units cells are measured in, and how to step between them."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The unit ladder from big to small: millimetres, micrometres, nanometres. Each step down is 1000 times smaller, so multiply the number by 1000.",
+            "stops": [
+              { "emoji": "📏", "label": "Millimetre (mm)", "word": "1 mm" },
+              { "emoji": "🔬", "label": "Micrometre (μm)", "word": "1 mm = 1000 μm" },
+              { "emoji": "⚛️", "label": "Nanometre (nm)", "word": "1 μm = 1000 nm" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⬇️", "lead": "To a smaller unit:", "text": "**multiply** by 1000. 0.035 mm × 1000 = 35 μm." },
+            { "emoji": "⬆️", "lead": "To a bigger unit:", "text": "**divide** by 1000. 2400 nm ÷ 1000 = 2.4 μm." },
+            { "emoji": "📐", "lead": "From cm:", "text": "1 cm = 10 mm, so multiply by 10 first." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "A sorting activity: unit changes sorted into multiply by 1000 or divide by 1000.",
+            "prompt": "Multiply or divide by 1000?",
+            "groups": ["× 1000", "÷ 1000"],
+            "items": [
+              { "text": "mm to μm", "group": 0 },
+              { "text": "μm to nm", "group": 0 },
+              { "text": "m to mm", "group": 0 },
+              { "text": "μm to mm", "group": 1 },
+              { "text": "nm to μm", "group": 1 },
+              { "text": "mm to m", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Standard form"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Standard form", "meaning": "A number written as A × 10ⁿ, where A is from 1 up to (but not including) 10." }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🐘", "lead": "Big number:", "text": "positive power. 3200 μm = 3.2 × 10³ μm." },
+            { "emoji": "🐜", "lead": "Small number:", "text": "negative power. 0.0008 mm = 8 × 10⁻⁴ mm." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Dividing by 1000 to go from mm to μm", "right": "μm are smaller, so there are **more** of them: multiply." },
+            { "wrong": "0.0008 = 8 × 10⁴", "right": "A number below 1 has a **negative** power: 8 × 10⁻⁴." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What is 0.6 mm in micrometres?",
+          "options": ["600 μm", "0.0006 μm", "60 μm"],
+          "answer": 0,
+          "right": "Right. 0.6 × 1000 = 600 μm.",
+          "wrong": "Not quite. Micrometres are smaller, so the number gets bigger. By how much?"
+        }
+      ]
+    },
+    {
+      "heading": "Finding the real size",
+      "stop": { "emoji": "🔎", "word": "Divide, then convert" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop puts it all together. Most exam questions give an image size and a magnification and ask for the real size in μm."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Write the equation.",
-              "text": "Real length = image length ÷ magnification."
-            },
-            {
-              "lead": "Substitute.",
-              "text": "A palisade cell has an image length of 28 mm at ×400. Real length = 28 ÷ 400."
-            },
-            {
-              "lead": "Evaluate.",
-              "text": "28 ÷ 400 = 0.07 mm."
-            },
-            {
-              "lead": "Convert.",
-              "text": "0.07 mm × 1000 = 70 µm."
-            }
+            { "lead": "Write the equation.", "text": "Magnification = image size ÷ real size.", "why": "Recalling it can earn a mark." },
+            { "lead": "Rearrange.", "text": "Real size = image size ÷ magnification." },
+            { "lead": "Substitute and work it out.", "text": "Put the numbers in and divide." },
+            { "lead": "Convert.", "text": "Change to the unit the question asks for.", "why": "You can convert first or last. Both are fine." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "An image of a cell is 2.7 cm long at ×300. Find the real length in μm.",
+            "Real size = 2.7 ÷ 300 = 0.009 cm.",
+            "In mm: 0.009 × 10 = 0.09 mm.",
+            "In μm: 0.09 × 1000 = 90 μm."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise calculating the real size of a cell in micrometres from the image size in millimetres and the magnification. The numbers change each time.",
-            "question": "A cell's image is **{I} mm** long. The magnification is **×{M}**. Calculate the real length of the cell in micrometres (µm).",
+            "alt": "Calculate the real length of a cell in micrometres from its image length in millimetres and the magnification. The numbers change each time.",
+            "question": "A cell's image is {I} mm long. The magnification is ×{M}. Calculate the real length of the cell in micrometres (μm).",
             "variables": [
-              {
-                "id": "I",
-                "min": 10,
-                "max": 50,
-                "step": 5
-              },
-              {
-                "id": "M",
-                "min": 400,
-                "max": 1000,
-                "step": 100
-              }
+              { "id": "I", "min": 10, "max": 50, "step": 5 },
+              { "id": "M", "min": 400, "max": 1000, "step": 100 }
             ],
-            "answer": {
-              "formula": "I * 1000 / M",
-              "unit": "µm",
-              "decimals": 1
-            },
+            "answer": { "formula": "I * 1000 / M", "unit": "μm", "decimals": 1 },
             "working": [
               "Real length = image length ÷ magnification",
-              "Real length = {I} ÷ {M} (in mm)",
-              "Convert to µm: multiply by 1000",
-              "Real length = {I} × 1000 ÷ {M} = **{answer}**"
+              "Real length = {I} ÷ {M}, in mm",
+              "Convert to μm: multiply by 1000",
+              "Real length = {answer} μm"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Magnification = image size ÷ real size.",
-            "Put both sizes in the same unit before you divide.",
-            "Do not give magnification a unit."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Units and standard form",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Cells are measured in very small units. You need to convert between them and write numbers in standard form."
+          "type": "tip",
+          "text": "Write every line. Marks are given for working such as the substitution and the conversion, even if the final answer is wrong."
         },
         {
-          "type": "table",
-          "columns": ["Unit", "Symbol", "In metres"],
-          "rows": [
-            ["millimetre", "mm", "10⁻³ m"],
-            ["micrometre", "µm", "10⁻⁶ m"],
-            ["nanometre", "nm", "10⁻⁹ m"],
-            ["picometre", "pm", "10⁻¹² m"]
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Converting between units"
-        },
-        {
-          "type": "list",
-          "items": [
-            "mm to µm: multiply by 1000. µm to nm: multiply by 1000.",
-            "Going the other way: divide by 1000.",
-            "1 cm = 10 mm, so 1 cm = 10 000 µm.",
-            "Example: 0.075 mm × 1000 = 75 µm."
-          ]
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Standard form",
-              "meaning": "A number written as A × 10ⁿ, where A is between 1 and 10."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Big numbers have a positive power: 6000 µm = 6 × 10³ µm.",
-            "Small numbers have a negative power: 0.04 mm = 4 × 10⁻² mm.",
-            "6 mm in micrometres is 6 × 10³ µm, not 6 × 10⁻³ µm."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "1 mm = 1000 µm and 1 µm = 1000 nm.",
-            "Small numbers in standard form have a negative power of ten.",
-            "Check your answer is sensible: cells are tens of micrometres across."
-          ]
+          "type": "quick-check",
+          "q": "Your answer for the real length of a plant cell is 50 000 μm. What should you think?",
+          "options": [
+            "It is far too big, so check the conversion",
+            "It is about right for a plant cell",
+            "It is too small"
+          ],
+          "answer": 0,
+          "right": "Yes. That is 5 cm. Plant cells are tens of μm long, so check which way you converted.",
+          "wrong": "Not quite. Change 50 000 μm into cm. Could one cell be that long?"
         }
       ]
     },
     {
       "heading": "Estimating sizes",
+      "stop": { "emoji": "🎯", "word": "Near enough" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "You can estimate the size of a cell by counting how many fit across the field of view."
+          "text": "This stop covers estimating a cell's size, and when an estimate is the right tool."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Measure the field of view.",
-              "text": "Place a ruler on the stage, focus on it and measure the diameter of the field of view in millimetres."
-            },
-            {
-              "lead": "View the cells.",
-              "text": "Replace the ruler with the slide and focus on the cells at the same magnification."
-            },
-            {
-              "lead": "Count.",
-              "text": "Count the number of cells that fit across the field of view."
-            },
-            {
-              "lead": "Divide.",
-              "text": "Length of one cell = diameter of the field of view ÷ number of cells."
-            }
+            { "lead": "Measure the field of view.", "text": "Put a clear ruler on the stage, focus, and read how many mm wide the circle of view is." },
+            { "lead": "Swap to the slide.", "text": "Focus on the cells at the **same magnification**." },
+            { "lead": "Count.", "text": "Count how many cells fit across the field of view." },
+            { "lead": "Divide.", "text": "Field of view ÷ number of cells = length of one cell." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The field of view is 1.5 mm across. About 6 cells fit across it.",
+            "One cell = 1.5 ÷ 6 = 0.25 mm.",
+            "In μm: 0.25 × 1000 = 250 μm."
           ]
         },
         {
           "type": "subheading",
-          "text": "Order of magnitude"
+          "text": "Orders of magnitude"
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "An order of magnitude is a power of ten: 10 times bigger is one order, 100 times bigger is two orders.",
-            "Divide the larger size by the smaller size, in the same unit.",
-            "Example: a 40 mm egg and a 0.4 mm egg. 40 ÷ 0.4 = 100, which is 2 orders of magnitude."
+            { "emoji": "🔟", "lead": "One order of magnitude:", "text": "10 times bigger. Two orders is 100 times bigger." },
+            { "emoji": "➗", "lead": "To compare:", "text": "same units, then divide. A 100 μm plant cell and a 1 μm bacterium: 100 ÷ 1 = 100, so two orders of magnitude." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Field of view ÷ number of cells gives an estimate of cell length.",
-            "Take the mean of several cells for a better estimate.",
-            "Orders of magnitude compare sizes as powers of ten."
+            { "emoji": "✅", "lead": "Estimate when:", "text": "an exact value isn't needed, to compare sizes roughly, or to check that a worked answer is **sensible**." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A field of view is 2 mm across and 8 cells fit across it. About how long is one cell?",
+          "options": ["0.25 mm", "16 mm", "4 mm"],
+          "answer": 0,
+          "right": "Right. 2 ÷ 8 = 0.25 mm, which is 250 μm.",
+          "wrong": "Not quite. Share the width of the view between the cells."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A cell has an image width of 40 mm. Its real width is 0.1 mm. Calculate the magnification.",
-      "a": "40 ÷ 0.1 = 400, so ×400. There is no unit.",
-      "marks": 2
+      "q": "An image of a cell is 36 mm long. The real cell is 0.12 mm long. Calculate the magnification.",
+      "a": "36 ÷ 0.12 = 300, so ×300.",
+      "marks": 2,
+      "points": ["36 ÷ 0.12.", "**×300**, with no unit."]
     },
     {
-      "q": "A cell is magnified ×500. Its real length is 0.04 mm. Calculate the length of the image.",
-      "a": "0.04 × 500 = 20 mm.",
-      "marks": 2
+      "q": "A cell is 0.025 mm long. It is magnified ×600. Calculate the length of the image.",
+      "a": "0.025 × 600 = 15 mm.",
+      "marks": 2,
+      "points": ["0.025 × 600.", "**15 mm**."]
     },
     {
-      "q": "Write 0.0125 mm in micrometres and give 6 mm in micrometres in standard form.",
-      "a": "0.0125 × 1000 = 12.5 µm. 6 mm = 6000 µm = 6 × 10³ µm.",
-      "marks": 2
+      "q": "A structure is 0.0042 mm long. Give this length in micrometres, and in mm in standard form.",
+      "a": "0.0042 × 1000 = 4.2 μm. In standard form it is 4.2 × 10⁻³ mm.",
+      "marks": 2,
+      "points": ["**4.2 μm**.", "**4.2 × 10⁻³ mm**."]
+    },
+    {
+      "q": "An image of a cell is 18 mm long at a magnification of ×1200. Calculate the real length in μm.",
+      "a": "Real size = image size ÷ magnification. 18 ÷ 1200 = 0.015 mm. 0.015 × 1000 = 15 μm.",
+      "marks": 3,
+      "points": [
+        "Real size = image size **÷** magnification.",
+        "18 ÷ 1200 = 0.015 mm.",
+        "**15 μm**."
+      ]
+    },
+    {
+      "q": "Give one time when an estimate is more useful than an exact value.",
+      "a": "To check that a calculated answer is sensible.",
+      "marks": 1,
+      "points": ["To **check** an answer is sensible, or when an exact value is not needed."]
     }
   ],
   "boards": {
@@ -239,73 +326,100 @@
       "worked_example": {
         "exemplar_id": "ef102107-9714-4b17-88d8-d082d1f2a842",
         "source": "AQA jun 2022, Paper 1 (H), Q03.3",
-        "question": "A student viewed cells under a microscope at a magnification of ×400. The length of cell Z in the image is 4.8 cm. Calculate the real length of cell Z. Give your answer in micrometres (µm).",
+        "question": "A student viewed cells under a microscope at a magnification of ×400.\n\nThe length of cell Z in the image is 4.8 cm.\n\n**Calculate the real length of cell Z.**\n\nGive your answer in micrometres (μm).",
         "marks": 5,
-        "answer_points": [
-          "Equation: magnification = size of image ÷ size of real object.",
-          "Rearranged: size of real object = size of image ÷ magnification.",
-          "Substitution: 4.8 ÷ 400.",
-          "Evaluation: 0.012 cm.",
-          "Conversion to micrometres: 120 µm."
+        "think": [
+          "Write the equation, then rearrange it for the real size.",
+          "Divide the image size by the magnification. The answer is in cm.",
+          "Change cm to μm: × 10 for mm, then × 1000 for μm."
         ],
-        "tip": "Marks are for the equation, rearranging, substituting, evaluating and converting the unit. 1 cm = 10 000 µm."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Give an answer in **standard form** where it is appropriate: for very large or very small numbers, or when the question asks for it.",
-                "Standard form is A × 10ⁿ, where A is between 1 and 10. A big number has a positive power: 14 000 cells is 1.4 × 10⁴ cells.",
-                "A small number has a negative power: 6 picograms is 6 × 10⁻¹² g."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Magnification = size of image ÷ size of real object.",
+          "Size of real object = size of image ÷ magnification.",
+          "4.8 ÷ 400.",
+          "= 0.012 cm.",
+          "= **120 μm**."
+        ],
+        "tip": "Converting at any stage is allowed. A wrong conversion still keeps the marks for the steps before it."
+      }
     },
     "edexcel": {
-      "spec_codes": ["EDEX 1.4", "EDEX 1.5"],
+      "spec_codes": ["EDEX 1.4", "EDEX 1.5", "EDEX 1.6"],
       "worked_example": {
         "exemplar_id": "6cf56d86-20f1-46fd-ba32-cc3cb0418790",
         "source": "EDEXCEL jun 2023, Paper 2 (H), Q9(a)(ii)",
-        "question": "The length of one guard cell in this image is 6 mm. The image has been magnified 150×. Calculate the actual size of the guard cell. Give your answer in standard form in mm.",
+        "question": "A photomicrograph shows two stomata in a leaf.\n\nThe length of one guard cell in this image is 6 mm. The image has been magnified 150×.\n\n**Calculate the actual size of the guard cell.**\n\nGive your answer in standard form in mm.",
         "marks": 3,
-        "answer_points": [
-          "Substitution: 6 ÷ 150.",
-          "Evaluation: 0.04 mm.",
-          "Standard form: 4.0 × 10⁻² mm."
+        "think": [
+          "Real size = image size ÷ magnification.",
+          "Both are already in mm, so just divide.",
+          "Then write the small answer in standard form, with a negative power."
         ],
-        "tip": "4 × 10⁻² scores full marks. Do not stop at 0.04 when the question asks for standard form."
+        "answer_points": [
+          "6 ÷ 150.",
+          "= 0.04 mm.",
+          "= **4.0 × 10⁻² mm**."
+        ],
+        "tip": "4 × 10⁻² also scores full marks. Don't stop at 0.04 when the question asks for standard form."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Prefixes and standard form sums",
+          "stop": { "emoji": "🔢", "word": "Milli to pico" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course asks for one more unit and for sums in standard form."
+            },
+            {
+              "type": "rows",
               "items": [
-                "The steps of 1000 continue down to pico: 1 nm = 1000 pm. The same prefixes apply to any unit, so 1 ng = 1000 pg.",
-                "(Higher tier) To add or subtract numbers in standard form, give them the same power of ten first. 4.5 × 10⁶ − 8.0 × 10³ = 4.492 × 10⁶.",
-                "An **estimate** is an approximate value found from a diagram, from given data or from a simple calculation.",
-                "Use an estimate when an exact value is not needed, for example to judge how many times larger one structure is than another, or to check that a calculated answer is sensible."
+                { "emoji": "📏", "lead": "milli (m):", "text": "10⁻³. 1 mm = 10⁻³ m." },
+                { "emoji": "🔬", "lead": "micro (μ):", "text": "10⁻⁶. 1 μm = 10⁻⁶ m." },
+                { "emoji": "⚛️", "lead": "nano (n):", "text": "10⁻⁹. 1 nm = 10⁻⁹ m." },
+                { "emoji": "🧬", "lead": "pico (p):", "text": "10⁻¹². 1 nm = 1000 pm. The prefixes work for any unit, so 1 ng = 1000 pg." }
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "Sums in standard form (Higher tier)"
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "✖️", "lead": "Multiply:", "text": "multiply the numbers, **add** the powers. (2 × 10³) × (4 × 10⁻⁵) = 8 × 10⁻²." },
+                { "emoji": "➗", "lead": "Divide:", "text": "divide the numbers, **subtract** the powers. (6 × 10⁻³) ÷ (2 × 10²) = 3 × 10⁻⁵." },
+                { "emoji": "➕", "lead": "Add or subtract:", "text": "make the powers the same first. 5.2 × 10⁴ + 3 × 10³ = 5.5 × 10⁴." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "What is 1 nm in picometres?",
+              "options": ["1000 pm", "0.001 pm", "100 pm"],
+              "answer": 0,
+              "right": "Right. Each step down the ladder is 1000 times smaller.",
+              "wrong": "Not quite. Picometres are smaller than nanometres. By how many times?"
             }
           ]
         }
       ]
     },
     "ocr": {
-      "spec_codes": ["OCR 1.1a"],
+      "spec_codes": ["OCR 1.1a", "OCR 7.1"],
       "worked_example": {
         "exemplar_id": "8c0a0acf-b0ed-4a2c-a265-bda8914683a1",
         "source": "OCR jun 2022, Paper 3, Q22(b)",
-        "question": "The diagram has a magnification of ×400. The width of the stoma is 5 mm. Calculate the actual size of the stoma. Give your answer in micrometres. (1 mm = 1000 micrometres)",
+        "question": "For gases to enter a leaf, the stomata must be open.\n\nThe diagram has a magnification of ×400. The width of the stoma is 5 mm.\n\n**Calculate the actual size of the stoma.** Give your answer in micrometres.\n\n(1 mm = 1000 micrometres)",
         "marks": 2,
-        "answer_points": ["5 ÷ 400 = 0.0125 mm.", "0.0125 × 1000 = 12.5 µm."],
-        "tip": "The correct answer of 12.5 scores both marks. A correct conversion by × 1000 earns a mark."
+        "think": [
+          "Actual size = image size ÷ magnification. That gives mm.",
+          "Then multiply by 1000 for micrometres."
+        ],
+        "answer_points": [
+          "5 ÷ 400 = 0.0125 mm.",
+          "0.0125 × 1000 = **12.5 μm**."
+        ],
+        "tip": "A correct conversion by × 1000 earns a mark even if the division went wrong."
       }
     },
     "cambridge_igcse": {
@@ -313,22 +427,23 @@
       "worked_example": {
         "exemplar_id": "169769cb-77ef-4744-b9fc-53e5b9817b8b",
         "source": "CAMBRIDGE jun 2023, Paper 42, Q5(c)",
-        "question": "The actual length of a cell structure is 0.000 75 mm.\nConvert this value to micrometres (µm).",
+        "question": "The actual length of cell structure A is 0.000 75 mm.\n\n**Convert this value to micrometres (μm).**",
         "marks": 1,
-        "answer_points": [
-          "Multiply millimetres by 1000 to get micrometres.",
-          "0.000 75 × 1000 = 0.75 µm."
+        "think": [
+          "(Supplement) Micrometres are smaller than millimetres, so the number gets bigger.",
+          "Multiply by 1000."
         ],
-        "tip": "This is a unit conversion, so write the unit with the answer."
+        "answer_points": [
+          "0.00075 × 1000 = **0.75 μm**."
+        ],
+        "tip": "7.5 × 10⁻¹ μm is also accepted."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27",
-    "written_by": "Claude Sonnet 5.5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "6d5e3b85-92a8-4504-b4c7-ec63c293aea1",
       "fa0bba27-ee0b-4783-ab88-954822ee4545",

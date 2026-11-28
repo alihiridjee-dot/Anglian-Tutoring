@@ -3,118 +3,170 @@
   "concept_id": "aphys-042",
   "subject": "physics",
   "title": "Wave-particle duality and electron diffraction",
-  "key_idea": "Radiation can behave as particles and particles can behave as waves. Electrons fired through graphite diffract, which only waves do. The wavelength of a particle is λ = h/p.",
+  "key_idea": "Light can act as particles, and particles can act as waves. Electrons passed through graphite diffract into rings, which only waves do. A moving particle's de Broglie wavelength is λ = h ÷ p, so more momentum means a shorter wavelength and less diffraction.",
   "sections": [
     {
-      "heading": "Waves and particles",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Some experiments show waves and some show particles. Both kinds of behaviour are needed to describe light and matter."
+          "text": "You have met light behaving as photons. The surprise runs the other way too: electrons, which have mass and charge, can spread and interfere like waves. This is **wave-particle duality**, and it is how electron microscopes see detail far too small for light."
         },
-        {
-          "type": "table",
-          "columns": ["Evidence", "Shows"],
-          "rows": [
-            [
-              "Interference and diffraction of light",
-              "Electromagnetic radiation behaves as a wave"
-            ],
-            [
-              "The photoelectric effect",
-              "Electromagnetic radiation behaves as particles (photons)"
-            ],
-            ["Diffraction of electrons", "Particles such as electrons behave as waves"]
-          ]
-        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Wave-particle duality",
-              "meaning": "The idea that radiation and matter show both wave and particle behaviour."
-            }
+            { "term": "Wave-particle duality", "meaning": "Electromagnetic waves can behave like particles, and moving particles can behave like waves." },
+            { "term": "de Broglie wavelength", "meaning": "The wavelength associated with a moving particle: λ = h ÷ p." },
+            { "term": "Electron diffraction", "meaning": "Electrons spreading out as they pass between atoms, as a wave does through a gap." },
+            { "term": "Polycrystalline", "meaning": "Made of many tiny crystals, each lined up at a different angle." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Light shows wave and particle behaviour.",
-            "Electrons show wave behaviour as well as particle behaviour."
+          "type": "quick-check",
+          "q": "Which of these is evidence that electrons behave as waves?",
+          "options": [
+            "They are deflected by a magnetic field",
+            "They diffract when passed through thin graphite",
+            "They carry negative charge"
+          ],
+          "answer": 1,
+          "right": "Right. Diffraction is a wave property.",
+          "wrong": "Not quite. Charge and deflection fit a particle. Which one only a wave does?"
+        }
+      ]
+    },
+    {
+      "heading": "Evidence for both",
+      "stop": { "emoji": "🔀", "word": "Waves and particles" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each kind of behaviour has its own experiment. A full model of light, and of electrons, needs both."
+        },
+        {
+          "type": "table",
+          "columns": ["Evidence", "What it shows"],
+          "rows": [
+            ["Interference and diffraction of light", "Electromagnetic radiation behaves as a **wave**"],
+            ["The photoelectric effect", "Electromagnetic radiation behaves as **particles** (photons)"],
+            ["Electrons deflected by electric and magnetic fields", "Electrons are **particles** with mass and charge"],
+            ["Electron diffraction", "Moving particles behave as **waves**"]
           ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🎯", "lead": "Particle-like:", "text": "an electron lands at one point on a screen and hands over its energy there, all at once." },
+            { "emoji": "〰️", "lead": "Wave-like:", "text": "where many electrons land follows a diffraction pattern, set by their wavelength." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which pair gives evidence for the wave nature of electrons and the particle nature of light?",
+          "options": [
+            "Electron diffraction and the photoelectric effect",
+            "Electron deflection and light interference",
+            "Light interference and the photoelectric effect"
+          ],
+          "answer": 0,
+          "right": "Right. Electrons diffract like waves; light frees electrons as photons.",
+          "wrong": "Not quite. Match each experiment to what it is evidence for in the table."
         }
       ]
     },
     {
       "heading": "Electron diffraction",
+      "stop": { "emoji": "💿", "word": "Rings on a screen" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Fast electrons in a vacuum tube pass through a thin slice of polycrystalline graphite. They hit a fluorescent screen."
+          "text": "The classic experiment fires a beam of electrons through a thin slice of polycrystalline graphite, inside a vacuum tube."
         },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The electron diffraction tube: a heated filament releases electrons, a high p.d. accelerates them to the anode, they pass through thin graphite, and they make rings on a fluorescent screen.",
+            "stops": [
+              { "emoji": "🔥", "label": "Hot filament", "word": "Electrons released" },
+              { "emoji": "⚡", "label": "Anode", "word": "High p.d. accelerates" },
+              { "emoji": "💎", "label": "Graphite", "word": "Electrons diffract" },
+              { "emoji": "🟢", "label": "Screen", "word": "Rings glow" }
+            ]
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Release", "text": "A heated filament (the cathode) gives off electrons by thermionic emission." },
+            { "lead": "Accelerate", "text": "A high p.d. between the cathode and the anode speeds them into a narrow beam.", "why": "The tube is evacuated so the electrons don't hit air molecules on the way." },
+            { "lead": "Diffract", "text": "The beam passes through a very thin graphite target." },
+            { "lead": "Detect", "text": "The electrons hit a fluorescent screen, which glows where they land." }
+          ]
+        },
+        { "type": "subheading", "text": "Why rings appear" },
         {
           "type": "list",
           "items": [
-            "The graphite atoms are regularly spaced, so they act like a diffraction grating for the electrons.",
-            "The screen shows a pattern of concentric rings around a central spot.",
-            "Rings are produced by waves that diffract at the atoms and interfere. A stream of simple particles would give a single central spot.",
-            "This is evidence for the wave nature of electrons."
+            "The graphite atoms are regularly spaced, about 10⁻¹⁰ m apart. The **spacing between the atoms** acts like a diffraction grating.",
+            "Diffraction is strong only because the electrons' wavelength is about the same size as that spacing.",
+            "**Bright rings** are where electron waves arrive in phase and interfere **constructively**. **Dark rings** are where they arrive in antiphase and interfere **destructively**.",
+            "The graphite is polycrystalline, so its crystals face every way. That turns spots into full circles round a central spot.",
+            "Plain particles would just make a single spot. The rings are evidence for the **wave nature** of electrons."
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Bright rings are where the electron waves interfere constructively.",
-            "Many tiny crystals point in random directions, which turns spots into full rings.",
-            "The spacing of the atoms is about the same size as the electron wavelength. That is why diffraction occurs."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Electrons diffracted by graphite make a ring pattern.",
-            "Diffraction is a wave property, so electrons behave as waves."
-          ]
+          "type": "quick-check",
+          "q": "Why is the pattern made of rings and not a few spots?",
+          "options": [
+            "The electrons spread out in the vacuum",
+            "The graphite's tiny crystals point in every direction",
+            "The screen is curved"
+          ],
+          "answer": 1,
+          "right": "Right. Each crystal diffracts in its own direction, and together they sweep the spots round into circles.",
+          "wrong": "Not quite. Think about what polycrystalline means."
         }
       ]
     },
     {
       "heading": "The de Broglie wavelength",
+      "stop": { "emoji": "🌊", "word": "Momentum sets wavelength" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A moving particle has an associated wavelength, called the de Broglie wavelength. It depends on the particle's momentum."
+          "text": "De Broglie suggested that any moving particle has a wavelength. It depends only on the particle's momentum."
         },
         {
           "type": "equation",
           "label": "de Broglie wavelength",
-          "formula": "λ = h/p = h/mv",
+          "formula": "λ = h ÷ p = h ÷ mv",
           "arrows": [
-            {
-              "point": "λ",
-              "label": "Wavelength (m)"
-            },
-            {
-              "point": "h",
-              "in": "h/p",
-              "label": "Planck constant, 6.63 × 10⁻³⁴ J s"
-            },
-            {
-              "point": "p",
-              "label": "Momentum (kg m/s)"
-            },
-            {
-              "point": "mv",
-              "label": "Mass (kg) × speed (m/s)"
-            }
+            { "point": "λ", "label": "de Broglie wavelength (m)" },
+            { "point": "p", "label": "Momentum (kg m s⁻¹)" },
+            { "point": "m", "in": "mv", "label": "Mass (kg)" },
+            { "point": "v", "in": "mv", "label": "Speed (m s⁻¹)" }
+          ],
+          "where": ["h is the Planck constant, 6.63 × 10⁻³⁴ J s"]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🏎️", "lead": "Faster:", "text": "more momentum, shorter wavelength." },
+            { "emoji": "🏋️", "lead": "Heavier:", "text": "at the same speed, a proton's wavelength is about 1800 times shorter than an electron's." },
+            { "emoji": "🎾", "lead": "Everyday objects:", "text": "their momentum is huge, so their wavelength is far too small to ever see diffraction." }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "A bigger momentum gives a shorter wavelength.",
-            "Everyday objects have huge momentum, so their wavelength is far too small to notice.",
-            "Electrons have tiny mass, so their wavelength is similar to atomic spacing."
+            "Find the de Broglie wavelength of an electron moving at **3.0 × 10⁶ m s⁻¹**.",
+            "p = mv = 9.11 × 10⁻³¹ × 3.0 × 10⁶ = 2.733 × 10⁻²⁴ kg m s⁻¹",
+            "λ = h ÷ p = (6.63 × 10⁻³⁴) ÷ (2.733 × 10⁻²⁴) = **2.43 × 10⁻¹⁰ m**, about the spacing of atoms",
+            "Now a **0.060 kg** ball at **30 m s⁻¹**: p = 0.060 × 30 = 1.8 kg m s⁻¹",
+            "λ = (6.63 × 10⁻³⁴) ÷ 1.8 = **3.68 × 10⁻³⁴ m**, far smaller than any gap"
           ]
         },
         {
@@ -122,137 +174,268 @@
           "diagram": {
             "kind": "practice",
             "alt": "A practice calculation. Given the speed of an electron, find its de Broglie wavelength in nanometres.",
-            "question": "An electron travels at {v} × 10⁶ m/s. Calculate its de Broglie wavelength in nm. (h = 6.63 × 10⁻³⁴ J s, electron mass = 9.11 × 10⁻³¹ kg)",
-            "variables": [
-              {
-                "id": "v",
-                "min": 1,
-                "max": 10,
-                "step": 0.5
-              }
-            ],
-            "answer": {
-              "formula": "0.7278 / v",
-              "unit": "nm",
-              "decimals": 3
-            },
+            "question": "An electron travels at {v} × 10⁶ m s⁻¹. Calculate its de Broglie wavelength in nm. (h = 6.63 × 10⁻³⁴ J s, electron mass = 9.11 × 10⁻³¹ kg)",
+            "variables": [{ "id": "v", "min": 1, "max": 10, "step": 0.5 }],
+            "answer": { "formula": "0.7278 / v", "unit": "nm", "decimals": 3 },
             "working": [
-              "p = mv = 9.11 × 10⁻³¹ × {v} × 10⁶ kg m/s",
-              "λ = h/p = 6.63 × 10⁻³⁴ ÷ p",
+              "p = mv = 9.11 × 10⁻³¹ × {v} × 10⁶ kg m s⁻¹",
+              "λ = h ÷ p = (6.63 × 10⁻³⁴) ÷ p",
               "λ = {answer} nm"
             ]
           }
         },
         {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Using the proton mass for an electron", "right": "Electron mass is 9.11 × 10⁻³¹ kg" },
+            { "wrong": "Putting kinetic energy in place of p", "right": "λ = h ÷ p; find p first" },
+            { "wrong": "Thinking a heavier particle has a longer λ", "right": "More mass means more momentum, so a shorter λ" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An electron's speed is doubled. What happens to its de Broglie wavelength?",
+          "options": ["It doubles", "It halves", "It stays the same"],
+          "answer": 1,
+          "right": "Right. p doubles, and λ = h ÷ p, so λ halves.",
+          "wrong": "Not quite. Speed is on the bottom of h ÷ mv."
+        }
+      ]
+    },
+    {
+      "heading": "From voltage to wavelength",
+      "stop": { "emoji": "⚡", "word": "Accelerate, then diffract" },
+      "blocks": [
+        {
           "type": "paragraph",
-          "text": "Changing the momentum changes the diffraction pattern."
+          "text": "In the tube, you control the electrons' wavelength with the accelerating p.d. A bigger p.d. gives faster electrons, so a shorter wavelength."
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "Faster electrons have more momentum and a shorter wavelength. The rings become smaller and closer to the centre.",
-            "Slower electrons have a longer wavelength. The rings spread out and are wider.",
-            "Diffraction is greatest when the wavelength is comparable to the gap spacing."
+            { "lead": "Energy", "text": "An electron accelerated from rest through V gains kinetic energy eV = ½mv²." },
+            { "lead": "Momentum", "text": "Since Eₖ = p² ÷ 2m, p = √(2mEₖ) = √(2meV)." },
+            { "lead": "Wavelength", "text": "λ = h ÷ p = h ÷ √(2meV)." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "λ = h/p: more momentum means a shorter wavelength.",
-            "More momentum gives less diffraction: the rings shrink."
+            { "emoji": "📉", "lead": "λ ∝ 1/√Eₖ:", "text": "more kinetic energy gives a shorter wavelength, but not in proportion." },
+            { "emoji": "🔍", "lead": "Smaller angle:", "text": "a shorter wavelength diffracts less, so the rings get **smaller and closer together**." },
+            { "emoji": "⚛️", "lead": "Probing small things:", "text": "to see detail, the wavelength must be about the size of the object, or smaller. To probe a nucleus, about 10⁻¹⁵ m, electrons need very high energies." }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Electrons are accelerated from rest through **2500 V**. Find their de Broglie wavelength.",
+            "Eₖ = eV = 1.60 × 10⁻¹⁹ × 2500 = 4.00 × 10⁻¹⁶ J",
+            "p = √(2 × 9.11 × 10⁻³¹ × 4.00 × 10⁻¹⁶) = √(7.288 × 10⁻⁴⁶) = 2.6996 × 10⁻²³ kg m s⁻¹",
+            "λ = (6.63 × 10⁻³⁴) ÷ (2.6996 × 10⁻²³) = **2.46 × 10⁻¹¹ m**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "slider",
+            "alt": "Move the accelerating p.d. from 500 V to 10 000 V and watch the electrons' speed rise and their de Broglie wavelength fall. Relativity is ignored.",
+            "inputs": [
+              { "id": "V", "label": "Accelerating p.d.", "unit": "V", "min": 500, "max": 10000, "step": 500, "value": 2500 }
+            ],
+            "outputs": [
+              { "label": "Speed", "unit": "× 10⁷ m s⁻¹", "formula": "sqrt(0.0035126 * V)", "decimals": 2 },
+              { "label": "de Broglie wavelength", "unit": "pm", "formula": "1227.95 / sqrt(V)", "decimals": 1, "bar": true }
+            ]
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "A practice calculation. Given the accelerating p.d., find the de Broglie wavelength of the electrons in picometres.",
+            "question": "Electrons are accelerated from rest through {V} V. Calculate their de Broglie wavelength in pm. (h = 6.63 × 10⁻³⁴ J s, e = 1.60 × 10⁻¹⁹ C, electron mass = 9.11 × 10⁻³¹ kg)",
+            "variables": [{ "id": "V", "min": 100, "max": 5000, "step": 100 }],
+            "answer": { "formula": "1227.95 / sqrt(V)", "unit": "pm", "decimals": 1 },
+            "working": [
+              "Eₖ = eV = 1.60 × 10⁻¹⁹ × {V} J",
+              "p = √(2mEₖ)",
+              "λ = h ÷ p = {answer} pm"
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "When a change in p.d. changes the pattern, give each link: momentum, then wavelength, then ring spacing. Mark schemes give a mark for each."
+        },
+        {
+          "type": "quick-check",
+          "q": "The accelerating p.d. is made nine times bigger. What happens to the wavelength?",
+          "options": ["It falls to a ninth", "It falls to a third", "It triples"],
+          "answer": 1,
+          "right": "Right. p = √(2meV), so p triples and λ falls to a third.",
+          "wrong": "Not quite. λ depends on 1 ÷ √V, not 1 ÷ V."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe what is seen when electrons pass through thin graphite onto a fluorescent screen, and state what it shows.",
-      "a": "A pattern of concentric rings appears around a central spot. This shows that electrons diffract, so they behave as waves.",
-      "marks": 3
+      "q": "State what is meant by the de Broglie wavelength of a particle.",
+      "a": "The wavelength associated with a moving particle, equal to the Planck constant divided by its momentum.",
+      "marks": 1,
+      "points": ["Wavelength of a **moving particle**: λ = h ÷ p"]
     },
     {
-      "q": "Calculate the de Broglie wavelength of an electron with momentum 1.2 × 10⁻²⁴ kg m/s. (h = 6.63 × 10⁻³⁴ J s)",
-      "a": "λ = h/p = 6.63 × 10⁻³⁴ ÷ 1.2 × 10⁻²⁴ = 5.5 × 10⁻¹⁰ m.",
-      "marks": 2
+      "q": "A neutron of mass 1.675 × 10⁻²⁷ kg moves at 2.0 × 10³ m s⁻¹. Calculate its de Broglie wavelength.",
+      "a": "p = 1.675 × 10⁻²⁷ × 2.0 × 10³ = 3.35 × 10⁻²⁴ kg m s⁻¹. λ = (6.63 × 10⁻³⁴) ÷ (3.35 × 10⁻²⁴) = 1.98 × 10⁻¹⁰ m.",
+      "marks": 2,
+      "points": ["p = mv = 3.35 × 10⁻²⁴ kg m s⁻¹", "λ = h ÷ p = **1.98 × 10⁻¹⁰ m**"]
     },
     {
-      "q": "The accelerating voltage on the electrons increases. State and explain the effect on the diffraction rings.",
-      "a": "The electrons gain more momentum, so their wavelength falls. The rings get smaller (closer to the centre).",
-      "marks": 3
+      "q": "Electrons are accelerated from rest through 600 V. Calculate their de Broglie wavelength.",
+      "a": "Eₖ = 1.60 × 10⁻¹⁹ × 600 = 9.60 × 10⁻¹⁷ J. p = √(2 × 9.11 × 10⁻³¹ × 9.60 × 10⁻¹⁷) = 1.32 × 10⁻²³ kg m s⁻¹. λ = (6.63 × 10⁻³⁴) ÷ (1.3226 × 10⁻²³) = 5.01 × 10⁻¹¹ m.",
+      "marks": 3,
+      "points": ["Eₖ = eV = 9.60 × 10⁻¹⁷ J", "p = √(2mEₖ) = 1.32 × 10⁻²³ kg m s⁻¹", "λ = h ÷ p = **5.01 × 10⁻¹¹ m**"]
+    },
+    {
+      "q": "Explain why the rings seen in electron diffraction are evidence that electrons behave as waves.",
+      "a": "Diffraction and interference are wave properties. The bright rings are where electron waves interfere constructively, which particles alone could not do.",
+      "marks": 2,
+      "points": ["**Diffraction** is a wave property", "Bright rings are **constructive interference** of electron waves"]
+    },
+    {
+      "q": "Protons and electrons with the same speed are aimed at the same thin graphite. Explain why the protons give no visible diffraction pattern.",
+      "a": "A proton's mass is about 1800 times an electron's, so its momentum is that much bigger and its de Broglie wavelength that much shorter. That is much smaller than the atomic spacing, so the diffraction angles are too small to see.",
+      "marks": 2,
+      "points": ["Greater mass, so greater momentum and **much shorter λ**", "λ much smaller than the **atomic spacing**, so diffraction is negligible"]
+    },
+    {
+      "q": "Explain why a moving tennis ball never shows diffraction.",
+      "a": "Its momentum is very large, so its de Broglie wavelength h ÷ p is tiny, about 10⁻³⁴ m. No gap is anywhere near that small.",
+      "marks": 2,
+      "points": ["Large momentum, so λ = h ÷ p is **tiny**", "Far smaller than any gap, so no diffraction"]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.2.2.4"],
+      "worked_example": {
+        "exemplar_id": "74970b6f-b055-4c4d-8c7c-6772c6c6d4dc",
+        "source": "AQA jun 2018, Paper 1, Q02.4",
+        "question": "An electron beam is incident on a thin graphite target that behaves like the slits in a diffraction grating experiment. After passing through the graphite target the electrons strike a fluorescent screen.\n\n**Explain how the emission of light from the fluorescent screen shows that the electrons incident on it are behaving as particles.**",
+        "marks": 3,
+        "think": [
+          "What does an electron do to an atom in the screen when it hits it?",
+          "How does that atom then give out light?",
+          "Why does that need a particle, not a spread-out wave?"
+        ],
+        "answer_points": [
+          "Each electron hands over its energy **at once**, in a one-to-one interaction with an atom",
+          "The collision **excites** an atom in the screen, raising its electrons to higher energy levels",
+          "Light (a photon) is emitted when the atom **de-excites**"
+        ],
+        "tip": "This is not the photoelectric effect. Describing photoelectric emission here earns nothing."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "How ideas about matter change",
+          "stop": { "emoji": "🧑‍🔬", "word": "New evidence, new models" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Our understanding of the nature of matter has changed over time."
+              "text": "Electrons were first thought of as particles only, and light as waves only. New experiments changed that."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Particles were first thought to be purely particles, and radiation purely waves.",
-                "New evidence, such as electron diffraction, led to a new model.",
-                "Such changes are checked by peer review and must be validated by the scientific community before they are accepted.",
-                "Details of particular methods of particle diffraction are not required."
+                { "emoji": "💡", "lead": "An idea:", "text": "de Broglie proposed in 1924 that particles have a wavelength, h ÷ p." },
+                { "emoji": "🧪", "lead": "A test:", "text": "electron diffraction experiments in 1927 showed rings that matched his wavelength." },
+                { "emoji": "📝", "lead": "Peer review:", "text": "other scientists checked the work before it was published, and repeated the experiments." },
+                { "emoji": "🤝", "lead": "Validation:", "text": "once the scientific community agreed the evidence held up, wave-particle duality was accepted." }
               ]
             },
             {
-              "type": "key-points",
-              "items": [
-                "Scientific models change when new evidence appears.",
-                "Peer review and the scientific community validate the change."
-              ]
+              "type": "quick-check",
+              "q": "Why must a new model be peer reviewed and repeated by others?",
+              "options": [
+                "So the idea can be patented",
+                "So its evidence is checked and confirmed independently",
+                "So the oldest model can be kept"
+              ],
+              "answer": 1,
+              "right": "Right. Independent checks and repeats are how the scientific community validates a new idea.",
+              "wrong": "Not quite. Think about why one team's results are not enough."
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 5.86", "EDEX 5.87"]
+      "spec_codes": ["EDEX 5.86", "EDEX 5.87"],
+      "worked_example": {
+        "exemplar_id": "4998feef-8f17-4849-9ec7-3a001d52ef3a",
+        "source": "EDEXCEL jun 2018, Paper 3, Q12(b)(ii)",
+        "question": "The nuclear model of the atom was established following a series of experiments in which alpha particles were directed at thin gold foil.\n\nIt is observed that electrons, with energy of 5.5 keV, are diffracted as they pass through the thin gold foil.\n\n**Explain a conclusion about the electrons that can be made from this observation.**",
+        "marks": 3,
+        "think": [
+          "Diffraction is a wave property, so what are the electrons doing?",
+          "What sets an electron's wavelength?",
+          "For diffraction to show, how big must that wavelength be?"
+        ],
+        "answer_points": [
+          "The electrons are **behaving like waves**",
+          "Their wavelength is given by **λ = h ÷ p**",
+          "Their wavelength must be **similar to the spacing of the atoms** in the foil"
+        ],
+        "tip": "The third mark also accepts the wavelength being similar to the distance between neighbouring nuclei."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 22.3.1", "CAIE 22.3.2", "CAIE 22.3.3", "CAIE 22.3.4"]
+      "spec_codes": ["CAIE 22.3.1", "CAIE 22.3.2", "CAIE 22.3.3", "CAIE 22.3.4"],
+      "worked_example": {
+        "exemplar_id": "b4c080dd-f038-4e55-99dc-1e308edb1a34",
+        "source": "CAMBRIDGE jun 2023, Paper 41, Q7(c)(ii)",
+        "question": "In a glass tube, electrons are accelerated through a high p.d. to form a beam that is incident on a thin graphite crystal. After passing through the graphite crystal, the electrons reach a fluorescent screen. The screen glows where the electrons strike it.\n\nThe electrons are now accelerated through a greater potential difference between the cathode and the anode.\n\n**Explain, with reference to de Broglie wavelength, the change in the pattern on the fluorescent screen.**",
+        "marks": 3,
+        "think": [
+          "A greater p.d. gives the electrons more kinetic energy, so more momentum.",
+          "Use λ = h ÷ p to say what happens to the wavelength.",
+          "A shorter wavelength diffracts through a smaller angle."
+        ],
+        "answer_points": [
+          "A greater p.d. gives the electrons **greater momentum**",
+          "Greater momentum, so a **smaller de Broglie wavelength**",
+          "For the same spacing in the crystal, a **smaller diffraction angle**: the rings are closer together"
+        ],
+        "tip": "Each link in the chain earns a mark. State the momentum change before the wavelength change."
+      }
     },
     "ocr_alevel": {
       "spec_codes": ["OCR 4.5.3a", "OCR 4.5.3b", "OCR 4.5.3c"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "In graphite, the diffraction is caused by the spacing between the atoms, which act as a grating."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Two different spacings in the graphite crystal give two rings.",
-                "A larger electron wavelength gives larger angles of diffraction.",
-                "The pattern is evidence of wave-like behaviour of particles."
-              ]
-            },
-            {
-              "type": "key-points",
-              "items": [
-                "Electrons diffract at the atoms of graphite and the spaces between them.",
-                "A longer wavelength gives a larger angle of diffraction."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "59982d6b-fc1c-460a-9cf6-327808cd4ec8",
+        "source": "OCR jun 2023, Paper 2, Q19(b)",
+        "question": "An electron diffraction pattern produced by graphite in a cathode-ray tube is a set of light and dark circles.\n\n**Explain why light and dark circles are produced, stating what this evidence provides about electron behaviour.**",
+        "marks": 3,
+        "think": [
+          "What does a pattern of light and dark tell you about the electrons?",
+          "What makes a bright circle?",
+          "What makes a dark circle?"
+        ],
+        "answer_points": [
+          "It is evidence of the **wave nature** of electrons",
+          "Light circles: **constructive interference**, waves arriving in phase",
+          "Dark circles: **destructive interference**, waves arriving in antiphase"
+        ],
+        "tip": "Say \"in antiphase\" or \"180° out of phase\" for the dark circles. Just \"out of phase\" does not earn the mark."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "c24aa191-eec9-420d-b578-a10fe545fcb5",
       "c1e211be-569a-4f3b-b885-204378392695",
@@ -265,8 +448,11 @@
       "691e8cca-5690-487d-8898-bf0b4c83c261",
       "3d2c521d-0b18-4548-b512-ade8036befba"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "74970b6f-b055-4c4d-8c7c-6772c6c6d4dc",
+      "4998feef-8f17-4849-9ec7-3a001d52ef3a",
+      "b4c080dd-f038-4e55-99dc-1e308edb1a34",
+      "59982d6b-fc1c-460a-9cf6-327808cd4ec8"
+    ]
   }
 }
