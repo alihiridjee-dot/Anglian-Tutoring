@@ -3,31 +3,85 @@
   "concept_id": "achem-009",
   "subject": "chemistry",
   "title": "Percentage yield and atom economy",
-  "key_idea": "Percentage yield compares the product you actually get with the most you could get. Atom economy compares the mass of the desired product with the mass of all the products. A high atom economy wastes less and is better for sustainability.",
+  "key_idea": "Percentage yield compares the product you actually got with the most the limiting reagent could give. Atom economy compares the mass of the product you want with the mass of everything that reacts. A high atom economy wastes fewer atoms, so it is more sustainable.",
   "sections": [
     {
-      "heading": "Percentage yield",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
-        { "type": "paragraph", "text": "No reaction gives all of the product it theoretically could. Percentage yield measures how close you got." },
+        {
+          "type": "paragraph",
+          "text": "Chemists judge a reaction in two ways. **Percentage yield** asks how well you did the experiment. **Atom economy** asks how wasteful the reaction is, however well you do it."
+        },
+        {
+          "type": "analogy",
+          "text": "You squeeze oranges for juice. Spill some and you get less juice than you could: that is a low yield. But even a perfect squeeze leaves the peel and pips. That waste is built into oranges: it is the atom economy.",
+          "map": [
+            { "emoji": "🥤", "lead": "Juice you collect", "text": "is the **actual yield**." },
+            { "emoji": "💦", "lead": "Juice you spill", "text": "lowers the **percentage yield**. Better technique fixes it." },
+            { "emoji": "🍊", "lead": "Peel and pips", "text": "are the **by-products**. Only a different reaction reduces them." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            { "term": "Theoretical yield", "meaning": "The maximum mass of product, calculated from the equation and the limiting reagent." },
-            { "term": "Actual yield", "meaning": "The mass of product actually obtained." }
+            { "term": "Theoretical yield", "meaning": "The most product you could get, worked out from the limiting reagent." },
+            { "term": "Actual yield", "meaning": "The product you really collect, as a mass or in moles." },
+            { "term": "Desired product", "meaning": "The product you are making the reaction for." },
+            { "term": "By-product", "meaning": "Any other product the reaction makes." }
           ]
         },
         {
-          "type": "equation",
-          "label": "Percentage yield",
-          "formula": "percentage yield = (actual yield ÷ theoretical yield) × 100",
-          "where": ["Both yields in the same unit, either grams or moles."]
+          "type": "quick-check",
+          "q": "You repeat a reaction with more careful technique. Which can improve?",
+          "options": ["The percentage yield", "The atom economy", "Both"],
+          "answer": 0,
+          "right": "Right. Atom economy is fixed by the equation. Only the yield depends on how you work.",
+          "wrong": "Not quite. Which one comes from the equation alone?"
+        }
+      ]
+    },
+    {
+      "heading": "Percentage yield",
+      "stop": { "emoji": "🎯", "word": "Got versus could" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how to work out a percentage yield from the limiting reagent."
         },
         {
-          "type": "steps",
+          "type": "fraction",
+          "lhs": "percentage yield",
+          "top": "actual yield",
+          "bottom": "theoretical yield",
+          "rhs": "× 100"
+        },
+        {
+          "type": "paragraph",
+          "text": "Both yields must be in the same unit: both in grams or both in moles. Each gives the same answer."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Finding a percentage yield: moles of the limiting reagent, the ratio gives theoretical moles of product, then compare with the actual amount and multiply by 100.",
+            "stops": [
+              { "emoji": "🏁", "label": "Limiting reagent", "word": "Find its moles" },
+              { "emoji": "📜", "label": "Ratio", "word": "Theoretical moles" },
+              { "emoji": "⚖️", "label": "Actual", "word": "Mass or moles collected" },
+              { "emoji": "🎯", "label": "Yield", "word": "Actual ÷ theoretical × 100" }
+            ]
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            { "lead": "Moles of limiting reagent.", "text": "5.00 g of ethanol, C₂H₅OH (M = 46.0), makes ethanoic acid: n = 5.00 ÷ 46.0 = 0.109 mol." },
-            { "lead": "Ratio 1 : 1.", "text": "Theoretical n(CH₃COOH) = 0.109 mol. Mass = 0.109 × 60.0 = 6.52 g." },
-            { "lead": "Compare.", "text": "If 4.20 g is made: (4.20 ÷ 6.52) × 100 = 64.4%." }
+            "**5.00 g** of ethanol (M = 46.0) is oxidised to ethanoic acid (M = 60.0), 1 : 1. You collect **4.20 g**.",
+            "n(ethanol) = 5.00 ÷ 46.0 = 0.1087 mol, so theoretical n(acid) = 0.1087 mol",
+            "Theoretical mass = 0.1087 × 60.0 = 6.52 g",
+            "Yield = 4.20 ÷ 6.52 × 100 = **64.4%**",
+            "With moles: 4.20 ÷ 60.0 = 0.0700 mol, and 0.0700 ÷ 0.1087 × 100 = **64.4%** again"
           ]
         },
         {
@@ -35,182 +89,318 @@
           "diagram": {
             "kind": "practice",
             "alt": "Calculate a percentage yield from the actual and theoretical masses.",
-            "question": "The theoretical yield of a product is {t} g. {a} g is obtained. Calculate the percentage yield.",
+            "question": "The theoretical yield of a product is {t} g. You collect {a} g. Calculate the percentage yield.",
             "variables": [
               { "id": "t", "min": 5, "max": 12, "step": 0.5 },
               { "id": "a", "min": 2, "max": 4.5, "step": 0.5 }
             ],
             "answer": { "formula": "a / t * 100", "unit": "%", "decimals": 1, "tolerance_percent": 1 },
-            "working": ["percentage yield = (actual ÷ theoretical) × 100", "= ({a} ÷ {t}) × 100 = {answer}%"]
+            "working": ["Percentage yield = actual ÷ theoretical × 100", "= {a} ÷ {t} × 100", "= {answer}%"]
           }
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "A yield below 100% is normal. Reasons include an incomplete reaction, side reactions, and product lost in transfers, filtering and purification.",
-            "A yield over 100% means the product is impure, often still wet or contaminated with a reactant.",
-            "Do a yield calculation from a limiting reagent, not from an excess one."
+            { "wrong": "Dividing the product's mass by the reactant's mass", "right": "Turn both into moles first, or find the theoretical mass of product" },
+            { "wrong": "Working from the reagent in excess", "right": "The theoretical yield comes from the limiting reagent" }
           ]
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "The theoretical yield is 0.0500 mol. You collect 0.0400 mol. What is the percentage yield?",
+          "options": ["40.0%", "80.0%", "125%"],
+          "answer": 1,
+          "right": "Right. 0.0400 ÷ 0.0500 × 100 = 80.0%.",
+          "wrong": "Not quite. Put the actual amount on top."
+        }
+      ]
+    },
+    {
+      "heading": "Planning how much to use",
+      "stop": { "emoji": "🔙", "word": "Work back from yield" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Often you know the mass of product you need and the yield to expect. Then you work backwards to the mass of reactant to start with."
+        },
+        {
+          "type": "worked",
           "items": [
-            "Percentage yield = actual ÷ theoretical × 100.",
-            "Find the theoretical yield from the limiting reagent.",
-            "Yield cannot sensibly exceed 100%."
+            "You need **6.00 g** of ethanoic acid (M = 60.0). The yield is **75.0%**. Ethanol (M = 46.0) reacts 1 : 1.",
+            "n(acid) needed = 6.00 ÷ 60.0 = 0.100 mol",
+            "At 75.0%, you need more ethanol: 0.100 ÷ 0.750 = 0.1333 mol",
+            "Mass of ethanol = 0.100 ÷ 0.750 × 46.0 = **6.13 g**"
           ]
+        },
+        { "type": "subheading", "text": "Liquids and two-stage routes" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "💧", "lead": "A liquid reactant:", "text": "mass = volume × density. Ethanol's density is 0.789 g cm⁻³, so 6.13 g is 6.13 ÷ 0.789 = **7.77 cm³**." },
+            { "emoji": "🔗", "lead": "Two stages:", "text": "multiply the yields. A stage at 80% then one at 60% gives 0.80 × 0.60 = 0.48, so **48% overall**." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You want 0.0200 mol of product. The yield is 50%, and the reactant reacts 1 : 1. How many moles of reactant do you need?",
+          "options": ["0.0100 mol", "0.0200 mol", "0.0400 mol"],
+          "answer": 2,
+          "right": "Right. Only half turns into product, so start with twice as much.",
+          "wrong": "Not quite. With a 50% yield, do you need more reactant or less?"
+        }
+      ]
+    },
+    {
+      "heading": "Why yields fall short",
+      "stop": { "emoji": "🧐", "word": "Losses and impurities" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A yield under 100% is normal. A yield over 100% means something is wrong with the product, not with the reaction."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⏳", "lead": "Incomplete reaction:", "text": "some reactant never reacts, or it reaches equilibrium." },
+            { "emoji": "↪️", "lead": "Side reactions:", "text": "some reactant makes a different product." },
+            { "emoji": "🫗", "lead": "Losses:", "text": "product left on the filter paper, stuck to the flask, or still dissolved in the solution." },
+            { "emoji": "💦", "lead": "Over 100%:", "text": "the product is still **damp**, or contains **impurities** such as unreacted reactant." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each reason by whether it makes a measured yield too low or too high.",
+            "prompt": "Does each one make the yield too low or too high?",
+            "groups": ["Too low", "Too high"],
+            "items": [
+              { "text": "Crystals still wet when weighed", "group": 1 },
+              { "text": "Unreacted solid mixed in the product", "group": 1 },
+              { "text": "The reaction didn't finish", "group": 0 },
+              { "text": "A side reaction made a by-product", "group": 0 },
+              { "text": "Some crystals left on the filter paper", "group": 0 },
+              { "text": "Some product stayed dissolved", "group": 0 }
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes give no mark for just a transfer or weighing error. Name the loss: crystals left on the filter paper, or product left in solution."
+        },
+        {
+          "type": "quick-check",
+          "q": "A student's yield is 104%. What is the most likely reason?",
+          "options": ["Product lost when filtering", "The crystals were still damp", "The reaction was incomplete"],
+          "answer": 1,
+          "right": "Right. Water adds mass, so the product seems bigger than it is.",
+          "wrong": "Not quite. Which of these adds mass to the product?"
         }
       ]
     },
     {
       "heading": "Atom economy",
+      "stop": { "emoji": "⚛️", "word": "Atoms that count" },
       "blocks": [
-        { "type": "paragraph", "text": "Atom economy measures how much of the reactant mass ends up in the product you want. It does not depend on how well the experiment is done." },
         {
-          "type": "equation",
-          "label": "Percentage atom economy",
-          "formula": "atom economy = (molar mass of desired product ÷ sum of molar masses of all reactants) × 100",
-          "where": ["Use the coefficients from the balanced equation.", "Total reactant mass equals total product mass, so the sum of all products gives the same answer."]
+          "type": "paragraph",
+          "text": "Atom economy says what share of the reacting mass ends up in the product you want. You need only the balanced equation."
         },
         {
-          "type": "steps",
+          "type": "fraction",
+          "lhs": "percentage atom economy",
+          "top": "M of desired product",
+          "bottom": "sum of M of all reactants",
+          "rhs": "× 100"
+        },
+        {
+          "type": "list",
           "items": [
-            { "lead": "Equation.", "text": "CaCO₃ → CaO + CO₂. The desired product is CaO." },
-            { "lead": "Masses.", "text": "CaCO₃ = 100.1. CaO = 56.1." },
-            { "lead": "Calculate.", "text": "(56.1 ÷ 100.1) × 100 = 56.0%." }
+            "Mass is conserved, so the **sum of the products** gives the same bottom line. Use whichever is easier.",
+            "Multiply each molar mass by its number in the balanced equation."
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Steam reforming: CH₄ + H₂O → CO + 3H₂. You want the hydrogen.",
+            "Reactants: 16.0 + 18.0 = 34.0",
+            "Desired product: 3 × 2.0 = 6.0",
+            "Atom economy = 6.0 ÷ 34.0 × 100 = **17.6%**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Decomposing limestone: CaCO₃ → CaO + CO₂. You want the CaO.",
+            "Atom economy = 56.1 ÷ 100.1 × 100 = **56.0%**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "compare",
-            "alt": "Comparison of percentage yield and atom economy.",
+            "alt": "Percentage yield and atom economy side by side.",
             "items": ["Percentage yield", "Atom economy"],
             "rows": [
-              { "feature": "Measures", "values": ["How much product you got compared with the maximum", "How much reactant mass becomes the desired product"] },
-              { "feature": "Depends on", "values": ["The experiment: losses and side reactions", "Only the balanced equation"] },
-              { "feature": "Data needed", "values": ["Actual and theoretical mass", "Molar masses and the equation"] }
+              { "feature": "Measures", "values": ["Product collected against the most possible", "Share of reacting mass in the desired product"] },
+              { "feature": "Depends on", "values": ["The experiment: losses, side reactions", "Only the balanced equation"] },
+              { "feature": "You need", "values": ["Actual and theoretical amounts", "Molar masses and the equation"] }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Atom economy comes from the equation alone.",
-            "A reaction can have a high yield and a low atom economy.",
-            "Addition reactions have 100% atom economy."
-          ]
+          "type": "quick-check",
+          "q": "Ethene and steam make ethanol: C₂H₄ + H₂O → C₂H₅OH. What is the atom economy?",
+          "options": ["50%", "100%", "It depends on the yield"],
+          "answer": 1,
+          "right": "Right. There is only one product, so every atom ends up in it.",
+          "wrong": "Not quite. Are there any by-products here?"
         }
       ]
     },
     {
-      "heading": "Why a high atom economy matters",
+      "heading": "Why atom economy matters",
+      "stop": { "emoji": "🌍", "word": "Less waste" },
       "blocks": [
-        { "type": "paragraph", "text": "A process with a high atom economy turns more of its reactants into useful product. This section covers the benefits for industry and society." },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "Industry often has several routes to the same product. Atom economy is one way to choose between them."
+        },
+        {
+          "type": "rows",
           "items": [
-            "**Less waste** by-product, which saves the cost of disposal and cuts pollution.",
-            "**Less raw material** used per tonne of product, so finite resources last longer.",
-            "**Lower costs** for industry, because fewer reactants are bought and wasted.",
-            "Less energy is needed to separate the product from the by-products.",
-            "A by-product that has a use can be sold, which means less is thrown away.",
-            "Used widely in the chemical industry when choosing between routes to the same product, for example addition reactions and processes that recycle reagents."
+            { "emoji": "♻️", "lead": "Sustainability:", "text": "less raw material per tonne of product, so finite resources last longer." },
+            { "emoji": "🗑️", "lead": "Less waste:", "text": "fewer by-products to treat, store or dispose of, and less pollution." },
+            { "emoji": "💷", "lead": "Lower cost:", "text": "less reactant bought and wasted, and less energy spent separating products." },
+            { "emoji": "💰", "lead": "Useful by-products:", "text": "a by-product that can be sold or reused cuts the waste further." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "High atom economy means less waste and less raw material.",
-            "It saves cost and is better for the environment.",
-            "Industry compares routes by atom economy."
-          ]
+          "type": "paragraph",
+          "text": "A reaction can have a high yield and still a low atom economy. Addition reactions, with one product, have the best possible: 100%."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is a high atom economy better for sustainability?",
+          "options": ["It makes the reaction faster", "Less of the raw materials ends up as waste", "It always gives a higher yield"],
+          "answer": 1,
+          "right": "Right. More of the starting atoms end up in useful product, so fewer resources are used.",
+          "wrong": "Not quite. Atom economy is about where the atoms go, not speed or yield."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the difference between percentage yield and atom economy.",
-      "a": "Percentage yield compares the actual mass of product with the theoretical maximum. Atom economy compares the mass of the desired product with the total mass of reactants (from the equation).",
-      "marks": 2
+      "q": "State one difference between percentage yield and atom economy.",
+      "a": "Percentage yield compares the product actually collected with the theoretical maximum. Atom economy comes from the equation alone and doesn't depend on the experiment.",
+      "marks": 2,
+      "points": ["Yield compares **actual** with **theoretical** product", "Atom economy depends **only on the equation**, not on how the experiment is done"]
     },
     {
-      "q": "Calculate the atom economy for making hydrogen by Fe + 2HCl → FeCl₂ + H₂. (M: Fe 55.8, HCl 36.5, H₂ 2.0.)",
-      "a": "Reactants: 55.8 + 2 × 36.5 = 128.8. (2.0 ÷ 128.8) × 100 = 1.6%.",
-      "marks": 2
+      "q": "Calculate the atom economy for making hydrogen by Fe + 2HCl → FeCl₂ + H₂. (M: Fe 55.8, HCl 36.5, H₂ 2.0)",
+      "a": "Reactants: 55.8 + 2 × 36.5 = 128.8. Atom economy = 2.0 ÷ 128.8 × 100 = 1.6%.",
+      "marks": 2,
+      "points": ["Sum of reactants = 55.8 + 2 × 36.5 = 128.8", "Atom economy = **1.6%**"]
     },
     {
-      "q": "A student expects 8.40 g of product but obtains 6.72 g. Calculate the percentage yield and give one reason it is below 100%.",
-      "a": "(6.72 ÷ 8.40) × 100 = 80.0%. Reason: product lost during filtering or transfer, a side reaction, or an incomplete reaction.",
-      "marks": 3
+      "q": "A student expects 8.40 g of product but collects 6.72 g. Calculate the percentage yield and give one reason it is below 100%.",
+      "a": "6.72 ÷ 8.40 × 100 = 80.0%. Some product was lost, for example left on the filter paper, or the reaction was incomplete.",
+      "marks": 2,
+      "points": ["Yield = 6.72 ÷ 8.40 × 100 = **80.0%**", "A named loss, a side reaction, or an incomplete reaction"]
+    },
+    {
+      "q": "You need 9.00 g of a product (M = 90.0) made 1 : 1 from a reactant (M = 50.0). The yield is 60.0%. What mass of reactant do you start with?",
+      "a": "n(product) = 0.100 mol. Reactant needed = 0.100 ÷ 0.600 mol. Mass = 0.100 ÷ 0.600 × 50.0 = 8.33 g.",
+      "marks": 3,
+      "points": ["n(product) = 9.00 ÷ 90.0 = 0.100 mol", "Divide by the yield: 0.100 ÷ 0.600 = **0.167 mol** of reactant", "Mass = 0.100 ÷ 0.600 × 50.0 = **8.33 g**"]
+    },
+    {
+      "q": "A student's yield of crystals is 105%. Suggest two reasons.",
+      "a": "The crystals were still damp when weighed. The crystals contained impurities, such as unreacted reactant.",
+      "marks": 2,
+      "points": ["Crystals still **damp** or wet", "Crystals **impure**, for example containing a reactant"]
     }
   ],
   "boards": {
     "ocr_alevel": {
       "spec_codes": ["OCR 2.1.3h", "OCR 2.1.3j"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Calculate percentage yield or related quantities, such as the mass of reactant needed to make a given mass of product.",
-                "Link a high atom economy to sustainability in the chemical industry and other areas."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "1d00cefc-5667-43a1-b13b-c69d5d1e3e4b",
+        "source": "OCR jun 2024, Paper 2, Q23(c)",
+        "question": "Compound H, methyl 2-hydroxybenzoate (C₈H₈O₃), is made from compound G, 2-hydroxybenzoic acid (C₇H₆O₃). One mole of G gives one mole of H.\n\nA student refluxes 8.97 g of compound G with an excess of methanol and a little sulfuric acid as a catalyst. After purifying, the student obtains 5.32 g of pure compound H.\n\n**Calculate the percentage yield of compound H.** Give your answer to three significant figures.",
+        "marks": 3,
+        "think": [
+          "Methanol is in excess, so G is the limiting reagent.",
+          "Work out Mᵣ of G and H from their formulas, then their moles.",
+          "Yield = actual moles of H ÷ theoretical moles × 100."
+        ],
+        "answer_points": [
+          "Theoretical: n(G) = 8.97 ÷ 138.0 = 0.0650 mol",
+          "Actual: n(H) = 5.32 ÷ 152.0 = 0.0350 mol",
+          "Yield = 0.0350 ÷ 0.0650 × 100 = **53.8%**"
+        ],
+        "tip": "Dividing the two masses (5.32 ÷ 8.97) gives no final mark. Turn both into moles first."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 5.14"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Calculate percentage yields and percentage atom economies using chemical equations and experimental results.",
-                "This course writes atom economy as (molar mass of the desired product ÷ sum of the molar masses of all products) × 100%. The sum of the products equals the sum of the reactants when the equation is balanced, so the result is the same."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "e2ce4aeb-01b5-4582-aaf7-cc859200523d",
+        "source": "EDEXCEL jun 2019, Paper 3, Q9(a)(iii)",
+        "question": "Crystals of copper(II) glycinate are made in an experiment. The crystals are filtered, weighed and the percentage yield calculated.\n\nStudent 1 obtained a yield of 102.6%. Student 2 obtained a yield of 56.4%. The expected yield is 82% and the students carried out the calculation correctly.\n\n**Discuss possible reasons for the yields obtained by these students.**",
+        "marks": 4,
+        "think": [
+          "Student 1 is above 100%: something extra is in the weighed crystals.",
+          "Student 2 is well below expected: product never formed, or formed and was lost.",
+          "Give two specific reasons for each. Name the loss, don't just say a handling error."
+        ],
+        "answer_points": [
+          "Student 1: the crystals were **still damp** when weighed.",
+          "Student 1: the crystals contain **impurities**, such as unreacted glycine.",
+          "Student 2: the reaction was **incomplete**, or not all the product crystallised and some stayed in solution.",
+          "Student 2: a specific loss, such as crystals left on the filter paper or the walls of the beaker."
+        ],
+        "tip": "Water of crystallisation gets no mark: it is part of the product. Vague weighing or transfer errors are ignored."
+      }
     },
     "aqa_alevel": {
       "spec_codes": ["AQA 3.1.2.5"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Know the atom economy formula: (molecular mass of desired product ÷ sum of molecular masses of all reactants) × 100.",
-                "Describe the economic, ethical and environmental advantages for society and industry of processes with a high atom economy.",
-                "Economic: less waste to treat and lower raw material costs. Ethical and environmental: fewer harmful by-products and less use of finite resources."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "1901aaed-b56e-4d83-8f1a-c2d63da46c3a",
+        "source": "AQA jun 2020, Paper 2, Q04.5",
+        "question": "Aspirin can be made by reacting salicylic acid with ethanoic anhydride. One mole of each reacts to give one mole of aspirin.\n\nA 6.01 g sample of salicylic acid (Mᵣ = 138.0) is reacted with 10.5 cm³ of ethanoic anhydride (Mᵣ = 102.0). The density of ethanoic anhydride is 1.08 g cm⁻³. In the reaction the yield of aspirin is 84.1%.\n\n**Show by calculation which reagent is in excess. Calculate the mass, in g, of aspirin (Mᵣ = 180.0) produced.**",
+        "marks": 5,
+        "think": [
+          "The anhydride is a liquid: mass = volume × density, then moles.",
+          "The ratio is 1 : 1, so the reagent with more moles is in excess.",
+          "Theoretical aspirin comes from the limiting reagent. Multiply by 0.841 for the yield."
+        ],
+        "answer_points": [
+          "n(salicylic acid) = 6.01 ÷ 138.0 = 0.0436 mol",
+          "Mass of anhydride = 10.5 × 1.08 = 11.34 g",
+          "n(anhydride) = 11.34 ÷ 102.0 = 0.111 mol",
+          "So **ethanoic anhydride is in excess**.",
+          "Mass of aspirin = 0.0436 × 0.841 × 180.0 = **6.59 g**"
+        ],
+        "tip": "You must both show the moles and say which reagent is in excess. A wrong amount earlier still earns the later marks if you carry it through."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "c9a90e89-d7a1-4e32-932b-7b80cd9c5161",
       "39b27719-b54c-47d9-b6a0-4be0eb2a40f8",
       "21833fb8-908d-48ce-b263-d763e6fbd2b4"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "1d00cefc-5667-43a1-b13b-c69d5d1e3e4b",
+      "e2ce4aeb-01b5-4582-aaf7-cc859200523d",
+      "1901aaed-b56e-4d83-8f1a-c2d63da46c3a"
+    ]
   }
 }

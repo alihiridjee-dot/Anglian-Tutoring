@@ -3,308 +3,445 @@
   "concept_id": "achem-008",
   "subject": "chemistry",
   "title": "The ideal gas equation",
-  "key_idea": "Gas pressure comes from particles colliding with the container wall. An ideal gas has particles of zero volume with no forces between them. Its pressure, volume, amount and temperature are linked by pV = nRT, with every quantity in SI units.",
+  "key_idea": "pV = nRT links the pressure, volume, amount and temperature of a gas. Put every quantity in SI units first: Pa, m³ and K. Then rearrange for the one you want, such as the moles of gas a reaction makes or a gas's Mᵣ.",
   "sections": [
     {
-      "heading": "Where gas pressure comes from",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Gas particles move randomly at high speed. This section covers how that motion produces pressure."
+          "text": "Molar gas volume (24.0 dm³ mol⁻¹) only works at room temperature and pressure. The **ideal gas equation** works at any temperature and pressure."
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "It lets you count the moles in a gas from its pressure, volume and temperature, and go the other way. Gas particles push on the walls of their container as they hit them: that push is the pressure."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of a bike tyre. Pump more air in and it gets harder. Leave it in hot sun and it gets harder. Squash it into a smaller space and it gets harder too.",
+          "map": [
+            { "emoji": "🚲", "lead": "Pumping in air", "text": "raises **n**, the amount of gas, so the pressure rises." },
+            { "emoji": "☀️", "lead": "Hot sun", "text": "raises **T**. Faster particles hit the walls harder and more often." },
+            { "emoji": "🤏", "lead": "Squashing", "text": "lowers **V**. The particles hit the walls more often." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
           "items": [
-            "Particles collide with the walls of the container.",
-            "Each collision exerts a tiny force on the wall.",
-            "Pressure is the total force of these collisions per unit area of wall.",
-            "More frequent or harder collisions mean higher pressure, for example at higher temperature or in a smaller volume."
+            { "term": "Pressure, p", "meaning": "Force per unit area on the container walls, in pascals (Pa)." },
+            { "term": "Kelvin, K", "meaning": "The absolute temperature scale. 0 K is the coldest possible; add 273 to °C." },
+            { "term": "Gas constant, R", "meaning": "8.31 J K⁻¹ mol⁻¹. The exam gives you its value." },
+            { "term": "Ideal gas", "meaning": "A model gas that obeys pV = nRT exactly. Real gases come close." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Pressure comes from particles hitting the container wall.",
-            "Pressure is force per unit area."
-          ]
+          "type": "quick-check",
+          "q": "A sealed flask of gas is heated. Its volume can't change. What happens to the pressure?",
+          "options": ["It rises", "It falls", "It stays the same"],
+          "answer": 0,
+          "right": "Right. pV = nRT: with n and V fixed, p goes up with T.",
+          "wrong": "Not quite. Think of the tyre in the sun. What do faster particles do to the walls?"
         }
       ]
     },
     {
-      "heading": "The ideal gas",
+      "heading": "Units first",
+      "stop": { "emoji": "📐", "word": "Pa, m³, K" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An ideal gas is a model that makes the equation exact. Real gases behave almost ideally at high temperature and low pressure."
+          "text": "R is in J K⁻¹ mol⁻¹, which is built from SI units. So p, V and T must be in SI units too, or the answer is out by a power of ten."
         },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
-            {
-              "term": "Ideal gas",
-              "meaning": "A gas whose particles have zero volume and no intermolecular forces of attraction."
-            }
+            { "emoji": "🌡️", "lead": "Temperature:", "text": "°C + 273 gives K. 25 °C is 298 K." },
+            { "emoji": "💨", "lead": "Pressure:", "text": "kPa × 1000 gives Pa. 101 kPa is 101 000 Pa." },
+            { "emoji": "🧊", "lead": "Volume from dm³:", "text": "÷ 1000 gives m³. 2.00 dm³ is 2.00 × 10⁻³ m³." },
+            { "emoji": "🧪", "lead": "Volume from cm³:", "text": "÷ 10⁶ gives m³. 250 cm³ is 2.50 × 10⁻⁴ m³." }
           ]
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "The particles are treated as points, with no volume of their own.",
-            "There are no forces of attraction between the particles.",
-            "Collisions with the walls are perfectly elastic: no kinetic energy is lost.",
-            "Real gases deviate when particles are close together (high pressure) or slow (low temperature), because the particles then have volume and attract each other."
+            { "wrong": "Leaving the temperature in °C", "right": "Always add 273 to get K" },
+            { "wrong": "Dividing cm³ by 1000 to get m³", "right": "That gives dm³. Divide by 10⁶ for m³" },
+            { "wrong": "Using kPa with m³", "right": "Use Pa with m³" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Ideal gas: zero particle volume, no intermolecular forces.",
-            "Real gases act most ideally at high temperature and low pressure."
-          ]
+          "type": "tip",
+          "text": "Mark schemes give a separate mark for the unit conversions. With a unit wrong, the final answer mark goes too."
+        },
+        {
+          "type": "quick-check",
+          "q": "A gas has a volume of 500 cm³. What is that in m³?",
+          "options": ["0.500 m³", "5.00 × 10⁻⁴ m³", "5.00 × 10⁻⁶ m³"],
+          "answer": 1,
+          "right": "Right. 1 m³ is 10⁶ cm³, so divide 500 by 10⁶.",
+          "wrong": "Not quite. How many cm³ are in one m³?"
         }
       ]
     },
     {
       "heading": "Using pV = nRT",
+      "stop": { "emoji": "🧮", "word": "Rearrange and solve" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The ideal gas equation links pressure, volume, amount and temperature. Use SI units throughout."
+          "text": "This stop gives the equation and shows how to rearrange it for any one quantity."
         },
         {
           "type": "equation",
           "label": "Ideal gas equation",
           "formula": "pV = nRT",
           "arrows": [
-            {
-              "point": "p",
-              "label": "Pressure (Pa)"
-            },
-            {
-              "point": "V",
-              "label": "Volume (m³)"
-            },
-            {
-              "point": "R",
-              "label": "Gas constant (8.31 J K⁻¹ mol⁻¹)"
-            },
-            {
-              "point": "T",
-              "label": "Temperature (K)"
-            }
+            { "point": "p", "label": "Pressure (Pa)" },
+            { "point": "V", "label": "Volume (m³)" },
+            { "point": "n", "label": "Amount (mol)" },
+            { "point": "T", "label": "Temperature (K)" }
           ],
-          "where": ["n = amount of gas (mol)"]
+          "where": ["R = 8.31 J K⁻¹ mol⁻¹"]
         },
         {
-          "type": "subheading",
-          "text": "Convert to SI units first"
-        },
-        {
-          "type": "table",
-          "columns": ["Quantity", "Given as", "Change to"],
-          "rows": [
-            ["Pressure", "kPa", "× 1000 to Pa"],
-            ["Volume", "cm³", "÷ 1 000 000 to m³"],
-            ["Volume", "dm³", "÷ 1000 to m³"],
-            ["Temperature", "°C", "+ 273 to K"]
+          "type": "rows",
+          "items": [
+            { "emoji": "🔢", "lead": "For n:", "text": "n = pV ÷ RT" },
+            { "emoji": "🧊", "lead": "For V:", "text": "V = nRT ÷ p" },
+            { "emoji": "💨", "lead": "For p:", "text": "p = nRT ÷ V" },
+            { "emoji": "🌡️", "lead": "For T:", "text": "T = pV ÷ nR" }
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Convert.",
-              "text": "0.0500 mol of gas at 27 °C and 101 kPa. T = 300 K, p = 101 000 Pa."
-            },
-            {
-              "lead": "Rearrange.",
-              "text": "V = nRT ÷ p."
-            },
-            {
-              "lead": "Calculate.",
-              "text": "V = (0.0500 × 8.31 × 300) ÷ 101 000 = 1.23 × 10⁻³ m³ = 1.23 dm³."
-            }
+            "What volume does **0.0500 mol** of gas take up at **27 °C** and **101 kPa**?",
+            "T = 300 K and p = 101000 Pa",
+            "V = nRT ÷ p = 0.0500 × 8.31 × 300 ÷ 101000 = 0.00123 m³",
+            "Multiply by 1000 for dm³: **1.23 dm³**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Slider showing how the volume of 0.050 mol of an ideal gas changes with temperature and pressure.",
+            "alt": "Change the amount of gas, its temperature and its pressure, and watch its volume change.",
             "inputs": [
-              {
-                "id": "n",
-                "label": "Amount of gas",
-                "unit": "mol",
-                "min": 0.01,
-                "max": 0.2,
-                "step": 0.01,
-                "value": 0.05
-              },
-              {
-                "id": "T",
-                "label": "Temperature",
-                "unit": "K",
-                "min": 250,
-                "max": 500,
-                "step": 10,
-                "value": 300
-              },
-              {
-                "id": "p",
-                "label": "Pressure",
-                "unit": "kPa",
-                "min": 50,
-                "max": 300,
-                "step": 10,
-                "value": 100
-              }
+              { "id": "n", "label": "Amount of gas", "unit": "mol", "min": 0.01, "max": 0.2, "step": 0.01, "value": 0.05 },
+              { "id": "T", "label": "Temperature", "unit": "K", "min": 250, "max": 500, "step": 10, "value": 300 },
+              { "id": "p", "label": "Pressure", "unit": "kPa", "min": 50, "max": 300, "step": 10, "value": 100 }
             ],
-            "outputs": [
-              {
-                "label": "Volume",
-                "unit": "dm³",
-                "formula": "n * 8.31 * T / p",
-                "decimals": 2
-              }
+            "outputs": [{ "label": "Volume, V = nRT ÷ p", "unit": "dm³", "formula": "n * 8.31 * T / p", "decimals": 2 }]
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the amount of gas from its volume, temperature and pressure.",
+            "question": "A sample of gas has a volume of {V} cm³ at {T} K and {p} kPa. How many moles of gas are there? Use R = 8.31 J K⁻¹ mol⁻¹.",
+            "variables": [
+              { "id": "V", "min": 100, "max": 1000, "step": 50 },
+              { "id": "T", "min": 275, "max": 400, "step": 5 },
+              { "id": "p", "min": 90, "max": 200, "step": 10 }
+            ],
+            "answer": { "formula": "p * 1000 * V / 1000000 / (8.31 * T)", "unit": "mol", "decimals": 5, "tolerance_percent": 2 },
+            "working": [
+              "p = {p} × 1000 Pa and V = {V} ÷ 10⁶ m³",
+              "n = pV ÷ RT = ({p} × 1000 × {V} ÷ 10⁶) ÷ (8.31 × {T})",
+              "n = {answer} mol"
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Finding the relative molecular mass"
+          "type": "quick-check",
+          "q": "You know p, V and n. Which rearrangement gives T?",
+          "options": ["T = pV ÷ nR", "T = nR ÷ pV", "T = pVnR"],
+          "answer": 0,
+          "right": "Right. Divide both sides of pV = nRT by nR.",
+          "wrong": "Not quite. T is multiplied by n and R. What do you divide both sides by?"
+        }
+      ]
+    },
+    {
+      "heading": "Gases from reactions",
+      "stop": { "emoji": "🫧", "word": "Moles, ratio, volume" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most questions join pV = nRT to a balanced equation. pV = nRT turns a gas into moles, or moles into a gas. The equation's ratio does the rest."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Finding a gas volume from a reaction: moles of the reactant, the ratio from the equation, moles of gas, then pV = nRT for the volume.",
+            "stops": [
+              { "emoji": "⚖️", "label": "Reactant", "word": "Moles from mass" },
+              { "emoji": "📜", "label": "Ratio", "word": "From the equation" },
+              { "emoji": "🫧", "label": "Gas", "word": "Moles of gas" },
+              { "emoji": "🧮", "label": "Volume", "word": "V = nRT ÷ p" }
+            ]
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "**0.486 g** of Mg reacts with excess acid at **20 °C** and **100 kPa**. Mg + 2HCl → MgCl₂ + H₂",
+            "n(Mg) = 0.486 ÷ 24.3 = 0.0200 mol, so n(H₂) = 0.0200 mol",
+            "T = 293 K and p = 100000 Pa",
+            "V = 0.0200 × 8.31 × 293 ÷ 100000 = 0.000487 m³",
+            "Multiply by 10⁶ for cm³: **487 cm³**"
+          ]
         },
         {
           "type": "paragraph",
-          "text": "Measure the mass of a gas or volatile liquid, then its volume, pressure and temperature. Find n from pV = nRT, then use the molar mass."
+          "text": "Run it backwards when you measure the gas. Find its moles with n = pV ÷ RT, then use the ratio to find the reactant."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Putting the reactant's moles straight into pV = nRT", "right": "Use the ratio first to get the moles of gas" },
+            { "wrong": "Giving the answer in m³ when cm³ is asked for", "right": "Multiply m³ by 10⁶ for cm³" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "2H₂O₂ → 2H₂O + O₂. You collect 0.0050 mol of O₂. How many moles of H₂O₂ decomposed?",
+          "options": ["0.0025 mol", "0.0050 mol", "0.010 mol"],
+          "answer": 2,
+          "right": "Right. 2 H₂O₂ give 1 O₂, so you need twice as much H₂O₂.",
+          "wrong": "Not quite. Look at the ratio of H₂O₂ to O₂ in the equation."
+        }
+      ]
+    },
+    {
+      "heading": "Finding Mᵣ",
+      "stop": { "emoji": "🔍", "word": "Mass over moles" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Weigh a gas, find its moles with pV = nRT, and you have its molar mass. That can tell you what the gas is."
         },
         {
           "type": "equation",
           "label": "Molar mass of a gas",
           "formula": "M = m ÷ n",
           "arrows": [
-            {
-              "point": "M",
-              "label": "Molar mass (g mol⁻¹)"
-            },
-            {
-              "point": "m",
-              "label": "Mass (g)"
-            },
-            {
-              "point": "n",
-              "label": "Amount from pV = nRT (mol)"
-            }
+            { "point": "M", "label": "Molar mass (g mol⁻¹)" },
+            { "point": "m", "label": "Mass of gas (g)" },
+            { "point": "n", "label": "Amount, from pV ÷ RT (mol)" }
           ],
-          "where": ["M is equal in value to Mᵣ"]
+          "where": ["M in g mol⁻¹ has the same value as Mᵣ."]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "**0.441 g** of a gas fills **250 cm³** at **300 K** and **100 kPa**.",
+            "p = 100000 Pa and V = 0.000250 m³",
+            "n = 100000 × 0.000250 ÷ (8.31 × 300) = 0.01003 mol",
+            "Mᵣ = 0.441 ÷ 0.01003 = **44.0**, so the gas could be CO₂."
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
             "alt": "Calculate the relative molecular mass of a gas from its mass, pressure, volume and temperature.",
-            "question": "{m} g of a gas occupies 500 cm³ at {T} K and 101 kPa. Calculate its relative molecular mass. (R = 8.31 J K⁻¹ mol⁻¹)",
+            "question": "{m} g of a gas occupies 500 cm³ at {T} K and 101 kPa. Calculate its relative molecular mass. Use R = 8.31 J K⁻¹ mol⁻¹.",
             "variables": [
-              {
-                "id": "m",
-                "min": 0.5,
-                "max": 2.5,
-                "step": 0.1
-              },
-              {
-                "id": "T",
-                "min": 290,
-                "max": 400,
-                "step": 10
-              }
+              { "id": "m", "min": 0.5, "max": 2.5, "step": 0.1 },
+              { "id": "T", "min": 290, "max": 400, "step": 10 }
             ],
-            "answer": {
-              "formula": "m * 8.31 * T / (101000 * 0.0005)",
-              "decimals": 0,
-              "tolerance_percent": 2
-            },
+            "answer": { "formula": "m * 8.31 * T / (101000 * 0.0005)", "decimals": 1, "tolerance_percent": 2 },
             "working": [
-              "p = 101 000 Pa, V = 500 ÷ 1 000 000 = 5.00 × 10⁻⁴ m³",
+              "p = 101 000 Pa and V = 500 ÷ 10⁶ = 5.00 × 10⁻⁴ m³",
               "n = pV ÷ RT = (101 000 × 5.00 × 10⁻⁴) ÷ (8.31 × {T})",
               "Mᵣ = m ÷ n = {answer}"
             ]
           }
         },
+        { "type": "subheading", "text": "Doing it in the lab" },
         {
-          "type": "key-points",
+          "type": "steps",
           "items": [
-            "Convert to Pa, m³ and K before using pV = nRT.",
-            "Rearrange for the quantity you need.",
-            "Mᵣ = mass ÷ n, with n found from pV = nRT."
+            { "lead": "Weigh", "text": "Weigh a syringe of a volatile liquid. Inject a little into a gas syringe held in a hot oven or water bath. Reweigh the first syringe." },
+            {
+              "lead": "Vaporise",
+              "text": "The bath must be hotter than the liquid's **boiling point**.",
+              "why": "Otherwise some stays liquid, and the gas volume is too small."
+            },
+            { "lead": "Read", "text": "Read the vapour's volume, the bath's temperature and the room's pressure." },
+            { "lead": "Calculate", "text": "Find n from pV = nRT, then Mᵣ = m ÷ n." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A liquid boils at 111 °C. Why can't you find its Mᵣ using a water bath at 100 °C?",
+          "options": ["Water boils first and gets in", "The liquid won't all turn to vapour", "The pressure is too high"],
+          "answer": 1,
+          "right": "Right. The bath is below its boiling point, so it doesn't fully vaporise.",
+          "wrong": "Not quite. Compare the bath's temperature with the liquid's boiling point."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain how a gas exerts pressure on the walls of its container.",
-      "a": "Gas particles move randomly and collide with the walls. Each collision exerts a force, and the force of many collisions per unit area is the pressure.",
-      "marks": 2
+      "q": "Calculate the amount of gas in a 2.00 dm³ flask at 25 °C and 100 kPa. Use R = 8.31 J K⁻¹ mol⁻¹.",
+      "a": "V = 2.00 × 10⁻³ m³, p = 100 000 Pa, T = 298 K. n = pV ÷ RT = 0.0808 mol.",
+      "marks": 3,
+      "points": ["Converts: **V = 2.00 × 10⁻³ m³**, p = 100 000 Pa, **T = 298 K**", "n = pV ÷ RT", "n = **0.0808 mol**"]
     },
     {
-      "q": "State two assumptions made about an ideal gas.",
-      "a": "The particles have zero volume. There are no intermolecular forces of attraction between the particles.",
-      "marks": 2
+      "q": "Calculate the volume, in cm³, of 0.0100 mol of gas at 300 K and 100 kPa.",
+      "a": "V = nRT ÷ p = 0.0100 × 8.31 × 300 ÷ 100000 = 0.000249 m³, which is 249 cm³.",
+      "marks": 2,
+      "points": ["V = nRT ÷ p = 0.000249 m³", "V = **249 cm³**"]
     },
     {
-      "q": "Calculate the amount, in mol, of gas in a 2.00 dm³ flask at 25 °C and 100 kPa. (R = 8.31 J K⁻¹ mol⁻¹)",
-      "a": "V = 2.00 × 10⁻³ m³, p = 100 000 Pa, T = 298 K. n = pV ÷ RT = (100 000 × 2.00 × 10⁻³) ÷ (8.31 × 298) = 0.0808 mol.",
-      "marks": 3
+      "q": "0.600 g of a vapour occupies 300 cm³ at 373 K and 101 kPa. Calculate its Mᵣ.",
+      "a": "n = 101000 × 0.000300 ÷ (8.31 × 373) = 0.009775 mol. Mᵣ = 0.600 ÷ 0.009775 = 61.4.",
+      "marks": 3,
+      "points": ["Converts to p = 101 000 Pa and V = 3.00 × 10⁻⁴ m³", "n = pV ÷ RT = **0.009775 mol**", "Mᵣ = m ÷ n = **61.4**"]
+    },
+    {
+      "q": "0.0100 mol of CaCO₃ decomposes: CaCO₃ → CaO + CO₂. What volume of CO₂, in cm³, forms at 298 K and 100 kPa?",
+      "a": "n(CO₂) = 0.0100 mol. V = 0.0100 × 8.31 × 298 ÷ 100000 = 0.000248 m³, which is 248 cm³.",
+      "marks": 2,
+      "points": ["Ratio 1 : 1, so n(CO₂) = 0.0100 mol", "V = nRT ÷ p = **248 cm³**"]
+    },
+    {
+      "q": "State the units p, V and T must be in to use pV = nRT with R = 8.31 J K⁻¹ mol⁻¹.",
+      "a": "p in Pa, V in m³, T in K.",
+      "marks": 1,
+      "points": ["**Pa**, **m³** and **K**"]
     }
   ],
   "boards": {
     "ocr_alevel": {
       "spec_codes": ["OCR 2.1.3f"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The value of R is given on the data sheet.",
-                "Express all quantities in SI units before substituting."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "f6b81bef-2675-465d-a536-7f51e3d58286",
+        "source": "OCR jun 2018, Paper 1, Q20(c)",
+        "question": "Compound A is an oxide of chlorine that is a liquid at room temperature and pressure and has a boiling point of 83 °C.\n\nWhen 0.4485 g of A is heated to 100 °C at 1.00 × 10⁵ Pa, 76.0 cm³ of gas is produced.\n\n**Determine the molecular formula of compound A.** Show all your working.",
+        "marks": 4,
+        "think": [
+          "Put everything in SI units: T in K and V in m³.",
+          "Find n with n = pV ÷ RT, then M = m ÷ n.",
+          "Find a formula ClₓOᵧ whose molar mass matches."
+        ],
+        "answer_points": [
+          "T = 373 K and V = 76.0 × 10⁻⁶ m³",
+          "n = pV ÷ RT, which gives **2.45 × 10⁻³ mol**",
+          "M = 0.4485 ÷ 0.00245 = **183 g mol⁻¹**",
+          "2 × 35.5 + 7 × 16.0 = 183, so A is **Cl₂O₇**"
+        ],
+        "tip": "Using 24 000 cm³ for one mole loses the first two marks. The conditions here aren't room temperature and pressure."
+      }
     },
     "aqa_alevel": {
       "spec_codes": ["AQA 3.1.2.3"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Use pV = nRT with the variables in SI units.",
-                "You do not need to recall the value of the gas constant, R."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "d2f5518a-8306-45c2-88f1-865c9a476b3a",
+        "source": "AQA jun 2022, Paper 1, Q03.4",
+        "question": "Hydrogen peroxide decomposes to form water and oxygen.\n\n**Give an equation for this reaction. Calculate the amount, in moles, of hydrogen peroxide that would be needed to produce 185 cm³ of oxygen gas at 100 kPa and 298 K.**\n\nThe gas constant, R = 8.31 J K⁻¹ mol⁻¹",
+        "marks": 5,
+        "think": [
+          "Write and balance the equation first: it gives the ratio.",
+          "Convert to SI units, then n(O₂) = pV ÷ RT.",
+          "Use the ratio to go from O₂ to H₂O₂."
+        ],
+        "answer_points": [
+          "**2H₂O₂ → 2H₂O + O₂**",
+          "V = 185 × 10⁻⁶ m³ and p = 100 000 Pa",
+          "n = pV ÷ RT",
+          "n(O₂) = **7.47 × 10⁻³ mol**",
+          "n(H₂O₂) is twice that: **0.0149 mol**"
+        ],
+        "tip": "With the equation wrongly rearranged, you can still earn the equation, unit and ratio marks. Show each one."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 4.1.1", "CAIE 4.1.2", "CAIE 4.1.3"],
+      "worked_example": {
+        "exemplar_id": "9a834565-ea42-4354-bdc9-6c2dcebf1802",
+        "source": "CAMBRIDGE mar 2023, Paper 22, Q1(e)(ii)",
+        "question": "The compounds O=C=O, O=S=O, S=C=S and S=C=O are all gases at 150 °C and 103 kPa.\n\nUnder these conditions, 0.284 g of one of the compounds occupies a volume of 127 cm³.\n\n**Use this information to calculate the Mᵣ of the compound. Hence, identify the compound.** Show your working.",
+        "marks": 3,
+        "think": [
+          "Convert: p in Pa, V in m³, T in K.",
+          "Combine n = m ÷ Mᵣ with pV = nRT: Mᵣ = mRT ÷ pV.",
+          "Work out each compound's Mᵣ and pick the closest."
+        ],
+        "answer_points": [
+          "p = 103 000 Pa, V = 127 × 10⁻⁶ m³, T = 423 K",
+          "Mᵣ = mRT ÷ pV",
+          "Mᵣ = **76.3**, so the compound is **S=C=S** (CS₂)"
+        ],
+        "tip": "The conversion mark needs all three units right. Forgetting the 273 for kelvin is the commonest slip."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Pressure and the ideal gas",
+          "stop": { "emoji": "💥", "word": "Particles hit walls" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop explains where gas pressure comes from, and what makes a gas ideal."
+            },
+            {
+              "type": "rows",
               "items": [
-                "State the ideal gas equation as well as using it.",
-                "Use it in calculations that find Mᵣ, from the mass, volume, temperature and pressure of a gas."
+                { "emoji": "🏃", "lead": "Moving:", "text": "gas particles move fast and randomly." },
+                { "emoji": "💥", "lead": "Colliding:", "text": "they hit the walls of the container, and each hit pushes on the wall." },
+                { "emoji": "📏", "lead": "Pressure:", "text": "is the total force of these collisions per unit area of wall." }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Same volume, more particles",
+                "alt": "Two boxes of the same size holding gas. Box A has 4 particles spread apart. Box B has 8, so its walls are hit twice as often and its pressure is higher.",
+                "brief": {
+                  "kind": "particle-diagram",
+                  "boxes": [
+                    { "arrangement": "gas", "particles": [{ "atoms": ["white", "white"], "count": 4 }] },
+                    { "arrangement": "gas", "particles": [{ "atoms": ["white", "white"], "count": 8 }] }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "Box B has twice as many particles in the same space. Its walls are hit twice as often, so its pressure is twice as big."
+            },
+            { "type": "subheading", "text": "What makes a gas ideal" },
+            {
+              "type": "definitions",
+              "items": [
+                { "term": "Zero particle volume", "meaning": "The particles are treated as points that take up no space." },
+                { "term": "No intermolecular forces", "meaning": "The particles don't attract each other at all." }
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🗜️", "lead": "High pressure:", "text": "the particles are close, so their own volume is a large share of the space. The gas is less ideal." },
+                { "emoji": "🥶", "lead": "Low temperature:", "text": "the particles are slow, so their attractions matter. The gas is less ideal." },
+                { "emoji": "✅", "lead": "Most ideal:", "text": "at **high temperature and low pressure**." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Under which conditions does a real gas behave most like an ideal gas?",
+              "options": ["High temperature, low pressure", "Low temperature, high pressure", "Low temperature, low pressure"],
+              "answer": 0,
+              "right": "Right. The particles are far apart and fast, so their size and attractions hardly matter.",
+              "wrong": "Not quite. When do the particles' own volume and attractions matter least?"
             }
           ]
         }
@@ -313,10 +450,8 @@
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "898b84bc-15ff-41f7-a664-e87ecb8b6ebc",
       "2c696a14-f1e9-4b18-bdaf-f645ef706942",
@@ -324,6 +459,10 @@
       "29729e78-bd34-4eb9-ac81-79a32d6d5efa",
       "5bc004f2-66c7-4667-ba7b-c31d1c684752"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "f6b81bef-2675-465d-a536-7f51e3d58286",
+      "d2f5518a-8306-45c2-88f1-865c9a476b3a",
+      "9a834565-ea42-4354-bdc9-6c2dcebf1802"
+    ]
   }
 }

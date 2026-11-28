@@ -3,44 +3,113 @@
   "concept_id": "abio-005",
   "subject": "biology",
   "title": "Testing for biological molecules and chromatography",
-  "key_idea": "Chemical tests identify sugars, starch, lipids and protein by a colour change or an emulsion. Comparing a test with standards of known concentration gives an estimate of concentration. Chromatography separates mixtures by how far each solute moves.",
+  "key_idea": "Each food test uses a reagent that changes in a set way when one kind of molecule is there. Testing standards of known concentration the same way lets you estimate how much is in an unknown. Chromatography separates a mixture so you can identify what is in it.",
   "sections": [
     {
-      "heading": "The four food tests",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Each test uses a reagent that changes in a recognisable way when a particular molecule is present."
+          "text": "You have a sample, such as a fruit juice or a leaf extract, and you want to know which biological molecules are in it. A food test adds a chemical that changes colour, or turns cloudy, only when one kind of molecule is present."
         },
         {
-          "type": "table",
-          "columns": ["Test", "For", "Method", "Positive result"],
-          "rows": [
-            [
-              "Benedict's",
-              "Reducing sugars",
-              "Add Benedict's solution to the sample. Heat in a water bath at about 80 °C for several minutes.",
-              "Blue to green, yellow, orange, then brick-red precipitate"
-            ],
-            [
-              "Iodine",
-              "Starch",
-              "Add iodine in potassium iodide solution to the sample.",
-              "Orange-brown to blue-black"
-            ],
-            [
-              "Emulsion",
-              "Lipids",
-              "Shake the sample with ethanol. Pour the mixture into water.",
-              "Cloudy white emulsion"
-            ],
-            [
-              "Biuret",
-              "Protein",
-              "Add sodium hydroxide, then dilute copper(II) sulfate solution.",
-              "Blue to purple (lilac)"
-            ]
+          "type": "paragraph",
+          "text": "Then you can go further and ask how much is there. That needs solutions of known concentration to compare with."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Reagent",
+              "meaning": "The chemical you add to the sample to test it."
+            },
+            {
+              "term": "Reducing sugar",
+              "meaning": "A sugar that reduces the copper ions in Benedict's solution. All monosaccharides, and maltose and lactose."
+            },
+            {
+              "term": "Non-reducing sugar",
+              "meaning": "A sugar that doesn't, such as sucrose."
+            },
+            {
+              "term": "Emulsion",
+              "meaning": "Tiny droplets of one liquid spread through another, which looks milky."
+            },
+            {
+              "term": "Negative control",
+              "meaning": "The test done on water, to show the colour when nothing is present."
+            },
+            {
+              "term": "Standard",
+              "meaning": "A solution whose concentration you know, made to compare with an unknown."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why test a tube of distilled water alongside your samples?",
+          "options": [
+            "To show the colour of a negative result",
+            "To speed up the reaction",
+            "To dilute the reagent"
+          ],
+          "answer": 0,
+          "right": "Right. It is a negative control, so you can tell a real change from the reagent's own colour.",
+          "wrong": "Not quite. Water has none of the molecules. What does its tube show you?"
+        }
+      ]
+    },
+    {
+      "heading": "The four food tests",
+      "stop": {
+        "emoji": "🧪",
+        "word": "Four colour tests"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how to do each test and what a positive result looks like."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔥",
+              "lead": "Reducing sugars:",
+              "text": "add Benedict's solution and **heat** in a water bath at about 80 °C. Blue turns green, yellow, orange, then a **brick-red precipitate**."
+            },
+            {
+              "emoji": "🟤",
+              "lead": "Starch:",
+              "text": "add iodine in potassium iodide solution. Orange-brown turns **blue-black**."
+            },
+            {
+              "emoji": "🥛",
+              "lead": "Lipids:",
+              "text": "shake the sample with **ethanol**, then pour it into water. A **milky white emulsion** forms."
+            },
+            {
+              "emoji": "🟣",
+              "lead": "Protein:",
+              "text": "add sodium hydroxide, then a few drops of dilute copper(II) sulfate. This is **biuret** reagent. Blue turns **purple**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why does Benedict's go red? The reducing sugar reduces the blue **Cu²⁺** ions to red copper(I) oxide, which comes out as a precipitate. The more sugar, the more precipitate, so the further the colour moves towards red."
+        },
+        {
+          "type": "paragraph",
+          "text": "The lipid dissolves in the ethanol. When that meets water, the lipid can't stay dissolved, so it forms the droplets you see."
         },
         {
           "type": "diagram",
@@ -48,7 +117,12 @@
             "kind": "predictor",
             "alt": "Pick a food sample and see the result of the Benedict's, iodine, biuret and emulsion tests on it.",
             "prompt": "Pick a sample to test",
-            "result_labels": ["Benedict's test", "Iodine test", "Biuret test", "Emulsion test"],
+            "result_labels": [
+              "Benedict's test",
+              "Iodine test",
+              "Biuret test",
+              "Emulsion test"
+            ],
             "options": [
               {
                 "label": "Glucose solution",
@@ -237,138 +311,431 @@
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Benedict's detects reducing sugars (brick-red), iodine detects starch (blue-black).",
-            "Biuret detects protein (purple); the emulsion test detects lipid (cloudy white).",
-            "A negative control with water shows the reagent's starting colour."
+            {
+              "wrong": "Heat the biuret or emulsion test",
+              "right": "Only the Benedict's test is heated"
+            },
+            {
+              "wrong": "Iodine turns purple with starch",
+              "right": "Iodine turns blue-black. Purple is the biuret test for protein"
+            },
+            {
+              "wrong": "Add water first in the emulsion test",
+              "right": "Dissolve the sample in ethanol first, then add it to water"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A sample turns brick-red with Benedict's. What does it contain?",
+          "options": [
+            "A reducing sugar",
+            "Starch",
+            "Protein"
+          ],
+          "answer": 0,
+          "right": "Yes. The sugar has reduced the blue Cu²⁺ ions to red copper(I) oxide.",
+          "wrong": "Not quite. Benedict's is the test that needs heating. Which molecules does it detect?"
         }
       ]
     },
     {
       "heading": "Testing for a non-reducing sugar",
+      "stop": {
+        "emoji": "🍭",
+        "word": "Break it first"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Sucrose does not reduce Benedict's solution. It must first be hydrolysed to release reducing sugars."
+          "text": "This stop covers how to find a non-reducing sugar, such as sucrose, which gives no result with Benedict's on its own."
+        },
+        {
+          "type": "paragraph",
+          "text": "In sucrose, the glycosidic bond uses up the groups that would reduce Cu²⁺. Break that bond and you free a glucose and a fructose, which are both reducing sugars."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Test first.",
-              "text": "Do a Benedict's test on the sample. It stays blue, so there is no reducing sugar."
+              "lead": "Test first",
+              "text": "Heat a sample with Benedict's solution. It **stays blue**, so there is no reducing sugar.",
+              "why": "Otherwise a red result later could come from sugar that was already there."
             },
             {
-              "lead": "Hydrolyse.",
-              "text": "Boil a fresh sample with dilute hydrochloric acid. The acid breaks the glycosidic bond."
+              "lead": "Hydrolyse",
+              "text": "Boil a fresh sample with **dilute hydrochloric acid**.",
+              "why": "The acid hydrolyses the glycosidic bond, giving monosaccharides."
             },
             {
-              "lead": "Neutralise.",
-              "text": "Add sodium hydrogencarbonate until the fizzing stops. Benedict's solution only works in alkaline conditions."
+              "lead": "Neutralise",
+              "text": "Add sodium hydrogencarbonate until it stops fizzing.",
+              "why": "Benedict's only works in alkaline conditions."
             },
             {
-              "lead": "Test again.",
-              "text": "Heat with Benedict's solution. A brick-red precipitate shows a non-reducing sugar was present."
+              "lead": "Test again",
+              "text": "**Heat** with Benedict's solution again. Brick-red means a non-reducing sugar was present."
             }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Negative before hydrolysis and positive after: a non-reducing sugar.",
-            "Positive before hydrolysis: a reducing sugar was already present."
-          ]
+          "type": "tip",
+          "text": "Benedict's reacts only with reducing sugars. A sample that is mostly sucrose stays blue until you hydrolyse it."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why must you neutralise the acid before the second Benedict's test?",
+          "options": [
+            "Benedict's solution doesn't work in acid",
+            "Acid turns Benedict's red",
+            "To stop the sucrose reforming"
+          ],
+          "answer": 0,
+          "right": "Right. Benedict's needs alkaline conditions to react.",
+          "wrong": "Not quite. Think about what acid does to the Benedict's reaction."
         }
       ]
     },
     {
-      "heading": "Estimating concentration",
+      "heading": "How much is there?",
+      "stop": {
+        "emoji": "📏",
+        "word": "Known to unknown"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Colour tests can be made semi-quantitative. The result for an unknown is compared with results for known concentrations."
+          "text": "This stop covers how to estimate the concentration of a sugar or protein, by comparing the unknown with standards."
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "Make a **serial dilution** of a stock solution to give a range of known concentrations (standards), for example by halving the concentration each time.",
-            "**Standardise** the test: use the same volume of reagent and sample, the same temperature and the same heating time each time.",
-            "Test the unknown in the same way and compare it with the standards.",
-            "Repeat each test and use a negative control, so that any difference is due to concentration."
+            {
+              "lead": "Make standards",
+              "text": "Dilute a stock solution to give at least five **known concentrations**, evenly spaced."
+            },
+            {
+              "lead": "Standardise",
+              "text": "Test every standard the **same way**: the same volumes of sample and reagent, the same temperature and the same time.",
+              "why": "Then concentration is the only thing that differs, so it alone explains any difference."
+            },
+            {
+              "lead": "Test the unknown",
+              "text": "Test the unknown by exactly the same method."
+            },
+            {
+              "lead": "Compare",
+              "text": "Match the unknown's result to the standards to estimate its concentration. Repeat and take a mean."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "Making the standards"
+        },
+        {
+          "type": "paragraph",
+          "text": "In a **proportional dilution**, you mix stock and water to the same total volume each time. The fraction of the volume that is stock is the fraction of the stock's concentration you get."
+        },
+        {
+          "type": "worked",
           "items": [
-            "Standards of known concentration are made by serial dilution.",
-            "Every variable except concentration is kept the same."
+            "You have a 2.0% glucose stock and want 20 cm³ of a 1.5% standard.",
+            "Volume of stock = 1.5 ÷ 2.0 × 20 = 15 cm³.",
+            "Volume of water = 20 − 15 = 5 cm³.",
+            "The same way, 1.0% needs 10 cm³ of stock and 10 cm³ of water, and 0.5% needs 5 cm³ of stock and 15 cm³ of water."
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the volume of stock needed to make a standard by proportional dilution.",
+            "question": "You have a 2.0% glucose stock. What volume of stock, in cm³, do you need to make 20 cm³ of a {c}% standard?",
+            "variables": [
+              {
+                "id": "c",
+                "min": 0.2,
+                "max": 1.8,
+                "step": 0.1
+              }
+            ],
+            "answer": {
+              "formula": "c / 2 * 20",
+              "unit": "cm³",
+              "decimals": 1
+            },
+            "working": [
+              "Volume of stock = wanted concentration ÷ stock concentration × total volume.",
+              "Volume of stock = {c} ÷ 2.0 × 20 = {answer} cm³.",
+              "Make it up to 20 cm³ with water."
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "How would you make 20 cm³ of 0.5% glucose from a 2.0% stock?",
+          "options": [
+            "5 cm³ stock + 15 cm³ water",
+            "10 cm³ stock + 10 cm³ water",
+            "15 cm³ stock + 5 cm³ water"
+          ],
+          "answer": 0,
+          "right": "Yes. 0.5 is a quarter of 2.0, so a quarter of the 20 cm³ is stock.",
+          "wrong": "Not quite. What fraction of 2.0% is 0.5%?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A solution gives no colour change with Benedict's solution. After boiling with dilute acid, neutralising and heating with Benedict's solution it gives a brick-red precipitate. What does this show, and why?",
-      "a": "It contains a non-reducing sugar, such as sucrose. Acid hydrolysis broke the glycosidic bond and released reducing sugars, which give a positive Benedict's test.",
-      "marks": 2
+      "q": "Describe how to test a food solution for lipid.",
+      "a": "Shake the sample with ethanol, then pour the mixture into water. A milky white emulsion shows lipid is present.",
+      "marks": 2,
+      "points": [
+        "Shake with **ethanol**, then add to **water**.",
+        "A **milky white emulsion** shows lipid."
+      ]
     },
     {
-      "q": "Describe how to test a solution for protein and state the positive result.",
-      "a": "Add sodium hydroxide, then dilute copper(II) sulfate solution (biuret reagent) and mix. A purple (lilac) colour shows protein is present; it stays blue if not.",
-      "marks": 2
+      "q": "Explain why Benedict's solution turns brick-red with a reducing sugar.",
+      "a": "The reducing sugar reduces blue Cu²⁺ ions to copper(I) oxide, which forms a brick-red precipitate.",
+      "marks": 2,
+      "points": [
+        "The sugar **reduces** the Cu²⁺ ions.",
+        "A red precipitate of **copper(I) oxide** forms."
+      ]
     },
     {
-      "q": "Why is a serial dilution used when estimating the concentration of a reducing sugar?",
-      "a": "It gives a series of standard solutions of known concentration to compare with the unknown. The unknown's concentration is estimated from the standard it matches.",
-      "marks": 2
+      "q": "A sample stays blue with Benedict's. After boiling with acid, neutralising and heating with Benedict's, it turns red. What does this show, and why?",
+      "a": "It contains a non-reducing sugar. The acid hydrolysed its glycosidic bonds, releasing reducing sugars that then reacted.",
+      "marks": 2,
+      "points": [
+        "A **non-reducing sugar** is present.",
+        "Acid **hydrolysed** it into reducing sugars, which react with Benedict's."
+      ]
+    },
+    {
+      "q": "How much 2.0% stock and how much water make 20 cm³ of a 0.8% standard?",
+      "a": "8 cm³ of stock and 12 cm³ of water, since 0.8 ÷ 2.0 × 20 = 8.",
+      "marks": 2,
+      "points": [
+        "**8 cm³** of stock.",
+        "**12 cm³** of water."
+      ]
+    },
+    {
+      "q": "Why must every standard be tested in the same way as the unknown?",
+      "a": "So that concentration is the only variable that differs, and any difference in result is due to concentration.",
+      "marks": 1,
+      "points": [
+        "So only **concentration** differs, and it alone causes any difference in result."
+      ]
     }
   ],
   "boards": {
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 2.1.1", "CAIE 2.1.2", "CAIE 2.1.3"],
+      "spec_codes": [
+        "CAIE 2.1.1",
+        "CAIE 2.1.2",
+        "CAIE 2.1.3"
+      ],
+      "worked_example": {
+        "exemplar_id": "c3a5d107-d720-406d-95f3-6d56536e1b48",
+        "source": "CAMBRIDGE jun 2023, Paper 23, Q5(c)",
+        "question": "A student was asked to carry out semi-quantitative Benedict's tests on two solutions.\n\nSolution A was extracted from the cytoplasm of cells in the mesophyll tissue of photosynthesising leaves. Solution B was extracted from the phloem sap in phloem sieve tubes. The solutions were taken from the same plant, and other variables were standardised.\n\nFor each solution, the student measured the time taken for the first colour change to appear.\n\n**Suggest which of the two solutions, A or B, would change colour in the shortest time. Explain your answer.**",
+        "marks": 2,
+        "think": [
+          "Benedict's reacts with **reducing sugars** only, so ask which solution has more of them.",
+          "Phloem carries sugar as **sucrose**, a non-reducing sugar.",
+          "Mesophyll cytoplasm holds mostly **glucose**, a reducing sugar."
+        ],
+        "answer_points": [
+          "Benedict's solution reacts only with **reducing sugars**, not with sucrose.",
+          "**Solution A**, because the cytoplasm holds mainly reducing sugar such as glucose, while phloem sap is mainly **sucrose**."
+        ],
+        "tip": "Either answer can score if it is explained: B could be argued if you say phloem sap holds more reducing sugar. The reason earns the mark, not the letter alone."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The semi-quantitative Benedict's test",
+          "stop": {
+            "emoji": "⏱️",
+            "word": "Time or colour"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Semi-quantitative Benedict's test"
+              "type": "paragraph",
+              "text": "Your course asks for two ways to estimate a reducing sugar's concentration with Benedict's alone."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "⏱️",
+                  "lead": "Time to first colour change:",
+                  "text": "time how long each tube takes to first turn from blue. The **higher the concentration**, the shorter the time."
+                },
+                {
+                  "emoji": "🎨",
+                  "lead": "Colour standards:",
+                  "text": "heat every tube for the same time, then match the unknown's colour to the closest standard."
+                }
+              ]
             },
             {
               "type": "list",
               "items": [
-                "**Standardise** the test: same volumes of sample and Benedict's solution, same water bath temperature, same type of tube.",
-                "Method 1: measure the **time to the first colour change**. The higher the concentration, the shorter the time.",
-                "Method 2: compare the colour after a fixed time with **colour standards** made from known concentrations. The more concentrated the sugar, the further the colour moves towards brick-red.",
-                "Use the results from the standards to estimate the concentration of the unknown."
+                "Use **excess** Benedict's solution, so the sugar, not the copper, limits the colour.",
+                "Keep the volumes, the water-bath temperature and the heating time the same for every tube.",
+                "The estimate is a range: the unknown lies between the two standards it falls between."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Tube X first changes colour after 40 s, tube Y after 90 s. Which has more reducing sugar?",
+              "options": [
+                "X",
+                "Y"
+              ],
+              "answer": 0,
+              "right": "Right. More sugar reduces Cu²⁺ faster, so the colour changes sooner.",
+              "wrong": "Not quite. Would more sugar make the change faster or slower?"
             }
           ]
         }
       ]
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 2.1.2q", "OCR 2.1.2r", "OCR 2.1.2s"],
+      "spec_codes": [
+        "OCR 2.1.2q",
+        "OCR 2.1.2r",
+        "OCR 2.1.2s"
+      ],
+      "worked_example": {
+        "exemplar_id": "5225899a-96ca-40b3-9cfe-f4b8a4cdcadf",
+        "source": "OCR jun 2017, Paper 2, Q20(c)",
+        "question": "Lactose is a reducing sugar. Benedict's reagent can be used to detect the presence of lactose in a solution. A colorimeter can be used to measure the concentration of lactose. The colorimeter first needs to be calibrated.\n\n**Describe how a method that uses Benedict's reagent and a colorimeter could be calibrated to measure the concentration of lactose in an unknown sample.**",
+        "marks": 4,
+        "think": [
+          "Set up the machine first: **zero** it with a blank, and choose the filter.",
+          "Then make solutions of **known concentration** and measure each one.",
+          "Plot them as a **calibration curve**, then read the unknown off it."
+        ],
+        "answer_points": [
+          "**Zero** the colorimeter using a **blank**.",
+          "Use a **red** filter.",
+          "Make a **serial dilution** of known lactose concentrations.",
+          "Measure each and plot a **calibration curve**.",
+          "Test the unknown the same way and read its concentration from the curve."
+        ],
+        "tip": "Reading the unknown off the curve is a mark of its own. Plotting the curve alone doesn't earn it."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Colorimetry and chromatography",
+          "stop": {
+            "emoji": "🔬",
+            "word": "Measure and separate"
+          },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks for a colorimeter to measure concentration, and chromatography to separate a mixture."
+            },
             {
               "type": "subheading",
               "text": "Colorimetry"
             },
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "A **colorimeter** shines light of one colour through a solution and measures how much is absorbed. The deeper the colour, the higher the **absorbance**."
+            },
+            {
+              "type": "steps",
               "items": [
-                "A **colorimeter** measures how much light a coloured solution absorbs. Absorbance rises with concentration.",
-                "Use a filter whose colour is complementary to the solution, so the solution absorbs it strongly.",
-                "Set the colorimeter to zero using a blank of the solvent, usually water, or the reagent without the test substance.",
-                "Measure the absorbance of the standards from a serial dilution. Plot a **calibration curve** of absorbance against concentration.",
-                "Measure the unknown and read its concentration from the curve."
+                {
+                  "lead": "Filter",
+                  "text": "Choose a filter the solution absorbs strongly: **red** for Benedict's, green or yellow for biuret."
+                },
+                {
+                  "lead": "Zero",
+                  "text": "Set the colorimeter to zero with a **blank**: a tube of water, or of reagent with no sample."
+                },
+                {
+                  "lead": "Standards",
+                  "text": "Measure the absorbance of each standard."
+                },
+                {
+                  "lead": "Curve",
+                  "text": "Plot absorbance against concentration: a **calibration curve**."
+                },
+                {
+                  "lead": "Unknown",
+                  "text": "Measure the unknown the same way and read its concentration off the curve."
+                }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "A calibration curve for the biuret test",
+                "alt": "Absorbance of biuret standards against protein concentration from 0 to 10 mg/cm³. Absorbance rises from 0.00 to 0.55, curving slightly at high concentration.",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": {
+                    "title": "protein in mg/cm³",
+                    "min": 0,
+                    "max": 10,
+                    "step": 2
+                  },
+                  "y": {
+                    "title": "absorbance",
+                    "min": 0,
+                    "max": 0.6,
+                    "step": 0.1
+                  },
+                  "curve": true,
+                  "series": [
+                    {
+                      "name": "standards",
+                      "points": [
+                        [
+                          0,
+                          0.0
+                        ],
+                        [
+                          2,
+                          0.12
+                        ],
+                        [
+                          4,
+                          0.24
+                        ],
+                        [
+                          6,
+                          0.35
+                        ],
+                        [
+                          8,
+                          0.46
+                        ],
+                        [
+                          10,
+                          0.55
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "With Benedict's, you filter off the red precipitate first. More sugar leaves less blue Cu²⁺ behind, so the absorbance falls as sugar concentration rises."
             },
             {
               "type": "subheading",
@@ -379,49 +746,66 @@
               "items": [
                 {
                   "term": "Stationary phase",
-                  "meaning": "The paper, or the thin layer of silica or cellulose on a plate, which holds still."
+                  "meaning": "What stays still: the paper, or a thin layer of silica gel on a plate for TLC."
                 },
                 {
                   "term": "Mobile phase",
-                  "meaning": "The solvent that moves up the stationary phase and carries the solutes."
+                  "meaning": "The solvent that moves up and carries the substances."
                 },
                 {
                   "term": "Solvent front",
-                  "meaning": "The highest point the solvent reaches."
+                  "meaning": "The furthest point the solvent reaches."
                 }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "A substance that dissolves well in the solvent, and sticks little to the stationary phase, travels furthest. So the substances in a mixture end up at different heights."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "tlc",
+                "mode": "run",
+                "title": "Run the plate",
+                "alt": "A TLC plate with four lanes: a mixture and standards A, B and C. The solvent climbs 8.0 cm. The mixture splits into two spots, level with A and C.",
+                "front": 8.0,
+                "lanes": [
+                  {
+                    "name": "Mixture",
+                    "spots": [
+                      5.6,
+                      2.0
+                    ]
+                  },
+                  {
+                    "name": "A",
+                    "spots": [
+                      5.6
+                    ]
+                  },
+                  {
+                    "name": "B",
+                    "spots": [
+                      3.6
+                    ]
+                  },
+                  {
+                    "name": "C",
+                    "spots": [
+                      2.0
+                    ]
+                  }
+                ]
+              }
             },
             {
               "type": "list",
               "items": [
-                "Different solutes dissolve in the solvent to different extents and stick to the stationary phase to different extents.",
-                "A solute that is more soluble in the solvent, and less attracted to the stationary phase, travels further.",
-                "Chromatography separates biological molecules such as amino acids, proteins, carbohydrates, vitamins and nucleic acids."
-              ]
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Baseline.",
-                  "text": "Draw a pencil line near the bottom. Pencil does not dissolve in the solvent."
-                },
-                {
-                  "lead": "Spot.",
-                  "text": "Put small, concentrated spots of each sample on the line, and a spot of known compounds to compare."
-                },
-                {
-                  "lead": "Run.",
-                  "text": "Stand the paper or plate in a covered container with solvent below the baseline. Let the solvent rise."
-                },
-                {
-                  "lead": "Stop and mark.",
-                  "text": "Remove it before the solvent reaches the top and mark the solvent front at once."
-                },
-                {
-                  "lead": "Locate.",
-                  "text": "Many biological molecules are colourless, so spray with a locating agent such as ninhydrin for amino acids, or use UV light."
-                }
+                "Hold the plate by its **edges**, so grease from your fingers doesn't affect how the spots move.",
+                "Keep the plate off the sides of the jar, where solvent on the walls could pull spots the wrong way.",
+                "Many biological molecules are colourless. Spray with **ninhydrin** to show amino acids, or use UV light.",
+                "Use it to separate amino acids and proteins, sugars, vitamins and nucleic acids."
               ]
             },
             {
@@ -431,7 +815,7 @@
               "arrows": [
                 {
                   "point": "distance moved by the solute",
-                  "label": "Baseline to the spot"
+                  "label": "Baseline to the spot's centre"
                 },
                 {
                   "point": "distance moved by the solvent",
@@ -439,8 +823,15 @@
                 }
               ],
               "where": [
-                "Measure both in the same unit.",
-                "Rf has no unit and is always between 0 and 1."
+                "Rf has no unit and is always less than 1."
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "The mixture's top spot is 5.6 cm up. The solvent front is 8.0 cm up.",
+                "Rf = 5.6 ÷ 8.0 = 0.70.",
+                "Standard A has the same Rf in the same solvent, so the spot is A."
               ]
             },
             {
@@ -475,11 +866,16 @@
               }
             },
             {
-              "type": "list",
-              "items": [
-                "Identify a substance by matching its Rf value to the Rf of a known compound in the same solvent.",
-                "Thin layer chromatography usually separates faster and gives sharper spots than paper chromatography."
-              ]
+              "type": "quick-check",
+              "q": "Which is a stationary phase for thin layer chromatography?",
+              "options": [
+                "Silica gel on a plate",
+                "Filter paper",
+                "The solvent"
+              ],
+              "answer": 0,
+              "right": "Yes. Paper is the stationary phase in paper chromatography, not TLC.",
+              "wrong": "Not quite. TLC means a thin layer of something spread on a plate."
             }
           ]
         }
@@ -488,8 +884,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "b39f25bf-9797-42ea-a7c1-579164e3f6c9",
       "56aef77c-1540-4277-a8ac-b7b689875800",
@@ -498,8 +894,9 @@
       "40fd749e-c4fa-4822-8b57-2eb32bd795ba",
       "25fa9ef9-c30b-4a84-9e0f-24e40c8b0478"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "c3a5d107-d720-406d-95f3-6d56536e1b48",
+      "5225899a-96ca-40b3-9cfe-f4b8a4cdcadf"
+    ]
   }
 }

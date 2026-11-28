@@ -3,295 +3,212 @@
   "concept_id": "aphys-011",
   "subject": "physics",
   "title": "Newton's laws and free-body diagrams",
-  "key_idea": "The resultant force on an object equals its mass times its acceleration, F = ma, and the acceleration is in the direction of the resultant force. A free-body diagram shows all the forces on one object, so the resultant can be found and Newton's laws applied.",
+  "key_idea": "A resultant force makes a mass accelerate: ΣF = ma, with the acceleration in the direction of the resultant. No resultant force means no change in velocity. Forces always come in pairs acting on two different bodies. A free-body diagram shows every force on one object.",
   "sections": [
     {
-      "heading": "Mass, weight and the newton",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Mass and weight are different quantities. This section covers what each means and how the newton is defined."
+          "text": "Forces change how things move. Newton's three laws tell you exactly how: when an object speeds up, slows down or turns, and by how much."
         },
+        {
+          "type": "paragraph",
+          "text": "With them and a good force diagram, you can work out the motion of a car, a lift, a skydiver or a rocket."
+        },
+        {
+          "type": "analogy",
+          "text": "Push an empty supermarket trolley and it shoots off. Push a full one just as hard and it barely gets going. Stopping it is just as hard. The harder you push, the faster its speed changes.",
+          "map": [
+            { "emoji": "✋", "lead": "Your push", "text": "is the **resultant force**." },
+            { "emoji": "🛒", "lead": "The shopping", "text": "is the **mass**. More mass resists a change in motion more." },
+            { "emoji": "💨", "lead": "How quickly it speeds up", "text": "is the **acceleration**." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Mass",
-              "meaning": "The property of an object that resists a change in its motion. A scalar, in kg."
-            },
-            {
-              "term": "Weight",
-              "meaning": "The force on an object due to a gravitational field acting on its mass. A vector, in N."
-            },
-            {
-              "term": "Newton (N)",
-              "meaning": "The force that gives a mass of 1 kg an acceleration of 1 m/s²."
-            },
-            {
-              "term": "Gravitational field strength",
-              "meaning": "The force per unit mass on a mass in a gravitational field."
-            }
+            { "term": "Resultant force", "meaning": "The single force that has the same effect as all the forces on an object together (ΣF)." },
+            { "term": "Mass", "meaning": "The property of an object that resists a change in its motion. A scalar, in kg." },
+            { "term": "Weight", "meaning": "The force on a mass due to a gravitational field. A vector, in N." },
+            { "term": "Equilibrium", "meaning": "Zero resultant force: the object is at rest or at constant velocity." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which is harder to stop: a 1 kg ball or a 5 kg ball, both moving at the same speed?",
+          "options": ["The 1 kg ball", "The 5 kg ball", "Both the same"],
+          "answer": 1,
+          "right": "Right. More mass resists a change in motion more.",
+          "wrong": "Not quite. Which property resists a change in motion?"
+        }
+      ]
+    },
+    {
+      "heading": "Mass, weight and the newton",
+      "stop": { "emoji": "⚖️", "word": "Mass versus weight" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop separates mass from weight, and says what one newton is."
         },
         {
           "type": "equation",
           "label": "Weight",
           "formula": "W = mg",
           "arrows": [
-            {
-              "point": "W",
-              "label": "Weight (N)"
-            },
-            {
-              "point": "m",
-              "label": "Mass (kg)"
-            },
-            {
-              "point": "g",
-              "label": "Field strength (N/kg or m/s²)"
-            }
-          ]
+            { "point": "W", "label": "Weight (N)" },
+            { "point": "m", "label": "Mass (kg)" },
+            { "point": "g", "label": "Acceleration of free fall (m s⁻²)" }
+          ],
+          "where": ["Near the Earth's surface, g = 9.81 m s⁻², which is the same as 9.81 N kg⁻¹."]
         },
         {
           "type": "equation",
           "label": "Gravitational field strength",
-          "formula": "g = F / m",
-          "arrows": [
-            {
-              "point": "F",
-              "label": "Gravitational force on the mass (N)"
-            }
+          "formula": "g = F ÷ m",
+          "arrows": [{ "point": "F", "label": "Gravitational force on the mass (N)" }]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧱", "lead": "Mass stays the same", "text": "everywhere: on Earth, on the Moon, in space." },
+            { "emoji": "🌍", "lead": "Weight changes with g.", "text": "It is the **effect of a gravitational field on a mass**." },
+            { "emoji": "⬇️", "lead": "Weight acts downwards", "text": "from the **centre of gravity**, towards the centre of the Earth." }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Near the Earth's surface g is about 9.81 N/kg. The weight of an object equals its mass times the acceleration of free fall.",
-            "Mass stays the same everywhere. Weight changes with g, so it is different on the Moon.",
-            "Weight acts downwards, through the centre of gravity of the object."
+            "A skydiver and her kit have a mass of **68 kg**. Find her weight on Earth.",
+            "W = mg = 68 × 9.81 = **667 N**",
+            "On the Moon, g = 1.62 m s⁻²: W = 68 × 1.62 = 110 N. Her mass is still 68 kg."
           ]
         },
+        { "type": "subheading", "text": "The newton" },
         {
-          "type": "key-points",
-          "items": [
-            "Mass resists changes in motion. Weight is a force, W = mg.",
-            "1 N gives 1 kg an acceleration of 1 m/s²."
-          ]
+          "type": "paragraph",
+          "text": "One **newton** is the force that gives a mass of 1 kg an acceleration of 1 m s⁻². So in SI base units, **1 N = 1 kg m s⁻²**."
+        },
+        {
+          "type": "quick-check",
+          "q": "An astronaut has a mass of 70 kg on Earth. What is his mass on the Moon?",
+          "options": ["70 kg", "About 12 kg", "0 kg"],
+          "answer": 0,
+          "right": "Right. Mass doesn't depend on where you are. Only weight changes.",
+          "wrong": "Not quite. Does the amount of stuff in him change when g changes?"
         }
       ]
     },
     {
       "heading": "Newton's three laws",
+      "stop": { "emoji": "📜", "word": "Three laws" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Newton's laws link force and motion. Each law applies to the forces acting on one object."
+          "text": "This stop gives the three laws and the equation you will use most: ΣF = ma."
         },
         {
-          "type": "steps",
+          "type": "rows",
           "items": [
             {
-              "lead": "First law",
-              "text": "An object stays at rest, or moves at constant velocity, unless a resultant force acts on it."
+              "emoji": "1️⃣",
+              "lead": "First law:",
+              "text": "an object stays at rest, or moves at constant velocity, unless a **resultant force** acts on it."
             },
             {
-              "lead": "Second law",
-              "text": "The resultant force on an object is proportional to its rate of change of momentum, and acts in the same direction. For a constant mass this means the force is proportional to the acceleration."
+              "emoji": "2️⃣",
+              "lead": "Second law:",
+              "text": "the resultant force is proportional to the **rate of change of momentum**, and acts in the same direction."
             },
             {
-              "lead": "Third law",
-              "text": "If body A exerts a force on body B, then B exerts an equal and opposite force on A."
+              "emoji": "3️⃣",
+              "lead": "Third law:",
+              "text": "if body A exerts a force on body B, then B exerts an **equal and opposite force of the same type** on A."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Momentum is mass × velocity. When the mass stays constant, a change in momentum is just mass × change in velocity. So the second law becomes ΣF = ma."
         },
         {
           "type": "equation",
-          "label": "Newton's second law (constant mass)",
+          "label": "Newton's second law, constant mass",
           "formula": "ΣF = ma",
           "arrows": [
-            {
-              "point": "ΣF",
-              "label": "Resultant force (N)"
-            },
-            {
-              "point": "m",
-              "label": "Mass (kg)"
-            },
-            {
-              "point": "a",
-              "label": "Acceleration (m/s²)"
-            }
+            { "point": "ΣF", "label": "Resultant force (N)" },
+            { "point": "m", "label": "Mass (kg)" },
+            { "point": "a", "label": "Acceleration (m s⁻²)" }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "If the resultant force is zero then a = 0. The object is at rest or moving at constant velocity, which is the first law.",
-            "Acceleration and resultant force are always in the same direction.",
-            "A greater resultant force gives a greater acceleration. A greater mass gives a smaller acceleration.",
-            "A resultant force changes the velocity of an object. It does not keep the object moving.",
-            "The second law in the form ΣF = ma applies when the mass is constant."
+            { "emoji": "🧭", "lead": "Same direction.", "text": "The acceleration is always in the direction of the resultant force." },
+            { "emoji": "⏸️", "lead": "ΣF = 0 means a = 0.", "text": "That is the first law: at rest or at constant velocity." },
+            { "emoji": "🐘", "lead": "More mass, less acceleration", "text": "for the same resultant force." }
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Question",
-              "text": "A 1200 kg car has a driving force of 3000 N and resistive forces of 1200 N. Find its acceleration."
-            },
-            {
-              "lead": "Resultant",
-              "text": "ΣF = 3000 − 1200 = 1800 N"
-            },
-            {
-              "lead": "Acceleration",
-              "text": "a = ΣF / m = 1800 / 1200 = 1.5 m/s²"
-            }
+            "A **1200 kg** car has a driving force of **3000 N** and resistive forces of **1200 N**. Find its acceleration.",
+            "ΣF = 3000 − 1200 = 1800 N forwards",
+            "a = ΣF ÷ m = 1800 ÷ 1200 = **1.5 m s⁻²** forwards"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice calculation. Find the acceleration of an object from the driving force, the resistive force and the mass.",
+            "alt": "Find the acceleration of a trolley from the pulling force, the resistive force and the mass.",
             "question": "A trolley of mass {m} kg is pulled by a force of {F} N. A resistive force of {f} N opposes the motion. Calculate its acceleration.",
             "variables": [
-              {
-                "id": "m",
-                "min": 2,
-                "max": 20,
-                "step": 1
-              },
-              {
-                "id": "F",
-                "min": 30,
-                "max": 80,
-                "step": 5
-              },
-              {
-                "id": "f",
-                "min": 5,
-                "max": 25,
-                "step": 5
-              }
+              { "id": "m", "min": 2, "max": 20, "step": 1 },
+              { "id": "F", "min": 30, "max": 80, "step": 5 },
+              { "id": "f", "min": 5, "max": 25, "step": 5 }
             ],
-            "answer": {
-              "formula": "(F - f) / m",
-              "unit": "m/s²",
-              "decimals": 2
-            },
-            "working": ["ΣF = F − f = {F} − {f}", "a = ΣF / m", "a = {answer} m/s²"]
+            "answer": { "formula": "(F - f) / m", "unit": "m s⁻²", "decimals": 2 },
+            "working": ["ΣF = {F} − {f}", "a = ΣF ÷ m = ({F} − {f}) ÷ {m}", "a = {answer} m s⁻²"]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Zero resultant force means constant velocity (first law).",
-            "ΣF = ma, with the acceleration in the direction of the resultant force.",
-            "Forces come in pairs between two bodies (third law)."
+            { "wrong": "Using the driving force alone in F = ma", "right": "Use the resultant: take the resistive forces off first" },
+            { "wrong": "Thinking a moving object needs a resultant force to keep going", "right": "A resultant force changes velocity. Constant velocity needs none" },
+            { "wrong": "Using ΣF = ma when the mass changes, as in a rocket", "right": "Then use force = rate of change of momentum" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A van moves along a straight road at a steady 20 m s⁻¹. What is the resultant force on it?",
+          "options": ["Forwards, to keep it moving", "Zero", "Backwards, from air resistance"],
+          "answer": 1,
+          "right": "Right. Constant velocity means a = 0, so ΣF = 0. The driving force balances the resistive forces.",
+          "wrong": "Not quite. Is the velocity changing? What does the first law say then?"
         }
       ]
     },
     {
-      "heading": "Force pairs",
+      "heading": "Free-body diagrams",
+      "stop": { "emoji": "✏️", "word": "One object, every force" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Newton's third law describes a pair of forces. A pair always has the same set of matching properties."
-        },
-        {
-          "type": "list",
-          "items": [
-            "The two forces are equal in magnitude.",
-            "They act in opposite directions.",
-            "They are the same type of force, for example both gravitational or both contact.",
-            "They act on two different bodies, never on the same one.",
-            "They act along the same line, at the same time."
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "The Earth pulls a book down with its weight. The book pulls the Earth up with an equal gravitational force. This is a pair.",
-            "A book on a table has its weight and the normal contact force acting on it. These are not a pair, because they act on the same object and are different types of force."
-          ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "sort",
-            "alt": "A sorting activity. Sort each pair of forces into Newton's third law pairs and pairs that are not.",
-            "prompt": "Is each pair of forces a Newton's third law pair?",
-            "groups": ["Third law pair", "Not a third law pair"],
-            "items": [
-              {
-                "text": "The Earth pulls a book down. The book pulls the Earth up.",
-                "group": 0
-              },
-              {
-                "text": "A swimmer pushes water backwards. The water pushes the swimmer forwards.",
-                "group": 0
-              },
-              {
-                "text": "A rocket pushes gas downwards. The gas pushes the rocket upwards.",
-                "group": 0
-              },
-              {
-                "text": "The weight of a book on a table and the table's contact force on it.",
-                "group": 1
-              },
-              {
-                "text": "The weight of a skydiver and the drag on the skydiver.",
-                "group": 1
-              },
-              {
-                "text": "The tension in a rope and the weight of the load it holds.",
-                "group": 1
-              }
-            ]
-          }
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A third law pair acts on two different bodies, is equal and opposite and is the same type of force.",
-            "Two forces on the same body that balance are not a third law pair."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Types of force and free-body diagrams",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A free-body diagram shows one object and every force acting on it. This section covers the forces and how to draw the diagram."
+          "text": "A **free-body diagram** shows one object on its own, with an arrow for every force acting on it. You use it to find the resultant force."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Tension",
-              "meaning": "The pulling force along a stretched rope, string or cable."
-            },
-            {
-              "term": "Normal contact force",
-              "meaning": "The push of a surface on an object, at right angles to the surface."
-            },
-            {
-              "term": "Upthrust",
-              "meaning": "The upward force on an object in a fluid, because pressure is greater at the bottom than the top."
-            },
-            {
-              "term": "Friction",
-              "meaning": "The force between surfaces in contact that opposes relative motion or its tendency."
-            },
-            {
-              "term": "Terminal velocity",
-              "meaning": "The constant velocity reached when the resistive force equals the driving force."
-            }
+            { "term": "Tension", "meaning": "The pull of a stretched rope, string or cable, along its length." },
+            { "term": "Normal contact force", "meaning": "The push of a surface on an object, at right angles to the surface." },
+            { "term": "Friction", "meaning": "The force along a surface that opposes sliding, or a tendency to slide." },
+            { "term": "Drag", "meaning": "Friction from a fluid (air or liquid) on a moving object. It grows with speed." },
+            { "term": "Upthrust", "meaning": "The upward force of a fluid on an object in it, because the fluid pushes harder lower down." }
           ]
         },
         {
@@ -299,122 +216,348 @@
           "items": [
             {
               "lead": "Isolate",
-              "text": "Draw the object alone, as a dot or a simple shape. A particle, or an extended rigid body."
+              "text": "Draw the object alone. A **particle** is a dot. An **extended rigid body** is a shape that doesn't bend, and where each force acts matters.",
+              "why": "Forces from the object on other things don't belong on its diagram."
             },
-            {
-              "lead": "Weight",
-              "text": "Draw weight from the centre of gravity, straight down."
-            },
-            {
-              "lead": "Contact forces",
-              "text": "Add a force for every surface or rope touching the object. Normal forces are at right angles to the surface, and friction is along it."
-            },
-            {
-              "lead": "Label",
-              "text": "Label each arrow with its name. Make lengths match the sizes."
-            },
-            {
-              "lead": "Resolve",
-              "text": "Find the resultant by resolving along two perpendicular directions, then apply ΣF = ma."
-            }
+            { "lead": "Weight", "text": "Draw the weight straight down from the centre of gravity." },
+            { "lead": "Contacts", "text": "Add one force for every rope, surface or fluid touching the object." },
+            { "lead": "Label", "text": "Name each arrow, and draw bigger forces as longer arrows." },
+            { "lead": "Resultant", "text": "Add the forces in each direction, then use ΣF = ma." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A lift rising on its cable",
+            "alt": "A free-body diagram of a lift, drawn to scale: tension 5500 N upwards and weight 4905 N downwards. The upward arrow is longer, so the resultant force is upwards.",
+            "brief": {
+              "kind": "forces",
+              "object": "lift",
+              "forces": [
+                { "direction": "up", "name": "tension", "size": 5500 },
+                { "direction": "down", "name": "weight", "size": 4905 }
+              ],
+              "toScale": true
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The lift has a mass of **500 kg**. The cable tension is **5500 N**. Find its acceleration.",
+            "Weight = 500 × 9.81 = 4905 N",
+            "Take up as positive: ΣF = 5500 − 4905 = 595 N",
+            "a = 595 ÷ 500 = **1.19 m s⁻²** upwards"
+          ]
+        },
+        { "type": "subheading", "text": "Forces at an angle" },
+        {
+          "type": "paragraph",
+          "text": "To **resolve** a force is to split it into two parts at right angles. Then each direction can be handled on its own."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⛷️", "lead": "On a slope at angle θ,", "text": "the weight splits into **mg sin θ** down the slope and **mg cos θ** into it." },
+            { "emoji": "↗️", "lead": "A pull F at angle θ", "text": "to the ground gives F cos θ along it and F sin θ upwards." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A 2.0 kg box hangs from a string. The tension is 25 N. Which way does it accelerate?",
+          "options": ["Upwards", "Downwards", "It doesn't accelerate"],
+          "answer": 0,
+          "right": "Right. Its weight is 2.0 × 9.81 = 19.6 N, less than 25 N, so the resultant is upwards.",
+          "wrong": "Not quite. Work out the weight first, then compare it with the tension."
+        }
+      ]
+    },
+    {
+      "heading": "Terminal velocity",
+      "stop": { "emoji": "🪂", "word": "Falling, then steady" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Drag grows as an object speeds up through a fluid. This stop follows a skydiver to see what that does to her acceleration."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A skydive in five stages: she jumps with only weight acting; drag grows as she speeds up; at terminal velocity drag equals weight; the parachute opens and drag beats weight; she slows to a new, lower terminal velocity.",
+            "stops": [
+              { "emoji": "🛩️", "label": "Jump", "word": "Only weight, a = g" },
+              { "emoji": "💨", "label": "Speeding up", "word": "Drag grows, a falls" },
+              { "emoji": "➖", "label": "Terminal", "word": "Drag = weight, a = 0" },
+              { "emoji": "🪂", "label": "Chute opens", "word": "Drag > weight, slows" },
+              { "emoji": "🐢", "label": "New terminal", "word": "Slower, a = 0" }
+            ]
+          }
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Terminal velocity", "meaning": "The constant velocity an object reaches in a fluid, when ΣF = 0." }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Speed rises", "text": "so the drag rises." },
+            { "lead": "Resultant falls", "text": "Weight and upthrust stay the same, so ΣF = weight − drag gets smaller." },
+            { "lead": "Acceleration falls", "text": "a = ΣF ÷ m, so a gets smaller as the speed rises.", "why": "Mark schemes want all three links in order." },
+            { "lead": "Terminal", "text": "When drag balances the weight, ΣF = 0 and a = 0. The velocity is now constant." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "An **80 kg** skydiver is falling. The drag on her is **500 N**. Find her acceleration.",
+            "Weight = 80 × 9.81 = 784.8 N",
+            "Take down as positive: ΣF = 784.8 − 500 = 284.8 N",
+            "a = 284.8 ÷ 80 = **3.6 m s⁻²** downwards"
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "When drag is bigger than the weight, the object is still moving down but slowing. Its acceleration is **upwards**, and mark schemes give a separate mark for that direction."
+        },
+        {
+          "type": "quick-check",
+          "q": "A ball sinks through oil at its terminal velocity. Which is true?",
+          "options": ["Drag is bigger than weight", "Weight = drag + upthrust", "There is no drag"],
+          "answer": 1,
+          "right": "Right. At terminal velocity the resultant is zero, so the upward forces add up to the weight.",
+          "wrong": "Not quite. What is ΣF at terminal velocity? List the upward and downward forces."
+        }
+      ]
+    },
+    {
+      "heading": "Force pairs",
+      "stop": { "emoji": "🤝", "word": "Equal and opposite" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The third law is about two bodies pushing or pulling on each other. The two forces in a pair always match in five ways."
         },
         {
           "type": "list",
           "items": [
-            "Draw only forces on the object, not forces it exerts on others.",
-            "Do not include a separate force for the acceleration or for 'momentum'.",
-            "If the arrows balance, the object is at rest or at constant velocity.",
-            "A falling object with drag has weight down and drag up. At terminal velocity these are equal, so a = 0 and Newton's first law applies."
+            "Equal in **size**.",
+            "Opposite in **direction**, along the same line.",
+            "The **same type** of force: both gravitational, both contact, both electrostatic.",
+            "They act on **two different bodies**, never the same one.",
+            "They act at the same time."
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "A free-body diagram shows every force on one object only.",
-            "Equal and opposite forces on one object give zero resultant and no acceleration."
+            { "emoji": "🌍", "lead": "A pair:", "text": "the Earth pulls a book down, and the book pulls the Earth up. Both gravitational." },
+            { "emoji": "📚", "lead": "Not a pair:", "text": "the book's weight and the table's push on it. They act on the **same body** and are different types." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each pair of forces into Newton's third law pairs and pairs that are not.",
+            "prompt": "Is each pair of forces a Newton's third law pair?",
+            "groups": ["Third law pair", "Not a third law pair"],
+            "items": [
+              { "text": "The Earth pulls a book down. The book pulls the Earth up.", "group": 0 },
+              { "text": "A swimmer pushes water backwards. The water pushes the swimmer forwards.", "group": 0 },
+              { "text": "A rocket pushes gas downwards. The gas pushes the rocket upwards.", "group": 0 },
+              { "text": "The weight of a book on a table and the table's contact force on it.", "group": 1 },
+              { "text": "The weight of a skydiver and the drag on the skydiver.", "group": 1 },
+              { "text": "The tension in a rope and the weight of the load it holds.", "group": 1 }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Using the laws together" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Third law", "text": "A rocket's engine pushes hot gas backwards. The gas pushes the rocket forwards with an equal force." },
+            { "lead": "Resultant", "text": "At launch, that forward force is bigger than the rocket's weight." },
+            { "lead": "Second law", "text": "So there is a resultant force upwards, and the rocket accelerates upwards." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Calling two balanced forces on one object a third law pair", "right": "A pair acts on two different bodies" },
+            { "wrong": "Pairing a plane's lift with its weight", "right": "Lift pairs with the plane pushing air down. Weight pairs with the plane pulling the Earth" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A horse pulls a cart forwards. The cart pulls the horse back with an equal force. Why can they still speed up?",
+          "options": [
+            "The two forces act on different bodies, so they don't cancel",
+            "The horse's pull is really a little bigger",
+            "The third law doesn't apply to moving things"
+          ],
+          "answer": 0,
+          "right": "Right. To find the horse's motion, add only the forces on the horse, including the push of the ground.",
+          "wrong": "Not quite. Third law forces are always equal. Which body does each one act on?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State Newton's third law, and explain why the weight of a book on a table and the table's contact force on it are not a third law pair.",
-      "a": "If body A exerts a force on body B, B exerts an equal and opposite force on A. The weight and contact force both act on the same body (the book), and they are different types of force.",
-      "marks": 3
+      "q": "A rock has a mass of 2.5 kg. Find its weight on the Moon, where g = 1.6 N kg⁻¹, and say what its mass is there.",
+      "a": "W = mg = 2.5 × 1.6 = 4.0 N. Its mass is still 2.5 kg.",
+      "marks": 2,
+      "points": ["W = 2.5 × 1.6 = **4.0 N**", "Mass is unchanged: **2.5 kg**"]
     },
     {
-      "q": "A 0.60 kg trolley accelerates at 2.5 m/s². Calculate the resultant force on it.",
-      "a": "ΣF = ma = 0.60 × 2.5 = 1.5 N.",
-      "marks": 2
+      "q": "Write the newton in SI base units, and say why.",
+      "a": "1 N = 1 kg m s⁻², because F = ma and mass is in kg and acceleration in m s⁻².",
+      "marks": 1,
+      "points": ["**1 N = 1 kg m s⁻²**, from F = ma"]
     },
     {
-      "q": "A skydiver falls at a constant velocity. Use Newton's laws to explain why.",
-      "a": "At constant velocity there is no acceleration, so by the first law the resultant force is zero. The upward drag equals her weight downwards, so the forces are balanced.",
-      "marks": 3
+      "q": "A 900 kg car accelerates at 1.5 m s⁻². The driving force is 2400 N. Find the resistive force on it.",
+      "a": "ΣF = ma = 900 × 1.5 = 1350 N. Resistive force = 2400 − 1350 = 1050 N.",
+      "marks": 2,
+      "points": ["ΣF = 900 × 1.5 = 1350 N", "Resistive force = 2400 − 1350 = **1050 N**"]
+    },
+    {
+      "q": "A 0.80 kg ball falls through air. The drag on it is 2.0 N. Find the size and direction of its acceleration.",
+      "a": "Weight = 0.80 × 9.81 = 7.848 N. ΣF = 7.848 − 2.0 = 5.848 N down. a = 5.848 ÷ 0.80 = 7.3 m s⁻² downwards.",
+      "marks": 3,
+      "points": ["Weight = 0.80 × 9.81 = 7.848 N", "ΣF = 7.848 − 2.0 = 5.848 N", "a = **7.3 m s⁻² downwards**"]
+    },
+    {
+      "q": "Explain why a falling skydiver's acceleration decreases as her speed increases.",
+      "a": "As her speed increases, the drag increases. Her weight stays the same, so the resultant force decreases. Since a = ΣF ÷ m, her acceleration decreases.",
+      "marks": 3,
+      "points": ["Drag **increases** with speed.", "Weight is constant, so the **resultant force decreases**.", "a = ΣF ÷ m, so the **acceleration decreases**."]
+    },
+    {
+      "q": "State three properties of the two forces in a Newton's third law pair.",
+      "a": "They are equal in size, opposite in direction, of the same type, and act on different bodies.",
+      "marks": 3,
+      "points": ["Equal in **size** and opposite in **direction**.", "The **same type** of force.", "Act on **two different bodies**."]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.4.1.5"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Apply the three laws of motion in appropriate situations.",
-                "F = ma is used for situations where the mass is constant."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "0bec3e4e-a1ff-44e5-aa53-6e0741e990b5",
+        "source": "AQA jun 2017, Paper 1, Q06.2",
+        "question": "A model system moves concrete blocks from an upper level to a lower level. Two identical trolleys, each of mass M, sit on a ramp at 35° to the horizontal. A wire joins them, passing round a pulley of negligible mass at the top of the ramp.\n\nTwo concrete blocks, each of mass m, are loaded onto trolley A at the top of the ramp. Trolley A is released and accelerates down the ramp, pulling trolley B up it.\n\nAssume that no friction acts at the axle of the pulley or at the axles of the trolleys and that air resistance is negligible.\n\n**Show that the acceleration a of trolley B along the ramp is given by a = mg sin 35° ÷ (M + m).**",
+        "marks": 2,
+        "think": [
+          "Draw a free-body diagram for each trolley along the ramp. The tension T pulls B up the slope and holds A back.",
+          "The weight component along the slope is (mass) × g sin 35°.",
+          "Write ΣF = ma for each trolley, then add the two equations so T cancels."
+        ],
+        "answer_points": [
+          "Trolley B: T − Mg sin 35° = Ma. Loaded trolley A: (M + 2m)g sin 35° − T = (M + 2m)a",
+          "Adding: 2mg sin 35° = (2M + 2m)a, so **a = mg sin 35° ÷ (M + m)**"
+        ],
+        "tip": "You can also treat both trolleys as one body: the resultant force along the ramp is 2mg sin 35° and the total mass is 2M + 2m. Mark schemes accept either route."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 2.16", "EDEX 2.17", "EDEX 2.18", "EDEX 2.20"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Draw and interpret free-body force diagrams for a particle and for an extended rigid body.",
-                "Use the term terminal velocity: the velocity at which ΣF = 0 for an object moving through a resistive medium.",
-                "Know the properties of a pair of forces in an interaction between two bodies."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "ae6cdff4-7404-469a-ad7b-124663d4238c",
+        "source": "EDEXCEL jun 2022, Paper 1, Q12(b)(ii)",
+        "question": "A cyclist is cycling at a constant velocity on horizontal ground. The cyclist stops pedalling and comes to rest in a time of 5.2 s.\n\nThe cyclist travels 7.80 m while coming to rest.\n\nMass of cyclist and bicycle = 28.0 kg\n\n**Calculate the average resistive force on the cyclist and bicycle.**",
+        "marks": 4,
+        "think": [
+          "You need a for F = ma, but the starting speed isn't given. Find it first.",
+          "Use s = ½(u + v)t with v = 0 to get u.",
+          "Then a = (v − u) ÷ t, and the resistive force is the resultant force: F = ma."
+        ],
+        "answer_points": [
+          "s = ½(u + v)t with v = 0: 7.80 = ½ × u × 5.2, so u = 3.0 m s⁻¹",
+          "a = (0 − 3.0) ÷ 5.2 = −0.58 m s⁻²",
+          "F = ma = 28.0 × 0.58",
+          "Resistive force = **16 N**"
+        ],
+        "tip": "Mark schemes also accept the area and gradient of a v–t graph, or an energy route. Every route starts by finding the initial speed."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 3.1.1", "CAIE 3.1.2", "CAIE 3.1.5", "CAIE 3.1.6"]
+      "spec_codes": ["CAIE 3.1.1", "CAIE 3.1.2", "CAIE 3.1.5", "CAIE 3.1.6"],
+      "worked_example": {
+        "exemplar_id": "0aa4617c-91da-4e7d-b8fe-e875142d9567",
+        "source": "CAMBRIDGE jun 2024, Paper 22, Q2(b)",
+        "question": "A skydiver jumps from an aircraft and falls vertically downwards.\n\nThe mass of the skydiver and her equipment is 68 kg. The upthrust on the skydiver is negligible.\n\nAfter reaching terminal velocity, the skydiver opens her parachute at time t₁. A total drag force of 1800 N acts on the skydiver.\n\n**Determine the magnitude and direction of the acceleration of the skydiver at time t₁.**",
+        "marks": 3,
+        "think": [
+          "Draw the free-body diagram: weight down, drag 1800 N up.",
+          "Take down as positive and find ΣF = weight − drag.",
+          "Divide by the mass. The sign tells you the direction."
+        ],
+        "answer_points": [
+          "ΣF = 68 × 9.81 − 1800 = −1133 N",
+          "a = ΣF ÷ m = 1133 ÷ 68 = **17 m s⁻²**",
+          "Direction: **upwards**"
+        ],
+        "tip": "The direction earns its own mark. She is still moving down, but the resultant force, and so the acceleration, is upwards."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 3.2.1a",
-        "OCR 3.2.1b",
-        "OCR 3.2.1c",
-        "OCR 3.2.1d",
-        "OCR 3.2.1e",
-        "OCR 3.2.1f",
-        "OCR 3.5.1a"
-      ],
+      "spec_codes": ["OCR 3.2.1a", "OCR 3.2.1b", "OCR 3.2.1c", "OCR 3.2.1d", "OCR 3.2.1e", "OCR 3.2.1f", "OCR 3.5.1a"],
+      "worked_example": {
+        "exemplar_id": "a396f3b9-4f76-4eb9-bb30-f6efbb7a313e",
+        "source": "OCR jun 2024, Paper 3, Q3(a)",
+        "question": "A scientist uses a rocket to study the Earth's atmosphere. The rocket is launched from rest at t = 0. The force produced by the rocket's engine makes it accelerate until t = 50 s, when all the fuel has been used.\n\nThe rocket engine works by expelling hot gas backwards.\n\n**Explain, using Newton's laws of motion, how the engine causes the rocket to accelerate between t = 0 and t = 50 s.**",
+        "marks": 3,
+        "think": [
+          "Start with the third law: what does the rocket do to the gas, and what does the gas do back?",
+          "Then compare that forward force with the rocket's weight.",
+          "Finish with the second law: a resultant force means acceleration."
+        ],
+        "answer_points": [
+          "The rocket exerts a **backward force on the gas**.",
+          "So the gas exerts an equal **forward force on the rocket** (third law).",
+          "This force is greater than the rocket's weight, so there is a **resultant force**, which makes it accelerate (second law)."
+        ],
+        "tip": "Saying the rocket expels gas backwards earns nothing: the question already says it. The marks are for the two forces of the pair and the resultant."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Motion in two dimensions",
+          "stop": { "emoji": "🎯", "word": "Split, then solve" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "A constant force gives a constant acceleration in its own direction. If the object is already moving another way, split the motion into two directions at right angles."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Recall F = ma and W = mg.",
-                "Describe motion in one and two dimensions under a constant force. Split the force into components, then apply ΣF = ma to each direction.",
-                "A constant force at right angles to the initial velocity gives a parabolic path, as for a projectile."
+                { "emoji": "➡️", "lead": "Along the force:", "text": "a = F ÷ m, constant. Use suvat." },
+                { "emoji": "⬆️", "lead": "At right angles to the force:", "text": "no force, so the velocity there stays constant." },
+                { "emoji": "🌈", "lead": "Force at right angles to the start velocity:", "text": "the path is a **parabola**, like a projectile." }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A **0.20 kg** puck slides across ice at **3.0 m s⁻¹**. A constant sideways force of **0.40 N** acts on it for **1.5 s**.",
+                "Sideways: a = 0.40 ÷ 0.20 = 2.0 m s⁻²",
+                "Sideways velocity after 1.5 s: v = 2.0 × 1.5 = 3.0 m s⁻¹. Sideways distance: ½ × 2.0 × 1.5² = 2.25 m",
+                "Forwards: 3.0 × 1.5 = 4.5 m, at a steady 3.0 m s⁻¹",
+                "Speed = √(3.0² + 3.0²) = **4.2 m s⁻¹**, at 45° to the start direction"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A ball is thrown horizontally. Ignoring air resistance, what happens to its horizontal velocity?",
+              "options": ["It stays constant", "It decreases", "It increases at 9.81 m s⁻²"],
+              "answer": 0,
+              "right": "Right. The only force is weight, which is vertical. Nothing acts horizontally.",
+              "wrong": "Not quite. Which direction does the only force act in?"
             }
           ]
         }
@@ -423,8 +566,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "65da9b92-fae3-49d3-884d-31210531b0a4",
       "f85034ed-ebbd-443a-b862-4e1035ecfeee",
@@ -443,8 +586,11 @@
       "9f9ad5b4-766d-41ff-9004-675182a4b0fd",
       "cf2038bd-bb55-4b38-96cc-abfbbd12691e"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "0bec3e4e-a1ff-44e5-aa53-6e0741e990b5",
+      "ae6cdff4-7404-469a-ad7b-124663d4238c",
+      "0aa4617c-91da-4e7d-b8fe-e875142d9567",
+      "a396f3b9-4f76-4eb9-bb30-f6efbb7a313e"
+    ]
   }
 }

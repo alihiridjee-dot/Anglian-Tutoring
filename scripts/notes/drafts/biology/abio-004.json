@@ -3,14 +3,54 @@
   "concept_id": "abio-004",
   "subject": "biology",
   "title": "Proteins",
-  "key_idea": "Proteins are polymers of amino acids joined by peptide bonds. The order of amino acids (primary structure) decides how the chain folds, held by hydrogen bonds, ionic bonds, disulfide bridges and hydrophobic interactions. Shape decides function: globular proteins work, fibrous proteins support.",
+  "key_idea": "Proteins are chains of amino acids joined by peptide bonds. The order of amino acids decides how the chain folds, and bonds between R groups hold that shape. Shape decides the job: globular proteins are soluble workers, fibrous proteins are insoluble and strong.",
   "sections": [
     {
-      "heading": "Amino acids and peptide bonds",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Amino acids are the monomers from which proteins are made. All twenty common amino acids have the same basic structure."
+          "text": "Proteins do most of the work in a cell. Enzymes, haemoglobin, hormones and the collagen in your skin are all proteins. Each one is a chain of small units that folds into one exact shape, and that shape decides its job."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of an alphabet of twenty letters. The same letters in a different order spell a different word. Change one letter and the meaning can change completely.",
+          "map": [
+            { "emoji": "🔤", "lead": "Each letter", "text": "is an **amino acid**. There are twenty common ones." },
+            { "emoji": "📝", "lead": "The spelling", "text": "is the **primary structure**: the order of amino acids in the chain." },
+            { "emoji": "❌", "lead": "One wrong letter", "text": "is one changed amino acid. It can change the shape of the whole protein." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Amino acid", "meaning": "The monomer that proteins are made from." },
+            { "term": "R group", "meaning": "The side chain of an amino acid. It is the only part that differs between amino acids." },
+            { "term": "Peptide bond", "meaning": "The covalent bond that joins two amino acids." },
+            { "term": "Dipeptide", "meaning": "Two amino acids joined by a peptide bond." },
+            { "term": "Polypeptide", "meaning": "Many amino acids joined by peptide bonds into a chain." },
+            { "term": "Protein", "meaning": "One or more polypeptides folded into a specific 3D shape." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A functional protein is made of…",
+          "options": ["Exactly one polypeptide", "One or more polypeptides", "Two amino acids"],
+          "answer": 1,
+          "right": "Right. Some proteins are one chain. Haemoglobin is four.",
+          "wrong": "Not quite. Two amino acids is a dipeptide. Can a protein have more than one chain?"
+        }
+      ]
+    },
+    {
+      "heading": "Amino acids and peptide bonds",
+      "stop": { "emoji": "🧩", "word": "Join and split" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the structure of an amino acid, and how amino acids join and split."
         },
         {
           "type": "diagram",
@@ -19,325 +59,549 @@
             "alt": "The general structure of an amino acid. Tap each part to see what it is and what it does.",
             "prompt": "Tap each part of an amino acid.",
             "parts": [
-              {
-                "name": "Central carbon",
-                "detail": "The carbon atom to which the four other groups are bonded."
-              },
-              {
-                "name": "Amine group (–NH₂)",
-                "detail": "A basic group. It forms a peptide bond with the carboxyl group of the next amino acid."
-              },
-              {
-                "name": "Carboxyl group (–COOH)",
-                "detail": "An acidic group. It forms a peptide bond with the amine group of the next amino acid."
-              },
-              {
-                "name": "Hydrogen atom",
-                "detail": "The same in every amino acid."
-              },
-              {
-                "name": "R group (side chain)",
-                "detail": "The only part that differs between the twenty amino acids. It decides the properties of the amino acid."
-              }
+              { "name": "Central carbon", "detail": "The carbon atom that the four other groups are bonded to." },
+              { "name": "Amine group (–NH₂)", "detail": "Its H can leave when it forms a peptide bond with the carboxyl group of another amino acid." },
+              { "name": "Carboxyl group (–COOH)", "detail": "Its OH can leave when it forms a peptide bond with the amine group of another amino acid." },
+              { "name": "Hydrogen atom", "detail": "A single H on the central carbon, the same in every amino acid." },
+              { "name": "R group (side chain)", "detail": "The only part that differs between the twenty amino acids. It decides how the amino acid behaves in a protein." }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "A **condensation reaction** between the carboxyl group of one amino acid and the amine group of another forms a **peptide bond** and releases water.",
-            "Two amino acids joined make a **dipeptide**. Many joined make a **polypeptide**.",
-            "A functional protein may contain one or more polypeptides.",
-            "Hydrolysis breaks a peptide bond, using water."
+            { "lead": "Centre", "text": "Write a carbon in the middle." },
+            { "lead": "Left", "text": "Bond **H₂N** to its left: the amine group." },
+            { "lead": "Right", "text": "Bond **COOH** to its right: the carboxyl group. Draw the C=O and the O–H." },
+            { "lead": "Up and down", "text": "Put **R** above the carbon and **H** below it." }
           ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Amino acids differ only in their R group.",
-            "Peptide bonds form by condensation between –COOH and –NH₂."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Four levels of protein structure",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A protein's function depends on its three-dimensional shape. That shape is built up in four levels."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "flow",
-            "alt": "Four levels of protein structure in order: primary, secondary, tertiary and quaternary.",
-            "steps": [
-              "Primary: sequence of amino acids",
-              "Secondary: α-helix or β-pleated sheet",
-              "Tertiary: folding of the whole polypeptide",
-              "Quaternary: more than one polypeptide"
+            "kind": "figure",
+            "title": "A real amino acid: alanine, where R is CH₃",
+            "alt": "The displayed formula of alanine. A central carbon is bonded to an amine group on the left, a carboxyl group on the right, a CH₃ group above and a hydrogen below.",
+            "brief": {
+              "kind": "displayed-formula",
+              "atoms": [
+                { "symbol": "H", "cell": [0, 1] },
+                { "symbol": "N", "cell": [1, 1] },
+                { "symbol": "H", "cell": [1, 2] },
+                { "symbol": "C", "cell": [2, 1] },
+                { "symbol": "CH₃", "cell": [2, 0] },
+                { "symbol": "H", "cell": [2, 2] },
+                { "symbol": "C", "cell": [3, 1] },
+                { "symbol": "O", "cell": [3, 0] },
+                { "symbol": "O", "cell": [4, 1] },
+                { "symbol": "H", "cell": [5, 1] }
+              ],
+              "bonds": [
+                { "atoms": [0, 1], "order": 1 },
+                { "atoms": [1, 2], "order": 1 },
+                { "atoms": [1, 3], "order": 1 },
+                { "atoms": [3, 4], "order": 1 },
+                { "atoms": [3, 5], "order": 1 },
+                { "atoms": [3, 6], "order": 1 },
+                { "atoms": [6, 7], "order": 2 },
+                { "atoms": [6, 8], "order": 1 },
+                { "atoms": [8, 9], "order": 1 }
+              ],
+              "polymer": null
+            }
+          }
+        },
+        { "type": "subheading", "text": "The peptide bond" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Making a dipeptide: two amino acids line up, an OH from one carboxyl group and an H from the other amine group leave as water, and a peptide bond forms between C and N.",
+            "stops": [
+              { "emoji": "🧩", "label": "Two amino acids", "word": "COOH meets NH₂" },
+              { "emoji": "💧", "label": "Water leaves", "word": "OH plus H" },
+              { "emoji": "🔗", "label": "Peptide bond", "word": "C joined to N" }
             ]
           }
         },
         {
-          "type": "table",
-          "columns": [
-            "Level",
-            "What it is",
-            "Held by"
-          ],
-          "rows": [
-            [
-              "Primary",
-              "The sequence of amino acids in a polypeptide.",
-              "Peptide bonds"
-            ],
-            [
-              "Secondary",
-              "Regular coiling into an α-helix or folding into a β-pleated sheet.",
-              "Hydrogen bonds between the C=O and N–H groups of the chain"
-            ],
-            [
-              "Tertiary",
-              "Further folding of a single polypeptide into a specific 3D shape.",
-              "Hydrogen bonds, ionic bonds, disulfide bridges and hydrophobic interactions between R groups"
-            ],
-            [
-              "Quaternary",
-              "Two or more polypeptides combined, sometimes with a non-protein group.",
-              "The same bonds as tertiary, between polypeptides"
-            ]
+          "type": "equation",
+          "label": "Making a dipeptide",
+          "formula": "amino acid + amino acid → dipeptide + H₂O",
+          "arrows": [
+            { "point": "dipeptide", "label": "Joined by a peptide bond" },
+            { "point": "H₂O", "label": "Water removed" }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Bonds that hold the shape"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "**Hydrogen bonds**: many, individually weak. Broken by heat and by changes in pH.",
-            "**Ionic bonds**: between oppositely charged R groups. Stronger than hydrogen bonds. Broken by changes in pH.",
-            "**Disulfide bridges**: covalent bonds between the sulfur atoms of two cysteine R groups. Strong, and broken only by reducing agents.",
-            "**Hydrophobic interactions**: non-polar R groups cluster in the centre, away from water, which pulls the chain into shape."
+            { "emoji": "➕", "lead": "Condensation", "text": "joins the carboxyl group of one amino acid to the amine group of the next. It forms a **peptide bond** and removes water." },
+            { "emoji": "⛓️", "lead": "Many condensations", "text": "add amino acids one at a time to make a **polypeptide**." },
+            { "emoji": "✂️", "lead": "Hydrolysis", "text": "breaks a peptide bond using water. Protease enzymes do it in digestion, and the products are **amino acids**." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Primary structure decides every higher level.",
-            "Hydrogen bonds, ionic bonds, disulfide bridges and hydrophobic interactions hold the tertiary shape.",
-            "A change in the primary structure can change the function."
+            { "wrong": "The peptide bond joins two R groups", "right": "It joins the carboxyl C of one amino acid to the amine N of the next" },
+            { "wrong": "Hydrolysis releases water", "right": "Hydrolysis uses water. Condensation releases it" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which atoms leave as water when a peptide bond forms?",
+          "options": ["OH from the carboxyl group and H from the amine group", "Two H atoms from the R groups", "O from the amine group and H₂ from the carboxyl group"],
+          "answer": 0,
+          "right": "Yes. The C of the carboxyl group then bonds to the N of the amine group.",
+          "wrong": "Not quite. Look at the two ends that meet: COOH and NH₂."
         }
       ]
     },
     {
-      "heading": "Globular and fibrous proteins",
+      "heading": "Four levels of structure",
+      "stop": { "emoji": "🪜", "word": "Chain to shape" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Proteins have a variety of functions. Their shape decides which, and it falls into two types."
+          "text": "This stop covers how a polypeptide builds up into a working protein, one level at a time, and the bonds that hold each level."
         },
         {
-          "type": "table",
-          "columns": [
-            "Feature",
-            "Globular",
-            "Fibrous"
-          ],
-          "rows": [
-            [
-              "Shape",
-              "Compact, rounded and folded",
-              "Long and rope-like"
-            ],
-            [
-              "Solubility",
-              "Generally soluble: hydrophilic R groups on the outside, hydrophobic on the inside",
-              "Generally insoluble: many non-polar R groups on the outside"
-            ],
-            [
-              "Role",
-              "Physiological: enzymes, hormones, transport",
-              "Structural: strength and support"
-            ],
-            [
-              "Examples",
-              "Haemoglobin, insulin, enzymes",
-              "Collagen, keratin, elastin"
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The four levels of protein structure in order: primary, secondary, tertiary and quaternary.",
+            "stops": [
+              { "emoji": "📿", "label": "Primary", "word": "Order of amino acids" },
+              { "emoji": "🌀", "label": "Secondary", "word": "Helix or sheet" },
+              { "emoji": "🧶", "label": "Tertiary", "word": "Whole chain folded" },
+              { "emoji": "🧩", "label": "Quaternary", "word": "Chains together" }
             ]
-          ]
+          }
         },
         {
-          "type": "subheading",
-          "text": "Haemoglobin"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A globular protein with quaternary structure: **four polypeptides**, two α-globin and two β-globin chains.",
-            "Each chain has a **haem group** containing an iron ion (Fe²⁺). A non-protein group like this is called a prosthetic group.",
-            "Each haem group binds one molecule of oxygen, so one haemoglobin carries four.",
-            "Hydrophilic R groups on the outside make it soluble in the cytoplasm of red blood cells. The shape lets oxygen bind in the lungs and be released in tissues."
+            { "emoji": "1️⃣", "lead": "Primary:", "text": "the **sequence of amino acids** in a polypeptide. Held by peptide bonds." },
+            { "emoji": "2️⃣", "lead": "Secondary:", "text": "the chain coils into an **α-helix** or folds into a **β-pleated sheet**. Held by hydrogen bonds between the C=O of one amino acid and the N–H of another." },
+            { "emoji": "3️⃣", "lead": "Tertiary:", "text": "the whole polypeptide folds further into a specific **3D shape**. Held by bonds between R groups." },
+            { "emoji": "4️⃣", "lead": "Quaternary:", "text": "**two or more polypeptides** held together, sometimes with a non-protein group. Held by the same kinds of bond as tertiary." }
           ]
         },
+        { "type": "subheading", "text": "The bonds between R groups" },
         {
-          "type": "subheading",
-          "text": "Collagen"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A fibrous protein. Three polypeptide chains wind around each other in a **triple helix**.",
-            "Every third amino acid is glycine, which is very small, so the chains can pack tightly.",
-            "Hydrogen bonds between the chains, and covalent cross-links between molecules, make it very strong.",
-            "Collagen molecules lie side by side and overlap with staggered ends. They form **fibrils** and then **fibres**, so there is no weak point where all the ends meet.",
-            "High tensile strength suits it to tendons, skin, bone and artery walls."
+            { "emoji": "💧", "lead": "Hydrogen bonds", "text": "form between polar R groups. Each is weak, but there are many. Broken by heat and by pH changes." },
+            { "emoji": "⚡", "lead": "Ionic bonds", "text": "form between R groups with opposite charges, such as NH₃⁺ and COO⁻. Broken by **pH changes**." },
+            { "emoji": "🔒", "lead": "Disulfide bridges", "text": "are strong **covalent bonds** between the sulfur atoms of two cysteine R groups. Heat doesn't break them easily." },
+            { "emoji": "🫧", "lead": "Hydrophobic interactions", "text": "pull non-polar R groups together in the middle of the protein, away from water." },
+            { "emoji": "🌊", "lead": "Hydrophilic interactions", "text": "keep polar and charged R groups on the outside, in contact with water." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Globular proteins are soluble and carry out physiological roles.",
-            "Haemoglobin: four polypeptides, each with a haem group containing Fe²⁺.",
-            "Collagen: a triple helix with cross-links, so strong and insoluble."
-          ]
+          "type": "tip",
+          "text": "Mark schemes give no mark for peptide bonds holding the tertiary or quaternary structure. Name the bonds between R groups."
+        },
+        {
+          "type": "quick-check",
+          "q": "Insulin is two polypeptide chains linked by disulfide bonds. Which level is that?",
+          "options": ["Primary", "Tertiary", "Quaternary"],
+          "answer": 2,
+          "right": "Right. More than one polypeptide means quaternary.",
+          "wrong": "Not quite. How many chains are involved?"
         }
       ]
     },
     {
-      "heading": "The biuret test for protein",
+      "heading": "Why the order matters",
+      "stop": { "emoji": "🔀", "word": "Sequence decides shape" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The biuret test detects peptide bonds. The full method is in the note on testing for biological molecules."
+          "text": "This stop covers why the primary structure decides the 3D shape, and what happens when it changes."
         },
+        {
+          "type": "paragraph",
+          "text": "Each R group can only form certain bonds. So the order of R groups along the chain decides where hydrogen bonds, ionic bonds and disulfide bridges form, and so how the chain folds."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "DNA changes", "text": "A mutation changes the sequence of bases in the gene." },
+            { "lead": "Amino acid changes", "text": "One or more amino acids in the chain change. The **primary structure** is different.", "why": "Each triplet of bases codes for one amino acid." },
+            { "lead": "R groups change", "text": "Different R groups sit at those places in the chain." },
+            { "lead": "Bonds change", "text": "Hydrogen bonds, ionic bonds or disulfide bridges form in different places, or not at all." },
+            { "lead": "Shape changes", "text": "The chain folds into a different **tertiary structure**, so the protein doesn't work." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The mutation forms new amino acids", "right": "It changes which amino acids are in the chain" },
+            { "wrong": "The 3D shape changes", "right": "Say the tertiary structure changes" },
+            { "wrong": "The active site changes, for a protein that isn't an enzyme", "right": "Only enzymes have active sites. Say the tertiary structure changes" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A change in pH stops a protein hormone working. Which bonds does it mainly break?",
+          "options": ["Peptide bonds", "Ionic and hydrogen bonds", "Glycosidic bonds"],
+          "answer": 1,
+          "right": "Yes. That changes the tertiary structure, so the hormone no longer fits its receptor.",
+          "wrong": "Not quite. pH changes the charges on R groups. Which bonds rely on charges?"
+        }
+      ]
+    },
+    {
+      "heading": "Globular proteins and haemoglobin",
+      "stop": { "emoji": "🩸", "word": "Round and soluble" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the two shapes proteins come in, and haemoglobin as the globular one you must know."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Globular and fibrous proteins compared by shape, solubility, role and examples.",
+            "items": ["Globular", "Fibrous"],
+            "rows": [
+              { "feature": "Shape", "values": ["Compact and rounded", "Long strands"] },
+              { "feature": "In water", "values": ["Generally soluble", "Generally insoluble"] },
+              { "feature": "Role", "values": ["Physiological: enzymes, hormones, transport", "Structural: strength and support"] },
+              { "feature": "Examples", "values": ["Haemoglobin, insulin, enzymes", "Collagen, keratin, elastin"] }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "A globular protein folds with its **hydrophobic** R groups in the middle and its **hydrophilic** R groups on the outside. Water forms hydrogen bonds with the outside, so the protein dissolves."
+        },
+        { "type": "subheading", "text": "Haemoglobin" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧩", "lead": "Four chains:", "text": "two **α-globin** and two **β-globin** polypeptides, so it has quaternary structure." },
+            { "emoji": "⭕", "lead": "Four haem groups:", "text": "one in each chain. Haem is not protein: it is a **prosthetic group**." },
+            { "emoji": "🧲", "lead": "Iron:", "text": "each haem holds an **Fe²⁺** ion, which binds one O₂. So one haemoglobin carries four O₂." },
+            { "emoji": "🔄", "lead": "Reversible:", "text": "O₂ binds in the lungs and is released in respiring tissues." },
+            { "emoji": "💧", "lead": "Soluble:", "text": "hydrophilic R groups on the outside let it dissolve in the cytoplasm of red blood cells." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Without iron, haem can't bind oxygen, so haemoglobin carries none. That is why a lack of iron in the diet leaves blood carrying less oxygen."
+        },
+        {
+          "type": "quick-check",
+          "q": "How many oxygen molecules can one haemoglobin molecule carry?",
+          "options": ["One", "Two", "Four"],
+          "answer": 2,
+          "right": "Right. Four chains, four haem groups, four Fe²⁺ ions, four O₂.",
+          "wrong": "Not quite. Count the haem groups."
+        }
+      ]
+    },
+    {
+      "heading": "Fibrous proteins and collagen",
+      "stop": { "emoji": "🦴", "word": "Rope of three" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers collagen, the fibrous protein you must know, from one molecule up to a fibre."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How collagen builds up: three polypeptides wind into a triple helix molecule, molecules lie side by side with staggered ends and cross-links to form fibrils, and fibrils bundle into fibres.",
+            "stops": [
+              { "emoji": "〰️", "label": "Polypeptide", "word": "One helical chain" },
+              { "emoji": "🪢", "label": "Molecule", "word": "Triple helix" },
+              { "emoji": "🧵", "label": "Fibril", "word": "Staggered, cross-linked" },
+              { "emoji": "🪵", "label": "Fibre", "word": "Fibrils bundled" }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "One collagen molecule" },
         {
           "type": "list",
           "items": [
-            "Add sodium hydroxide, then a few drops of dilute copper(II) sulfate.",
-            "Blue means no protein. Purple (lilac) means protein is present."
+            "**Three polypeptide chains**, each a helix, wind tightly round each other: a **triple helix**.",
+            "Almost every third amino acid is **glycine**. It has the smallest R group, so the chains pack closely.",
+            "**Hydrogen bonds** between the three chains hold the helix together."
+          ]
+        },
+        { "type": "subheading", "text": "From molecules to fibres" },
+        {
+          "type": "list",
+          "items": [
+            "Molecules lie **parallel**, side by side.",
+            "**Covalent cross-links** form between R groups of neighbouring molecules.",
+            "The ends of the molecules are **staggered**, so there is no weak point where they all end together.",
+            "Molecules make fibrils, and fibrils bundle into fibres. In skin, layers of fibres run in different directions."
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Biuret reagent turns purple with protein.",
-            "It reacts with peptide bonds, so it detects any protein."
+            { "emoji": "💪", "lead": "High tensile strength:", "text": "it can be pulled hard without breaking, so it suits tendons, which join muscle to bone." },
+            { "emoji": "🧭", "lead": "Fibres in many directions:", "text": "skin is strong whichever way it is pulled." },
+            { "emoji": "🚫", "lead": "Insoluble:", "text": "it stays in place in tissues and doesn't dissolve." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "A sorting activity. Features are sorted into haemoglobin and collagen.",
+            "prompt": "Sort each feature into the protein it describes.",
+            "groups": ["Haemoglobin", "Collagen"],
+            "items": [
+              { "text": "Globular", "group": 0 },
+              { "text": "Has a prosthetic group", "group": 0 },
+              { "text": "Two α and two β chains", "group": 0 },
+              { "text": "Soluble in water", "group": 0 },
+              { "text": "Triple helix", "group": 1 },
+              { "text": "Every third amino acid is glycine", "group": 1 },
+              { "text": "Covalent cross-links between molecules", "group": 1 },
+              { "text": "Structural role", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "Keep the molecule and the fibre apart. Schemes give the cross-links and staggered ends to the fibre, and the triple helix and glycine to the molecule."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why do staggered ends make a collagen fibre stronger?",
+          "options": ["There is no weak point where all the molecules end", "They make the fibre soluble", "They add more glycine"],
+          "answer": 0,
+          "right": "Yes. A break at one molecule's end is bridged by its overlapping neighbours.",
+          "wrong": "Not quite. Think about where a rope of short pieces would snap."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Draw the general structure of an amino acid, naming each group, and state which part differs between amino acids.",
-      "a": "A central carbon bonded to an amine group (NH₂), a carboxyl group (COOH), a hydrogen atom and an R group. Only the R group differs.",
-      "marks": 3
+      "q": "Describe how a peptide bond forms between two amino acids.",
+      "a": "By condensation: the OH of the carboxyl group of one amino acid and an H of the amine group of the other are removed as water, and C bonds to N.",
+      "marks": 2,
+      "points": [
+        "A **condensation** reaction that removes **water**.",
+        "Between the **carboxyl** group of one amino acid and the **amine** group of the other."
+      ]
     },
     {
-      "q": "Describe how the tertiary structure of a protein is held in shape.",
-      "a": "Hydrogen bonds between R groups; ionic bonds between oppositely charged R groups; disulfide bridges (covalent) between cysteine residues; hydrophobic interactions between non-polar R groups in the centre of the molecule.",
-      "marks": 4
+      "q": "Name three types of bond that hold the tertiary structure of a protein.",
+      "a": "Any three of: hydrogen bonds, ionic bonds, disulfide bridges, hydrophobic interactions.",
+      "marks": 3,
+      "points": [
+        "**Hydrogen** bonds.",
+        "**Ionic** bonds.",
+        "**Disulfide** bridges, or hydrophobic interactions."
+      ]
     },
     {
-      "q": "Explain how the structure of collagen makes it suitable for its function in tendons.",
-      "a": "Three polypeptides form a triple helix, with glycine as every third residue allowing close packing. Hydrogen bonds and covalent cross-links join chains and molecules, giving high tensile strength. Molecules are staggered in fibres, so there is no weak point. It is insoluble, so it does not dissolve.",
-      "marks": 4
+      "q": "A protein is one polypeptide folded into a compact ball. Which is its highest level of structure?",
+      "a": "Tertiary. It has only one polypeptide, so it has no quaternary structure.",
+      "marks": 1,
+      "points": ["**Tertiary**, because there is only one polypeptide."]
+    },
+    {
+      "q": "A substitution mutation changes one amino acid in an enzyme. Explain how this can stop the enzyme working.",
+      "a": "The primary structure changes, so a different R group is present. Bonds such as hydrogen or ionic bonds form in different places, so the tertiary structure changes. The active site changes shape, so the substrate no longer fits.",
+      "marks": 3,
+      "points": [
+        "The **primary structure** changes, so there is a different **R group**.",
+        "Hydrogen, ionic or disulfide bonds form in **different places**, so the **tertiary structure** changes.",
+        "The **active site** changes shape, so the substrate doesn't fit."
+      ]
+    },
+    {
+      "q": "Explain why haemoglobin needs iron to carry oxygen.",
+      "a": "Each haem group contains an Fe²⁺ ion, and it is the Fe²⁺ that binds an oxygen molecule. Without iron, no oxygen binds.",
+      "marks": 2,
+      "points": [
+        "Each **haem** group contains an **Fe²⁺** ion.",
+        "The Fe²⁺ **binds** one oxygen molecule."
+      ]
     }
   ],
   "boards": {
-    "ocr_alevel": {
-      "spec_codes": [
-        "OCR 2.1.2k",
-        "OCR 2.1.2l",
-        "OCR 2.1.2m",
-        "OCR 2.1.2n",
-        "OCR 2.1.2o"
-      ],
+    "aqa_alevel": {
+      "spec_codes": ["AQA 3.1.4.1a", "AQA 3.1.4.1b", "AQA 3.1.4.1c", "AQA 3.1.4.1d", "AQA 3.1.4.1e", "AQA 3.1.4.1f"],
+      "worked_example": {
+        "exemplar_id": "41eab3eb-9e1b-4145-a062-cc870ee22dbb",
+        "source": "AQA jun 2023, Paper 1, Q10.1",
+        "question": "**Describe how a quaternary protein is formed from its monomers.**\n\nDo not include the process of translation in your answer.",
+        "marks": 5,
+        "think": [
+          "Start with the monomers: **amino acids**, and the reaction that joins them.",
+          "Then climb the levels in order: secondary, tertiary, quaternary.",
+          "For each level, say what holds it together."
+        ],
+        "answer_points": [
+          "Amino acids are joined by **peptide bonds**.",
+          "By **condensation** reactions.",
+          "The **secondary** structure, an α-helix or β-pleated sheet, is formed by **hydrogen bonds**.",
+          "The **tertiary** structure is formed by interactions between **R groups**, such as ionic bonds or disulfide bridges.",
+          "The **quaternary** structure is **more than one polypeptide**, held by bonds between the chains."
+        ],
+        "tip": "Peptide bonds earn nothing for the quaternary mark. Name hydrogen, ionic or disulfide bonds, or hydrophobic interactions, between the polypeptides."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The biuret test",
+          "stop": { "emoji": "🟣", "word": "Lilac means protein" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Conjugated proteins and named globular proteins"
+              "type": "paragraph",
+              "text": "Your course also asks for the test for protein. Biuret reagent reacts with peptide bonds, so it detects any protein."
             },
             {
-              "type": "list",
+              "type": "steps",
               "items": [
-                "A **conjugated protein** is a globular protein with a non-protein part, a **prosthetic group**. Haemoglobin is an example: its prosthetic group is haem.",
-                "**Insulin** is a globular hormone made of two polypeptide chains joined by disulfide bridges. It is soluble, so it is carried in the blood plasma, and its shape fits receptors on target cells.",
-                "A named enzyme such as **amylase** or **catalase** is a globular protein. Its tertiary structure forms a specific active site."
+                { "lead": "Sample", "text": "Put the sample in solution in a test tube." },
+                { "lead": "Alkali", "text": "Add an equal volume of **sodium hydroxide** solution." },
+                { "lead": "Copper", "text": "Add a few drops of dilute **copper(II) sulfate** solution and mix. Don't heat." },
+                { "lead": "Read it", "text": "Blue means no protein. **Purple** or lilac means protein is present." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Fibrous proteins"
+              "type": "tip",
+              "text": "Mark schemes reject heating in the biuret test. Heating belongs to the Benedict's test."
             },
             {
-              "type": "table",
-              "columns": [
-                "Protein",
-                "Property",
-                "Function"
-              ],
-              "rows": [
-                [
-                  "Collagen",
-                  "Strong and flexible but not stretchy",
-                  "Strength in tendons, bone, skin and artery walls"
-                ],
-                [
-                  "Keratin",
-                  "Strong and insoluble, with many disulfide bridges",
-                  "Hair, nails, skin surface and horn"
-                ],
-                [
-                  "Elastin",
-                  "Stretches and then recoils",
-                  "Walls of arteries, lung tissue and skin, which must stretch and spring back"
-                ]
-              ]
+              "type": "quick-check",
+              "q": "A sample turns lilac with biuret reagent. What does it contain?",
+              "options": ["Protein", "Reducing sugar", "Starch"],
+              "answer": 0,
+              "right": "Right. Purple or lilac means peptide bonds are present.",
+              "wrong": "Not quite. Biuret reacts with the bond that joins amino acids."
             }
           ]
         }
       ]
     },
-    "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.1.4.1a",
-        "AQA 3.1.4.1b",
-        "AQA 3.1.4.1c",
-        "AQA 3.1.4.1d",
-        "AQA 3.1.4.1e",
-        "AQA 3.1.4.1f"
+    "ocr_alevel": {
+      "spec_codes": ["OCR 2.1.2k", "OCR 2.1.2l", "OCR 2.1.2m", "OCR 2.1.2n", "OCR 2.1.2o"],
+      "worked_example": {
+        "exemplar_id": "d675364b-32f7-45b4-a859-303797926ec1",
+        "source": "OCR jun 2024, Paper 3, Q5(d)",
+        "question": "Type 1 diabetes mellitus is characterised by a lack of insulin production.\n\nHere are four statements about a molecule of insulin.\n\n1. It consists of two polypeptide chains (A and B) that are linked by disulfide bonds.\n2. Chain A consists of a sequence of 21 amino acids.\n3. Chain A contains a disulfide bond between cysteine amino acids.\n4. Chain B contains both α-helix and β-pleated sheet structures.\n\n**State the level of protein structure (primary, secondary, tertiary or quaternary) to which each statement relates.**",
+        "marks": 2,
+        "think": [
+          "More than one chain is **quaternary**. A sequence of amino acids is **primary**.",
+          "A bond between R groups within one chain is **tertiary**.",
+          "Helices and pleated sheets are **secondary**."
+        ],
+        "answer_points": [
+          "Statement 1: **quaternary**.",
+          "Statement 2: **primary**.",
+          "Statement 3: **tertiary**.",
+          "Statement 4: **secondary**."
+        ],
+        "tip": "All four right earns both marks. Two or three right earns one."
+      },
+      "extra": [
+        {
+          "heading": "More proteins you must know",
+          "stop": { "emoji": "⭐", "word": "Named examples" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks for three named globular proteins, and three fibrous proteins by their properties."
+            },
+            {
+              "type": "definitions",
+              "items": [
+                { "term": "Prosthetic group", "meaning": "A non-protein part that is permanently bound to a protein." },
+                { "term": "Conjugated protein", "meaning": "A globular protein with a prosthetic group. Haemoglobin, with its haem groups, is one." }
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "💉", "lead": "Insulin", "text": "is a globular hormone: two polypeptide chains linked by disulfide bonds. It is soluble, so it travels in the blood plasma, and its shape fits receptors on target cells." },
+                { "emoji": "⚗️", "lead": "An enzyme", "text": "such as **amylase** is globular. Its tertiary structure gives a specific active site that fits starch." }
+              ]
+            },
+            { "type": "subheading", "text": "Three fibrous proteins" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🦴", "lead": "Collagen:", "text": "strong and flexible but barely stretches. Found in tendons, bone, skin and artery walls." },
+                { "emoji": "💅", "lead": "Keratin:", "text": "strong, insoluble and hard, with many **disulfide bonds**. Found in hair, nails and the outer skin." },
+                { "emoji": "🎈", "lead": "Elastin:", "text": "stretches and **recoils**. Found in artery walls, lungs and skin, which must stretch and spring back." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is haemoglobin called a conjugated protein?",
+              "options": ["It has a prosthetic group", "It has four chains", "It is fibrous"],
+              "answer": 0,
+              "right": "Yes. Its haem groups are not made of amino acids.",
+              "wrong": "Not quite. Conjugated means a non-protein part is attached."
+            }
+          ]
+        }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 2.9"
-      ]
+      "spec_codes": ["EDEX 2.9"],
+      "worked_example": {
+        "exemplar_id": "5e02ed02-c1da-4cd1-9e2f-8bdbe0355a03",
+        "source": "EDEXCEL jun 2024, Paper 1, Q4(c)",
+        "question": "Cystic fibrosis is an inherited condition. It is caused by mutations in the gene coding for the cystic fibrosis transmembrane conductance regulator (CFTR) protein. Some of the mutations cause a change in the primary structure of the CFTR protein.\n\nThe most common mutation in the CFTR gene produces a protein that has the incorrect shape.\n\n**Explain why a change in the primary structure of a protein changes the three-dimensional (3D) structure of this protein.**",
+        "marks": 3,
+        "think": [
+          "Primary structure is the sequence of amino acids, so start there: the **amino acids change**.",
+          "Different amino acids mean different **R groups**.",
+          "Different R groups make **different bonds**, so the chain **folds differently**."
+        ],
+        "answer_points": [
+          "The **amino acids** in the protein are changed.",
+          "So there are different **R groups**.",
+          "This changes the **bonds** formed between R groups.",
+          "So the polypeptide folds differently: a different **tertiary structure**."
+        ],
+        "tip": "Naming the bonds, such as ionic, disulfide or hydrogen bonds, is accepted for the bonding mark."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 2.3.1",
-        "CAIE 2.3.2",
-        "CAIE 2.3.3",
-        "CAIE 2.3.4",
-        "CAIE 2.3.5",
-        "CAIE 2.3.6",
-        "CAIE 2.3.7",
-        "CAIE 2.3.8"
-      ]
+      "spec_codes": ["CAIE 2.3.1", "CAIE 2.3.2", "CAIE 2.3.3", "CAIE 2.3.4", "CAIE 2.3.5", "CAIE 2.3.6", "CAIE 2.3.7", "CAIE 2.3.8"],
+      "worked_example": {
+        "exemplar_id": "29f24bee-148b-48ea-a2f8-b728afd47b84",
+        "source": "CAMBRIDGE jun 2024, Paper 23, Q2(a)",
+        "question": "Collagen is a fibrous protein that is found in many tissues in animals.\n\n**Describe the structure of a collagen molecule and the structure of a collagen fibre.**",
+        "marks": 5,
+        "think": [
+          "Two parts: write the **molecule** first, then the **fibre**.",
+          "Molecule: how many chains, how they wind, what holds them, which amino acid recurs.",
+          "Fibre: how molecules line up, how their ends sit, and what links them."
+        ],
+        "answer_points": [
+          "Molecule: **three** helical polypeptide chains, a **triple helix**.",
+          "Molecule: the chains are **tightly wound**.",
+          "Molecule: **hydrogen bonds** between the chains.",
+          "Molecule: every third amino acid is **glycine**.",
+          "Fibre: **covalent cross-links** between molecules.",
+          "Fibre: molecules arranged **in parallel**.",
+          "Fibre: molecules **staggered**, so their ends don't line up."
+        ],
+        "tip": "A fibre feature written under the molecule, or a molecule feature under the fibre, limits the marks for that part. Keep the two apart."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "e54188ee-6603-4995-987f-f5b53bb393f9",
       "11ad109b-8d57-4e8b-aaf7-7e6b94014bf1",
@@ -360,8 +624,11 @@
       "7dd78cbc-f9be-44cc-8ac5-dd679ffe1a33",
       "3686c5db-64cc-4be4-9bf2-4adf474fa0b5"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "41eab3eb-9e1b-4145-a062-cc870ee22dbb",
+      "d675364b-32f7-45b4-a859-303797926ec1",
+      "5e02ed02-c1da-4cd1-9e2f-8bdbe0355a03",
+      "29f24bee-148b-48ea-a2f8-b728afd47b84"
+    ]
   }
 }

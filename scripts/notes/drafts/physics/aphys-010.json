@@ -3,111 +3,95 @@
   "concept_id": "aphys-010",
   "subject": "physics",
   "title": "Projectile motion",
-  "key_idea": "A projectile moves with constant velocity horizontally and constant acceleration g vertically. The two motions are independent, so each is solved separately using the equations of uniform acceleration, and linked only by the time of flight.",
+  "key_idea": "A projectile moves at constant velocity horizontally and with constant acceleration g vertically. The two motions are independent. Solve each with its own equations, and link them through the time, which is the same for both.",
   "sections": [
     {
-      "heading": "Independent horizontal and vertical motion",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A projectile moves freely under gravity alone. This section covers how its motion splits into two independent parts."
+          "text": "A thrown ball, a kicked football and a parcel dropped from a plane all follow a curved path. Once they are moving, only gravity acts on them. That is a **projectile**."
+        },
+        {
+          "type": "paragraph",
+          "text": "The curve looks hard, but the trick is simple. Split the motion into a sideways part and an up-and-down part, and solve each one on its own."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Projectile", "meaning": "An object moving under gravity alone, with no air resistance." },
+            { "term": "Trajectory", "meaning": "The path it follows: a curve called a parabola." },
+            { "term": "Component", "meaning": "The part of a velocity in one direction: horizontal or vertical." },
+            { "term": "Time of flight", "meaning": "How long the projectile is in the air." },
+            { "term": "Range", "meaning": "The horizontal distance it travels." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Once a ball has left your hand, which force acts on it, ignoring air resistance?",
+          "options": ["The force of your throw", "Its weight only", "Its weight and a forward force"],
+          "answer": 1,
+          "right": "Right. The throw stops when the ball leaves your hand. Only its weight acts.",
+          "wrong": "Not quite. Is your hand still pushing once the ball has gone?"
+        }
+      ]
+    },
+    {
+      "heading": "Two motions, one time",
+      "stop": { "emoji": "↔️", "word": "Split it in two" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows why the horizontal and vertical motions don't affect each other."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "compare",
             "alt": "A comparison of the horizontal and the vertical motion of a projectile.",
-            "items": [
-              "Horizontal",
-              "Vertical"
-            ],
+            "items": ["Horizontal", "Vertical"],
             "rows": [
-              {
-                "feature": "Force",
-                "values": [
-                  "None (ignoring air resistance)",
-                  "Weight, mg downwards"
-                ]
-              },
-              {
-                "feature": "Acceleration",
-                "values": [
-                  "Zero",
-                  "g = 9.81 m/s² downwards"
-                ]
-              },
-              {
-                "feature": "Velocity",
-                "values": [
-                  "Constant",
-                  "Changes by g every second"
-                ]
-              },
-              {
-                "feature": "Equation",
-                "values": [
-                  "x = vₓt",
-                  "v = u + gt, s = ut + ½gt²"
-                ]
-              }
+              { "feature": "Force", "values": ["None (ignoring air resistance)", "Weight, mg downwards"] },
+              { "feature": "Acceleration", "values": ["Zero", "g = 9.81 m s⁻² downwards"] },
+              { "feature": "Velocity", "values": ["Constant", "Changes by 9.81 m s⁻¹ every second"] },
+              { "feature": "Equation", "values": ["s = vₕt", "the suvat equations, with a = g"] }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The horizontal component of velocity stays the same throughout the flight.",
-            "The vertical component changes steadily because of gravity.",
-            "A ball dropped and a ball fired horizontally from the same height hit the ground at the same time. Their vertical motions are identical.",
-            "The time of flight is the only quantity shared by the two motions."
+            { "emoji": "⚖️", "lead": "Weight is vertical,", "text": "so it changes only the vertical velocity. Nothing pushes sideways." },
+            { "emoji": "🏐", "lead": "Drop one ball, fire another sideways", "text": "from the same height at the same moment: they **land together**. Their vertical motion is the same." },
+            { "emoji": "⏱️", "lead": "Time is shared:", "text": "it is the one quantity that links the two motions." },
+            { "emoji": "⚡", "lead": "Same idea, other forces:", "text": "an electron fired between charged plates moves at constant velocity along them and accelerates at right angles. It follows a parabola too." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Horizontal: no acceleration, constant velocity.",
-            "Vertical: constant acceleration g downwards.",
-            "Time links the two motions."
-          ]
+          "type": "quick-check",
+          "q": "A ball is fired horizontally at 20 m s⁻¹. What is its horizontal velocity 2 s later, with no air resistance?",
+          "options": ["0 m s⁻¹", "20 m s⁻¹", "39.6 m s⁻¹"],
+          "answer": 1,
+          "right": "Right. No horizontal force, so no horizontal acceleration.",
+          "wrong": "Not quite. Is there any force acting sideways?"
         }
       ]
     },
     {
-      "heading": "Solving projectile problems",
+      "heading": "Launched horizontally",
+      "stop": { "emoji": "➡️", "word": "Fall, then slide" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Resolve the initial velocity into components. Then apply the equations of uniform acceleration to each direction."
+          "text": "When something leaves a cliff or a bench horizontally, its vertical velocity starts at **zero**. Use the height to find the time, then the time to find the distance."
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Resolve",
-              "text": "Split the launch velocity v at angle θ above the horizontal into vₓ = v cos θ and v_y = v sin θ."
-            },
-            {
-              "lead": "Vertical",
-              "text": "Use s = ut + ½at² or v = u + at with u = v_y and a = −g (upwards positive)."
-            },
-            {
-              "lead": "Time",
-              "text": "Find the time of flight from the vertical motion. For a launch and landing at the same height, the vertical displacement is zero."
-            },
-            {
-              "lead": "Horizontal",
-              "text": "Use range = vₓ × t with that time."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "For a horizontal launch, the initial vertical velocity is zero. The time to fall a height h comes from h = ½gt².",
-            "At the highest point of a projectile launched upwards, the vertical velocity is zero. The horizontal velocity is not.",
-            "Speed at any time is found by combining the two components: v = √(vₓ² + v_y²).",
-            "Its direction is given by tan θ = v_y / vₓ.",
-            "The path of the projectile is a parabola."
+            "A ball is kicked horizontally at **12 m s⁻¹** off a cliff **45 m** high. How far from the base does it land?",
+            "Vertically: u = 0, a = 9.81, s = 45. Use s = ½gt², so t = √(2 × 45 ÷ 9.81) = 3.03 s",
+            "Horizontally: distance = 12 × 3.03 = **36 m**"
           ]
         },
         {
@@ -116,134 +100,365 @@
             "kind": "slider",
             "alt": "A slider for an object launched horizontally. Changing the launch speed and the height changes the time of fall and how far it lands from the base.",
             "inputs": [
-              {
-                "id": "vx",
-                "label": "Horizontal launch speed",
-                "unit": "m/s",
-                "min": 1,
-                "max": 30,
-                "step": 1,
-                "value": 10
-              },
-              {
-                "id": "h",
-                "label": "Launch height",
-                "unit": "m",
-                "min": 1,
-                "max": 80,
-                "step": 1,
-                "value": 20
-              }
+              { "id": "vx", "label": "Horizontal launch speed", "unit": "m s⁻¹", "min": 1, "max": 30, "step": 1, "value": 12 },
+              { "id": "h", "label": "Launch height", "unit": "m", "min": 1, "max": 80, "step": 1, "value": 45 }
             ],
             "outputs": [
-              {
-                "label": "Time of fall t = √(2h / g)",
-                "unit": "s",
-                "formula": "sqrt(2 * h / 9.81)",
-                "decimals": 2
-              },
-              {
-                "label": "Horizontal distance x = vₓt",
-                "unit": "m",
-                "formula": "vx * sqrt(2 * h / 9.81)",
-                "decimals": 1
-              }
+              { "label": "Time of fall, t = √(2h ÷ g)", "unit": "s", "formula": "sqrt(2 * h / 9.81)", "decimals": 2 },
+              { "label": "Horizontal distance, vₕt", "unit": "m", "formula": "vx * sqrt(2 * h / 9.81)", "decimals": 1 }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "How fast, and which way, it lands" },
+        {
+          "type": "paragraph",
+          "text": "The velocity at any moment has both parts. Find each, then join them with Pythagoras for the size and tan for the angle."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Same ball, at the moment it lands (t = 3.03 s).",
+            "Vertical: v = u + at = 0 + 9.81 × 3.03 = 29.7 m s⁻¹. Horizontal: still 12 m s⁻¹.",
+            "Speed = √(12² + 29.7²) = **32 m s⁻¹**",
+            "tan θ = 29.7 ÷ 12, so θ = **68° below the horizontal**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find how far a ball rolling off a bench lands from it.",
+            "question": "A ball rolls off a horizontal bench {h} m high at {v} m s⁻¹. Ignoring air resistance, how far from the foot of the bench does it land? Use g = 9.81 m s⁻².",
+            "variables": [
+              { "id": "h", "min": 0.8, "max": 1.2, "step": 0.1 },
+              { "id": "v", "min": 1, "max": 5, "step": 0.5 }
+            ],
+            "answer": { "formula": "v * sqrt(2 * h / 9.81)", "unit": "m", "decimals": 2 },
+            "working": ["Vertically, u = 0: t = √(2 × {h} ÷ 9.81)", "Horizontally: distance = {v} × t", "Distance = {answer} m"]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Two balls roll off the same bench, one twice as fast as the other. Which lands first?",
+          "options": ["The faster one", "The slower one", "They land together"],
+          "answer": 2,
+          "right": "Right. Both start with zero vertical velocity and fall the same height.",
+          "wrong": "Not quite. Does the horizontal speed change how long the fall takes?"
+        }
+      ]
+    },
+    {
+      "heading": "Launched at an angle",
+      "stop": { "emoji": "↗️", "word": "Resolve first" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When something is launched at an angle, split its starting velocity into components first. Then treat each direction on its own."
+        },
+        {
+          "type": "equation",
+          "label": "Horizontal component",
+          "formula": "uₕ = u cos θ",
+          "arrows": [
+            { "point": "uₕ", "label": "Horizontal component (m s⁻¹)" },
+            { "point": "u ", "label": "Launch speed (m s⁻¹)" },
+            { "point": "θ", "label": "Angle above the horizontal" }
+          ]
+        },
+        { "type": "equation", "label": "Vertical component", "formula": "uᵥ = u sin θ" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Solving an angled launch in four stages: resolve the velocity, use the vertical motion to find the time, use the horizontal motion with that time, then check the answer.",
+            "stops": [
+              { "emoji": "📐", "label": "Resolve", "word": "cos and sin" },
+              { "emoji": "⬆️", "label": "Vertical", "word": "Find the time" },
+              { "emoji": "➡️", "label": "Horizontal", "word": "Distance = vₕt" },
+              { "emoji": "✅", "label": "Check", "word": "Signs and units" }
             ]
           }
         },
         {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Question",
-              "text": "A ball is kicked horizontally at 12 m/s from a cliff 45 m high. Find the distance from the base where it lands."
-            },
-            {
-              "lead": "Time",
-              "text": "45 = ½ × 9.81 × t², so t = 3.0 s"
-            },
-            {
-              "lead": "Distance",
-              "text": "x = 12 × 3.0 = 36 m"
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The path of a ball launched at 20 m s⁻¹ and 30°",
+            "alt": "A curve of height against horizontal distance. It rises from the origin to a greatest height of 5.1 m at about 17.7 m, then falls back to the ground at about 35.3 m. The path is symmetrical.",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": { "title": "horizontal distance in m", "min": 0, "max": 40, "step": 5 },
+              "y": { "title": "height in m", "min": 0, "max": 6, "step": 1 },
+              "series": [
+                {
+                  "name": "path",
+                  "points": [[0, 0], [4.33, 2.19], [8.66, 3.77], [12.99, 4.74], [17.65, 5.1], [21.65, 4.84], [25.98, 3.96], [30.31, 2.48], [35.3, 0]]
+                }
+              ]
             }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A ball is launched at **20 m s⁻¹** at **30°** above level ground. Take up as positive.",
+            "uₕ = 20 cos 30° = 17.3 m s⁻¹ and uᵥ = 20 sin 30° = 10.0 m s⁻¹",
+            "At the top, vᵥ = 0. Time to the top: t = 10.0 ÷ 9.81 = 1.02 s",
+            "Greatest height: v² = u² + 2as gives s = 10.0² ÷ (2 × 9.81) = **5.10 m**",
+            "The path is symmetrical, so time of flight = 2 × 1.02 = 2.04 s",
+            "Range = 17.3 × 2.04 = **35.3 m**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Resolve the launch velocity first. Use the vertical motion to find the time.",
-            "Horizontal distance = horizontal velocity × time of flight."
+            { "emoji": "🔝", "lead": "At the top:", "text": "the vertical velocity is zero, but the horizontal velocity is not. So the speed is **least** there, and equals uₕ." },
+            { "emoji": "✖️", "lead": "Double the launch speed:", "text": "both components double, so the time doubles and the horizontal speed doubles. The range is **four times** as far." }
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Using u in the horizontal distance", "right": "Use the horizontal component, u cos θ" },
+            { "wrong": "Swapping cos and sin", "right": "cos goes with the side next to the angle: horizontal, for an angle to the ground" },
+            { "wrong": "Saying the speed is zero at the top", "right": "Only the vertical velocity is zero there" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A ball is launched at 15 m s⁻¹ at 60° to the ground. What is its speed at the top of its path?",
+          "options": ["0 m s⁻¹", "7.5 m s⁻¹", "13 m s⁻¹"],
+          "answer": 1,
+          "right": "Right. At the top only uₕ is left: 15 cos 60° = 7.5 m s⁻¹.",
+          "wrong": "Not quite. Which component is still there at the top?"
+        }
+      ]
+    },
+    {
+      "heading": "Landing higher or lower",
+      "stop": { "emoji": "🎯", "word": "Signs and two answers" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Often a projectile doesn't land at its starting height. It hits a wall, clears a bar, or lands below a cliff. The method is the same, but the signs matter."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "➕", "lead": "Choose up as positive:", "text": "then uᵥ is positive and a = **−9.81 m s⁻²**." },
+            { "emoji": "↕️", "lead": "In s = ut + ½at²,", "text": "the ut term and the ½at² term have **opposite signs**." },
+            { "emoji": "⬇️", "lead": "Lands below the start:", "text": "s comes out negative. Its size is the drop." }
+          ]
+        },
+        { "type": "subheading", "text": "When there are two times" },
+        {
+          "type": "paragraph",
+          "text": "A ball reaches any height below its peak twice: once going up, once coming down. So s = ut + ½at² can give a quadratic with two answers."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A ball leaves the ground with uᵥ = **9.0 m s⁻¹**. When is it **2.0 m** up?",
+            "2.0 = 9.0t − 4.905t², so 4.905t² − 9.0t + 2.0 = 0",
+            "√(9.0² − 4 × 4.905 × 2.0) = 6.46",
+            "t = (9.0 − 6.46) ÷ 9.81 = **0.26 s**, on the way up",
+            "t = (9.0 + 6.46) ÷ 9.81 = **1.58 s**, on the way down"
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes give a mark for the ut and ½at² terms having opposite signs. With both positive, the answer can't be right."
+        },
+        {
+          "type": "quick-check",
+          "q": "A ball must clear a bar on its way down. Which of the two times do you choose?",
+          "options": ["The smaller time", "The larger time", "Their average"],
+          "answer": 1,
+          "right": "Right. The smaller time is on the way up; the larger is coming down.",
+          "wrong": "Not quite. The ball passes that height twice. Which pass is later?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A stone is thrown horizontally at 8.0 m/s from a bridge 20 m above water. Calculate the time to reach the water. (g = 9.81 m/s²)",
-      "a": "20 = ½ × 9.81 × t², so t² = 4.08 and t = 2.0 s.",
-      "marks": 2
+      "q": "A stone is thrown horizontally at 8.0 m s⁻¹ from a bridge 20 m above the water. Find how long it takes to reach the water and how far it travels horizontally.",
+      "a": "t = √(2 × 20 ÷ 9.81) = 2.0 s. Distance = 8.0 × 2.0 = 16 m.",
+      "marks": 3,
+      "points": ["Uses s = ½gt² with u = 0 vertically", "t = **2.0 s**", "Distance = 8.0 × 2.0 = **16 m**"]
     },
     {
-      "q": "For the stone in the previous question, calculate the horizontal distance travelled before it hits the water.",
-      "a": "Distance = 8.0 × 2.0 = 16 m.",
-      "marks": 1
+      "q": "Explain why a projectile's horizontal velocity stays the same but its vertical velocity changes.",
+      "a": "The only force is its weight, which is vertical. There is no horizontal force, so no horizontal acceleration. Weight gives a constant downward acceleration g, so the vertical velocity changes.",
+      "marks": 2,
+      "points": ["**No horizontal force**, so no horizontal acceleration.", "Weight acts **vertically**, giving acceleration g downwards."]
     },
     {
-      "q": "Explain why a projectile has constant horizontal velocity but changing vertical velocity.",
-      "a": "The only force is weight, which acts vertically downwards. There is no horizontal force (ignoring air resistance), so no horizontal acceleration. Gravity gives a constant vertical acceleration g, so the vertical velocity changes.",
-      "marks": 3
+      "q": "A ball is kicked from level ground with a vertical component of 20.0 m s⁻¹ and a horizontal component of 15.0 m s⁻¹. Find its range.",
+      "a": "Time of flight = 2 × 20.0 ÷ 9.81 = 4.08 s. Range = 15.0 × 4.08 = 61 m.",
+      "marks": 3,
+      "points": ["Time to the top = 20.0 ÷ 9.81 = 2.04 s", "Time of flight = 2 × 2.04 = 4.08 s", "Range = 15.0 × 4.08 = **61 m**"]
+    },
+    {
+      "q": "For the ball in the last question, state its least speed during the flight and explain where it happens.",
+      "a": "15.0 m s⁻¹, at the top, where the vertical velocity is zero and only the constant horizontal velocity is left.",
+      "marks": 2,
+      "points": ["**15.0 m s⁻¹**", "At the top: vertical velocity is zero, horizontal velocity is constant."]
+    },
+    {
+      "q": "A ball is fired horizontally at 15 m s⁻¹. Find the size and direction of its velocity 2.0 s later.",
+      "a": "Vertical velocity = 9.81 × 2.0 = 19.6 m s⁻¹. Speed = √(15² + 19.6²) = 25 m s⁻¹. tan θ = 19.6 ÷ 15, so θ = 53° below the horizontal.",
+      "marks": 3,
+      "points": ["Vertical velocity = 9.81 × 2.0 = 19.6 m s⁻¹", "Speed = √(15² + 19.6²) = **25 m s⁻¹**", "Angle = **53° below the horizontal**"]
+    },
+    {
+      "q": "A projectile is fired from level ground. It is fired again at the same angle with twice the speed. How does the range change?",
+      "a": "Both components double, so the time of flight doubles and the horizontal velocity doubles. The range is four times as far.",
+      "marks": 2,
+      "points": ["Time of flight and horizontal velocity **both double**.", "Range is **four times** as far."]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.4.1.4"
-      ],
+      "spec_codes": ["AQA 3.4.1.4"],
+      "worked_example": {
+        "exemplar_id": "2ff89df3-06b3-44cb-92a9-9c5c9adb8c50",
+        "source": "AQA jun 2021, Paper 1, Q05.3",
+        "question": "A rugby ball is kicked with an initial velocity of 20.0 m s⁻¹ at an angle of 40.0° to the ground. It just passes over the crossbar, whose top is 3.00 m above the horizontal ground. Treat the ball as a simple projectile with negligible air resistance.\n\nThe time t at which the ball passes over the crossbar satisfies the equation 4.91t² − 12.9t + 3.00 = 0. There are two solutions to this equation.\n\n**Discuss which of the two solutions is the time taken for the ball to pass over the crossbar from when it is kicked.** In your answer you should state the value for t given by each solution, and explain the physical significance of the other solution.",
+        "marks": 4,
+        "think": [
+          "Solve the quadratic with the formula: a = 4.91, b = −12.9, c = 3.00.",
+          "The ball is 3.00 m up twice: once rising, once falling.",
+          "It just passes over the bar, so it must be coming down by then. Pick the later time."
+        ],
+        "answer_points": [
+          "Uses the quadratic formula: t = (12.9 ± √(12.9² − 4 × 4.91 × 3.00)) ÷ (2 × 4.91)",
+          "t = **0.258 s** or **2.37 s**",
+          "The ball is 3.00 m high twice: once on the way up and once on the way down.",
+          "The time to pass over the crossbar is the **larger** value, 2.37 s."
+        ],
+        "tip": "The two times alone score two marks. The other two need you to say why there are two, and which one fits the crossbar."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Friction, drag and terminal speed",
+          "stop": { "emoji": "🪂", "word": "Air pushes back" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This course also asks for a qualitative understanding of resistive forces and their effect on motion."
+              "text": "Real objects feel more than their weight. This stop covers the resistive forces and what they do to motion."
             },
             {
-              "type": "list",
+              "type": "definitions",
               "items": [
-                "**Friction** opposes relative motion between surfaces in contact. The difference between static and dynamic friction is not tested.",
-                "**Drag** is the resistive force on an object moving through a fluid such as air. **Lift** is a force at right angles to the motion of an object moving through a fluid.",
-                "Air resistance increases with speed.",
-                "A falling object reaches **terminal speed** when the drag force equals the driving force. The resultant force is then zero.",
-                "Air resistance shortens the range and height of a projectile. The path is no longer symmetrical, and falls more steeply than it rises.",
-                "The maximum speed of a vehicle is reached when the drag equals the driving force from the engine. A streamlined shape and a smaller frontal area increase it."
+                { "term": "Friction", "meaning": "A force that opposes surfaces sliding over each other." },
+                { "term": "Drag", "meaning": "A resistive force on an object moving through a fluid, such as air or water." },
+                { "term": "Lift", "meaning": "A force at right angles to the motion of an object through a fluid, as on a wing." },
+                { "term": "Terminal speed", "meaning": "The steady speed reached when the resistive forces balance the driving force." }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "How a falling object reaches terminal speed: it is released, speeds up, drag grows with speed, drag equals weight, and it then falls at a steady terminal speed.",
+                "stops": [
+                  { "emoji": "🫳", "label": "Release", "word": "Weight only" },
+                  { "emoji": "⏩", "label": "Speeds up", "word": "Drag grows" },
+                  { "emoji": "⚖️", "label": "Balance", "word": "Drag = weight" },
+                  { "emoji": "➡️", "label": "Terminal", "word": "Steady speed" }
+                ]
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "📈", "lead": "Air resistance increases with speed.", "text": "So as an object speeds up, the resultant force on it falls." },
+                { "emoji": "🎯", "lead": "At terminal speed", "text": "the resultant force is zero, so the acceleration is zero." },
+                { "emoji": "🚗", "lead": "A vehicle's top speed", "text": "is reached when drag equals the driving force. A streamlined shape, a smaller front area or more power raise it." },
+                { "emoji": "🏀", "lead": "With air resistance, a projectile", "text": "goes less high and less far. Its path is no longer symmetrical: it comes down more steeply than it went up." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A skydiver is falling at terminal speed. What is the resultant force on her?",
+              "options": ["Zero", "Her weight, downwards", "The drag, upwards"],
+              "answer": 0,
+              "right": "Right. Drag balances weight, so the forces cancel and she doesn't accelerate.",
+              "wrong": "Not quite. If her speed is steady, what is her acceleration?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 2.15"
-      ]
+      "spec_codes": ["EDEX 2.15"],
+      "worked_example": {
+        "exemplar_id": "c2bc12e3-5263-4e7a-96c5-fad86c8ec8ca",
+        "source": "EDEXCEL jun 2023, Paper 1, Q17(a)",
+        "question": "In cricket, a fielder is placed at the boundary edge. If the fielder catches the ball, the batter is out.\n\nThe fielder is 55.0 m away from the batter. The fielder can catch the ball providing the ball is less than three metres above the height at which it was hit.\n\nThe ball is hit with a velocity of 23.8 m s⁻¹ at an angle of 50.0° to the horizontal.\n\n**Deduce whether the fielder can catch the ball in this case.**",
+        "marks": 5,
+        "think": [
+          "Resolve first: the horizontal and vertical components of 23.8 m s⁻¹.",
+          "The horizontal velocity is constant, so it gives the time to travel 55.0 m.",
+          "Use that time in s = ut + ½at² vertically, with a = −9.81 m s⁻². Compare the height with 3 m."
+        ],
+        "answer_points": [
+          "Components: uᵥ = 23.8 sin 50.0° = 18.23 m s⁻¹ and uₕ = 23.8 cos 50.0° = 15.30 m s⁻¹",
+          "Horizontally: t = 55.0 ÷ 15.30 = 3.595 s",
+          "Vertically: s = ut + ½at², with the ut and ½at² terms of opposite sign",
+          "s = 18.23 × 3.595 − ½ × 9.81 × 3.595² = 65.5 − 63.4 = 2.1 m",
+          "2.1 m is less than 3 m, so the fielder **can catch** the ball."
+        ],
+        "tip": "One mark is just for the ut and ½at² terms having opposite signs. Finish with a clear yes or no compared with the 3 m."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 2.1.9"
-      ]
+      "spec_codes": ["CAIE 2.1.9"],
+      "worked_example": {
+        "exemplar_id": "643cde76-bc9e-4adb-a35e-1e4cf7b77454",
+        "source": "CAMBRIDGE jun 2024, Paper 21, Q2(b)(iii)",
+        "question": "A student throws a ball over a vertical wall of height h. The ball leaves the student's hand at a height of 1.2 m above horizontal ground, with an initial velocity of 22 m s⁻¹ at an angle of 40° to the horizontal. The wall is a horizontal distance of 36 m from where the ball is released. Air resistance is negligible.\n\nThe ball takes 2.1 s to reach the wall, and just goes over it.\n\n**Calculate the height h of the wall.**",
+        "marks": 3,
+        "think": [
+          "Only the vertical motion matters now. uᵥ = 22 sin 40° = 14 m s⁻¹, and a = −9.81 m s⁻² with up positive.",
+          "Use s = ut + ½at² with the time to the wall. That gives the height above the hand.",
+          "The hand is 1.2 m above the ground, so add it on."
+        ],
+        "answer_points": [
+          "Uses s = ut + ½at² vertically.",
+          "s = 14 × 2.1 − ½ × 9.81 × 2.1² = 29.4 − 21.6 = 7.8 m above the release point",
+          "h = 7.8 + 1.2 = **9.0 m**"
+        ],
+        "tip": "The last mark needs the 1.2 m added. s is measured from the hand, not the ground."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 3.1.3a",
-        "OCR 3.1.3b"
-      ]
+      "spec_codes": ["OCR 3.1.3a", "OCR 3.1.3b"],
+      "worked_example": {
+        "exemplar_id": "1b1579fc-87f0-4b6d-830f-2ff39f07d4ac",
+        "source": "OCR nov 2020, Paper 1, Q18(c)",
+        "question": "An archer fires an arrow towards a target. The centre of the target is at the same height as the initial position of the arrow, and is a distance of 90 m from the arrow.\n\nThe arrow has an initial velocity of 68 m s⁻¹ and is fired at an angle of 11° to the horizontal. Air resistance has a negligible effect on the motion of the arrow.\n\nThe arrow misses the target.\n\n**Calculate the horizontal distance, measured along the base line, by which the arrow misses the target.**",
+        "marks": 3,
+        "think": [
+          "It lands at the height it started, so the path is symmetrical. Find the time to the top and double it.",
+          "Time to the top: the vertical component, 68 sin 11°, divided by 9.81.",
+          "Then horizontal distance = 68 cos 11° × time. Take off the 90 m to the target."
+        ],
+        "answer_points": [
+          "Time to the top = 68 sin 11° ÷ 9.81 = 1.32 s, so time of flight = 2 × 1.32 = 2.6 s",
+          "Horizontal distance = 68 cos 11° × 2.6 = 174 m",
+          "It misses by 174 − 90 = **84 m**"
+        ],
+        "tip": "Rounding the time changes the answer a little: the scheme accepts 84 m to 87 m. Keep the time unrounded if you can."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "89ceb3c5-1516-4827-9131-02854d3dbdd3",
       "7adab59f-5159-4c06-bc57-d394c7a12696",
@@ -251,8 +466,11 @@
       "ec08f2a9-25d2-4c08-bad0-13bb056b8533",
       "4458b073-817b-4f45-9196-e8cb7e493595"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "2ff89df3-06b3-44cb-92a9-9c5c9adb8c50",
+      "c2bc12e3-5263-4e7a-96c5-fad86c8ec8ca",
+      "643cde76-bc9e-4adb-a35e-1e4cf7b77454",
+      "1b1579fc-87f0-4b6d-830f-2ff39f07d4ac"
+    ]
   }
 }

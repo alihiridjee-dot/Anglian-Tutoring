@@ -3,12 +3,26 @@
   "concept_id": "achem-006",
   "subject": "chemistry",
   "title": "Empirical and molecular formulae",
-  "key_idea": "The empirical formula is the simplest whole-number ratio of atoms in a compound. The molecular formula is the actual number of atoms. Find the empirical formula from masses or percentages, then scale it up using the relative molecular mass.",
+  "key_idea": "The **empirical formula** is the simplest whole-number ratio of atoms in a compound. The **molecular formula** is the actual number of atoms in one molecule. Turn masses into moles to find the ratio, then scale it up with the relative molecular mass.",
   "sections": [
     {
-      "heading": "Empirical and molecular formulae",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
-        { "type": "paragraph", "text": "Two formulae describe the same compound in different ways. This section covers what each one shows and how they are related." },
+        {
+          "type": "paragraph",
+          "text": "When chemists make or find a new compound, they first need its formula. Analysis gives the mass of each element in it. From those masses you can work out the ratio of atoms, and then the real formula."
+        },
+        {
+          "type": "analogy",
+          "text": "A pancake recipe says 2 eggs for every 1 cup of flour. That's the ratio. A big batch for a party might use 6 eggs and 3 cups: the same ratio, three times over.",
+          "map": [
+            { "emoji": "📝", "lead": "The recipe ratio", "text": "is the **empirical formula**: the simplest ratio." },
+            { "emoji": "🥞", "lead": "The real batch", "text": "is the **molecular formula**: what is actually there." },
+            { "emoji": "✖️", "lead": "How many times over", "text": "is the whole number you multiply by." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
@@ -21,55 +35,83 @@
           "columns": ["Compound", "Molecular formula", "Empirical formula"],
           "rows": [
             ["Ethane", "C₂H₆", "CH₃"],
+            ["Ethene", "C₂H₄", "CH₂"],
             ["Benzene", "C₆H₆", "CH"],
             ["Glucose", "C₆H₁₂O₆", "CH₂O"],
-            ["Ethene", "C₂H₄", "CH₂"]
+            ["Water", "H₂O", "H₂O"]
           ]
         },
         {
           "type": "list",
           "items": [
-            "The molecular formula is a whole-number multiple of the empirical formula.",
-            "For some compounds the two are the same, such as H₂O and CH₄.",
-            "Ionic compounds are only given an empirical formula, because they have no molecules.",
-            "You can also read both formulae from a structural, displayed or skeletal formula by counting the atoms."
+            "The molecular formula is always a **whole-number multiple** of the empirical formula. Sometimes the multiple is 1.",
+            "Ionic compounds have no molecules, so they only have an empirical formula, such as NaCl."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Empirical formula: simplest ratio.",
-            "Molecular formula: actual atoms in one molecule.",
-            "Molecular formula = n × empirical formula."
-          ]
+          "type": "quick-check",
+          "q": "What is the empirical formula of butane, C₄H₁₀?",
+          "options": ["CH₂", "C₂H₅", "C₄H₁₀"],
+          "answer": 1,
+          "right": "Right. Both numbers divide by 2, and 2 and 5 share no other factor.",
+          "wrong": "Not quite. Divide both numbers by the biggest number that goes into both."
         }
       ]
     },
     {
-      "heading": "Calculating an empirical formula",
+      "heading": "Empirical formula from masses",
+      "stop": { "emoji": "⚖️", "word": "Mass to ratio" },
       "blocks": [
-        { "type": "paragraph", "text": "Experimental data gives masses or percentages by mass. Convert them to moles, then to a whole-number ratio." },
+        {
+          "type": "paragraph",
+          "text": "A formula is a ratio of atoms, not of masses. So the first job is always to turn each mass into moles."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Finding an empirical formula: write each mass, divide by its atomic mass to get moles, divide by the smallest, then make whole numbers.",
+            "stops": [
+              { "emoji": "⚖️", "label": "Mass", "word": "Of each element" },
+              { "emoji": "🧮", "label": "Moles", "word": "÷ Aᵣ" },
+              { "emoji": "➗", "label": "Ratio", "word": "÷ smallest" },
+              { "emoji": "✅", "label": "Whole", "word": "Multiply up" }
+            ]
+          }
+        },
         {
           "type": "steps",
           "items": [
-            { "lead": "Write the masses.", "text": "A percentage by mass can be treated as the mass in 100 g." },
-            { "lead": "Divide by molar mass.", "text": "This gives the amount in moles of each element." },
-            { "lead": "Divide by the smallest.", "text": "Divide every amount by the smallest amount." },
-            { "lead": "Make whole numbers.", "text": "If a ratio is 1.5, multiply everything by 2. If it is 1.33, multiply by 3." }
+            { "lead": "Masses", "text": "Write the mass of each element. A percentage is the mass in 100 g." },
+            { "lead": "Moles", "text": "Divide each mass by that element's **Aᵣ**." },
+            { "lead": "Ratio", "text": "Divide every amount by the **smallest** one." },
+            { "lead": "Whole numbers", "text": "If a number isn't close to a whole one, multiply them all until it is.", "why": "Rounding 1.5 to 2 gives the wrong formula and loses the mark." }
           ]
         },
-        { "type": "subheading", "text": "Worked calculation" },
-        { "type": "paragraph", "text": "A compound contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen by mass." },
         {
-          "type": "table",
-          "columns": ["Step", "C", "H", "O"],
-          "rows": [
-            ["Mass in 100 g (g)", "40.0", "6.7", "53.3"],
-            ["Amount (mol)", "40.0 ÷ 12.0 = 3.33", "6.7 ÷ 1.0 = 6.7", "53.3 ÷ 16.0 = 3.33"],
-            ["Divide by smallest", "1", "2", "1"]
+          "type": "worked",
+          "items": [
+            "A compound is 40.0% C, 6.7% H and 53.3% O by mass",
+            "C: 40.0 ÷ 12.0 = 3.33. H: 6.7 ÷ 1.0 = 6.7. O: 53.3 ÷ 16.0 = 3.33",
+            "Divide by 3.33: C is 1, O is 1, and H is 6.7 ÷ 3.33 = 2.01",
+            "2.01 is 2, so the empirical formula is **CH₂O**"
           ]
         },
-        { "type": "paragraph", "text": "The empirical formula is CH₂O." },
+        { "type": "subheading", "text": "When one element is missing" },
+        {
+          "type": "paragraph",
+          "text": "Often the data leaves one element out. Take the others away from 100 to find it. A compound with 52.2% C and 13.0% H, the rest oxygen, has 100 − 52.2 − 13.0 = 34.8% O. That works out as C₂H₆O."
+        },
+        { "type": "subheading", "text": "Making whole numbers" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "✌️", "lead": "Ends in .5:", "text": "multiply everything by **2**." },
+            { "emoji": "🔺", "lead": "Ends in .33 or .67:", "text": "multiply everything by **3**." },
+            { "emoji": "🔲", "lead": "Ends in .25 or .75:", "text": "multiply everything by **4**." },
+            { "emoji": "🎯", "lead": "Within about 0.05 of a whole number:", "text": "that's rounding in the data. Round it." }
+          ]
+        },
         {
           "type": "diagram",
           "diagram": {
@@ -78,7 +120,7 @@
             "prompt": "Put the steps for finding an empirical formula in order.",
             "steps": [
               "Write the mass (or percentage) of each element",
-              "Divide each mass by its molar mass to get moles",
+              "Divide each mass by its atomic mass to get moles",
               "Divide every amount by the smallest amount",
               "Multiply to get whole numbers if needed",
               "Write the empirical formula"
@@ -86,111 +128,306 @@
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Convert mass to moles, then to a ratio.",
-            "A ratio such as 1.5 must be multiplied up to whole numbers.",
-            "Do not round 1.33 or 1.5 to a whole number."
+            { "wrong": "Dividing oxygen's mass by 32", "right": "Use the atom's Aᵣ, 16.0, not O₂" },
+            { "wrong": "Rounding 1 : 1.5 to 1 : 2", "right": "Multiply by 2: 2 : 3" },
+            { "wrong": "Dividing by the atomic number", "right": "Divide by the relative atomic mass" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Your ratio comes out as C 1 : H 2.67. What do you do next?",
+          "options": ["Round to CH₃", "Multiply both by 3", "Multiply both by 2"],
+          "answer": 1,
+          "right": "Yes. 1 : 2.67 × 3 gives 3 : 8, so the formula is C₃H₈.",
+          "wrong": "Not quite. 2.67 is 2⅔. What do you multiply by to clear a third?"
+        }
+      ]
+    },
+    {
+      "heading": "Formulae from burning",
+      "stop": { "emoji": "🔥", "word": "Combustion analysis" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An organic compound is often analysed by burning it completely. You weigh the carbon dioxide and water that form, and work back to the compound."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⚫", "lead": "All the carbon ends up in CO₂:", "text": "each CO₂ holds **one** C, so n(C) = n(CO₂)." },
+            { "emoji": "💧", "lead": "All the hydrogen ends up in H₂O:", "text": "each H₂O holds **two** H, so n(H) = 2 × n(H₂O)." },
+            { "emoji": "🔴", "lead": "Oxygen comes from the air too,", "text": "so find the compound's oxygen by **subtracting** the masses of C and H from its mass." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "0.90 g of a compound of C, H and O burns to give 1.32 g of CO₂ and 0.54 g of H₂O",
+            "C: 1.32 ÷ 44.0 = 0.0300 mol, which is 0.0300 × 12.0 = 0.360 g",
+            "H: 0.54 ÷ 18.0 = 0.0300 mol of H₂O, so 0.0600 mol of H, which is 0.060 g",
+            "O: 0.90 − 0.360 − 0.060 = 0.48 g, and 0.48 ÷ 16.0 = 0.0300 mol",
+            "C : H : O = 0.0300 : 0.0600 : 0.0300 = 1 : 2 : 1, so **CH₂O**"
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes give a mark for each element's moles. Forgetting the **× 2** for hydrogen is the slip that loses one."
+        },
+        {
+          "type": "quick-check",
+          "q": "A hydrocarbon burns to give 0.20 mol of H₂O. How many moles of hydrogen atoms were in it?",
+          "options": ["0.10 mol", "0.20 mol", "0.40 mol"],
+          "answer": 2,
+          "right": "Right. Every H₂O carries two hydrogen atoms.",
+          "wrong": "Not quite. Count the H atoms in one H₂O."
         }
       ]
     },
     {
       "heading": "Finding the molecular formula",
+      "stop": { "emoji": "🔍", "word": "Scale it up" },
       "blocks": [
-        { "type": "paragraph", "text": "The molecular formula needs the relative molecular mass as well as the empirical formula." },
         {
-          "type": "steps",
+          "type": "paragraph",
+          "text": "The empirical formula only gives the ratio. To find the real formula, you also need the relative molecular mass, Mᵣ."
+        },
+        {
+          "type": "fraction",
+          "lhs": "Multiplier =",
+          "top": "relative molecular mass, Mᵣ",
+          "bottom": "mass of the empirical formula"
+        },
+        {
+          "type": "worked",
           "items": [
-            { "lead": "Empirical formula mass.", "text": "For CH₂O: 12.0 + 2.0 + 16.0 = 30.0." },
-            { "lead": "Divide.", "text": "If Mᵣ is 180.0, then 180.0 ÷ 30.0 = 6." },
-            { "lead": "Multiply.", "text": "The molecular formula is 6 × CH₂O = C₆H₁₂O₆." }
+            "Empirical formula CH₂O, and Mᵣ = 180.0",
+            "Empirical formula mass: 12.0 + 2 × 1.0 + 16.0 = 30.0",
+            "Multiplier: 180.0 ÷ 30.0 = 6",
+            "Molecular formula: 6 × CH₂O = **C₆H₁₂O₆**"
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Mᵣ can come from a mass spectrum or from a gas measurement.",
-            "For a gas or volatile liquid, use pV = nRT to find the amount, then Mᵣ = mass ÷ amount."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the multiplier from a relative molecular mass and the empirical formula CH₂.",
+            "question": "A hydrocarbon has the empirical formula CH₂ (mass 14.0) and Mᵣ = {m}. By what whole number do you multiply CH₂ to get its molecular formula?",
+            "variables": [{ "id": "m", "min": 28, "max": 140, "step": 14 }],
+            "answer": { "formula": "m / 14", "decimals": 0 },
+            "working": ["Multiplier = Mᵣ ÷ empirical formula mass", "Multiplier = {m} ÷ 14.0 = {answer}"]
+          }
         },
-        { "type": "subheading", "text": "Hydrated salts" },
+        {
+          "type": "paragraph",
+          "text": "Mᵣ is usually given. It can also come from the molecular ion peak of a mass spectrum, or from the volume of a known mass of gas."
+        },
+        {
+          "type": "quick-check",
+          "q": "A compound has empirical formula CH and Mᵣ = 78.0. What is its molecular formula?",
+          "options": ["C₃H₃", "C₆H₆", "C₇H₈"],
+          "answer": 1,
+          "right": "Yes. CH has mass 13.0, and 78.0 ÷ 13.0 = 6. It is benzene.",
+          "wrong": "Not quite. Work out the mass of CH first, then divide."
+        }
+      ]
+    },
+    {
+      "heading": "Hydrated salts",
+      "stop": { "emoji": "💧", "word": "Water in crystals" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Many salts crystallise with water molecules built into the crystal. You find how many with the same mole ratio method."
+        },
         {
           "type": "definitions",
           "items": [
-            { "term": "Hydrated", "meaning": "A crystal that contains water as part of its structure." },
-            { "term": "Anhydrous", "meaning": "A substance containing no water of crystallisation." },
-            { "term": "Water of crystallisation", "meaning": "Water molecules bonded into the crystal structure of a salt, shown after a dot: CuSO₄·5H₂O." }
+            { "term": "Hydrated", "meaning": "A crystalline salt that contains water of crystallisation." },
+            { "term": "Anhydrous", "meaning": "Containing no water of crystallisation." },
+            { "term": "Water of crystallisation", "meaning": "Water molecules held in the crystal, written after a dot: CuSO₄•5H₂O." }
           ]
         },
-        { "type": "paragraph", "text": "Heat the salt to drive off the water. The mass lost is the water. Treat the water as one of the 'elements' in the ratio." },
         {
           "type": "steps",
           "items": [
-            { "lead": "Masses.", "text": "4.99 g of hydrated copper(II) sulfate loses 1.80 g on heating. Anhydrous CuSO₄ left: 3.19 g." },
-            { "lead": "Moles.", "text": "CuSO₄: 3.19 ÷ 159.6 = 0.0200 mol. H₂O: 1.80 ÷ 18.0 = 0.100 mol." },
-            { "lead": "Ratio.", "text": "0.100 ÷ 0.0200 = 5, so x = 5 and the formula is CuSO₄·5H₂O." }
+            { "lead": "Weigh", "text": "Weigh the hydrated salt in a crucible." },
+            { "lead": "Heat", "text": "Heat it, cool it and weigh it. Repeat until the mass stops changing.", "why": "Heating to constant mass shows all the water has gone." },
+            { "lead": "Work out", "text": "The mass lost is the water. The mass left is the anhydrous salt." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Mᵣ ÷ empirical formula mass gives the multiplier.",
-            "Hydrated salts: find the ratio of salt to water in moles.",
-            "Water of crystallisation is written after a dot."
+            "4.99 g of hydrated copper(II) sulfate leaves 3.19 g of anhydrous CuSO₄",
+            "Water lost: 4.99 − 3.19 = 1.80 g",
+            "CuSO₄: 3.19 ÷ 159.6 = 0.0200 mol. H₂O: 1.80 ÷ 18.0 = 0.100 mol",
+            "0.100 ÷ 0.0200 = 5, so the formula is **CuSO₄•5H₂O**"
           ]
+        },
+        { "type": "subheading", "text": "From a percentage of water" },
+        {
+          "type": "paragraph",
+          "text": "Treat the salt and the water like two elements. Hydrated magnesium sulfate is 51.1% water, so 48.9% MgSO₄ (Mᵣ 120.4)."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "MgSO₄: 48.9 ÷ 120.4 = 0.406",
+            "H₂O: 51.1 ÷ 18.0 = 2.84",
+            "2.84 ÷ 0.406 = 7.0, so the formula is **MgSO₄•7H₂O**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Dividing the hydrated mass by the anhydrous Mᵣ", "right": "Use the mass left after heating" },
+            { "wrong": "Heating once and weighing", "right": "Heat to constant mass, or some water stays behind" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Not all the water is driven off. Will your value of x be too high or too low?",
+          "options": ["Too high", "Too low"],
+          "answer": 1,
+          "right": "Right. The mass lost looks smaller, so you find fewer moles of water.",
+          "wrong": "Not quite. If some water stays, does the mass lost look bigger or smaller?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Define the terms empirical formula and molecular formula.",
-      "a": "Empirical formula: the simplest whole-number ratio of atoms of each element in a compound. Molecular formula: the actual number of atoms of each element in a molecule.",
-      "marks": 2
+      "q": "Explain the difference between the empirical and the molecular formula of a compound.",
+      "a": "The empirical formula is the simplest whole-number ratio of atoms of each element. The molecular formula is the actual number of atoms of each element in one molecule.",
+      "marks": 2,
+      "points": [
+        "Empirical: the **simplest whole-number ratio** of atoms of each element.",
+        "Molecular: the **actual number** of atoms of each element in a molecule."
+      ]
     },
     {
-      "q": "A hydrocarbon contains 85.7% carbon by mass and has Mᵣ = 56.0. Find its empirical and molecular formulae.",
-      "a": "Hydrogen = 14.3%. C: 85.7 ÷ 12.0 = 7.14; H: 14.3 ÷ 1.0 = 14.3. Ratio 1 : 2, so the empirical formula is CH₂ (mass 14.0). 56.0 ÷ 14.0 = 4, so the molecular formula is C₄H₈.",
-      "marks": 4
+      "q": "A hydrocarbon is 85.7% carbon by mass and has Mᵣ = 56.0. Find its empirical and molecular formulae.",
+      "a": "H = 14.3%. C: 85.7 ÷ 12.0 = 7.14. H: 14.3 ÷ 1.0 = 14.3. Ratio 1 : 2, so CH₂, mass 14.0. 56.0 ÷ 14.0 = 4, so C₄H₈.",
+      "marks": 3,
+      "points": [
+        "C: 85.7 ÷ 12.0 = 7.14; H: 14.3 ÷ 1.0 = 14.3",
+        "Ratio 1 : 2, empirical formula **CH₂**",
+        "56.0 ÷ 14.0 = 4, molecular formula **C₄H₈**"
+      ]
     },
     {
-      "q": "6.15 g of hydrated magnesium sulfate, MgSO₄·xH₂O, gives 3.01 g of anhydrous MgSO₄ on heating. Find x. (Mᵣ of MgSO₄ = 120.4; H₂O = 18.0.)",
-      "a": "Water lost = 3.14 g. Moles of H₂O = 3.14 ÷ 18.0 = 0.174. Moles of MgSO₄ = 3.01 ÷ 120.4 = 0.0250. Ratio = 0.174 ÷ 0.0250 ≈ 7, so x = 7.",
-      "marks": 4
+      "q": "A compound is 24.3% C, 4.1% H and 71.6% Cl by mass. Find its empirical formula.",
+      "a": "C: 24.3 ÷ 12.0 = 2.03. H: 4.1 ÷ 1.0 = 4.1. Cl: 71.6 ÷ 35.5 = 2.02. Ratio 1 : 2 : 1, so CH₂Cl.",
+      "marks": 2,
+      "points": [
+        "C: 24.3 ÷ 12.0 = 2.03; H: 4.1 ÷ 1.0 = 4.1; Cl: 71.6 ÷ 35.5 = 2.02",
+        "Ratio 1 : 2 : 1, so **CH₂Cl**"
+      ]
+    },
+    {
+      "q": "6.15 g of hydrated magnesium sulfate, MgSO₄•xH₂O, leaves 3.01 g of anhydrous MgSO₄ (Mᵣ 120.4) on heating. Find x.",
+      "a": "Water = 6.15 − 3.01 = 3.14 g. H₂O: 3.14 ÷ 18.0 = 0.174 mol. MgSO₄: 3.01 ÷ 120.4 = 0.0250 mol. 0.174 ÷ 0.0250 = 6.96, so x = 7.",
+      "marks": 3,
+      "points": [
+        "Water lost = 6.15 − 3.01 = **3.14 g**",
+        "H₂O: 3.14 ÷ 18.0 = 0.174 mol; MgSO₄: 3.01 ÷ 120.4 = 0.0250 mol",
+        "0.174 ÷ 0.0250 = 6.96, so **x = 7**"
+      ]
+    },
+    {
+      "q": "Why must a hydrated salt be heated to constant mass?",
+      "a": "So that all the water of crystallisation has been removed.",
+      "marks": 1,
+      "points": ["To make sure **all the water** of crystallisation has been driven off."]
     }
   ],
   "boards": {
     "ocr_alevel": {
       "spec_codes": ["OCR 2.1.3b", "OCR 2.1.3c", "OCR 2.1.3d"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "You must use the terms, but you are not asked to give formal definitions of empirical and molecular formula.",
-                "Calculate empirical formulae from elemental analysis data, such as the masses of CO₂ and H₂O formed on burning a compound.",
-                "Calculate the formula of a hydrated salt from percentage composition, mass composition or experimental results."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "0efc923b-e772-4f08-a67d-b5d670218267",
+        "source": "OCR jun 2018, Paper 2, Q22(c)(i)",
+        "question": "Compound N is a fuel additive containing carbon, hydrogen and oxygen only.\n\nComplete combustion of 1.71 g of compound N produces 2.97 g of CO₂ and 1.62 g of H₂O. The relative molecular mass of compound N is 76.0.\n\n**Calculate the molecular formula of N and suggest a possible structure for the compound.**",
+        "marks": 5,
+        "think": [
+          "Moles of C from CO₂, and moles of H from H₂O, remembering **two** H in each H₂O.",
+          "Find the oxygen by taking the masses of C and H away from 1.71 g.",
+          "Get the ratio, then check its mass against Mᵣ = 76.0.",
+          "Draw any molecule with that formula, with every atom's bonds right."
+        ],
+        "answer_points": [
+          "n(CO₂) = 2.97 ÷ 44.0 = **0.0675 mol**, so 0.0675 mol C (0.810 g)",
+          "n(H₂O) = 1.62 ÷ 18.0 = **0.0900 mol**, so 0.180 mol H (0.180 g)",
+          "C : H = 0.0675 : 0.180 = **3 : 8**",
+          "O = 1.71 − 0.810 − 0.180 = 0.720 g = 0.0450 mol, so the molecular formula is **C₃H₈O₂** (Mᵣ 76.0)",
+          "A possible structure: HOCH₂CH₂CH₂OH, propane-1,3-diol."
+        ],
+        "tip": "The structure mark is given for any correct molecule with 3 C, 8 H and 2 O, even if the working went wrong."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 5.4", "EDEX 5.5"],
+      "worked_example": {
+        "exemplar_id": "56dee021-cf1f-4478-99c7-e3cd3e16c6b5",
+        "source": "EDEXCEL jun 2023, Paper 2, Q4(a)",
+        "question": "A 2.50 g sample of a hydrocarbon gave 7.59 g of carbon dioxide on complete oxidation.\n\n**Calculate the empirical formula of the hydrocarbon.**",
+        "marks": 4,
+        "think": [
+          "Moles of CO₂ give moles of C, and so the mass of C.",
+          "A hydrocarbon is only C and H, so the rest of the 2.50 g is hydrogen.",
+          "Turn both into moles, divide by the smaller, and multiply up if you get a .5."
+        ],
+        "answer_points": [
+          "n(CO₂) = 7.59 ÷ 44.0 = **0.1725 mol**",
+          "Mass of C = 0.1725 × 12.0 = 2.07 g, so mass of H = 2.50 − 2.07 = **0.43 g**",
+          "C : H = 0.1725 : 0.43 = 1 : 2.49",
+          "Empirical formula **C₂H₅**"
+        ],
+        "tip": "A correct answer with no working scores only 1 mark here, so show each step."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Mᵣ from a gas",
+          "stop": { "emoji": "🎈", "word": "Use pV = nRT" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "For a gas or a liquid that boils easily, you can find Mᵣ from the volume of a weighed sample. The ideal gas equation gives the moles."
+            },
+            {
+              "type": "equation",
+              "label": "Ideal gas equation",
+              "formula": "pV = nRT",
+              "arrows": [
+                { "point": "p", "label": "Pressure (Pa)" },
+                { "point": "V", "label": "Volume (m³)" },
+                { "point": "n", "label": "Amount (mol)" },
+                { "point": "T", "label": "Temperature (K)" }
+              ],
+              "where": ["R = 8.31 J mol⁻¹ K⁻¹", "kPa × 1000 to Pa; cm³ × 10⁻⁶ to m³; °C + 273 to K"]
+            },
+            {
+              "type": "worked",
               "items": [
-                "Use experimental data to calculate empirical formulae, from masses or percentage composition by mass.",
-                "Calculate molecular formulae using pV = nRT for gases and volatile liquids: find n, then Mᵣ = mass ÷ n."
+                "0.151 g of a liquid makes 80.0 cm³ of vapour at 100 °C and 101 kPa",
+                "Convert: V = 8.00 × 10⁻⁵ m³, T = 373 K, p = 1.01 × 10⁵ Pa",
+                "n = pV ÷ RT = (1.01 × 10⁵ × 8.00 × 10⁻⁵) ÷ (8.31 × 373) = 2.61 × 10⁻³ mol",
+                "M = 0.151 ÷ 0.00261 = **57.9 g mol⁻¹**"
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "If its empirical formula is C₃H₆O, with mass 58.0, the molecular formula is C₃H₆O too."
+            },
+            {
+              "type": "quick-check",
+              "q": "A volume is 60.0 cm³. What is it in m³?",
+              "options": ["6.00 × 10⁻² m³", "6.00 × 10⁻⁵ m³", "6.00 × 10⁻³ m³"],
+              "answer": 1,
+              "right": "Right. 1 cm³ is 10⁻⁶ m³, so 60.0 cm³ is 6.00 × 10⁻⁵ m³.",
+              "wrong": "Not quite. There are a million cm³ in a m³."
             }
           ]
         }
@@ -198,34 +435,74 @@
     },
     "aqa_alevel": {
       "spec_codes": ["AQA 3.1.2.4"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Calculate empirical formula from composition by mass or percentage by mass.",
-                "Calculate molecular formula from the empirical formula and the relative molecular mass."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "041e6dcc-e84b-4c17-ad7f-4f14d188f294",
+        "source": "AQA jun 2023, Paper 2, Q08.4",
+        "question": "A sample of a biofuel, made from sewage sludge, is found to contain 37.08% carbon, 5.15% hydrogen and 24.72% oxygen by mass. The rest of the sample is sulfur.\n\n**Calculate the empirical formula of this biofuel.**",
+        "marks": 3,
+        "think": [
+          "Sulfur isn't given, so take the others from 100: that's 33.05%.",
+          "Divide each percentage by its Aᵣ, then by the smallest.",
+          "Oxygen comes out at 1.5, so multiply everything by 2."
+        ],
+        "answer_points": [
+          "S = 100 − 37.08 − 5.15 − 24.72 = **33.05%**",
+          "Moles: C 3.09, H 5.15, O 1.545, S 1.030; ÷ smallest gives 3 : 5 : 1.5 : 1",
+          "× 2: empirical formula **C₆H₁₀O₃S₂**"
+        ],
+        "tip": "Forget the sulfur and you lose its mark, though your moles and formula for the other three can still score. Check that the percentages add up to 100 before you start."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 2.3.3", "CAIE 2.3.4", "CAIE 2.3.5", "CAIE 13.1.6"],
+      "worked_example": {
+        "exemplar_id": "758b2ee3-d061-4753-a7e3-bf6807fb41e3",
+        "source": "CAMBRIDGE nov 2024, Paper 23, Q1(d)(i)",
+        "question": "Hydrated rhodium(III) chloride, RhCl₃•xH₂O, contains 20.5% by mass of water of crystallisation.\n\n**Deduce the integer value of x in RhCl₃•xH₂O.**\n\nShow your working.",
+        "marks": 2,
+        "think": [
+          "The rest, 79.5%, is RhCl₃. Its Mᵣ is 102.9 + 3 × 35.5 = 209.4.",
+          "Divide each percentage by its Mᵣ to get moles of RhCl₃ and of H₂O.",
+          "The ratio of water to RhCl₃ is x."
+        ],
+        "answer_points": [
+          "RhCl₃: 79.5 ÷ 209.4 = 0.380 mol. H₂O: 20.5 ÷ 18.0 = 1.14 mol. Ratio 1 : 3",
+          "**x = 3**"
+        ],
+        "tip": "Show the ratio: the first mark is for the working, not just the 3."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Formulae from structures",
+          "stop": { "emoji": "🧱", "word": "Count the atoms" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You can read both formulae straight from a structural, displayed or skeletal formula. Count every atom, then simplify for the empirical formula."
+            },
             {
               "type": "list",
               "items": [
-                "Deduce the molecular and empirical formula of an organic compound from its structural, displayed or skeletal formula.",
-                "In a skeletal formula, each line end or corner is a carbon atom. Add hydrogen atoms until each carbon has four bonds.",
-                "Example: cyclohexane drawn as a hexagon is C₆H₁₂, with empirical formula CH₂."
+                "In a **skeletal formula**, every corner and line end is a carbon atom.",
+                "Hydrogens on carbon aren't drawn. Add enough to give each carbon **four bonds**.",
+                "Atoms other than C, and the H on them, are written in: an OH stays as OH."
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🔷", "lead": "A hexagon (cyclohexane):", "text": "C₆H₁₂, empirical formula CH₂" },
+                { "emoji": "〰️", "lead": "A zigzag of three lines (butane):", "text": "C₄H₁₀, empirical formula C₂H₅" },
+                { "emoji": "🧪", "lead": "CH₃COOH (ethanoic acid):", "text": "C₂H₄O₂, empirical formula CH₂O" }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A skeletal formula is a zigzag of four lines with an OH on the last end. What is its molecular formula?",
+              "options": ["C₄H₁₀O", "C₅H₁₂O", "C₅H₁₁O"],
+              "answer": 1,
+              "right": "Yes. Four lines join five carbons. That's pentan-1-ol, C₅H₁₁OH, which is C₅H₁₂O.",
+              "wrong": "Not quite. Four lines join how many carbons? Count the H on the OH too."
             }
           ]
         }
@@ -234,10 +511,10 @@
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "c6539f51-70f4-4bce-a9e3-369a303d6d78",
       "017f68bd-cb3e-4f17-beff-fb598ed48601",
@@ -250,6 +527,11 @@
       "81aa6cc3-9acd-497c-8ac9-f9a0503a658a",
       "7d70e37b-6b88-4afe-bd7a-609385c6cb05"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "0efc923b-e772-4f08-a67d-b5d670218267",
+      "56dee021-cf1f-4478-99c7-e3cd3e16c6b5",
+      "041e6dcc-e84b-4c17-ad7f-4f14d188f294",
+      "758b2ee3-d061-4753-a7e3-bf6807fb41e3"
+    ]
   }
 }

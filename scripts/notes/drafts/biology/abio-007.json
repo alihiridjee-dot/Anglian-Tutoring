@@ -3,24 +3,126 @@
   "concept_id": "abio-007",
   "subject": "biology",
   "title": "Factors affecting enzyme activity",
-  "key_idea": "Enzyme activity depends on temperature, pH, enzyme concentration, substrate concentration and inhibitors. Heat and extreme pH change the tertiary structure and denature the enzyme. Inhibitors reduce the rate by blocking or distorting the active site.",
+  "key_idea": "The rate of an enzyme reaction depends on how often substrates meet active sites, and on the active site keeping its shape. Temperature, pH, enzyme and substrate concentration and inhibitors each change one or both.",
   "sections": [
     {
-      "heading": "Temperature",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Temperature changes both the energy of the molecules and the shape of the enzyme."
+          "text": "An enzyme works when a substrate binds to its active site. This note covers what makes that happen faster or slower. Every factor works in one of two ways: it changes how often enzyme-substrate complexes form, or it changes the shape of the active site."
         },
         {
-          "type": "list",
-          "items": [
-            "As temperature rises, molecules have more kinetic energy. They collide more often and more forcefully, so more enzyme-substrate complexes form per second.",
-            "At the **optimum temperature** the rate is highest.",
-            "Above the optimum, vibrations break the hydrogen and ionic bonds that hold the tertiary structure. The active site changes shape and the substrate no longer fits: the enzyme is **denatured**.",
-            "Denaturation by heat is usually irreversible.",
-            "At low temperature the enzyme is not denatured. It has little kinetic energy, so few complexes form."
+          "type": "analogy",
+          "text": "Think of a shop with a few checkout tills. More customers keep the tills busier, until every till is in use. After that, more customers just queue. Only opening more tills speeds things up.",
+          "map": [
+            {
+              "emoji": "🛒",
+              "lead": "The tills",
+              "text": "are the **active sites**."
+            },
+            {
+              "emoji": "🧍",
+              "lead": "The customers",
+              "text": "are **substrate** molecules."
+            },
+            {
+              "emoji": "🚦",
+              "lead": "Every till busy",
+              "text": "is **saturation**: the rate can't rise any more. That top rate is **Vmax**."
+            }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Rate of reaction",
+              "meaning": "How much substrate is used, or product made, per unit time."
+            },
+            {
+              "term": "Optimum",
+              "meaning": "The temperature or pH at which the rate is highest."
+            },
+            {
+              "term": "Denatured",
+              "meaning": "The tertiary structure and active site have changed shape, so the substrate no longer fits."
+            },
+            {
+              "term": "Vmax",
+              "meaning": "The maximum rate, reached when every active site is occupied."
+            },
+            {
+              "term": "Inhibitor",
+              "meaning": "A molecule that reduces the rate of an enzyme reaction."
+            },
+            {
+              "term": "Buffer",
+              "meaning": "A solution that keeps the pH constant."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Every active site is in use. What happens if you add more substrate?",
+          "options": [
+            "The rate stays the same",
+            "The rate rises",
+            "The enzyme denatures"
+          ],
+          "answer": 0,
+          "right": "Right. The active sites are the limit, like every till being busy.",
+          "wrong": "Not quite. Can more customers be served if every till is busy?"
+        }
+      ]
+    },
+    {
+      "heading": "Temperature",
+      "stop": {
+        "emoji": "🌡️",
+        "word": "Faster, then broken"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why rate rises with temperature up to an optimum, then falls fast."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⬆️",
+              "lead": "Below the optimum:",
+              "text": "warmer molecules have more **kinetic energy**. Enzyme and substrate collide more often, so more enzyme-substrate complexes form per second."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "At the optimum:",
+              "text": "the rate is highest."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "Above the optimum:",
+              "text": "the enzyme vibrates so much that hydrogen and ionic bonds in its tertiary structure break. The active site changes shape and it is **denatured**."
+            },
+            {
+              "emoji": "🧊",
+              "lead": "In the cold:",
+              "text": "the enzyme is slow but **not denatured**. Warm it up and it works again."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Move the temperature and watch the active site and the rate."
         },
         {
           "type": "diagram",
@@ -55,46 +157,84 @@
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Rate rises with temperature up to the optimum.",
-            "Above the optimum the tertiary structure is lost and the enzyme is denatured.",
-            "Cold slows an enzyme but does not denature it."
+            {
+              "wrong": "Cold denatures enzymes",
+              "right": "Cold slows them. Only heat above the optimum denatures them"
+            },
+            {
+              "wrong": "High temperature kills the enzyme",
+              "right": "Enzymes aren't alive. Say they are denatured"
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes build the answer in a chain: more **kinetic energy**, more frequent collisions, more enzyme-substrate complexes. Give all three links."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does the rate fall above the optimum temperature?",
+          "options": [
+            "Bonds holding the tertiary structure break, so the active site changes shape",
+            "The molecules have less kinetic energy",
+            "The substrate is used up"
+          ],
+          "answer": 0,
+          "right": "Yes. The substrate no longer fits, so fewer complexes form.",
+          "wrong": "Not quite. Think about what heat does to the enzyme's shape."
         }
       ]
     },
     {
       "heading": "pH",
+      "stop": {
+        "emoji": "⚗️",
+        "word": "Charges on R groups"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Each enzyme has an optimum pH. Changes in pH change the charges on the R groups of the enzyme."
+          "text": "This stop covers why each enzyme has an optimum pH."
         },
         {
           "type": "list",
           "items": [
-            "Extra H⁺ or OH⁻ alters the charges on R groups in the active site, so the substrate is not attracted as well.",
-            "Ionic and hydrogen bonds that hold the tertiary structure break, so the active site changes shape and the enzyme is denatured.",
-            "Optimum pH differs: pepsin in the stomach works best at about pH 2, and amylase in saliva at about pH 7.",
-            "Investigations use **buffer solutions** to hold the pH constant."
+            "A change in pH changes the H⁺ concentration, which changes the **charges on R groups**.",
+            "Charged R groups in the active site may no longer attract the substrate.",
+            "Ionic and hydrogen bonds holding the tertiary structure break, so the active site changes shape. Far from the optimum, the enzyme is denatured.",
+            "Each enzyme suits where it works: pepsin in the stomach works best near pH 2, and salivary amylase near pH 7."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Each enzyme has an optimum pH.",
-            "Away from the optimum, bonds break and the active site is distorted."
-          ]
+          "type": "paragraph",
+          "text": "In an investigation, a **buffer** holds each tube at its pH, so pH can't drift as the reaction goes."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which bonds in an enzyme does a change in pH mainly affect?",
+          "options": [
+            "Ionic and hydrogen bonds",
+            "Peptide bonds",
+            "Glycosidic bonds"
+          ],
+          "answer": 0,
+          "right": "Right. They depend on charges, and pH changes charges.",
+          "wrong": "Not quite. Peptide bonds hold the primary structure and aren't broken by pH."
         }
       ]
     },
     {
       "heading": "Enzyme and substrate concentration",
+      "stop": {
+        "emoji": "📈",
+        "word": "Busy active sites"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "These two factors set how many active sites are available and how many are used."
+          "text": "This stop covers how the number of active sites, and the number of substrates to fill them, set the rate."
         },
         {
           "type": "diagram",
@@ -105,7 +245,11 @@
               "label": "Substrate concentration",
               "min": 0,
               "max": 10,
-              "ticks": [0, 5, 10]
+              "ticks": [
+                0,
+                5,
+                10
+              ]
             },
             "y": {
               "label": "Rate of reaction"
@@ -114,23 +258,157 @@
               {
                 "name": "Enzyme concentration × 1",
                 "points": [
-                  [0, 0],
-                  [1, 0.25],
-                  [2, 0.38],
-                  [4, 0.46],
-                  [7, 0.5],
-                  [10, 0.5]
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0.25
+                  ],
+                  [
+                    2,
+                    0.38
+                  ],
+                  [
+                    4,
+                    0.46
+                  ],
+                  [
+                    7,
+                    0.5
+                  ],
+                  [
+                    10,
+                    0.5
+                  ]
                 ]
               },
               {
                 "name": "Enzyme concentration × 2",
                 "points": [
-                  [0, 0],
-                  [1, 0.5],
-                  [2, 0.76],
-                  [4, 0.92],
-                  [7, 1],
-                  [10, 1]
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0.5
+                  ],
+                  [
+                    2,
+                    0.76
+                  ],
+                  [
+                    4,
+                    0.92
+                  ],
+                  [
+                    7,
+                    1
+                  ],
+                  [
+                    10,
+                    1
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📈",
+              "lead": "Low substrate:",
+              "text": "the rate rises steeply with substrate concentration. Many active sites are free, so each extra substrate forms a complex."
+            },
+            {
+              "emoji": "🟰",
+              "lead": "High substrate:",
+              "text": "every active site is occupied. The enzyme is **saturated** and the rate stays at Vmax."
+            },
+            {
+              "emoji": "➕",
+              "lead": "More enzyme:",
+              "text": "more active sites. With plenty of substrate, doubling the enzyme doubles the rate."
+            },
+            {
+              "emoji": "⛔",
+              "lead": "Limited substrate:",
+              "text": "adding more enzyme doesn't help, because there is no extra substrate to fill the new sites."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "On the plateau of a rate against substrate graph, what limits the rate?",
+          "options": [
+            "The number of active sites",
+            "The substrate concentration",
+            "The temperature only"
+          ],
+          "answer": 0,
+          "right": "Yes. More substrate can't help when every active site is in use.",
+          "wrong": "Not quite. Adding substrate no longer raises the rate here. So what does?"
+        }
+      ]
+    },
+    {
+      "heading": "Inhibitors",
+      "stop": {
+        "emoji": "🚧",
+        "word": "Blocking the site"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the two kinds of reversible inhibitor and how each slows an enzyme."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Competitive and non-competitive inhibitors compared.",
+            "items": [
+              "Competitive",
+              "Non-competitive"
+            ],
+            "rows": [
+              {
+                "feature": "Shape",
+                "values": [
+                  "Similar to the substrate",
+                  "Not like the substrate"
+                ]
+              },
+              {
+                "feature": "Binds to",
+                "values": [
+                  "The active site",
+                  "A site other than the active site"
+                ]
+              },
+              {
+                "feature": "Effect",
+                "values": [
+                  "Blocks the active site",
+                  "Changes the tertiary structure, so the active site changes shape"
+                ]
+              },
+              {
+                "feature": "More substrate",
+                "values": [
+                  "Reduces the inhibition",
+                  "Doesn't help"
+                ]
+              },
+              {
+                "feature": "Vmax",
+                "values": [
+                  "Still reached at high substrate",
+                  "Lowered"
                 ]
               }
             ]
@@ -139,203 +417,567 @@
         {
           "type": "list",
           "items": [
-            "**Substrate concentration**: at low concentration, rate rises steeply, because more substrate collides with active sites. At high concentration all active sites are occupied. The enzyme is saturated and the rate reaches a maximum, **Vmax**.",
-            "At the plateau, substrate concentration is no longer limiting. Enzyme concentration (or temperature or pH) is.",
-            "**Enzyme concentration**: with plenty of substrate, rate is proportional to enzyme concentration, because there are more active sites.",
-            "If substrate is limited, adding more enzyme does not increase the rate."
+            "Raise the **inhibitor concentration** and the rate falls further: more active sites are blocked or changed.",
+            "A competitive inhibitor and the substrate compete for the same sites. At high substrate, substrate wins most of the collisions."
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "A sorting activity. Statements are sorted into competitive and non-competitive inhibition.",
+            "prompt": "Sort each into the kind of inhibitor it describes.",
+            "groups": [
+              "Competitive",
+              "Non-competitive"
+            ],
+            "items": [
+              {
+                "text": "Similar shape to the substrate",
+                "group": 0
+              },
+              {
+                "text": "Binds to the active site",
+                "group": 0
+              },
+              {
+                "text": "Overcome by adding more substrate",
+                "group": 0
+              },
+              {
+                "text": "Binds away from the active site",
+                "group": 1
+              },
+              {
+                "text": "Changes the shape of the active site",
+                "group": 1
+              },
+              {
+                "text": "Lowers Vmax",
+                "group": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Rate rises with substrate concentration, then levels off at Vmax.",
-            "Doubling enzyme concentration doubles the maximum rate if substrate is in excess."
+            {
+              "wrong": "A non-competitive inhibitor binds to the active site",
+              "right": "It binds elsewhere and changes the active site's shape"
+            },
+            {
+              "wrong": "The inhibitor stops the reaction",
+              "right": "It slows it: fewer enzyme-substrate complexes form"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Adding lots of substrate brings the rate back up. Which inhibitor is present?",
+          "options": [
+            "Competitive",
+            "Non-competitive"
+          ],
+          "answer": 0,
+          "right": "Right. The substrate outcompetes the inhibitor for the active sites.",
+          "wrong": "Not quite. Which kind is competing with the substrate for the same site?"
         }
       ]
     },
     {
-      "heading": "Inhibitors",
+      "heading": "Investigating rate",
+      "stop": {
+        "emoji": "🔬",
+        "word": "Measure the rate"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An inhibitor reduces the rate of an enzyme-controlled reaction. Reversible inhibitors are of two kinds."
+          "text": "This stop covers how to investigate one factor, and how to work out a rate."
         },
         {
-          "type": "table",
-          "columns": ["Feature", "Competitive inhibitor", "Non-competitive inhibitor"],
-          "rows": [
-            ["Shape", "Similar to the substrate", "Not like the substrate"],
-            ["Where it binds", "The active site", "Another site on the enzyme"],
-            [
-              "Effect on the enzyme",
-              "Blocks the active site, so the substrate cannot bind",
-              "Changes the tertiary structure, so the active site no longer fits the substrate"
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Choose",
+              "text": "Pick one factor and at least **five values** of it, such as five pH buffers."
+            },
+            {
+              "lead": "Control",
+              "text": "Keep everything else the same: volumes and concentrations of enzyme and substrate, temperature in a water bath, pH with a buffer."
+            },
+            {
+              "lead": "Equilibrate",
+              "text": "Put the enzyme and substrate in the water bath **separately** first.",
+              "why": "So the reaction starts at the right temperature."
+            },
+            {
+              "lead": "Measure",
+              "text": "Mix, then measure product made or substrate used over time, such as oxygen from catalase."
+            },
+            {
+              "lead": "Control tube",
+              "text": "Repeat with **boiled enzyme**, or water, in place of enzyme.",
+              "why": "It shows the change is caused by the enzyme."
+            },
+            {
+              "lead": "Repeat",
+              "text": "Do each value at least three times and find the mean."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Working out a rate"
+        },
+        {
+          "type": "fraction",
+          "lhs": "Rate",
+          "top": "amount of product made",
+          "bottom": "time taken"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "In the first 30 s, 5.3 cm³ of oxygen is collected.",
+            "Rate = 5.3 ÷ 30 = 0.18 cm³/s.",
+            "For a timed colour change, use rate = 1 ÷ time: a 40 s change gives 1 ÷ 40 = 0.025 s⁻¹."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the initial rate of a reaction from a volume of gas and a time.",
+            "question": "Catalase releases {v} cm³ of oxygen in the first {t} s. Calculate the initial rate in cm³/s.",
+            "variables": [
+              {
+                "id": "v",
+                "min": 2,
+                "max": 9,
+                "step": 0.5
+              },
+              {
+                "id": "t",
+                "min": 20,
+                "max": 60,
+                "step": 10
+              }
             ],
-            [
-              "Effect of more substrate",
-              "Reduces the inhibition, because the substrate outcompetes the inhibitor",
-              "Does not remove the inhibition"
-            ],
-            ["Effect on maximum rate", "Same Vmax can still be reached", "Vmax is lowered"]
-          ]
+            "answer": {
+              "formula": "v / t",
+              "unit": "cm³/s",
+              "decimals": 2,
+              "tolerance_percent": 3
+            },
+            "working": [
+              "Rate = volume of oxygen ÷ time.",
+              "Rate = {v} ÷ {t} = {answer} cm³/s."
+            ]
+          }
         },
         {
-          "type": "list",
-          "items": [
-            "A higher concentration of inhibitor gives a greater reduction in rate.",
-            "A **reversible** inhibitor binds weakly and can leave the enzyme, so its effect can be reduced."
-          ]
+          "type": "tip",
+          "text": "Give the unit with a rate, such as cm³/s. Mark schemes hold back a mark without one."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Competitive inhibitors compete with the substrate for the active site.",
-            "Non-competitive inhibitors bind elsewhere and alter the active site.",
-            "More substrate overcomes competitive inhibition only."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Investigating the rate of an enzyme-controlled reaction",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "To investigate one variable, change it and keep all the others the same."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Measure rate as product formed ÷ time, or as 1 ÷ time for a colour change such as the disappearance of starch with iodine.",
-            "Control temperature with a water bath, pH with a buffer, and the concentrations and volumes of enzyme and substrate.",
-            "Use a range of at least five values of the independent variable, and repeat to find a mean.",
-            "Prepare a range of concentrations by serial dilution.",
-            "Examples: oxygen from catalase and hydrogen peroxide; disappearance of starch with amylase; clearing of milk by protease."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Change one variable and control the rest.",
-            "Rate = amount of product ÷ time, or 1 ÷ time."
-          ]
+          "type": "quick-check",
+          "q": "Why do a tube with boiled enzyme?",
+          "options": [
+            "To show the change is caused by the enzyme",
+            "To find the optimum",
+            "To speed up the reaction"
+          ],
+          "answer": 0,
+          "right": "Yes. Boiled enzyme is denatured, so any change in that tube isn't the enzyme's work.",
+          "wrong": "Not quite. What does a denatured enzyme do?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why the rate of an enzyme-controlled reaction falls at temperatures above the optimum.",
-      "a": "Hydrogen and ionic bonds in the tertiary structure break. The active site changes shape, so the substrate no longer fits and fewer enzyme-substrate complexes form. The enzyme is denatured.",
-      "marks": 3
+      "q": "Explain why raising the temperature from 20 °C to 30 °C increases the rate of an enzyme reaction.",
+      "a": "Molecules have more kinetic energy, so enzyme and substrate collide more often and more enzyme-substrate complexes form.",
+      "marks": 3,
+      "points": [
+        "More **kinetic energy**.",
+        "More frequent **collisions** between enzyme and substrate.",
+        "More **enzyme-substrate complexes** form."
+      ]
     },
     {
-      "q": "The rate of an enzyme reaction levels off as substrate concentration increases. Explain why.",
-      "a": "All the active sites are occupied by substrate (the enzyme is saturated), so extra substrate cannot increase the rate. Enzyme concentration has become limiting.",
-      "marks": 2
+      "q": "Explain how a pH far from the optimum reduces enzyme activity.",
+      "a": "It changes the charges on R groups, breaking ionic and hydrogen bonds in the tertiary structure. The active site changes shape, so the substrate no longer fits.",
+      "marks": 3,
+      "points": [
+        "The **charges on R groups** change.",
+        "**Ionic** and **hydrogen bonds** in the tertiary structure break.",
+        "The active site changes shape, so fewer complexes form."
+      ]
     },
     {
-      "q": "Distinguish between competitive and non-competitive inhibition and say how each is affected by raising substrate concentration.",
-      "a": "A competitive inhibitor is similar in shape to the substrate and binds to the active site, so the substrate cannot bind. More substrate reduces the inhibition. A non-competitive inhibitor binds elsewhere and changes the shape of the active site. More substrate does not remove the inhibition.",
-      "marks": 4
+      "q": "State how a non-competitive inhibitor reduces the rate of an enzyme reaction.",
+      "a": "It binds to the enzyme away from the active site, changing the tertiary structure, so the active site is no longer complementary to the substrate.",
+      "marks": 2,
+      "points": [
+        "Binds at a site **other than the active site**.",
+        "The active site changes shape and is no longer **complementary**."
+      ]
+    },
+    {
+      "q": "In 40 s, an enzyme produced 6.0 cm³ of gas. Calculate the rate.",
+      "a": "6.0 ÷ 40 = 0.15 cm³/s.",
+      "marks": 2,
+      "points": [
+        "6.0 ÷ 40.",
+        "**0.15 cm³/s**, with the unit."
+      ]
+    },
+    {
+      "q": "Why must the substrate and enzyme be kept in the water bath separately before mixing?",
+      "a": "So both reach the test temperature first, and the reaction happens at that temperature from the start.",
+      "marks": 1,
+      "points": [
+        "So they reach the **set temperature** before the reaction starts."
+      ]
     }
   ],
   "boards": {
+    "aqa_alevel": {
+      "spec_codes": [
+        "AQA 3.1.4.2 RP1",
+        "AQA 3.1.4.2c"
+      ],
+      "worked_example": {
+        "exemplar_id": "6dc443bf-5715-43e7-b5cf-67693d005ed7",
+        "source": "AQA jun 2019, Paper 1, Q01.1",
+        "question": "**Describe how a non-competitive inhibitor can reduce the rate of an enzyme-controlled reaction.**",
+        "marks": 3,
+        "think": [
+          "Where does it bind? **Not** the active site.",
+          "What does that do to the enzyme's shape?",
+          "So what can't the substrate do any more?"
+        ],
+        "answer_points": [
+          "It attaches to the enzyme at a site **other than the active site**.",
+          "It changes the **tertiary structure**, so the active site changes shape.",
+          "The active site is no longer **complementary**, so fewer enzyme-substrate complexes form."
+        ],
+        "tip": "\"Allosteric site\" or \"inhibitor site\" is accepted for the first mark."
+      }
+    },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 5.16"],
+      "spec_codes": [
+        "EDEX 5.16"
+      ],
+      "worked_example": {
+        "exemplar_id": "58af34c2-bfe1-4624-985a-6e24d0f9aba4",
+        "source": "EDEXCEL jun 2018, Paper 1, Q2(a)(iii)",
+        "question": "One method of estimating the time of death is to determine the age of blowfly maggots on a dead body.\n\n**Explain the effect of temperature on the rate of growth of blowfly maggots.**",
+        "marks": 3,
+        "think": [
+          "Growth depends on metabolism, and metabolism on **enzymes**.",
+          "Temperature changes the **kinetic energy** of molecules.",
+          "That changes how often enzyme and substrate **collide**."
+        ],
+        "answer_points": [
+          "Temperature affects the **enzymes** of the maggots' metabolism.",
+          "A rise in temperature increases **kinetic energy**.",
+          "So there are more frequent **collisions** between enzyme and substrate, and more enzyme-substrate complexes."
+        ],
+        "tip": "The same chain told for a fall in temperature is accepted too."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Temperature and living things",
+          "stop": {
+            "emoji": "🌍",
+            "word": "Plants, animals, microbes"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Temperature and its impact on organisms"
+              "type": "paragraph",
+              "text": "Your course also asks how the effect of temperature on enzymes shows up in whole organisms."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "**Plants**: photosynthesis and growth speed up as temperature rises towards the optimum. High temperatures denature enzymes, so growth slows and leaves can be damaged.",
-                "**Animals**: mammals and birds keep a constant body temperature near the optimum for their enzymes. A high fever can denature enzymes. In ectotherms, activity falls in the cold.",
-                "**Microorganisms**: different species have different optima. Thermophilic bacteria live in hot springs, with enzymes that are stable at high temperatures. Psychrophilic species grow in the cold.",
-                "Cooling slows microbial enzymes, which preserves food. Cooking denatures them."
+                {
+                  "emoji": "🌱",
+                  "lead": "Plants:",
+                  "text": "photosynthesis and growth speed up as it warms towards the enzymes' optimum. Too hot, and enzymes such as rubisco denature, so growth slows."
+                },
+                {
+                  "emoji": "🦎",
+                  "lead": "Animals:",
+                  "text": "mammals and birds keep their bodies near the optimum for their enzymes. In reptiles and fish, metabolism slows as the surroundings cool."
+                },
+                {
+                  "emoji": "🦠",
+                  "lead": "Microorganisms:",
+                  "text": "each species has its own optimum. Bacteria in hot springs have enzymes that stay stable at high temperatures."
+                },
+                {
+                  "emoji": "🧊",
+                  "lead": "Food:",
+                  "text": "a fridge slows microbes' enzymes, so food keeps longer. Cooking denatures them."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does lowering body temperature slow metabolism?",
+              "options": [
+                "Enzymes have less kinetic energy, so fewer complexes form",
+                "Enzymes are denatured by cold",
+                "Substrates are used up"
+              ],
+              "answer": 0,
+              "right": "Right. Metabolism is enzyme reactions, and they slow in the cold.",
+              "wrong": "Not quite. Does cold denature an enzyme?"
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 3.2.1", "CAIE 3.2.2", "CAIE 3.2.3"],
+      "spec_codes": [
+        "CAIE 3.2.1",
+        "CAIE 3.2.2",
+        "CAIE 3.2.3"
+      ],
+      "worked_example": {
+        "exemplar_id": "37599c5b-f7e0-41c2-bd3a-e56e12e18153",
+        "source": "CAMBRIDGE mar 2025, Paper 22, Q5(c)",
+        "question": "RNA polymerase is composed of several polypeptides that move together and change shape as the enzyme performs its functions.\n\nThe death cap mushroom, Amanita phalloides, produces a toxin called alpha-amanitin, which binds to RNA polymerase at a site other than the active site. Alpha-amanitin reduces the activity of RNA polymerase.\n\n**Use the information provided to suggest how alpha-amanitin reduces the activity of RNA polymerase.**",
+        "marks": 3,
+        "think": [
+          "It binds **away from the active site**: name the kind of inhibition.",
+          "What does binding do to the **active site**?",
+          "The enzyme must move and change shape to work. What if it can't?"
+        ],
+        "answer_points": [
+          "It is a **non-competitive inhibitor**.",
+          "Binding **changes the shape of the active site**.",
+          "So the active site is no longer complementary: **fewer enzyme-substrate complexes** form.",
+          "It stops the polypeptides moving, so the enzyme can't change shape as it works."
+        ],
+        "tip": "Use the stem. The enzyme's need to change shape is in the question for a reason, and it earns a mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Vmax and Km",
+          "stop": {
+            "emoji": "📐",
+            "word": "Half the top speed"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Vmax and the Michaelis–Menten constant"
+              "type": "paragraph",
+              "text": "Your course also asks how Vmax gives the Michaelis–Menten constant, Km, and what Km tells you."
             },
             {
               "type": "definitions",
               "items": [
                 {
-                  "term": "Vmax",
-                  "meaning": "The maximum rate of reaction, reached when every active site is occupied."
-                },
-                {
                   "term": "Km",
-                  "meaning": "The Michaelis–Menten constant: the substrate concentration at which the rate is half of Vmax."
+                  "meaning": "The substrate concentration at which the rate is half of Vmax."
                 }
               ]
             },
             {
-              "type": "steps",
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Reading Km from a graph",
+                "alt": "Rate against substrate concentration from 0 to 10 mmol/dm³. Without an inhibitor the curve rises to 5.0 a.u. at 1.0 mmol/dm³ and levels off towards 10 a.u. With a competitive inhibitor it rises more slowly, reaching 5.0 a.u. at 3.0 mmol/dm³.",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": {
+                    "title": "substrate in mmol/dm³",
+                    "min": 0,
+                    "max": 10,
+                    "step": 2
+                  },
+                  "y": {
+                    "title": "rate in a.u.",
+                    "min": 0,
+                    "max": 10,
+                    "step": 2
+                  },
+                  "curve": true,
+                  "series": [
+                    {
+                      "name": "no inhibitor",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0.5,
+                          3.33
+                        ],
+                        [
+                          1,
+                          5.0
+                        ],
+                        [
+                          2,
+                          6.67
+                        ],
+                        [
+                          4,
+                          8.0
+                        ],
+                        [
+                          6,
+                          8.57
+                        ],
+                        [
+                          8,
+                          8.89
+                        ],
+                        [
+                          10,
+                          9.09
+                        ]
+                      ]
+                    },
+                    {
+                      "name": "with inhibitor",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0.5,
+                          1.43
+                        ],
+                        [
+                          1,
+                          2.5
+                        ],
+                        [
+                          2,
+                          4.0
+                        ],
+                        [
+                          4,
+                          5.71
+                        ],
+                        [
+                          6,
+                          6.67
+                        ],
+                        [
+                          8,
+                          7.27
+                        ],
+                        [
+                          10,
+                          7.69
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Without the inhibitor, the curve levels towards Vmax = 10 a.u.",
+                "Half of Vmax: 10 ÷ 2 = 5.0 a.u.",
+                "Read across at 5.0 a.u. and down: Km = 1.0 mmol/dm³.",
+                "With the competitive inhibitor, the rate reaches 5.0 a.u. only at 3.0 mmol/dm³, so Km rises to 3.0 mmol/dm³."
+              ]
+            },
+            {
+              "type": "rows",
               "items": [
                 {
-                  "lead": "Find Vmax.",
-                  "text": "Read the maximum rate from the plateau of the graph of rate against substrate concentration."
+                  "emoji": "🧲",
+                  "lead": "Low Km:",
+                  "text": "half speed at low substrate concentration, so a **high affinity** for the substrate."
                 },
                 {
-                  "lead": "Halve it.",
-                  "text": "Find the rate that is ½ Vmax."
+                  "emoji": "🪶",
+                  "lead": "High Km:",
+                  "text": "lots of substrate needed, so a **low affinity**."
                 },
                 {
-                  "lead": "Read across.",
-                  "text": "The substrate concentration at that rate is Km."
+                  "emoji": "🚧",
+                  "lead": "Inhibitors:",
+                  "text": "a competitive inhibitor raises Km and leaves Vmax the same. A non-competitive inhibitor lowers Vmax."
                 }
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "A **low Km** means the enzyme reaches half its maximum rate at a low substrate concentration. It has a high affinity for its substrate.",
-                "A **high Km** means a lot of substrate is needed. The enzyme has a low affinity.",
-                "Km allows the affinity of different enzymes for their substrates to be compared.",
-                "A competitive inhibitor raises Km but leaves Vmax unchanged. A non-competitive inhibitor lowers Vmax."
-              ]
+              "type": "quick-check",
+              "q": "Enzyme X has a Km of 0.5 mmol/dm³ and enzyme Y a Km of 4.0 mmol/dm³. Which has the higher affinity for its substrate?",
+              "options": [
+                "X",
+                "Y"
+              ],
+              "answer": 0,
+              "right": "Right. X reaches half its top speed with far less substrate.",
+              "wrong": "Not quite. Does a low Km need more or less substrate to reach half speed?"
             }
           ]
         }
       ]
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 2.1.4d", "OCR 2.1.4e", "OCR 2.1.4f"],
+      "spec_codes": [
+        "OCR 2.1.4d",
+        "OCR 2.1.4e",
+        "OCR 2.1.4f"
+      ],
+      "worked_example": {
+        "exemplar_id": "13d6d545-c11f-4cc3-8e25-ed3443b4ea3c",
+        "source": "OCR jun 2023, Paper 3, Q2(d)(i)",
+        "question": "Vitamins are molecules that are consumed in the diet of animals and have essential roles in the body. Vitamin C affects the activity of enzymes in different ways.\n\nVitamin C acts as a coenzyme for several enzymes in the synthesis of collagen.\n\n**Outline the role of coenzymes in biological reactions.**",
+        "marks": 2,
+        "think": [
+          "A coenzyme is a helper, so say it **assists the enzyme**.",
+          "Say how it is attached: **not permanently**.",
+          "If there's room, give how it helps, such as letting the substrate bind."
+        ],
+        "answer_points": [
+          "It **assists** the enzyme to catalyse the reaction.",
+          "It binds **temporarily**, not permanently, to the enzyme.",
+          "For example, it helps the substrate bind to the **active site**."
+        ],
+        "tip": "Saying how a coenzyme helps, such as letting the substrate bind, earns a mark of its own."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Q₁₀, cofactors and more inhibitors",
+          "stop": {
+            "emoji": "🧰",
+            "word": "Helpers and blockers"
+          },
           "blocks": [
             {
+              "type": "paragraph",
+              "text": "Your course also asks for the temperature coefficient, the helpers some enzymes need, and two more kinds of inhibition."
+            },
+            {
               "type": "subheading",
-              "text": "Temperature coefficient"
+              "text": "The temperature coefficient"
             },
             {
               "type": "equation",
-              "label": "Temperature coefficient (Q₁₀)",
+              "label": "Temperature coefficient",
               "formula": "Q₁₀ = R₂ ÷ R₁",
               "arrows": [
                 {
                   "point": "R₂",
-                  "label": "Rate at a temperature 10 °C higher"
+                  "label": "Rate at 10 °C higher"
                 },
                 {
                   "point": "R₁",
@@ -344,46 +986,108 @@
               ]
             },
             {
-              "type": "paragraph",
-              "text": "A Q₁₀ of 2 means the rate doubles for a 10 °C rise. It applies only below the optimum."
+              "type": "worked",
+              "items": [
+                "The rate is 0.15 cm³/s at 20 °C and 0.45 cm³/s at 30 °C.",
+                "Q₁₀ = 0.45 ÷ 0.15 = 3.",
+                "So the rate triples for a 10 °C rise. For most enzymes, Q₁₀ is about 2 below the optimum."
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Calculate a temperature coefficient from two rates 10 °C apart.",
+                "question": "An enzyme reaction goes at {r1} cm³/min at 25 °C and {r2} cm³/min at 35 °C. Calculate Q₁₀.",
+                "variables": [
+                  {
+                    "id": "r1",
+                    "min": 1.0,
+                    "max": 2.0,
+                    "step": 0.1
+                  },
+                  {
+                    "id": "r2",
+                    "min": 2.2,
+                    "max": 4.0,
+                    "step": 0.2
+                  }
+                ],
+                "answer": {
+                  "formula": "r2 / r1",
+                  "decimals": 1,
+                  "tolerance_percent": 3
+                },
+                "working": [
+                  "Q₁₀ = rate at the higher temperature ÷ rate at the lower.",
+                  "Q₁₀ = {r2} ÷ {r1} = {answer}."
+                ]
+              }
             },
             {
               "type": "subheading",
               "text": "Cofactors and coenzymes"
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Some enzymes need a non-protein helper to work.",
-                "A **cofactor** is an inorganic ion. Chloride ions are a cofactor for amylase.",
-                "A **coenzyme** is an organic molecule. Many coenzymes are made from vitamins, for example NAD from niacin.",
-                "Without the cofactor or coenzyme the active site cannot bind the substrate properly."
+                {
+                  "emoji": "🧩",
+                  "lead": "Cofactor:",
+                  "text": "any non-protein substance an enzyme needs to work. Some are inorganic ions: **chloride ions** are a cofactor for amylase."
+                },
+                {
+                  "emoji": "💊",
+                  "lead": "Coenzyme:",
+                  "text": "an organic cofactor that binds **temporarily** and helps the substrate bind or react. Many are made from **vitamins**: NAD comes from niacin."
+                },
+                {
+                  "emoji": "📎",
+                  "lead": "Prosthetic group:",
+                  "text": "a cofactor bound **permanently**, such as the haem in catalase."
+                }
               ]
             },
             {
               "type": "subheading",
-              "text": "Further types of inhibition"
+              "text": "Two more kinds of inhibition"
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "**Irreversible inhibitors** bind permanently, often by a covalent bond, and the enzyme cannot recover. Adding substrate does not help.",
-                "**End-product inhibition**: the product of a pathway inhibits an earlier enzyme in that pathway. As product builds up, its production slows, which is negative feedback.",
-                "A serial dilution is a good way to make a range of enzyme or substrate concentrations."
+                {
+                  "emoji": "🔒",
+                  "lead": "Non-reversible inhibitors",
+                  "text": "bind permanently, often by covalent bonds. The enzyme never recovers, and adding substrate doesn't help."
+                },
+                {
+                  "emoji": "🔁",
+                  "lead": "End-product inhibition:",
+                  "text": "the last product of a pathway inhibits an enzyme early in it. As product builds up, less is made, so the amount stays steady."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "What is the difference between a coenzyme and a prosthetic group?",
+              "options": [
+                "A coenzyme binds temporarily; a prosthetic group is bound permanently",
+                "A coenzyme is inorganic",
+                "A prosthetic group is a protein"
+              ],
+              "answer": 0,
+              "right": "Yes. Both are non-protein helpers. The difference is how tightly they are held.",
+              "wrong": "Not quite. Neither is a protein. Think about how long each stays attached."
             }
           ]
         }
       ]
-    },
-    "aqa_alevel": {
-      "spec_codes": ["AQA 3.1.4.2 RP1", "AQA 3.1.4.2c"]
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "24526010-6df5-4159-bee2-a8686440fdf0",
       "3b9bbc17-dcd7-4b26-bebc-bddcee7df66f",
@@ -394,8 +1098,11 @@
       "44d2734c-eeaa-4148-a29a-3418f376f0e0",
       "e603c3da-199d-461a-883e-425b97a1b2fe"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "6dc443bf-5715-43e7-b5cf-67693d005ed7",
+      "58af34c2-bfe1-4624-985a-6e24d0f9aba4",
+      "37599c5b-f7e0-41c2-bd3a-e56e12e18153",
+      "13d6d545-c11f-4cc3-8e25-ed3443b4ea3c"
+    ]
   }
 }
