@@ -3,268 +3,507 @@
   "concept_id": "abio-034",
   "subject": "biology",
   "title": "Antibiotics and medicines",
-  "key_idea": "Antibiotics kill bacteria or stop them growing, and do not affect viruses. Using them selects for resistant bacteria, which is a growing problem, especially in hospitals. New medicines come from living organisms and are tested in stages to show they are safe and work.",
+  "key_idea": "**Antibiotics** kill bacteria or stop them growing by hitting structures human cells lack, so they do nothing to viruses. Using them is a **selection pressure**: resistant bacteria survive and multiply. Careful prescribing and hospital hygiene slow resistance, and new medicines come from many organisms and are tested in stages.",
   "sections": [
     {
-      "heading": "How antibiotics work",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Antibiotics are chemicals that kill or stop the growth of bacteria without harming human cells. They act on features bacteria have and human cells lack."
+          "text": "Before antibiotics, a cut or a chest infection could kill you. Antibiotics changed that, but bacteria evolve. Each time we use an antibiotic, we help any bacteria that can survive it. This note covers how antibiotics work, how resistance spreads, and how we fight back."
         },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Bactericidal",
-              "meaning": "An antibiotic that kills bacteria."
-            },
-            {
-              "term": "Bacteriostatic",
-              "meaning": "An antibiotic that stops bacteria growing or reproducing. The immune system then clears them."
-            }
+            { "term": "Antibiotic", "meaning": "A chemical that kills bacteria or stops them growing, without harming the patient's cells." },
+            { "term": "Antibiotic resistance", "meaning": "When bacteria can survive a dose of an antibiotic that would once have killed them or stopped their growth." },
+            { "term": "Selection pressure", "meaning": "Something in the environment that lets some individuals survive and reproduce better than others." },
+            { "term": "Plasmid", "meaning": "A small loop of DNA in a bacterium, separate from its main DNA, that can be passed to other bacteria." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Penicillin"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Bacterial cell walls contain peptidoglycan. Enzymes join the peptidoglycan chains together as the wall is built.",
-            "Penicillin blocks the enzyme that forms these cross-links.",
-            "The wall is weak in growing cells. Water enters by osmosis, and the cell swells and bursts (lysis).",
-            "Penicillin is therefore bactericidal, and works only on growing bacteria."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Why antibiotics do not affect viruses"
-        },
-        {
-          "type": "list",
-          "items": [
-            "A virus has no cell wall and no metabolism of its own, so there is nothing for these antibiotics to attack.",
-            "A virus reproduces inside host cells using host enzymes and ribosomes.",
-            "Antibiotics that block bacterial processes therefore do not harm viruses."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Penicillin stops cell wall synthesis, so bacteria burst by osmosis.",
-            "Bactericidal antibiotics kill; bacteriostatic antibiotics stop growth.",
-            "Antibiotics do not work on viruses."
-          ]
+          "type": "quick-check",
+          "q": "A patient has a cold, caused by a virus. Will an antibiotic help?",
+          "options": ["No, antibiotics don't affect viruses", "Yes, it kills the virus", "Yes, it stops the virus dividing"],
+          "answer": 0,
+          "right": "Right. Antibiotics act on bacteria only.",
+          "wrong": "Not quite. Which kind of microorganism do antibiotics act on?"
         }
       ]
     },
     {
-      "heading": "Antibiotic resistance",
+      "heading": "How antibiotics work",
+      "stop": { "emoji": "🦠", "word": "Hit what bacteria have" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Resistance happens when bacteria evolve the ability to survive an antibiotic."
+          "text": "This stop covers what antibiotics attack. Each one targets a structure or enzyme that bacteria have and human cells don't, so it harms the bacteria and not you."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧱", "lead": "Cell wall:", "text": "bacterial walls are made of **peptidoglycan** (murein). Penicillin stops the wall being built, so growing bacteria burst. Human cells have no wall." },
+            { "emoji": "🏭", "lead": "70S ribosomes:", "text": "some antibiotics bind bacterial ribosomes, so translation stops and no proteins are made. Human ribosomes are 80S, a different shape." },
+            { "emoji": "🧬", "lead": "Bacterial enzymes:", "text": "some block enzymes such as bacterial RNA polymerase, so transcription stops." }
+          ]
+        },
+        { "type": "subheading", "text": "Kill or hold back" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Bactericidal", "meaning": "Kills bacteria, for example by destroying the cell wall so the cell bursts. Penicillin is one." },
+            { "term": "Bacteriostatic", "meaning": "Stops bacteria growing and dividing, for example by blocking protein synthesis. The immune system then clears them. Tetracycline is one." }
+          ]
+        },
+        { "type": "subheading", "text": "Why viruses are untouched" },
+        {
+          "type": "list",
+          "items": [
+            "A virus has no cell wall, no ribosomes and no metabolism of its own.",
+            "It copies itself inside a host cell, using the host's enzymes and ribosomes.",
+            "So there is nothing in a virus for an antibiotic to hit."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Antibiotics kill viruses", "right": "They act only on bacteria. A virus has no target for them" },
+            { "wrong": "Bacteriostatic drugs kill bacteria slowly", "right": "They stop growth. The immune system does the killing" },
+            { "wrong": "Penicillin kills bacteria that aren't growing", "right": "It only works while bacteria are building new wall" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An antibiotic binds to 70S ribosomes. What kind of antibiotic is it most likely to be?",
+          "options": ["Bacteriostatic: no new proteins, so no growth", "Bactericidal: the wall bursts", "Antiviral: it blocks virus ribosomes"],
+          "answer": 0,
+          "right": "Right. Without new proteins the bacteria can't grow or divide.",
+          "wrong": "Not quite. What do ribosomes make?"
+        }
+      ]
+    },
+    {
+      "heading": "How resistance evolves",
+      "stop": { "emoji": "🧬", "word": "Survivors take over" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how a population of bacteria becomes resistant. The antibiotic does not cause the change. It kills the bacteria that lack it, so **natural selection** favours the few that already have it."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "Put the stages by which antibiotic resistance spreads in order.",
-            "prompt": "Put the stages in the right order.",
+            "alt": "Put the stages by which a bacterial population becomes resistant in order.",
+            "prompt": "Put the stages of resistance evolving in order.",
             "steps": [
-              "A random mutation gives one bacterium resistance to an antibiotic.",
-              "The antibiotic is used and kills non-resistant bacteria.",
-              "The resistant bacterium survives and has less competition.",
-              "It reproduces, and passes the resistance gene to its offspring.",
-              "Resistance can also pass to other bacteria on plasmids.",
-              "The population becomes mostly resistant."
+              "A random mutation gives one bacterium an allele for resistance",
+              "The antibiotic is used and kills or stops the bacteria without it",
+              "The resistant bacteria survive, with less competition",
+              "They divide and pass the allele to their offspring",
+              "The allele also spreads to other bacteria on plasmids",
+              "Over many generations the proportion of resistant bacteria rises"
             ]
           }
         },
         {
-          "type": "paragraph",
-          "text": "Resistance has serious consequences."
+          "type": "rows",
+          "items": [
+            { "emoji": "✂️", "lead": "Destroy the drug:", "text": "the bacterium makes an enzyme that breaks the antibiotic down." },
+            { "emoji": "⛔", "lead": "Keep it out:", "text": "a change in the membrane lets less of the drug in." },
+            { "emoji": "⛽", "lead": "Pump it out:", "text": "pump proteins in the membrane remove the drug as fast as it enters." },
+            { "emoji": "🎯", "lead": "Change the target:", "text": "a mutation changes the target's shape, so the drug no longer binds." }
+          ]
         },
         {
           "type": "list",
           "items": [
-            "Infections that were easy to treat become hard or impossible to treat.",
-            "Patients stay ill longer, and may die.",
-            "Treatment costs more, and operations and cancer treatments become riskier.",
-            "Multi-drug-resistant bacteria such as MRSA and some strains of TB spread between people."
+            "A bacterium has one copy of its main DNA, so a new allele is **expressed** at once.",
+            "Bacteria can pass plasmids to each other by **conjugation**, even between species, so one resistance gene spreads fast.",
+            "Bacteria divide every 20 minutes or so in good conditions, so a resistant strain builds up quickly."
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Resistance can be slowed."
-        },
-        {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Prescribe antibiotics only when they are needed, and never for viral infections.",
-            "Patients should complete the whole course.",
-            "Use a narrow-spectrum antibiotic aimed at the cause where possible.",
-            "Limit use in farming, and develop new antibiotics.",
-            "Use good hygiene to prevent infections in the first place."
+            { "wrong": "The antibiotic makes bacteria mutate", "right": "The mutation was already there. The antibiotic selects it" },
+            { "wrong": "The bacteria become immune", "right": "Bacteria have no immune system. They become resistant" },
+            { "wrong": "Each bacterium gets more resistant over time", "right": "The proportion of resistant bacteria in the population rises" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Resistance is natural selection acting on bacteria.",
-            "Overuse and not completing courses increase resistance."
+          "type": "tip",
+          "text": "Mark schemes give no credit for bacteria being **immune**. One also ignores a rise in the number of resistant bacteria: say the **proportion** rises, and call the antibiotic a **selection pressure**."
+        },
+        { "type": "subheading", "text": "How fast a resistant strain grows" },
+        {
+          "type": "equation",
+          "label": "Bacteria after a number of generations",
+          "formula": "N = N₀ × 2ⁿ",
+          "arrows": [
+            { "point": "N₀", "label": "Bacteria at the start" },
+            { "point": "ⁿ", "label": "Number of generations" },
+            { "point": "N", "in": "N =", "label": "Bacteria at the end" }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "One resistant bacterium divides every 20 minutes. How many bacteria are there after 3 hours?",
+            "3 hours = 3 × 60 = 180 minutes.",
+            "Generations = 180 ÷ 20 = 9.",
+            "N = 1 × 2⁹ = 512 bacteria."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out how many bacteria one resistant cell gives after a time, with new numbers each time.",
+            "question": "One resistant bacterium divides every {g} minutes, and every cell keeps dividing. How many bacteria are there after {t} hours?",
+            "variables": [
+              { "id": "t", "min": 2, "max": 8, "step": 2 },
+              { "id": "g", "min": 20, "max": 60, "step": 20 }
+            ],
+            "answer": { "formula": "2^(t*60/g)", "unit": "bacteria", "decimals": 0 },
+            "working": [
+              "Generations = {t} × 60 ÷ {g}",
+              "N = 1 × 2 to the power of the generations = {answer} bacteria"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does a resistance allele on a plasmid spread faster than one on the main DNA?",
+          "options": ["Plasmids can pass between bacteria, even of other species", "Plasmids mutate more slowly", "Plasmids make the bacteria divide faster"],
+          "answer": 0,
+          "right": "Right. Conjugation hands the allele sideways, not only to offspring.",
+          "wrong": "Not quite. How else can a bacterium get a gene, apart from its parent?"
         }
       ]
     },
     {
-      "heading": "Hospital-acquired infections",
+      "heading": "Why resistance matters",
+      "stop": { "emoji": "🚨", "word": "Harder to treat" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Hospitals bring together sick patients, antibiotics and many bacteria, so infections spread easily."
+          "text": "This stop covers what resistance does to us, and the steps that slow it down."
         },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "💊", "lead": "Fewer options:", "text": "infections become harder to treat, or untreatable. Larger doses or newer drugs are needed." },
+            { "emoji": "⚰️", "lead": "More deaths:", "text": "people stay ill for longer, get more seriously ill, and more die." },
+            { "emoji": "🔪", "lead": "Riskier medicine:", "text": "surgery, cancer treatment and transplants rely on antibiotics to prevent infection." },
+            { "emoji": "💷", "lead": "Higher costs:", "text": "longer hospital stays and newer drugs cost more, and resistant infections spread to others." },
+            { "emoji": "🔢", "lead": "Few new drugs:", "text": "there are only so many antibiotics, and new ones are slow and costly to find." }
+          ]
+        },
+        { "type": "subheading", "text": "Slowing it down" },
         {
           "type": "list",
           "items": [
-            "Patients have weakened immune systems and open wounds, tubes and surgical sites.",
-            "Heavy antibiotic use selects for resistant strains such as MRSA and Clostridium difficile.",
-            "Staff, equipment and visitors can carry bacteria between patients."
+            "Prescribe antibiotics only when needed: never for a viral infection, and not just in case.",
+            "Use the right antibiotic for the infection, often a **narrow-spectrum** one aimed at that bacterium.",
+            "Take the full course at the right dose, so no partly resistant survivors are left.",
+            "Use several antibiotics at once for long infections such as TB, so a bacterium would need to resist them all.",
+            "Cut antibiotic use in farming, where animals are often dosed to grow faster.",
+            "Prevent infection in the first place: vaccines, hygiene and isolating infected patients.",
+            "Develop new antibiotics, and monitor and report resistant strains."
           ]
         },
+        {
+          "type": "quick-check",
+          "q": "Why does stopping a course of antibiotics early help resistance spread?",
+          "options": ["The most resistant bacteria survive and multiply", "The antibiotic turns into a weaker drug", "The patient's immune system stops working"],
+          "answer": 0,
+          "right": "Right. The early doses kill the least resistant first; the survivors are the toughest.",
+          "wrong": "Not quite. Which bacteria are still alive halfway through?"
+        }
+      ]
+    },
+    {
+      "heading": "Hospital infections",
+      "stop": { "emoji": "🏥", "word": "Stop the spread" },
+      "blocks": [
         {
           "type": "paragraph",
-          "text": "Understanding these causes led to codes of practice."
+          "text": "This stop covers why infections spread in hospitals, and the codes of practice that grew from knowing the causes. A **hospital-acquired infection** is one a patient picks up while in hospital."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Hand-washing and alcohol gel between patients.",
-            "Isolating infected patients and screening on admission.",
-            "Cleaning wards, equipment and beds.",
-            "Policies that restrict antibiotic prescribing and require the right drug and dose."
+            { "emoji": "🤒", "lead": "Weak patients:", "text": "many are old, very young or have weakened immune systems." },
+            { "emoji": "🩹", "lead": "Ways in:", "text": "wounds, drips and catheters let bacteria into the body." },
+            { "emoji": "💊", "lead": "Heavy antibiotic use:", "text": "selects resistant strains such as **MRSA**. Broad-spectrum drugs also kill gut bacteria, letting **C. difficile** take over." },
+            { "emoji": "🤝", "lead": "Close contact:", "text": "staff, visitors, beds and equipment carry bacteria from patient to patient." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Hospitals give resistant bacteria many chances to spread.",
-            "Hygiene, isolation and careful prescribing reduce infection."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each code of practice into a rule about prescribing or a rule about hospital practice.",
+            "prompt": "Is each one about prescribing or about hospital practice?",
+            "groups": ["Prescribing", "Hospital practice"],
+            "items": [
+              { "text": "Give antibiotics only for a bacterial infection", "group": 0 },
+              { "text": "Pick a narrow-spectrum drug where possible", "group": 0 },
+              { "text": "Finish the full course at the right dose", "group": 0 },
+              { "text": "Wash hands or use alcohol gel between patients", "group": 1 },
+              { "text": "Staff bare below the elbows: no ties, watches or long sleeves", "group": 1 },
+              { "text": "Disinfect beds and surfaces between patients", "group": 1 },
+              { "text": "Screen new patients and isolate infected ones", "group": 1 },
+              { "text": "Wear gloves, aprons and masks where needed", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why are doctors told not to wear ties on the ward?",
+          "options": ["Ties are rarely washed, so they carry bacteria between patients", "Ties block the use of alcohol gel", "Ties make staff harder to identify"],
+          "answer": 0,
+          "right": "Right. Anything that touches patients and isn't cleaned can spread bacteria.",
+          "wrong": "Not quite. Think about what a tie brushes against."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Outline how penicillin kills bacteria, and explain why it does not affect viruses.",
-      "a": "Penicillin inhibits the enzyme that forms cross-links in the peptidoglycan cell wall. The weakened wall cannot resist osmotic uptake of water, so the bacterium bursts. Viruses have no cell wall or metabolism of their own, so penicillin has no target.",
-      "marks": 4
+      "q": "Explain why penicillin has no effect on a flu virus.",
+      "a": "Penicillin stops bacteria building their peptidoglycan cell wall. A virus has no cell wall and makes no wall of its own; it is copied inside host cells, so penicillin has nothing to act on.",
+      "marks": 2,
+      "points": [
+        "Penicillin acts on the **cell wall** (peptidoglycan) as it is built.",
+        "A virus has **no cell wall** / no metabolism of its own, so there is no target."
+      ]
     },
     {
-      "q": "Explain how the overuse of antibiotics leads to resistant bacteria.",
-      "a": "A mutation can make a bacterium resistant. When antibiotics are used, non-resistant bacteria die but the resistant ones survive and reproduce. They pass the resistance allele to their offspring, so the proportion of resistant bacteria increases.",
-      "marks": 4
+      "q": "A patient's immune system is weakened. Suggest why a bactericidal antibiotic may be a better choice for them than a bacteriostatic one.",
+      "a": "A bacteriostatic antibiotic only stops the bacteria growing, and relies on the immune system to kill them. A weak immune system may not clear them, but a bactericidal antibiotic kills them itself.",
+      "marks": 2,
+      "points": [
+        "Bacteriostatic drugs rely on the **immune system** to kill the bacteria.",
+        "**Bactericidal** drugs kill the bacteria themselves."
+      ]
     },
     {
-      "q": "Suggest two steps a hospital can take to reduce infections acquired by patients.",
-      "a": "Hand-washing or alcohol gel between patients; isolation of infected patients; screening of patients on admission; careful cleaning of wards and equipment; restricting the antibiotics that are prescribed.",
-      "marks": 2
+      "q": "A single resistant bacterium divides every 30 minutes. Calculate how many bacteria there are after 5 hours.",
+      "a": "5 × 60 = 300 minutes. 300 ÷ 30 = 10 generations. 2¹⁰ = 1024 bacteria.",
+      "marks": 2,
+      "points": [
+        "10 generations.",
+        "**1024** bacteria."
+      ]
+    },
+    {
+      "q": "Explain how a resistance allele can spread from one species of bacterium to another.",
+      "a": "The allele can be carried on a plasmid. Bacteria pass plasmids to each other by conjugation, even between species, so the other species gains the allele and survives the antibiotic.",
+      "marks": 2,
+      "points": [
+        "The allele is on a **plasmid**.",
+        "Plasmids pass between bacteria by **conjugation**, even of different species."
+      ]
+    },
+    {
+      "q": "Explain why patients in hospital are more likely to catch an antibiotic-resistant infection than people at home.",
+      "a": "Antibiotics are used heavily in hospitals, so resistant strains are selected and common there. Patients are often weak or have wounds and tubes that let bacteria in. Staff, equipment and beds can carry the bacteria between patients.",
+      "marks": 3,
+      "points": [
+        "Heavy antibiotic use **selects** resistant strains.",
+        "Patients have **weak immune systems** or wounds and tubes.",
+        "Bacteria **pass between patients** on staff, equipment or beds."
+      ]
     }
   ],
   "boards": {
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 4.13",
-        "EDEX 6.14",
-        "EDEX 6.15"
-      ],
+      "spec_codes": ["EDEX 4.13", "EDEX 6.14", "EDEX 6.15"],
+      "worked_example": {
+        "exemplar_id": "0a950c5e-829e-4737-b132-97ef3fd6e89d",
+        "source": "EDEXCEL jun 2023, Paper 1, Q5(b)(ii)",
+        "question": "Many plants are known to have medicinal properties and are used in traditional medicines. A drug to treat breast cancer has been extracted from the Pacific yew tree. The active ingredients in medicinal plants are identified and purified to make new drugs. These drugs are tested extensively before use.\n\n**Describe the stages of a three-phased clinical trial.**",
+        "marks": 3,
+        "think": [
+          "Who gets the drug first, and what are you checking for?",
+          "When do patients with the condition first take it, and what is being tested?",
+          "How big is the last phase, and how is bias removed?"
+        ],
+        "answer_points": [
+          "Phase 1: tested on **healthy** people, for side effects and how the body handles it.",
+          "Phase 2: tested on a **small group of patients** with the condition, to see if it works.",
+          "Phase 3: **double-blind** trial on a **large group** of patients, some given a placebo or the existing drug."
+        ],
+        "tip": "One mark per phase. Describing half the patients getting a placebo or the existing drug is accepted for phase 3."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Testing a new drug",
+          "stop": { "emoji": "🧪", "word": "From foxglove to trials" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Development of drug testing"
+              "type": "paragraph",
+              "text": "Your course also asks how drug testing grew from early trials into today's careful protocols."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "William Withering studied foxglove (digitalis) in the 1700s. He tested doses on patients with dropsy, which gave the first steps towards a controlled dose.",
-                "A **placebo** is a treatment with no active drug, given to a control group to show the real effect of the drug.",
-                "In a **double-blind** trial neither the patient nor the doctor knows who has the drug or the placebo. This removes bias.",
-                "Modern testing has three phases. Phase 1 tests safety on a small group of healthy volunteers. Phase 2 tests whether it works in patients. Phase 3 compares it with existing treatment or a placebo in large numbers of patients."
+                { "emoji": "🌸", "lead": "William Withering (1700s):", "text": "noticed a herbal remedy for dropsy (fluid build-up from heart failure) worked because of **foxglove**. He gave patients different doses of foxglove extract and recorded the effects, to find a dose that helped without poisoning." },
+                { "emoji": "⚠️", "lead": "Its limits:", "text": "no control group, no placebo, and he knew who got what. Patients were harmed while he found the dose." },
+                { "emoji": "🍬", "lead": "Placebo:", "text": "a dummy treatment with no drug in it. Comparing with it shows how much of the effect is the drug, and not belief in it." },
+                { "emoji": "🙈", "lead": "Double-blind:", "text": "neither the patients nor the doctors know who has the drug, so their expectations can't bias the results." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Bacteriostatic and bactericidal"
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "The three phases of a clinical trial: a few healthy volunteers for safety, a small group of patients for whether it works, then a large double-blind trial against a placebo or existing drug.",
+                "stops": [
+                  { "emoji": "1️⃣", "label": "Phase 1", "word": "Few healthy volunteers: safety, dose" },
+                  { "emoji": "2️⃣", "label": "Phase 2", "word": "Small group of patients: does it work?" },
+                  { "emoji": "3️⃣", "label": "Phase 3", "word": "Large double-blind trial: drug vs placebo" }
+                ]
+              }
             },
             {
-              "type": "list",
-              "items": [
-                "Bactericidal antibiotics, such as penicillin, kill bacteria.",
-                "Bacteriostatic antibiotics, such as tetracycline, stop bacteria multiplying so the immune system can clear them."
-              ]
+              "type": "paragraph",
+              "text": "Before phase 1, a drug is tested on cells, tissues and animals. In phase 3 the comparison is often the best existing drug, because giving a placebo to very ill patients would be unethical."
+            },
+            {
+              "type": "quick-check",
+              "q": "In which phase is a new drug first given to people who have the disease?",
+              "options": ["Phase 2", "Phase 1", "Phase 3"],
+              "answer": 0,
+              "right": "Right. Phase 1 uses healthy volunteers; phase 2 is the first in patients.",
+              "wrong": "Not quite. Who takes part in phase 1?"
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 10.2.1",
-        "CAIE 10.2.2"
-      ],
+      "spec_codes": ["CAIE 10.2.1", "CAIE 10.2.2"],
+      "worked_example": {
+        "exemplar_id": "fa4d4b21-1ac7-443a-b05f-e8058f17e6dc",
+        "source": "CAMBRIDGE jun 2025, Paper 23, Q3(d)(ii)",
+        "question": "Staphylococcus aureus is a pathogenic bacterium that can infect humans. Vancomycin and penicillin are antibiotics used to treat diseases it causes.\n\nSome strains of S. aureus are resistant to vancomycin and penicillin.\n\n**Describe the steps that can be taken to reduce the impact of antibiotic resistance.**",
+        "marks": 3,
+        "think": [
+          "Start with prescribing: when, which drug, and how the patient takes it.",
+          "Then think beyond the patient: farming and new drugs.",
+          "Finally, how could fewer people catch the infection at all?"
+        ],
+        "answer_points": [
+          "Prescribe or take antibiotics **only when necessary**, not for viral infections.",
+          "Use the **correct antibiotic** for the infection.",
+          "**Complete the course** as instructed.",
+          "**Develop new** antibiotics or other antibacterials.",
+          "Reduce antibiotic use in **agriculture**.",
+          "**Break transmission**: hygiene in hospitals, quarantine, vaccines."
+        ],
+        "tip": "Any three score. Monitoring and reporting resistance, or educating doctors and the public, can also earn a mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Penicillin up close",
+          "stop": { "emoji": "🔬", "word": "Block the cross-links" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks you to outline exactly how penicillin acts. A bacterial wall is long peptidoglycan chains joined by short **peptide cross-links**, which make it strong."
+            },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Wall is remodelled", "text": "As a bacterium grows, enzymes called **autolysins** make small gaps in the wall so new peptidoglycan can be added." },
+                { "lead": "Penicillin binds", "text": "Penicillin inhibits **transpeptidase**, the enzyme that forms the cross-links." },
+                { "lead": "Gaps aren't sealed", "text": "New cross-links can't form, so the wall stays weak where the autolysins worked." },
+                { "lead": "Water enters", "text": "Water moves in by osmosis. The weak wall can't withstand the pressure.", "why": "So the cell bursts (**lysis**): penicillin is bactericidal." }
+              ]
+            },
             {
               "type": "list",
               "items": [
-                "Consequences of resistance: treatment failure, longer illness, greater cost and more deaths.",
-                "Steps to reduce its impact: restrict use to bacterial infections, complete courses, develop new antibiotics, better hygiene, and monitoring of resistant strains."
+                "It works only on bacteria that are **growing**, because only they are building new wall.",
+                "Human cells have no cell wall and no transpeptidase, so they are unharmed."
               ]
+            },
+            {
+              "type": "tip",
+              "text": "One mark scheme refuses \"penicillin breaks the cross-links\". Say it **prevents the formation** of cross-links by inhibiting transpeptidase."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does penicillin have little effect on bacteria that have stopped growing?",
+              "options": ["They aren't making new cross-links for it to block", "Their walls have no peptidoglycan", "They pump water out"],
+              "answer": 0,
+              "right": "Right. Penicillin stops new cross-links forming, so it needs a wall being built.",
+              "wrong": "Not quite. What does penicillin stop being made?"
             }
           ]
         }
       ]
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 4.1.1m",
-        "OCR 4.1.1n"
-      ],
+      "spec_codes": ["OCR 4.1.1m", "OCR 4.1.1n"],
+      "worked_example": {
+        "exemplar_id": "eb8dc16a-21c7-4ebd-af0d-6b74dd64f8ac",
+        "source": "OCR jun 2023, Paper 2, Q19(d)",
+        "question": "Infectious disease caused by pathogenic bacteria can be treated using antibiotics. The first antibiotics became widely available in the middle of the 20th Century.\n\n**Explain why many varieties of pathogenic bacteria are now resistant to a range of antibiotics.**",
+        "marks": 3,
+        "think": [
+          "How have antibiotics been used since they became available?",
+          "What goes wrong when a dose is too low or a course is not finished?",
+          "Name the process that turns a few survivors into a resistant population."
+        ],
+        "answer_points": [
+          "**Widespread use**: overprescribing, use in farming, or use for viral infections.",
+          "Low doses or **unfinished courses**.",
+          "**Natural selection**: the antibiotic is the selective agent, so resistant bacteria survive and pass on the allele.",
+          "Resistance genes are shared between bacteria on **plasmids**."
+        ],
+        "tip": "Any three score. Anything about the bacteria being \"immune\" earns nothing."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Where medicines come from",
+          "stop": { "emoji": "🌿", "word": "Plants, microbes, genes" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Sources of medicines"
+              "type": "paragraph",
+              "text": "Your course also asks where new medicines can come from, and how antibiotics changed medicine."
             },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🍄", "lead": "Microorganisms:", "text": "penicillin comes from the mould **Penicillium**. Streptomyces bacteria in soil make many other antibiotics." },
+                { "emoji": "🌳", "lead": "Plants:", "text": "aspirin was developed from a chemical in willow bark, digoxin from foxglove, and the cancer drug vincristine from the Madagascar periwinkle." },
+                { "emoji": "🌍", "lead": "Biodiversity:", "text": "most species have never been tested for useful chemicals. Every species lost could be a medicine lost, so we need to **maintain biodiversity**." },
+                { "emoji": "🧬", "lead": "Personalised medicine:", "text": "a patient's genome is used to choose the drug and dose that suit them, with fewer side effects." },
+                { "emoji": "🧫", "lead": "Synthetic biology:", "text": "organisms are **genetically modified** to make a drug, such as bacteria making human insulin." }
+              ]
+            },
+            { "type": "subheading", "text": "Benefits and risks of antibiotics" },
             {
               "type": "list",
               "items": [
-                "Many drugs come from microorganisms. Penicillin comes from the fungus Penicillium.",
-                "Many come from plants. Aspirin was developed from willow bark, and digitalis comes from foxglove.",
-                "This is one reason to conserve **biodiversity**: undiscovered organisms may contain new medicines.",
-                "Personalised medicine uses a patient's genes to choose the best drug and dose, with fewer side effects."
+                "Penicillin was found in 1928. From the 1940s, antibiotics came into **wide use**.",
+                "Benefits: deadly infections such as pneumonia became curable, and surgery became far safer.",
+                "Risks: that wide use is the selection pressure that made resistance common. If it keeps spreading, we could return to a time when simple infections killed."
               ]
             },
             {
-              "type": "subheading",
-              "text": "Benefits and risks of antibiotics"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Benefits: after penicillin was discovered in the mid-20th century, antibiotics made many deadly infections treatable and made surgery safer.",
-                "Risks: wide use has increased resistance. This limits treatment of infections and may take us back to a time when infections could not be treated."
-              ]
+              "type": "quick-check",
+              "q": "Why does losing a rainforest plant species matter for medicine?",
+              "options": ["It may make a chemical that could become a new drug", "Its loss makes bacteria more resistant", "Plants are the only source of antibiotics"],
+              "answer": 0,
+              "right": "Right. Untested species may hold useful chemicals.",
+              "wrong": "Not quite. Where did aspirin and digoxin come from?"
             }
           ]
         }
@@ -273,8 +512,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "fc8cae80-52b8-4287-a824-f70f253c87d1",
       "91e6725b-73c7-496c-940d-bf11b5471434",
@@ -284,8 +523,10 @@
       "3c7fae42-4513-47f3-ab90-1f83777717e9",
       "08c81238-d3bc-4cf4-b58b-f6bff4cc4d89"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "0a950c5e-829e-4737-b132-97ef3fd6e89d",
+      "fa4d4b21-1ac7-443a-b05f-e8058f17e6dc",
+      "eb8dc16a-21c7-4ebd-af0d-6b74dd64f8ac"
+    ]
   }
 }

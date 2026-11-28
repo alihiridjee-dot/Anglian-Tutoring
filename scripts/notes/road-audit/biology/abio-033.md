@@ -11,3 +11,12 @@
 - **Misplaced**: the ethics spec point is not primary here, yet it has a full list. It shrinks to one sentence.
 - **Hard for a beginner**: antigen, antibody, B cell and label are used without being explained. No pictures of the test strip, the drug's route or the ELISA.
 - **Format**: no stops, key-points used, extras headed "Detail this course asks for", checks lack marking points, no worked examples though both courses have usable questions.
+
+## Check
+
+- Two hybridoma mistake rows were the wrong statements of a pack multiple choice question (antibodies taken from the spleen; one hybridoma makes many antibodies); replaced with taking only the right B cell, and the B cell dividing on its own.
+- The four "act without a drug" rows echoed another pack multiple choice question's statements nearly word for word; rewritten in the note's own words, with rheumatoid arthritis as the autoimmune example.
+- The audit's beginner line said B cell was never explained; it still wasn't, so it is now a key word in Start here.
+- Every other audit line is fixed: screening after fusing, the wait, one cell per well, the binding site, the ADC route and its side effects, ELISA washes, both ELISA forms and a control, the test strip, the hybridoma method in the Cambridge extra, ethics cut to one sentence.
+- Worked the check sum by hand (2.5 × 10¹⁴ × 0.80 × 4 = 8.0 × 10¹⁴). The sort, both sequences and every quick check are right; the active-site tip matches the only scheme that mentions it.
+- Both worked examples match their pack questions and schemes. Signed.

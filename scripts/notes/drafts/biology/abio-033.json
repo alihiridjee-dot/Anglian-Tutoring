@@ -28,6 +28,7 @@
           "type": "definitions",
           "items": [
             { "term": "Antigen", "meaning": "A molecule, often a protein on a cell surface, that triggers an immune response." },
+            { "term": "B cell", "meaning": "A white blood cell (a B lymphocyte) that makes antibodies. Each B cell, and the plasma cells it gives rise to, makes just one kind." },
             { "term": "Antibody", "meaning": "A protein made by B cells (plasma cells) that binds to one specific antigen." },
             { "term": "Monoclonal antibody", "meaning": "One of many identical antibodies made by a single clone of cells, all binding the same antigen." },
             { "term": "Label", "meaning": "Something attached to an antibody so you can see where it is: a dye, gold particles, an enzyme or a radioactive or fluorescent marker." }
@@ -396,8 +397,8 @@
             {
               "type": "mistakes",
               "items": [
-                { "wrong": "Antibodies are taken from the spleen and fused", "right": "B cells are taken from the spleen and fused" },
-                { "wrong": "One hybridoma makes many different antibodies", "right": "One hybridoma clone makes one antibody, all identical" },
+                { "wrong": "Only the right B cell is taken from the spleen", "right": "Many B cells are taken and fused; the right hybridoma is found by screening" },
+                { "wrong": "The B cell keeps dividing on its own", "right": "It doesn't; the myeloma cell gives the hybridoma that power" },
                 { "wrong": "The B cell is fused with another B cell", "right": "It is fused with a myeloma (tumour) cell" }
               ]
             },
@@ -405,10 +406,10 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🚩", "lead": "Mark the cell:", "text": "binding to proteins on cancer cells flags them, so the immune system destroys them." },
-                { "emoji": "🔓", "lead": "Release the brakes:", "text": "blocking molecules on cell surfaces that switch T cells off lets T cells attack the cancer." },
-                { "emoji": "🛑", "lead": "Stop division:", "text": "blocking a receptor for a signal that triggers cell division slows a tumour's growth." },
-                { "emoji": "🧯", "lead": "Calm the immune system:", "text": "blocking receptors that trigger an immune response treats autoimmune disease. This one is not a cancer treatment." },
+                { "emoji": "🚩", "lead": "Flag the cell:", "text": "the antibody sticks to a protein on a cancer cell, which marks it out for phagocytes and other immune cells to destroy." },
+                { "emoji": "🔓", "lead": "Release the brakes:", "text": "some cancer cells carry proteins that turn T cells off. An antibody that covers them leaves the T cells free to attack." },
+                { "emoji": "🛑", "lead": "Stop division:", "text": "an antibody can sit on the receptor a growth signal binds to, so the signal can't tell the cell to divide." },
+                { "emoji": "🧯", "lead": "Calm the immune system:", "text": "covering the receptors that set off an immune response damps it down. This treats autoimmune diseases, such as rheumatoid arthritis, rather than cancer." },
                 { "emoji": "🧑", "lead": "Humanised:", "text": "mouse antibodies are antigens to us, so a patient's immune system would destroy them. Swapping most of the mouse protein for human sequence stops this." }
               ]
             },
@@ -429,6 +430,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "10d89409-3eff-43ca-88ca-05f803d177cf",
       "6b2d34f4-0e86-49e8-88a5-bf389534132d",

@@ -3,336 +3,513 @@
   "concept_id": "abio-035",
   "subject": "biology",
   "title": "Nucleotides and the structure of DNA and RNA",
-  "key_idea": "DNA and RNA are polymers of nucleotides, joined by phosphodiester bonds. DNA is a double helix of two antiparallel strands held together by hydrogen bonds between complementary bases. RNA is a shorter, single polynucleotide chain.",
+  "key_idea": "DNA and RNA are polymers of **nucleotides**: a pentose, a phosphate and a base. **Condensation** joins them by **phosphodiester bonds**. DNA is a double helix of two **antiparallel** strands held by hydrogen bonds between **complementary bases**. RNA is a relatively short single chain.",
   "sections": [
     {
-      "heading": "The nucleotide",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A nucleotide is the monomer of nucleic acids. This section covers its three parts and the bases."
+          "text": "Every cell keeps its instructions in **DNA**. To use one instruction, it makes a short copy in **RNA** and sends it to a ribosome. Both molecules are long chains of the same kind of unit, the **nucleotide**, so learn the unit first."
         },
+        {
+          "type": "analogy",
+          "text": "Think of a reference book that never leaves the library. To cook one dish, you photocopy one recipe and take the copy to the kitchen.",
+          "map": [
+            { "emoji": "📚", "lead": "The library book", "text": "is **DNA**, kept safe in the nucleus." },
+            { "emoji": "📄", "lead": "The photocopy", "text": "is **mRNA**, a short copy of one gene." },
+            { "emoji": "🍳", "lead": "The kitchen", "text": "is the **ribosome**, where the protein is made." },
+            { "emoji": "🔤", "lead": "The letters", "text": "are the **bases**: their order is the message." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Nucleotide",
-              "meaning": "The monomer of a nucleic acid: a pentose sugar, a phosphate group and a nitrogen-containing organic base."
-            },
-            {
-              "term": "Pentose",
-              "meaning": "A sugar with five carbon atoms. It is deoxyribose in DNA and ribose in RNA."
-            },
-            {
-              "term": "Purine",
-              "meaning": "A base with a double ring structure: adenine and guanine."
-            },
-            {
-              "term": "Pyrimidine",
-              "meaning": "A base with a single ring structure: cytosine, thymine and uracil."
-            }
+            { "term": "Nucleotide", "meaning": "The monomer of a nucleic acid: a pentose sugar, a phosphate group and a nitrogen-containing organic base." },
+            { "term": "Polynucleotide", "meaning": "A long chain of nucleotides joined together." },
+            { "term": "Pentose", "meaning": "A sugar with five carbon atoms: deoxyribose in DNA, ribose in RNA." },
+            { "term": "Complementary bases", "meaning": "Bases that pair by hydrogen bonds: A with T (or U in RNA), and G with C." }
           ]
         },
         {
-          "type": "table",
-          "columns": [
-            "Feature",
-            "DNA nucleotide",
-            "RNA nucleotide"
-          ],
-          "rows": [
-            [
-              "Pentose sugar",
-              "Deoxyribose",
-              "Ribose"
-            ],
-            [
-              "Phosphate group",
-              "One",
-              "One"
-            ],
-            [
-              "Bases",
-              "Adenine, cytosine, guanine, thymine",
-              "Adenine, cytosine, guanine, uracil"
-            ]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "The phosphate group and the base are both attached to the pentose sugar.",
-            "A purine pairs with a pyrimidine, so the two chains stay a constant width apart.",
-            "ATP is also a nucleotide: it is adenine, ribose and three phosphate groups. It is a phosphorylated nucleotide."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Nucleotide = pentose + phosphate + organic base.",
-            "DNA has deoxyribose and thymine; RNA has ribose and uracil.",
-            "Purines (A, G) have two rings; pyrimidines (C, T, U) have one."
-          ]
+          "type": "quick-check",
+          "q": "What is the monomer of DNA?",
+          "options": ["A nucleotide", "An amino acid", "A base"],
+          "answer": 0,
+          "right": "Right. DNA is a polynucleotide.",
+          "wrong": "Not quite. A base is only one part of the unit."
         }
       ]
     },
     {
-      "heading": "Polynucleotides and phosphodiester bonds",
+      "heading": "The nucleotide",
+      "stop": { "emoji": "🧱", "word": "Three parts" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Nucleotides join in long chains called polynucleotides. This section covers how they are made and broken down."
+          "text": "This stop covers the three parts of a nucleotide, and how DNA and RNA nucleotides differ. The phosphate and the base are both joined to the pentose."
+        },
+        {
+          "type": "table",
+          "columns": ["Part", "DNA nucleotide", "RNA nucleotide"],
+          "rows": [
+            ["Pentose", "Deoxyribose", "Ribose"],
+            ["Phosphate", "One phosphate group", "One phosphate group"],
+            ["Base", "Adenine, cytosine, guanine or thymine", "Adenine, cytosine, guanine or uracil"]
+          ]
+        },
+        { "type": "subheading", "text": "Purines and pyrimidines" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⭕", "lead": "Purines:", "text": "**adenine** and **guanine**. A double ring structure, so they are larger." },
+            { "emoji": "🔵", "lead": "Pyrimidines:", "text": "**cytosine**, **thymine** and **uracil**. A single ring structure, so they are smaller." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort the bases and their features into purines and pyrimidines.",
+            "prompt": "Is each one a purine or a pyrimidine?",
+            "groups": ["Purine", "Pyrimidine"],
+            "items": [
+              { "text": "Adenine", "group": 0 },
+              { "text": "Guanine", "group": 0 },
+              { "text": "Cytosine", "group": 1 },
+              { "text": "Thymine", "group": 1 },
+              { "text": "Uracil", "group": 1 },
+              { "text": "Has a double ring", "group": 0 },
+              { "text": "Has a single ring", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Adenosine, cysteine or thiamine", "right": "Adenine, cytosine, thymine: base names spelled exactly" },
+            { "wrong": "RNA contains thymine", "right": "RNA has uracil in place of thymine" },
+            { "wrong": "DNA contains ribose", "right": "DNA contains deoxyribose, which has one fewer oxygen atom" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A nucleotide has a single-ring base and ribose. Which base must it have?",
+          "options": ["Cytosine or uracil", "Adenine or guanine", "Thymine"],
+          "answer": 0,
+          "right": "Right. Single ring means pyrimidine, and ribose means RNA, which has no thymine.",
+          "wrong": "Not quite. Single ring narrows it to pyrimidines; which of those are in RNA?"
+        }
+      ]
+    },
+    {
+      "heading": "Joining nucleotides",
+      "stop": { "emoji": "🔗", "word": "Condensation builds chains" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the bond that links nucleotides into a polynucleotide, and how it is made and broken."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Condensation", "meaning": "A reaction that joins two molecules and releases a molecule of water." },
+            { "term": "Hydrolysis", "meaning": "A reaction that breaks a bond by adding a molecule of water." },
+            { "term": "Phosphodiester bond", "meaning": "The bond between the phosphate of one nucleotide and the pentose of the next." }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Two nucleotides meet", "text": "The phosphate on the **5′ carbon** of one nucleotide lines up with the **3′ carbon** of the pentose on another." },
+            { "lead": "Condensation", "text": "A **condensation reaction** joins them and releases water, forming a **phosphodiester bond**.", "why": "In cells, the enzyme DNA polymerase or RNA polymerase catalyses this." },
+            { "lead": "Repeat", "text": "Each new nucleotide adds on the same way, giving a **sugar–phosphate backbone** with the bases sticking out." },
+            { "lead": "Breaking down", "text": "**Hydrolysis** breaks the phosphodiester bonds, using one water molecule per bond, and releases the nucleotides." }
+          ]
         },
         {
           "type": "list",
           "items": [
-            "A **condensation reaction** joins two nucleotides and releases water.",
-            "It forms a **phosphodiester bond** between the phosphate group of one nucleotide and the pentose sugar of the next.",
-            "This repeats to give a sugar-phosphate backbone, with the bases pointing out from it.",
-            "Breaking the bond needs a **hydrolysis** reaction, which uses water and splits the polynucleotide into nucleotides."
+            "The carbons of the pentose are numbered 1′ to 5′. The base is on the 1′ carbon.",
+            "One end of a strand has a free phosphate on a 5′ carbon: the **5′ end**. The other has a free 3′ carbon: the **3′ end**.",
+            "A chain of n nucleotides has n − 1 phosphodiester bonds."
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Condensation forms phosphodiester bonds and builds polynucleotides.",
-            "Hydrolysis breaks the bonds and releases nucleotides.",
-            "The sugar-phosphate backbone carries the bases."
+            { "wrong": "Phosphodiester bonds join the bases", "right": "They join a pentose to a phosphate. Hydrogen bonds join the bases" },
+            { "wrong": "Condensation uses water", "right": "Condensation releases water. Hydrolysis uses it" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "One mark scheme refuses a phosphodiester bond placed between the wrong molecules, such as between paired bases. Say it joins the **phosphate** of one nucleotide to the **pentose** of the next."
+        },
+        {
+          "type": "quick-check",
+          "q": "A chain of 30 nucleotides forms. How many water molecules are released?",
+          "options": ["29", "30", "60"],
+          "answer": 0,
+          "right": "Right. 30 nucleotides need 29 phosphodiester bonds, one water each.",
+          "wrong": "Not quite. Count the joins between the units, not the units."
         }
       ]
     },
     {
       "heading": "The DNA double helix",
+      "stop": { "emoji": "🧬", "word": "Two strands, paired bases" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "DNA holds genetic information. Its structure suits that job."
+          "text": "This stop covers how two polynucleotides join to make DNA. Two strands are held together by **hydrogen bonds** between complementary bases, then twist into a **double helix**."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A DNA molecule has two polynucleotide chains twisted around each other into a **double helix**.",
-            "The chains are held together by **hydrogen bonds** between **complementary base pairs**.",
-            "Adenine pairs with thymine (A–T) through two hydrogen bonds.",
-            "Guanine pairs with cytosine (G–C) through three hydrogen bonds, so a G–C pair is harder to separate.",
-            "The two chains run in opposite directions. One runs 5′ to 3′ and the other 3′ to 5′: they are **antiparallel**."
+            { "emoji": "2️⃣", "lead": "A–T:", "text": "adenine pairs with thymine by **two** hydrogen bonds." },
+            { "emoji": "3️⃣", "lead": "G–C:", "text": "guanine pairs with cytosine by **three** hydrogen bonds, so G–C rich DNA needs more energy to separate." },
+            { "emoji": "📏", "lead": "Same width:", "text": "each pair is one purine and one pyrimidine, so every rung is the same length and the helix is an even width." },
+            { "emoji": "🔃", "lead": "Antiparallel:", "text": "one strand runs 5′ to 3′, the other 3′ to 5′. Only this way round do the bases line up to pair." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Why the structure suits its job"
+          "type": "list",
+          "items": [
+            "The sugar–phosphate backbones are on the outside, and the bases point inwards.",
+            "The two paired strands twist round each other: that twisting gives the **double helix** shape.",
+            "Each hydrogen bond is weak, but there are millions, so DNA is **stable**. They can still be broken for replication and transcription.",
+            "Because pairing is specific, the base sequence of one strand fixes the sequence of the other."
+          ]
+        },
+        { "type": "subheading", "text": "Base-pairing sums" },
+        {
+          "type": "paragraph",
+          "text": "In double-stranded DNA every A has a T opposite it, and every G a C. So the percentage of A equals T, and G equals C."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A DNA sample is 31% adenine. What percentage is guanine?",
+            "Thymine = adenine = 31%.",
+            "A + T = 31 + 31 = 62%.",
+            "G + C = 100 − 62 = 38%.",
+            "Guanine = 38 ÷ 2 = 19%."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out the percentage of guanine in double-stranded DNA from the percentage of adenine, with new numbers each time.",
+            "question": "A sample of double-stranded DNA is {a}% adenine. Calculate the percentage of guanine.",
+            "variables": [{ "id": "a", "min": 15, "max": 35, "step": 1 }],
+            "answer": { "formula": "(100 - 2*a) / 2", "unit": "%", "decimals": 0 },
+            "working": [
+              "Thymine = adenine = {a}%, so A + T = 2 × {a}%",
+              "G + C = 100 − (A + T), and guanine is half of that = {answer}%"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "How many hydrogen bonds hold the pairs in a stretch of DNA reading 5′-ACG-3′ on one strand?",
+          "options": ["8", "6", "9"],
+          "answer": 0,
+          "right": "Right. A–T gives 2, C–G gives 3 and G–C gives 3: 8 in all.",
+          "wrong": "Not quite. Give A–T two bonds and each G–C pair three."
+        }
+      ]
+    },
+    {
+      "heading": "RNA",
+      "stop": { "emoji": "📨", "word": "One short strand" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers RNA, using **messenger RNA (mRNA)** as the example. DNA holds the genetic information; RNA carries it from DNA to the ribosomes."
         },
         {
           "type": "list",
           "items": [
-            "The sugar-phosphate backbone protects the bases inside the helix.",
-            "Many hydrogen bonds make the molecule stable, but each is weak enough to be broken, so the strands can separate for replication and transcription.",
-            "The base sequence carries the genetic information.",
-            "Complementary pairing means each strand can act as a template for the other."
+            "mRNA is a **single** polynucleotide of RNA nucleotides, joined by phosphodiester bonds.",
+            "It is **relatively short**: a copy of one gene, not a whole chromosome. That lets it leave the nucleus through a nuclear pore.",
+            "Its bases are unpaired, so they are exposed. They are read three at a time, as **codons**, at the ribosome.",
+            "Its sequence is complementary to the template strand of the gene, with uracil where DNA would have thymine."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "compare",
-            "alt": "A comparison of DNA and RNA molecules.",
-            "items": [
-              "DNA",
-              "RNA"
-            ],
+            "alt": "DNA and mRNA compared: strands, length, sugar, the base that pairs with adenine, base pairing and job.",
+            "items": ["DNA", "mRNA"],
             "rows": [
-              {
-                "feature": "Chains",
-                "values": [
-                  "Two, in a double helix",
-                  "One"
-                ]
-              },
-              {
-                "feature": "Length",
-                "values": [
-                  "Very long",
-                  "Relatively short"
-                ]
-              },
-              {
-                "feature": "Pentose sugar",
-                "values": [
-                  "Deoxyribose",
-                  "Ribose"
-                ]
-              },
-              {
-                "feature": "Base pairing with A",
-                "values": [
-                  "Thymine",
-                  "Uracil"
-                ]
-              },
-              {
-                "feature": "Job",
-                "values": [
-                  "Holds genetic information",
-                  "Transfers genetic information from DNA to the ribosomes"
-                ]
-              }
+              { "feature": "Strands", "values": ["Two, in a double helix", "One"] },
+              { "feature": "Length", "values": ["Very long, many genes", "Short, one gene"] },
+              { "feature": "Pentose", "values": ["Deoxyribose", "Ribose"] },
+              { "feature": "Base that pairs with adenine", "values": ["Thymine", "Uracil"] },
+              { "feature": "Bases", "values": ["Paired, inside the helix", "Unpaired and exposed"] },
+              { "feature": "Job", "values": ["Holds genetic information", "Carries one gene's code to a ribosome"] }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "A–T has two hydrogen bonds; G–C has three.",
-            "The two strands are antiparallel and twisted into a double helix.",
-            "Many weak hydrogen bonds give stability while still letting the strands separate."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "RNA and the purification of DNA",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "RNA is a relatively short polynucleotide chain. Messenger RNA (mRNA) is the example to know."
-        },
-        {
-          "type": "list",
-          "items": [
-            "mRNA is a single strand made as a copy of one gene.",
-            "It carries the code from the DNA in the nucleus to the ribosomes, which are made of RNA and protein.",
-            "It is short, because it copies one gene and not a whole chromosome.",
-            "It is a single chain, so its bases are exposed and can be read at the ribosome."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Purifying DNA by precipitation"
-        },
-        {
-          "type": "paragraph",
-          "text": "DNA can be separated from other cell contents in a practical. Each step has a reason."
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Break open the cells.",
-              "text": "Mash the tissue with a detergent. The detergent breaks down the cell membranes and the nuclear envelope, releasing the DNA."
-            },
-            {
-              "lead": "Remove the proteins.",
-              "text": "Add a protease enzyme to digest the histones and other proteins bound to the DNA."
-            },
-            {
-              "lead": "Filter.",
-              "text": "Remove cell debris, leaving a solution of DNA."
-            },
-            {
-              "lead": "Precipitate the DNA.",
-              "text": "Add cold ethanol. DNA is not soluble in ethanol, so it comes out of solution as white strands."
-            }
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "RNA is a short single polynucleotide; mRNA carries a gene's code to the ribosomes.",
-            "Detergent frees the DNA, protease removes protein and cold ethanol precipitates the DNA."
-          ]
+          "type": "quick-check",
+          "q": "Why can a ribosome read the bases of mRNA directly?",
+          "options": ["mRNA is single-stranded, so its bases are exposed", "mRNA has thymine", "mRNA is a double helix"],
+          "answer": 0,
+          "right": "Right. No partner strand covers the bases.",
+          "wrong": "Not quite. Think about what would hide the bases in DNA."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe how two nucleotides are joined to form part of a polynucleotide.",
-      "a": "A condensation reaction (releasing water) joins the phosphate group of one nucleotide to the pentose sugar of the other, forming a phosphodiester bond.",
-      "marks": 3
+      "q": "A nucleotide has a double-ring base and the sugar deoxyribose. Name the two bases it could contain, and the nucleic acid it comes from.",
+      "a": "Adenine or guanine. It comes from DNA.",
+      "marks": 2,
+      "points": [
+        "**Adenine** or **guanine** (purines).",
+        "**DNA**, because of the deoxyribose."
+      ]
     },
     {
-      "q": "Explain why a DNA molecule with a high proportion of G–C pairs is more stable than one with a high proportion of A–T pairs.",
-      "a": "G–C pairs are held by three hydrogen bonds, while A–T pairs are held by two. More hydrogen bonds need more energy to break, so the molecule is harder to separate.",
-      "marks": 3
+      "q": "Explain why a section of DNA rich in guanine and cytosine needs more energy to separate its strands than one rich in adenine and thymine.",
+      "a": "G–C pairs are held by three hydrogen bonds and A–T pairs by two. A G–C rich section has more hydrogen bonds to break.",
+      "marks": 2,
+      "points": [
+        "G–C has **three** hydrogen bonds, A–T has **two**.",
+        "**More hydrogen bonds** to break, so more energy needed."
+      ]
     },
     {
-      "q": "State three differences between a DNA molecule and an mRNA molecule.",
-      "a": "DNA is a double helix of two chains and mRNA is a single chain. DNA is very long and mRNA is short. DNA contains deoxyribose and thymine; mRNA contains ribose and uracil.",
-      "marks": 3
+      "q": "A sample of double-stranded DNA is 22% thymine. Calculate the percentage of cytosine.",
+      "a": "A = T = 22%, so A + T = 44%. G + C = 56%. Cytosine = 28%.",
+      "marks": 2,
+      "points": [
+        "A + T = 44%, so G + C = 56%.",
+        "Cytosine = **28%**."
+      ]
+    },
+    {
+      "q": "One strand of a short DNA section reads 5′-GATTC-3′. Give the base sequence of the other strand, with its ends labelled, and the total number of hydrogen bonds between the strands.",
+      "a": "3′-CTAAG-5′. G–C 3, A–T 2, T–A 2, T–A 2, C–G 3, so 12 hydrogen bonds.",
+      "marks": 2,
+      "points": [
+        "**3′-CTAAG-5′** (antiparallel).",
+        "**12** hydrogen bonds."
+      ]
+    },
+    {
+      "q": "A polynucleotide of 120 nucleotides is broken down into single nucleotides. Name the reaction and the bond broken, and state how many water molecules are used.",
+      "a": "Hydrolysis breaks the phosphodiester bonds. There are 119 bonds, so 119 water molecules are used.",
+      "marks": 2,
+      "points": [
+        "**Hydrolysis** of **phosphodiester** bonds.",
+        "**119** water molecules."
+      ]
+    },
+    {
+      "q": "Explain why each base pair in DNA contains one purine and one pyrimidine.",
+      "a": "A purine has two rings and a pyrimidine has one. Pairing one of each makes every pair the same width, so the two backbones stay a constant distance apart.",
+      "marks": 2,
+      "points": [
+        "Purines are **double-ringed**, pyrimidines **single-ringed**.",
+        "So every pair is the **same width** and the helix stays even."
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.1.5.1a",
-        "AQA 3.1.5.1b",
-        "AQA 3.1.5.1c",
-        "AQA 3.1.5.1d",
-        "AQA 3.1.5.1e"
-      ],
+      "spec_codes": ["AQA 3.1.5.1a", "AQA 3.1.5.1b", "AQA 3.1.5.1c", "AQA 3.1.5.1d", "AQA 3.1.5.1e"],
+      "worked_example": {
+        "exemplar_id": "a5e2fa87-69d4-45b1-994e-22b8bec2222b",
+        "source": "AQA jun 2021, Paper 1, Q10.1",
+        "question": "**Describe the structure of DNA.**",
+        "marks": 5,
+        "think": [
+          "Start with the monomer: what is DNA a polymer of, and what are its three parts?",
+          "Name the bond that joins the monomers in each strand.",
+          "Then say what holds the two strands together, and which bases pair."
+        ],
+        "answer_points": [
+          "A **polymer of nucleotides** (a polynucleotide).",
+          "Each nucleotide is **deoxyribose**, a **phosphate** group and an organic (nitrogenous) **base**.",
+          "Nucleotides are joined by **phosphodiester bonds**.",
+          "A **double helix**: two strands held together by **hydrogen bonds**.",
+          "Between **adenine and thymine**, and **cytosine and guanine**."
+        ],
+        "tip": "Polynucleotide is accepted for polymer of nucleotides, and phosphoric acid for phosphate. Write the base names in full."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "DNA, RNA and ribosomes",
+          "stop": { "emoji": "🏭", "word": "Message and factory" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks you to know the jobs of DNA and RNA in every living cell, what ribosomes are made of, and why DNA was once doubted."
+            },
+            {
+              "type": "rows",
               "items": [
-                "In all living cells, DNA holds genetic information and RNA transfers genetic information from DNA to the ribosomes.",
-                "Ribosomes are formed from RNA and proteins.",
-                "The relative simplicity of DNA, with only four bases, led many scientists to doubt that it carried the genetic code. Proteins, with 20 different amino acids, seemed more likely to carry complex information."
+                { "emoji": "📚", "lead": "DNA:", "text": "**holds** the genetic information in all living cells." },
+                { "emoji": "📨", "lead": "RNA:", "text": "**transfers** that information from DNA to the ribosomes." },
+                { "emoji": "🏭", "lead": "Ribosomes:", "text": "are made of **RNA and proteins**." },
+                { "emoji": "🤔", "lead": "The doubt:", "text": "DNA has only four bases and a simple repeating structure. Many scientists thought it too simple to carry the genetic code, and expected proteins, built from 20 amino acids, to do it." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why did many early scientists think proteins, not DNA, carried genetic information?",
+              "options": ["Proteins have 20 amino acids; DNA has only four bases", "DNA is found only in bacteria", "Proteins are found in the nucleus and DNA is not"],
+              "answer": 0,
+              "right": "Right. DNA seemed too simple to hold so much information.",
+              "wrong": "Not quite. Compare how many kinds of unit each molecule has."
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 2.5"
-      ]
+      "spec_codes": ["EDEX 2.5"],
+      "worked_example": {
+        "exemplar_id": "a4e61131-ab2d-4891-b924-f43a1c0b7810",
+        "source": "EDEXCEL jun 2023, Paper 1, Q3(a)",
+        "question": "The genetic information for a cell is stored in the DNA.\n\n**Describe the structure of a DNA mononucleotide.**",
+        "marks": 2,
+        "think": [
+          "Name the three parts of any nucleotide.",
+          "Then make it a DNA nucleotide: which sugar, and which bases can it have?"
+        ],
+        "answer_points": [
+          "A **pentose sugar**, a nitrogenous **base** and a **phosphate** group.",
+          "The sugar is **deoxyribose**, and the base is adenine, guanine, cytosine or thymine."
+        ],
+        "tip": "Uracil or ribose loses the second mark. A labelled diagram is accepted."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 6.1.1",
-        "CAIE 6.1.2",
-        "CAIE 6.1.3",
-        "CAIE 6.1.5"
-      ],
+      "spec_codes": ["CAIE 6.1.1", "CAIE 6.1.2", "CAIE 6.1.3", "CAIE 6.1.5"],
+      "worked_example": {
+        "exemplar_id": "27c9ae53-e878-4d8e-a9ed-7a7c68e11535",
+        "source": "CAMBRIDGE jun 2024, Paper 23, Q6(a)",
+        "question": "DNA and RNA are polynucleotides.\n\n**Describe three ways in which the structure of messenger RNA (mRNA) differs from the structure of DNA.**\n\nIn each of your answers, include information about the structure of mRNA and the structure of DNA.",
+        "marks": 3,
+        "think": [
+          "Count the strands, and say whether the bases are paired.",
+          "Compare the sugar and the bases.",
+          "Compare the length."
+        ],
+        "answer_points": [
+          "mRNA is **single-stranded**; DNA is **double-stranded** (a double helix).",
+          "mRNA bases are **not paired**; DNA bases are paired.",
+          "mRNA has **ribose**; DNA has **deoxyribose**.",
+          "mRNA has **uracil**; DNA has **thymine**.",
+          "mRNA is **shorter**, with fewer nucleotides; DNA is longer."
+        ],
+        "tip": "Any three, but each one needs both halves: say what mRNA has and what DNA has."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "ATP is a nucleotide too",
+          "stop": { "emoji": "⚡", "word": "A phosphorylated nucleotide" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks you to describe **ATP** (adenosine triphosphate) as a **phosphorylated nucleotide**. It is built like an RNA nucleotide, with two extra phosphate groups."
+            },
+            {
+              "type": "rows",
               "items": [
-                "ATP is a phosphorylated nucleotide: adenine, ribose and three phosphate groups. Structural formulae are not expected.",
-                "The 5′ and 3′ labels name the carbon atoms of the pentose sugar at each end of a strand. One strand runs 5′ to 3′ and its partner runs 3′ to 5′.",
-                "Complementary base pairing between the two strands depends on them being antiparallel.",
-                "mRNA is a single polynucleotide of ribonucleotides, with uracil in place of thymine, complementary to the template strand of a gene."
+                { "emoji": "⭕", "lead": "Adenine:", "text": "the base, a purine." },
+                { "emoji": "🍬", "lead": "Ribose:", "text": "the pentose. Adenine joined to ribose is called **adenosine**." },
+                { "emoji": "3️⃣", "lead": "Three phosphates:", "text": "a chain of three phosphate groups on the ribose." },
+                { "emoji": "🔋", "lead": "Energy:", "text": "hydrolysing the last phosphate gives ADP and a phosphate, and releases energy for the cell." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which part of ATP makes it different from an adenine RNA nucleotide?",
+              "options": ["It has three phosphate groups, not one", "It has deoxyribose", "It has a pyrimidine base"],
+              "answer": 0,
+              "right": "Right. Same base and sugar, two extra phosphates.",
+              "wrong": "Not quite. Compare the sugar, base and phosphates one by one."
             }
           ]
         }
       ]
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 2.1.3a",
-        "OCR 2.1.3b",
-        "OCR 2.1.3d"
-      ],
+      "spec_codes": ["OCR 2.1.3a", "OCR 2.1.3b", "OCR 2.1.3d"],
+      "worked_example": {
+        "exemplar_id": "b134ccb3-74e9-4255-af2d-5fcdaad5d470",
+        "source": "OCR jun 2022, Paper 3, Q5(a)",
+        "question": "DNA must be extracted from cells before it can be analysed.\n\n**Complete the sentences, which describe how DNA is extracted from a sample of tissue, using the most appropriate words or phrases.**\n\nDetergent is used to break down ______. Proteins, such as histones, surrounding DNA can be hydrolysed by the addition of ______. The DNA is precipitated from solution by adding ______.",
+        "marks": 3,
+        "think": [
+          "What is a detergent good at dissolving? Think phospholipids.",
+          "Which kind of enzyme hydrolyses proteins?",
+          "What is DNA not soluble in?"
+        ],
+        "answer_points": [
+          "Cell or nuclear **membranes**.",
+          "**Protease**.",
+          "**Ethanol** (alcohol)."
+        ],
+        "tip": "Nuclear envelope is accepted for the first gap, and a named protease, such as trypsin, for the second. Only the first answer in each gap is marked."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Purifying DNA",
+          "stop": { "emoji": "🧪", "word": "Burst, digest, precipitate" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks you to purify DNA by precipitation and explain each step. DNA does not dissolve in cold ethanol, so it comes out of solution as white threads."
+            },
+            {
+              "type": "steps",
               "items": [
-                "Twisting of the two antiparallel polynucleotides, held by hydrogen bonds between complementary bases (A to T, G to C), gives the double helix its shape.",
-                "Be able to identify the purines and pyrimidines, and the type of pentose sugar, on a diagram of a nucleotide.",
-                "For DNA purification by precipitation, explain the role of each reagent: detergent, protease and cold ethanol."
+                { "lead": "Grind", "text": "Grind plant tissue with a pestle and mortar.", "why": "This breaks the cell walls. Animal cells have none, so they don't need it." },
+                { "lead": "Detergent and salt", "text": "Mix with detergent and salt solution.", "why": "Detergent breaks down the phospholipid membranes, including the nuclear envelope. Salt helps the DNA clump together." },
+                { "lead": "Protease", "text": "Add a protease enzyme.", "why": "It hydrolyses the histones and other proteins bound to the DNA." },
+                { "lead": "Filter", "text": "Filter out the cell debris, keeping the liquid." },
+                { "lead": "Cold ethanol", "text": "Pour ice-cold ethanol gently down the side so it forms a layer on top.", "why": "DNA is insoluble in ethanol, so it **precipitates** as a white layer where the two liquids meet." },
+                { "lead": "Spool", "text": "Wind the white DNA threads out onto a glass rod." }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "sequence",
+                "alt": "Put the steps of purifying DNA by precipitation in order.",
+                "prompt": "Put the steps of purifying DNA in order.",
+                "steps": [
+                  "Grind the plant tissue",
+                  "Mix with detergent and salt",
+                  "Add protease",
+                  "Filter out the debris",
+                  "Add ice-cold ethanol as a layer on top",
+                  "Spool the white DNA onto a glass rod"
+                ]
+              }
+            },
+            {
+              "type": "tip",
+              "text": "One mark scheme gives no credit for \"proteins in DNA\". Say the protease digests proteins **associated with** DNA, such as **histones**."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is the ethanol used ice-cold?",
+              "options": ["DNA is even less soluble in cold ethanol, so more of it precipitates", "Cold ethanol digests proteins", "Cold ethanol bursts the membranes"],
+              "answer": 0,
+              "right": "Right. Cold also slows enzymes that could break the DNA down.",
+              "wrong": "Not quite. What is the ethanol step for?"
             }
           ]
         }
@@ -341,8 +518,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "8c278294-6d50-4ca9-8f40-e88b9fade157",
       "18be9c80-f97f-4302-9120-2d0936fcdac7",
@@ -358,8 +535,11 @@
       "3baac9fb-bdcc-4ed8-bb7b-8f0aad7aa1b5",
       "b0a4962f-b3c4-4632-b1fe-17caff1fcdea"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "a5e2fa87-69d4-45b1-994e-22b8bec2222b",
+      "a4e61131-ab2d-4891-b924-f43a1c0b7810",
+      "27c9ae53-e878-4d8e-a9ed-7a7c68e11535",
+      "b134ccb3-74e9-4255-af2d-5fcdaad5d470"
+    ]
   }
 }

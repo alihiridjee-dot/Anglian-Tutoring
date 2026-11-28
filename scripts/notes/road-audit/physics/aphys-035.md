@@ -9,3 +9,13 @@
 - **Misplaced**: interference with sound and electromagnetic waves, white light fringes and the history of the nature of light are asked for by two or more courses but sit in the AQA and OCR extras. Laser safety and w = λD/s are AQA-only and belong there.
 - **Hard for a beginner**: no stops, no quick checks, five `key-points` blocks, a three-column table; "wavefront" is defined and never used; no picture of the double-slit set-up.
 - **Maths**: the practice and the 2.4 mm check are right, but no worked sum anywhere shows the change from nm and mm to metres, or a phase difference in both degrees and radians.
+
+## Check
+
+- The resultant-wave figure put 2.55 cm at 0.15 m while the worked line beside it adds to 2.56 cm; the figure and its alt text now say 2.56 cm, and the alt no longer says the curve is near zero at 0.30 m (it is 0.41 cm there).
+- The fringe-counting mistake row said always divide by one fewer than the fringes, but a pack scheme reads "the width of ten fringes" as ten spacings; the row now covers both wordings.
+- The "out of phase" tip said two schemes refuse it; three do, and only for a minimum (one AQA scheme accepts it for the amplitude falling). Narrowed to a minimum.
+- Several courses' questions find path lengths with Pythagoras, which sat only in the OCR extra; added one shared sentence in the two-source stop.
+- Ripple-tank line now reads "2.5λ is 5 half wavelengths", not "2.5 is an odd number of half wavelengths".
+- Worked by hand: every point of both wave graphs, 2.56 and 0.06 cm, 90° = π/2, 2.5λ minimum, 540 nm, all six checks (3λ, 2.4 mm, 3π/2 rad), the practice at both ends (0.40 mm to 14 mm) and D = 0.89 m in the Cambridge example.
+- Every audit line is fixed; no check, quick check or worked sum restages a pack question. All four worked examples match their pack questions and schemes. Signed.
