@@ -3,36 +3,94 @@
   "concept_id": "aphys-067",
   "subject": "physics",
   "title": "Coulomb's law and electric field strength",
-  "key_idea": "An electric field is a region where a charge feels a force. Its strength is the force per unit positive charge, E = F/Q. Coulomb's law gives the force between two point charges, and from it E = Q/(4πε₀r²) for a point charge.",
+  "key_idea": "An electric field is a region where a charge feels a force. Its strength is the force per unit positive charge, E = F ÷ Q. Coulomb's law, F = Q₁Q₂ ÷ (4πε₀r²), gives the force between point charges, and E = Q ÷ (4πε₀r²) round a point charge.",
   "sections": [
     {
-      "heading": "Electric fields",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Electric fields are due to charges. This section defines the field, shows how to draw it and links field strength to force."
+          "text": "Every charge surrounds itself with an electric field. Any other charge placed in that field feels a force, without touching anything."
+        },
+        {
+          "type": "paragraph",
+          "text": "This note measures the field, draws it, and gives the force between two charges. It works just like gravity, except that charges can repel as well as attract."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Electric field",
-              "meaning": "A region in which a charged particle experiences a force."
+              "term": "Charge, Q",
+              "meaning": "Measured in coulombs, C. An electron carries −e and a proton +e, where e = 1.60 × 10⁻¹⁹ C."
             },
             {
+              "term": "Electric field",
+              "meaning": "A region in which a charge experiences a force. Charges are its source."
+            },
+            {
+              "term": "Test charge",
+              "meaning": "A small positive charge used to probe a field, too small to change it."
+            },
+            {
+              "term": "Point charge",
+              "meaning": "A charge whose size is tiny compared with the distances involved."
+            },
+            {
+              "term": "Permittivity of free space, ε₀",
+              "meaning": "A constant in the force law, 8.85 × 10⁻¹² F m⁻¹."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these feels a force in an electric field?",
+          "options": [
+            "A neutron",
+            "A charged dust grain",
+            "An uncharged atom"
+          ],
+          "answer": 1,
+          "right": "Right. Only a charged object feels a force in an electric field.",
+          "wrong": "Not quite. Which one carries a charge?"
+        }
+      ]
+    },
+    {
+      "heading": "Field strength",
+      "stop": {
+        "emoji": "⚡",
+        "word": "Force per coulomb"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop measures how strong a field is at a point, and gives the force on any charge placed there."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
               "term": "Electric field strength, E",
-              "meaning": "The force per unit positive charge on a small positive test charge."
+              "meaning": "The force per unit positive charge at a point."
             }
           ]
         },
         {
           "type": "equation",
           "label": "Electric field strength",
-          "formula": "E = F / Q",
+          "formula": "E = F ÷ Q",
           "arrows": [
             {
               "point": "E",
-              "label": "Electric field strength (N/C = V/m)"
+              "label": "Field strength (N C⁻¹)"
             },
             {
               "point": "F",
@@ -40,82 +98,235 @@
             },
             {
               "point": "Q",
-              "label": "The charge in the field (C)"
+              "label": "Charge placed there (C)"
             }
           ]
         },
         {
-          "type": "equation",
-          "label": "Force on a charge in a field",
-          "formula": "F = Q E"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The field is a vector. Its direction is the direction of the force on a positive charge.",
-            "A negative charge feels a force in the opposite direction to the field.",
-            "Field lines show the direction of the force on a small positive charge.",
-            "Lines start on positive charges and end on negative charges, and they never cross.",
-            "The closer together the lines, the stronger the field.",
-            "Around a point charge the field is **radial**: straight out for positive, straight in for negative."
+            {
+              "emoji": "🔁",
+              "lead": "Rearranged, F = QE.",
+              "text": "Use it for the force on any charge in a known field."
+            },
+            {
+              "emoji": "➡️",
+              "lead": "E is a vector.",
+              "text": "Its direction is the direction of the force on a **positive** charge."
+            },
+            {
+              "emoji": "⬅️",
+              "lead": "A negative charge",
+              "text": "feels a force the opposite way to the field."
+            },
+            {
+              "emoji": "📐",
+              "lead": "The unit N C⁻¹",
+              "text": "is the same as V m⁻¹, which you meet with parallel plates."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "An electric field is a region where a charge feels a force.",
-            "E = F/Q is the force per unit positive charge, so F = QE.",
-            "Field lines go from positive to negative; closer lines mean a stronger field."
+            "A dust grain with charge **+4.0 nC** sits where E = **2.5 × 10⁴ N C⁻¹**, pointing east.",
+            "F = QE = 4.0 × 10⁻⁹ × 2.5 × 10⁴ = **1.0 × 10⁻⁴ N**, east",
+            "A grain with −4.0 nC in the same place feels 1.0 × 10⁻⁴ N **west**"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A charge of +2.0 μC feels a force of 0.010 N. What is the field strength there?",
+          "options": [
+            "5.0 × 10³ N C⁻¹",
+            "2.0 × 10⁻⁸ N C⁻¹",
+            "2.0 × 10² N C⁻¹"
+          ],
+          "answer": 0,
+          "right": "Right. E = F ÷ Q = 0.010 ÷ (2.0 × 10⁻⁶) = 5.0 × 10³ N C⁻¹.",
+          "wrong": "Not quite. Divide the force by the charge, with μC in coulombs."
+        }
+      ]
+    },
+    {
+      "heading": "Drawing the field",
+      "stop": {
+        "emoji": "🖊️",
+        "word": "Lines show force"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Field lines are a map of the field. This stop gives the rules for drawing and reading them."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Field of a positive point charge",
+            "alt": "Field lines round a positive point charge: straight lines in every direction, each with an arrow pointing away from the charge. They are closest together near the charge and spread out further away.",
+            "brief": {
+              "kind": "field-pattern",
+              "field": "point-charge",
+              "charge": "+",
+              "labelled": false,
+              "points": []
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🏹",
+              "lead": "The arrow",
+              "text": "shows the direction of the force on a positive charge at that point."
+            },
+            {
+              "emoji": "🧶",
+              "lead": "Closer lines",
+              "text": "mean a stronger field."
+            },
+            {
+              "emoji": "🌟",
+              "lead": "Round a point charge",
+              "text": "the lines are **radial**: straight out from a positive charge, straight in to a negative one."
+            },
+            {
+              "emoji": "🔌",
+              "lead": "Lines start on + and end on −,",
+              "text": "and meet a conductor's surface at right angles."
+            },
+            {
+              "emoji": "❌",
+              "lead": "Lines never cross,",
+              "text": "because a charge can feel only one resultant force at a point."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Reading a field line as the path a charge will follow",
+              "right": "It shows the direction of the force at each point; a moving charge can cut across lines"
+            },
+            {
+              "wrong": "Arrows pointing into a positive charge",
+              "right": "Away from +, towards −"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Round a point charge, the lines are closer together near the charge. What does that tell you?",
+          "options": [
+            "The field is stronger near the charge",
+            "The field is weaker near the charge",
+            "The field is the same everywhere"
+          ],
+          "answer": 0,
+          "right": "Right. Line spacing shows strength: closer means stronger.",
+          "wrong": "Not quite. What does the spacing of field lines show?"
         }
       ]
     },
     {
       "heading": "Coulomb's law",
+      "stop": {
+        "emoji": "🤝",
+        "word": "Inverse-square force"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Coulomb's law gives the force between two point charges in a vacuum. Air can be treated as a vacuum for this calculation."
+          "text": "This stop gives the force between two point charges in a vacuum, also called free space."
         },
         {
           "type": "equation",
           "label": "Coulomb's law",
-          "formula": "F = Q₁ Q₂ / (4π ε₀ r²)",
+          "formula": "F = Q₁Q₂ ÷ (4πε₀r²)",
           "arrows": [
             {
               "point": "F",
-              "label": "Force between the charges (N)"
+              "label": "Force on each charge (N)"
             },
             {
-              "point": "Q₁ Q₂",
-              "label": "The two charges (C)"
+              "point": "Q₁",
+              "label": "One charge (C)"
             },
             {
               "point": "ε₀",
-              "label": "Permittivity of free space"
+              "label": "8.85 × 10⁻¹² F m⁻¹"
             },
             {
               "point": "r",
-              "label": "Distance between them (m)"
+              "label": "Distance between centres (m)"
             }
           ],
-          "where": ["ε₀ = 8.85 × 10⁻¹² F/m"]
+          "where": [
+            "1 ÷ (4πε₀) = 8.99 × 10⁹ N m² C⁻²."
+          ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The force is proportional to the **product of the charges**.",
-            "The force is inversely proportional to the **square of the distance**.",
-            "Like charges repel; unlike charges attract. The two forces are equal and opposite.",
-            "For a charged sphere or conductor, the charge can be taken as a point charge at its **centre**, for points outside it.",
-            "The constant 1/(4πε₀) is about 8.99 × 10⁹ N m² C⁻²."
+            {
+              "emoji": "✖️",
+              "lead": "F ∝ Q₁Q₂:",
+              "text": "the force is proportional to the **product of the charges**."
+            },
+            {
+              "emoji": "📉",
+              "lead": "F ∝ 1 ÷ r²:",
+              "text": "it is inversely proportional to the **square of the separation**."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "Like charges repel, unlike attract.",
+              "text": "A negative answer from the formula means attraction."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Equal and opposite:",
+              "text": "each charge feels the same size of force, by Newton's third law."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Charged spheres"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔵",
+              "lead": "On a conducting sphere",
+              "text": "the charge moves to the outer surface and spreads out evenly, because like charges repel."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "Outside the sphere",
+              "text": "it acts as a point charge at its **centre**, so r is measured from the centre."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Two small spheres carry **+6.0 nC** and **−4.0 nC**. Their centres are **3.0 cm** apart.",
+            "F = 8.99 × 10⁹ × 6.0 × 10⁻⁹ × 4.0 × 10⁻⁹ ÷ (0.030)²",
+            "F = 2.158 × 10⁻⁷ ÷ (9.0 × 10⁻⁴) = **2.4 × 10⁻⁴ N**",
+            "The charges are unlike, so the force is **attractive**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider showing the force between two point charges for chosen charges and separation.",
+            "alt": "Choose two point charges and their separation in a vacuum, and see the force between them.",
             "inputs": [
               {
                 "id": "Q1",
@@ -148,143 +359,327 @@
             "outputs": [
               {
                 "label": "Force between the charges",
-                "unit": "µN",
+                "unit": "μN",
                 "formula": "89.9 * Q1 * Q2 / (r * r)",
-                "decimals": 1
+                "decimals": 2
               }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "F = Q₁Q₂/(4πε₀r²): an inverse-square law.",
-            "Like charges repel and unlike charges attract.",
-            "A charged sphere acts as a point charge at its centre."
+            {
+              "wrong": "Leaving r in cm, or the charges in nC",
+              "right": "Convert to m and C before using the formula"
+            },
+            {
+              "wrong": "Forgetting to square r",
+              "right": "The force falls with r², not r"
+            },
+            {
+              "wrong": "Measuring r between the spheres' surfaces",
+              "right": "Measure between their centres"
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "To state Coulomb's law, one mark scheme wants two ideas: the force is proportional to the product of the charges, and inversely proportional to the square of their separation."
+        },
+        {
+          "type": "quick-check",
+          "q": "The distance between two point charges is trebled. What happens to the force?",
+          "options": [
+            "It falls to a third",
+            "It falls to a ninth",
+            "It falls to a sixth"
+          ],
+          "answer": 1,
+          "right": "Right. F ∝ 1 ÷ r², and 3² = 9.",
+          "wrong": "Not quite. The force goes with 1 ÷ r²."
         }
       ]
     },
     {
       "heading": "Field of a point charge",
+      "stop": {
+        "emoji": "🎯",
+        "word": "Strength from Coulomb"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Put a small test charge q at distance r from a point charge Q. Coulomb's law gives the force, and E = F/q gives the field."
+          "text": "Put a small test charge q at distance r from a point charge Q. This stop turns Coulomb's force into a field strength."
         },
         {
-          "type": "equation",
-          "label": "Field strength of a point charge",
-          "formula": "E = Q / (4π ε₀ r²)",
-          "arrows": [
+          "type": "steps",
+          "items": [
             {
-              "point": "E",
-              "label": "Electric field strength (N/C)"
+              "lead": "Force on the test charge",
+              "text": "F = Qq ÷ (4πε₀r²)"
             },
             {
-              "point": "Q",
-              "label": "The point charge (C)"
-            },
-            {
-              "point": "r",
-              "label": "Distance from the charge (m)"
+              "lead": "Divide by q",
+              "text": "E = F ÷ q",
+              "why": "The test charge cancels, so E depends only on Q and r."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "equation",
+          "label": "Field strength of a point charge",
+          "formula": "E = Q ÷ (4πε₀r²)",
+          "arrows": [
+            {
+              "point": "E",
+              "label": "Field strength (N C⁻¹)"
+            },
+            {
+              "point": "Q",
+              "label": "Charge making the field (C)"
+            },
+            {
+              "point": "r",
+              "label": "Distance from it (m)"
+            }
+          ]
+        },
+        {
+          "type": "rows",
           "items": [
-            "E falls as 1/r²: double the distance and E falls to a quarter.",
-            "The direction is away from a positive Q and towards a negative Q.",
-            "The test charge q cancels, so E does not depend on it."
+            {
+              "emoji": "📉",
+              "lead": "E ∝ 1 ÷ r²:",
+              "text": "double the distance and the field falls to a quarter."
+            },
+            {
+              "emoji": "🧭",
+              "lead": "Direction:",
+              "text": "away from a positive Q, towards a negative Q."
+            },
+            {
+              "emoji": "🔵",
+              "lead": "A charged sphere",
+              "text": "gives this field everywhere outside it, with r from its centre."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Find E at **5.0 cm** from a point charge of **+8.0 nC**.",
+            "E = 8.99 × 10⁹ × 8.0 × 10⁻⁹ ÷ (0.050)²",
+            "E = 71.92 ÷ (2.5 × 10⁻³) = **2.88 × 10⁴ N C⁻¹**, away from the charge"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A calculation of the electric field strength at a distance from a point charge, with new numbers each time.",
-            "question": "Calculate the electric field strength {r} cm from a point charge of {Q} nC in air. (1/(4πε₀) = 8.99 × 10⁹ N m² C⁻²) Give your answer in kN/C.",
+            "alt": "Calculate the electric field strength at a distance from a point charge.",
+            "question": "Calculate the electric field strength {r} cm from a point charge of {Q} nC in a vacuum. Use 1 ÷ (4πε₀) = 8.99 × 10⁹ N m² C⁻². Give your answer in kN C⁻¹.",
             "variables": [
               {
                 "id": "Q",
-                "min": 1,
+                "min": 2,
                 "max": 10,
                 "step": 1
               },
               {
                 "id": "r",
                 "min": 2,
-                "max": 20,
+                "max": 15,
                 "step": 1
               }
             ],
             "answer": {
               "formula": "89.9 * Q / (r * r)",
-              "unit": "kN/C",
-              "decimals": 1,
-              "tolerance_percent": 3
+              "unit": "kN C⁻¹",
+              "decimals": 2,
+              "tolerance_percent": 2
             },
             "working": [
-              "E = Q / (4πε₀r²)",
-              "E = 8.99 × 10⁹ × ({Q} × 10⁻⁹) ÷ ({r} × 10⁻²)²",
-              "E = {answer} kN/C"
+              "E = Q ÷ (4πε₀r²)",
+              "E = 8.99 × 10⁹ × {Q} × 10⁻⁹ ÷ ({r} × 10⁻²)² N C⁻¹",
+              "E = {answer}"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "E = Q/(4πε₀r²) for a point charge, or for a sphere outside it.",
-            "E points away from positive charge and towards negative charge.",
-            "E falls as 1/r²."
-          ]
+          "type": "quick-check",
+          "q": "The field is 800 N C⁻¹ at 4.0 cm from a point charge. What is it at 8.0 cm?",
+          "options": [
+            "400 N C⁻¹",
+            "200 N C⁻¹",
+            "100 N C⁻¹"
+          ],
+          "answer": 1,
+          "right": "Right. Twice the distance gives a quarter of the field: 800 ÷ 4 = 200 N C⁻¹.",
+          "wrong": "Not quite. E goes with 1 ÷ r²."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Define electric field strength.",
-      "a": "The force per unit positive charge acting on a small positive test charge at that point (E = F/Q).",
-      "marks": 1
+      "q": "A charge of −5.0 μC is in a uniform field of 3.0 × 10³ N C⁻¹ pointing north. Calculate the force on it and give its direction.",
+      "a": "F = QE = 5.0 × 10⁻⁶ × 3.0 × 10³ = 1.5 × 10⁻² N. The charge is negative, so the force is south.",
+      "marks": 2,
+      "points": [
+        "F = QE = **1.5 × 10⁻² N**",
+        "Directed **south**, opposite to the field, as the charge is negative"
+      ]
     },
     {
-      "q": "Two point charges exert a force F on each other. State the new force if the charges are kept the same and the distance between them is halved.",
-      "a": "F is proportional to 1/r². Halving r makes the force four times larger, 4F.",
-      "marks": 2
+      "q": "Point charges of +2.0 nC and +5.0 nC are 4.0 cm apart in a vacuum. Calculate the force between them and state whether it attracts or repels.",
+      "a": "F = 8.99 × 10⁹ × 2.0 × 10⁻⁹ × 5.0 × 10⁻⁹ ÷ (0.040)² = 5.6 × 10⁻⁵ N. Both charges are positive, so it repels.",
+      "marks": 2,
+      "points": [
+        "F = Q₁Q₂ ÷ (4πε₀r²) = **5.6 × 10⁻⁵ N**",
+        "Like charges, so the force is **repulsive**"
+      ]
     },
     {
-      "q": "Derive E = Q/(4πε₀r²) for the field strength of a point charge Q.",
-      "a": "The force on a small test charge q at distance r is F = Qq/(4πε₀r²). Field strength is force per unit charge, E = F/q. Dividing and cancelling q gives E = Q/(4πε₀r²).",
-      "marks": 3
+      "q": "Calculate the electric field strength 0.20 m from a point charge of +3.0 nC, and state its direction.",
+      "a": "E = 8.99 × 10⁹ × 3.0 × 10⁻⁹ ÷ 0.20² = 6.7 × 10² N C⁻¹, pointing away from the charge.",
+      "marks": 2,
+      "points": [
+        "E = Q ÷ (4πε₀r²) = **6.7 × 10² N C⁻¹**",
+        "Directed **away from** the positive charge"
+      ]
+    },
+    {
+      "q": "Explain why two electric field lines can never cross.",
+      "a": "At a crossing the field would point in two directions at once. A charge there can feel only one resultant force, in one direction.",
+      "marks": 1,
+      "points": [
+        "A charge at a point feels **one resultant force**, so the field has one direction there"
+      ]
+    },
+    {
+      "q": "A conducting sphere of radius 2.0 cm carries +12 nC. Explain why you can use E = Q ÷ (4πε₀r²) at 10 cm from its centre, and calculate E there.",
+      "a": "Outside a charged sphere, the charge acts as a point charge at its centre. E = 8.99 × 10⁹ × 12 × 10⁻⁹ ÷ 0.10² = 1.1 × 10⁴ N C⁻¹.",
+      "marks": 3,
+      "points": [
+        "Outside the sphere, its charge acts as a **point charge at the centre**",
+        "r = 0.10 m, measured from the centre",
+        "E = **1.1 × 10⁴ N C⁻¹**"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.7.3.1"],
+      "spec_codes": [
+        "AQA 3.7.3.1"
+      ],
+      "worked_example": {
+        "exemplar_id": "7c5bf078-9a93-4f30-80f9-152963e2f475",
+        "source": "AQA jun 2022, Paper 2, Q03.1",
+        "question": "An isolated solid conducting sphere is initially uncharged. Electrons are then transferred to the sphere.\n\n**State and explain the location of the excess electrons.**",
+        "marks": 2,
+        "think": [
+          "The sphere is a conductor, so electrons can move through it.",
+          "Electrons all carry the same sign of charge, so they push each other apart.",
+          "They move as far apart as they can: to the outer surface."
+        ],
+        "answer_points": [
+          "The excess electrons are on the **outer surface** of the sphere",
+          "They are spread out evenly, because the electrons **repel each other**"
+        ],
+        "tip": "\"Like charges repel\" is accepted as the reason. The mark for \"evenly spaced\" is given only once you have said they are on the surface."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Electric force versus gravity",
+          "stop": {
+            "emoji": "⚛️",
+            "word": "Gravity barely counts"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Compare the gravitational and electrostatic forces between subatomic particles."
+              "text": "Your course also asks you to treat air as a vacuum, and to compare the electric and gravitational forces between particles."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Both forces follow an inverse-square law, but the electrostatic force between a proton and an electron is about 10³⁹ times larger than the gravitational force.",
-                "The electric force depends on charges of about 1.6 × 10⁻¹⁹ C. Gravity depends on masses of about 10⁻²⁷ kg and on the very small constant G.",
-                "So gravity is negligible between subatomic particles."
+                {
+                  "emoji": "🌬️",
+                  "lead": "Air can be treated as a vacuum",
+                  "text": "when you work out the force between charges: its permittivity is almost exactly ε₀."
+                },
+                {
+                  "emoji": "📏",
+                  "lead": "Both forces are inverse-square,",
+                  "text": "so their ratio is the same at every distance: r² cancels."
+                }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Compare the forces between a proton and an electron.",
+                "Electric: F ∝ e² ÷ 4πε₀ = 8.99 × 10⁹ × (1.60 × 10⁻¹⁹)² = 2.30 × 10⁻²⁸ N m²",
+                "Gravity: F ∝ Gmₚmₑ = 6.67 × 10⁻¹¹ × 1.67 × 10⁻²⁷ × 9.11 × 10⁻³¹ = 1.01 × 10⁻⁶⁷ N m²",
+                "Ratio = 2.30 × 10⁻²⁸ ÷ (1.01 × 10⁻⁶⁷) = **2.3 × 10³⁹**"
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🪶",
+                  "lead": "So gravity is negligible",
+                  "text": "between subatomic particles. Electric forces hold atoms together."
+                },
+                {
+                  "emoji": "🌍",
+                  "lead": "Gravity wins for planets",
+                  "text": "only because big bodies have almost no overall charge, while their masses add up."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why can you ignore gravity between an electron and a nucleus in an atom?",
+              "options": [
+                "The electric force is many orders of magnitude bigger",
+                "Gravity does not act on charged particles",
+                "Gravity cancels out at small distances"
+              ],
+              "answer": 0,
+              "right": "Right. Gravity still acts, but it is about 10³⁹ times weaker.",
+              "wrong": "Not quite. Gravity acts on every mass. Compare the sizes."
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 7.108", "EDEX 7.109", "EDEX 7.110", "EDEX 7.111"]
+      "spec_codes": [
+        "EDEX 7.108",
+        "EDEX 7.109",
+        "EDEX 7.110",
+        "EDEX 7.111"
+      ],
+      "worked_example": {
+        "exemplar_id": "0c79cde4-c3ab-4f65-b3b1-6fe8bfb2c2af",
+        "source": "EDEXCEL jun 2023, Paper 1, Q14(b)",
+        "question": "A website gives a value of the electric field strength E at two distances from an electric cable.\n\nAt a distance of 3 m, E = 1200 N C⁻¹.\nAt a distance of 25 m, E = 100 N C⁻¹.\n\n**Deduce whether these data are consistent with an inverse square law.**",
+        "marks": 3,
+        "think": [
+          "If E ∝ 1 ÷ r², then E × r² is the same at every distance.",
+          "Work out E × r² for both rows.",
+          "Compare them and say what that means."
+        ],
+        "answer_points": [
+          "For an inverse square law, E = constant ÷ r², so Er² is constant",
+          "At 3 m: 1200 × 3² = 10 800 V m",
+          "At 25 m: 100 × 25² = 62 500 V m. The values differ, so the data are **not** consistent with an inverse square law"
+        ],
+        "tip": "Calculate a value from each row before you decide. Finding the constant once and stating a conclusion earns only two of the three marks."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
@@ -294,7 +689,23 @@
         "CAIE 18.3.1",
         "CAIE 18.3.2",
         "CAIE 18.4.1"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "38758c42-4176-4972-bb71-07c6d613a053",
+        "source": "CAMBRIDGE jun 2025, Paper 44, Q5(b)(i)",
+        "question": "An isolated solid metal sphere of radius r is given a positive charge. The potential at the surface of the sphere is 9.0 × 10⁴ V. At a distance of 3r from the centre of the sphere, the electric field strength is 2.0 × 10⁵ N C⁻¹.\n\n**Determine the electric field strength at the surface of the sphere.**",
+        "marks": 2,
+        "think": [
+          "Outside the sphere, it acts as a point charge at its centre, so E ∝ 1 ÷ distance².",
+          "The surface is at distance r from the centre: 3 times closer than 3r.",
+          "So the field is 3² = 9 times stronger. The potential isn't needed."
+        ],
+        "answer_points": [
+          "E is inversely proportional to the square of the distance from the centre",
+          "E = 3² × 2.0 × 10⁵ = **1.8 × 10⁶ N C⁻¹**"
+        ],
+        "tip": "The first mark is for E ∝ 1 ÷ r². Write it down before you multiply, and square the 3."
+      }
     },
     "ocr_alevel": {
       "spec_codes": [
@@ -304,13 +715,31 @@
         "OCR 6.2.1d",
         "OCR 6.2.2a",
         "OCR 6.2.2b"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "3c9bec65-e4b2-4219-9f7f-1e9565c62077",
+        "source": "OCR nov 2020, Paper 3, Q6(b)",
+        "question": "A beam of α-particles is incident on a thin gold foil. Most α-particles pass straight through the foil. A few are deflected by gold nuclei. One α-particle passes close to a gold nucleus N; P marks its position of closest approach.\n\nThe distance between P and N is 6.8 × 10⁻¹⁴ m.\n\n**Calculate the magnitude of the electrostatic force F between the α-particle (⁴₂He) and the gold nucleus (¹⁹⁷₇₉Au) when the α-particle is at P.**",
+        "marks": 4,
+        "think": [
+          "Charges come from proton numbers: gold has 79 protons, an α-particle has 2.",
+          "So Q = 79e and q = 2e, with e = 1.6 × 10⁻¹⁹ C.",
+          "Both act as point charges: use Coulomb's law with r = 6.8 × 10⁻¹⁴ m."
+        ],
+        "answer_points": [
+          "Q = 79e and q = 2e",
+          "F = Qq ÷ (4πε₀r²)",
+          "F = 79 × 2 × (1.6 × 10⁻¹⁹)² ÷ [4π × 8.85 × 10⁻¹² × (6.8 × 10⁻¹⁴)²]",
+          "F = **7.9 N**"
+        ],
+        "tip": "Use the proton numbers for the charges, 79e and 2e, not the nucleon numbers. A wrong charge loses the first mark but can still earn the method marks."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "78adf272-a6cc-4031-b251-d1a6d2b2e292",
       "f722291d-0eb0-4dfe-b3e5-6d6c0b922d87",
@@ -330,8 +759,11 @@
       "52dc2b06-7b9a-4b81-9de4-7f0d2ddc4585",
       "0e37ec7b-3842-417c-a3c1-86de374f32e1"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "7c5bf078-9a93-4f30-80f9-152963e2f475",
+      "0c79cde4-c3ab-4f65-b3b1-6fe8bfb2c2af",
+      "38758c42-4176-4972-bb71-07c6d613a053",
+      "3c9bec65-e4b2-4219-9f7f-1e9565c62077"
+    ]
   }
 }

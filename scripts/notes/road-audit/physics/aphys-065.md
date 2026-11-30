@@ -9,3 +9,11 @@
 - **Misplaced**: escape velocity sits in the shared sections, but only OCR asks for it in this note. Equipotentials, g = −ΔV/Δr and the area under a g–r graph are asked for only by AQA, yet sit in the shared sections. The Cambridge and OCR extras only repeat shared content in other symbols.
 - **Hard for a beginner**: "infinity", "test mass" and potential energy are used before they are explained, there is no everyday picture of a negative potential, and the jump from "work per kilogram" to a minus sign is never walked through.
 - **Exam words**: nothing warns that one scheme needs the minus sign on a potential energy, or that distances are measured from the centre, so a height must have the radius added.
+
+## Check
+
+- Worked every number: both graphs, all worked sums, the four worked examples and the five checks are right; both practice ranges stay inside their 2% tolerance at each end.
+- The audit's energy-conservation gap had steps but no numbers: added a worked speed sum (rock at 2.0 km s⁻¹ falling to the surface, 6.96 km s⁻¹).
+- Escape-speed practice still allowed planets of about 11 500 kg m⁻³: narrowed to M 2–5 × 10²⁴ kg and r 5.5–8 × 10⁶ m (about 900 to 7200 kg m⁻³).
+- Cambridge worked-example tip claimed the scheme wants more figures than 6.4; the scheme doesn't say that. Rewritten to name its first and last marks.
+- No check or quick check restages a pack question; tips on the minus sign and per-kilogram working match the schemes; every audit line is now fixed. Signed.

@@ -3,74 +3,173 @@
   "concept_id": "aphys-068",
   "subject": "physics",
   "title": "Uniform electric fields and charged particles",
-  "key_idea": "Between two charged parallel plates the field is uniform, with strength E = V/d. A charged particle in it feels a constant force F = QE. Entering at right angles to the field, it follows a parabola, like a projectile.",
+  "key_idea": "Between two charged parallel plates the field is uniform, E = V ÷ d. A charge there feels a constant force QE, so it accelerates uniformly. Entering at right angles to the field, it follows a parabola, like a ball thrown sideways.",
   "sections": [
     {
-      "heading": "The field between parallel plates",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Two parallel plates with a potential difference between them make a uniform field. The field lines are straight, parallel and equally spaced."
+          "text": "Two parallel metal plates with a potential difference across them make a field that is the same everywhere between them. A charged particle there feels a steady force, so its motion is easy to predict."
         },
         {
-          "type": "equation",
-          "label": "Uniform field strength",
-          "formula": "E = V / d",
-          "arrows": [
+          "type": "analogy",
+          "text": "Think of a ball thrown sideways near the ground. Gravity pulls it down with the same force all the way, so it curves down in an arc.",
+          "map": [
             {
-              "point": "E",
-              "label": "Electric field strength (V/m)"
+              "emoji": "🏀",
+              "lead": "The ball",
+              "text": "is the charged particle."
             },
             {
-              "point": "V",
-              "label": "Potential difference between the plates (V)"
+              "emoji": "⬇️",
+              "lead": "Gravity's steady pull",
+              "text": "is the steady electric force, QE."
             },
             {
-              "point": "d",
-              "label": "Separation of the plates (m)"
+              "emoji": "🌍",
+              "lead": "g being constant near the ground",
+              "text": "is E being constant between the plates."
+            },
+            {
+              "emoji": "🌈",
+              "lead": "The arc",
+              "text": "is the **parabola** a particle follows when it enters across the field."
             }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "The field strength is the same at every point between the plates, except near the edges.",
-            "The field lines run from the positive plate to the negative plate, at right angles to both.",
-            "The force on a charge Q is F = QE, the same everywhere in the field.",
-            "Halving the separation, at the same p.d., doubles the field strength."
           ]
         },
         {
           "type": "subheading",
-          "text": "Why E = V/d"
+          "text": "Key words"
         },
         {
-          "type": "steps",
+          "type": "definitions",
           "items": [
             {
-              "lead": "Work done",
-              "text": "Moving a charge Q across the gap against the force F does work Fd."
+              "term": "Uniform field",
+              "meaning": "A field with the same strength and direction at every point."
             },
             {
-              "lead": "Potential difference",
-              "text": "The work done moving charge Q through a p.d. V is QV."
+              "term": "Potential difference, V",
+              "meaning": "The work done per coulomb moving charge between the plates, in volts."
             },
             {
-              "lead": "Equate",
-              "text": "Fd = QV."
+              "term": "Separation, d",
+              "meaning": "The distance between the plates, in metres."
             },
             {
-              "lead": "Substitute",
-              "text": "F = QE, so QEd = QV and E = V/d."
+              "term": "Specific charge",
+              "meaning": "Charge ÷ mass, Q ÷ m, in C kg⁻¹."
             }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Away from the edges, what do the field lines between two charged parallel plates look like?",
+          "options": [
+            "Straight, parallel and evenly spaced",
+            "Spreading out from the positive plate",
+            "Curved, bunching near the middle"
+          ],
+          "answer": 0,
+          "right": "Right. Parallel, evenly spaced lines show a uniform field.",
+          "wrong": "Not quite. What do the lines of a uniform field look like?"
+        }
+      ]
+    },
+    {
+      "heading": "The field between plates",
+      "stop": {
+        "emoji": "🔋",
+        "word": "Same everywhere"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop gives the strength of the field between two charged plates, and what its field lines look like."
+        },
+        {
+          "type": "equation",
+          "label": "Uniform field strength",
+          "formula": "E = V ÷ d",
+          "arrows": [
+            {
+              "point": "E",
+              "label": "Field strength (V m⁻¹)"
+            },
+            {
+              "point": "V",
+              "label": "P.d. across the plates (V)"
+            },
+            {
+              "point": "d",
+              "label": "Plate separation (m)"
+            }
+          ],
+          "where": [
+            "1 V m⁻¹ = 1 N C⁻¹, so this E is the same quantity as F ÷ Q."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Field between charged plates",
+            "alt": "Two horizontal parallel plates, positive on top and negative below. Straight, parallel, evenly spaced field lines run from the positive plate down to the negative plate, each with an arrow pointing down.",
+            "brief": {
+              "kind": "field-pattern",
+              "field": "parallel-plates",
+              "plates": {
+                "top": "+",
+                "bottom": "−"
+              },
+              "labelled": false,
+              "points": []
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📏",
+              "lead": "Parallel, equally spaced lines",
+              "text": "show a uniform field: the same E everywhere between the plates."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Lines run from + to −",
+              "text": "and meet each plate at right angles."
+            },
+            {
+              "emoji": "🌫️",
+              "lead": "Near the edges",
+              "text": "the lines bulge outwards and the field weakens, so it is not uniform there."
+            },
+            {
+              "emoji": "💪",
+              "lead": "F = QE is the same",
+              "text": "at every point between the plates, so a charge feels a constant force."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Plates **1.5 cm** apart have **300 V** across them.",
+            "E = V ÷ d = 300 ÷ 0.015 = **2.0 × 10⁴ V m⁻¹**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A calculation of the field strength between parallel plates, with new numbers each time.",
-            "question": "Two parallel plates {d} mm apart have a potential difference of {V} V across them. Calculate the electric field strength between them in kV/m.",
+            "alt": "Calculate the field strength between parallel plates from the p.d. and separation.",
+            "question": "Two parallel plates {d} mm apart have a potential difference of {V} V across them. Calculate the electric field strength between them, in kV m⁻¹.",
             "variables": [
               {
                 "id": "V",
@@ -87,82 +186,318 @@
             ],
             "answer": {
               "formula": "V / d",
-              "unit": "kV/m",
+              "unit": "kV m⁻¹",
               "decimals": 1,
               "tolerance_percent": 2
             },
-            "working": ["E = V/d", "E = {V} ÷ ({d} × 10⁻³) V/m", "E = {answer} kV/m"]
+            "working": [
+              "E = V ÷ d",
+              "E = {V} ÷ ({d} × 10⁻³) V m⁻¹",
+              "E = {answer}"
+            ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "E = V/d is uniform between parallel plates.",
-            "The force on a charge is F = QE and is constant.",
-            "Derived from Fd = QΔV."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Charged particles in a uniform field",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "In a uniform field a charged particle feels a constant force. The motion is then found with the equations of motion."
-        },
-        {
-          "type": "equation",
-          "label": "Acceleration of a charged particle",
-          "formula": "a = F / m = Q E / m = Q V / (m d)",
-          "arrows": [
             {
-              "point": "a",
-              "label": "Acceleration (m/s²)"
+              "wrong": "Leaving d in mm or cm",
+              "right": "Convert to metres first"
             },
             {
-              "point": "m",
-              "in": "F / m",
-              "label": "Mass of the particle (kg)"
-            },
-            {
-              "point": "Q",
-              "in": "Q E",
-              "label": "Charge (C)"
-            },
-            {
-              "point": "E",
-              "label": "Field strength (V/m)"
+              "wrong": "Using the distance from one plate to the charge for d",
+              "right": "d is the full gap between the plates"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "Which of these is a correct unit for electric field strength?",
+          "options": [
+            "V m⁻¹",
+            "V m",
+            "N C"
+          ],
+          "answer": 0,
+          "right": "Right. E = V ÷ d gives volts per metre, the same as N C⁻¹.",
+          "wrong": "Not quite. Divide the unit of V by the unit of d."
+        }
+      ]
+    },
+    {
+      "heading": "Moving along the field",
+      "stop": {
+        "emoji": "🏎️",
+        "word": "Steady push"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A constant force gives a constant acceleration. This stop finds it, and the energy a charge gains crossing the gap."
+        },
+        {
+          "type": "equation",
+          "label": "Acceleration in a uniform field",
+          "formula": "a = QE ÷ m",
+          "arrows": [
+            {
+              "point": "a",
+              "label": "Acceleration (m s⁻²)"
+            },
+            {
+              "point": "Q",
+              "label": "Charge (C)"
+            },
+            {
+              "point": "m",
+              "label": "Mass (kg)"
+            }
+          ],
+          "where": [
+            "Q ÷ m is the specific charge, so a = E × specific charge."
+          ]
+        },
+        {
+          "type": "rows",
           "items": [
-            "A particle released from rest, or moving **along** the field, speeds up or slows down in a straight line.",
-            "Positive charges accelerate along the field; negative charges accelerate against it.",
-            "Energy gained by a charge Q crossing a p.d. V is QV, so ½mv² = QV when starting from rest."
+            {
+              "emoji": "➕",
+              "lead": "A positive charge",
+              "text": "accelerates along the field lines, towards the negative plate."
+            },
+            {
+              "emoji": "➖",
+              "lead": "A negative charge",
+              "text": "accelerates against them, towards the positive plate."
+            },
+            {
+              "emoji": "🛤️",
+              "lead": "A field line is not a path.",
+              "text": "A charge released from rest moves along one, but a moving charge can cut across them."
+            }
           ]
         },
         {
           "type": "subheading",
-          "text": "Entering at right angles to the field"
+          "text": "Energy gained"
         },
         {
-          "type": "list",
+          "type": "equation",
+          "label": "Work done crossing a p.d.",
+          "formula": "W = QV",
+          "arrows": [
+            {
+              "point": "W",
+              "label": "Energy gained (J)"
+            },
+            {
+              "point": "V",
+              "label": "P.d. crossed (V)"
+            }
+          ],
+          "where": [
+            "From rest, ½mv² = QV."
+          ]
+        },
+        {
+          "type": "worked",
           "items": [
-            "The field has no component across the plates, so the horizontal velocity stays **constant**.",
-            "The force is at right angles to this velocity, so the particle accelerates uniformly in the field direction.",
-            "The path is a **parabola**, as for a projectile in a gravitational field.",
-            "After time t = L/v the sideways displacement is y = ½at², where L is the length of the plates and v the entry speed.",
-            "On leaving the field the particle moves in a straight line."
+            "An electron starts from rest and crosses **2000 V**.",
+            "½mv² = eV, so v = √(2eV ÷ m)",
+            "v = √(2 × 1.60 × 10⁻¹⁹ × 2000 ÷ (9.11 × 10⁻³¹)) = **2.65 × 10⁷ m s⁻¹**"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Holding a particle still"
+        },
+        {
+          "type": "paragraph",
+          "text": "Between horizontal plates, the electric force can point straight up. If it equals the weight, the particle stays still."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Balance the forces",
+              "text": "QE = mg"
+            },
+            {
+              "lead": "Put in E = V ÷ d",
+              "text": "QV ÷ d = mg"
+            },
+            {
+              "lead": "Rearrange",
+              "text": "for the unknown: Q = mgd ÷ V, for example."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A plastic microsphere of mass **4.0 × 10⁻¹⁵ kg** hangs still between plates **2.0 cm** apart, with **980 V** across them.",
+            "Q = mgd ÷ V = 4.0 × 10⁻¹⁵ × 9.81 × 0.020 ÷ 980",
+            "Q = **8.0 × 10⁻¹⁹ C**"
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes give a mark for each step: E = V ÷ d, then the force balance mg = QE."
+        },
+        {
+          "type": "quick-check",
+          "q": "An electron starts from rest and crosses a p.d. of 100 V. How much kinetic energy does it gain?",
+          "options": [
+            "1.6 × 10⁻¹⁷ J",
+            "1.6 × 10⁻²¹ J",
+            "100 J"
+          ],
+          "answer": 0,
+          "right": "Right. W = QV = 1.60 × 10⁻¹⁹ × 100 = 1.6 × 10⁻¹⁷ J.",
+          "wrong": "Not quite. Multiply the electron's charge by the p.d."
+        }
+      ]
+    },
+    {
+      "heading": "Entering across the field",
+      "stop": {
+        "emoji": "🎯",
+        "word": "A sideways parabola"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Now a particle enters between the plates at right angles to the field. Treat its two directions separately, as for a projectile."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "➡️",
+              "lead": "Along the plates",
+              "text": "there is no force, so the velocity stays **constant**: t = L ÷ v."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Across the plates",
+              "text": "the force is constant, so the acceleration a = QE ÷ m is constant."
+            },
+            {
+              "emoji": "🌈",
+              "lead": "Together",
+              "text": "they give a **parabola**, bending towards the plate of opposite sign."
+            },
+            {
+              "emoji": "📐",
+              "lead": "After the plates",
+              "text": "there is no force, so it moves in a straight line at the angle it left with."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Time between the plates",
+              "text": "t = L ÷ v, where L is the plate length.",
+              "why": "The speed along the plates never changes."
+            },
+            {
+              "lead": "Acceleration across",
+              "text": "a = QE ÷ m = QV ÷ md"
+            },
+            {
+              "lead": "Sideways deflection",
+              "text": "y = ½at², starting with no sideways speed."
+            },
+            {
+              "lead": "Sideways speed on leaving",
+              "text": "vᵧ = at, and tan θ = vᵧ ÷ v gives the exit angle."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "An electron at **3.0 × 10⁷ m s⁻¹** enters plates **4.0 cm** long and **2.5 cm** apart, with **150 V** across them.",
+            "t = 0.040 ÷ (3.0 × 10⁷) = 1.33 × 10⁻⁹ s",
+            "a = eV ÷ md = 1.60 × 10⁻¹⁹ × 150 ÷ (9.11 × 10⁻³¹ × 0.025) = 1.05 × 10¹⁵ m s⁻²",
+            "y = ½at² = 0.5 × 1.054 × 10¹⁵ × (1.333 × 10⁻⁹)² = **9.4 × 10⁻⁴ m**, about 0.94 mm",
+            "vᵧ = at = 1.054 × 10¹⁵ × 1.333 × 10⁻⁹ = 1.4 × 10⁶ m s⁻¹, so it leaves at about 2.7° to its first direction"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
+            "kind": "figure",
+            "title": "The electron's path",
+            "alt": "Deflection of the electron against distance along the plates, from the worked example. The path is a parabola: 0 at the start, 58.5 μm at 1 cm, 234.2 μm at 2 cm, 526.9 μm at 3 cm and 936.7 μm at the end of the plates, 4 cm.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "distance along plates in cm",
+                "min": 0,
+                "max": 4,
+                "step": 0.5
+              },
+              "y": {
+                "title": "deflection y in μm",
+                "min": 0,
+                "max": 1000,
+                "step": 100
+              },
+              "series": [
+                {
+                  "name": "y = ½a(x ÷ v)²",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.5,
+                      14.6
+                    ],
+                    [
+                      1,
+                      58.5
+                    ],
+                    [
+                      1.5,
+                      131.7
+                    ],
+                    [
+                      2,
+                      234.2
+                    ],
+                    [
+                      2.5,
+                      365.9
+                    ],
+                    [
+                      3,
+                      526.9
+                    ],
+                    [
+                      3.5,
+                      717.2
+                    ],
+                    [
+                      4,
+                      936.7
+                    ]
+                  ]
+                }
+              ],
+              "curve": true
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "slider",
-            "alt": "A slider showing the field strength between plates and the deflection of an electron that enters at right angles to the field.",
+            "alt": "Choose the p.d., the plate separation and an electron's entry speed, and see the field strength and the electron's deflection over 5 cm of plate.",
             "inputs": [
               {
                 "id": "V",
@@ -185,7 +520,7 @@
               {
                 "id": "v",
                 "label": "Entry speed of the electron",
-                "unit": "× 10⁶ m/s",
+                "unit": "× 10⁶ m s⁻¹",
                 "min": 20,
                 "max": 40,
                 "step": 1,
@@ -195,65 +530,251 @@
             "outputs": [
               {
                 "label": "Field strength",
-                "unit": "V/m",
+                "unit": "V m⁻¹",
                 "formula": "100 * V / D",
                 "decimals": 0
               },
               {
                 "label": "Deflection over 5 cm of plate",
                 "unit": "mm",
-                "formula": "22 * V / (D * v * v)",
+                "formula": "0.5 * (1.60 / 9.11 * 10 ^ 12) * (100 * V / D) * 0.05 * 0.05 / ((v * 10 ^ 6) * (v * 10 ^ 6)) * 1000",
                 "decimals": 2
               }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Along the field the particle accelerates in a straight line, with a = QE/m.",
-            "At right angles to the field the path is a parabola.",
-            "Horizontal velocity is constant; the acceleration is in the field direction."
+            {
+              "wrong": "Letting the speed along the plates change",
+              "right": "Only the sideways velocity changes"
+            },
+            {
+              "wrong": "Calling the path circular",
+              "right": "The force always points the same way, so the path is a parabola"
+            },
+            {
+              "wrong": "Bending a negative particle towards the negative plate",
+              "right": "Negative charges curve towards the positive plate"
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "To explain why the path isn't a circle, one mark scheme credits either idea: the force always acts in the same direction, or it is not always at right angles to the velocity."
+        },
+        {
+          "type": "quick-check",
+          "q": "An electron crosses between two plates, entering at right angles to the field. What happens to its velocity along the plates?",
+          "options": [
+            "It stays the same",
+            "It increases",
+            "It decreases"
+          ],
+          "answer": 0,
+          "right": "Right. The force is across the plates, so nothing changes the velocity along them.",
+          "wrong": "Not quite. Which way does the electric force act?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Two parallel plates are 4.0 mm apart with a potential difference of 600 V. Calculate the field strength between them.",
-      "a": "E = V/d = 600 ÷ 4.0 × 10⁻³ = 1.5 × 10⁵ V/m.",
-      "marks": 2
+      "q": "Two parallel plates 12 mm apart have 900 V across them. Calculate the field strength between them, and the force on an α-particle, charge 3.2 × 10⁻¹⁹ C, between them.",
+      "a": "E = 900 ÷ 0.012 = 7.5 × 10⁴ V m⁻¹. F = QE = 3.2 × 10⁻¹⁹ × 7.5 × 10⁴ = 2.4 × 10⁻¹⁴ N.",
+      "marks": 2,
+      "points": [
+        "E = V ÷ d = **7.5 × 10⁴ V m⁻¹**",
+        "F = QE = **2.4 × 10⁻¹⁴ N**"
+      ]
     },
     {
-      "q": "An electron enters a uniform field between plates at right angles to the field lines. Describe and explain its path while it is between the plates.",
-      "a": "It follows a curved (parabolic) path. The force on it is constant and in the direction of the field (towards the positive plate). Its velocity parallel to the plates is unchanged, while its velocity along the field increases uniformly.",
-      "marks": 3
+      "q": "A proton, mass 1.67 × 10⁻²⁷ kg, starts from rest and is accelerated through 5.0 kV. Calculate its final speed.",
+      "a": "½mv² = eV, so v = √(2 × 1.60 × 10⁻¹⁹ × 5000 ÷ 1.67 × 10⁻²⁷) = 9.8 × 10⁵ m s⁻¹.",
+      "marks": 3,
+      "points": [
+        "Energy gained = eV = 8.0 × 10⁻¹⁶ J",
+        "½mv² = eV",
+        "v = **9.8 × 10⁵ m s⁻¹**"
+      ]
     },
     {
-      "q": "Show that the field between plates can be written E = V/d, starting from the work done moving a charge Q across the gap.",
-      "a": "Work done moving Q across the gap is Fd. This also equals QV. So Fd = QV. Since F = QE, QEd = QV, giving E = V/d.",
-      "marks": 3
+      "q": "An electron enters the uniform field between two plates at right angles to the field. Describe its path between the plates and after it leaves them.",
+      "a": "Between the plates it follows a parabola, curving towards the positive plate: its velocity along the plates is constant while it accelerates uniformly across them. After the plates no force acts, so it moves in a straight line.",
+      "marks": 3,
+      "points": [
+        "A **parabola** between the plates, curving towards the positive plate",
+        "Constant velocity along the plates, constant acceleration across them",
+        "A **straight line** after it leaves the field"
+      ]
+    },
+    {
+      "q": "A positive ion and an electron are released from rest between the same two plates. Explain why they accelerate in opposite directions, and which has the larger acceleration.",
+      "a": "The force on a positive charge is along the field and on a negative charge against it. Their charges are the same size, so the forces are equal, but the electron's mass is far smaller, so its acceleration a = QE ÷ m is larger.",
+      "marks": 2,
+      "points": [
+        "Opposite signs of charge, so the forces act in **opposite directions**",
+        "Same size of force, smaller mass, so the **electron** has the larger acceleration"
+      ]
+    },
+    {
+      "q": "An electron moving at 2.0 × 10⁷ m s⁻¹ enters a uniform field of 4.0 × 10³ V m⁻¹ at right angles. The plates are 3.0 cm long. Calculate how far it is deflected sideways by the end of the plates.",
+      "a": "t = 0.030 ÷ (2.0 × 10⁷) = 1.5 × 10⁻⁹ s. a = eE ÷ m = 7.0 × 10¹⁴ m s⁻². y = ½at² = 7.9 × 10⁻⁴ m.",
+      "marks": 3,
+      "points": [
+        "t = L ÷ v = 1.5 × 10⁻⁹ s",
+        "a = eE ÷ m = 7.0 × 10¹⁴ m s⁻²",
+        "y = ½at² = **7.9 × 10⁻⁴ m**"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.7.3.2"]
+      "spec_codes": [
+        "AQA 3.7.3.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "98e9eba0-71e9-47ee-b537-5571145a9a79",
+        "source": "AQA sample null, Paper 2, Q01.2",
+        "question": "A system separates two minerals from the ore containing them using an electric field. The crushed particles of the two minerals gain opposite charges due to friction. They then fall 4.5 metres between two parallel plates that are separated by 0.35 m.\n\nA potential difference (pd) of 65 kV is applied between the plates.\n\n**Show that when a particle of specific charge 1.2 × 10⁻⁶ C kg⁻¹ is between the plates its horizontal acceleration is about 0.2 m s⁻².**",
+        "marks": 3,
+        "think": [
+          "The field between the plates is uniform: E = V ÷ d.",
+          "The horizontal force is QE, so the acceleration is QE ÷ m.",
+          "Q ÷ m is the specific charge you are given, so a = E × Q ÷ m."
+        ],
+        "answer_points": [
+          "E = V ÷ d = 65 000 ÷ 0.35 = 1.86 × 10⁵ V m⁻¹",
+          "a = EQ ÷ m = 1.86 × 10⁵ × 1.2 × 10⁻⁶",
+          "a = **0.22 m s⁻²**"
+        ],
+        "tip": "In a show-that, give the answer to more figures than the question: 0.22 m s⁻², not just 0.2."
+      },
+      "extra": [
+        {
+          "heading": "Why E = V ÷ d",
+          "stop": {
+            "emoji": "🧮",
+            "word": "From work done"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course asks you to derive E = V ÷ d from the work done moving a charge between the plates."
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Work done by the force",
+                  "text": "Moving a charge Q across the gap against a constant force F takes work Fd."
+                },
+                {
+                  "lead": "Work done from the p.d.",
+                  "text": "By the meaning of p.d., the same work is QΔV."
+                },
+                {
+                  "lead": "Equate them",
+                  "text": "Fd = QΔV"
+                },
+                {
+                  "lead": "Divide by Qd",
+                  "text": "F ÷ Q = ΔV ÷ d, and F ÷ Q is E, so E = V ÷ d."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In Fd = QΔV, what does Fd stand for?",
+              "options": [
+                "The work done moving the charge across the gap",
+                "The charge on each plate",
+                "The energy stored by the plates"
+              ],
+              "answer": 0,
+              "right": "Right. Force times distance is work done.",
+              "wrong": "Not quite. What do you get when you multiply a force by a distance?"
+            }
+          ]
+        }
+      ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 7.113"]
+      "spec_codes": [
+        "EDEX 7.113"
+      ],
+      "worked_example": {
+        "exemplar_id": "8a3e8473-c6c8-4999-ad2c-a0c91ce0b4b8",
+        "source": "EDEXCEL jun 2023, Paper 3, Q9(a)(ii)",
+        "question": "A student investigated the behaviour of small, positively charged oil drops in an electric field. He introduced an oil drop between two horizontal metal plates. A potential difference V was applied to bring the oil drop to rest.\n\nThe oil drop was at rest when V = 4870 V. The student expected the charge on the oil drop to be a whole number multiple of the charge on an electron.\n\ndistance between top plate and bottom plate = 1.55 cm\ndensity of oil = 920 kg m⁻³\nradius of the oil drop = 1.78 × 10⁻⁶ m\n\n**Deduce whether this is confirmed by the experimental data.**",
+        "marks": 6,
+        "think": [
+          "Find the drop's mass from its volume and density.",
+          "At rest, the electric force balances the weight: EQ = mg, with E = V ÷ d.",
+          "Divide Q by e and see whether you get a whole number."
+        ],
+        "answer_points": [
+          "Volume = 4/3 π × (1.78 × 10⁻⁶)³ = 2.36 × 10⁻¹⁷ m³",
+          "m = ρV = 920 × 2.36 × 10⁻¹⁷ = 2.17 × 10⁻¹⁴ kg",
+          "E = V ÷ d = 4870 ÷ (1.55 × 10⁻²) = 3.14 × 10⁵ V m⁻¹",
+          "EQ = mg, so Q = 2.17 × 10⁻¹⁴ × 9.81 ÷ (3.14 × 10⁵) = 6.78 × 10⁻¹⁹ C",
+          "N = Q ÷ e = 6.78 × 10⁻¹⁹ ÷ (1.60 × 10⁻¹⁹) = 4.2",
+          "4.2 is **not a whole number**, so the data do not support the expectation (or, allowing for experimental error, they may)"
+        ],
+        "tip": "The last mark needs a conclusion that matches your number. Either verdict is accepted if you link it to N = 4.2."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 18.2.1", "CAIE 18.2.2"]
+      "spec_codes": [
+        "CAIE 18.2.1",
+        "CAIE 18.2.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "c0dd89d2-bdd0-4192-a552-f5ec0c1f54e1",
+        "source": "CAMBRIDGE jun 2025, Paper 42, Q6(b)(ii)",
+        "question": "Two parallel metal plates X and Y are separated by a distance of 0.041 m. There is a vacuum between the plates. An electron is at rest at the centre of plate X.\n\nA potential difference (p.d.) of 58 kV is applied across the plates. This causes the electron to accelerate towards plate Y.\n\n**Determine the acceleration of the electron.**",
+        "marks": 2,
+        "think": [
+          "The field is uniform: E = V ÷ d = 58 000 ÷ 0.041.",
+          "The force on the electron is eE, so ma = eE.",
+          "Use e = 1.60 × 10⁻¹⁹ C and mₑ = 9.11 × 10⁻³¹ kg."
+        ],
+        "answer_points": [
+          "ma = eE, with E = 58 × 10³ ÷ 0.041 = 1.41 × 10⁶ N C⁻¹",
+          "a = 1.60 × 10⁻¹⁹ × 1.41 × 10⁶ ÷ (9.11 × 10⁻³¹) = **2.5 × 10¹⁷ m s⁻²**"
+        ],
+        "tip": "The first mark is for writing ma = eE. Then put in the field from E = V ÷ d, with d in metres."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 6.2.3a", "OCR 6.2.3c"]
+      "spec_codes": [
+        "OCR 6.2.3a",
+        "OCR 6.2.3c"
+      ],
+      "worked_example": {
+        "exemplar_id": "707e6f01-2bd1-4ce1-a984-5c49c9c9910f",
+        "source": "OCR jun 2019, Paper 2, Q22(b)(ii)",
+        "question": "A negatively charged oil drop is between two oppositely charged horizontal plates in a vacuum. The plates are fixed and connected to a variable power supply. The weight of the oil drop is 1.8 × 10⁻¹⁴ N.\n\nThe power supply is adjusted so that the potential difference between the plates is 200 V when the oil drop becomes stationary.\n\nThe potential difference between the plates is now increased to 600 V. The oil drop accelerates upwards.\n\n**Calculate the acceleration a of the oil drop.**",
+        "marks": 3,
+        "think": [
+          "At 200 V the electric force equals the weight.",
+          "E = V ÷ d, so tripling V triples the electric force: 3 × 1.8 × 10⁻¹⁴ N.",
+          "The resultant force is 3W − W = 2W upwards, and the mass is W ÷ g."
+        ],
+        "answer_points": [
+          "Electric force = 3 × 1.8 × 10⁻¹⁴ = 5.4 × 10⁻¹⁴ N, or mass = 1.8 × 10⁻¹⁴ ÷ g",
+          "Resultant force = 5.4 × 10⁻¹⁴ − 1.8 × 10⁻¹⁴ = 3.6 × 10⁻¹⁴ N, so a = 3.6 × 10⁻¹⁴ ÷ (1.8 × 10⁻¹⁴ ÷ 9.81)",
+          "a = 2g = **20 m s⁻²** (19.6)"
+        ],
+        "tip": "Use g = 9.81 m s⁻². The mark scheme caps the answer at 2 marks if you work with g = 10."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "92d1387c-f766-4227-88b4-c8349374a980",
       "2a250222-a1ef-4828-ae96-8df2978f6385",
@@ -262,8 +783,11 @@
       "d480f418-3ba3-42e0-90ce-ea80c98692c5",
       "d0bfb236-8adc-4644-aa25-2ff2cd7d3477"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "98e9eba0-71e9-47ee-b537-5571145a9a79",
+      "8a3e8473-c6c8-4999-ad2c-a0c91ce0b4b8",
+      "c0dd89d2-bdd0-4192-a552-f5ec0c1f54e1",
+      "707e6f01-2bd1-4ce1-a984-5c49c9c9910f"
+    ]
   }
 }

@@ -3,166 +3,462 @@
   "concept_id": "achem-065",
   "subject": "chemistry",
   "title": "Transition metals as catalysts",
-  "key_idea": "Transition metals are good catalysts because they have several stable oxidation states and vacant d orbitals that bond to reactants. A heterogeneous catalyst is in a different phase and works on its surface. A homogeneous catalyst is in the same phase and works through an intermediate.",
+  "key_idea": "Transition metals catalyse reactions because they change oxidation state and change back. A heterogeneous catalyst is in a different phase and works at active sites on its surface. A homogeneous catalyst is in the same phase and works through an intermediate.",
   "sections": [
     {
-      "heading": "Why transition metals are good catalysts",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Two features of transition metals explain their catalytic activity."
+          "text": "Much of the chemical industry runs on transition metal catalysts: iron makes ammonia, vanadium(V) oxide makes sulfuric acid, platinum cleans car exhausts. This note shows the two ways they work, and why transition metals are so good at it."
         },
         {
-          "type": "list",
-          "items": [
-            "**More than one stable oxidation state:** the metal can gain and lose electrons, so it can be oxidised and reduced during the reaction and then return to its original state.",
-            "**Vacant, accessible d orbitals:** they form dative bonds with ligands, so reactant molecules can bind to the metal.",
-            "Bonding to the surface or metal ion holds reactants close together and weakens their bonds. This gives a reaction path with a lower activation energy."
+          "type": "analogy",
+          "text": "Two people who won't speak to each other need to settle a deal. A friend takes the offer from one, carries the reply to the other, and ends up exactly where she started.",
+          "map": [
+            {
+              "emoji": "🙅",
+              "lead": "The two people",
+              "text": "are reactant ions that **repel**, so they rarely react directly."
+            },
+            {
+              "emoji": "🧑‍💼",
+              "lead": "The friend",
+              "text": "is the **catalyst**, which reacts with each in turn."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Ending where she started",
+              "text": "is the catalyst being **regenerated**, unchanged overall."
+            }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
+              "term": "Catalyst",
+              "meaning": "Speeds up a reaction by giving a route with a lower activation energy, and is unchanged at the end."
+            },
+            {
+              "term": "Phase",
+              "meaning": "A physical state: solid, liquid, gas or solution."
+            },
+            {
               "term": "Heterogeneous catalyst",
-              "meaning": "A catalyst in a different phase from the reactants. The reaction happens at active sites on its surface."
+              "meaning": "In a different phase from the reactants. The reaction happens at active sites on its surface."
             },
             {
               "term": "Homogeneous catalyst",
-              "meaning": "A catalyst in the same phase as the reactants. The reaction goes through an intermediate species."
+              "meaning": "In the same phase as the reactants. The reaction goes through an intermediate species."
             }
           ]
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "Solid iron speeds up the reaction of nitrogen and hydrogen gases. What kind of catalyst is it?",
+          "options": [
+            "Heterogeneous",
+            "Homogeneous"
+          ],
+          "answer": 0,
+          "right": "Right. A solid catalyst with gas reactants is in a different phase.",
+          "wrong": "Not quite. Compare the state of the iron with the state of the gases."
+        }
+      ]
+    },
+    {
+      "heading": "Why transition metals catalyse",
+      "stop": {
+        "emoji": "🔁",
+        "word": "Change and return"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop gives the one feature that makes a transition metal a good catalyst."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Variable oxidation states let the catalyst be used up and reformed.",
-            "Vacant d orbitals let reactants bond to the catalyst.",
-            "Heterogeneous: different phase. Homogeneous: same phase."
+            {
+              "emoji": "🔢",
+              "lead": "Variable oxidation states.",
+              "text": "A transition metal has **more than one stable oxidation state**, so it can easily gain or lose electrons."
+            },
+            {
+              "emoji": "➡️",
+              "lead": "Step one:",
+              "text": "the catalyst is oxidised (or reduced) by one reactant."
+            },
+            {
+              "emoji": "⬅️",
+              "lead": "Step two:",
+              "text": "it is reduced (or oxidised) by the other, back to its **starting oxidation state**."
+            },
+            {
+              "emoji": "📉",
+              "lead": "The result:",
+              "text": "a new route with a **lower activation energy**, and the catalyst is unchanged overall."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why must a catalyst return to its starting oxidation state?",
+          "options": [
+            "So it can be used again and is unchanged overall",
+            "So the reaction becomes exothermic",
+            "So the products are coloured"
+          ],
+          "answer": 0,
+          "right": "Right. A catalyst is regenerated, so the cycle can run again and again.",
+          "wrong": "Not quite. What does it mean that a catalyst is not used up?"
         }
       ]
     },
     {
       "heading": "Heterogeneous catalysts",
+      "stop": {
+        "emoji": "🧱",
+        "word": "On the surface"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A solid catalyst works on gas or liquid reactants by four steps at its surface."
+          "text": "A solid catalyst works on gases or liquids at **active sites** on its surface. This stop gives the three stages, then three industrial examples."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sequence",
-            "alt": "Put the stages of heterogeneous catalysis in order.",
-            "prompt": "Put the stages of heterogeneous catalysis in order.",
-            "steps": [
-              "Reactant molecules are adsorbed onto active sites on the surface",
-              "Bonds in the reactants are weakened",
-              "The reactants react on the surface",
-              "Product molecules are desorbed from the surface"
+            "kind": "trail",
+            "alt": "Reactant molecules adsorb onto active sites on the catalyst surface, bonds within them weaken and they react, then the product molecules desorb, freeing the site.",
+            "stops": [
+              {
+                "emoji": "🧲",
+                "label": "Adsorption",
+                "word": "Reactants bond to surface"
+              },
+              {
+                "emoji": "🪢",
+                "label": "Bonds weaken",
+                "word": "Inside the reactants"
+              },
+              {
+                "emoji": "⚗️",
+                "label": "Reaction",
+                "word": "On the surface"
+              },
+              {
+                "emoji": "🎈",
+                "label": "Desorption",
+                "word": "Products leave"
+              }
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Examples"
-        },
-        {
-          "type": "table",
-          "columns": ["Process", "Catalyst", "Notes"],
-          "rows": [
-            ["Haber process", "Iron", "N₂ + 3H₂ ⇌ 2NH₃"],
-            ["Contact process", "V₂O₅", "2SO₂ + O₂ ⇌ 2SO₃"],
-            ["Catalytic converter", "Platinum, palladium or rhodium", "2CO + 2NO → 2CO₂ + N₂"]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "In a catalytic converter, CO and NO are adsorbed, the bonds weaken, and they react. CO₂ and N₂ are desorbed.",
-            "The catalyst is spread thinly on a **support medium**, such as a ceramic honeycomb. This maximises the surface area and uses less of the costly metal.",
-            "Catalysts can be **poisoned** by impurities that bind to the active sites and block them, for example sulfur compounds with iron. The catalyst works less well.",
-            "Poisoning has a cost: the feed must be purified, or the catalyst replaced or regenerated."
-          ]
+          "type": "tip",
+          "text": "Mark schemes refuse \"absorption\". Adsorb means held on the surface; absorb means taken in."
         },
         {
           "type": "subheading",
-          "text": "V₂O₅ in the Contact process"
+          "text": "Three industrial examples"
         },
         {
-          "type": "steps",
+          "type": "rows",
           "items": [
             {
-              "lead": "Oxidise SO₂.",
-              "text": "SO₂ + V₂O₅ → SO₃ + V₂O₄. Vanadium goes from +5 to +4."
+              "emoji": "🌾",
+              "lead": "Iron, Haber process:",
+              "text": "N₂ + 3H₂ ⇌ 2NH₃. Nitrogen and hydrogen adsorb onto the iron, react, and ammonia desorbs."
             },
             {
-              "lead": "Regenerate.",
-              "text": "2V₂O₄ + O₂ → 2V₂O₅. Vanadium goes back from +4 to +5."
+              "emoji": "🏭",
+              "lead": "V₂O₅, Contact process:",
+              "text": "2SO₂ + O₂ ⇌ 2SO₃. Vanadium changes oxidation state, as below."
+            },
+            {
+              "emoji": "🚗",
+              "lead": "Pt, Pd and Rh, catalytic converter:",
+              "text": "2CO + 2NO → 2CO₂ + N₂. CO and NO adsorb, react, and CO₂ and N₂ desorb."
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "The catalyst is unchanged overall. Its change of oxidation state is what allows it to catalyse."
+          "text": "The metal is spread thinly over a **support medium**, such as a ceramic honeycomb. This gives a huge surface area while using very little of the costly metal."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Adsorption, bond weakening, reaction, desorption.",
-            "A support increases surface area and cuts cost; poisons block active sites.",
-            "V₂O₅ is reduced to V₂O₄ and then reoxidised to V₂O₅."
+          "type": "subheading",
+          "text": "How V₂O₅ works"
+        },
+        {
+          "type": "equation",
+          "label": "Step 1: vanadium is reduced",
+          "formula": "SO₂ + V₂O₅ → SO₃ + V₂O₄",
+          "arrows": [
+            {
+              "point": "V₂O₅",
+              "label": "V is +5"
+            },
+            {
+              "point": "V₂O₄",
+              "label": "V is +4"
+            }
           ]
+        },
+        {
+          "type": "equation",
+          "label": "Step 2: vanadium is reoxidised",
+          "formula": "2V₂O₄ + O₂ → 2V₂O₅"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "In V₂O₅: 2V + 5 × (−2) = 0, so V = +5",
+            "In V₂O₄: 2V + 4 × (−2) = 0, so V = +4",
+            "Vanadium goes +5 → +4 → +5, so it is regenerated"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Bonds between the molecules weaken",
+              "right": "Bonds within the reactant molecules weaken"
+            },
+            {
+              "wrong": "The reactants desorb",
+              "right": "The products desorb"
+            },
+            {
+              "wrong": "V₂O₅ is homogeneous because it changes oxidation state",
+              "right": "It is a solid with gas reactants, so heterogeneous"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which word means reactant molecules being held on a catalyst's surface?",
+          "options": [
+            "Adsorption",
+            "Absorption",
+            "Desorption"
+          ],
+          "answer": 0,
+          "right": "Right. Adsorbed molecules stick to the surface; they don't soak into the solid.",
+          "wrong": "Not quite. One of these means taken inside, and one means leaving."
         }
       ]
     },
     {
-      "heading": "Homogeneous catalysts and autocatalysis",
+      "heading": "Homogeneous catalysts",
+      "stop": {
+        "emoji": "🤝",
+        "word": "The go-between"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A homogeneous catalyst is used in one step and reformed in a later step. The reaction has an intermediate."
-        },
-        {
-          "type": "subheading",
-          "text": "Fe²⁺ with iodide and peroxodisulfate"
+          "text": "A homogeneous catalyst is used up in one step and reformed in a later step. The standard example is iron ions in the reaction of peroxodisulfate with iodide."
         },
         {
           "type": "equation",
-          "label": "Overall reaction",
+          "label": "The overall reaction",
           "formula": "S₂O₈²⁻ + 2I⁻ → 2SO₄²⁻ + I₂",
-          "where": ["Slow uncatalysed: two negative ions repel each other."]
-        },
-        {
-          "type": "steps",
-          "items": [
+          "arrows": [
             {
-              "lead": "Fe²⁺ is oxidised.",
-              "text": "2Fe²⁺ + S₂O₈²⁻ → 2Fe³⁺ + 2SO₄²⁻"
+              "point": "S₂O₈²⁻",
+              "label": "Negative"
             },
             {
-              "lead": "Fe³⁺ is reduced.",
-              "text": "2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂"
+              "point": "2I⁻",
+              "label": "Negative: they repel"
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Each step is between a positive and a negative ion, so there is no repulsion and the activation energy is lower. Fe³⁺ can start the cycle instead."
+          "text": "Both reactants are negative ions, so they repel. Few collisions succeed and the **activation energy is high**, so the uncatalysed reaction is slow."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Fe²⁺ is oxidised to Fe³⁺ by peroxodisulfate, then Fe³⁺ is reduced back to Fe²⁺ by iodide, so the iron ends where it began.",
+            "stops": [
+              {
+                "emoji": "🟢",
+                "label": "Fe²⁺",
+                "word": "Starts the cycle"
+              },
+              {
+                "emoji": "⚡",
+                "label": "Meets S₂O₈²⁻",
+                "word": "Fe²⁺ oxidised"
+              },
+              {
+                "emoji": "🟠",
+                "label": "Fe³⁺",
+                "word": "The intermediate"
+              },
+              {
+                "emoji": "🔄",
+                "label": "Meets I⁻",
+                "word": "Back to Fe²⁺"
+              }
+            ]
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Fe²⁺ is oxidised",
+              "text": "2Fe²⁺ + S₂O₈²⁻ → 2Fe³⁺ + 2SO₄²⁻"
+            },
+            {
+              "lead": "Fe³⁺ is reduced back",
+              "text": "2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂",
+              "why": "Each step is between a positive and a negative ion, which attract, so each has a lower activation energy."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fe³⁺ is the **intermediate**. Adding Fe³⁺ instead of Fe²⁺ works just as well: the cycle simply starts at the second step."
         },
         {
           "type": "subheading",
-          "text": "Autocatalysis by Mn²⁺"
+          "text": "Checking with electrode potentials"
+        },
+        {
+          "type": "paragraph",
+          "text": "Each step must be feasible. The catalyst's Eᶿ must lie between the Eᶿ values of the two reactant couples."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Half-equation",
+            "Eᶿ / V"
+          ],
+          "rows": [
+            [
+              "S₂O₈²⁻ + 2e⁻ → 2SO₄²⁻",
+              "+2.01"
+            ],
+            [
+              "Fe³⁺ + e⁻ → Fe²⁺",
+              "+0.77"
+            ],
+            [
+              "I₂ + 2e⁻ → 2I⁻",
+              "+0.54"
+            ]
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Step 1, S₂O₈²⁻ oxidises Fe²⁺: Eᶿcell = 2.01 − 0.77 = +1.24 V",
+            "Step 2, Fe³⁺ oxidises I⁻: Eᶿcell = 0.77 − 0.54 = +0.23 V",
+            "Both are positive, so both steps are feasible and iron is regenerated"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort catalysts into heterogeneous and homogeneous.",
+            "prompt": "Heterogeneous or homogeneous?",
+            "groups": [
+              "Heterogeneous",
+              "Homogeneous"
+            ],
+            "items": [
+              {
+                "text": "Iron in the Haber process",
+                "group": 0
+              },
+              {
+                "text": "V₂O₅ in the Contact process",
+                "group": 0
+              },
+              {
+                "text": "Rhodium in a catalytic converter",
+                "group": 0
+              },
+              {
+                "text": "Nickel hydrogenating a vegetable oil",
+                "group": 0
+              },
+              {
+                "text": "Fe²⁺(aq) with S₂O₈²⁻(aq) and I⁻(aq)",
+                "group": 1
+              },
+              {
+                "text": "Mn²⁺(aq) with MnO₄⁻(aq) and C₂O₄²⁻(aq)",
+                "group": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "In the iron-catalysed reaction, what is the intermediate when you start with Fe²⁺?",
+          "options": [
+            "Fe³⁺",
+            "SO₄²⁻",
+            "I₂"
+          ],
+          "answer": 0,
+          "right": "Right. Fe³⁺ forms in the first step and is used up in the second.",
+          "wrong": "Not quite. Which species forms and is then used up again?"
+        }
+      ]
+    },
+    {
+      "heading": "Autocatalysis",
+      "stop": {
+        "emoji": "📈",
+        "word": "Speeds itself up"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In **autocatalysis** a product of the reaction is its catalyst. The reaction of manganate(VII) with ethanedioate is the example."
         },
         {
           "type": "equation",
-          "label": "Overall reaction",
+          "label": "The overall reaction",
           "formula": "2MnO₄⁻ + 16H⁺ + 5C₂O₄²⁻ → 2Mn²⁺ + 10CO₂ + 8H₂O",
           "arrows": [
             {
               "point": "Mn²⁺",
-              "label": "A product and also the catalyst"
+              "label": "A product, and the catalyst"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Mn²⁺ is oxidised",
+              "text": "4Mn²⁺ + MnO₄⁻ + 8H⁺ → 5Mn³⁺ + 4H₂O"
+            },
+            {
+              "lead": "Mn³⁺ is reduced back",
+              "text": "2Mn³⁺ + C₂O₄²⁻ → 2Mn²⁺ + 2CO₂",
+              "why": "Each step pairs a positive manganese ion with a negative ion, so they attract."
             }
           ]
         },
@@ -170,83 +466,205 @@
           "type": "diagram",
           "diagram": {
             "kind": "line-graph",
-            "alt": "The concentration of Mn²⁺ rises slowly at first, then quickly as the catalyst builds up, then levels off when the reactants are used up.",
+            "alt": "The concentration of MnO₄⁻ falls slowly at first, then quickly as Mn²⁺ builds up, then levels off near zero as the reactants run out.",
             "x": {
               "label": "Time",
               "min": 0,
-              "max": 10,
-              "ticks": [0, 2, 4, 6, 8, 10],
-              "unit": "min"
+              "max": 1,
+              "ticks": []
             },
             "y": {
-              "label": "Concentration of Mn²⁺"
+              "label": "Concentration of MnO₄⁻"
             },
             "series": [
               {
-                "name": "Mn²⁺",
+                "name": "MnO₄⁻",
                 "points": [
-                  [0, 0.02],
-                  [2, 0.05],
-                  [4, 0.15],
-                  [5, 0.4],
-                  [6, 0.75],
-                  [7, 0.9],
-                  [8, 0.96],
-                  [10, 1]
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0.15,
+                    0.97
+                  ],
+                  [
+                    0.3,
+                    0.9
+                  ],
+                  [
+                    0.4,
+                    0.75
+                  ],
+                  [
+                    0.5,
+                    0.5
+                  ],
+                  [
+                    0.6,
+                    0.27
+                  ],
+                  [
+                    0.7,
+                    0.12
+                  ],
+                  [
+                    0.85,
+                    0.04
+                  ],
+                  [
+                    1,
+                    0.01
+                  ]
                 ]
               }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "At first the reaction is slow, because MnO₄⁻ and C₂O₄²⁻ are both negative ions and repel.",
-            "Mn²⁺ forms and reacts with MnO₄⁻ to give Mn³⁺, which then reacts with C₂O₄²⁻ and reforms Mn²⁺.",
-            "The rate increases as more catalyst forms, then falls as reactants run out."
+            {
+              "emoji": "🐢",
+              "lead": "Slow start:",
+              "text": "no Mn²⁺ yet, and the two reactants are both **negative ions**, which repel."
+            },
+            {
+              "emoji": "🚀",
+              "lead": "Speeds up:",
+              "text": "Mn²⁺ forms and catalyses the reaction, so the rate rises as more forms."
+            },
+            {
+              "emoji": "🛑",
+              "lead": "Slows down:",
+              "text": "the reactants run out, so the rate falls despite the catalyst."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Homogeneous catalysts work through an intermediate, using their variable oxidation state.",
-            "Fe²⁺ and Fe³⁺ alternate in the I⁻ and S₂O₈²⁻ reaction.",
-            "Mn²⁺ autocatalyses its own formation, so the reaction speeds up."
+            {
+              "wrong": "An autocatalyst is a catalyst that works by itself",
+              "right": "It is a product that catalyses its own reaction"
+            },
+            {
+              "wrong": "The curve starts steep, like an ordinary reaction",
+              "right": "It starts shallow and gets steeper first"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A few crystals of a manganese(II) salt are added to the mixture at the start. What happens to the slow start?",
+          "options": [
+            "It disappears: the reaction is fast from the beginning",
+            "It lasts longer",
+            "Nothing changes"
+          ],
+          "answer": 0,
+          "right": "Right. The catalyst is there from the start, so there is no waiting for it to build up.",
+          "wrong": "Not quite. Why was the start slow in the first place?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why transition metals are good catalysts.",
-      "a": "They have more than one stable oxidation state, so can be oxidised and reduced and then reformed. They have vacant d orbitals that can form dative bonds with reactants.",
-      "marks": 2
+      "q": "Fe³⁺ ions can be used in place of Fe²⁺ ions to catalyse the reaction between S₂O₈²⁻ and I⁻. Explain why, with an equation for the first step.",
+      "a": "Fe³⁺ oxidises I⁻ to I₂ and is reduced to Fe²⁺: 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂. The Fe²⁺ then reduces S₂O₈²⁻ and is oxidised back to Fe³⁺, so the same cycle runs.",
+      "marks": 2,
+      "points": [
+        "2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂ comes **first**",
+        "Fe²⁺ formed is oxidised back by S₂O₈²⁻: the **same cycle**, catalyst regenerated"
+      ]
     },
     {
-      "q": "Explain, with equations, how V₂O₅ catalyses the oxidation of SO₂ in the Contact process.",
-      "a": "SO₂ + V₂O₅ → SO₃ + V₂O₄ (V is reduced from +5 to +4). 2V₂O₄ + O₂ → 2V₂O₅ (V is oxidised back from +4 to +5).",
-      "marks": 3
+      "q": "Eᶿ for Cr³⁺ + e⁻ → Cr²⁺ is −0.41 V. Use this and the values for S₂O₈²⁻ (+2.01 V) and I₂ (+0.54 V) to decide whether Cr²⁺ could catalyse the S₂O₈²⁻/I⁻ reaction.",
+      "a": "S₂O₈²⁻ can oxidise Cr²⁺: 2.01 − (−0.41) = +2.42 V. But Cr³⁺ cannot oxidise I⁻: −0.41 − 0.54 = −0.95 V. Cr²⁺ is not regenerated, so it cannot catalyse.",
+      "marks": 3,
+      "points": [
+        "Step 1 feasible: 2.01 − (−0.41) = **+2.42 V**",
+        "Step 2 not feasible: −0.41 − 0.54 = **−0.95 V**",
+        "Cr²⁺ is **not regenerated**, so it is not a catalyst"
+      ]
     },
     {
-      "q": "Explain why the reaction between MnO₄⁻ and C₂O₄²⁻ starts slowly and then speeds up.",
-      "a": "Both ions are negative and repel, so the uncatalysed reaction is slow. The Mn²⁺ ions formed act as a catalyst (autocatalysis), so the rate increases.",
-      "marks": 3
+      "q": "State what is meant by a homogeneous catalyst, and explain why its reaction must go through an intermediate.",
+      "a": "It is in the same phase as the reactants. It reacts with one reactant to form an intermediate, which reacts with the other reactant to reform the catalyst.",
+      "marks": 2,
+      "points": [
+        "**Same phase** as the reactants",
+        "It is changed into an **intermediate** in one step and **reformed** in a later step"
+      ]
+    },
+    {
+      "q": "Describe the shape of a graph of [MnO₄⁻] against time for the reaction of MnO₄⁻ with C₂O₄²⁻, and explain the first part of the curve.",
+      "a": "The concentration falls slowly at first, then steeply, then levels off. At the start there is no Mn²⁺ catalyst and the reactant ions are both negative and repel.",
+      "marks": 2,
+      "points": [
+        "**Shallow, then steep**, then levelling off (an S-shape)",
+        "At first **no Mn²⁺** catalyst, and both reactants are **negative ions** that repel"
+      ]
+    },
+    {
+      "q": "V₂O₅ changes oxidation state while it catalyses the Contact process. Explain why it is still classed as a heterogeneous catalyst.",
+      "a": "It is a solid and the reactants are gases, so it is in a different phase. Changing oxidation state is how it works, not what decides its type.",
+      "marks": 2,
+      "points": [
+        "V₂O₅ is a **solid**; SO₂ and O₂ are **gases**: a **different phase**",
+        "The type depends on **phase**, not on whether the oxidation state changes"
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 5.3.1c"],
+      "spec_codes": [
+        "OCR 5.3.1c"
+      ],
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Catalysts in the lab",
+          "stop": {
+            "emoji": "🧪",
+            "word": "See it work"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course wants two catalysts you can watch working in a test tube, and why catalysts matter to industry."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Practical examples of catalytic behaviour: Cu²⁺ in the reaction of zinc with acids, and MnO₂ in the decomposition of H₂O₂.",
-                "Transition metal catalysts matter in industry: iron for ammonia and V₂O₅ for sulfuric acid."
+                {
+                  "emoji": "🫧",
+                  "lead": "Cu²⁺ with zinc and acid:",
+                  "text": "add a little copper(II) sulfate and the zinc fizzes much faster as **hydrogen** is given off."
+                },
+                {
+                  "emoji": "💨",
+                  "lead": "MnO₂ with hydrogen peroxide:",
+                  "text": "2H₂O₂ → 2H₂O + O₂. A pinch of the black solid gives a rush of **oxygen**."
+                },
+                {
+                  "emoji": "🏭",
+                  "lead": "Industry:",
+                  "text": "catalysts let factories run at lower temperatures, which saves energy and money."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which gas is given off faster when MnO₂ is added to hydrogen peroxide?",
+              "options": [
+                "Hydrogen",
+                "Oxygen",
+                "Chlorine"
+              ],
+              "answer": 1,
+              "right": "Right. Hydrogen peroxide decomposes to water and oxygen.",
+              "wrong": "Not quite. Balance 2H₂O₂ into water and one other product."
             }
           ]
         }
@@ -262,54 +680,185 @@
         "EDEX 15B.34",
         "EDEX 15B.35"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "A catalytic converter decreases CO and NO emissions from internal combustion engines by adsorption of CO and NO onto the catalyst surface, weakening of bonds and reaction, and desorption of CO₂ and N₂.",
-                "V₂O₅ acts as a catalyst in the Contact process, explained in terms of oxidation number.",
-                "Know the role of Fe²⁺ in catalysing the I⁻ and S₂O₈²⁻ reaction, and of Mn²⁺ in autocatalysing the MnO₄⁻ and C₂O₄²⁻ reaction."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "c46cff3d-11f4-47a3-bfcd-b7cd6a54676c",
+        "source": "EDEXCEL jun 2019, Paper 1, Q5(a)(ii)",
+        "question": "This is a question about catalysis.\n\nThe reaction between iodide ions and peroxodisulfate ions is catalysed by iron(II) ions.\n\n2I⁻ + S₂O₈²⁻ → I₂ + 2SO₄²⁻ (catalysed by Fe²⁺)\n\n**Explain, with the aid of two equations, how the iron(II) ions catalyse this reaction.**\n\nState symbols are not required.",
+        "marks": 3,
+        "think": [
+          "Fe²⁺ starts the cycle, so it must first be oxidised by S₂O₈²⁻.",
+          "The Fe³⁺ formed is then reduced back by I⁻.",
+          "Say why this works: iron has two oxidation states, and each step is between oppositely charged ions."
+        ],
+        "answer_points": [
+          "2Fe²⁺ + S₂O₈²⁻ → 2Fe³⁺ + 2SO₄²⁻",
+          "2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂",
+          "Iron has **variable oxidation states**, or each step is between **oppositely charged ions**"
+        ],
+        "tip": "Give the equations in order: the right pair in the wrong order earns only one of the two equation marks."
+      }
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.2.5.6"],
+      "spec_codes": [
+        "AQA 3.2.5.6"
+      ],
+      "worked_example": {
+        "exemplar_id": "d26f5c59-75d1-49ec-ae4a-1cea2cb0eb90",
+        "source": "AQA jun 2022, Paper 3, Q05.2",
+        "question": "This question is about catalysis.\n\nA student determines the concentration of ethanedioate ions in an acidified solution by titration with potassium manganate(VII) solution.\n\n2MnO₄⁻ + 5C₂O₄²⁻ + 16H⁺ → 2Mn²⁺ + 10CO₂ + 8H₂O\n\nThe mixture is warmed before the addition of potassium manganate(VII) solution because the reaction is slow at first. When more potassium manganate(VII) solution is added, the mixture goes colourless quickly due to the presence of an autocatalyst.\n\n**Explain the meaning of the term autocatalyst.**\n\n**Explain, using equations where appropriate, why the reaction is slow at first and then goes quickly.**",
+        "marks": 6,
+        "think": [
+          "Autocatalyst: one of the products is the catalyst.",
+          "Slow at first: two negative ions repel, so the activation energy is high.",
+          "Then fast: Mn²⁺ is positive and attracts the negative ions.",
+          "Give the two catalysed steps, with Mn³⁺ as the intermediate."
+        ],
+        "answer_points": [
+          "Autocatalyst: a **product** of the reaction **catalyses** the reaction",
+          "Slow at first: the reactants are **negative ions that repel**",
+          "So the **activation energy is high**",
+          "Fast later: **attraction** between the negative reactant ions and the **positive Mn²⁺/Mn³⁺** catalyst",
+          "4Mn²⁺ + MnO₄⁻ + 8H⁺ → 5Mn³⁺ + 4H₂O",
+          "2Mn³⁺ + C₂O₄²⁻ → 2Mn²⁺ + 2CO₂"
+        ],
+        "tip": "For the fast stage, \"the catalyst lowers the activation energy\" is not enough: the mark is for the attraction between oppositely charged ions."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Poisoned catalysts",
+          "stop": {
+            "emoji": "☠️",
+            "word": "Blocked sites"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course asks what happens when impurities reach a heterogeneous catalyst."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Use equations to explain the catalysis by V₂O₅, by Fe²⁺ (I⁻ and S₂O₈²⁻) and by Mn²⁺ (C₂O₄²⁻ and MnO₄⁻).",
-                "Explain the importance of variable oxidation states in catalysis.",
-                "Fe is the heterogeneous catalyst in the Haber process.",
-                "Poisoning of a heterogeneous catalyst reduces its efficiency and has a cost implication."
+                {
+                  "emoji": "🚧",
+                  "lead": "Poisoning:",
+                  "text": "an impurity adsorbs **strongly** onto the active sites and does not desorb, so those sites are **blocked**."
+                },
+                {
+                  "emoji": "📉",
+                  "lead": "The effect:",
+                  "text": "fewer active sites, so the catalyst's **efficiency falls**."
+                },
+                {
+                  "emoji": "🌾",
+                  "lead": "Example:",
+                  "text": "sulfur compounds in the feed gas poison the iron catalyst in the Haber process."
+                },
+                {
+                  "emoji": "💷",
+                  "lead": "The cost:",
+                  "text": "the feed must be **purified**, and the catalyst cleaned or **replaced** more often."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does a poison lower a heterogeneous catalyst's efficiency?",
+              "options": [
+                "It blocks active sites on the surface",
+                "It changes the catalyst's phase",
+                "It raises the activation energy of the uncatalysed route"
+              ],
+              "answer": 0,
+              "right": "Right. Blocked sites can no longer adsorb reactant molecules.",
+              "wrong": "Not quite. Where on the catalyst do reactants need to attach?"
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 28.1.5", "CAIE 26.2.2", "CAIE 26.2.3"],
+      "spec_codes": [
+        "CAIE 28.1.5",
+        "CAIE 26.2.2",
+        "CAIE 26.2.3"
+      ],
+      "worked_example": {
+        "exemplar_id": "26e7fda1-7029-4492-83be-7d7b0d307bc7",
+        "source": "CAMBRIDGE jun 2025, Paper 43, Q2(c)",
+        "question": "Sulfur dioxide, SO₂, reacts very slowly with oxygen in the atmosphere, forming sulfur trioxide, SO₃. This reaction is much faster in the presence of NO.\n\n**Explain the role of NO in this process.**\n\nInclude chemical equations in your answer.",
+        "marks": 3,
+        "think": [
+          "NO is used up in one step and given back in another, so it is a catalyst.",
+          "It is in the same phase as the reactants (all gases), so homogeneous.",
+          "Step 1: oxygen oxidises NO. Step 2: NO₂ oxidises SO₂ and becomes NO again."
+        ],
+        "answer_points": [
+          "NO is a **homogeneous catalyst**: it is **regenerated**",
+          "2NO + O₂ → 2NO₂",
+          "NO₂ + SO₂ → NO + SO₃"
+        ],
+        "tip": "Say why NO is a catalyst: it is reformed in the second step."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "d orbitals and nitrogen oxides",
+          "stop": {
+            "emoji": "🌫️",
+            "word": "Orbitals and air"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course adds a second reason transition elements catalyse, and a homogeneous catalyst in the air."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Heterogeneous mode of action: adsorption of reactants, bond weakening and desorption of products. Examples: iron in the Haber process; palladium, platinum and rhodium removing oxides of nitrogen from car exhausts.",
-                "Homogeneous catalysts are used in one step and reformed in a later step. Examples: atmospheric oxides of nitrogen in the oxidation of atmospheric SO₂, and Fe²⁺ or Fe³⁺ in the I⁻ and S₂O₈²⁻ reaction.",
-                "Nitrogen oxides example: 2NO + O₂ → 2NO₂, then NO₂ + SO₂ → NO + SO₃. NO is reformed."
+                {
+                  "emoji": "🕳️",
+                  "lead": "Vacant d orbitals:",
+                  "text": "transition elements have empty d orbitals close in energy to the filled ones. Reactants can donate lone pairs into them, forming **dative bonds** that hold them on the catalyst."
+                },
+                {
+                  "emoji": "🔢",
+                  "lead": "Plus variable oxidation states:",
+                  "text": "so the catalyst can pass electrons from one reactant to another and return to where it started."
+                }
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "Nitrogen oxides in the air"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "NO is oxidised",
+                  "text": "Oxygen in the air turns NO into NO₂. Nitrogen goes from +2 to +4."
+                },
+                {
+                  "lead": "NO₂ oxidises SO₂",
+                  "text": "SO₂ becomes SO₃ and NO₂ goes back to NO. Nitrogen returns from +4 to +2.",
+                  "why": "NO is regenerated, so it is a catalyst, and all species are gases, so it is homogeneous."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The SO₃ dissolves in rain to make sulfuric acid, so this catalysis adds to **acid rain**."
+            },
+            {
+              "type": "quick-check",
+              "q": "What is the oxidation number of nitrogen in NO₂?",
+              "options": [
+                "+2",
+                "+4",
+                "−4"
+              ],
+              "answer": 1,
+              "right": "Right. N + 2 × (−2) = 0, so N = +4.",
+              "wrong": "Not quite. Each oxygen is −2 and the molecule is neutral."
             }
           ]
         }
@@ -318,8 +867,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "535cb83c-fce2-4001-b2db-b301219c0149",
       "59e38cd3-09d0-4e1b-b3da-20d293e68ff1",
@@ -333,8 +882,10 @@
       "f9bb3675-39b9-44bf-a8ab-c55627d8de47",
       "81e5d204-d151-445f-a24a-16e267bb5d2a"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "c46cff3d-11f4-47a3-bfcd-b7cd6a54676c",
+      "d26f5c59-75d1-49ec-ae4a-1cea2cb0eb90",
+      "26e7fda1-7029-4492-83be-7d7b0d307bc7"
+    ]
   }
 }

@@ -3,345 +3,509 @@
   "concept_id": "abio-057",
   "subject": "biology",
   "title": "Limiting factors of photosynthesis",
-  "key_idea": "The rate of photosynthesis is set by the factor in shortest supply: light intensity, carbon dioxide concentration or temperature. Raising a limiting factor raises the rate until another factor becomes limiting. Each factor changes the levels of GP, RuBP and TP in a predictable way.",
+  "key_idea": "The rate of photosynthesis is held back by whichever factor is in shortest supply: light intensity, carbon dioxide concentration or temperature. Raise that **limiting factor** and the rate rises, until something else runs short.",
   "sections": [
     {
-      "heading": "What a limiting factor is",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A **limiting factor** is the factor that is in shortest supply and so sets the rate of photosynthesis. Increasing it raises the rate, until another factor becomes limiting."
+          "text": "Photosynthesis needs light, carbon dioxide and a suitable temperature all at once. If any one is in short supply, the whole process slows. Growers and exam questions both ask which one is holding a plant back."
         },
         {
-          "type": "list",
+          "type": "analogy",
+          "text": "Think of making sandwiches. You have plenty of bread and fillings but only two slices of cheese. However much bread you add, you still only make two cheese sandwiches. Buy more cheese and you make more, until the bread runs out instead.",
+          "map": [
+            {
+              "emoji": "🧀",
+              "lead": "The cheese",
+              "text": "is the **limiting factor**: the ingredient in shortest supply."
+            },
+            {
+              "emoji": "🍞",
+              "lead": "The bread",
+              "text": "is a factor in good supply. Adding more of it changes nothing."
+            },
+            {
+              "emoji": "🥪",
+              "lead": "The sandwiches made",
+              "text": "are the **rate of photosynthesis**."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
           "items": [
-            "Light intensity limits the light-dependent stage, because it controls how much ATP and reduced NADP are made.",
-            "Carbon dioxide concentration limits the light-independent stage, because it is the substrate for rubisco.",
-            "Temperature limits the rate of the enzyme-controlled steps, including rubisco.",
-            "Water, mineral ions and the amount of chlorophyll can also limit photosynthesis."
+            {
+              "term": "Limiting factor",
+              "meaning": "The factor that sets the rate because it is at too low a level. Raising it raises the rate."
+            },
+            {
+              "term": "Rate of photosynthesis",
+              "meaning": "How fast it happens: oxygen given off, or carbon dioxide taken in, per unit time."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "The limiting factor is the one in shortest supply.",
-            "Light, CO₂ and temperature are the three main limiting factors.",
-            "On a graph, the rate rises until it levels off, then another factor is limiting."
+            {
+              "emoji": "💡",
+              "lead": "Light intensity",
+              "text": "sets how fast the light-dependent stage makes **ATP and reduced NADP**."
+            },
+            {
+              "emoji": "💨",
+              "lead": "Carbon dioxide concentration",
+              "text": "sets how fast **rubisco** can fix carbon dioxide in the Calvin cycle."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "Temperature",
+              "text": "sets how fast the **enzymes** work, especially those of the Calvin cycle."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these is not one of the three main limiting factors of photosynthesis?",
+          "options": ["Oxygen concentration", "Light intensity", "Temperature"],
+          "answer": 0,
+          "right": "Right. Oxygen is a product. The three are light intensity, carbon dioxide concentration and temperature.",
+          "wrong": "Not quite. Which one is made by photosynthesis, rather than used?"
         }
       ]
     },
     {
-      "heading": "Effects of light, carbon dioxide and temperature",
+      "heading": "Light and carbon dioxide",
+      "stop": { "emoji": "📈", "word": "Rise, then level" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Each factor has a different effect on the rate, and on the levels of chemicals in the Calvin cycle."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Light intensity: the rate rises as more light makes more ATP and reduced NADP, then it levels off when CO₂ or temperature limits instead.",
-            "Carbon dioxide: the rate rises as more CO₂ is fixed by rubisco, then it levels off when light or temperature limits.",
-            "Temperature: the rate rises as molecules gain kinetic energy and enzymes work faster. Above the optimum the enzymes, including rubisco, denature and the rate falls steeply.",
-            "Low temperatures slow the enzyme-controlled stage, but the light-dependent stage depends on light, so it is much less affected."
-          ]
+          "text": "This stop covers how to read a graph of rate against light intensity or carbon dioxide concentration. Both give the same shape."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "line-graph",
-            "alt": "A line graph of the rate of photosynthesis against light intensity at two carbon dioxide concentrations. Both rise then level off, the higher carbon dioxide concentration levelling at a higher rate.",
+            "alt": "A line graph of the rate of photosynthesis against light intensity at two carbon dioxide concentrations. Both lines rise together at first, then level off. The high carbon dioxide line levels off at a higher rate.",
             "x": {
               "label": "Light intensity",
               "min": 0,
               "max": 10,
-              "ticks": [
-                0,
-                2,
-                4,
-                6,
-                8,
-                10
-              ],
+              "ticks": [0, 2, 4, 6, 8, 10],
               "unit": "arbitrary units"
             },
-            "y": {
-              "label": "Rate of photosynthesis"
-            },
+            "y": { "label": "Rate of photosynthesis" },
             "series": [
               {
                 "name": "Low CO₂ concentration",
-                "points": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    2,
-                    0.25
-                  ],
-                  [
-                    4,
-                    0.4
-                  ],
-                  [
-                    6,
-                    0.42
-                  ],
-                  [
-                    8,
-                    0.42
-                  ],
-                  [
-                    10,
-                    0.42
-                  ]
-                ]
+                "points": [[0, 0], [2, 0.25], [4, 0.4], [6, 0.42], [8, 0.42], [10, 0.42]]
               },
               {
                 "name": "High CO₂ concentration",
-                "points": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    2,
-                    0.25
-                  ],
-                  [
-                    4,
-                    0.5
-                  ],
-                  [
-                    6,
-                    0.75
-                  ],
-                  [
-                    8,
-                    0.9
-                  ],
-                  [
-                    10,
-                    0.92
-                  ]
-                ]
+                "points": [[0, 0], [2, 0.25], [4, 0.5], [6, 0.75], [8, 0.9], [10, 0.92]]
               }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Where a curve is rising, the factor on the x axis is limiting.",
-            "Where it is flat, another factor is limiting.",
-            "High temperatures denature enzymes and the rate falls."
+            {
+              "emoji": "↗️",
+              "lead": "Where the line rises,",
+              "text": "the factor on the x axis is limiting. More light makes more ATP and reduced NADP, so the rate goes up."
+            },
+            {
+              "emoji": "➡️",
+              "lead": "Where the line is flat,",
+              "text": "something else is limiting. More light changes nothing."
+            },
+            {
+              "emoji": "⬆️",
+              "lead": "Where a second line levels off higher,",
+              "text": "the factor that differs between the lines (here carbon dioxide) was limiting the lower line."
+            }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Carbon dioxide works the same way. More carbon dioxide lets rubisco fix more, making more GP, until light or temperature runs short."
+        },
+        {
+          "type": "quick-check",
+          "q": "On the flat part of the low carbon dioxide line, what would raise the rate?",
+          "options": ["More carbon dioxide", "More light", "Nothing could"],
+          "answer": 0,
+          "right": "Right. The high carbon dioxide line shows the rate can go higher with more carbon dioxide.",
+          "wrong": "Not quite. On a flat part, the x axis factor is not the one in short supply."
         }
       ]
     },
     {
-      "heading": "Effects on GP, RuBP and TP",
+      "heading": "Temperature",
+      "stop": { "emoji": "🌡️", "word": "Enzymes set the pace" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A change in a limiting factor changes the amounts of GP, RuBP and TP in the stroma. Pick a condition to see the effect."
+          "text": "This stop covers temperature. It acts mainly through the enzymes of the Calvin cycle, such as rubisco."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🥶",
+              "lead": "Cool:",
+              "text": "molecules have less kinetic energy, so enzymes and substrates collide less often. Fewer enzyme–substrate complexes form, and the rate is low."
+            },
+            {
+              "emoji": "🌤️",
+              "lead": "Warmer, up to the optimum:",
+              "text": "more collisions, so the rate rises. The optimum differs between species; for many temperate plants it is roughly 25 °C."
+            },
+            {
+              "emoji": "🥵",
+              "lead": "Above the optimum:",
+              "text": "enzymes start to **denature**. Their active sites change shape, and the rate falls. On a hot day, stomata may also close to save water, cutting the carbon dioxide supply."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The light-dependent stage is driven mostly by light, not enzymes, so a cold day slows the Calvin cycle more than it slows the light-dependent stage."
+        },
+        {
+          "type": "quick-check",
+          "q": "A plant is at 5 °C in dim light. Someone switches on a bright lamp. Will the rate rise much?",
+          "options": [
+            "No, the cold is likely to be limiting",
+            "Yes, light is always the limiting factor",
+            "Yes, bright light warms the enzymes at once"
+          ],
+          "answer": 0,
+          "right": "Right. At 5 °C the enzymes are slow, so extra light has little effect.",
+          "wrong": "Not quite. Which factor is far from its best here?"
+        }
+      ]
+    },
+    {
+      "heading": "Measuring the rate",
+      "stop": { "emoji": "🫧", "word": "Count the oxygen" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how you measure the rate with a whole plant. Pondweed, such as Elodea, is used because it gives off oxygen you can see and collect."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Set up",
+              "text": "Put a piece of pondweed in water with **sodium hydrogencarbonate** dissolved in it.",
+              "why": "The hydrogencarbonate supplies carbon dioxide, so it doesn't run short unless you want it to."
+            },
+            {
+              "lead": "Change one factor",
+              "text": "Move a lamp to change light intensity, use a water bath to change temperature, or change the hydrogencarbonate concentration."
+            },
+            {
+              "lead": "Keep the rest the same",
+              "text": "Use an **LED** lamp, or a tank of water between lamp and plant, and work in a dark room.",
+              "why": "An LED gives off little heat, so moving it changes the light but not the temperature. A dark room means the lamp is the only light."
+            },
+            {
+              "lead": "Measure",
+              "text": "Collect the gas in a gas syringe or capillary tube and measure its volume over a set time. Counting bubbles is quicker but less exact."
+            },
+            {
+              "lead": "Repeat",
+              "text": "Repeat at each value and calculate a mean."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Another way: put a small plant or algae in **hydrogencarbonate indicator**. It changes colour as the carbon dioxide in the water changes, so a colour chart or colorimeter tracks the uptake."
+        },
+        { "type": "subheading", "text": "Working out a rate" },
+        {
+          "type": "worked",
+          "items": [
+            "The pondweed gives off **0.6 cm³** of gas in **5 minutes**.",
+            "Rate = volume ÷ time = 0.6 ÷ 5 = **0.12 cm³ min⁻¹**."
+          ]
+        },
+        { "type": "subheading", "text": "Distance and light intensity" },
+        {
+          "type": "equation",
+          "label": "Light intensity from a small lamp",
+          "formula": "light intensity ∝ 1 ÷ d²",
+          "arrows": [
+            { "point": "∝", "label": "Is proportional to" },
+            { "point": "d²", "label": "Distance from lamp, squared" }
+          ],
+          "where": ["This holds roughly for a small lamp with no other light around."]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Use 10 000 ÷ d² as a relative light intensity, with d in cm.",
+            "At 10 cm: 10 000 ÷ 100 = 100.",
+            "At 20 cm: 10 000 ÷ 400 = 25.",
+            "100 ÷ 25 = 4: doubling the distance gives **a quarter** of the light."
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "predictor",
-            "alt": "A predictor. Pick a condition and see what happens to GP, RuBP and triose phosphate.",
-            "prompt": "Pick a change in conditions",
-            "result_labels": [
-              "GP",
-              "RuBP",
-              "TP",
-              "Reason"
-            ],
-            "options": [
-              {
-                "label": "Carbon dioxide concentration falls",
-                "results": [
-                  "Falls",
-                  "Rises",
-                  "Falls",
-                  "Less CO₂ is fixed, so less RuBP is used and less GP is made. RuBP is still regenerated from TP."
-                ]
-              },
-              {
-                "label": "Light intensity falls",
-                "results": [
-                  "Rises",
-                  "Falls",
-                  "Falls",
-                  "Less ATP and reduced NADP, so GP is not reduced to TP, and without TP and ATP RuBP is not regenerated. GP builds up."
-                ]
-              },
-              {
-                "label": "Temperature falls",
-                "results": [
-                  "Forms more slowly",
-                  "Used and regenerated more slowly",
-                  "Forms more slowly",
-                  "Rubisco and the other enzymes work more slowly, so every step of the cycle slows and less is made in a given time."
-                ]
-              },
-              {
-                "label": "Stomata close (water stress)",
-                "results": [
-                  "Falls",
-                  "Rises",
-                  "Falls",
-                  "Less CO₂ enters the leaf, so the effect is the same as low carbon dioxide."
-                ]
-              }
-            ]
+            "kind": "practice",
+            "alt": "Work out a relative light intensity from the distance between a lamp and a plant.",
+            "question": "A lamp is {d} cm from a pondweed. Calculate the relative light intensity, using 10 000 ÷ d².",
+            "variables": [{ "id": "d", "min": 10, "max": 50, "step": 5 }],
+            "answer": { "formula": "10000 / (d * d)", "decimals": 1, "tolerance_percent": 2 },
+            "working": ["d² = {d} × {d}", "Relative light intensity = 10 000 ÷ d² = {answer}"]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Low CO₂: RuBP builds up, GP and TP fall.",
-            "Low light: GP builds up, RuBP and TP fall.",
-            "Water stress closes stomata, so CO₂ becomes limiting."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Investigating photosynthesis",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Photosynthesis is measured with whole plants or with chloroplast suspensions."
-        },
-        {
-          "type": "subheading",
-          "text": "Whole plants and aquatic plants"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Use an aquatic plant such as Elodea in water. Count the bubbles of oxygen, or collect the gas, in a set time.",
-            "Change the light intensity by moving a lamp, and use distance to calculate intensity (it is proportional to 1 ÷ distance²).",
-            "Change the CO₂ concentration with different concentrations of sodium hydrogencarbonate solution.",
-            "Change temperature with a water bath, and use a heat shield or an LED lamp so the lamp does not change the temperature.",
-            "Control the other factors, and repeat the readings to calculate a mean."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Redox indicators and chloroplast suspensions"
-        },
-        {
-          "type": "list",
-          "items": [
-            "A suspension of chloroplasts is mixed with a redox indicator such as DCPIP (blue) or methylene blue.",
-            "In the light, electrons from the light-dependent stage reduce the indicator, which loses its colour.",
-            "A faster colour change means a faster rate. Time the change, or use a colorimeter.",
-            "Vary light intensity by distance, or wavelength by using coloured filters.",
-            "A tube covered in foil, kept in the dark, is the control."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Count bubbles or measure gas volume for whole aquatic plants.",
-            "DCPIP loses its blue colour as it is reduced by electrons from the chloroplasts.",
-            "Control every factor except the one being changed."
-          ]
+          "type": "quick-check",
+          "q": "Why is an LED lamp better than a filament bulb for this experiment?",
+          "options": [
+            "It gives off little heat, so temperature stays the same",
+            "It gives off more carbon dioxide",
+            "It makes the pondweed grow faster"
+          ],
+          "answer": 0,
+          "right": "Right. Then only the light changes as you move the lamp.",
+          "wrong": "Not quite. Which other factor could a hot bulb change?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why the rate of photosynthesis levels off as light intensity increases.",
-      "a": "Another factor becomes limiting, such as carbon dioxide concentration or temperature. Increasing light no longer increases the rate because the enzymes of the Calvin cycle cannot work faster, or there is not enough carbon dioxide to be fixed.",
-      "marks": 2
+      "q": "A lamp is moved from 15 cm to 30 cm away from a plant. By what factor does the light intensity change?",
+      "a": "Light intensity ∝ 1 ÷ d². (15 ÷ 30) × (15 ÷ 30) = 0.25, so it falls to a quarter.",
+      "marks": 2,
+      "points": ["Uses light intensity ∝ 1 ÷ d².", "(15 ÷ 30) × (15 ÷ 30) = 0.25: it falls to **a quarter**."]
     },
     {
-      "q": "A plant is moved from light to darkness. Describe and explain what happens to the amounts of GP and RuBP.",
-      "a": "GP increases and RuBP decreases. No ATP or reduced NADP is made, so GP cannot be reduced to triose phosphate and RuBP cannot be regenerated. Carbon dioxide still combines with the RuBP that remains, making GP.",
-      "marks": 4
+      "q": "A pondweed gives off 1.8 cm³ of oxygen in 6 minutes. Calculate the rate of oxygen production.",
+      "a": "1.8 ÷ 6 = 0.3 cm³ min⁻¹",
+      "marks": 1,
+      "points": ["1.8 ÷ 6 = **0.3 cm³ min⁻¹**"]
     },
     {
-      "q": "Explain how closing stomata in hot, dry weather reduces the rate of photosynthesis.",
-      "a": "Less carbon dioxide enters the leaf, so less is fixed by rubisco. RuBP builds up and less GP and triose phosphate are made, so the rate falls.",
-      "marks": 3
+      "q": "A graph of rate against carbon dioxide concentration rises and then levels off. What is limiting the rate on the rising part, and on the flat part?",
+      "a": "On the rising part, carbon dioxide concentration. On the flat part, another factor, such as light intensity or temperature.",
+      "marks": 2,
+      "points": ["Rising part: **carbon dioxide concentration**.", "Flat part: **another factor**, such as light intensity or temperature."]
+    },
+    {
+      "q": "Why is sodium hydrogencarbonate added to the water in a pondweed experiment on light intensity?",
+      "a": "It supplies carbon dioxide, so carbon dioxide is not a limiting factor and only light intensity affects the rate.",
+      "marks": 1,
+      "points": ["It supplies **carbon dioxide**, so carbon dioxide does not limit the rate."]
+    },
+    {
+      "q": "A crop is in bright light at 25 °C, but the air has very little carbon dioxide. The grower doubles the light intensity. Predict and explain the effect on the rate.",
+      "a": "Little or no change. Carbon dioxide is the limiting factor, so more light does not raise the rate.",
+      "marks": 2,
+      "points": ["Little or **no increase** in rate.", "**Carbon dioxide** is the limiting factor, not light."]
     }
   ],
   "boards": {
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 13.2.1",
-        "CAIE 13.2.2",
-        "CAIE 13.2.3",
-        "CAIE 13.2.4"
-      ],
+      "spec_codes": ["CAIE 13.2.1", "CAIE 13.2.2", "CAIE 13.2.3", "CAIE 13.2.4"],
+      "worked_example": {
+        "exemplar_id": "931d9186-1f9d-4f7c-837d-8661d11ca1ae",
+        "source": "CAMBRIDGE nov 2023, Paper 42, Q8(c)(ii)",
+        "question": "A graph shows how the rate of uptake of carbon dioxide by a plant varies with temperature, at an optimum intensity of light on a clear day. Above 20 °C, the rate levels off and then decreases.\n\n**Suggest why the rate of carbon dioxide uptake levels off and then decreases after 20 °C.**",
+        "marks": 3,
+        "think": [
+          "Levels off: temperature is no longer the factor in short supply. What else could be?",
+          "Decreases: what happens to leaves on a hot, clear day? Think about water and stomata.",
+          "Decreases: what happens to enzymes above their optimum?"
+        ],
+        "answer_points": [
+          "Temperature is no longer limiting; **carbon dioxide** concentration is now limiting.",
+          "**Stomata close**, from a lack of water.",
+          "Enzymes **denature**: the active site is no longer complementary, so no enzyme–substrate complexes form."
+        ],
+        "tip": "Three marks: give a reason for the levelling off as well as reasons for the fall."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Chloroplasts and a redox indicator",
+          "stop": { "emoji": "🧪", "word": "Blue to colourless" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop covers a second way to measure the rate, using chloroplasts out of the cell. It measures the light-dependent stage on its own."
+            },
+            {
+              "type": "definitions",
               "items": [
-                "State that light intensity, carbon dioxide concentration and temperature are examples of limiting factors.",
-                "Describe and carry out investigations with redox indicators such as DCPIP and methylene blue, and a suspension of chloroplasts, to show the effects of light intensity and light wavelength.",
-                "Describe and carry out investigations with whole plants, including aquatic plants, to show the effects of light intensity, carbon dioxide concentration and temperature."
+                {
+                  "term": "Redox indicator",
+                  "meaning": "A dye that changes colour when it is reduced. It takes electrons from the chloroplasts in place of NADP."
+                },
+                {
+                  "term": "DCPIP",
+                  "meaning": "Blue when oxidised, **colourless** when reduced."
+                },
+                {
+                  "term": "Methylene blue",
+                  "meaning": "Another redox dye: also blue when oxidised and colourless when reduced."
+                }
               ]
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Extract",
+                  "text": "Grind leaves in cold, buffered solution, filter, and centrifuge to collect a **chloroplast suspension**.",
+                  "why": "Cold slows enzymes that would damage the chloroplasts; the buffer keeps the pH steady."
+                },
+                {
+                  "lead": "Mix",
+                  "text": "Add the same volume of suspension and of indicator to each tube."
+                },
+                {
+                  "lead": "Light",
+                  "text": "Vary light intensity by lamp distance, or wavelength by putting **coloured filters** between lamp and tube. Keep a tube in the dark as a control."
+                },
+                {
+                  "lead": "Time",
+                  "text": "Time how long the blue takes to go, judging the end against a tube of suspension alone, or read it with a **colorimeter**."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "A shorter time means a faster rate, so rate = 1 ÷ time. Red and blue light give the fastest change and green the slowest, because chlorophyll absorbs little green."
+            },
+            {
+              "type": "quick-check",
+              "q": "Tubes are lit through red, green and blue filters. In which will DCPIP take longest to lose its colour?",
+              "options": ["Green", "Red", "Blue"],
+              "answer": 0,
+              "right": "Right. Chlorophyll absorbs least green light, so fewer electrons reach the DCPIP.",
+              "wrong": "Not quite. Which colour do leaves reflect?"
             }
           ]
         }
       ]
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 5.2.1g"
-      ],
+      "spec_codes": ["OCR 5.2.1g"],
+      "worked_example": {
+        "exemplar_id": "db4f9791-fc1a-4c4f-a93c-ae3e11aa0687",
+        "source": "OCR jun 2017, Paper 1, Q18(a)",
+        "question": "Light intensity, carbon dioxide concentration and temperature are all limiting factors in photosynthesis.\n\n**Explain what is meant by a limiting factor.**",
+        "marks": 2,
+        "think": [
+          "What does a limiting factor do to the rate?",
+          "When does it do that: at what level is it?"
+        ],
+        "answer_points": [
+          "It is the factor that **determines the rate** of photosynthesis.",
+          "When it is at a **low level**, or in shortest supply."
+        ],
+        "tip": "Say a limiting factor stops the rate rising or sets the rate. One mark scheme refuses \"inhibits\" or \"reduces\". A correctly described example can earn both marks."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Water stress and the Calvin cycle",
+          "stop": { "emoji": "🏜️", "word": "Inside the stroma" },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "Explain the implications of water stress: stomata close, so less CO₂ enters the leaf and photosynthesis slows.",
-                "Predict the effect of changing CO₂ concentration, light intensity or temperature on the rate and on the levels of GP, RuBP and TP.",
-                "Plan practical investigations into factors affecting the rate of photosynthesis."
-              ]
+              "type": "paragraph",
+              "text": "This stop covers two things your course asks you to predict: what water shortage does, and how the amounts of GP, RuBP and TP change when a factor changes."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Water stress: the plant is short of water, its stomata close, less carbon dioxide enters the leaf, rubisco fixes less, and the rate of photosynthesis falls.",
+                "stops": [
+                  { "emoji": "🏜️", "label": "Short of water", "word": "Water stress" },
+                  { "emoji": "🚪", "label": "Stomata close", "word": "Save water" },
+                  { "emoji": "💨", "label": "Less CO₂ in", "word": "Gas exchange cut" },
+                  { "emoji": "🐢", "label": "Rate falls", "word": "CO₂ limits" }
+                ]
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "So water stress acts mostly through carbon dioxide. The plant has light, but rubisco has too little carbon dioxide to fix."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "predictor",
+                "alt": "Pick a change and see what happens to the amounts of GP, RuBP and triose phosphate in the stroma.",
+                "prompt": "Pick a change",
+                "result_labels": ["GP", "RuBP", "TP"],
+                "options": [
+                  {
+                    "label": "Light intensity falls",
+                    "results": ["Rises", "Falls", "Falls"],
+                    "explanation": "Less ATP and reduced NADP, so less GP is reduced to TP, and less TP is turned back into RuBP. Rubisco keeps making GP from the RuBP left."
+                  },
+                  {
+                    "label": "Carbon dioxide falls",
+                    "results": ["Falls", "Rises", "Falls"],
+                    "explanation": "Rubisco fixes less, so less RuBP is used and less GP is made. RuBP is still being remade from TP."
+                  },
+                  {
+                    "label": "Temperature falls",
+                    "results": ["Made more slowly", "Made more slowly", "Made more slowly"],
+                    "explanation": "Every step of the cycle is run by enzymes, so every step slows. The whole cycle turns more slowly."
+                  }
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "A plant is short of water and closes its stomata. What happens to the amount of RuBP in its chloroplasts?",
+              "options": ["It rises", "It falls", "It stays the same"],
+              "answer": 0,
+              "right": "Right. Less carbon dioxide enters, so rubisco uses less RuBP, while RuBP is still being remade.",
+              "wrong": "Not quite. Closed stomata cut which gas? What does rubisco join it to?"
             }
           ]
         }
       ]
     },
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.5.1c"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Identify the environmental factors that limit the rate of photosynthesis.",
-                "Evaluate data on common agricultural practices used to overcome limiting factors. In a greenhouse a grower can add carbon dioxide, supply artificial light, and control temperature with heating and ventilation.",
-                "In an evaluation, compare the extra yield with the cost of the extra heating, lighting or carbon dioxide."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["AQA 3.5.1c"],
+      "worked_example": {
+        "exemplar_id": "361315ab-995d-472a-a10c-e1e6f6453850",
+        "source": "AQA jun 2024, Paper 2, Q03.2",
+        "question": "A biologist investigated photosynthesis. They:\n• measured the percentage of light absorbed by a plant when it was exposed to different wavelengths\n• measured the rate of photosynthesis at each wavelength of light.\n\n**Give three environmental factors that should be controlled when measuring the rate of photosynthesis in this investigation.**\n\nDo not include features of the plant in your answer.",
+        "marks": 2,
+        "think": [
+          "The wavelength is being changed. Which of the three limiting factors must stay the same?",
+          "Is there anything else in the plant's surroundings that affects photosynthesis?"
+        ],
+        "answer_points": [
+          "**Light intensity** at each wavelength (or distance from the light source).",
+          "**Carbon dioxide** concentration.",
+          "**Temperature**.",
+          "Water, or humidity."
+        ],
+        "tip": "Three right answers earn both marks. \"Sunlight\" gets no mark, and pH and nutrients are ignored."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "d8c1056e-e021-49dc-9446-4ebebbd95956",
       "ddc0182f-a7bc-4a55-a7dd-77ae49f89ff0",
@@ -349,8 +513,10 @@
       "4381be64-23a5-413f-96ef-df33ffd9c793",
       "e2335fe2-cda9-49aa-9f5a-ecb0c8857c74"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "931d9186-1f9d-4f7c-837d-8661d11ca1ae",
+      "db4f9791-fc1a-4c4f-a93c-ae3e11aa0687",
+      "361315ab-995d-472a-a10c-e1e6f6453850"
+    ]
   }
 }

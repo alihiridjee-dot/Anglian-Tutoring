@@ -9,3 +9,13 @@
 - **Hard for a beginner**: nothing says why removing H⁺ makes a solid (a neutral complex is insoluble); "amphoteric" and "ligand exchange" are defined only by equations; no picture of the step-by-step loss of H⁺.
 - **Checks**: no marking points, and the copper(II)-with-hydroxide check restages a past question.
 - **Road**: no stops, key-points throughout, extras headed "Detail this course asks for", no quick checks and no worked examples, though every course has usable questions.
+
+## Check
+
+- Tip overclaimed: it said mark schemes accept the simple M²⁺ + 2OH⁻ → M(OH)₂ form, but one scheme in the pack credits only 4- or 6-coordinate complex species when the question asks for them. Reworded: most schemes accept it, but only the full aqua-complex form scores when the formula of each complex is asked for.
+- Aqua-ion colours filled in where the extras lacked them: pale pink Mn²⁺(aq), pink Co²⁺(aq), colourless [Al(H₂O)₆]³⁺. The cobalt row now says a little NH₃ also gives the blue precipitate.
+- All 15 equations checked for atoms and charge, including the 3+ carbonate (2[M(H₂O)₆]³⁺ + 3CO₃²⁻ → 2M(OH)₃(H₂O)₃ + 3CO₂ + 3H₂O), both copper and chromium ammonia substitutions, the cobalt equation with state symbols, and both aluminium equations. All balance.
+- Every precipitate and solution colour checked against the schemes: pale blue Cu(OH)₂ and deep blue ammine; green Fe(OH)₂ browning in air; orange-brown Fe(OH)₃; grey-green Cr(OH)₃, green [Cr(OH)₆]³⁻, purple [Cr(NH₃)₆]³⁺; white Al(OH)₃ and colourless [Al(OH)₄]⁻; pale brown Mn(OH)₂; blue Co(OH)₂. Which dissolve in excess, and why (acid–base or substitution), are right. 3+ more acidic than 2+ by charge/size, right.
+- Every audit line is fixed: Mn colour, Co darkening, ammonia's two roles, the hydroxide with acid, state symbols, the precipitation/substitution/redox test, carbonates and acidity, extras placed by course, trail, compare and sort.
+- Checks and quick checks compared with every pack question, multiple choice and test-tube tables included: none restages one. Worked examples match their questions and schemes; their tips match the guidance.
+- Agrees with achem-062 (deep blue [Cu(NH₃)₄(H₂O)₂]²⁺, purple [Cr(NH₃)₆]³⁺) and achem-063 (Fe(OH)₂ oxidised in air). Signed.

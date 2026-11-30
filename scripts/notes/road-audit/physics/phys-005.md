@@ -9,3 +9,11 @@
 - **Wrong form**: the equations are written P = E ÷ t; the specs write P = E / t.
 - **Hard for a beginner**: no stops, no quick checks and no analogy. The answer in hours is a single line with no worked example.
 - **Exam tips**: the OCR tip says J/s "is also allowed" without saying only one scheme says so; the AQA tip only lists the marks.
+
+## Check
+
+- The two-motor graph contradicted its own rows (rows: same load, 4 s against 8 s; graph: 1200 J against 600 J in the same 8 s). Redrawn so both motors reach 600 J, A at 4 s and B at 8 s; alt text and the sum below it match.
+- The decimal-places gap was only half fixed: the drill example now rounds to 1 decimal place as well as to 2 significant figures.
+- Worked every sum, the slider at both ends, the practice at both ends and all five checks: all right, realistic, in J and s.
+- Compared every check, quick check, worked sum, slider default and practice range with all 37 pack questions: none restages one. The boiler, car-charger, lift and heater numbers the audit flagged are gone from the teaching.
+- Tips match their schemes (independent unit mark, J/s allowed by one scheme, 2 s.f. mark independent, −1 for unconverted time). No Higher-tier content; neither Cambridge code is Supplement; no course name shows. Signed.

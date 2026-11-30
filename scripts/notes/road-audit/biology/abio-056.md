@@ -9,3 +9,13 @@
 - **Hard for a beginner**: four abbreviations arrive in one panel before the cycle is drawn; the rebuild opens with an analogy and introduces each compound at the step where it appears.
 - **Maths**: the carbon count is a list with no working, and ATP and reduced NADP are never counted. The rebuild works both through (9 ATP and 6 reduced NADP per 3 CO₂) and adds a practice.
 - **Format**: no stops, key-points used, checks with no marking points, and no worked examples though every course has a usable question.
+
+## Check
+
+- Science checked line by line: rubisco, RuBP (5C), the 6C intermediate, 2 GP, reduction to TP with 1 ATP and 1 reduced NADP per GP, RuBP regenerated with ATP only, 5 of 6 TP recycled, six turns per hexose, all in the stroma. All correct.
+- Worked count (3 CO₂: 6 + 3 = 9 ATP, 6 reduced NADP) and the practice (18 ATP per glucose: 36 at n = 2, 360 at n = 20) both right.
+- Predictor matches the cycle: dark gives GP up, RuBP and TP down; no CO₂ gives GP and TP down, RuBP up.
+- Tips checked against the schemes: "reduced NAD" is rejected in two schemes, a misnamed GP in one, and a diagram is accepted. All true.
+- Worked examples match their pack questions and schemes. No check or quick check restages a pack question.
+- Every audit line is fixed. Edexcel extra: added that two GALP make glucose and glucose joins by condensation into starch, since a pack question asks for it under 5.8(ii).
+- Signed.
