@@ -51,7 +51,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This stop explains why small molecules melt and boil at low temperatures. (Supplement) Explaining it with weak intermolecular forces is Supplement content."
+          "text": "This stop explains why small molecules melt and boil at low temperatures."
         },
         {
           "type": "diagram",
@@ -117,19 +117,19 @@
         },
         {
           "type": "tip",
-          "text": "Mark schemes refuse \"weak covalent bonds\" and any answer about breaking covalent bonds. They accept \"weak intermolecular bonds\" or \"weak forces between molecules\"."
+          "text": "Mark schemes refuse \"weak covalent bonds\" and any answer about breaking covalent bonds. Most accept \"weak intermolecular bonds\", but one refuses any answer about breaking bonds. Safest: the weak forces between molecules are **overcome**."
         },
         {
           "type": "quick-check",
-          "q": "Liquid oxygen boils far below 0 °C. What happens to the O₂ molecules?",
+          "q": "Ice melts. What happens to the O–H bonds inside each water molecule?",
           "options": [
-            "They move apart but stay whole",
-            "They split into oxygen atoms",
+            "Nothing: they stay whole",
+            "They break",
             "They turn into ions"
           ],
           "answer": 0,
           "right": "Yes. Only the weak forces between molecules are overcome.",
-          "wrong": "Not quite. Is boiling a physical or a chemical change?"
+          "wrong": "Not quite. Is melting a physical or a chemical change?"
         }
       ]
     },
@@ -152,16 +152,21 @@
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "A line graph of boiling point against the number of carbon atoms in an alkane molecule. The line rises steadily from 1 carbon atom to 10.",
-            "x": { "label": "Carbon atoms in the molecule", "min": 0, "max": 10, "ticks": [0, 2, 4, 6, 8, 10] },
-            "y": { "label": "Boiling point" },
-            "series": [
-              {
-                "name": "Alkanes",
-                "points": [[1, 0.22], [2, 0.37], [3, 0.46], [4, 0.54], [5, 0.62], [6, 0.68], [8, 0.8], [10, 0.89]]
-              }
-            ]
+            "kind": "figure",
+            "title": "Boiling points of the alkanes",
+            "alt": "A line graph of boiling point in °C against the number of carbon atoms in an alkane molecule, from 1 to 10. It rises from −162 °C for methane to 174 °C for decane, crossing 0 °C at about 4 carbon atoms.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "carbon atoms in molecule", "min": 0, "max": 10, "step": 2 },
+              "y": { "title": "boiling point in °C", "min": -200, "max": 200, "step": 50 },
+              "series": [
+                {
+                  "name": "Alkanes",
+                  "points": [[1, -162], [2, -89], [3, -42], [4, -1], [5, 36], [6, 69], [7, 98], [8, 126], [9, 151], [10, 174]]
+                }
+              ],
+              "curve": true
+            }
           }
         },
         {
@@ -169,6 +174,16 @@
           "items": [
             { "emoji": "⛽", "lead": "Fuels:", "text": "small alkanes are gases, middle ones are liquids like petrol, and long ones are waxy solids." },
             { "emoji": "🧪", "lead": "Halogens:", "text": "the molecules get bigger down Group 7, so the boiling points rise. Chlorine is a gas, bromine a liquid and iodine a solid." }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": ["Halogen", "Melting point in °C", "Boiling point in °C", "State at 20 °C"],
+          "rows": [
+            ["Fluorine, F₂", "−220", "−188", "Gas"],
+            ["Chlorine, Cl₂", "−101", "−34", "Gas"],
+            ["Bromine, Br₂", "−7", "59", "Liquid"],
+            ["Iodine, I₂", "114", "184", "Solid"]
           ]
         },
         {
@@ -203,14 +218,14 @@
         },
         {
           "type": "quick-check",
-          "q": "Why doesn't liquid sulfur dioxide conduct electricity?",
+          "q": "Which of these conducts electricity?",
           "options": [
-            "Its molecules have no overall charge",
-            "Its covalent bonds are too strong",
-            "It is a liquid"
+            "Molten sodium chloride",
+            "Liquid sulfur dioxide",
+            "Solid iodine"
           ],
           "answer": 0,
-          "right": "Yes. Neutral molecules can't carry a current, even when they move.",
+          "right": "Yes. It has ions that can move. Sulfur dioxide and iodine have only neutral molecules.",
           "wrong": "Not quite. What does a current need?"
         }
       ]
@@ -218,12 +233,12 @@
   ],
   "checks": [
     {
-      "q": "Hydrogen sulfide, H₂S, boils at −60 °C. Explain, in terms of structure and bonding, why its boiling point is so low.",
-      "a": "It is made of small molecules with weak intermolecular forces between them. Little energy is needed to overcome these forces.",
+      "q": "A student writes: \"Hydrogen sulfide, H₂S, boils at −60 °C because its covalent bonds are weak.\" Explain what is wrong, and give a better explanation.",
+      "a": "The covalent bonds are strong and are not broken when it boils. H₂S is made of small molecules with weak intermolecular forces between them, and little energy is needed to overcome these.",
       "marks": 3,
       "points": [
-        "**Small molecules** (simple molecular).",
-        "**Weak intermolecular forces** between the molecules.",
+        "Covalent bonds are **strong** and are **not broken** on boiling.",
+        "**Weak intermolecular forces** between the small molecules.",
         "**Little energy** is needed to overcome them."
       ]
     },
@@ -237,21 +252,21 @@
       ]
     },
     {
-      "q": "Heptane, C₇H₁₆, boils higher than propane, C₃H₈. Explain why.",
-      "a": "Heptane molecules are bigger, so the intermolecular forces between them are stronger. More energy is needed to overcome them.",
+      "q": "Hydrogen iodide, HI, boils at a higher temperature than hydrogen chloride, HCl. Explain why.",
+      "a": "HI molecules are bigger, so the intermolecular forces between them are stronger. More energy is needed to overcome them.",
       "marks": 3,
       "points": [
-        "Heptane has **bigger** molecules.",
+        "HI has **bigger** molecules.",
         "So **stronger** intermolecular forces.",
         "So **more energy** is needed to overcome them."
       ]
     },
     {
-      "q": "Explain why ethanol does not conduct electricity.",
-      "a": "Ethanol is made of molecules with no overall charge. It has no ions or free electrons that can move and carry charge.",
+      "q": "A student says liquid bromine should conduct electricity because its molecules can move. Explain why the student is wrong.",
+      "a": "Bromine molecules have no overall charge, so moving them carries no charge. It has no ions or free electrons to carry a current.",
       "marks": 2,
       "points": [
-        "Its molecules have **no overall charge**.",
+        "Br₂ molecules have **no overall charge**, so moving them carries no charge.",
         "No **ions** or **free electrons** to carry the charge."
       ]
     },
@@ -437,6 +452,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "02d65818-dc2b-4dd2-a336-52bcddc0fe93",
       "dcfef170-a9a4-461b-a9fc-e68642ae765e",

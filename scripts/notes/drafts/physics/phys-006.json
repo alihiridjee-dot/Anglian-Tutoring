@@ -3,39 +3,118 @@
   "concept_id": "phys-006",
   "subject": "physics",
   "title": "Energy dissipation",
-  "key_idea": "Energy can be transferred usefully, stored or **dissipated**, but never created or destroyed. In every system change, some energy is dissipated into less useful stores. This is usually the thermal store of the surroundings, and it is often called wasted energy.",
+  "key_idea": "Energy is never created or destroyed. In every change some of it is **dissipated**: it spreads out into the surroundings and is stored in less useful ways. Usually it ends up heating the surroundings, and we call it wasted.",
   "sections": [
     {
-      "heading": "Useful and wasted energy",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Not all the energy in a system change ends up where you want it. This section covers what happens to the rest."
+          "text": "No machine puts all its energy where you want it. Some always ends up warming the device and the air around it. This note covers where that energy goes and why it is still there."
+        },
+        {
+          "type": "analogy",
+          "text": "Drop some ink into a bath of water. It spreads out until the whole bath is faintly coloured. The ink has not gone, but it is far too spread out to use again.",
+          "map": [
+            { "emoji": "🖋️", "lead": "The ink", "text": "is the energy." },
+            { "emoji": "🛁", "lead": "The bath water", "text": "is the **surroundings**." },
+            { "emoji": "🌫️", "lead": "Spreading out", "text": "is **dissipation**. The energy still exists, but in a less useful way." }
+          ]
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Useful energy",
-              "meaning": "Energy transferred to the store or form you want, such as the kinetic store of a moving car."
-            },
-            {
-              "term": "Dissipated energy",
-              "meaning": "Energy stored in less useful ways, so it spreads out and cannot be used again. Often called 'wasted'."
-            },
-            {
-              "term": "Total energy",
-              "meaning": "In a closed system it is the same before and after. Dissipating energy does not destroy it."
-            }
+            { "term": "System", "meaning": "An object or group of objects you are looking at." },
+            { "term": "Useful energy", "meaning": "Energy transferred to the store you want, such as the kinetic store of a fan's blades." },
+            { "term": "Dissipated energy", "meaning": "Energy spread into the surroundings and stored in less useful ways. Often called **wasted** energy." }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "What happens to energy that is dissipated?",
+          "options": ["It spreads out into the surroundings", "It is destroyed", "It goes back to where it came from"],
+          "answer": 0,
+          "right": "Right. Like the ink, it is still there, just too spread out to use.",
+          "wrong": "Not quite. Energy can never be destroyed. Think about the ink in the bath."
+        }
+      ]
+    },
+    {
+      "heading": "The total never changes",
+      "stop": { "emoji": "🔒", "word": "Nothing is lost" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the rule behind every energy question: energy can be transferred usefully, stored or dissipated, but **never created or destroyed**."
+        },
+        {
+          "type": "rows",
           "items": [
-            "A gas boiler: the chemical store of the fuel decreases. The thermal store of the water increases, and the thermal store of the air increases too.",
-            "A car engine: the chemical store of the fuel decreases. The kinetic store of the car increases and the thermal store of the engine and surroundings increases.",
-            "A bouncing ball: some energy goes to the thermal store of the ball, the floor and the air, and some to sound."
+            { "emoji": "📦", "lead": "Closed system:", "text": "no energy gets in or out of the system." },
+            { "emoji": "🟰", "lead": "No net change:", "text": "the total energy in a closed system stays the **same**. It only moves between stores." }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A phone's battery store goes down by **20 J** while it plays music.",
+            "5 J goes to the speaker as sound, which is useful.",
+            "The rest heats the phone and the air: 20 − 5 = **15 J**.",
+            "Check: 5 + 15 = 20 J. The total has not changed."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Wasted energy is destroyed", "right": "It still exists, spread out in the surroundings" },
+            { "wrong": "The energy gets used up", "right": "It is transferred to less useful stores" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A heater's chemical store goes down by 900 J. 700 J heats the room usefully. How much energy is dissipated?",
+          "options": ["200 J", "1600 J", "0 J"],
+          "answer": 0,
+          "right": "Yes. 900 − 700 = 200 J. The useful and wasted parts add up to the 900 J.",
+          "wrong": "Not quite. The total stays the same, so take the useful part from the input."
+        }
+      ]
+    },
+    {
+      "heading": "Where the waste goes",
+      "stop": { "emoji": "🔥", "word": "Heating the surroundings" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers what causes energy to be dissipated. Almost always, it ends up in the **thermal store** of the surroundings."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧱", "lead": "Friction:", "text": "two surfaces rub. Work done against friction makes them hotter." },
+            { "emoji": "🌬️", "lead": "Air resistance:", "text": "a moving object does work pushing air aside, warming the air." },
+            { "emoji": "🔌", "lead": "Electrical resistance:", "text": "a current heats the wires and coils it flows through." },
+            { "emoji": "🔊", "lead": "Sound:", "text": "spreads out and ends up warming the air too." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A mechanical process becomes **wasteful** when it causes a rise in temperature. That energy heats the surroundings instead of doing the job."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Sawing a plank: energy from the muscles moves the saw, friction between the saw and the wood does work, the saw and wood get warm, and the energy spreads into the air.",
+            "stops": [
+              { "emoji": "💪", "label": "Muscles", "word": "Chemical store" },
+              { "emoji": "🪚", "label": "Saw moves", "word": "Kinetic store" },
+              { "emoji": "🪵", "label": "Rubs the wood", "word": "Friction does work" },
+              { "emoji": "♨️", "label": "Saw gets warm", "word": "Thermal store" },
+              { "emoji": "🌫️", "label": "Into the air", "word": "Dissipated" }
+            ]
+          }
         },
         {
           "type": "diagram",
@@ -45,158 +124,164 @@
             "prompt": "Is this transfer useful or wasted?",
             "groups": ["Useful", "Wasted (dissipated)"],
             "items": [
-              {
-                "text": "Thermal store of the water in a kettle",
-                "group": 0
-              },
-              {
-                "text": "Thermal store of the kettle's surroundings",
-                "group": 1
-              },
-              {
-                "text": "Kinetic store of a moving car",
-                "group": 0
-              },
-              {
-                "text": "Thermal store of a car's engine",
-                "group": 1
-              },
-              {
-                "text": "Light from a filament lamp",
-                "group": 0
-              },
-              {
-                "text": "Thermal energy from a filament lamp",
-                "group": 1
-              },
-              {
-                "text": "Gravitational potential store of a lifted load",
-                "group": 0
-              },
-              {
-                "text": "Thermal store of a crane's motor and cable",
-                "group": 1
-              }
+              { "text": "Kinetic store of a fan's blades", "group": 0 },
+              { "text": "Thermal store of the fan's motor", "group": 1 },
+              { "text": "Light from a filament lamp", "group": 0 },
+              { "text": "Thermal store of the lamp's surroundings", "group": 1 },
+              { "text": "Gravitational potential store of a lift going up", "group": 0 },
+              { "text": "Thermal store of the lift's motor and cables", "group": 1 },
+              { "text": "Thermal store of the water in a kettle", "group": 0 },
+              { "text": "Thermal store of the kettle's outside", "group": 1 }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Energy is transferred usefully, stored or dissipated. It is never created or destroyed.",
-            "Dissipated energy is stored in less useful ways, usually as thermal energy in the surroundings.",
-            "The total energy before and after is the same."
-          ]
+          "type": "paragraph",
+          "text": "Oiling moving parts and insulating hot things both cut this waste. The next note covers how."
+        },
+        {
+          "type": "quick-check",
+          "q": "A drill bit gets hot while it drills into wood. Why?",
+          "options": ["Work is done against friction, heating the bit", "The drill creates new thermal energy", "Sound waves heat the bit"],
+          "answer": 0,
+          "right": "Yes. Friction between the bit and the wood does work, so the thermal store of the bit goes up.",
+          "wrong": "Not quite. Energy can't be created. What happens when two surfaces rub?"
         }
       ]
     },
     {
-      "heading": "Why energy is dissipated",
+      "heading": "Describing energy changes",
+      "stop": { "emoji": "✍️", "word": "Store to store" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Most wasted energy comes from friction, air resistance and electrical resistance. Each makes the surroundings warmer."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Friction.** Work done against friction raises the temperature. Wheels rubbing on an axle make it warm.",
-            "**Air resistance.** A moving object does work against drag. A swinging pendulum loses height after each swing.",
-            "**Electrical resistance.** Resistance in wires and motor coils transfers energy to thermal energy."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Mechanical processes"
-        },
-        {
-          "type": "paragraph",
-          "text": "A mechanical process becomes wasteful when it causes a rise in temperature. The energy is dissipated by heating the surroundings."
+          "text": "This stop covers how to describe the energy changes in any system, the way exam answers are marked."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Start.",
-              "text": "A car rolls down a hill with its engine off. It starts with energy in its gravitational potential store."
-            },
-            {
-              "lead": "Useful transfer.",
-              "text": "Some of that energy is transferred to the kinetic store."
-            },
-            {
-              "lead": "Wasted transfer.",
-              "text": "Work is done against friction and drag. Energy is transferred to the thermal energy store of the surroundings."
-            },
-            {
-              "lead": "Result.",
-              "text": "The kinetic energy at the bottom is less than the potential energy at the top."
-            }
+            { "lead": "Down.", "text": "Name the store that **decreases**." },
+            { "lead": "Up.", "text": "Name the useful store that **increases**." },
+            { "lead": "Waste.", "text": "Say the rest is **dissipated**: the **thermal store** of the surroundings increases.", "why": "Marks go for saying where the energy goes, not just that it is wasted." },
+            { "lead": "Cause.", "text": "Give the cause if you can: friction, air resistance or resistance in wires." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Reducing wasted energy"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Lubrication reduces friction, so less energy is dissipated and more is usefully transferred.",
-            "Thermal insulation reduces unwanted energy transfers to the surroundings."
+            { "emoji": "🧸", "lead": "Wind-up toy:", "text": "elastic store decreases; kinetic store increases; friction in its gears heats the toy and the air." },
+            { "emoji": "🕯️", "lead": "Candle:", "text": "chemical store of the wax decreases; the thermal store of the air increases, and light is given out." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Friction, air resistance and electrical resistance all dissipate energy by heating.",
-            "A braking vehicle transfers kinetic energy to the thermal store of the brakes and surroundings.",
-            "Dissipated energy is no longer available to do anything useful."
-          ]
+          "type": "tip",
+          "text": "Name the **thermal** store of the surroundings. Mark schemes reward saying where the energy goes, and several give no mark for \"sound\" alone."
+        },
+        {
+          "type": "quick-check",
+          "q": "A hammer hits a nail and the nail gets warm. Which store of the hammer decreases?",
+          "options": ["Kinetic", "Thermal", "Elastic"],
+          "answer": 0,
+          "right": "Right. The moving hammer loses kinetic energy, and the nail's thermal store gains some.",
+          "wrong": "Not quite. What was the hammer doing just before it hit?"
         }
       ]
     },
     {
-      "heading": "Explaining energy loss in an exam",
+      "heading": "Sankey diagrams",
+      "stop": { "emoji": "📊", "word": "Arrow widths" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A good answer names the stores and says where the energy goes."
+          "text": "This stop covers the diagram that shows where a device's input energy goes."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Say that energy is dissipated, or transferred to the surroundings.",
-            "Name the store that increases, usually the thermal store.",
-            "Link to the cause: friction, air resistance or resistance in wires.",
-            "Saying only that energy is lost or wasted may not score. Say where it goes."
+            { "emoji": "➡️", "lead": "Arrow in:", "text": "the energy supplied." },
+            { "emoji": "⏩", "lead": "Straight on:", "text": "the useful energy." },
+            { "emoji": "↘️", "lead": "Branch off:", "text": "the wasted energy." },
+            { "emoji": "📏", "lead": "Width:", "text": "drawn to scale, so the widths out **add up** to the width in." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Say what happens to the energy: it is dissipated to the surroundings as thermal energy.",
-            "Name the cause: friction, drag or resistance.",
-            "Energy is never used up or destroyed. It is stored in less useful ways."
+            "An electric toothbrush is supplied with 400 J. 280 J goes to the kinetic store of its moving head.",
+            "Wasted = 400 − 280 = **120 J**, heating the toothbrush and the air.",
+            "On the diagram, the wasted arrow is 120 ÷ 400 = 0.3 of the input arrow's width."
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Several stages (Supplement)"
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) In a process with several stages, the useful output of one stage is the input to the next. Each stage branches off some waste."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A solar water pump in three stages: sunlight reaches the panel, the panel gives electrical energy to the motor, and the motor gives the water kinetic energy. Some energy is wasted as heat at each stage.",
+            "stops": [
+              { "emoji": "☀️", "label": "Sunlight", "word": "500 J in" },
+              { "emoji": "🔋", "label": "Solar panel", "word": "100 J electrical" },
+              { "emoji": "⚙️", "label": "Pump motor", "word": "70 J kinetic" },
+              { "emoji": "💧", "label": "Moving water", "word": "Useful output" }
+            ]
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "(Supplement) Panel: 500 J in, 100 J out as electrical energy, so 500 − 100 = **400 J** wasted heating the panel.",
+            "Motor: 100 J in, 70 J out to the water, so 100 − 70 = **30 J** wasted.",
+            "Check: 70 + 400 + 30 = 500 J, the same as the input."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "On a Sankey diagram for a lamp, the input arrow is 40 mm wide and the light arrow is 8 mm wide. How wide is the wasted arrow?",
+          "options": ["32 mm", "48 mm", "5 mm"],
+          "answer": 0,
+          "right": "Yes. 40 − 8 = 32 mm. The widths out add up to the width in.",
+          "wrong": "Not quite. Useful plus wasted must equal the input."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A cyclist uses the brakes to stop. Explain what happens to the kinetic energy of the cyclist.",
-      "a": "The kinetic energy store decreases to zero. The energy is dissipated, transferred to the thermal energy store of the brakes and surroundings.",
-      "marks": 2
+      "q": "State what is meant by energy being dissipated.",
+      "a": "The energy spreads out into the surroundings and is stored in less useful ways.",
+      "marks": 1,
+      "points": ["Spread into the **surroundings**, stored in **less useful** ways."]
     },
     {
-      "q": "Explain why the axles of a cart become warm when the wheels turn.",
-      "a": "Friction between the wheel and the axle causes heating, so energy is transferred to the thermal store.",
-      "marks": 2
+      "q": "An electric fan is supplied with 1500 J. Its blades gain 1200 J of kinetic energy. Calculate the energy dissipated and say where it goes.",
+      "a": "1500 − 1200 = 300 J. It goes to the thermal store of the motor and the surrounding air.",
+      "marks": 2,
+      "points": ["**300 J**", "To the **thermal store** of the motor and surroundings."]
     },
     {
-      "q": "State what happens to the total energy when some energy is dissipated.",
-      "a": "The total energy stays the same. The energy is stored in less useful ways.",
-      "marks": 1
+      "q": "A drill bit gets hot while drilling. Explain why this is a wasteful process.",
+      "a": "Friction between the bit and the wood does work and raises the temperature. That energy is dissipated by heating the surroundings instead of doing the useful job.",
+      "marks": 2,
+      "points": ["**Friction** raises the temperature of the bit.", "Energy is **dissipated** to the thermal store of the surroundings, not used for drilling."]
+    },
+    {
+      "q": "Explain why the total energy of a closed system stays the same when some energy is wasted.",
+      "a": "Energy cannot be created or destroyed. The wasted energy is still in the system, spread out in less useful stores such as the thermal store of the surroundings.",
+      "marks": 2,
+      "points": ["Energy is **never created or destroyed**.", "Wasted energy is still there, in **less useful** stores."]
+    },
+    {
+      "q": "A lamp's Sankey diagram has an input arrow 60 mm wide and a light arrow 12 mm wide. Calculate the width of the wasted arrow and say what it shows.",
+      "a": "60 − 12 = 48 mm. It shows energy dissipated by heating the surroundings.",
+      "marks": 2,
+      "points": ["**48 mm**", "Energy **heating the surroundings** (wasted)."]
     }
   ],
   "boards": {
@@ -205,14 +290,19 @@
       "worked_example": {
         "exemplar_id": "3d466d20-89ac-44f9-bec0-c10db45901d8",
         "source": "AQA jun 2018, Paper 1 (H), Q05.3",
-        "question": "A gas boiler is used to heat a house.\n\nDescribe how different energy stores are changed by the boiler.",
+        "question": "A gas boiler is used to heat a house.\n\n**Describe how different energy stores are changed by the boiler.**",
         "marks": 3,
-        "answer_points": [
-          "The chemical energy store of the fuel decreases",
-          "The thermal energy store of the water increases",
-          "The thermal energy store of the air / atmosphere increases"
+        "think": [
+          "Which store goes down? The boiler burns fuel.",
+          "Which store goes up usefully? The boiler heats water.",
+          "Where does the wasted energy go?"
         ],
-        "tip": "A kinetic energy store of the water or air particles increasing is also allowed for the last two marks."
+        "answer_points": [
+          "The **chemical** energy store of the fuel decreases.",
+          "The **thermal** energy store of the water increases.",
+          "The **thermal** energy store of the air (surroundings) increases."
+        ],
+        "tip": "The kinetic store of the water or air particles increasing is also accepted for the last two marks."
       }
     },
     "edexcel": {
@@ -220,14 +310,17 @@
       "worked_example": {
         "exemplar_id": "0208d8bb-90e4-43f0-8d84-aa0a5ae83512",
         "source": "EDEXCEL nov 2021, Paper 1 (F), Q4(a)(iii)",
-        "question": "A cyclist has a mass of 64 kg.\nThe cyclist uses the brakes on the bicycle to stop.\n\nExplain what happens to the kinetic energy of the cyclist.",
+        "question": "A cyclist has a mass of 64 kg.\n\nThe cyclist then uses the brakes on the bicycle to stop.\n\n**Explain what happens to the kinetic energy of the cyclist.**",
         "marks": 2,
-        "answer_points": [
-          "The kinetic energy (store) decreases (to zero)",
-          "The energy is dissipated, or transferred to the surroundings",
-          "The thermal energy (store) increases (for example the brake pads become hot)"
+        "think": [
+          "What happens to the kinetic store when the cyclist stops?",
+          "Where does that energy go? Think about the brakes."
         ],
-        "tip": "Any two of these linked ideas score the 2 marks."
+        "answer_points": [
+          "The kinetic energy store **decreases** to zero.",
+          "The energy is **dissipated** to the surroundings: the **thermal** store of the brakes and surroundings increases."
+        ],
+        "tip": "Any two linked ideas score: the kinetic store decreases, energy is dissipated, it goes to the surroundings, the thermal store increases."
       }
     },
     "ocr": {
@@ -235,90 +328,73 @@
       "worked_example": {
         "exemplar_id": "2552dca8-dbad-45c4-8861-dca6c9867d40",
         "source": "OCR jun 2023, Paper 2, Q20(c)",
-        "question": "A car with a mass of 800 kg rolls down a hill with its engine switched off.\n\nThe kinetic energy at the bottom of the hill is less than the potential energy at the top of the hill.\n\nExplain why.\nWrite about energy stores.",
+        "question": "A car with a mass of 800 kg rolls down a hill with its engine switched off.\n\nThe kinetic energy at the bottom of the hill is less than the potential energy at the top of the hill.\n\n**Explain why.**\n\nWrite about energy stores.",
         "marks": 2,
+        "think": [
+          "Energy is never destroyed, so where did the missing energy go?",
+          "What forces act on a car as it rolls?"
+        ],
         "answer_points": [
-          "Energy is transferred to the thermal energy (store)",
-          "And any one of: work is done against friction / drag / resistive forces, or energy is transferred in the surroundings / brakes"
+          "Energy is transferred to the **thermal** energy store (of the surroundings).",
+          "Because work is done against **friction** and air resistance (drag)."
         ],
         "tip": "Heat is allowed for thermal energy. Energy transferred to the surroundings by heating scores both marks."
       }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 1.7.1.6S",
-        "CAIE 1.5.1.6",
-        "CAIE 1.7.3.3"
-      ],
+      "spec_codes": ["CAIE 1.7.1.6S", "CAIE 1.5.1.6", "CAIE 1.7.3.3"],
       "worked_example": {
         "exemplar_id": "1ab0bc0c-d866-4669-8eaa-111224d198e9",
         "source": "CAMBRIDGE nov 2023, Paper 42, Q1(d)",
-        "question": "A car decelerates from 13.0 m/s to 0 m/s at a constant deceleration.\nOn another day, the car travels a longer distance while it decelerates from 13.0 m/s to 0 m/s. The deceleration is constant.\n\nSuggest and explain what causes the stopping distance to increase.",
+        "question": "A car decelerates from 13.0 m/s to 0 m/s at a constant deceleration.\n\nOn another day, the car travels a longer distance while it decelerates from 13.0 m/s to 0 m/s. The deceleration is constant.\n\n**Suggest and explain what causes the stopping distance to increase.**",
         "marks": 2,
-        "answer_points": [
-          "A sensible suggestion that increases the stopping distance, such as a wet or icy road.",
-          "An explanation that matches the suggestion, such as less friction between the tyres and the road, so the deceleration is smaller."
+        "think": [
+          "Same starting speed, longer distance: the deceleration must be smaller.",
+          "What could make the braking force smaller? Think about friction between tyres and road."
         ],
-        "tip": "One mark for the suggestion and one for an explanation that fits it."
+        "answer_points": [
+          "A sensible cause, such as a **wet or icy road** (or worn tyres or brakes).",
+          "Explained: **less friction**, so a smaller braking force and a smaller deceleration."
+        ],
+        "tip": "One mark is for the cause and one for an explanation that fits that cause."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Efficiency in words",
+          "stop": { "emoji": "🎯", "word": "Less waste" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) A Sankey diagram shows where the energy goes in a process with several stages."
+              "text": "Your course also asks you to describe efficiency without numbers."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "The width of each arrow is drawn to scale to show the amount of energy.",
-                "The arrow into a stage shows the energy supplied. The arrows out show the useful energy and the wasted energy.",
-                "At each stage the widths of the arrows out add up to the width of the arrow in.",
-                "The useful output of one stage is the input to the next stage."
+                { "emoji": "✅", "lead": "More efficient:", "text": "a **bigger share** of the input energy is transferred usefully." },
+                { "emoji": "♨️", "lead": "Less efficient:", "text": "more of the input is dissipated, usually heating the surroundings." },
+                { "emoji": "🧱", "lead": "Solid friction:", "text": "the force between two surfaces. It can slow motion and produces heating, so it lowers efficiency." }
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "Solid friction is the force between two surfaces that may impede motion and produce heating.",
-                "Efficiency is how much of the input energy is transferred usefully. A more efficient device wastes less energy."
-              ]
+              "type": "quick-check",
+              "q": "Two light bulbs get the same input energy. Bulb P wastes less as heat. Which is more efficient?",
+              "options": ["Bulb P", "The other bulb", "They are equally efficient"],
+              "answer": 0,
+              "right": "Yes. Less waste means a bigger share of the input is useful.",
+              "wrong": "Not quite. Efficiency is about how much of the input is useful."
             }
           ]
         }
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": [
-        "IGCSE 4.5"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "A Sankey diagram shows where the input energy of a device goes."
-            },
-            {
-              "type": "list",
-              "items": [
-                "The width of each arrow is drawn to scale to show the amount of energy.",
-                "The arrow in shows the input energy.",
-                "One arrow out shows the useful energy. A branch shows the wasted energy.",
-                "The widths of the arrows out add up to the width of the arrow in."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["IGCSE 4.5"]
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "840f4495-3f0d-4aed-a3a6-97234bbbc0de",
       "49c59b9a-ff34-4c34-a20a-c3a566a42880",
@@ -335,8 +411,6 @@
       "0208d8bb-90e4-43f0-8d84-aa0a5ae83512",
       "2552dca8-dbad-45c4-8861-dca6c9867d40",
       "1ab0bc0c-d866-4669-8eaa-111224d198e9"
-    ],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-06"
+    ]
   }
 }

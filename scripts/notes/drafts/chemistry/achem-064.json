@@ -3,97 +3,233 @@
   "concept_id": "achem-064",
   "subject": "chemistry",
   "title": "Reactions of metal ions in aqueous solution",
-  "key_idea": "Metal ions in water exist as hexaaqua complexes. Sodium hydroxide and ammonia remove H⁺ from the water ligands, giving hydroxide precipitates. Some precipitates dissolve in excess: by amphoteric behaviour in excess NaOH, or by ligand exchange in excess NH₃. Ions with a higher charge density are more acidic.",
+  "key_idea": "A metal ion in water is a hexaaqua complex. Bases pull H⁺ off its water ligands until it is neutral and falls out as a hydroxide precipitate. Some precipitates dissolve again in excess: by losing more H⁺ (amphoteric) or by swapping ligands for ammonia.",
   "sections": [
     {
-      "heading": "Metal-aqua ions and their acidity",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In water, metal ions are surrounded by six water ligands. Some of these complexes behave as acids."
+          "text": "Add a few drops of sodium hydroxide to a metal ion solution and a coloured solid appears. Its colour, and what it does in excess, tells you which ion you have. This note explains why the solids form and why some dissolve again."
         },
         {
-          "type": "table",
-          "columns": ["Aqua ion", "Colour of solution"],
-          "rows": [
-            ["[Cu(H₂O)₆]²⁺", "Blue"],
-            ["[Fe(H₂O)₆]²⁺", "Pale green"],
-            ["[Fe(H₂O)₆]³⁺", "Yellow-brown"],
-            ["[Cr(H₂O)₆]³⁺", "Green"],
-            ["[Co(H₂O)₆]²⁺", "Pink"],
-            ["[Mn(H₂O)₆]²⁺", "Pale pink"],
-            ["[Al(H₂O)₆]³⁺", "Colourless"]
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Acid behaviour of an aqua ion",
-          "formula": "[Fe(H₂O)₆]³⁺ + H₂O ⇌ [Fe(H₂O)₅(OH)]²⁺ + H₃O⁺",
-          "arrows": [
+          "type": "analogy",
+          "text": "A swimmer in armbands floats in the pool. Take the armbands off one by one and, once the last is gone, the swimmer sinks.",
+          "map": [
             {
-              "point": "(OH)",
-              "label": "Water ligand that lost H⁺"
+              "emoji": "🏊",
+              "lead": "The swimmer",
+              "text": "is the **metal-aqua ion**, kept in solution by its charge."
             },
             {
-              "point": "H₃O⁺",
-              "label": "Water molecule that took the H⁺"
+              "emoji": "🛟",
+              "lead": "Each armband",
+              "text": "is one unit of **positive charge**."
+            },
+            {
+              "emoji": "✋",
+              "lead": "Taking one off",
+              "text": "is a base removing **one H⁺** from a water ligand."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Sinking",
+              "text": "is the neutral complex coming out as a **precipitate**."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
           "items": [
-            "Solutions of 3+ ions are **more acidic** than solutions of 2+ ions. For example, Fe³⁺(aq) has a lower pH than Fe²⁺(aq).",
-            "A 3+ ion has a higher charge and a smaller radius, so a higher **charge/size ratio**.",
-            "It attracts the lone pairs on the water ligands more strongly. This weakens the O–H bonds, so H⁺ is released more easily."
+            {
+              "term": "Metal-aqua ion",
+              "meaning": "A metal ion with six water ligands, such as [Fe(H₂O)₆]²⁺."
+            },
+            {
+              "term": "Precipitate",
+              "meaning": "An insoluble solid that forms when two solutions are mixed."
+            },
+            {
+              "term": "Amphoteric",
+              "meaning": "Able to react with both acids and bases. An amphoteric hydroxide dissolves in both."
+            },
+            {
+              "term": "Ligand substitution",
+              "meaning": "One ligand on a complex is swapped for a different one. Also called ligand exchange."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Aqua ions are [M(H₂O)₆]²⁺ or [M(H₂O)₆]³⁺.",
-            "3+ aqua ions are more acidic than 2+ ions.",
-            "Cause: a higher charge/size ratio polarises O–H bonds in the water ligands more."
-          ]
+          "type": "quick-check",
+          "q": "Why does a neutral metal hydroxide complex come out of solution?",
+          "options": [
+            "It has no charge, so water does not hold it in solution",
+            "It has lost its metal ion",
+            "It has gained extra water ligands"
+          ],
+          "answer": 0,
+          "right": "Right. Charged ions are surrounded and held by polar water. A neutral complex is not, so it is insoluble.",
+          "wrong": "Not quite. Think of the swimmer: what was keeping it afloat?"
         }
       ]
     },
     {
-      "heading": "Reactions with sodium hydroxide and ammonia",
+      "heading": "How a base makes a precipitate",
+      "stop": {
+        "emoji": "🧲",
+        "word": "Pull off H⁺"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Both reagents are bases. A few drops remove H⁺ from the water ligands and give an uncharged hydroxide precipitate."
+          "text": "This stop shows what hydroxide ions and ammonia do to a metal-aqua ion. Both act as **bases**: they take H⁺ from the water ligands."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A 2+ metal-aqua ion loses one H⁺ to a base and becomes 1+, then loses a second H⁺ and becomes a neutral hydroxide, which precipitates.",
+            "stops": [
+              {
+                "emoji": "💧",
+                "label": "[M(H₂O)₆]²⁺",
+                "word": "Charge 2+, dissolved"
+              },
+              {
+                "emoji": "✋",
+                "label": "Base takes H⁺",
+                "word": "One water becomes OH⁻"
+              },
+              {
+                "emoji": "➖",
+                "label": "[M(H₂O)₅(OH)]⁺",
+                "word": "Charge 1+"
+              },
+              {
+                "emoji": "🧱",
+                "label": "M(OH)₂(H₂O)₄",
+                "word": "Neutral: precipitate"
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Each H⁺ removed turns one water ligand into a hydroxide ligand and lowers the charge by one. A 2+ ion must lose two H⁺, and a 3+ ion three, to become neutral."
         },
         {
           "type": "equation",
-          "label": "Precipitation with hydroxide ions",
-          "formula": "[Cu(H₂O)₆]²⁺ + 2OH⁻ → Cu(OH)₂(H₂O)₄ + 2H₂O",
-          "where": [
-            "The simpler form Cu²⁺(aq) + 2OH⁻(aq) → Cu(OH)₂(s) is also accepted.",
-            "With ammonia, NH₃ acts as the base: it takes H⁺ from the ligand to form NH₄⁺."
+          "label": "A 2+ ion with hydroxide",
+          "formula": "[M(H₂O)₆]²⁺ + 2OH⁻ → M(OH)₂(H₂O)₄ + 2H₂O",
+          "arrows": [
+            {
+              "point": "2OH⁻",
+              "label": "Base: takes two H⁺"
+            },
+            {
+              "point": "M(OH)₂(H₂O)₄",
+              "label": "Neutral, so a precipitate"
+            }
           ]
+        },
+        {
+          "type": "equation",
+          "label": "A 3+ ion with hydroxide",
+          "formula": "[M(H₂O)₆]³⁺ + 3OH⁻ → M(OH)₃(H₂O)₃ + 3H₂O"
+        },
+        {
+          "type": "equation",
+          "label": "A 2+ ion with a little ammonia",
+          "formula": "[M(H₂O)₆]²⁺ + 2NH₃ → M(OH)₂(H₂O)₄ + 2NH₄⁺",
+          "arrows": [
+            {
+              "point": "2NH₃",
+              "label": "A base here, not a ligand"
+            },
+            {
+              "point": "2NH₄⁺",
+              "label": "Ammonia has taken the H⁺"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "So a few drops of either reagent give the **same precipitate**. They differ only when you add an excess, in the last stop."
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes accept the simple form, such as M²⁺(aq) + 2OH⁻(aq) → M(OH)₂(s), as well as the full aqua-complex form. The charges must balance."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Hydroxide replaces water ligands one for one",
+              "right": "It removes H⁺ from water ligands, which become OH⁻"
+            },
+            {
+              "wrong": "A 3+ ion needs two OH⁻ to precipitate",
+              "right": "It needs three, to reach zero charge"
+            },
+            {
+              "wrong": "A few drops of ammonia make an ammonia complex",
+              "right": "At first ammonia is only a base and gives the hydroxide"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "How many H⁺ ions must be removed from [Cr(H₂O)₆]³⁺ to give the neutral precipitate?",
+          "options": [
+            "2",
+            "3",
+            "6"
+          ],
+          "answer": 1,
+          "right": "Right. Each H⁺ lost lowers the charge by one, so 3+ needs three to reach zero: Cr(OH)₃(H₂O)₃.",
+          "wrong": "Not quite. Count down from the charge on the ion to zero."
+        }
+      ]
+    },
+    {
+      "heading": "Colours that name the ion",
+      "stop": {
+        "emoji": "🎨",
+        "word": "Read the colours"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each hydroxide has its own colour, and each behaves in its own way in excess. Add a few drops first, look, then add an excess and look again."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Pick a metal ion and see what happens with a few drops and then excess sodium hydroxide and ammonia.",
+            "alt": "Pick a metal ion to see what you observe with a few drops and then an excess of sodium hydroxide and of ammonia.",
             "prompt": "Pick a metal ion",
             "result_labels": [
-              "NaOH, a few drops",
-              "NaOH, in excess",
-              "NH₃, a few drops",
-              "NH₃, in excess"
+              "A few drops of NaOH",
+              "Excess NaOH",
+              "A few drops of NH₃",
+              "Excess NH₃"
             ],
             "options": [
               {
-                "label": "Cu²⁺(aq)",
+                "label": "Cu²⁺(aq), blue",
                 "results": [
+                  "Pale blue precipitate, Cu(OH)₂(H₂O)₄",
+                  "No further change",
                   "Pale blue precipitate",
-                  "No change",
-                  "Pale blue precipitate",
-                  "Precipitate dissolves: deep blue solution"
+                  "Precipitate dissolves: deep blue solution, [Cu(NH₃)₄(H₂O)₂]²⁺"
                 ],
                 "scene": {
                   "kind": "tubes",
@@ -104,7 +240,7 @@
                       "precipitate": "pale-blue"
                     },
                     {
-                      "label": "NaOH excess",
+                      "label": "Excess NaOH",
                       "colour": "colourless",
                       "precipitate": "pale-blue"
                     },
@@ -114,19 +250,19 @@
                       "precipitate": "pale-blue"
                     },
                     {
-                      "label": "NH₃ excess",
+                      "label": "Excess NH₃",
                       "colour": "blue"
                     }
                   ]
                 }
               },
               {
-                "label": "Fe²⁺(aq)",
+                "label": "Fe²⁺(aq), pale green",
                 "results": [
+                  "Green precipitate, Fe(OH)₂(H₂O)₄, turns brown at the surface in air",
+                  "No further change",
                   "Green precipitate, turns brown in air",
-                  "No change",
-                  "Green precipitate, turns brown in air",
-                  "No change"
+                  "No further change"
                 ],
                 "scene": {
                   "kind": "tubes",
@@ -137,7 +273,7 @@
                       "precipitate": "green"
                     },
                     {
-                      "label": "NaOH excess",
+                      "label": "Excess NaOH",
                       "colour": "colourless",
                       "precipitate": "green"
                     },
@@ -147,7 +283,7 @@
                       "precipitate": "green"
                     },
                     {
-                      "label": "NH₃ excess",
+                      "label": "Excess NH₃",
                       "colour": "colourless",
                       "precipitate": "green"
                     }
@@ -155,12 +291,12 @@
                 }
               },
               {
-                "label": "Fe³⁺(aq)",
+                "label": "Fe³⁺(aq), yellow-brown",
                 "results": [
+                  "Orange-brown precipitate, Fe(OH)₃(H₂O)₃",
+                  "No further change",
                   "Orange-brown precipitate",
-                  "No change",
-                  "Orange-brown precipitate",
-                  "No change"
+                  "No further change"
                 ],
                 "scene": {
                   "kind": "tubes",
@@ -171,7 +307,7 @@
                       "precipitate": "brown"
                     },
                     {
-                      "label": "NaOH excess",
+                      "label": "Excess NaOH",
                       "colour": "colourless",
                       "precipitate": "brown"
                     },
@@ -181,7 +317,7 @@
                       "precipitate": "brown"
                     },
                     {
-                      "label": "NH₃ excess",
+                      "label": "Excess NH₃",
                       "colour": "colourless",
                       "precipitate": "brown"
                     }
@@ -189,12 +325,12 @@
                 }
               },
               {
-                "label": "Cr³⁺(aq)",
+                "label": "Cr³⁺(aq), green or violet",
                 "results": [
-                  "Green precipitate",
-                  "Precipitate dissolves: dark green solution",
-                  "Green precipitate",
-                  "Precipitate dissolves slowly: purple solution"
+                  "Grey-green precipitate, Cr(OH)₃(H₂O)₃",
+                  "Precipitate dissolves: dark green solution, [Cr(OH)₆]³⁻",
+                  "Grey-green precipitate",
+                  "Precipitate dissolves: purple solution, [Cr(NH₃)₆]³⁺"
                 ],
                 "scene": {
                   "kind": "tubes",
@@ -205,7 +341,7 @@
                       "precipitate": "green"
                     },
                     {
-                      "label": "NaOH excess",
+                      "label": "Excess NaOH",
                       "colour": "green"
                     },
                     {
@@ -214,108 +350,8 @@
                       "precipitate": "green"
                     },
                     {
-                      "label": "NH₃ excess",
+                      "label": "Excess NH₃",
                       "colour": "purple"
-                    }
-                  ]
-                }
-              },
-              {
-                "label": "Al³⁺(aq)",
-                "results": [
-                  "White precipitate",
-                  "Precipitate dissolves: colourless solution",
-                  "White precipitate",
-                  "No change"
-                ],
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "NaOH",
-                      "colour": "colourless",
-                      "precipitate": "white"
-                    },
-                    {
-                      "label": "NaOH excess",
-                      "colour": "colourless"
-                    },
-                    {
-                      "label": "NH₃",
-                      "colour": "colourless",
-                      "precipitate": "white"
-                    },
-                    {
-                      "label": "NH₃ excess",
-                      "colour": "colourless",
-                      "precipitate": "white"
-                    }
-                  ]
-                }
-              },
-              {
-                "label": "Co²⁺(aq)",
-                "results": [
-                  "Blue precipitate",
-                  "No change",
-                  "Blue precipitate",
-                  "Precipitate dissolves: brown solution"
-                ],
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "NaOH",
-                      "colour": "colourless",
-                      "precipitate": "blue"
-                    },
-                    {
-                      "label": "NaOH excess",
-                      "colour": "colourless",
-                      "precipitate": "blue"
-                    },
-                    {
-                      "label": "NH₃",
-                      "colour": "colourless",
-                      "precipitate": "blue"
-                    },
-                    {
-                      "label": "NH₃ excess",
-                      "colour": "brown"
-                    }
-                  ]
-                }
-              },
-              {
-                "label": "Mn²⁺(aq)",
-                "results": [
-                  "Off-white precipitate, turns brown in air",
-                  "No change",
-                  "Off-white precipitate, turns brown in air",
-                  "No change"
-                ],
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "NaOH",
-                      "colour": "colourless",
-                      "precipitate": "cream"
-                    },
-                    {
-                      "label": "NaOH excess",
-                      "colour": "colourless",
-                      "precipitate": "cream"
-                    },
-                    {
-                      "label": "NH₃",
-                      "colour": "colourless",
-                      "precipitate": "cream"
-                    },
-                    {
-                      "label": "NH₃ excess",
-                      "colour": "colourless",
-                      "precipitate": "cream"
                     }
                   ]
                 }
@@ -324,155 +360,591 @@
           }
         },
         {
-          "type": "list",
-          "items": [
-            "Of these ions, only Cr(OH)₃ and Al(OH)₃ dissolve in excess NaOH.",
-            "Only Cu(OH)₂, Co(OH)₂ and Cr(OH)₃ dissolve in excess NH₃. Al(OH)₃ does not.",
-            "Iron(II) and manganese(II) hydroxides darken in air as they are oxidised."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A few drops of base give a hydroxide precipitate.",
-            "Learn which precipitates dissolve in excess NaOH and which in excess NH₃.",
-            "Fe²⁺ green and Fe³⁺ orange-brown identify the iron ions."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Amphoteric behaviour and ligand exchange",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A precipitate can dissolve in excess for two different reasons. The equations show which."
-        },
-        {
-          "type": "definitions",
+          "type": "rows",
           "items": [
             {
-              "term": "Amphoteric",
-              "meaning": "Able to react with both acids and bases. An amphoteric hydroxide dissolves in both."
+              "emoji": "🟢",
+              "lead": "Iron(II) goes brown in air.",
+              "text": "Oxygen oxidises green Fe(OH)₂ to orange-brown **Fe(OH)₃**, starting at the surface. That is a redox change."
+            },
+            {
+              "emoji": "🔵",
+              "lead": "Copper dissolves only in ammonia.",
+              "text": "Excess NH₃ gives the **deep blue** [Cu(NH₃)₄(H₂O)₂]²⁺. Excess NaOH does nothing more."
+            },
+            {
+              "emoji": "🟣",
+              "lead": "Chromium(III) dissolves in both.",
+              "text": "Excess NaOH gives dark green [Cr(OH)₆]³⁻; excess NH₃ gives purple [Cr(NH₃)₆]³⁺."
+            },
+            {
+              "emoji": "🟤",
+              "lead": "Iron hydroxides never dissolve.",
+              "text": "Neither Fe(OH)₂ nor Fe(OH)₃ dissolves in excess NaOH or excess NH₃."
             }
           ]
         },
         {
-          "type": "equation",
-          "label": "Amphoteric: excess NaOH removes more H⁺ (acid-base)",
-          "formula": "Cr(OH)₃(H₂O)₃ + 3OH⁻ → [Cr(OH)₆]³⁻ + 3H₂O",
-          "where": [
-            "Ligands stay the same number: water becomes hydroxide by losing H⁺.",
-            "Al(OH)₃(H₂O)₃ + OH⁻ → [Al(OH)₄(H₂O)₂]⁻ + H₂O."
-          ]
+          "type": "tip",
+          "text": "Mark schemes refuse \"dark blue\" for the copper(II) hydroxide precipitate. Dark blue is the ammonia complex, and it is a solution."
         },
         {
-          "type": "equation",
-          "label": "Ligand exchange: excess NH₃ replaces water (substitution)",
-          "formula": "Cu(OH)₂(H₂O)₄ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 2OH⁻ + 2H₂O",
-          "where": ["NH₃ replaces water ligands and the hydroxide leaves."]
+          "type": "quick-check",
+          "q": "A grey-green precipitate forms with a few drops of NaOH and dissolves in excess NaOH. Which ion was there?",
+          "options": [
+            "Fe²⁺",
+            "Cr³⁺",
+            "Cu²⁺"
+          ],
+          "answer": 1,
+          "right": "Right. Chromium(III) hydroxide is the only one of these that dissolves in excess sodium hydroxide.",
+          "wrong": "Not quite. Which of these hydroxides dissolves in excess NaOH?"
+        }
+      ]
+    },
+    {
+      "heading": "Why some precipitates dissolve again",
+      "stop": {
+        "emoji": "🔀",
+        "word": "Two ways back"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A precipitate can dissolve in excess for two quite different reasons. This stop tells them apart and gives an equation for each."
         },
         {
-          "type": "list",
-          "items": [
-            "Amphoteric: H⁺ is removed from ligands. The ligands change from H₂O to OH⁻.",
-            "Ligand exchange: one ligand is swapped for a different ligand, here NH₃ for H₂O.",
-            "Chromium(III) hydroxide shows both: amphoteric with NaOH, ligand exchange with NH₃, giving [Cr(NH₃)₆]³⁺."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Amphoteric behaviour compared with ligand substitution: the reagent, what happens to the ligands, the type of reaction and a chromium example.",
+            "items": [
+              "Amphoteric",
+              "Ligand substitution"
+            ],
+            "rows": [
+              {
+                "feature": "Reagent in excess",
+                "values": [
+                  "OH⁻ (or H⁺)",
+                  "NH₃"
+                ]
+              },
+              {
+                "feature": "What happens",
+                "values": [
+                  "More H⁺ removed from water ligands",
+                  "NH₃ replaces the ligands"
+                ]
+              },
+              {
+                "feature": "Type of reaction",
+                "values": [
+                  "Acid–base",
+                  "Substitution"
+                ]
+              },
+              {
+                "feature": "Chromium product",
+                "values": [
+                  "[Cr(OH)₆]³⁻, dark green",
+                  "[Cr(NH₃)₆]³⁺, purple"
+                ]
+              }
+            ]
+          }
         },
         {
           "type": "subheading",
-          "text": "Reaction with carbonate ions"
+          "text": "Amphoteric: acid–base both ways"
         },
         {
-          "type": "list",
-          "items": [
-            "M²⁺ ions (Fe, Cu) give a precipitate of the metal carbonate: FeCO₃ is green and CuCO₃ is blue-green.",
-            "M³⁺ ions (Al, Fe) are acidic enough to react with carbonate ions and give carbon dioxide as well as a hydroxide precipitate.",
-            "For example, 2[Al(H₂O)₆]³⁺ + 3CO₃²⁻ → 2Al(OH)₃(H₂O)₃ + 3CO₂ + 3H₂O. Bubbles and a white precipitate."
+          "type": "equation",
+          "label": "The hydroxide as an acid: excess OH⁻",
+          "formula": "Cr(OH)₃(H₂O)₃ + 3OH⁻ → [Cr(OH)₆]³⁻ + 3H₂O",
+          "arrows": [
+            {
+              "point": "3OH⁻",
+              "label": "Takes the last three H⁺"
+            },
+            {
+              "point": "[Cr(OH)₆]³⁻",
+              "label": "Six OH⁻ ligands, charge 3−"
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Amphoteric: hydroxide dissolves in excess base by losing more H⁺.",
-            "Ligand exchange: NH₃ replaces water ligands.",
-            "3+ ions with carbonate give CO₂ and a hydroxide precipitate."
+          "type": "paragraph",
+          "text": "The hydroxide can also act as a **base**. Add acid and the OH⁻ ligands take back H⁺, turning back into water ligands, until the hexaaqua ion is re-formed. Reacting with both acid and base is what makes it amphoteric."
+        },
+        {
+          "type": "subheading",
+          "text": "Ligand substitution: excess ammonia"
+        },
+        {
+          "type": "equation",
+          "label": "Ammonia as a ligand",
+          "formula": "Cr(OH)₃(H₂O)₃ + 6NH₃ → [Cr(NH₃)₆]³⁺ + 3OH⁻ + 3H₂O",
+          "arrows": [
+            {
+              "point": "6NH₃",
+              "label": "Now a ligand: donates a lone pair"
+            },
+            {
+              "point": "3OH⁻",
+              "label": "Ligands that left"
+            }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For copper, only four ammonia molecules swap in: Cu(OH)₂(H₂O)₄ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 2OH⁻ + 2H₂O. The complex stays octahedral."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each reaction into precipitation, amphoteric acid–base or ligand substitution.",
+            "prompt": "What kind of reaction is it?",
+            "groups": [
+              "Precipitation",
+              "Amphoteric (acid–base)",
+              "Ligand substitution"
+            ],
+            "items": [
+              {
+                "text": "Fe³⁺(aq) + a few drops of NH₃",
+                "group": 0
+              },
+              {
+                "text": "Cr³⁺(aq) + a few drops of NaOH",
+                "group": 0
+              },
+              {
+                "text": "Cr(OH)₃ + excess NaOH",
+                "group": 1
+              },
+              {
+                "text": "Cr(OH)₃ + dilute sulfuric acid",
+                "group": 1
+              },
+              {
+                "text": "Cu(OH)₂ + excess NH₃",
+                "group": 2
+              },
+              {
+                "text": "Cr(OH)₃ + excess NH₃",
+                "group": 2
+              }
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Excess NaOH swaps the water ligands for OH⁻",
+              "right": "It removes H⁺ from them: acid–base, not substitution"
+            },
+            {
+              "wrong": "Excess NH₃ removes more H⁺",
+              "right": "Excess NH₃ replaces ligands, giving an ammonia complex"
+            },
+            {
+              "wrong": "Copper gives [Cu(NH₃)₆]²⁺",
+              "right": "Only four swap: [Cu(NH₃)₄(H₂O)₂]²⁺"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In [Cr(OH)₆]³⁻, how many of the original water ligands have lost an H⁺?",
+          "options": [
+            "3",
+            "6",
+            "None"
+          ],
+          "answer": 1,
+          "right": "Right. All six are now OH⁻, so six H⁺ have gone and the charge has dropped from 3+ to 3−.",
+          "wrong": "Not quite. Count the OH⁻ ligands in the formula."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe what you see when aqueous sodium hydroxide is added slowly, then in excess, to aqueous copper(II) sulfate.",
-      "a": "A pale blue precipitate forms. It does not dissolve in excess sodium hydroxide.",
-      "marks": 2
+      "q": "Explain why adding a few drops of aqueous ammonia to a solution of [Fe(H₂O)₆]³⁺ forms a precipitate. Give an equation.",
+      "a": "Ammonia acts as a base and removes H⁺ from three water ligands. This gives a neutral complex, which is insoluble. [Fe(H₂O)₆]³⁺ + 3NH₃ → Fe(OH)₃(H₂O)₃ + 3NH₄⁺",
+      "marks": 3,
+      "points": [
+        "NH₃ acts as a **base**, removing **H⁺** from water ligands",
+        "Three are removed, giving a **neutral** complex, which is insoluble",
+        "[Fe(H₂O)₆]³⁺ + 3NH₃ → Fe(OH)₃(H₂O)₃ + 3NH₄⁺"
+      ]
     },
     {
-      "q": "Explain why a solution of Fe³⁺(aq) is more acidic than a solution of Fe²⁺(aq).",
-      "a": "Fe³⁺ has a higher charge and a smaller radius, so a higher charge/size ratio. It polarises the O–H bonds of the water ligands more, so H⁺ is released more easily.",
-      "marks": 3
+      "q": "Name one reagent that tells Fe³⁺(aq) and Cr³⁺(aq) apart, and say what you would see with each when it is added in excess.",
+      "a": "Excess sodium hydroxide. Fe³⁺ gives an orange-brown precipitate that stays. Cr³⁺ gives a grey-green precipitate that dissolves to a dark green solution.",
+      "marks": 3,
+      "points": [
+        "Excess **NaOH** (or excess NH₃)",
+        "Fe³⁺: **orange-brown precipitate**, no change in excess",
+        "Cr³⁺: **grey-green precipitate** that **dissolves** (dark green with NaOH, purple with NH₃)"
+      ]
     },
     {
-      "q": "Write an equation showing that chromium(III) hydroxide is amphoteric.",
-      "a": "Cr(OH)₃(H₂O)₃ + 3OH⁻ → [Cr(OH)₆]³⁻ + 3H₂O",
-      "marks": 1
+      "q": "A metal hydroxide precipitate dissolves in excess. Explain the difference between dissolving by amphoteric behaviour and by ligand substitution.",
+      "a": "Amphoteric: excess hydroxide removes more H⁺ from the water ligands, an acid–base reaction, giving a negative hydroxo complex. Ligand substitution: excess ammonia replaces ligands on the metal, giving an ammine complex.",
+      "marks": 2,
+      "points": [
+        "Amphoteric: OH⁻ removes **more H⁺** (acid–base); the ligands stay but become OH⁻",
+        "Ligand substitution: **NH₃ replaces** water or hydroxide ligands"
+      ]
+    },
+    {
+      "q": "Starting from [Cr(H₂O)₆]³⁺, how many H⁺ must be removed in total to form [Cr(OH)₆]³⁻? Show how the charge changes.",
+      "a": "Six. Each H⁺ removed lowers the charge by one: +3 − 6 = −3.",
+      "marks": 1,
+      "points": [
+        "**Six**: +3 − 6 = −3"
+      ]
+    },
+    {
+      "q": "Explain how ammonia can act both as a base and as a ligand towards a metal-aqua ion.",
+      "a": "The nitrogen in NH₃ has a lone pair. As a base it uses the lone pair to accept H⁺ from a water ligand, forming NH₄⁺. As a ligand it donates the lone pair to the metal ion, forming a coordinate bond.",
+      "marks": 2,
+      "points": [
+        "Base: the **lone pair** on N accepts **H⁺** from a water ligand, giving NH₄⁺",
+        "Ligand: the lone pair is **donated to the metal ion** in a coordinate bond"
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 5.3.1j", "OCR 5.3.1l"],
+      "spec_codes": [
+        "OCR 5.3.1j",
+        "OCR 5.3.1l"
+      ],
+      "worked_example": {
+        "exemplar_id": "920ed6b4-2ba5-4248-a739-38a5737dc100",
+        "source": "OCR jun 2023, Paper 1, Q22(b)(i)",
+        "question": "This question is about the d-block elements in Period 4 of the periodic table (Sc to Zn).\n\n**Describe precipitation reactions using either copper or chromium ions as examples.**\n\nInclude equations.",
+        "marks": 2,
+        "think": [
+          "Pick one ion, say copper(II), and a precipitating reagent, hydroxide.",
+          "Give the precipitate's colour and formula.",
+          "Write the ionic equation with balanced charges."
+        ],
+        "answer_points": [
+          "**Pale blue** precipitate of **Cu(OH)₂** (or chromium: **grey-green** precipitate of **Cr(OH)₃**)",
+          "Cu²⁺ + 2OH⁻ → Cu(OH)₂ (or Cr³⁺ + 3OH⁻ → Cr(OH)₃)"
+        ],
+        "tip": "Don't call the copper precipitate dark or royal blue: that is the colour of a complex in solution."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Manganese and unfamiliar reactions",
+          "stop": {
+            "emoji": "🧩",
+            "word": "Name the reaction"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course adds manganese(II), and asks you to sort a reaction you have never met into one of three types."
+            },
+            {
+              "type": "rows",
               "items": [
-                "The ions are Cu²⁺, Fe²⁺, Fe³⁺, Mn²⁺ and Cr³⁺, with aqueous NaOH and aqueous NH₃.",
-                "Write ionic equations. For precipitation, both Cu²⁺(aq) with Cu(OH)₂(s) and [Cu(H₂O)₆]²⁺ with Cu(OH)₂(H₂O)₄ are acceptable.",
-                "With excess NaOH only Cr(OH)₃ reacts further, forming [Cr(OH)₆]³⁻.",
-                "With excess NH₃ only Cr(OH)₃ and Cu(OH)₂ react further, forming [Cr(NH₃)₆]³⁺ and [Cu(NH₃)₄(H₂O)₂]²⁺.",
-                "An unfamiliar reaction can be sorted as ligand substitution, precipitation or redox, from the colours, the reagents and any change in oxidation number."
+                {
+                  "emoji": "🟫",
+                  "lead": "Mn²⁺ with NaOH or NH₃:",
+                  "text": "a **pale brown precipitate**, Mn(OH)₂(H₂O)₄, that darkens on standing as air oxidises it. No change in excess of either."
+                }
               ]
+            },
+            {
+              "type": "equation",
+              "label": "Manganese(II) with hydroxide",
+              "formula": "[Mn(H₂O)₆]²⁺ + 2OH⁻ → Mn(OH)₂(H₂O)₄ + 2H₂O"
+            },
+            {
+              "type": "subheading",
+              "text": "Which type is it?"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🧱",
+                  "lead": "Precipitation:",
+                  "text": "a solid forms. A base has made a **neutral** complex, or two ions have made an insoluble salt."
+                },
+                {
+                  "emoji": "🔄",
+                  "lead": "Ligand substitution:",
+                  "text": "the solution changes colour, but the metal's **oxidation number stays the same**. Count the ligands and charges either side."
+                },
+                {
+                  "emoji": "⚡",
+                  "lead": "Redox:",
+                  "text": "the metal's **oxidation number changes**, as when Fe(OH)₂ turns to Fe(OH)₃ in air. Something else must be oxidised or reduced."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Work out the metal's oxidation number before and after. If it changes, it is redox. If not, a solid means precipitation and a new complex in solution means substitution."
+            },
+            {
+              "type": "quick-check",
+              "q": "Excess ammonia turns pale green [Ni(H₂O)₆]²⁺ into a blue-violet solution of [Ni(NH₃)₆]²⁺. What type of reaction is it?",
+              "options": [
+                "Redox",
+                "Ligand substitution",
+                "Precipitation"
+              ],
+              "answer": 1,
+              "right": "Right. Nickel stays +2, no solid remains, and ammonia has replaced the water ligands.",
+              "wrong": "Not quite. Work out nickel's oxidation number on each side first."
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 15B.24", "EDEX 15B.25"],
+      "spec_codes": [
+        "EDEX 15B.24",
+        "EDEX 15B.25"
+      ],
+      "worked_example": {
+        "exemplar_id": "33ec5144-b4db-4c05-92bb-3021d217c0b8",
+        "source": "EDEXCEL jun 2025, Paper 1, Q6(c)",
+        "question": "This question is about transition metals.\n\n**Write two ionic equations which demonstrate the amphoteric nature of chromium(III) hydroxide [Cr(OH)₃(H₂O)₃].**\n\nInclude state symbols.",
+        "marks": 3,
+        "think": [
+          "Amphoteric means it reacts with an acid and with a base, so write one equation for each.",
+          "With H⁺, the OH⁻ ligands take back H⁺ to re-form [Cr(H₂O)₆]³⁺.",
+          "With OH⁻, the water ligands lose H⁺ to form [Cr(OH)₆]³⁻. The solid is (s); ions are (aq)."
+        ],
+        "answer_points": [
+          "[Cr(OH)₃(H₂O)₃](s) + 3H⁺(aq) → [Cr(H₂O)₆]³⁺(aq)",
+          "[Cr(OH)₃(H₂O)₃](s) + 3OH⁻(aq) → [Cr(OH)₆]³⁻(aq) + 3H₂O(l)",
+          "All **state symbols** correct"
+        ],
+        "tip": "The state-symbol mark is given only when both equations are right."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Cobalt(II) and state symbols",
+          "stop": {
+            "emoji": "🩷",
+            "word": "Cobalt's turn"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course adds cobalt(II), and wants state symbols in every equation."
+            },
+            {
+              "type": "rows",
               "items": [
-                "The ions are Cr³⁺, Fe²⁺, Fe³⁺, Co²⁺ and Cu²⁺, with aqueous NaOH and aqueous NH₃, including in excess.",
-                "Record observations and write equations for each.",
-                "Write ionic equations that show the difference between ligand exchange (NH₃ replacing H₂O) and amphoteric behaviour (hydroxide dissolving in excess OH⁻)."
+                {
+                  "emoji": "🔵",
+                  "lead": "Co²⁺ with NaOH:",
+                  "text": "a **blue precipitate**, Co(OH)₂(H₂O)₄. No change in excess NaOH."
+                },
+                {
+                  "emoji": "🟡",
+                  "lead": "Co²⁺ with excess NH₃:",
+                  "text": "the blue precipitate dissolves to a **pale yellow-brown** solution of [Co(NH₃)₆]²⁺, which darkens in air as it is oxidised to [Co(NH₃)₆]³⁺."
+                }
               ]
+            },
+            {
+              "type": "equation",
+              "label": "Cobalt(II) hydroxide with excess ammonia",
+              "formula": "Co(OH)₂(H₂O)₄(s) + 6NH₃(aq) → [Co(NH₃)₆]²⁺(aq) + 2OH⁻(aq) + 4H₂O(l)",
+              "arrows": [
+                {
+                  "point": "(s)",
+                  "in": "Co(OH)₂(H₂O)₄(s)",
+                  "label": "The precipitate is a solid"
+                },
+                {
+                  "point": "6NH₃",
+                  "label": "All six ligands replaced"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Write ionic equations. A full equation with spectator ions such as Na⁺ and SO₄²⁻ can cost a mark."
+            },
+            {
+              "type": "quick-check",
+              "q": "Which state symbol does a metal hydroxide precipitate take?",
+              "options": [
+                "(aq)",
+                "(s)",
+                "(l)"
+              ],
+              "answer": 1,
+              "right": "Right. A precipitate is a solid.",
+              "wrong": "Not quite. A precipitate is the stuff that settles out."
             }
           ]
         }
       ]
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.2.6"],
+      "spec_codes": [
+        "AQA 3.2.6"
+      ],
+      "worked_example": {
+        "exemplar_id": "950264a1-014d-4597-9d59-d3d4ff033e69",
+        "source": "AQA jun 2018, Paper 1, Q07.4",
+        "question": "When anhydrous aluminium chloride reacts with water, solution Y is formed that contains a complex aluminium ion, Z, and chloride ions.\n\nAqueous potassium hydroxide is added, until in excess, to solution Y.\n\n**Describe two observations you would make. For each observation give an equation for the reaction that occurs.**\n\nIn your equations, include the formula of each complex aluminium species.",
+        "marks": 4,
+        "think": [
+          "Z is [Al(H₂O)₆]³⁺. A little OH⁻ removes three H⁺, giving the neutral hydroxide.",
+          "Aluminium hydroxide is amphoteric, so excess OH⁻ removes another H⁺.",
+          "Write each observation next to its equation."
+        ],
+        "answer_points": [
+          "**White precipitate**: [Al(H₂O)₆]³⁺ + 3OH⁻ → [Al(H₂O)₃(OH)₃] + 3H₂O",
+          "Precipitate **dissolves** to a **colourless solution**: [Al(H₂O)₃(OH)₃] + OH⁻ → [Al(H₂O)₂(OH)₄]⁻ + H₂O (or [Al(OH)₄]⁻ + 3H₂O)"
+        ],
+        "tip": "Only 4- or 6-coordinate aluminium complexes score, and K⁺ or Cl⁻ may appear only if the equation balances."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Acidity, aluminium and carbonates",
+          "stop": {
+            "emoji": "🫧",
+            "word": "Acids and fizz"
+          },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "The aqua ions are limited to [M(H₂O)₆]²⁺ with M = Fe and Cu, and [M(H₂O)₆]³⁺ with M = Al and Fe.",
-                "The test-tube reactions are with OH⁻, NH₃ and CO₃²⁻.",
-                "Aluminium hydroxide is the main amphoteric example: it dissolves in both acids and bases.",
-                "These reactions are done as simple test-tube experiments to identify transition metal ions in aqueous solution."
+              "type": "paragraph",
+              "text": "Your course explains why 3+ aqua ions are more acidic, adds aluminium, and adds carbonate as a third base."
+            },
+            {
+              "type": "subheading",
+              "text": "Why 3+ ions are more acidic"
+            },
+            {
+              "type": "equation",
+              "label": "A metal-aqua ion acting as an acid",
+              "formula": "[Fe(H₂O)₆]³⁺ + H₂O ⇌ [Fe(H₂O)₅(OH)]²⁺ + H₃O⁺",
+              "arrows": [
+                {
+                  "point": "(OH)",
+                  "label": "Water ligand that lost H⁺"
+                },
+                {
+                  "point": "H₃O⁺",
+                  "label": "Makes the solution acidic"
+                }
               ]
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Charge/size ratio",
+                  "text": "A 3+ ion has a higher charge and a smaller radius than a 2+ ion of the same metal, so a higher **charge/size ratio**."
+                },
+                {
+                  "lead": "More polarising",
+                  "text": "It pulls electron density from the oxygen of each water ligand more strongly."
+                },
+                {
+                  "lead": "Weaker O–H bonds",
+                  "text": "The O–H bonds are weakened, so H⁺ is released more easily.",
+                  "why": "So [M(H₂O)₆]³⁺ solutions have a lower pH than [M(H₂O)₆]²⁺ solutions."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Aluminium: white and amphoteric"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "⚪",
+                  "lead": "With OH⁻ or NH₃:",
+                  "text": "a **white precipitate**, Al(OH)₃(H₂O)₃."
+                },
+                {
+                  "emoji": "🫗",
+                  "lead": "Excess NaOH:",
+                  "text": "it dissolves to a **colourless solution** of [Al(OH)₄]⁻, as more H⁺ is removed."
+                },
+                {
+                  "emoji": "🚫",
+                  "lead": "Excess NH₃:",
+                  "text": "no change. Ammonia is too weak a base to remove more H⁺."
+                }
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "Aluminium hydroxide as a base",
+              "formula": "Al(OH)₃(H₂O)₃ + 3H⁺ → [Al(H₂O)₆]³⁺"
+            },
+            {
+              "type": "subheading",
+              "text": "Carbonate ions"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🟩",
+                  "lead": "2+ ions:",
+                  "text": "a metal carbonate precipitates. Fe²⁺ gives green **FeCO₃**; Cu²⁺ gives blue-green **CuCO₃**."
+                },
+                {
+                  "emoji": "🫧",
+                  "lead": "3+ ions:",
+                  "text": "they are acidic enough to turn carbonate into **CO₂**, so you see **bubbles** and a hydroxide precipitate, not a carbonate."
+                }
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "A 2+ ion with carbonate",
+              "formula": "[M(H₂O)₆]²⁺ + CO₃²⁻ → MCO₃ + 6H₂O"
+            },
+            {
+              "type": "equation",
+              "label": "A 3+ ion with carbonate",
+              "formula": "2[M(H₂O)₆]³⁺ + 3CO₃²⁻ → 2M(OH)₃(H₂O)₃ + 3CO₂ + 3H₂O",
+              "arrows": [
+                {
+                  "point": "3CO₂",
+                  "label": "The fizzing"
+                },
+                {
+                  "point": "2M(OH)₃(H₂O)₃",
+                  "label": "Hydroxide, not carbonate"
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Sodium carbonate solution is added to Cu²⁺(aq). What do you see?",
+              "options": [
+                "A blue-green precipitate only",
+                "Bubbles and a blue precipitate",
+                "A deep blue solution"
+              ],
+              "answer": 0,
+              "right": "Right. Cu²⁺ is not acidic enough to make CO₂, so copper(II) carbonate precipitates.",
+              "wrong": "Not quite. Is a 2+ ion acidic enough to release CO₂?"
             }
           ]
         }
@@ -481,8 +953,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "3297bcfd-d676-461e-b7f3-a3d8f4869ad6",
       "71ad61d0-7cc4-4d5b-9f1f-2b25a2fa2e15",
@@ -490,8 +962,10 @@
       "3329dd48-5cd3-4869-92d8-a5d2f0942eb7",
       "b092fc8e-9298-4e03-af66-8f9163759363"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "920ed6b4-2ba5-4248-a739-38a5737dc100",
+      "33ec5144-b4db-4c05-92bb-3021d217c0b8",
+      "950264a1-014d-4597-9d59-d3d4ff033e69"
+    ]
   }
 }
