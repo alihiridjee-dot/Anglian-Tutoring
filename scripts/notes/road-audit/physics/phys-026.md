@@ -9,3 +9,15 @@
 - **Gaps (Edexcel IGCSE 5.19)**: the Kelvin temperature being proportional to the average kinetic energy appears nowhere, though that course's scheme credits it.
 - **Hard for a beginner**: "system" is never explained; potential energy of particles is defined in one abstract line with no everyday picture; the sum "internal energy = kinetic + potential" is not in an equation box.
 - **Pictures**: the heating-curve sketch is right and stays; no trail for "heating → temperature rise or change of state".
+
+## Check
+
+- Every audit line is fixed: stops and quick checks, system defined, the sum in an equation box, a heating trail, stores taught step by step, temperature fall taught, the Supplement line, kelvin in the extra.
+- No usable Edexcel GCSE question: the full pack holds one question only (heat the ice without electricity). No worked example there is right.
+- Start quick check gave the same answer as a pack multiple-choice question on the definition: it now asks which part of internal energy comes from movement.
+- Supplement marker moved to the start of its sentence.
+- Heating sketch: melting and boiling were drawn almost equally long; boiling is now about six times longer, in line with the two latent heats, and a line says why. A line on cooling (potential energy falls on condensing or freezing) is added.
+- The energy-store steps taught the heater-in-water answer of one course's worked example: now an electric hob heating soup. Its quick check (fan heater) asked the same: now soup cooling.
+- Check 1 copied a pack question (what is meant by internal energy): now 2 kg versus 1 kg at the same temperature.
+- Check 3 asked the same as the boiling worked example: now water freezing at 0 °C (kinetic, potential, internal).
+- Worked examples, answer points and tips match their schemes; 27 + 273 = 300 K and the 200 K to 400 K check are right. Signed.

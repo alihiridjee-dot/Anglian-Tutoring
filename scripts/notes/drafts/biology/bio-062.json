@@ -214,7 +214,7 @@
         {
           "type": "list",
           "items": [
-            "Keep the same: mass of organisms, temperature, time, size of tube, and the volume and concentration of indicator or soda lime.",
+            "Change only the **independent variable**. Keep everything else the same: the organisms, the conditions round the tube and the chemicals in it.",
             "A **control** tube is set up the same way, with no living organisms. Use glass beads, or dead (boiled) seeds, of the same mass.",
             "The control shows that any change is caused by the living organisms."
           ]
@@ -419,11 +419,11 @@
             },
             {
               "type": "quick-check",
-              "q": "A student counts bubbles from yeast. Why is a gas syringe better?",
-              "options": ["It measures the volume, and bubbles differ in size", "It makes the yeast respire faster", "It keeps the temperature the same"],
+              "q": "Yeast gives off gas fast at 35 °C, but almost none at 70 °C. Why?",
+              "options": ["The enzymes have denatured", "The yeast has run out of oxygen", "The molecules move too slowly"],
               "answer": 0,
-              "right": "Right. Counting assumes every bubble is the same size.",
-              "wrong": "Not quite. Think about what a bubble count can't tell you."
+              "right": "Right. Far above the optimum the active sites change shape, so respiration stops.",
+              "wrong": "Not quite. What does a high temperature do to an enzyme's active site?"
             }
           ]
         }
@@ -491,8 +491,23 @@
               "items": [
                 "A capillary tube is 2.0 mm across, so r = 1.0 mm. The drop moves 15 mm.",
                 "volume = 3.142 × 1.0² × 15",
-                "volume = 47.13 mm³, which is about 47 mm³"
+                "volume = 47.13 mm³, which is about 47 mm³",
+                "In cm³: 47.13 ÷ 1000 = 0.04713, which is about 0.047 cm³ (1 cm³ = 1000 mm³)"
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Work out the volume of oxygen used from the radius of the capillary tube and the distance the drop moves.",
+                "question": "A capillary tube has a radius of {r} mm. The drop moves {d} mm. Using π = 3.142, calculate the volume of oxygen used in mm³, to 2 decimal places.",
+                "variables": [
+                  { "id": "r", "min": 0.5, "max": 1.5, "step": 0.25 },
+                  { "id": "d", "min": 5, "max": 40, "step": 1 }
+                ],
+                "answer": { "formula": "3.142 * r ^ 2 * d", "unit": "mm³", "decimals": 2, "tolerance_percent": 1 },
+                "working": ["volume = π × r² × distance", "volume = 3.142 × {r}² × {d} = {answer} mm³"]
+              }
             },
             {
               "type": "quick-check",
@@ -511,6 +526,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "0dc1f36d-aa7f-4a05-976a-13aff1cb2c08",
       "7c9edb35-2540-4227-8841-f0cd89518a7b",

@@ -156,7 +156,7 @@
             "alt": "Calculate the image distance for an object in front of a converging lens of given power.",
             "question": "An object is {u} cm from a converging lens of power +{P} D. Calculate the image distance in cm.",
             "variables": [
-              { "id": "u", "min": 30, "max": 60, "step": 5 },
+              { "id": "u", "min": 35, "max": 65, "step": 10 },
               { "id": "P", "min": 4.5, "max": 6, "step": 0.5 }
             ],
             "answer": { "formula": "100 / (P - 100 / u)", "unit": "cm", "decimals": 1, "tolerance_percent": 1 },
@@ -285,11 +285,11 @@
         },
         {
           "type": "quick-check",
-          "q": "Why can't you read small print in very dim light, even when it's in focus?",
-          "options": ["Only rods work, and they share nerve fibres", "The pupil gets too small", "The cones become more sensitive"],
+          "q": "Why do you see fine detail best when you look straight at it?",
+          "options": ["Its image lands on the fovea, where small cones each have their own nerve fibre", "Its image lands on the blind spot", "Its image lands where the rods are most packed"],
           "answer": 0,
-          "right": "Right. Shared fibres mean the brain can't tell which rod was lit.",
-          "wrong": "Not quite. Which cells work in dim light, and how are they wired?"
+          "right": "Right. Small, packed cones with a fibre each give the finest resolution.",
+          "wrong": "Not quite. Where on the retina are the cones packed most tightly?"
         }
       ]
     },
@@ -354,7 +354,7 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Prescription format", "meaning": "sphere / cylinder × axis, for example −2.00 / −0.75 × 30." },
+            { "term": "Prescription format", "meaning": "sphere / cylinder × axis, for example −2.50 / −1.00 × 160." },
             { "term": "Sphere", "meaning": "The ordinary lens power in dioptres that corrects short or long sight." },
             { "term": "Cylinder", "meaning": "The extra power in dioptres in one plane only, for the astigmatism." },
             { "term": "Axis", "meaning": "The angle of the cylinder's axis, 0° to 180°, measured anticlockwise from the horizontal." }
@@ -386,22 +386,22 @@
       "points": ["Cornea", "Largest change in speed / refractive index, from air to cornea"]
     },
     {
-      "q": "A short-sighted person has a far point of 0.80 m. Calculate the power of the lens that corrects their distance vision, and state the type of lens.",
-      "a": "u = ∞ and v = −0.80 m, so P = 1 ÷ (−0.80) = −1.25 D. It is a diverging lens.",
+      "q": "A short-sighted person's distance vision is corrected by a lens of power −2.0 D. Calculate the far point of their unaided eye.",
+      "a": "For a distant object u = ∞, so 1 ÷ v = P = −2.0 D and v = −0.50 m. The lens puts the virtual image at the far point, so the far point is 0.50 m away.",
       "marks": 2,
-      "points": ["P = −1.25 D", "Diverging lens"]
+      "points": ["u = ∞, so 1 ÷ v = P = −2.0", "Far point = 0.50 m"]
     },
     {
-      "q": "A long-sighted person has a near point of 1.25 m. Calculate the power of the lens that lets them read at 25 cm.",
-      "a": "u = 0.25 m, v = −1.25 m. P = 1 ÷ 0.25 + 1 ÷ (−1.25) = 4.0 − 0.80 = +3.2 D.",
+      "q": "Foveal cones are 2.5 μm wide and the lens-to-retina distance is 18 mm. Calculate the smallest separation of two marks on a sign 50 m away that the eye can resolve.",
+      "a": "The images must be at least two cone widths apart: 2 × 2.5 = 5.0 μm. By similar triangles, s ÷ 50 = 5.0 × 10⁻⁶ ÷ 0.018, so s = 5.0 × 10⁻⁶ × 50 ÷ 0.018 = 0.014 m.",
       "marks": 3,
-      "points": ["u = 0.25 m and v = −1.25 m", "Lens equation used: P = 1 ÷ u + 1 ÷ v", "P = +3.2 D"]
+      "points": ["Smallest image separation = 2 cone widths = 5.0 × 10⁻⁶ m", "Similar triangles: s ÷ 50 = 5.0 × 10⁻⁶ ÷ 0.018", "s = 0.014 m (14 mm)"]
     },
     {
-      "q": "An optician writes the prescription +1.25 / −0.50 × 170. State what each of the three numbers tells you.",
-      "a": "+1.25 is the sphere power in dioptres: a converging lens for long sight. −0.50 is the cylinder power in dioptres, which corrects astigmatism. 170 is the axis of the cylinder in degrees, measured anticlockwise from the horizontal.",
-      "marks": 3,
-      "points": ["Sphere power +1.25 D (converging)", "Cylinder power −0.50 D for astigmatism", "Axis of cylinder at 170°"]
+      "q": "At dusk, a red flower looks almost black while green leaves beside it can still be seen. Explain why.",
+      "a": "In dim light only the rods work. Rods are most sensitive near 505 nm and respond hardly at all to red light, so the red flower barely stimulates them. Green light is close to the rods' peak, so the leaves are still seen.",
+      "marks": 2,
+      "points": ["Only rods work in dim light", "Rods respond strongly near green (about 505 nm) but hardly at all to red"]
     },
     {
       "q": "Explain how the eye focuses on a near object.",
@@ -441,6 +441,8 @@
       "94acba6f-9fdb-4e2c-b8eb-fbf7eb677cbb",
       "c78d578a-02a2-48cc-9055-463ecb028d6a"
     ],
-    "exemplar_ids": ["5a82f940-1b65-42db-b5ec-33b509e463d4"]
+    "exemplar_ids": ["5a82f940-1b65-42db-b5ec-33b509e463d4"],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

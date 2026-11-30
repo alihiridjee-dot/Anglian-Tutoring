@@ -9,3 +9,12 @@
 - **Gap (AQA 3.3.9.2)**: the practical steps gave no reasons (minimum of hot solvent, cold solvent wash, slow heating for melting point), and aspirin was never drawn. Both added; anhydride products now have an equation.
 - **Hard for a beginner**: "π bond", "acyl group" and "tetrahedral intermediate" were used without explanation; now defined where first needed, and the mechanism is a numbered trail.
 - **Road format**: no stops, `key-points` blocks, no quick checks and no worked examples. Rebuilt as stops with quick checks; worked examples added for the three courses with questions (Edexcel's pack has none).
+
+## Check
+
+- Every audit line is fixed in the note: four-arrow mechanism with each arrow from a lone pair or bond, the intermediate drawn, 2NH₃ / excess amine taking the HCl, PCl₅ and PCl₃ only in the Cambridge extra, the inductive-effect and π-overlap reasons for ease of hydrolysis, purification steps with reasons, aspirin and the anhydride drawn.
+- All twelve figures match fresh smiles-figure.ts output, and each SMILES is the compound named (ethanoyl, butanoyl chloride, butanoic acid, ethyl and phenyl ethanoate, propanamide, N-methylethanamide, the intermediate, ethanoic anhydride, aspirin, phenyl benzoate).
+- Addition–elimination with water, alcohols, phenol, NH₃ and amines: products, HCl / NH₄Cl / alkylammonium chloride and the O⁻ intermediate are right; every equation balances.
+- Compared every check, quick check, sort and predictor item with all questions in both packs (MCQs included): none restages a past question or reuses its compound for the same reaction; none repeats the note's own equations.
+- Yield check: 4.71 ÷ 78.5 = 0.0600 mol, × 88.0 = 5.28 g, 75.0%; Mᵣ values to 1 dp. Aspirin worked example matches its scheme (0.04355, 11.34 g, 0.1112 mol, 6.59 g) without rounding partway.
+- Worked examples match their pack questions; the OCR tip (PCl₅/PCl₃ allowed) and Cambridge tip follow their schemes. No board name where a student reads. No changes needed. Signed.

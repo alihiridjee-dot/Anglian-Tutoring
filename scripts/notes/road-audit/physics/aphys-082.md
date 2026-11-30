@@ -9,3 +9,11 @@
 - **Hard for a beginner**: "common centre of mass" is used without a picture or explanation; no radial-velocity graph; no analogy; dense lists.
 - **Maths**: the worked power sum is right (1.3 × 10³⁹ W) but stands alone; the dip depth is never linked to (planet radius ÷ star radius)².
 - **Road format**: key-points, no stops, no worked example, no quick checks; all replaced.
+
+## Check
+
+- Every audit line is fixed in the note: 1% transit dip with real axes, z → v → d → P worked and practised, quasar power and fading, methods compared for an Earth, light from the star, dip = (r ÷ R)².
+- Check 1 asked how quasars were discovered, the same answer as a pack question; replaced with a 3-mark explain linking redshift, Hubble's law and power.
+- Disc "millions of kelvin" overstated a quasar's accretion disc; now "very high temperatures".
+- Worked-example tip said quoting the inverse-square law "earns nothing"; the scheme only withholds that one mark, so the tip now says so.
+- Checked: power worked example (738 Mpc, 2.28 × 10²⁵ m, 2.6 × 10⁴⁰ W), practice at both ends (12.6 and 1005.3 × 10³⁸ W), radial-velocity sinusoid (period 4 days, ±40 m s⁻¹ matches its points), 500 × 40 ÷ 3.00 × 10⁸ shift, transit curve 1% (Jupiter round a Sun-like star), 0.25% and 4% sums, Earth dip about 0.01%, tips against the schemes, no course name shown.

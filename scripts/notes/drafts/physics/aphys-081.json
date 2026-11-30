@@ -188,7 +188,7 @@
             "kind": "practice",
             "alt": "Calculate a galaxy's distance from its redshift using Hubble's law.",
             "question": "A galaxy has a redshift z = {z}. Calculate its distance in Mpc. Take c = 3.00 × 10⁵ km s⁻¹ and H₀ = 67 km s⁻¹ Mpc⁻¹.",
-            "variables": [{ "id": "z", "min": 0.01, "max": 0.04, "step": 0.002 }],
+            "variables": [{ "id": "z", "min": 0.01, "max": 0.038, "step": 0.002 }],
             "answer": { "formula": "z * 300000 / 67", "unit": "Mpc", "decimals": 0, "tolerance_percent": 1 },
             "working": ["v = zc = {z} × 3.00 × 10⁵ km s⁻¹", "d = v ÷ H₀ = v ÷ 67", "d = {answer}"]
           }
@@ -280,8 +280,8 @@
           "type": "worked",
           "items": [
             "Take H₀ = **67 km s⁻¹ Mpc⁻¹** = 6.7 × 10⁴ m s⁻¹ Mpc⁻¹.",
-            "H₀ = 6.7 × 10⁴ ÷ (3.09 × 10²²) = 2.17 × 10⁻¹⁸ s⁻¹",
-            "t = 1 ÷ (2.17 × 10⁻¹⁸) = 4.61 × 10¹⁷ s",
+            "H₀ = 6.7 × 10⁴ ÷ (3.09 × 10²²) = 2.168 × 10⁻¹⁸ s⁻¹ (keep every figure)",
+            "t = 1 ÷ H₀ = 3.09 × 10²² ÷ (6.7 × 10⁴) = 4.61 × 10¹⁷ s",
             "t = 4.61 × 10¹⁷ ÷ (3.15 × 10⁷) = **1.46 × 10¹⁰ years**"
           ]
         },
@@ -306,7 +306,7 @@
             "kind": "practice",
             "alt": "Estimate the age of the Universe in billions of years from a value of the Hubble constant.",
             "question": "Take H₀ = {H} km s⁻¹ Mpc⁻¹. Estimate the age of the Universe in billions of years. 1 Mpc = 3.09 × 10²² m and 1 year = 3.15 × 10⁷ s.",
-            "variables": [{ "id": "H", "min": 62, "max": 78, "step": 1 }],
+            "variables": [{ "id": "H", "min": 62.5, "max": 77.5, "step": 3 }],
             "answer": { "formula": "3.09e19 / H / 3.15e7 / 1e9", "unit": "billion years", "decimals": 1, "tolerance_percent": 1 },
             "working": ["H₀ = {H} × 10³ ÷ (3.09 × 10²²) s⁻¹", "t = 1 ÷ H₀, then ÷ 3.15 × 10⁷ for years", "t = {answer}"]
           }
@@ -368,7 +368,7 @@
           "type": "rows",
           "items": [
             { "emoji": "🎯", "lead": "A prediction that came true:", "text": "the theory predicted this leftover radiation before it was found. Rival models did not, so scientists accepted the Big Bang." },
-            { "emoji": "🕳️", "lead": "Dark matter:", "text": "galaxies move as if they hold far more mass than we can see. This unseen mass, detected only by its gravity, is **dark matter**." }
+            { "emoji": "🕳️", "lead": "A separate puzzle, dark matter:", "text": "galaxies move as if they hold far more mass than we can see. This unseen mass, detected only by its gravity, is **dark matter**." }
           ]
         },
         {
@@ -396,10 +396,10 @@
       "points": ["v ÷ c = 0.030", "Δλ = 13.0 nm", "Observed λ = 447 nm"]
     },
     {
-      "q": "A galaxy has a redshift of 0.0120. Taking H₀ = 67 km s⁻¹ Mpc⁻¹, calculate its distance in Mpc.",
-      "a": "v = zc = 0.0120 × 3.00 × 10⁵ = 3600 km s⁻¹. d = v ÷ H₀ = 3600 ÷ 67 = 54 Mpc.",
+      "q": "A galaxy has a redshift of 0.0090. Taking H₀ = 2.2 × 10⁻¹⁸ s⁻¹, calculate its distance in metres.",
+      "a": "v = zc = 0.0090 × 3.00 × 10⁸ = 2.7 × 10⁶ m s⁻¹. d = v ÷ H₀ = 2.7 × 10⁶ ÷ (2.2 × 10⁻¹⁸) = 1.2 × 10²⁴ m.",
       "marks": 2,
-      "points": ["v = 3600 km s⁻¹", "d = 54 Mpc"]
+      "points": ["v = 2.7 × 10⁶ m s⁻¹", "d = 1.2 × 10²⁴ m"]
     },
     {
       "q": "A value of the Hubble constant is 2.0 × 10⁻¹⁸ s⁻¹. Express it in km s⁻¹ Mpc⁻¹ and estimate the age of the Universe in years. 1 Mpc = 3.09 × 10¹⁹ km; 1 year = 3.15 × 10⁷ s.",
@@ -575,7 +575,7 @@
       "worked_example": {
         "exemplar_id": "6a50e229-c0f8-46f2-880b-1f1b43775af1",
         "source": "OCR sample null, Paper 1, Q23(b)(i)",
-        "question": "A table gives the wavelength of a hydrogen spectral line in light received from the Andromeda galaxy and the Virgo cluster of galaxies.\n\nAndromeda galaxy: 485.6 nm from the galaxy; 486.1 nm on Earth.\nVirgo cluster: 489.8 nm from the galaxy; 486.1 nm on Earth.\n\nThe Virgo cluster is 16.5 Mpc from the Earth.\n\n**Estimate the age of the Universe using these data.**",
+        "question": "A table gives the wavelength of a hydrogen spectral line in light received from the Andromeda galaxy and the Virgo cluster of galaxies.\n\nAndromeda galaxy: 485.6 nm in its light; 486.1 nm from a laboratory source on Earth.\nVirgo cluster: 489.8 nm in its light; 486.1 nm from a laboratory source on Earth.\n\nThe Virgo cluster is 16.5 Mpc from the Earth.\n\n**Estimate the age of the Universe using these data.**",
         "marks": 3,
         "think": [
           "Use the Virgo line: it is redshifted, so Virgo recedes.",
@@ -679,6 +679,8 @@
       "8332017f-73f4-4569-a22c-c6665a713575",
       "7f223e9b-d8a4-4036-b0de-fc3c5c243b21",
       "6a50e229-c0f8-46f2-880b-1f1b43775af1"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

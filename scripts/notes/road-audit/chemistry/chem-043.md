@@ -8,3 +8,14 @@
 - **Hard for a beginner**: "ore", "native" and "uncombined" are used loosely, and nothing shows the whole journey from rock to metal. Add a "Start here" with key words and a trail.
 - **Science to tighten**: the AQA tip says the second mark "follows from the first", which the scheme does not say; the Edexcel worked example lacks its `think` lines. Answer points must follow each scheme exactly.
 - **Road format**: no stops, `key-points` used, no quick checks, checks lack points, no bold command sentences.
+
+## Check
+
+- Check on strontium ("why carbon can't be used") asked the same thing as the note's own aluminium worked example and a pack question: now "which two of sodium, zinc, magnesium, iron need electrolysis".
+- Check on cobalt ("how would you extract it, why") asked the same thing as the nickel worked example: now predicts whether a metal below iron can take oxygen from iron(III) oxide.
+- Quick check on gold vs sodium gave a pack question's answer (gold, least reactive): now asks only why sodium is never found native.
+- Quick check on iron(II) oxide reused the pack's iron oxide + carbon reaction: now a general metal oxide.
+- Quick check on "metal X below carbon, cheapest method" restaged two worked examples: now asks where a metal must sit for carbon to work.
+- Weighing-up quick check gave a pack scheme's answer (solid products must be separated): now compares heating at two temperatures.
+- Blast furnace: added that silicon(IV) oxide is the impurity limestone removes, and the five symbol equations marked (Supplement); balances checked (2Fe₂O₃ + 3C → 4Fe + 3CO₂ too).
+- All audit lines ticked off; worked examples and tips match their schemes; blast furnace sits only in the course extra; validator passes. Signed.

@@ -3,65 +3,190 @@
   "concept_id": "aphys-086",
   "subject": "physics",
   "title": "Ultrasound imaging",
-  "key_idea": "A piezoelectric transducer sends short pulses of ultrasound into the body and detects the echoes from tissue boundaries. How much is reflected depends on the difference in acoustic impedance. The time for an echo to return gives the depth of each boundary, and the echoes build an A-scan or B-scan.",
+  "key_idea": "A piezoelectric transducer sends short ultrasound pulses into the body and picks up the echoes. A boundary reflects more when the acoustic impedances either side differ more. Half the echo time, times the speed, gives the depth of each boundary.",
   "sections": [
     {
-      "heading": "Making and detecting ultrasound",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Ultrasound is a longitudinal sound wave with a frequency above 20 kHz, higher than humans can hear. Medical scanners use frequencies of a few megahertz."
+          "text": "Ultrasound lets a doctor see inside the body with sound instead of radiation. A short burst of sound goes in, bounces off the boundaries between tissues, and the echoes are turned into a picture."
+        },
+        {
+          "type": "analogy",
+          "text": "Stand in a valley and clap once. A moment later the echo comes back off a cliff. The longer you wait, the further away the cliff is. A loud echo means a hard, sharp cliff face.",
+          "map": [
+            {
+              "emoji": "👏",
+              "lead": "Your clap",
+              "text": "is the **ultrasound pulse** from the transducer."
+            },
+            {
+              "emoji": "⛰️",
+              "lead": "The cliff",
+              "text": "is a **boundary** between two tissues."
+            },
+            {
+              "emoji": "⏱️",
+              "lead": "The wait",
+              "text": "tells you the **depth** of the boundary."
+            },
+            {
+              "emoji": "🔊",
+              "lead": "How loud the echo is",
+              "text": "tells you how different the two tissues are."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Piezoelectric effect",
-              "meaning": "A crystal changes shape when a p.d. is applied across it, and generates an e.m.f. when its shape is changed."
+              "term": "Ultrasound",
+              "meaning": "A longitudinal sound wave with a frequency above 20 kHz. Scanners use a few MHz."
             },
             {
               "term": "Transducer",
-              "meaning": "A device that changes one form of energy into another. An ultrasound transducer both emits and receives ultrasound."
+              "meaning": "The probe. It both sends out ultrasound and detects the echoes."
+            },
+            {
+              "term": "Echo",
+              "meaning": "The part of a pulse reflected back at a boundary."
+            },
+            {
+              "term": "Acoustic impedance, Z",
+              "meaning": "How hard a material is to push sound through. It decides how much reflects."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "**Generation:** an alternating p.d. at an ultrasound frequency is applied across a piezoelectric crystal. The crystal expands and contracts at that frequency and sends out a pressure wave.",
-            "The crystal vibrates strongly when the frequency of the p.d. matches its own natural frequency (resonance).",
-            "**Detection:** the returning echo squeezes and stretches the crystal, so it generates an alternating e.m.f. at the same frequency. This is amplified and processed.",
-            "One transducer does both jobs. It sends a short pulse, then waits to detect the echoes before sending the next."
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Pulses must be very short so that echoes from boundaries close together do not overlap.",
-            "A backing block behind the crystal damps its vibration, so each pulse dies away quickly.",
-            "The time between pulses must be long enough for echoes from the deepest boundary to return."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Ultrasound is longitudinal with a frequency above 20 kHz.",
-            "A piezoelectric crystal changes a p.d. into vibration, and vibration into an e.m.f.",
-            "One transducer sends short pulses and detects the echoes."
-          ]
+          "type": "quick-check",
+          "q": "Which of these is ultrasound?",
+          "options": [
+            "A longitudinal wave of 3 MHz",
+            "A transverse wave of 3 MHz",
+            "A longitudinal wave of 3 kHz"
+          ],
+          "answer": 0,
+          "right": "Right. Sound is longitudinal, and ultrasound is above 20 kHz.",
+          "wrong": "Not quite. Check the wave type and whether the frequency is above 20 kHz."
         }
       ]
     },
     {
-      "heading": "Reflection, impedance and attenuation",
+      "heading": "The piezoelectric transducer",
+      "stop": {
+        "emoji": "💎",
+        "word": "Squeeze makes voltage"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "When a pulse reaches a boundary between two tissues, part of it is reflected and the rest is transmitted. The echoes that come back are what make the image."
+          "text": "The heart of the probe is a **piezoelectric crystal**. It turns electricity into vibration and vibration back into electricity."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⚡",
+              "lead": "P.d. in, shape change out:",
+              "text": "a p.d. across the crystal makes it change shape."
+            },
+            {
+              "emoji": "🤏",
+              "lead": "Shape change in, e.m.f. out:",
+              "text": "squeezing or stretching the crystal makes it generate an **e.m.f.**"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "One cycle of the transducer: an alternating p.d. makes the crystal vibrate and send a pulse; the echo returns and squeezes the crystal; the crystal makes an e.m.f. that is processed.",
+            "stops": [
+              {
+                "emoji": "⚡",
+                "label": "Alternating p.d.",
+                "word": "Crystal vibrates"
+              },
+              {
+                "emoji": "📤",
+                "label": "Pulse out",
+                "word": "Into the body"
+              },
+              {
+                "emoji": "📥",
+                "label": "Echo back",
+                "word": "Squeezes crystal"
+              },
+              {
+                "emoji": "📟",
+                "label": "E.m.f.",
+                "word": "Amplified, processed"
+              }
+            ]
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Generate",
+              "text": "An alternating p.d. makes the crystal expand and contract, sending out a pressure wave.",
+              "why": "The p.d.'s frequency is set to the crystal's natural frequency, which is in the ultrasound range, so the crystal **resonates** and vibrates strongly."
+            },
+            {
+              "lead": "Damp",
+              "text": "A backing block behind the crystal stops its vibration quickly.",
+              "why": "This keeps each pulse short, and frees the crystal to receive the echoes."
+            },
+            {
+              "lead": "Listen",
+              "text": "The transducer waits for the echoes before sending the next pulse."
+            },
+            {
+              "lead": "Detect",
+              "text": "An echo makes the crystal vibrate, so it generates an alternating e.m.f. that is amplified and processed."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why must the crystal stop vibrating quickly after each pulse?",
+          "options": [
+            "So it is ready to detect echoes from nearby boundaries",
+            "So the crystal does not overheat",
+            "So the pulse has a higher frequency"
+          ],
+          "answer": 0,
+          "right": "Right. The same crystal sends and receives, so a lingering vibration would hide early echoes.",
+          "wrong": "Not quite. Think about the crystal's second job."
+        }
+      ]
+    },
+    {
+      "heading": "Impedance and echoes",
+      "stop": {
+        "emoji": "🪞",
+        "word": "Mismatch makes echo"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At a boundary, part of a pulse reflects and the rest carries on. How much reflects depends only on the acoustic impedance of each side."
         },
         {
           "type": "equation",
-          "label": "Specific acoustic impedance",
+          "label": "Acoustic impedance",
           "formula": "Z = ρc",
           "arrows": [
             {
@@ -70,7 +195,7 @@
             },
             {
               "point": "ρ",
-              "label": "Density of the medium (kg m⁻³)"
+              "label": "Density (kg m⁻³)"
             },
             {
               "point": "c",
@@ -79,138 +204,212 @@
           ]
         },
         {
+          "type": "worked",
+          "items": [
+            "Fat: ρ = **920 kg m⁻³**, c = **1450 m s⁻¹**. Z = 920 × 1450 = 1.33 × 10⁶ kg m⁻² s⁻¹",
+            "Kidney: ρ = **1040 kg m⁻³**, c = **1560 m s⁻¹**. Z = 1040 × 1560 = 1.62 × 10⁶ kg m⁻² s⁻¹"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🌬️",
+              "lead": "Air:",
+              "text": "tiny Z, a few hundred kg m⁻² s⁻¹."
+            },
+            {
+              "emoji": "🥩",
+              "lead": "Soft tissues:",
+              "text": "all close to 1.5 × 10⁶ kg m⁻² s⁻¹."
+            },
+            {
+              "emoji": "🦴",
+              "lead": "Bone:",
+              "text": "several times bigger than soft tissue."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "How much reflects"
+        },
+        {
           "type": "equation",
           "label": "Intensity reflection coefficient",
-          "formula": "Iᵣ ÷ Iᵢ = ((Z₂ − Z₁) ÷ (Z₂ + Z₁))²",
+          "formula": "Iᵣ ÷ I₀ = ((Z₂ − Z₁) ÷ (Z₂ + Z₁))²",
           "arrows": [
             {
               "point": "Iᵣ",
-              "label": "Reflected intensity (W m⁻²)"
+              "label": "Reflected intensity"
             },
             {
-              "point": "Iᵢ",
-              "label": "Incident intensity (W m⁻²)"
+              "point": "I₀",
+              "label": "Incident intensity"
+            },
+            {
+              "point": "Z₁",
+              "in": "(Z₂ − Z₁)",
+              "label": "Impedance of the first medium"
+            },
+            {
+              "point": "Z₂",
+              "in": "((Z₂",
+              "label": "Impedance of the second medium"
             }
-          ],
-          "where": ["Z₁, Z₂ = acoustic impedances of the two media"]
+          ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "The bigger the difference between Z₁ and Z₂, the more of the intensity is reflected.",
-            "If Z₁ and Z₂ are equal, nothing is reflected and all of the pulse is transmitted.",
-            "The fraction transmitted is 1 − Iᵣ ÷ Iᵢ.",
-            "A boundary between soft tissue and bone, or soft tissue and air, reflects strongly. Boundaries between different soft tissues reflect weakly, which is why they show up as echoes without blocking the beam."
+            "Fat into kidney: Iᵣ ÷ I₀ = ((1.62 − 1.33) ÷ (1.62 + 1.33))² = **0.0097**",
+            "Only about 1% reflects: soft tissues give weak echoes and let most through.",
+            "Soft tissue (Z = **1.6 × 10⁶**) into bone (Z = **6.4 × 10⁶**): ((6.4 − 1.6) ÷ (6.4 + 1.6))² = **0.36**",
+            "Fraction transmitted = 1 − 0.36 = **0.64**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🟰",
+              "lead": "Same Z:",
+              "text": "nothing reflects. All the pulse goes through."
+            },
+            {
+              "emoji": "↔️",
+              "lead": "Very different Z:",
+              "text": "almost everything reflects, so little reaches what lies beyond."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice question. Work out the fraction of ultrasound intensity reflected at a boundary from the two acoustic impedances.",
-            "question": "An ultrasound pulse travels in soft tissue with Z = {z1} × 10⁶ kg m⁻² s⁻¹ and meets bone with Z = {z2} × 10⁶ kg m⁻² s⁻¹. Find the fraction of the intensity reflected.",
+            "alt": "Work out the fraction of ultrasound intensity reflected at a soft tissue and bone boundary from the two impedances.",
+            "question": "Ultrasound passes from soft tissue with Z = {z1} × 10⁶ kg m⁻² s⁻¹ into bone with Z = {z2} × 10⁶ kg m⁻² s⁻¹. Calculate the fraction of the intensity reflected.",
             "variables": [
               {
                 "id": "z1",
                 "min": 1.3,
-                "max": 1.7,
+                "max": 1.6,
                 "step": 0.1
               },
               {
                 "id": "z2",
-                "min": 3.0,
-                "max": 7.0,
+                "min": 5.5,
+                "max": 8,
                 "step": 0.5
               }
             ],
             "answer": {
               "formula": "((z2 - z1) / (z2 + z1)) ^ 2",
               "decimals": 2,
-              "tolerance_percent": 3
+              "tolerance_percent": 2
             },
             "working": [
-              "Iᵣ ÷ Iᵢ = ((Z₂ − Z₁) ÷ (Z₂ + Z₁))²",
-              "= (({z2} − {z1}) ÷ ({z2} + {z1}))²",
-              "= {answer}"
+              "Iᵣ ÷ I₀ = ((Z₂ − Z₁) ÷ (Z₂ + Z₁))²",
+              "Iᵣ ÷ I₀ = (({z2} − {z1}) ÷ ({z2} + {z1}))²",
+              "Iᵣ ÷ I₀ = {answer}"
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Impedance matching and gel"
-        },
-        {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Air has a very small impedance compared with skin, so about 99.9% of the intensity would be reflected at a skin–air boundary.",
-            "A layer of **gel** between the transducer and the skin removes the air gap.",
-            "The gel has an impedance close to that of skin, so almost all of the ultrasound is transmitted into the body. This is called **impedance matching**."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Attenuation"
-        },
-        {
-          "type": "paragraph",
-          "text": "As ultrasound passes through tissue, its intensity falls because of absorption and scattering. The fall is exponential with the distance travelled."
-        },
-        {
-          "type": "equation",
-          "label": "Attenuation",
-          "formula": "I = I₀e^(−μx)",
-          "arrows": [
             {
-              "point": "I",
-              "in": "I =",
-              "label": "Intensity after distance x (W m⁻²)"
+              "wrong": "Forgetting to square the bracket",
+              "right": "Square it: this is a ratio of intensities"
             },
             {
-              "point": "I₀",
-              "label": "Intensity at the start (W m⁻²)"
-            },
-            {
-              "point": "μ",
-              "label": "Attenuation coefficient of the medium (m⁻¹)"
-            },
-            {
-              "point": "x",
-              "label": "Distance travelled in the medium (m)"
+              "wrong": "Giving the reflected fraction when asked for transmitted",
+              "right": "Transmitted = 1 − reflected"
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "μ is larger for higher frequencies, so high-frequency ultrasound does not penetrate as deep.",
-            "Echoes from deep boundaries are weaker, because the pulse is attenuated on the way in and on the way back."
-          ]
+          "type": "tip",
+          "text": "Mark schemes give no mark for putting a density or a speed into the reflection equation in place of Z. Work out each Z = ρc first."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Z = ρc, and the more different Z₁ and Z₂ are, the more is reflected.",
-            "Gel matches the impedance of the transducer to skin, so little is reflected.",
-            "Intensity falls exponentially: I = I₀e^(−μx)."
-          ]
+          "type": "quick-check",
+          "q": "Why is it hard to image tissue that lies behind a bone?",
+          "options": [
+            "Most of the intensity reflects at the bone, so little gets past",
+            "Bone has a smaller impedance than tissue",
+            "Ultrasound speeds up and misses the tissue"
+          ],
+          "answer": 0,
+          "right": "Right. Bone's Z is far bigger than tissue's, so the boundary reflects strongly.",
+          "wrong": "Not quite. Compare the two impedances and what that does to the reflected fraction."
         }
       ]
     },
     {
-      "heading": "Pulse-echo scans",
+      "heading": "Coupling gel",
+      "stop": {
+        "emoji": "🧴",
+        "word": "No air gap"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In the pulse-echo technique, the time between sending a pulse and receiving an echo gives the distance to the boundary that reflected it."
+          "text": "Even a thin layer of air between probe and skin would ruin the scan. Air's impedance is thousands of times smaller than skin's."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🌬️",
+              "lead": "With an air gap:",
+              "text": "the mismatch is huge, so almost all the intensity reflects at the skin. Nearly nothing gets in."
+            },
+            {
+              "emoji": "🧴",
+              "lead": "With gel:",
+              "text": "the gel fills the gap and its Z is **close to the skin's**, so very little reflects at the skin."
+            },
+            {
+              "emoji": "🤝",
+              "lead": "Impedance matching:",
+              "text": "choosing materials with similar Z so the ultrasound passes across a boundary."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A sonographer runs out of gel and uses water instead. Why does this still work fairly well?",
+          "options": [
+            "Water's impedance is close to the skin's and it removes the air",
+            "Water absorbs the reflected pulse",
+            "Water has a much bigger impedance than skin"
+          ],
+          "answer": 0,
+          "right": "Right. Water is mostly what soft tissue is made of, so its Z is a good match.",
+          "wrong": "Not quite. The job is to replace the air with something whose Z matches the skin."
+        }
+      ]
+    },
+    {
+      "heading": "Finding depth from echo time",
+      "stop": {
+        "emoji": "⏱️",
+        "word": "Halve the time"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The time between sending a pulse and hearing its echo covers the trip to the boundary **and back**. So halve it."
         },
         {
           "type": "equation",
-          "label": "Depth from echo time",
+          "label": "Depth of a boundary",
           "formula": "d = ct ÷ 2",
           "arrows": [
             {
               "point": "d",
-              "label": "Depth of the boundary (m)"
+              "label": "Depth (m)"
             },
             {
               "point": "c",
@@ -218,55 +417,152 @@
             },
             {
               "point": "t",
-              "label": "Time between pulse and echo (s)"
+              "label": "Echo time (s)"
             },
             {
               "point": "2",
-              "label": "Pulse travels there and back"
+              "label": "There and back"
             }
           ]
         },
         {
-          "type": "subheading",
-          "text": "A-scans and B-scans"
-        },
-        {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "An **A-scan** shows the amplitude of the echoes against the time after the pulse. Each peak is a boundary, and the spacing between peaks gives the distances between boundaries.",
-            "A **B-scan** is built from many A-scans taken in a line or in a fan. Each echo is shown as a dot, brighter for a stronger echo, to give a 2D image of a cross-section.",
-            "A-scans are used for measuring lengths such as the depth of structures in the eye. B-scans are used for images, such as a fetus."
+            "An echo returns **64 μs** after the pulse. Take c = **1500 m s⁻¹**.",
+            "d = 1500 × 64 × 10⁻⁶ ÷ 2 = **0.048 m**, so 4.8 cm"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the depth of a boundary from the echo time.",
+            "question": "An echo returns {t} μs after the pulse is sent. The speed of ultrasound in the tissue is 1500 m s⁻¹. Calculate the depth of the boundary in cm.",
+            "variables": [
+              {
+                "id": "t",
+                "min": 20,
+                "max": 200,
+                "step": 10
+              }
+            ],
+            "answer": {
+              "formula": "1500 * t * 0.000001 / 2 * 100",
+              "unit": "cm",
+              "decimals": 1,
+              "tolerance_percent": 1
+            },
+            "working": [
+              "d = ct ÷ 2",
+              "d = 1500 × {t} × 10⁻⁶ ÷ 2",
+              "d = {answer}"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "d = ct",
+              "right": "d = ct ÷ 2: the pulse goes there and back"
+            },
+            {
+              "wrong": "Leaving t in μs",
+              "right": "Multiply by 10⁻⁶ to get seconds"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A student forgets to halve the echo time. How does their depth compare with the true depth?",
+          "options": [
+            "Twice as deep",
+            "Half as deep",
+            "The same"
+          ],
+          "answer": 0,
+          "right": "Right. The time covers the trip there and back, so not halving doubles the depth.",
+          "wrong": "Not quite. The echo time covers two trips, not one."
+        }
+      ]
+    },
+    {
+      "heading": "A-scans and B-scans",
+      "stop": {
+        "emoji": "🖼️",
+        "word": "Line or picture"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The echoes can be shown two ways: as peaks along one line, or as a whole picture."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "line-graph",
-            "alt": "A sketch of an A-scan. A large spike for the transmitted pulse is followed by a smaller echo from the front of an organ and a still smaller echo from the back.",
+            "alt": "An A-scan: echo amplitude against time after the pulse in μs. A tall spike at 1 μs is the pulse being sent. A smaller echo at 26 μs is the front of an organ, and a still smaller echo at 66 μs is its back.",
             "x": {
-              "label": "Time after the pulse is sent",
+              "label": "Time after the pulse",
               "min": 0,
               "max": 100,
-              "ticks": [0, 20, 40, 60, 80, 100],
-              "unit": "µs"
+              "ticks": [
+                0,
+                20,
+                40,
+                60,
+                80,
+                100
+              ],
+              "unit": "μs"
             },
             "y": {
-              "label": "Amplitude of signal"
+              "label": "Echo amplitude"
             },
             "series": [
               {
                 "name": "A-scan",
                 "points": [
-                  [0, 0.03],
-                  [1, 0.9],
-                  [2, 0.03],
-                  [28, 0.03],
-                  [30, 0.55],
-                  [32, 0.03],
-                  [68, 0.03],
-                  [70, 0.35],
-                  [72, 0.03],
-                  [100, 0.03]
+                  [
+                    0,
+                    0.03
+                  ],
+                  [
+                    1,
+                    0.9
+                  ],
+                  [
+                    2,
+                    0.03
+                  ],
+                  [
+                    24,
+                    0.03
+                  ],
+                  [
+                    26,
+                    0.55
+                  ],
+                  [
+                    28,
+                    0.03
+                  ],
+                  [
+                    64,
+                    0.03
+                  ],
+                  [
+                    66,
+                    0.35
+                  ],
+                  [
+                    68,
+                    0.03
+                  ],
+                  [
+                    100,
+                    0.03
+                  ]
                 ]
               }
             ],
@@ -276,12 +572,53 @@
                 "label": "Pulse"
               },
               {
-                "x": 30,
+                "x": 26,
                 "label": "Front of organ"
               },
               {
-                "x": 70,
+                "x": 66,
                 "label": "Back of organ"
+              }
+            ]
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "A-scans and B-scans compared. A-scan: one line, echo amplitude against time, gives depths and thicknesses. B-scan: many lines in a fan, each echo a dot whose brightness shows its strength, gives a 2D image, often in real time.",
+            "items": [
+              "A-scan",
+              "B-scan"
+            ],
+            "rows": [
+              {
+                "feature": "Lines scanned",
+                "values": [
+                  "One line",
+                  "Many lines, in a row or a fan"
+                ]
+              },
+              {
+                "feature": "Display",
+                "values": [
+                  "Echo amplitude against time",
+                  "Each echo a dot; brighter for a stronger echo"
+                ]
+              },
+              {
+                "feature": "Gives you",
+                "values": [
+                  "Depths and thicknesses along that line",
+                  "A 2D cross-section image"
+                ]
+              },
+              {
+                "feature": "Used for",
+                "values": [
+                  "Measuring a distance inside the body",
+                  "Imaging a fetus, the heart or the kidneys, often in real time"
+                ]
               }
             ]
           }
@@ -291,66 +628,194 @@
           "text": "What limits the detail"
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "**Wavelength:** details smaller than about one wavelength cannot be resolved. A higher frequency means a shorter wavelength and more detail, but more attenuation, so less penetration.",
-            "**Pulse duration:** two boundaries closer together than half the length of the pulse give echoes that overlap. Shorter pulses resolve boundaries that are closer together."
+            {
+              "emoji": "〰️",
+              "lead": "Wavelength:",
+              "text": "nothing much smaller than one wavelength can be seen. A **higher frequency** gives a shorter wavelength and finer detail."
+            },
+            {
+              "emoji": "⏸️",
+              "lead": "Pulse length:",
+              "text": "echoes from boundaries close together overlap if the pulse is long. **Shorter pulses** separate them."
+            },
+            {
+              "emoji": "📉",
+              "lead": "Attenuation:",
+              "text": "tissue absorbs and scatters ultrasound, so deep echoes are weaker. Higher frequencies are absorbed more, so they cannot reach as deep."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Depth = ct ÷ 2, because the pulse travels there and back.",
-            "An A-scan plots echo amplitude against time. A B-scan builds a 2D image from many A-scans.",
-            "Detail is limited by the wavelength and by the pulse duration."
-          ]
+          "type": "quick-check",
+          "q": "A sonographer wants a sharper image of a structure close to the skin. What should they change?",
+          "options": [
+            "Use a higher frequency",
+            "Use a lower frequency",
+            "Use longer pulses"
+          ],
+          "answer": 0,
+          "right": "Right. A shorter wavelength resolves finer detail, and a shallow target does not need deep penetration.",
+          "wrong": "Not quite. Think about what wavelength does to the smallest detail you can see."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe how a piezoelectric transducer generates and detects ultrasound.",
-      "a": "An alternating p.d. at ultrasound frequency makes the crystal change shape and vibrate, sending out an ultrasound wave. A returning echo changes the shape of the crystal, which generates an e.m.f. that is amplified and processed.",
-      "marks": 3
+      "q": "Ultrasound passes from fat, with acoustic impedance 1.38 × 10⁶ kg m⁻² s⁻¹, into muscle of density 1070 kg m⁻³ in which sound travels at 1590 m s⁻¹. Calculate the fraction of the intensity that is reflected.",
+      "a": "Z of muscle = 1070 × 1590 = 1.70 × 10⁶ kg m⁻² s⁻¹. Iᵣ ÷ I₀ = ((1.70 − 1.38) ÷ (1.70 + 1.38))² = 0.011.",
+      "marks": 3,
+      "points": [
+        "Z = ρc = 1.70 × 10⁶ kg m⁻² s⁻¹",
+        "((Z₂ − Z₁) ÷ (Z₂ + Z₁))² with both impedances",
+        "0.011"
+      ]
     },
     {
-      "q": "Explain why gel is applied between the transducer and the skin.",
-      "a": "Air has a very different acoustic impedance from skin, so without gel almost all of the ultrasound is reflected at the skin. Gel has an impedance close to that of skin, so there is impedance matching and nearly all the ultrasound is transmitted into the body.",
-      "marks": 3
+      "q": "On an A-scan of a kidney, the echoes from its near and far edges arrive 40 μs and 172 μs after the pulse. The speed of ultrasound in the kidney is 1580 m s⁻¹. Calculate the width of the kidney.",
+      "a": "Time between echoes = 132 μs. Width = 1580 × 132 × 10⁻⁶ ÷ 2 = 0.104 m, about 10 cm.",
+      "marks": 2,
+      "points": [
+        "Uses the time difference, halved: ct ÷ 2",
+        "0.10 m"
+      ]
     },
     {
-      "q": "A pulse in tissue reaches a boundary and the echo returns after 52 µs. The speed of sound in the tissue is 1500 m s⁻¹. Calculate the depth of the boundary.",
-      "a": "d = ct ÷ 2 = 1500 × 52 × 10⁻⁶ ÷ 2 = 0.039 m, which is 3.9 cm.",
-      "marks": 2
+      "q": "Explain why ultrasound gives a poor image of the brain of an adult.",
+      "a": "The skull's acoustic impedance is much bigger than that of the soft tissue around it, so most of the intensity reflects at the bone. Bone also absorbs ultrasound strongly, so very little reaches the brain and returns.",
+      "marks": 2,
+      "points": [
+        "Large difference in Z between bone and tissue, so most is reflected",
+        "Bone absorbs strongly / little reaches the brain"
+      ]
+    },
+    {
+      "q": "Explain why raising the frequency of an ultrasound scanner gives finer detail but a shallower view.",
+      "a": "A higher frequency has a shorter wavelength, so smaller structures can be resolved. But higher frequencies are attenuated more by tissue, so they do not penetrate as far.",
+      "marks": 2,
+      "points": [
+        "Shorter wavelength resolves smaller detail",
+        "More attenuation at higher frequency, so less penetration"
+      ]
+    },
+    {
+      "q": "Explain why a scanner sends short pulses rather than a continuous ultrasound wave.",
+      "a": "The same crystal sends and receives, so it must stop sending to detect the echoes. A pulse also gives a start time, so the echo time and the depth can be measured, and short pulses keep echoes from close boundaries apart.",
+      "marks": 2,
+      "points": [
+        "The transducer must stop sending to receive echoes",
+        "A pulse gives a timing reference / short pulses stop close echoes overlapping"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.10.4.1"],
+      "spec_codes": [
+        "AQA 3.10.4.1"
+      ],
+      "worked_example": {
+        "exemplar_id": "674bb39a-ed35-410a-bd9e-196901388055",
+        "source": "AQA jun 2024, Paper 3 (BB), Q05.2",
+        "question": "A beam of ultrasound is transmitted from muscle into bone.\n\nAcoustic impedance of bone = 5.3 × 10⁶ kg m⁻² s⁻¹\nDensity of muscle = 1100 kg m⁻³\nSpeed of ultrasound in muscle = 1600 m s⁻¹\n\n**Calculate the percentage of the incident intensity that is transmitted.**",
+        "marks": 3,
+        "think": [
+          "Only bone's Z is given, so find muscle's with Z = ρc.",
+          "Put both into the reflection equation to get the fraction reflected.",
+          "The question asks for the transmitted share, so take it away from 100%."
+        ],
+        "answer_points": [
+          "Z of muscle = 1100 × 1600 = **1.76 × 10⁶** kg m⁻² s⁻¹",
+          "Iᵣ ÷ I₀ = ((5.3 − 1.76) ÷ (5.3 + 1.76))² = **0.25**",
+          "Transmitted = 100 − 25 = **75%**"
+        ],
+        "tip": "Z₁ and Z₂ can go either way round, because the bracket is squared. Using ρ or c as Z earns nothing."
+      },
       "extra": [
         {
-          "heading": "Ultrasound compared with other methods",
+          "heading": "Ultrasound against other scans",
+          "stop": {
+            "emoji": "⚖️",
+            "word": "Pick the right scan"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Compare ultrasound with X-rays and other imaging methods under safety, resolution and convenience."
+              "text": "You may be asked to weigh up ultrasound against X-rays, CT or MR for a given patient. Judge each on safety, image quality and practical factors."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "**Safety:** ultrasound is non-ionising, so there is no radiation dose. At the intensities used for scanning it has no known harmful effects, even for a fetus.",
-                "**Resolution:** the detail is limited by the wavelength, and sound is reflected strongly by bone and gas, so lungs and the structures behind bone are hard to image.",
-                "**Convenience:** the equipment is cheap and portable, and shows moving images in real time.",
-                "The quality of the image depends on the skill of the operator, and the gel and contact with the skin are needed."
+                {
+                  "emoji": "✅",
+                  "lead": "Safe:",
+                  "text": "non-ionising, with no known harm at scanning intensities, so it suits a fetus and repeated scans."
+                },
+                {
+                  "emoji": "🎥",
+                  "lead": "Real time:",
+                  "text": "shows movement, such as a beating heart, as it happens."
+                },
+                {
+                  "emoji": "💷",
+                  "lead": "Cheap and portable:",
+                  "text": "can be used at the bedside, and the scan is quick."
+                },
+                {
+                  "emoji": "🌫️",
+                  "lead": "Lower resolution:",
+                  "text": "less fine detail than CT or MR."
+                },
+                {
+                  "emoji": "🚫",
+                  "lead": "Blocked by bone and air:",
+                  "text": "huge reflection there, so it cannot see inside the lungs or through the skull."
+                },
+                {
+                  "emoji": "🧑‍⚕️",
+                  "lead": "Operator skill:",
+                  "text": "the image quality depends on who holds the probe."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is ultrasound, not X-ray, the usual way to check a fetus?",
+              "options": [
+                "It is non-ionising, so no radiation dose",
+                "It gives finer detail than X-rays",
+                "It passes easily through bone"
+              ],
+              "answer": 0,
+              "right": "Right. A fetus's dividing cells are very sensitive to ionising radiation.",
+              "wrong": "Not quite. Think about safety first."
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 5.88", "EDEX 5.89"]
+      "spec_codes": [
+        "EDEX 5.88",
+        "EDEX 5.89"
+      ],
+      "worked_example": {
+        "exemplar_id": "15d9a6de-1207-4aec-91d7-e04dc96ed216",
+        "source": "EDEXCEL jun 2018, Paper 2, Q12(b)",
+        "question": "Infrared cameras are used to create images that show the infrared radiation emitted by objects.\n\nSomeone tries to take an infrared photograph of an outdoor scene through a window. The image does not show the outdoor scene but does show an image of the photographer.\n\n**State what can be concluded about glass and infrared radiation.**",
+        "marks": 2,
+        "think": [
+          "At any boundary a wave is partly reflected and partly transmitted.",
+          "The photographer appears, so infrared from them came back off the glass.",
+          "The outdoor scene is missing, so its infrared did not get through."
+        ],
+        "answer_points": [
+          "Glass **reflects** these wavelengths of infrared",
+          "Glass does **not transmit** these wavelengths of infrared"
+        ],
+        "tip": "\"Infrared does not pass through glass\" is accepted for the second mark."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
@@ -360,6 +825,127 @@
         "CAIE 24.1.4",
         "CAIE 24.1.5",
         "CAIE 24.1.6"
+      ],
+      "worked_example": {
+        "exemplar_id": "65356ac3-1c6f-406d-b6bb-41246bff851c",
+        "source": "CAMBRIDGE jun 2024, Paper 42, Q10(b)(ii)",
+        "question": "Water has a density of 1000 kg m⁻³, and the speed of sound in water is 1420 m s⁻¹.\n\nGlass has a density of 2500 kg m⁻³, and the speed of sound in glass is 4560 m s⁻¹.\n\n**Determine the intensity reflection coefficient for ultrasound that is incident on a water–glass boundary.**",
+        "marks": 3,
+        "think": [
+          "Find each Z with Z = ρc.",
+          "Put them into the reflection equation and square."
+        ],
+        "answer_points": [
+          "Z of water = 1000 × 1420 = **1.42 × 10⁶** kg m⁻² s⁻¹ and Z of glass = 2500 × 4560 = **11.4 × 10⁶** kg m⁻² s⁻¹",
+          "Coefficient = (11.4 − 1.42)² ÷ (11.4 + 1.42)²",
+          "= **0.61**"
+        ],
+        "tip": "Show both impedances: each is part of the first mark, and the second mark needs them in the equation."
+      },
+      "extra": [
+        {
+          "heading": "Attenuation in tissue",
+          "stop": {
+            "emoji": "📉",
+            "word": "Fading with depth"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "As a beam goes through tissue, absorption and scattering take away a fixed fraction of its intensity in each centimetre. So the intensity falls exponentially."
+            },
+            {
+              "type": "equation",
+              "label": "Attenuation",
+              "formula": "I = I₀e^(−μx)",
+              "arrows": [
+                {
+                  "point": "I",
+                  "in": "I =",
+                  "label": "Intensity after distance x"
+                },
+                {
+                  "point": "I₀",
+                  "label": "Intensity going in"
+                },
+                {
+                  "point": "μ",
+                  "label": "Attenuation coefficient (cm⁻¹ or m⁻¹)"
+                },
+                {
+                  "point": "x",
+                  "label": "Distance through the tissue"
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A beam crosses **4.0 cm** of tissue with μ = **0.15 cm⁻¹**.",
+                "μx = 0.15 × 4.0 = 0.60",
+                "I ÷ I₀ = e^(−0.60) = **0.55**, so 55% gets through and 45% is lost."
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Calculate the percentage of the intensity left after a beam crosses a thickness of tissue.",
+                "question": "A beam of ultrasound crosses {x} cm of tissue with attenuation coefficient {mu} cm⁻¹. Calculate the percentage of the intensity that is left.",
+                "variables": [
+                  {
+                    "id": "x",
+                    "min": 1,
+                    "max": 8,
+                    "step": 0.5
+                  },
+                  {
+                    "id": "mu",
+                    "min": 0.1,
+                    "max": 0.4,
+                    "step": 0.02
+                  }
+                ],
+                "answer": {
+                  "formula": "100 * 2.718281828 ^ (0 - mu * x)",
+                  "unit": "%",
+                  "decimals": 1,
+                  "tolerance_percent": 2
+                },
+                "working": [
+                  "I ÷ I₀ = e^(−μx)",
+                  "I ÷ I₀ = e^(−{mu} × {x})",
+                  "Percentage left = {answer}"
+                ]
+              }
+            },
+            {
+              "type": "mistakes",
+              "items": [
+                {
+                  "wrong": "Mixing cm⁻¹ with x in metres",
+                  "right": "Put μ and x in matching units so μx has none"
+                },
+                {
+                  "wrong": "Giving the fraction lost when asked for what is left",
+                  "right": "Lost = 1 − I ÷ I₀"
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "The thickness of tissue doubles. What happens to the fraction of intensity that gets through?",
+              "options": [
+                "It is squared",
+                "It halves",
+                "It doubles"
+              ],
+              "answer": 0,
+              "right": "Right. e^(−2μx) = (e^(−μx))², so a fraction of 0.5 becomes 0.25.",
+              "wrong": "Not quite. Doubling x doubles the power of e."
+            }
+          ]
+        }
       ]
     },
     "ocr_alevel": {
@@ -372,25 +958,63 @@
         "OCR 6.5.3f",
         "OCR 6.5.3g"
       ],
+      "worked_example": {
+        "exemplar_id": "d67f414d-bb14-4fe4-a88a-bbd9d9f1d70c",
+        "source": "OCR nov 2020, Paper 2, Q16(b)",
+        "question": "This question is about the medical use of ultrasound.\n\nThere are several different types of ultrasound scanning techniques.\n\n**Explain how an A-scan could be used to measure the thickness of a patient's eye lens.**",
+        "marks": 3,
+        "think": [
+          "An A-scan sends pulses along one line and shows each echo against time.",
+          "The lens has a front and a back surface, so expect two echoes.",
+          "The time between those echoes, with the speed of ultrasound, gives the thickness."
+        ],
+        "answer_points": [
+          "**Pulses** of ultrasound are sent into the eye",
+          "**Reflections** from the front and back of the lens are displayed against time",
+          "Thickness = **ct ÷ 2**, with c the speed of ultrasound and t the time between the two echoes"
+        ],
+        "tip": "Name both the speed of ultrasound and the time difference for the last mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for: the Doppler effect",
+          "heading": "Doppler ultrasound and blood flow",
+          "stop": {
+            "emoji": "🩸",
+            "word": "Moving blood, shifted echo"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Ultrasound reflected from moving blood has a different frequency from the frequency sent. The size of the shift gives the speed of the blood."
+              "text": "Ultrasound reflected off moving blood cells comes back at a slightly different frequency. The size of the shift gives the speed of the blood."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Blood cells move relative to the transducer, so the echo has a different frequency. This is the Doppler effect.",
-                "The frequency is higher when the blood moves towards the transducer and lower when it moves away.",
-                "The beam is usually at an angle θ to the direction of flow, so only the component v cos θ counts."
+                {
+                  "emoji": "⬆️",
+                  "lead": "Blood moving towards the probe:",
+                  "text": "the echo's frequency is **higher**."
+                },
+                {
+                  "emoji": "⬇️",
+                  "lead": "Blood moving away:",
+                  "text": "the echo's frequency is **lower**."
+                },
+                {
+                  "emoji": "📐",
+                  "lead": "At an angle θ:",
+                  "text": "the probe is tilted to the vessel, so only the part of the velocity along the beam, v cos θ, counts."
+                },
+                {
+                  "emoji": "✌️",
+                  "lead": "The factor 2:",
+                  "text": "the blood first receives the wave while moving, then re-sends it while moving."
+                }
               ]
             },
             {
               "type": "equation",
-              "label": "Speed of blood",
+              "label": "Doppler shift",
               "formula": "Δf ÷ f = 2v cos θ ÷ c",
               "arrows": [
                 {
@@ -408,14 +1032,58 @@
                 },
                 {
                   "point": "θ",
-                  "label": "Angle between beam and blood flow"
+                  "label": "Angle between beam and flow"
                 }
               ],
-              "where": ["c = speed of ultrasound in the tissue (m s⁻¹)"]
+              "where": [
+                "c is the speed of ultrasound in blood, not the speed of light"
+              ]
             },
             {
-              "type": "paragraph",
-              "text": "The factor 2 is there because the blood is first a moving receiver and then a moving source."
+              "type": "worked",
+              "items": [
+                "f = **4.0 MHz**, θ = **60°** (cos 60° = 0.50), c = **1570 m s⁻¹**, Δf = **1200 Hz**",
+                "v = Δf c ÷ (2f cos θ) = 1200 × 1570 ÷ (2 × 4.0 × 10⁶ × 0.50) = **0.47 m s⁻¹**"
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Calculate the speed of blood from the Doppler shift of ultrasound.",
+                "question": "A probe sends 5.0 MHz ultrasound at 60° to an artery (cos 60° = 0.50). The echo is shifted by {df} Hz. The speed of ultrasound in blood is 1570 m s⁻¹. Calculate the speed of the blood.",
+                "variables": [
+                  {
+                    "id": "df",
+                    "min": 400,
+                    "max": 2400,
+                    "step": 100
+                  }
+                ],
+                "answer": {
+                  "formula": "df * 1570 / (2 * 5000000 * 0.5)",
+                  "unit": "m s⁻¹",
+                  "decimals": 3,
+                  "tolerance_percent": 1
+                },
+                "working": [
+                  "v = Δf c ÷ (2f cos θ)",
+                  "v = {df} × 1570 ÷ (2 × 5.0 × 10⁶ × 0.50)",
+                  "v = {answer}"
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is the probe never held at 90° to the artery?",
+              "options": [
+                "cos 90° = 0, so there would be no frequency shift",
+                "The beam would reflect off the skin",
+                "The echo would be too loud"
+              ],
+              "answer": 0,
+              "right": "Right. At 90° the blood has no velocity along the beam.",
+              "wrong": "Not quite. Put θ = 90° into v cos θ."
             }
           ]
         }
@@ -424,8 +1092,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "b27837f5-447e-4e38-9eaf-517cbec1e9e7",
       "132fc949-b762-4bc1-9025-c7c6ad0066ce",
@@ -444,8 +1112,11 @@
       "9ef2e48b-d0a4-4011-99d6-b73d588d994a",
       "0622b6cb-6350-4168-9668-7cb26a12073b"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "674bb39a-ed35-410a-bd9e-196901388055",
+      "15d9a6de-1207-4aec-91d7-e04dc96ed216",
+      "65356ac3-1c6f-406d-b6bb-41246bff851c",
+      "d67f414d-bb14-4fe4-a88a-bbd9d9f1d70c"
+    ]
   }
 }

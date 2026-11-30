@@ -9,3 +9,14 @@
 - **Misplaced**: displacement from salt solutions is asked by four courses and sits partly in the Cambridge extra; move it all to a shared stop, with the plain line that it is Supplement on one course and core on the others. The positive-ion link gets the same line.
 - **Hard for a beginner**: no "Start here", the order is a three-row table with brackets unexplained, and "positive ion" is used before it is defined.
 - **Road format**: no stops, `key-points` used, no quick checks, no `think` lines, and extras headed "Detail this course asks for".
+
+## Check
+
+- Displacement quick check restaged a pack question (silver in copper sulfate, no change): now silver in zinc nitrate.
+- Check 1 shared most of its metals and order with a pack question: now sodium, calcium, iron, silver.
+- Check 3 restaged a pack question (potassium vs another metal, "in terms of electron loss"): now sodium vs iron in cold water.
+- Check 4 used aluminium foil, which clashes with the oxide-layer teaching (a pack question has foil not reacting): now iron filings in copper(II) chloride, blue to pale green.
+- Supplement aluminium quick check asked the same thing as a pack question: now asks what scraped, oxide-free aluminium does in acid.
+- Every audit line ticked off against the note; series order (C between Al and Zn, H between Fe and Cu), water/acid observations, Fe + 2AgNO₃ balance and the ion link are right.
+- Worked examples match their pack questions and schemes; (Supplement) marking matches CAIE 9.4.4S and 9.4.5S; no board names where students read.
+- Validator passes. Signed.

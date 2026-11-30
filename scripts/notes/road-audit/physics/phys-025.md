@@ -9,3 +9,16 @@
 - **Hard for a beginner**: the particle arrangement in each state is assumed, not shown; "potential energy of the particles" appears with no explanation; "sublimating" has no picture or example.
 - **Science**: nothing wrong, but the note never warns that the particles do not speed up while a solid melts, which one course's scheme marks down.
 - **Pictures**: only a particle slider; a heating-curve figure with the note's own numbers and a sort for heating versus cooling would help.
+
+## Check
+
+- Every audit line is fixed: road stops and quick checks, evaporation and boiling in a shared stop, a heating curve, condensation and solidification taught in particles, the Supplement line, and the no-speed-up warning.
+- Heating curve checked: the 1, 8 and 10 minute stretches fit one steady heater (c of ice ≈ 2100, L ≈ 3.34 × 10⁵, c of water ≈ 4200 J/kg °C); the alt now says the water is still boiling when the graph ends.
+- Evaporation vs boiling: core on one course (its pack asks for two differences), Supplement on the other; the line saying so is right.
+- Stop 2 quick check restaged a pack question (droplets on a cold glass): now dew on grass.
+- Sort item "steam misting a cold window" restaged a pack question: now candle wax setting.
+- Stop 3 quick check asked the same as the mass worked example: it now asks which of mass, volume and spacing stays the same.
+- Check 1 (name gas to liquid) matched pack multiple-choice questions: replaced with a melting point = freezing point check.
+- Check 2 (sealed bag, mass after evaporating) asked the same as the worked example and quick check: now explains why melting glass is a physical change.
+- Check 4 (steam condensing) asked the same as one course's worked example in reverse: now molten tin solidifying.
+- Worked examples, answer points and tips match their schemes; no course name, year or paper shows. Signed.

@@ -3,311 +3,422 @@
   "concept_id": "aphys-085",
   "subject": "physics",
   "title": "ECG, endoscopy and MRI",
-  "key_idea": "An ECG records the tiny potential differences made by the beating heart. An endoscope uses total internal reflection in optical fibres to carry light and images. An MR scanner uses a strong magnetic field and radio pulses to make hydrogen nuclei emit signals that a computer turns into an image.",
+  "key_idea": "An ECG records the tiny p.d.s the beating heart makes at the skin. An endoscope carries light and images through fibres by total internal reflection. An MR scanner makes hydrogen nuclei give out radio signals, which a computer turns into a picture.",
   "sections": [
     {
-      "heading": "The ECG",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An electrocardiogram (ECG) is a record of the electrical activity of the heart. Heart muscle cells contract after a wave of electrical activity passes over them."
+          "text": "Doctors want to see what is happening inside you without cutting you open. This note covers three ways: reading the heart's electrical signals, looking down a flexible tube of glass fibres, and making your own hydrogen nuclei send out radio signals."
         },
+        { "type": "subheading", "text": "Key words" },
         {
-          "type": "steps",
+          "type": "definitions",
           "items": [
-            {
-              "lead": "Electrodes",
-              "text": "Electrodes on the skin, with conducting gel, pick up p.d.s of about 1 mV caused by the heart."
-            },
-            {
-              "lead": "Amplifier",
-              "text": "A differential amplifier with high gain boosts the small signal. It cancels interference that reaches both electrodes equally."
-            },
-            {
-              "lead": "Filter",
-              "text": "Filters remove unwanted frequencies, such as mains hum and signals from muscle movement."
-            },
-            {
-              "lead": "Display",
-              "text": "The signal is shown as a trace of p.d. against time, on a screen or on paper."
-            }
+            { "term": "ECG", "meaning": "Electrocardiogram: a graph of the p.d. the heart makes at the skin, against time." },
+            { "term": "Depolarise", "meaning": "When a muscle cell's electrical state flips, just before it contracts." },
+            { "term": "Repolarise", "meaning": "When the cell resets, as the muscle relaxes." },
+            { "term": "Total internal reflection", "meaning": "All the light reflects back into the denser material, at an angle of incidence above the critical angle." },
+            { "term": "Precess", "meaning": "Wobble around the direction of a magnetic field, like a tilted spinning top." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "The normal waveform"
+          "type": "rows",
+          "items": [
+            { "emoji": "💓", "lead": "ECG:", "text": "electrical, no radiation, shows how the heart beats." },
+            { "emoji": "🔦", "lead": "Endoscope:", "text": "optical, shows a real-time picture of the inside of an organ." },
+            { "emoji": "🧲", "lead": "MR scanner:", "text": "magnetic and radio, shows a cross-section of soft tissue." }
+          ]
         },
         {
+          "type": "quick-check",
+          "q": "Which of these uses ionising radiation?",
+          "options": ["None of the three", "The MR scanner", "The endoscope"],
+          "answer": 0,
+          "right": "Right. The ECG is electrical, the endoscope uses visible light, and MR uses a magnetic field and radio waves.",
+          "wrong": "Not quite. Radio waves and visible light are not ionising."
+        }
+      ]
+    },
+    {
+      "heading": "Picking up the heartbeat",
+      "stop": { "emoji": "🔌", "word": "Skin to screen" },
+      "blocks": [
+        {
           "type": "paragraph",
-          "text": "Muscle cells become electrically active (depolarise) just before they contract, then reset (repolarise). The shape of the trace follows these events in order."
+          "text": "Each heartbeat sends a wave of electrical activity through the heart muscle. A tiny share of it, about 1 mV, reaches the skin. The ECG machine picks it up, boosts it and draws it."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How an ECG is recorded: electrodes on the skin pick up the p.d., an amplifier boosts it, filters remove noise, and the trace is displayed.",
+            "stops": [
+              { "emoji": "🩹", "label": "Electrodes", "word": "Pick up 1 mV" },
+              { "emoji": "📢", "label": "Amplifier", "word": "Boost it" },
+              { "emoji": "🧹", "label": "Filter", "word": "Remove noise" },
+              { "emoji": "🖥️", "label": "Display", "word": "Draw the trace" }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Where the electrodes go" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "💪", "lead": "On the limbs:", "text": "on both wrists (or arms) and the left ankle, so the heart sits between them." },
+            { "emoji": "🦵", "lead": "Reference electrode:", "text": "on the **right leg**. The other p.d.s are measured against it." },
+            { "emoji": "🫀", "lead": "On the chest:", "text": "more electrodes across the chest give views of the heart from different directions." }
+          ]
+        },
+        { "type": "subheading", "text": "Getting a clean signal" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Prepare the skin", "text": "Shave off hair, rub off dead skin with an abrasive pad, then clean it.", "why": "Hair and dead, dry skin have a high resistance." },
+            { "lead": "Add the gel", "text": "A conducting gel sits between pad and skin.", "why": "It gives a **good electrical contact** with low resistance and no air gap. It must not irritate the skin." },
+            { "lead": "Amplify", "text": "A high-gain differential amplifier boosts the p.d. between two electrodes.", "why": "It cancels interference, such as mains hum, that reaches both electrodes equally." },
+            { "lead": "Keep still", "text": "The patient lies relaxed and still.", "why": "Other muscles make p.d.s too, which would add noise to the trace." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The gel reduces the acoustic impedance", "right": "That is ultrasound. ECG gel lowers the electrical resistance" },
+            { "wrong": "The electrodes send a current into the heart", "right": "They only detect the p.d. the heart makes" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is a hairy patch of skin shaved before an electrode goes on?",
+          "options": ["To lower the resistance between skin and electrode", "To let the electrode send a stronger current", "To stop the gel drying out"],
+          "answer": 0,
+          "right": "Right. Hair stops the pad touching the skin, so the contact resistance is high.",
+          "wrong": "Not quite. Think about how good the electrical contact is."
+        }
+      ]
+    },
+    {
+      "heading": "Reading the ECG trace",
+      "stop": { "emoji": "💓", "word": "P, QRS, T" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "One heartbeat makes one repeating shape. Each bump matches one electrical event in the heart, in order."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "One beat of a normal ECG",
+            "alt": "A normal ECG trace for one beat, p.d. in mV against time in s from 0 to 0.8 s. The small P wave peaks at 0.15 mV at 0.08 s. The QRS complex follows: a small dip to −0.1 mV at 0.18 s (Q), a tall spike to 1.0 mV at 0.21 s (R) and a dip to −0.25 mV at 0.24 s (S). The broad T wave peaks at 0.3 mV at 0.42 s. The trace is flat at zero from 0.5 s to 0.8 s.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "time in s", "min": 0, "max": 0.8, "step": 0.1 },
+              "y": { "title": "p.d. in mV", "min": -0.5, "max": 1.5, "step": 0.5 },
+              "series": [
+                {
+                  "name": "ECG",
+                  "points": [[0, 0], [0.04, 0], [0.06, 0.1], [0.08, 0.15], [0.1, 0.1], [0.12, 0], [0.16, 0], [0.18, -0.1], [0.21, 1.0], [0.24, -0.25], [0.27, 0], [0.34, 0], [0.38, 0.2], [0.42, 0.3], [0.46, 0.2], [0.5, 0], [0.8, 0]]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "1️⃣", "lead": "P wave (at 0.08 s):", "text": "the **atria depolarise**, so the atria contract." },
+            { "emoji": "2️⃣", "lead": "QRS complex (at 0.21 s):", "text": "the **ventricles depolarise**, so the ventricles contract." },
+            { "emoji": "3️⃣", "lead": "T wave (at 0.42 s):", "text": "the **ventricles repolarise** and relax." },
+            { "emoji": "🙈", "lead": "Atria repolarising:", "text": "happens during the QRS complex, so it is hidden by it." }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "explorer",
-            "alt": "An interactive ECG trace. Tap a feature to see what is happening in the heart.",
-            "prompt": "Tap a part of the ECG waveform to see what it shows.",
+            "alt": "Tap each part of the ECG trace to see what the heart is doing: P wave, PR segment, QRS complex, ST segment and T wave.",
+            "prompt": "Tap a part of the ECG trace to see what it shows.",
             "parts": [
-              {
-                "name": "P wave",
-                "detail": "A small peak. The atria depolarise, so the atria contract."
-              },
-              {
-                "name": "PR segment",
-                "detail": "A flat part. The signal is delayed at the node between the atria and ventricles, so the atria finish contracting before the ventricles start."
-              },
-              {
-                "name": "QRS complex",
-                "detail": "A tall, narrow spike. The ventricles depolarise, so the ventricles contract. It is larger than the P wave because the ventricles have much more muscle."
-              },
-              {
-                "name": "ST segment",
-                "detail": "A flat part. The ventricles are fully depolarised and still contracting."
-              },
-              {
-                "name": "T wave",
-                "detail": "A broad, low peak. The ventricles repolarise and relax."
-              }
+              { "name": "P wave", "detail": "A small bump. The atria depolarise, so the atria contract." },
+              { "name": "PR segment", "detail": "A flat part. The signal is delayed between the atria and the ventricles, so the atria finish emptying first." },
+              { "name": "QRS complex", "detail": "A tall, narrow spike. The ventricles depolarise and contract. It is the biggest because the ventricles have the most muscle." },
+              { "name": "ST segment", "detail": "A flat part. The ventricles are fully depolarised and still contracting." },
+              { "name": "T wave", "detail": "A broad, low bump. The ventricles repolarise and relax." }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The atria repolarise at the same time as the QRS complex, but this signal is small and hidden by it.",
-            "The time between peaks gives the heart rate.",
-            "An abnormal shape, or irregular timing, can show a fault such as an irregular rhythm."
+            { "emoji": "📏", "lead": "Size:", "text": "the QRS spike is tallest because the ventricles have far **more muscle** than the atria." },
+            { "emoji": "⏱️", "lead": "Timing:", "text": "the time from one R peak to the next is one beat. Heart rate = 60 ÷ that time in seconds." },
+            { "emoji": "⚠️", "lead": "Odd shape or timing:", "text": "can show a heart fault, such as an irregular rhythm." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "An ECG records the small p.d. at the skin made by the heart's electrical activity.",
-            "P wave: atria depolarise. QRS: ventricles depolarise. T wave: ventricles repolarise.",
-            "The QRS complex is the largest because the ventricles contain much more muscle than the atria."
-          ]
+          "type": "quick-check",
+          "q": "The R peaks on a trace are 0.6 s apart. What is the heart rate?",
+          "options": ["100 beats per minute", "60 beats per minute", "36 beats per minute"],
+          "answer": 0,
+          "right": "Right. 60 ÷ 0.6 = 100 beats per minute.",
+          "wrong": "Not quite. Count how many 0.6 s beats fit in 60 s."
         }
       ]
     },
     {
-      "heading": "Optical fibres and endoscopy",
+      "heading": "Light down a fibre",
+      "stop": { "emoji": "💡", "word": "Trapped by reflection" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An endoscope lets a doctor see inside the body through a small opening, using bundles of optical fibres. Each fibre carries light by total internal reflection."
+          "text": "An optical fibre is a thin glass strand that keeps light inside it, even round bends. This is what makes an endoscope possible."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Core",
-              "meaning": "The thin central strand of glass or plastic that carries the light."
-            },
-            {
-              "term": "Cladding",
-              "meaning": "The outer layer of glass with a lower refractive index than the core."
-            },
-            {
-              "term": "Total internal reflection",
-              "meaning": "All the light is reflected back into the denser medium when it hits the boundary at an angle larger than the critical angle."
-            }
+            { "term": "Core", "meaning": "The thin central glass strand that carries the light." },
+            { "term": "Cladding", "meaning": "A glass layer round the core with a **lower refractive index**." }
           ]
         },
         {
           "type": "list",
           "items": [
-            "Light enters the core and hits the **core–cladding** boundary at an angle of incidence larger than the critical angle.",
-            "The core has a higher refractive index than the cladding, so total internal reflection happens and no light is lost.",
-            "The light zigzags along the fibre, even when the fibre is bent.",
-            "The cladding protects the core from scratches, which would let light escape, and stops light leaking between neighbouring fibres."
+            "Light in the core meets the **core–cladding boundary** at an angle of incidence bigger than the critical angle.",
+            "So it is totally internally reflected, and zigzags along the core.",
+            "The cladding keeps each fibre's light in its own fibre, and protects the core from scratches that would let light out."
           ]
         },
         {
           "type": "equation",
-          "label": "Critical angle",
+          "label": "Critical angle at the core–cladding boundary",
           "formula": "sin C = n₂ ÷ n₁",
           "arrows": [
-            {
-              "point": "C",
-              "label": "Critical angle (°)"
-            },
-            {
-              "point": "n₂",
-              "label": "Refractive index of the cladding (smaller)"
-            },
-            {
-              "point": "n₁",
-              "label": "Refractive index of the core"
-            }
+            { "point": "C", "label": "Critical angle" },
+            { "point": "n₂", "label": "Cladding refractive index" },
+            { "point": "n₁", "label": "Core refractive index" }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Flexible endoscope"
+          "type": "worked",
+          "items": [
+            "A core has n₁ = **1.52** and its cladding has n₂ = **1.48**.",
+            "sin C = 1.48 ÷ 1.52 = 0.974",
+            "C = **76.8°**. Light hitting the boundary at more than 76.8° stays in the core."
+          ]
         },
         {
-          "type": "table",
-          "columns": ["Bundle", "How the fibres are arranged", "Used for"],
-          "rows": [
-            [
-              "Coherent",
-              "Fibres are in the same relative positions at both ends",
-              "Carrying the image back to the eyepiece or camera"
-            ],
-            [
-              "Non-coherent",
-              "Fibres are randomly arranged",
-              "Carrying light down to the tissue, which only needs light, not an image"
+          "type": "rows",
+          "items": [
+            { "emoji": "📏", "lead": "Short fibres:", "text": "an endoscope is about a metre long, so the pulse spreading (dispersion) that matters over kilometres of cable does not matter here." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why must the cladding have a lower refractive index than the core?",
+          "options": ["Total internal reflection only happens going into a lower index", "So the light travels faster in the core", "So the cladding absorbs stray light"],
+          "answer": 0,
+          "right": "Right. Light must be in the denser material, heading for the less dense one.",
+          "wrong": "Not quite. Think about which side of the boundary the light starts on for total internal reflection."
+        }
+      ]
+    },
+    {
+      "heading": "The flexible endoscope",
+      "stop": { "emoji": "🩺", "word": "Two bundles" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An endoscope is a flexible tube passed into the body. Inside it are two bundles of thousands of fibres: one takes light in, the other brings a picture back."
+        },
+        {
+          "type": "analogy",
+          "text": "Picture a mosaic made of tiny tiles. If you carry every tile to a new wall and put it back in the same place, the picture survives. Throw them in a heap and you only have coloured tiles.",
+          "map": [
+            { "emoji": "🟦", "lead": "Each tile", "text": "is one **fibre**, carrying the brightness of one tiny spot." },
+            { "emoji": "🖼️", "lead": "Tiles kept in place", "text": "is a **coherent bundle**: the image arrives whole." },
+            { "emoji": "🧺", "lead": "Tiles in a heap", "text": "is a **non-coherent bundle**: light arrives, but no image." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Coherent and non-coherent fibre bundles compared. Coherent: fibres in the same relative positions at both ends, carries the image back. Non-coherent: fibres arranged randomly, carries light in to illuminate the tissue.",
+            "items": ["Coherent bundle", "Non-coherent bundle"],
+            "rows": [
+              { "feature": "Fibre arrangement", "values": ["Same relative positions at both ends", "Random"] },
+              { "feature": "Job", "values": ["Carries the image back out", "Carries light in to illuminate"] },
+              { "feature": "Cost to make", "values": ["High", "Low"] }
             ]
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Light in", "text": "Light goes down the non-coherent bundle and lights up the tissue." },
+            { "lead": "Objective lens", "text": "A lens at the tip forms an image of the tissue on the end of the coherent bundle." },
+            { "lead": "Image out", "text": "Each fibre carries one tiny part of the image, so it arrives in the same pattern." },
+            { "lead": "Eyepiece or camera", "text": "A lens or camera at the far end shows the image to the doctor." }
           ]
         },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔀", "lead": "Why the image bundle needs cladding:", "text": "the fibres touch. Without cladding, light would cross from fibre to fibre and **scramble the image**." },
+            { "emoji": "🔍", "lead": "Thinner fibres:", "text": "more fibres in the bundle give a sharper image." }
+          ]
+        },
+        { "type": "subheading", "text": "What it is used for" },
         {
           "type": "list",
           "items": [
-            "Light goes down the non-coherent bundle to light up the inside of the body.",
-            "An objective lens at the tip forms a real image of the tissue on the end of the coherent bundle.",
-            "Each fibre carries the brightness of one small part of the image, so the image arrives intact at the other end.",
-            "A lens at the viewing end, or a camera, shows the image to the doctor."
+            "Looking inside the stomach, gut, lungs or joints in real time.",
+            "Taking a small tissue sample (a biopsy), or doing keyhole surgery with tools passed down a channel.",
+            "It goes in through the mouth or a small cut, so there is less pain, less scarring, a lower risk of infection and a quicker recovery than open surgery."
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Endoscopes can be inserted through the mouth or a very small cut, so no major surgery is needed.",
-            "The doctor sees the tissue directly in real time, and can take a sample (biopsy) or carry out a small operation with tools passed down a channel.",
-            "Recovery is quicker and there is less risk of infection than with open surgery."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Light stays in the core by total internal reflection at the core–cladding boundary.",
-            "A coherent bundle carries the image. A non-coherent bundle carries illumination.",
-            "Endoscopy gives internal images with little damage to the patient."
-          ]
+          "type": "quick-check",
+          "q": "A few fibres in the coherent bundle swap places. What happens?",
+          "options": ["Those parts of the image appear in the wrong places", "The tissue gets less light", "Nothing: fibres can be in any order"],
+          "answer": 0,
+          "right": "Right. Each fibre carries its own spot of the image, so moved fibres move their spots.",
+          "wrong": "Not quite. Think of the mosaic tiles put back in the wrong places."
         }
       ]
     },
     {
       "heading": "The MR scanner",
+      "stop": { "emoji": "🧲", "word": "Align, flip, listen" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A magnetic resonance (MR) scanner makes a cross-section image of the patient using magnetic fields and radio waves. It uses the hydrogen nuclei (protons) in water and fat."
+          "text": "Your body is full of water, and each water molecule holds hydrogen nuclei: single **protons**. An MR scanner makes those protons send out radio signals, then maps where the signals came from."
         },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
-            {
-              "term": "Spin",
-              "meaning": "A property of protons which makes each one behave like a tiny magnet."
-            },
-            {
-              "term": "Precession",
-              "meaning": "The wobble of a spinning proton around the direction of a magnetic field."
-            },
-            {
-              "term": "Resonance",
-              "meaning": "Strong absorption of energy when the radio-wave frequency equals the precession frequency."
-            }
+            { "emoji": "🌀", "lead": "Spin:", "text": "each proton already spins, which makes it a tiny magnet." },
+            { "emoji": "🧭", "lead": "Field:", "text": "a superconducting magnet's strong field **aligns the spins**, mostly parallel to it." },
+            { "emoji": "🔄", "lead": "Precession:", "text": "the aligned protons precess about the field lines, at a frequency set by the field strength." }
           ]
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Strong field",
-              "text": "A superconducting magnet makes a strong, uniform field. Protons line up with their spins parallel to the field."
-            },
-            {
-              "lead": "Precession",
-              "text": "The protons precess about the field lines at a frequency which depends on the field strength."
-            },
-            {
-              "lead": "Gradient coils",
-              "text": "Gradient coils make the field slightly stronger along the body, so protons in each slice precess at their own frequency."
-            },
-            {
-              "lead": "RF pulse",
-              "text": "A short radio frequency (RF) pulse at the precession frequency of one region excites the protons there. They change their spin state."
-            },
-            {
-              "lead": "Emission",
-              "text": "As the protons de-excite, they emit RF signals."
-            },
-            {
-              "lead": "Detection",
-              "text": "The RF signals are detected and a computer processes them to build up an image of the cross-section."
-            }
+            { "lead": "Align", "text": "The strong uniform field lines up the proton spins parallel to it." },
+            { "lead": "Gradient coils", "text": "Extra coils make the field vary slightly across the patient.", "why": "Each small region then precesses at its own frequency, so it can be picked out." },
+            { "lead": "RF pulse", "text": "A short radio frequency pulse at one region's precession frequency excites the protons there and **flips their spin state**." },
+            { "lead": "De-excite", "text": "When the pulse stops, the excited protons de-excite and **emit RF signals**." },
+            { "lead": "Build the image", "text": "Coils detect the signals and a computer processes them into a cross-section image, region by region." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "A sequencing activity. Put the stages of an MR scan in the correct order.",
+            "alt": "Put the stages of an MR scan in order: spins align, gradient coils vary the field, an RF pulse excites one region, protons de-excite and emit RF signals, a computer forms the image.",
             "prompt": "Put the stages of an MR scan in order.",
             "steps": [
-              "Protons line up with their spins parallel to the strong magnetic field.",
-              "Gradient coils make the field vary so that each region has its own precession frequency.",
+              "The strong field aligns the proton spins.",
+              "Gradient coils make the field vary across the patient.",
               "A short RF pulse excites the protons in one small region.",
-              "The excited protons de-excite and emit RF signals.",
-              "A computer processes the detected signals to form an image."
+              "The protons de-excite and emit RF signals.",
+              "A computer turns the detected signals into an image."
             ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Only the region whose precession frequency matches the pulse is excited, so the scanner scans small regions one after another.",
-            "The strength of the signal from a region depends on how many hydrogen nuclei are there, so tissues with different water content show up differently.",
-            "MR scanning does not use ionising radiation."
+            { "emoji": "💧", "lead": "Shows soft tissue well:", "text": "the signal depends on how much hydrogen is there, so watery tissues show up clearly and in fine detail." },
+            { "emoji": "🦴", "lead": "Shows bone badly:", "text": "bone and calcium hold little water, so they give almost no signal." },
+            { "emoji": "✅", "lead": "No ionising radiation:", "text": "so it is safe to repeat." },
+            { "emoji": "⛔", "lead": "Drawbacks:", "text": "slow, noisy, expensive and enclosed. Metal implants and pacemakers are a danger in the strong field." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "A strong field aligns the protons, and gradient coils make each region resonate at a different frequency.",
-            "RF pulses excite the protons, and the signals they emit as they de-excite are detected.",
-            "A computer turns the signals into a cross-section image."
-          ]
+          "type": "tip",
+          "text": "Mark schemes give no mark for saying the field makes the protons spin: they spin already. Say it aligns the spins of the protons, or hydrogen nuclei, not hydrogen atoms."
+        },
+        {
+          "type": "quick-check",
+          "q": "What decides which small region of the patient an RF pulse excites?",
+          "options": ["The pulse frequency matches that region's precession frequency", "The pulse is aimed at that region like a beam", "That region holds the most water"],
+          "answer": 0,
+          "right": "Right. The gradient coils give each region its own precession frequency, so only the matching one responds.",
+          "wrong": "Not quite. Think about what the gradient coils do to the precession frequency."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State why the QRS complex on an ECG is larger than the P wave.",
-      "a": "The QRS complex is the depolarisation of the ventricles, and the ventricles contain much more muscle than the atria, so the p.d. is larger.",
-      "marks": 2
+      "q": "Explain why the QRS complex on a normal ECG is much taller than the P wave.",
+      "a": "The QRS complex is the depolarisation of the ventricles and the P wave is the depolarisation of the atria. The ventricles have much more muscle, so they make a larger p.d.",
+      "marks": 2,
+      "points": ["QRS: ventricles depolarise; P: atria depolarise", "Ventricles have more muscle, so a larger p.d."]
     },
     {
-      "q": "Explain how light travels along an optical fibre in an endoscope, and why the fibre has a cladding.",
-      "a": "Light hits the core–cladding boundary at an angle greater than the critical angle, so it is totally internally reflected, and it zigzags along the core. The cladding has a lower refractive index than the core to make total internal reflection possible. It also protects the core from scratches and stops light passing between fibres.",
-      "marks": 4
+      "q": "An optical fibre has a core of refractive index 1.55 and a cladding of refractive index 1.50. Calculate the critical angle at the core–cladding boundary.",
+      "a": "sin C = 1.50 ÷ 1.55 = 0.968, so C = 75.4°.",
+      "marks": 2,
+      "points": ["sin C = n₂ ÷ n₁ = 1.50 ÷ 1.55", "C = 75.4°"]
     },
     {
-      "q": "Describe the roles of the gradient coils and the RF pulses in an MR scanner.",
-      "a": "The gradient coils make the magnetic field vary across the patient, so protons in different small regions precess at different frequencies. A short RF pulse at one frequency excites only the protons in the matching region, and when they de-excite they emit RF signals that are detected.",
-      "marks": 4
+      "q": "During an ECG, a patient keeps clenching their fists. Explain why the trace becomes harder to read.",
+      "a": "Skeletal muscles also make p.d.s when they contract. These are picked up by the electrodes and add noise to the heart's signal.",
+      "marks": 2,
+      "points": ["Other muscles produce their own electrical signals / p.d.s", "These add noise or interference to the trace"]
+    },
+    {
+      "q": "Describe the job of the gradient coils in an MR scanner.",
+      "a": "They make the magnetic field vary slightly across the patient, so protons in each small region precess at a different frequency. An RF pulse at one frequency then excites only one region, so the scanner can locate the signals.",
+      "marks": 2,
+      "points": ["Make the field strength vary across the patient", "Each region has its own precession frequency, so it can be excited and located on its own"]
+    },
+    {
+      "q": "Give two advantages of examining the inside of the stomach with an endoscope rather than by open surgery.",
+      "a": "Any two: it goes in through the mouth, so no large cut; quicker recovery; lower risk of infection; less pain and scarring; the doctor sees a real-time image and can take a biopsy at once.",
+      "marks": 2,
+      "points": ["No large incision / less pain or scarring", "Quicker recovery / lower infection risk / real-time view with biopsy"]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.10.3.1", "AQA 3.10.4.2", "AQA 3.10.4.3"]
+      "spec_codes": ["AQA 3.10.3.1", "AQA 3.10.4.2", "AQA 3.10.4.3"],
+      "worked_example": {
+        "exemplar_id": "a0a43ae5-a73a-4153-bff4-7375ddfde135",
+        "source": "AQA jun 2024, Paper 3 (BB), Q03.1",
+        "question": "**Name the two types of optical fibre bundle used in an endoscope.**\n\n**Go on to discuss whether the optical fibres in either of these bundles require cladding.**",
+        "marks": 4,
+        "think": [
+          "Name both bundles, then give each one's job.",
+          "For each, ask: what goes wrong if light leaks from one fibre into its neighbour?",
+          "If the bundle only carries light, leaking does no harm. If it carries an image, leaking scrambles it."
+        ],
+        "answer_points": [
+          "The bundles are **coherent** and **non-coherent** (incoherent)",
+          "The coherent bundle carries the **image**; the non-coherent bundle carries light in to **illuminate** the area",
+          "The illuminating (non-coherent) bundle needs **no cladding**",
+          "The image (coherent) bundle needs cladding so light does not pass from one fibre to the next, which would **destroy the image**"
+        ],
+        "tip": "\"Transmits light\" on its own earns nothing for the non-coherent bundle. Say it carries light in to illuminate the tissue."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "3fa88acb-e391-4c6b-86a0-36a518aa6e21",
       "277a0c6c-638d-4d2b-b28e-b7cb2a1a97f6",
       "b2c5c8c9-100e-439e-844f-4846f926c8dd"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": ["a0a43ae5-a73a-4153-bff4-7375ddfde135"]
   }
 }

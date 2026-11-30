@@ -29,11 +29,11 @@
         },
         {
           "type": "quick-check",
-          "q": "Internal energy is the total of which two energies of the particles?",
-          "options": ["Kinetic and potential", "Kinetic and chemical", "Thermal and sound"],
+          "q": "A particle in a solid vibrates about a fixed position. Which part of its internal energy comes from that movement?",
+          "options": ["Kinetic energy", "Potential energy", "Chemical energy"],
           "answer": 0,
-          "right": "Right. Add the kinetic energy and the potential energy of every particle.",
-          "wrong": "Not quite. One comes from moving, the other from the forces between the particles."
+          "right": "Right. Energy from moving is kinetic energy. Potential energy comes from the forces between the particles.",
+          "wrong": "Not quite. Which kind of energy does anything have because it moves?"
         }
       ]
     },
@@ -54,7 +54,7 @@
         },
         {
           "type": "paragraph",
-          "text": "A rise in temperature means a rise in the **average kinetic energy** of all the particles. (Supplement) This wording is Supplement on one course; the other courses credit it too."
+          "text": "(Supplement) A rise in temperature means a rise in the **average kinetic energy** of all the particles. This is Supplement on one course, but the other courses credit it too."
         },
         {
           "type": "list",
@@ -109,14 +109,14 @@
             "x": { "label": "Time", "min": 0, "max": 10, "ticks": [0, 2, 4, 6, 8, 10], "unit": "min" },
             "y": { "label": "Temperature" },
             "series": [
-              { "name": "Temperature", "points": [[0, 0.1], [1.5, 0.3], [3, 0.3], [6, 0.7], [8.5, 0.7], [10, 0.9]] }
+              { "name": "Temperature", "points": [[0, 0.1], [0.8, 0.3], [1.8, 0.3], [3.1, 0.7], [9, 0.7], [10, 0.85]] }
             ],
             "bands": [
-              { "from": 0, "to": 1.5, "label": "Solid warms" },
-              { "from": 1.5, "to": 3, "label": "Melting" },
-              { "from": 3, "to": 6, "label": "Liquid warms" },
-              { "from": 6, "to": 8.5, "label": "Boiling" },
-              { "from": 8.5, "to": 10, "label": "Gas warms" }
+              { "from": 0, "to": 0.8, "label": "Solid warms" },
+              { "from": 0.8, "to": 1.8, "label": "Melting" },
+              { "from": 1.8, "to": 3.1, "label": "Liquid warms" },
+              { "from": 3.1, "to": 9, "label": "Boiling" },
+              { "from": 9, "to": 10, "label": "Gas warms" }
             ]
           }
         },
@@ -124,7 +124,9 @@
           "type": "list",
           "items": [
             "On the **sloping** parts, the energy raises the kinetic energy of the particles.",
-            "On the **flat** parts, the energy raises their potential energy. The heater is still on, but the temperature doesn't change."
+            "On the **flat** parts, the energy raises their potential energy. The heater is still on, but the temperature doesn't change.",
+            "Boiling takes much longer than melting: pulling the particles right apart into a gas needs far more energy.",
+            "Cooling runs it backwards. When a substance condenses or freezes, the potential energy of its particles falls, so its internal energy **decreases**."
           ]
         },
         {
@@ -171,15 +173,15 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Exam questions often ask you to describe heating using energy stores. An electric heater in water is the usual example."
+          "text": "Exam questions often ask you to describe heating using energy stores. An electric hob heating a pan of soup is a good example."
         },
         {
           "type": "steps",
           "items": [
-            { "lead": "Supply to element", "text": "Energy is transferred **electrically** from the mains to the heating element." },
-            { "lead": "Element warms", "text": "The **thermal energy store** of the element increases." },
-            { "lead": "Element to water", "text": "Energy is transferred **by heating** to the water." },
-            { "lead": "Water warms", "text": "The **thermal energy store** of the water increases, so its temperature rises." }
+            { "lead": "Supply to hob", "text": "Energy is transferred **electrically** from the mains to the hob's hot plate." },
+            { "lead": "Hot plate warms", "text": "The **thermal energy store** of the hot plate increases." },
+            { "lead": "Hot plate to soup", "text": "Energy is transferred **by heating** through the pan to the soup." },
+            { "lead": "Soup warms", "text": "The **thermal energy store** of the soup increases, so its temperature rises." }
           ]
         },
         {
@@ -188,21 +190,21 @@
         },
         {
           "type": "quick-check",
-          "q": "A fan heater warms the air in a room. Which store increases first?",
-          "options": ["The thermal store of the heating element", "The thermal store of the room's walls", "The chemical store of the mains"],
+          "q": "A bowl of hot soup is left on a table and cools down. Which energy store decreases?",
+          "options": ["The thermal store of the soup", "The chemical store of the soup", "The kinetic store of the table"],
           "answer": 0,
-          "right": "Yes. The element heats up first, then passes energy to the air.",
-          "wrong": "Not quite. Follow the energy from the plug. What does it reach first?"
+          "right": "Yes. Energy is transferred by heating from the soup to the air and the table, so the soup's thermal store goes down.",
+          "wrong": "Not quite. The soup's temperature falls. Which store goes with temperature?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "What is meant by the internal energy of a system?",
-      "a": "The total kinetic energy and potential energy of all the particles that make up the system.",
+      "q": "Beaker A holds 2 kg of water at 50 °C. Beaker B holds 1 kg of water at 50 °C. Explain why the water in A has more internal energy.",
+      "a": "Internal energy is the total kinetic and potential energy of all the particles. A has twice as many particles, each with the same average energy, so its total is greater.",
       "marks": 2,
-      "points": ["Total **kinetic + potential** energy", "Of **all the particles** in the system"]
+      "points": ["Internal energy is the **total** kinetic + potential energy of **all the particles**", "A has **more particles** (same temperature, so the same average kinetic energy)"]
     },
     {
       "q": "Two identical mugs hold the same mass of tea. One is at 30 °C and the other at 70 °C. Which tea has more internal energy? Explain.",
@@ -211,10 +213,10 @@
       "points": ["The tea at **70 °C**", "Its particles have a higher **average kinetic energy** (move faster)"]
     },
     {
-      "q": "A pan of water boils on a hob. The hob stays on, but the thermometer reading stays at 100 °C. Explain where the energy is going.",
-      "a": "The energy increases the potential energy of the particles, pulling them apart as the water turns to steam. Their kinetic energy does not change, so the temperature stays the same.",
-      "marks": 2,
-      "points": ["It raises the **potential energy** of the particles / changes the state", "Kinetic energy is unchanged, so the **temperature is constant**"]
+      "q": "Water at 0 °C freezes into ice at 0 °C. State what happens to the kinetic energy of its particles, their potential energy, and its internal energy.",
+      "a": "The kinetic energy stays the same, because the temperature does not change. The potential energy decreases. So the internal energy decreases.",
+      "marks": 3,
+      "points": ["Kinetic energy **stays the same** (temperature constant)", "Potential energy **decreases**", "Internal energy **decreases**"]
     },
     {
       "q": "State the two things that heating a system can do.",
@@ -342,6 +344,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "38ac1ccd-c458-450d-832a-78dff68182f3",
       "ab072255-4ced-4e4f-a518-e8aedc1316b9",

@@ -3,220 +3,306 @@
   "concept_id": "phys-033",
   "subject": "physics",
   "title": "Atomic number, mass number and isotopes",
-  "key_idea": "The **atomic number** is the number of protons and identifies the element. The **mass number** is protons plus neutrons. **Isotopes** are atoms of the same element with the same number of protons but a different number of neutrons.",
+  "key_idea": "The **atomic number** is the number of protons, and it decides the element. The **mass number** is the number of protons plus neutrons. **Isotopes** are atoms of the same element with different numbers of neutrons.",
   "sections": [
     {
-      "heading": "Atomic number and mass number",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Two numbers" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Two numbers describe the nucleus of an atom. This section covers what they mean and how to find the number of neutrons."
+          "text": "Every nucleus can be summed up by two numbers. One tells you which element the atom is. The other tells you how heavy its nucleus is."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔴", "lead": "Proton:", "text": "in the nucleus. Relative charge +1, relative mass 1." },
+            { "emoji": "⚪", "lead": "Neutron:", "text": "in the nucleus. No charge, relative mass 1." },
+            { "emoji": "🔵", "lead": "Electron:", "text": "around the nucleus. Relative charge −1, a very small mass." }
+          ]
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Atomic number",
-              "meaning": "The number of protons in an atom. Every atom of an element has the same atomic number."
-            },
-            {
-              "term": "Mass number",
-              "meaning": "The total number of protons and neutrons in an atom."
-            }
+            { "term": "Atomic number (Z)", "meaning": "The number of **protons** in the nucleus. Also called the **proton number**." },
+            { "term": "Mass number (A)", "meaning": "The number of **protons plus neutrons** in the nucleus. Also called the **nucleon number**." },
+            { "term": "Nucleon", "meaning": "Any particle in the nucleus: a proton or a neutron." }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "In a neutral atom the number of electrons equals the number of protons.",
-            "The atomic number fixes the charge of the nucleus, so it fixes the element."
+            { "emoji": "🏷️", "lead": "Same element, same protons.", "text": "Every atom of an element has the same atomic number. Change the number of protons and you have a different element." },
+            { "emoji": "⚖️", "lead": "No overall charge.", "text": "In an atom the number of electrons equals the number of protons, so the charges cancel." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which number tells you which element an atom is?",
+          "options": ["The atomic number", "The mass number", "The number of neutrons"],
+          "answer": 0,
+          "right": "Right. The number of protons decides the element.",
+          "wrong": "Not quite. Which particle does every atom of one element have the same number of?"
+        }
+      ]
+    },
+    {
+      "heading": "Reading a nuclear symbol",
+      "stop": { "emoji": "🔤", "word": "Top and bottom" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A nucleus is written as its chemical symbol with two numbers in front. The mass number A goes top left. The atomic number Z goes bottom left."
         },
         {
           "type": "equation",
-          "label": "How a nucleus is written",
-          "formula": "²³⁸₉₂U",
+          "label": "A nucleus of chromium-52",
+          "formula": "⁵²₂₄Cr",
           "arrows": [
-            {
-              "point": "²³⁸",
-              "label": "Mass number: protons + neutrons"
-            },
-            {
-              "point": "₉₂",
-              "label": "Atomic number: protons"
-            }
-          ]
+            { "point": "⁵²", "label": "Mass number A: protons + neutrons" },
+            { "point": "₂₄", "label": "Atomic number Z: protons" },
+            { "point": "Cr", "label": "Chemical symbol: the element" }
+          ],
+          "where": ["The mass number is always the bigger number, on top."]
+        },
+        {
+          "type": "paragraph",
+          "text": "The number in a name like chromium-52 is the mass number. The neutrons are what is left once you take the protons away."
         },
         {
           "type": "equation",
           "label": "Number of neutrons",
-          "formula": "number of neutrons = mass number − atomic number"
+          "formula": "neutrons = A − Z",
+          "arrows": [
+            { "point": "A", "label": "Mass (nucleon) number" },
+            { "point": "Z", "label": "Atomic (proton) number" }
+          ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Read the numbers.",
-              "text": "For ²³⁸₉₂U the mass number is 238 and the atomic number is 92."
-            },
-            {
-              "lead": "Subtract.",
-              "text": "Neutrons = 238 - 92."
-            },
-            {
-              "lead": "Answer.",
-              "text": "Neutrons = 146. There are 92 protons and 92 electrons."
-            }
+            "Read ⁵²₂₄Cr: A = 52 and Z = 24.",
+            "Protons = Z = **24**",
+            "Neutrons = 52 − 24 = **28**",
+            "Electrons in the neutral atom = protons = **24**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the number of neutrons in a uranium nucleus.",
-            "question": "A uranium nucleus has atomic number 92 and mass number {A}. Calculate the number of neutrons in the nucleus.",
+            "alt": "Work out the number of neutrons in a nucleus from its mass number and atomic number, with new numbers each time.",
+            "question": "A nucleus has atomic number {Z} and mass number {A}. Calculate the number of neutrons in it.",
             "variables": [
-              {
-                "id": "A",
-                "min": 233,
-                "max": 238,
-                "step": 1
-              }
+              { "id": "Z", "min": 30, "max": 35, "step": 1 },
+              { "id": "A", "min": 70, "max": 84, "step": 1 }
             ],
-            "answer": {
-              "formula": "A - 92",
-              "decimals": 0
-            },
+            "answer": { "formula": "A - Z", "decimals": 0 },
             "working": [
-              "Neutrons = mass number - atomic number",
-              "Neutrons = {A} - 92",
-              "Neutrons = {answer}"
+              "neutrons = A − Z",
+              "neutrons = {A} − {Z}",
+              "neutrons = {answer}"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Atomic number is the number of protons. Mass number is protons plus neutrons.",
-            "Neutrons = mass number - atomic number.",
-            "A neutral atom has equal numbers of protons and electrons."
+            { "wrong": "Adding the two numbers", "right": "Subtract: neutrons = A − Z" },
+            { "wrong": "Giving the mass number as the neutrons", "right": "The mass number counts protons and neutrons together" },
+            { "wrong": "Reading the small number as the mass", "right": "The bigger number, on top, is the mass number" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Asked what a number in the symbol means, say what it counts: **the number of protons**, or **the number of protons and neutrons**. One mark scheme gave no mark for only naming it the atomic number."
+        },
+        {
+          "type": "quick-check",
+          "q": "How many neutrons are in a nucleus of ⁴⁰₂₀Ca?",
+          "options": ["20", "40", "60"],
+          "answer": 0,
+          "right": "Yes. 40 − 20 = 20 neutrons.",
+          "wrong": "Not quite. Take the bottom number away from the top one."
         }
       ]
     },
     {
       "heading": "Isotopes",
+      "stop": { "emoji": "👯", "word": "Same protons, new neutrons" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Atoms of one element are not all identical. They can differ in the number of neutrons."
+          "text": "Every atom of silicon has 14 protons. But not every silicon atom has the same number of neutrons. An element can have **more than one isotope**."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Isotopes",
-              "meaning": "Atoms of the same element with the same number of protons but different numbers of neutrons."
-            }
+            { "term": "Isotopes", "meaning": "Atoms of the same element with the **same number of protons** but a **different number of neutrons**." }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Silicon-28 and silicon-30 side by side. Both have 14 protons and 14 electrons. Silicon-28 has 14 neutrons and mass number 28. Silicon-30 has 16 neutrons and mass number 30.",
+            "items": ["Silicon-28", "Silicon-30"],
+            "rows": [
+              { "feature": "Symbol", "values": ["²⁸₁₄Si", "³⁰₁₄Si"] },
+              { "feature": "Protons", "values": ["14", "14"] },
+              { "feature": "Neutrons", "values": ["14", "16"] },
+              { "feature": "Electrons in the atom", "values": ["14", "14"] },
+              { "feature": "Mass number", "values": ["28", "30"] }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "Isotopes have the same atomic number but different mass numbers.",
-            "The nucleus of each element has a characteristic positive charge, so isotopes of an element have the same charge.",
-            "Isotopes differ in mass because of their neutrons.",
-            "Carbon-12 has 6 protons and 6 neutrons. Carbon-14 has 6 protons and 8 neutrons.",
-            "Isotopes of one element have the same number of electrons, so they react in the same way."
+            { "emoji": "🟰", "lead": "Same atomic number,", "text": "so they are the same element." },
+            { "emoji": "↕️", "lead": "Different mass number,", "text": "so their nuclei have different masses." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Move the slider to change the number of neutrons in a carbon atom. The protons and electrons stay the same."
+          "text": "Move the slider to add or take away neutrons in a silicon nucleus. Only the mass number changes."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Change the number of neutrons in a carbon nucleus and see the mass number.",
+            "alt": "Change the number of neutrons in a silicon nucleus. The protons stay at 14, so it is still silicon, but the mass number changes.",
             "inputs": [
-              {
-                "id": "n",
-                "label": "Neutrons",
-                "min": 4,
-                "max": 10,
-                "step": 1,
-                "value": 6
-              }
+              { "id": "n", "label": "Neutrons", "min": 12, "max": 18, "step": 1, "value": 14 }
             ],
             "outputs": [
-              {
-                "label": "Protons (atomic number)",
-                "formula": "6",
-                "decimals": 0
-              },
-              {
-                "label": "Electrons in the atom",
-                "formula": "6",
-                "decimals": 0
-              },
-              {
-                "label": "Mass number",
-                "formula": "6 + n",
-                "decimals": 0
-              }
+              { "label": "Protons (atomic number)", "formula": "14", "decimals": 0 },
+              { "label": "Mass number", "formula": "14 + n", "decimals": 0 },
+              { "label": "Electrons in the atom", "formula": "14", "decimals": 0 }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Isotopes have the same number of protons and a different number of neutrons.",
-            "Isotopes have the same atomic number and a different mass number."
-          ]
+          "type": "tip",
+          "text": "Keep the two particles apart: **same number of protons**, **different number of neutrons**. Answers saying \"a different number of protons and neutrons\" have lost the mark, because that says the protons change too."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which pair are isotopes of the same element?",
+          "options": ["²⁰₁₀Ne and ²²₁₀Ne", "⁴⁰₁₉K and ⁴⁰₂₀Ca", "⁶⁴₃₀Zn and ⁶⁴₂₈Ni"],
+          "answer": 0,
+          "right": "Right. Both have 10 protons, so both are neon, but they have 10 and 12 neutrons.",
+          "wrong": "Not quite. Isotopes share the bottom number. Which pair does?"
         }
       ]
     },
     {
-      "heading": "Ions",
+      "heading": "Charge and mass of a nucleus",
+      "stop": { "emoji": "⚖️", "word": "Count to compare" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An atom has no overall charge. It becomes an ion when it gains or loses electrons."
+          "text": "The two numbers also tell you the relative charge and the relative mass of a nucleus."
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "(Supplement) If your IGCSE course has Core and Supplement, this stop is Supplement. Other courses include it in the main topic."
+        },
+        {
+          "type": "rows",
           "items": [
-            "An atom that loses one or more outer electrons becomes a positive ion.",
-            "The number of protons does not change, so there are now more protons than electrons.",
-            "The nucleus is unchanged, so the element stays the same."
+            { "emoji": "➕", "lead": "Relative charge = +Z.", "text": "Each proton is +1 and neutrons have no charge." },
+            { "emoji": "🏋️", "lead": "Relative mass = A.", "text": "Each proton and each neutron has a relative mass of 1." },
+            { "emoji": "🔖", "lead": "A charge for each element.", "text": "The positive charge comes from the protons. Every atom of an element has the same number of protons, so every nucleus of that element has the **same positive charge**." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Losing an electron makes a positive ion.",
-            "Only the electrons change. The nucleus stays the same."
+            "Compare ⁶³₂₉Cu and ⁶⁵₂₉Cu.",
+            "Relative charge: both **+29**, so both are copper.",
+            "Relative mass: **63** and **65**.",
+            "65 − 63 = 2, so ⁶⁵₂₉Cu has **2 more neutrons**."
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Explaining why every nucleus of an element has the same charge, say the charge comes from the **protons** and the number of protons is the same. Writing \"the same number of protons and neutrons\" scores nothing."
+        },
+        {
+          "type": "quick-check",
+          "q": "Nucleus P has relative charge +12 and relative mass 24. Nucleus Q has relative charge +12 and relative mass 26. What is true about Q?",
+          "options": ["It has 2 more neutrons than P", "It has 2 more protons than P", "It is a different element from P"],
+          "answer": 0,
+          "right": "Yes. Same charge means same protons, so the extra mass of 2 is 2 neutrons.",
+          "wrong": "Not quite. The charge is the same. What does that tell you about the protons?"
+        }
+      ]
+    },
+    {
+      "heading": "Atoms that become ions",
+      "stop": { "emoji": "⚡", "word": "Lose or gain electrons" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An atom can lose or gain electrons. It is then an **ion**, with an overall charge. The nucleus doesn't change, so it is still the same element."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⬆️", "lead": "Lose outer electrons:", "text": "more protons than electrons, so a **positive ion**." },
+            { "emoji": "⬇️", "lead": "Gain electrons:", "text": "more electrons than protons, so a **negative ion**." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A potassium atom has 19 protons and 19 electrons.",
+            "It loses 1 outer electron: 19 − 1 = 18 electrons.",
+            "Charge = 19 − 18 = **+1**, so it is K⁺."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An ion has 56 protons and 54 electrons. What is its charge?",
+          "options": ["+2", "−2", "0"],
+          "answer": 0,
+          "right": "Right. Two more protons than electrons gives +2.",
+          "wrong": "Not quite. Are there more positive or more negative particles, and by how many?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A gold atom is written ¹⁹⁷₇₉Au. How many protons, neutrons and electrons does it have?",
-      "a": "Protons: 79. Neutrons: 197 - 79 = 118. Electrons: 79.",
-      "marks": 3
+      "q": "A potassium nucleus is written ³⁹₁₉K. State the numbers of protons, neutrons and electrons in a neutral atom of potassium-39.",
+      "a": "Protons: 19. Neutrons: 39 − 19 = 20. Electrons: 19.",
+      "marks": 3,
+      "points": ["**19** protons", "39 − 19 = **20** neutrons", "**19** electrons"]
     },
     {
-      "q": "State what is the same and what is different in two isotopes of an element.",
-      "a": "They have the same number of protons (the same atomic number). They have a different number of neutrons (a different mass number).",
-      "marks": 2
+      "q": "Explain why ³⁶₁₈Ar and ⁴⁰₁₈Ar are both argon, even though their mass numbers are different.",
+      "a": "Both have 18 protons (the same atomic number), and the number of protons decides the element. They differ only in their number of neutrons: 18 and 22.",
+      "marks": 2,
+      "points": ["Both have **18 protons** / the same atomic number, which decides the element", "They differ only in the number of **neutrons**"]
     },
     {
-      "q": "What happens to an atom when it becomes a positive ion?",
-      "a": "It loses one or more outer electrons.",
-      "marks": 1
+      "q": "A bromine (Br) nucleus has 35 protons and 46 neutrons. Write its nuclear symbol.",
+      "a": "Mass number = 35 + 46 = 81, so the symbol is ⁸¹₃₅Br.",
+      "marks": 2,
+      "points": ["Mass number = 35 + 46 = **81**", "**⁸¹₃₅Br**, with 81 top left and 35 bottom left"]
+    },
+    {
+      "q": "State the relative charge and the relative mass of a ¹⁰⁷₄₇Ag nucleus.",
+      "a": "Relative charge +47, because it has 47 protons. Relative mass 107, because it has 107 nucleons.",
+      "marks": 2,
+      "points": ["Relative charge **+47**", "Relative mass **107**"]
+    },
+    {
+      "q": "A calcium atom has 20 protons. It loses two outer electrons. How many electrons does the ion have, and what is its charge?",
+      "a": "20 − 2 = 18 electrons. It has two more protons than electrons, so its charge is +2 (Ca²⁺).",
+      "marks": 2,
+      "points": ["**18** electrons", "Charge **+2**"]
     }
   ],
   "boards": {
@@ -225,132 +311,97 @@
       "worked_example": {
         "exemplar_id": "9a1e7744-b2a7-4dbe-bdb2-6b17ca3226cd",
         "source": "AQA jun 2018, Paper 1 (F), Q05.1",
-        "question": "Americium-241 (²⁴¹₉₅Am) is an isotope of americium.\n\nIsotope A has mass number 243 and atomic number 95.\nIsotope B has mass number 243 and atomic number 94.\nIsotope C has mass number 242 and atomic number 95.\n\nWhich of these isotopes is not an isotope of americium?\n\nGive a reason for your answer.",
+        "question": "Americium-241 (²⁴¹₉₅Am) is an isotope of americium.\n\nTable 1 gives three more isotopes.\n\nIsotope A: mass number 243, atomic number 95\nIsotope B: mass number 243, atomic number 94\nIsotope C: mass number 242, atomic number 95\n\n**Which of the isotopes given in Table 1 is not an isotope of americium?**\n\nGive a reason for your answer.",
         "marks": 2,
+        "think": [
+          "Isotopes of one element all have the same atomic number.",
+          "Americium's atomic number is the bottom number in its symbol: 95.",
+          "Find the one whose atomic number is not 95."
+        ],
         "answer_points": [
-          "B.",
+          "B",
           "Americium has an atomic number of 95, and B has an atomic number of 94."
         ],
-        "tip": "The reason scores only if B is chosen. Proton number is accepted for atomic number."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The number in an isotope's name is its mass number. Carbon-14 is the isotope of carbon with mass number 14.",
-                "The atomic number gives the element and the **relative charge** of the nucleus, because each proton has a relative charge of +1 and neutrons have none.",
-                "The mass number gives the **relative mass** of the nucleus, because protons and neutrons each have a relative mass of 1.",
-                "²⁹₁₅P and ³²₁₅P are both phosphorus, and both nuclei have a relative charge of +15. Their relative masses are 29 and 32, so ³²₁₅P has 3 more neutrons."
-              ]
-            }
-          ]
-        }
-      ]
+        "tip": "The reason scores only if you chose B. Proton number is accepted in place of atomic number."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 6.3", "EDEX 6.4"],
       "worked_example": {
         "exemplar_id": "bb71e86b-1eb5-4ca5-960a-e18addb89362",
         "source": "EDEXCEL jun 2019, Paper 1 (H), Q3(a)",
-        "question": "Carbon-13 and carbon-14 are isotopes of carbon.\n\nNuclei of carbon-13 and carbon-14 can be represented by the symbols ¹³₆C and ¹⁴₆C.\n\nComplete a table for an atom of carbon-13 and an atom of carbon-14 giving the number of neutrons in the nucleus and the number of electrons in orbit around the nucleus.",
+        "question": "Carbon-13 and carbon-14 are isotopes of carbon.\n\nNuclei of carbon-13 and carbon-14 can be represented by the symbols ¹³₆C and ¹⁴₆C.\n\n**Complete the table for an atom of carbon-13 and an atom of carbon-14.** Give the number of neutrons in the nucleus and the number of electrons in orbit around the nucleus.",
         "marks": 2,
-        "answer_points": [
-          "Carbon-13: 7 neutrons and 6 electrons.",
-          "Carbon-14: 8 neutrons and 6 electrons."
+        "think": [
+          "Neutrons = top number − bottom number.",
+          "In a neutral atom, electrons = protons = the bottom number."
         ],
-        "tip": "One mark for each column, so both numbers in the column must be right."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Nucleon",
-                  "meaning": "A proton or a neutron, the particles found in the nucleus."
-                },
-                {
-                  "term": "Proton number",
-                  "meaning": "Another name for the atomic number, the number of protons."
-                },
-                {
-                  "term": "Nucleon number",
-                  "meaning": "Another name for the mass number, the total number of protons and neutrons."
-                }
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Neutrons: carbon-13 has 7, carbon-14 has 8.",
+          "Electrons: carbon-13 has 6, carbon-14 has 6."
+        ],
+        "tip": "One mark for each column, and both numbers in a column must be right to get it."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR P6.1a", "OCR P6.1b", "OCR P6.1c"],
       "worked_example": {
-        "exemplar_id": "7f8c72c0-a02d-4629-be56-ef989267864e",
-        "source": "OCR jun 2025, Paper 2, Q18(a)",
-        "question": "The carbon-14 atom has 6 protons and 8 neutrons in its nucleus.\n\nCarbon-12 is a different isotope of carbon.\n\nState one similarity and one difference between an atom of carbon-14 and an atom of carbon-12.",
+        "exemplar_id": "44aea3d0-d8c7-4ce3-9d0a-a3f7427cc1d4",
+        "source": "OCR jun 2022, Paper 2, Q22(b)",
+        "question": "The table shows some information for two different isotopes of phosphorus, labelled A and B.\n\nIsotope A: relative charge +15, relative mass 29\nIsotope B: relative charge +15, relative mass 32\n\n**Complete the sentences below to describe the nucleus of isotope A and the nucleus of isotope B.** Use phrases from the list: less than B, more than B, the same as B.\n\nThe number of protons in the nucleus of A is ______.\n\nThe number of neutrons in the nucleus of A is ______.",
         "marks": 2,
-        "answer_points": [
-          "Similarity: the same number of protons (the same number of electrons or the same atomic number is also allowed).",
-          "Difference: a different number of neutrons (a different mass number is also allowed)."
+        "think": [
+          "The relative charge counts the protons. Both are +15.",
+          "The relative mass counts protons plus neutrons. A's is smaller.",
+          "Same protons and less mass means fewer neutrons."
         ],
-        "tip": "Carbon-12 has 6 protons and 6 neutrons. Say which particle is the same and which is different."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The number in an isotope's name is its mass number. Carbon-14 is the isotope of carbon with mass number 14.",
-                "The atomic number gives the element and the **relative charge** of the nucleus, because each proton has a relative charge of +1 and neutrons have none.",
-                "The mass number gives the **relative mass** of the nucleus, because protons and neutrons each have a relative mass of 1.",
-                "²⁹₁₅P and ³²₁₅P are both phosphorus, and both nuclei have a relative charge of +15. Their relative masses are 29 and 32, so ³²₁₅P has 3 more neutrons."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Protons: the same as B.",
+          "Neutrons: less than B."
+        ],
+        "tip": "Read charge as protons and mass as nucleons, then compare."
+      }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 5.1.1.2",
-        "CAIE 5.1.2.3",
-        "CAIE 5.1.2.4",
-        "CAIE 5.1.2.5",
-        "CAIE 5.1.2.8S",
-        "CAIE 5.1.2.7S",
-        "CAIE 5.2.3.3S"
-      ],
+      "spec_codes": ["CAIE 5.1.1.2", "CAIE 5.1.2.3", "CAIE 5.1.2.4", "CAIE 5.1.2.5", "CAIE 5.1.2.8S", "CAIE 5.1.2.7S", "CAIE 5.2.3.3S"],
       "worked_example": {
-        "exemplar_id": "673ead8d-606b-4497-b560-e74e2ea0556a",
-        "source": "CAMBRIDGE nov 2023, Paper 42, Q8(a)",
-        "question": "The isotope uranium-235 is represented by ²³⁵₉₂U.\n\nState what the numbers 92 and 235 represent in this symbol.",
+        "exemplar_id": "e15665d2-47a6-4d34-87d1-95c831634d80",
+        "source": "CAMBRIDGE nov 2024, Paper 41, Q8(b)",
+        "question": "The nuclide notation for the radioactive isotope carbon-14 is ¹⁴₆C.\n\n**Describe how the composition of a neutral atom of carbon-14 is different from the composition of a neutral atom of nitrogen-14 (¹⁴₇N).**",
         "marks": 2,
+        "think": [
+          "Protons: carbon has 6, nitrogen has 7. Neutral atoms have as many electrons as protons.",
+          "Neutrons: carbon 14 − 6 = 8, nitrogen 14 − 7 = 7.",
+          "Say which has more of each."
+        ],
         "answer_points": [
-          "92 is the proton number (the number of protons in the nucleus).",
-          "235 is the nucleon number (the number of protons and neutrons in the nucleus)."
+          "Carbon-14 has one more neutron (nitrogen-14 has one fewer).",
+          "Carbon-14 has one fewer proton, or one fewer electron (nitrogen-14 has one more)."
         ]
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Why some isotopes are radioactive",
+          "stop": { "emoji": "☢️", "word": "Too many neutrons" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "(Supplement) Some isotopes of an element are stable. Others are radioactive: their nucleus is unstable and decays."
+            },
+            {
+              "type": "rows",
               "items": [
-                "An atom that gains one or more electrons becomes a negative ion.",
-                "(Supplement) The relative mass of a nucleus is equal to its nucleon number, because protons and neutrons each have a relative mass of 1.",
-                "The proton number is another name for the atomic number. The nucleon number is another name for the mass number.",
-                "(Supplement) The relative charge on a nucleus equals its proton number, because neutrons have no charge.",
-                "(Supplement) An isotope can be radioactive if its nucleus has too many neutrons or is too heavy."
+                { "emoji": "➕", "lead": "Too many neutrons.", "text": "An isotope with more neutrons than the stable isotopes of its element is often radioactive. Its decay reduces the number of neutrons." },
+                { "emoji": "🏋️", "lead": "Too heavy.", "text": "A very heavy nucleus, with a large nucleon number, is also unstable." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Potassium-39 is stable. Potassium-40 is radioactive. Suggest why.",
+              "options": ["Potassium-40 has an extra neutron", "Potassium-40 has an extra proton", "Potassium-40 has an extra electron"],
+              "answer": 0,
+              "right": "Right. Same protons, one more neutron: an excess of neutrons makes the nucleus unstable.",
+              "wrong": "Not quite. Both are potassium. What can be different between isotopes?"
             }
           ]
         }
@@ -359,34 +410,26 @@
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 7.3", "IGCSE 7.2"],
       "worked_example": {
-        "exemplar_id": "4b4b1306-4315-4f61-a2d2-31995ef648ac",
-        "source": "EDEXCEL jun 2025, Paper 2 (PR), Q2(a)",
-        "question": "Uranium-239 is an isotope of the element uranium.\n\nState what is meant by the term isotopes.",
+        "exemplar_id": "1b4ef9cd-a1d2-4dae-95d0-ffc1f1ba0a45",
+        "source": "EDEXCEL nov 2020, Paper 1 (P), Q10(a)(i)",
+        "question": "Technetium-98 and technetium-99 are isotopes of the element technetium.\n\n**Describe the difference between the nuclei of technetium-98 and technetium-99.**",
         "marks": 2,
+        "think": [
+          "They are isotopes, so the protons are the same.",
+          "The mass numbers are 98 and 99. What makes up the difference?"
+        ],
         "answer_points": [
-          "Nuclei with the same number of protons.",
-          "Nuclei with a different number of neutrons."
-        ]
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "The proton number is another name for the atomic number. The nucleon number is another name for the mass number."
-            }
-          ]
-        }
-      ]
+          "They have a different number of neutrons.",
+          "Technetium-99 has 1 more neutron."
+        ],
+        "tip": "Saying the number of protons is different loses the marks."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "4214a5da-b95b-420c-a248-d29d6aa0384c",
       "acd7d4d4-03e3-4a81-99e3-435d86d8e979",
@@ -405,12 +448,9 @@
     "exemplar_ids": [
       "9a1e7744-b2a7-4dbe-bdb2-6b17ca3226cd",
       "bb71e86b-1eb5-4ca5-960a-e18addb89362",
-      "7f8c72c0-a02d-4629-be56-ef989267864e",
-      "803cf3fb-7b3c-4005-9965-4bbd4765e4df",
-      "8afedb73-a551-4a93-bf08-917edcb6c784",
-      "7b6ff230-baf9-4946-8e40-8f3069de4c70",
-      "673ead8d-606b-4497-b560-e74e2ea0556a",
-      "4b4b1306-4315-4f61-a2d2-31995ef648ac"
+      "44aea3d0-d8c7-4ce3-9d0a-a3f7427cc1d4",
+      "e15665d2-47a6-4d34-87d1-95c831634d80",
+      "1b4ef9cd-a1d2-4dae-95d0-ffc1f1ba0a45"
     ]
   }
 }

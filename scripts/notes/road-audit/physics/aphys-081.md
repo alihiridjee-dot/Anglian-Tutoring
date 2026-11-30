@@ -10,3 +10,14 @@
 - **Misplaced**: the hydrogen–helium abundance (AQA only) and dark energy with its share of the Universe (OCR only) sit in the shared section.
 - **Hard for a beginner**: no stops, no analogy, Mpc never defined, no picture of Hubble's law, three dense lists.
 - **Road format**: key-points, "Detail this course asks for" headings, no worked examples, no quick checks; all replaced.
+
+## Check
+
+- Every audit line is fixed in the note: emitted λ named, CMB origin trail, H₀ method and v–d graph, conversion worked, blueshift and Δλ ∝ λ, binary half-spread, AQA and OCR detail in their extras.
+- Age worked example rounded H₀ to 2.17 × 10⁻¹⁸ partway; now kept unrounded and t is worked as 3.09 × 10²² ÷ 6.7 × 10⁴.
+- Age practice could land on H₀ = 65, 68, 70 and 75, the values the pack's questions and schemes use (70 gives the pack's 4.4 × 10¹⁷ s); range moved to 62.5–77.5 in steps of 3.
+- Redshift-to-distance practice reached z = 0.040 (179 Mpc, beside a pack quasar's 178 Mpc); top of range now 0.038.
+- Check 3 asked exactly what the redshift-to-distance practice asks, with a value the practice can draw; replaced with an SI-unit distance from z and H₀ in s⁻¹.
+- OCR worked example: "486.1 nm on Earth" read as the observed line; now says it is the laboratory source.
+- Dark matter sat in the Big Bang evidence list as if it were evidence; marked as a separate puzzle.
+- Checked: Doppler and binary sums, figure gradient 6.03 ÷ 90 = 67, slider 980.95 ÷ H, both practices at both ends, all four worked examples against their schemes, tips, no course name shown.
