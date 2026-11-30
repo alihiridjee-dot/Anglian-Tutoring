@@ -507,6 +507,42 @@ export interface ChromatogramDiagram {
   peaks: { name: string; t: number; area: number }[];
 }
 
+/**
+ * An NMR spectrum drawn from its peaks, on a δ scale that runs from `max` on
+ * the left to 0 on the right. `formula` is the molecule written in parts
+ * ("CH₃", "CH₂", "OH"); a part that gives a peak names it by `peak`, its
+ * index. Tap a peak or a part to see why it sits where it does. For ¹H, a
+ * peak's area is the H atoms in its parts and its splitting is the n + 1 rule
+ * on the H atoms in its `next` parts, so the drawing, the words and the
+ * formula can't disagree (noteMaths). A ¹H peak with `swap` (O–H, N–H) can be
+ * shaken out with D₂O.
+ */
+export interface NmrDiagram {
+  kind: "nmr";
+  alt: string;
+  title: string;
+  nucleus: "1H" | "13C";
+  /** The left-hand end of the δ scale, in ppm. */
+  max: number;
+  formula: { text: string; peak?: number }[];
+  peaks: NmrPeak[];
+  /** Draw the TMS line at δ 0. */
+  tms?: boolean;
+}
+
+export interface NmrPeak {
+  /** δ in ppm. */
+  shift: number;
+  /** Why it sits there, as a sentence: "Next to the O, so further left." */
+  why: string;
+  /** ¹H: the formula parts on the neighbouring carbons. Their H atoms split this peak. */
+  next?: number[];
+  /** ¹H: why a peak with H next door is still one line: "O–H protons don't split." */
+  alone?: string;
+  /** ¹H: an O–H or N–H proton, which D₂O swaps for D. */
+  swap?: boolean;
+}
+
 /** A looping animation from the app's own set, with an optional sentence beside it. */
 export interface AnimationDiagram {
   kind: "animation";
@@ -526,6 +562,7 @@ export interface TrailDiagram {
 export type NoteDiagram =
   | TlcDiagram
   | ChromatogramDiagram
+  | NmrDiagram
   | AnimationDiagram
   | TrailDiagram
   | FigureDiagram
@@ -869,7 +906,7 @@ const isRow = (r: EmojiRow) => isStr(r?.emoji) && isStr(r?.lead) && isStr(r?.tex
 
 function checkDiagram(d: NoteDiagram, at: string, errs: string[]) {
   if (!isStr(d?.alt)) errs.push(`${at}: needs alt text`);
-  // tlc and chromatogram numbers are held to noteMaths.ts; here, only their shape.
+  // tlc, chromatogram and nmr numbers are held to noteMaths.ts; here, only their shape.
   if (d?.kind === "tlc") {
     if (!isStr(d.title)) errs.push(`${at}: tlc needs a title`);
     if (!["run", "measure"].includes(d.mode)) errs.push(`${at}: tlc mode must be run or measure`);
@@ -896,6 +933,33 @@ function checkDiagram(d: NoteDiagram, at: string, errs: string[]) {
       !d.peaks.every((p) => isStr(p?.name) && Number.isFinite(p.t) && Number.isFinite(p.area))
     )
       errs.push(`${at}: chromatogram needs 2–5 peaks, each a name, t and area`);
+  } else if (d?.kind === "nmr") {
+    if (!isStr(d.title)) errs.push(`${at}: nmr needs a title`);
+    if (d.nucleus !== "1H" && d.nucleus !== "13C")
+      errs.push(`${at}: nmr nucleus must be 1H or 13C`);
+    if (!Number.isFinite(d.max)) errs.push(`${at}: nmr needs max, the left end of the δ scale`);
+    if (d.tms != null && typeof d.tms !== "boolean")
+      errs.push(`${at}: nmr tms must be true or false`);
+    if (
+      !Array.isArray(d.formula) ||
+      d.formula.length < 1 ||
+      !d.formula.every((p) => isStr(p?.text) && (p.peak == null || Number.isInteger(p.peak)))
+    )
+      errs.push(`${at}: nmr needs a formula, each part a text and an optional peak index`);
+    if (
+      !Array.isArray(d.peaks) ||
+      d.peaks.length < 1 ||
+      d.peaks.length > 8 ||
+      !d.peaks.every(
+        (p) =>
+          Number.isFinite(p?.shift) &&
+          isStr(p.why) &&
+          (p.next == null || (Array.isArray(p.next) && p.next.every(Number.isInteger))) &&
+          (p.alone == null || isStr(p.alone)) &&
+          (p.swap == null || typeof p.swap === "boolean"),
+      )
+    )
+      errs.push(`${at}: nmr needs 1–8 peaks, each a shift and a why`);
   } else if (d?.kind === "animation") {
     if (!(NOTE_ANIMATIONS as readonly string[]).includes(d.animation))
       errs.push(`${at}: animation must be one of ${NOTE_ANIMATIONS.join(", ")}`);

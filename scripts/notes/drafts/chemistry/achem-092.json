@@ -3,194 +3,489 @@
   "concept_id": "achem-092",
   "subject": "chemistry",
   "title": "NMR spectroscopy",
-  "key_idea": "NMR gives one peak per environment of ¹³C or ¹H atoms. Chemical shift shows the type of environment, peak area the number of protons, and splitting the neighbours.",
+  "key_idea": "NMR shows where the carbon and hydrogen atoms sit in a molecule. Each environment gives one peak. Its shift says what the atom is near, and in a ¹H spectrum its area counts the protons and its splitting counts the protons next door.",
   "sections": [
     {
-      "heading": "What NMR shows",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Nuclear magnetic resonance (NMR) spectroscopy tells you about the carbon and hydrogen atoms in a molecule. This section covers the ideas shared by carbon-13 and proton NMR."
+          "text": "You've made a new organic compound. What is it? Mass spectrometry gives its M_r and infrared spectroscopy shows its bonds. **NMR spectroscopy** shows how its carbon and hydrogen atoms are arranged. Chemists use the three together to confirm a structure."
         },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How NMR works: the sample sits in a strong magnet, it absorbs radio waves, and the machine draws a spectrum with one peak for each environment.",
+            "stops": [
+              { "emoji": "🧲", "label": "Magnet", "word": "Nuclei line up" },
+              { "emoji": "📻", "label": "Radio waves", "word": "Absorbed" },
+              { "emoji": "📈", "label": "Spectrum", "word": "A peak per environment" }
+            ]
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            "Nuclei of **¹H** and **¹³C** act like tiny magnets. Ordinary ¹²C doesn't, so it gives no signal.",
+            "In a strong magnetic field, these nuclei absorb **radio waves**.",
+            "The exact frequency a nucleus absorbs depends on the atoms around it: its **environment**. So each environment gives a peak of its own."
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Environment",
-              "meaning": "The set of atoms of one element in the same position in the molecule, with the same surroundings. Atoms in the same environment give one peak."
+              "meaning": "A set of atoms of one element with exactly the same surroundings in the molecule. Each environment gives one peak."
             },
             {
               "term": "Chemical shift, δ",
-              "meaning": "The position of a peak on the scale, in parts per million (ppm), measured from the TMS peak."
+              "meaning": "Where a peak sits on the scale, in parts per million (ppm), measured from a standard set at δ = 0."
             },
             {
-              "term": "TMS",
-              "meaning": "Tetramethylsilane, (CH₃)₄Si, the standard that sets δ = 0."
+              "term": "¹³C NMR",
+              "meaning": "Looks at the carbon atoms. Only the ¹³C atoms show up, about 1% of all carbon, and that's enough."
+            },
+            {
+              "term": "¹H NMR, or proton NMR",
+              "meaning": "Looks at the hydrogen atoms. A ¹H nucleus is a single proton, which is where the name comes from."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "Which nuclei does NMR look at in this topic?",
+          "options": ["¹²C and ¹H", "¹³C and ¹H", "¹⁶O and ¹H"],
+          "answer": 1,
+          "right": "Right. ¹³C and ¹H nuclei act like tiny magnets. ¹²C and ¹⁶O don't, so they give no signal.",
+          "wrong": "Not quite. Ordinary carbon, ¹²C, gives no signal at all."
+        }
+      ]
+    },
+    {
+      "heading": "Counting environments",
+      "stop": { "emoji": "👯", "word": "Spot the twins" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every NMR question starts here: how many environments are there? Atoms are in the same environment when they have exactly the same surroundings. Symmetry is the giveaway."
+        },
+        {
+          "type": "steps",
           "items": [
-            "Nuclei with an odd mass number, such as ¹H and ¹³C, behave like tiny magnets.",
-            "In a strong magnetic field, they absorb radio waves of a particular frequency.",
-            "The frequency depends on the **environment** of the nucleus, as the nearby atoms shield it. This is the chemical shift.",
-            "Atoms bonded to electronegative atoms or to C=O have a larger shift."
+            {
+              "lead": "Draw it",
+              "text": "Write out the full structure, with every C and every H."
+            },
+            {
+              "lead": "Find the symmetry",
+              "text": "Look for a mirror line through the molecule. Atoms that swap places across it are in the **same environment**.",
+              "why": "Matching atoms have exactly the same surroundings, so they absorb at exactly the same shift and share one peak."
+            },
+            {
+              "lead": "Group the H atoms",
+              "text": "The H atoms on one carbon are usually one environment. So are matching CH₃ groups on the same carbon."
+            },
+            {
+              "lead": "Count",
+              "text": "Count carbon environments for ¹³C and proton environments for ¹H. An O–H or N–H proton is an environment of its own."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Each peak is one environment. More electronegative neighbours give a larger δ.",
-            "Symmetry in a molecule reduces the number of peaks."
+            {
+              "emoji": "🪞",
+              "lead": "Propan-2-ol, (CH₃)₂CHOH:",
+              "text": "a mirror line runs through the middle carbon, so the two CH₃ groups match. **2** carbon and **3** proton environments."
+            },
+            {
+              "emoji": "➡️",
+              "lead": "Propan-1-ol, CH₃CH₂CH₂OH:",
+              "text": "no symmetry. **3** carbon and **4** proton environments."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "Butanone, CH₃COCH₂CH₃:",
+              "text": "it looks symmetrical, but one CH₃ is joined to the C=O and the other isn't. **4** carbon environments."
+            }
           ]
+        },
+        { "type": "subheading", "text": "Benzene rings" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Chlorobenzene",
+            "alt": "The skeletal formula of chlorobenzene: a benzene ring with a Cl atom on one carbon.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "Clc1ccccc1",
+              "atoms": [
+                { "symbol": "Cl", "at": [29.44486372867092, 0], "h": 0, "charge": 0 },
+                { "symbol": "C", "at": [0, 17.000000000000004], "h": 0, "charge": 0 },
+                {
+                  "symbol": "C",
+                  "at": [-29.444863728670896, -3.774758283725533e-14],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [-58.889727457341834, 16.99999999999994],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [-58.88972745734186, 50.999999999999964],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [-29.444863728670985, 67.99999999999996],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [-3.852566450400625e-14, 50.99999999999999],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                { "atoms": [0, 1], "order": 1, "wedge": null },
+                { "atoms": [1, 2], "order": 2, "wedge": null },
+                { "atoms": [2, 3], "order": 1, "wedge": null },
+                { "atoms": [3, 4], "order": 2, "wedge": null },
+                { "atoms": [4, 5], "order": 1, "wedge": null },
+                { "atoms": [5, 6], "order": 2, "wedge": null },
+                { "atoms": [1, 6], "order": 1, "wedge": null }
+              ],
+              "rings": [[1, 2, 3, 4, 5, 6]]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "In chlorobenzene a mirror line runs through the Cl and the carbon opposite it. The two carbons next to the Cl match, and so do the next two. So the six ring carbons make **4** environments."
+        },
+        {
+          "type": "paragraph",
+          "text": "Put a second Cl opposite the first, in 1,4-dichlorobenzene, and there is more symmetry still. Now the ring has just **2** carbon environments."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Counting every carbon as a peak",
+              "right": "Count environments: matching atoms share one peak"
+            },
+            {
+              "wrong": "Skipping the C=O carbon because it has no H",
+              "right": "Every carbon environment gives a ¹³C peak"
+            },
+            {
+              "wrong": "Pairing up the two ends of butanone",
+              "right": "Check what each end is joined to first"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "How many carbon environments does pentan-3-one, CH₃CH₂COCH₂CH₃, have?",
+          "options": ["2", "3", "5"],
+          "answer": 1,
+          "right": "Right. A mirror line runs through the C=O. The two CH₃ groups match, the two CH₂ groups match, and the C=O is on its own.",
+          "wrong": "Not quite. Look for a mirror line through the middle carbon."
         }
       ]
     },
     {
       "heading": "Carbon-13 NMR",
+      "stop": { "emoji": "🦴", "word": "One line per carbon" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Carbon-13 NMR shows the carbon atoms in a molecule. The spectra are simple because each environment gives a single peak."
+          "text": "Every spectrum, ¹³C or ¹H, is drawn on the **chemical shift** scale, δ, in ppm. It runs backwards: δ = 0 is on the right, and shifts get bigger to the left."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "0️⃣",
+              "lead": "TMS sets zero.",
+              "text": "A little **tetramethylsilane**, Si(CH₃)₄, is added to the sample as the **standard**. Its peak is δ = 0, and every other shift is measured from it."
+            },
+            {
+              "emoji": "⬅️",
+              "lead": "Electronegative atoms pull peaks left.",
+              "text": "An O, N, Cl or Br nearby, or a C=O, pulls electron density away from a nucleus. It is less **shielded**, so its peak moves to a higher δ."
+            },
+            {
+              "emoji": "📒",
+              "lead": "The data sheet gives you the ranges.",
+              "text": "You don't learn exact numbers. You learn to match a shift to the kind of atom that gives it."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Reading a ¹³C spectrum" },
+        {
+          "type": "paragraph",
+          "text": "A ¹³C spectrum shows one line for each carbon environment. Count the lines, then read each shift. Tap the peaks of methyl propanoate, an ester."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "nmr",
+            "title": "Tap a peak: methyl propanoate",
+            "alt": "The ¹³C NMR spectrum of methyl propanoate, CH₃CH₂COOCH₃, from δ 200 to 0. Four single lines, at δ 175, 52, 27 and 9 ppm.",
+            "nucleus": "13C",
+            "max": 200,
+            "formula": [
+              { "text": "CH₃", "peak": 3 },
+              { "text": "CH₂", "peak": 2 },
+              { "text": "COO", "peak": 0 },
+              { "text": "CH₃", "peak": 1 }
+            ],
+            "peaks": [
+              {
+                "shift": 175,
+                "why": "The C=O carbon of an ester. C=O carbons sit furthest to the left."
+              },
+              {
+                "shift": 52,
+                "why": "This carbon is bonded to an O, which pulls it left into the C–O range."
+              },
+              {
+                "shift": 27,
+                "why": "An alkyl carbon, but next to the C=O, which moves it a little left."
+              },
+              {
+                "shift": 9,
+                "why": "An alkyl carbon with no O or C=O next to it, so it sits furthest right."
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⛓️", "lead": "About δ 0–50:", "text": "an alkyl carbon, **C–C**." },
+            {
+              "emoji": "🫧",
+              "lead": "About δ 50–90:",
+              "text": "a carbon bonded to an O, **C–O**, as in alcohols, ethers and esters."
+            },
+            {
+              "emoji": "✌️",
+              "lead": "About δ 100–160:",
+              "text": "a **C=C** carbon, in an alkene or a benzene ring."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "About δ 160–220:",
+              "text": "a **C=O** carbon: 160–185 in acids and esters, 190–220 in aldehydes and ketones."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Carbons bonded to Cl, Br or N land between about 20 and 70. Your data sheet has the exact ranges, and the exam gives it to you."
         },
         {
           "type": "list",
           "items": [
-            "The number of peaks equals the number of **different carbon environments**.",
-            "Each peak's position shows the type of carbon.",
-            "In ¹³C spectra the peaks are single lines (the spectra are proton decoupled), and they give no splitting information.",
-            "Spectra are simpler than ¹H spectra, since there are fewer peaks."
+            "Each carbon environment gives **one single line**. The spectra are run so that H atoms don't split the carbon peaks: they are **proton decoupled**.",
+            "No splitting, and a wide scale, about 0 to 220, so peaks rarely overlap. That's why ¹³C spectra are **simpler** than ¹H spectra.",
+            "Peak heights don't tell you how many carbons there are. Only the **number** of peaks and **where** they are matter."
           ]
         },
         {
-          "type": "table",
-          "columns": [
-            "Carbon type",
-            "δ / ppm"
-          ],
-          "rows": [
-            [
-              "C–C (alkyl)",
-              "5–40"
-            ],
-            [
-              "C–Cl, C–Br, C–N",
-              "20–65"
-            ],
-            [
-              "C–O (alcohols, ethers, esters)",
-              "50–90"
-            ],
-            [
-              "C=C",
-              "90–150"
-            ],
-            [
-              "Benzene ring carbons",
-              "110–160"
-            ],
-            [
-              "C=O in acids and esters",
-              "160–185"
-            ],
-            [
-              "C=O in aldehydes and ketones",
-              "190–220"
-            ]
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Propan-2-ol has three carbon atoms but only two peaks. The two CH₃ carbons are in identical environments, so they share one peak. Propan-1-ol has three carbon environments and so three peaks."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Count the peaks to find the number of carbon environments.",
-            "Use δ to say what type each carbon is."
-          ]
+          "type": "quick-check",
+          "q": "A compound C₃H₆O has two peaks in its ¹³C spectrum, one at δ 206. Which compound is it?",
+          "options": ["Propanal, CH₃CH₂CHO", "Propanone, CH₃COCH₃", "Prop-2-en-1-ol, CH₂=CHCH₂OH"],
+          "answer": 1,
+          "right": "Right. Its two CH₃ carbons match, so it has two environments, and δ 206 is the C=O of a ketone.",
+          "wrong": "Not quite. Count the carbon environments in each one first."
         }
       ]
     },
     {
       "heading": "Proton NMR",
+      "stop": { "emoji": "🔦", "word": "Shift and area" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Proton (¹H) NMR gives three pieces of evidence for each environment: its shift, its area and its splitting."
+          "text": "A high-resolution ¹H spectrum gives three clues about each proton environment: where its peak is, how big it is, and how many lines it splits into. Tap each peak of ethanol to see all three."
         },
         {
-          "type": "subheading",
-          "text": "Chemical shift"
-        },
-        {
-          "type": "table",
-          "columns": [
-            "Proton type",
-            "δ / ppm"
-          ],
-          "rows": [
-            [
-              "R–CH₃",
-              "0.7–1.2"
+          "type": "diagram",
+          "diagram": {
+            "kind": "nmr",
+            "title": "Tap a peak: ethanol",
+            "alt": "The ¹H NMR spectrum of ethanol, CH₃CH₂OH, from δ 6 to 0, with TMS at 0. A triplet at δ 1.2 with area 3, a singlet at δ 2.6 with area 1, and a quartet at δ 3.7 with area 2.",
+            "nucleus": "1H",
+            "max": 6,
+            "tms": true,
+            "formula": [
+              { "text": "CH₃", "peak": 0 },
+              { "text": "CH₂", "peak": 1 },
+              { "text": "OH", "peak": 2 }
             ],
-            [
-              "R–CH₂–R",
-              "1.2–1.4"
-            ],
-            [
-              "CH₃–C=O or CH₂–C=O",
-              "2.1–2.6"
-            ],
-            [
-              "R–O–CH₂ or CH₂–OH",
-              "3.3–4.3"
-            ],
-            [
-              "C=C–H",
-              "4.5–6.0"
-            ],
-            [
-              "Aromatic H",
-              "6.0–9.0"
-            ],
-            [
-              "Aldehyde –CHO",
-              "9.4–10.0"
-            ],
-            [
-              "Carboxylic acid –COOH",
-              "10.0–12.0"
-            ],
-            [
-              "Alcohol –OH",
-              "0.5–5.0 (variable)"
+            "peaks": [
+              {
+                "shift": 1.2,
+                "why": "A CH₃ at the end of the chain, far from the O, so it sits on the right.",
+                "next": [1]
+              },
+              {
+                "shift": 3.7,
+                "why": "This carbon is bonded to the O, which pulls electron density away. So the peak moves left.",
+                "next": [0]
+              },
+              {
+                "shift": 2.6,
+                "why": "An O–H proton. Its shift moves about, anywhere from about δ 0.5 to 5.",
+                "alone": "An O–H peak isn't split, and it doesn't split its neighbours."
+              }
             ]
+          }
+        },
+        { "type": "subheading", "text": "Clue 1: the shift" },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⛓️",
+              "lead": "About δ 0.5–2:",
+              "text": "H on a carbon in a chain, far from anything electronegative."
+            },
+            {
+              "emoji": "👉",
+              "lead": "About δ 2–3:",
+              "text": "H on a carbon **next to a C=O** or a benzene ring."
+            },
+            {
+              "emoji": "🫧",
+              "lead": "About δ 3–4.5:",
+              "text": "H on a carbon **bonded to an O**, Cl or Br."
+            },
+            { "emoji": "✌️", "lead": "About δ 4.5–6:", "text": "H on a **C=C** carbon." },
+            { "emoji": "⭕", "lead": "About δ 6–9:", "text": "H on a **benzene ring**." },
+            { "emoji": "🎯", "lead": "About δ 9–10:", "text": "the H of an **aldehyde**, CHO." },
+            {
+              "emoji": "🍋",
+              "lead": "About δ 10–12:",
+              "text": "the H of a **carboxylic acid**, COOH."
+            },
+            {
+              "emoji": "🎲",
+              "lead": "Anywhere from about δ 0.5 to 5:",
+              "text": "an alcohol **O–H** or amine **N–H** proton. Its shift moves about, so don't name it from the shift alone."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Clue 2: the area" },
+        {
+          "type": "paragraph",
+          "text": "The area under a peak is proportional to the number of protons in that environment. You're given it as ratio numbers, or as an **integration trace**: a stepped line over the spectrum whose step heights compare the areas."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A compound C₄H₈O₂ has three peaks. Its integration trace steps up by **2.4 cm**, **1.6 cm** and **2.4 cm**.",
+            "Divide each by the smallest step: 2.4 ÷ 1.6 = 1.5 and 1.6 ÷ 1.6 = 1. The ratio is 1.5 : 1 : 1.5.",
+            "Double it to get whole numbers: **3 : 2 : 3**.",
+            "3 + 2 + 3 = 8, the number of H atoms in C₄H₈O₂. So the environments hold **3, 2 and 3** protons."
           ]
         },
         {
-          "type": "subheading",
-          "text": "Peak area"
+          "type": "paragraph",
+          "text": "If the ratio adds up to fewer protons than the formula has, multiply it up until it matches."
+        },
+        {
+          "type": "quick-check",
+          "q": "A compound has 8 H atoms. Its two peaks have areas in the ratio 1 : 3. How many protons are in the bigger environment?",
+          "options": ["3", "6", "8"],
+          "answer": 1,
+          "right": "Right. 1 + 3 = 4, so double it to make 8: that's 2 and 6.",
+          "wrong": "Not quite. The ratio adds up to 4, but there are 8 H atoms."
+        }
+      ]
+    },
+    {
+      "heading": "Splitting",
+      "stop": { "emoji": "🔱", "word": "n + 1 lines" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a high-resolution ¹H spectrum, most peaks split into a cluster of lines. The cluster tells you how many protons sit on the **neighbouring carbon atoms**."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "1️⃣", "lead": "No H next door:", "text": "a **singlet**, one line." },
+            {
+              "emoji": "2️⃣",
+              "lead": "1 H next door:",
+              "text": "a **doublet**, two lines in the ratio 1 : 1."
+            },
+            {
+              "emoji": "3️⃣",
+              "lead": "2 H next door:",
+              "text": "a **triplet**, three lines, 1 : 2 : 1."
+            },
+            {
+              "emoji": "4️⃣",
+              "lead": "3 H next door:",
+              "text": "a **quartet**, four lines, 1 : 3 : 3 : 1."
+            },
+            {
+              "emoji": "🌀",
+              "lead": "4 or more H next door:",
+              "text": "five or more lines (a quintet, a sextet and so on). You can call it a **multiplet**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "That's the **n + 1 rule**: n protons on the adjacent carbons split a peak into n + 1 lines."
         },
         {
           "type": "list",
           "items": [
-            "The area under each peak is proportional to the number of protons in that environment.",
-            "The relative areas, from an integration trace or ratio numbers, give the simplest ratio of protons.",
-            "A ratio of 3 : 2 : 1 means three, two and one proton in the three environments, or a multiple of this."
+            "Count the H atoms on the carbons **directly next to** the one you're looking at. H atoms on the same carbon don't split each other.",
+            "**Equivalent protons don't split each other.** In ClCH₂CH₂Cl all four H atoms match, so the spectrum is a single singlet.",
+            "An **O–H** proton usually gives a singlet. Its peak isn't split, and it doesn't split its neighbours.",
+            "Splitting tells you about the **neighbours**. The area tells you about the **group itself**."
           ]
         },
         {
-          "type": "subheading",
-          "text": "Splitting: the n + 1 rule"
+          "type": "tip",
+          "text": "When you explain a splitting pattern, say how many H atoms are on the **adjacent carbon**: \"a triplet, because the carbon next to it has 2 H\". Naming the pattern alone doesn't earn the explanation mark."
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "A proton with **n** equivalent protons on the neighbouring carbon atoms splits into **n + 1** lines.",
-            "Protons on the same carbon do not split each other.",
-            "Singlet: no neighbouring protons. Doublet (1 : 1): one. Triplet (1 : 2 : 1): two. Quartet (1 : 3 : 3 : 1): three."
+            {
+              "wrong": "A CH₃ next to a CH₂ is a quartet",
+              "right": "Count the neighbours' H, not its own: 2 H next door makes a triplet"
+            },
+            {
+              "wrong": "A quartet means a CH₃ group",
+              "right": "A quartet means a CH₃ next door. The group itself is often a CH₂"
+            },
+            {
+              "wrong": "Counting H atoms two carbons away",
+              "right": "Only H atoms on the adjacent carbons split a peak"
+            }
           ]
         },
         {
@@ -199,182 +494,419 @@
             "kind": "predictor",
             "alt": "Pick a molecule to see its number of carbon peaks, proton environments, area ratio and splitting.",
             "prompt": "Pick a molecule",
-            "result_labels": [
-              "¹³C peaks",
-              "¹H environments",
-              "¹H area ratio",
-              "¹H splitting"
-            ],
+            "result_labels": ["¹³C peaks", "¹H environments", "¹H area ratio", "¹H splitting"],
             "options": [
               {
                 "label": "Ethanol, CH₃CH₂OH",
-                "results": [
-                  "2",
-                  "3",
-                  "3 : 2 : 1",
-                  "triplet, quartet, singlet"
-                ]
+                "results": ["2", "3", "3 : 2 : 1", "triplet, quartet, singlet"]
               },
               {
                 "label": "Propan-1-ol, CH₃CH₂CH₂OH",
-                "results": [
-                  "3",
-                  "4",
-                  "3 : 2 : 2 : 1",
-                  "triplet, multiplet, triplet, singlet"
-                ]
+                "results": ["3", "4", "3 : 2 : 2 : 1", "triplet, multiplet, triplet, singlet"]
               },
               {
                 "label": "Propan-2-ol, (CH₃)₂CHOH",
-                "results": [
-                  "2",
-                  "3",
-                  "6 : 1 : 1",
-                  "doublet, multiplet, singlet"
-                ]
+                "results": ["2", "3", "6 : 1 : 1", "doublet, multiplet, singlet"]
               },
-              {
-                "label": "Propanone, CH₃COCH₃",
-                "results": [
-                  "2",
-                  "1",
-                  "single peak",
-                  "singlet"
-                ]
-              },
-              {
-                "label": "Ethanal, CH₃CHO",
-                "results": [
-                  "2",
-                  "2",
-                  "3 : 1",
-                  "doublet, quartet"
-                ]
-              },
+              { "label": "Propanone, CH₃COCH₃", "results": ["2", "1", "single peak", "singlet"] },
+              { "label": "Ethanal, CH₃CHO", "results": ["2", "2", "3 : 1", "doublet, quartet"] },
               {
                 "label": "Ethanoic acid, CH₃COOH",
-                "results": [
-                  "2",
-                  "2",
-                  "3 : 1",
-                  "singlet, singlet"
-                ]
+                "results": ["2", "2", "3 : 1", "singlet, singlet"]
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Shift tells the environment, area the number of protons, splitting the neighbours.",
-            "Use n + 1 on the adjacent carbons, not on the same carbon."
-          ]
+          "type": "quick-check",
+          "q": "In propanal, CH₃CH₂CHO, what is the splitting of the CHO proton's peak?",
+          "options": ["Singlet", "Triplet", "Quartet"],
+          "answer": 1,
+          "right": "Right. The CH₂ next door has 2 H, so 2 + 1 = 3 lines.",
+          "wrong": "Not quite. Count the H atoms on the carbon next to the CHO."
         }
       ]
     },
     {
-      "heading": "Standards, solvents and D₂O",
+      "heading": "Solving a structure",
+      "stop": { "emoji": "🧩", "word": "Put it together" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A spectrum needs a reference point and a solvent that does not give its own peaks. This section covers both, and a trick for O–H and N–H protons."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**TMS** is added as the reference. Its peak is set at δ = 0 and all other shifts are measured from it.",
-            "The sample is dissolved in a **deuterated solvent** such as CDCl₃. Deuterium (²H) does not absorb in the proton NMR range, so the solvent gives no peaks to hide the sample's.",
-            "Add a drop of **D₂O** and shake. The O–H or N–H protons swap for deuterium, and their peaks vanish from the spectrum."
-          ]
+          "text": "Exam questions give you a spectrum and a molecular formula, and ask for the structure. Use one clue at a time, then join the pieces."
         },
         {
           "type": "paragraph",
-          "text": "Comparing a spectrum before and after adding D₂O shows which peak is the O–H or N–H proton."
+          "text": "Here, C₄H₈O₂ gives a quartet at δ 4.1 (area 2), a singlet at δ 2.1 (area 3) and a triplet at δ 1.3 (area 3)."
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "TMS is the zero point of the δ scale.",
-            "Deuterated solvents give no ¹H peaks, and D₂O removes O–H and N–H peaks."
+            "Three peaks, so there are **three proton environments**.",
+            "The areas are 2 : 3 : 3, which adds up to 8, the H atoms in C₄H₈O₂. So the environments hold 2, 3 and 3 protons.",
+            "δ 1.3, 3 H, triplet: a **CH₃** next to a CH₂. δ 4.1, 2 H, quartet: a **CH₂** next to a CH₃. Together they make an **ethyl group**, CH₃CH₂–.",
+            "That CH₂ is at δ 4.1, so it is bonded to an O: **CH₃CH₂–O**.",
+            "δ 2.1, 3 H, singlet: a **CH₃** with no H next door, beside a C=O: **CH₃C=O**.",
+            "Join the pieces, using all 4 C and both O: **CH₃COOCH₂CH₃**, ethyl ethanoate."
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "nmr",
+            "title": "Check it: ethyl ethanoate",
+            "alt": "The ¹H NMR spectrum of ethyl ethanoate, CH₃COOCH₂CH₃, from δ 6 to 0, with TMS at 0. A triplet at δ 1.3 with area 3, a singlet at δ 2.1 with area 3, and a quartet at δ 4.1 with area 2.",
+            "nucleus": "1H",
+            "max": 6,
+            "tms": true,
+            "formula": [
+              { "text": "CH₃", "peak": 1 },
+              { "text": "COO" },
+              { "text": "CH₂", "peak": 0 },
+              { "text": "CH₃", "peak": 2 }
+            ],
+            "peaks": [
+              {
+                "shift": 4.1,
+                "why": "This carbon is bonded to the ester's O, so the peak sits well to the left.",
+                "next": [3]
+              },
+              { "shift": 2.1, "why": "Next to the C=O, which moves it a little left." },
+              {
+                "shift": 1.3,
+                "why": "A CH₃ at the end of the chain, far from the O atoms.",
+                "next": [2]
+              }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Predicting a spectrum" },
+        {
+          "type": "paragraph",
+          "text": "You may be given a molecule and asked what its spectrum looks like. Run the same clues the other way."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Environments",
+              "text": "Find each carbon or proton environment, using symmetry. That's the number of peaks."
+            },
+            { "lead": "Shift", "text": "Give each one a shift from the ranges on the data sheet." },
+            { "lead": "Area", "text": "For ¹H, count the protons in each environment." },
+            {
+              "lead": "Splitting",
+              "text": "For ¹H, count the H atoms on the adjacent carbons and add 1."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An isomer, methyl propanoate, CH₃CH₂COOCH₃, also gives a triplet, a quartet and a singlet. Where is its quartet?",
+          "options": ["About δ 2.3", "About δ 4.1"],
+          "answer": 0,
+          "right": "Right. Its CH₂ is next to the C=O, not bonded to an O, so it sits at about δ 2–3. The shift tells the two isomers apart.",
+          "wrong": "Not quite. What is the CH₂ joined to in this isomer?"
+        }
+      ]
+    },
+    {
+      "heading": "Clean spectra",
+      "stop": { "emoji": "🧪", "word": "Solvents and standards" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Three things make a spectrum you can trust: a standard to measure from, a solvent with no peaks of its own, and D₂O to pick out O–H and N–H protons."
+        },
+        { "type": "subheading", "text": "TMS, the standard" },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "☝️",
+              "lead": "One sharp peak:",
+              "text": "all **12 H** atoms in Si(CH₃)₄ are equivalent, and so are all 4 C atoms. It gives a single, strong signal, so a tiny amount is enough."
+            },
+            {
+              "emoji": "➡️",
+              "lead": "Out of the way:",
+              "text": "its peak is at δ 0, to the **right of almost every other peak**, so it doesn't overlap them."
+            },
+            {
+              "emoji": "💤",
+              "lead": "Inert and volatile:",
+              "text": "it doesn't react with the sample, and its low boiling point makes it easy to remove afterwards."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Deuterated solvents" },
+        {
+          "type": "paragraph",
+          "text": "The sample is run as a solution. A solvent like CHCl₃ would add its own ¹H peak. So a **deuterated** solvent such as **CDCl₃** is used: D (deuterium, ²H) replaces H, and D gives no peak in a ¹H spectrum."
+        },
+        {
+          "type": "paragraph",
+          "text": "Very polar compounds, such as amino acids, are run in **D₂O** instead. That has a side effect, which the next part explains."
+        },
+        { "type": "subheading", "text": "D₂O: spot the O–H and N–H" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Run", "text": "Record the ¹H spectrum." },
+            {
+              "lead": "Shake",
+              "text": "Add a few drops of **D₂O** and shake.",
+              "why": "O–H and N–H protons swap with D from the D₂O, so –OH becomes –OD. C–H protons don't swap."
+            },
+            {
+              "lead": "Run again",
+              "text": "Record the spectrum again. The peak that has **disappeared** was the O–H or N–H.",
+              "why": "D gives no peak in a ¹H spectrum."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "nmr",
+            "title": "Shake it with D₂O: propan-1-ol",
+            "alt": "The ¹H NMR spectrum of propan-1-ol, CH₃CH₂CH₂OH, from δ 6 to 0, with TMS at 0: a triplet at δ 0.9 with area 3, a sextet at δ 1.6 with area 2, a singlet at δ 2.3 with area 1 and a triplet at δ 3.6 with area 2. After shaking with D₂O, the singlet at δ 2.3 is gone.",
+            "nucleus": "1H",
+            "max": 6,
+            "tms": true,
+            "formula": [
+              { "text": "CH₃", "peak": 0 },
+              { "text": "CH₂", "peak": 1 },
+              { "text": "CH₂", "peak": 2 },
+              { "text": "OH", "peak": 3 }
+            ],
+            "peaks": [
+              {
+                "shift": 0.9,
+                "why": "A CH₃ at the end of the chain, far from the O.",
+                "next": [1]
+              },
+              {
+                "shift": 1.6,
+                "why": "A CH₂ in the middle of the chain, one carbon away from the O.",
+                "next": [0, 2]
+              },
+              {
+                "shift": 3.6,
+                "why": "This carbon is bonded to the O, so the peak sits further left.",
+                "next": [1]
+              },
+              {
+                "shift": 2.3,
+                "why": "An O–H proton. Its shift moves about, so D₂O is the way to be sure.",
+                "alone": "An O–H peak isn't split, and it doesn't split its neighbours.",
+                "swap": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "In D₂O as the solvent, the swap has already happened: O–H, N–H and COOH protons give no peaks at all."
+        },
+        {
+          "type": "tip",
+          "text": "Explaining why TMS is used? Say it is the **standard** that δ is measured from. Then say why it suits: its 12 equivalent H give **one strong peak**, so only a little is needed, and that peak is **away from the others**."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "D₂O removes every H atom",
+              "right": "Only O–H and N–H protons swap. C–H protons stay"
+            },
+            {
+              "wrong": "Running a ¹H spectrum in CHCl₃",
+              "right": "Use CDCl₃: its D gives no peak"
+            },
+            {
+              "wrong": "TMS is used because it has no H",
+              "right": "TMS has 12 H. They are all equivalent, so they give one peak"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Propan-2-ol is run, shaken with D₂O and run again. Which peak disappears?",
+          "options": ["The CH₃ doublet", "The O–H singlet", "The CH multiplet"],
+          "answer": 1,
+          "right": "Right. Only the O–H proton swaps for D, and D gives no peak.",
+          "wrong": "Not quite. Which proton can swap with D₂O?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the number of peaks in the ¹³C NMR spectrum of propanone and in its ¹H NMR spectrum.",
-      "a": "Two peaks in ¹³C (the two CH₃ carbons are equivalent, plus C=O). One peak in ¹H (all six protons are equivalent).",
-      "marks": 2
+      "q": "State the number of peaks in the ¹³C NMR spectrum and in the ¹H NMR spectrum of propanal, CH₃CH₂CHO.",
+      "a": "Three in each. ¹³C: the CH₃, CH₂ and CHO carbons. ¹H: the CH₃, CH₂ and CHO protons.",
+      "marks": 2,
+      "points": [
+        "**3** peaks in the ¹³C spectrum: three different carbons.",
+        "**3** peaks in the ¹H spectrum: the CH₃, CH₂ and CHO protons."
+      ]
     },
     {
-      "q": "A ¹H NMR spectrum has a triplet at δ 1.0 and a quartet at δ 2.4, in the ratio 3 : 2. Explain the splitting.",
-      "a": "The CH₃ protons have two neighbouring protons (CH₂), so n + 1 = 3, a triplet. The CH₂ protons have three neighbouring protons (CH₃), so n + 1 = 4, a quartet.",
-      "marks": 3
+      "q": "A peak in a ¹H NMR spectrum is at δ 3.6, has a relative area of 2 and is a quartet. What does each of these tell you?",
+      "a": "δ 3.6: H on a carbon bonded to an O (or Cl or Br). Area 2: two protons, so a CH₂. Quartet: 3 H on the adjacent carbon, so a CH₃ next door.",
+      "marks": 3,
+      "points": [
+        "δ 3.6: H on a carbon **bonded to an O** (or Cl or Br).",
+        "Area 2: **two protons** in this environment, a CH₂.",
+        "Quartet: **3 H on the adjacent carbon**, a CH₃ next door."
+      ]
     },
     {
-      "q": "Describe how D₂O is used to identify an O–H proton.",
-      "a": "Run the spectrum, add D₂O and shake, then run it again. The peak from the O–H proton disappears because the H is exchanged for D.",
-      "marks": 2
+      "q": "Predict the ¹H NMR spectrum of chloroethane, CH₃CH₂Cl: the number of peaks, their relative areas and their splitting.",
+      "a": "Two peaks in the ratio 2 : 3. The CH₂, next to the Cl at about δ 3.5, is a quartet. The CH₃ is a triplet.",
+      "marks": 3,
+      "points": [
+        "**2** peaks, with relative areas **2 : 3**.",
+        "The CH₂, on the carbon bonded to the Cl at about δ 3.5, is a **quartet**: 3 H next door.",
+        "The CH₃ is a **triplet**: 2 H next door."
+      ]
+    },
+    {
+      "q": "An integration trace has two steps, 1.0 cm and 1.5 cm high. The compound has 10 H atoms. How many protons are in each environment?",
+      "a": "1.5 ÷ 1.0 = 1.5, so the ratio is 1 : 1.5, which is 2 : 3 in whole numbers. That adds up to 5, so double it: 4 and 6.",
+      "marks": 2,
+      "points": [
+        "1.5 ÷ 1.0 = 1.5, so the ratio is 1 : 1.5, or **2 : 3**.",
+        "It adds up to 5, not 10, so double it: **4** and **6** protons."
+      ]
+    },
+    {
+      "q": "A compound's ¹H spectrum has a singlet that may come from an O–H proton. Describe how you would confirm this.",
+      "a": "Record the spectrum, shake the sample with D₂O and record it again. If the peak has gone, it was the O–H: its H swapped for D, which gives no peak.",
+      "marks": 2,
+      "points": [
+        "Shake the sample with **D₂O** and record the spectrum again.",
+        "The O–H peak **disappears**: the H swaps for D, which gives no peak."
+      ]
+    },
+    {
+      "q": "Explain how many peaks there are in the ¹³C NMR spectrum of 1,2-dichlorobenzene.",
+      "a": "Three. A mirror line runs between the two Cl atoms, so the six ring carbons pair up into three environments.",
+      "marks": 2,
+      "points": [
+        "A **mirror line** runs between the two C–Cl carbons, so the ring carbons match in pairs.",
+        "Three environments, so **3** peaks."
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 6.3.2a",
-        "OCR 6.3.2b",
-        "OCR 6.3.2c",
-        "OCR 6.3.2d"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "You must be able to recognise aromatic protons from their shift, but you are not asked to analyse their splitting."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Aromatic protons appear in the range δ 6.0–9.0.",
-                "You may also be asked to predict the ¹³C or ¹H spectrum of a molecule you are given: count the environments, estimate each δ from the data sheet and give the splitting.",
-                "Chemical shift values are provided on the data sheet."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["OCR 6.3.2a", "OCR 6.3.2b", "OCR 6.3.2c", "OCR 6.3.2d"],
+      "worked_example": {
+        "exemplar_id": "bd8411e0-be52-4db7-814e-306199ed9607",
+        "source": "OCR jun 2023, Paper 2, Q17(d)",
+        "question": "There are 4 structural isomers of C₄H₁₀O that are alcohols.\n\nA student predicts that these structural isomers could be distinguished using carbon-13 NMR spectroscopy.\n\n**Explain whether the student is correct. In your answer, show how the peaks in the carbon-13 NMR spectra are linked to the structure of each alcohol isomer.**",
+        "marks": 5,
+        "think": [
+          "Draw all four alcohols first: two straight chains and two branched ones.",
+          "Count the **carbon environments** in each, looking for matching CH₃ groups.",
+          "A count only tells an isomer apart if **no other isomer** shares it."
+        ],
+        "answer_points": [
+          "The four alcohols: CH₃CH₂CH₂CH₂OH, CH₃CH₂CH(OH)CH₃, (CH₃)₂CHCH₂OH and (CH₃)₃COH.",
+          "Butan-1-ol, CH₃CH₂CH₂CH₂OH, has **4** carbon environments, so 4 peaks.",
+          "Butan-2-ol, CH₃CH₂CH(OH)CH₃, also has **4** peaks.",
+          "2-Methylpropan-1-ol, (CH₃)₂CHCH₂OH, has **3** peaks and 2-methylpropan-2-ol, (CH₃)₃COH, has **2**, because their CH₃ groups match.",
+          "So the student is only partly right. The two branched alcohols can be told apart, but butan-1-ol and butan-2-ol **can't**: both give 4 peaks."
+        ],
+        "tip": "The structure mark needs all four alcohols and nothing extra. Shifts aren't needed, and a wrong peak count gets no follow-through marks, so count carefully before you compare."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 19B.2",
-        "EDEX 19B.3",
-        "EDEX 19B.4",
-        "EDEX 19B.5"
-      ]
+      "spec_codes": ["EDEX 19B.2", "EDEX 19B.3", "EDEX 19B.4", "EDEX 19B.5"],
+      "worked_example": {
+        "exemplar_id": "3a8d3116-8dee-49ba-b7a0-c2af00f41bbe",
+        "source": "EDEXCEL jun 2017, Paper 2, Q8(b)(iii)",
+        "question": "Phenylethanone, C₆H₅COCH₃, can be distinguished from its structural isomer, phenylethanal, C₆H₅CH₂CHO, in a number of different ways.\n\n**Compare and contrast the high resolution proton NMR spectra of phenylethanone and phenylethanal.**\n\nYou should use the Data Booklet.",
+        "marks": 6,
+        "think": [
+          "Write both out: C₆H₅COCH₃ and C₆H₅CH₂CHO.",
+          "Go clue by clue for each: number of environments, shifts, areas, splitting.",
+          "Say what is the **same** first, then what is **different**, linking each point to the protons that cause it."
+        ],
+        "answer_points": [
+          "Same: both have peaks from the **benzene ring** protons, at about δ 6.5–8.4.",
+          "Same: both have a peak from protons on a carbon **next to the C=O**, in the range δ 1.7–3.0.",
+          "Different: phenylethanone has **one fewer** proton environment.",
+          "Different: phenylethanone's CH₃ is a **singlet**, while phenylethanal has a **doublet** (CH₂) and a **triplet** (CHO).",
+          "Different: the peak areas are 3 for phenylethanone's CH₃, but **2 and 1** for phenylethanal's CH₂ and CHO.",
+          "Different: only phenylethanal has an **aldehyde proton** peak, at δ 9–10.1."
+        ],
+        "tip": "Six points earn up to four marks. The last two marks are for a clear, linked answer. Always say protons or hydrogens: an answer that never does loses a mark."
+      }
     },
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.3.15"
-      ],
+      "spec_codes": ["AQA 3.3.15"],
+      "worked_example": {
+        "exemplar_id": "6eb5994d-31af-4c11-b750-ce52e140db1d",
+        "source": "AQA jun 2020, Paper 2, Q07.1",
+        "question": "A compound is usually mixed with Si(CH₃)₄ and either CCl₄ or CDCl₃ before recording the compound's ¹H NMR spectrum.\n\n**State why Si(CH₃)₄, CCl₄ and CDCl₃ are used in ¹H NMR spectroscopy. Explain how their properties make them suitable for use in ¹H NMR spectroscopy.**",
+        "marks": 6,
+        "think": [
+          "Three substances, two jobs: CCl₄ and CDCl₃ are **solvents**, and Si(CH₃)₄, TMS, is the **standard**.",
+          "For each, give the property that suits it to its job.",
+          "The top level needs all three stages, in order: the uses, the solvents, then TMS."
+        ],
+        "answer_points": [
+          "CCl₄ and CDCl₃ are **solvents**. TMS is the **standard** that sets δ = 0. All three are **inert**, so they don't react with the sample.",
+          "Neither solvent has any **H atoms**, so neither gives a peak in the ¹H spectrum.",
+          "CCl₄ is **non-polar**, so it dissolves non-polar compounds. CDCl₃ is **polar**, so it dissolves polar compounds.",
+          "TMS has 12 equivalent H atoms, so it gives **one signal**.",
+          "That signal is **away from** (to the right of) the other peaks.",
+          "TMS is **volatile**, with a low boiling point, so it is easy to remove afterwards."
+        ],
+        "tip": "This is marked by level. To reach the top level, cover all three stages: what each substance is for, why the solvents suit, and why TMS suits."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Choosing a solvent",
+          "stop": { "emoji": "🧴", "word": "Polar or not" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "¹H spectra can be recorded in CCl₄ as well as in deuterated solvents, as CCl₄ has no hydrogen atoms."
+              "text": "Your course names a second solvent, **CCl₄**. Like CDCl₃ it has no H atoms, so it gives no ¹H peak. Pick the solvent that dissolves your compound."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "TMS is suitable as a standard because it gives **one sharp peak**, since all 12 protons are equivalent.",
-                "It is **inert**, so it does not react with the sample.",
-                "It is **volatile**, so it is easy to remove afterwards.",
-                "Its peak lies at a lower shift than almost every other peak, so it does not overlap.",
-                "Splitting patterns are limited to doublet, triplet and quartet in aliphatic compounds."
+                {
+                  "emoji": "🛢️",
+                  "lead": "CCl₄ is non-polar:",
+                  "text": "it dissolves **non-polar** compounds, such as alkanes."
+                },
+                {
+                  "emoji": "🧲",
+                  "lead": "CDCl₃ is polar:",
+                  "text": "it dissolves **polar** organic compounds."
+                },
+                {
+                  "emoji": "💧",
+                  "lead": "D₂O is very polar:",
+                  "text": "it dissolves very polar compounds such as **amino acids**, which won't dissolve in CCl₄. Unlike water, it has no H atoms to give a peak."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "On your course, splitting is limited to doublets, triplets and quartets, in compounds without a benzene ring."
+            },
+            {
+              "type": "quick-check",
+              "q": "Which solvent suits a non-polar alkane best?",
+              "options": ["CCl₄", "D₂O"],
+              "answer": 0,
+              "right": "Right. Non-polar dissolves non-polar, and CCl₄ has no H atoms to give a peak.",
+              "wrong": "Not quite. D₂O is very polar. Would an alkane dissolve in it?"
             }
           ]
         }
@@ -390,30 +922,31 @@
         "CAIE 37.4.4",
         "CAIE 37.4.5"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Splitting patterns are limited to singlet, doublet, triplet, quartet and multiplet."
-            },
-            {
-              "type": "list",
-              "items": [
-                "A pattern of more than four lines is called a multiplet.",
-                "You may be asked to predict the shift and splitting for each proton in a molecule you are given, and then to use them to suggest a structure."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "696426de-1e90-4dca-baaa-848771701d42",
+        "source": "CAMBRIDGE nov 2024, Paper 42, Q8(f)",
+        "question": "The amino acid serine, HOCH₂CH(NH₂)COOH, exists in two optically active forms.\n\n**Describe the peaks seen in the proton (¹H) NMR spectrum of HOCH₂CH(NH₂)COOH dissolved in D₂O.** For each peak, give the group responsible for the peak, the name of the splitting pattern it shows, and an explanation for that splitting pattern.",
+        "marks": 3,
+        "think": [
+          "It's dissolved in **D₂O**, so the O–H, N–H and COOH protons swap for D and give no peaks.",
+          "That leaves only the protons on carbon: the **CH₂** and the **CH**.",
+          "Apply n + 1 to each: count the H atoms on the carbon next door."
+        ],
+        "answer_points": [
+          "Only two peaks: one from the **CH₂** and one from the **CH**.",
+          "The CH₂ gives a **doublet** and the CH gives a **triplet**.",
+          "Doublet: **1 H** on the neighbouring carbon. Triplet: **2 H** on the neighbouring carbon."
+        ],
+        "tip": "Listing a peak for the OH, NH₂ or COOH loses the first mark. In D₂O those protons have swapped for D and give no peak."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "c989bc5f-cf24-45d2-b582-a30dc0b90ee9",
       "86394459-c156-4341-b393-41aa83fbf28d",
@@ -432,8 +965,11 @@
       "474aa83f-441e-4305-b468-51097f8b0ea7",
       "a1badb8d-c60e-40f4-a2ce-294df343e33f"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "bd8411e0-be52-4db7-814e-306199ed9607",
+      "3a8d3116-8dee-49ba-b7a0-c2af00f41bbe",
+      "6eb5994d-31af-4c11-b750-ce52e140db1d",
+      "696426de-1e90-4dca-baaa-848771701d42"
+    ]
   }
 }
