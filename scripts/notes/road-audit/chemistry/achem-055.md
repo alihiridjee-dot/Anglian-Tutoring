@@ -8,3 +8,14 @@
 - **Hard for a beginner**: "reducing agent" is used without a definition, oxidation numbers of sulfur appear only in a dense table, and nothing pictures why a bigger halide ion gives up electrons more easily.
 - **Maths**: no calculation (amounts and masses of precipitate); checks have no marking points.
 - **Road**: no stops, key-points, no quick checks, no worked examples though every layer has usable questions; extras headed "Detail this course asks for".
+
+## Check
+
+- Every equation balanced again in atoms and charge: NaX + H₂SO₄, the HBr step, all three HI steps, the SO₂, S and H₂S half-equations (2, 6 and 8 H⁺ and e⁻), Ag⁺ + X⁻, AgX + 2NH₃, NH₃ + HBr and HBr + H₂O. All correct.
+- Colours checked: steamy fumes; orange-brown Br₂ with colourless choking SO₂; black solid and purple vapour of I₂, yellow S, bad-egg H₂S; AgCl white, AgBr cream, AgI yellow, with the right ammonia behaviour for each.
+- The iodide tubes drew silver iodide pale yellow, too close to cream bromide. Now yellow.
+- Audit line on mixtures of halides had only one row. Added a check on bromide plus iodide in concentrated ammonia (a pairing and reagent no pack question uses).
+- AgCl practice had no unit and a tolerance tighter than a 3 s.f. answer; now in g with 1% (0.143 g to 0.717 g at the ends).
+- Sums worked again: 0.215 g AgCl, 0.376 g AgBr. No check reuses a pack question's numbers.
+- Worked examples match their pack questions and schemes; the Edexcel tip on "one change is enough, both must be right" matches its guidance.
+- Signed.

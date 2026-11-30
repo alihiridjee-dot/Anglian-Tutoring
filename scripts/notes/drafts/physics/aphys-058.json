@@ -90,7 +90,7 @@
               { "id": "P", "min": 100, "max": 400, "step": 10 },
               { "id": "t", "min": 120, "max": 600, "step": 30 }
             ],
-            "answer": { "formula": "1000 * P * t / 2.26e6", "unit": "g", "decimals": 2, "tolerance_percent": 1 },
+            "answer": { "formula": "1000 * P * t / 2.26e6", "unit": "g", "decimals": 1, "tolerance_percent": 1 },
             "working": ["Energy = Pt = {P} × {t} J", "Δm = energy ÷ L", "Δm = {answer} g"]
           }
         },
@@ -108,11 +108,11 @@
         },
         {
           "type": "quick-check",
-          "q": "A student forgets to insulate the beaker. How does this affect the value of L found?",
-          "options": ["It comes out too large", "It comes out too small", "It is not affected"],
+          "q": "You plot mass boiled away against time. How do you get L from the graph?",
+          "options": ["L = VI ÷ gradient", "L = gradient ÷ VI", "L = VI × gradient"],
           "answer": 0,
-          "right": "Right. Energy escapes, so less water boils for the energy counted.",
-          "wrong": "Not quite. Does more or less water boil away for the same VIt?"
+          "right": "Right. The gradient is mass per second, and VI is energy per second.",
+          "wrong": "Not quite. L is energy per kilogram. Which way round gives that?"
         }
       ]
     },
@@ -244,9 +244,9 @@
             "alt": "Use Boyle's law to find the new pressure of a trapped air column.",
             "question": "An air column in a uniform tube is {L1} cm long at {p} × 10⁵ Pa. It is slowly compressed at constant temperature to {L2} cm. Calculate the new pressure, in units of 10⁵ Pa.",
             "variables": [
-              { "id": "p", "min": 1.0, "max": 2.0, "step": 0.1 },
-              { "id": "L1", "min": 20, "max": 40, "step": 1 },
-              { "id": "L2", "min": 10, "max": 19, "step": 1 }
+              { "id": "p", "min": 1.0, "max": 1.5, "step": 0.1 },
+              { "id": "L1", "min": 25, "max": 35, "step": 1 },
+              { "id": "L2", "min": 15, "max": 24, "step": 1 }
             ],
             "answer": { "formula": "p * L1 / L2", "unit": "× 10⁵ Pa", "decimals": 2, "tolerance_percent": 1 },
             "working": ["p₁L₁ = p₂L₂", "p₂ = {p} × {L1} ÷ {L2}", "p₂ = {answer} × 10⁵ Pa"]
@@ -328,6 +328,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": ["b109a2ec-0d61-4877-abea-90bb6b4d2a20", "12f4e4cd-e88d-4f27-bdf2-d64901689980"],
     "exemplar_ids": ["dde1971d-8c95-4e4c-84e6-cafd8d8b2af6"]
   }

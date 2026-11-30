@@ -10,3 +10,13 @@
 - **Copied context**: the river that changes course (old check and example) restages a past question's barrier; the sort's flowering-time and courtship-song items restage two others.
 - **Hard for a beginner**: species, gene flow and reproductive isolation are defined after they are used; no picture of the steps of speciation.
 - **Format**: no stops, key-points and a table, checks without marking points, no worked examples though every course has usable questions.
+
+## Check
+
+- Every audit line is fixed in the note: drift's effect tied to small populations, polyploid sterility explained by unpaired sets, variation, three selection types with a figure, sympatric examples, speciation trail, defined terms before use, no river or flowering-time/courtship-song restaging.
+- Polyploidy worked: 2n = 14 → 4n = 28, gametes 14 and 7, hybrid 21 (three sets); check 2n = 18 → 18 + 9 = 27. Disruptive figure peaks match its alt, and both curves total 90 beetles.
+- Compared every check, quick check, sort item and row with all 27 pack questions: none restages one.
+- Tip fixed: it said one scheme refuses "selection caused the mutation"; an Edexcel scheme and three AQA schemes do, including "mutate to adapt". Now says mark schemes.
+- "Three things cause" evolution changed to "its main causes", since gene flow changes allele frequencies too.
+- Cambridge worked example: different selection pressures and random mutations split into two points, as the scheme has them; tip no longer implies a named barrier is needed, since "geographical isolation" alone scores.
+- Agrees with abio-047 on the selection types. Validator passes. Signed.

@@ -3,269 +3,618 @@
   "concept_id": "achem-059",
   "subject": "chemistry",
   "title": "Transition elements and their properties",
-  "key_idea": "A transition element is a d-block element that forms at least one stable ion with an incomplete d sub-shell. That incomplete d sub-shell gives four typical properties: complex formation, coloured ions, variable oxidation states and catalytic activity.",
+  "key_idea": "A transition element is a d-block element that forms at least one stable ion with an incomplete d sub-shell. That gives four typical properties: complex ions, coloured compounds, variable oxidation states and catalysis. Scandium and zinc are d-block but not transition elements.",
   "sections": [
     {
-      "heading": "Electron configurations of the d-block",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers how to write the configurations of Period 4 d-block atoms and ions, from scandium to zinc."
+          "text": "Iron, copper, nickel and chromium sit in the middle block of the periodic table. They make coloured compounds, speed up reactions and change their charge easily. All of that comes from electrons in **d orbitals**."
         },
         {
-          "type": "list",
-          "items": [
-            "The 4s sub-shell fills before the 3d sub-shell, because 4s is lower in energy in the atom.",
-            "Argon is 1s²2s²2p⁶3s²3p⁶. Write [Ar] for this core, then add 3d and 4s.",
-            "Iron: 1s²2s²2p⁶3s²3p⁶3d⁶4s², or [Ar] 3d⁶4s².",
-            "Chromium and copper are exceptions. Cr is [Ar] 3d⁵4s¹ and Cu is [Ar] 3d¹⁰4s¹. A half-filled or full 3d sub-shell is more stable."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The d-block of Period 4",
+            "alt": "Outline of the periodic table to Period 4. S is scandium and Z is zinc, at the two ends of the Period 4 d-block. T is titanium and C is copper: the transition elements run from T to C.",
+            "brief": {
+              "kind": "periodic-table",
+              "periods": 4,
+              "groupNumbers": false,
+              "letters": [
+                {
+                  "element": "Sc",
+                  "letter": "S"
+                },
+                {
+                  "element": "Ti",
+                  "letter": "T"
+                },
+                {
+                  "element": "Cu",
+                  "letter": "C"
+                },
+                {
+                  "element": "Zn",
+                  "letter": "Z"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The d-block of Period 4 runs from scandium (S) to zinc (Z). The **transition elements** are titanium (T) to copper (C): the two ends are left out."
         },
         {
           "type": "subheading",
-          "text": "Forming ions"
-        },
-        {
-          "type": "list",
-          "items": [
-            "When a d-block atom forms a positive ion, the **4s electrons are lost first**, then 3d electrons.",
-            "Fe²⁺ is [Ar] 3d⁶. Fe³⁺ is [Ar] 3d⁵.",
-            "Cu²⁺ is [Ar] 3d⁹. Cu⁺ is [Ar] 3d¹⁰.",
-            "Zn²⁺ is [Ar] 3d¹⁰. Sc³⁺ is [Ar], with no d electrons."
-          ]
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Count electrons.",
-              "text": "Cobalt, atomic number 27, has 27 electrons. Co²⁺ has 25."
-            },
-            {
-              "lead": "Fill in order.",
-              "text": "Fill up to argon (18), then 4s², then 3d⁷ for the atom: [Ar] 3d⁷4s²."
-            },
-            {
-              "lead": "Remove 4s first.",
-              "text": "Take away two electrons from 4s: Co²⁺ is [Ar] 3d⁷."
-            }
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Fill 4s before 3d, but remove 4s electrons first when forming ions.",
-            "Cr is 3d⁵4s¹ and Cu is 3d¹⁰4s¹.",
-            "Count the electrons in the ion, not the atom."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "What makes a transition element",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "The definition depends on the ion, not on the atom. This section covers the definition and why scandium and zinc are left out."
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Transition element",
-              "meaning": "A d-block element that forms one or more stable ions with an incomplete d sub-shell."
+              "term": "Orbital",
+              "meaning": "A region that holds up to two electrons with opposite spins."
+            },
+            {
+              "term": "Sub-shell",
+              "meaning": "A set of orbitals of the same type: one s, three p or five d."
             },
             {
               "term": "d-block element",
-              "meaning": "An element whose highest-energy electron is in a d sub-shell."
+              "meaning": "An element whose highest-energy electron is in a **d sub-shell**."
+            },
+            {
+              "term": "Transition element",
+              "meaning": "A d-block element that forms one or more stable ions with an **incomplete d sub-shell**."
             }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What does a transition element need?",
+          "options": [
+            "A stable ion with an incomplete d sub-shell",
+            "An atom with a full d sub-shell",
+            "Electrons in the 4p sub-shell"
+          ],
+          "answer": 0,
+          "right": "Right. The definition is about the ion, not the atom.",
+          "wrong": "Not quite. Look at the definition: it is about an ion."
+        }
+      ]
+    },
+    {
+      "heading": "Electron configurations of the atoms",
+      "stop": {
+        "emoji": "🔢",
+        "word": "4s, then 3d"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "After argon, electrons go into 4s first, then 3d. Write the argon core in full, then 3d, then 4s."
         },
         {
           "type": "table",
           "columns": [
             "Element",
-            "Ion",
-            "d electrons",
-            "Transition element?"
+            "Atomic number",
+            "Configuration after [Ar]"
+          ],
+          "rows": [
+            [
+              "Sc",
+              "21",
+              "3d¹4s²"
+            ],
+            [
+              "Ti",
+              "22",
+              "3d²4s²"
+            ],
+            [
+              "V",
+              "23",
+              "3d³4s²"
+            ],
+            [
+              "Cr",
+              "24",
+              "3d⁵4s¹"
+            ],
+            [
+              "Mn",
+              "25",
+              "3d⁵4s²"
+            ],
+            [
+              "Fe",
+              "26",
+              "3d⁶4s²"
+            ],
+            [
+              "Co",
+              "27",
+              "3d⁷4s²"
+            ],
+            [
+              "Ni",
+              "28",
+              "3d⁸4s²"
+            ],
+            [
+              "Cu",
+              "29",
+              "3d¹⁰4s¹"
+            ],
+            [
+              "Zn",
+              "30",
+              "3d¹⁰4s²"
+            ]
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⭐",
+              "lead": "Two exceptions:",
+              "text": "**chromium** is 3d⁵4s¹ and **copper** is 3d¹⁰4s¹. A half-full or full 3d sub-shell is more stable, so one 4s electron moves into 3d."
+            },
+            {
+              "emoji": "🧩",
+              "lead": "The [Ar] core",
+              "text": "is 1s²2s²2p⁶3s²3p⁶: 18 electrons."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Step by step: a cobalt atom"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Cobalt's atomic number is 27, so it has 27 electrons",
+            "The argon core holds 18: 27 − 18 = 9 left over",
+            "Two go into 4s and the rest into 3d: 9 − 2 = 7",
+            "Co: **1s²2s²2p⁶3s²3p⁶3d⁷4s²**"
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "When a question asks you to complete a configuration from 1s², write every sub-shell. One mark scheme won't accept [Ar] there. Writing 4s before 3d is accepted."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which is the configuration of a titanium atom?",
+          "options": [
+            "[Ar] 3d²4s²",
+            "[Ar] 3d⁴",
+            "[Ar] 4s²4p²"
+          ],
+          "answer": 0,
+          "right": "Right. 22 − 18 = 4 electrons: two in 4s, two in 3d.",
+          "wrong": "Not quite. After argon, 4s fills before 3d, and there is no 4p yet."
+        }
+      ]
+    },
+    {
+      "heading": "Electron configurations of the ions",
+      "stop": {
+        "emoji": "➖",
+        "word": "4s goes first"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "4s fills first, but it is also **emptied first**. Once 3d holds electrons, 4s sits higher in energy, so its electrons are lost before any 3d ones."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How to write a transition metal ion: write the atom, remove the 4s electrons, then remove 3d electrons if more are needed.",
+            "stops": [
+              {
+                "emoji": "⚛️",
+                "label": "Write the atom",
+                "word": "Fill 4s, then 3d"
+              },
+              {
+                "emoji": "1️⃣",
+                "label": "Remove 4s",
+                "word": "Always first"
+              },
+              {
+                "emoji": "2️⃣",
+                "label": "Then 3d",
+                "word": "If more to go"
+              }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Step by step: Co²⁺"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Co is 1s²2s²2p⁶3s²3p⁶3d⁷4s²",
+            "A 2+ ion has lost 2 electrons: 27 − 2 = 25",
+            "Both come from 4s",
+            "Co²⁺: **1s²2s²2p⁶3s²3p⁶3d⁷**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔹",
+              "lead": "V³⁺:",
+              "text": "lose 4s², then one 3d, so [Ar] 3d²."
+            },
+            {
+              "emoji": "🔸",
+              "lead": "Cu⁺:",
+              "text": "lose the single 4s electron, so [Ar] 3d¹⁰."
+            },
+            {
+              "emoji": "⚪",
+              "lead": "Sc³⁺:",
+              "text": "lose all three, so 1s²2s²2p⁶3s²3p⁶, with an empty 3d."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Counting unpaired electrons"
+        },
+        {
+          "type": "paragraph",
+          "text": "The five 3d orbitals each take one electron before any pairs up. Co²⁺ has 7 d electrons: five go in singly, then two pair up. So it has 5 − 2 = 3 unpaired electrons."
+        },
+        {
+          "type": "equation",
+          "label": "Co²⁺ in boxes",
+          "formula": "3d⁷: [↑↓] [↑↓] [↑] [↑] [↑]",
+          "where": [
+            "Three boxes hold a single electron: 3 unpaired."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Removing 3d electrons first",
+              "right": "4s electrons always go first"
+            },
+            {
+              "wrong": "Counting electrons of the atom",
+              "right": "Subtract the charge first"
+            },
+            {
+              "wrong": "Writing 3d⁴4s² for chromium",
+              "right": "Cr is 3d⁵4s¹"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which is the configuration of V²⁺?",
+          "options": [
+            "[Ar] 3d³",
+            "[Ar] 3d¹4s²",
+            "[Ar] 3d⁵"
+          ],
+          "answer": 0,
+          "right": "Right. 23 − 2 = 21 electrons, and the 4s pair goes first.",
+          "wrong": "Not quite. Which sub-shell loses its electrons first?"
+        }
+      ]
+    },
+    {
+      "heading": "What counts as a transition element",
+      "stop": {
+        "emoji": "🏷️",
+        "word": "An incomplete d"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every element from scandium to zinc is in the d-block. Only titanium to copper are transition elements, because only they form an ion with a partly filled d sub-shell."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Its only ion",
+            "3d electrons",
+            "Transition?"
           ],
           "rows": [
             [
               "Scandium",
-              "Sc³⁺",
-              "3d⁰, empty",
+              "Sc³⁺: 1s²2s²2p⁶3s²3p⁶",
+              "None: empty",
               "No"
             ],
             [
-              "Titanium",
-              "Ti³⁺",
-              "3d¹",
-              "Yes"
-            ],
-            [
-              "Iron",
-              "Fe³⁺",
-              "3d⁵",
-              "Yes"
-            ],
-            [
-              "Copper",
-              "Cu²⁺",
-              "3d⁹",
-              "Yes"
-            ],
-            [
               "Zinc",
-              "Zn²⁺",
-              "3d¹⁰, full",
+              "Zn²⁺: 1s²2s²2p⁶3s²3p⁶3d¹⁰",
+              "Ten: full",
               "No"
             ]
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Scandium only forms Sc³⁺, which has an empty d sub-shell.",
-            "Zinc only forms Zn²⁺, which has a full d sub-shell.",
-            "Neither has an ion with an **incomplete d sub-shell**, so neither is a transition element.",
-            "The transition elements are titanium to copper."
+            {
+              "emoji": "🚫",
+              "lead": "Scandium and zinc",
+              "text": "each form only one ion. Its d sub-shell is either **empty** or **full**, never incomplete."
+            },
+            {
+              "emoji": "✅",
+              "lead": "Copper counts",
+              "text": "even though Cu⁺ is 3d¹⁰. It also forms Cu²⁺, which is 3d⁹: incomplete. One such ion is enough."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "Sort each ion into transition element or not a transition element, using its d electrons.",
-            "prompt": "Each element forms the ion shown. Does that element count as a transition element?",
+            "alt": "Sort each element, from the ion it forms, into transition element or not.",
+            "prompt": "Transition element or not?",
             "groups": [
               "Transition element",
               "Not a transition element"
             ],
             "items": [
               {
-                "text": "Vanadium: V³⁺ is 3d²",
-                "group": 0
-              },
-              {
-                "text": "Iron: Fe³⁺ is 3d⁵",
-                "group": 0
-              },
-              {
-                "text": "Copper: Cu²⁺ is 3d⁹",
-                "group": 0
-              },
-              {
                 "text": "Titanium: Ti³⁺ is 3d¹",
                 "group": 0
               },
               {
-                "text": "Scandium: only Sc³⁺, which is 3d⁰",
+                "text": "Vanadium: V³⁺ is 3d²",
+                "group": 0
+              },
+              {
+                "text": "Manganese: Mn²⁺ is 3d⁵",
+                "group": 0
+              },
+              {
+                "text": "Cobalt: Co²⁺ is 3d⁷",
+                "group": 0
+              },
+              {
+                "text": "Scandium: only Sc³⁺, 3d⁰",
                 "group": 1
               },
               {
-                "text": "Zinc: only Zn²⁺, which is 3d¹⁰",
+                "text": "Zinc: only Zn²⁺, 3d¹⁰",
                 "group": 1
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Transition elements form an ion with an incomplete d sub-shell.",
-            "Scandium and zinc are d-block elements but not transition elements.",
-            "Copper counts because Cu²⁺ is 3d⁹, even though Cu⁺ is 3d¹⁰."
-          ]
+          "type": "tip",
+          "text": "Write \"d sub-shell\" or \"d orbitals\", never \"d shell\": one mark scheme refuses \"d shell\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which ion, on its own, shows that its element is a transition element?",
+          "options": [
+            "Mn²⁺, 3d⁵",
+            "Ga³⁺, 3d¹⁰",
+            "Ca²⁺, no d electrons"
+          ],
+          "answer": 0,
+          "right": "Right. Five electrons in five d orbitals: the sub-shell is only half full.",
+          "wrong": "Not quite. Look for a d sub-shell that is neither empty nor full."
         }
       ]
     },
     {
-      "heading": "Properties of transition elements",
+      "heading": "Four typical properties",
+      "stop": {
+        "emoji": "🎨",
+        "word": "What they do"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The incomplete d sub-shell gives four characteristic properties. Each has its own note later in this chapter."
+          "text": "The incomplete d sub-shell gives transition elements four properties. Each has its own note later; here is the overview."
         },
         {
-          "type": "table",
-          "columns": [
-            "Property",
-            "Example"
-          ],
-          "rows": [
-            [
-              "Complex formation",
-              "[Cu(H₂O)₆]²⁺, [Fe(CN)₆]⁴⁻"
-            ],
-            [
-              "Coloured ions",
-              "Cu²⁺(aq) is blue, Fe³⁺(aq) is yellow-brown"
-            ],
-            [
-              "Variable oxidation states",
-              "Iron forms Fe²⁺ and Fe³⁺; vanadium forms +2 to +5"
-            ],
-            [
-              "Catalytic activity",
-              "Iron in the Haber process, V₂O₅ in the Contact process"
-            ]
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔀",
+              "lead": "Variable oxidation states:",
+              "text": "iron forms +2 and +3; manganese goes from +2 up to +7."
+            },
+            {
+              "emoji": "🌈",
+              "lead": "Coloured ions:",
+              "text": "Cu²⁺(aq) is blue and Fe²⁺(aq) is pale green. How the colour arises is in the coloured-ions note."
+            },
+            {
+              "emoji": "⚙️",
+              "lead": "Catalysts:",
+              "text": "iron in the Haber process, vanadium(V) oxide in the Contact process, nickel for adding hydrogen to alkenes."
+            },
+            {
+              "emoji": "🤝",
+              "lead": "Complex ions:",
+              "text": "such as [Fe(H₂O)₆]²⁺, where six water molecules surround the metal ion."
+            }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Why the oxidation state varies"
+        },
+        {
+          "type": "paragraph",
+          "text": "The 3d and 4s sub-shells are **similar in energy**. So it takes a similar amount of energy to lose one more electron, and several ions are stable. Compare calcium: losing a third electron would break into a full inner shell."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which is a property of transition elements?",
+          "options": [
+            "They act as catalysts",
+            "They only form 2+ ions",
+            "Their ions are all colourless"
+          ],
+          "answer": 0,
+          "right": "Right. Iron, nickel and vanadium(V) oxide are all industrial catalysts.",
+          "wrong": "Not quite. Think of the Haber process."
+        }
+      ]
+    },
+    {
+      "heading": "Complexes and ligands",
+      "stop": {
+        "emoji": "🤝",
+        "word": "Lend a lone pair"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A transition metal ion can be surrounded by molecules or ions that each lend it a pair of electrons."
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Ligand",
-              "meaning": "A molecule or ion that donates a lone pair of electrons to a central metal atom or ion, forming a coordinate (dative covalent) bond."
+              "meaning": "A molecule or ion that **donates a lone pair** to a metal, forming a coordinate bond."
+            },
+            {
+              "term": "Coordinate bond",
+              "meaning": "A covalent bond where both shared electrons come from one atom. Also called dative."
             },
             {
               "term": "Complex",
-              "meaning": "A central metal atom or ion surrounded by one or more ligands."
+              "meaning": "A central metal atom or ion surrounded by ligands."
             },
             {
               "term": "Coordination number",
-              "meaning": "The number of coordinate bonds to the central metal atom or ion."
+              "meaning": "The number of coordinate bonds to the central metal."
             }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Why these properties arise"
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Variable oxidation states:** the 3d and 4s sub-shells are very close in energy. Electrons can be lost from both, so several stable ions form.",
-            "**Complexes and catalysis:** the d sub-shell has vacant d orbitals at accessible energy. They can accept lone pairs from ligands and bind reactants.",
-            "**Colour:** electrons can move between d orbitals that have been split in energy by the ligands."
+          "type": "equation",
+          "label": "A complex ion",
+          "formula": "[Fe(H₂O)₆]²⁺",
+          "arrows": [
+            {
+              "point": "Fe",
+              "label": "Central metal ion, Fe²⁺"
+            },
+            {
+              "point": "H₂O",
+              "label": "Ligand: O donates a lone pair"
+            },
+            {
+              "point": "₆",
+              "label": "Six bonds: coordination number 6"
+            },
+            {
+              "point": "²⁺",
+              "label": "Overall charge of the complex"
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Four properties: complexes, colour, variable oxidation states, catalysis.",
-            "Close 3d and 4s energies explain the variable oxidation states.",
-            "Vacant, accessible d orbitals explain complex formation and catalysis."
+            {
+              "emoji": "📥",
+              "lead": "Why transition metals:",
+              "text": "they have **vacant d orbitals** that are **energetically accessible**. These accept the lone pairs from ligands."
+            },
+            {
+              "emoji": "🧮",
+              "lead": "Counting:",
+              "text": "[Fe(CN)₆]³⁻ has six cyanide ligands, so its coordination number is 6."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In [Co(NH₃)₆]²⁺, which atom donates the lone pair to cobalt?",
+          "options": [
+            "Nitrogen",
+            "Hydrogen",
+            "Cobalt"
+          ],
+          "answer": 0,
+          "right": "Right. NH₃ has a lone pair on nitrogen.",
+          "wrong": "Not quite. Which atom in NH₃ has a lone pair?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Write the electron configuration of Fe³⁺ using sub-shell notation.",
-      "a": "1s²2s²2p⁶3s²3p⁶3d⁵ (or [Ar] 3d⁵). The two 4s electrons and one 3d electron are lost from [Ar] 3d⁶4s².",
-      "marks": 2
+      "q": "Write the full electron configurations of a manganese atom and a Mn³⁺ ion. Manganese has atomic number 25.",
+      "a": "Mn: 1s²2s²2p⁶3s²3p⁶3d⁵4s². Mn³⁺: 1s²2s²2p⁶3s²3p⁶3d⁴.",
+      "marks": 2,
+      "points": [
+        "Mn: **1s²2s²2p⁶3s²3p⁶3d⁵4s²**",
+        "Mn³⁺: **1s²2s²2p⁶3s²3p⁶3d⁴**"
+      ]
     },
     {
-      "q": "Explain why zinc is a d-block element but not a transition element.",
-      "a": "Zinc only forms the Zn²⁺ ion. Zn²⁺ has a full 3d sub-shell (3d¹⁰), so it has no ion with an incomplete d sub-shell.",
-      "marks": 2
+      "q": "How many unpaired electrons does a Ti²⁺ ion have? Titanium has atomic number 22.",
+      "a": "Ti²⁺ is [Ar] 3d². The two d electrons go into separate orbitals, so 2 are unpaired.",
+      "marks": 1,
+      "points": [
+        "3d², so **2** unpaired electrons"
+      ]
     },
     {
-      "q": "Explain why transition elements show variable oxidation states.",
-      "a": "The 3d and 4s sub-shells are very close in energy, so electrons from both can be lost. This allows ions with different charges, each reasonably stable.",
-      "marks": 2
+      "q": "Copper(I) iodide is a white solid with Cu⁺ ions. Explain, using configurations, why copper is still a transition element.",
+      "a": "Cu⁺ is [Ar] 3d¹⁰, a full d sub-shell. But copper also forms Cu²⁺, [Ar] 3d⁹, which has an incomplete d sub-shell. One such stable ion is enough.",
+      "marks": 2,
+      "points": [
+        "Cu⁺ is 3d¹⁰: **full**",
+        "Cu²⁺ is **3d⁹**, an incomplete d sub-shell, so copper is a transition element"
+      ]
+    },
+    {
+      "q": "For the complex [Co(NH₃)₆]³⁺, give the ligand, the coordination number and the type of bond between ligand and metal.",
+      "a": "Ligand: ammonia. Coordination number: 6. Bond: coordinate (dative covalent).",
+      "marks": 3,
+      "points": [
+        "Ligand: **NH₃**",
+        "Coordination number: **6**",
+        "**Coordinate** (dative) bond"
+      ]
+    },
+    {
+      "q": "Manganese(IV) oxide speeds up the decomposition of hydrogen peroxide. Write the equation, and say how you could show that MnO₂ is a catalyst.",
+      "a": "2H₂O₂ → 2H₂O + O₂. Weigh the MnO₂ before, then filter, dry and reweigh it after: its mass is unchanged.",
+      "marks": 2,
+      "points": [
+        "**2H₂O₂ → 2H₂O + O₂**",
+        "MnO₂ has the **same mass** at the end"
+      ]
     }
   ],
   "boards": {
@@ -275,17 +624,90 @@
         "OCR 5.3.1b",
         "OCR 5.3.1c"
       ],
+      "worked_example": {
+        "exemplar_id": "65660ade-73d4-41df-8ca4-626e8f7ee00f",
+        "source": "OCR nov 2021, Paper 1, Q17(a)",
+        "question": "This question is about d-block elements.\n\nMost d-block elements are also classified as transition elements.\n\n**Explain why scandium and zinc are classified as d-block elements but are not also transition elements.**\n\nYour explanations should include full electron configurations.",
+        "marks": 4,
+        "think": [
+          "Say what each term means: d-block (highest-energy electron in d), transition (an ion with an incomplete d).",
+          "Write the atoms in full: both have d electrons, so both are d-block.",
+          "Write the only ion of each: Sc³⁺ has an empty 3d, Zn²⁺ a full one."
+        ],
+        "answer_points": [
+          "Transition element: has an ion with an **incomplete d sub-shell**",
+          "d-block: Sc **1s²2s²2p⁶3s²3p⁶3d¹4s²** and Zn **1s²2s²2p⁶3s²3p⁶3d¹⁰4s²**",
+          "Sc³⁺: **1s²2s²2p⁶3s²3p⁶**, d sub-shell **empty**",
+          "Zn²⁺: **1s²2s²2p⁶3s²3p⁶3d¹⁰**, d sub-shell **full**"
+        ],
+        "tip": "Each ion mark needs both the configuration and the word empty or full. Say \"d sub-shell\", not \"d shell\"."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Two elements, and catalysts at work",
+          "stop": {
+            "emoji": "🏭",
+            "word": "Iron, copper, catalysts"
+          },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "Illustrate the properties with at least two transition elements, such as iron and copper.",
-                "Practical examples of catalytic behaviour: Cu²⁺ in the reaction of zinc with acids, and MnO₂ in the decomposition of H₂O₂.",
-                "Catalysts of transition elements and their compounds matter in the industrial manufacture of chemicals."
+              "type": "paragraph",
+              "text": "This course asks you to illustrate the properties with at least two transition elements. Iron and copper do it well."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Element",
+                "Oxidation states",
+                "Coloured ions"
+              ],
+              "rows": [
+                [
+                  "Iron",
+                  "+2 and +3",
+                  "Fe²⁺(aq) pale green; Fe³⁺(aq) yellow to orange-brown"
+                ],
+                [
+                  "Copper",
+                  "+1 and +2",
+                  "Cu²⁺(aq) blue; many copper(I) compounds are white"
+                ]
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "Catalysts in the lab"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🫧",
+                  "lead": "Cu²⁺ with zinc and acid:",
+                  "text": "Zn + H₂SO₄ → ZnSO₄ + H₂ is slow. A few drops of copper(II) sulfate make it fizz much faster."
+                },
+                {
+                  "emoji": "💨",
+                  "lead": "MnO₂ with hydrogen peroxide:",
+                  "text": "2H₂O₂ → 2H₂O + O₂. A little black MnO₂ makes oxygen bubble off quickly."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "In industry, transition metal catalysts let reactions run at lower temperatures. That **saves energy**, cuts costs and reduces CO₂ from burning fuel."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why do transition metal catalysts matter to industry?",
+              "options": [
+                "Reactions run at lower temperatures, saving energy",
+                "They raise the yield at equilibrium",
+                "They are used up, so they are easy to remove"
+              ],
+              "answer": 0,
+              "right": "Right. A faster reaction at a lower temperature needs less fuel.",
+              "wrong": "Not quite. A catalyst doesn't change the position of equilibrium and isn't used up."
             }
           ]
         }
@@ -296,12 +718,47 @@
         "EDEX 15A.1",
         "EDEX 15A.2",
         "EDEX 15A.3"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "9ef081ce-fb70-4c7e-b71b-786de3fb6ba6",
+        "source": "EDEXCEL jun 2017, Paper 3, Q7(a)",
+        "question": "This question is about the chemistry of elements in the d-block of the Periodic Table.\n\nMany of the d-block elements are also classified as transition metals.\n\n**Explain why two of the d-block elements within Period 4 (scandium to zinc) are not classified as transition metals.**\n\nYou should include full electronic configurations where relevant.",
+        "marks": 6,
+        "think": [
+          "Start from the definition: a transition metal forms an ion with an incomplete d sub-shell.",
+          "Name the two: scandium and zinc.",
+          "Give the full configuration of each one's ion, and say whether its d sub-shell is empty or full."
+        ],
+        "answer_points": [
+          "A transition metal forms an ion with an **incomplete d sub-shell**",
+          "**Scandium and zinc** are not transition metals",
+          "Sc³⁺: **1s²2s²2p⁶3s²3p⁶**",
+          "Zn²⁺: **1s²2s²2p⁶3s²3p⁶3d¹⁰**",
+          "Sc³⁺ has an **empty** d sub-shell",
+          "Zn²⁺ has a **full** d sub-shell"
+        ],
+        "tip": "Four marks are for these points and two for a clear line of reasoning, so link each configuration to its conclusion."
+      }
     },
     "aqa_alevel": {
       "spec_codes": [
         "AQA 3.2.5.1"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "2609a529-63b5-4ba9-b561-0f4b0428398d",
+        "source": "AQA sample null, Paper 1, Q08.1",
+        "question": "A co-ordinate bond is formed when a transition metal ion reacts with a ligand.\n\n**Explain how this co-ordinate bond is formed.**",
+        "marks": 2,
+        "think": [
+          "A ligand has a lone pair of electrons.",
+          "Say where the pair goes: to the central metal ion."
+        ],
+        "answer_points": [
+          "An **electron pair** (lone pair) on the ligand",
+          "is **donated** from the ligand to the central metal ion"
+        ],
+        "tip": "Say where the pair comes from and where it goes: one mark each."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
@@ -311,22 +768,81 @@
         "CAIE 28.1.6",
         "CAIE 28.1.2"
       ],
+      "worked_example": {
+        "exemplar_id": "5f1c9ba9-5b09-4035-a8a4-dfd50b479712",
+        "source": "CAMBRIDGE mar 2025, Paper 42, Q1(a)",
+        "question": "Silver, Ag, is a metal in the d-block of the Periodic Table.\n\nSilver can form compounds containing either Ag⁺ or Ag²⁺ ions.\n\n**Explain why silver is a transition element.**",
+        "marks": 1,
+        "think": [
+          "Silver's atom ends 4d¹⁰5s¹, like copper one period down.",
+          "Ag⁺ loses the 5s electron: 4d¹⁰, full. Ag²⁺ loses one 4d electron too: 4d⁹.",
+          "One stable ion with an incomplete d sub-shell is enough."
+        ],
+        "answer_points": [
+          "It forms a stable ion, Ag²⁺, with an **incomplete d sub-shell**"
+        ],
+        "tip": "Tie the answer to the ion: the atom's configuration alone earns nothing."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Shapes of two d orbitals",
+          "stop": {
+            "emoji": "🌀",
+            "word": "Lobes and a ring"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Two of the five 3d orbitals have shapes you must be able to sketch."
+              "text": "There are five 3d orbitals. You must be able to sketch two of them on labelled x, y and z axes."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "**3dxy:** four lobes, lying between the x and y axes in the xy plane.",
-                "**3dz²:** two lobes along the z axis, with a ring (doughnut) of electron density around the nucleus in the xy plane.",
-                "In an isolated atom the five 3d orbitals have the same energy. They are **degenerate**.",
-                "Vacant 3d orbitals that are close in energy to 4s are energetically accessible, so they can form dative bonds with ligands."
+                {
+                  "emoji": "🍀",
+                  "lead": "3dxy:",
+                  "text": "four lobes in the xy plane, pointing **between** the x and y axes."
+                },
+                {
+                  "emoji": "🍩",
+                  "lead": "3dz²:",
+                  "text": "two lobes **along** the z axis, with a ring of electron density round the nucleus in the xy plane."
+                },
+                {
+                  "emoji": "⚖️",
+                  "lead": "Degenerate:",
+                  "text": "in an isolated atom all five 3d orbitals have the same energy."
+                }
               ]
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Draw",
+                  "text": "three axes and label them x, y and z."
+                },
+                {
+                  "lead": "Place",
+                  "text": "the lobes: between the axes for 3dxy; along z for 3dz²."
+                },
+                {
+                  "lead": "Add",
+                  "text": "the ring round the middle for 3dz², flat in the xy plane."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Where do the lobes of a 3dxy orbital point?",
+              "options": [
+                "Between the x and y axes",
+                "Along the x and y axes",
+                "Along the z axis"
+              ],
+              "answer": 0,
+              "right": "Right. The xy label means it lies in the xy plane, between the axes.",
+              "wrong": "Not quite. The lobes are in the xy plane, but not on the axes themselves."
             }
           ]
         }
@@ -335,8 +851,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "fcb6f375-d8e1-41b6-bdf1-60e97978ae5c",
       "eefca85d-958e-499e-8fe9-d59f2e6058bc",
@@ -351,8 +867,11 @@
       "1b32129e-9104-440f-96ac-ff9eab302b50",
       "1cf5bba0-5b0b-477b-87f5-a13e7a741b61"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "65660ade-73d4-41df-8ca4-626e8f7ee00f",
+      "9ef081ce-fb70-4c7e-b71b-786de3fb6ba6",
+      "2609a529-63b5-4ba9-b561-0f4b0428398d",
+      "5f1c9ba9-5b09-4035-a8a4-dfd50b479712"
+    ]
   }
 }

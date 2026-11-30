@@ -9,3 +9,12 @@
 - **Maths**: no practice for W = pΔV, and the first law has only one worked sum, in words, with no sign convention practised.
 - **Misplaced**: the AQA extra repeats the shared special cases as a list instead of writing them in its own symbols.
 - **Exam words**: nothing warns that one mark scheme refuses "heat supplied" or "thermal energy" on its own for Q.
+
+## Check
+
+- Every audit line is fixed in the note: stops, definitions, p–V figure, isothermal and adiabatic named, non-gases, −pΔV in symbols, practice and slider, the "heat supplied" tip.
+- All sums worked again (300 J, 150 J, 360 J, 470 J, −180 J, 430 J in both extras); practice gives 50 J and 900 J at the ends of its range, both whole numbers; slider is Q − W.
+- No check, quick check or worked sum reuses a pack question's numbers or context.
+- AQA worked-example tip said Q = 0 scores "only with insulated"; the scheme asks only that a reason is given. Reworded.
+- AQA isothermal row said energy must "flow in"; in an isothermal compression it flows out. Now "transfer by heating".
+- Signed.

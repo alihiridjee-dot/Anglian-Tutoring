@@ -9,3 +9,12 @@
 - **Maths**: the Earth sum rounds the period to 3.15 × 10⁷ s before dividing. No practice calculation for the one equation students must apply.
 - **Worked examples**: the tips only count marks, there are no thinking lines, and the second worked example repeats the teaching numbers.
 - **Format**: no stops, `key-points` in every section, checks have no marking points.
+
+## Check
+
+- Every audit line is fixed: no check repeats a pack question (the Earth and Venus sums are gone), the speed stop is marked Supplement and says it is core where a course has no Supplement, rearranging, hour/minute/day conversions, r from the centre, the seasons compare table and the "closer to the Sun" slip, the phases trail.
+- Key idea gave v = 2πr / T unmarked; it now starts "(Supplement)".
+- Rearranged box read "r = vT / 2π", which divides by 2 then multiplies by π. Now "r = vT / (2π)".
+- Sums worked again: Moon 1022.9 m/s (no early rounding), 7180.8 s = 119.7 min, Io-like moon 17 km/s, probe 6875 km, Venus 3.6 × 10⁴ m/s, Callisto 8.20 km/s. Practice runs 2.8 to 97 km/s at the ends of its ranges; the slider opens at 43.6 km/s, not on the Earth's numbers.
+- Worked examples match their pack questions; tips match the schemes (period line is its own mark; 3 s.f. marked on its own). No board name shown.
+- Signed.

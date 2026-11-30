@@ -10,3 +10,14 @@
 - **Maths**: the numbers are right, but the age steps round the year to 3.15 × 10⁷ s; there is no practice for H₀ = v / d.
 - **Worked examples**: the tips only count marks and there are no thinking lines.
 - **Format**: no stops, `key-points` in every section, checks have no marking points.
+
+## Check
+
+- Every audit line is fixed in the note: fresh light-time and redshift numbers, extras per course, change-in-wavelength and observed-wavelength sums, d / v explained, H₀ practice, thinking lines, stops.
+- H₀: the age sum used 2.0 × 10⁻¹⁸ per second. It now teaches the spec's current estimate, 2.2 × 10⁻¹⁸: 1 ÷ (2.2 × 10⁻¹⁸) = 4.545 × 10¹⁷ s, ÷ 31 536 000 s = 1.44 × 10¹⁰, about 1.4 × 10¹⁰ years, with no rounding partway. Checks keep their own numbers (6.6 × 10⁶ m/s from 3.0 × 10²⁴ m).
+- Copied: the H₀ practice could serve 6.0 × 10²⁴ m, giving 1.3 × 10⁷ m/s, the pack's speed; range now 2.5 to 8.5 step 1 (5.5 to 18.7 × 10⁶ m/s).
+- Copied: the first check's answer was a pack fill-the-gap answer ("galaxy"); it now asks for two differences between the Solar System and the Milky Way.
+- The 2.0% redshift check repeated the note's own 6.0 × 10⁶ m/s sum; now 1.5%, 4.5 × 10⁶ m/s.
+- Supplement: the redshift stop was marked Supplement as a whole, but redshift itself is core; only the speed line is Supplement, and it now says it is core where a course has no Supplement.
+- Tip: the scheme takes one mark for dividing by the observed wavelength, so "loses marks" is now "loses a mark".
+- Numbers worked: Saturn 1.4 × 10¹² ÷ 3.0 × 10⁸ = 4667 s; practice 333 s to 5000 s; Moon 3.9 × 10⁸ m; 4.2 × 9.5 × 10¹⁵ = 3.99 × 10¹⁶ m; 4.4 × 10⁶ ÷ 2.2 × 10⁻¹⁸ = 2.0 × 10²⁴ m; 16 ÷ 486 × 3.0 × 10⁸ = 9.9 × 10⁶ m/s; 408 nm; slider 0 to 70 370 km/s; practice 2.5 to 37.0 × 10⁶ m/s; 78 ÷ 605 × 3.0 × 10⁸ = 3.9 × 10⁷ m/s.

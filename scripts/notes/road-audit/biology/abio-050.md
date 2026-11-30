@@ -8,3 +8,13 @@
 - **Hard for a beginner**: the hierarchy comes before "phylogeny" is explained, and there is no picture of a tree or of how sequence differences build one.
 - **Maths**: no calculation at all, though sequence-similarity data are examined.
 - **Format**: no stops, key-points and tables, extras headed "Detail this course asks for" that restate the spec, checks without marking points, no worked examples though every course has usable questions.
+
+## Check
+
+- Every audit line is fixed in the note: Fungi single-celled or hyphae, "most" animals have nerves, virus examples for all four nucleic-acid types, courtship roles, immunology method, domain evaluation trail, kingdom-v-domain compare, worked sequence comparison, extras in their own courses.
+- Worked every number: 199/200 = 99.5%, 193/200 = 96.5%; check 147/150 = 98%, 129/150 = 86%. Hierarchy (red fox), tree split order, Archaea v Bacteria (ether/ester, branched lipids, no peptidoglycan, rRNA) and virus examples are right.
+- Compared every check, quick check, sequence and row with all 30 pack questions: none restages one.
+- Added a line on what all Eukarya share (nucleus, linear DNA with histones, 80S ribosomes, organelles), which a Cambridge scheme credits against Bacteria.
+- Explorer: Animalia now has specialised tissues and organs; Protoctista cilia or flagella; Fungi multinucleate cells, as the Cambridge schemes credit.
+- Edexcel extra: rRNA row no longer contradicts the shared table; it now says Archaea are in some ways closer to eukaryotes, as the Edexcel scheme expects.
+- Tree row reworded to match the figure, which is rooted on the left. Validator passes. Signed.

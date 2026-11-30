@@ -9,3 +9,12 @@
 - **Gaps (EDEX 6.14, IGCSE 1.24)**: "inert compared with other elements" is never compared with an element that does react.
 - **Hard for a beginner**: no stops, no quick checks, three key-points blocks; helium's 2 outer electrons are never explained as a full shell; Group 0 versus Group VIII naming is not mentioned.
 - **Exam wording**: the balloon schemes ignore "light" and "lighter than air", and some schemes ignore "it does not react" on its own; the note never warns about either.
+
+## Check
+
+- Ticked all 9 audit lines against the rebuild: no boiling-point data (the graph is a shape, in proportion to the real kelvin values); new checks; Cambridge worked example from the pack and OCR with none; uses in the one course's extra; monatomic shared; boiling point against relative atomic mass drawn; sodium and chlorine compared; helium's full first shell and Group VIII explained; balloon and "does not react" tips.
+- Check 2 (radon's boiling point against xenon's) repeated the trends quick check and restaged a predict-the-next-boiling-point question; now asks xenon's density against krypton's.
+- The uses quick check (a reactive metal kept under argon) restaged a pack question's context; replaced with argon in an opened wine bottle.
+- The Cambridge tip ("a full outer shell of 8") ignored helium; now says 8, or 2 when it is the only shell.
+- Worked examples match their pack questions, sources and schemes; tips match ("no outer shell electrons" ignored, "light" and "lighter than air" ignored, "does not react" ignored by some schemes only). No board shown; nothing Higher-tier or Supplement-only here.
+- Signed.
