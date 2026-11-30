@@ -10,3 +10,11 @@
 - **Misplaced**: the Cambridge extra repeats the shared malleability text. Keep only the uses of aluminium and copper there.
 - **Hard for a beginner**: no picture of how an atom becomes an ion plus delocalised electrons; "delocalised" defined before the reader meets it; no stops or quick checks; key-points used.
 - **Worked examples**: Edexcel's high melting point question is a 2-mark "any two"; swap for the 3-mark magnesium versus magnesium carbonate question. AQA moves to the alloy question so its extra has an exam link. Old answer points are rewritten to follow each scheme.
+
+## Check
+
+- The melting quick check mirrored a past multiple-choice question on which statement describes metallic bonding, with the same ionic and intermolecular distractors. It now uses iron against mercury to show the rule is "most metals".
+- The melting-stop tip said one scheme zeroes the whole answer. It now says what the schemes do: one caps the answer at one mark, another gives none.
+- Check 3 put together two past questions: why metals have high melting points, and why they are malleable. It is now a check on drawing a labelled 2-D lattice of potassium.
+- The IGCSE worked example's "any five" line now reads as a marking rule.
+- All ten audit lines confirmed fixed. There is no metallic lattice figure kind, so the drawing steps stand in for the picture. Tips and worked examples checked against their schemes; check 1 sum (300 × 2 = 600) is right.

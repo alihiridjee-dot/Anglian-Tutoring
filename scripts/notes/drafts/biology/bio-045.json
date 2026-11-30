@@ -3,100 +3,350 @@
   "concept_id": "bio-045",
   "subject": "biology",
   "title": "Viral life cycles: lytic and lysogenic",
-  "key_idea": "A virus cannot reproduce outside a host cell. In the lytic pathway it takes over the cell, makes new viruses and bursts the cell open. In the lysogenic pathway its genetic material is inserted into the host's genome and the virus stays hidden for a time.",
+  "key_idea": "A virus can only reproduce inside a **host cell**. In the **lytic** pathway it makes new viruses at once and the cell bursts. In the **lysogenic** pathway its genetic material hides in the host's genome, until a trigger switches it to the lytic pathway.",
   "sections": [
     {
-      "heading": "The lytic pathway",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "A virus needs cells"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In the lytic pathway a virus reproduces straight away and destroys the host cell. This section covers the stages in order."
+          "text": "(Biology only) A virus is not a cell. It is a few genes inside a protein coat, and it cannot reproduce on its own."
+        },
+        {
+          "type": "paragraph",
+          "text": "To make copies, a virus gets inside a living cell and uses that cell's parts. There are two ways this can go: the **lytic** pathway and the **lysogenic** pathway."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of a virus as a stranger who slips a set of plans into a factory.",
+          "map": [
+            {
+              "emoji": "🏭",
+              "lead": "The factory:",
+              "text": "the host cell, with all the machinery for making things."
+            },
+            {
+              "emoji": "📜",
+              "lead": "The stranger's plans:",
+              "text": "the virus's genetic material."
+            },
+            {
+              "emoji": "💥",
+              "lead": "Plans used at once, factory wrecked:",
+              "text": "the lytic pathway."
+            },
+            {
+              "emoji": "📚",
+              "lead": "Plans tucked into the factory's own rule book:",
+              "text": "the lysogenic pathway. They are copied every time the factory builds a new factory."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Host cell",
-              "meaning": "The living cell a virus infects. Viruses cannot replicate outside a host."
+              "meaning": "The living cell a virus infects and uses to make more viruses."
+            },
+            {
+              "term": "Genetic material",
+              "meaning": "The DNA or RNA that carries a virus's genes."
+            },
+            {
+              "term": "Genome",
+              "meaning": "All the genetic material of a cell."
             },
             {
               "term": "Lysis",
-              "meaning": "The host cell bursts open, releasing the new virus particles."
+              "meaning": "The bursting open of a cell. A cell that bursts has lysed."
             },
             {
-              "term": "Lytic pathway",
-              "meaning": "The virus uses the host cell to make new viruses, then lyses the cell."
+              "term": "Bacteriophage",
+              "meaning": "A virus that infects bacteria."
             }
           ]
         },
         {
+          "type": "quick-check",
+          "q": "A virus sits on a lab bench, outside any cell. What can it do there?",
+          "options": [
+            "Nothing: it cannot reproduce without a host cell",
+            "Divide in two, like a bacterium",
+            "Make its own proteins"
+          ],
+          "answer": 0,
+          "right": "Right. A virus has none of the machinery for making things. It must use a living cell's.",
+          "wrong": "Not quite. Is a virus a cell, with its own machinery?"
+        }
+      ]
+    },
+    {
+      "heading": "The lytic pathway",
+      "stop": {
+        "emoji": "💥",
+        "word": "Copy, then burst"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In the lytic pathway the virus makes new viruses straight away. The host cell is destroyed at the end."
+        },
+        {
           "type": "diagram",
           "diagram": {
-            "kind": "sequence",
-            "alt": "Put the stages of the lytic pathway in order, from the virus binding to the host cell to the cell lysing.",
-            "prompt": "Put the stages of the lytic pathway in order.",
-            "steps": [
-              "The virus binds to the host cell",
-              "The virus inserts its genetic material into the host cell",
-              "The host cell machinery makes viral proteins and genetic material",
-              "New virus particles assemble inside the cell",
-              "The host cell lyses and the new viruses are released"
+            "kind": "trail",
+            "alt": "The lytic pathway in five stops: the virus attaches to the host cell, injects its genetic material, the cell's machinery makes viral parts, new viruses are assembled, and the cell lyses to release them.",
+            "stops": [
+              {
+                "emoji": "📎",
+                "label": "Attaches to host cell",
+                "word": "Binds"
+              },
+              {
+                "emoji": "💉",
+                "label": "Genetic material goes in",
+                "word": "Injects"
+              },
+              {
+                "emoji": "🏭",
+                "label": "Cell makes viral parts",
+                "word": "Hijacks"
+              },
+              {
+                "emoji": "🧩",
+                "label": "New viruses put together",
+                "word": "Assembles"
+              },
+              {
+                "emoji": "💥",
+                "label": "Cell bursts, viruses out",
+                "word": "Lysis"
+              }
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "How this spreads infection"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Many virus particles are produced from one infected cell.",
-            "The viruses leave the host and are released into body fluids.",
-            "They can spread through airborne droplets or by contact to another host.",
-            "The cycle then repeats in the new host's cells."
+            {
+              "emoji": "🏭",
+              "lead": "Using the cell's machinery:",
+              "text": "the viral genes tell the cell to make **viral proteins** and more viral genetic material."
+            },
+            {
+              "emoji": "🧩",
+              "lead": "Assembly:",
+              "text": "the new proteins and genetic material come together into new virus particles inside the cell."
+            },
+            {
+              "emoji": "💥",
+              "lead": "Release:",
+              "text": "the cell **lyses** (bursts), or the viruses leave through its cell membrane. Many viruses come out of one cell."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "The virus uses the host cell machinery to make its own parts.",
-            "New viruses assemble inside the cell, which then lyses to release them.",
-            "Many viruses are released, so infection spreads to other cells and other hosts."
+            {
+              "wrong": "The virus divides inside the cell",
+              "right": "Viruses never divide or grow. The cell's machinery makes the parts, which are then assembled"
+            },
+            {
+              "wrong": "The virus uses its own machinery",
+              "right": "A virus has none. It uses the host cell's machinery"
+            },
+            {
+              "wrong": "The host lyses",
+              "right": "The host cell lyses. The host is the whole person or organism"
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes ignore \"the virus reproduces\" on its own. Say what happens: viral parts are made, assembled, then released."
+        },
+        {
+          "type": "quick-check",
+          "q": "Inside an infected cell, what builds the new viral proteins?",
+          "options": [
+            "The host cell's machinery",
+            "Machinery the virus brought with it",
+            "Proteins in the blood"
+          ],
+          "answer": 0,
+          "right": "Yes. The virus only brings the plans. The cell does the building.",
+          "wrong": "Not quite. A virus is just genes in a coat. Whose machinery is it using?"
         }
       ]
     },
     {
       "heading": "The lysogenic pathway",
+      "stop": {
+        "emoji": "🕵️",
+        "word": "Hide, then wake"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In the lysogenic pathway the virus does not destroy the cell at once. Its genetic material is inserted into the genome of the host."
+          "text": "In the lysogenic pathway the virus does not make new viruses at first. It hides inside the cell's own genetic material."
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The lysogenic pathway in four stops: viral genetic material is inserted into the host genome, it stays inactive, it is copied each time the cell divides, and a trigger later switches it to the lytic pathway.",
+            "stops": [
+              {
+                "emoji": "🧬",
+                "label": "Inserted into host genome",
+                "word": "Hides"
+              },
+              {
+                "emoji": "😴",
+                "label": "No new viruses made",
+                "word": "Inactive"
+              },
+              {
+                "emoji": "👯",
+                "label": "Copied when the cell divides",
+                "word": "Spreads quietly"
+              },
+              {
+                "emoji": "⏰",
+                "label": "A trigger switches it on",
+                "word": "Turns lytic"
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "The viral genetic material becomes part of the host's genome.",
-            "The host cell survives and is not lysed at this stage.",
-            "The viral genetic material is copied each time the host cell divides.",
-            "Later the virus can enter the lytic pathway and produce new viruses."
+            {
+              "emoji": "🧬",
+              "lead": "Inserted:",
+              "text": "the viral genetic material becomes part of the **host cell's genome**."
+            },
+            {
+              "emoji": "😴",
+              "lead": "Inactive:",
+              "text": "the cell lives on and works normally. The person may feel well for a long time."
+            },
+            {
+              "emoji": "👯",
+              "lead": "Copied:",
+              "text": "every time the cell divides, both new cells get a copy of the viral genetic material."
+            },
+            {
+              "emoji": "⏰",
+              "lead": "Switched on:",
+              "text": "later, a trigger such as certain chemicals or UV light can start the lytic pathway. Then new viruses are made and the cell lyses."
+            }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Counting the copies"
+        },
+        {
+          "type": "paragraph",
+          "text": "Each division doubles the number of cells carrying the viral genetic material. So one cell that divides 3 times gives 8 cells."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "After 1 division: 2 cells.",
+            "After 2 divisions: 2 × 2 = 4 cells.",
+            "After 3 divisions: 2 × 2 × 2 = 8 cells, all carrying the viral genetic material."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out how many cells carry viral genetic material after a lysogenic cell divides a number of times.",
+            "question": "One cell carries viral genetic material in its genome. It divides {n} times, and every new cell keeps the viral genetic material. How many cells now carry it?",
+            "variables": [
+              {
+                "id": "n",
+                "min": 2,
+                "max": 8,
+                "step": 1
+              }
+            ],
+            "answer": {
+              "formula": "2^n",
+              "unit": "cells",
+              "decimals": 0
+            },
+            "working": [
+              "Each division doubles the number of cells.",
+              "Multiply 2 by itself {n} times.",
+              "Cells carrying the viral genetic material = {answer}"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A cell carrying hidden viral genetic material divides. What happens to the viral genetic material?",
+          "options": [
+            "It is copied, so both new cells carry it",
+            "It is lost from both new cells",
+            "It bursts out of the cell"
+          ],
+          "answer": 0,
+          "right": "Right. It is part of the genome now, so it is copied along with the rest.",
+          "wrong": "Not quite. When a cell divides, what happens to its genome?"
+        }
+      ]
+    },
+    {
+      "heading": "The two pathways side by side",
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Fast or hidden"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Both pathways start the same way. The difference is what happens to the viral genetic material once it is inside."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
             "title": "The lytic and lysogenic pathways",
-            "alt": "A flow diagram. A virus attaches to a host cell and injects its genetic material. In the lytic pathway, on the left, new virus parts are made, new viruses are assembled and the cell lyses to release them. In the lysogenic pathway, on the right, the genetic material is inserted into the host genome and copied each time the cell divides, until it enters the lytic pathway.",
+            "alt": "A flow diagram. A virus attaches to a host cell and injects its genetic material. In the lytic pathway, on the left, new virus parts are made, new viruses are assembled and the cell lyses to release them. In the lysogenic pathway, on the right, the genetic material is inserted into the host genome and copied each time the cell divides, until a trigger sends it into the lytic pathway.",
             "brief": {
               "kind": "flow-diagram",
               "rows": [
-                ["virus attaches to host cell"],
-                ["genetic material injected"],
-                ["new virus parts made", "inserted into host genome"],
-                ["new viruses assembled", "copied as the cell divides"],
-                ["cell lyses, viruses released"]
+                [
+                  "virus attaches to host cell"
+                ],
+                [
+                  "genetic material injected"
+                ],
+                [
+                  "new virus parts made",
+                  "inserted into host genome"
+                ],
+                [
+                  "new viruses assembled",
+                  "copied as the cell divides"
+                ],
+                [
+                  "cell lyses, viruses released"
+                ]
               ],
               "arrows": [
                 {
@@ -139,84 +389,245 @@
           }
         },
         {
-          "type": "table",
-          "columns": ["Feature", "Lytic pathway", "Lysogenic pathway"],
-          "rows": [
-            [
-              "Viral genetic material",
-              "Used straight away to make new viruses",
-              "Inserted into the genome of the host"
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "The lytic and lysogenic pathways compared by what happens to the viral genetic material, when new viruses are made, and what happens to the host cell.",
+            "items": [
+              "Lytic",
+              "Lysogenic"
             ],
-            ["New viruses made", "Straight away", "Not at first"],
-            ["Host cell", "Lysed", "Survives and divides"]
-          ]
+            "rows": [
+              {
+                "feature": "Viral genetic material",
+                "values": [
+                  "Used at once to make viral parts",
+                  "Inserted into the host genome"
+                ]
+              },
+              {
+                "feature": "New viruses made",
+                "values": [
+                  "Straight away",
+                  "Not until a trigger"
+                ]
+              },
+              {
+                "feature": "Host cell",
+                "values": [
+                  "Lyses and dies",
+                  "Lives and divides"
+                ]
+              },
+              {
+                "feature": "Signs of illness",
+                "values": [
+                  "Soon",
+                  "Can be hidden for a long time"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "A sorting activity: sort each event into the lytic pathway or the lysogenic pathway.",
+            "prompt": "Which pathway is this?",
+            "groups": [
+              "Lytic",
+              "Lysogenic"
+            ],
+            "items": [
+              {
+                "text": "New virus particles are assembled",
+                "group": 0
+              },
+              {
+                "text": "The host cell bursts",
+                "group": 0
+              },
+              {
+                "text": "Viral proteins are made at once",
+                "group": 0
+              },
+              {
+                "text": "Viral genes join the host genome",
+                "group": 1
+              },
+              {
+                "text": "The host cell keeps dividing",
+                "group": 1
+              },
+              {
+                "text": "The virus stays inactive",
+                "group": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A week after infection, the host cell is alive and dividing. No new viruses have been made. What is going on?",
+          "options": [
+            "The virus is in the lysogenic pathway",
+            "The virus is in the lytic pathway",
+            "The virus has died"
+          ],
+          "answer": 0,
+          "right": "Yes. The viral genes are hiding in the genome, waiting for a trigger.",
+          "wrong": "Not quite. In which pathway does the cell survive for a while?"
+        }
+      ]
+    },
+    {
+      "heading": "From one cell to many people",
+      "stop": {
+        "emoji": "🤧",
+        "word": "Spread and phages"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "One lysed cell releases many viruses. That is how a virus spreads through a body, and then to other people."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How viruses spread: many viruses come out of one cell, they infect nearby cells, they leave the host in body fluids, and they reach a new host in droplets or by contact.",
+            "stops": [
+              {
+                "emoji": "💥",
+                "label": "Many viruses released",
+                "word": "One cell"
+              },
+              {
+                "emoji": "🔁",
+                "label": "Nearby cells infected",
+                "word": "Cycle repeats"
+              },
+              {
+                "emoji": "💧",
+                "label": "Viruses in body fluids",
+                "word": "Leave host"
+              },
+              {
+                "emoji": "🤧",
+                "label": "Droplets or contact",
+                "word": "New host"
+              }
+            ]
+          }
         },
         {
           "type": "subheading",
-          "text": "Bacteriophages"
+          "text": "Viruses of bacteria"
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A **bacteriophage** is a virus that infects bacterial cells.",
-            "Used through the lytic pathway, it kills bacteria, so it could be an alternative to antibiotics.",
-            "This could reduce the problem of antibiotic resistance.",
-            "Bacteriophages do not affect animal cells, and they replicate themselves."
+            {
+              "emoji": "🦠",
+              "lead": "Bacteriophages:",
+              "text": "viruses that infect bacteria. They follow the same two pathways."
+            },
+            {
+              "emoji": "💥",
+              "lead": "Lytic phages:",
+              "text": "burst the bacterial cell they infect, releasing new phages."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Lysogenic: viral genetic material is inserted into the host genome.",
-            "Lytic: viruses are made at once and the host cell lyses.",
-            "Bacteriophages infect bacterial cells and can kill them by lysis."
-          ]
+          "type": "quick-check",
+          "q": "Hundreds of viruses burst out of one cell in your throat. What happens next inside your body?",
+          "options": [
+            "Each can infect a new cell and repeat the cycle",
+            "They all stay in the dead cell",
+            "They turn into bacteria"
+          ],
+          "answer": 0,
+          "right": "Right. That is why a viral infection can spread through a tissue so quickly.",
+          "wrong": "Not quite. What does each new virus need in order to make more?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe the lytic pathway for a virus.",
-      "a": "The virus uses the host cell machinery. Viral genetic material and proteins are made. New virus particles assemble. The host cell lyses to release the viruses.",
-      "marks": 3
+      "q": "Explain why a virus can only reproduce inside a living cell.",
+      "a": "A virus has no machinery of its own for making proteins or copying genes. It has to use the host cell's machinery.",
+      "marks": 2,
+      "points": [
+        "A virus has no **machinery** of its own to make proteins or genetic material.",
+        "It must use the **host cell's** machinery."
+      ]
     },
     {
-      "q": "The genetic material of a virus can be inserted into the genome of the host. Name this type of pathway.",
-      "a": "Lysogenic (pathway).",
-      "marks": 1
+      "q": "Give two differences between the lytic and the lysogenic pathways.",
+      "a": "In the lytic pathway new viruses are made straight away, but in the lysogenic pathway the viral genetic material is inserted into the host genome first. The host cell lyses in the lytic pathway, but lives and divides in the lysogenic pathway.",
+      "marks": 2,
+      "points": [
+        "Lytic makes new viruses at once; lysogenic inserts the viral genetic material into the **host genome** first.",
+        "Lytic bursts (lyses) the host cell; in lysogenic the host cell **survives and divides**."
+      ]
     },
     {
-      "q": "Explain how the lytic pathway spreads infection through a population.",
-      "a": "Many virus particles are produced from one infected cell. They leave the host and are released into body fluids. They spread through airborne droplets or contact to another host.",
-      "marks": 3
+      "q": "A bacterium has phage genetic material hidden in its genome. It divides 5 times, and every new cell keeps the phage genetic material. How many cells now carry it?",
+      "a": "Each division doubles the number: 2 × 2 × 2 × 2 × 2 = 32 cells.",
+      "marks": 2,
+      "points": [
+        "Each division **doubles** the number of cells.",
+        "2 × 2 × 2 × 2 × 2 = **32** cells."
+      ]
+    },
+    {
+      "q": "A person can carry a virus for months without feeling ill, then suddenly develop symptoms. Suggest how the lysogenic pathway explains this.",
+      "a": "While the viral genetic material is hidden in the host genome it is inactive, so no new viruses are made and no cells are destroyed. Later a trigger switches it to the lytic pathway, so new viruses are made, cells lyse and symptoms appear.",
+      "marks": 3,
+      "points": [
+        "The viral genetic material is in the host genome and **inactive**, so no cells are destroyed.",
+        "A **trigger** later switches it to the lytic pathway.",
+        "New viruses are made and cells **lyse**, causing symptoms."
+      ]
     }
   ],
   "boards": {
     "edexcel": {
-      "spec_codes": ["EDEX 5.7B"],
+      "spec_codes": [
+        "EDEX 5.7B"
+      ],
       "worked_example": {
         "exemplar_id": "02dd7fa2-3ea6-4377-b7c7-4953b6956e27",
         "source": "EDEXCEL jun 2022, Paper 1 (H), Q10(b)",
-        "question": "Viruses can cause disease. Describe how the lytic pathway is involved in the reproduction of viruses.",
+        "question": "Viruses can cause disease.\n\n**Describe how the lytic pathway is involved in the reproduction of viruses.**",
         "marks": 4,
-        "answer_points": [
-          "Virus inserts its genetic material into the host cell.",
-          "Uses the host cell machinery, organelles or resources, and virus components (protein, genetic material) are made.",
-          "Virus components are assembled inside the cell.",
-          "Cell lyses to release the virus, or viruses are released from the cell."
+        "think": [
+          "Start where the virus's genes get into the cell.",
+          "Say whose machinery makes the new parts.",
+          "Then say how the parts become viruses, and how they get out."
         ],
-        "tip": "Follow the stages in order. Accept: it takes over the host cell, or the host cell bursts."
+        "answer_points": [
+          "The virus inserts its **genetic material** into the host cell.",
+          "It uses the host cell's **machinery** (or resources), so viral proteins and genetic material are made.",
+          "The virus parts are **assembled** inside the cell.",
+          "The cell **lyses** (bursts) to release the new viruses."
+        ],
+        "tip": "\"The virus reproduces\", \"divides\" or \"grows\" earns nothing. \"The virus takes over the host cell\" is accepted."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "spec_point_ids": ["383f28b5-cbc1-472e-a45e-ba627aa98548"],
-    "exemplar_ids": ["02dd7fa2-3ea6-4377-b7c7-4953b6956e27"],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08",
-    "checked_at": "2026-11-09"
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "spec_point_ids": [
+      "383f28b5-cbc1-472e-a45e-ba627aa98548"
+    ],
+    "exemplar_ids": [
+      "02dd7fa2-3ea6-4377-b7c7-4953b6956e27"
+    ]
   }
 }

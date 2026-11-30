@@ -3,61 +3,219 @@
   "concept_id": "aphys-071",
   "subject": "physics",
   "title": "Energy stored by a capacitor",
-  "key_idea": "The energy stored by a capacitor is the area under its p.d.–charge graph. This gives W = ½QV = ½CV² = ½Q²/C. Capacitors can release their energy very quickly.",
+  "key_idea": "Charging a capacitor takes work, because each bit of charge is pushed on against the p.d. already there. The energy stored is the area under the p.d.–charge graph: W = ½QV = ½CV² = ½Q² ÷ C.",
   "sections": [
     {
-      "heading": "Energy from the p.d.–charge graph",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Charging a capacitor means pushing charge onto the plates against the p.d. already there. The energy stored is the work done in doing this."
+          "text": "Charging a capacitor pushes charge onto plates that already repel it. That takes work, and the work is stored as electric potential energy. Discharge the capacitor and you get the energy back."
         },
         {
-          "type": "list",
+          "type": "analogy",
+          "text": "Pump up a bike tyre. The first pushes are easy. As the pressure builds, each push takes more effort. All that effort is stored in the squashed air, ready to rush out.",
+          "map": [
+            {
+              "emoji": "💨",
+              "lead": "Each push of air",
+              "text": "is a small bit of **charge**, ΔQ, added to the plates."
+            },
+            {
+              "emoji": "📈",
+              "lead": "The pressure",
+              "text": "is the **p.d.**: it rises as more charge goes on."
+            },
+            {
+              "emoji": "🔋",
+              "lead": "The effort stored",
+              "text": "is the **energy** in the capacitor."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
           "items": [
-            "The p.d. is V = Q/C, so a graph of p.d. against charge is a straight line through the origin.",
-            "Moving a small charge ΔQ at p.d. V needs work V ΔQ. That is the area of a thin strip under the graph.",
-            "Adding all the strips, the total energy stored is the area under the graph.",
-            "The area is a triangle: ½ × base × height."
+            {
+              "term": "Energy stored, W",
+              "meaning": "The work done charging the capacitor, held as electric potential energy (J)."
+            },
+            {
+              "term": "p.d.–charge graph",
+              "meaning": "A graph of the p.d. V across a capacitor against the charge Q on it. For a capacitor it is a straight line through the origin."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does each extra bit of charge take more work to add?",
+          "options": [
+            "The p.d. across the plates is bigger",
+            "The capacitance goes up",
+            "The plates get further apart"
+          ],
+          "answer": 0,
+          "right": "Right. The more charge already on, the bigger the p.d. it must be pushed against.",
+          "wrong": "Not quite. C stays fixed. What rises as charge builds up?"
+        }
+      ]
+    },
+    {
+      "heading": "Energy is the area",
+      "stop": {
+        "emoji": "📐",
+        "word": "Area under the line"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop finds the energy stored from a graph of p.d. against charge."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "One small step",
+              "text": "Add a small charge ΔQ when the p.d. is V. The work done is VΔQ.",
+              "why": "P.d. is work done per unit charge."
+            },
+            {
+              "lead": "A thin strip",
+              "text": "VΔQ is the area of a thin strip under the graph, ΔQ wide and V high."
+            },
+            {
+              "lead": "Add the strips",
+              "text": "From zero to the final charge, the strips fill the area under the line. That area is the energy stored."
+            },
+            {
+              "lead": "It's a triangle",
+              "text": "Area = ½ × base × height = ½QV."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "A straight line graph of potential difference against charge for a capacitor, through the origin. The area under the line is the energy stored.",
-            "x": {
-              "label": "Charge stored, Q",
-              "min": 0,
-              "max": 5,
-              "ticks": [0, 1, 2, 3, 4, 5],
-              "unit": "μC"
-            },
-            "y": {
-              "label": "Potential difference, V"
-            },
-            "series": [
-              {
-                "name": "V = Q / C",
-                "points": [
-                  [0, 0],
-                  [5, 1]
-                ]
-              }
-            ],
-            "bands": [
-              {
-                "from": 0,
-                "to": 5,
-                "label": "Area under the line = energy stored"
-              }
-            ]
+            "kind": "figure",
+            "title": "A 100 μF capacitor charging to 10 V",
+            "alt": "P.d. V against charge Q for a 100 μF capacitor: a straight line through the origin, rising to 10 V at 1.0 mC. The triangle under the line has area ½ × 1.0 mC × 10 V = 5.0 mJ, the energy stored.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "charge Q in mC",
+                "min": 0,
+                "max": 1,
+                "step": 0.2
+              },
+              "y": {
+                "title": "p.d. V in V",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "series": [
+                {
+                  "name": "V = Q ÷ C",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.2,
+                      2
+                    ],
+                    [
+                      0.4,
+                      4
+                    ],
+                    [
+                      0.6,
+                      6
+                    ],
+                    [
+                      0.8,
+                      8
+                    ],
+                    [
+                      1,
+                      10
+                    ]
+                  ]
+                }
+              ]
+            }
           }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Read the end of the line: Q = 1.0 mC = 1.0 × 10⁻³ C, V = 10 V.",
+            "Area = 0.5 × 1.0 × 10⁻³ × 10 = 5.0 × 10⁻³ J",
+            "Energy stored = **5.0 mJ**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "✂️",
+              "lead": "Why half?",
+              "text": "The p.d. only reaches V at the end. On average the charge went on at ½V."
+            },
+            {
+              "emoji": "🔃",
+              "lead": "Axes the other way round?",
+              "text": "A graph of charge against p.d. has a triangle of the same size, so it also gives ½QV."
+            },
+            {
+              "emoji": "📏",
+              "lead": "Gradient of V against Q",
+              "text": "is 1 ÷ C. Here it is 10 ÷ (1.0 × 10⁻³) = 10 000 V C⁻¹, so C = 100 μF."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "To explain where ½QV comes from, say the work done is the **area under the graph**. That statement earns its own mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "A graph of V against Q for a capacitor has gradient 2.0 × 10⁴ V C⁻¹. What is its capacitance?",
+          "options": [
+            "2.0 × 10⁴ F",
+            "50 μF",
+            "20 μF"
+          ],
+          "answer": 1,
+          "right": "Right. The gradient is 1 ÷ C, so C = 1 ÷ (2.0 × 10⁴) = 5.0 × 10⁻⁵ F.",
+          "wrong": "Not quite. V = Q ÷ C, so the gradient is 1 ÷ C."
+        }
+      ]
+    },
+    {
+      "heading": "Three forms of the equation",
+      "stop": {
+        "emoji": "🔁",
+        "word": "Pick your form"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Put C = Q ÷ V into W = ½QV and you get two more forms. Use the one that fits what you know."
         },
         {
           "type": "equation",
           "label": "Energy stored by a capacitor",
-          "formula": "W = ½QV",
+          "formula": "W = ½QV = ½CV² = ½Q² ÷ C",
           "arrows": [
             {
               "point": "W",
@@ -65,105 +223,257 @@
             },
             {
               "point": "Q",
-              "label": "Charge stored (C)"
+              "in": "½QV",
+              "label": "Charge on one plate (C)"
             },
             {
               "point": "V",
-              "label": "Final p.d. across the capacitor (V)"
-            }
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Energy stored is the area under the p.d.–charge graph.",
-            "The area is a triangle, so W = ½QV.",
-            "It is half of QV because the p.d. builds up from zero as the charge builds up."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Three forms of the equation",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Substituting C = Q/V into W = ½QV gives two more forms. Use whichever fits the quantities you know."
-        },
-        {
-          "type": "equation",
-          "label": "Energy from capacitance and p.d.",
-          "formula": "W = ½CV²",
-          "arrows": [
+              "in": "½QV",
+              "label": "P.d. across it (V)"
+            },
             {
               "point": "C",
+              "in": "½CV²",
               "label": "Capacitance (F)"
             }
           ]
-        },
-        {
-          "type": "equation",
-          "label": "Energy from charge and capacitance",
-          "formula": "W = ½Q² / C"
         },
         {
           "type": "steps",
           "items": [
             {
               "lead": "Start",
-              "text": "W = ½QV."
+              "text": "W = ½QV"
             },
             {
-              "lead": "Use Q = CV",
-              "text": "Replace Q to get W = ½CV²."
+              "lead": "Replace Q with CV",
+              "text": "W = ½(CV)V = ½CV²"
             },
             {
-              "lead": "Use V = Q/C",
-              "text": "Replace V to get W = ½Q²/C."
+              "lead": "Replace V with Q ÷ C",
+              "text": "W = ½Q(Q ÷ C) = ½Q² ÷ C"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "For the same capacitor, doubling the p.d. makes the energy four times larger, because W ∝ V².",
-            "For the same charge, a larger capacitance stores less energy, because W ∝ 1/C."
+            {
+              "emoji": "🔌",
+              "lead": "Know C and V?",
+              "text": "Use ½CV². Energy goes with V²."
+            },
+            {
+              "emoji": "🏝️",
+              "lead": "Know Q and C?",
+              "text": "Use ½Q² ÷ C. Handy when the charge is fixed."
+            },
+            {
+              "emoji": "📊",
+              "lead": "Know Q and V?",
+              "text": "Use ½QV."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A **470 μF** capacitor is charged to **9.0 V**. Find the energy stored.",
+            "W = ½CV² = 0.5 × 470 × 10⁻⁶ × 81 = 0.0190 J",
+            "W = **1.90 × 10⁻² J**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A **50 μF** capacitor holds **2.0 mC**. Find the energy stored.",
+            "W = ½Q² ÷ C = (2.0 × 10⁻³)² ÷ (2 × 50 × 10⁻⁶) = 0.040 J",
+            "Check: V = Q ÷ C = 40 V, and 0.5 × 2.0 × 10⁻³ × 40 = 0.040 J"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "practice",
-            "alt": "A calculation. Find the energy stored in a capacitor from its capacitance and p.d.",
-            "question": "A {c} mF capacitor is charged to {v} V. Calculate the energy stored, in mJ.",
-            "variables": [
+            "kind": "slider",
+            "alt": "Choose a capacitance and a p.d., and see the charge stored and the energy stored.",
+            "inputs": [
               {
                 "id": "c",
-                "min": 1,
-                "max": 10,
-                "step": 1
+                "label": "Capacitance",
+                "unit": "μF",
+                "min": 10,
+                "max": 1000,
+                "step": 10,
+                "value": 470
               },
               {
                 "id": "v",
-                "min": 3,
-                "max": 12,
+                "label": "P.d.",
+                "unit": "V",
+                "min": 1,
+                "max": 25,
+                "step": 0.5,
+                "value": 9
+              }
+            ],
+            "outputs": [
+              {
+                "label": "Charge stored",
+                "unit": "μC",
+                "formula": "c * v",
+                "decimals": 0
+              },
+              {
+                "label": "Energy stored",
+                "unit": "mJ",
+                "formula": "0.5 * c * v * v / 1000",
+                "decimals": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the energy stored by a capacitor from its capacitance and p.d.",
+            "question": "A {c} μF capacitor is charged to {v} V. Calculate the energy stored, in mJ.",
+            "variables": [
+              {
+                "id": "c",
+                "min": 100,
+                "max": 900,
+                "step": 100
+              },
+              {
+                "id": "v",
+                "min": 6.5,
+                "max": 11.5,
                 "step": 1
               }
             ],
             "answer": {
-              "formula": "0.5*c*v*v",
+              "formula": "0.5 * c * v * v / 1000",
               "unit": "mJ",
-              "decimals": 1
+              "decimals": 2
             },
-            "working": ["W = ½CV² = ½ × {c} mF × ({v} V)²", "W = {answer} mJ"]
+            "working": [
+              "W = ½CV²",
+              "W = ½ × {c} × 10⁻⁶ × {v}² J",
+              "W = {answer} mJ"
+            ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "W = ½QV = ½CV² = ½Q²/C.",
-            "Energy depends on the square of the p.d. or of the charge."
+            {
+              "wrong": "Forgetting to square V",
+              "right": "½CV²: square the p.d. first"
+            },
+            {
+              "wrong": "Forgetting the ½",
+              "right": "QV is what the supply gives; the capacitor stores ½QV"
+            },
+            {
+              "wrong": "Squaring a change in p.d.",
+              "right": "Find each energy, then subtract"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You know a capacitor's charge and its capacitance. Which form gives the energy in one step?",
+          "options": [
+            "½QV",
+            "½CV²",
+            "½Q² ÷ C"
+          ],
+          "answer": 2,
+          "right": "Right. ½Q² ÷ C uses just Q and C.",
+          "wrong": "Not quite. Which form has only Q and C in it?"
+        }
+      ]
+    },
+    {
+      "heading": "Where the energy goes",
+      "stop": {
+        "emoji": "🔥",
+        "word": "Half becomes heat"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop follows the energy during charging, and when a capacitor is changed after charging."
+        },
+        {
+          "type": "subheading",
+          "text": "Charging from a supply"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔋",
+              "lead": "The supply gives QV.",
+              "text": "All the charge Q passes through its full e.m.f. V."
+            },
+            {
+              "emoji": "⚡",
+              "lead": "The capacitor stores ½QV.",
+              "text": "That is the area under its graph."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "The other half heats the resistance",
+              "text": "in the circuit, whatever its size."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The 100 μF capacitor charges to 10 V from a 10 V supply.",
+            "Energy from the supply: QV = 1.0 × 10⁻³ × 10 = 1.0 × 10⁻² J",
+            "Energy stored: ½QV = 5.0 × 10⁻³ J",
+            "Heat in the resistance: 1.0 × 10⁻² − 5.0 × 10⁻³ = **5.0 × 10⁻³ J**"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Changing a charged capacitor"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔌",
+              "lead": "Still connected: V is fixed.",
+              "text": "Use W = ½CV². The energy changes in step with C."
+            },
+            {
+              "emoji": "🏝️",
+              "lead": "Isolated: Q is fixed.",
+              "text": "Use W = ½Q² ÷ C. A smaller C means **more** energy stored."
+            },
+            {
+              "emoji": "💪",
+              "lead": "Pulling the plates apart",
+              "text": "takes work against the attraction between the + and − plates. With Q fixed, that work is the extra energy stored."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A charged capacitor is disconnected from its supply. Which quantity can't change, whatever you do to the plates?",
+          "options": [
+            "Its p.d.",
+            "Its charge",
+            "Its energy"
+          ],
+          "answer": 1,
+          "right": "Right. Isolated, the charge has nowhere to go. That's why ½Q² ÷ C is the form to use.",
+          "wrong": "Not quite. With the supply gone, can charge get on or off?"
         }
       ]
     }
@@ -171,55 +481,190 @@
   "checks": [
     {
       "q": "A 2200 μF capacitor is charged to 9.0 V. Calculate the energy stored.",
-      "a": "W = ½CV² = ½ × 2200 × 10⁻⁶ × 9.0² = 8.9 × 10⁻² J.",
-      "marks": 2
+      "a": "W = ½CV² = 0.5 × 2200 × 10⁻⁶ × 81 = 0.0891 J",
+      "marks": 2,
+      "points": [
+        "W = ½CV² = 0.5 × 2200 × 10⁻⁶ × 9.0²",
+        "W = **8.9 × 10⁻² J**"
+      ]
     },
     {
-      "q": "Explain why the energy stored by a capacitor is ½QV and not QV.",
-      "a": "The p.d. rises from zero to V as the charge builds up, in proportion to the charge. The energy is the area of the triangle under the p.d.–charge graph, which is ½QV.",
-      "marks": 3
+      "q": "A capacitor holds 4.0 mC and stores 0.50 J. Find the p.d. across it and its capacitance.",
+      "a": "W = ½QV, so V = 2W ÷ Q = 1.0 ÷ (4.0 × 10⁻³) = 250 V. C = Q ÷ V = 4.0 × 10⁻³ ÷ 250 = 1.6 × 10⁻⁵ F.",
+      "marks": 3,
+      "points": [
+        "V = 2W ÷ Q = 1.0 ÷ (4.0 × 10⁻³)",
+        "V = **250 V**",
+        "C = Q ÷ V = **1.6 × 10⁻⁵ F** (16 μF)"
+      ]
     },
     {
-      "q": "The p.d. across a capacitor is doubled. State and explain the effect on the energy stored.",
-      "a": "The energy becomes four times larger. W = ½CV², so W is proportional to V² when C is constant.",
-      "marks": 2
+      "q": "A 2000 μF capacitor holds a charge of 6.0 mC. Calculate the energy stored.",
+      "a": "W = ½Q² ÷ C = 0.5 × (6.0 × 10⁻³)² ÷ (2.0 × 10⁻³) = 9.0 × 10⁻³ J",
+      "marks": 2,
+      "points": [
+        "W = ½Q² ÷ C = 0.5 × (6.0 × 10⁻³)² ÷ (2.0 × 10⁻³)",
+        "W = **9.0 × 10⁻³ J**"
+      ]
+    },
+    {
+      "q": "Starting from W = ½QV and C = Q ÷ V, show that W = ½CV².",
+      "a": "Q = CV, so W = ½(CV)V = ½CV².",
+      "marks": 1,
+      "points": [
+        "Substitute **Q = CV**: W = ½(CV)V = **½CV²**"
+      ]
+    },
+    {
+      "q": "A capacitor is charged from a battery through a resistor. Explain why only half the energy from the battery ends up stored in the capacitor.",
+      "a": "The battery moves all the charge Q through its full e.m.f., giving QV. The capacitor stores the area under its graph, ½QV. The other half is dissipated as heat in the resistance.",
+      "marks": 2,
+      "points": [
+        "The battery supplies **QV**, but the capacitor stores **½QV**",
+        "The rest is **dissipated as heat** in the resistance of the circuit"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.7.4.3"]
+      "spec_codes": [
+        "AQA 3.7.4.3"
+      ],
+      "worked_example": {
+        "exemplar_id": "1ef23069-12a6-413c-bcdd-eebcd74c12ad",
+        "source": "AQA jun 2021, Paper 2, Q01.3",
+        "question": "A capacitor of capacitance 63 pF is made from two parallel metal plates separated by an air gap.\n\nThe capacitor is charged so that it stores a charge of 7.6 × 10⁻¹⁰ C; it is then isolated. A sheet of mica of dielectric constant 6.0 is inserted between the plates so that it completely fills the space between them. The mica does not discharge the capacitor and does not change the separation of the plates.\n\n**Calculate the difference between the initial energy stored by the capacitor and the energy stored when the mica has been fully inserted.**",
+        "marks": 3,
+        "think": [
+          "The capacitor is isolated, so the **charge stays the same**. Use W = ½Q² ÷ C.",
+          "The mica multiplies C by its dielectric constant: the new C is **6 × 63 pF = 378 pF**.",
+          "Work out both energies and subtract."
+        ],
+        "answer_points": [
+          "**Q stays the same**: 7.6 × 10⁻¹⁰ C.",
+          "The new capacitance is **6 × 63 pF** = 378 pF.",
+          "Energy difference = ½Q²(1 ÷ C₁ − 1 ÷ C₂) = 4.58 × 10⁻⁹ − 7.64 × 10⁻¹⁰ = **3.8 × 10⁻⁹ J**."
+        ],
+        "tip": "If you get no further, the initial energy, 4.58 × 10⁻⁹ J, still earns a mark. Write it down."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 7.117"]
+      "spec_codes": [
+        "EDEX 7.117"
+      ],
+      "worked_example": {
+        "exemplar_id": "6ca3c418-9f72-4809-9af7-d7369273a82d",
+        "source": "EDEXCEL jun 2023, Paper 1, Q18(b)(iii)",
+        "question": "A spreadsheet is used to model how the current I in the 1 mF capacitor varies with t. Six rows of the spreadsheet are shown below. The columns are t / s, Δt / s, V / V, Q_initial / C, Q_final / C, ΔQ / C and I / A.\n\nRow 7: 0.0050, 0.0010, 5.00, 0.00476, 0.00500, 0.00024, 0.24\nRow 8: 0.0060, 0.0010, 4.76, 0.00500, 0.00476, −0.00024, −0.24\nRow 9: 0.0070, 0.0010, 4.05, 0.00476, 0.00405, −0.00071, −0.71\nRow 10: 0.0080, 0.0010, 2.94, 0.00405, 0.00294, −0.00111, −1.11\nRow 11: 0.0090, 0.0010, 1.55, 0.00294, 0.00155, −0.00139, −1.39\nRow 12: 0.0100, 0.0010, 0, 0.00155, 0.00000, −0.00155, −1.55\n\n**Calculate the maximum energy stored on the capacitor.**",
+        "marks": 2,
+        "think": [
+          "Maximum energy means maximum p.d.: the biggest V in the table is **5.00 V**.",
+          "C = 1 mF = 0.001 F, so use **W = ½CV²**.",
+          "Or use ½QV with the charge at that moment, 0.00500 C. Both give the same."
+        ],
+        "answer_points": [
+          "Use of **W = ½CV²** (or ½QV, or ½Q² ÷ C).",
+          "W = 0.5 × 0.001 × 5.00² = **0.0125 J**."
+        ],
+        "tip": "Any of the three forms is accepted. Pick the one whose numbers you can read straight from the table."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 19.2.1", "CAIE 19.2.2"]
+      "spec_codes": [
+        "CAIE 19.2.1",
+        "CAIE 19.2.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "45df7949-bf93-424d-bca9-08b3229d3058",
+        "source": "CAMBRIDGE mar 2024, Paper 42, Q4(b)",
+        "question": "A capacitor of capacitance 45 μF is connected to a variable power supply initially set at 8.0 V. The output of the power supply increases so that the potential difference (p.d.) across the capacitor increases to 9.6 V.\n\n**Calculate the increase in energy ΔE stored in the capacitor.**",
+        "marks": 2,
+        "think": [
+          "You know C and V, so use **E = ½CV²**.",
+          "Find the energy at 9.6 V and at 8.0 V, then subtract.",
+          "Square each p.d. before subtracting: 9.6² − 8.0² = 92.16 − 64 = 28.16."
+        ],
+        "answer_points": [
+          "Use of **E = ½CV²**.",
+          "ΔE = 0.5 × 45 × 10⁻⁶ × (9.6² − 8.0²) = **6.3 × 10⁻⁴ J**."
+        ],
+        "tip": "Squaring the change in p.d., (9.6 − 8.0)², gives the wrong answer. Square each p.d. first."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 6.1.2a", "OCR 6.1.2b", "OCR 6.1.2c"],
+      "spec_codes": [
+        "OCR 6.1.2a",
+        "OCR 6.1.2b",
+        "OCR 6.1.2c"
+      ],
+      "worked_example": {
+        "exemplar_id": "8db0753b-c152-434a-94f4-4f1ee444e22f",
+        "source": "OCR jun 2023, Paper 3, Q5(a)(i)",
+        "question": "Large power stations generate an electrical power of about 1 GW.\n\nCurrent methods of energy production that use nuclear fusion are unable to produce enough energy for large-scale energy production. A proposed method of controlling nuclear fusion is inertial confinement fusion (ICF). ICF uses a large number of powerful lasers to create the high temperatures required for nuclear fusion to occur.\n\nOne ICF experiment uses a network of capacitors to store the energy needed to power the lasers. When the network is fully charged:\n\n• potential difference across the network = 24 kV\n• total energy stored in the network = 400 MJ\n\n**Calculate the total capacitance, C, of the network.**",
+        "marks": 2,
+        "think": [
+          "You know W and V, and want C: use **W = ½CV²**.",
+          "Convert first: 400 MJ = 400 × 10⁶ J and 24 kV = 24 × 10³ V.",
+          "Rearrange: C = 2W ÷ V²."
+        ],
+        "answer_points": [
+          "400 × 10⁶ = 0.5 × C × (24 × 10³)².",
+          "C = **1.4 F**."
+        ],
+        "tip": "Finding Q from W = ½QV, then C = Q ÷ V, is accepted too."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Capacitors as energy stores",
+          "stop": {
+            "emoji": "📸",
+            "word": "Energy, released fast"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Uses of capacitors as energy stores"
+              "type": "paragraph",
+              "text": "Your course also asks how capacitors are used to store energy. A capacitor stores far less energy than a battery of the same size. But it can release it in a tiny fraction of a second, and power = energy ÷ time."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "A camera flash: the capacitor charges slowly from a battery, then releases its energy in a very short burst.",
-                "A defibrillator: a capacitor stores energy and delivers it quickly to the patient in one pulse.",
-                "A backup supply: a capacitor keeps the memory of a device powered for a short time if the main supply is cut off.",
-                "A capacitor can release energy much faster than a battery, but it stores much less energy for its size."
+                {
+                  "emoji": "📸",
+                  "lead": "Camera flash:",
+                  "text": "a battery charges the capacitor slowly, then it empties through the flash tube in milliseconds."
+                },
+                {
+                  "emoji": "❤️",
+                  "lead": "Defibrillator:",
+                  "text": "a capacitor stores a set amount of energy and delivers it to the heart in one short pulse."
+                },
+                {
+                  "emoji": "💾",
+                  "lead": "Back-up supply:",
+                  "text": "a capacitor keeps a clock or memory running for a short time if the main supply is cut."
+                }
               ]
             },
             {
-              "type": "key-points",
+              "type": "worked",
               "items": [
-                "Capacitors suit uses that need energy delivered quickly.",
-                "They store less energy than a battery of the same size."
+                "A flash capacitor of **120 μF** is charged to **330 V**.",
+                "W = ½CV² = 0.5 × 120 × 10⁻⁶ × 330² = 6.534 J",
+                "It empties in **2.0 ms**: power = 6.534 ÷ 0.0020 = 3267 W, about **3.3 kW**",
+                "The battery that charged it could only give a few watts."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A capacitor and a rechargeable battery are the same size. Which can store more energy?",
+              "options": [
+                "The capacitor",
+                "The battery",
+                "They store the same"
+              ],
+              "answer": 1,
+              "right": "Right. The battery stores far more. The capacitor's strength is how fast it lets the energy go.",
+              "wrong": "Not quite. Think about why a flash needs a battery to charge its capacitor again and again."
             }
           ]
         }
@@ -228,8 +673,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "bcbea574-0ef8-4438-99c1-4dbde2c0b61d",
       "70e52009-4b9f-4229-9552-716f78e3cadc",
@@ -239,8 +684,11 @@
       "887a0b86-3aa7-4f53-bf96-5057adecab82",
       "b3b1aac7-7c91-40ed-bd46-af0825a58579"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "1ef23069-12a6-413c-bcdd-eebcd74c12ad",
+      "6ca3c418-9f72-4809-9af7-d7369273a82d",
+      "45df7949-bf93-424d-bca9-08b3229d3058",
+      "8db0753b-c152-434a-94f4-4f1ee444e22f"
+    ]
   }
 }

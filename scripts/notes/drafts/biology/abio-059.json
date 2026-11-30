@@ -3,57 +3,234 @@
   "concept_id": "abio-059",
   "subject": "biology",
   "title": "Oxidative phosphorylation",
-  "key_idea": "Oxidative phosphorylation makes most of the ATP in aerobic respiration. Reduced coenzymes give up hydrogen, and the electrons pass down the electron transport chain on the inner mitochondrial membrane. The energy released pumps protons, and protons flowing back through ATP synthase make ATP. Oxygen is the final electron acceptor.",
+  "key_idea": "Reduced NAD and FAD hand hydrogen to the electron transport chain on the inner mitochondrial membrane. Electrons release energy that pumps protons across it. Protons diffuse back through **ATP synthase**, which makes ATP. **Oxygen** is the final electron acceptor.",
   "sections": [
     {
-      "heading": "The electron transport chain",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Oxidative phosphorylation happens on the inner mitochondrial membrane, at the cristae. It makes ATP using energy from the oxidation of reduced coenzymes."
+          "text": "Glycolysis, the link reaction and the Krebs cycle leave most of glucose's energy in the hydrogen held by **reduced NAD** and **reduced FAD**. This last stage cashes that hydrogen in. It makes most of the ATP in aerobic respiration."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of a pumped-storage power station. Pumps lift water up into a high reservoir. Later the water runs back down through a turbine, and the turbine makes electricity.",
+          "map": [
+            {
+              "emoji": "⛽",
+              "lead": "The pumps",
+              "text": "are the **electron carriers**. Energy from electrons drives them."
+            },
+            {
+              "emoji": "🏞️",
+              "lead": "The high reservoir",
+              "text": "is the **intermembrane space**, packed with protons."
+            },
+            {
+              "emoji": "🌀",
+              "lead": "The turbine",
+              "text": "is **ATP synthase**. Protons flowing through it give the energy to make ATP."
+            },
+            {
+              "emoji": "💡",
+              "lead": "The electricity",
+              "text": "is **ATP**, ready to use in the cell."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Oxidative phosphorylation in five stages: reduced coenzymes hand over hydrogen, electrons pass along the carriers, protons are pumped into the intermembrane space, protons flow back through ATP synthase, and oxygen accepts the electrons to form water.",
+            "stops": [
+              {
+                "emoji": "🤲",
+                "label": "Hand over",
+                "word": "Hydrogen"
+              },
+              {
+                "emoji": "⚡",
+                "label": "Pass along",
+                "word": "Electrons"
+              },
+              {
+                "emoji": "⛽",
+                "label": "Pump",
+                "word": "Protons"
+              },
+              {
+                "emoji": "🌀",
+                "label": "Flow back",
+                "word": "ATP synthase"
+              },
+              {
+                "emoji": "💧",
+                "label": "Finish",
+                "word": "Water"
+              }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Oxidation and reduction",
+              "meaning": "Losing electrons (or hydrogen) is oxidation; gaining them is reduction. Together they are a **redox** reaction."
+            },
+            {
+              "term": "Electron transport chain",
+              "meaning": "A row of carrier proteins in the inner mitochondrial membrane that pass electrons from one to the next."
+            },
+            {
+              "term": "Proton gradient",
+              "meaning": "A difference in proton (H⁺) concentration across a membrane. Because protons are charged, it is also called an **electrochemical gradient**."
+            },
+            {
+              "term": "Chemiosmosis",
+              "meaning": "Protons diffusing down their gradient through ATP synthase, giving the energy to make ATP."
+            },
+            {
+              "term": "ATP synthase",
+              "meaning": "An enzyme and channel protein in the inner membrane that joins ADP and Pi to make ATP."
+            },
+            {
+              "term": "Final electron acceptor",
+              "meaning": "The substance that takes electrons off the end of the chain: **oxygen**."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Where does the energy used in oxidative phosphorylation come from?",
+          "options": [
+            "Hydrogen carried by reduced NAD and reduced FAD",
+            "ATP made in glycolysis",
+            "Carbon dioxide released in the Krebs cycle"
+          ],
+          "answer": 0,
+          "right": "Right. Oxidising the reduced coenzymes releases the energy. That is the \"oxidative\" in the name.",
+          "wrong": "Not quite. Carbon dioxide is waste, and spending ATP would defeat the point. What carries the hydrogen?"
+        }
+      ]
+    },
+    {
+      "heading": "The electron transport chain",
+      "stop": {
+        "emoji": "⚡",
+        "word": "Pass the electrons"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers where the chain sits and how passing electrons along it pumps protons."
+        },
+        {
+          "type": "subheading",
+          "text": "Where it happens"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧱",
+              "lead": "Inner membrane:",
+              "text": "holds the electron carriers and ATP synthase. It is **impermeable to protons**, so a gradient can build up across it."
+            },
+            {
+              "emoji": "〰️",
+              "lead": "Cristae:",
+              "text": "folds of the inner membrane. They give a large surface area for many chains and many ATP synthases, so more ATP."
+            },
+            {
+              "emoji": "🏞️",
+              "lead": "Intermembrane space:",
+              "text": "the narrow gap between the two membranes, where protons pile up."
+            },
+            {
+              "emoji": "🫧",
+              "lead": "Matrix:",
+              "text": "where protons are pumped from, and where they return."
+            },
+            {
+              "emoji": "🚪",
+              "lead": "Outer membrane:",
+              "text": "lets small molecules in and out, such as oxygen, pyruvate, ADP and carbon dioxide."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "What the carriers do"
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Hydrogen is released.",
-              "text": "Reduced NAD and reduced FAD give up their hydrogen atoms, which split into protons (H⁺) and energetic electrons. NAD and FAD are regenerated."
+              "lead": "Hand over",
+              "text": "Reduced NAD and reduced FAD give their hydrogen atoms to the first carriers. The coenzymes are **oxidised**, so NAD and FAD go back to the matrix to be used again."
             },
             {
-              "lead": "Electrons pass along the chain.",
-              "text": "The electrons move from one electron carrier to the next. Each carrier is at a slightly lower energy level, so energy is released in small steps."
+              "lead": "Split",
+              "text": "Each hydrogen atom splits into a **proton** (H⁺) and an **energetic electron**."
             },
             {
-              "lead": "Protons are pumped.",
-              "text": "The released energy is used to pump protons from the matrix into the intermembrane space, across the inner membrane."
+              "lead": "Pass along",
+              "text": "The electron moves from carrier to carrier in a series of **redox reactions**. Each carrier is reduced as it gains the electron, then oxidised as it passes it on.",
+              "why": "Each carrier is at a slightly lower energy level, so energy is released in small steps the cell can capture."
+            },
+            {
+              "lead": "Pump",
+              "text": "The energy released is used to **pump protons** from the matrix, across the inner membrane, into the intermembrane space. This is active transport."
             }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Reduced coenzymes give hydrogen to the electron transport chain.",
-            "Electrons release energy as they pass along the chain.",
-            "That energy pumps protons into the intermembrane space."
-          ]
+          "type": "tip",
+          "text": "Say the electrons **release** energy. Mark schemes refuse \"energy is produced\", because energy is never made."
+        },
+        {
+          "type": "quick-check",
+          "q": "After the pumps have run for a while, where is the proton concentration highest?",
+          "options": [
+            "The intermembrane space",
+            "The matrix",
+            "The cytoplasm"
+          ],
+          "answer": 0,
+          "right": "Right. Protons are pumped out of the matrix into the narrow space between the membranes.",
+          "wrong": "Not quite. The pumps move protons out of one region and into another. Which one fills up?"
         }
       ]
     },
     {
-      "heading": "Chemiosmosis and ATP synthase",
+      "heading": "Chemiosmosis",
+      "stop": {
+        "emoji": "🌊",
+        "word": "Downhill through ATP synthase"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The proton gradient across the inner membrane stores energy. ATP synthase uses it to make ATP in a process called chemiosmosis."
+          "text": "This stop covers how the proton gradient is turned into ATP. The gradient stores energy, like water held behind a dam."
         },
         {
           "type": "list",
           "items": [
-            "Protons build up in the intermembrane space, so their concentration is higher there than in the matrix.",
-            "The inner membrane is impermeable to protons, so they can only cross through ATP synthase.",
-            "Protons flow down their electrochemical gradient through ATP synthase by facilitated diffusion, back into the matrix.",
-            "The energy from this flow is used by ATP synthase to join ADP and Pi into ATP.",
-            "This is the **chemiosmotic theory**."
+            "Protons are more concentrated in the intermembrane space than in the matrix, so there is a **proton gradient**.",
+            "The inner membrane won't let protons through, except through **ATP synthase**.",
+            "Protons **diffuse** down their gradient through ATP synthase, back into the matrix. This is facilitated diffusion: no ATP is spent.",
+            "Their flow provides the energy for ATP synthase to join **ADP and Pi** into ATP.",
+            "This explanation is the **chemiosmotic theory**."
           ]
         },
         {
@@ -67,160 +244,478 @@
               "Hydrogen splits into protons and energetic electrons",
               "Electrons pass along the electron transport chain",
               "Energy released pumps protons into the intermembrane space",
-              "Protons flow back through ATP synthase into the matrix",
+              "Protons diffuse back through ATP synthase into the matrix",
               "ADP and Pi are joined to make ATP"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Proton gradient across the inner membrane = stored energy.",
-            "Protons flow through ATP synthase, which makes ATP.",
-            "The membrane must be impermeable to protons for a gradient to form."
+            {
+              "wrong": "Protons are pumped through ATP synthase.",
+              "right": "Protons are **pumped** by the carriers. They **diffuse** back through ATP synthase."
+            },
+            {
+              "wrong": "Protons are pumped into the matrix.",
+              "right": "They are pumped **out of** the matrix into the intermembrane space, then flow back in."
+            },
+            {
+              "wrong": "ATP synthase makes energy.",
+              "right": "The proton flow **provides** the energy; ATP synthase uses it to join ADP and Pi."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Protons have built up in the intermembrane space. Which way do they get back into the matrix?",
+          "options": [
+            "Through ATP synthase",
+            "Straight across the phospholipid bilayer",
+            "Out through the outer membrane"
+          ],
+          "answer": 0,
+          "right": "Right. The inner membrane is impermeable to protons everywhere else, so their flow is forced through ATP synthase.",
+          "wrong": "Not quite. The inner membrane blocks protons almost everywhere. Where is the one way through?"
         }
       ]
     },
     {
-      "heading": "The role of oxygen",
+      "heading": "Oxygen at the end",
+      "stop": {
+        "emoji": "🫁",
+        "word": "The last acceptor"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Oxygen is the final electron acceptor at the end of the chain. Without it the whole chain stops."
+          "text": "This stop covers why aerobic respiration needs oxygen at all. Oxygen sits at the very end of the chain."
         },
         {
           "type": "equation",
-          "label": "Formation of water",
+          "label": "Oxygen forms water",
           "formula": "4H⁺ + 4e⁻ + O₂ → 2H₂O",
           "arrows": [
             {
               "point": "4H⁺",
-              "label": "Protons"
+              "label": "Protons from the matrix"
             },
             {
               "point": "4e⁻",
-              "label": "Electrons"
+              "label": "Electrons from the last carrier"
             },
             {
               "point": "2H₂O",
-              "label": "Water, a product of aerobic respiration"
+              "label": "Water, a product of respiration"
             }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧲",
+              "lead": "With oxygen:",
+              "text": "oxygen takes electrons off the last carrier, so the carriers are free to accept more and the chain keeps running."
+            },
+            {
+              "emoji": "🛑",
+              "lead": "Without oxygen:",
+              "text": "electrons can't leave the chain. Every carrier stays reduced, so electrons stop flowing and no more protons are pumped."
+            },
+            {
+              "emoji": "📉",
+              "lead": "Then:",
+              "text": "the proton gradient runs down, so chemiosmosis and ATP synthesis by ATP synthase stop."
+            },
+            {
+              "emoji": "♻️",
+              "lead": "And:",
+              "text": "reduced NAD and reduced FAD can't be oxidised, so no NAD or FAD is recycled. The link reaction and Krebs cycle stop too."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Only glycolysis can carry on, making a little ATP by substrate-level phosphorylation. The next note covers how cells keep it going."
+        },
+        {
+          "type": "quick-check",
+          "q": "What does oxygen form when it accepts electrons at the end of the chain?",
+          "options": [
+            "Water",
+            "Carbon dioxide",
+            "ATP"
+          ],
+          "answer": 0,
+          "right": "Right. Oxygen joins with electrons and protons to form water.",
+          "wrong": "Not quite. Look at the equation at the top of this stop."
+        }
+      ]
+    },
+    {
+      "heading": "Counting the ATP",
+      "stop": {
+        "emoji": "🧮",
+        "word": "Count the ATP"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how much ATP oxidative phosphorylation makes. The numbers are estimates, so questions usually give you them."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🟢",
+              "lead": "Each reduced NAD",
+              "text": "gives about **2.5 ATP**."
+            },
+            {
+              "emoji": "🟡",
+              "lead": "Each reduced FAD",
+              "text": "gives about **1.5 ATP**. It hands its electrons to a carrier further along the chain, so fewer protons are pumped."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "One glucose gives 10 reduced NAD and 2 reduced FAD.",
+            "From reduced NAD: 10 × 2.5 = 25 ATP.",
+            "From reduced FAD: 2 × 1.5 = 3 ATP.",
+            "Oxidative phosphorylation: 25 + 3 = **28 ATP**.",
+            "Add substrate-level ATP: 2 from glycolysis and 2 from the Krebs cycle, so 28 + 4 = **32 ATP** at most."
           ]
         },
         {
           "type": "list",
           "items": [
-            "Oxygen removes electrons from the last carrier, so the carriers are free to accept more.",
-            "If oxygen is absent, electrons back up along the chain, the carriers stay reduced and the proton gradient is lost.",
-            "Reduced NAD and reduced FAD can no longer be oxidised, so the Krebs cycle and link reaction stop as well.",
-            "Only substrate-level phosphorylation in glycolysis can continue, so the cell must use anaerobic respiration."
+            "Older books use 3 ATP per reduced NAD and 2 per reduced FAD. That gives 38 per glucose. Both 32 and 38 are **theoretical** maximums.",
+            "A real cell makes fewer, about **30 or so**: some protons leak back across the inner membrane, and energy is spent moving pyruvate, ADP and Pi into the mitochondrion.",
+            "Either way, oxidative phosphorylation makes far more ATP than every other stage put together."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Oxygen is the final electron acceptor and forms water.",
-            "Without oxygen, the chain and the Krebs cycle stop.",
-            "Oxidative phosphorylation makes the most ATP of any stage."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out how many ATP are made by oxidative phosphorylation from a number of reduced NAD and reduced FAD.",
+            "question": "A mitochondrion oxidises {n} reduced NAD and {f} reduced FAD. Each reduced NAD gives 2.5 ATP and each reduced FAD gives 1.5 ATP. How many ATP are made?",
+            "variables": [
+              {
+                "id": "n",
+                "min": 4,
+                "max": 40,
+                "step": 2
+              },
+              {
+                "id": "f",
+                "min": 1,
+                "max": 12,
+                "step": 1
+              }
+            ],
+            "answer": {
+              "formula": "n * 2.5 + f * 1.5",
+              "decimals": 1
+            },
+            "working": [
+              "From reduced NAD: {n} × 2.5",
+              "From reduced FAD: {f} × 1.5",
+              "Total = {answer} ATP"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does a reduced FAD give less ATP than a reduced NAD?",
+          "options": [
+            "Its electrons join the chain further along, so fewer protons are pumped",
+            "It carries no hydrogen",
+            "It is only made in glycolysis"
+          ],
+          "answer": 0,
+          "right": "Right. Fewer pumping steps means a smaller share of the gradient, so less ATP.",
+          "wrong": "Not quite. Both carry hydrogen. Think about where on the chain each one hands it over."
+        }
+      ]
+    },
+    {
+      "heading": "Mitochondria and chloroplasts",
+      "stop": {
+        "emoji": "🌿",
+        "word": "Same trick, twice"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers chemiosmosis in chloroplasts. Photosynthesis makes ATP the same way, in **photophosphorylation**, but the energy and the places differ."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Chemiosmosis in a mitochondrion compared with a chloroplast: where the energy comes from, which membrane, where protons are pumped to and where they flow back.",
+            "items": [
+              "Mitochondrion",
+              "Chloroplast"
+            ],
+            "rows": [
+              {
+                "feature": "Name",
+                "values": [
+                  "Oxidative phosphorylation",
+                  "Photophosphorylation"
+                ]
+              },
+              {
+                "feature": "Electrons come from",
+                "values": [
+                  "Reduced NAD and reduced FAD",
+                  "Chlorophyll, excited by light"
+                ]
+              },
+              {
+                "feature": "Membrane",
+                "values": [
+                  "Inner membrane (cristae)",
+                  "Thylakoid membrane"
+                ]
+              },
+              {
+                "feature": "Protons pumped into",
+                "values": [
+                  "Intermembrane space",
+                  "Thylakoid space"
+                ]
+              },
+              {
+                "feature": "Protons flow back into",
+                "values": [
+                  "Matrix",
+                  "Stroma"
+                ]
+              },
+              {
+                "feature": "Same in both",
+                "values": [
+                  "Electron transport chain, proton gradient, ATP synthase",
+                  "Electron transport chain, proton gradient, ATP synthase"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "In a chloroplast, which way do protons move through ATP synthase?",
+          "options": [
+            "From the thylakoid space into the stroma",
+            "From the stroma into the thylakoid space",
+            "From the matrix into the stroma"
+          ],
+          "answer": 0,
+          "right": "Right. They are pumped into the thylakoid space, then diffuse back out to the stroma.",
+          "wrong": "Not quite. Protons always flow through ATP synthase from where they were pumped to. Where is that in a chloroplast?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe how the electron transport chain leads to the production of ATP in mitochondria.",
-      "a": "Reduced NAD and FAD give up hydrogen, which splits into protons and electrons. The electrons pass along carriers and release energy, which pumps protons into the intermembrane space. Protons flow back into the matrix through ATP synthase, and the energy makes ATP from ADP and Pi.",
-      "marks": 5
+      "q": "Explain why this stage of respiration is called oxidative phosphorylation.",
+      "a": "Reduced NAD and reduced FAD are oxidised, and the energy released is used to phosphorylate ADP, adding Pi to make ATP.",
+      "marks": 2,
+      "points": [
+        "**Oxidative**: reduced NAD and FAD are oxidised, releasing energy.",
+        "**Phosphorylation**: that energy is used to add **Pi to ADP**, making ATP."
+      ]
     },
     {
-      "q": "State the role of oxygen in aerobic respiration.",
-      "a": "Oxygen is the final electron acceptor. It combines with electrons and protons at the end of the chain to form water.",
-      "marks": 2
+      "q": "A tissue sample oxidises 14 reduced NAD and 4 reduced FAD. Each reduced NAD gives 2.5 ATP and each reduced FAD gives 1.5 ATP. Calculate the number of ATP made.",
+      "a": "14 × 2.5 = 35; 4 × 1.5 = 6; 35 + 6 = 41 ATP.",
+      "marks": 2,
+      "points": [
+        "14 × 2.5 = 35 and 4 × 1.5 = 6.",
+        "35 + 6 = **41 ATP**."
+      ]
     },
     {
-      "q": "Explain why the Krebs cycle stops if oxygen is not available.",
-      "a": "Without oxygen the electron transport chain stops. Reduced NAD and reduced FAD cannot be oxidised, so NAD and FAD are not regenerated. The Krebs cycle needs NAD and FAD, so it cannot continue.",
-      "marks": 3
+      "q": "Suggest why reduced FAD yields fewer ATP molecules than reduced NAD.",
+      "a": "Reduced FAD passes its electrons to a carrier further along the chain, so they pass fewer pumping carriers and fewer protons are moved into the intermembrane space. The proton gradient made is smaller, so less ATP is made by ATP synthase.",
+      "marks": 2,
+      "points": [
+        "Electrons from reduced FAD **enter the chain later**, so fewer protons are pumped.",
+        "So fewer protons diffuse through **ATP synthase**, making less ATP."
+      ]
+    },
+    {
+      "q": "Give two differences between chemiosmosis in a mitochondrion and in a chloroplast.",
+      "a": "In a mitochondrion the electrons come from reduced NAD and FAD; in a chloroplast from chlorophyll excited by light. In a mitochondrion protons are pumped into the intermembrane space and return to the matrix; in a chloroplast they are pumped into the thylakoid space and return to the stroma.",
+      "marks": 2,
+      "points": [
+        "Energy source: **reduced NAD/FAD** in mitochondria, **light** (excited chlorophyll) in chloroplasts.",
+        "Protons pumped into the **intermembrane space** (back to matrix) vs the **thylakoid space** (back to stroma)."
+      ]
+    },
+    {
+      "q": "Explain why the real ATP yield from one glucose molecule is lower than the theoretical maximum.",
+      "a": "Some protons leak back across the inner membrane without passing through ATP synthase. Some energy is used to transport pyruvate, ADP and Pi into the mitochondrion.",
+      "marks": 2,
+      "points": [
+        "Protons **leak** across the inner membrane, not through ATP synthase.",
+        "Energy is **used to move** pyruvate, ADP or Pi into the mitochondrion."
+      ]
     }
   ],
   "boards": {
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 7.6"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Explain how ATP is synthesised by oxidative phosphorylation, associated with the electron transport chain in mitochondria, including the role of chemiosmosis and ATP synthase.",
-                "Link the energy to the process: phosphorylation of ADP needs energy, which here comes from the oxidation of reduced coenzymes."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "EDEX 7.6"
+      ],
+      "worked_example": {
+        "exemplar_id": "c71ccd63-6324-42b0-a7d5-d7820cb5ca07",
+        "source": "EDEXCEL jun 2025, Paper 2, Q7(c)",
+        "question": "Aerobic respiration in eukaryotic cells occurs in mitochondria.\n\nProton pumps are found in mitochondria.\n\n**Explain the role of proton pumps in aerobic respiration.**",
+        "marks": 5,
+        "think": [
+          "Where do the pumps move protons from, and to?",
+          "What does that build up across the inner membrane?",
+          "How do protons get back, and what does their flow make?"
+        ],
+        "answer_points": [
+          "Part of **chemiosmosis**.",
+          "Protons are moved from the matrix **into the intermembrane space**.",
+          "This creates an **electrochemical (proton) gradient**.",
+          "So protons can **diffuse** back down the gradient.",
+          "Through **ATP synthase**.",
+          "So **ATP is synthesised**."
+        ],
+        "tip": "Name the places: matrix to intermembrane space. \"Concentration gradient\" or \"proton gradient\" is accepted for electrochemical gradient."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 12.2.8", "CAIE 12.1.3"],
+      "spec_codes": [
+        "CAIE 12.2.8",
+        "CAIE 12.1.3"
+      ],
+      "worked_example": {
+        "exemplar_id": "852a49a2-dfe7-47ba-aa0b-a0143512257b",
+        "source": "CAMBRIDGE mar 2023, Paper 42, Q6(c)",
+        "question": "**Explain how a lack of oxygen affects oxidative phosphorylation.**",
+        "marks": 4,
+        "think": [
+          "Say what happens first: it stops or slows.",
+          "What job does oxygen do at the end of the chain?",
+          "Follow it through: electrons, protons pumped, the gradient, then ATP and the coenzymes."
+        ],
+        "answer_points": [
+          "It stops or slows, because **oxygen is the final electron acceptor**.",
+          "Fewer electrons move along the **electron transport chain**.",
+          "Fewer protons are pumped into the intermembrane space, so **no steep proton gradient**.",
+          "Less **chemiosmosis**, so less **ATP** is made.",
+          "Reduced NAD and reduced FAD are **not oxidised**, so NAD and FAD are not recycled."
+        ],
+        "tip": "Four marks from several possible points: follow the chain all the way to ATP, and add the coenzymes not being recycled."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Two ways to make ATP",
+          "stop": {
+            "emoji": "🔀",
+            "word": "Two ways"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop covers the two ways your course says cells make ATP."
+            },
+            {
+              "type": "rows",
               "items": [
-                "State that ATP is made in two ways: by transfer of phosphate in substrate-linked reactions, and by chemiosmosis in membranes of mitochondria and chloroplasts.",
-                "Details of the carriers and of ATP synthase are not expected.",
-                "Protons return to the mitochondrial matrix by facilitated diffusion through ATP synthase."
+                {
+                  "emoji": "🤝",
+                  "lead": "Substrate-linked phosphorylation:",
+                  "text": "an enzyme moves a phosphate group **straight from a substrate** onto ADP. It happens in glycolysis and the Krebs cycle, with no membrane needed."
+                },
+                {
+                  "emoji": "🌊",
+                  "lead": "Chemiosmosis:",
+                  "text": "a proton gradient across a membrane drives **ATP synthase**. It happens in the inner membrane of mitochondria and the thylakoid membranes of chloroplasts."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which way of making ATP still works in a mitochondrion whose inner membrane has been torn open?",
+              "options": [
+                "Substrate-linked phosphorylation",
+                "Chemiosmosis",
+                "Neither"
+              ],
+              "answer": 0,
+              "right": "Right. It needs only an enzyme and a substrate. Chemiosmosis needs an intact membrane to hold the gradient.",
+              "wrong": "Not quite. Which one needs a gradient across a membrane?"
             }
           ]
         }
       ]
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 5.2.2g", "OCR 5.2.2h"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Describe the roles of electron carriers, oxygen and the mitochondrial cristae.",
-                "Explain the chemiosmotic theory for both oxidative phosphorylation and photophosphorylation: electron transport chain, proton gradient and ATP synthase.",
-                "Compare the two: in oxidative phosphorylation protons are pumped into the intermembrane space and return to the matrix; in photophosphorylation they are pumped into the thylakoid space and return to the stroma."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "OCR 5.2.2g",
+        "OCR 5.2.2h"
+      ],
+      "worked_example": {
+        "exemplar_id": "6fbce364-6878-4323-9edd-40c85707adea",
+        "source": "OCR nov 2021, Paper 3, Q4(c)",
+        "question": "Most ATP is produced in mitochondria by chemiosmosis.\n\n**Outline how ATP is produced in mitochondria by chemiosmosis.**",
+        "marks": 3,
+        "think": [
+          "First, how is the proton gradient set up?",
+          "Which way do protons then flow, and through what?",
+          "What does the flow provide?"
+        ],
+        "answer_points": [
+          "A **proton (H⁺) gradient** is set up by pumping protons into the intermembrane space.",
+          "Protons flow **down their concentration gradient**, from the intermembrane space to the matrix.",
+          "Through **ATP synthase**.",
+          "This provides the energy to **join ADP and Pi** to form ATP."
+        ],
+        "tip": "This scheme refuses protons pumped through ATP synthase, and \"energy produced\". Protons diffuse through it, and energy is provided."
+      }
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.5.2f"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Synthesis of ATP by oxidative phosphorylation is associated with the transfer of electrons down the electron transfer chain and the passage of protons across the inner mitochondrial membrane.",
-                "It is catalysed by ATP synthase embedded in these membranes (chemiosmotic theory)."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "AQA 3.5.2f"
+      ],
+      "worked_example": {
+        "exemplar_id": "3aee21f2-4c45-4106-8e5e-6f77f1be7ebc",
+        "source": "AQA jun 2025, Paper 3, Q01.3",
+        "question": "Bedaquiline is a drug that inhibits ATP synthase in mycobacteria by stopping hydrogen ion (proton) movement.\n\n**Explain how bedaquiline can kill these bacteria.**",
+        "marks": 3,
+        "think": [
+          "What normally moves through ATP synthase?",
+          "What does that movement provide energy for?",
+          "Why does a cell die without it?"
+        ],
+        "answer_points": [
+          "Fewer or no **protons move through ATP synthase**.",
+          "So less or no energy to **phosphorylate ADP**: less ATP is made.",
+          "So less **ATP for metabolic processes**, such as active transport or DNA replication, and the bacteria die."
+        ],
+        "tip": "Bacteria have no mitochondria, so don't place the protons in one. Name a process a bacterium really does, such as active transport, not muscle contraction."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "34615c28-3698-4fa4-a0b9-b85066628d18",
       "db7859cc-147f-4299-a666-5c19a644112b",
@@ -228,8 +723,11 @@
       "4d67e3e1-9008-4b90-be7a-a39758814d12",
       "64e3419f-cfa4-4e1c-b9ad-c507b5e5a92d"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "c71ccd63-6324-42b0-a7d5-d7820cb5ca07",
+      "852a49a2-dfe7-47ba-aa0b-a0143512257b",
+      "6fbce364-6878-4323-9edd-40c85707adea",
+      "3aee21f2-4c45-4106-8e5e-6f77f1be7ebc"
+    ]
   }
 }

@@ -11,3 +11,13 @@
 - **Hard for a beginner**: no stops or quick checks, key-points used, three equation boxes stacked with no picture of the cube's faces, and no interactive to practise the ratio.
 - **Exam tip**: the old tips say nothing a scheme rewards. One scheme refuses a ratio written the wrong way round; another accepts it in a show-that, so say "one mark scheme".
 - **Worked examples**: Edexcel's question is not in the road pack; use the 3-mark show-that. OCR's repeats the shared sum; use the catalyst question instead. AQA keeps its standard-form question.
+
+## Check
+
+- Every audit line ticked off against the note: new numbers throughout, size comparison and simplest ratio in shared stops, PM2.5/PM10 in the AQA extra, "(Chemistry only)" once, stops and quick checks, no key-points.
+- Size quick check changed from 24 ÷ 0.3 = 80 to 36 ÷ 0.3 = 120: 80 is an answer a past scheme credits for the silicon dioxide estimate.
+- "A nanoparticle is tens to hundreds of times wider than an atom" was wrong at the small end (1 nm vs 0.3 nm is about 3 times); now "a few times to several hundred times".
+- Risk quick check replaced: it asked what a past question asks (why nanoparticles are not yet widely used: long-term effects unknown). New one asks why "looks clear" does not mean "safe".
+- Ratio tip now says "some mark schemes": two schemes refuse a reversed ratio, and one accepts 10 : 1 in a show-that.
+- Worked all sums: 12 nm cube 864 ÷ 1728 = 0.5 = 1 : 2; 1350 ÷ 3375 = 0.4; 25 nm cube 0.24; 3 nm cube 2 : 1; 1.5 × 10⁻⁸ ÷ 3 × 10⁻¹⁰ = 50; 35 nm = 3.5 × 10⁻⁸ m. Slider 6/L gives 6 at 1 nm and 0.06 at 100 nm; practice 6/s at s = 11 and 19 gives 0.55 and 0.32, inside the 2% tolerance.
+- Worked examples match their pack questions and schemes (AQA 82 nm surface area, Edexcel 60 nm show-that, OCR catalyst). Signed.

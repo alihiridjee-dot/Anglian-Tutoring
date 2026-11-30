@@ -3,209 +3,351 @@
   "concept_id": "abio-060",
   "subject": "biology",
   "title": "Anaerobic respiration",
-  "key_idea": "Without oxygen, the electron transport chain stops and cells make ATP only by glycolysis. Pyruvate is converted to lactate in mammals or to ethanol and carbon dioxide in yeast. This regenerates NAD so glycolysis can continue, but it yields far less ATP than aerobic respiration.",
+  "key_idea": "Without oxygen, only glycolysis can make ATP, and it needs a steady supply of **NAD**. So pyruvate is reduced, to **lactate** in mammals or **ethanol** and carbon dioxide in yeast. This turns reduced NAD back into NAD, but yields only 2 ATP per glucose.",
   "sections": [
     {
-      "heading": "Lactate and ethanol fermentation",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In anaerobic conditions glycolysis still happens, but the link reaction, Krebs cycle and oxidative phosphorylation stop. Reduced NAD must be oxidised or glycolysis would stop too."
+          "text": "When oxygen runs short, the electron transport chain stops, and so do the link reaction and Krebs cycle. Cells can still make a little ATP by glycolysis alone. **Anaerobic respiration** is how they keep glycolysis running."
+        },
+        {
+          "type": "analogy",
+          "text": "A café has only a few cups. Every coffee it sells puts a cup in the dirty pile. If nobody washes the cups, sales stop, however much coffee is left.",
+          "map": [
+            { "emoji": "☕", "lead": "Clean cups", "text": "are **NAD**, ready to accept hydrogen." },
+            { "emoji": "🧺", "lead": "Dirty cups", "text": "are **reduced NAD**, already full of hydrogen." },
+            { "emoji": "💷", "lead": "Coffee sales", "text": "are **glycolysis**, earning a little ATP each time." },
+            { "emoji": "🧽", "lead": "Washing up", "text": "is the job of the electron transport chain. Without oxygen, **fermentation** has to do it instead." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Anaerobic respiration", "meaning": "Releasing energy from glucose without oxygen. Only glycolysis makes ATP." },
+            { "term": "Fermentation", "meaning": "The reactions after glycolysis that reduce pyruvate and so regenerate NAD." },
+            { "term": "Regenerate NAD", "meaning": "Turn reduced NAD back into NAD by taking its hydrogen off." },
+            { "term": "Lactate", "meaning": "The 3-carbon product of anaerobic respiration in mammals." },
+            { "term": "Ethanal", "meaning": "The 2-carbon compound made from pyruvate in yeast, then reduced to **ethanol**." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which stage of respiration still makes ATP when there is no oxygen?",
+          "options": ["Glycolysis", "The Krebs cycle", "Oxidative phosphorylation"],
+          "answer": 0,
+          "right": "Right. Glycolysis is in the cytoplasm and none of its steps uses oxygen.",
+          "wrong": "Not quite. The stages in the mitochondrion all depend on the chain, which needs oxygen. Which stage is outside it?"
+        }
+      ]
+    },
+    {
+      "heading": "Why NAD runs out",
+      "stop": { "emoji": "🔁", "word": "Keep glycolysis going" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the problem fermentation solves. Follow it one link at a time."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "No oxygen", "text": "There is no final electron acceptor, so the electron transport chain stops." },
+            { "lead": "No recycling", "text": "Reduced NAD can't hand its hydrogen to the chain, so it isn't oxidised back to NAD." },
+            { "lead": "NAD runs out", "text": "Glycolysis needs NAD to accept hydrogen when **triose phosphate is oxidised** to pyruvate.", "why": "With no NAD, that step stops, and so does the ATP it makes." },
+            { "lead": "The fix", "text": "Reduced NAD gives its hydrogen to **pyruvate** (or a product of it) instead. Pyruvate is **reduced**, and NAD is regenerated." },
+            { "lead": "Result", "text": "Glycolysis carries on, making a net **2 ATP** per glucose by substrate-level phosphorylation." }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "The coenzyme here is **NAD**. One mark scheme refuses NADP or FAD in this answer."
+        },
+        {
+          "type": "quick-check",
+          "q": "What is the main point of turning pyruvate into lactate or ethanol?",
+          "options": ["To regenerate NAD so glycolysis can continue", "To make extra ATP from pyruvate", "To remove oxygen from the cell"],
+          "answer": 0,
+          "right": "Right. The step itself makes no ATP. It frees NAD, so glycolysis keeps making its 2 ATP.",
+          "wrong": "Not quite. Does reducing pyruvate make any ATP itself? What does it hand back to glycolysis?"
+        }
+      ]
+    },
+    {
+      "heading": "Lactate fermentation",
+      "stop": { "emoji": "🥛", "word": "Pyruvate to lactate" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers anaerobic respiration in mammals, such as in a muscle working hard. It is one step."
+        },
+        {
+          "type": "equation",
+          "label": "Lactate fermentation",
+          "formula": "pyruvate + reduced NAD → lactate + NAD",
+          "arrows": [
+            { "point": "pyruvate", "label": "3C, from glycolysis" },
+            { "point": "lactate", "label": "3C: pyruvate, reduced" },
+            { "point": "NAD", "in": "lactate + NAD", "label": "Back to glycolysis" }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧪", "lead": "Enzyme:", "text": "**lactate dehydrogenase**." },
+            { "emoji": "🚫", "lead": "No carbon dioxide", "text": "is made: pyruvate and lactate both have 3 carbons." },
+            { "emoji": "↩️", "lead": "Reversible:", "text": "lactate can be turned back into pyruvate later, when oxygen is available." },
+            { "emoji": "😮‍💨", "lead": "A cost:", "text": "lactic acid lowers the pH in muscle, and its build-up is linked to **fatigue**. It can't go on for long." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In lactate fermentation, which substance is reduced?",
+          "options": ["Pyruvate", "NAD", "Lactate"],
+          "answer": 0,
+          "right": "Right. Pyruvate gains hydrogen from reduced NAD and becomes lactate.",
+          "wrong": "Not quite. Reduced NAD gives its hydrogen away. Which molecule takes it?"
+        }
+      ]
+    },
+    {
+      "heading": "Ethanol fermentation",
+      "stop": { "emoji": "🍞", "word": "Pyruvate to ethanol" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers anaerobic respiration in yeast and in plant cells such as roots. It takes two steps."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Decarboxylate", "text": "**Pyruvate decarboxylase** removes carbon dioxide from pyruvate (3C), leaving **ethanal** (2C)." },
+            { "lead": "Reduce", "text": "**Alcohol dehydrogenase** (ethanol dehydrogenase) passes hydrogen from reduced NAD to ethanal, making **ethanol**. NAD is regenerated." }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Ethanol fermentation",
+          "formula": "pyruvate → ethanal + CO₂, then ethanal + reduced NAD → ethanol + NAD",
+          "arrows": [
+            { "point": "CO₂", "label": "Why bread rises" },
+            { "point": "ethanol", "in": "ethanol + NAD", "label": "2C, toxic in large amounts" }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Carbon dioxide has been lost, so this pathway is **irreversible**: ethanol can't be turned back into pyruvate."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "compare",
-            "alt": "A comparison of lactate fermentation in mammals and ethanol fermentation in yeast.",
-            "items": [
-              "Mammals (lactate)",
-              "Yeast (ethanol)"
-            ],
+            "alt": "Lactate fermentation in mammals compared with ethanol fermentation in yeast and plants.",
+            "items": ["Lactate (mammals)", "Ethanol (yeast, plants)"],
             "rows": [
-              {
-                "feature": "Starting point",
-                "values": [
-                  "Pyruvate from glycolysis",
-                  "Pyruvate from glycolysis"
-                ]
-              },
-              {
-                "feature": "Reduced NAD",
-                "values": [
-                  "Gives hydrogen to pyruvate, regenerating NAD",
-                  "Gives hydrogen to ethanal, regenerating NAD"
-                ]
-              },
-              {
-                "feature": "Steps",
-                "values": [
-                  "Pyruvate → lactate (one step)",
-                  "Pyruvate → ethanal + CO₂, then ethanal → ethanol"
-                ]
-              },
-              {
-                "feature": "Products",
-                "values": [
-                  "Lactate",
-                  "Ethanol and carbon dioxide"
-                ]
-              },
-              {
-                "feature": "Reversible?",
-                "values": [
-                  "Yes, lactate can be converted back to pyruvate",
-                  "No, ethanol cannot be converted back"
-                ]
-              },
-              {
-                "feature": "Net ATP per glucose",
-                "values": [
-                  "2 (from glycolysis)",
-                  "2 (from glycolysis)"
-                ]
-              }
+              { "feature": "Starts from", "values": ["Pyruvate", "Pyruvate"] },
+              { "feature": "Where", "values": ["Cytoplasm", "Cytoplasm"] },
+              { "feature": "Steps", "values": ["One", "Two"] },
+              { "feature": "Carbon dioxide", "values": ["None", "Released"] },
+              { "feature": "Hydrogen from reduced NAD goes to", "values": ["Pyruvate", "Ethanal"] },
+              { "feature": "Can it be reversed?", "values": ["Yes", "No"] },
+              { "feature": "Net ATP per glucose", "values": ["2, from glycolysis", "2, from glycolysis"] }
             ]
           }
         },
         {
-          "type": "list",
-          "items": [
-            "In both cases the aim is to regenerate NAD, so that glycolysis can carry on and make a little ATP.",
-            "Lactate dehydrogenase catalyses the change in mammals.",
-            "Decarboxylation of pyruvate in yeast releases carbon dioxide, which is why yeast makes bubbles in dough and brewing."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort eight statements into lactate fermentation, ethanol fermentation, or both.",
+            "prompt": "Which pathway does each statement fit?",
+            "groups": ["Lactate only", "Ethanol only", "Both"],
+            "items": [
+              { "text": "Releases carbon dioxide", "group": 1 },
+              { "text": "Ethanal is an intermediate", "group": 1 },
+              { "text": "Cannot be reversed", "group": 1 },
+              { "text": "Happens in a working muscle", "group": 0 },
+              { "text": "Its product can become pyruvate again", "group": 0 },
+              { "text": "Regenerates NAD", "group": 2 },
+              { "text": "Happens in the cytoplasm", "group": 2 },
+              { "text": "Is a redox reaction", "group": 2 }
+            ]
+          }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Mammals: pyruvate + reduced NAD → lactate + NAD.",
-            "Yeast: pyruvate → ethanal + CO₂, then ethanal + reduced NAD → ethanol + NAD.",
-            "Regenerating NAD lets glycolysis continue."
-          ]
+          "type": "quick-check",
+          "q": "Why does yeast dough rise when it is left somewhere warm?",
+          "options": ["Ethanol fermentation releases carbon dioxide gas", "Lactate fermentation releases carbon dioxide gas", "The yeast gives off oxygen"],
+          "answer": 0,
+          "right": "Right. The decarboxylation step gives off carbon dioxide, which forms bubbles in the dough.",
+          "wrong": "Not quite. Which pathway has a decarboxylation step?"
         }
       ]
     },
     {
-      "heading": "What happens to lactate",
+      "heading": "Why so little ATP",
+      "stop": { "emoji": "📉", "word": "Two against thirty" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Lactate lowers pH and causes muscle fatigue if it builds up. After exercise it is removed."
+          "text": "This stop covers why aerobic respiration releases far more energy from each glucose."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Lactate is carried in the blood to the liver.",
-            "In the liver it is converted back to pyruvate.",
-            "Pyruvate is either oxidised in aerobic respiration, which needs oxygen, or converted to glycogen.",
-            "The extra oxygen needed to oxidise it is the oxygen debt, which is why breathing stays fast after hard exercise."
+            { "emoji": "🛑", "lead": "Only glycolysis runs:", "text": "a net **2 ATP**, by substrate-level phosphorylation." },
+            { "emoji": "🚫", "lead": "No oxidative phosphorylation:", "text": "with no final electron acceptor, there is no electron transport chain and no chemiosmosis, the stage that makes most ATP." },
+            { "emoji": "♻️", "lead": "Reduced NAD is spent", "text": "reducing pyruvate, not passing hydrogen to the chain." },
+            { "emoji": "🔋", "lead": "Energy is left behind:", "text": "lactate and ethanol still hold a lot of chemical energy, because glucose is **not fully oxidised** to carbon dioxide and water." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Lactate goes in the blood to the liver.",
-            "It is converted to pyruvate, then respired or stored as glycogen.",
-            "Oxygen is needed afterwards to oxidise it: the oxygen debt."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Why aerobic respiration yields more ATP",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Aerobic respiration makes about 30 ATP per glucose. Anaerobic respiration makes only 2."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Anaerobic respiration stops after glycolysis, so only 2 ATP are made by substrate-level phosphorylation.",
-            "Reduced NAD from glycolysis is used to make lactate or ethanol, so it is not available for oxidative phosphorylation.",
-            "In aerobic respiration, reduced NAD and reduced FAD from the link reaction and Krebs cycle go to the electron transport chain, where most ATP is made.",
-            "Lactate and ethanol still contain a lot of chemical energy, because they are not fully oxidised."
+            "Anaerobic: net **2 ATP** per glucose.",
+            "Aerobic: **about 30 ATP** per glucose (at most 32).",
+            "30 ÷ 2 = 15, so aerobic respiration makes roughly **15 times** as much ATP."
           ]
         },
         {
-          "type": "paragraph",
-          "text": "The benefit of anaerobic respiration is that it makes ATP quickly without oxygen. Muscles can keep contracting during short bursts of intense exercise, and yeast can survive without oxygen."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Anaerobic: net 2 ATP. Aerobic: about 30 ATP.",
-            "Most ATP comes from oxidative phosphorylation, which needs oxygen.",
-            "Anaerobic respiration still lets cells make ATP when oxygen is short."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Rice growing in water",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Rice grows with its roots submerged in water, where oxygen is scarce. Three adaptations help it survive."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Aerenchyma: air spaces in the roots and stems carry oxygen from the leaves down to the roots.",
-            "Ethanol fermentation in the roots lets rice make ATP without oxygen.",
-            "Faster growth of stems lifts the leaves above the water, where they can take in oxygen and carbon dioxide."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Aerenchyma carries oxygen to submerged roots.",
-            "Roots use ethanol fermentation when oxygen runs out.",
-            "Fast stem growth keeps leaves above the water."
-          ]
+          "type": "quick-check",
+          "q": "A cell switches from aerobic to anaerobic respiration but must keep making ATP at the same rate. What happens to its use of glucose?",
+          "options": ["It rises sharply", "It falls", "It stays the same"],
+          "answer": 0,
+          "right": "Right. Each glucose now gives far less ATP, so many more must be broken down.",
+          "wrong": "Not quite. Compare the ATP from one glucose in each case."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why pyruvate is converted to lactate in anaerobic conditions.",
-      "a": "Reduced NAD cannot be oxidised by the electron transport chain without oxygen. Converting pyruvate to lactate oxidises reduced NAD to NAD. NAD is then available for glycolysis, which can continue to make a small amount of ATP.",
-      "marks": 3
+      "q": "Describe the two steps by which yeast converts pyruvate into ethanol.",
+      "a": "Pyruvate is decarboxylated, losing carbon dioxide, to form ethanal. Ethanal is then reduced by reduced NAD to ethanol, regenerating NAD.",
+      "marks": 2,
+      "points": ["Pyruvate loses **carbon dioxide** (decarboxylation) to form **ethanal**.", "Ethanal is **reduced** by reduced NAD to ethanol."]
     },
     {
-      "q": "Describe what happens to lactate after a period of anaerobic respiration in a mammal.",
-      "a": "Lactate is carried in the blood to the liver. It is converted back to pyruvate, which is respired aerobically or converted to glycogen.",
-      "marks": 3
+      "q": "A cell needs 600 molecules of ATP. Assume aerobic respiration gives 30 ATP per glucose and anaerobic respiration gives 2. How many glucose molecules would it use each way?",
+      "a": "Aerobic: 600 ÷ 30 = 20 glucose. Anaerobic: 600 ÷ 2 = 300 glucose.",
+      "marks": 2,
+      "points": ["Aerobic: 600 ÷ 30 = **20** glucose.", "Anaerobic: 600 ÷ 2 = **300** glucose."]
     },
     {
-      "q": "Explain why anaerobic respiration yields much less ATP than aerobic respiration.",
-      "a": "Anaerobic respiration stops after glycolysis, which gives a net 2 ATP. The reduced NAD is used to make lactate or ethanol, so oxidative phosphorylation does not happen. Aerobic respiration passes the hydrogen to the electron transport chain, which makes far more ATP.",
-      "marks": 3
+      "q": "Explain why lactate and ethanol still contain a lot of chemical energy.",
+      "a": "Glucose has not been fully oxidised to carbon dioxide and water, so much of its hydrogen and its carbon–hydrogen bonds remain in the product.",
+      "marks": 1,
+      "points": ["Glucose is **not fully oxidised**, so much of its energy stays in the product."]
+    },
+    {
+      "q": "State where in a cell fermentation happens, and explain why it does not need mitochondria.",
+      "a": "In the cytoplasm. Its enzymes are in the cytoplasm, and it needs no electron transport chain or oxygen.",
+      "marks": 2,
+      "points": ["In the **cytoplasm**.", "Its enzymes are there, and it needs **no electron transport chain** or oxygen."]
     }
   ],
   "boards": {
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 7.7"
+      "spec_codes": ["EDEX 7.7"],
+      "worked_example": {
+        "exemplar_id": "6dc4169a-c08b-4a94-bfbf-2b3ff7412daf",
+        "source": "EDEXCEL jun 2019, Paper 2, Q7(a)(ii)",
+        "question": "Cells produce lactate during anaerobic respiration. Lactate travels in the blood to the liver.\n\nLiver cells can absorb lactate from the blood.\n\n**Deduce what happens to the lactate in these cells.**",
+        "marks": 2,
+        "think": [
+          "What is lactate turned back into first?",
+          "What can the liver then do with that pyruvate?"
+        ],
+        "answer_points": [
+          "Lactate is **oxidised to pyruvate**.",
+          "Pyruvate is converted to **glucose or glycogen**, or used in **respiration**."
+        ],
+        "tip": "Two marks, two moves: say it becomes pyruvate first, then say what happens to the pyruvate."
+      },
+      "extra": [
+        {
+          "heading": "What happens to lactate",
+          "stop": { "emoji": "🫀", "word": "Clearing the lactate" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This stop covers what happens to lactate after a period of anaerobic respiration in an animal."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Lactate leaves the muscle in the blood, reaches the liver, is oxidised to pyruvate, and the pyruvate is respired or turned into glucose and stored as glycogen.",
+                "stops": [
+                  { "emoji": "💪", "label": "Muscle", "word": "Lactate made" },
+                  { "emoji": "🩸", "label": "Blood", "word": "Carried away" },
+                  { "emoji": "🏭", "label": "Liver", "word": "Back to pyruvate" },
+                  { "emoji": "🍬", "label": "Glucose or glycogen", "word": "Or respired" }
+                ]
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🔄", "lead": "In the liver,", "text": "lactate is **oxidised to pyruvate**, and NAD is reduced." },
+                { "emoji": "🔥", "lead": "Some pyruvate", "text": "is respired aerobically, in the link reaction and Krebs cycle." },
+                { "emoji": "📦", "lead": "The rest", "text": "is turned into **glucose**, which can go back into the blood or be stored as **glycogen**." },
+                { "emoji": "🫁", "lead": "This needs oxygen,", "text": "so breathing and heart rate stay high for a while after hard exercise. The extra oxygen taken in is called the **oxygen debt**." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does a sprinter keep breathing hard after the race has finished?",
+              "options": ["Extra oxygen is needed to deal with the lactate", "The muscles are still respiring anaerobically", "Lactate is breathed out"],
+              "answer": 0,
+              "right": "Right. Oxygen is used to respire the pyruvate made from lactate and to make glucose from it.",
+              "wrong": "Not quite. The race is over. What has been left behind that needs oxygen to clear?"
+            }
+          ]
+        }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 12.2.10",
-        "CAIE 12.2.11",
-        "CAIE 12.2.12"
-      ],
+      "spec_codes": ["CAIE 12.2.10", "CAIE 12.2.11", "CAIE 12.2.12"],
+      "worked_example": {
+        "exemplar_id": "16f19a1b-f37f-415b-a8c8-81f8755c15c1",
+        "source": "CAMBRIDGE nov 2023, Paper 41, Q5(b)",
+        "question": "In anaerobic conditions, the production of ATP in mammals and yeast involves glycolysis and fermentation.\n\n**Describe the similarities and differences between fermentation in mammals and in yeast.**",
+        "marks": 5,
+        "think": [
+          "Similarities: what do both start from, where do both happen, and what do both make again?",
+          "Differences: the product, the number of steps, any gas given off.",
+          "Which one can be reversed?"
+        ],
+        "answer_points": [
+          "Both use **pyruvate**.",
+          "Both happen in the **cytoplasm**.",
+          "Both **regenerate NAD**, in a **redox** reaction.",
+          "Mammals make **lactate**; yeast makes **ethanol**.",
+          "**One step** in mammals, **two** in yeast.",
+          "**Carbon dioxide** is made in yeast, not in mammals.",
+          "**Reversible** in mammals, **irreversible** in yeast."
+        ],
+        "tip": "Five marks from a list of eight: give at least one similarity as well as several differences."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Rice in flooded fields",
+          "stop": { "emoji": "🌾", "word": "Roots under water" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop covers how rice grows with its roots under water, where there is very little oxygen."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Outline anaerobic respiration in mammals (lactate fermentation) and in yeast (ethanol fermentation).",
-                "Explain why the energy yield is much greater in aerobic conditions. A detailed account of the total ATP yield from aerobic respiration of glucose is not expected.",
-                "Explain how rice is adapted to grow with its roots submerged in water, limited to aerenchyma in the roots, ethanol fermentation in the roots and faster growth of stems."
+                { "emoji": "🫧", "lead": "Aerenchyma:", "text": "tissue with large air spaces in the stems and roots. Oxygen diffuses through it from the air down to the submerged roots, for **aerobic respiration**." },
+                { "emoji": "🍞", "lead": "Ethanol fermentation:", "text": "when oxygen runs out, root cells make ATP anaerobically. They have a lot of **alcohol dehydrogenase** and a **high tolerance to ethanol**, so it doesn't poison them." },
+                { "emoji": "📈", "lead": "Fast-growing stems:", "text": "as the water rises, the stems grow quickly, keeping the leaves **above the water** and in the air." }
               ]
             }
           ]
@@ -213,48 +355,110 @@
       ]
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 5.2.2i"
-      ],
+      "spec_codes": ["OCR 5.2.2i"],
+      "worked_example": {
+        "exemplar_id": "963afdd5-ee98-40a5-9c55-a6deeaeec30d",
+        "source": "OCR jun 2017, Paper 1, Q18(b)(ii)",
+        "question": "Water can fill air spaces in the soil surrounding the roots.\n\nThis prevents oxygen from reaching root hair cells.\n\n**Using your knowledge of aerobic and anaerobic respiration, explain why overwatering can kill plants.**",
+        "marks": 6,
+        "think": [
+          "Aerobic: with no oxygen, which stages stop, and why?",
+          "Anaerobic: which pathway do root cells switch to, and how much ATP does it give?",
+          "Consequences: what does a root hair cell need ATP for, and what does ethanol do?"
+        ],
+        "answer_points": [
+          "No oxygen, so **no aerobic respiration**: no final electron acceptor, so no link reaction, Krebs cycle or oxidative phosphorylation.",
+          "Root cells switch to **anaerobic respiration**: only glycolysis, by **ethanol fermentation**.",
+          "Pyruvate → ethanal → ethanol, which **regenerates NAD** for glycolysis; only **2 ATP** per glucose.",
+          "**Ethanol is toxic**, and the pathway is irreversible.",
+          "Too little ATP for **active transport**, so root hair cells can't take up mineral ions.",
+          "So the plant can't make proteins or chlorophyll, and water uptake falls as the root water potential stays high."
+        ],
+        "tip": "This is marked by level: the top level needs detail on aerobic **and** anaerobic respiration **and** more than one consequence for the plant."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Benefits, and the yeast practical",
+          "stop": { "emoji": "🧪", "word": "Benefits and yeast" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop covers why respiring anaerobically is useful, and how you compare yeast respiring with and without oxygen."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Describe anaerobic respiration in mammals and yeast, the benefits of being able to respire anaerobically, and why the ATP yield is much lower.",
-                "Plan practical investigations into respiration rates in yeast under aerobic and anaerobic conditions. For anaerobic conditions, cover the yeast suspension with a layer of oil to exclude oxygen. Measure the rate by counting bubbles or collecting the volume of carbon dioxide in a set time."
+                { "emoji": "⚡", "lead": "ATP without oxygen:", "text": "muscles keep contracting in short bursts of intense exercise, when oxygen can't be delivered fast enough." },
+                { "emoji": "🍞", "lead": "Survival:", "text": "yeast and plant roots stay alive, for a time, where oxygen is scarce." }
               ]
+            },
+            { "type": "subheading", "text": "The practical" },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Prepare", "text": "Add the same volume of yeast suspension to the same volume of glucose solution in two flasks." },
+                { "lead": "Aerobic flask", "text": "Leave it open to the air, or bubble air through it." },
+                { "lead": "Anaerobic flask", "text": "Use glucose solution that was boiled and cooled, and cover the suspension with a **layer of oil**.", "why": "Boiling drives out dissolved oxygen; the oil stops more dissolving from the air." },
+                { "lead": "Control", "text": "Stand both in a water bath at the same temperature and leave them to settle at it." },
+                { "lead": "Measure", "text": "Collect the carbon dioxide in a gas syringe, or count bubbles, over a set time. Repeat each one." }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A yeast flask gives off **7.2 cm³** of carbon dioxide in **6 minutes**.",
+                "Rate = 7.2 ÷ 6 = **1.2 cm³ min⁻¹**."
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Work out the rate of carbon dioxide production by a yeast culture from the volume collected and the time taken.",
+                "question": "A yeast culture gives off {v} cm³ of carbon dioxide in {t} minutes. Calculate the rate of carbon dioxide production in cm³ min⁻¹.",
+                "variables": [
+                  { "id": "v", "min": 2, "max": 15, "step": 0.5 },
+                  { "id": "t", "min": 2, "max": 10, "step": 1 }
+                ],
+                "answer": { "formula": "v / t", "unit": "cm³ min⁻¹", "decimals": 2 },
+                "working": ["Rate = volume ÷ time", "Rate = {v} ÷ {t} = {answer}"]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is the anaerobic flask's glucose solution boiled and cooled before the yeast goes in?",
+              "options": ["To remove dissolved oxygen", "To kill the yeast", "To make the glucose dissolve"],
+              "answer": 0,
+              "right": "Right. Boiling drives the oxygen out; cooling stops the hot solution killing the yeast.",
+              "wrong": "Not quite. The yeast is added after cooling. What gas do you want to keep out?"
             }
           ]
         }
       ]
     },
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.5.2d"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "If respiration is only anaerobic, pyruvate can be converted to ethanol or lactate using reduced NAD.",
-                "The oxidised NAD produced in this way can be used in further glycolysis."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["AQA 3.5.2d"],
+      "worked_example": {
+        "exemplar_id": "01644b59-3505-46a1-8ae2-f8103ffcee6e",
+        "source": "AQA jun 2019, Paper 2, Q04.3",
+        "question": "In muscles, pyruvate is converted to lactate during prolonged exercise.\n\n**Explain why converting pyruvate to lactate allows the continued production of ATP by anaerobic respiration.**",
+        "marks": 2,
+        "think": [
+          "What does reduced NAD become when it reduces pyruvate?",
+          "Which stage needs that, and makes the ATP?"
+        ],
+        "answer_points": [
+          "It **regenerates NAD** (oxidises reduced NAD).",
+          "So **glycolysis continues**."
+        ],
+        "tip": "Name NAD: this scheme refuses NADP and any mention of FAD. \"Triose phosphate can still be oxidised to pyruvate\" is accepted for glycolysis."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "60d45fbd-41d6-4955-b796-32de4f8ed03e",
       "ab01f70c-af2d-4c02-8157-056eefc2bae2",
@@ -263,8 +467,11 @@
       "128ee24c-56be-48a0-9e84-9a1dc5c9a4ab",
       "811a1dea-7f74-4a30-a6c9-7819720a851f"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "6dc4169a-c08b-4a94-bfbf-2b3ff7412daf",
+      "16f19a1b-f37f-415b-a8c8-81f8755c15c1",
+      "963afdd5-ee98-40a5-9c55-a6deeaeec30d",
+      "01644b59-3505-46a1-8ae2-f8103ffcee6e"
+    ]
   }
 }
