@@ -290,6 +290,24 @@ describe("sciRuns", () => {
       { text: "2", kind: "sup" },
       { text: "max", kind: "sub" },
     ]);
+    // The forms the question writer is told to use survive the tidy before
+    // saving, and draw as nuclides.
+    const told = "²³⁸₉₂U → ^234_ZTh + ^A_92U + ^A_ZY";
+    expect(toSciNotation(told)).toBe(told);
+    expect(sciRuns(told)).toEqual([
+      { text: "238", kind: "sup" },
+      { text: "92", kind: "sub" },
+      { text: "U → ", kind: "text" },
+      { text: "234", kind: "sup" },
+      { text: "Z", kind: "sub" },
+      { text: "Th + ", kind: "text" },
+      { text: "A", kind: "sup" },
+      { text: "92", kind: "sub" },
+      { text: "U + ", kind: "text" },
+      { text: "A", kind: "sup" },
+      { text: "Z", kind: "sub" },
+      { text: "Y", kind: "text" },
+    ]);
     // An underscore anywhere else is left as typed.
     expect(sciRuns("E_k and file_name and x^A")).toEqual([
       { text: "E_k and file_name and x^A", kind: "text" },
