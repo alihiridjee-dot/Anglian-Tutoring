@@ -3,119 +3,159 @@
   "concept_id": "aphys-080",
   "subject": "physics",
   "title": "Stellar classification and the life cycle of stars",
-  "key_idea": "Stars can be sorted by temperature and luminosity on a Hertzsprung–Russell diagram. A star forms from a cloud of gas and dust, spends most of its life on the main sequence, then ends as a white dwarf, a neutron star or a black hole, depending on its mass.",
+  "key_idea": "An HR diagram plots stars by luminosity against surface temperature, which falls to the right. A star forms from collapsing gas and dust, fuses hydrogen on the main sequence, then ends as a white dwarf, neutron star or black hole, decided by its mass.",
   "sections": [
     {
-      "heading": "The Hertzsprung–Russell diagram",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The Hertzsprung–Russell (HR) diagram plots stars by luminosity and surface temperature. Stars fall into groups, and each group is a stage in a star's life."
+          "text": "Stars are born, live for millions or billions of years, and die. One number decides almost everything about that story: the star's **mass**."
         },
         {
-          "type": "list",
+          "type": "analogy",
+          "text": "Light a candle and a huge bonfire. The bonfire has far more fuel, but it burns so fiercely that it is gone long before the candle. Its end is dramatic; the candle just flickers out.",
+          "map": [
+            { "emoji": "🪵", "lead": "The pile of fuel", "text": "is the star's **mass**." },
+            { "emoji": "🔥", "lead": "How fiercely it burns", "text": "is its **luminosity**: massive stars are far brighter." },
+            { "emoji": "⏳", "lead": "How soon it goes out", "text": "is its **lifetime**: massive stars die young, in a supernova." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
           "items": [
-            "The vertical axis is luminosity, or equivalently absolute magnitude, with the most luminous at the top.",
-            "The horizontal axis is surface temperature, and it runs backwards: the hottest stars are on the left.",
-            "Luminosity is often plotted on a scale that increases by powers of ten."
+            { "term": "Nebula", "meaning": "A huge cloud of interstellar gas (mostly hydrogen) and dust." },
+            { "term": "Protostar", "meaning": "A hot, dense ball of gas that is collapsing but not yet fusing hydrogen." },
+            { "term": "Main sequence", "meaning": "The long, stable stage when a star fuses hydrogen into helium in its core." },
+            { "term": "Solar mass, M☉", "meaning": "The mass of the Sun, 2.0 × 10³⁰ kg, used to compare stars." }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Region of the diagram", "Temperature", "Luminosity", "What the stars are"],
-          "rows": [
-            [
-              "Main sequence",
-              "From hot to cool, along a diagonal band",
-              "From high to low along the band",
-              "Stars fusing hydrogen into helium in their cores. Most stars, including the Sun."
-            ],
-            [
-              "Red giants",
-              "Cool",
-              "High",
-              "Very large, because a cool surface must be large to give a high luminosity."
-            ],
-            ["Super red giants", "Cool", "Very high", "The largest stars, at the top right."],
-            [
-              "White dwarfs",
-              "Hot",
-              "Low",
-              "Small, because a hot but dim star has little surface area."
-            ]
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "The path of a star like the Sun"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The Sun lies in the middle of the main sequence, at a temperature of about 5800 K.",
-            "A forming star starts as a cool, luminous object to the right of the main sequence and moves onto it.",
-            "As a red giant it moves up and to the right, becoming cooler and more luminous.",
-            "It then moves left to hotter temperatures and down to the white dwarf region, where it fades."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "The HR diagram plots luminosity against surface temperature, with temperature decreasing to the right.",
-            "Main sequence stars fuse hydrogen. Red giants are cool and luminous. White dwarfs are hot and dim.",
-            "A Sun-like star moves from the main sequence to the red giant region, then to the white dwarf region."
-          ]
+          "type": "quick-check",
+          "q": "Which of these stars stays on the main sequence the longest?",
+          "options": ["A star of 0.5 M☉", "A star of 1 M☉", "A star of 10 M☉"],
+          "answer": 0,
+          "right": "Right. The smallest star burns its fuel slowest, like the candle.",
+          "wrong": "Not quite. Think of the candle and the bonfire: which lasted longer?"
         }
       ]
     },
     {
-      "heading": "The formation of a star",
+      "heading": "The Hertzsprung–Russell diagram",
+      "stop": { "emoji": "📊", "word": "Brightness against temperature" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Stars form from interstellar dust and gas, mostly hydrogen. Gravity draws the cloud together."
+          "text": "Plot many stars by luminosity and surface temperature and they fall into groups, not a random scatter. Each group is a stage of a star's life."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "explorer",
+            "alt": "The parts of the Hertzsprung–Russell diagram: its two axes, the main sequence, the Sun, red giants, super red giants and white dwarfs. Tap each to learn where it sits and why.",
+            "prompt": "Tap each part of the HR diagram to see where it sits and what it tells you.",
+            "parts": [
+              { "name": "Vertical axis", "detail": "Luminosity, from about 10⁻⁴ to 10⁶ times the Sun's, each step a power of ten. Or absolute magnitude, from +15 at the bottom to −10 at the top." },
+              { "name": "Horizontal axis", "detail": "Surface temperature, from about 50 000 K on the left down to 2500 K on the right. It **falls** to the right, the opposite way to most graphs. Spectral classes OBAFGKM run the same way." },
+              { "name": "Main sequence", "detail": "A diagonal band from top left (hot, very luminous) to bottom right (cool, dim). Stars here fuse hydrogen in their cores. About 90% of stars are here." },
+              { "name": "The Sun", "detail": "On the main sequence, near the middle: about 5800 K, luminosity 1 L☉, absolute magnitude about +5." },
+              { "name": "Red giants", "detail": "Above the cool end of the main sequence: about 3000 to 5000 K, 10 to 1000 times the Sun's luminosity. Cool but bright, so they must be large." },
+              { "name": "Super red giants", "detail": "Across the top right: 10⁴ to 10⁶ times the Sun's luminosity. The largest stars, formed from the most massive ones." },
+              { "name": "White dwarfs", "detail": "Bottom left: hot, often over 10 000 K, but only about 10⁻² to 10⁻⁴ of the Sun's luminosity. Hot but dim, so they must be tiny." }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📐", "lead": "Size from position:", "text": "L = 4πσr²T⁴. At the same temperature, a more luminous star is **bigger**. At the same luminosity, a hotter star is **smaller**." },
+            { "emoji": "↗️", "lead": "Up and to the right", "text": "means bigger stars; down and to the left, smaller ones." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Drawing temperature rising to the right", "right": "Hottest on the left, coolest on the right" },
+            { "wrong": "Putting white dwarfs bottom right", "right": "They are hot, so bottom left" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A star sits at the top right of an HR diagram. What is it like?",
+          "options": ["Cool, very luminous and very large", "Hot, very luminous and small", "Cool, dim and small"],
+          "answer": 0,
+          "right": "Right. Right means cool; top means luminous; cool and luminous means huge.",
+          "wrong": "Not quite. Remember temperature falls to the right."
+        }
+      ]
+    },
+    {
+      "heading": "How a star forms",
+      "stop": { "emoji": "🌌", "word": "Gas cloud collapses" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every star starts as a cold cloud of gas and dust. Gravity does the rest."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Collapse",
-              "text": "A region of the cloud, called a nebula, is pulled together by gravity."
-            },
-            {
-              "lead": "Heating",
-              "text": "As it falls inward the gravitational potential energy becomes thermal energy, so the temperature rises. This hot, dense ball is a protostar."
-            },
-            {
-              "lead": "Fusion",
-              "text": "When the core is hot and dense enough, hydrogen nuclei fuse into helium and the star joins the main sequence."
-            },
-            {
-              "lead": "Balance",
-              "text": "Gravity pulls the star inwards. Gas pressure and radiation pressure from the fusion push outwards. The star is stable when they are equal."
-            }
+            { "lead": "Collapse", "text": "**Gravity** pulls a dense region of the nebula inwards." },
+            { "lead": "Heat", "text": "As it falls in, gravitational potential energy becomes thermal energy. The centre gets hotter and denser: a **protostar**." },
+            { "lead": "Ignite", "text": "When the core is hot and dense enough, hydrogen nuclei **fuse** into helium, releasing energy.", "why": "Nuclei need very high speeds, so very high temperatures, to overcome their electrostatic repulsion." },
+            { "lead": "Balance", "text": "Fusion heats the core, giving outward **gas pressure** and **radiation pressure**. When these balance gravity inwards, the star is stable on the main sequence." }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "A main sequence star stays in this balance for most of its life. A more massive star burns its fuel faster, so it lives for a shorter time."
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The balance in a main-sequence star: gravity pulls inwards, fusion in the core releases energy, which makes gas and radiation pressure push outwards, and the two balance.",
+            "stops": [
+              { "emoji": "⬇️", "label": "Gravity", "word": "Pulls inwards" },
+              { "emoji": "☢️", "label": "Fusion", "word": "Heats the core" },
+              { "emoji": "⬆️", "label": "Pressure", "word": "Pushes outwards" },
+              { "emoji": "⚖️", "label": "Balance", "word": "Stable star" }
+            ]
+          }
         },
+        { "type": "subheading", "text": "Why mass matters on the main sequence" },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "A star forms by the gravitational collapse of interstellar dust and gas.",
-            "The collapse heats the core until hydrogen fuses into helium.",
-            "A stable star has gravity balanced by gas pressure and radiation pressure."
+            { "emoji": "🏋️", "lead": "More mass, stronger gravity:", "text": "the core is squeezed to a higher temperature and density." },
+            { "emoji": "⚡", "lead": "Faster fusion:", "text": "much more power is released, so the surface is hotter and the star larger: by Stefan's law, far more luminous." },
+            { "emoji": "⏳", "lead": "Shorter life:", "text": "it has more fuel, but uses it far faster, so it leaves the main sequence sooner." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Where does a protostar's heat come from before fusion starts?",
+          "options": ["Loss of gravitational potential energy as it collapses", "Fusion of helium", "Radiation absorbed from other stars"],
+          "answer": 0,
+          "right": "Right. Infalling gas turns gravitational potential energy into thermal energy.",
+          "wrong": "Not quite. Fusion hasn't begun yet. What is the cloud doing?"
         }
       ]
     },
     {
-      "heading": "The life cycle of a low-mass star",
+      "heading": "The life of a low-mass star",
+      "stop": { "emoji": "🌟", "word": "Giant, then dwarf" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A low-mass star like the Sun ends as a white dwarf. The sequence below shows how."
+          "text": "A star like the Sun spends about 10 billion years on the main sequence. Then its core runs out of hydrogen."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Fuel runs low", "text": "Fusion in the core slows, so gravity wins and the **core contracts** and heats up." },
+            { "lead": "Red giant", "text": "Hydrogen now fuses in a **shell** round the core. The outer layers **expand and cool**: a red giant. The hot core later fuses helium into carbon and oxygen." },
+            { "lead": "Planetary nebula", "text": "The outer layers drift away into space as a glowing shell of gas." },
+            { "lead": "White dwarf", "text": "The hot core is left behind. No fusion happens in it, so it slowly **cools and fades**." }
+          ]
         },
         {
           "type": "diagram",
@@ -124,329 +164,364 @@
             "alt": "A self-test: put the stages in the life of a Sun-like star in the correct order.",
             "prompt": "Put the stages in the life of a Sun-like star in order.",
             "steps": [
-              "A cloud of interstellar dust and gas collapses under gravity",
+              "A cloud of gas and dust collapses under gravity",
               "A protostar heats up until hydrogen fusion begins",
-              "The star is stable on the main sequence, fusing hydrogen into helium",
-              "Hydrogen in the core runs out and the star swells into a red giant",
+              "The star is stable on the main sequence, fusing hydrogen",
+              "Core hydrogen runs out and the star swells into a red giant",
               "The outer layers drift off as a planetary nebula",
-              "The hot core remains as a white dwarf, which slowly cools"
+              "The core remains as a white dwarf and slowly cools"
             ]
           }
         },
         {
-          "type": "list",
-          "items": [
-            "When the core hydrogen is used up, fusion stops there and the core contracts and heats.",
-            "Hydrogen fuses in a shell around the core, and the outer layers expand and cool, so the star becomes a red giant.",
-            "The outer layers are thrown off into space, forming a glowing planetary nebula.",
-            "The core left behind is a white dwarf."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The path of a Sun-like star on the HR diagram: the protostar comes in from the right onto the main sequence, moves up and right to the red giant region, then crosses left and down to the white dwarf region.",
+            "stops": [
+              { "emoji": "🌫️", "label": "Protostar", "word": "From the right" },
+              { "emoji": "☀️", "label": "Main sequence", "word": "Stays put" },
+              { "emoji": "🔴", "label": "Red giant", "word": "Up and right" },
+              { "emoji": "⚪", "label": "White dwarf", "word": "Down and left" }
+            ]
+          }
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "White dwarf",
-              "meaning": "The hot, dense core of a dead low-mass star. It is about the size of the Earth, and no longer fuses. It slowly cools."
-            },
-            {
-              "term": "Electron degeneracy pressure",
-              "meaning": "The outward pressure from electrons that cannot be squeezed into the same quantum states. It stops a white dwarf collapsing further."
-            },
-            {
-              "term": "Chandrasekhar limit",
-              "meaning": "The maximum mass of a stable white dwarf, about 1.4 times the mass of the Sun."
-            }
+            { "term": "White dwarf", "meaning": "A very dense remnant core, about the size of the Earth. Hot, but dim because it is so small." },
+            { "term": "Electron degeneracy pressure", "meaning": "The pressure from electrons that cannot be squeezed into the same quantum states. It stops a white dwarf collapsing." },
+            { "term": "Chandrasekhar limit", "meaning": "The largest mass a white dwarf can have: about **1.4 M☉**." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "A low-mass star becomes a red giant, throws off a planetary nebula, then becomes a white dwarf.",
-            "Electron degeneracy pressure holds a white dwarf up.",
-            "A core heavier than the Chandrasekhar limit, 1.4 solar masses, cannot become a white dwarf."
-          ]
+          "type": "quick-check",
+          "q": "What stops a white dwarf collapsing under its own gravity?",
+          "options": ["Electron degeneracy pressure", "Radiation pressure from fusion", "Neutron degeneracy pressure"],
+          "answer": 0,
+          "right": "Right. There is no fusion in a white dwarf; packed electrons hold it up.",
+          "wrong": "Not quite. Is there any fusion left in a white dwarf?"
         }
       ]
     },
     {
-      "heading": "The life cycle of a massive star",
+      "heading": "The life of a massive star",
+      "stop": { "emoji": "💥", "word": "Supernova and beyond" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A massive star is much hotter and burns out faster. Its death is violent."
+          "text": "A star of many solar masses burns through its fuel in a few million years. Its death is a **supernova**."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Swell",
-              "text": "When its core hydrogen is used up the star expands into a red supergiant."
-            },
-            {
-              "lead": "Collapse",
-              "text": "Once the core can no longer release energy by fusion, it collapses suddenly."
-            },
-            {
-              "lead": "Explode",
-              "text": "The collapse rebounds and blasts the outer layers into space in a supernova."
-            },
-            {
-              "lead": "Remnant",
-              "text": "The core that remains is a neutron star or a black hole, depending on its mass."
-            }
+            { "lead": "Super red giant", "text": "When core hydrogen runs out, the star swells into a **super red giant**. Its core fuses heavier and heavier elements, up to iron." },
+            { "lead": "Collapse", "text": "Fusing iron releases no energy, so nothing holds the core up. It is above the Chandrasekhar limit, so electron degeneracy pressure fails and the core **collapses** in a fraction of a second." },
+            { "lead": "Supernova", "text": "The outer layers rebound off the core and are blasted into space. Elements made in the star are scattered, to build new stars and planets." },
+            { "lead": "Remnant", "text": "In the core, protons and electrons combine into neutrons. What is left is a **neutron star** or, if heavy enough, a **black hole**." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "A white dwarf, a neutron star and a black hole compared on what they come from, mass, size, what holds them up and density.",
+            "items": ["White dwarf", "Neutron star", "Black hole"],
+            "rows": [
+              { "feature": "Comes from", "values": ["Low-mass star", "Massive star", "Most massive stars"] },
+              { "feature": "Core mass", "values": ["Below 1.4 M☉", "About 1.4 to 3 M☉", "Above about 3 M☉"] },
+              { "feature": "Size", "values": ["About the Earth's", "About 10 km radius", "Event horizon a few km for a stellar one"] },
+              { "feature": "Held up by", "values": ["Electron degeneracy pressure", "Neutron degeneracy pressure", "Nothing: it collapses"] },
+              { "feature": "Density", "values": ["Very high", "About that of a nucleus", "Extreme"] }
+            ]
+          }
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Supernova",
-              "meaning": "The explosion of a massive star at the end of its life. It briefly shines as brightly as a whole galaxy."
-            },
-            {
-              "term": "Neutron star",
-              "meaning": "A remnant made almost entirely of neutrons, only about 10 km in radius and of enormous density."
-            },
-            {
-              "term": "Black hole",
-              "meaning": "A remnant so dense that its escape velocity is greater than the speed of light, so not even light escapes."
-            }
+            { "term": "Neutron star", "meaning": "The extremely dense remnant left after a supernova, made of closely packed neutrons." },
+            { "term": "Black hole", "meaning": "A remnant so dense that its escape velocity is greater than the speed of light, so nothing, not even light, escapes." }
           ]
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "A core that is too heavy for electron degeneracy pressure collapses further, as electrons and protons combine into neutrons.",
-            "If the remnant is heavier still, even neutrons cannot hold it up, and it becomes a black hole.",
-            "Heavy elements made in the star are scattered by the supernova and later form new stars and planets."
+            { "wrong": "The whole star becomes a black hole", "right": "Only the collapsed core does; the outer layers are blasted away" },
+            { "wrong": "A neutron star still fuses", "right": "No fusion happens in any of the three remnants" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "A massive star becomes a red supergiant, then explodes as a supernova.",
-            "The remnant is a neutron star or, if heavier, a black hole.",
-            "A black hole has an escape velocity greater than the speed of light."
-          ]
+          "type": "quick-check",
+          "q": "A star's core collapses with a mass of 2.3 M☉. What does it become?",
+          "options": ["A neutron star", "A white dwarf", "A black hole"],
+          "answer": 0,
+          "right": "Right. It is above the 1.4 M☉ limit but below about 3 M☉.",
+          "wrong": "Not quite. Compare 2.3 M☉ with 1.4 M☉ and about 3 M☉."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe the position on the Hertzsprung–Russell diagram of a white dwarf, and explain why it must be small.",
-      "a": "A white dwarf is at the bottom left: it has a high surface temperature but a low luminosity. Luminosity depends on surface area and temperature, so a hot star with low luminosity must have a small surface area, so it is small.",
-      "marks": 3
+      "q": "Describe where white dwarfs and red giants sit on an HR diagram, and explain why one must be much larger than the other.",
+      "a": "White dwarfs are bottom left: hot but dim. Red giants are top right of the main sequence: cool but luminous. L = 4πσr²T⁴, so a cool, luminous star must have a huge surface area, and a hot, dim star a tiny one.",
+      "marks": 3,
+      "points": ["White dwarfs bottom left (hot, low luminosity)", "Red giants upper right (cool, high luminosity)", "Uses L = 4πσr²T⁴ to link this to size"]
     },
     {
-      "q": "Explain why a main sequence star is stable.",
-      "a": "Hydrogen fuses to helium in the core. The gravitational force inwards is balanced by the outward gas pressure and radiation pressure. Because these are equal, the star neither collapses nor expands.",
-      "marks": 3
+      "q": "Explain why the centre of a collapsing cloud of gas heats up.",
+      "a": "As gas falls inwards, it loses gravitational potential energy. This becomes kinetic energy of the particles, so the temperature rises.",
+      "marks": 2,
+      "points": ["Loss of gravitational potential energy as it collapses", "Converted to thermal / kinetic energy of particles, so T rises"]
     },
     {
-      "q": "State two differences between the end of a low-mass star and the end of a massive star.",
-      "a": "A low-mass star becomes a red giant, ejects a planetary nebula and leaves a white dwarf. A massive star becomes a red supergiant, explodes as a supernova and leaves a neutron star or a black hole. The core of a massive star exceeds the Chandrasekhar limit, so electron degeneracy pressure cannot support it.",
-      "marks": 2
+      "q": "After its red giant stage, a star's core has a mass of 1.1 M☉. Name the object it becomes and explain what supports it.",
+      "a": "A white dwarf. Its mass is below the Chandrasekhar limit of 1.4 M☉, so electron degeneracy pressure can stop further collapse.",
+      "marks": 2,
+      "points": ["White dwarf", "Below 1.4 M☉, so electron degeneracy pressure supports it"]
+    },
+    {
+      "q": "Give one similarity and one difference between a neutron star and a black hole.",
+      "a": "Similarity: both are remnants of massive stars after a supernova, and both are extremely dense. Difference: light can escape a neutron star but not a black hole, whose escape velocity is greater than c.",
+      "marks": 2,
+      "points": ["Similarity, e.g. both supernova remnants / both extremely dense", "Difference, e.g. escape velocity > c only for a black hole"]
+    },
+    {
+      "q": "A star of 10 M☉ has ten times the Sun's fuel, yet leaves the main sequence much sooner. Explain why.",
+      "a": "Its greater mass gives stronger gravity, so its core is hotter and denser. Fusion runs far faster, so it uses its fuel much more quickly than the Sun.",
+      "marks": 2,
+      "points": ["Hotter, denser core from stronger gravity", "Much faster fusion rate, so fuel used up sooner"]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.9.2.4", "AQA 3.9.2.5", "AQA 3.9.2.6"],
+      "worked_example": {
+        "exemplar_id": "98e3af98-b826-4b3b-92f7-b159643bd5c2",
+        "source": "AQA jun 2017, Paper 3 (BA), Q04.3",
+        "question": "Measurements of type 1a supernovae in 1999 led to a controversy concerning the behaviour of the Universe.\n\n**Describe this controversy and how the measurements led to it.**",
+        "marks": 3,
+        "think": [
+          "Type Ia supernovae are standard candles, so their distances can be found.",
+          "Compare those distances with what Hubble's law predicts from their redshifts.",
+          "Say what that implies about the expansion, and why it is hard to accept."
+        ],
+        "answer_points": [
+          "Distant type Ia supernovae were **fainter** (further away) than predicted by Hubble's law.",
+          "So the expansion of the Universe must be **accelerating**.",
+          "Controversial because there is **no known energy source** for this: it is put down to **dark energy**."
+        ],
+        "tip": "The third mark needs why it is controversial: no known source of the energy, or dark energy named."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for: spectral classes",
+          "heading": "Spectral classes",
+          "stop": { "emoji": "🌈", "word": "Hottest to coolest" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Stars are classed by the absorption lines in their spectra, which depend on the surface temperature. The classes run from hot to cool as O, B, A, F, G, K, M."
+              "text": "Your course also sorts stars by the absorption lines in their spectra. The lines depend on surface temperature, hottest first: **O, B, A, F, G, K, M**."
             },
             {
               "type": "table",
-              "columns": [
-                "Spectral class",
-                "Intrinsic colour",
-                "Temperature / K",
-                "Prominent absorption lines"
-              ],
+              "columns": ["Class", "Colour", "Temperature / K", "Strong absorption lines"],
               "rows": [
                 ["O", "blue", "25 000 – 50 000", "He⁺, He, H"],
                 ["B", "blue", "11 000 – 25 000", "He, H"],
-                ["A", "blue-white", "7 500 – 11 000", "H (strongest), ionised metals"],
-                ["F", "white", "6 000 – 7 500", "ionised metals"],
-                ["G", "yellow-white", "5 000 – 6 000", "ionised and neutral metals"],
-                ["K", "orange", "3 500 – 5 000", "neutral metals"],
-                ["M", "red", "< 3 500", "neutral atoms, TiO"]
+                ["A", "blue-white", "7500 – 11 000", "H (strongest), ionised metals"],
+                ["F", "white", "6000 – 7500", "ionised metals"],
+                ["G", "yellow-white", "5000 – 6000", "ionised and neutral metals"],
+                ["K", "orange", "3500 – 5000", "neutral metals"],
+                ["M", "red", "below 3500", "neutral atoms, TiO"]
               ]
             },
             {
-              "type": "subheading",
-              "text": "Why the hydrogen lines depend on temperature"
+              "type": "diagram",
+              "diagram": {
+                "kind": "sequence",
+                "alt": "A self-test: put the seven spectral classes in order from hottest to coolest.",
+                "prompt": "Put the spectral classes in order, hottest first.",
+                "steps": ["O", "B", "A", "F", "G", "K", "M"]
+              }
             },
+            { "type": "subheading", "text": "Why the hydrogen lines peak in class A" },
             {
-              "type": "list",
+              "type": "steps",
               "items": [
-                "The hydrogen Balmer absorption lines are produced by electrons that start in the n = 2 energy level.",
-                "In a cool star almost all the hydrogen atoms are in the ground state, so few have an electron in n = 2 and the Balmer lines are weak.",
-                "In a very hot star the hydrogen is ionised, so there are again few atoms to absorb.",
-                "The Balmer lines are strongest at around 10 000 K, in class A."
+                { "lead": "Balmer lines", "text": "Visible hydrogen absorption lines need an electron to start in the **n = 2** level." },
+                { "lead": "Too cool", "text": "In K and M stars almost all hydrogen atoms are in the ground state, n = 1, so the lines are weak." },
+                { "lead": "Too hot", "text": "In O stars most hydrogen is ionised, so there are few electrons left to absorb." },
+                { "lead": "Just right", "text": "Around 10 000 K (class A), many atoms are excited to n = 2, so the lines are **strongest**." }
               ]
             },
             {
-              "type": "paragraph",
-              "text": "On the HR diagram the axes run from absolute magnitude –10 to +15 and from 50 000 K to 2500 K, or the spectral classes OBAFGKM."
+              "type": "quick-check",
+              "q": "Which class shows the strongest hydrogen Balmer lines?",
+              "options": ["A", "O", "M"],
+              "answer": 0,
+              "right": "Right. At about 10 000 K many hydrogen atoms have electrons in n = 2.",
+              "wrong": "Not quite. You need hot enough to excite n = 2, but not so hot that hydrogen is ionised."
             }
           ]
         },
         {
-          "heading": "Detail this course asks for: supernovae, neutron stars and black holes",
+          "heading": "Supernovae and black holes",
+          "stop": { "emoji": "🕳️", "word": "Explosions, event horizons" },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "A supernova shows a rapid increase in absolute magnitude: the star suddenly becomes far brighter.",
-                "A neutron star is made of neutrons and has a density about the same as that of an atomic nucleus.",
-                "A black hole has an escape velocity greater than c.",
-                "Gamma ray bursts come from the collapse of a supergiant star to form a neutron star or black hole.",
-                "A supernova or a gamma ray burst gives out, over a short time, about as much energy as the Sun will give out in its whole lifetime."
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Type Ia supernovae as standard candles"
-            },
-            {
-              "type": "list",
-              "items": [
-                "A type Ia supernova reaches almost the same peak luminosity each time, so it is a standard candle.",
-                "Its light curve rises quickly to a peak and then fades over weeks and months.",
-                "Comparing the known peak luminosity with the intensity received gives the distance to its galaxy.",
-                "Distant type Ia supernovae look fainter than expected. This suggests the expansion of the Universe is accelerating, which is attributed to dark energy.",
-                "This is controversial, as the conclusion depends on the supernovae being reliable standard candles and on dust not dimming them."
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Supermassive black holes and the Schwarzschild radius"
-            },
-            {
               "type": "paragraph",
-              "text": "Supermassive black holes sit at the centre of galaxies. The event horizon is the boundary within which nothing can escape."
+              "text": "Your course also asks how supernovae are spotted and used, and how big a black hole is."
             },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "📈", "lead": "Supernova:", "text": "a **rapid increase in absolute magnitude**; it can briefly outshine its galaxy." },
+                { "emoji": "⚛️", "lead": "Neutron star:", "text": "made of neutrons, with a density about that of a **nucleus**, around 10¹⁷ kg m⁻³." },
+                { "emoji": "🕳️", "lead": "Black hole:", "text": "escape velocity **greater than c**." },
+                { "emoji": "🌠", "lead": "Gamma ray bursts:", "text": "short, intense bursts from the collapse of supergiant stars into neutron stars or black holes." },
+                { "emoji": "🌌", "lead": "Supermassive black holes", "text": "of millions to billions of solar masses sit at the centres of galaxies." }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "The Sun's lifetime is about 10¹⁰ years, which is 3.2 × 10¹⁷ s.",
+                "Its total output = 3.8 × 10²⁶ × 3.2 × 10¹⁷ = **1.2 × 10⁴⁴ J**",
+                "A supernova or gamma ray burst releases about this much in seconds to weeks."
+              ]
+            },
+            { "type": "subheading", "text": "Type Ia supernovae as standard candles" },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "line-graph",
+                "alt": "The light curve of a type Ia supernova: brightness rises steeply to a sharp peak about 20 days after it starts, then falls more slowly over the following months.",
+                "x": { "label": "Time", "min": 0, "max": 120, "ticks": [0, 20, 40, 60, 80, 100, 120], "unit": "days" },
+                "y": { "label": "Brightness" },
+                "series": [
+                  { "name": "Type Ia supernova", "points": [[0, 0.03], [10, 0.45], [20, 1], [30, 0.75], [45, 0.45], [60, 0.3], [90, 0.16], [120, 0.09]] }
+                ]
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🕯️", "lead": "Same peak every time:", "text": "a white dwarf in a binary pulls in matter until it passes 1.4 M☉ and explodes, so the peak absolute magnitude is always about **−19.3**." },
+                { "emoji": "📏", "lead": "Distance:", "text": "measure the peak m, then use m − M = 5 log (d ÷ 10)." },
+                { "emoji": "❓", "lead": "Accelerating Universe:", "text": "distant ones are dimmer than expected, so the expansion is speeding up, put down to **dark energy**. It is controversial: nobody knows what dark energy is." }
+              ]
+            },
+            { "type": "subheading", "text": "The event horizon" },
             {
               "type": "equation",
               "label": "Schwarzschild radius",
               "formula": "Rₛ ≈ 2GM ÷ c²",
               "arrows": [
-                {
-                  "point": "Rₛ",
-                  "label": "Radius of the event horizon (m)"
-                },
-                {
-                  "point": "G",
-                  "label": "Gravitational constant"
-                },
-                {
-                  "point": "M",
-                  "label": "Mass of the black hole (kg)"
-                },
-                {
-                  "point": "c",
-                  "label": "Speed of light, 3.0 × 10⁸ m/s"
-                }
-              ],
-              "where": ["G = 6.67 × 10⁻¹¹ N m² kg⁻²"]
+                { "point": "Rₛ", "label": "Radius of the event horizon (m)" },
+                { "point": "G", "label": "6.67 × 10⁻¹¹ N m² kg⁻²" },
+                { "point": "M", "label": "Mass of the black hole (kg)" },
+                { "point": "c", "label": "Speed of light (m s⁻¹)" }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A black hole of **8.0 M☉**, with M☉ = 1.99 × 10³⁰ kg.",
+                "Rₛ = 2 × 6.67 × 10⁻¹¹ × 8.0 × 1.99 × 10³⁰ ÷ (3.0 × 10⁸)² = **2.4 × 10⁴ m**, about 24 km"
+              ]
             },
             {
               "type": "diagram",
               "diagram": {
                 "kind": "practice",
-                "alt": "A practice calculation of the Schwarzschild radius of a black hole from its mass in solar masses.",
+                "alt": "Calculate the radius of the event horizon of a black hole from its mass in solar masses.",
                 "question": "A black hole has a mass of {M} solar masses. One solar mass is 1.99 × 10³⁰ kg. Calculate the radius of its event horizon in kilometres.",
-                "variables": [
-                  {
-                    "id": "M",
-                    "min": 3,
-                    "max": 30,
-                    "step": 1
-                  }
-                ],
-                "answer": {
-                  "formula": "2 * 6.67 * 1.99 / 9 * M",
-                  "unit": "km",
-                  "decimals": 1
-                },
-                "working": [
-                  "Rₛ = 2GM ÷ c²",
-                  "Rₛ = 2 × 6.67 × 10⁻¹¹ × {M} × 1.99 × 10³⁰ ÷ (3.0 × 10⁸)²",
-                  "Rₛ = {answer} km"
-                ]
+                "variables": [{ "id": "M", "min": 3, "max": 30, "step": 1 }],
+                "answer": { "formula": "2 * 6.67 * 1.99 / 9 * M", "unit": "km", "decimals": 1 },
+                "working": ["Rₛ = 2GM ÷ c²", "Rₛ = 2 × 6.67 × 10⁻¹¹ × {M} × 1.99 × 10³⁰ ÷ (3.0 × 10⁸)²", "Rₛ = {answer}"]
               }
             },
             {
-              "type": "key-points",
-              "items": [
-                "Type Ia supernovae are standard candles, and their distances point to an accelerating Universe.",
-                "A neutron star has about nuclear density. A black hole has an escape velocity above c.",
-                "Rₛ ≈ 2GM ÷ c² gives the radius of the event horizon."
-              ]
+              "type": "quick-check",
+              "q": "One black hole has three times the mass of another. How do their event horizons compare?",
+              "options": ["Three times the radius", "Nine times the radius", "The same radius"],
+              "answer": 0,
+              "right": "Right. Rₛ ∝ M, so three times the mass gives three times the radius.",
+              "wrong": "Not quite. Look at how M appears in Rₛ = 2GM ÷ c²."
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 10.159", "EDEX 10.160"]
+      "spec_codes": ["EDEX 10.159", "EDEX 10.160"],
+      "worked_example": {
+        "exemplar_id": "9d9e0f9b-4f11-4e9f-9d22-749910e2cce9",
+        "source": "EDEXCEL nov 2021, Paper 3, Q9(a)(ii)",
+        "question": "A Hertzsprung-Russell (HR) diagram shows how the luminosity L depends on the surface temperature T for a group of stars. An HR diagram is drawn for a young star cluster.\n\n**Explain why the most massive stars in the cluster have the greatest luminosities.**",
+        "marks": 4,
+        "think": [
+          "Start from mass: what does more mass do to gravity in the core?",
+          "Follow it to the core's temperature, density and fusion rate.",
+          "Then link to the surface: temperature and area in Stefan's law."
+        ],
+        "answer_points": [
+          "The most massive stars have much greater **gravitational forces**.",
+          "So their **core temperature and density** are greatest.",
+          "So the **rate of fusion** (power generated) in the core is greatest.",
+          "Their surface temperature and surface area are greatest, so by **Stefan's law** L = σAT⁴ they radiate most power."
+        ],
+        "tip": "Marks come from a chain of reasons. Either the core route or the Stefan's law route can carry the last marks."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 5.5.1a",
-        "OCR 5.5.1b",
-        "OCR 5.5.1c",
-        "OCR 5.5.1d",
-        "OCR 5.5.1e",
-        "OCR 5.5.1f",
-        "OCR 5.5.1g"
-      ],
+      "spec_codes": ["OCR 5.5.1a", "OCR 5.5.1b", "OCR 5.5.1c", "OCR 5.5.1d", "OCR 5.5.1e", "OCR 5.5.1f", "OCR 5.5.1g"],
+      "worked_example": {
+        "exemplar_id": "cc7fe4ef-3991-40e7-a14a-bd060fd6085c",
+        "source": "OCR nov 2020, Paper 1, Q24(a)",
+        "question": "Our Sun will eventually become a red giant.\n\n**Describe and explain the next stages of evolution of our Sun.**",
+        "marks": 4,
+        "think": [
+          "Start when core hydrogen runs low: what happens to the balance of forces?",
+          "Say where fusion now happens and what the outer layers do.",
+          "Finish with what is thrown off and what is left."
+        ],
+        "answer_points": [
+          "Less energy is released by fusion, so **gravity exceeds** radiation and gas pressure and the **core collapses**.",
+          "Fusion stops in the core but continues in a **shell** round it; the outer layers **expand and cool**.",
+          "The outer layers are released as a **planetary nebula**.",
+          "The hot core is left as a **white dwarf**."
+        ],
+        "tip": "Only stages after the red giant score. Time spent on the main sequence earns nothing."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for: the objects in space",
+          "heading": "Objects in space",
+          "stop": { "emoji": "🪐", "word": "From moons to universe" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks for the names of the objects astronomers study, from smallest to largest."
+            },
             {
               "type": "definitions",
               "items": [
-                {
-                  "term": "Planet",
-                  "meaning": "A large body that orbits a star."
-                },
-                {
-                  "term": "Planetary satellite",
-                  "meaning": "A smaller body that orbits a planet, such as a moon."
-                },
-                {
-                  "term": "Comet",
-                  "meaning": "A small body of ice and dust that orbits a star on a very elongated path."
-                },
-                {
-                  "term": "Solar system",
-                  "meaning": "A star with the planets, satellites, comets and other bodies that orbit it."
-                },
-                {
-                  "term": "Galaxy",
-                  "meaning": "A very large group of stars, gas and dust held together by gravity."
-                },
-                {
-                  "term": "Universe",
-                  "meaning": "Everything that exists: all of space, matter and radiation."
-                }
+                { "term": "Planet", "meaning": "A large body that orbits a star and has cleared its orbit of other objects." },
+                { "term": "Planetary satellite", "meaning": "A body that orbits a planet, such as a moon." },
+                { "term": "Comet", "meaning": "A small body of ice and dust on a very elongated orbit round a star. Near the star it grows a tail." },
+                { "term": "Solar system", "meaning": "A star and everything that orbits it." },
+                { "term": "Galaxy", "meaning": "A huge group of billions of stars, with gas and dust, held together by gravity." },
+                { "term": "Universe", "meaning": "All of space, time, matter and energy, including every galaxy." }
               ]
             },
             {
-              "type": "key-points",
-              "items": [
-                "Satellites orbit planets, planets orbit stars, and stars are grouped in galaxies.",
-                "The Universe contains all the galaxies."
-              ]
+              "type": "diagram",
+              "diagram": {
+                "kind": "sequence",
+                "alt": "A self-test: put these objects in order of size, smallest first.",
+                "prompt": "Put these in order of size, smallest first.",
+                "steps": ["Planetary satellite", "Planet", "Solar system", "Galaxy", "Universe"]
+              }
             }
           ]
         }
@@ -455,8 +530,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "9435bdff-6e73-42d1-89cc-418d647f82b6",
       "f31ef296-a52a-4bb1-ad62-551324cdf07a",
@@ -471,8 +546,10 @@
       "5d1cc370-4805-422b-b428-c0e1387c9d2e",
       "6c057473-705f-467e-9c20-d5c6855ebf65"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "98e3af98-b826-4b3b-92f7-b159643bd5c2",
+      "9d9e0f9b-4f11-4e9f-9d22-749910e2cce9",
+      "cc7fe4ef-3991-40e7-a14a-bd060fd6085c"
+    ]
   }
 }

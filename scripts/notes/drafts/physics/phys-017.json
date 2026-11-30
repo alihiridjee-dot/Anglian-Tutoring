@@ -145,10 +145,10 @@
         },
         {
           "type": "quick-check",
-          "q": "A ceiling light is switched off at its switch. Which part could still give you a shock?",
-          "options": ["The wire from the supply to the switch", "None of it, because the switch is off", "Only the bulb"],
+          "q": "The switch in the live wire to a heater is open. Which statement is true?",
+          "options": ["The live wire between the supply and the switch is still at 230 V", "Every wire in the circuit is now at 0 V", "The neutral wire is now at 230 V"],
           "answer": 0,
-          "right": "Yes. The live wire up to the open switch is still at 230 V.",
+          "right": "Yes. The open switch stops the current, but the live wire on the supply side of it is still at 230 V.",
           "wrong": "Not quite. An open switch stops the current, but which side of it is still joined to the supply?"
         }
       ]
@@ -273,11 +273,11 @@
         },
         {
           "type": "quick-check",
-          "q": "A 1.38 kW microwave runs on 230 V. Which fuse should its plug have: 3 A, 5 A or 13 A?",
+          "q": "A 1.84 kW microwave runs on 230 V. Which fuse should its plug have: 3 A, 5 A or 13 A?",
           "options": ["13 A", "5 A", "3 A"],
           "answer": 0,
-          "right": "Yes. I = 1380 ÷ 230 = 6.0 A, so 13 A is the smallest fuse above it.",
-          "wrong": "Not quite. Change 1.38 kW to watts, divide by 230, then pick the smallest fuse above that."
+          "right": "Yes. I = 1840 ÷ 230 = 8.0 A, so 13 A is the smallest fuse above it.",
+          "wrong": "Not quite. Change 1.84 kW to watts, divide by 230, then pick the smallest fuse above that."
         }
       ]
     }
@@ -302,16 +302,16 @@
       "points": ["The lamp is still connected to the **live** wire (230 V)", "Touching it gives a p.d. across you, so a **shock**"]
     },
     {
-      "q": "A hair straightener has a plastic case and a two-core cable. Explain why its plug still has a fuse.",
-      "a": "It needs no earth wire because its case does not conduct. But a fault could still draw a large current, and the fuse melts to stop the cable and circuit overheating.",
+      "q": "A hair straightener has a plastic case and a two-core cable, with no earth wire. Explain why its plug still has a fuse.",
+      "a": "A fault could still make the current too large. The fuse melts and breaks the circuit, so the cable and circuit cannot overheat.",
       "marks": 2,
-      "points": ["The plastic case does not conduct, so **no earth wire** is needed", "The fuse still protects the **cable and circuit** from overheating"]
+      "points": ["A fault can still make the **current too large**", "The fuse melts, so the **cable and circuit** cannot overheat"]
     },
     {
-      "q": "A child standing on the floor pushes a metal key into the live hole of a socket. Explain why they could get a shock.",
-      "a": "The child is at earth potential (0 V) and the live is at about 230 V. That large p.d. drives a current through the key and the child's body to earth.",
+      "q": "Give two advantages of a circuit breaker over a fuse.",
+      "a": "A circuit breaker can be reset by switching it back on, so nothing needs replacing. It also switches off faster than a fuse melts.",
       "marks": 2,
-      "points": ["Child at **0 V**, live at about **230 V**: a large p.d.", "A **current** flows through the child to earth"]
+      "points": ["It can be **reset**: no new fuse needed", "It acts **faster** than a fuse"]
     }
   ],
   "boards": {
@@ -454,6 +454,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "29dc0b1e-f9e2-4b24-9ef9-af9aca956979",
       "4146f63c-747a-424f-9d5e-0482d11a4003",

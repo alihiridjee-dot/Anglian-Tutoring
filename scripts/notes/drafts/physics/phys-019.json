@@ -3,61 +3,195 @@
   "concept_id": "phys-019",
   "subject": "physics",
   "title": "Energy transfers in everyday appliances",
-  "key_idea": "An appliance transfers more energy the greater its power and the longer it is on. Energy transferred is E = P t. When charge flows, energy transferred is E = Q V, so potential difference is energy per unit charge.",
+  "key_idea": "Appliances move energy from a battery or the mains into useful stores, and some is wasted as heat. The energy transferred is E = P × t, or E = Q × V. A potential difference is the energy transferred per coulomb of charge.",
   "sections": [
     {
-      "heading": "What appliances do with energy",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Where energy goes"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Everyday electrical appliances are designed to bring about energy transfers. This section covers where the energy goes."
+          "text": "Every electrical appliance is built to transfer energy. A circuit carries energy from a source, such as a cell or the mains, to the components. From there it ends up in the surroundings."
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Energy in a circuit: the source supplies energy, the flowing charge does work, the component transfers the energy, and it ends up in the surroundings.",
+            "stops": [
+              {
+                "emoji": "🔋",
+                "label": "Source",
+                "word": "Cell or mains"
+              },
+              {
+                "emoji": "🌊",
+                "label": "Charge flows",
+                "word": "Work is done"
+              },
+              {
+                "emoji": "💡",
+                "label": "Component",
+                "word": "Transfers energy"
+              },
+              {
+                "emoji": "🌍",
+                "label": "Surroundings",
+                "word": "Energy ends here"
+              }
+            ]
+          }
+        },
+        {
+          "type": "definitions",
           "items": [
-            "Appliances transfer energy from batteries or the a.c. mains.",
-            "Motors transfer it to kinetic energy.",
-            "Heating devices transfer it to thermal energy.",
-            "Some energy is wasted as heat in motors and heating devices."
+            {
+              "term": "Energy store",
+              "meaning": "Where energy is held: chemical (a battery), kinetic (moving parts), thermal (hot things)."
+            },
+            {
+              "term": "Electrical work",
+              "meaning": "Energy transferred when charge flows through a component."
+            },
+            {
+              "term": "Dissipated",
+              "meaning": "Spread out into the surroundings, usually as heat, so it is no longer useful."
+            }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Power ratings"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The amount of energy an appliance transfers depends on its power and on how long it is switched on.",
-            "A kettle rated at 2100 W transfers 2100 J every second.",
-            "A higher power rating means the stored energy changes faster."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Compare appliances using power × time, not power alone. A 100 W television used for 5 hours transfers more energy than a 2000 W toaster used for 0.2 hours."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Appliances transfer energy from batteries or the mains to kinetic energy or thermal energy.",
-            "Energy transferred depends on the power and the time switched on.",
-            "A higher power rating means more energy is transferred each second."
-          ]
+          "type": "quick-check",
+          "q": "In the end, where does the energy from a circuit go?",
+          "options": [
+            "Into the surroundings",
+            "Back into the cell",
+            "It stays in the wires"
+          ],
+          "answer": 0,
+          "right": "Right. The components pass it on, and it ends up spread out in the surroundings.",
+          "wrong": "Not quite. Follow the trail to its last stop."
         }
       ]
     },
     {
-      "heading": "Calculating energy transferred",
+      "heading": "What appliances do",
+      "stop": {
+        "emoji": "🏠",
+        "word": "Stores change"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Work is done when charge flows in a circuit. There are two equations for the energy transferred."
+          "text": "This stop shows which stores change in common appliances, and where energy is wasted."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔦",
+              "lead": "Battery torch",
+              "text": "The battery's **chemical store** goes down. Energy is carried away by light, and heats the surroundings."
+            },
+            {
+              "emoji": "🌀",
+              "lead": "Mains fan or drill",
+              "text": "The motor increases the **kinetic store** of the moving parts."
+            },
+            {
+              "emoji": "♨️",
+              "lead": "Kettle or heater",
+              "text": "The element increases the **thermal store** of the water or air."
+            },
+            {
+              "emoji": "📱",
+              "lead": "Phone on charge",
+              "text": "The mains increases the **chemical store** of the battery."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Where energy is wasted"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**On the way in**: the current heats the cable a little.",
+            "**In a motor**: the current heats the coils, and friction heats the moving parts. Some energy leaves as sound.",
+            "**In a heater**: some energy warms the casing and the room, not the thing you want to heat.",
+            "All the wasted energy is dissipated to the surroundings, as heat."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each energy transfer into useful or wasted.",
+            "prompt": "Is each transfer useful or wasted?",
+            "groups": [
+              "Useful",
+              "Wasted"
+            ],
+            "items": [
+              {
+                "text": "A food mixer's blades speeding up",
+                "group": 0
+              },
+              {
+                "text": "Water warming in a kettle",
+                "group": 0
+              },
+              {
+                "text": "A charging battery's chemical store rising",
+                "group": 0
+              },
+              {
+                "text": "A mixer's motor getting warm",
+                "group": 1
+              },
+              {
+                "text": "A kettle's outside getting hot",
+                "group": 1
+              },
+              {
+                "text": "A drill's whine",
+                "group": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A tablet is plugged in to charge. Which store is it designed to increase?",
+          "options": [
+            "The chemical store of its battery",
+            "The kinetic store of the screen",
+            "The thermal store of the charger"
+          ],
+          "answer": 0,
+          "right": "Yes. Charging fills the battery's chemical store.",
+          "wrong": "Not quite. Where is the energy held so the tablet can use it later?"
+        }
+      ]
+    },
+    {
+      "heading": "Power and time",
+      "stop": {
+        "emoji": "⏱️",
+        "word": "Power times time"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The energy an appliance transfers depends on two things: its **power** and **how long** it is on."
         },
         {
           "type": "equation",
-          "label": "Energy from power and time",
-          "formula": "energy transferred = power × time    (E = P t)",
+          "label": "energy transferred = power × time",
+          "formula": "E = P × t",
           "arrows": [
             {
               "point": "E",
@@ -69,62 +203,52 @@
             },
             {
               "point": "t",
-              "in": "P t",
               "label": "Time (s)"
             }
           ]
         },
         {
-          "type": "equation",
-          "label": "Energy from charge and potential difference",
-          "formula": "energy transferred = charge flow × potential difference    (E = Q V)",
-          "arrows": [
-            {
-              "point": "Q",
-              "label": "Charge flow (C)"
-            },
-            {
-              "point": "V",
-              "label": "Potential difference (V)"
-            }
+          "type": "list",
+          "items": [
+            "The **power rating** is the energy transferred each second. A 2400 W kettle transfers 2400 J every second.",
+            "A higher power rating means the stores change **faster**: the water heats more quickly.",
+            "To compare appliances, compare energy (power × time), not power alone."
           ]
         },
         {
-          "type": "equation",
-          "label": "Energy from current, potential difference and time",
-          "formula": "energy transferred = current × potential difference × time    (E = I V t)",
-          "arrows": [
-            {
-              "point": "I",
-              "label": "Current (A)"
-            }
+          "type": "worked",
+          "items": [
+            "A **45 W** laptop runs for **2 hours**: t = 2 × 3600 = 7200 s.",
+            "E = P × t = 45 × 7200 = **324 000 J**",
+            "A **2400 W** kettle runs for **2 minutes**: E = 2400 × 120 = **288 000 J**",
+            "The low-power laptop transfers more energy, because it is on for much longer."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Choose an appliance and how long it is on to see the energy it transfers using E = P x t.",
+            "alt": "Choose an appliance and how many minutes it is on to see the energy it transfers, from E = P × t.",
             "inputs": [
               {
                 "id": "P",
                 "label": "Appliance",
                 "choices": [
                   {
-                    "label": "Filament lamp, 60 W",
-                    "value": 60
+                    "label": "LED lamp, 9 W",
+                    "value": 9
                   },
                   {
-                    "label": "Television, 100 W",
-                    "value": 100
+                    "label": "Laptop, 45 W",
+                    "value": 45
                   },
                   {
-                    "label": "Hair dryer, 1500 W",
-                    "value": 1500
+                    "label": "Microwave, 800 W",
+                    "value": 800
                   },
                   {
-                    "label": "Kettle, 2100 W",
-                    "value": 2100
+                    "label": "Kettle, 2400 W",
+                    "value": 2400
                   }
                 ]
               },
@@ -133,9 +257,9 @@
                 "label": "Time switched on",
                 "unit": "minutes",
                 "min": 1,
-                "max": 30,
+                "max": 60,
                 "step": 1,
-                "value": 5
+                "value": 4
               }
             ],
             "outputs": [
@@ -146,13 +270,13 @@
                 "decimals": 0
               },
               {
-                "label": "Energy transferred, E = P × t",
+                "label": "Energy, E = P × t",
                 "unit": "J",
                 "formula": "P * m * 60",
                 "decimals": 0
               },
               {
-                "label": "Energy transferred",
+                "label": "Energy",
                 "unit": "kJ",
                 "formula": "P * m * 60 / 1000",
                 "decimals": 1
@@ -161,27 +285,109 @@
           }
         },
         {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Using minutes or hours for t",
+              "right": "Change to seconds: 3 minutes = 180 s"
+            },
+            {
+              "wrong": "Using kW or kJ as they stand",
+              "right": "Change to W and J: 1.2 kW = 1200 W"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A 600 W microwave runs for 2 minutes. How much energy does it transfer?",
+          "options": [
+            "72 000 J",
+            "1200 J",
+            "300 J"
+          ],
+          "answer": 0,
+          "right": "Right. 2 minutes is 120 s, and 600 × 120 = 72 000 J.",
+          "wrong": "Not quite. Change the time to seconds, then multiply by the power."
+        }
+      ]
+    },
+    {
+      "heading": "Charge and potential difference",
+      "stop": {
+        "emoji": "🔋",
+        "word": "Joules per coulomb"
+      },
+      "blocks": [
+        {
           "type": "paragraph",
-          "text": "Always convert minutes to seconds, and kW or mW to W, before you substitute."
+          "text": "Work is done whenever charge flows. This stop links the energy to the charge and the potential difference (p.d.)."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Unit charge",
+              "meaning": "One coulomb (1 C) of charge."
+            },
+            {
+              "term": "Potential difference",
+              "meaning": "The energy transferred per unit charge passed. Put another way: the work done by each coulomb passing through a component."
+            },
+            {
+              "term": "Volt (V)",
+              "meaning": "The unit of p.d. 1 volt is 1 joule per coulomb (1 J/C)."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "energy transferred = charge × potential difference",
+          "formula": "E = Q × V",
+          "arrows": [
+            {
+              "point": "E",
+              "label": "Energy transferred (J)"
+            },
+            {
+              "point": "Q",
+              "label": "Charge (C)"
+            },
+            {
+              "point": "V",
+              "label": "Potential difference (V)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "E = Q × V is core on most courses. (Supplement) On one course it is written V = W ÷ Q, with W the work done, and there it is Supplement."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "**250 C** of charge flows through a lamp with a p.d. of **12 V**.",
+            "E = Q × V = 250 × 12 = **3000 J**",
+            "Each coulomb transferred 12 J, so 250 coulombs transferred 250 × 12 J."
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the energy transferred when a charge flows through a battery, using E = Q V.",
-            "question": "A charge of {Q} C flows through a battery with a potential difference of {V} V. Calculate the energy transferred.",
+            "alt": "Calculate the energy transferred from a charge and a potential difference, with new numbers each time.",
+            "question": "A charge of {Q} C flows through a component with a p.d. of {V} V across it. Calculate the energy transferred.",
             "variables": [
               {
                 "id": "Q",
-                "min": 50,
-                "max": 500,
-                "step": 50
+                "min": 20,
+                "max": 400,
+                "step": 20
               },
               {
                 "id": "V",
-                "min": 3,
+                "min": 1.5,
                 "max": 12,
-                "step": 3
+                "step": 1.5
               }
             ],
             "answer": {
@@ -189,209 +395,229 @@
               "unit": "J",
               "decimals": 0
             },
-            "working": ["Use E = Q V.", "E = {Q} × {V}", "E = {answer} J"]
+            "working": [
+              "E = Q × V",
+              "E = {Q} × {V}",
+              "E = {answer} J"
+            ]
           }
         },
         {
           "type": "subheading",
-          "text": "Potential difference as energy per unit charge"
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Potential difference",
-              "meaning": "The energy transferred per unit charge passed."
-            },
-            {
-              "term": "Volt",
-              "meaning": "The unit of potential difference. One volt is one joule per coulomb."
-            }
-          ]
+          "text": "Adding current and time"
         },
         {
           "type": "paragraph",
-          "text": "A potential difference of 6.0 V means 6.0 joules of energy are transferred for every coulomb of charge."
+          "text": "Charge is current × time (Q = I × t). Put that into E = Q × V and you get a third equation. It is also power × time, because power is p.d. × current (P = I × V)."
         },
         {
-          "type": "subheading",
-          "text": "Rearranging"
-        },
-        {
-          "type": "steps",
-          "items": [
+          "type": "equation",
+          "label": "energy transferred = current × potential difference × time",
+          "formula": "E = I × V × t",
+          "arrows": [
             {
-              "lead": "Convert units.",
-              "text": "Change kJ to J and minutes to seconds. 3.6 kJ = 3600 J."
+              "point": "I",
+              "label": "Current (A)"
             },
             {
-              "lead": "Choose the equation.",
-              "text": "Power and time: E = P t. Charge and potential difference: E = Q V."
-            },
-            {
-              "lead": "Rearrange.",
-              "text": "To find time, t = E ÷ P. To find charge, Q = E ÷ V."
-            },
-            {
-              "lead": "Calculate and add the unit.",
-              "text": "3600 J at 120 W gives t = 3600 ÷ 120 = 30 s."
+              "point": "t",
+              "label": "Time (s)"
             }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "E = P t and E = Q V. Energy is in joules.",
-            "Potential difference is energy transferred per unit charge. One volt is one joule per coulomb.",
-            "Convert minutes, kJ, kW and mW to seconds, J and W first."
+            "A 12 V pump carries **0.50 A** for **5 minutes** (300 s).",
+            "E = I × V × t = 0.50 × 12 × 300 = **1800 J**"
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the energy transferred from a current, a potential difference and a time in minutes, with new numbers each time.",
+            "question": "A device on a {V} V supply carries a current of {I} A for {m} minutes. Calculate the energy transferred.",
+            "variables": [
+              {
+                "id": "V",
+                "min": 3,
+                "max": 12,
+                "step": 3
+              },
+              {
+                "id": "I",
+                "min": 0.1,
+                "max": 2,
+                "step": 0.1
+              },
+              {
+                "id": "m",
+                "min": 1,
+                "max": 10,
+                "step": 1
+              }
+            ],
+            "answer": {
+              "formula": "I * V * m * 60",
+              "unit": "J",
+              "decimals": 0
+            },
+            "working": [
+              "Convert: t = {m} × 60 s",
+              "E = {I} × {V} × ({m} × 60)",
+              "E = {answer} J"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Saying a 9 V battery holds 9 J",
+              "right": "It gives 9 J to **each coulomb** that passes"
+            },
+            {
+              "wrong": "Using a current in mA as it stands",
+              "right": "Divide by 1000: 400 mA = 0.40 A"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "4.0 C of charge passes through a lamp with a p.d. of 2.5 V. How much energy is transferred?",
+          "options": [
+            "10 J",
+            "1.6 J",
+            "6.5 J"
+          ],
+          "answer": 0,
+          "right": "Yes. E = Q × V = 4.0 × 2.5 = 10 J.",
+          "wrong": "Not quite. Multiply the charge by the p.d."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A heater has a power of 2000 W. Calculate the energy it transfers in 3 minutes.",
-      "a": "3 minutes = 180 s. E = P t = 2000 × 180 = 360 000 J.",
-      "marks": 3
+      "q": "A 1.5 kW fan heater is on for 20 minutes. Calculate the energy it transfers, in joules.",
+      "a": "P = 1500 W and t = 20 × 60 = 1200 s. E = P × t = 1500 × 1200 = 1 800 000 J.",
+      "marks": 3,
+      "points": [
+        "P = **1500 W**, t = **1200 s**",
+        "E = 1500 × 1200",
+        "= **1 800 000 J**"
+      ]
     },
     {
-      "q": "A charge of 40 C flows through a 12 V battery. Calculate the energy transferred.",
-      "a": "E = Q V = 40 × 12 = 480 J.",
-      "marks": 2
+      "q": "A phone battery has a p.d. of 3.7 V. It transfers 1110 J of energy. Calculate the charge that flows.",
+      "a": "E = Q × V, so Q = E ÷ V = 1110 ÷ 3.7 = 300 C.",
+      "marks": 2,
+      "points": [
+        "Q = 1110 ÷ 3.7",
+        "= **300 C**"
+      ]
     },
     {
-      "q": "What does a potential difference of 6.0 V mean in terms of energy and charge?",
-      "a": "6.0 joules of energy are transferred for each coulomb of charge that passes.",
-      "marks": 1
+      "q": "A 9.0 V battery drives a current of 0.25 A for 10 minutes. Calculate the energy transferred.",
+      "a": "t = 600 s. E = I × V × t = 0.25 × 9.0 × 600 = 1350 J.",
+      "marks": 2,
+      "points": [
+        "t = **600 s**",
+        "E = 0.25 × 9.0 × 600 = **1350 J**"
+      ]
+    },
+    {
+      "q": "A 2.0 kW kettle and a 3.0 kW kettle each heat the same mass of water from the same temperature. Which boils first? Explain using power.",
+      "a": "The 3.0 kW kettle. It transfers 3000 J each second instead of 2000 J, so the thermal store of the water increases faster.",
+      "marks": 2,
+      "points": [
+        "The **3.0 kW** kettle",
+        "More energy transferred **each second**, so the water's thermal store rises faster"
+      ]
+    },
+    {
+      "q": "A 2.0 kW heater transfers 360 000 J of energy. For how many minutes is it switched on?",
+      "a": "P = 2000 W. t = E ÷ P = 360 000 ÷ 2000 = 180 s, which is 3 minutes.",
+      "marks": 3,
+      "points": [
+        "P = **2000 W**",
+        "t = 360 000 ÷ 2000 = 180 s",
+        "= **3 minutes**"
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.2.4.2", "AQA T 6.2.4.2"],
+      "spec_codes": [
+        "AQA 4.2.4.2",
+        "AQA T 6.2.4.2"
+      ],
       "worked_example": {
-        "exemplar_id": "fe316077-a58d-4baa-92ac-89b56edb4901",
-        "source": "AQA jun 2022, Paper 1 (H), Q11.3",
-        "question": "The hair straighteners have a maximum power output of 120 W. The energy transferred to the hair straighteners to reach normal operating temperature is 3.6 kJ. Calculate the time taken for the hair straighteners to reach normal operating temperature when operating at maximum power.",
+        "exemplar_id": "ad97a404-4963-48a6-b2d5-ee22b900e72c",
+        "source": "AQA jun 2025, Paper 1 (H), Q06.2",
+        "question": "A battery-powered hand warmer contains a heating pad. The battery transfers energy to increase the temperature of the heating pad.\n\nThe hand warmer was powered by a 5.0 V battery. The battery transferred 180 kJ of energy to the heating pad.\n\n**Calculate the charge flow through the battery.**",
         "marks": 4,
-        "answer_points": ["E = 3600 J", "3600 = 120 × t", "t = 3600 / 120", "t = 30 s"],
-        "tip": "One mark each for the conversion to joules, the substitution, the rearrangement and the answer."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Each appliance changes particular energy stores while it is in use."
-            },
-            {
-              "type": "list",
-              "items": [
-                "A battery-powered device decreases the **chemical store** of its battery. This is why the battery needs recharging.",
-                "A motor, such as a whisk, increases the **kinetic store** of its moving parts. The thermal store of the motor and the surroundings also increases.",
-                "A heater or kettle increases the **thermal store** of its element and of the water or air it heats."
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Power, potential difference and current"
-            },
-            {
-              "type": "equation",
-              "label": "Power from potential difference and current",
-              "formula": "power = potential difference × current    (P = V I)",
-              "arrows": [
-                {
-                  "point": "P",
-                  "label": "Power (W)"
-                },
-                {
-                  "point": "V",
-                  "label": "Potential difference (V)"
-                },
-                {
-                  "point": "I",
-                  "label": "Current (A)"
-                }
-              ]
-            }
-          ]
-        }
-      ]
+        "think": [
+          "Change the energy to joules: 180 kJ = 180 000 J.",
+          "You know energy and p.d., so use E = Q × V.",
+          "Rearrange: Q = E ÷ V."
+        ],
+        "answer_points": [
+          "E = 180 000 J",
+          "180 000 = Q × 5.0",
+          "Q = 180 000 ÷ 5.0",
+          "Q = 36 000 C"
+        ],
+        "tip": "If you forget to convert kJ, the later marks can still be scored with the wrong value."
+      }
     },
     "edexcel": {
-      "spec_codes": ["EDEX 10.5", "EDEX 10.6", "EDEX 10.27", "EDEX 10.32", "EDEX 10.42"],
+      "spec_codes": [
+        "EDEX 10.5",
+        "EDEX 10.6",
+        "EDEX 10.27",
+        "EDEX 10.32",
+        "EDEX 10.42"
+      ],
       "worked_example": {
         "exemplar_id": "365547a9-a0b5-4b58-bfb1-43153b9ac417",
         "source": "EDEXCEL jun 2022, Paper 2 (F), Q5(b)",
-        "question": "An electric water pump is powered by the 230 V mains supply. The 230 V mains supply transfers 9000 J of energy to the pump motor in 1 minute. Calculate the current in the pump motor. Use the equation I = E / (V × t)",
+        "question": "An electric water pump is powered by the 230 V mains supply.\n\nThe 230 V mains supply transfers 9000 J of energy to the pump motor in 1 minute.\n\n**Calculate the current in the pump motor.**\n\nUse the equation I = E ÷ (V × t)",
         "marks": 3,
-        "answer_points": ["Conversion of time: 1 × 60 s", "I = 9000 / (230 × 60)", "I = 0.65 A"],
-        "tip": "One mark each for converting the time, substituting and evaluating."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Each appliance changes particular energy stores while it is in use."
-            },
-            {
-              "type": "list",
-              "items": [
-                "A battery-powered device decreases the **chemical store** of its battery. This is why the battery needs recharging.",
-                "A motor, such as a whisk, increases the **kinetic store** of its moving parts. The thermal store of the motor and the surroundings also increases.",
-                "A heater or kettle increases the **thermal store** of its element and of the water or air it heats."
-              ]
-            }
-          ]
-        }
-      ]
+        "think": [
+          "Change the time to seconds: 1 minute = 60 s.",
+          "Put E, V and t into the equation.",
+          "Work out the bottom line first: 230 × 60."
+        ],
+        "answer_points": [
+          "t = 1 × 60 = 60 s",
+          "I = 9000 ÷ (230 × 60)",
+          "I = 0.65 A"
+        ],
+        "tip": "Leaving the time as 1 gives 39 A, which loses the conversion mark."
+      }
     },
     "ocr": {
-      "spec_codes": ["OCR P7.2b", "OCR P7.2c"],
+      "spec_codes": [
+        "OCR P7.2b",
+        "OCR P7.2c"
+      ],
       "worked_example": {
-        "exemplar_id": "e4efa1a3-c8fa-41c9-a7af-fa99116ea6f9",
-        "source": "OCR jun 2023, Paper 3, Q23(a)(ii)",
-        "question": "A medical freezer is used to keep vaccines cool. The freezer needs 28 500 J of energy to cool the vaccines. It takes 5 minutes for the freezer to cool the vaccines. Calculate the power of the freezer.",
-        "marks": 3,
-        "answer_points": ["P = E ÷ t", "P = 28 500 ÷ (5 × 60)", "P = 95 W"],
-        "tip": "The time must be in seconds. Using 5 minutes gives 5700 W and loses marks."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "subheading",
-              "text": "Changes in stored energy"
-            },
-            {
-              "type": "list",
-              "items": [
-                "A battery-powered device decreases the **chemical store** of its battery. This is why the battery needs recharging.",
-                "A motor, such as a whisk, increases the **kinetic store** of its moving parts. The thermal store of the motor and the surroundings also increases.",
-                "A heater or kettle increases the **thermal store** of its element and of the water or air it heats."
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Where energy is wasted"
-            },
-            {
-              "type": "list",
-              "items": [
-                "In the transfer to a device, the current heats the connecting cables.",
-                "Within a motor, the current heats the coils and friction heats the moving parts.",
-                "Within a heating device, some energy heats the casing and the surroundings instead of the thing being heated.",
-                "In each case the wasted energy is dissipated to the surroundings."
-              ]
-            }
-          ]
-        }
-      ]
+        "exemplar_id": "30007138-2ffd-48be-b29a-630090bee29b",
+        "source": "OCR jun 2025, Paper 2, Q20(b)(ii)",
+        "question": "A games console is an electrical device used to play computer games.\n\n**Explain why some energy is wasted when the student is playing on the games console.**",
+        "marks": 2,
+        "think": [
+          "Which store does the wasted energy go into?",
+          "Name where: which parts or what around it warms up?"
+        ],
+        "answer_points": [
+          "Energy is transferred to the thermal store…",
+          "…of the power cord, the console, the transformer or the surrounding air."
+        ],
+        "tip": "Saying it is \"not 100% efficient\" earns nothing. Name the thermal store, and where it is."
+      }
     },
     "cambridge_igcse": {
       "spec_codes": [
@@ -407,109 +633,108 @@
       "worked_example": {
         "exemplar_id": "dacfb35c-2953-4465-878f-ee65f1643fb3",
         "source": "CAMBRIDGE jun 2025, Paper 41, Q7(b)(ii)",
-        "question": "An electric heater is connected to a 230 V mains supply. The current in the heater is 3.9 A. Calculate the energy transferred by the heater in 5.0 minutes.",
+        "question": "Two identical electric heaters, A and B, are connected to a mains supply of 230 V. Only heater A is switched on. The current in heater A is 3.9 A.\n\n**Calculate the energy transferred by heater A in 5.0 minutes.**",
         "marks": 3,
-        "answer_points": ["E = IVt", "t = 5.0 × 60 = 300 s", "E = 3.9 × 230 × 300 = 2.7 × 10⁵ J"],
-        "tip": "One mark for the equation, one for converting minutes to seconds, and one for the answer."
+        "think": [
+          "You know I, V and t: use E = I × V × t.",
+          "Change the time to seconds: 5.0 × 60 = 300 s."
+        ],
+        "answer_points": [
+          "E = I × V × t",
+          "t = 5.0 × 60 = 300 s",
+          "E = 3.9 × 230 × 300 = 2.7 × 10⁵ J"
+        ],
+        "tip": "The equation and the time in seconds each earn a mark, even if the final answer slips."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "e.m.f. and the kilowatt-hour",
+          "stop": {
+            "emoji": "🧾",
+            "word": "Pay for energy"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A circuit transfers energy from a source, such as a cell or the mains, to the components. The components then transfer it to the surroundings."
+              "text": "Your course also defines e.m.f., and measures energy in kilowatt-hours to work out a bill."
             },
             {
               "type": "definitions",
               "items": [
                 {
                   "term": "Electromotive force (e.m.f.)",
-                  "meaning": "The electrical work done by a source in moving a unit charge around a complete circuit."
+                  "meaning": "The electrical work done by a source in moving a unit charge around a complete circuit. Measured in volts."
                 },
                 {
-                  "term": "Potential difference (p.d.)",
-                  "meaning": "The work done by a unit charge passing through a component."
+                  "term": "Kilowatt-hour (kW h)",
+                  "meaning": "The energy transferred in 1 hour by something working at 1 kW."
                 }
               ]
             },
             {
               "type": "paragraph",
-              "text": "(Supplement) The e.m.f. of a source and the p.d. across a component both use the same equation, with W as the work done in joules and Q as the charge in coulombs."
+              "text": "(Supplement) E = W ÷ Q gives the e.m.f., and V = W ÷ Q gives the p.d. W is the work done in joules and Q the charge in coulombs."
             },
             {
               "type": "equation",
-              "label": "e.m.f. and potential difference",
-              "formula": "e.m.f. = work done ÷ charge    (E = W / Q)\npotential difference = work done ÷ charge    (V = W / Q)",
-              "where": ["E, the e.m.f., and V, the p.d., in volts, V"]
-            }
-          ]
-        },
-        {
-          "heading": "The kilowatt-hour",
-          "blocks": [
+              "label": "energy (kW h) = power (kW) × time (h)",
+              "formula": "E = P × t",
+              "where": [
+                "Here P is in kW and t is in hours, so E comes out in kW h."
+              ]
+            },
             {
-              "type": "definitions",
+              "type": "worked",
               "items": [
-                {
-                  "term": "Kilowatt-hour (kW h)",
-                  "meaning": "The energy used by a 1 kW appliance in 1 hour."
-                }
+                "A **1.5 kW** heater runs for **4 hours**: E = 1.5 × 4 = **6.0 kW h**",
+                "Electricity costs **28 p** per kW h: cost = 6.0 × 28 = **168 p**, which is £1.68.",
+                "1 kW h = 1000 W × 3600 s = 3 600 000 J."
               ]
             },
             {
-              "type": "equation",
-              "label": "Energy in kilowatt-hours",
-              "formula": "energy (kW h) = power (kW) × time (h)",
-              "arrows": [
-                {
-                  "point": "(kW)",
-                  "label": "Kilowatts"
-                },
-                {
-                  "point": "(h)",
-                  "label": "Hours"
-                }
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "Cost of using an appliance",
-              "formula": "cost = energy (kW h) × price per kW h"
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Find the energy.",
-                  "text": "A 2.0 kW heater on for 3 hours uses 2.0 × 3 = 6.0 kW h."
-                },
-                {
-                  "lead": "Find the cost.",
-                  "text": "At 30 p per kW h, the cost is 6.0 × 30 = 180 p, or £1.80."
-                }
-              ]
+              "type": "quick-check",
+              "q": "A 0.5 kW television is on for 6 hours. Electricity costs 30 p per kW h. What does it cost?",
+              "options": [
+                "90 p",
+                "3 p",
+                "180 p"
+              ],
+              "answer": 0,
+              "right": "Right. 0.5 × 6 = 3 kW h, and 3 × 30 = 90 p.",
+              "wrong": "Not quite. Find the kW h first (kW × hours), then multiply by the price."
             }
           ]
         }
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 2.5", "IGCSE 2.20", "IGCSE 2.21"],
+      "spec_codes": [
+        "IGCSE 2.5",
+        "IGCSE 2.20",
+        "IGCSE 2.21"
+      ],
       "worked_example": {
-        "exemplar_id": "26f00d3d-be81-4934-b64c-2ff44e83afc3",
-        "source": "EDEXCEL jun 2023, Paper 2 (PR), Q3(b)(i)",
-        "question": "A sponge pad stores 5.0 mJ of energy in its electrostatic store. It discharges with a spark to a metal post. The voltage between the sponge pad and the metal post is 6000 V. Calculate the charge transferred by the spark.",
+        "exemplar_id": "5f85ecd5-d965-433a-82ae-449791c4a4f8",
+        "source": "EDEXCEL jun 2024, Paper 1 (PR), Q10(c)",
+        "question": "The mean voltage across the battery is 7.2 V. The battery gains 14 kJ of energy in 8400 seconds.\n\n**Calculate the mean current in the battery.**",
         "marks": 3,
-        "answer_points": ["E = Q × V", "0.005 = Q × 6000, so Q = 0.005 / 6000", "Q = 8.3 × 10⁻⁷ C"],
-        "tip": "One mark each for the substitution, the rearrangement and the answer. Convert mJ to J first."
+        "think": [
+          "Use E = I × V × t, with E in joules: 14 kJ = 14 000 J.",
+          "Rearrange: I = E ÷ (V × t)."
+        ],
+        "answer_points": [
+          "14 000 = I × 7.2 × 8400",
+          "I = 14 000 ÷ (7.2 × 8400)",
+          "I = 0.23 A"
+        ],
+        "tip": "Leaving the energy in kJ is treated as a power-of-ten slip and costs one mark."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "5beb6deb-2433-4fd4-a2e4-163739bc0209",
       "0a9521c2-89f4-425d-8060-8caacbaba5e1",
@@ -530,14 +755,12 @@
       "a949c6e0-fa7a-4582-9deb-2823a3c6576f",
       "0f95120d-906d-4577-93fb-c7ac93ad0ffd"
     ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27",
     "exemplar_ids": [
-      "fe316077-a58d-4baa-92ac-89b56edb4901",
+      "ad97a404-4963-48a6-b2d5-ee22b900e72c",
       "365547a9-a0b5-4b58-bfb1-43153b9ac417",
-      "e4efa1a3-c8fa-41c9-a7af-fa99116ea6f9",
+      "30007138-2ffd-48be-b29a-630090bee29b",
       "dacfb35c-2953-4465-878f-ee65f1643fb3",
-      "26f00d3d-be81-4934-b64c-2ff44e83afc3"
+      "5f85ecd5-d965-433a-82ae-449791c4a4f8"
     ]
   }
 }

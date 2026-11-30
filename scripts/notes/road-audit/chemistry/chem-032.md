@@ -10,3 +10,12 @@
 - **Gap, finding a reactant**: every example goes reactant to product. Add a worked sum that works backwards to a starting mass, and one in tonnes.
 - **Hard for a beginner**: no stops, no quick checks, key-points everywhere; "Mr" and "Ar" lack subscripts; "big number" is never shown on an equation with arrows.
 - **Worked examples**: Edexcel moves from the magnesium oxide question to the fermentation question (1 : 2 ratio), so the shared stops are not a copy of it. AQA, OCR, Cambridge and Edexcel IGCSE keep theirs, with think lines and tips from their schemes.
+
+## Check
+
+- Every audit line ticked off: new reactions throughout, no board names where students read, tiers and Supplement explained in Start here, simple proportion is a shared stop, gas volumes in the Cambridge extra, backwards and tonnes sums present.
+- Confirmed the AQA worked answer carries 2 ÷ 3 × 0.005 × 56 = 0.1867 g, so 187 mg, with no early rounding; tips match all five schemes.
+- Worked every sum, the practice at both ends (2.3 g → 5.85 g, 11.5 g → 29.25 g) and every check.
+- Check 3 (silver oxide) gave 11.6 g, the same answer as the OCR worked example: changed to 21.6 g of silver, 23.2 g of silver oxide.
+- "Every mark scheme accepts" simple proportion overclaimed (the Cambridge question tells you to use moles): now says schemes accept it unless the question asks for moles.
+- Validator passes. Signed.

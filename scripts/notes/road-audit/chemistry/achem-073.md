@@ -10,3 +10,13 @@
 - **Misplaced**: the shared sections carried no course-only detail, but every extra was spec wording under "Detail this course asks for". OCR and AQA need nothing beyond the shared stops, so they have no extra; Cambridge's making routes and SN1/SN2 are taught in its extra.
 - **Hard for a beginner**: "nucleophile" was used before it was defined, and there was no picture of the δ+ carbon. Added an analogy, definitions first, skeletal formulae and quick checks.
 - **Copying**: the old check used 1-bromopropane and 1-iodobutane/1-chlorobutane, both pack compounds. Checks, sorts and examples now use hexyl, pentyl and other compounds no pack question uses.
+
+## Check
+
+- Every audit line is fixed: cyanide conditions, SN1/SN2 reasons in the Cambridge extra, arrow-by-arrow mechanisms for OH⁻, CN⁻ and NH₃ with the RNH₃⁺ intermediate, the silver nitrate method, C–F data, hydroxide as a base, definitions first.
+- All 12 structures re-run through smiles-figure.ts: every block matches fresh tool output with its smiles unchanged.
+- Curly arrows start only at a lone pair or a bond, as in the alkene and mechanism notes; names and classes in the table, sort and checks are right.
+- Ammonia conditions now say heated under pressure in a sealed tube, the wording one scheme gives.
+- A check asked for the 1-chloropentane + CN⁻ equation and hexanenitrile, the same as the note's own worked equation and figures: replaced with 1-bromo-3-methylbutane giving 4-methylpentanenitrile.
+- Bond enthalpies (467, 346, 290, 228 kJ mol⁻¹) and the bond-enthalpy-not-polarity tip agree with every scheme; precipitate colours and order are right; the yield check (0.100 × 102.0 = 10.2 g, 75.0%) is right.
+- Worked examples match their pack questions; answer points and tips follow each scheme. Signed.

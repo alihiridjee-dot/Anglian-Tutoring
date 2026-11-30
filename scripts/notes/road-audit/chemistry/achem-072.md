@@ -10,3 +10,13 @@
 - **Misplaced**: every extra was a list of spec wording under "Detail this course asks for". Replaced by taught stops, or no extra where a course has nothing beyond the shared stops.
 - **Hard for a beginner**: no structures for any monomer and no picture of the C=C opening. Added skeletal formulae from SMILES, a trail, an analogy, quick checks and a practice on chain Mᵣ.
 - **Copying**: the predictor used phenylethene, a compound in two pack questions. Swapped for but-1-ene; checks use 2-methylpropene and 1,1-dichloroethene, which no pack question uses.
+
+## Check
+
+- Every audit line ticked off against the note: unreactivity tied to non-polar C–C bonds, combustion products and the CaO scrubber, biodegradable shared and photodegradable in the OCR extra, Edexcel life cycle, AQA naming, forces, PVC and plasticisers, polymer-to-monomer method, structures, no phenylethene.
+- Re-ran smiles-figure.ts for all five structures (ethene, propene, chloroethene, but-1-ene, 1,1-difluoroethene): each block matches fresh tool output exactly, smiles unchanged.
+- Fixed "Why they last": it said the chain holds only C–C and C–H bonds and has no δ+ carbon, which is false for PVC (the AQA worked example). It now says the backbone C–C bonds are non-polar and C–Cl is on the side.
+- Added a Cambridge extra (CAIE 20.1.3 says monomer(s)): copolymer sections from two alkenes, and buta-1,3-diene leaving a C=C in the chain, with a fresh tool figure and a quick check. Pack questions ask both; the shared "always two backbone carbons" line now says "a monomer with one C=C".
+- Sums checked: propene Mᵣ 42.0, 210 000 ÷ 42.0 = 5000, 168 000 ÷ 42.0 = 4000, chloroethene 62.5; practice 62 500 to 500 000. CaO + 2HCl balanced.
+- Worked examples match their pack questions and schemes; Cambridge has only multiple-choice questions without options, so no worked example. No check or quick check restages a pack question.
+- Signed.

@@ -10,3 +10,12 @@
 - **Hard for a beginner**: the normal to a coil is used before it is explained; no picture of the ways to change flux; Faraday's law is not stated in words alongside the equation.
 - **Maths**: the slider formulas are right (mWb and V); the old checks (0.24 Wb, 4.8 V) are right; the rotating-coil extra has no worked example.
 - **Exam data**: no worked examples; each course has a usable question in the pack.
+
+## Check
+
+- Audit lines ticked off: road stops, plain extra heading, ε = BLv and linked coils shared, eddy currents taught (braking, damping, heating), worked flux and e.m.f. sums plus two practices, search-coil warnings (steady field, sin θ from the plane), the normal explained, Faraday's law in words, four worked examples.
+- Science checked: Φ = BA cos θ from the normal, in Wb; ε = −Δ(NΦ) ÷ Δt with the minus sign as Lenz's law; ε = BLv; Lenz predictor poles; eddy currents; ε = BANω sin ωt in the rotating-coil extra.
+- Worked every sum and check, and the four worked examples against their schemes (13 rad s⁻¹, 1.7 V); tips match the schemes.
+- Slider: at its lowest settings the e.m.f. showed 0.00 V and the flux 0.3 mWb for 0.25: raised the decimals (3 for the e.m.f., 2 for the flux) so both ends read right.
+- Both practices checked at their range ends (20 mV to 2500 mV; 2.0 mV to 1000 mV); added the mV unit to their last working line.
+- No check or quick check restages a pack question. Validator passes. Signed.

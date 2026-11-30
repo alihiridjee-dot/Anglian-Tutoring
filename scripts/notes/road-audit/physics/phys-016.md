@@ -9,3 +9,11 @@
 - **Misplaced**: none; this is one shared idea across all five courses, so no course needs an extra.
 - **Wording**: the key point "say current, not just electricity" is right but untested; one scheme ignores the word "electricity", which belongs in a tip.
 - **Cambridge layer**: its only pack questions are multiple choice without their options, so it correctly has no worked example; keep it that way.
+
+## Check
+
+- Every audit line ticked off: checks rewritten in the note's own words, stops and quick checks in place, the p.d.–time figure has a scale, electrons' motion described, 50 Hz explained as cycles per second, a changing-size d.c. still d.c., the "electricity" tip kept to the one scheme that ignores it.
+- Figure checked point by point: a.c. peaks at ±6 V (4.24 V at 45°), crosses zero every 10 ms, one cycle per 20 ms = 50 Hz; d.c. flat at +4 V. Labels match the lines.
+- Check 4 asked for the time of one cycle, which no stop taught: added a row to the mains stop, one cycle takes 1 ÷ 50 = 0.020 s, period = 1 ÷ frequency.
+- Worked every number (100 cycles in 2 s; 5 cycles and 10 reversals in 0.10 s; 100 reversals per second): all right. UK mains 230 V and 50 Hz throughout.
+- Worked examples match their pack questions and schemes; tips only claim what the schemes allow. Cambridge rightly has no worked example. No board, year or paper shown. Signed.

@@ -11,3 +11,14 @@
 - **Supplement**: the Cambridge rules for currents at junctions and p.d.s round a loop are Supplement there but core elsewhere; nothing says so. The potential divider worked example has no teaching that uses R₁ ÷ R₂ = V₁ ÷ V₂ with numbers.
 - **Hard for a beginner**: no picture of a series loop or of branches; the "why" of resistance changes comes last, after the rules it explains.
 - **Maths**: the Edexcel IGCSE worked example rounds the resistor's p.d. to 0.57 V before subtracting.
+
+## Check
+
+- Every audit line ticked off: copied Edexcel sums gone, stops and quick checks in place, branch currents and lighting shared, junction reason, series-current dependence, source current > branch current, cells in series, meter positions, no partway rounding (0.5694 V kept to the end).
+- Worked every sum, the slider (3 to 12 V, 5 to 50 Ω), the practice at both ends (6 V on 100 Ω = 0.060 A; 12 V on 20 Ω = 0.600 A), the bar chart (0.50 + 1.0 = 1.5 A) and all five checks: all right.
+- Supplement extra: the parallel equation is now 1/R = 1/R₁ + 1/R₂ with a reciprocal worked sum, the product-over-sum kept as the two-resistor shortcut.
+- The Supplement line in the parallel stop no longer opens with "(Supplement)": it is now a plain line saying the junction and p.d. rules are core for most students and Supplement on a Supplement course.
+- Quick check about a kettle and a toaster in parallel restaged a pack question on why toaster wires are in parallel: now a fridge and a television on house sockets.
+- Check 4 (lamps added in series, as the pack's decorative-lamp question) is now a buzzer with a resistor added in series.
+- OCR worked example `source` set exactly as the pack has it.
+- Worked examples match their pack questions and schemes; no board, year or paper shown. Signed.

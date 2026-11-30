@@ -3,112 +3,209 @@
   "concept_id": "chem-036",
   "subject": "chemistry",
   "title": "Concentration in mol/dm³",
-  "key_idea": "(Higher tier, separate chemistry) Concentration can also be measured in mol/dm³, the number of moles of solute in 1 dm³ of solution. Use it to find the moles in any volume, and multiply by Mr to convert between mol/dm³ and g/dm³.",
+  "key_idea": "(Higher tier) A concentration in **mol/dm³** is the number of moles of solute in each dm³ of solution. Moles = concentration × volume in dm³. Multiply by Mᵣ to turn mol/dm³ into g/dm³, and divide by Mᵣ to go back.",
   "sections": [
     {
-      "heading": "Concentration in mol/dm³",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Moles per dm³"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier, separate chemistry) Chemists often give a concentration in moles, not grams. This section covers what mol/dm³ means and how to use it."
+          "text": "(Higher tier) (Chemistry only) Chemists count particles in moles. So they often give a concentration in moles too. It tells you how many moles of solute are in each dm³."
+        },
+        {
+          "type": "paragraph",
+          "text": "On one course this note is Supplement content. On the others it is Higher tier and for separate chemistry only."
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "mol/dm³",
-              "meaning": "The number of moles of solute in 1 dm³ (1000 cm³) of solution."
-            }
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Concentration",
-          "formula": "concentration (mol/dm³) = moles of solute ÷ volume of solution (dm³)",
-          "arrows": [
-            {
-              "point": "moles of solute",
-              "label": "Moles (mol)"
+              "meaning": "Moles of solute in 1 dm³ (1000 cm³) of solution."
             },
             {
-              "point": "volume of solution (dm³)",
-              "label": "Divide cm³ by 1000 to get dm³"
-            }
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Moles of solute",
-          "formula": "moles = concentration (mol/dm³) × volume (dm³)"
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Convert the volume.",
-              "text": "25.0 cm³ of 0.124 mol/dm³ sodium carbonate. 25.0 ÷ 1000 = 0.0250 dm³."
-            },
-            {
-              "lead": "Multiply.",
-              "text": "0.0250 × 0.124 = 0.0031 mol."
+              "term": "Mᵣ",
+              "meaning": "Relative formula mass: the mass of 1 mol in grams."
             }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "alt": "Practise calculating the moles of solute from a concentration and a volume in cm³.",
-            "kind": "practice",
-            "answer": {
-              "unit": "mol",
-              "formula": "V / 1000 * c",
-              "decimals": 4
-            },
-            "working": [
-              "Convert the volume: {V} cm³ ÷ 1000 = {V} ÷ 1000 dm³",
-              "Moles = concentration × volume = {c} × ({V} ÷ 1000) = **{answer} mol**"
-            ],
-            "question": "Calculate the number of moles of solute in **{V} cm³** of a solution with a concentration of **{c} mol/dm³**.",
-            "variables": [
-              {
-                "id": "V",
-                "max": 50,
-                "min": 10,
-                "step": 5
-              },
-              {
-                "id": "c",
-                "max": 1,
-                "min": 0.1,
-                "step": 0.1
-              }
+            "kind": "trail",
+            "alt": "From the mass of solute, divide by Mᵣ to get moles. Then divide by the volume in dm³ to get the concentration in mol/dm³.",
+            "stops": [
+              { "emoji": "⚖️", "label": "Mass", "word": "In grams" },
+              { "emoji": "➗", "label": "÷ Mᵣ", "word": "Grams to moles" },
+              { "emoji": "🔢", "label": "Moles", "word": "Amount of solute" },
+              { "emoji": "📏", "label": "÷ volume", "word": "In dm³" },
+              { "emoji": "🧪", "label": "mol/dm³", "word": "Concentration" }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "mol/dm³ = moles ÷ volume in dm³.",
-            "Moles = concentration × volume in dm³.",
-            "Divide cm³ by 1000 to get dm³."
+            {
+              "emoji": "⚖️",
+              "lead": "g/dm³",
+              "text": "says how many **grams** are in each dm³."
+            },
+            {
+              "emoji": "🔢",
+              "lead": "mol/dm³",
+              "text": "says how many **moles** are in each dm³. Mᵣ links the two."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A solution has a concentration of 0.3 mol/dm³. How many moles of solute are in 1 dm³ of it?",
+          "options": [
+            "0.3 mol",
+            "3 mol",
+            "300 mol"
+          ],
+          "answer": 0,
+          "right": "Yes. mol/dm³ means moles in each dm³.",
+          "wrong": "Not quite. Read the unit: moles per dm³."
         }
       ]
     },
     {
-      "heading": "Converting between g/dm³ and mol/dm³",
+      "heading": "Moles in a solution",
+      "stop": {
+        "emoji": "🔢",
+        "word": "Concentration × volume"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier, separate chemistry) The relative formula mass links grams to moles. Use it to change one unit of concentration into the other."
+          "text": "(Higher tier) One equation links moles, concentration and volume. Change cm³ to dm³ first by dividing by 1000."
+        },
+        {
+          "type": "equation",
+          "label": "Concentration in mol/dm³",
+          "formula": "concentration = moles ÷ volume",
+          "arrows": [
+            {
+              "point": "concentration",
+              "label": "mol/dm³"
+            },
+            {
+              "point": "moles",
+              "label": "Moles of solute (mol)"
+            },
+            {
+              "point": "volume",
+              "label": "Volume of solution (dm³)"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Moles of solute",
+          "formula": "moles = concentration × volume"
+        },
+        {
+          "type": "equation",
+          "label": "Volume of solution",
+          "formula": "volume = moles ÷ concentration"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "How many moles of HCl are in 40.0 cm³ of 0.120 mol/dm³ hydrochloric acid?",
+            "Volume: 40.0 ÷ 1000 = 0.0400 dm³",
+            "Moles: 0.120 × 0.0400 = **0.00480 mol**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "0.0300 mol of sodium chloride is dissolved to make 150 cm³ of solution. What is its concentration?",
+            "Volume: 150 ÷ 1000 = 0.150 dm³",
+            "Concentration: 0.0300 ÷ 0.150 = **0.200 mol/dm³**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "What volume of 0.250 mol/dm³ solution holds 0.0100 mol?",
+            "Volume: 0.0100 ÷ 0.250 = 0.0400 dm³",
+            "In cm³: 0.0400 × 1000 = **40.0 cm³**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Practise finding the moles of solute from a concentration and a volume in cm³.",
+            "question": "How many moles of solute are in **{V} cm³** of a **{c} mol/dm³** solution?",
+            "variables": [
+              { "id": "c", "min": 0.1, "max": 0.5, "step": 0.1 },
+              { "id": "V", "min": 10, "max": 50, "step": 10 }
+            ],
+            "answer": {
+              "formula": "c * V / 1000",
+              "unit": "mol",
+              "decimals": 3
+            },
+            "working": [
+              "Volume in dm³ = {V} ÷ 1000",
+              "Moles = {c} × ({V} ÷ 1000) = **{answer} mol**"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Multiplying by the volume in cm³",
+              "right": "Divide cm³ by **1000** first. Otherwise the answer is 1000 times too big."
+            },
+            {
+              "wrong": "Dividing the volume by the moles",
+              "right": "Concentration is **moles ÷ volume**, never the other way up."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "How many moles of solute are in 20 cm³ of a 0.50 mol/dm³ solution?",
+          "options": [
+            "0.010 mol",
+            "10 mol",
+            "0.040 mol"
+          ],
+          "answer": 0,
+          "right": "Right. 20 cm³ is 0.020 dm³, and 0.50 × 0.020 = 0.010.",
+          "wrong": "Not quite. Change 20 cm³ to dm³, then multiply by the concentration."
+        }
+      ]
+    },
+    {
+      "heading": "Grams and moles per dm³",
+      "stop": {
+        "emoji": "🔄",
+        "word": "Times or divide Mᵣ"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) Mᵣ is the mass of one mole. So it turns moles per dm³ into grams per dm³, and back."
         },
         {
           "type": "equation",
           "label": "mol/dm³ to g/dm³",
-          "formula": "concentration in g/dm³ = concentration in mol/dm³ × Mr",
+          "formula": "g/dm³ = mol/dm³ × Mᵣ",
           "arrows": [
             {
-              "point": "Mr",
+              "point": "Mᵣ",
               "label": "Relative formula mass of the solute"
             }
           ]
@@ -116,246 +213,412 @@
         {
           "type": "equation",
           "label": "g/dm³ to mol/dm³",
-          "formula": "concentration in mol/dm³ = concentration in g/dm³ ÷ Mr"
+          "formula": "mol/dm³ = g/dm³ ÷ Mᵣ"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Magnesium sulfate solution is 0.20 mol/dm³. Give it in g/dm³. Aᵣ: Mg = 24, S = 32, O = 16",
+            "Mᵣ of MgSO₄ = 24 + 32 + (4 × 16) = 120",
+            "0.20 × 120 = **24 g/dm³**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Hydrochloric acid holds 7.3 g/dm³ of HCl (Mᵣ = 36.5). Give it in mol/dm³",
+            "7.3 ÷ 36.5 = **0.20 mol/dm³**"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Mass of solute in a volume"
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "mol/dm³ to g/dm³.",
-              "text": "Sulfuric acid is 0.250 mol/dm³. Mr of H₂SO₄ = 98. 0.250 × 98 = 24.5 g/dm³."
+              "lead": "Find the moles.",
+              "text": "To make 200 cm³ of 0.50 mol/dm³ sodium chloride: 0.50 × 0.200 = 0.100 mol."
             },
             {
-              "lead": "g/dm³ to mol/dm³.",
-              "text": "Copper sulfate is 15.95 g/dm³. Mr of CuSO₄ = 63.5 + 32 + (4 × 16) = 159.5. 15.95 ÷ 159.5 = 0.1 mol/dm³."
-            },
-            {
-              "lead": "Then find moles.",
-              "text": "In 50.00 cm³: 0.05000 × 0.1 = 0.005 mol."
+              "lead": "Times by Mᵣ.",
+              "text": "Mᵣ of NaCl = 58.5. Mass = 0.100 × 58.5 = **5.85 g**."
             }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "alt": "Practise converting a concentration in mol/dm³ to g/dm³ for sodium hydroxide.",
             "kind": "practice",
+            "alt": "Practise turning a concentration in mol/dm³ into g/dm³ for potassium nitrate.",
+            "question": "A potassium nitrate solution is **{c} mol/dm³**. What is its concentration in g/dm³? (Mᵣ of KNO₃ = 101)",
+            "variables": [
+              { "id": "c", "min": 0.1, "max": 1.0, "step": 0.1 }
+            ],
             "answer": {
+              "formula": "c * 101",
               "unit": "g/dm³",
-              "formula": "c * 40",
               "decimals": 1
             },
             "working": [
-              "Mr of NaOH = 23 + 16 + 1 = 40",
-              "Concentration in g/dm³ = {c} × 40 = **{answer} g/dm³**"
-            ],
-            "question": "A sodium hydroxide solution has a concentration of **{c} mol/dm³**. Calculate its concentration in g/dm³. (Ar: Na = 23, O = 16, H = 1)",
-            "variables": [
+              "g/dm³ = mol/dm³ × Mᵣ",
+              "{c} × 101 = **{answer} g/dm³**"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Dividing by Mᵣ to get g/dm³",
+              "right": "Grams are bigger numbers: to get g/dm³, **multiply** by Mᵣ."
+            },
+            {
+              "wrong": "Using the Aᵣ of one element",
+              "right": "Add up the **whole formula** to get Mᵣ first."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Calcium chloride solution is 0.5 mol/dm³. What is it in g/dm³? (Mᵣ of CaCl₂ = 111)",
+          "options": [
+            "55.5 g/dm³",
+            "222 g/dm³",
+            "0.0045 g/dm³"
+          ],
+          "answer": 0,
+          "right": "Yes. 0.5 × 111 = 55.5.",
+          "wrong": "Not quite. To get grams, multiply the moles by Mᵣ."
+        }
+      ]
+    },
+    {
+      "heading": "Changing mass or volume",
+      "stop": {
+        "emoji": "📈",
+        "word": "More moles, less water"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) Concentration in mol/dm³ depends on two things: the moles of solute, and the volume of solution."
+        },
+        {
+          "type": "equation",
+          "label": "In one step",
+          "formula": "concentration = mass ÷ Mᵣ ÷ volume",
+          "arrows": [
+            {
+              "point": "mass ÷ Mᵣ",
+              "label": "Moles of solute"
+            },
+            {
+              "point": "volume",
+              "label": "Volume of solution (dm³)"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⬆️",
+              "lead": "More mass, same volume.",
+              "text": "More moles of solute, so a **higher** concentration."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Same mass, more volume.",
+              "text": "The same moles spread out, so a **lower** concentration."
+            },
+            {
+              "emoji": "💧",
+              "lead": "Adding water.",
+              "text": "The moles of solute **don't change**. Only the volume grows, so the concentration falls."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "50 cm³ of 0.40 mol/dm³ solution is made up to 200 cm³ with water",
+            "Moles: 0.40 × 0.050 = 0.020 mol, and this stays the same",
+            "New concentration: 0.020 ÷ 0.200 = **0.10 mol/dm³**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "slider",
+            "alt": "Change the mass of solute, the volume of solution and the solute, and watch the moles and the concentration in mol/dm³ change.",
+            "inputs": [
               {
-                "id": "c",
-                "max": 1,
-                "min": 0.1,
-                "step": 0.1
+                "id": "M",
+                "label": "Solute",
+                "choices": [
+                  { "label": "Sodium hydroxide (Mᵣ 40)", "value": 40 },
+                  { "label": "Sodium chloride (Mᵣ 58.5)", "value": 58.5 },
+                  { "label": "Magnesium sulfate (Mᵣ 120)", "value": 120 }
+                ]
+              },
+              {
+                "id": "m",
+                "label": "Mass of solute",
+                "unit": "g",
+                "min": 1,
+                "max": 12,
+                "step": 1,
+                "value": 4
+              },
+              {
+                "id": "v",
+                "label": "Volume of solution",
+                "unit": "cm³",
+                "min": 100,
+                "max": 1000,
+                "step": 100,
+                "value": 500
+              }
+            ],
+            "outputs": [
+              {
+                "label": "Moles of solute",
+                "unit": "mol",
+                "formula": "m / M",
+                "decimals": 3
+              },
+              {
+                "label": "Concentration",
+                "unit": "mol/dm³",
+                "formula": "m / M / (v / 1000)",
+                "decimals": 3
               }
             ]
           }
         },
         {
+          "type": "quick-check",
+          "q": "Water is added to 100 cm³ of a solution until there is 300 cm³. What happens to the moles of solute?",
+          "options": [
+            "They stay the same",
+            "They triple",
+            "They fall to a third"
+          ],
+          "answer": 0,
+          "right": "Right. Water adds no solute. The concentration falls to a third instead.",
+          "wrong": "Not quite. Does adding water add any solute?"
+        }
+      ]
+    },
+    {
+      "heading": "Solutions that react",
+      "stop": {
+        "emoji": "🤝",
+        "word": "One finds the other"
+      },
+      "blocks": [
+        {
           "type": "paragraph",
-          "text": "If the volumes of two solutions that react completely are known, and the concentration of one is known, the concentration of the other can be found. That is a titration calculation."
+          "text": "(Higher tier) Two solutions react completely. You know both volumes and one concentration. Then you can find the other concentration."
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Find the moles of the solution you know, use the equation's ratio to get the moles of the other, then divide by its volume in dm³.",
+            "stops": [
+              { "emoji": "✅", "label": "Known solution", "word": "Moles = c × V" },
+              { "emoji": "⚖️", "label": "Ratio", "word": "From the equation" },
+              { "emoji": "❓", "label": "Other solution", "word": "c = moles ÷ V" }
+            ]
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            "g/dm³ = mol/dm³ × Mr.",
-            "mol/dm³ = g/dm³ ÷ Mr.",
-            "Find Mr from the formula first."
+            "HNO₃ + NaOH → NaNO₃ + H₂O. 20.0 cm³ of 0.100 mol/dm³ NaOH exactly reacts with 16.0 cm³ of nitric acid",
+            "Moles of NaOH: 0.100 × 0.0200 = 0.00200 mol",
+            "The ratio is 1 : 1, so moles of HNO₃ = 0.00200 mol",
+            "Concentration of HNO₃: 0.00200 ÷ 0.0160 = **0.125 mol/dm³**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The titrations note shows how to measure these volumes, and harder ratios."
+        },
+        {
+          "type": "quick-check",
+          "q": "H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. How many moles of NaOH react with 0.002 mol of H₂SO₄?",
+          "options": [
+            "0.004 mol",
+            "0.002 mol",
+            "0.001 mol"
+          ],
+          "answer": 0,
+          "right": "Yes. The equation needs 2 NaOH for every 1 H₂SO₄.",
+          "wrong": "Not quite. Look at the big numbers in front of each formula."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State what a concentration of 0.5 mol/dm³ means.",
-      "a": "There is 0.5 mol of solute in every 1 dm³ of solution.",
-      "marks": 1
+      "q": "What does a concentration of 0.25 mol/dm³ mean?",
+      "a": "There is 0.25 mol of solute in every 1 dm³ of solution.",
+      "marks": 1,
+      "points": [
+        "**0.25 mol** of solute in each **1 dm³** of solution"
+      ]
     },
     {
-      "q": "Calculate the moles of NaOH in 25.0 cm³ of a 0.200 mol/dm³ solution.",
-      "a": "25.0 ÷ 1000 = 0.0250 dm³. 0.0250 × 0.200 = 0.00500 mol.",
-      "marks": 2
+      "q": "Calculate the moles of solute in 35.0 cm³ of a 0.300 mol/dm³ solution.",
+      "a": "35.0 ÷ 1000 = 0.0350 dm³. 0.300 × 0.0350 = 0.0105 mol.",
+      "marks": 2,
+      "points": [
+        "Volume = **0.0350 dm³**",
+        "Moles = 0.300 × 0.0350 = **0.0105 mol**"
+      ]
     },
     {
-      "q": "Calculate the concentration in g/dm³ of a 0.500 mol/dm³ solution of sulfuric acid, H₂SO₄ (Mr = 98).",
-      "a": "0.500 × 98 = 49.0 g/dm³.",
-      "marks": 1
+      "q": "A sodium nitrate solution, NaNO₃, is 0.300 mol/dm³. Give its concentration in g/dm³. (Aᵣ: Na = 23, N = 14, O = 16)",
+      "a": "Mᵣ = 23 + 14 + 48 = 85. 0.300 × 85 = 25.5 g/dm³.",
+      "marks": 2,
+      "points": [
+        "Mᵣ of NaNO₃ = **85**",
+        "0.300 × 85 = **25.5 g/dm³**"
+      ]
+    },
+    {
+      "q": "Calculate the mass of magnesium chloride, MgCl₂ (Mᵣ = 95), needed to make 500 cm³ of a 0.100 mol/dm³ solution.",
+      "a": "500 ÷ 1000 = 0.500 dm³. Moles = 0.100 × 0.500 = 0.0500 mol. Mass = 0.0500 × 95 = 4.75 g.",
+      "marks": 3,
+      "points": [
+        "Volume = **0.500 dm³**",
+        "Moles = 0.100 × 0.500 = **0.0500 mol**",
+        "Mass = 0.0500 × 95 = **4.75 g**"
+      ]
+    },
+    {
+      "q": "Two students each make 100 cm³ of solution from the same solid. One uses 2 g, the other uses 4 g. Explain how their concentrations in mol/dm³ compare.",
+      "a": "4 g holds twice as many moles of solute as 2 g. The volume is the same, so the 4 g solution has twice the concentration.",
+      "marks": 2,
+      "points": [
+        "4 g is **twice the moles** of solute",
+        "Same volume, so **twice the concentration**"
+      ]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.3.4"],
       "worked_example": {
-        "exemplar_id": "63db084e-c65f-4251-9bec-086910c375ed",
-        "source": "AQA jun 2022, Paper 1 (H), Q08.3",
-        "question": "25.00 cm³ of hydrochloric acid reacted with 23.50 cm³ of 0.100 mol/dm³ barium hydroxide solution.\n\nThe equation for the reaction is:\n\n2HCl(aq) + Ba(OH)₂(aq) → BaCl₂(aq) + 2H₂O(l)\n\nCalculate the concentration of the hydrochloric acid in mol/dm³.",
-        "marks": 4,
-        "answer_points": [
-          "Moles of Ba(OH)₂ = 23.50 ÷ 1000 × 0.100 = 0.00235 (1)",
-          "Moles of HCl = 0.00235 × 2 = 0.00470 (1)",
-          "Concentration = 0.00470 × 1000 ÷ 25.0 (1)",
-          "= 0.188 mol/dm³ (1)"
+        "exemplar_id": "2b66aead-2962-4dad-943e-78cb2148c0d1",
+        "source": "AQA jun 2019, Paper 1 (H), Q09.5",
+        "question": "A student found that 15.5 cm³ of 0.500 mol/dm³ dilute sulfuric acid completely reacted with 25.0 cm³ of potassium hydroxide solution.\n\nThe equation for the reaction is:\n\n2KOH + H₂SO₄ → K₂SO₄ + 2H₂O\n\n**Calculate the concentration of the potassium hydroxide solution in mol/dm³ and in g/dm³.**\n\nRelative atomic masses (Aᵣ): H = 1, O = 16, K = 39",
+        "marks": 6,
+        "think": [
+          "Moles of acid = concentration × volume in dm³.",
+          "The equation says 2 KOH for each H₂SO₄, so double it.",
+          "Divide by 0.0250 dm³ for mol/dm³, then multiply by the Mᵣ of KOH for g/dm³."
         ],
-        "tip": "Marks follow your own working if an earlier step is wrong, so show each step."
-      },
-      "extra": [
-        {
-          "heading": "(Higher tier, Separate science) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The concentration in mol/dm³ rises with more mass of solute in the same volume. It falls with a larger volume of solution for the same mass.",
-                "Adding water does not change the moles of solute. The volume rises, so the concentration falls."
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "Mass of solute from a concentration in mol/dm³",
-              "formula": "mass (g) = concentration (mol/dm³) × volume (dm³) × Mr",
-              "arrows": [
-                {
-                  "point": "volume (dm³)",
-                  "label": "Solution volume: divide cm³ by 1000"
-                },
-                {
-                  "point": "Mr",
-                  "label": "Relative formula mass of the solute"
-                }
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Moles of H₂SO₄ = 0.500 × 15.5 ÷ 1000 = 0.00775",
+          "Moles of KOH = 2 × 0.00775 = 0.0155",
+          "Concentration of KOH = 0.0155 × 1000 ÷ 25.0",
+          "= **0.62 mol/dm³**",
+          "Mᵣ of KOH = 39 + 16 + 1 = 56",
+          "56 × 0.62 = **34.7 g/dm³**"
+        ],
+        "tip": "Forgetting to double gives 0.31 mol/dm³, which still scores three of the four mol/dm³ marks. Later marks follow your own numbers."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 5.8C"],
       "worked_example": {
         "exemplar_id": "0530259e-61aa-42d0-b3ca-5eee5076243c",
         "source": "EDEXCEL jun 2019, Paper 1 (H), Q8(c)",
-        "question": "Pieces of zinc react with copper sulfate solution.\n\nZn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s)\n\nThe copper sulfate solution used has a concentration of 15.95 g dm⁻³.\n\nCalculate the number of moles of copper sulfate, CuSO₄, in 50.00 cm³ of this solution.\n\n(relative atomic masses: O = 16, S = 32, Cu = 63.5)",
+        "question": "Pieces of zinc react with copper sulfate solution.\n\nZn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s)\n\nThe copper sulfate solution used has a concentration of 15.95 g dm⁻³.\n\n**Calculate the number of moles of copper sulfate, CuSO₄, in 50.00 cm³ of this solution.**\n\n(relative atomic masses: O = 16, S = 32, Cu = 63.5)",
         "marks": 3,
-        "answer_points": [
-          "Mr of CuSO₄ = 63.5 + 32 + 4 × 16 = 159.5 (1)",
-          "Mass of CuSO₄ = 50 ÷ 1000 × 15.95 = 0.7975 g (1)",
-          "Moles = 0.7975 ÷ 159.5 = 0.005 mol (1)"
+        "think": [
+          "Work out the Mᵣ of CuSO₄.",
+          "Turn 15.95 g dm⁻³ into mol dm⁻³ by dividing by Mᵣ.",
+          "Moles = concentration × volume in dm³."
         ],
-        "tip": "Or convert first: concentration = 15.95 ÷ 159.5 = 0.1 mol dm⁻³, then moles = 50 ÷ 1000 × 0.1 = 0.005."
-      },
-      "extra": [
-        {
-          "heading": "(Higher tier, Separate science) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "A concentration in mol dm⁻³ can be found from a mass and a volume in one step."
-            },
-            {
-              "type": "equation",
-              "label": "Concentration from a mass",
-              "formula": "concentration (mol dm⁻³) = mass (g) ÷ Mr ÷ volume (dm³)",
-              "arrows": [
-                {
-                  "point": "mol dm⁻³",
-                  "label": "Same as mol/dm³"
-                },
-                {
-                  "point": "mass (g)",
-                  "label": "Mass of solute"
-                },
-                {
-                  "point": "Mr",
-                  "label": "Relative formula mass of the solute"
-                },
-                {
-                  "point": "volume (dm³)",
-                  "label": "Solution volume: divide cm³ by 1000"
-                }
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Mᵣ of CuSO₄ = 63.5 + 32 + (4 × 16) = 159.5",
+          "Concentration = 15.95 ÷ 159.5 = 0.1 mol dm⁻³",
+          "Moles = 0.1 × 50.00 ÷ 1000 = **0.005 mol**"
+        ],
+        "tip": "You can instead find the mass first: 50.00 ÷ 1000 × 15.95 = 0.7975 g, then 0.7975 ÷ 159.5. A correct 0.005 scores all three marks."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR C5.1a"],
       "worked_example": {
-        "exemplar_id": "f8031dac-885d-4475-b5e6-73c562af8cb7",
-        "source": "OCR jun 2018, Paper 4, Q21(a)(ii)",
-        "question": "A student dissolves 0.6 g of zinc sulfate in 250 cm³ of water.\n\nThe volume of the water is 0.25 dm³.\n\nUse this volume to calculate the concentration of the zinc sulfate in g/dm³.",
-        "marks": 1,
-        "answer_points": ["Concentration = mass ÷ volume = 0.6 ÷ 0.25", "= 2.4 g/dm³"],
-        "tip": "The volume must be in dm³. 250 cm³ ÷ 1000 = 0.25 dm³. To change g/dm³ into mol/dm³, divide by the Mr."
-      },
-      "extra": [
-        {
-          "heading": "(Higher tier) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "equation",
-              "label": "Concentration from a mass and a volume",
-              "formula": "concentration (mol/dm³) = mass (g) ÷ Mr ÷ volume (dm³)",
-              "arrows": [
-                {
-                  "point": "mass (g)",
-                  "label": "Mass of solute"
-                },
-                {
-                  "point": "Mr",
-                  "label": "Relative formula mass of the solute"
-                },
-                {
-                  "point": "volume (dm³)",
-                  "label": "Solution volume: divide cm³ by 1000"
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "More mass of solute in the same volume gives a higher concentration. The same mass in a larger volume gives a lower concentration.",
-                "Adding water does not change the moles of solute. 100 cm³ of 1.0 mol/dm³ solution holds 0.10 mol, which makes 500 cm³ of 0.20 mol/dm³ solution."
-              ]
-            }
-          ]
-        }
-      ]
+        "exemplar_id": "a3f5d9c6-017c-4c7e-b29a-ca596ba947b0",
+        "source": "OCR jun 2023, Paper 2, Q22(d)",
+        "question": "Barium chloride solid is toxic if swallowed and harmful if inhaled.\n\nBarium chloride solutions with concentrations of 21 g / dm³ are suitable for experiments in school.\n\n**Calculate the mass of barium chloride that should be dissolved in 25 cm³ of water to make a solution with a concentration of 21 g / dm³.**\n\nUse the equation:\n\nconcentration = mass ÷ volume\n\nGive your answer to 2 significant figures.",
+        "marks": 3,
+        "think": [
+          "Change 25 cm³ to dm³.",
+          "Rearrange: mass = concentration × volume.",
+          "Round to 2 significant figures."
+        ],
+        "answer_points": [
+          "25 ÷ 1000 = 0.025 dm³",
+          "Mass = 21 × 0.025 = 0.525 g",
+          "= **0.53 g** to 2 significant figures"
+        ],
+        "tip": "0.525 with no working still scores two marks. The third needs the 2 significant figures asked for."
+      }
     },
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 3.3.1", "CAIE 3.3.5S"]
+      "spec_codes": ["CAIE 3.3.5S", "CAIE 3.3.1"],
+      "worked_example": {
+        "exemplar_id": "171bc946-db9d-40cd-a810-258e5fed84ba",
+        "source": "CAMBRIDGE jun 2023, Paper 41, Q4(d)",
+        "question": "Oxygen is produced by the decomposition of aqueous hydrogen peroxide. Manganese(IV) oxide, MnO₂, is a catalyst for this reaction.\n\nThe equation for the decomposition of aqueous hydrogen peroxide, H₂O₂(aq), is shown.\n\n2H₂O₂(aq) → 2H₂O(l) + O₂(g)\n\n50.0 cm³ of a 0.200 mol / dm³ solution of H₂O₂(aq) is used.\n\n**Calculate the mass of O₂ that forms.**\n\nUse the following steps.\n\n● Calculate the number of moles of H₂O₂ used.\n\n● Determine the number of moles of O₂ produced.\n\n● Calculate the mass of O₂ produced.",
+        "marks": 3,
+        "think": [
+          "Moles of H₂O₂ = concentration × volume in dm³.",
+          "The equation gives 1 O₂ for every 2 H₂O₂, so halve it.",
+          "Mass = moles × Mᵣ, and O₂ has Mᵣ 32."
+        ],
+        "answer_points": [
+          "Moles of H₂O₂ = 50.0 × 0.200 ÷ 1000 = 0.01 mol",
+          "Moles of O₂ = 0.01 ÷ 2 = 0.005 mol",
+          "Mass of O₂ = 0.005 × 32 = **0.16 g**"
+        ],
+        "tip": "Each step is a mark of its own, so write every answer down even if a later one goes wrong."
+      }
     },
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 1.34C"],
       "worked_example": {
         "exemplar_id": "177a9e2c-e236-437a-beed-5daf8a1d2f2a",
         "source": "EDEXCEL nov 2020, Paper 2 (CR), Q6(d)",
-        "question": "A student needs 21.50 cm³ of hydrochloric acid to neutralise 25.0 cm³ of sodium hydroxide solution of concentration 0.800 mol/dm³.\n\nThe equation for the reaction is\n\nNaOH + HCl → NaCl + H₂O\n\nCalculate the concentration, in mol/dm³, of the hydrochloric acid.",
+        "question": "The student needs 21.50 cm³ of hydrochloric acid to neutralise 25.0 cm³ of sodium hydroxide solution of concentration 0.800 mol/dm³.\n\nThe equation for the reaction is\n\nNaOH + HCl → NaCl + H₂O\n\n**Calculate the concentration, in mol/dm³, of the hydrochloric acid.**",
         "marks": 3,
+        "think": [
+          "Moles of NaOH = concentration × volume in dm³.",
+          "The ratio is 1 : 1, so the moles of HCl are the same.",
+          "Divide by the acid's volume in dm³."
+        ],
         "answer_points": [
           "Moles of NaOH = 0.0250 × 0.800 = 0.0200 mol",
           "Concentration of HCl = 0.0200 ÷ 0.0215",
-          "= 0.930 mol/dm³"
+          "= **0.930 mol/dm³**"
         ],
-        "tip": "One mark for the moles, one for dividing by the volume in dm³ and one for the answer."
+        "tip": "Any number of significant figures except one is accepted for the answer."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "2c812b33-2a38-4bcc-97d4-f8a67e46c735",
       "379b87e0-c12d-4ef4-8bfe-c3b1fb417654",
@@ -363,9 +626,10 @@
       "4fa0dd74-0af2-408b-b27a-068cfdcc9ee2"
     ],
     "exemplar_ids": [
-      "63db084e-c65f-4251-9bec-086910c375ed",
+      "2b66aead-2962-4dad-943e-78cb2148c0d1",
       "0530259e-61aa-42d0-b3ca-5eee5076243c",
-      "f8031dac-885d-4475-b5e6-73c562af8cb7",
+      "a3f5d9c6-017c-4c7e-b29a-ca596ba947b0",
+      "171bc946-db9d-40cd-a810-258e5fed84ba",
       "177a9e2c-e236-437a-beed-5daf8a1d2f2a"
     ]
   }
