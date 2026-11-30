@@ -10,3 +10,14 @@
 - **Checks**: no marking points on any check.
 - **Exam tip missing**: one scheme ignores coloured compounds and ion charges when it asks for physical properties; students lose both marks. Say so.
 - **Worked examples**: AQA, Edexcel and OCR examples are usable pack questions; the Cambridge one is a plain recall pair. Swap it for the catalyst question, which tests the core idea.
+
+## Check
+
+- Audit lines all fixed in the note: new checks, Cr/Mn/Fe/Co/Ni/Cu examples, oxygen/water/halogen rows, element and compound catalysts, Supplement numerals, shared ions stop, quick checks, marking points, physical-property tip, catalyst worked example.
+- Check 3 restaged a past question (pink chloride vs white chloride, pick the transition element). Replaced with a chromium(III) chloride vs potassium chloride colour prediction.
+- Catalyst row on vanadium(V) oxide in sulfuric acid restaged a past question's context. Removed; iron, nickel and MnO₂ still show elements and a compound.
+- "Group 1 compounds are white" over-generalised (the note's own potassium manganate(VII) is purple). Now says Group 1 ions are colourless, so their chlorides, nitrates and sulfates are white.
+- Ions table: MnCl₂/MnO₂ did not share a partner as the paragraph claims. Swapped for chromium, Cr²⁺/Cr³⁺ with CrCl₂/CrCl₃.
+- Reactivity rows: Group 1 tarnish "in seconds" and iron rusting with oxygen alone corrected; halogen row no longer says transition metals react "only slowly".
+- OCR worked example: added the scheme's allowance for coloured compounds, variable charges or catalysts.
+- Melting points (Li 181, K 63, Cu 1085, Cr 1907 °C), Li + water and H₂O₂ equations, ion formulae and solution colours checked. Validator passes. Signed.

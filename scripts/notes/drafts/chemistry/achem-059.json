@@ -19,37 +19,30 @@
         {
           "type": "diagram",
           "diagram": {
-            "kind": "figure",
-            "title": "The d-block of Period 4",
-            "alt": "Outline of the periodic table to Period 4. S is scandium and Z is zinc, at the two ends of the Period 4 d-block. T is titanium and C is copper: the transition elements run from T to C.",
-            "brief": {
-              "kind": "periodic-table",
-              "periods": 4,
-              "groupNumbers": false,
-              "letters": [
-                {
-                  "element": "Sc",
-                  "letter": "S"
-                },
-                {
-                  "element": "Ti",
-                  "letter": "T"
-                },
-                {
-                  "element": "Cu",
-                  "letter": "C"
-                },
-                {
-                  "element": "Zn",
-                  "letter": "Z"
-                }
-              ]
-            }
+            "kind": "trail",
+            "alt": "The Period 4 d-block from left to right: scandium, then titanium to copper, then zinc. Titanium to copper are transition elements; scandium and zinc at the two ends are d-block elements but not transition elements.",
+            "stops": [
+              {
+                "emoji": "🚫",
+                "label": "Scandium, Sc",
+                "word": "d-block only"
+              },
+              {
+                "emoji": "✅",
+                "label": "Titanium to copper",
+                "word": "Transition elements"
+              },
+              {
+                "emoji": "🚫",
+                "label": "Zinc, Zn",
+                "word": "d-block only"
+              }
+            ]
           }
         },
         {
           "type": "paragraph",
-          "text": "The d-block of Period 4 runs from scandium (S) to zinc (Z). The **transition elements** are titanium (T) to copper (C): the two ends are left out."
+          "text": "The d-block of Period 4 sits between calcium and gallium, from scandium to zinc. The **transition elements** are titanium to copper: the two ends are left out."
         },
         {
           "type": "subheading",
@@ -261,12 +254,12 @@
             {
               "emoji": "🔹",
               "lead": "V³⁺:",
-              "text": "lose 4s², then one 3d, so [Ar] 3d²."
+              "text": "lose 4s², then one 3d, so 1s²2s²2p⁶3s²3p⁶3d²."
             },
             {
               "emoji": "🔸",
               "lead": "Cu⁺:",
-              "text": "lose the single 4s electron, so [Ar] 3d¹⁰."
+              "text": "lose the single 4s electron, so 1s²2s²2p⁶3s²3p⁶3d¹⁰."
             },
             {
               "emoji": "⚪",
@@ -516,6 +509,48 @@
               "meaning": "The number of coordinate bonds to the central metal."
             }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Dot-and-cross diagram of ammonia, NH₃: three N–H bonding pairs and one lone pair on nitrogen, the pair a ligand donates.",
+            "brief": {
+              "kind": "dot-and-cross",
+              "smiles": "N",
+              "atoms": [
+                "N",
+                "H",
+                "H",
+                "H"
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    0,
+                    2
+                  ],
+                  "order": 1
+                },
+                {
+                  "atoms": [
+                    0,
+                    3
+                  ],
+                  "order": 1
+                }
+              ],
+              "letter": null
+            },
+            "title": "Ammonia: the lone pair a ligand gives"
+          }
         },
         {
           "type": "equation",
@@ -872,6 +907,8 @@
       "9ef081ce-fb70-4c7e-b71b-786de3fb6ba6",
       "2609a529-63b5-4ba9-b561-0f4b0428398d",
       "5f1c9ba9-5b09-4035-a8a4-dfd50b479712"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

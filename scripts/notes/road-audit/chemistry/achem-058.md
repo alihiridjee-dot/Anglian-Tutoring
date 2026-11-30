@@ -9,3 +9,12 @@
 - **Hard for a beginner**: precipitate, effervescence and acidified are used undefined; ionic equations have no state symbols; no stops, no quick checks, key-points blocks, extras headed "Detail this course asks for".
 - **Pictures**: the predictor has no test-tube scenes, so colours of the precipitates are only words.
 - **Exam**: no worked example in any layer though all three have usable questions; the first check restages a past question on describing the sulfate test, and checks have no marking points.
+
+## Check
+
+- Order of tests, precipitate colours, ammonia solubilities and every excess NaOH and NH₃ result are right, including Cr³⁺ giving a purple solution with excess ammonia. Every ionic equation balances for atoms and charge.
+- The sulfate stop now says to use the nitrate pair when a halide test follows on the same solution, so it agrees with the order stop on when HCl or BaCl₂ gives a false chloride.
+- Transition-metal extra: added the Fe²⁺ and Cr³⁺ precipitation equations, balanced ammine equations for the deep blue copper and purple chromium complexes, and a line that a few drops of ammonia give the same precipitates.
+- Two quick checks gave the same answer as pack questions (grey-green Cr³⁺ dissolving; Fe³⁺ with carbonate fizzing); replaced with Mn²⁺ darkening in air and Group 2 hydroxide solubility.
+- The OCR worked-example tip overclaimed: its scheme gives the litmus mark for any fair attempt at ammonia, including "ammonium". Reworded. The sulfate tip now says "no reagent mark", matching the near-miss rule.
+- Hydrogencarbonate equation given state symbols. Every audit line is now fixed. Signed.

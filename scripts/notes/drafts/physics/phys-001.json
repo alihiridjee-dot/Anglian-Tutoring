@@ -3,89 +3,195 @@
   "concept_id": "phys-001",
   "subject": "physics",
   "title": "Units, prefixes and standard form",
-  "key_idea": "Every physical quantity has an **SI unit**. Prefixes such as kilo and milli scale a unit up or down by a power of ten. To convert units, multiply or divide by the right factor. Very large and very small numbers are written in **standard form**.",
+  "key_idea": "Every quantity has an **SI unit**. A prefix such as kilo or milli multiplies a unit by a power of ten. Convert to SI units before you use an equation. Round answers sensibly, and write very big or very small numbers in **standard form**.",
   "sections": [
     {
-      "heading": "SI units and prefixes",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Physics calculations only work when every quantity is in the right unit. This section covers the SI units and the prefixes that scale them."
+          "text": "A number in physics means nothing without its unit. 5 could be 5 metres or 5 kilometres. This note covers the units to know, the prefixes that scale them, and how to write answers neatly."
+        },
+        {
+          "type": "analogy",
+          "text": "A price can be written in pence or in pounds. 350p and £3.50 are the same amount of money. Only the unit has changed, so the number changes too.",
+          "map": [
+            { "emoji": "🪙", "lead": "Pence", "text": "are a small unit, like the millimetre." },
+            { "emoji": "💷", "lead": "Pounds", "text": "are a bigger unit, like the metre." },
+            { "emoji": "✖️", "lead": "100p = £1", "text": "is the **conversion factor** that links them." }
+          ]
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "SI unit",
-              "meaning": "The standard unit for a quantity, such as the metre (m), kilogram (kg), second (s) and newton (N)."
-            },
-            {
-              "term": "Prefix",
-              "meaning": "A letter placed before a unit that multiplies it by a power of ten."
-            },
-            {
-              "term": "Multiple",
-              "meaning": "A larger unit, such as the kilometre (km)."
-            },
-            {
-              "term": "Sub-multiple",
-              "meaning": "A smaller unit, such as the millimetre (mm)."
-            }
+            { "term": "SI unit", "meaning": "The standard unit scientists agree to use, such as the metre or the second." },
+            { "term": "Prefix", "meaning": "Letters in front of a unit that multiply it by a power of ten, such as kilo (k)." },
+            { "term": "Standard form", "meaning": "A number written as a number from 1 to 10 times a power of ten." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "The prefixes to know"
-        },
-        {
-          "type": "table",
-          "columns": ["Prefix", "Symbol", "Multiplier", "Example"],
-          "rows": [
-            ["giga", "G", "1 000 000 000 (10⁹)", "1 GHz = 1 000 000 000 Hz"],
-            ["mega", "M", "1 000 000 (10⁶)", "1 MJ = 1 000 000 J"],
-            ["kilo", "k", "1000 (10³)", "1 kW = 1000 W"],
-            ["centi", "c", "0.01 (10⁻²)", "1 cm = 0.01 m"],
-            ["milli", "m", "0.001 (10⁻³)", "1 mA = 0.001 A"],
-            ["micro", "μ", "0.000 001 (10⁻⁶)", "1 μA = 0.000 001 A"],
-            ["nano", "n", "0.000 000 001 (10⁻⁹)", "1 nm = 0.000 000 001 m"]
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Use the SI unit in a calculation unless the question tells you otherwise.",
-            "A prefix is a power of ten: kilo is 1000, milli is one thousandth.",
-            "Know giga, mega, kilo, centi, milli, micro and nano."
-          ]
+          "type": "quick-check",
+          "q": "A shelf is 1.2 m long. Which is the same length?",
+          "options": ["120 cm", "12 cm", "1200 cm"],
+          "answer": 0,
+          "right": "Yes. 1 m is 100 cm, so 1.2 m is 120 cm.",
+          "wrong": "Not quite. How many centimetres are in one metre?"
         }
       ]
     },
     {
-      "heading": "Converting between units",
+      "heading": "The units to know",
+      "stop": { "emoji": "📏", "word": "SI units" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Convert a quantity into the unit an equation needs. Change one unit at a time and check that the answer makes sense."
+          "text": "This stop lists the unit and symbol for each quantity you meet in GCSE physics. Equations only work when every value is in these units."
+        },
+        {
+          "type": "table",
+          "columns": ["Quantity", "Unit", "Symbol"],
+          "rows": [
+            ["Mass", "kilogram", "kg"],
+            ["Length, distance", "metre", "m"],
+            ["Time", "second", "s"],
+            ["Speed, velocity", "metre per second", "m/s"],
+            ["Acceleration", "metre per second squared", "m/s²"],
+            ["Force, weight", "newton", "N"],
+            ["Gravitational field strength", "newton per kilogram", "N/kg"],
+            ["Momentum", "kilogram metre per second", "kg m/s"],
+            ["Moment of a force", "newton metre", "N m"],
+            ["Energy, work done", "joule", "J"],
+            ["Power", "watt", "W"],
+            ["Current", "ampere", "A"],
+            ["Charge", "coulomb", "C"],
+            ["Potential difference", "volt", "V"],
+            ["Resistance", "ohm", "Ω"],
+            ["Frequency", "hertz", "Hz"],
+            ["Area, volume", "metre squared, metre cubed", "m², m³"],
+            ["Density", "kilogram per metre cubed", "kg/m³"],
+            ["Pressure", "pascal", "Pa"],
+            ["Temperature", "degree Celsius, kelvin", "°C, K"],
+            ["Specific heat capacity", "joule per kilogram degree Celsius", "J/kg °C"],
+            ["Activity of a radioactive source", "becquerel", "Bq"],
+            ["Magnetic flux density", "tesla", "T"],
+            ["Angle", "degree", "°"]
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⚖️", "lead": "The kilogram", "text": "is the SI unit of mass, even though it has a prefix. Grams must be changed to kg." },
+            { "emoji": "⏱️", "lead": "Minutes and hours", "text": "are not SI units. Change them to **seconds** first." },
+            { "emoji": "📐", "lead": "Centimetres", "text": "are not SI units either. Change them to **metres** first." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort ten units into SI units, ready for an equation, and units that must be converted first.",
+            "prompt": "Which units can go straight into an equation?",
+            "groups": ["SI unit: use it as it is", "Convert it first"],
+            "items": [
+              { "text": "kilogram", "group": 0 },
+              { "text": "gram", "group": 1 },
+              { "text": "second", "group": 0 },
+              { "text": "hour", "group": 1 },
+              { "text": "metre", "group": 0 },
+              { "text": "centimetre", "group": 1 },
+              { "text": "joule", "group": 0 },
+              { "text": "kilojoule", "group": 1 },
+              { "text": "pascal", "group": 0 },
+              { "text": "minute", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "What is the unit of pressure?",
+          "options": ["Pascal (Pa)", "Newton (N)", "Joule (J)"],
+          "answer": 0,
+          "right": "Right. Pressure is in pascals. The newton is the unit of force.",
+          "wrong": "Not quite. Look down the table for pressure."
+        }
+      ]
+    },
+    {
+      "heading": "Prefixes",
+      "stop": { "emoji": "🔟", "word": "Powers of ten" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the seven prefixes, from giga down to nano. Each one is a power of ten."
+        },
+        {
+          "type": "table",
+          "columns": ["Prefix", "Symbol", "Multiply by"],
+          "rows": [
+            ["giga", "G", "1 000 000 000 = 10⁹"],
+            ["mega", "M", "1 000 000 = 10⁶"],
+            ["kilo", "k", "1000 = 10³"],
+            ["centi", "c", "0.01 = 10⁻²"],
+            ["milli", "m", "0.001 = 10⁻³"],
+            ["micro", "μ", "0.000 001 = 10⁻⁶"],
+            ["nano", "n", "0.000 000 001 = 10⁻⁹"]
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⬆️", "lead": "To remove a big prefix", "text": "(G, M, k), **multiply**. The number gets bigger." },
+            { "emoji": "⬇️", "lead": "To remove a small prefix", "text": "(c, m, μ, n), **divide**, or multiply by its negative power. The number gets smaller." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "4.7 kΩ = 4.7 × 1000 = **4700 Ω**",
+            "350 mA = 350 ÷ 1000 = **0.35 A**",
+            "620 nm = 620 × 10⁻⁹ m = **6.2 × 10⁻⁷ m**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "M and m mean the same", "right": "M is mega (a million). m is milli (a thousandth)" },
+            { "wrong": "To change mA to A, multiply by 1000", "right": "An amp is bigger than a milliamp, so there are fewer of them: divide by 1000" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A power station gives out 0.8 MW. How many watts is that?",
+          "options": ["800 000 W", "800 W", "0.0008 W"],
+          "answer": 0,
+          "right": "Yes. Mega is a million, so 0.8 × 1 000 000 = 800 000 W.",
+          "wrong": "Not quite. Mega is a big prefix. Should the number get bigger or smaller?"
+        }
+      ]
+    },
+    {
+      "heading": "Converting units",
+      "stop": { "emoji": "🔁", "word": "Change the unit" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers changing a value into the unit an equation needs, including time and speed."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Write the link.",
-              "text": "For example 1 km = 1000 m, 1 min = 60 s, or 1 h = 60 × 60 s = 3600 s."
-            },
-            {
-              "lead": "Convert the top unit.",
-              "text": "To change km to m, multiply by 1000. To change m to km, divide by 1000."
-            },
-            {
-              "lead": "Convert the bottom unit.",
-              "text": "To change hours to seconds, multiply by 3600. To change seconds to hours, divide by 3600."
-            },
-            {
-              "lead": "Check.",
-              "text": "A smaller unit gives a bigger number. A larger unit gives a smaller number."
-            }
+            { "lead": "Write the link.", "text": "For example 1 kg = 1000 g, 1 m = 100 cm, 1 min = 60 s, 1 h = 3600 s." },
+            { "lead": "Multiply or divide.", "text": "Going to a smaller unit, multiply. Going to a bigger unit, divide." },
+            { "lead": "Check.", "text": "A smaller unit needs a bigger number.", "why": "This catches a multiply that should have been a divide." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "250 g = 250 ÷ 1000 = **0.25 kg**",
+            "1.5 h = 1.5 × 3600 = **5400 s**",
+            "40 min = 40 × 60 = **2400 s**"
           ]
         },
         {
@@ -93,54 +199,62 @@
           "text": "Speed in km/h and m/s"
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Changing a speed from kilometres per hour to metres per second: multiply by 1000 to get metres per hour, then divide by 3600 to get metres per second.",
+            "stops": [
+              { "emoji": "🚗", "label": "km/h", "word": "Start here" },
+              { "emoji": "✖️", "label": "× 1000", "word": "km to m" },
+              { "emoji": "➗", "label": "÷ 3600", "word": "Hours to seconds" },
+              { "emoji": "🏁", "label": "m/s", "word": "Ready to use" }
+            ]
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            "km/h to m/s: multiply by 1000, then divide by 3600. This is the same as dividing by 3.6.",
-            "m/s to km/h: multiply by 3600, then divide by 1000. This is the same as multiplying by 3.6."
+            "A cyclist rides at 54 km/h.",
+            "54 × 1000 = 54 000 m in one hour",
+            "54 000 ÷ 3600 = **15 m/s**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "To go back from m/s to km/h, do the opposite: multiply by 3600, then divide by 1000. That is the same as multiplying by 3.6."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Convert a speed from kilometres per hour to metres per second.",
-            "question": "A car travels at {v} km/h. Calculate its speed in m/s.",
-            "variables": [
-              {
-                "id": "v",
-                "min": 18,
-                "max": 144,
-                "step": 18
-              }
-            ],
-            "answer": {
-              "formula": "v * 1000 / 3600",
-              "unit": "m/s",
-              "decimals": 0
-            },
+            "alt": "Convert a speed from metres per second to kilometres per hour.",
+            "question": "A runner sprints at {v} m/s. Calculate this speed in km/h.",
+            "variables": [{ "id": "v", "min": 5, "max": 11, "step": 0.5 }],
+            "answer": { "formula": "v * 3600 / 1000", "unit": "km/h", "decimals": 1 },
             "working": [
-              "1 km = 1000 m and 1 h = 3600 s.",
-              "speed = {v} × 1000 ÷ 3600",
-              "speed = {answer} m/s"
+              "In one hour the runner covers {v} × 3600 m.",
+              "Divide by 1000 to change metres to kilometres.",
+              "speed = {v} × 3600 ÷ 1000 = {answer} km/h"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Write down the unit link first, such as 1 km = 1000 m.",
-            "To convert hours to seconds, multiply by 60 × 60 = 3600.",
-            "Converting km/h to m/s means dividing by 3.6."
-          ]
+          "type": "quick-check",
+          "q": "A lesson lasts 50 minutes. How many seconds is that?",
+          "options": ["3000 s", "500 s", "0.83 s"],
+          "answer": 0,
+          "right": "Right. 50 × 60 = 3000 s.",
+          "wrong": "Not quite. A second is smaller than a minute, so you need more of them."
         }
       ]
     },
     {
       "heading": "Significant figures and standard form",
+      "stop": { "emoji": "🔢", "word": "Round it neatly" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Calculators give long answers. Round them sensibly and write very large or very small numbers in standard form."
+          "text": "This stop covers rounding a calculator answer, and writing very large or very small numbers in standard form."
         },
         {
           "type": "subheading",
@@ -149,15 +263,19 @@
         {
           "type": "list",
           "items": [
-            "The first significant figure is the first digit that is not zero.",
-            "Count along from there. 0.00540 has three significant figures.",
-            "To round, look at the next digit. If it is 5 or more, round up.",
-            "Give an answer to the same number of significant figures as the data, or one more."
+            "The first **significant figure** is the first digit that is not zero.",
+            "Zeros in front never count: 0.0305 has three significant figures.",
+            "To round, look at the next digit. 5 or more rounds up.",
+            "Give your answer to the same number of significant figures as the data in the question."
           ]
         },
         {
-          "type": "paragraph",
-          "text": "For example, 5.555 m/s is 5.6 m/s to 2 significant figures."
+          "type": "worked",
+          "items": [
+            "A trolley travels 9.0 m in 7.0 s. The data have 2 significant figures.",
+            "speed = 9.0 ÷ 7.0 = 1.2857… m/s",
+            "The third figure is 8, so round up: **1.3 m/s**"
+          ]
         },
         {
           "type": "subheading",
@@ -168,50 +286,77 @@
           "label": "Standard form",
           "formula": "A × 10ⁿ",
           "arrows": [
-            {
-              "point": "A",
-              "label": "At least 1 and less than 10"
-            },
-            {
-              "point": "ⁿ",
-              "label": "Whole number: negative for numbers below 1"
-            }
+            { "point": "A", "label": "At least 1, less than 10" },
+            { "point": "ⁿ", "label": "Whole number: negative below 1" }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "150 000 000 km = 1.5 × 10⁸ km. Move the decimal point 8 places left.",
-            "0.000 009 s = 9 × 10⁻⁶ s. Move the decimal point 6 places right.",
-            "2.45 × 10⁹ Hz = 2 450 000 000 Hz. A positive power makes the number bigger."
+            { "emoji": "🌍", "lead": "Big:", "text": "3 800 000 m = 3.8 × 10⁶ m. The point moves 6 places left." },
+            { "emoji": "🔬", "lead": "Small:", "text": "0.000 045 m = 4.5 × 10⁻⁵ m. The point moves 5 places right." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Count significant figures from the first non-zero digit.",
-            "In standard form, A is between 1 and 10.",
-            "A negative power of ten means the number is smaller than 1."
+            "Multiply (4.0 × 10³) by (2.5 × 10⁻²).",
+            "Multiply the numbers: 4.0 × 2.5 = 10",
+            "Add the powers: 3 + (−2) = 1, so 10 × 10¹ = **100**"
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Counting the zeros at the front of 0.0072 as significant", "right": "Start counting at the 7: it has two significant figures" },
+            { "wrong": "Writing 45 × 10⁴ as standard form", "right": "The first number must be from 1 to 10: 4.5 × 10⁵" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "When a question asks for a number of significant figures, the last mark is for the rounding. An unrounded calculator answer loses that mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which is 0.000 62 written in standard form?",
+          "options": ["6.2 × 10⁻⁴", "6.2 × 10⁴", "62 × 10⁻⁵"],
+          "answer": 0,
+          "right": "Yes. The point moves 4 places right, so the power is −4.",
+          "wrong": "Not quite. A number smaller than 1 has a negative power, and A must be from 1 to 10."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Convert 2 kW into watts and 1.5 mW into watts.",
-      "a": "2 kW = 2000 W. 1.5 mW = 0.0015 W.",
-      "marks": 2
+      "q": "State the SI unit of energy and the SI unit of power.",
+      "a": "Energy: joule (J). Power: watt (W).",
+      "marks": 2,
+      "points": ["Energy: **joule (J)**", "Power: **watt (W)**"]
     },
     {
-      "q": "A car travels at 72 km/h. Calculate its speed in m/s.",
-      "a": "72 × 1000 ÷ 3600 = 20 m/s.",
-      "marks": 2
+      "q": "Convert 0.65 MW into watts and 480 mV into volts.",
+      "a": "0.65 × 1 000 000 = 650 000 W. 480 ÷ 1000 = 0.48 V.",
+      "marks": 2,
+      "points": ["**650 000 W**", "**0.48 V**"]
     },
     {
-      "q": "Write 0.000 009 s in standard form and 5.555 m/s to 2 significant figures.",
-      "a": "9 × 10⁻⁶ s. 5.6 m/s.",
-      "marks": 2
+      "q": "A train travels at 162 km/h. Calculate its speed in m/s.",
+      "a": "162 × 1000 = 162 000 m in one hour. 162 000 ÷ 3600 = 45 m/s.",
+      "marks": 2,
+      "points": ["162 × 1000 ÷ 3600", "**45 m/s**"]
+    },
+    {
+      "q": "Write 0.000 38 m in standard form. Then round 6482 J to 2 significant figures.",
+      "a": "3.8 × 10⁻⁴ m. 6500 J.",
+      "marks": 2,
+      "points": ["**3.8 × 10⁻⁴ m**", "**6500 J**"]
+    },
+    {
+      "q": "A runner covers 3.0 km in 12 minutes. Calculate the mean speed in m/s, to 2 significant figures.",
+      "a": "3.0 km = 3000 m and 12 min = 720 s. speed = 3000 ÷ 720 = 4.2 m/s to 2 significant figures.",
+      "marks": 3,
+      "points": ["3000 m and 720 s", "speed = 3000 ÷ 720", "**4.2 m/s**"]
     }
   ],
   "boards": {
@@ -220,181 +365,116 @@
       "worked_example": {
         "exemplar_id": "fb4fd50d-de53-4bdc-88b4-152e9b65fc1d",
         "source": "AQA jun 2023, Paper 2 (F), Q05.4",
-        "question": "Microwaves from a mobile phone take 0.000 009 s to reach a mobile phone mast.\nspeed of microwaves = 300 000 000 m/s\n\nCalculate the distance between the mobile phone and the mobile phone mast.\nUse the equation: distance = speed × time",
+        "question": "Microwaves from a mobile phone take 0.000 009 s to reach a mobile phone mast.\n\nspeed of microwaves = 300 000 000 m/s\n\n**Calculate the distance between the mobile phone and the mobile phone mast.**\n\nUse the equation:\n\ndistance = speed × time",
         "marks": 2,
-        "answer_points": ["s = 300 000 000 × 0.000009", "s = 2700 (m)"],
-        "tip": "One mark for the correct substitution and one mark for the answer, 2700 m."
+        "think": [
+          "Both values are already in SI units: m/s and s.",
+          "Put them into the equation. In standard form that is 3 × 10⁸ × 9 × 10⁻⁶.",
+          "3 × 9 = 27, and 8 + (−6) = 2, so 27 × 10² m."
+        ],
+        "answer_points": [
+          "distance = 300 000 000 × 0.000 009",
+          "distance = **2700 m**"
+        ],
+        "tip": "One mark is for putting the numbers into the equation, so write that line even when the calculator does the rest."
       }
     },
     "edexcel": {
       "spec_codes": ["EDEX 1.1", "EDEX 1.2", "EDEX 1.3", "EDEX 1.4"],
       "worked_example": {
-        "exemplar_id": "61734656-80f0-48af-bf80-2593f7909e7b",
-        "source": "EDEXCEL jun 2022, Paper 1 (H), Q3(a)(ii)",
-        "question": "A speed limit sign from a European motorway shows speeds in km/h (kilometres per hour).\nThe sign shows a speed of 130 km/h.\n\nShow that a speed of 31 m/s is less than a speed of 130 km/h.",
-        "marks": 2,
-        "answer_points": [
-          "Convert either the distance or the time: 31 m = 31/1000 km = 0.031 km, or 1 s = 1/3600 h",
-          "Or convert 130 km = 130 × 1000 m = 130 000 m, or 1 h = 60 × 60 s = 3600 s",
-          "Evaluate: 31 m/s = 110 km/h, or 130 km/h = 36(.1) m/s",
-          "Compare in one unit: 110 km/h is less than 130 km/h"
+        "exemplar_id": "b6fb926a-2cbf-4f93-849d-01091aab6bad",
+        "source": "EDEXCEL jun 2024, Paper 2 (H), Q4(b)",
+        "question": "An ice skater stands on one skate.\n\npressure of skate on ice = 4.8 × 10⁷ Pa\n\narea of blade in contact with ice = 1.2 × 10⁻⁵ m²\n\n**Calculate the force the skate exerts on the ice.**\n\nUse the equation\n\nforce = pressure × area\n\nGive your answer to 2 significant figures.",
+        "marks": 3,
+        "think": [
+          "Put the values into the equation as they are: both are in SI units.",
+          "Multiply the numbers: 4.8 × 1.2 = 5.76. Add the powers: 7 + (−5) = 2.",
+          "So 5.76 × 10² N. Then round to 2 significant figures."
         ],
-        "tip": "One mark for converting a unit and one mark for the evaluation. A correct answer without working still scores full marks."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Each physical quantity has one SI unit. Learn the unit and its symbol for the quantities used across the course."
-            },
-            {
-              "type": "table",
-              "columns": ["Quantity", "SI unit", "Symbol"],
-              "rows": [
-                ["Mass", "kilogram", "kg"],
-                ["Length, distance", "metre", "m"],
-                ["Time", "second", "s"],
-                ["Current", "ampere", "A"],
-                ["Temperature", "kelvin", "K"],
-                ["Amount of substance", "mole", "mol"],
-                ["Force, weight", "newton", "N"],
-                ["Energy, work done", "joule", "J"],
-                ["Power", "watt", "W"],
-                ["Frequency", "hertz", "Hz"],
-                ["Charge", "coulomb", "C"],
-                ["Potential difference", "volt", "V"],
-                ["Resistance", "ohm", "Ω"],
-                ["Magnetic flux density", "tesla", "T"],
-                ["Pressure", "pascal", "Pa"],
-                ["Speed, velocity", "metre per second", "m/s"],
-                ["Acceleration", "metre per second squared", "m/s²"],
-                ["Density", "kilogram per cubic metre", "kg/m³"],
-                ["Momentum", "kilogram metre per second", "kg m/s"],
-                ["Gravitational field strength", "newton per kilogram", "N/kg"]
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "force = 4.8 × 10⁷ × 1.2 × 10⁻⁵",
+          "force = 576 N",
+          "To 2 significant figures: **580 N**"
+        ],
+        "tip": "Each step earns its own mark: 576 N scores two, and rounding it to 580 N earns the third."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR P2.1c", "OCR P8.1c"],
+      "worked_example": {
+        "exemplar_id": "c6d341d8-b946-4a91-98be-2de00eaecf2d",
+        "source": "OCR jun 2019, Paper 2, Q17(c)(i)",
+        "question": "The mass of a ball is 60 grams.\n\n**Calculate the mass of the ball in kg.**",
+        "marks": 1,
+        "think": [
+          "1 kg = 1000 g.",
+          "A kilogram is the bigger unit, so the number gets smaller: divide."
+        ],
+        "answer_points": ["mass = 60 ÷ 1000 = **0.06 kg**"]
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Other units and rates",
+          "stop": { "emoji": "🗺️", "word": "Use the factor" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Some questions give a non-SI unit, such as the mile, with a conversion factor. Use proportional reasoning to change it into SI units."
+              "text": "Your course also asks you to change a non-SI unit into an SI unit, using a factor the question gives you. It is proportional reasoning: scale the factor up or down."
             },
             {
               "type": "steps",
               "items": [
-                {
-                  "lead": "Write the link.",
-                  "text": "Use the factor in the question, such as 1 mile = 1609 m."
-                },
-                {
-                  "lead": "Scale it.",
-                  "text": "Multiply by the number of units. 4 leagues, with 1 league = 4800 m, is 4 × 4800 = 19 200 m."
-                },
-                {
-                  "lead": "Convert the time.",
-                  "text": "For a speed per hour, divide by 3600. 70 mph = 70 × 1609 ÷ 3600 = 31 m/s."
-                },
-                {
-                  "lead": "Go back the other way.",
-                  "text": "Divide by the factor. 5000 m = 5000 ÷ 1609 = 3.1 miles."
-                }
+                { "lead": "Read the factor.", "text": "For example, 1 foot = 0.30 m." },
+                { "lead": "Into SI, multiply.", "text": "40 feet = 40 × 0.30 = 12 m." },
+                { "lead": "Out of SI, divide.", "text": "4.5 m = 4.5 ÷ 0.30 = 15 feet." }
               ]
             },
             {
-              "type": "list",
+              "type": "definitions",
               "items": [
-                "A **rate** is a quantity per unit time, such as speed in m/s or power in J/s.",
-                "A **ratio** compares two quantities in the same unit. An aeroplane at 150 m/s and a person at 1.5 m/s give 150 : 1.5 = 100 : 1."
+                { "term": "Rate", "meaning": "How much of something happens each second, such as speed in m/s or power in J/s." }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A tap fills a 12 litre bucket in 2.0 minutes. 1 litre = 0.001 m³.",
+                "volume = 12 × 0.001 = 0.012 m³, and time = 2.0 × 60 = 120 s",
+                "rate = 0.012 ÷ 120 = **0.0001 m³/s**, or 1 × 10⁻⁴ m³/s"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "1 pound (lb) is 0.45 kg. What is the mass of a 20 lb bag in kg?",
+              "options": ["9.0 kg", "44 kg", "0.45 kg"],
+              "answer": 0,
+              "right": "Yes. Into SI, multiply: 20 × 0.45 = 9.0 kg.",
+              "wrong": "Not quite. One pound is less than a kilogram, so the number of kilograms is smaller."
             }
           ]
         }
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": [
-        "IGCSE 1.1",
-        "IGCSE 1.2P",
-        "IGCSE 2.1",
-        "IGCSE 3.1",
-        "IGCSE 4.1",
-        "IGCSE 5.1",
-        "IGCSE 5.2P",
-        "IGCSE 6.1",
-        "IGCSE 7.1",
-        "IGCSE 8.1"
-      ],
+      "spec_codes": ["IGCSE 1.1", "IGCSE 1.2P", "IGCSE 2.1", "IGCSE 3.1", "IGCSE 4.1", "IGCSE 5.1", "IGCSE 5.2P", "IGCSE 6.1", "IGCSE 7.1", "IGCSE 8.1"],
       "worked_example": {
         "exemplar_id": "9616b40a-d89c-4c22-a559-6b7fd8a8ec1f",
         "source": "EDEXCEL jun 2019, Paper 1 (P), Q6(b)(i)",
-        "question": "A student records the current through a lamp.\nState the unit for current.",
+        "question": "A student sets a lamp to different voltages. For each one she records the current and the colour of the lamp.\n\n**State the unit for current.**",
         "marks": 1,
-        "answer_points": ["ampere, amp or A"],
-        "tip": "The symbol I is the quantity, not the unit, so it does not score."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Learn the unit and symbol for each quantity below. They are used across the whole course."
-            },
-            {
-              "type": "table",
-              "columns": ["Quantity", "Unit", "Symbol"],
-              "rows": [
-                ["Mass", "kilogram", "kg"],
-                ["Length, distance", "metre", "m"],
-                ["Time", "second", "s"],
-                ["Force, weight", "newton", "N"],
-                ["Speed, wave speed", "metre per second", "m/s"],
-                ["Acceleration", "metre per second squared", "m/s²"],
-                ["Gravitational field strength", "newton per kilogram", "N/kg"],
-                ["Energy", "joule", "J"],
-                ["Power", "watt", "W"],
-                ["Current", "ampere", "A"],
-                ["Charge", "coulomb", "C"],
-                ["Potential difference", "volt", "V"],
-                ["Resistance", "ohm", "Ω"],
-                ["Frequency", "hertz", "Hz"],
-                ["Angle", "degree", "°"],
-                ["Temperature", "degree Celsius, kelvin", "°C, K"],
-                ["Density", "kilogram per metre cubed", "kg/m³"],
-                ["Pressure", "pascal", "Pa"],
-                ["Area, volume", "metre squared, metre cubed", "m², m³"],
-                ["Specific heat capacity", "joule per kilogram degree Celsius", "J/kg °C"],
-                ["Moment", "newton metre", "N m"],
-                ["Momentum", "kilogram metre per second", "kg m/s"],
-                ["Activity of a radioactive source", "becquerel", "Bq"]
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Time can also be given in minutes (min) and hours (h). Convert to seconds before using an equation: 1 min = 60 s and 1 h = 3600 s.",
-                "Length can be given in centimetres (cm). Divide by 100 to change cm to m."
-              ]
-            }
-          ]
-        }
-      ]
+        "think": [
+          "Current is the quantity. The question wants what it is measured in.",
+          "Find current in your table of units."
+        ],
+        "answer_points": ["**ampere**: amp or A. The milliamp (mA) is accepted too."],
+        "tip": "The symbol I stands for current itself, not its unit, so it scores nothing."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "a16d633b-ff1f-4610-a028-fabd1da9d5eb",
       "dca07e0a-c8e6-47fe-bf45-bbfb044c6bc3",
@@ -415,10 +495,9 @@
     ],
     "exemplar_ids": [
       "fb4fd50d-de53-4bdc-88b4-152e9b65fc1d",
-      "61734656-80f0-48af-bf80-2593f7909e7b",
+      "b6fb926a-2cbf-4f93-849d-01091aab6bad",
+      "c6d341d8-b946-4a91-98be-2de00eaecf2d",
       "9616b40a-d89c-4c22-a559-6b7fd8a8ec1f"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27"
+    ]
   }
 }

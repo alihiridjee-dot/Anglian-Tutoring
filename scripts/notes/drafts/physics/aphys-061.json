@@ -3,145 +3,233 @@
   "concept_id": "aphys-061",
   "subject": "physics",
   "title": "Mass-spring systems, pendulums and energy in SHM",
-  "key_idea": "A mass on a spring and a simple pendulum (for small angles) both oscillate with SHM, and their periods depend on only a few quantities. During SHM energy swaps between kinetic and potential, and the total stays constant if there is no damping.",
+  "key_idea": "In SHM energy swaps between kinetic and potential twice each cycle. With no damping the total stays fixed at E = ½mω²A². Damping does work against the motion, so energy leaves and the amplitude falls.",
   "sections": [
     {
-      "heading": "Mass on a spring",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A mass on a spring is pulled down and released. The spring force is proportional to the extension, so the motion is SHM."
+          "text": "An oscillator keeps swapping energy between motion and storage. Follow where the energy is, and you can find speeds, amplitudes and how damping slows things down."
         },
         {
-          "type": "equation",
-          "label": "Period of a mass-spring system",
-          "formula": "T = 2π√(m / k)",
-          "arrows": [
+          "type": "analogy",
+          "text": "Picture a skateboarder rolling in a half-pipe with no friction. They stop for an instant at each top edge, and are fastest at the bottom. They always rise to the same height.",
+          "map": [
             {
-              "point": "T",
-              "label": "Period (s)"
+              "emoji": "🛹",
+              "lead": "The skateboarder",
+              "text": "is the oscillating mass."
             },
             {
-              "point": "m",
-              "label": "Mass (kg)"
+              "emoji": "⛰️",
+              "lead": "Stopped at the top edge",
+              "text": "is all **potential energy**: the end of the swing."
             },
             {
-              "point": "k",
-              "label": "Spring constant (N/m)"
+              "emoji": "💨",
+              "lead": "Fastest at the bottom",
+              "text": "is all **kinetic energy**: the equilibrium position."
+            },
+            {
+              "emoji": "🧱",
+              "lead": "Rough wheels",
+              "text": "are **damping**: each pass reaches a little less high."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
           "items": [
-            "A larger mass gives a longer period, because it accelerates more slowly.",
-            "A stiffer spring (larger k) gives a shorter period.",
-            "The period does not depend on the amplitude.",
-            "The same period applies for a vertical or horizontal spring, as long as the spring stays in tension (or compression)."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "This comes from F = −kx and F = ma, which give a = −(k/m)x. Comparing with a = −ω²x gives ω² = k/m, and T = 2π/ω."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "T = 2π√(m / k) for a mass on a spring.",
-            "T increases with mass and decreases with stiffness.",
-            "T does not depend on amplitude."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "The simple pendulum",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A simple pendulum is a small mass on a light string. For small angles (under about 10°) the motion is close to SHM."
-        },
-        {
-          "type": "equation",
-          "label": "Period of a simple pendulum",
-          "formula": "T = 2π√(l / g)",
-          "arrows": [
             {
-              "point": "T",
-              "label": "Period (s)"
+              "term": "Kinetic energy, Eₖ",
+              "meaning": "Energy of motion, ½mv²."
             },
             {
-              "point": "l",
-              "label": "Length, pivot to centre of mass (m)"
+              "term": "Potential energy, Eₚ",
+              "meaning": "Energy stored by position: elastic in a stretched spring, gravitational in a raised mass."
             },
             {
-              "point": "g",
-              "label": "Gravitational field strength (N/kg)"
+              "term": "Total energy, E",
+              "meaning": "Eₖ + Eₚ at any instant."
+            },
+            {
+              "term": "Amplitude, A",
+              "meaning": "The maximum displacement from equilibrium. Some books write it x₀."
+            },
+            {
+              "term": "Angular frequency, ω",
+              "meaning": "2πf, in rad s⁻¹. It is fixed by the oscillator."
+            },
+            {
+              "term": "Damping",
+              "meaning": "Resistive forces that take energy from an oscillator, so its amplitude falls."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "A longer pendulum has a longer period.",
-            "The period does not depend on the mass.",
-            "The period does not depend on the amplitude, for small angles.",
-            "T² is proportional to l, so a graph of T² against l is a straight line through the origin with gradient 4π² / g."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Other oscillators can also be SHM, such as liquid in a U-tube. The information you need is given in the question."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "T = 2π√(l / g) for small angles.",
-            "T depends on length and g, not on mass or amplitude.",
-            "A T² against l graph has gradient 4π² / g."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Energy in SHM",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "As an object oscillates, energy changes between kinetic and potential forms."
-        },
-        {
-          "type": "list",
-          "items": [
-            "At the ends of the motion the object is momentarily at rest. All the energy is potential.",
-            "At the equilibrium position the speed is greatest. All the energy is kinetic.",
-            "In between, energy is shared, and the total is constant when there is no damping.",
-            "The kinetic and potential energies each go through two cycles for every one cycle of the displacement."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Kinetic energy at displacement x",
-          "formula": "Eₖ = ½mω²(A² − x²)",
-          "arrows": [
-            {
-              "point": "Eₖ",
-              "label": "Kinetic energy (J)"
-            },
-            {
-              "point": "m",
-              "label": "Mass (kg)"
-            },
-            {
-              "point": "A",
-              "label": "Amplitude (m)"
-            },
-            {
-              "point": "x",
-              "label": "Displacement (m)"
-            }
+          "type": "quick-check",
+          "q": "An oscillator has no damping. What happens to its total energy over many cycles?",
+          "options": [
+            "It stays the same",
+            "It slowly falls",
+            "It slowly rises"
           ],
-          "where": ["ω = angular frequency (rad/s)"]
+          "answer": 0,
+          "right": "Right. Energy only swaps between stores; none leaves.",
+          "wrong": "Not quite. Without damping, is anything taking energy away?"
+        }
+      ]
+    },
+    {
+      "heading": "Where the energy goes",
+      "stop": {
+        "emoji": "🔄",
+        "word": "Swap and swap back"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop follows the energy through one swing, in words."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Energy through half an oscillation: at one end all potential, moving in potential turns to kinetic, at the centre all kinetic, moving out kinetic turns back to potential, at the other end all potential again.",
+            "stops": [
+              {
+                "emoji": "🛑",
+                "label": "One end",
+                "word": "All potential"
+              },
+              {
+                "emoji": "⬇️",
+                "label": "Moving in",
+                "word": "Eₚ to Eₖ"
+              },
+              {
+                "emoji": "💨",
+                "label": "Centre",
+                "word": "All kinetic"
+              },
+              {
+                "emoji": "⬆️",
+                "label": "Moving out",
+                "word": "Eₖ to Eₚ"
+              },
+              {
+                "emoji": "🔚",
+                "label": "Other end",
+                "word": "All potential"
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🛑",
+              "lead": "At each end",
+              "text": "the mass stops for an instant. Eₖ = 0 and Eₚ is at its **maximum**."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "At the equilibrium position",
+              "text": "the speed is greatest. Eₖ is at its **maximum** and Eₚ is at its minimum."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "In between",
+              "text": "the energy is shared. Eₖ + Eₚ stays **constant** if there is no damping."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Twice per cycle",
+              "text": "the mass passes the centre, so Eₖ peaks twice in each oscillation."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "To describe the swap in words, mark schemes credit three ideas: the total stays constant, Eₖ is zero (Eₚ greatest) at maximum displacement, and Eₖ is greatest at zero displacement."
+        },
+        {
+          "type": "quick-check",
+          "q": "How many times does the kinetic energy reach its maximum in one full oscillation?",
+          "options": [
+            "Once",
+            "Twice",
+            "Four times"
+          ],
+          "answer": 1,
+          "right": "Right. The mass passes through the centre twice per cycle, once each way.",
+          "wrong": "Not quite. Count how often the mass crosses the centre in one cycle."
+        }
+      ]
+    },
+    {
+      "heading": "Energy equations",
+      "stop": {
+        "emoji": "🧮",
+        "word": "Half m omega squared"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop turns the swap into numbers. It starts from the speed equation of SHM."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🏃",
+              "lead": "Speed at displacement x:",
+              "text": "v = ±ω√(A² − x²), from the SHM note."
+            },
+            {
+              "emoji": "🔢",
+              "lead": "Put it in ½mv²:",
+              "text": "Eₖ = ½mω²(A² − x²)."
+            },
+            {
+              "emoji": "🔝",
+              "lead": "At the centre,",
+              "text": "x = 0, so Eₖ is greatest: ½mω²A². That is the total energy."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Total energy of an oscillator",
+          "formula": "E = ½mω²A²",
+          "arrows": [
+            {
+              "point": "E",
+              "label": "Total energy (J)"
+            },
+            {
+              "point": "m",
+              "label": "Mass (kg)"
+            },
+            {
+              "point": "ω²",
+              "label": "Angular frequency squared (rad² s⁻²)"
+            },
+            {
+              "point": "A²",
+              "label": "Amplitude squared (m²)"
+            }
+          ]
         },
         {
           "type": "equation",
@@ -151,313 +239,1025 @@
             {
               "point": "Eₚ",
               "label": "Potential energy (J)"
+            },
+            {
+              "point": "x",
+              "label": "Displacement (m)"
             }
           ]
         },
         {
           "type": "equation",
-          "label": "Total energy",
-          "formula": "E = ½mω²A²",
-          "arrows": [
+          "label": "Kinetic energy at displacement x",
+          "formula": "Eₖ = ½mω²(A² − x²)"
+        },
+        {
+          "type": "rows",
+          "items": [
             {
-              "point": "E",
-              "label": "Total energy (J)"
+              "emoji": "📐",
+              "lead": "E ∝ A²:",
+              "text": "double the amplitude and the total energy is four times bigger."
             },
             {
-              "point": "A",
-              "label": "Amplitude, x₀ in some courses (m)"
+              "emoji": "🎵",
+              "lead": "E ∝ ω²:",
+              "text": "a faster oscillator with the same mass and amplitude holds more energy."
+            },
+            {
+              "emoji": "➕",
+              "lead": "Eₖ + Eₚ",
+              "text": "= ½mω²A² at every x, so you can find one from the other."
             }
           ]
         },
         {
+          "type": "worked",
+          "items": [
+            "An oscillator has mass **0.50 kg**, ω = **8.0 rad s⁻¹** and amplitude **0.040 m**. Find its total energy, and its kinetic energy at x = 0.020 m.",
+            "E = 0.5 × 0.50 × 8.0² × 0.040² = 0.0256 J",
+            "Eₚ = 0.5 × 0.50 × 8.0² × 0.020² = 0.0064 J",
+            "Eₖ = E − Eₚ = 0.0256 − 0.0064 = **0.0192 J**",
+            "Check: vₘₐₓ = ωA = 8.0 × 0.040 = 0.32 m s⁻¹, and 0.5 × 0.50 × 0.32² = 0.0256 J"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the total energy of an oscillator from its mass, angular frequency and amplitude.",
+            "question": "An oscillator of mass {m} kg moves with SHM. Its angular frequency is {w} rad s⁻¹ and its amplitude is {A} cm. Calculate its total energy in mJ.",
+            "variables": [
+              {
+                "id": "m",
+                "min": 0.2,
+                "max": 1.0,
+                "step": 0.05
+              },
+              {
+                "id": "w",
+                "min": 4,
+                "max": 12,
+                "step": 1
+              },
+              {
+                "id": "A",
+                "min": 2.0,
+                "max": 8.0,
+                "step": 0.5
+              }
+            ],
+            "answer": {
+              "formula": "0.05 * m * w * w * A * A",
+              "unit": "mJ",
+              "decimals": 2,
+              "tolerance_percent": 2
+            },
+            "working": [
+              "E = ½mω²A², with A in metres",
+              "E = 0.5 × {m} × {w}² × ({A} ÷ 100)² J",
+              "E = {answer} mJ"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Using the distance from one end to the other as A",
+              "right": "A is half of it: centre to one end"
+            },
+            {
+              "wrong": "Leaving A in cm or mm",
+              "right": "Change it to metres before squaring"
+            },
+            {
+              "wrong": "Putting f where ω goes",
+              "right": "Use ω = 2πf first"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An oscillator's ω is tripled. Its mass and amplitude stay the same. What happens to its total energy?",
+          "options": [
+            "It triples",
+            "It is 9 times bigger",
+            "It stays the same"
+          ],
+          "answer": 1,
+          "right": "Right. E depends on ω², and 3² = 9.",
+          "wrong": "Not quite. Look at the power on ω in E = ½mω²A²."
+        }
+      ]
+    },
+    {
+      "heading": "Energy against displacement",
+      "stop": {
+        "emoji": "📈",
+        "word": "Bowl and hill"
+      },
+      "blocks": [
+        {
           "type": "paragraph",
-          "text": "The total is the maximum kinetic energy, ½m(ωA)², which is ½mv² at the maximum speed. Doubling the amplitude quadruples the total energy."
+          "text": "This stop draws the three energies against displacement. Exam questions ask you to sketch and read this graph."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "line-graph",
-            "alt": "Energy against displacement for SHM. Potential energy is a U-shaped curve, kinetic energy is an inverted U, and the total energy is a flat line equal to the peak of each.",
+            "alt": "Energy against displacement for an undamped oscillator. Potential energy is a U-shaped parabola, zero at the centre and equal to the total at both ends. Kinetic energy is an upside-down parabola, greatest at the centre and zero at both ends. The total energy is a flat line. The two curves cross at about 0.71 of the amplitude on each side.",
             "x": {
-              "label": "Displacement as a fraction of the amplitude",
+              "label": "Displacement x, as a fraction of the amplitude A",
               "min": -1,
               "max": 1,
-              "ticks": [-1, -0.5, 0, 0.5, 1]
+              "ticks": [
+                -1,
+                -0.5,
+                0,
+                0.5,
+                1
+              ]
             },
             "y": {
-              "label": "Energy (shape only)"
+              "label": "Energy (total = ½mω²A²)"
             },
             "series": [
               {
                 "name": "Potential energy",
                 "points": [
-                  [-1, 1],
-                  [-0.75, 0.56],
-                  [-0.5, 0.25],
-                  [-0.25, 0.06],
-                  [0, 0],
-                  [0.25, 0.06],
-                  [0.5, 0.25],
-                  [0.75, 0.56],
-                  [1, 1]
+                  [
+                    -1,
+                    1
+                  ],
+                  [
+                    -0.75,
+                    0.5625
+                  ],
+                  [
+                    -0.5,
+                    0.25
+                  ],
+                  [
+                    -0.25,
+                    0.0625
+                  ],
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0.25,
+                    0.0625
+                  ],
+                  [
+                    0.5,
+                    0.25
+                  ],
+                  [
+                    0.75,
+                    0.5625
+                  ],
+                  [
+                    1,
+                    1
+                  ]
                 ]
               },
               {
                 "name": "Kinetic energy",
                 "points": [
-                  [-1, 0],
-                  [-0.75, 0.44],
-                  [-0.5, 0.75],
-                  [-0.25, 0.94],
-                  [0, 1],
-                  [0.25, 0.94],
-                  [0.5, 0.75],
-                  [0.75, 0.44],
-                  [1, 0]
+                  [
+                    -1,
+                    0
+                  ],
+                  [
+                    -0.75,
+                    0.4375
+                  ],
+                  [
+                    -0.5,
+                    0.75
+                  ],
+                  [
+                    -0.25,
+                    0.9375
+                  ],
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0.25,
+                    0.9375
+                  ],
+                  [
+                    0.5,
+                    0.75
+                  ],
+                  [
+                    0.75,
+                    0.4375
+                  ],
+                  [
+                    1,
+                    0
+                  ]
                 ]
               },
               {
                 "name": "Total energy",
                 "points": [
-                  [-1, 1],
-                  [1, 1]
+                  [
+                    -1,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
                 ]
+              }
+            ],
+            "markers": [
+              {
+                "x": -0.71,
+                "label": "Eₖ = Eₚ"
+              },
+              {
+                "x": 0.71,
+                "label": "Eₖ = Eₚ"
               }
             ]
           }
         },
         {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🥣",
+              "lead": "Eₚ is a parabola,",
+              "text": "zero at x = 0 and equal to the total at x = ±A, because Eₚ ∝ x²."
+            },
+            {
+              "emoji": "⛰️",
+              "lead": "Eₖ is an upside-down parabola,",
+              "text": "greatest at x = 0 and zero at x = ±A."
+            },
+            {
+              "emoji": "➖",
+              "lead": "The total is a flat line,",
+              "text": "the same height as the peak of each curve."
+            },
+            {
+              "emoji": "✖️",
+              "lead": "The curves cross",
+              "text": "at x = ±A ÷ √2, about ±0.71A. There each energy is half the total."
+            },
+            {
+              "emoji": "↔️",
+              "lead": "A bigger amplitude",
+              "text": "raises the total line, in proportion to A², and the curves reach out to the new ±A."
+            }
+          ]
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider showing how kinetic, potential and total energy change with displacement for an oscillator.",
+            "alt": "Choose a mass, angular frequency, amplitude and displacement, and see the kinetic and potential energy share the total.",
             "inputs": [
               {
                 "id": "m",
                 "label": "Mass",
                 "unit": "kg",
                 "min": 0.1,
-                "max": 2,
-                "step": 0.1,
+                "max": 1.0,
+                "step": 0.05,
                 "value": 0.5
               },
               {
                 "id": "w",
-                "label": "Angular frequency",
-                "unit": "rad/s",
+                "label": "Angular frequency ω",
+                "unit": "rad s⁻¹",
                 "min": 2,
-                "max": 20,
+                "max": 12,
                 "step": 1,
-                "value": 10
+                "value": 6
               },
               {
                 "id": "A",
                 "label": "Amplitude",
-                "unit": "m",
-                "min": 0.02,
-                "max": 0.1,
-                "step": 0.01,
-                "value": 0.1
+                "unit": "cm",
+                "min": 2,
+                "max": 10,
+                "step": 1,
+                "value": 6
               },
               {
-                "id": "x",
-                "label": "Displacement",
-                "unit": "m",
-                "min": 0,
-                "max": 0.1,
-                "step": 0.01,
-                "value": 0.05
+                "id": "p",
+                "label": "Displacement, as a % of the amplitude",
+                "unit": "%",
+                "min": -100,
+                "max": 100,
+                "step": 10,
+                "value": 50
               }
             ],
             "outputs": [
               {
                 "label": "Kinetic energy",
-                "unit": "J",
-                "formula": "0.5 * m * w * w * max(A * A - x * x, 0)",
-                "decimals": 3,
+                "unit": "mJ",
+                "formula": "0.05 * m * w * w * A * A * (1 - (p / 100) ^ 2)",
+                "decimals": 2,
                 "bar": true
               },
               {
                 "label": "Potential energy",
-                "unit": "J",
-                "formula": "0.5 * m * w * w * min(x, A) * min(x, A)",
-                "decimals": 3,
+                "unit": "mJ",
+                "formula": "0.05 * m * w * w * A * A * (p / 100) ^ 2",
+                "decimals": 2,
                 "bar": true
               },
               {
                 "label": "Total energy",
-                "unit": "J",
-                "formula": "0.5 * m * w * w * A * A",
-                "decimals": 3
+                "unit": "mJ",
+                "formula": "0.05 * m * w * w * A * A",
+                "decimals": 2
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Energy swaps between kinetic and potential; the total is ½mω²A² and constant.",
-            "Eₖ is greatest at the centre and zero at the ends; Eₚ is the opposite.",
-            "Eₚ ∝ x² and Eₖ ∝ (A² − x²)."
-          ]
+          "type": "quick-check",
+          "q": "An oscillator is at half its amplitude, x = A ÷ 2. What fraction of its total energy is kinetic?",
+          "options": [
+            "One quarter",
+            "One half",
+            "Three quarters"
+          ],
+          "answer": 2,
+          "right": "Right. Eₚ ∝ x², so Eₚ is (½)² = ¼ of the total, leaving ¾ as Eₖ.",
+          "wrong": "Not quite. Find Eₚ first: it goes with x², not x."
         }
       ]
     },
     {
-      "heading": "Energy with and without damping",
+      "heading": "A mass hanging on a spring",
+      "stop": {
+        "emoji": "🪝",
+        "word": "Three stores"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Real oscillators lose energy, so their amplitude falls. The topic of damping is covered in full in the next note."
+          "text": "A hanging spring has three energy stores, not two. This stop shows how they change and why the SHM equations still work."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📍",
+              "lead": "Equilibrium",
+              "text": "is where the mass hangs at rest. The spring is already stretched there."
+            },
+            {
+              "emoji": "🌀",
+              "lead": "Elastic potential energy",
+              "text": "is greatest at the lowest point, where the spring is stretched most."
+            },
+            {
+              "emoji": "🏔️",
+              "lead": "Gravitational potential energy",
+              "text": "rises as the mass rises, and is greatest at the top."
+            },
+            {
+              "emoji": "🏃",
+              "lead": "Kinetic energy",
+              "text": "is zero at the lowest and highest points, and greatest at equilibrium."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Going up from the bottom"
         },
         {
           "type": "list",
           "items": [
-            "Undamped: the total energy stays constant, so Eₖ + Eₚ = constant and the amplitude stays the same.",
-            "Damped: resistive forces do work against the motion. Energy is transferred to the surroundings as thermal energy.",
-            "With damping the total energy decreases with each cycle, so the amplitude decreases over time.",
-            "The energy lost in a cycle is the work done against the resistive force."
+            "Elastic energy falls all the way up, because the spring shortens.",
+            "Gravitational energy rises all the way up.",
+            "Kinetic energy rises to a maximum at equilibrium, then falls to zero at the top.",
+            "If the spring stays in tension, it is still stretched at the top, so its elastic energy is smallest there but **not zero**."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Without damping, energy is conserved and the amplitude stays constant.",
-            "With damping, energy is transferred to the surroundings and the amplitude falls."
+          "type": "equation",
+          "label": "Potential energy of a spring oscillator",
+          "formula": "Eₚ = ½kx²",
+          "arrows": [
+            {
+              "point": "k",
+              "label": "Spring constant (N m⁻¹)"
+            },
+            {
+              "point": "x",
+              "label": "Displacement from equilibrium (m)"
+            }
+          ],
+          "where": [
+            "This is elastic and gravitational together, measured from equilibrium. With ω² = k ÷ m it equals ½mω²x²."
           ]
+        },
+        {
+          "type": "tip",
+          "text": "One mark scheme gives no mark for saying the elastic energy falls to zero, or goes negative, at the top. The spring is still stretched."
+        },
+        {
+          "type": "quick-check",
+          "q": "A mass oscillates on a spring with k = 30 N m⁻¹. How much potential energy, measured from equilibrium, does it have 0.040 m above equilibrium?",
+          "options": [
+            "0.024 J",
+            "0.60 J",
+            "0.048 J"
+          ],
+          "answer": 0,
+          "right": "Right. 0.5 × 30 × 0.040² = 0.024 J.",
+          "wrong": "Not quite. Square the displacement, then halve."
+        }
+      ]
+    },
+    {
+      "heading": "Damping drains energy",
+      "stop": {
+        "emoji": "🫗",
+        "word": "Energy leaks away"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Real oscillators slow down. This stop says where the energy goes. The kinds of damping are in the damping and resonance note."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "♾️",
+              "lead": "Undamped:",
+              "text": "Eₖ + Eₚ stays constant, so the amplitude stays the same."
+            },
+            {
+              "emoji": "🌬️",
+              "lead": "Damped:",
+              "text": "**resistive forces**, such as air resistance or friction, act against the motion."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "Work is done",
+              "text": "against those forces, so energy is transferred to the surroundings, mostly as thermal energy."
+            },
+            {
+              "emoji": "📉",
+              "lead": "The total energy falls",
+              "text": "each cycle, so the **amplitude falls**."
+            },
+            {
+              "emoji": "📐",
+              "lead": "E ∝ A²:",
+              "text": "when the energy halves, the amplitude falls to 1 ÷ √2 of its value, about 71%."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "To explain a falling amplitude, one mark scheme gives a mark for each step: resistive forces act, work is done against them, so the energy and the amplitude decrease."
+        },
+        {
+          "type": "quick-check",
+          "q": "Damping removes half of an oscillator's energy. What is its amplitude now, compared with before?",
+          "options": [
+            "About 50%",
+            "About 71%",
+            "About 25%"
+          ],
+          "answer": 1,
+          "right": "Right. E ∝ A², so A falls by √2: 1 ÷ √2 ≈ 0.71.",
+          "wrong": "Not quite. Energy goes with A², so take a square root."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A 0.25 kg mass hangs on a spring of spring constant 40 N/m. Calculate the period of its oscillations.",
-      "a": "T = 2π√(m/k) = 2π√(0.25/40) = 0.50 s.",
-      "marks": 2
+      "q": "Describe how the potential energy of a simple harmonic oscillator varies with its displacement x.",
+      "a": "Eₚ is proportional to x². It is zero at the equilibrium position and greatest, equal to the total energy, at x = ±A. The graph is a parabola.",
+      "marks": 2,
+      "points": [
+        "Eₚ ∝ x², a parabola",
+        "Zero at x = 0, equal to the **total energy** at x = ±A"
+      ]
     },
     {
-      "q": "Describe the energy changes in one complete oscillation of a pendulum, and state what happens to the total energy if there is no damping.",
-      "a": "At each end all the energy is gravitational potential energy; at the lowest point all is kinetic energy; energy swaps between the two as it moves. The total energy stays constant.",
-      "marks": 3
+      "q": "An oscillator of mass 0.60 kg moves with SHM at ω = 4.0 rad s⁻¹ and amplitude 0.050 m. Calculate its total energy.",
+      "a": "E = ½mω²A² = 0.5 × 0.60 × 4.0² × 0.050² = 0.012 J.",
+      "marks": 2,
+      "points": [
+        "E = ½mω²A²",
+        "E = **0.012 J**"
+      ]
     },
     {
-      "q": "An oscillator has mass 0.40 kg, angular frequency 5.0 rad/s and amplitude 0.12 m. Calculate its total energy and its kinetic energy at a displacement of 0.060 m.",
-      "a": "E = ½mω²A² = ½ × 0.40 × 5.0² × 0.12² = 0.072 J. Eₖ = ½mω²(A² − x²) = ½ × 0.40 × 25 × (0.0144 − 0.0036) = 0.054 J.",
-      "marks": 4
+      "q": "For the same oscillator, calculate its kinetic energy when its displacement is 0.030 m.",
+      "a": "Eₚ = 0.5 × 0.60 × 4.0² × 0.030² = 0.00432 J. Eₖ = 0.012 − 0.00432 = 0.00768 J, about 7.7 × 10⁻³ J.",
+      "marks": 3,
+      "points": [
+        "Eₚ = ½mω²x² = 0.00432 J",
+        "Eₖ = E − Eₚ",
+        "Eₖ = **7.7 × 10⁻³ J**"
+      ]
+    },
+    {
+      "q": "An oscillator has amplitude 8.0 cm. At what displacement are its kinetic and potential energies equal?",
+      "a": "Each is half the total, so x² = A² ÷ 2 and x = 8.0 ÷ √2 = 5.7 cm (either side of equilibrium).",
+      "marks": 2,
+      "points": [
+        "½mω²x² = ½ × ½mω²A², so x = A ÷ √2",
+        "x = **±5.7 cm**"
+      ]
+    },
+    {
+      "q": "Explain why a graph of kinetic energy against displacement for SHM is an upside-down parabola.",
+      "a": "v = ±ω√(A² − x²), so Eₖ = ½mω²(A² − x²). This is a quadratic in x with a negative x² term, so it is greatest at x = 0 and falls to zero at x = ±A.",
+      "marks": 3,
+      "points": [
+        "Eₖ = ½mv² with v² = ω²(A² − x²)",
+        "So Eₖ = ½mω²(A² − x²), a quadratic with a **negative x² term**",
+        "Greatest at x = 0, zero at x = ±A"
+      ]
+    },
+    {
+      "q": "An undamped oscillator has total energy 0.20 J. Calculate its kinetic energy when its displacement is half the amplitude.",
+      "a": "Eₚ = (½)² × 0.20 = 0.050 J, so Eₖ = 0.20 − 0.050 = 0.15 J.",
+      "marks": 2,
+      "points": [
+        "Eₚ = ¼ of the total = 0.050 J",
+        "Eₖ = **0.15 J**"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.6.1.3"],
+      "spec_codes": [
+        "AQA 3.6.1.3"
+      ],
+      "worked_example": {
+        "exemplar_id": "c92c94e5-afb8-43c2-bae0-a1254f740f02",
+        "source": "AQA jun 2017, Paper 1, Q07.1",
+        "question": "A student is investigating forced vertical oscillations in springs. Two springs, A and B, hang from a horizontal metal rod attached to a vibration generator. The stiffness of A is k, and the stiffness of B is 3k. Two equal masses hang from the springs.\n\nA signal generator is used to vary the frequency of vibration of the rod. When it is set at 2.0 Hz, the mass on spring A oscillates with a maximum amplitude of 2.5 × 10⁻² m and has a maximum kinetic energy of 54 mJ.\n\n**Deduce the spring constant k for spring A and the mass m suspended from it.**",
+        "marks": 4,
+        "think": [
+          "The amplitude is greatest when the drive matches the natural frequency, so the mass oscillates at 2.0 Hz.",
+          "All the energy is kinetic at the centre and all potential at the ends, so ½kA² equals the maximum Eₖ. That gives k.",
+          "Then use vₘₐₓ = 2πfA and Eₖ = ½mv² to find m, or use the period of a mass on a spring."
+        ],
+        "answer_points": [
+          "vₘₐₓ = 2πfA = 2π × 2.0 × 2.5 × 10⁻² = 0.314 m s⁻¹",
+          "54 × 10⁻³ = ½ × m × 0.314², so m = **1.1 kg**",
+          "2π × 2.0 = √(k ÷ m), or 54 × 10⁻³ = ½ × k × (2.5 × 10⁻²)²",
+          "k = **173 N m⁻¹**"
+        ],
+        "tip": "Either route to k earns the marks: ½kA² equal to the maximum kinetic energy, or f = (1 ÷ 2π)√(k ÷ m) once you have m. Answers of 170, or from 172.8 to 174 N m⁻¹, are accepted."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Springs, pendulums and timing them",
+          "stop": {
+            "emoji": "⏱️",
+            "word": "Two periods"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks for the periods of two standard oscillators, the energy–time graph, and a practical that measures them."
+            },
+            {
+              "type": "equation",
+              "label": "Mass on a spring",
+              "formula": "T = 2π√(m ÷ k)",
+              "arrows": [
+                {
+                  "point": "T",
+                  "label": "Period (s)"
+                },
+                {
+                  "point": "m",
+                  "label": "Oscillating mass (kg)"
+                },
+                {
+                  "point": "k",
+                  "label": "Spring constant (N m⁻¹)"
+                }
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "Simple pendulum, small swings",
+              "formula": "T = 2π√(l ÷ g)",
+              "arrows": [
+                {
+                  "point": "l",
+                  "label": "Pivot to centre of the bob (m)"
+                },
+                {
+                  "point": "g",
+                  "label": "9.81 m s⁻²"
+                }
+              ]
+            },
+            {
+              "type": "rows",
               "items": [
-                "Know how Eₖ, Eₚ and total energy vary with both displacement and time.",
-                "Against time, Eₖ and Eₚ are both curves of frequency twice that of the oscillation, always positive, and they add to a flat total.",
-                "Questions may use other harmonic oscillators, such as liquid in a U-tube. The information you need is given."
+                {
+                  "emoji": "🧲",
+                  "lead": "Both come from ω:",
+                  "text": "for a spring ω² = k ÷ m, for a pendulum ω² = g ÷ l, and T = 2π ÷ ω."
+                },
+                {
+                  "emoji": "🚫",
+                  "lead": "Neither depends on amplitude.",
+                  "text": "For a pendulum this holds only for small swings, under about 10°. Its period doesn't depend on the bob's mass either."
+                },
+                {
+                  "emoji": "🧪",
+                  "lead": "Other oscillators,",
+                  "text": "such as liquid in a U-tube, may appear. The question gives you what you need."
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A **0.40 kg** mass hangs on a spring with k = **25 N m⁻¹**. Find T.",
+                "T = 2π√(0.40 ÷ 25) = 2π × 0.1265 = **0.795 s**",
+                "A pendulum of length **0.80 m**: T = 2π√(0.80 ÷ 9.81) = 2π × 0.2856 = **1.79 s**"
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Calculate the period of a simple pendulum from its length.",
+                "question": "A simple pendulum has length {l} m and swings through small angles. Calculate its period. Use g = 9.81 m s⁻².",
+                "variables": [
+                  {
+                    "id": "l",
+                    "min": 0.22,
+                    "max": 1.98,
+                    "step": 0.04
+                  }
+                ],
+                "answer": {
+                  "formula": "2 * 3.14159265 * sqrt(l / 9.81)",
+                  "unit": "s",
+                  "decimals": 2,
+                  "tolerance_percent": 1
+                },
+                "working": [
+                  "T = 2π√(l ÷ g)",
+                  "T = 2π√({l} ÷ 9.81)",
+                  "T = {answer} s"
+                ]
+              }
+            },
+            {
+              "type": "tip",
+              "text": "Use g = 9.81 m s⁻². One mark scheme refuses a pendulum answer worked out with g = 10 N kg⁻¹."
+            },
+            {
+              "type": "subheading",
+              "text": "Energy against time"
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "line-graph",
+                "alt": "Energy against time over one period for an oscillator released from one end. Potential energy starts at the total, falls to zero at a quarter period, rises back to the total at half a period, and repeats. Kinetic energy does the opposite. Both stay positive and peak twice per period. Their sum is a flat line.",
+                "x": {
+                  "label": "Time, as a fraction of the period T",
+                  "min": 0,
+                  "max": 1,
+                  "ticks": [
+                    0,
+                    0.25,
+                    0.5,
+                    0.75,
+                    1
+                  ]
+                },
+                "y": {
+                  "label": "Energy (total = ½mω²A²)"
+                },
+                "series": [
+                  {
+                    "name": "Potential energy",
+                    "points": [
+                      [
+                        0.0,
+                        1
+                      ],
+                      [
+                        0.0625,
+                        0.854
+                      ],
+                      [
+                        0.125,
+                        0.5
+                      ],
+                      [
+                        0.1875,
+                        0.146
+                      ],
+                      [
+                        0.25,
+                        0
+                      ],
+                      [
+                        0.3125,
+                        0.146
+                      ],
+                      [
+                        0.375,
+                        0.5
+                      ],
+                      [
+                        0.4375,
+                        0.854
+                      ],
+                      [
+                        0.5,
+                        1
+                      ],
+                      [
+                        0.5625,
+                        0.854
+                      ],
+                      [
+                        0.625,
+                        0.5
+                      ],
+                      [
+                        0.6875,
+                        0.146
+                      ],
+                      [
+                        0.75,
+                        0
+                      ],
+                      [
+                        0.8125,
+                        0.146
+                      ],
+                      [
+                        0.875,
+                        0.5
+                      ],
+                      [
+                        0.9375,
+                        0.854
+                      ],
+                      [
+                        1.0,
+                        1
+                      ]
+                    ]
+                  },
+                  {
+                    "name": "Kinetic energy",
+                    "points": [
+                      [
+                        0.0,
+                        0
+                      ],
+                      [
+                        0.0625,
+                        0.146
+                      ],
+                      [
+                        0.125,
+                        0.5
+                      ],
+                      [
+                        0.1875,
+                        0.854
+                      ],
+                      [
+                        0.25,
+                        1
+                      ],
+                      [
+                        0.3125,
+                        0.854
+                      ],
+                      [
+                        0.375,
+                        0.5
+                      ],
+                      [
+                        0.4375,
+                        0.146
+                      ],
+                      [
+                        0.5,
+                        0
+                      ],
+                      [
+                        0.5625,
+                        0.146
+                      ],
+                      [
+                        0.625,
+                        0.5
+                      ],
+                      [
+                        0.6875,
+                        0.854
+                      ],
+                      [
+                        0.75,
+                        1
+                      ],
+                      [
+                        0.8125,
+                        0.854
+                      ],
+                      [
+                        0.875,
+                        0.5
+                      ],
+                      [
+                        0.9375,
+                        0.146
+                      ],
+                      [
+                        1.0,
+                        0
+                      ]
+                    ]
+                  },
+                  {
+                    "name": "Total energy",
+                    "points": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "⏩",
+                  "lead": "Twice as fast:",
+                  "text": "Eₖ and Eₚ each repeat every half period, so their frequency is twice the oscillation's."
+                },
+                {
+                  "emoji": "➕",
+                  "lead": "Never negative:",
+                  "text": "both curves stay at or above zero, and they add to a flat total."
+                }
               ]
             },
             {
               "type": "subheading",
-              "text": "Required practical: SHM with a mass-spring system and a pendulum"
+              "text": "The required practical"
             },
             {
               "type": "steps",
               "items": [
                 {
                   "lead": "Spring",
-                  "text": "Hang different masses from a spring. Displace slightly and time 10 or more oscillations to find T for each mass."
+                  "text": "Hang a mass, pull it down a little and release. Time 10 oscillations and divide by 10.",
+                  "why": "Timing many oscillations makes the reaction-time error a small fraction of the time."
                 },
                 {
-                  "lead": "Spring analysis",
-                  "text": "Plot T² against m. The line is straight with gradient 4π² / k."
+                  "lead": "Vary the mass",
+                  "text": "Repeat for at least five masses. Plot T² against m: a straight line with gradient 4π² ÷ k."
                 },
                 {
                   "lead": "Pendulum",
-                  "text": "Vary the length l from pivot to the centre of the bob. Time 10 or more oscillations for each, using a small angle."
+                  "text": "Measure l from the pivot to the centre of the bob. Swing it through under 10° and time 10 swings."
                 },
                 {
-                  "lead": "Pendulum analysis",
-                  "text": "Plot T² against l. The gradient is 4π² / g, which gives g."
+                  "lead": "Vary the length",
+                  "text": "Repeat for at least five lengths. Plot T² against l: the gradient is 4π² ÷ g, so g = 4π² ÷ gradient."
+                },
+                {
+                  "lead": "Time from the centre",
+                  "text": "Start and stop the timer as the mass passes a fiducial marker at equilibrium.",
+                  "why": "It moves fastest there, so the moment is easiest to judge."
                 }
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "Use a fiducial marker at the centre and time from there.",
-                "Timing many oscillations reduces the percentage uncertainty."
-              ]
+              "type": "quick-check",
+              "q": "A T² against l graph for a pendulum has a gradient of 4.0 s² m⁻¹. What value of g does it give?",
+              "options": [
+                "9.87 m s⁻²",
+                "0.10 m s⁻²",
+                "39.5 m s⁻²"
+              ],
+              "answer": 0,
+              "right": "Right. g = 4π² ÷ 4.0 = 9.87 m s⁻².",
+              "wrong": "Not quite. The gradient is 4π² ÷ g, so g = 4π² ÷ gradient."
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 13.188"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Apply conservation of energy to undamped systems: Eₖ + Eₚ stays constant.",
-                "For a vertical mass-spring system the potential energy includes both elastic and gravitational parts.",
-                "Apply it to damped systems: the total energy falls, and the energy lost equals the work done against the resistive force.",
-                "The use of T = 2π√(m/k) and T = 2π√(l/g) is covered with the equations of SHM."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "EDEX 13.188"
+      ],
+      "worked_example": {
+        "exemplar_id": "4fec190c-12be-4681-bed0-9ede8256469a",
+        "source": "EDEXCEL jun 2019, Paper 3, Q7(c)",
+        "question": "A trolley is attached to the ends of two springs. When displaced from its equilibrium position, the trolley moves with simple harmonic motion.\n\nThe student displaces the trolley a greater distance from the equilibrium position, so the amplitude of oscillation is doubled. The trolley still moves with simple harmonic motion.\n\n**Explain how the maximum kinetic energy of the trolley will change.**",
+        "marks": 3,
+        "think": [
+          "The springs and trolley are unchanged, so ω is unchanged.",
+          "The maximum speed is ωA.",
+          "Kinetic energy goes with speed squared."
+        ],
+        "answer_points": [
+          "vₘₐₓ = ωA, and ω stays constant",
+          "So if A doubles, vₘₐₓ doubles",
+          "Eₖ = ½mv², so the maximum Eₖ is **four times** bigger"
+        ],
+        "tip": "The \"four times\" mark depends on the step before it: that vₘₐₓ doubles, or that the elastic energy goes with x². Saying \"it quadruples\" alone is not enough."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 17.2.1", "CAIE 17.2.2"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The amplitude is written x₀, so the total energy is E = ½mω²x₀².",
-                "Describe the interchange of kinetic and potential energy in words, as well as calculating it."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "CAIE 17.2.1",
+        "CAIE 17.2.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "17ba14a6-87cb-421a-8c20-7a5074658089",
+        "source": "CAMBRIDGE mar 2024, Paper 42, Q3(a)",
+        "question": "A small object of mass 24 g rests on a platform. The platform is attached to an oscillator, which moves the platform up and down.\n\nThe total energy of the oscillations of the object is 2.2 × 10⁻⁴ J. In one oscillation the object travels a total distance of 14 mm.\n\n**Calculate the angular frequency ω of the oscillations.**",
+        "marks": 3,
+        "think": [
+          "In one full oscillation the object goes end to end and back: four amplitudes.",
+          "So x₀ = 14 ÷ 4 = 3.5 mm.",
+          "Rearrange E = ½mω²x₀² for ω, with m in kg and x₀ in m."
+        ],
+        "answer_points": [
+          "E = ½mω²x₀²",
+          "2.2 × 10⁻⁴ = ½ × 24 × 10⁻³ × (14 × 10⁻³ ÷ 4)² × ω²",
+          "ω = **39 rad s⁻¹**"
+        ],
+        "tip": "The amplitude is a quarter of the distance travelled in one oscillation. Using 14 mm or 7 mm as the amplitude loses the substitution and answer marks."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 5.3.2a", "OCR 5.3.2b"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Sketch and interpret energy–displacement graphs: Eₚ is a parabola with its minimum at x = 0, Eₖ is an inverted parabola, and the total is a horizontal line.",
-                "The Eₖ and Eₚ curves cross where x = ±A/√2, where each is half the total energy.",
-                "The area under a force–displacement graph is the work done, which links to Eₚ."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "OCR 5.3.2a",
+        "OCR 5.3.2b"
+      ],
+      "worked_example": {
+        "exemplar_id": "57ae4c18-c90e-443f-99df-251d8bfbafb5",
+        "source": "OCR jun 2019, Paper 1, Q18(b)",
+        "question": "A mass hanging from a vertical spring is pulled down and released from rest. It oscillates vertically in a vacuum with simple harmonic motion about its equilibrium position. The spring is in tension at all times.\n\nThe mass-spring system is now made to oscillate in air. Different types of energy are involved in the oscillations.\n\n**Describe the energy changes that will take place as the mass moves from the lowest point in its motion through the equilibrium position to the highest point in its motion.**",
+        "marks": 4,
+        "think": [
+          "List the stores: elastic, gravitational, kinetic.",
+          "Follow each one from the bottom to the top.",
+          "Air means damping: say where the lost energy goes."
+        ],
+        "answer_points": [
+          "Elastic potential energy decreases from bottom to top",
+          "Gravitational potential energy increases from bottom to top",
+          "Kinetic energy starts at zero, is greatest at the equilibrium position, and is zero again at the top",
+          "The air gains thermal energy, so the total energy of the mass and spring decreases over time"
+        ],
+        "tip": "Don't say the elastic energy becomes zero at the top: the spring is still in tension there, and the scheme refuses it."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "dfa97c1b-7476-471e-908a-44666a0027cb",
       "0842b60e-bae2-4026-bfe6-6d3dc5d56e9b",
@@ -466,6 +1266,11 @@
       "cddc5dd3-be01-4a39-8544-44180a1af540",
       "87f84baf-32c8-40b9-8b24-539882a84342"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "c92c94e5-afb8-43c2-bae0-a1254f740f02",
+      "4fec190c-12be-4681-bed0-9ede8256469a",
+      "17ba14a6-87cb-421a-8c20-7a5074658089",
+      "57ae4c18-c90e-443f-99df-251d8bfbafb5"
+    ]
   }
 }

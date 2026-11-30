@@ -9,3 +9,12 @@
 - **Misplaced**: the AQA extra only repeats the shared equations; AQA needs no extra.
 - **Hard for a beginner**: SHM is never linked to anything a student can picture, the two time equations are crammed into one box, and the only graph has no numbers ("shape only").
 - **Notation**: units written rad/s and m/s², not rad s⁻¹ and m s⁻² as A-level writes them; the practice has no tolerance.
+
+## Check
+
+- Worked every sum, the slider, both practices at the ends of their ranges (rounding stays inside each tolerance) and all five checks: all right. x, v, a, ω, T = 2π√(m ÷ k), T = 2π√(l ÷ g) and the maximum speed and acceleration are right.
+- Graph phases are right: x = A cos ωt from the top, velocity a quarter cycle ahead, acceleration in antiphase; the numbered x–t figure matches 3.0 cos πt.
+- The timing stop's quick check gave the same answer as a pack question's marking point (time from the fast centre); replaced with one on isochronous motion. The timing steps stay as canonical method.
+- Added shared rows on reading ω and the amplitude off a v = ±ω√(A² − x²) equation, and on end-to-centre taking T ÷ 4, so every course has that audit line, not only two worked examples.
+- Pendulum g arrow now names the quantity, with 9.81 m s⁻² below.
+- Worked examples match their questions and schemes; every audit line is now fixed. Signed.

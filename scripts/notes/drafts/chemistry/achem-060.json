@@ -3,97 +3,414 @@
   "concept_id": "achem-060",
   "subject": "chemistry",
   "title": "Ligands and complex ions",
-  "key_idea": "A complex ion is a central metal ion surrounded by ligands, each bonded by a lone pair in a coordinate bond. The coordination number sets the shape: six gives octahedral, four gives tetrahedral or square planar, two gives linear. Complexes can show cis-trans and optical isomerism.",
+  "key_idea": "A complex is a metal ion with ligands bonded to it, each donating a lone pair in a coordinate bond. The coordination number counts those bonds and sets the shape: octahedral, tetrahedral, square planar or linear. Some shapes give cis-trans or optical isomers.",
   "sections": [
     {
-      "heading": "Ligands and coordinate bonds",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers what a ligand is and how ligands are classified by the number of bonds they make."
+          "text": "A transition metal ion in water is never alone. Molecules or ions crowd round it and bond to it, making a **complex**. This note covers how they bond, how many fit, the shapes they make and the isomers those shapes allow."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of a power strip with empty sockets. Each plug brings its own pins and fills one socket. A cable with two plugs fills two sockets at once.",
+          "map": [
+            {
+              "emoji": "🔌",
+              "lead": "The power strip",
+              "text": "is the **central metal ion**, with empty orbitals to fill."
+            },
+            {
+              "emoji": "🔋",
+              "lead": "Each plug",
+              "text": "is a **lone pair** on a ligand. The ligand brings both electrons."
+            },
+            {
+              "emoji": "🪢",
+              "lead": "A cable with two plugs",
+              "text": "is a **bidentate** ligand: one ligand, two bonds."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Ligand",
-              "meaning": "A molecule or ion with a lone pair of electrons that it donates to a central metal atom or ion."
+              "meaning": "A molecule or ion with a lone pair that it donates to a central metal atom or ion, forming a coordinate bond."
             },
             {
               "term": "Coordinate bond",
-              "meaning": "A covalent bond where both shared electrons come from one atom. Also called a dative covalent bond."
+              "meaning": "A covalent bond in which both electrons come from the same atom. Also called a dative covalent bond."
             },
             {
-              "term": "Complex ion",
-              "meaning": "A central metal ion surrounded by ligands."
+              "term": "Complex",
+              "meaning": "A central metal atom or ion surrounded by one or more ligands. A charged one is a complex ion."
             },
             {
               "term": "Coordination number",
-              "meaning": "The number of coordinate bonds to the central metal ion."
+              "meaning": "The number of coordinate bonds from ligands to the central metal ion."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The metal ion accepts the lone pair into a vacant d orbital.",
-            "In [Cu(H₂O)₆]²⁺ the coordination number is 6, because there are six bonds to copper.",
-            "Coordination number counts bonds, not ligands. A bidentate ligand makes two bonds."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Types of ligand"
-        },
-        {
-          "type": "table",
-          "columns": [
-            "Type",
-            "Bonds per ligand",
-            "Examples"
+          "type": "quick-check",
+          "q": "In a coordinate bond between a water ligand and Fe³⁺, where do the two shared electrons come from?",
+          "options": [
+            "Both from the oxygen of water",
+            "Both from Fe³⁺",
+            "One from each"
           ],
-          "rows": [
-            [
-              "Monodentate",
-              "1 (one lone pair donated)",
-              "H₂O, NH₃, OH⁻, Cl⁻, CN⁻"
-            ],
-            [
-              "Bidentate",
-              "2",
-              "1,2-diaminoethane, NH₂CH₂CH₂NH₂ (en); ethanedioate, C₂O₄²⁻"
-            ],
-            [
-              "Multidentate",
-              "More than 2",
-              "EDTA⁴⁻ (six bonds)"
-            ]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "H₂O, NH₃ and OH⁻ are monodentate because each uses one lone pair on one atom to bond.",
-            "A bidentate ligand has two atoms, each with a lone pair, that can both bond to the same metal ion.",
-            "EDTA⁴⁻ wraps round the metal ion using six lone pairs, so a single EDTA⁴⁻ gives six-fold coordination."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A ligand donates a lone pair, forming a coordinate bond.",
-            "Coordination number is the number of coordinate bonds.",
-            "Monodentate ligands make one bond, bidentate two, multidentate more."
-          ]
+          "answer": 0,
+          "right": "Right. The ligand donates a lone pair, so both electrons come from it.",
+          "wrong": "Not quite. Which one has the lone pair to give?"
         }
       ]
     },
     {
-      "heading": "Shapes of complex ions",
+      "heading": "How a ligand bonds",
+      "stop": {
+        "emoji": "🤝",
+        "word": "Lend a lone pair"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The coordination number and the size of the ligand decide the shape. Pairs of ligands repel and sit as far apart as possible."
+          "text": "This stop shows what a ligand needs, and why the commonest ligands make one bond each."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A ligand has a lone pair on a donor atom. The metal ion has an empty orbital. The lone pair is donated into it, forming a coordinate bond. Several ligands bonded this way make a complex.",
+            "stops": [
+              {
+                "emoji": "👐",
+                "label": "Lone pair",
+                "word": "On a donor atom"
+              },
+              {
+                "emoji": "🕳️",
+                "label": "Empty orbital",
+                "word": "On the metal ion"
+              },
+              {
+                "emoji": "🔗",
+                "label": "Coordinate bond",
+                "word": "Both electrons from ligand"
+              },
+              {
+                "emoji": "🌼",
+                "label": "Complex",
+                "word": "Ligands round the ion"
+              }
+            ]
+          }
+        },
+        {
+          "type": "equation",
+          "label": "A complex ion",
+          "formula": "[Cu(H₂O)₆]²⁺",
+          "arrows": [
+            {
+              "point": "Cu",
+              "label": "Central metal ion, Cu²⁺"
+            },
+            {
+              "point": "(H₂O)₆",
+              "label": "Six water ligands"
+            },
+            {
+              "point": "²⁺",
+              "label": "Charge of the whole complex"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The square brackets hold the whole complex. The charge outside belongs to all of it, not to the metal alone."
+        },
+        {
+          "type": "subheading",
+          "text": "Why H₂O, OH⁻ and NH₃ make one bond"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "💧",
+              "lead": "H₂O and OH⁻:",
+              "text": "the donor atom is **oxygen**. It uses one lone pair to bond to the metal."
+            },
+            {
+              "emoji": "🌬️",
+              "lead": "NH₃:",
+              "text": "the donor atom is **nitrogen**, with one lone pair."
+            },
+            {
+              "emoji": "☝️",
+              "lead": "One donor atom each,",
+              "text": "so each forms only one coordinate bond. These are **monodentate** ligands, like Cl⁻ and CN⁻."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Water bonds to the metal through hydrogen",
+              "right": "It bonds through oxygen, which has the lone pairs"
+            },
+            {
+              "wrong": "The metal gives electrons to the ligand",
+              "right": "The ligand donates a pair; the metal accepts it"
+            },
+            {
+              "wrong": "Any small molecule can be a ligand",
+              "right": "It needs a lone pair on an atom that can reach the metal"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why can CH₄ not act as a ligand?",
+          "options": [
+            "It is too small",
+            "It has no lone pair",
+            "It has no charge"
+          ],
+          "answer": 1,
+          "right": "Right. All four electron pairs on carbon are used in C–H bonds, so there is nothing to donate.",
+          "wrong": "Not quite. Water has no charge either, yet it is a ligand. What does a ligand donate?"
+        }
+      ]
+    },
+    {
+      "heading": "Counting the bonds",
+      "stop": {
+        "emoji": "🦀",
+        "word": "Count the teeth"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Some ligands bond through more than one atom. This stop sorts them, then uses them to work out a complex's coordination number, formula and charge."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "☝️",
+              "lead": "Monodentate:",
+              "text": "one coordinate bond per ligand. H₂O, NH₃, OH⁻, Cl⁻, CN⁻."
+            },
+            {
+              "emoji": "✌️",
+              "lead": "Bidentate:",
+              "text": "two coordinate bonds per ligand. 1,2-diaminoethane (**en**) and ethanedioate, C₂O₄²⁻."
+            },
+            {
+              "emoji": "🖐️",
+              "lead": "Multidentate (polydentate):",
+              "text": "more than two. **EDTA⁴⁻** forms six."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 1,2-diaminoethane, en: an NH₂ group at each end of a two-carbon chain.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "NCCN",
+              "atoms": [
+                {
+                  "symbol": "N",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "N",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "1,2-diaminoethane (en)"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Each nitrogen in en has a lone pair. The chain is long enough to bend round, so both nitrogens bond to the same metal ion. In ethanedioate, an O⁻ at each end does the same job."
+        },
+        {
+          "type": "paragraph",
+          "text": "EDTA⁴⁻ has six donor atoms: two nitrogens and four O⁻ groups. One EDTA⁴⁻ wraps right round a metal ion and fills all six positions."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort ligands by how many coordinate bonds one ligand forms.",
+            "prompt": "How many bonds does one ligand form?",
+            "groups": [
+              "One",
+              "Two",
+              "More than two"
+            ],
+            "items": [
+              {
+                "text": "H₂O",
+                "group": 0
+              },
+              {
+                "text": "OH⁻",
+                "group": 0
+              },
+              {
+                "text": "Cl⁻",
+                "group": 0
+              },
+              {
+                "text": "F⁻",
+                "group": 0
+              },
+              {
+                "text": "en, H₂NCH₂CH₂NH₂",
+                "group": 1
+              },
+              {
+                "text": "C₂O₄²⁻",
+                "group": 1
+              },
+              {
+                "text": "Porphyrin ring in haem (four N)",
+                "group": 2
+              }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Formula and charge"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Count the bonds",
+              "text": "Coordination number = number of ligands × bonds per ligand.",
+              "why": "It counts coordinate bonds, not ligands. Three en ligands make six bonds."
+            },
+            {
+              "lead": "Add the charges",
+              "text": "Charge of the complex = charge on the metal ion + the charges of all the ligands."
+            },
+            {
+              "lead": "Write it",
+              "text": "Metal first, then ligands, all in square brackets, with the overall charge outside."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Co³⁺ with six CN⁻ ligands",
+            "Coordination number: 6 × 1 = 6",
+            "Charge: +3 + 6 × (−1) = −3",
+            "Formula: **[Co(CN)₆]³⁻**",
+            "Ni²⁺ with three en ligands",
+            "Coordination number: 3 × 2 = 6",
+            "en is neutral, so the charge stays +2: **[Ni(en)₃]²⁺**"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What is the coordination number of platinum in [Pt(en)Cl₂]?",
+          "options": [
+            "3",
+            "4",
+            "6"
+          ],
+          "answer": 1,
+          "right": "Right. The one en makes two bonds and the two Cl⁻ ligands make two more.",
+          "wrong": "Not quite. How many bonds does one en form?"
+        }
+      ]
+    },
+    {
+      "heading": "Shapes of complexes",
+      "stop": {
+        "emoji": "📐",
+        "word": "Shape from number"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The bonding pairs round the metal ion repel each other and spread as far apart as they can. So the coordination number, and the size of the ligands, set the shape."
         },
         {
           "type": "diagram",
@@ -123,16 +440,16 @@
                   "4",
                   "Tetrahedral",
                   "109.5°",
-                  "Large Cl⁻ ligands: only four fit."
+                  "Cl⁻ ligands are large, so only four fit."
                 ]
               },
               {
-                "label": "[Pt(NH₃)₂Cl₂]",
+                "label": "Pt(NH₃)₂Cl₂",
                 "results": [
                   "4",
                   "Square planar",
                   "90°",
-                  "A platinum(II) complex, d⁸."
+                  "Platinum(II) complexes are square planar."
                 ]
               },
               {
@@ -141,178 +458,302 @@
                   "2",
                   "Linear",
                   "180°",
-                  "Two ligands, as far apart as possible."
+                  "Two bonds, as far apart as possible."
                 ]
               }
             ]
           }
         },
         {
-          "type": "table",
-          "columns": [
-            "Coordination number",
-            "Shape",
-            "Bond angle",
-            "Example"
-          ],
-          "rows": [
-            [
-              "6",
-              "Octahedral",
-              "90°",
-              "[Fe(H₂O)₆]³⁺, [Co(NH₃)₆]²⁺"
-            ],
-            [
-              "4",
-              "Tetrahedral",
-              "109.5°",
-              "[CoCl₄]²⁻, [CuCl₄]²⁻"
-            ],
-            [
-              "4",
-              "Square planar",
-              "90°",
-              "Pt(NH₃)₂Cl₂"
-            ],
-            [
-              "2",
-              "Linear",
-              "180°",
-              "[Ag(NH₃)₂]⁺"
-            ]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Small ligands such as H₂O and NH₃ usually give six-fold, octahedral complexes.",
-            "Larger ligands such as Cl⁻ crowd the metal ion, so four fit, in a tetrahedral shape.",
-            "Square planar complexes are formed by some ions, for example platinum(II).",
-            "[Ag(NH₃)₂]⁺ is the linear complex in Tollens' reagent."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Writing the formula and charge"
-        },
-        {
-          "type": "steps",
+          "type": "rows",
           "items": [
             {
-              "lead": "Choose the ion and ligand.",
-              "text": "Fe³⁺ with Cl⁻ ligands, four-fold coordination."
+              "emoji": "🟦",
+              "lead": "Six-fold: octahedral, 90°.",
+              "text": "Six bonding pairs repel equally, so they point to the corners of an octahedron. Small ligands such as **H₂O, OH⁻ and NH₃** usually give these."
             },
             {
-              "lead": "Count the ligands.",
-              "text": "Four Cl⁻ ligands."
+              "emoji": "🔺",
+              "lead": "Four-fold, large ligands: tetrahedral, 109.5°.",
+              "text": "**Cl⁻** is large, so only four fit round the ion. [CuCl₄]²⁻ and [CoCl₄]²⁻ are tetrahedral."
             },
             {
-              "lead": "Add the charges.",
-              "text": "Metal +3, four ligands 4 × (−1) = −4. Overall −1: [FeCl₄]⁻."
+              "emoji": "⬜",
+              "lead": "Four-fold: square planar, 90°.",
+              "text": "All four bonds lie in one plane. Platinum(II) complexes, such as Pt(NH₃)₂Cl₂, have this shape."
+            },
+            {
+              "emoji": "➖",
+              "lead": "Two-fold: linear, 180°.",
+              "text": "Ag⁺ forms **[Ag(NH₃)₂]⁺**, the complex in **Tollens' reagent**."
             }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Uncharged ligands such as H₂O and NH₃ add nothing, so the complex has the same charge as the metal ion, for example [Co(NH₃)₆]²⁺."
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Every four-coordinate complex is tetrahedral",
+              "right": "Four can be tetrahedral or square planar"
+            },
+            {
+              "wrong": "Octahedral bond angle is 109.5°",
+              "right": "It is 90°; 109.5° is tetrahedral"
+            },
+            {
+              "wrong": "An octahedron has eight ligands",
+              "right": "It has six; the name counts its eight faces"
+            }
+          ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Six small ligands: octahedral, 90°. Four large ligands: tetrahedral, 109.5°.",
-            "Square planar is 90° and linear is 180°.",
-            "Overall charge = metal charge + sum of ligand charges."
-          ]
+          "type": "quick-check",
+          "q": "Which shape has bond angles of 180°?",
+          "options": [
+            "Linear",
+            "Tetrahedral",
+            "Octahedral"
+          ],
+          "answer": 0,
+          "right": "Right. Two bonds on opposite sides of the metal ion point in a straight line.",
+          "wrong": "Not quite. Think of the complex with only two ligands."
         }
       ]
     },
     {
-      "heading": "Isomerism in complexes",
+      "heading": "Isomers of complexes",
+      "stop": {
+        "emoji": "🪞",
+        "word": "Swap and mirror"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Complexes with the same formula can have the ligands arranged differently. These are stereoisomers."
-        },
-        {
-          "type": "table",
-          "columns": [
-            "Type",
-            "What differs",
-            "Example"
-          ],
-          "rows": [
-            [
-              "Cis-trans (geometrical)",
-              "Like ligands next to each other (cis) or opposite (trans)",
-              "Pt(NH₃)₂Cl₂; [Co(NH₃)₄(H₂O)₂]²⁺"
-            ],
-            [
-              "Optical",
-              "Two forms that are non-superimposable mirror images",
-              "[Ni(NH₂CH₂CH₂NH₂)₃]²⁺"
-            ]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Square planar Pt(NH₃)₂Cl₂: the cis form has both Cl on the same side. The trans form has them opposite.",
-            "Octahedral [Co(NH₃)₄(H₂O)₂]²⁺: the two H₂O are either next to each other (cis) or opposite (trans).",
-            "Optical isomers arise when three bidentate ligands wrap round a metal ion in an octahedral complex, as in [Ni(en)₃]²⁺.",
-            "The two optical isomers rotate plane-polarised light in opposite directions."
-          ]
+          "text": "Two complexes can have the same formula but their ligands arranged differently in space. These are **stereoisomers**, and complexes show two kinds."
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Cis-trans isomerism",
-              "meaning": "Stereoisomerism where like ligands are on the same side (cis) or on opposite sides (trans) of the central ion."
+              "meaning": "Two like ligands are next to each other (cis, 90° apart) or opposite each other (trans, 180° apart)."
             },
             {
               "term": "Optical isomers",
-              "meaning": "Non-superimposable mirror images of the same complex."
+              "meaning": "Two forms that are non-superimposable mirror images. They rotate plane-polarised light in opposite directions."
             }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Cis-platin"
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Cis and trans isomers compared: where the two like ligands sit, the angle between them, and examples.",
+            "items": [
+              "Cis",
+              "Trans"
+            ],
+            "rows": [
+              {
+                "feature": "Like ligands",
+                "values": [
+                  "Next to each other",
+                  "Opposite each other"
+                ]
+              },
+              {
+                "feature": "Angle between them",
+                "values": [
+                  "90°",
+                  "180°"
+                ]
+              },
+              {
+                "feature": "Square planar example",
+                "values": [
+                  "cis-Pt(NH₃)₂Cl₂ (cisplatin)",
+                  "trans-Pt(NH₃)₂Cl₂"
+                ]
+              },
+              {
+                "feature": "Octahedral example",
+                "values": [
+                  "cis-[Co(NH₃)₄(H₂O)₂]²⁺",
+                  "trans-[Co(NH₃)₄(H₂O)₂]²⁺"
+                ]
+              }
+            ]
+          }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Cis-platin is the cis isomer of Pt(NH₃)₂Cl₂, used as an anti-cancer drug.",
-            "It binds to DNA in cancer cells, which stops the cells dividing.",
-            "It is supplied as the cis isomer only. The trans isomer does not bind to DNA in the same way, so it is not effective as a drug."
+            {
+              "emoji": "⬜",
+              "lead": "Square planar with two pairs:",
+              "text": "Pt(NH₃)₂Cl₂ has cis and trans forms. It is flat, so it has no optical isomers."
+            },
+            {
+              "emoji": "🟦",
+              "lead": "Octahedral, four of one ligand and two of another:",
+              "text": "cis-trans isomers, as in [Co(NH₃)₄(H₂O)₂]²⁺."
+            },
+            {
+              "emoji": "🌀",
+              "lead": "Octahedral with three bidentate ligands:",
+              "text": "[Ni(en)₃]²⁺ twists one way or the other, giving two **optical isomers**."
+            },
+            {
+              "emoji": "🧩",
+              "lead": "Octahedral with two bidentate and two monodentate:",
+              "text": "[Ni(en)₂(H₂O)₂]²⁺ has a trans form and a cis form. The cis form is chiral, so it has optical isomers too."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "So [Ni(en)₂(H₂O)₂]²⁺ has three stereoisomers in all: trans, and the two mirror images of cis. The trans form has a mirror plane, so it has no optical isomer."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which complex has optical isomers?",
+          "options": [
+            "[Cu(H₂O)₆]²⁺",
+            "[Ni(en)₃]²⁺",
+            "[CuCl₄]²⁻"
+          ],
+          "answer": 1,
+          "right": "Right. Three en ligands wrap round the ion like a propeller, which can twist either way.",
+          "wrong": "Not quite. Which complex has bidentate ligands wrapped round the ion?"
+        }
+      ]
+    },
+    {
+      "heading": "Cisplatin",
+      "stop": {
+        "emoji": "💊",
+        "word": "Shape that heals"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cisplatin is the cis isomer of Pt(NH₃)₂Cl₂, a square planar platinum(II) complex. It is an anti-cancer drug, and its shape is why it works."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Cisplatin enters a cancer cell, binds to DNA through its platinum, distorts the DNA and stops it copying, so the cell cannot divide.",
+            "stops": [
+              {
+                "emoji": "💉",
+                "label": "Enters the cell",
+                "word": "Cisplatin"
+              },
+              {
+                "emoji": "🧬",
+                "label": "Binds to DNA",
+                "word": "Pt bonds to nitrogen"
+              },
+              {
+                "emoji": "🚧",
+                "label": "DNA can't copy",
+                "word": "Strand is kinked"
+              },
+              {
+                "emoji": "🛑",
+                "label": "No cell division",
+                "word": "Tumour stops growing"
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "Cis-trans isomers differ in which side like ligands sit.",
-            "Optical isomers are non-superimposable mirror images.",
-            "Cis-platin binds to DNA and stops cell division."
+            {
+              "emoji": "🔗",
+              "lead": "How it binds:",
+              "text": "the two Cl⁻ ligands are replaced, and platinum bonds to **nitrogen atoms on DNA** bases."
+            },
+            {
+              "emoji": "✂️",
+              "lead": "The effect:",
+              "text": "the DNA can no longer be copied, which **prevents cell division**."
+            },
+            {
+              "emoji": "📏",
+              "lead": "Why only cis:",
+              "text": "the two free positions are side by side, so both can bond to the same DNA strand. In the trans isomer they are opposite, so it cannot bind in the same way."
+            },
+            {
+              "emoji": "💊",
+              "lead": "A single isomer:",
+              "text": "cisplatin is supplied pure. The trans form would not treat the cancer, and could add side effects."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "How does cisplatin stop cancer cells dividing?",
+          "options": [
+            "It binds to DNA so the DNA cannot be copied",
+            "It kills cells by releasing chlorine gas",
+            "It replaces iron in haemoglobin"
+          ],
+          "answer": 0,
+          "right": "Right. Platinum bonds to nitrogen atoms on the DNA, so the cell cannot copy it and divide.",
+          "wrong": "Not quite. Think about what a cell must copy before it divides."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Define the term ligand.",
-      "a": "A molecule or ion with a lone pair of electrons that forms a coordinate (dative covalent) bond to a central metal atom or ion.",
-      "marks": 2
+      "q": "Explain why water can act as a ligand but methane cannot.",
+      "a": "The oxygen in water has lone pairs, and one can be donated to a metal ion to form a coordinate bond. Carbon in methane has no lone pair.",
+      "marks": 2,
+      "points": [
+        "Oxygen in H₂O has a **lone pair** to donate, forming a **coordinate (dative) bond** to the metal ion",
+        "CH₄ has **no lone pair**: all carbon's electron pairs are in C–H bonds"
+      ]
     },
     {
-      "q": "Give the formula, including charge, of the complex formed by Co²⁺ and four Cl⁻ ligands. State its shape and bond angle.",
-      "a": "[CoCl₄]²⁻. Tetrahedral, 109.5°.",
-      "marks": 3
+      "q": "Explain why a complex with six monodentate ligands is octahedral.",
+      "a": "There are six bonding pairs round the metal ion. They repel each other equally and get as far apart as possible, which puts them at 90° in an octahedron.",
+      "marks": 2,
+      "points": [
+        "**Six bonding pairs** (six coordinate bonds) round the metal ion",
+        "They **repel equally** and spread as far apart as possible, at **90°**"
+      ]
     },
     {
-      "q": "Explain why cis-platin is used as a single isomer in cancer treatment.",
-      "a": "Cis-platin binds to DNA, preventing cell division. The trans isomer does not bind in the same way, so it would not be effective.",
-      "marks": 2
+      "q": "Ni²⁺ forms a complex with two en ligands and two water ligands. Give its formula with charge and its coordination number, and state how many stereoisomers it has.",
+      "a": "[Ni(en)₂(H₂O)₂]²⁺. Coordination number 6. Three stereoisomers: trans, and a pair of optical isomers of the cis form.",
+      "marks": 3,
+      "points": [
+        "**[Ni(en)₂(H₂O)₂]²⁺**",
+        "Coordination number **6**",
+        "**Three**: one trans, two cis that are optical isomers"
+      ]
+    },
+    {
+      "q": "Cu²⁺ forms a complex with one EDTA⁴⁻ ion. Give the formula and charge of the complex and the coordination number of copper.",
+      "a": "[Cu(EDTA)]²⁻, since +2 + (−4) = −2. Coordination number 6.",
+      "marks": 2,
+      "points": [
+        "**[Cu(EDTA)]²⁻**: +2 + (−4) = −2",
+        "Coordination number **6**"
+      ]
+    },
+    {
+      "q": "Explain why cisplatin is given to patients as a single isomer.",
+      "a": "Only the cis isomer can bind to DNA in a way that stops cancer cells dividing. The trans isomer cannot bind the same way, so it would not work and could cause side effects.",
+      "marks": 2,
+      "points": [
+        "The **cis** isomer binds to **DNA**, preventing **cell division**",
+        "The **trans** isomer cannot bind in the same way, so it is not effective (and may add side effects)"
+      ]
     }
   ],
   "boards": {
@@ -323,17 +764,90 @@
         "OCR 5.3.1f",
         "OCR 5.3.1g"
       ],
+      "worked_example": {
+        "exemplar_id": "3373115f-f594-4ab8-b7fc-faacb7704a8e",
+        "source": "OCR jun 2023, Paper 1, Q22(c)",
+        "question": "This question is about the d-block elements in Period 4 of the periodic table.\n\nThe ethanedioate ion, C₂O₄²⁻, is a bidentate ligand.\n\nA complex ion of cobalt(III) contains two ethanedioate ligands and two water ligands.\n\n**Determine the charge of this complex ion and the coordination number of cobalt in the complex ion.**",
+        "marks": 2,
+        "think": [
+          "Cobalt(III) is Co³⁺. Each ethanedioate is 2−, and water is neutral.",
+          "Add the charges: +3 + 2 × (−2) = −1.",
+          "Each ethanedioate forms two bonds and each water one, so 2 × 2 + 2 = 6."
+        ],
+        "answer_points": [
+          "Charge **−1**: [Co(C₂O₄)₂(H₂O)₂]⁻",
+          "Coordination number **6**"
+        ],
+        "tip": "Count bonds, not ligands: four ligands here make six coordinate bonds."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Drawing complexes in 3-D",
+          "stop": {
+            "emoji": "🧊",
+            "word": "Wedges and dashes"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course asks you to draw complexes and their isomers in 3-D, and to handle ligands you have never met."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Be able to draw 3-D diagrams of isomers, using solid wedges and dashed lines for bonds that point towards and away from you.",
-                "An unfamiliar ligand is treated like any other: find the lone pairs, then count the bonds it can make to one ion.",
-                "Examples to know: octahedral [Cu(H₂O)₆]²⁺ and [Fe(H₂O)₆]³⁺, tetrahedral CuCl₄²⁻ and CoCl₄²⁻, square planar Pt(NH₃)₂Cl₂."
+                {
+                  "emoji": "➖",
+                  "lead": "A plain line",
+                  "text": "is a bond in the plane of the page."
+                },
+                {
+                  "emoji": "◀️",
+                  "lead": "A solid wedge",
+                  "text": "is a bond coming towards you."
+                },
+                {
+                  "emoji": "〰️",
+                  "lead": "A dashed wedge",
+                  "text": "is a bond going away from you."
+                }
               ]
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Octahedral",
+                  "text": "Draw two bonds up and down the page, two as plain lines in the plane, one wedge and one dash."
+                },
+                {
+                  "lead": "Tetrahedral",
+                  "text": "Two bonds in the plane, one wedge and one dash, with the bond angle labelled 109.5°."
+                },
+                {
+                  "lead": "Optical isomers",
+                  "text": "Draw one isomer, then its mirror image beside it with a dotted mirror line between them."
+                },
+                {
+                  "lead": "Bidentate ligands",
+                  "text": "Draw each as a curve joining two neighbouring positions, never two opposite ones."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "For an unfamiliar ligand, find the atoms with lone pairs that can reach the same metal ion. That number of bonds tells you whether it is monodentate or bidentate."
+            },
+            {
+              "type": "quick-check",
+              "q": "In a 3-D drawing, what does a solid wedge show?",
+              "options": [
+                "A bond going away from you",
+                "A bond coming towards you",
+                "A double bond"
+              ],
+              "answer": 1,
+              "right": "Right. Solid wedges come out of the page; dashes go behind it.",
+              "wrong": "Not quite. The wedge gets wider as it gets nearer to you."
             }
           ]
         }
@@ -352,37 +866,87 @@
         "EDEX 15A.16",
         "EDEX 15A.17"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Identify bidentate ligands such as NH₂CH₂CH₂NH₂ and multidentate ligands such as EDTA⁴⁻ from their structures, by finding atoms with lone pairs that can bond to the same ion.",
-                "H₂O, OH⁻ and NH₃ are monodentate, forming octahedral complexes with six-fold coordination.",
-                "Relatively large ligands such as Cl⁻ give tetrahedral complexes."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "ef758a20-fd1c-47e6-83aa-aa6beee13790",
+        "source": "EDEXCEL nov 2021, Paper 1, Q8(c)",
+        "question": "Transition metals form complex ions.\n\n**Compare and contrast the complex ions formed by cobalt(III) ions with the ligand ethane-1,2-diamine and with the ligand EDTA⁴⁻.**\n\nIgnore any difference in colour.",
+        "marks": 4,
+        "think": [
+          "Find what is the same: how they bond, how many bonds and the shape.",
+          "Then what differs: bonds per ligand, so how many ligands each complex needs.",
+          "Work out each charge: +3 + 3 × 0 = +3, and +3 + (−4) = −1."
+        ],
+        "answer_points": [
+          "**Both** form dative (coordinate) bonds to Co³⁺ and have coordination number **6**",
+          "**Both** complexes are **octahedral**",
+          "EDTA⁴⁻ is **hexadentate**, so one is needed per Co³⁺; ethane-1,2-diamine is **bidentate**, so three are needed",
+          "The EDTA complex is **negative**, [Co(EDTA)]⁻; the ethane-1,2-diamine complex is **positive**, [Co(en)₃]³⁺"
+        ],
+        "tip": "Compare them point by point. Two separate descriptions, one for each complex, cannot score full marks."
+      }
     },
     "aqa_alevel": {
       "spec_codes": [
         "AQA 3.2.5.3"
       ],
+      "worked_example": {
+        "exemplar_id": "020ab2fd-df44-4238-b554-1704affad209",
+        "source": "AQA sample null, Paper 1, Q01.4",
+        "question": "**Predict the shape of, and the bond angle in, the complex rhodium ion [RhCl₄]²⁻.**",
+        "marks": 2,
+        "think": [
+          "Four Cl⁻ ligands, so the coordination number is 4.",
+          "Cl⁻ is a large ligand, so expect the tetrahedral shape, as in [CuCl₄]²⁻."
+        ],
+        "answer_points": [
+          "**Tetrahedral**",
+          "**109.5°**"
+        ],
+        "tip": "109° is also accepted for the angle."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Cis-trans as E–Z",
+          "stop": {
+            "emoji": "↔️",
+            "word": "A special case"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course links the isomers of complexes to the E–Z isomers of alkenes."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Cis-trans isomerism is a special case of E-Z isomerism.",
-                "Octahedral complexes show cis-trans isomerism with monodentate ligands and optical isomerism with bidentate ligands.",
-                "Square planar complexes can show cis-trans isomerism. Cisplatin is the cis isomer."
+                {
+                  "emoji": "🔒",
+                  "lead": "Alkenes:",
+                  "text": "the C=C bond cannot rotate, so groups are fixed on the same side (Z) or opposite sides (E)."
+                },
+                {
+                  "emoji": "🔗",
+                  "lead": "Complexes:",
+                  "text": "the ligands are fixed in place round the metal, so like ligands sit next to each other (cis) or opposite (trans)."
+                },
+                {
+                  "emoji": "📌",
+                  "lead": "Which complexes:",
+                  "text": "octahedral ones can show cis-trans isomerism with **monodentate** ligands and optical isomerism with **bidentate** ligands, as in [Ni(en)₃]²⁺. Square planar ones can show cis-trans."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Cis-trans isomerism in complexes is a special case of which isomerism?",
+              "options": [
+                "Structural isomerism",
+                "E–Z isomerism",
+                "Chain isomerism"
+              ],
+              "answer": 1,
+              "right": "Right. Cis means the like groups are on the same side, as in Z.",
+              "wrong": "Not quite. It is a kind of stereoisomerism, as in alkenes."
             }
           ]
         }
@@ -399,30 +963,169 @@
         "CAIE 28.4.1",
         "CAIE 28.4.2"
       ],
+      "worked_example": {
+        "exemplar_id": "b5fe4fe7-41d7-47ea-9e57-a7ab5494ccfe",
+        "source": "CAMBRIDGE mar 2025, Paper 42, Q3(a)(ii)",
+        "question": "Fe²⁺ and Fe³⁺ ions are able to form a variety of complexes with different species. The table gives some details of three of them.\n\nComplex E: ion Fe²⁺; ligand NH₃; coordination number 6; formula and charge (blank)\n\nComplex F: ion (blank); ligand (blank); coordination number (blank); formula and charge [FeCl₄]²⁻\n\nComplex G: ion (blank); ligand en; coordination number (blank); formula and charge [Fe(en)₃]³⁺\n\n**Complete the table.**",
+        "marks": 3,
+        "think": [
+          "E: six neutral NH₃ ligands on Fe²⁺, so the charge stays 2+.",
+          "F: four Cl⁻ give −4. For an overall 2−, the iron must be +2.",
+          "G: en is neutral, so iron is Fe³⁺. Three bidentate en make six bonds."
+        ],
+        "answer_points": [
+          "E: **[Fe(NH₃)₆]²⁺**",
+          "F: **Fe²⁺**, ligand **Cl⁻**, coordination number **4**",
+          "G: **Fe³⁺**, coordination number **6**"
+        ],
+        "tip": "Each correct cell counts: any two earn 1 mark, any four earn 2, and all six earn 3."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Copper, cobalt and polarity",
+          "stop": {
+            "emoji": "🎨",
+            "word": "Colours and dipoles"
+          },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "Describe complexes of copper(II) and cobalt(II) with water, ammonia, hydroxide and chloride ligands.",
-                "Examples of ligands: monodentate H₂O, NH₃, Cl⁻, CN⁻; bidentate en and C₂O₄²⁻; polydentate EDTA⁴⁻.",
-                "Cis-trans isomerism also appears in octahedral [Co(NH₃)₄(H₂O)₂]²⁺ and [Ni(en)₂(H₂O)₂]²⁺.",
-                "[Ni(en)₃]²⁺ and the cis form of [Ni(en)₂(H₂O)₂]²⁺ show optical isomerism."
+              "type": "paragraph",
+              "text": "Your course asks for the complexes copper(II) and cobalt(II) form with four ligands, and whether a complex is polar."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "predictor",
+                "alt": "Pick a metal ion and a reagent to see what you observe and the metal-containing product.",
+                "prompt": "Pick an ion and a reagent",
+                "result_labels": [
+                  "What you see",
+                  "Product"
+                ],
+                "options": [
+                  {
+                    "label": "Cu²⁺ in water",
+                    "results": [
+                      "Blue solution",
+                      "[Cu(H₂O)₆]²⁺"
+                    ]
+                  },
+                  {
+                    "label": "Cu²⁺ + OH⁻",
+                    "results": [
+                      "Pale blue precipitate",
+                      "Cu(OH)₂, or [Cu(OH)₂(H₂O)₄]"
+                    ]
+                  },
+                  {
+                    "label": "Cu²⁺ + excess NH₃",
+                    "results": [
+                      "Pale blue precipitate first, then a deep blue solution",
+                      "[Cu(NH₃)₄(H₂O)₂]²⁺"
+                    ]
+                  },
+                  {
+                    "label": "Cu²⁺ + concentrated HCl",
+                    "results": [
+                      "Yellow solution",
+                      "[CuCl₄]²⁻"
+                    ]
+                  },
+                  {
+                    "label": "Co²⁺ in water",
+                    "results": [
+                      "Pink solution",
+                      "[Co(H₂O)₆]²⁺"
+                    ]
+                  },
+                  {
+                    "label": "Co²⁺ + OH⁻",
+                    "results": [
+                      "Blue precipitate",
+                      "Co(OH)₂, or [Co(OH)₂(H₂O)₄]"
+                    ]
+                  },
+                  {
+                    "label": "Co²⁺ + excess NH₃",
+                    "results": [
+                      "Precipitate first, then a pale brown solution that darkens in air",
+                      "[Co(NH₃)₆]²⁺"
+                    ]
+                  },
+                  {
+                    "label": "Co²⁺ + concentrated HCl",
+                    "results": [
+                      "Blue solution",
+                      "[CoCl₄]²⁻"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "equation",
+              "label": "Water ligands swapped for chloride",
+              "formula": "[Co(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CoCl₄]²⁻ + 6H₂O",
+              "arrows": [
+                {
+                  "point": "[CoCl₄]²⁻",
+                  "label": "Tetrahedral: Cl⁻ is large"
+                },
+                {
+                  "point": "4Cl⁻",
+                  "label": "Coordination number falls 6 to 4"
+                }
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "Water ligands partly swapped for ammonia",
+              "formula": "[Cu(H₂O)₆]²⁺ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O",
+              "arrows": [
+                {
+                  "point": "[Cu(NH₃)₄(H₂O)₂]²⁺",
+                  "label": "Deep blue, still octahedral"
+                },
+                {
+                  "point": "4NH₃",
+                  "label": "Only four of the six waters swap"
+                }
               ]
             },
             {
               "type": "subheading",
-              "text": "Polarity"
+              "text": "Is the complex polar?"
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "A complex is polar if the bond dipoles do not cancel overall.",
-                "Cis isomers have like ligands on one side, so the dipoles add up and the complex is polar.",
-                "Trans isomers have like ligands opposite each other, so the dipoles cancel and the complex is non-polar."
+                {
+                  "emoji": "⚖️",
+                  "lead": "Trans isomers:",
+                  "text": "with two kinds of ligand, each ligand faces an identical one across the metal, so their bond dipoles **cancel**. The complex has no overall dipole."
+                },
+                {
+                  "emoji": "🧲",
+                  "lead": "Cis isomers:",
+                  "text": "like ligands sit at 90°, so the dipoles **do not cancel**. cis-Pt(NH₃)₂Cl₂ is polar; trans-Pt(NH₃)₂Cl₂ is not."
+                },
+                {
+                  "emoji": "🌀",
+                  "lead": "Optical isomers:",
+                  "text": "cis-[Ni(en)₂(H₂O)₂]²⁺ is polar, because the two waters sit side by side. In [Ni(en)₃]²⁺ the three en spread evenly round the ion, so the dipoles cancel."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which isomer of [Co(NH₃)₄(H₂O)₂]²⁺ has no overall dipole from its ligands?",
+              "options": [
+                "Cis",
+                "Trans"
+              ],
+              "answer": 1,
+              "right": "Right. The two water ligands are opposite, so their dipoles cancel.",
+              "wrong": "Not quite. In which form are the two water ligands opposite each other?"
             }
           ]
         }
@@ -431,8 +1134,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "0c86408a-2b8a-4b70-91ff-972d68157e73",
       "69503e62-b32c-42ee-8e7a-a46e843f8703",
@@ -458,8 +1161,13 @@
       "6da343a5-cf7e-4952-8d6e-d50cec1a0b16",
       "4d003ae8-6192-45ea-a408-f62ddd49883a"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "3373115f-f594-4ab8-b7fc-faacb7704a8e",
+      "ef758a20-fd1c-47e6-83aa-aa6beee13790",
+      "020ab2fd-df44-4238-b554-1704affad209",
+      "b5fe4fe7-41d7-47ea-9e57-a7ab5494ccfe"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

@@ -3,174 +3,550 @@
   "concept_id": "abio-053",
   "subject": "biology",
   "title": "ATP",
-  "key_idea": "ATP is the molecule cells use to pass energy to reactions. Hydrolysis of ATP to ADP and Pi releases a small, usable amount of energy at once. Respiration and photosynthesis use energy to join ADP and Pi back into ATP.",
+  "key_idea": "ATP is the molecule every cell uses to hand energy to its reactions. **ATP hydrolase** splits it into ADP and Pi, releasing a small amount of energy at once. **ATP synthase** joins ADP and Pi back into ATP, using energy from respiration or photosynthesis.",
   "sections": [
     {
-      "heading": "The structure of ATP",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "ATP (adenosine triphosphate) is a phosphorylated nucleotide. It is made of three parts joined together."
+          "text": "Your cells get energy from food, but they can't spend glucose directly on each job. Respiration first moves the energy into a small molecule, ATP. Every energy-using job in the cell is then paid for with ATP."
         },
         {
-          "type": "list",
-          "items": [
-            "Ribose, a pentose (five-carbon) sugar.",
-            "Adenine, a nitrogenous base.",
-            "Three phosphate groups in a chain, joined to the ribose.",
-            "ADP (adenosine diphosphate) has the same structure but only two phosphate groups."
+          "type": "analogy",
+          "text": "Think of a rechargeable battery. You charge it at the wall socket, carry it to wherever you need it, and plug it in. When it runs flat you take it back and charge it again. The same battery is used over and over.",
+          "map": [
+            {
+              "emoji": "🔋",
+              "lead": "The charged battery",
+              "text": "is **ATP**, ready to release energy."
+            },
+            {
+              "emoji": "🪫",
+              "lead": "The flat battery",
+              "text": "is **ADP** and a phosphate, ready to be recharged."
+            },
+            {
+              "emoji": "🔌",
+              "lead": "The wall socket",
+              "text": "is **respiration** (or photosynthesis in plants), which supplies the energy to recharge it."
+            }
           ]
         },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Nucleotide",
-              "meaning": "A pentose sugar joined to a nitrogenous base and one or more phosphate groups."
+              "meaning": "A pentose sugar joined to a nitrogenous base and a phosphate group. Nucleotides build DNA and RNA."
+            },
+            {
+              "term": "ATP",
+              "meaning": "Adenosine triphosphate: a nucleotide derivative with three phosphate groups."
+            },
+            {
+              "term": "ADP",
+              "meaning": "Adenosine diphosphate: the same, with two phosphate groups."
             },
             {
               "term": "Pi",
-              "meaning": "An inorganic phosphate group, a free phosphate ion."
+              "meaning": "An inorganic phosphate group, on its own."
             },
             {
-              "term": "Phosphorylation",
-              "meaning": "Adding a phosphate group to a molecule."
+              "term": "Hydrolysis",
+              "meaning": "Splitting a molecule with water."
+            },
+            {
+              "term": "Condensation",
+              "meaning": "Joining two molecules, releasing water."
             }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "ATP = ribose + adenine + three phosphate groups.",
-            "ADP has two phosphate groups, ATP has three.",
-            "ATP is a nucleotide derivative, closely related to the nucleotides in RNA."
-          ]
+          "type": "quick-check",
+          "q": "What does \"tri\" in adenosine triphosphate tell you?",
+          "options": ["It has three phosphate groups", "It has three sugars", "It has three bases"],
+          "answer": 0,
+          "right": "Right. Tri means three, and the phosphate groups are what change between ATP and ADP.",
+          "wrong": "Not quite. Look at the word that follows \"tri\"."
         }
       ]
     },
     {
-      "heading": "Hydrolysis and synthesis of ATP",
+      "heading": "The ATP molecule",
+      "stop": { "emoji": "🧩", "word": "Three parts" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "ATP is broken down by hydrolysis when a cell needs energy. It is rebuilt by condensation when energy is available."
+          "text": "This stop covers what ATP is made of. It is built like an RNA nucleotide, with two extra phosphate groups on the end."
         },
         {
-          "type": "subheading",
-          "text": "Hydrolysis"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The enzyme ATP hydrolase catalyses the hydrolysis of ATP to ADP and Pi.",
-            "The reaction releases energy, which can be coupled to an energy-requiring reaction in the cell.",
-            "The released Pi can phosphorylate other compounds. This often makes them more reactive."
+            {
+              "emoji": "🔷",
+              "lead": "Adenine:",
+              "text": "a **nitrogenous base**, the same one found in DNA and RNA."
+            },
+            {
+              "emoji": "🍬",
+              "lead": "Ribose:",
+              "text": "a **pentose** (five-carbon) sugar, the same one found in RNA."
+            },
+            {
+              "emoji": "🔗",
+              "lead": "Three phosphate groups:",
+              "text": "in a chain, joined to the ribose. ADP has two."
+            }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Synthesis"
+          "type": "paragraph",
+          "text": "Adenine joined to ribose is called **adenosine**. So ATP is adenosine with three phosphates, and ADP is adenosine with two."
         },
         {
-          "type": "list",
-          "items": [
-            "ADP and Pi are joined by a condensation reaction.",
-            "The enzyme ATP synthase catalyses it, during respiration and during photosynthesis.",
-            "This phosphorylation of ADP needs energy, which comes from the oxidation of respiratory substrates or from light."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "explorer",
+            "alt": "Tap each part of an ATP molecule to learn what it is: adenine, ribose, the phosphate chain, the last phosphate, and adenosine.",
+            "prompt": "Tap a part of ATP",
+            "parts": [
+              {
+                "name": "Adenine",
+                "detail": "A nitrogenous base. It is joined to the ribose."
+              },
+              {
+                "name": "Ribose",
+                "detail": "A pentose sugar. The base joins to one side of it and the phosphates to the other."
+              },
+              {
+                "name": "Phosphate chain",
+                "detail": "Three phosphate groups in a row. This is the part that changes as ATP is used and remade."
+              },
+              {
+                "name": "End phosphate",
+                "detail": "Hydrolysis removes this one as Pi, releasing energy and leaving ADP."
+              },
+              {
+                "name": "Adenosine",
+                "detail": "The name for adenine and ribose together, without any phosphates."
+              }
+            ]
+          }
         },
+        {
+          "type": "tip",
+          "text": "Describe ATP as **ribose, adenine and three phosphates**. One mark scheme accepts \"adenosine and three phosphates\" on its own, but not alongside ribose, because adenosine already includes the ribose."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which sugar is in ATP?",
+          "options": ["Deoxyribose", "Ribose", "Glucose"],
+          "answer": 1,
+          "right": "Right. ATP has ribose, like RNA nucleotides.",
+          "wrong": "Not quite. ATP is built like an RNA nucleotide, not a DNA one."
+        }
+      ]
+    },
+    {
+      "heading": "The ATP cycle",
+      "stop": { "emoji": "🔄", "word": "Split and rejoin" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how ATP is used and remade. The same molecules go round and round: ATP is split to release energy, then rebuilt with energy from respiration."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "flow",
+            "alt": "The ATP cycle. ATP is hydrolysed by ATP hydrolase to ADP and Pi, releasing energy for cell work. ADP and Pi are joined by ATP synthase in a condensation reaction, using energy from respiration or photosynthesis, to make ATP again.",
+            "steps": [
+              "ATP",
+              "ATP hydrolase: hydrolysis releases energy",
+              "ADP + Pi",
+              "ATP synthase: condensation uses energy"
+            ],
+            "loop": true
+          }
+        },
+        { "type": "subheading", "text": "Releasing energy" },
         {
           "type": "equation",
-          "label": "ATP and ADP",
-          "formula": "ATP + H₂O ⇌ ADP + Pi + energy",
+          "label": "Hydrolysis of ATP",
+          "formula": "ATP + H₂O → ADP + Pi",
           "arrows": [
-            {
-              "point": "⇌",
-              "label": "Forward: hydrolysis; reverse: condensation"
-            }
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "ATP hydrolase breaks ATP down to ADP and Pi, releasing energy.",
-            "ATP synthase joins ADP and Pi, using energy.",
-            "Pi from ATP can phosphorylate a compound and make it more reactive."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Why ATP is the universal energy currency",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Every living cell uses ATP, which is why it is called the universal energy currency. Its features suit this job."
+            { "point": "H₂O", "label": "Water is used up" },
+            { "point": "Pi", "label": "Inorganic phosphate" }
+          ],
+          "where": ["Catalysed by **ATP hydrolase**. It releases about 30 kJ for each mole of ATP."]
         },
         {
           "type": "list",
           "items": [
-            "Hydrolysis releases a small amount of energy, so little is wasted as heat and the energy can be matched to one reaction.",
-            "It releases energy in a single step, so the supply is immediate.",
-            "It is soluble and can move around the cell to where it is needed.",
-            "It cannot leave the cell, so each cell keeps its own supply.",
-            "It is made in respiration and in photosynthesis, then used in many different reactions."
+            "The energy is released in **one step**, so it is available **immediately**.",
+            "The hydrolysis is **coupled** to an energy-requiring reaction: the two happen together, often on the same enzyme, so the energy goes straight into that job."
           ]
         },
+        { "type": "subheading", "text": "Remaking ATP" },
         {
-          "type": "paragraph",
-          "text": "ATP cannot be stored in large amounts. Cells turn it over constantly, so it is resynthesised as fast as it is used."
+          "type": "equation",
+          "label": "Making ATP",
+          "formula": "ADP + Pi → ATP + H₂O",
+          "where": ["Catalysed by **ATP synthase**. It needs energy."]
         },
         {
-          "type": "paragraph",
-          "text": "Cells use ATP from respiration for active transport, movement such as muscle contraction, and anabolic reactions such as making proteins and DNA."
-        },
-        {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "ATP releases a small, manageable amount of energy in one step.",
-            "It is made in all cells, and used by all cells.",
-            "It is a short-term energy carrier, not a long-term store."
+            {
+              "emoji": "🔥",
+              "lead": "In respiration,",
+              "text": "the energy comes from breaking down glucose and other respiratory substrates. This happens in every living cell."
+            },
+            {
+              "emoji": "☀️",
+              "lead": "In photosynthesis,",
+              "text": "the energy comes from light, in the chloroplasts of plants and algae."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "Adding a phosphate to ADP",
+              "text": "is called **phosphorylation**. It is a condensation reaction, because water is released."
+            }
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "ATP synthase breaks ATP down",
+              "right": "ATP **synthase** synthesises (makes) it; ATP **hydrolase** breaks it down"
+            },
+            {
+              "wrong": "Making ATP is a hydrolysis",
+              "right": "Making ATP releases water, so it is a condensation"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "When ATP is hydrolysed, which other molecule is used up?",
+          "options": ["Water", "Oxygen", "Glucose"],
+          "answer": 0,
+          "right": "Right. Hydrolysis means splitting with water.",
+          "wrong": "Not quite. Think about what \"hydro\" means."
+        }
+      ]
+    },
+    {
+      "heading": "Why ATP is the energy currency",
+      "stop": { "emoji": "💱", "word": "Small change" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why every cell uses ATP, rather than glucose, to pay for its jobs. Each feature below comes with the reason it helps: exam answers need both."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🪙",
+              "lead": "Releases a small amount of energy:",
+              "text": "enough for one reaction, so little is wasted as heat and cells aren't damaged by overheating."
+            },
+            {
+              "emoji": "⚡",
+              "lead": "Releases it in one step:",
+              "text": "a single hydrolysis, so energy is available immediately. Glucose needs many steps of respiration."
+            },
+            {
+              "emoji": "💧",
+              "lead": "Small and soluble:",
+              "text": "it moves easily round the cell to wherever energy is needed."
+            },
+            {
+              "emoji": "♻️",
+              "lead": "Quickly remade:",
+              "text": "ADP and Pi are rejoined at once, so each molecule is used many times a minute. This is a **high turnover**."
+            },
+            {
+              "emoji": "🌉",
+              "lead": "A link:",
+              "text": "it carries energy from reactions that release it, like respiration, to reactions that need it."
+            },
+            {
+              "emoji": "🌍",
+              "lead": "Universal:",
+              "text": "every living cell makes and uses ATP, which is why it is called the **universal energy currency**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "ATP is not an energy store. It is unstable, so cells keep only a little and remake it as fast as they use it. Long-term stores are molecules such as starch, glycogen and fat."
+        },
+        {
+          "type": "tip",
+          "text": "Write that energy is **released**, never \"produced\" or \"made\". Several mark schemes in this topic refuse or ignore \"energy produced\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "Glucose holds far more energy than ATP. Why don't cells use glucose directly for each reaction?",
+          "options": [
+            "Its energy is released over many steps, and far more than one reaction needs",
+            "Glucose cannot dissolve in water",
+            "Glucose contains no energy until it is phosphorylated"
+          ],
+          "answer": 0,
+          "right": "Right. ATP hands over a small amount in one step, just what a reaction needs.",
+          "wrong": "Not quite. Think about how quickly, and in what size of packet, each releases energy."
+        }
+      ]
+    },
+    {
+      "heading": "What cells use ATP for",
+      "stop": { "emoji": "🏃", "word": "Paying for jobs" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the energy-requiring processes that use ATP from respiration. If a question names a process that needs energy, ATP is supplying it."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🚚",
+              "lead": "Active transport:",
+              "text": "carrier proteins pump ions or molecules against a concentration gradient, such as sodium ions out of a neurone."
+            },
+            {
+              "emoji": "💪",
+              "lead": "Movement:",
+              "text": "muscle contraction, and the beating of cilia and flagella."
+            },
+            {
+              "emoji": "🏗️",
+              "lead": "Building large molecules:",
+              "text": "joining amino acids into proteins, nucleotides into DNA and RNA, and glucose into starch or glycogen."
+            },
+            {
+              "emoji": "✂️",
+              "lead": "Cell division:",
+              "text": "copying DNA and moving chromosomes in mitosis and meiosis."
+            },
+            {
+              "emoji": "📦",
+              "lead": "Bulk transport:",
+              "text": "moving vesicles, such as releasing neurotransmitter at a synapse."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort seven processes into those that use ATP and those that don't.",
+            "prompt": "Does it need ATP?",
+            "groups": ["Uses ATP", "No ATP needed"],
+            "items": [
+              { "text": "Contracting a muscle", "group": 0 },
+              { "text": "Joining amino acids into a protein", "group": 0 },
+              { "text": "Copying DNA before division", "group": 0 },
+              { "text": "Pumping sodium ions out of a neurone", "group": 0 },
+              { "text": "Oxygen diffusing into a red blood cell", "group": 1 },
+              { "text": "Water entering a root hair cell by osmosis", "group": 1 },
+              { "text": "Water evaporating from a leaf", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these does not need ATP?",
+          "options": [
+            "Carbon dioxide diffusing out of a cell",
+            "A cilium beating",
+            "Making a protein"
+          ],
+          "answer": 0,
+          "right": "Right. Diffusion is passive: it goes down a concentration gradient.",
+          "wrong": "Not quite. Which one happens by itself, down a gradient?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Name the three parts of an ATP molecule.",
-      "a": "Ribose (a pentose sugar), adenine (a nitrogenous base) and three phosphate groups.",
-      "marks": 3
+      "q": "An RNA nucleotide containing adenine and an ATP molecule have the same base and sugar. How do they differ?",
+      "a": "The RNA nucleotide has one phosphate group; ATP has three.",
+      "marks": 1,
+      "points": ["The RNA nucleotide has **one** phosphate group; ATP has **three**."]
     },
     {
-      "q": "Describe how the hydrolysis of ATP can supply energy to a cell, and name the enzyme that catalyses it.",
-      "a": "ATP is hydrolysed to ADP and Pi, catalysed by ATP hydrolase. This releases energy, which is coupled to an energy-requiring reaction. The Pi can also phosphorylate another compound, making it more reactive.",
-      "marks": 4
+      "q": "Write a word or symbol equation for the hydrolysis of ATP, and name the enzyme.",
+      "a": "ATP + H₂O → ADP + Pi, catalysed by ATP hydrolase.",
+      "marks": 2,
+      "points": ["ATP + H₂O → ADP + Pi", "Catalysed by **ATP hydrolase**."]
     },
     {
-      "q": "Give two features of ATP that make it suitable as the universal energy currency.",
-      "a": "Any two from: it releases a small amount of energy at a time, so little is wasted; it releases energy in one step, so supply is immediate; it is soluble and moves around the cell; it is made in all cells by respiration or photosynthesis and used by many reactions.",
-      "marks": 2
+      "q": "In a leaf cell, ATP synthase makes ATP in two different processes. Name them and say where the energy comes from in each.",
+      "a": "Respiration, using energy from breaking down glucose; photosynthesis, using light energy.",
+      "marks": 2,
+      "points": [
+        "**Respiration**: energy from breaking down glucose (respiratory substrates).",
+        "**Photosynthesis**: energy from **light**."
+      ]
+    },
+    {
+      "q": "Explain why ATP is described as an immediate energy source but not an energy store.",
+      "a": "Its hydrolysis releases energy in a single step, so it is available at once. But ATP is unstable and only a little is kept; it is remade as fast as it is used. Stores such as starch, glycogen and fat hold energy long-term.",
+      "marks": 2,
+      "points": [
+        "One hydrolysis step, so energy is released **immediately**.",
+        "ATP is **unstable** and constantly remade; long-term stores are starch, glycogen or fat."
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.1.6a", "AQA 3.1.6b", "AQA 3.1.6c"]
+      "spec_codes": ["AQA 3.1.6a", "AQA 3.1.6b", "AQA 3.1.6c"],
+      "worked_example": {
+        "exemplar_id": "0734ded6-743b-4d9e-ac8d-b7a30e8692ff",
+        "source": "AQA jun 2024, Paper 1, Q10.3",
+        "question": "**Describe the structure of ATP.**\n\n**Outline how named enzymes break down and resynthesise ATP.**",
+        "marks": 4,
+        "think": [
+          "Structure: name the three parts.",
+          "Breakdown: which enzyme, what products, and what type of reaction?",
+          "Resynthesis: which enzyme, and what type of reaction?"
+        ],
+        "answer_points": [
+          "ATP is made of **ribose, adenine and three phosphate** groups.",
+          "**ATP hydrolase** breaks ATP down to ADP + Pi in a **hydrolysis** reaction.",
+          "**ATP synthase** joins ADP + Pi to make ATP.",
+          "This is a **condensation** reaction."
+        ],
+        "tip": "Name the reaction type for both directions: hydrolysis to break down, condensation to resynthesise. Each earns its own mark."
+      },
+      "extra": [
+        {
+          "heading": "Passing on a phosphate",
+          "stop": { "emoji": "🎯", "word": "Make it reactive" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This stop covers a second job for the Pi released when ATP is hydrolysed. It can be passed straight onto another molecule."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "➕",
+                  "lead": "Phosphorylation:",
+                  "text": "the Pi from ATP is attached to another compound."
+                },
+                {
+                  "emoji": "⚡",
+                  "lead": "It makes the compound more reactive,",
+                  "text": "which lowers the activation energy of the reaction it takes part in."
+                },
+                {
+                  "emoji": "🍬",
+                  "lead": "Example:",
+                  "text": "at the start of respiration, glucose is phosphorylated using ATP. Glucose phosphate is more reactive, so it can be split."
+                },
+                {
+                  "emoji": "🔛",
+                  "lead": "Enzymes and carriers too:",
+                  "text": "adding a phosphate can switch some enzymes on, and changes the shape of carrier proteins in active transport."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is glucose phosphorylated before it is split in respiration?",
+              "options": [
+                "It makes glucose more reactive",
+                "It adds energy to the glucose for later",
+                "It stops glucose leaving the mitochondria"
+              ],
+              "answer": 0,
+              "right": "Right. The phosphate makes it more reactive, so the next reactions can happen.",
+              "wrong": "Not quite. What does phosphorylation do to a compound?"
+            }
+          ]
+        }
+      ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 5.6"]
+      "spec_codes": ["EDEX 5.6"],
+      "worked_example": {
+        "exemplar_id": "86ea9498-b831-460e-8884-c5bc32147830",
+        "source": "EDEXCEL jun 2023, Paper 3, Q8(c)",
+        "question": "A scientific article describes how cells use \"chemical energy in the form of ATP\".\n\n**Explain why cells use \"chemical energy in the form of ATP\".**",
+        "marks": 3,
+        "think": [
+          "Where is the energy held in ATP? In the bonds between its **phosphate groups**.",
+          "How is it released? By **hydrolysis**.",
+          "Why is that useful? It is **immediate**, and you can say what the energy is used for."
+        ],
+        "answer_points": [
+          "ATP contains bonds between **phosphate groups**.",
+          "When these are **hydrolysed**, energy is released.",
+          "The energy is used for a named process, such as forming bonds in synthesis or the light-independent reactions.",
+          "ATP is an **immediate** source of energy: it is quickly hydrolysed."
+        ],
+        "tip": "Writing ATP → ADP + Pi on its own gets no mark, and neither does saying energy is produced."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 12.1.2", "CAIE 1.2.4"]
+      "spec_codes": ["CAIE 12.1.2", "CAIE 1.2.4"],
+      "worked_example": {
+        "exemplar_id": "0dc1c4eb-f974-4a60-92a8-7c4bf471551b",
+        "source": "CAMBRIDGE jun 2023, Paper 43, Q1(c)",
+        "question": "**Describe and explain the features of ATP that make it suitable as the universal energy currency.**",
+        "marks": 4,
+        "think": [
+          "What is ATP like as a molecule? Size and solubility.",
+          "How does it release energy, and how much at a time?",
+          "What happens to ADP afterwards, and how fast?",
+          "What does ATP link together?"
+        ],
+        "answer_points": [
+          "It is **small and water-soluble**, so it can move around the cell.",
+          "**Hydrolysis** (loss of a phosphate) releases energy.",
+          "It releases energy **immediately**, in **small packets** (about 30.5 kJ mol⁻¹).",
+          "It can be **regenerated**: ATP ⇌ ADP + Pi.",
+          "It **links** energy-yielding reactions to energy-requiring reactions.",
+          "It has a **high turnover**."
+        ],
+        "tip": "Describe and explain means each feature needs its reason. Four marks, so give at least four features, each with its \"so\"."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 2.1.3c"]
+      "spec_codes": ["OCR 2.1.3c"],
+      "worked_example": {
+        "exemplar_id": "0d326e11-4d60-4fef-8fc0-55bdeadafcff",
+        "source": "OCR nov 2020, Paper 1, Q16(a)(iii)",
+        "question": "A teacher told his students that the human body makes the equivalent of its own mass in ATP every day.\n\n**Explain why, at the end of the day, only a small proportion of the students' mass was ATP.**",
+        "marks": 2,
+        "think": [
+          "If so much is made, where does it go? It is **hydrolysed** to release energy.",
+          "What happens to the ADP? It is made back into ATP, again and again."
+        ],
+        "answer_points": [
+          "ATP is **hydrolysed** to ADP to provide energy for metabolic reactions.",
+          "ATP is **constantly recycled**: it is not stored long term, but used as fast as it is made."
+        ],
+        "tip": "Saying ATP is \"used for respiration\" on its own gets no mark. Name what the energy is used for, or say it is recycled."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "cdace6a3-aed8-4f6a-ad73-db921ff8949b",
       "795be7a8-d9cd-4914-8c17-eac7bac279eb",
@@ -180,8 +556,11 @@
       "5a9255f0-cfb2-4f3b-8ecf-286ada8c2dc8",
       "b02e261a-ed92-45e4-b1cb-8788dae44aed"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "0734ded6-743b-4d9e-ac8d-b7a30e8692ff",
+      "86ea9498-b831-460e-8884-c5bc32147830",
+      "0dc1c4eb-f974-4a60-92a8-7c4bf471551b",
+      "0d326e11-4d60-4fef-8fc0-55bdeadafcff"
+    ]
   }
 }

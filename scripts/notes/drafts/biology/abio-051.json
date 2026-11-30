@@ -3,21 +3,58 @@
   "concept_id": "abio-051",
   "subject": "biology",
   "title": "Measuring biodiversity",
-  "key_idea": "Biodiversity is the variety of life, measured in habitats, species and genes. Species richness counts the species. An index of diversity also uses how many individuals each species has. Human activity is reducing biodiversity.",
+  "key_idea": "Biodiversity is the variety of life, at three levels: habitats, species and genes. **Species richness** counts the species. An index of diversity also weighs how evenly the individuals are spread between them. Human activity is now reducing biodiversity.",
   "sections": [
     {
-      "heading": "Biodiversity at different levels",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Biodiversity can be considered from a small local habitat to the whole Earth. Over time the variety of life has become extensive, but human activity now threatens it."
+          "text": "Biodiversity is the variety of life in a place. That place can be one small pond or the whole Earth. To protect it, you first have to measure it, so this note is about turning \"variety\" into numbers you can compare."
+        },
+        {
+          "type": "analogy",
+          "text": "Two bags each hold 40 sweets in the same four flavours. In one bag there are 10 of each. The other is nearly all strawberry, with a couple of each other flavour. Both have four flavours, but only one feels like a real mix.",
+          "map": [
+            {
+              "emoji": "🍬",
+              "lead": "The flavours",
+              "text": "are the **species**. Counting them gives species richness."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "How evenly the sweets are shared",
+              "text": "is **species evenness**. The 10-of-each bag is more even."
+            },
+            {
+              "emoji": "🎨",
+              "lead": "Small differences within one flavour",
+              "text": "are like **genetic diversity**: variety inside a species."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Biodiversity",
-              "meaning": "The variety of life: the number and range of habitats, species and genetic variation."
+              "meaning": "The variety of living things: the range of habitats, of species, and of alleles within species."
+            },
+            {
+              "term": "Habitat",
+              "meaning": "The place where an organism lives."
+            },
+            {
+              "term": "Community",
+              "meaning": "All the populations of different species living in one habitat at the same time."
             },
             {
               "term": "Species richness",
@@ -25,144 +62,278 @@
             },
             {
               "term": "Species evenness",
-              "meaning": "How close in number the individuals of each species are. A community is even if no species dominates."
+              "meaning": "How similar the numbers of individuals of each species are."
             },
             {
-              "term": "Endemism",
-              "meaning": "A species being found naturally in only one geographical area, and nowhere else."
+              "term": "Genetic diversity",
+              "meaning": "The number of different alleles of the genes in a species or population."
             }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Level", "What it covers", "Example"],
-          "rows": [
-            [
-              "Habitat",
-              "The number and range of different habitats and ecosystems",
-              "Sand dunes, woodland, meadows, streams"
-            ],
-            [
-              "Species",
-              "The number of species and their relative abundance",
-              "Many species of similar number is more diverse than one dominant species"
-            ],
-            [
-              "Genetic",
-              "The variation in alleles within each species",
-              "Different breeds within a species"
-            ]
+          "type": "subheading",
+          "text": "Three levels"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🏞️",
+              "lead": "Habitat diversity:",
+              "text": "the number and range of different habitats and ecosystems in an area, such as woodland, meadow, stream and sand dune."
+            },
+            {
+              "emoji": "🐞",
+              "lead": "Species diversity:",
+              "text": "the number of species and their **relative abundance**: richness and evenness together."
+            },
+            {
+              "emoji": "🧬",
+              "lead": "Genetic diversity:",
+              "text": "the variety of alleles within each species. Different breeds of dog or varieties of apple show it."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Biodiversity covers habitats, species and genes.",
-            "Species richness is the number of species. Evenness is how equal their numbers are.",
-            "A community with a few common species and many rare ones is less diverse than one with the same species in equal numbers."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort six descriptions into habitat, species or genetic diversity.",
+            "prompt": "Which level of biodiversity does each one describe?",
+            "groups": [
+              "Habitat",
+              "Species",
+              "Genetic"
+            ],
+            "items": [
+              {
+                "text": "A reserve holds heath, bog, woodland and a river",
+                "group": 0
+              },
+              {
+                "text": "A valley has ponds, hedges and grassland",
+                "group": 0
+              },
+              {
+                "text": "An island has 41 kinds of bird",
+                "group": 1
+              },
+              {
+                "text": "No one beetle species outnumbers the rest",
+                "group": 1
+              },
+              {
+                "text": "A gene has five alleles in a herd of goats",
+                "group": 2
+              },
+              {
+                "text": "Sheep come in many breeds",
+                "group": 2
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Two ponds each have six snail species. In the second pond, almost every snail belongs to one species. Which pond has the higher species evenness?",
+          "options": [
+            "The first pond",
+            "The second pond",
+            "They are the same"
+          ],
+          "answer": 0,
+          "right": "Right. Same richness, but in the first pond the snails are shared out more evenly.",
+          "wrong": "Not quite. Richness is the same. Which pond is dominated by one species?"
         }
       ]
     },
     {
-      "heading": "Measuring species diversity",
+      "heading": "Sampling a habitat",
+      "stop": {
+        "emoji": "📐",
+        "word": "Count it fairly"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Counting species gives species richness, but it ignores how many of each there are. An index of diversity uses both."
+          "text": "This stop covers how you collect the data. You can't count every plant in a field, so you count a **random sample** and use it to stand for the whole area."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Sampling in four stages: pick random positions, place a quadrat at each one, identify and count the species, then calculate richness and an index of diversity.",
+            "stops": [
+              {
+                "emoji": "🎲",
+                "label": "Random spots",
+                "word": "No bias"
+              },
+              {
+                "emoji": "🟩",
+                "label": "Quadrat",
+                "word": "Same size"
+              },
+              {
+                "emoji": "🔎",
+                "label": "Identify, count",
+                "word": "Every species"
+              },
+              {
+                "emoji": "🧮",
+                "label": "Calculate",
+                "word": "Richness, index"
+              }
+            ]
+          }
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Sample.",
-              "text": "Use random quadrats, or transects, to avoid bias. Larger samples give more reliable results."
+              "lead": "Pick random positions",
+              "text": "Lay two long tapes at right angles to make a grid. Use a random number generator to give coordinates for each quadrat.",
+              "why": "If you choose the spots yourself, you may pick the most interesting ones. Random positions avoid bias, so the sample represents the whole area."
             },
             {
-              "lead": "Identify and count.",
-              "text": "Record the number of each species and the total number of individuals."
+              "lead": "Place the quadrats",
+              "text": "Use the same size of quadrat every time, for example 1 m × 1 m for low plants. Sample at least 10 quadrats in each area.",
+              "why": "A large sample is more representative. Keep adding quadrats until the running mean stops changing much."
             },
             {
-              "lead": "Calculate.",
-              "text": "Use an index of diversity formula, and compare habitats."
+              "lead": "Identify and count",
+              "text": "Identify every species in each quadrat with a key. Count the individuals of each species, or estimate the percentage cover for plants that are hard to count."
+            },
+            {
+              "lead": "Calculate",
+              "text": "The list of species gives richness. The counts for each species give evenness, and go into an index of diversity."
             }
           ]
         },
         {
-          "type": "equation",
-          "label": "Index of diversity (d)",
-          "formula": "d = N(N − 1) ÷ Σn(n − 1)",
-          "arrows": [
+          "type": "rows",
+          "items": [
             {
-              "point": "N",
-              "in": "d = N",
-              "label": "Total organisms of all species"
+              "emoji": "📋",
+              "lead": "For richness,",
+              "text": "you only need to identify each species present and count how many species there are."
             },
             {
-              "point": "Σ",
-              "label": "Sum over all species"
+              "emoji": "🔢",
+              "lead": "For evenness or an index,",
+              "text": "you also need the number of individuals of each species."
             },
             {
-              "point": "n",
-              "in": "Σn",
-              "label": "Total organisms of each species"
+              "emoji": "📏",
+              "lead": "Along a change in conditions,",
+              "text": "such as from a path into a wood, use a **belt transect**: quadrats at regular intervals along a line."
             }
           ]
         },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Throwing the quadrat over your shoulder",
+              "right": "Use random coordinates on a grid"
+            },
+            {
+              "wrong": "Using different-sized quadrats in the two areas",
+              "right": "Same size and same number in each area, so the results are comparable"
+            },
+            {
+              "wrong": "Counting individuals to find richness",
+              "right": "Richness only needs the number of species"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "One mark scheme gives no mark for percentage cover or counting individuals as the way to find **species richness**. Say you identify and count the **different species**."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why are quadrat positions chosen with random numbers?",
+          "options": [
+            "To find as many species as possible",
+            "To avoid bias, so the sample represents the area",
+            "So fewer quadrats are needed"
+          ],
+          "answer": 1,
+          "right": "Right. Random positions stop you choosing the spots, so the sample is fair.",
+          "wrong": "Not quite. What could go wrong if you chose the spots yourself?"
+        }
+      ]
+    },
+    {
+      "heading": "Simpson's index of diversity",
+      "stop": {
+        "emoji": "🧮",
+        "word": "Score from 0–1"
+      },
+      "blocks": [
         {
           "type": "paragraph",
-          "text": "Try the calculation with three species. A higher value means more species and a more even spread."
+          "text": "This stop covers why richness alone isn't enough, and how Simpson's index uses evenness too. The two fields below have the same four species, so the same richness."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "practice",
-            "alt": "An index of diversity practice question with three species and new numbers each time.",
-            "question": "A habitat has three species. There are {a}, {b} and {c} individuals of each. Calculate the index of diversity to 2 decimal places.",
-            "variables": [
-              {
-                "id": "a",
-                "min": 4,
-                "max": 30,
-                "step": 1
+            "kind": "figure",
+            "title": "Same richness, different evenness",
+            "alt": "A bar chart of four plant species in two fields of 40 plants each. Field 1 has 10 grass, 10 clover, 10 daisy and 10 thistle. Field 2 has 34 grass and 2 each of clover, daisy and thistle.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "species",
+                "categories": [
+                  "grass",
+                  "clover",
+                  "daisy",
+                  "thistle"
+                ]
               },
-              {
-                "id": "b",
-                "min": 4,
-                "max": 30,
-                "step": 1
+              "y": {
+                "title": "number of plants",
+                "min": 0,
+                "max": 40,
+                "step": 10
               },
-              {
-                "id": "c",
-                "min": 4,
-                "max": 30,
-                "step": 1
-              }
-            ],
-            "answer": {
-              "formula": "(a + b + c) * (a + b + c - 1) / (a * (a - 1) + b * (b - 1) + c * (c - 1))",
-              "decimals": 2,
-              "tolerance_percent": 1
-            },
-            "working": [
-              "N = {a} + {b} + {c}.",
-              "Σn(n − 1) = {a} × ({a} − 1) + {b} × ({b} − 1) + {c} × ({c} − 1).",
-              "d = N(N − 1) ÷ Σn(n − 1) = {answer}."
-            ]
+              "series": [
+                {
+                  "name": "Field 1",
+                  "values": [
+                    10,
+                    10,
+                    10,
+                    10
+                  ]
+                },
+                {
+                  "name": "Field 2",
+                  "values": [
+                    34,
+                    2,
+                    2,
+                    2
+                  ]
+                }
+              ]
+            }
           }
         },
         {
           "type": "paragraph",
-          "text": "Simpson's index of diversity (D) is a second way to measure diversity. It is always between 0 and 1."
+          "text": "Field 2 is nearly all grass, so it is less diverse. Simpson's index puts a number on that difference."
         },
         {
           "type": "equation",
-          "label": "Simpson's index of diversity (D)",
-          "formula": "D = 1 − Σ(n ÷ N)²",
+          "label": "Simpson's index of diversity",
+          "formula": "D = 1 − Σ(n/N)²",
           "arrows": [
             {
               "point": "Σ",
-              "label": "Sum over all species"
+              "label": "Add up, one term per species"
             },
             {
               "point": "n",
@@ -170,111 +341,400 @@
             },
             {
               "point": "N",
-              "label": "Total individuals of all species"
+              "label": "Individuals of all species"
             }
+          ],
+          "where": [
+            "The formula is given in the exam, but you must use it and explain the result."
           ]
         },
         {
           "type": "paragraph",
-          "text": "Example: 6 buttercups, 3 clover and 1 daisy. Σ(n ÷ N)² = 0.36 + 0.09 + 0.01 = 0.46, so D = 0.54."
+          "text": "For Field 1, each species is 10 out of 40, which is 0.25, and 0.25² = 0.0625. So D = 1 − 4 × 0.0625 = 0.75."
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "For Field 2, grass gives 0.85² = 0.7225 and each other species gives 0.05² = 0.0025. So D = 1 − (0.7225 + 3 × 0.0025) = 0.27."
+        },
+        {
+          "type": "subheading",
+          "text": "Step by step"
+        },
+        {
+          "type": "worked",
           "items": [
-            "A high value (d, or D close to 1) means high diversity: many species, with similar numbers of each.",
-            "A low value (d small, or D close to 0) means low diversity, which is typical of a habitat dominated by one or two species.",
-            "Low diversity makes a community unstable and more easily damaged by environmental change."
+            "A pond sample holds 20 water boatmen, 12 mayfly nymphs, 5 leeches and 3 snails. N = 20 + 12 + 5 + 3 = 40",
+            "Work out n/N for each: 20 ÷ 40 = 0.5, 12 ÷ 40 = 0.3, 5 ÷ 40 = 0.125, 3 ÷ 40 = 0.075",
+            "Square each one: 0.25, 0.09, 0.015625 and 0.005625",
+            "Add them: 0.25 + 0.09 + 0.015625 + 0.005625 = 0.36125",
+            "Take from 1: D = 1 − 0.36125 = 0.63875, which is **0.639** to 3 significant figures"
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate Simpson's index of diversity for a sample of three species, with new numbers each time.",
+            "question": "A sample holds {a} individuals of species 1, {b} of species 2 and {c} of species 3. Calculate Simpson's index of diversity, D = 1 − Σ(n/N)², to 2 decimal places.",
+            "variables": [
+              {
+                "id": "a",
+                "min": 5,
+                "max": 40,
+                "step": 5
+              },
+              {
+                "id": "b",
+                "min": 2,
+                "max": 20,
+                "step": 2
+              },
+              {
+                "id": "c",
+                "min": 1,
+                "max": 9,
+                "step": 1
+              }
+            ],
+            "answer": {
+              "formula": "1 - (a * a + b * b + c * c) / ((a + b + c) * (a + b + c))",
+              "decimals": 2
+            },
+            "working": [
+              "N = {a} + {b} + {c}",
+              "Work out n/N for each species, square each one, and add the three squares. Keep every digit until the end.",
+              "D = 1 − Σ(n/N)² = {answer}"
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "What the value means"
+        },
+        {
+          "type": "rows",
           "items": [
-            "An index of diversity uses species number and the number of individuals in each species.",
-            "Sample randomly, and use large samples.",
-            "High diversity means many species in similar numbers."
+            {
+              "emoji": "⬆️",
+              "lead": "D close to 1:",
+              "text": "high diversity. Many species, in similar numbers. A change such as a new disease is less likely to upset the whole community, because many species and food sources remain."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "D close to 0:",
+              "text": "low diversity. One or two species dominate. The community is easily upset by a change, because so much depends on so few species."
+            },
+            {
+              "emoji": "🚫",
+              "lead": "D never quite reaches 1.",
+              "text": "It is 0 when only one species is present."
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Give exactly the number of significant figures the question asks for. One mark scheme gives the last mark only for D to 3 significant figures."
+        },
+        {
+          "type": "quick-check",
+          "q": "Habitat P has D = 0.12 and habitat Q has D = 0.86. Which one is more likely to be dominated by a single species?",
+          "options": [
+            "P",
+            "Q"
+          ],
+          "answer": 0,
+          "right": "Right. A D near 0 means one or two species make up almost all the individuals.",
+          "wrong": "Not quite. Does a low or a high D mean an uneven community?"
+        }
+      ]
+    },
+    {
+      "heading": "The index of diversity d",
+      "stop": {
+        "emoji": "🔢",
+        "word": "A second formula"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers a second index, which also links the number of species to the number of individuals in each. It runs on a different scale from Simpson's, so learn which one your course uses."
+        },
+        {
+          "type": "equation",
+          "label": "Index of diversity",
+          "formula": "d = N(N − 1) ÷ Σn(n − 1)",
+          "arrows": [
+            {
+              "point": "N",
+              "in": "d = N",
+              "label": "Individuals of all species"
+            },
+            {
+              "point": "Σ",
+              "label": "Add up, one term per species"
+            },
+            {
+              "point": "n",
+              "in": "Σn",
+              "label": "Individuals of one species"
+            }
+          ],
+          "where": [
+            "Some courses write this index with a capital D. It is not Simpson's index."
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Use the same pond: 20, 12, 5 and 3 animals, so N = 40",
+            "Top: N(N − 1) = 40 × 39 = 1560",
+            "Bottom: 20 × 19 + 12 × 11 + 5 × 4 + 3 × 2 = 538",
+            "Divide: d = 1560 ÷ 538 = **2.90** to 3 significant figures"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "1️⃣",
+              "lead": "The lowest d is 1,",
+              "text": "when every individual belongs to one species."
+            },
+            {
+              "emoji": "📈",
+              "lead": "A higher d means higher diversity:",
+              "text": "more species, more evenly spread. There is no top limit, because more species can always push it up."
+            },
+            {
+              "emoji": "🆚",
+              "lead": "Compare like with like.",
+              "text": "Use d to compare habitats sampled the same way. Never compare a d with a Simpson's D."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the index of diversity d for three species, with new numbers each time.",
+            "question": "A sample holds {a}, {b} and {c} individuals of three species. Calculate the index of diversity, d = N(N − 1) ÷ Σn(n − 1), to 2 decimal places.",
+            "variables": [
+              {
+                "id": "a",
+                "min": 6,
+                "max": 30,
+                "step": 2
+              },
+              {
+                "id": "b",
+                "min": 4,
+                "max": 20,
+                "step": 2
+              },
+              {
+                "id": "c",
+                "min": 2,
+                "max": 10,
+                "step": 1
+              }
+            ],
+            "answer": {
+              "formula": "(a + b + c) * (a + b + c - 1) / (a * (a - 1) + b * (b - 1) + c * (c - 1))",
+              "decimals": 2
+            },
+            "working": [
+              "N = {a} + {b} + {c}",
+              "Top: N × (N − 1). Bottom: {a} × ({a} − 1) + {b} × ({b} − 1) + {c} × ({c} − 1)",
+              "d = top ÷ bottom = {answer}"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Using N² on the top",
+              "right": "It is N × (N − 1)"
+            },
+            {
+              "wrong": "Adding the n values, then multiplying by (n − 1)",
+              "right": "Work out n(n − 1) for each species first, then add"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "All 50 plants in a sample belong to one species. What is d?",
+          "options": [
+            "0",
+            "1",
+            "50"
+          ],
+          "answer": 1,
+          "right": "Right. With one species the top and bottom are both 50 × 49, so d = 1.",
+          "wrong": "Not quite. With one species, n and N are the same number."
         }
       ]
     },
     {
       "heading": "Genetic diversity",
+      "stop": {
+        "emoji": "🧬",
+        "word": "Variety in alleles"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Genetic diversity within or between species can be measured by comparing characteristics or, more directly, the molecules that are coded for."
+          "text": "This stop covers variety within a species. Members of a species share the same **genes**, but they can carry different **alleles** of those genes. The more alleles a population holds, the greater its genetic diversity."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The frequency of measurable or observable characteristics.",
-            "The base sequence of DNA.",
-            "The base sequence of mRNA.",
-            "The amino acid sequence of the proteins encoded by the DNA and mRNA.",
-            "Gene technology has changed the methods: we now investigate DNA sequences directly, instead of inferring DNA differences from observable features."
+            {
+              "emoji": "🌦️",
+              "lead": "It lets a species adapt.",
+              "text": "If conditions change, a population with many alleles is more likely to hold one that helps. Individuals with it survive and breed more, so that allele's frequency rises."
+            },
+            {
+              "emoji": "🦠",
+              "lead": "Low diversity is risky.",
+              "text": "If most individuals carry the same alleles, one disease or one change could harm them all."
+            },
+            {
+              "emoji": "🏝️",
+              "lead": "Small populations lose it.",
+              "text": "Populations that are small, isolated or bred from a few founders hold fewer alleles. Inbreeding then makes harmful recessive alleles more likely to show."
+            }
           ]
         },
         {
-          "type": "equation",
-          "label": "Heterozygosity index (H)",
-          "formula": "H = number of heterozygotes ÷ number of individuals in the population",
-          "where": ["H is between 0 and 1", "A high H means high genetic diversity"]
+          "type": "paragraph",
+          "text": "Genetic diversity can be measured by comparing DNA sequences, by the proportion of heterozygotes, or by the proportion of genes with more than one allele. If your course asks for one of these, its extra stop shows it."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Genetic diversity is now measured by comparing DNA, mRNA or protein sequences.",
-            "More differences in sequence means greater genetic diversity.",
-            "A population with a small gene pool has low genetic diversity."
-          ]
+          "type": "tip",
+          "text": "Say **different alleles**, not different genes, for what varies within a species. One mark scheme accepts genes for what is compared but refuses it for what differs."
+        },
+        {
+          "type": "quick-check",
+          "q": "A gene has 2 alleles in herd X and 7 alleles in herd Y. Which herd has more genetic diversity at this gene?",
+          "options": [
+            "Herd X",
+            "Herd Y"
+          ],
+          "answer": 1,
+          "right": "Right. More alleles means more genetic diversity.",
+          "wrong": "Not quite. Genetic diversity is about the number of different alleles."
         }
       ]
     },
     {
-      "heading": "Human activity and biodiversity",
+      "heading": "How humans reduce biodiversity",
+      "stop": {
+        "emoji": "🚜",
+        "word": "The human threat"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Human activity is the main cause of the loss of biodiversity now."
+          "text": "This stop covers the main threat. Over billions of years, evolution has produced an enormous variety of life. Human activity now threatens it, and species are being lost far faster than they would naturally."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🌾",
+              "lead": "Farming:",
+              "text": "hedgerows and woods are cleared to make big fields of one crop, a **monoculture**. Herbicides and pesticides kill other species, and fertiliser running into water harms aquatic life."
+            },
+            {
+              "emoji": "🏘️",
+              "lead": "Human population growth:",
+              "text": "more people need more land for homes, roads and farms, and use more resources. Habitats are destroyed and split up, and pollution rises."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "Climate change:",
+              "text": "temperature and rainfall change faster than many species can adapt or move, so their habitats become unsuitable."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Why a monoculture holds so few species"
         },
         {
           "type": "list",
           "items": [
-            "Agriculture reduces biodiversity. Fields are cleared of hedgerows and woodland, and a single crop is grown (monoculture).",
-            "Herbicides, pesticides and fertilisers remove or poison species.",
-            "Human population growth needs more land for housing, food and resources, which destroys habitats.",
-            "Climate change alters habitats faster than many species can adapt or move."
+            "One plant species gives few **habitats** and few **niches** for animals.",
+            "It offers little **variety of food**, so only the few animals that eat that crop do well.",
+            "Wild plants are removed as weeds, so plant richness falls, and the animals that depend on them go too."
           ]
         },
         {
-          "type": "paragraph",
-          "text": "There is a balance between conservation and farming. Farmers need to produce food at a profit, while conserving species requires habitats to be protected."
+          "type": "tip",
+          "text": "Write **habitats or niches** and a **variety of food**. One mark scheme ignores \"shelter\" and \"more food\" on their own."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Farming, population growth and climate change reduce biodiversity.",
-            "Monoculture replaces many species with one.",
-            "Food production must be balanced against conservation."
-          ]
+          "type": "quick-check",
+          "q": "Small fields with hedges are turned into one huge wheat field. Why do fewer bird species live there afterwards?",
+          "options": [
+            "Fewer habitats, nesting sites and kinds of food",
+            "Wheat gives off a gas that birds avoid",
+            "Bigger fields are colder"
+          ],
+          "answer": 0,
+          "right": "Right. Removing hedges and growing one crop cuts the habitats and food sources.",
+          "wrong": "Not quite. Think about what the hedges and wild plants provided."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Distinguish between species richness and species evenness.",
-      "a": "Species richness is the number of different species in a community. Species evenness is how similar the numbers of individuals of each species are.",
-      "marks": 2
+      "q": "Two woods both have 12 tree species. Wood X has a Simpson's index of 0.81 and wood Y has 0.42. What does this tell you about the trees in the two woods?",
+      "a": "They have the same species richness, but the trees in X are spread more evenly between the species. Y is dominated by one or a few species, so it is less diverse.",
+      "marks": 2,
+      "points": [
+        "Same **species richness** in both.",
+        "X is more **even** (more diverse); Y is **dominated** by one or a few species."
+      ]
     },
     {
-      "q": "A field contains 6 buttercups, 3 clover and 1 daisy. Calculate the index of diversity, d = N(N − 1) ÷ Σn(n − 1).",
-      "a": "N = 10, so N(N − 1) = 90. Σn(n − 1) = 6×5 + 3×2 + 1×0 = 36. d = 90 ÷ 36 = 2.5.",
-      "marks": 3
+      "q": "A sample holds 8 woodlice, 6 centipedes and 2 millipedes. Calculate the index of diversity d = N(N − 1) ÷ Σn(n − 1), to 3 significant figures.",
+      "a": "N = 16, so N(N − 1) = 16 × 15 = 240. Σn(n − 1) = 8 × 7 + 6 × 5 + 2 × 1 = 88. d = 240 ÷ 88 = 2.73.",
+      "marks": 2,
+      "points": [
+        "N(N − 1) = 240 and Σn(n − 1) = 88",
+        "d = 240 ÷ 88 = **2.73**"
+      ]
     },
     {
-      "q": "Explain how replacing woodland with a single arable crop reduces biodiversity.",
-      "a": "Monoculture provides few habitats and little food variety, so fewer species can survive, reducing species richness. Pesticides and herbicides kill other species, and the removal of habitats reduces the number of individuals.",
-      "marks": 3
+      "q": "A hedge has 9 hawthorn, 6 blackthorn and 5 hazel bushes. Calculate Simpson's index of diversity, D = 1 − Σ(n/N)².",
+      "a": "N = 20. Σ(n/N)² = 0.2025 + 0.09 + 0.0625 = 0.355. D = 1 − 0.355 = 0.645.",
+      "marks": 2,
+      "points": [
+        "Σ(n/N)² = 0.2025 + 0.09 + 0.0625 = 0.355",
+        "D = 1 − 0.355 = **0.645**"
+      ]
+    },
+    {
+      "q": "Why are quadrats placed at random coordinates rather than where the student chooses?",
+      "a": "To avoid bias, so the sample is representative of the whole area.",
+      "marks": 1,
+      "points": [
+        "Avoids **bias**, so the sample is **representative** of the area."
+      ]
+    },
+    {
+      "q": "Explain how a growing human population reduces biodiversity.",
+      "a": "More land is cleared for homes, roads and farms, so habitats are destroyed or split up. More food is needed, so farming becomes more intensive, with monocultures and more pesticides. More resources are used and more waste is made, so pollution rises.",
+      "marks": 3,
+      "points": [
+        "Land cleared for homes, roads and farms, so **habitats are destroyed** or fragmented.",
+        "More food needed, so more **intensive farming** or monoculture.",
+        "More resources used and more **pollution**, which kills or drives out species."
+      ]
     }
   ],
   "boards": {
@@ -288,84 +748,413 @@
         "AQA 3.4.7a",
         "AQA 3.4.7b"
       ],
+      "worked_example": {
+        "exemplar_id": "972e6b8b-5646-4d73-8211-98e874404f16",
+        "source": "AQA jun 2017, Paper 1, Q10.3",
+        "question": "An environmental scientist investigated a possible relationship between air pollution and the size of seeds produced by one species of tree.\n\nHe was provided with a very large number of seeds collected from a population of trees in the centre of a city and also a very large number of seeds collected from a population of trees in the countryside.\n\n**Describe how he should collect and process data from these seeds to investigate whether there is a difference in seed size between these two populations of trees.**",
+        "marks": 5,
+        "think": [
+          "There are too many seeds to measure them all, so you need a **random sample** from each population.",
+          "Say how big the sample is, and what \"size\" you will measure.",
+          "Process the data: a **mean** and **standard deviation** for each population.",
+          "Finish with a **statistical test** to see if the two means really differ."
+        ],
+        "answer_points": [
+          "Take a **random sample** of seeds from each population, for example by numbering them and choosing with random numbers.",
+          "Use a **large** sample, so it is representative of the whole population.",
+          "Say what is measured, such as the **mass** of each seed.",
+          "Calculate the **mean** and **standard deviation** for each population.",
+          "Use a **Student's t-test** to find whether the difference between the two means is **significant**."
+        ],
+        "tip": "Random coordinates or quadrats get no mark here: the seeds are already collected. Saying a result is \"significant\" without saying what differs gets no mark either."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Comparing variation, and farming",
+          "stop": {
+            "emoji": "📊",
+            "word": "Means, sequences, farms"
+          },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This stop covers three things only your course asks: means and standard deviations, comparing sequences, and balancing farming with conservation."
+            },
+            {
+              "type": "subheading",
+              "text": "Mean and standard deviation"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🎲",
+                  "lead": "Collect from random samples,",
+                  "text": "large enough to represent the population."
+                },
+                {
+                  "emoji": "➗",
+                  "lead": "The mean",
+                  "text": "is the average value, such as the mean leaf length."
+                },
+                {
+                  "emoji": "↔️",
+                  "lead": "The standard deviation",
+                  "text": "shows the spread of values around the mean. A larger standard deviation means more variation. You won't have to calculate one in the written papers."
+                },
+                {
+                  "emoji": "🧪",
+                  "lead": "To decide if two means differ,",
+                  "text": "use a statistical test such as Student's t-test. If the probability that the difference is due to chance is below 5%, it is significant."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Leaves from a sunny hedge have a mean length of 42 mm, standard deviation 3 mm. Leaves from a shady hedge have a mean of 55 mm, standard deviation 9 mm. Shade leaves are longer on average and vary more."
+            },
+            {
+              "type": "paragraph",
+              "text": "One standard deviation either side gives 39 to 45 mm and 46 to 64 mm. These don't overlap, so the difference is probably real. A t-test would confirm it."
+            },
+            {
+              "type": "subheading",
+              "text": "Comparing DNA and proteins"
+            },
             {
               "type": "list",
               "items": [
-                "Interpret data on similarities and differences in the base sequences of DNA and in the amino acid sequences of proteins, to suggest relationships between organisms within a species and between species.",
-                "Quantitative investigations of variation within a species: collect data from random samples, calculate a mean and the standard deviation of that mean, and interpret them.",
-                "You will not be required to calculate standard deviations in written papers.",
-                "Knowledge of gene technologies will not be tested."
+                "Genetic diversity can be compared using the frequency of **observable characteristics**, the **base sequence of DNA**, the **base sequence of mRNA**, or the **amino acid sequence** of the proteins they code for.",
+                "The more similar two sequences are, the more closely related the organisms are, within a species or between species.",
+                "DNA shows more differences than protein: some base changes code for the same amino acid, because the genetic code is degenerate.",
+                "Gene technology changed the method. Scientists used to infer DNA differences from observable features. Now they read the DNA sequences directly."
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A 30-base stretch of one gene is read in three species.",
+                "Species 1 and 2 differ at 3 bases: (30 − 3) ÷ 30 × 100 = 90% the same",
+                "Species 1 and 3 differ at 9 bases: (30 − 9) ÷ 30 × 100 = 70% the same",
+                "So species 1 is **more closely related** to species 2 than to species 3"
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Balancing farming and conservation"
+            },
+            {
+              "type": "paragraph",
+              "text": "Farmers must grow food at a profit for a growing population. Conservation needs habitats left for wild species. These ways keep farming going while losing less biodiversity."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🌳",
+                  "lead": "Keep hedgerows and field margins,",
+                  "text": "which give habitats and food along every field."
+                },
+                {
+                  "emoji": "🔄",
+                  "lead": "Rotate crops",
+                  "text": "instead of growing one crop year after year."
+                },
+                {
+                  "emoji": "🐞",
+                  "lead": "Use fewer pesticides,",
+                  "text": "for example by biological control with a pest's natural predator."
+                },
+                {
+                  "emoji": "💷",
+                  "lead": "Pay farmers to conserve,",
+                  "text": "through government schemes that make up for lost income."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Two samples have the same mean but different standard deviations. What does the larger standard deviation tell you?",
+              "options": [
+                "That sample has more variation",
+                "That sample has a higher mean",
+                "That sample is more accurate"
+              ],
+              "answer": 0,
+              "right": "Right. Standard deviation measures how spread out the values are.",
+              "wrong": "Not quite. The means are the same. What does standard deviation describe?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 4.1", "EDEX 4.2"],
+      "spec_codes": [
+        "EDEX 4.1",
+        "EDEX 4.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "4c98bd9e-8041-4fa0-b879-e2bd33a19221",
+        "source": "EDEXCEL jun 2024, Paper 1, Q7(c)",
+        "question": "Deer are herbivores living wild and in reserves. Several species of deer can be found in the UK. Adult deer have no natural predators in the UK, where deer populations are increasing.\n\nA study has shown that grazing by deer reduces plant biodiversity in an area. An area with a large population of deer was compared with an area from which deer were excluded.\n\n**Devise a procedure that could be used to measure plant biodiversity in these two areas.**",
+        "marks": 4,
+        "think": [
+          "Where do the quadrats go? At **random**, in both areas.",
+          "What quadrat, and how many? Give a **size** and a **number**.",
+          "What do you record? The **species**, and the **number of each**.",
+          "What do you do with the counts? Calculate an **index of diversity**."
+        ],
+        "answer_points": [
+          "Sample at **random** in both areas, for example using random coordinates.",
+          "Use a suitably sized **quadrat**, such as 1 m × 1 m, at least **10 times** in each area.",
+          "Count the **number of species** in each quadrat.",
+          "Count the **number of individuals of each species** in each quadrat.",
+          "Calculate a **diversity index** for each area (or compare them with a t-test)."
+        ],
+        "tip": "Saying \"grid\" or \"frame\" alone gets nothing: give the quadrat's size and how many times you sample."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Endemism and heterozygosity",
+          "stop": {
+            "emoji": "🏝️",
+            "word": "Found only here"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop covers two ideas only your course asks for: endemic species, and measuring genetic diversity with the heterozygosity index."
+            },
+            {
+              "type": "definitions",
               "items": [
-                "Understand the terms biodiversity and endemism.",
-                "Within a habitat, biodiversity is measured using species richness. Within a species, it is measured using genetic diversity, by calculating the heterozygosity index H.",
-                "Compare biodiversity in different habitats with the index of diversity D = N(N − 1) ÷ Σn(n − 1)."
+                {
+                  "term": "Endemism",
+                  "meaning": "A species is endemic when it is found naturally in only one area and nowhere else in the world."
+                },
+                {
+                  "term": "Heterozygote",
+                  "meaning": "An individual with two different alleles of a gene."
+                }
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🐢",
+                  "lead": "Islands often have many endemic species,",
+                  "text": "such as the giant tortoises of the Galápagos."
+                },
+                {
+                  "emoji": "⚠️",
+                  "lead": "Endemic species are at high risk:",
+                  "text": "if their one habitat is lost, the species is lost from the whole Earth. So an area with many endemic species is a priority to protect."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "The heterozygosity index"
+            },
+            {
+              "type": "equation",
+              "label": "Heterozygosity index",
+              "formula": "H = number of heterozygotes ÷ number of individuals in the population",
+              "arrows": [
+                {
+                  "point": "H",
+                  "label": "Between 0 and 1"
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A sample of 250 voles is tested at one gene. 85 are heterozygous.",
+                "H = 85 ÷ 250 = **0.34**",
+                "A second population gives H = 0.52, so it has more heterozygotes and **more genetic diversity**"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "A higher H means more individuals carry two different alleles, so the population holds more alleles. It is more likely to adapt if conditions change."
+            },
+            {
+              "type": "quick-check",
+              "q": "A population has H = 0.05. What does this suggest?",
+              "options": [
+                "Low genetic diversity: most individuals are homozygous",
+                "High genetic diversity",
+                "Most individuals are heterozygous"
+              ],
+              "answer": 0,
+              "right": "Right. Only 5% are heterozygous, so few alleles are present.",
+              "wrong": "Not quite. H is the proportion of heterozygotes. Is 0.05 a large proportion?"
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 18.2.2", "CAIE 18.2.6"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Simpson's index of diversity (D) is calculated with D = 1 − Σ(n ÷ N)². The formula is provided.",
-                "Explain that biodiversity is assessed at three levels: the number and range of ecosystems and habitats, the number of species and their relative abundance, and the genetic variation within each species."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "CAIE 18.2.2",
+        "CAIE 18.2.6"
+      ],
+      "worked_example": {
+        "exemplar_id": "b7f04497-96ad-4d34-8db8-587bef843985",
+        "source": "CAMBRIDGE nov 2024, Paper 53, Q2(b)(ii)",
+        "question": "A group of ecologists investigated the biodiversity of two peat bog ecosystems, A and B. Peat bogs are wetland ecosystems that often contain rare species.\n\nThe ecologists sampled the invertebrate species in peat bogs A and B and calculated invertebrate biodiversity using Simpson's index of diversity. The table shows the results of the invertebrate sampling in peat bog A.\n\nThe formula for Simpson's index of diversity (D) is D = 1 − (Σ(n/N)²), where n = number of individuals of each species present in the sample, and N = total number of all individuals of all species present in the sample.\n\nSpecies: n, n/N, (n/N)²\nChartoscirta cocksii: 11, 0.071, 0.005\nEristalis cryptarum: 72, 0.462, 0.213\nGlyphesis cottonae: 8, 0.051, 0.003\nGlyphesis servulus: 6, 0.038, 0.001\nLoxocera nigrifrons: 29, 0.186, 0.035\nStenus argus: 10, 0.064, 0.004\nTrechus rivularis: 7, 0.045, 0.002\nTipula limbata: 13, (blank), (blank)\nΣ = (blank)\n\n**Complete the table and use the formula provided to calculate Simpson's index of diversity.**",
+        "marks": 3,
+        "think": [
+          "First find N: add all eight values of n. It comes to 156.",
+          "Fill in the missing row the same way as the others, to 3 decimal places.",
+          "Add the (n/N)² column, then take the total from 1."
+        ],
+        "answer_points": [
+          "Tipula limbata: n/N = 13 ÷ 156 = **0.083**, and (n/N)² = **0.007**",
+          "Σ(n/N)² = 0.005 + 0.213 + 0.003 + 0.001 + 0.035 + 0.004 + 0.002 + 0.007 = **0.270**",
+          "D = 1 − 0.270 = **0.730**"
+        ],
+        "tip": "There is a mark for the missing row, one for the total and one for D. Show each, rounded to 3 decimal places like the rest of the table."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 4.2.1a", "OCR 4.2.1c", "OCR 4.2.1d", "OCR 4.2.1e", "OCR 4.2.1f"],
+      "spec_codes": [
+        "OCR 4.2.1a",
+        "OCR 4.2.1c",
+        "OCR 4.2.1d",
+        "OCR 4.2.1e",
+        "OCR 4.2.1f"
+      ],
+      "worked_example": {
+        "exemplar_id": "85653e28-e249-4f60-89e0-c0ab68afaac4",
+        "source": "OCR nov 2020, Paper 2, Q18(a)(i)",
+        "question": "Individuals within populations vary. Much of this variation is under genetic control.\n\nTwo groups of scientists were studying genetic polymorphism in fruit flies. They extracted DNA from two different species of fruit fly, A and B.\n\nThe first group of scientists studied 26 gene loci from species A. They calculated the genetic polymorphism of species A to be 0.35.\n\nThe second group of scientists studied 32 gene loci from species B. They found that 13 of the gene loci were polymorphic.\n\n**Calculate the proportion of genetic polymorphic gene loci of species B.**",
+        "marks": 2,
+        "think": [
+          "Species A is there for comparison. You only need species B.",
+          "Proportion = polymorphic loci ÷ total loci studied.",
+          "Give it as a proportion, not a percentage, to 2 significant figures."
+        ],
+        "answer_points": [
+          "13 ÷ 32",
+          "= **0.41** to 2 significant figures"
+        ],
+        "tip": "Asked for a proportion, give a decimal. An answer as a percentage loses a mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Polymorphic gene loci",
+          "stop": {
+            "emoji": "🧩",
+            "word": "Count variable genes"
+          },
           "blocks": [
             {
-              "type": "equation",
-              "label": "Proportion of polymorphic gene loci",
-              "formula": "proportion of polymorphic gene loci = number of polymorphic gene loci ÷ total number of loci",
-              "arrows": [
+              "type": "paragraph",
+              "text": "This stop covers how your course measures genetic diversity: by finding what proportion of a species' genes come in more than one form."
+            },
+            {
+              "type": "definitions",
+              "items": [
                 {
-                  "point": "polymorphic",
-                  "in": "number of polymorphic",
-                  "label": "More than one allele in the population"
+                  "term": "Locus",
+                  "meaning": "The position of a gene on a chromosome. The plural is loci."
+                },
+                {
+                  "term": "Polymorphic locus",
+                  "meaning": "A gene locus with two or more alleles in the population."
                 }
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "Simpson's Index of Diversity (D) is calculated with D = 1 − Σ(n ÷ N)². The formula is provided, so you need not recall it. Interpret both high and low values.",
-                "Genetic diversity calculations are for isolated populations such as zoos (captive breeding), rare breeds and pedigree animals.",
-                "Habitats to know: sand dunes, woodland, meadows and streams. Genetic biodiversity is shown by different breeds within a species.",
-                "Factors affecting biodiversity: human population growth, agriculture (monoculture) and climate change."
+              "type": "equation",
+              "label": "Proportion of polymorphic gene loci",
+              "formula": "proportion = polymorphic loci ÷ total loci",
+              "arrows": [
+                {
+                  "point": "polymorphic loci",
+                  "label": "Loci with 2 or more alleles"
+                },
+                {
+                  "point": "total loci",
+                  "label": "All the loci studied"
+                }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "48 gene loci are tested in a herd of rare-breed pigs. 18 of them have more than one allele.",
+                "Proportion = 18 ÷ 48 = **0.375**",
+                "As a percentage of loci: 0.375 × 100 = 37.5%"
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Calculate the proportion of polymorphic gene loci, with new numbers each time.",
+                "question": "{n} gene loci are studied in a population. {k} of them are polymorphic. Calculate the proportion of polymorphic gene loci, to 2 decimal places.",
+                "variables": [
+                  {
+                    "id": "n",
+                    "min": 40,
+                    "max": 80,
+                    "step": 5
+                  },
+                  {
+                    "id": "k",
+                    "min": 5,
+                    "max": 30,
+                    "step": 1
+                  }
+                ],
+                "answer": {
+                  "formula": "k / n",
+                  "decimals": 2
+                },
+                "working": [
+                  "Proportion = polymorphic loci ÷ total loci",
+                  "= {k} ÷ {n} = {answer}"
+                ]
+              }
+            },
+            {
+              "type": "subheading",
+              "text": "Where diversity is low"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🦁",
+                  "lead": "Zoos:",
+                  "text": "captive breeding often starts from a few founder animals, so few alleles are present."
+                },
+                {
+                  "emoji": "🐑",
+                  "lead": "Rare breeds:",
+                  "text": "only small numbers survive, so many alleles have already been lost."
+                },
+                {
+                  "emoji": "🐕",
+                  "lead": "Pedigree animals:",
+                  "text": "bred from close relatives to keep a look, so the same alleles are passed round."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Population X has 0.15 of its loci polymorphic and population Y has 0.60. Which is more likely to be a small captive population?",
+              "options": [
+                "X",
+                "Y"
+              ],
+              "answer": 0,
+              "right": "Right. Few polymorphic loci means few alleles, typical of a population bred from a few founders.",
+              "wrong": "Not quite. Would a population bred from a few animals have many or few alleles?"
             }
           ]
         }
@@ -374,8 +1163,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "8bfd9ffc-b8d9-4459-a709-e01ecdf3f969",
       "c2a78abb-b86e-471a-90dd-4dcf916a9d48",
@@ -394,8 +1183,13 @@
       "72a8050c-9627-434a-8441-14091067ec2e",
       "6cecbd82-e650-499c-b722-bc670c9970a4"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "972e6b8b-5646-4d73-8211-98e874404f16",
+      "4c98bd9e-8041-4fa0-b879-e2bd33a19221",
+      "b7f04497-96ad-4d34-8db8-587bef843985",
+      "85653e28-e249-4f60-89e0-c0ab68afaac4"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

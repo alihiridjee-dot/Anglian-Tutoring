@@ -3,43 +3,64 @@
   "concept_id": "bio-021",
   "subject": "biology",
   "title": "Factors affecting enzyme activity",
-  "key_idea": "Temperature, pH and substrate concentration change how fast an enzyme works. Each enzyme has an optimum temperature and pH. Too hot or too acidic or alkaline, and the active site changes shape, so the enzyme is denatured and stops working.",
+  "key_idea": "Temperature, pH and the amount of substrate or enzyme change how fast an enzyme works. Each enzyme has an **optimum**. Too hot, or too far from its pH, and the active site changes shape: the enzyme is **denatured**.",
   "sections": [
     {
-      "heading": "Temperature",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Temperature changes how fast the molecules move, and it can change the shape of the enzyme. Try the slider to see both effects."
+          "text": "An enzyme works only while its active site keeps its shape. Some conditions speed it up. Others slow it down, or wreck the shape for good."
         },
+        {
+          "type": "paragraph",
+          "text": "Your body keeps its temperature and pH steady so its enzymes keep working. Industry and labs control them for the same reason."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of cooking an egg.",
+          "map": [
+            { "emoji": "🥚", "lead": "Raw egg white:", "text": "a protein with its normal shape, like a working enzyme." },
+            { "emoji": "🔥", "lead": "The heat of the pan:", "text": "a temperature far above the optimum." },
+            { "emoji": "🍳", "lead": "Cooked white:", "text": "its shape has changed for good. Cooling it never turns it back. That is denaturing." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Optimum",
-              "meaning": "The temperature or pH at which an enzyme works fastest."
-            },
-            {
-              "term": "Denatured",
-              "meaning": "The active site has changed shape, so the substrate no longer fits and the enzyme cannot work."
-            }
+            { "term": "Rate of reaction", "meaning": "How fast substrate is used up or product is made." },
+            { "term": "Optimum", "meaning": "The temperature or pH at which an enzyme works fastest." },
+            { "term": "Denatured", "meaning": "The active site has changed shape, so the substrate no longer fits. The enzyme stops working." },
+            { "term": "Kinetic energy", "meaning": "The energy a molecule has because it is moving." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An enzyme's active site has changed shape and its substrate no longer fits. What is the enzyme now?",
+          "options": ["Denatured", "At its optimum", "Saturated"],
+          "answer": 0,
+          "right": "Yes. A denatured enzyme cannot form enzyme-substrate complexes.",
+          "wrong": "Not quite. At its optimum an enzyme works fastest. Which word means the shape is lost?"
+        }
+      ]
+    },
+    {
+      "heading": "Temperature",
+      "stop": { "emoji": "🌡️", "word": "Faster, then broken" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why warming speeds an enzyme up, and why too much heat stops it. Move the slider to see both."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Change the temperature and watch the enzyme. The rate rises towards the optimum, then falls sharply as the active site changes shape.",
+            "alt": "Change the temperature and watch the enzyme. The rate rises towards the optimum at 37 °C, then falls sharply as the active site changes shape.",
             "inputs": [
-              {
-                "id": "T",
-                "label": "Temperature",
-                "unit": "°C",
-                "min": 0,
-                "max": 70,
-                "step": 5,
-                "value": 37
-              }
+              { "id": "T", "label": "Temperature", "unit": "°C", "min": 0, "max": 70, "step": 5, "value": 37 }
             ],
             "outputs": [
               {
@@ -49,62 +70,58 @@
                 "decimals": 0
               }
             ],
-            "scene": {
-              "kind": "enzyme",
-              "condition": "T",
-              "optimum": 37,
-              "denatures_at": 17
-            }
+            "scene": { "kind": "enzyme", "condition": "T", "optimum": 37, "denatures_at": 17, "factor": "temperature" }
           }
         },
         {
-          "type": "subheading",
-          "text": "Below the optimum"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The molecules have less kinetic energy and move more slowly.",
-            "There are fewer collisions between enzyme and substrate, so fewer enzyme-substrate complexes form.",
-            "The reaction is slow, but the enzyme is not denatured."
+            { "emoji": "🥶", "lead": "Cold:", "text": "molecules have little kinetic energy. Enzyme and substrate collide rarely, so few enzyme-substrate complexes form. The reaction is slow, but the enzyme is **not denatured**." },
+            { "emoji": "⬆️", "lead": "Warmer, up to the optimum:", "text": "molecules move faster. They collide more often, so the rate rises." },
+            { "emoji": "🎯", "lead": "At the optimum:", "text": "the rate is highest. For most human enzymes this is about 37 °C." },
+            { "emoji": "💥", "lead": "Above the optimum:", "text": "vibrations break the bonds that hold the enzyme's shape. The active site changes shape, the substrate no longer fits, and the rate falls fast. The enzyme is **denatured**." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Above the optimum"
+          "type": "paragraph",
+          "text": "(Supplement) Say it as the frequency of **effective collisions**: collisions where the substrate binds and reacts. If your course has no Supplement, this is core for you."
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Higher temperature gives more kinetic energy and more collisions, so the rate rises up to the optimum.",
-            "Above the optimum the active site changes shape and the substrate no longer fits.",
-            "The enzyme is denatured and the rate falls to zero."
+            { "wrong": "A cold enzyme is denatured", "right": "It is only slow. Warm it up and it works again" },
+            { "wrong": "The heat killed the enzyme", "right": "Enzymes are not alive. Say it is denatured" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Rate rises with temperature up to the optimum, because of more collisions.",
-            "Too hot: the active site changes shape and the enzyme is denatured.",
-            "Too cold: the enzyme is slow, not denatured."
-          ]
+          "type": "tip",
+          "text": "Write **kinetic** energy, or say the molecules move faster. One mark scheme ignores just \"more energy\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "An enzyme's optimum is 40 °C. Why is it slower at 15 °C?",
+          "options": ["Molecules move slowly, so they collide less often", "The active site has changed shape", "The substrate has been used up"],
+          "answer": 0,
+          "right": "Right. Low kinetic energy means fewer collisions, but the enzyme is not denatured.",
+          "wrong": "Not quite. Cold does not change the shape. What happens to how fast molecules move?"
         }
       ]
     },
     {
       "heading": "pH",
+      "stop": { "emoji": "🧪", "word": "Acid or alkali" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Each enzyme works best at one pH. Values above or below the optimum reduce the rate."
+          "text": "This stop covers why every enzyme has its own best pH. pH changes the shape, not the collisions."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Enzymes are protein molecules with a 3D structure and an active site of a specific shape.",
-            "At pH values above or below the optimum, the shape of the active site changes in some molecules, so the rate decreases.",
-            "At extreme pH values the enzyme is denatured and the substrate can no longer fit.",
-            "Different enzymes have different optimum pH values. The protease in the stomach works in acid. Amylase works best at about pH 7 (neutral) and is denatured by the acid of the stomach."
+            { "emoji": "🎯", "lead": "At the optimum pH:", "text": "the active site has its proper shape, so the rate is highest." },
+            { "emoji": "↔️", "lead": "A little away from it:", "text": "the active site changes shape in some molecules. Fewer substrates fit, so the rate drops." },
+            { "emoji": "💥", "lead": "Far away from it:", "text": "the bonds holding the shape break. The active site is no longer **complementary** to the substrate. The enzyme is denatured." },
+            { "emoji": "🧭", "lead": "Different enzymes, different optimums:", "text": "the protease in the stomach works best in acid, near pH 2. Amylase works best near pH 7." }
           ]
         },
         {
@@ -116,70 +133,43 @@
             "brief": {
               "kind": "line-graph",
               "curve": true,
-              "x": {
-                "title": "pH",
-                "min": 0,
-                "max": 14,
-                "step": 2
-              },
-              "y": {
-                "title": "relative rate",
-                "min": 0,
-                "max": 100,
-                "step": 20
-              },
+              "x": { "title": "pH", "min": 0, "max": 14, "step": 2 },
+              "y": { "title": "relative rate", "min": 0, "max": 100, "step": 20 },
               "series": [
-                {
-                  "name": "protease",
-                  "points": [
-                    [1, 70],
-                    [2, 100],
-                    [3, 70],
-                    [4, 30],
-                    [5, 5],
-                    [6, 0]
-                  ]
-                },
-                {
-                  "name": "amylase",
-                  "points": [
-                    [4, 0],
-                    [5, 30],
-                    [6, 80],
-                    [7, 100],
-                    [8, 80],
-                    [9, 30],
-                    [10, 0]
-                  ]
-                }
+                { "name": "protease", "points": [[1, 70], [2, 100], [3, 70], [4, 30], [5, 5], [6, 0]] },
+                { "name": "amylase", "points": [[4, 0], [5, 30], [6, 80], [7, 100], [8, 80], [9, 30], [10, 0]] }
               ]
             }
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Each enzyme has an optimum pH.",
-            "Extreme pH changes the shape of the active site and denatures the enzyme.",
-            "A denatured enzyme cannot catalyse the reaction, so the rate falls."
-          ]
+          "type": "tip",
+          "text": "Explain pH with **shape and fit**. One mark scheme gives no marks for collisions in a pH answer."
+        },
+        {
+          "type": "quick-check",
+          "q": "On the graph, which enzyme works faster at pH 5?",
+          "options": ["Amylase", "The protease", "Neither: both have stopped"],
+          "answer": 0,
+          "right": "Yes. Amylase is at 30 there, and the protease has dropped to 5.",
+          "wrong": "Not quite. Find pH 5 on the bottom axis and see which line is higher."
         }
       ]
     },
     {
-      "heading": "Substrate concentration",
+      "heading": "More substrate, more enzyme",
+      "stop": { "emoji": "➕", "word": "More, then full" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "More substrate means more collisions with active sites, until every active site is in use."
+          "text": "This stop covers what happens when you add more substrate or more enzyme."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Increasing the substrate concentration increases the rate of reaction, because there are more collisions with active sites.",
-            "More active sites are occupied and more enzyme-substrate complexes form.",
-            "Later the curve flattens. All the active sites are in use, so extra substrate makes no difference.",
-            "Increasing the enzyme concentration also increases the rate, because there are more active sites."
+            { "emoji": "📈", "lead": "More substrate:", "text": "more collisions with active sites, so more enzyme-substrate complexes and a faster rate." },
+            { "emoji": "🧱", "lead": "Then it levels off:", "text": "every active site is in use. Extra substrate has to wait, so the rate stops rising." },
+            { "emoji": "🔑", "lead": "More enzyme:", "text": "more active sites, so a faster rate, as long as there is plenty of substrate." }
           ]
         },
         {
@@ -191,146 +181,189 @@
             "brief": {
               "kind": "line-graph",
               "curve": true,
-              "x": {
-                "title": "substrate concentration in %",
-                "min": 0,
-                "max": 6,
-                "step": 1
-              },
-              "y": {
-                "title": "rate in arbitrary units",
-                "min": 0,
-                "max": 100,
-                "step": 20
-              },
+              "x": { "title": "substrate concentration in %", "min": 0, "max": 6, "step": 1 },
+              "y": { "title": "rate in arbitrary units", "min": 0, "max": 100, "step": 20 },
               "series": [
-                {
-                  "name": "enzyme",
-                  "points": [
-                    [0, 0],
-                    [1, 40],
-                    [2, 70],
-                    [3, 85],
-                    [4, 90],
-                    [5, 90],
-                    [6, 90]
-                  ]
-                }
+                { "name": "enzyme", "points": [[0, 0], [1, 40], [2, 70], [3, 85], [4, 90], [5, 90], [6, 90]] }
               ]
             }
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "More substrate gives a faster rate, up to a limit.",
-            "The curve flattens when every active site is occupied.",
-            "More enzyme means more active sites and a faster rate."
-          ]
+          "type": "quick-check",
+          "q": "On the graph, the rate stays at 90 from 4% upwards. What would make it rise again?",
+          "options": ["Adding more enzyme", "Adding more substrate", "Cooling the mixture"],
+          "answer": 0,
+          "right": "Right. Every active site is full, so only more active sites can speed it up.",
+          "wrong": "Not quite. More substrate no longer helps here. What is in short supply?"
         }
       ]
     },
     {
-      "heading": "Calculating the rate of reaction",
+      "heading": "Investigating an enzyme",
+      "stop": { "emoji": "🔬", "word": "Test and time" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Rate tells you how fast a reaction goes. You often work it out from the time taken or the amount of product."
+          "text": "This stop covers the practical: amylase breaking down starch, timed at different pH values or temperatures."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Independent variable", "meaning": "The one thing you change: the pH, or the temperature." },
+            { "term": "Dependent variable", "meaning": "What you measure: the time until all the starch is gone." },
+            { "term": "Control variables", "meaning": "Everything else, kept the same: volumes and concentrations of amylase and starch, and the temperature or pH you are not testing." },
+            { "term": "Buffer", "meaning": "A solution that keeps the pH at one value." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps of the amylase and pH practical in order.",
+            "prompt": "Put the practical in order",
+            "steps": [
+              "Put a drop of iodine solution in each well of a spotting tile",
+              "Warm the amylase, the starch and a pH buffer in a water bath",
+              "Mix them and start the stopwatch",
+              "Every 30 seconds, add a drop of the mixture to a new well of iodine",
+              "Stop the clock when the iodine stays orange-brown",
+              "Repeat with buffers of other pH values"
+            ],
+            "free": [[0, 1]]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🟫", "lead": "Iodine test:", "text": "blue-black means starch is still there. Orange-brown means it has all been broken down." },
+            { "emoji": "🛁", "lead": "Water bath:", "text": "keeps the temperature steady. Warm both solutions before mixing so they start at the right temperature." },
+            { "emoji": "🌡️", "lead": "Testing temperature instead:", "text": "use water baths at several temperatures and keep the pH the same." },
+            { "emoji": "🔁", "lead": "Repeat:", "text": "do each value at least twice and find the mean time." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why do you test a drop every 30 seconds, not just once at the end?",
+          "options": ["To find when the starch is all gone", "To keep the pH the same", "To cool the mixture down"],
+          "answer": 0,
+          "right": "Yes. Sampling again and again pins down the time the starch runs out.",
+          "wrong": "Not quite. The buffer and the water bath do those jobs. What are you timing?"
+        }
+      ]
+    },
+    {
+      "heading": "Calculating the rate",
+      "stop": { "emoji": "⏱️", "word": "Rate from time" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers turning your results into a rate. A shorter time means a faster rate."
         },
         {
           "type": "equation",
           "label": "Rate from the time taken",
           "formula": "rate = 1 ÷ time",
           "arrows": [
-            {
-              "point": "rate",
-              "label": "Per second (s⁻¹)"
-            },
-            {
-              "point": "time",
-              "label": "Time taken for the reaction (s)"
-            }
+            { "point": "rate", "label": "Rate (per second, s⁻¹)" },
+            { "point": "time", "label": "Time for the change (s)" }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The iodine stays orange-brown after **125 s**",
+            "Rate = 1 ÷ time",
+            "1 ÷ 125 = 0.008",
+            "Rate = **0.008 s⁻¹**"
           ]
         },
         {
           "type": "equation",
-          "label": "Rate from the amount",
+          "label": "Rate from an amount",
           "formula": "rate = amount ÷ time",
           "arrows": [
-            {
-              "point": "amount",
-              "label": "Substrate digested or product made (g, cm³)"
-            },
-            {
-              "point": "time",
-              "label": "Minutes or seconds (s)"
-            }
+            { "point": "amount", "label": "Substrate used or product made (g)" },
+            { "point": "time", "label": "Time taken (minutes)" }
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Time taken.",
-              "text": "A potato disc rises in 75 seconds in 25% hydrogen peroxide."
-            },
-            {
-              "lead": "Calculate.",
-              "text": "1 ÷ 75 = 0.01333."
-            },
-            {
-              "lead": "Round.",
-              "text": "To 3 decimal places the rate is 0.013 s⁻¹."
-            }
+            "An enzyme breaks down **2.4 g** of starch in **6 minutes**",
+            "Rate = amount ÷ time",
+            "2.4 ÷ 6 = 0.4",
+            "Rate = **0.4 g per minute**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise calculating a rate of reaction from the time taken.",
-            "question": "A potato disc takes **{t} seconds** to rise in hydrogen peroxide solution. Calculate the rate of reaction in s⁻¹, using rate = 1 ÷ time. Give your answer to 3 decimal places.",
+            "alt": "Practise calculating the rate of an enzyme reaction from the amount of starch broken down and the time taken.",
+            "question": "An enzyme breaks down **{m} g** of starch in **{t} minutes**. Calculate the rate in g per minute. Give your answer to 2 decimal places.",
             "variables": [
-              {
-                "id": "t",
-                "min": 40,
-                "max": 100,
-                "step": 5
-              }
+              { "id": "m", "min": 2, "max": 9, "step": 0.5 },
+              { "id": "t", "min": 4, "max": 12, "step": 1 }
             ],
-            "answer": {
-              "formula": "1 / t",
-              "unit": "s⁻¹",
-              "decimals": 3
-            },
-            "working": ["Rate = 1 ÷ time", "Rate = 1 ÷ {t} = **{answer}** s⁻¹"]
+            "answer": { "formula": "m / t", "unit": "g per minute", "decimals": 2 },
+            "working": ["Rate = amount ÷ time", "Rate = {m} ÷ {t} = **{answer}**"]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "A shorter time means a faster rate.",
-            "Give the answer to the number of decimal places or significant figures the question asks for."
+            { "wrong": "Dividing time by amount", "right": "Amount goes on top: amount ÷ time" },
+            { "wrong": "Rounding halfway through the sum", "right": "Keep every digit until the last line, then round as the question asks" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "One tube takes 20 s and another takes 50 s. Which has the higher rate?",
+          "options": ["The tube that takes 20 s", "The tube that takes 50 s", "They are the same"],
+          "answer": 0,
+          "right": "Right. 1 ÷ 20 = 0.05 s⁻¹, which is bigger than 1 ÷ 50 = 0.02 s⁻¹.",
+          "wrong": "Not quite. A faster reaction finishes sooner. Which time is shorter?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why an enzyme works slowly at 5 °C.",
-      "a": "The enzyme and substrate molecules have low kinetic energy, so there are fewer collisions and fewer enzyme-substrate complexes form.",
-      "marks": 2
+      "q": "What is meant by the optimum temperature of an enzyme?",
+      "a": "The temperature at which the enzyme works fastest.",
+      "marks": 1,
+      "points": ["The temperature at which the enzyme's rate of reaction is **highest**."]
     },
     {
-      "q": "What happens to an enzyme at a very high temperature or an extreme pH?",
-      "a": "It is denatured. The shape of the active site changes, so the substrate can no longer fit.",
-      "marks": 2
+      "q": "A reaction is run at 12 °C and then at 24 °C. Both are below the enzyme's optimum. Explain why it is faster at 24 °C.",
+      "a": "The molecules have more kinetic energy and move faster. Enzyme and substrate collide more often, so more enzyme-substrate complexes form.",
+      "marks": 2,
+      "points": ["More **kinetic energy**: the molecules move faster.", "More **collisions** between enzyme and substrate, so more enzyme-substrate complexes form."]
     },
     {
-      "q": "At pH 4, trypsin digested 1.5 g of mashed food in 2 minutes. At pH 1 it took 42 minutes to digest 1.5 g. Calculate the rate of digestion at pH 1 to 1 significant figure.",
-      "a": "1.5 ÷ 42 = 0.0357, which is 0.04 g per minute.",
-      "marks": 2
+      "q": "An enzyme is slow at a low temperature, and also slow at a pH far from its optimum. Explain why only one of these has denatured it.",
+      "a": "Cold only slows the molecules, so the shape is unchanged. A pH far from the optimum breaks the bonds holding the shape, so the active site changes shape and the substrate no longer fits.",
+      "marks": 3,
+      "points": ["Low temperature: molecules move slowly, but the active site keeps its shape.", "Extreme pH: bonds break and the **active site changes shape**.", "The substrate no longer fits, so the enzyme is **denatured**."]
+    },
+    {
+      "q": "A graph of rate against substrate concentration levels off. Explain why.",
+      "a": "Every active site is in use. Adding more substrate cannot raise the rate, because the amount of enzyme now limits it.",
+      "marks": 2,
+      "points": ["All the **active sites** are occupied.", "So the amount of **enzyme** now limits the rate."]
+    },
+    {
+      "q": "A colour change takes 40 s at 30 °C and 25 s at 40 °C. Use rate = 1 ÷ time to calculate the rate at each temperature.",
+      "a": "30 °C: 1 ÷ 40 = 0.025 s⁻¹. 40 °C: 1 ÷ 25 = 0.04 s⁻¹.",
+      "marks": 2,
+      "points": ["30 °C: 1 ÷ 40 = **0.025 s⁻¹**.", "40 °C: 1 ÷ 25 = **0.04 s⁻¹**."]
+    },
+    {
+      "q": "In an investigation of pH, what is added to each tube to hold its pH at one value?",
+      "a": "A buffer solution.",
+      "marks": 1,
+      "points": ["A **buffer** solution."]
     }
   ],
   "boards": {
@@ -339,16 +372,21 @@
       "worked_example": {
         "exemplar_id": "6942a23d-7a2e-4cd2-9a7c-0b9f33dbf2ff",
         "source": "AQA jun 2021, Paper 1 (H), Q05.7",
-        "question": "A student investigated the effect of temperature on amylase breaking down starch. Iodine solution turns blue-black when starch is present and is yellow-brown when there is no starch.\n\nThe table shows the time taken for the iodine solution to become yellow-brown.\n\n5 °C: did not become yellow-brown\n20 °C: 5 minutes\n35 °C: 2 minutes\n50 °C: 7 minutes\n65 °C: 14 minutes\n80 °C: did not become yellow-brown\n\nExplain the results at 5 °C and at 80 °C.",
+        "question": "Amylase is an enzyme that breaks down starch. A student investigated the effect of temperature on the activity of amylase. Every minute, a drop of the starch-amylase mixture was added to iodine solution, until the iodine solution stayed yellow-brown.\n\nThe table shows the results.\n\nTemperature in °C | Time taken until iodine solution stays yellow-brown in minutes\n5 | did not become yellow-brown\n20 | 5\n35 | 2\n50 | 7\n65 | 14\n80 | did not become yellow-brown\n\n**Explain the results at 5 °C and at 80 °C.**",
         "marks": 5,
-        "answer_points": [
-          "The iodine did not become yellow-brown because the starch was still present, or had not been broken down.",
-          "At 5 °C the amylase and starch molecules have low (kinetic) energy.",
-          "Therefore there are fewer enzyme-substrate collisions (allow: fewer enzyme-substrate complexes formed).",
-          "At 80 °C the amylase has been denatured (allow: the shape of the amylase or active site changes).",
-          "So the starch can no longer fit (allow: the bonds holding the amylase in its 3D shape have broken)."
+        "think": [
+          "Why did the iodine never go yellow-brown at either temperature?",
+          "At 5 °C, what is wrong with how fast the molecules move?",
+          "At 80 °C, what has happened to the amylase's active site?"
         ],
-        "tip": "Treat the two temperatures separately. Low energy and fewer collisions for 5 °C. Denatured and the starch no longer fits for 80 °C. \"Killed\" is not accepted."
+        "answer_points": [
+          "At both temperatures, starch was still present: it had not been broken down.",
+          "At 5 °C the molecules have low **kinetic energy**.",
+          "So there are fewer collisions between enzyme and substrate, or fewer enzyme-substrate complexes form.",
+          "At 80 °C the amylase has been **denatured**: its active site has changed shape.",
+          "So the starch can no longer fit the active site."
+        ],
+        "tip": "Treat the two temperatures separately. Saying the amylase was killed or died is not accepted."
       }
     },
     "edexcel": {
@@ -356,29 +394,38 @@
       "worked_example": {
         "exemplar_id": "d85db5fb-6932-4682-b42b-ca849799ffa4",
         "source": "EDEXCEL nov 2020, Paper 2 (H), Q5(c)(ii)",
-        "question": "A student investigated the effect of pH on the enzyme trypsin digesting mashed food.\n\nAt pH 4, the trypsin digested 1.5 g of mashed food at a rate of 0.8 g per minute. At pH 1, it took 42 minutes to digest the 1.5 g of mashed food.\n\nCalculate the rate of digestion at pH 1.\n\nGive your answer to one significant figure.",
+        "question": "Trypsin is a protease enzyme used in the manufacture of food for babies. A manufacturer wanted to find the optimum pH for trypsin. 1.5 g of mashed food was placed in test tubes at different pH values, with trypsin. The time taken to digest the food was recorded.\n\npH | time taken to digest the food in minutes\n1 | 42\n2 | 15\n3 | 9\n4 | 2\n5 | 16\n6 | 40\n\nAt pH 4, the trypsin digested 1.5 g of mashed food at a rate of 0.8 g per minute.\n\n**Calculate the rate of digestion at pH 1.**\n\nGive your answer to one significant figure.",
         "marks": 2,
-        "answer_points": [
-          "Substitution: 1.5 ÷ 42 = 0.0357.",
-          "Evaluation: 0.04 g per minute (any correctly rounded value, for example 0.036, is accepted)."
+        "think": [
+          "Rate = amount ÷ time.",
+          "Read the time for pH 1 from the table: 42 minutes.",
+          "Divide, then round only at the end."
         ],
-        "tip": "One mark for the substitution and one mark for the evaluation to one significant figure."
+        "answer_points": [
+          "Substitution: 1.5 ÷ 42 = 0.0357…",
+          "Answer to one significant figure: **0.04 g per minute**."
+        ],
+        "tip": "Any correctly rounded value, such as 0.036, also gains the mark."
       }
     },
     "ocr": {
       "spec_codes": ["OCR 1.2g"],
       "worked_example": {
-        "exemplar_id": "04e9e6a0-7df3-4ec8-8517-ac6b60d816cb",
-        "source": "OCR jun 2023, Paper 3, Q20(a)",
-        "question": "A student makes pineapple jelly using two different methods. Both methods use a protein called gelatin which causes the jelly to set.\n\nTinned pineapple is fresh pineapple which has been treated with heat.\n\nMethod 1: Fresh pineapple is added to the gelatin. It is left for 2 hours. The jelly does not set.\nMethod 2: Tinned pineapple is added to the gelatin. It is left for 2 hours. The jelly sets.\n\nPineapple contains an enzyme called bromelain. Bromelain digests proteins.\n\nExplain why the jelly made with fresh pineapple does not set but the jelly made with tinned pineapple does set.\n\nUse your knowledge of enzymes.",
-        "marks": 4,
-        "answer_points": [
-          "Method 1: the bromelain (enzyme) breaks down the gelatin (protein), so the jelly cannot set.",
-          "Method 2: the bromelain (enzyme) has been denatured.",
-          "The active site of the enzyme changes shape, or the gelatin (protein) no longer fits into the active site.",
-          "The gelatin (protein) has not been broken down, so the jelly can set."
+        "exemplar_id": "2c635b7d-ca0b-45da-b902-28075f4c8786",
+        "source": "OCR sample null, Paper 3, Q16(c)",
+        "question": "The fat in milk is broken down by the enzyme lipase. Students investigate the effect of temperature on this breakdown. They use an indicator, phenolphthalein, which is pink in alkali but colourless below pH 8.\n\nStep 1: put 5 drops of phenolphthalein and 5 ml of full fat milk into a test tube.\nStep 2: add 1 ml of lipase and stir.\nStep 3: measure the time for the pink colour to disappear.\n\nThe steps are repeated at different temperatures.\n\nTemperature (°C) | Time for pink colour to disappear (s)\n20 | 480\n40 | 240\n60 | 270\n80 | 960\n\n**Explain why the results at 20 °C and 40 °C are different.**",
+        "marks": 3,
+        "think": [
+          "Which temperature took longer, so had the slower reaction?",
+          "How fast do molecules move at the lower temperature?",
+          "What does that do to how often enzyme and substrate meet?"
         ],
-        "tip": "One mark for each of the four points. Heat denatures the enzyme. Do not say that the heat killed it."
+        "answer_points": [
+          "At 20 °C the reaction is **slower**.",
+          "The particles are moving more slowly.",
+          "So **collisions** between enzyme and substrate are less frequent."
+        ],
+        "tip": "You can argue it the other way round, about 40 °C, for the same marks."
       }
     },
     "cambridge_igcse": {
@@ -386,127 +433,52 @@
       "worked_example": {
         "exemplar_id": "9de7a632-1153-4195-ac37-5545cd9fa59c",
         "source": "CAMBRIDGE jun 2024, Paper 63, Q1(c)",
-        "question": "Amylase is an enzyme that catalyses the breakdown of starch to form reducing sugars.\nPlan an investigation to determine the effect of temperature on the rate of breakdown of starch by amylase.",
+        "question": "Amylase is an enzyme that catalyses the breakdown of starch to form reducing sugars.\n\n**Plan an investigation to determine the effect of temperature on the rate of breakdown of starch by amylase.**",
         "marks": 6,
-        "answer_points": [
-          "Independent variable: at least two temperatures.",
-          "Dependent variable: the time taken for a positive result for reducing sugar, or a negative result for starch.",
-          "Method: a way of maintaining each temperature, such as a water bath.",
-          "Method: use the iodine test or Benedict's test, taking samples at intervals.",
-          "Keep two things constant, such as the concentration and volume of starch, the concentration and volume of amylase, or the pH.",
-          "Repeat at least twice.",
-          "Give a relevant safety precaution."
+        "think": [
+          "What will you change, and what will you measure?",
+          "How will you hold each temperature, and how will you know the starch has gone?",
+          "What must stay the same, and how will you make the results trustworthy and safe?"
         ],
-        "tip": "Six marks are given across these points."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "A temperature investigation changes one thing, the temperature, and measures how fast the enzyme works."
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Set the temperatures.",
-                  "text": "Put tubes of starch solution and amylase solution in water baths at different temperatures, such as 20, 30, 40, 50 and 60 °C."
-                },
-                {
-                  "lead": "Mix.",
-                  "text": "Add the amylase to the starch at each temperature and start a timer."
-                },
-                {
-                  "lead": "Test.",
-                  "text": "Take samples at intervals and add iodine. Record the time when the starch has gone and the iodine stays orange-brown."
-                },
-                {
-                  "lead": "Keep it fair.",
-                  "text": "Use the same volume and concentration of starch and amylase, and the same pH, at every temperature."
-                },
-                {
-                  "lead": "Repeat.",
-                  "text": "Repeat each temperature and find the mean time."
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "The shortest time shows the temperature at which the enzyme works fastest.",
-                "The temperature with the shortest time is close to the optimum.",
-                "Wear eye protection and take care with hot water."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Independent variable: at least two different temperatures.",
+          "Dependent variable: the time taken for a negative result for starch, or a positive result for reducing sugar.",
+          "Method: hold each temperature with a **water bath**.",
+          "Method: use the iodine test or Benedict's test, taking samples at intervals.",
+          "Keep two things the same, such as the volume and concentration of starch and of amylase, or the pH.",
+          "Repeat each temperature at least twice.",
+          "Give a safety precaution, such as eye protection or care with hot water."
+        ],
+        "tip": "Any six of these points score. Name the variables plainly: two control variables earn two marks."
+      }
     },
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 2.11", "IGCSE 2.12", "IGCSE 2.13"],
       "worked_example": {
-        "exemplar_id": "c5fdcb0b-b4d2-489b-aa23-1b4e90c668f7",
-        "source": "EDEXCEL jun 2023, Paper 1 (B), Q7(e)",
-        "question": "Lipase digests lipid into fatty acids and glycerol. The fatty acids change the pH of the solution.\nA student uses this method to investigate the effect of temperature on the activity of lipase.\nStep 1 label a test tube with the temperature (20 °C)\nStep 2 add 5 drops of phenolphthalein indicator to the test tube\nStep 3 add 5 cm³ of milk to the test tube\nStep 4 add 7 cm³ of sodium carbonate solution to the test tube (the contents of the test tube will now be pink)\nStep 5 place a thermometer in the test tube\nStep 6 place the test tube in a water bath at 20 °C for 5 minutes\nStep 7 place a beaker containing lipase in the same water bath for 5 minutes\nStep 8 replace the thermometer with a glass rod\nStep 9 measure out 1 cm³ of lipase from the beaker in the water bath\nStep 10 add the lipase to the test tube, stir the contents and record the time until the contents lose their pink colour\nThe student repeats this method for five more temperatures, 25 °C, 30 °C, 35 °C, 40 °C and 45 °C.\nExplain why increasing temperature affects the time taken for the contents of the test tube to lose the pink colour.",
+        "exemplar_id": "93a159e4-866c-4431-a422-b9f97cf074ff",
+        "source": "EDEXCEL nov 2020, Paper 1 (BR), Q7(c)",
+        "question": "Bread contains starch. A student investigates how temperature affects the digestion of bread. He adds amylase to a sample of bread, pours water through it, and does a Benedict's test on the solution that collects. He repeats the method at different temperatures.\n\nThe student predicted that the rate of digestion of starch would keep increasing as temperature increased.\n\n**Comment on this prediction.**",
         "marks": 4,
-        "answer_points": [
-          "Increased kinetic energy, so molecules move faster.",
-          "More collisions, so more enzyme-substrate complexes form.",
-          "So the time to lose the pink colour decreases, up to the optimum temperature.",
-          "Above the optimum, bonds in the active site break and the enzyme is denatured.",
-          "The active site changes shape, so the enzyme and substrate can no longer fit."
+        "think": [
+          "Is the prediction right at lower temperatures? Why?",
+          "Does the rate keep rising for ever?",
+          "What happens to amylase above its optimum?"
         ],
-        "tip": "Any four of these points score the marks."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "In the practical, you change the temperature and time how long the reaction takes."
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Set the temperatures.",
-                  "text": "Warm the enzyme and its substrate separately in water baths at each temperature, such as 20, 30, 40, 50 and 60 °C."
-                },
-                {
-                  "lead": "Mix and time.",
-                  "text": "Mix them at that temperature and time the reaction. For example, time how long starch takes to disappear, or an indicator to change colour."
-                },
-                {
-                  "lead": "Keep it fair.",
-                  "text": "Keep the volume and concentration of enzyme and substrate, and the pH, the same each time."
-                },
-                {
-                  "lead": "Repeat.",
-                  "text": "Repeat each temperature and find the mean time."
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "A shorter time means a faster rate.",
-                "The temperature with the shortest time is closest to the optimum."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "At first the rate does rise, because molecules gain **kinetic energy**.",
+          "They move faster and collide more often.",
+          "But only up to the **optimum** temperature.",
+          "Above it the rate falls, and digestion stops at high temperatures.",
+          "Because the amylase is **denatured**: its active site changes shape and the starch no longer binds."
+        ],
+        "tip": "Any four of these points score. Say where the prediction is right as well as where it goes wrong."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "de188d30-d767-4c9b-b53d-b5d546469476",
       "0162eebf-2203-4888-ad39-dcf62aec3b66",
@@ -522,9 +494,9 @@
     "exemplar_ids": [
       "6942a23d-7a2e-4cd2-9a7c-0b9f33dbf2ff",
       "d85db5fb-6932-4682-b42b-ca849799ffa4",
-      "04e9e6a0-7df3-4ec8-8517-ac6b60d816cb",
+      "2c635b7d-ca0b-45da-b902-28075f4c8786",
       "9de7a632-1153-4195-ac37-5545cd9fa59c",
-      "c5fdcb0b-b4d2-489b-aa23-1b4e90c668f7"
+      "93a159e4-866c-4431-a422-b9f97cf074ff"
     ]
   }
 }

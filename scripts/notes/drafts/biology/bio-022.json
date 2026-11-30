@@ -3,254 +3,286 @@
   "concept_id": "bio-022",
   "subject": "biology",
   "title": "Required practical: effect of pH on amylase",
-  "key_idea": "In this practical, amylase is mixed with starch at different pH values. Drops of the mixture are tested with iodine every 30 seconds. The time taken for the starch to disappear shows how well the enzyme works at each pH.",
+  "key_idea": "Mix amylase and starch at one pH and test a drop with iodine every 30 seconds. Time how long the starch takes to disappear. Repeat at other pH values: the **shortest time** shows the pH where amylase works fastest.",
   "sections": [
     {
-      "heading": "What the practical investigates",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "What you test" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Amylase is an enzyme that breaks down starch. This practical finds how pH changes the rate at which it does so."
+          "text": "Amylase breaks starch down into sugar. This practical finds how pH changes the speed of that reaction."
         },
         {
-          "type": "table",
-          "columns": ["Type of variable", "In this investigation"],
-          "rows": [
-            ["Independent (what you change)", "The pH, set using buffer solutions"],
-            ["Dependent (what you measure)", "The time taken for all the starch to be digested"],
-            [
-              "Control (kept the same)",
-              "Volume and concentration of starch, amylase and buffer. Temperature, kept constant in a water bath or with an electric heater."
-            ]
-          ]
+          "type": "paragraph",
+          "text": "You cannot see starch disappear. So you keep testing small drops of the mixture for starch until there is none left."
         },
         {
-          "type": "subheading",
-          "text": "The iodine test for starch"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Iodine solution is orange or brown.",
-            "If starch is present, it turns blue-black.",
-            "If there is no starch, it stays orange or brown."
+            { "emoji": "🟫", "lead": "Iodine solution:", "text": "orange-brown on its own." },
+            { "emoji": "⚫", "lead": "Starch present:", "text": "the iodine turns **blue-black**." },
+            { "emoji": "✅", "lead": "Starch all gone:", "text": "the iodine stays orange-brown." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Independent variable", "meaning": "The one thing you change. Here, the pH." },
+            { "term": "Dependent variable", "meaning": "What you measure. Here, the time until the starch is gone." },
+            { "term": "Control variables", "meaning": "Things kept the same so the test is fair: temperature, and the volume and concentration of each solution." },
+            { "term": "Buffer", "meaning": "A solution that holds the mixture at one pH." },
+            { "term": "Continuous sampling", "meaning": "Testing small samples of the same mixture again and again, at set times." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Change the pH. Keep everything else the same.",
-            "Measure the time taken until the iodine stays orange or brown.",
-            "Blue-black means starch is still present."
-          ]
+          "type": "quick-check",
+          "q": "Why is a buffer added to each tube?",
+          "options": ["To hold the mixture at one pH", "To speed the enzyme up", "To test for starch"],
+          "answer": 0,
+          "right": "Yes. Each buffer sets a different pH, and that is the variable you change.",
+          "wrong": "Not quite. Iodine tests for starch. What does a buffer keep steady?"
         }
       ]
     },
     {
       "heading": "The method",
+      "stop": { "emoji": "🧪", "word": "Every 30 seconds" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This is a continuous sampling method. You test the same mixture again and again until the starch has gone."
+          "text": "This stop covers the method, step by step, and why each step is there."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Iodine ready.", "text": "Put one drop of iodine solution in each well of a spotting tile.", "why": "Each sample gets its own fresh drop of iodine." },
+            { "lead": "Warm first.", "text": "Stand tubes of amylase, starch and a pH buffer in a water bath for a few minutes.", "why": "They all reach the water's temperature before the reaction starts." },
+            { "lead": "Mix and time.", "text": "Mix them and start the stopwatch at once." },
+            { "lead": "Sample.", "text": "Every 30 seconds, put one drop of the mixture into a new well of iodine." },
+            { "lead": "Stop.", "text": "When a drop leaves the iodine orange-brown, record the time.", "why": "That is when all the starch has been broken down." },
+            { "lead": "Repeat.", "text": "Do the same with buffers of other pH values, such as pH 5, 6, 7, 8 and 9. Keep everything else the same." }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "Put the stages of the amylase and pH practical in order.",
+            "alt": "Put the steps of the amylase and pH practical in order.",
             "prompt": "Put the practical in order",
             "steps": [
-              "Put a drop of iodine solution into each well of a spotting tile",
-              "Mix amylase, starch and a buffer of one pH in a test tube and start the timer",
-              "Every 30 seconds, remove a drop of the mixture and add it to a well of iodine",
-              "Stop when the iodine stays orange or brown",
-              "Record the time taken",
-              "Repeat at a range of pH values"
-            ]
+              "Put a drop of iodine in each well of a spotting tile",
+              "Warm the amylase, starch and buffer in a water bath",
+              "Mix them and start the stopwatch",
+              "Every 30 seconds, add a drop of mixture to a new well",
+              "Record the time when the iodine stays orange-brown",
+              "Repeat with a buffer of a different pH"
+            ],
+            "free": [[0, 1]]
           }
         },
         {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Prepare.",
-              "text": "Put one drop of iodine solution into each well of a spotting tile."
-            },
-            {
-              "lead": "Mix.",
-              "text": "In a test tube in a water bath, mix amylase solution, starch solution and a buffer solution of one pH. Start the timer."
-            },
-            {
-              "lead": "Sample.",
-              "text": "Every 30 seconds, use a pipette to move one drop of the mixture into a new well of iodine."
-            },
-            {
-              "lead": "Observe.",
-              "text": "Blue-black means starch is still present. Continue until the iodine stays orange or brown."
-            },
-            {
-              "lead": "Record.",
-              "text": "Write down the time taken for all the starch to be digested."
-            },
-            {
-              "lead": "Repeat.",
-              "text": "Do the same at each pH, using the same volumes and concentrations and the same temperature."
-            }
-          ]
+          "type": "tip",
+          "text": "Name control variables fully: **volume** or **concentration** of amylase. Two mark schemes ignore the word \"amount\"."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Test a drop every 30 seconds, using a new well each time.",
-            "Use a buffer to set the pH. Use a water bath to keep the temperature constant.",
-            "Repeat at different pH values."
-          ]
+          "type": "quick-check",
+          "q": "What do you do straight after mixing the amylase, starch and buffer?",
+          "options": ["Start the stopwatch", "Heat the tube to 80 °C", "Add more starch"],
+          "answer": 0,
+          "right": "Right. The reaction starts the moment they meet, so the timing must too.",
+          "wrong": "Not quite. You are timing the reaction. When does it begin?"
         }
       ]
     },
     {
-      "heading": "Results and conclusion",
+      "heading": "Results and rate",
+      "stop": { "emoji": "📊", "word": "Shortest time wins" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A shorter time means the enzyme is working faster. The best pH is the one with the shortest time."
+          "text": "This stop covers turning times into rates and finding the best pH. A shorter time means a faster rate."
+        },
+        {
+          "type": "table",
+          "columns": ["pH", "Time for starch to go (minutes)", "Rate (per minute)"],
+          "rows": [
+            ["5", "5.0", "0.2"],
+            ["6", "2.5", "0.4"],
+            ["7", "2.0", "0.5"],
+            ["8", "4.0", "0.25"],
+            ["9", "still blue-black after 10", "too slow to measure"]
+          ]
         },
         {
           "type": "equation",
-          "label": "Rate of reaction",
+          "label": "Rate from the time taken",
           "formula": "rate = 1 ÷ time",
           "arrows": [
-            {
-              "point": "rate",
-              "label": "Per second (s⁻¹)"
-            },
-            {
-              "point": "time",
-              "label": "Time to digest the starch (s)"
-            }
+            { "point": "rate", "label": "Rate (per minute)" },
+            { "point": "time", "label": "Time for the starch to go (minutes)" }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "At pH 6 the starch is gone after **2.5 minutes**",
+            "Rate = 1 ÷ time",
+            "1 ÷ 2.5 = 0.4",
+            "Rate = **0.4 per minute**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "A bell-shaped curve. The rate of amylase reaction rises as pH increases from acidic, peaks near pH 7, then falls again at higher pH.",
-            "x": {
-              "label": "pH",
-              "min": 0,
-              "max": 14,
-              "ticks": [0, 2, 4, 6, 8, 10, 12, 14]
-            },
-            "y": {
-              "label": "Rate of reaction"
-            },
-            "series": [
-              {
-                "name": "Amylase",
-                "points": [
-                  [2, 0],
-                  [3, 0.05],
-                  [4, 0.2],
-                  [5, 0.5],
-                  [6, 0.85],
-                  [7, 1],
-                  [8, 0.8],
-                  [9, 0.5],
-                  [10, 0.15],
-                  [11, 0.03],
-                  [12, 0]
-                ]
-              }
-            ],
-            "markers": [
-              {
-                "x": 7,
-                "label": "Optimum"
-              }
-            ]
+            "kind": "figure",
+            "title": "Rate of starch breakdown by amylase at different pH values",
+            "alt": "A line graph of rate in per minute against pH from 5 to 8. The rate is 0.2 at pH 5, 0.4 at pH 6, peaks at 0.5 at pH 7, then falls to 0.25 at pH 8.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "pH", "min": 4, "max": 9, "step": 1 },
+              "y": { "title": "rate in per minute", "min": 0, "max": 0.6, "step": 0.1 },
+              "series": [
+                { "name": "amylase", "points": [[5, 0.2], [6, 0.4], [7, 0.5], [8, 0.25]] }
+              ]
+            }
           }
         },
         {
-          "type": "list",
-          "items": [
-            "At the optimum pH the starch is digested in the shortest time.",
-            "Above or below the optimum the active site changes shape and the rate falls.",
-            "At extreme pH values the enzyme is denatured and the starch is not broken down."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Practise turning the time for the starch to disappear into a rate.",
+            "question": "The iodine first stays orange-brown after **{t} seconds**. Calculate the rate using rate = 1 ÷ time, in s⁻¹. Give your answer to 3 decimal places.",
+            "variables": [{ "id": "t", "min": 60, "max": 270, "step": 30 }],
+            "answer": { "formula": "1 / t", "unit": "s⁻¹", "decimals": 3 },
+            "working": ["Rate = 1 ÷ time", "Rate = 1 ÷ {t} = **{answer}**"]
+          }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Shortest time means the fastest rate.",
-            "The optimum pH of amylase is close to 7.",
-            "To find the optimum more precisely, test more pH values close to it."
-          ]
+          "type": "quick-check",
+          "q": "On the graph, at which pH does amylase work fastest?",
+          "options": ["pH 7", "pH 5", "pH 8"],
+          "answer": 0,
+          "right": "Yes. The rate peaks at 0.5 per minute at pH 7. That is the closest tested value to the optimum.",
+          "wrong": "Not quite. Look for the highest point on the line."
         }
       ]
     },
     {
-      "heading": "Improving the investigation",
+      "heading": "Better results",
+      "stop": { "emoji": "🎯", "word": "Sharper, fairer" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Exam questions ask how to make the results more accurate and how to check the optimum."
+          "text": "This stop covers how to make the results more accurate, and how to check them."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Test the mixture every 30 seconds, or more often, for a more accurate time.",
-            "Deciding when the colour has changed is subjective. Use the same person each time, or a colorimeter.",
-            "Put the solutions in the water bath before mixing, so they reach the right temperature.",
-            "Repeat at each pH and calculate a mean.",
-            "Test more pH values close to the optimum."
+            { "emoji": "⏱️", "lead": "Sample more often:", "text": "the starch could vanish any time between two samples, so a shorter gap gives a more exact time." },
+            { "emoji": "🔎", "lead": "Close in on the optimum:", "text": "test more pH values near the fastest one, such as 6.5, 7.0 and 7.5." },
+            { "emoji": "👁️", "lead": "Judging colour is **subjective**:", "text": "two people may see it differently. Use the same person each time, or a colorimeter that measures colour." },
+            { "emoji": "🔁", "lead": "Repeat:", "text": "do each pH at least three times and find the mean. Leave out any anomaly." },
+            { "emoji": "🚫", "lead": "Control tube:", "text": "starch with water instead of amylase. It shows the starch does not break down without the enzyme." },
+            { "emoji": "🟠", "lead": "Test the product too:", "text": "Benedict's solution, heated, turns from blue to orange or brick-red when sugar is there. The pH that makes sugar soonest is nearest the optimum." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "More frequent sampling gives a more accurate time.",
-            "Colour change is subjective, so use the same person or a colorimeter.",
-            "Repeat and take a mean."
+            { "wrong": "Mixing the solutions before they are warmed", "right": "Warm them separately first, then mix" },
+            { "wrong": "Dropping each sample into the same well", "right": "Use a new well each time, or old starch hides the change" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "One repeat at pH 6 takes 6 minutes. The other two take 2.5 minutes. What should you do?",
+          "options": ["Treat 6 minutes as an anomaly and repeat that test", "Use only the 6-minute result", "Average all three as they are"],
+          "answer": 0,
+          "right": "Right. An anomaly is far from the others, so leave it out of the mean and check it.",
+          "wrong": "Not quite. One result is far from the other two. What do you call it?"
+        }
+      ]
+    },
+    {
+      "heading": "Other ways to time an enzyme",
+      "stop": { "emoji": "🫧", "word": "Gas or colour" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Not every enzyme works on starch. This stop covers other ways to measure the rate, with the same fair-test ideas."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🫧", "lead": "Gas made:", "text": "catalase breaks hydrogen peroxide into water and oxygen. Measure the gas made in a set time, as a volume, a bubble count or a height of foam." },
+            { "emoji": "🩷", "lead": "Indicator colour:", "text": "lipase breaks fat into fatty acids and glycerol. The acids lower the pH, so phenolphthalein turns from pink to colourless. Time the change." },
+            { "emoji": "🟠", "lead": "Product test:", "text": "time how long until Benedict's shows sugar has been made." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Tube A makes 30 cm³ of oxygen in 5 minutes. Tube B makes 18 cm³ in 5 minutes. Which has the faster rate?",
+          "options": ["Tube A", "Tube B", "They are the same"],
+          "answer": 0,
+          "right": "Yes. In the same time, more gas means a faster rate: 6 cm³ per minute against 3.6.",
+          "wrong": "Not quite. Both ran for 5 minutes. Which made more gas?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "How can you tell that all the starch has been digested?",
-      "a": "The iodine solution stays orange or brown, and does not turn blue-black.",
-      "marks": 1
+      "q": "In a pH practical, the starch is gone after 3.0 minutes at pH 6.5. Calculate the rate using rate = 1 ÷ time. Give your answer in per minute, to 2 decimal places.",
+      "a": "1 ÷ 3.0 = 0.333…, so the rate is 0.33 per minute.",
+      "marks": 2,
+      "points": ["1 ÷ 3.0 = 0.333…", "Rate = **0.33 per minute**."]
     },
     {
-      "q": "What is the independent variable in the investigation?",
-      "a": "The pH of the amylase solution (the buffer).",
-      "marks": 1
+      "q": "A student samples every 30 seconds. The iodine first stays orange-brown at 2.5 minutes. Explain why the starch may really have gone before 2.5 minutes.",
+      "a": "The last blue-black test was at 2.0 minutes. The starch could have gone at any moment between 2.0 and 2.5 minutes, so the gap between samples limits how exact the time is.",
+      "marks": 2,
+      "points": ["The previous sample, at **2.0 minutes**, still had starch.", "It could have gone any time **between samples**, so the interval limits the precision."]
     },
     {
-      "q": "Give two variables that must be controlled.",
-      "a": "Any two from: temperature; volume of starch, amylase or buffer; concentration of starch or amylase.",
-      "marks": 2
+      "q": "Explain why each drop of the mixture goes into a new well of iodine.",
+      "a": "Iodine that has already met starch stays blue-black. A new well shows only whether the latest drop contains starch.",
+      "marks": 2,
+      "points": ["Used iodine is already **blue-black** from earlier starch.", "A new well shows whether starch is in **that drop**."]
+    },
+    {
+      "q": "At pH 3 the iodine is still blue-black after 10 minutes. What does this tell you about amylase at pH 3? Explain your answer.",
+      "a": "The starch has not been broken down. At pH 3 the amylase is denatured: its active site has changed shape, so starch no longer fits.",
+      "marks": 2,
+      "points": ["The starch has **not been broken down**.", "The amylase is **denatured**: its active site has changed shape."]
+    },
+    {
+      "q": "Three repeats at pH 7 take 2.0, 2.5 and 2.0 minutes. Calculate the mean time to 1 decimal place.",
+      "a": "(2.0 + 2.5 + 2.0) ÷ 3 = 2.166…, which is 2.2 minutes.",
+      "marks": 2,
+      "points": ["(2.0 + 2.5 + 2.0) ÷ 3 = 2.166…", "Mean = **2.2 minutes**."]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 2.5", "AQA T 4.2.2.1"],
       "worked_example": {
-        "exemplar_id": "09499812-c61f-4e31-98eb-e9c2f473d4c2",
-        "source": "AQA jun 2023, Paper 1 (F), Q05.9",
-        "question": "Amylase is an enzyme which breaks down starch.\n\nDescribe a method to investigate the effect of pH on the rate of starch breakdown by amylase.",
-        "marks": 6,
-        "answer_points": [
-          "Add iodine solution to a spotting tile.",
-          "Use a measuring cylinder to add amylase solution, pH solution and starch solution together, and start the timer.",
-          "Use a pipette to remove a drop of the mixture at regular intervals, for example every 30 seconds, and add it to the iodine solution.",
-          "If starch is present, the mixture and iodine solution turn blue-black.",
-          "Continue until the iodine solution and the mixture remain yellow, orange or brown. Record the time taken.",
-          "Repeat at different pH values and compare the times at each pH.",
-          "Control variables: the volume and concentration of the starch, amylase and pH solutions, and the temperature."
+        "exemplar_id": "2ea528bf-a7ed-4a75-91db-1fc4d72ffa9d",
+        "source": "AQA jun 2021, Paper 1 (H), Q05.8",
+        "question": "Amylase is an enzyme that breaks down starch. A student investigated the effect of temperature on the activity of amylase. This is the method used.\n\n1. Put a tube of starch solution and a tube of amylase solution in a beaker of water at one temperature.\n2. After 5 minutes, pour the starch solution into the amylase solution and mix.\n3. Remove one drop of the mixture and place it onto a spotting tile.\n4. Immediately add two drops of iodine solution to the drop.\n5. Record the colour of the iodine solution.\n6. Repeat steps 3 to 5 every minute until the iodine solution stays yellow-brown.\n7. Repeat steps 1 to 6 using water at different temperatures.\n\n**Describe how the student could extend the investigation to determine the effect of a different factor on amylase activity.**",
+        "marks": 2,
+        "think": [
+          "Which factor was changed before? It now has to stay the same.",
+          "Pick a new factor, such as pH.",
+          "One value is not enough: test a range of values."
         ],
-        "tip": "This is a levelled answer. A valid method with the key steps in a logical order, and control variables named for a pH investigation, reaches the top level of 5 to 6 marks."
+        "answer_points": [
+          "Keep the **temperature** the same every time.",
+          "Change one named factor, such as **pH**, and test a range of values of it."
+        ],
+        "tip": "Name the new factor. pH, enzyme concentration or substrate concentration all count."
       }
     },
     "edexcel": {
@@ -258,107 +290,118 @@
       "worked_example": {
         "exemplar_id": "d0e5e410-0cdd-414a-a1f8-5f4ba8ce2c1f",
         "source": "EDEXCEL jun 2023, Paper 1 (H), Q2(c)",
-        "question": "As apples ripen, enzymes convert starch into sugars.\n\nDevise a method to find the optimum pH of an enzyme that breaks down starch.\n\nYou may use standard laboratory equipment and the solutions listed in the box.\n\nstarch solution   enzyme solution   iodine solution   a range of pH solutions",
+        "question": "As apples ripen, enzymes convert starch into sugars.\n\n**Devise a method to find the optimum pH of an enzyme that breaks down starch.**\n\nYou may use standard laboratory equipment and these solutions: starch solution, enzyme solution, iodine solution, a range of pH solutions.",
         "marks": 4,
-        "answer_points": [
-          "Mix starch, enzyme and pH solution.",
-          "Use iodine to test for starch.",
-          "With iodine solution, blue-black means starch is present and orange or brown means no starch is present.",
-          "Control one variable, for example concentration, volume or temperature.",
-          "Repeat using different pH solutions."
+        "think": [
+          "What do you mix, and what sets the pH?",
+          "How do you know when the starch has gone?",
+          "What stays the same, and what do you change?"
         ],
-        "tip": "Any four points score one mark each. All three solutions must be used. Adding the iodine to a spotting tile is accepted."
-      },
-      "extra": [
-        {
-          "heading": "Core practical: extra detail",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Keep the temperature constant with a beaker of water heated by a Bunsen burner.",
-                "A control tube has distilled water instead of amylase. It shows that starch is not broken down without the enzyme.",
-                "The product can be tested too. Amylase breaks starch into maltose, a reducing sugar. Test for it with Benedict's solution. The pH that gives sugar in the shortest time is closest to the optimum.",
-                "Other variables to control: the amount of mixing, the size of the tube and the time between samples."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Mix starch solution, enzyme solution and one pH solution.",
+          "Test samples with **iodine** solution, for example on a spotting tile.",
+          "Blue-black means starch is present; orange-brown means no starch.",
+          "Control one variable, such as the volume or concentration of each solution, or the temperature.",
+          "Repeat using the different pH solutions."
+        ],
+        "tip": "Any four of these points score. Use all three solutions, and say blue-black, not just blue."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR 1.2f", "OCR 7.4"],
       "worked_example": {
         "exemplar_id": "c7e0c91e-feae-422e-9443-501d934e0277",
         "source": "OCR jun 2022, Paper 1, Q23(b)",
-        "question": "Lipase is an enzyme produced in the human digestive system. It breaks down lipids.\n\nPhenolphthalein is an indicator that turns pink in an alkaline solution of pH 10.\n\nWhen lipase breaks down lipids, the indicator goes colourless.\n\nA group of students investigate how temperature affects the enzymes that break down lipids found in milk.\n\nDescribe an experiment that the students could use to investigate the effect of temperature on the breakdown of the lipids found in milk.\n\nIn your description include:\n- how the independent variable could be changed\n- the observations that should be made\n- two variables that need to be controlled.",
+        "question": "Lipase is an enzyme produced in the human digestive system. It breaks down lipids.\n\nPhenolphthalein is an indicator that turns pink in an alkaline solution of pH 10. When lipase breaks down lipids, the indicator goes colourless.\n\nA group of students investigate how temperature affects the enzymes that break down lipids found in milk.\n\n**Describe an experiment that the students could use to investigate the effect of temperature on the breakdown of the lipids found in milk.**\n\nIn your description include:\n• how the independent variable could be changed\n• the observations that should be made\n• two variables that need to be controlled.",
         "marks": 5,
-        "answer_points": [
-          "Independent variable (maximum 2): change the temperature, and say how it is maintained or changed, for example a water bath or Bunsen burner.",
-          "Observations (maximum 2): record the time it takes for the indicator to change colour, to colourless, and use a stop clock.",
-          "Controlled variables (maximum 2): volume or mass of milk, concentration of enzyme, volume or mass of enzyme, type of milk."
+        "think": [
+          "What is changed, and with what kit?",
+          "What colour change do you watch for, and what do you time it with?",
+          "Which two things must be the same in every tube?"
         ],
-        "tip": "Marks are given in three groups. In this question temperature is the variable you change, so it cannot also be a controlled variable. \"Amount\" is ignored, so give a volume or a mass. For a pH investigation the plan is the same, but you change the pH and keep the temperature constant."
+        "answer_points": [
+          "Change the temperature, holding each one with a **water bath**.",
+          "Record the time for the indicator to turn **colourless**, using a stop clock.",
+          "Control the volume of milk and the type of milk.",
+          "Control the volume and concentration of the enzyme."
+        ],
+        "tip": "Write volume or concentration, not amount: \"amount\" is ignored. Temperature cannot be a control variable here."
       },
       "extra": [
         {
-          "heading": "Practical: measuring the rate of an enzyme reaction",
+          "heading": "Water uptake and heating problems",
+          "stop": { "emoji": "💧", "word": "More ways, more care" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The rate can be measured in three ways, depending on what the reaction does."
+              "text": "Your course also asks about measuring the rate by the uptake of water, and the errors heating can bring."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "**Gas produced**: measure the volume in a set time. A gas syringe is more accurate than collecting over water, because gas can dissolve in water.",
-                "**Water taken up**: measure how much water is taken up in a set time.",
-                "**Colour change of an indicator**: time how long the colour takes to change."
+                { "emoji": "💧", "lead": "Water uptake:", "text": "some reactions use water up. Measure the volume taken up in a set time." },
+                { "emoji": "💉", "lead": "Collecting gas:", "text": "a gas syringe is more accurate than collecting gas over water, because some gas dissolves in the water." },
+                { "emoji": "🔥", "lead": "Bunsen and water bath:", "text": "it heats unevenly and is hard to hold at one temperature. The water may differ from the inside of the flask, and overheating can denature the enzyme." }
               ]
             },
             {
-              "type": "equation",
-              "label": "Rate from the volume of gas",
-              "formula": "rate = volume of gas ÷ time",
-              "arrows": [
-                {
-                  "point": "rate",
-                  "label": "Cubic centimetres per minute (cm³/min)"
-                },
-                {
-                  "point": "volume of gas",
-                  "label": "Mean of the repeats (cm³)"
-                },
-                {
-                  "point": "time",
-                  "label": "Minutes (min)"
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Heating a water bath with a Bunsen burner can heat unevenly, so the temperature is hard to keep constant.",
-                "The temperature of the water bath may differ from the temperature inside the flask. Water that overheats can denature the enzyme."
-              ]
+              "type": "quick-check",
+              "q": "Why is an electric water bath better than a beaker heated by a Bunsen burner?",
+              "options": ["It holds one steady temperature", "It makes the enzyme work faster", "It stops gas dissolving"],
+              "answer": 0,
+              "right": "Yes. Its thermostat keeps the temperature even and steady.",
+              "wrong": "Not quite. Think about what a flame does to a beaker of water."
             }
           ]
         }
       ]
     },
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 5.1.5"]
+      "spec_codes": ["CAIE 5.1.5"],
+      "worked_example": {
+        "exemplar_id": "5555e65a-762a-4a41-9f9c-0300a14c686f",
+        "source": "CAMBRIDGE mar 2025, Paper 62, Q1(b)",
+        "question": "Eggs contain a protein called albumen. Albumen will turn from cloudy to clear when it is digested by pepsin, a protease enzyme.\n\n**Plan an investigation to determine the effect of pH on the digestion of albumen by protease.**",
+        "marks": 6,
+        "think": [
+          "What do you change, and what do you measure?",
+          "How do you set each pH, and how do you judge when the albumen is clear?",
+          "What stays the same, how many repeats, and what keeps you safe?"
+        ],
+        "answer_points": [
+          "Independent variable: at least two different pH values.",
+          "Dependent variable: the time taken for the albumen to become clear.",
+          "Method: set each pH with a **buffer** solution.",
+          "Method: start the stopwatch as soon as the protease and albumen are mixed; time how long until a mark held behind the tube can be seen, or use a colorimeter.",
+          "Keep two things the same, such as the volume and concentration of protease and of albumen, or the temperature.",
+          "Do at least two more repeats at each pH.",
+          "A safety precaution, such as eye protection or gloves."
+        ],
+        "tip": "Six marks are spread over these points. Up to three come from method detail."
+      }
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 2.14B"]
+      "spec_codes": ["IGCSE 2.14B"],
+      "worked_example": {
+        "exemplar_id": "02830270-b6f0-4368-86b9-3bba643affe8",
+        "source": "EDEXCEL jun 2023, Paper 1 (B), Q7(a)",
+        "question": "Lipase digests lipid into fatty acids and glycerol. The fatty acids change the pH of the solution. A student uses this method to investigate the effect of temperature on the activity of lipase.\n\nStep 1: label a test tube with the temperature (20 °C)\nStep 2: add 5 drops of phenolphthalein indicator to the test tube\nStep 3: add 5 cm³ of milk to the test tube\nStep 4: add 7 cm³ of sodium carbonate solution to the test tube (the contents will now be pink)\nStep 5: place a thermometer in the test tube\nStep 6: place the test tube in a water bath at 20 °C for 5 minutes\nStep 7: place a beaker containing lipase in the same water bath for 5 minutes\nStep 8: replace the thermometer with a glass rod\nStep 9: measure out 1 cm³ of lipase from the beaker in the water bath\nStep 10: add the lipase to the test tube, stir, and record the time until the contents lose their pink colour\n\n**State why the student leaves the test tube and the beaker in the water bath for 5 minutes in steps 6 and 7.**",
+        "marks": 1,
+        "think": [
+          "What temperature are the milk and lipase at when they come out of the cupboard?",
+          "What must be true of them when the timing starts?"
+        ],
+        "answer_points": [
+          "So the milk and the lipase **reach the same temperature** as the water bath, 20 °C, before they are mixed."
+        ],
+        "tip": "\"To keep the temperature constant\" and \"to reach the optimum\" are both ignored. Say they reach the bath's temperature."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "82a928db-f5de-4bed-9b60-5b76834c399c",
       "3309e2ec-798f-4f59-a638-f9dba7f0248f",
@@ -366,9 +409,11 @@
       "3e373d25-5662-4e3e-a329-148a65ba22f5"
     ],
     "exemplar_ids": [
-      "09499812-c61f-4e31-98eb-e9c2f473d4c2",
+      "2ea528bf-a7ed-4a75-91db-1fc4d72ffa9d",
       "d0e5e410-0cdd-414a-a1f8-5f4ba8ce2c1f",
-      "c7e0c91e-feae-422e-9443-501d934e0277"
+      "c7e0c91e-feae-422e-9443-501d934e0277",
+      "5555e65a-762a-4a41-9f9c-0300a14c686f",
+      "02830270-b6f0-4368-86b9-3bba643affe8"
     ]
   }
 }

@@ -3,52 +3,129 @@
   "concept_id": "abio-054",
   "subject": "biology",
   "title": "Chloroplasts and photosynthetic pigments",
-  "key_idea": "Photosynthesis uses light energy to split water and to build glucose from carbon dioxide. It happens in chloroplasts, where pigments in the thylakoid membranes absorb light. Chromatography separates the pigments, and their Rf values identify them.",
+  "key_idea": "Photosynthesis uses light energy to split water, storing the hydrogen in glucose and releasing oxygen. It happens in chloroplasts: pigments in the **thylakoid membranes** absorb light, and the **stroma** builds sugars. Chromatography separates the pigments, and Rf values identify them.",
   "sections": [
     {
-      "heading": "The overall reaction of photosynthesis",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Photosynthesis stores light energy in the chemical bonds of organic molecules. Light is used to split the strong bonds in water."
+          "text": "Almost all the energy in your food was once sunlight. Plants catch it with coloured pigments and store it in sugar. This note is about where that happens, the pigments that do the catching, and how you separate them in the lab."
         },
         {
-          "type": "equation",
-          "label": "Overall reaction of photosynthesis",
-          "formula": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
-          "arrows": [
+          "type": "analogy",
+          "text": "Think of a solar-powered factory. Panels on the roof catch sunlight and turn it into electricity. On the factory floor below, machines use that electricity to build products from raw materials.",
+          "map": [
             {
-              "point": "→",
-              "label": "Needs energy from light"
+              "emoji": "🔆",
+              "lead": "The solar panels",
+              "text": "are the **pigments** in the thylakoid membranes, catching light."
+            },
+            {
+              "emoji": "🏭",
+              "lead": "The factory floor",
+              "text": "is the **stroma**, where enzymes build sugar."
+            },
+            {
+              "emoji": "📦",
+              "lead": "The raw materials",
+              "text": "are **carbon dioxide and water**."
             }
-          ],
-          "where": ["Chlorophyll and other pigments absorb the light"]
+          ]
         },
+        { "type": "subheading", "text": "Key words" },
         {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "Water is split by light, which releases oxygen into the atmosphere.",
-            "The hydrogen from water is combined with carbon dioxide to make glucose, a fuel.",
-            "Respiration is the reverse: it uses the glucose and oxygen and releases carbon dioxide and water.",
-            "The products of photosynthesis are the raw materials of respiration, and the products of respiration are the raw materials of photosynthesis."
+            {
+              "term": "Chloroplast",
+              "meaning": "The organelle in green plant cells where photosynthesis happens."
+            },
+            {
+              "term": "Pigment",
+              "meaning": "A coloured molecule that absorbs some wavelengths of light and reflects others."
+            },
+            {
+              "term": "Thylakoid",
+              "meaning": "A flattened sac of membrane inside a chloroplast."
+            },
+            {
+              "term": "Stroma",
+              "meaning": "The fluid that fills the chloroplast around the thylakoids."
+            },
+            {
+              "term": "Wavelength",
+              "meaning": "Sets the colour of light: about 400 nm is violet, 450 nm blue, 550 nm green and 650 nm red."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Light energy splits water, releasing oxygen.",
-            "Hydrogen is stored in glucose by combining it with carbon dioxide.",
-            "Photosynthesis and respiration have each other's products as raw materials."
-          ]
+          "type": "quick-check",
+          "q": "Which gas does photosynthesis release into the air?",
+          "options": ["Oxygen", "Carbon dioxide", "Nitrogen"],
+          "answer": 0,
+          "right": "Right. Oxygen is released, and carbon dioxide is taken in.",
+          "wrong": "Not quite. Plants take in carbon dioxide. What do they give out?"
         }
       ]
     },
     {
-      "heading": "Chloroplast structure and function",
+      "heading": "What photosynthesis does",
+      "stop": { "emoji": "☀️", "word": "Light into fuel" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A chloroplast is a small organelle, 2 to 10 μm long, found in the palisade cells and other green cells of leaves. Each part has a job in the two stages of photosynthesis."
+          "text": "This stop covers the overall reaction. Light energy is used to split the strong bonds in water. The hydrogen is then combined with carbon dioxide to make glucose, a fuel, and oxygen is released."
+        },
+        {
+          "type": "equation",
+          "label": "Overall reaction",
+          "formula": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+          "arrows": [
+            { "point": "→", "label": "Needs energy from light" },
+            { "point": "C₆H₁₂O₆", "label": "Glucose: the fuel" },
+            { "point": "6O₂", "label": "Released into the air" }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Photosynthesis in four stages: pigments absorb light, the light energy splits water, oxygen from the water is released, and the hydrogen is combined with carbon dioxide to make glucose.",
+            "stops": [
+              { "emoji": "🌈", "label": "Absorb light", "word": "Pigments" },
+              { "emoji": "💧", "label": "Split water", "word": "Strong bonds" },
+              { "emoji": "🫧", "label": "Release O₂", "word": "From water" },
+              { "emoji": "🍬", "label": "Make glucose", "word": "H + CO₂" }
+            ]
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            "The oxygen released comes from the **water**, not the carbon dioxide.",
+            "The light energy ends up as **chemical energy** in glucose.",
+            "It happens in two stages: the **light-dependent** stage splits water and makes ATP, and the **light-independent** stage uses it to make sugar from carbon dioxide."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which molecule does the oxygen released in photosynthesis come from?",
+          "options": ["Water", "Carbon dioxide", "Glucose"],
+          "answer": 0,
+          "right": "Right. Light splits water, and its oxygen is released.",
+          "wrong": "Not quite. Which molecule does light energy split?"
+        }
+      ]
+    },
+    {
+      "heading": "Inside a chloroplast",
+      "stop": { "emoji": "🟢", "word": "Two stages, two places" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the parts of a chloroplast and the job each one does. Each stage of photosynthesis has its own place."
         },
         {
           "type": "diagram",
@@ -71,7 +148,7 @@
               },
               {
                 "name": "Granum",
-                "detail": "A stack of thylakoids. Stacking gives a large surface area for pigments and the enzymes of the light-dependent stage."
+                "detail": "A stack of thylakoids. Stacking gives a large surface area for pigments and the proteins of the light-dependent stage."
               },
               {
                 "name": "Lamella",
@@ -82,246 +159,500 @@
                 "detail": "The fluid around the grana. It holds the enzymes of the Calvin cycle, including rubisco, and it is the site of the light-independent stage."
               },
               {
-                "name": "Chloroplast DNA",
-                "detail": "A loop of DNA in the stroma, coding for some chloroplast proteins."
+                "name": "Chloroplast DNA and ribosomes",
+                "detail": "A loop of DNA and small ribosomes in the stroma. They make some of the chloroplast's own proteins."
               }
             ]
           }
         },
         {
-          "type": "list",
-          "items": [
-            "Thylakoid membranes (stacked in grana) are the site of the light-dependent stage.",
-            "The stroma is the site of the light-independent stage, the Calvin cycle.",
-            "The envelope of two membranes keeps conditions in the stroma different from the cytoplasm.",
-            "Chloroplast DNA and ribosomes let the chloroplast make some of its own proteins."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Grana of thylakoids = light-dependent stage.",
-            "Stroma = light-independent stage (Calvin cycle).",
-            "Many thylakoid membranes give a large surface area for light absorption."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Photosynthetic pigments",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Photosynthetic pigments are coloured molecules in the thylakoid membranes. Each absorbs certain wavelengths of light."
-        },
-        {
-          "type": "definitions",
+          "type": "rows",
           "items": [
             {
-              "term": "Chlorophyll a",
-              "meaning": "The main pigment. It absorbs mainly red and blue-violet light, and reflects green."
+              "emoji": "🥞",
+              "lead": "Thylakoid membranes, stacked into grana:",
+              "text": "the **light-dependent stage**. Many stacked membranes give a large surface area for pigments, electron carriers and ATP synthase."
             },
             {
-              "term": "Chlorophyll b",
-              "meaning": "An accessory pigment that absorbs slightly different wavelengths, mostly blue and orange-red."
+              "emoji": "🫙",
+              "lead": "Stroma:",
+              "text": "the **light-independent stage**. It holds the enzymes that fix carbon dioxide, and the sugars and starch grains made."
             },
             {
-              "term": "Carotene",
-              "meaning": "An orange accessory pigment that absorbs mainly blue light."
-            },
-            {
-              "term": "Xanthophyll",
-              "meaning": "A yellow accessory pigment that absorbs mainly blue light."
+              "emoji": "🧬",
+              "lead": "DNA and ribosomes:",
+              "text": "the chloroplast can make some of the proteins it needs for photosynthesis itself."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Pigments are arranged in groups called light harvesting systems, or photosystems, in the thylakoid membranes.",
-            "Each photosystem has many accessory pigments around a primary pigment at the reaction centre, which is a molecule of chlorophyll a.",
-            "Accessory pigments absorb light of other wavelengths and pass the energy to the reaction centre.",
-            "Having several pigments means a wider range of wavelengths is used, so more light energy is absorbed."
-          ]
+          "type": "tip",
+          "text": "Say the light-dependent stage happens in the **thylakoid membranes**. One mark scheme refuses \"thylakoid space\" for this."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Chlorophyll a, chlorophyll b, carotene and xanthophyll are the main pigments.",
-            "Accessory pigments widen the range of wavelengths used.",
-            "Energy is funnelled to the reaction centre of each photosystem."
-          ]
+          "type": "quick-check",
+          "q": "Where in a chloroplast is its own DNA found?",
+          "options": ["In the stroma", "In the thylakoid space", "Between the two envelope membranes"],
+          "answer": 0,
+          "right": "Right. A loop of DNA lies in the stroma, with the ribosomes.",
+          "wrong": "Not quite. Ribosomes and DNA sit in the fluid part."
         }
       ]
     },
     {
-      "heading": "Absorption and action spectra",
+      "heading": "Pigments and photosystems",
+      "stop": { "emoji": "🌈", "word": "Catching light" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Two graphs show how light of different wavelengths is used. They are similar but not identical."
+          "text": "This stop covers the pigments and how they work together. Each pigment absorbs some wavelengths and reflects the rest. Most leaves look green because their chlorophylls absorb red and blue light, and absorb little green."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "An **absorption spectrum** shows how much light of each wavelength a pigment absorbs.",
-            "An **action spectrum** shows the rate of photosynthesis at each wavelength of light.",
-            "Both have peaks in the blue-violet and red parts of the spectrum and a trough in green.",
-            "The action spectrum follows the combined absorption spectra of all the pigments, which shows that the absorbed light drives photosynthesis."
+            {
+              "emoji": "🟢",
+              "lead": "Chlorophyll a:",
+              "text": "blue-green. The **primary pigment**, found at each reaction centre. Absorbs red and blue-violet light."
+            },
+            {
+              "emoji": "🍏",
+              "lead": "Chlorophyll b:",
+              "text": "yellow-green. An **accessory pigment**. Absorbs blue and orange-red light."
+            },
+            {
+              "emoji": "🥕",
+              "lead": "Carotene:",
+              "text": "orange. An accessory pigment, one of the carotenoids. Absorbs blue and violet light."
+            },
+            {
+              "emoji": "🌼",
+              "lead": "Xanthophyll:",
+              "text": "yellow. An accessory pigment, also a carotenoid. Absorbs blue and violet light."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Working as a team" },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Harvest",
+              "text": "Hundreds of pigment molecules sit in a **light-harvesting system** in the thylakoid membrane. Each absorbs light of its own wavelengths.",
+              "why": "Several pigments absorb a wider range of wavelengths than chlorophyll a alone, so more light energy is captured."
+            },
+            {
+              "lead": "Pass on",
+              "text": "The accessory pigments pass the energy from pigment to pigment, inwards to the **reaction centre**."
+            },
+            {
+              "lead": "Excite",
+              "text": "At the reaction centre, a pair of chlorophyll a molecules absorbs the energy. Their electrons are **excited** to a higher energy level and leave.",
+              "why": "Chlorophyll a loses electrons, so it is oxidised. The electrons go to an electron transport chain."
+            },
+            {
+              "lead": "Use",
+              "text": "The light-dependent stage uses these electrons to make **ATP** and reduced NADP."
+            }
           ]
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "line-graph",
-            "alt": "A line graph with wavelength on the x axis. Both the absorption spectrum and the action spectrum have a high peak in the blue-violet, a low point in the green and a second peak in the red.",
-            "x": {
-              "label": "Wavelength of light",
-              "min": 400,
-              "max": 700,
-              "ticks": [400, 450, 500, 550, 600, 650, 700],
-              "unit": "nm"
-            },
-            "y": {
-              "label": "Relative absorption or rate"
-            },
-            "series": [
-              {
-                "name": "Absorption spectrum (combined pigments)",
-                "points": [
-                  [400, 0.55],
-                  [430, 0.9],
-                  [470, 0.75],
-                  [500, 0.4],
-                  [550, 0.2],
-                  [600, 0.35],
-                  [640, 0.6],
-                  [670, 0.85],
-                  [700, 0.15]
-                ]
-              },
-              {
-                "name": "Action spectrum",
-                "points": [
-                  [400, 0.45],
-                  [430, 0.8],
-                  [470, 0.7],
-                  [500, 0.45],
-                  [550, 0.3],
-                  [600, 0.4],
-                  [640, 0.6],
-                  [670, 0.8],
-                  [700, 0.1]
-                ]
-              }
-            ]
-          }
+          "type": "paragraph",
+          "text": "A light-harvesting system and its reaction centre together make a **photosystem**. Photosystems sit in the thylakoid membranes."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Absorption spectrum: light absorbed. Action spectrum: rate of photosynthesis.",
-            "Both are highest in blue-violet and red light, and lowest in green.",
-            "Where the two match, the pigment absorbing that light is driving photosynthesis."
-          ]
+          "type": "tip",
+          "text": "For where the pigments are, say **photosystems in the thylakoid membranes**. One mark scheme ignores \"grana\" on its own."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which pigment is found at the reaction centre?",
+          "options": ["Chlorophyll a", "Chlorophyll b", "Carotene"],
+          "answer": 0,
+          "right": "Right. Chlorophyll a is the primary pigment. The others pass energy to it.",
+          "wrong": "Not quite. Which one is the primary pigment?"
         }
       ]
     },
     {
-      "heading": "Separating pigments by chromatography",
+      "heading": "Separating the pigments",
+      "stop": { "emoji": "🧫", "word": "Run a plate" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Chromatography separates the pigments in a leaf extract. Each pigment travels at its own speed in the solvent."
+          "text": "This stop covers how you separate the pigments in a leaf by chromatography, on paper or a thin-layer (TLC) plate. Each pigment is carried a different distance, so they spread into coloured spots."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Extract.",
-              "text": "Grind leaves with a solvent such as propanone to dissolve the pigments."
+              "lead": "Extract",
+              "text": "Grind a few leaves with a little sand and an organic solvent such as propanone. Work quickly.",
+              "why": "Chlorophyll dissolves in organic solvents, not water. Working fast stops the solvent evaporating and the pigments breaking down."
             },
             {
-              "lead": "Spot.",
-              "text": "Apply a concentrated spot of extract on a pencil line near the bottom of the paper or TLC plate."
+              "lead": "Spot",
+              "text": "Draw a pencil line about 1 cm from the bottom. Put a drop of extract on it, let it dry, and repeat many times.",
+              "why": "Pencil doesn't dissolve or run. Many small drops build a small, concentrated spot."
             },
             {
-              "lead": "Run.",
-              "text": "Stand the plate in a solvent, with the spot above the solvent level. The solvent rises and carries the pigments."
+              "lead": "Run",
+              "text": "Stand the paper or plate in a closed jar of solvent, with the solvent **below the line**.",
+              "why": "Solvent above the line would wash the pigments off into the jar."
             },
             {
-              "lead": "Mark.",
-              "text": "Mark the solvent front with a pencil as soon as the plate is removed, before it dries."
-            },
-            {
-              "lead": "Measure.",
-              "text": "Measure the distance moved by each pigment spot and by the solvent front."
+              "lead": "Stop",
+              "text": "Take it out before the solvent reaches the top, and mark the **solvent front** in pencil at once.",
+              "why": "The solvent dries quickly, and you need the front to work out Rf."
             }
           ]
         },
         {
-          "type": "equation",
-          "label": "Rf value",
-          "formula": "Rf = distance moved by the pigment ÷ distance moved by the solvent front",
-          "where": [
-            "Both distances are measured from the pencil line, in the same unit",
-            "Rf has no unit and is always less than 1"
+          "type": "diagram",
+          "diagram": {
+            "kind": "tlc",
+            "mode": "run",
+            "title": "Run the plate",
+            "alt": "A TLC plate with a leaf extract and four pigment standards. The solvent climbs 8.0 cm. The extract splits into four spots at 7.2, 5.2, 3.6 and 2.4 cm, level with carotene, xanthophyll, chlorophyll a and chlorophyll b.",
+            "front": 8.0,
+            "lanes": [
+              { "name": "Leaf", "spots": [7.2, 5.2, 3.6, 2.4] },
+              { "name": "Carotene", "spots": [7.2] },
+              { "name": "Xanthophyll", "spots": [5.2] },
+              { "name": "Chl a", "spots": [3.6] },
+              { "name": "Chl b", "spots": [2.4] }
+            ]
+          }
+        },
+        {
+          "type": "fraction",
+          "lhs": "Rf =",
+          "top": "distance moved by the pigment",
+          "bottom": "distance moved by the solvent front"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Measure from the line to the centre of the yellow spot: **5.2 cm**",
+            "Measure from the line to the solvent front: **8.0 cm**",
+            "Divide: 5.2 ÷ 8.0 = 0.65",
+            "Rf = **0.65**, with no unit. It matches the xanthophyll standard."
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A pigment that is more soluble in the solvent, and sticks less to the stationary phase, travels further and has a higher Rf.",
-            "The Rf of a pigment is the same each time under the same conditions, so it identifies the pigment.",
-            "In order from the top: carotene (highest Rf, yellow-orange), xanthophyll (yellow), chlorophyll a (blue-green), chlorophyll b (yellow-green).",
-            "Use a pencil line, because ink would also separate and dissolve."
+            {
+              "emoji": "⬆️",
+              "lead": "High Rf:",
+              "text": "the pigment is more soluble in the solvent and held less by the paper or plate, so it travels further."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Same conditions, same Rf:",
+              "text": "compare with known Rf values, or standards on the same plate, to identify each pigment."
+            },
+            {
+              "emoji": "🧭",
+              "lead": "Usual order, top to bottom:",
+              "text": "carotene, xanthophyll, chlorophyll a, chlorophyll b, with a non-polar solvent. A different solvent can change the order and the spacing."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Rf = distance moved by pigment ÷ distance moved by solvent front.",
-            "Rf values identify pigments when conditions are the same.",
-            "Carotene travels furthest; chlorophyll b travels least."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate an Rf value for a pigment spot, with new numbers each time.",
+            "question": "A pigment spot moves {a} cm from the line. The solvent front moves {b} cm. Calculate the Rf value.",
+            "variables": [
+              { "id": "a", "min": 1.5, "max": 7.5, "step": 0.5 },
+              { "id": "b", "min": 8, "max": 10, "step": 1 }
+            ],
+            "answer": { "formula": "a / b", "decimals": 2 },
+            "working": ["Rf = distance moved by pigment ÷ distance moved by solvent front", "Rf = {a} ÷ {b} = {answer}"]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "Name an **organic solvent**, such as propanone. One mark scheme refuses water or any aqueous solution as the solvent."
+        },
+        {
+          "type": "quick-check",
+          "q": "In one run, pigment X has a higher Rf than pigment Y. What does this tell you?",
+          "options": [
+            "X is more soluble in the solvent than Y",
+            "X is a darker colour than Y",
+            "X absorbs more light than Y"
+          ],
+          "answer": 0,
+          "right": "Right. More soluble in the solvent, so it is carried further.",
+          "wrong": "Not quite. Rf is about how far it is carried. What carries it?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State where in a chloroplast the light-dependent and the light-independent stages occur.",
-      "a": "The light-dependent stage occurs in the thylakoid membranes (in the grana). The light-independent stage occurs in the stroma.",
-      "marks": 2
+      "q": "Write the overall equation for photosynthesis, and state which reactant the released oxygen comes from.",
+      "a": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. The oxygen comes from water.",
+      "marks": 2,
+      "points": ["6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂", "The oxygen comes from **water**."]
     },
     {
-      "q": "Explain why a leaf contains several photosynthetic pigments rather than only chlorophyll a.",
-      "a": "Each pigment absorbs different wavelengths of light. Accessory pigments absorb wavelengths that chlorophyll a absorbs poorly and pass the energy to the reaction centre. A wider range of wavelengths is used, so more energy is absorbed and the rate of photosynthesis is higher.",
-      "marks": 3
+      "q": "A spot moves 2.7 cm and the solvent front moves 9.0 cm. Calculate the Rf value.",
+      "a": "Rf = 2.7 ÷ 9.0 = 0.30",
+      "marks": 1,
+      "points": ["Rf = 2.7 ÷ 9.0 = **0.30**"]
     },
     {
-      "q": "In a chromatogram, a pigment spot moved 3.6 cm and the solvent front moved 8.0 cm from the pencil line. Calculate the Rf value and explain how it identifies the pigment.",
-      "a": "Rf = 3.6 ÷ 8.0 = 0.45. The Rf for a pigment is constant under the same conditions, so the value can be compared with known values to identify the pigment.",
-      "marks": 3
+      "q": "Why must the solvent front be marked as soon as the paper is taken out of the jar?",
+      "a": "The solvent evaporates quickly and its front can no longer be seen, but its distance is needed to calculate Rf.",
+      "marks": 1,
+      "points": ["The solvent **evaporates** and the front disappears; it is needed to calculate **Rf**."]
+    },
+    {
+      "q": "A chloroplast has its own DNA and ribosomes. Explain how this helps photosynthesis.",
+      "a": "The chloroplast can make some of its own proteins, such as enzymes for the light-independent stage or proteins of the thylakoid membrane.",
+      "marks": 2,
+      "points": [
+        "It can **make some of its own proteins**.",
+        "e.g. **enzymes** of the light-independent stage, or thylakoid membrane proteins."
+      ]
+    },
+    {
+      "q": "In an electron micrograph of a chloroplast, how can you tell the grana from the stroma?",
+      "a": "Grana are stacks of flattened membranes, seen as dark parallel lines. The stroma is the paler, grainy fluid around them.",
+      "marks": 2,
+      "points": [
+        "**Grana**: stacks of flattened thylakoid membranes, dark parallel lines.",
+        "**Stroma**: the paler, grainy fluid between and around them."
+      ]
     }
   ],
   "boards": {
+    "aqa_alevel": {
+      "spec_codes": ["AQA 3.5.1 RP7"],
+      "worked_example": {
+        "exemplar_id": "eb7a28f3-04c4-4831-809e-d83233aa05ba",
+        "source": "AQA jun 2023, Paper 2, Q01.1",
+        "question": "A student used chromatography to separate the different photosynthetic pigments in a chlorophyll solution. She had the following materials.\n\nChromatography paper\nA ruler and pencil\nSuitable glassware\nA solvent (solvent A)\n2 cm³ of the chlorophyll solution\n\n**Describe how she could use these materials to separate the photosynthetic pigments by chromatography.**",
+        "marks": 4,
+        "think": [
+          "What do you draw first, and with what?",
+          "Where does the chlorophyll solution go?",
+          "Where must the solvent level be?",
+          "When do you stop, and what do you mark?"
+        ],
+        "answer_points": [
+          "Draw a line (the origin) on the chromatography paper, with the ruler and pencil.",
+          "Add the chlorophyll solution to the line, with a pipette or dropper.",
+          "Stand the paper in solvent A, with the solvent **below the line**.",
+          "Take the paper out **before the solvent reaches the top**, and mark the solvent front."
+        ],
+        "tip": "Rf values get no mark here: the question asks how to separate the pigments, not how to identify them."
+      },
+      "extra": [
+        {
+          "heading": "Comparing leaves",
+          "stop": { "emoji": "🌿", "word": "Shade or sun" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This stop covers how your required practical compares pigments from different leaves, and what the results mean."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🌳",
+                  "lead": "Shade-tolerant plants",
+                  "text": "often have more chlorophyll b compared with chlorophyll a. That helps them absorb the wavelengths that get through the leaves above them."
+                },
+                {
+                  "emoji": "🌞",
+                  "lead": "Plants in full sun",
+                  "text": "often have more carotenoids, which also help protect the chlorophyll from damage by too much light."
+                },
+                {
+                  "emoji": "🍂",
+                  "lead": "Leaves of different colours,",
+                  "text": "such as red and green leaves, can be compared the same way: look at which spots appear and how big they are."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Run the extracts side by side on the same plate, with the same volume of extract, so any difference comes from the leaves."
+            },
+            { "type": "subheading", "text": "Why a second solvent helps" },
+            {
+              "type": "paragraph",
+              "text": "Two pigments can have the same solubility in one solvent, so they move together and look like one spot. In a different solvent their solubilities differ, so they separate."
+            },
+            {
+              "type": "quick-check",
+              "q": "Extracts from a shade plant and a sun plant are run on one plate. Why must the same volume of each be spotted?",
+              "options": [
+                "So differences in spot size come from the leaves, not the method",
+                "So the solvent moves at the same speed",
+                "So the Rf values add up to 1"
+              ],
+              "answer": 0,
+              "right": "Right. Keeping the volume the same makes it a fair comparison.",
+              "wrong": "Not quite. You want any difference to come from the leaves."
+            }
+          ]
+        }
+      ]
+    },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 5.5", "EDEX 5.9"]
+      "spec_codes": ["EDEX 5.5", "EDEX 5.9"],
+      "worked_example": {
+        "exemplar_id": "9a6e1044-b9d2-4cbc-8d49-c8b6af80deb8",
+        "source": "EDEXCEL jun 2018, Paper 1, Q10(a)(ii)",
+        "question": "Photosynthesis is a process that occurs in all green plants.\n\n**Explain the relationship between the structure and functions of a granum in photosynthesis.**",
+        "marks": 3,
+        "think": [
+          "What is a granum made of? Many layers of **thylakoid membrane**.",
+          "What does that structure give? A large **surface area**.",
+          "What do the membranes hold, and what does each part do?"
+        ],
+        "answer_points": [
+          "A granum is many layers of **thylakoid membranes**, giving a **large surface area** for absorbing light.",
+          "The thylakoid membranes contain **chlorophyll** (in photosystems) to **absorb light**.",
+          "**Electron carriers** in the thylakoid membrane are involved in **ATP production**."
+        ],
+        "tip": "Pair each structure with its job. A large surface area earns the mark when you say what it is for."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 13.1.1", "CAIE 13.1.3", "CAIE 13.1.4", "CAIE 13.1.5", "CAIE 13.1.6"],
+      "worked_example": {
+        "exemplar_id": "05030e4d-f6ce-418d-b3fb-63d5dd70a8f7",
+        "source": "CAMBRIDGE jun 2025, Paper 43, Q7(b)",
+        "question": "Paper chromatography is a technique that can be used to separate a mixture of four common chloroplast pigments. The pigments can be identified by calculating their Rf values.\n\nA student carried out paper chromatography on a solution containing a mixture of chloroplast pigments. The table shows the results: the pigment, the distance it travelled from the baseline (cm), the distance the solvent travelled from the baseline (cm), and Rf.\n\n(pigment blank): 6.5, 8.9, 0.73\nchlorophyll a: 4.6, 8.9, 0.52\nchlorophyll b: (blank), 8.9, 0.38\ncarotene: 8.2, 8.9, (blank)\n\n**Complete the table.**",
+        "marks": 3,
+        "think": [
+          "Four common pigments: three are named, so which one is missing? Its Rf sits between carotene and chlorophyll a.",
+          "For chlorophyll b you know Rf and the solvent distance, so rearrange: distance = Rf × solvent distance.",
+          "For carotene, divide its distance by the solvent distance."
+        ],
+        "answer_points": [
+          "The missing pigment is **xanthophyll**.",
+          "Chlorophyll b: 0.38 × 8.9 = **3.4** cm",
+          "Carotene: 8.2 ÷ 8.9 = **0.92**"
+        ],
+        "tip": "Give the distance to the same precision as the others in the table (one decimal place), and Rf to two."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Absorption and action spectra",
+          "stop": { "emoji": "📈", "word": "Reading the spectra" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This stop covers two graphs your course asks you to read, and how to read a chloroplast in an electron micrograph."
+            },
+            {
+              "type": "definitions",
+              "items": [
+                {
+                  "term": "Absorption spectrum",
+                  "meaning": "How much light a pigment absorbs at each wavelength."
+                },
+                {
+                  "term": "Action spectrum",
+                  "meaning": "The rate of photosynthesis at each wavelength."
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "line-graph",
+                "alt": "A line graph with wavelength on the x axis. Both the absorption spectrum and the action spectrum have a high peak in the blue-violet, a low point in the green and a second peak in the red.",
+                "x": {
+                  "label": "Wavelength of light",
+                  "min": 400,
+                  "max": 700,
+                  "ticks": [400, 450, 500, 550, 600, 650, 700],
+                  "unit": "nm"
+                },
+                "y": { "label": "Relative absorption or rate" },
+                "series": [
+                  {
+                    "name": "Absorption spectrum (combined pigments)",
+                    "points": [
+                      [400, 0.55],
+                      [430, 0.9],
+                      [470, 0.75],
+                      [500, 0.4],
+                      [550, 0.2],
+                      [600, 0.35],
+                      [640, 0.6],
+                      [670, 0.85],
+                      [700, 0.15]
+                    ]
+                  },
+                  {
+                    "name": "Action spectrum",
+                    "points": [
+                      [400, 0.45],
+                      [430, 0.8],
+                      [470, 0.7],
+                      [500, 0.45],
+                      [550, 0.3],
+                      [600, 0.4],
+                      [640, 0.6],
+                      [670, 0.8],
+                      [700, 0.1]
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🔵",
+                  "lead": "Chlorophylls a and b",
+                  "text": "each have two peaks, one in the blue-violet and one in the red, at slightly different wavelengths."
+                },
+                {
+                  "emoji": "🟠",
+                  "lead": "Carotene and xanthophyll",
+                  "text": "absorb only in the blue-violet, from about 400 to 500 nm. They absorb no red."
+                },
+                {
+                  "emoji": "🤝",
+                  "lead": "The two graphs have the same shape:",
+                  "text": "peaks in blue-violet and red, a dip in green. So the light the pigments absorb is the light that drives photosynthesis."
+                },
+                {
+                  "emoji": "🍃",
+                  "lead": "In the green, the rate is a little higher than absorption suggests:",
+                  "text": "green light passes through many chloroplasts in a leaf, so some is caught on the way."
+                }
+              ]
+            },
+            { "type": "subheading", "text": "Reading an electron micrograph" },
             {
               "type": "list",
               "items": [
-                "You must relate chloroplast structure to function using diagrams and electron micrographs. In a micrograph, look for the two envelope membranes, the stacked grana, and the stroma between them.",
-                "You must interpret absorption spectra of the individual pigments, and the action spectrum for photosynthesis, including which wavelengths are least used.",
-                "You must describe and use chromatography to identify chloroplast pigments, with Rf values."
+                "Two membranes round the edge: the **envelope**.",
+                "Dark stacks of parallel lines: the **grana**, joined by single membranes, the **lamellae**.",
+                "Paler grainy fluid between them: the **stroma**. It may show starch grains and lipid droplets."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which colour of light gives the lowest rate of photosynthesis?",
+              "options": ["Green", "Blue", "Red"],
+              "answer": 0,
+              "right": "Right. The pigments absorb least green, so the action spectrum dips there.",
+              "wrong": "Not quite. Which colour do leaves reflect?"
             }
           ]
         }
@@ -329,35 +660,67 @@
     },
     "ocr_alevel": {
       "spec_codes": ["OCR 5.2.1a", "OCR 5.2.1b", "OCR 5.2.1c"],
+      "worked_example": {
+        "exemplar_id": "5ab7c2ba-421e-40d0-a2c2-496935441d4f",
+        "source": "OCR jun 2018, Paper 1, Q17(a)(i)",
+        "question": "Chromista are photosynthetic protoctists that live in water. Chromista are different from other photosynthetic organisms because they contain the pigment chlorophyll c. Chlorophyll c is not found in plants.\n\n**Outline the importance of photosynthetic pigments in photosynthesis.**",
+        "marks": 4,
+        "think": [
+          "What do all the pigments do first? They **absorb light**.",
+          "What happens to the electrons in a pigment that absorbs light?",
+          "What do the accessory pigments do with the energy?",
+          "What happens at the reaction centre, and what is that for?"
+        ],
+        "answer_points": [
+          "Pigments **absorb light** (photons).",
+          "Their **electrons are excited** to a higher energy level.",
+          "**Accessory pigments** pass the energy to the **reaction centre** (primary pigment, chlorophyll a).",
+          "The primary pigment **loses electrons** to the electron transport chain.",
+          "This drives the **light-dependent reaction**, making ATP and reduced NADP."
+        ],
+        "tip": "Named accessory pigments, such as chlorophyll b or xanthophyll, are accepted. Four marks: carry the energy all the way to the electron transport chain."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Photosynthesis and respiration",
+          "stop": { "emoji": "🔁", "word": "Each feeds the other" },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "You must link the raw materials and products of photosynthesis and respiration: the glucose and oxygen from photosynthesis are used in respiration, and the carbon dioxide and water from respiration can be used in photosynthesis.",
-                "Name the components of a chloroplast: outer membrane, lamellae, grana, thylakoid, stroma and DNA.",
-                "Thin layer chromatography (TLC) is the practical method for separating pigments. Refer to light harvesting systems and photosystems when you explain why the pigments are important."
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "aqa_alevel": {
-      "spec_codes": ["AQA 3.5.1 RP7"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
+              "type": "paragraph",
+              "text": "This stop covers how photosynthesis and respiration are linked. The overall products of each are the raw materials of the other, though they happen by different pathways in different organelles."
+            },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Use chromatography to investigate pigments isolated from the leaves of different plants, for example shade-tolerant and shade-intolerant plants, or leaves of different colours.",
-                "Compare the pigments found in each: shade-tolerant leaves often have relatively more chlorophyll b, which helps them absorb the light that reaches them under other leaves.",
-                "Calculate Rf values from the distances moved to identify each pigment."
+                {
+                  "emoji": "🍬",
+                  "lead": "Glucose and oxygen",
+                  "text": "made in photosynthesis are used in aerobic respiration."
+                },
+                {
+                  "emoji": "💨",
+                  "lead": "Carbon dioxide and water",
+                  "text": "made in respiration can be used in photosynthesis."
+                },
+                {
+                  "emoji": "⚡",
+                  "lead": "ATP:",
+                  "text": "both make ATP, in chloroplasts and mitochondria, using ATP synthase in a membrane."
+                },
+                {
+                  "emoji": "🌗",
+                  "lead": "In the light,",
+                  "text": "a plant both photosynthesises and respires. In the dark it only respires."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A plant is kept in the dark. Which of its two processes still runs?",
+              "options": ["Respiration", "Photosynthesis", "Both"],
+              "answer": 0,
+              "right": "Right. Respiration runs all the time; photosynthesis needs light.",
+              "wrong": "Not quite. Which process needs light?"
             }
           ]
         }
@@ -366,8 +729,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "5039ea96-f2c6-4a05-a2bb-5f48a7a5f342",
       "210c8df5-85f3-4e13-960a-4ea110d414b5",
@@ -381,8 +744,11 @@
       "c650f33e-4df0-4523-93f5-d4bdd40f7b19",
       "ce90201f-3f43-44d6-8582-dc70b2df3b2e"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "eb7a28f3-04c4-4831-809e-d83233aa05ba",
+      "9a6e1044-b9d2-4cbc-8d49-c8b6af80deb8",
+      "05030e4d-f6ce-418d-b3fb-63d5dd70a8f7",
+      "5ab7c2ba-421e-40d0-a2c2-496935441d4f"
+    ]
   }
 }
