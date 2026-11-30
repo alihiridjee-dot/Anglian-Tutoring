@@ -213,7 +213,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every spectrum is drawn on the **chemical shift** scale, δ, in ppm. It runs backwards: δ = 0 is on the right, and shifts get bigger to the left."
+          "text": "Every spectrum, ¹³C or ¹H, is drawn on the **chemical shift** scale, δ, in ppm. It runs backwards: δ = 0 is on the right, and shifts get bigger to the left."
         },
         {
           "type": "rows",
@@ -303,17 +303,17 @@
           "type": "list",
           "items": [
             "Each carbon environment gives **one single line**. The spectra are run so that H atoms don't split the carbon peaks: they are **proton decoupled**.",
-            "The scale is wide, about 0 to 220, so peaks rarely overlap. That's why ¹³C spectra are **simpler** than ¹H spectra.",
+            "No splitting, and a wide scale, about 0 to 220, so peaks rarely overlap. That's why ¹³C spectra are **simpler** than ¹H spectra.",
             "Peak heights don't tell you how many carbons there are. Only the **number** of peaks and **where** they are matter."
           ]
         },
         {
           "type": "quick-check",
-          "q": "A ¹³C spectrum has a peak at δ 200. What kind of carbon gives it?",
-          "options": ["C–O in an alcohol", "C=O in an aldehyde or ketone", "C=C in an alkene"],
+          "q": "A compound C₃H₆O has two peaks in its ¹³C spectrum, one at δ 206. Which compound is it?",
+          "options": ["Propanal, CH₃CH₂CHO", "Propanone, CH₃COCH₃", "Prop-2-en-1-ol, CH₂=CHCH₂OH"],
           "answer": 1,
-          "right": "Right. 190–220 is the C=O carbon of an aldehyde or ketone.",
-          "wrong": "Not quite. Which carbons sit furthest to the left?"
+          "right": "Right. Its two CH₃ carbons match, so it has two environments, and δ 206 is the C=O of a ketone.",
+          "wrong": "Not quite. Count the carbon environments in each one first."
         }
       ]
     },
@@ -353,7 +353,7 @@
               {
                 "shift": 2.6,
                 "why": "An O–H proton. Its shift moves about, anywhere from about δ 0.5 to 5.",
-                "alone": "O–H protons don't split, and they don't split their neighbours."
+                "alone": "An O–H peak isn't split, and it doesn't split its neighbours."
               }
             ]
           }
@@ -388,7 +388,7 @@
             {
               "emoji": "🎲",
               "lead": "Anywhere from about δ 0.5 to 5:",
-              "text": "an **O–H** or **N–H** proton. Its shift moves about, so don't name it from the shift alone."
+              "text": "an alcohol **O–H** or amine **N–H** proton. Its shift moves about, so don't name it from the shift alone."
             }
           ]
         },
@@ -463,7 +463,7 @@
           "items": [
             "Count the H atoms on the carbons **directly next to** the one you're looking at. H atoms on the same carbon don't split each other.",
             "**Equivalent protons don't split each other.** In ClCH₂CH₂Cl all four H atoms match, so the spectrum is a single singlet.",
-            "An **O–H** proton usually gives a singlet. It doesn't split, and it doesn't split its neighbours.",
+            "An **O–H** proton usually gives a singlet. Its peak isn't split, and it doesn't split its neighbours.",
             "Splitting tells you about the **neighbours**. The area tells you about the **group itself**."
           ]
         },
@@ -537,7 +537,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Here, C₄H₈O₂ gives a quartet at δ 4.1 (area 2), a singlet at δ 2.0 (area 3) and a triplet at δ 1.3 (area 3)."
+          "text": "Here, C₄H₈O₂ gives a quartet at δ 4.1 (area 2), a singlet at δ 2.1 (area 3) and a triplet at δ 1.3 (area 3)."
         },
         {
           "type": "worked",
@@ -546,7 +546,7 @@
             "The areas are 2 : 3 : 3, which adds up to 8, the H atoms in C₄H₈O₂. So the environments hold 2, 3 and 3 protons.",
             "δ 1.3, 3 H, triplet: a **CH₃** next to a CH₂. δ 4.1, 2 H, quartet: a **CH₂** next to a CH₃. Together they make an **ethyl group**, CH₃CH₂–.",
             "That CH₂ is at δ 4.1, so it is bonded to an O: **CH₃CH₂–O**.",
-            "δ 2.0, 3 H, singlet: a **CH₃** with no H next door, beside a C=O: **CH₃C=O**.",
+            "δ 2.1, 3 H, singlet: a **CH₃** with no H next door, beside a C=O: **CH₃C=O**.",
             "Join the pieces, using all 4 C and both O: **CH₃COOCH₂CH₃**, ethyl ethanoate."
           ]
         },
@@ -555,7 +555,7 @@
           "diagram": {
             "kind": "nmr",
             "title": "Check it: ethyl ethanoate",
-            "alt": "The ¹H NMR spectrum of ethyl ethanoate, CH₃COOCH₂CH₃, from δ 6 to 0, with TMS at 0. A triplet at δ 1.3 with area 3, a singlet at δ 2.0 with area 3, and a quartet at δ 4.1 with area 2.",
+            "alt": "The ¹H NMR spectrum of ethyl ethanoate, CH₃COOCH₂CH₃, from δ 6 to 0, with TMS at 0. A triplet at δ 1.3 with area 3, a singlet at δ 2.1 with area 3, and a quartet at δ 4.1 with area 2.",
             "nucleus": "1H",
             "max": 6,
             "tms": true,
@@ -571,7 +571,7 @@
                 "why": "This carbon is bonded to the ester's O, so the peak sits well to the left.",
                 "next": [3]
               },
-              { "shift": 2.0, "why": "Next to the C=O, which moves it a little left." },
+              { "shift": 2.1, "why": "Next to the C=O, which moves it a little left." },
               {
                 "shift": 1.3,
                 "why": "A CH₃ at the end of the chain, far from the O atoms.",
@@ -699,7 +699,7 @@
               {
                 "shift": 2.3,
                 "why": "An O–H proton. Its shift moves about, so D₂O is the way to be sure.",
-                "alone": "O–H protons don't split, and they don't split their neighbours.",
+                "alone": "An O–H peak isn't split, and it doesn't split its neighbours.",
                 "swap": true
               }
             ]
@@ -711,7 +711,7 @@
         },
         {
           "type": "tip",
-          "text": "Explaining why TMS is used? Say it is the **standard** that δ is measured from, that it gives **one peak** because all 12 H are equivalent, and that the peak is **away from the others**. \"Its peak is at 0 ppm\" on its own can score nothing."
+          "text": "Explaining why TMS is used? Say it is the **standard** that δ is measured from. Then say why it suits: its 12 equivalent H give **one strong peak**, so only a little is needed, and that peak is **away from the others**."
         },
         {
           "type": "mistakes",
@@ -772,12 +772,12 @@
       ]
     },
     {
-      "q": "An integration trace has two steps, 1.2 cm and 3.6 cm high. The compound has 8 H atoms. How many protons are in each environment?",
-      "a": "3.6 ÷ 1.2 = 3, so the ratio is 1 : 3. That adds up to 4, so double it: 2 and 6.",
+      "q": "An integration trace has two steps, 1.0 cm and 1.5 cm high. The compound has 10 H atoms. How many protons are in each environment?",
+      "a": "1.5 ÷ 1.0 = 1.5, so the ratio is 1 : 1.5, which is 2 : 3 in whole numbers. That adds up to 5, so double it: 4 and 6.",
       "marks": 2,
       "points": [
-        "3.6 ÷ 1.2 = 3, so the ratio is **1 : 3**.",
-        "It adds up to 4, not 8, so double it: **2** and **6** protons."
+        "1.5 ÷ 1.0 = 1.5, so the ratio is 1 : 1.5, or **2 : 3**.",
+        "It adds up to 5, not 10, so double it: **4** and **6** protons."
       ]
     },
     {
@@ -945,6 +945,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "c989bc5f-cf24-45d2-b582-a30dc0b90ee9",
       "86394459-c156-4341-b393-41aa83fbf28d",

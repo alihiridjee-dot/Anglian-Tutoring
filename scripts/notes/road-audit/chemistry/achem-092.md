@@ -12,3 +12,17 @@
 - **Hard for a beginner**: no picture of a spectrum anywhere; the backwards δ scale, shielding and the n + 1 patterns were described but never shown.
 - **Hard for a beginner**: two long shift tables arrived before any spectrum, with no rough map of where each kind of atom sits.
 - **Maths**: the predictor's counts and ratios are right and kept; no sums to fix.
+
+## Check
+
+- Science, coverage of all 16 primary spec points, every audit line, the four worked examples and the six checks: all right against the pack and its mark schemes.
+- Every ¹H `next` names only the H-bearing groups on the adjacent carbons; O–H peaks have no `next`; every shift is the compound's real value and inside the note's own ranges. Two (ester OCH₂ δ 4.1, ¹³C CH₂ δ 27) sit just outside one data sheet's narrower band and were kept as the true values.
+- Ethyl ethanoate's CH₃C=O singlet moved from δ 2.0 to δ 2.1 (paragraph, worked line, spectrum, alt), so it sits inside the H–C–C=O range on more data sheets.
+- TMS tip rewritten: one scheme credits saying its peak is at 0 ppm, so the tip no longer says it scores nothing. It now lists what the schemes reward.
+- ¹³C bullet now says the spectra are simpler because of no splitting as well as the wide scale.
+- ¹³C quick check now deduces a structure from the peak count and a shift (C₃H₆O, propanone), for OCR 6.3.2a(iii) and CAIE 37.3.1(b).
+- Integration check given new numbers (1.0 and 1.5 cm, 10 H): it repeated the stop's quick check (1 : 3, 8 H).
+- O–H wording made clear in both spectra and the splitting list: the peak "isn't split" rather than "doesn't split".
+- The O–H/N–H shift row now says alcohol O–H or amine N–H, since phenol and amide protons sit higher.
+- The δ scale sentence now says it is shared by ¹³C and ¹H spectra.
+- Signed: checked_by opus-5-5-road-check, 2026-11-30.
