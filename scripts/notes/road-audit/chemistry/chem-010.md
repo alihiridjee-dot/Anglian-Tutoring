@@ -11,3 +11,12 @@
 - **Off-spec**: gallium's melting point is beyond the spec; replace with mercury and graphite as the exceptions students meet.
 - **Worked examples**: the OCR source string is not the pack's exactly. The Edexcel, Cambridge and Edexcel IGCSE layers use 1-mark questions where clearer 2-mark ones exist (or, for one course, a better 1-mark one).
 - **Checks**: no marking points; rewrite all in my own words.
+
+## Check
+
+- Ticked all 11 audit lines against the rebuild: each is fixed (left/bottom and right/top with the staircase, Mg and F replace the sodium oxide box, oxides in a shared stop with a metal and a non-metal burning, the conductivity-and-oxide method, the Period 3 trail, metals down and non-metals up a group with shielding defined first, a periodic-table figure, mercury and graphite as the exceptions, the OCR source exact, marking points on every check).
+- "Metal oxides are basic" over-generalised (the pack itself has aluminium and zinc oxides reacting with alkali); now "Most metal oxides are basic".
+- The electrons stop said non-metals gain or share electrons but never placed the noble gases; added a row that they already have a full outer shell, hardly react, and are non-metals.
+- Checked the magnesium fluoride figure against `smiles-figure.ts` output: same ions; the SMILES is left null, as in signed notes, because the validator rewrites "[F-]" as notation.
+- All five worked examples match their pack questions and schemes, and their tips match the schemes ("light" refused, swapped elements max 1, ratio mark). No check or quick check restages a pack question; no board named; no Higher-tier or Supplement-only content in this concept.
+- Signed.

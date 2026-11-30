@@ -10,3 +10,12 @@
 - **Gap**: the ideal-gas case (no intermolecular forces, so internal energy is all kinetic) is missing, though questions for one course expect it.
 - **Hard for a beginner**: temperature is defined only by the direction of energy flow, and "net" transfer is never explained. There is no picture: no heating curve, no particle diagram, no picture of reaching equilibrium.
 - **Maths**: the °C to K practice is fine but its range includes a temperature used in a past question; the new practice goes K to °C with a range that avoids the pack's numbers.
+
+## Check
+
+- Ticked all 10 audit lines against the rebuild: each is fixed (stops and quick checks, the phase-change reasoning now in a shared stop, "mean kinetic energy is zero" at absolute zero, kinetic energy to temperature and potential energy to spacing, evaporation cooling, K to °C both ways with a temperature change, the ideal gas, "net" explained, heating curve, particle diagram and equilibrium trail).
+- Phase-change row said the energy "pulls molecules further apart"; ice molecules move closer when they melt. It now says the energy does work against the intermolecular forces, freeing them when melting and separating them when boiling.
+- The K to °C practice called a reading as low as 105 K a "furnace" and its 2-decimal answer would mark a student using 273 wrong. Now "a thermometer", and the question names 273.15.
+- Edexcel and Cambridge worked-example tips misdescribed the last mark; both now say what that mark is for, as the schemes do.
+- Checked the heating-curve times against real data (0.5, 4.0 and 5.0 min match ice, fusion and water heating at a steady rate), the worked conversions, check 3 (−268.95 °C, 1337.15 K) and the practice ends (−168.15 °C, 706.85 °C). All three worked examples match their pack questions. No check restages a pack question.
+- Signed.

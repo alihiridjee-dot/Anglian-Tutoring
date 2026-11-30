@@ -2,330 +2,564 @@
   "format": 1,
   "concept_id": "abio-050",
   "subject": "biology",
-  "title": "Classification and phylogeny",
-  "key_idea": "Classification arranges organisms into groups within groups, based on how closely related they are. Every species has a two-part name. DNA and protein evidence has shown that life is best split into three domains: Bacteria, Archaea and Eukarya.",
+  "title": "Species, classification and phylogeny",
+  "key_idea": "**Classification** sorts living things into groups within groups, from domain down to species. A **phylogenetic** classification groups them by how closely related they are. Every species has a two-part **binomial** name, and DNA and protein evidence split life into three **domains**.",
   "sections": [
     {
-      "heading": "What is a species?",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Classification is built around the species. There is more than one way to define one."
+          "text": "There are millions of species. Classification puts them in order so that scientists can name each one, find it, and see how it is related to the rest. Today the groups are meant to follow evolution."
         },
+        {
+          "type": "analogy",
+          "text": "A postal address narrows down step by step: country, city, street, house. Each step sits wholly inside the one before, and no house is on two streets.",
+          "map": [
+            { "emoji": "🌍", "lead": "The country", "text": "is the biggest group, the **domain**." },
+            { "emoji": "🏙️", "lead": "The city and street", "text": "are the middle ranks: kingdom, phylum, class, order, family." },
+            { "emoji": "🏠", "lead": "The house", "text": "is the **species**: one exact place." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Biological species",
-              "meaning": "A group of organisms that can interbreed to produce fertile offspring."
-            },
-            {
-              "term": "Morphological species",
-              "meaning": "A group of organisms that share similar physical features, judged by their appearance."
-            },
-            {
-              "term": "Ecological species",
-              "meaning": "A group of organisms that share the same niche, so they use the same resources in the same way."
-            }
+            { "term": "Species", "meaning": "A group of similar organisms that can interbreed to produce fertile offspring." },
+            { "term": "Taxon", "meaning": "Any group in a classification, such as a family or a genus. Plural: taxa." },
+            { "term": "Phylogeny", "meaning": "The evolutionary history of a group of organisms: who shares a common ancestor with whom, and how recently." },
+            { "term": "Phylogenetic classification", "meaning": "A classification that groups species by their evolutionary origins and relationships." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The biological definition cannot be used for fossils or for organisms that reproduce asexually, because breeding cannot be tested.",
-            "The morphological definition is useful for fossils, but individuals within a species may look very different, and different species may look alike.",
-            "Courtship behaviour is a necessary step before successful mating. Each species has its own courtship, so it helps individuals recognise members of their own species."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A biological species can interbreed to produce fertile offspring.",
-            "Each species definition has limits, so scientists use more than one.",
-            "Courtship behaviour is how individuals recognise their own species."
-          ]
+          "type": "quick-check",
+          "q": "Two plants cross and give seeds, but the seedlings grow into sterile plants. Are the parents one species?",
+          "options": [
+            "No: their offspring are not fertile",
+            "Yes: they produced offspring",
+            "Yes: they look alike"
+          ],
+          "answer": 0,
+          "right": "Right. A species interbreeds to produce fertile offspring.",
+          "wrong": "Not quite. Look at the word fertile in the definition of a species."
         }
       ]
     },
     {
-      "heading": "The taxonomic hierarchy and naming",
+      "heading": "Groups within groups",
+      "stop": { "emoji": "🪆", "word": "Domain to species" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A phylogenetic classification arranges species into groups based on their evolutionary origins and relationships. Smaller groups sit inside larger ones, with no overlap."
-        },
-        {
-          "type": "paragraph",
-          "text": "Each group is called a **taxon** (plural taxa). Put the taxa in order from the largest to the smallest."
+          "text": "This stop covers the **taxonomic hierarchy** and how species are named. Smaller groups sit inside larger ones, and no group overlaps another."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "A sequencing activity: put the taxonomic ranks in order, from the largest group to the smallest.",
+            "alt": "Put the eight taxa in order from the largest group to the smallest: domain, kingdom, phylum, class, order, family, genus, species.",
             "prompt": "Put the taxa in order, from the largest group to the smallest",
-            "steps": [
-              "Domain",
-              "Kingdom",
-              "Phylum",
-              "Class",
-              "Order",
-              "Family",
-              "Genus",
-              "Species"
-            ]
+            "steps": ["Domain", "Kingdom", "Phylum", "Class", "Order", "Family", "Genus", "Species"]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Every species has a **binomial**: the name of its genus (capital letter) then its species (lower case), such as Homo sapiens.",
-            "Binomials are written in italics, or underlined when handwritten.",
-            "The advantage of the system is that it is universal. Scientists in every country use the same name, so there is no confusion caused by common names that differ between languages and places."
+            { "emoji": "🌍", "lead": "Domain:", "text": "Eukarya" },
+            { "emoji": "🐾", "lead": "Kingdom:", "text": "Animalia" },
+            { "emoji": "🦴", "lead": "Phylum:", "text": "Chordata" },
+            { "emoji": "🍼", "lead": "Class:", "text": "Mammalia" },
+            { "emoji": "🦷", "lead": "Order:", "text": "Carnivora" },
+            { "emoji": "🐕", "lead": "Family:", "text": "Canidae" },
+            { "emoji": "🦊", "lead": "Genus and species:", "text": "Vulpes vulpes, the red fox." }
+          ]
+        },
+        { "type": "subheading", "text": "The binomial system" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "✍️", "lead": "Two names:", "text": "the **genus** with a capital letter, then the species with a small one: Homo sapiens. Print it in italics, or underline it by hand." },
+            { "emoji": "🌐", "lead": "Universal:", "text": "every scientist in every country uses the same name, so there is no confusion between local common names." },
+            { "emoji": "🎯", "lead": "Unique:", "text": "a common name such as \"robin\" means different birds in different countries; a binomial means just one species." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "Which binomial is written correctly?",
+          "options": ["Felis catus", "felis catus", "Felis Catus", "catus Felis"],
+          "answer": 0,
+          "right": "Right. Genus first, with a capital; species second, all lower case.",
+          "wrong": "Not quite. Which part takes a capital letter, and which comes first?"
+        }
+      ]
+    },
+    {
+      "heading": "Classification follows evolution",
+      "stop": { "emoji": "🌳", "word": "Family trees" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how classification links to **phylogeny**. A phylogenetic tree shows when lineages split from common ancestors. Species that split more recently share more of their taxa."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A phylogenetic tree",
+            "alt": "A phylogenetic tree of five primates on a time scale from 30 million years ago to today. The macaque line splits off 25 million years ago, the orangutan 14 million years ago, the gorilla 8 million years ago, and humans and chimpanzees split 6 million years ago.",
+            "brief": {
+              "kind": "evolutionary-tree",
+              "tree": {
+                "branches": [
+                  {
+                    "branches": [
+                      {
+                        "branches": [
+                          { "branches": ["human", "chimpanzee"], "mya": 6, "letter": "" },
+                          "gorilla"
+                        ],
+                        "mya": 8,
+                        "letter": ""
+                      },
+                      "orangutan"
+                    ],
+                    "mya": 14,
+                    "letter": ""
+                  },
+                  "macaque"
+                ],
+                "mya": 25,
+                "letter": ""
+              },
+              "axis": { "max": 30, "step": 5 }
+            }
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "The hierarchy runs domain, kingdom, phylum, class, order, family, genus, species.",
-            "A binomial is genus then species.",
-            "Binomial names are universal, so scientists everywhere know which organism is meant."
+            { "emoji": "🌿", "lead": "Each branch point", "text": "is a common ancestor. The further right it sits, the more recently the species below it split." },
+            { "emoji": "👪", "lead": "Closest relatives", "text": "share the most recent branch point: here, humans and chimpanzees." },
+            { "emoji": "🗂️", "lead": "Taxa follow the tree:", "text": "species in one genus share a more recent ancestor than species that only share a family." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In the tree, which species is most distantly related to the gorilla?",
+          "options": ["Macaque", "Orangutan", "Chimpanzee"],
+          "answer": 0,
+          "right": "Right. Its line split off first, 25 million years ago.",
+          "wrong": "Not quite. Whose branch joins the gorilla's furthest back in time?"
+        }
+      ]
+    },
+    {
+      "heading": "Evidence from molecules",
+      "stop": { "emoji": "🧬", "word": "Compare the sequences" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how scientists work out relationships. Classification once used only **observable features**. Now it also uses similarities and differences in **genotype**: DNA and protein sequences."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "👀", "lead": "Observable features can mislead.", "text": "Unrelated species can look alike after facing similar selection pressures, and one species can vary a lot." },
+            { "emoji": "🧬", "lead": "DNA base sequences:", "text": "mutations build up over time, so species that split recently have more similar sequences of the same gene." },
+            { "emoji": "🔗", "lead": "Amino acid sequences:", "text": "the DNA sets the protein's primary structure, so proteins tell the same story." },
+            { "emoji": "💻", "lead": "Genome sequencing:", "text": "comparing whole genomes, stored in databases, gives far more data than one gene." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A 200-amino-acid stretch of one protein is compared with the same stretch in two other species.",
+            "Species X differs at 1 position: (200 − 1) ÷ 200 × 100 = 99.5% the same.",
+            "Species Y differs at 7 positions: (200 − 7) ÷ 200 × 100 = 96.5% the same.",
+            "X is more similar, so it probably shares a more recent common ancestor with the first species."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The species are related because they have DNA", "right": "Compare the **number of differences** in the same gene or protein" },
+            { "wrong": "Similar-looking species must be closely related", "right": "Look-alikes can be distant relatives; check the sequences" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why do more differences in a protein's amino acid sequence mean two species are less closely related?",
+          "options": [
+            "More time since they split, so more mutations have built up",
+            "Their proteins are made in different organelles",
+            "They live in different habitats"
+          ],
+          "answer": 0,
+          "right": "Right. Mutations collect over time, so differences measure time since the common ancestor.",
+          "wrong": "Not quite. What causes sequence differences, and how does that link to time?"
         }
       ]
     },
     {
       "heading": "Kingdoms and domains",
+      "stop": { "emoji": "🏛️", "word": "Three domains of life" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Organisms were first classified by observable features. They are now also classified by their biological molecules, which clarifies relationships."
+          "text": "This stop covers the largest groups. Comparing molecules such as ribosomal RNA showed that prokaryotes are two very different groups. So life is now split into three **domains**: Bacteria, Archaea and Eukarya."
         },
         {
-          "type": "table",
-          "columns": [
-            "Kingdom",
-            "Key features"
-          ],
-          "rows": [
-            [
-              "Prokaryotae",
-              "Prokaryotic cells with no nucleus. Unicellular, with a cell wall."
-            ],
-            [
-              "Protoctista",
-              "Eukaryotic. Mostly single-celled, or multicellular without specialised tissues. Includes algae and protozoa."
-            ],
-            [
-              "Fungi",
-              "Eukaryotic, with cell walls of chitin. Feed by absorption (saprotrophs or parasites), made of hyphae."
-            ],
-            [
-              "Plantae",
-              "Eukaryotic, multicellular, with cellulose cell walls and chloroplasts. They photosynthesise."
-            ],
-            [
-              "Animalia",
-              "Eukaryotic, multicellular, with no cell walls. They feed on other organisms and have nervous coordination."
+          "type": "diagram",
+          "diagram": {
+            "kind": "explorer",
+            "alt": "Tap each of the two prokaryote domains and the four kingdoms of the Eukarya to see their features.",
+            "prompt": "Tap a group to see its features",
+            "parts": [
+              { "name": "Bacteria", "detail": "Prokaryotes: no nucleus, circular DNA, 70S ribosomes. Cell walls of peptidoglycan. Membrane lipids have ester bonds and unbranched chains." },
+              { "name": "Archaea", "detail": "Prokaryotes, often in extreme places such as hot springs. No peptidoglycan in their cell walls. Membrane lipids have ether bonds and branched chains, and their rRNA differs from bacteria's." },
+              { "name": "Protoctista", "detail": "Eukaryotes that don't fit the other kingdoms. Mostly single-celled, such as Amoeba, or simple multicellular algae. Some photosynthesise, some feed on others." },
+              { "name": "Fungi", "detail": "Eukaryotes with cell walls of chitin. Single cells (yeasts) or thread-like hyphae forming a mycelium. Heterotrophs that absorb food, often saprotrophs. Store glycogen and reproduce by spores." },
+              { "name": "Plantae", "detail": "Multicellular eukaryotes with cellulose cell walls and chloroplasts. Autotrophs that photosynthesise. Store starch, and most cells have a large permanent vacuole." },
+              { "name": "Animalia", "detail": "Multicellular eukaryotes with no cell walls. Heterotrophs that ingest food. Store glycogen. Most have nerves and muscles and move from place to place." }
             ]
-          ]
+          }
         },
         {
-          "type": "paragraph",
-          "text": "Comparing rRNA and other molecules showed that prokaryotes are two very different groups. This led to a system with three domains."
-        },
-        {
-          "type": "table",
-          "columns": [
-            "Domain",
-            "Includes",
-            "Cells"
-          ],
-          "rows": [
-            [
-              "Bacteria",
-              "True bacteria",
-              "Prokaryotic"
-            ],
-            [
-              "Archaea",
-              "Prokaryotes that often live in extreme conditions",
-              "Prokaryotic"
-            ],
-            [
-              "Eukarya",
-              "Protoctista, Fungi, Plantae and Animalia",
-              "Eukaryotic"
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Archaea and Bacteria compared: both prokaryotes, but they differ in membrane lipids, cell wall composition and ribosomal RNA.",
+            "items": ["Bacteria", "Archaea"],
+            "rows": [
+              { "feature": "Cell type", "values": ["Prokaryotic", "Prokaryotic"] },
+              { "feature": "Membrane lipids", "values": ["Ester bonds, unbranched chains", "Ether bonds, branched chains"] },
+              { "feature": "Cell wall", "values": ["Contains peptidoglycan", "No peptidoglycan"] },
+              { "feature": "Ribosomal RNA", "values": ["Its own bacterial sequences", "Sequences closer to eukaryotes'"] }
             ]
-          ]
+          }
         },
         {
-          "type": "list",
-          "items": [
-            "Archaea and Bacteria differ in the lipids in their cell membranes, in their ribosomal RNA and in their cell walls.",
-            "Bacterial cell walls contain peptidoglycan. Archaeal cell walls do not contain peptidoglycan.",
-            "Archaeal membrane lipids have ether bonds and branched chains. Bacterial lipids have ester bonds and unbranched chains.",
-            "Archaeal ribosomal RNA is more similar to that of eukaryotes than to that of bacteria.",
-            "The five-kingdom system has one kingdom (Prokaryotae) for all prokaryotes. The three-domain system splits them into two."
-          ]
+          "type": "tip",
+          "text": "Write \"peptidoglycan\" or \"murein\" for the bacterial wall. Avoid calling every prokaryote a bacterium: Archaea are prokaryotes but not bacteria."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Five kingdoms: Prokaryotae, Protoctista, Fungi, Plantae, Animalia.",
-            "Three domains: Bacteria, Archaea, Eukarya.",
-            "Molecular evidence, not appearance, showed that Archaea and Bacteria are different."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Phylogeny and molecular evidence",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Phylogeny is the study of evolutionary relationships between organisms. Classification should reflect those relationships."
-        },
-        {
-          "type": "list",
-          "items": [
-            "The more recently two species shared a common ancestor, the more similar their DNA base sequences and protein amino acid sequences.",
-            "Species with few differences in their DNA are closely related. Species with many differences diverged longer ago.",
-            "Advances in immunology and genome sequencing help to clarify evolutionary relationships.",
-            "Comparing proteins with antibodies is an immunological method: the more closely related, the stronger the reaction.",
-            "Viruses are not in any domain. They are classified by their nucleic acid: DNA or RNA, and single or double stranded."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Similar DNA and protein sequences show close relationship.",
-            "New molecular data is evaluated by the scientific community, leading to new groupings such as the three domains.",
-            "Viruses are classified by their type of nucleic acid."
-          ]
+          "type": "quick-check",
+          "q": "A newly found organism has hyphae, chitin cell walls and no chloroplasts. Which kingdom is it in?",
+          "options": ["Fungi", "Plantae", "Protoctista", "Animalia"],
+          "answer": 0,
+          "right": "Right. Chitin walls and hyphae mark a fungus.",
+          "wrong": "Not quite. Which kingdom has walls made of chitin?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Give the correct order of the taxonomic hierarchy from domain to species.",
-      "a": "Domain, kingdom, phylum, class, order, family, genus, species.",
-      "marks": 2
+      "q": "Name the taxon that comes between class and family.",
+      "a": "Order.",
+      "marks": 1,
+      "points": ["**Order**."]
     },
     {
-      "q": "Explain the advantage of the binomial system of naming species.",
-      "a": "Every species has a unique two-part name that is the same in every country. This avoids confusion caused by common names that vary between languages and places.",
-      "marks": 2
+      "q": "Give two advantages of the binomial system of naming species.",
+      "a": "Each species has one unique name, and the same name is used by scientists in every country, so there is no confusion from different common names.",
+      "marks": 2,
+      "points": ["Each name is **unique** to one species.", "**Universal**: the same in every country and language."]
     },
     {
-      "q": "Describe how molecular evidence led scientists to propose the three-domain system.",
-      "a": "Comparing rRNA, membrane lipids and cell walls showed that prokaryotes include two groups, Bacteria and Archaea, which are distinct from each other. The kingdom Prokaryotae was split, giving the domains Bacteria, Archaea and Eukarya.",
-      "marks": 3
+      "q": "The same 150-base stretch of a gene is compared in three species. Species P and Q differ at 3 bases; P and R differ at 21 bases. Calculate the percentage similarity of each pair and say which pair is more closely related.",
+      "a": "P and Q: (150 − 3) ÷ 150 × 100 = 98%. P and R: (150 − 21) ÷ 150 × 100 = 86%. P and Q are more closely related: fewer mutations since their common ancestor.",
+      "marks": 3,
+      "points": ["P and Q **98%**.", "P and R **86%**.", "**P and Q** more closely related: more recent common ancestor."]
+    },
+    {
+      "q": "State two differences between the cells of Archaea and the cells of Bacteria.",
+      "a": "Bacterial cell walls contain peptidoglycan; archaeal walls don't. Archaeal membrane lipids have ether bonds and branched chains; bacterial lipids have ester bonds and unbranched chains. Their ribosomal RNA differs.",
+      "marks": 2,
+      "points": ["Cell walls: **peptidoglycan** in Bacteria only.", "Membrane lipids: **ether** bonds in Archaea, **ester** in Bacteria; or different rRNA."]
+    },
+    {
+      "q": "Explain why classifying organisms only by how they look can give the wrong relationships.",
+      "a": "Unrelated organisms can look alike because similar selection pressures produced similar features. Members of one species can look very different. Comparing DNA or protein sequences shows the real relationship.",
+      "marks": 2,
+      "points": ["Unrelated species can **look alike** (similar selection pressures).", "Variation within a species; **DNA or protein sequences** give a truer picture."]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.4.5a",
-        "AQA 3.4.5b",
-        "AQA 3.4.5c",
-        "AQA 3.4.5d"
-      ],
+      "spec_codes": ["AQA 3.4.5a", "AQA 3.4.5b", "AQA 3.4.5c", "AQA 3.4.5d"],
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Courtship and immunology",
+          "stop": { "emoji": "🦚", "word": "Signals and antibodies" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks why animals court before mating, and how immunology helps show relationships."
+            },
+            { "type": "subheading", "text": "Courtship behaviour" },
+            {
+              "type": "paragraph",
+              "text": "**Courtship behaviour** is a set of signals, such as displays, calls or dances, that comes before mating. It is a necessary step: without it, mating usually doesn't happen."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Two organisms belong to the same species if they can produce fertile offspring.",
-                "Be able to describe the role of courtship in species recognition.",
-                "You do not need to recall different classification systems such as the five kingdoms or the three domains.",
-                "Appreciate that immunology and genome sequencing help to clarify evolutionary relationships."
+                { "emoji": "🆔", "lead": "Recognise the species:", "text": "each species has its own courtship, so mating with another species, which gives no fertile offspring, is avoided." },
+                { "emoji": "🚻", "lead": "Recognise the opposite sex,", "text": "so no time or energy is spent courting the wrong partner." },
+                { "emoji": "🔥", "lead": "Find a mate ready to breed:", "text": "the response shows that the partner is sexually mature and receptive." },
+                { "emoji": "⏱️", "lead": "Synchronise mating,", "text": "so gametes are released at the same time." },
+                { "emoji": "💞", "lead": "Form a pair bond,", "text": "in species where both parents raise the young." }
               ]
+            },
+            { "type": "subheading", "text": "Using antibodies to compare proteins" },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Make antibodies", "text": "Inject a protein from species A into a rabbit. It makes antibodies against that protein." },
+                { "lead": "Test", "text": "Mix the antibodies with the same protein from species B and C." },
+                { "lead": "Compare", "text": "The more precipitate forms, the more similar the protein's shape, so the more closely related that species is to A.", "why": "Antibodies only bind proteins with a matching shape." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does species-specific courtship make mating with the wrong species less likely?",
+              "options": [
+                "Only a member of the same species gives the right response to the signals",
+                "Courtship makes the female fertile",
+                "Other species can't see courtship displays"
+              ],
+              "answer": 0,
+              "right": "Right. The signals and responses are recognised only within the species.",
+              "wrong": "Not quite. Think about who recognises and answers the signals."
             }
           ]
         }
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "ad0eec31-cb7b-4b04-8407-09e550502b2b",
+        "source": "AQA jun 2018, Paper 1, Q03.5",
+        "question": "Bees are flying insects that feed on nectar made in flowers. There are many different species of bee.\n\nThree of the bee species collected in farmland areas were Peponapis pruinosa, Andrena chlorogaster and Andrena piperi.\n\n**What do these names suggest about the evolutionary relationships between these bee species? Explain your answer.**",
+        "marks": 2,
+        "think": [
+          "Which part of each name is the genus?",
+          "Which two share a genus?",
+          "What does sharing a genus say about their common ancestor?"
+        ],
+        "answer_points": [
+          "A. chlorogaster and A. piperi are **more closely related** to each other than to P. pruinosa.",
+          "Because they are in the **same genus**."
+        ],
+        "tip": "The first point must compare: say which pair is more closely related. \"P. pruinosa is not related to them\" is ignored."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 4.6"
-      ],
+      "spec_codes": ["EDEX 4.6"],
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "How new data change classification",
+          "stop": { "emoji": "🔬", "word": "Checking new evidence" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course asks how the scientific community decides to change a classification. The three domains are the example."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "How the three domains came to be accepted: scientists compared rRNA sequences, found prokaryotes formed two groups, published and were peer reviewed, others repeated the work, and the three domains were accepted.",
+                "stops": [
+                  { "emoji": "🧪", "label": "New data", "word": "rRNA sequences compared" },
+                  { "emoji": "💡", "label": "New idea", "word": "Prokaryotes are two groups" },
+                  { "emoji": "🧐", "label": "Peer review", "word": "Experts check the work" },
+                  { "emoji": "🔁", "label": "Repeated", "word": "Others find the same" },
+                  { "emoji": "✅", "label": "Accepted", "word": "Three domains" }
+                ]
+              }
+            },
+            {
+              "type": "rows",
               "items": [
-                "Classification organises the variety of life using differences and similarities in phenotypes and in genotypes.",
-                "Understand the process and importance of evaluating new data critically, which leads to new groupings such as the three domains based on molecular phylogeny.",
-                "The three domains are Bacteria, Archaea and Eukaryota."
+                { "emoji": "🧬", "lead": "Molecular phylogeny:", "text": "comparing ribosomal RNA showed that Archaea differ from Bacteria as much as either differs from eukaryotes." },
+                { "emoji": "🧐", "lead": "Critical evaluation:", "text": "the work was published in journals and checked by peer review. Many scientists doubted it at first." },
+                { "emoji": "🔁", "lead": "Why it was accepted:", "text": "other groups repeated it and found the same split in other molecules, such as membrane lipids." },
+                { "emoji": "🗂️", "lead": "The result:", "text": "the old single group of prokaryotes was replaced by two domains, Bacteria and Archaea, beside Eukaryota." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why was the three-domain system not accepted as soon as it was first proposed?",
+              "options": [
+                "Other scientists needed to evaluate and repeat the work first",
+                "Archaea had not yet been discovered",
+                "Classification can't be changed once agreed"
+              ],
+              "answer": 0,
+              "right": "Right. New groupings are accepted once others have checked and confirmed the evidence.",
+              "wrong": "Not quite. What does the scientific community do with a surprising new claim?"
             }
           ]
         }
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "ac1d6f25-2ab8-4f33-83b3-f81feaa08b3f",
+        "source": "EDEXCEL jun 2018, Paper 1, Q8(b)",
+        "question": "Trypsin is an enzyme found in many groups of living organisms. Trypsin specifically acts on a polypeptide to form amino acids.\n\nThe primary structures of trypsin molecules from different species have been used to produce a phylogenetic tree for trypsin.\n\n**Explain how the primary structure of trypsin molecules can be used to produce a phylogenetic tree.**",
+        "marks": 3,
+        "think": [
+          "What is a primary structure, and how would you read it?",
+          "What do you compare between species?",
+          "How do the differences turn into relationships on a tree?"
+        ],
+        "answer_points": [
+          "Determine the **sequence of amino acids** in trypsin from each species.",
+          "Count the number of **differences** (or similarities) between species.",
+          "The **more differences**, the less closely related the species are."
+        ],
+        "tip": "\"More similarities, more closely related\" is accepted, and so is linking more differences to a longer time since a common ancestor."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 17.3.2",
-        "CAIE 18.1.1",
-        "CAIE 18.1.2",
-        "CAIE 18.1.3",
-        "CAIE 18.1.4",
-        "CAIE 18.1.5",
-        "CAIE 18.1.6"
-      ],
+      "spec_codes": ["CAIE 17.3.2", "CAIE 18.1.1", "CAIE 18.1.2", "CAIE 18.1.3", "CAIE 18.1.4", "CAIE 18.1.5", "CAIE 18.1.6"],
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Species concepts and viruses",
+          "stop": { "emoji": "🦠", "word": "Three ways, plus viruses" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course asks for three meanings of species, and how viruses are classified."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Discuss the meaning of species, limited to the biological, morphological and ecological species concepts.",
-                "DNA sequence data show evolutionary relationships: the fewer the differences between two species, the more recently they shared a common ancestor.",
-                "Archaea and Bacteria are both prokaryotes. The differences are limited to membrane lipids, ribosomal RNA and cell wall composition.",
-                "In the domain Eukarya, the taxonomic hierarchy is kingdom, phylum, class, order, family, genus and species.",
-                "Outline the features of the kingdoms Protoctista, Fungi, Plantae and Animalia.",
-                "Viruses are classified by the type of nucleic acid (RNA or DNA) and whether it is single stranded or double stranded."
+                { "emoji": "💑", "lead": "Biological species concept:", "text": "a group that can interbreed to produce fertile offspring. It can't be used for fossils or for organisms that only reproduce asexually." },
+                { "emoji": "📐", "lead": "Morphological species concept:", "text": "a group that shares the same structural features. Works for fossils, but males and females, or young and adults, can look very different." },
+                { "emoji": "🏡", "lead": "Ecological species concept:", "text": "a group that shares the same niche: the same food, habitat and role. Two species can't occupy one niche for long." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The concepts can disagree. Two groups may look different and live differently, yet still produce fertile offspring together. You then weigh each concept against the evidence."
+            },
+            { "type": "subheading", "text": "Classifying viruses" },
+            {
+              "type": "paragraph",
+              "text": "Viruses aren't cells, so they belong to no domain. They are classified by their nucleic acid: DNA or RNA, single stranded or double stranded."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "1️⃣", "lead": "Single-stranded RNA:", "text": "influenza virus, HIV, SARS-CoV-2." },
+                { "emoji": "2️⃣", "lead": "Double-stranded RNA:", "text": "rotavirus." },
+                { "emoji": "3️⃣", "lead": "Single-stranded DNA:", "text": "parvovirus." },
+                { "emoji": "4️⃣", "lead": "Double-stranded DNA:", "text": "herpes viruses, smallpox virus, many bacteriophages." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A species of fern reproduces only by spores, with no sexual stage. Which species concept can't be used for it?",
+              "options": ["Biological", "Morphological", "Ecological"],
+              "answer": 0,
+              "right": "Right. With no interbreeding, there is no fertile offspring to test.",
+              "wrong": "Not quite. Which concept depends on interbreeding?"
             }
           ]
         }
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "68b9dc13-553f-4a1f-aae6-a5e100cebd5c",
+        "source": "CAMBRIDGE jun 2024, Paper 41, Q8(b)",
+        "question": "Grizzly bears, Ursus arctos horribilis, and polar bears, Ursus maritimus, are found in North America.\n\nGrizzly bears have a varied diet that includes grasses, roots, berries, nuts, rodents, insects and fish; a habitat of woodland or grassland; and a maximum mass of 270 kg.\n\nPolar bears have a diet that consists of other animals, such as seals; a habitat of land and sea ice; and a maximum mass of 450 kg.\n\nClimate change has caused populations of grizzly bears to spread further north and populations of polar bears to spread further south. In some areas there is habitat overlap and, on rare occasions, breeding between grizzly bears and polar bears has occurred. The offspring of grizzly bears and polar bears are known as pizzly bears. Pizzly bears can breed together in the wild.\n\n**With reference to three different species concepts, discuss whether grizzly bears and polar bears should be classified as separate species.**",
+        "marks": 6,
+        "think": [
+          "Biological concept: can they produce fertile offspring?",
+          "Morphological concept: do they look different?",
+          "Ecological concept: do they have different niches?"
+        ],
+        "answer_points": [
+          "Biological concept: **not separate species**,",
+          "because they interbreed to give **fertile offspring**, the pizzly bears.",
+          "Morphological concept: **separate species**,",
+          "because they differ in **mass**, size or colour.",
+          "Ecological concept: **separate species**,",
+          "because they have different **niches**: diets and habitats.",
+          "A genetic concept can't decide it: there is no information on genetic similarity."
+        ],
+        "tip": "Each concept needs a verdict and the evidence from the passage. Any six points score."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 4.2.2a",
-        "OCR 4.2.2b",
-        "OCR 4.2.2c",
-        "OCR 4.2.2d"
-      ],
+      "spec_codes": ["OCR 4.2.2a", "OCR 4.2.2b", "OCR 4.2.2c", "OCR 4.2.2d"],
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Five kingdoms or three domains",
+          "stop": { "emoji": "🖐️", "word": "Two systems compared" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks for the older **five-kingdom** system and how it compares with the three domains."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Know the features used to classify organisms into the five kingdoms, and compare the kingdom and domain systems.",
-                "Original classification used similarities in observable features. More recent classification uses similarities in biological molecules and other genetic evidence.",
-                "Understand the relationship between classification and phylogeny: classification should reflect evolutionary history. You do not need to know cladistics."
+                { "emoji": "🦠", "lead": "Prokaryotae:", "text": "all prokaryotes in one kingdom. Single cells with no nucleus, circular DNA and small ribosomes." },
+                { "emoji": "🍄", "lead": "The other four:", "text": "Protoctista, Fungi, Plantae and Animalia, all eukaryotes, as in the domain system." },
+                { "emoji": "👀", "lead": "Its basis:", "text": "mostly observable features, such as cell structure, nutrition and body form." }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "compare",
+                "alt": "The five-kingdom and three-domain systems compared: what they are based on, where prokaryotes go, and the top rank.",
+                "items": ["Five kingdoms", "Three domains"],
+                "rows": [
+                  { "feature": "Based on", "values": ["Mainly observable features", "Molecular evidence, such as rRNA"] },
+                  { "feature": "Prokaryotes", "values": ["One kingdom, Prokaryotae", "Two domains, Bacteria and Archaea"] },
+                  { "feature": "Eukaryotes", "values": ["Four kingdoms", "One domain, Eukarya, holding the four kingdoms"] },
+                  { "feature": "Top rank", "values": ["Kingdom", "Domain, above kingdom"] }
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "Why was the kingdom Prokaryotae split when the domain system was adopted?",
+              "options": [
+                "Molecular evidence showed prokaryotes form two very different groups",
+                "Prokaryotes were found to have nuclei",
+                "There were too many prokaryotes for one kingdom"
+              ],
+              "answer": 0,
+              "right": "Right. Comparing molecules such as rRNA separated Archaea from Bacteria.",
+              "wrong": "Not quite. What new kind of evidence changed the picture?"
             }
           ]
         }
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "d33fee1a-4e73-4ee5-977c-189c30316a5b",
+        "source": "OCR jun 2018, Paper 3, Q5(a)(ii)",
+        "question": "The spruce pine plant is given the binomial name Pinus glabra.\n\n**Explain why Pinus glabra and humans, Homo sapiens, are classified in the same domain but in different kingdoms.**",
+        "marks": 2,
+        "think": [
+          "What kind of cells do pines and humans both have?",
+          "Name one way plant cells or plants differ from animal cells or animals."
+        ],
+        "answer_points": [
+          "Same domain: both are **eukaryotes**, with membrane-bound organelles.",
+          "Different kingdoms: a stated **difference** between plants and animals, such as pines photosynthesise and humans don't, or plant cells have a cell wall and animal cells don't."
+        ],
+        "tip": "\"They are both eukaryotic\" earns the first mark. The second needs a real difference between plants and animals."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "9cbb0f1d-e42b-40a7-8099-d6bb7e0fe68d",
       "cb937d32-bd07-4f6a-8a5c-155c9687d2a0",
@@ -344,8 +578,11 @@
       "aa9341e3-922f-40e1-a5dc-5ff58094fa02",
       "aed8ac62-271b-4cde-a62c-28bd8467b208"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "ad0eec31-cb7b-4b04-8407-09e550502b2b",
+      "ac1d6f25-2ab8-4f33-83b3-f81feaa08b3f",
+      "68b9dc13-553f-4a1f-aae6-a5e100cebd5c",
+      "d33fee1a-4e73-4ee5-977c-189c30316a5b"
+    ]
   }
 }

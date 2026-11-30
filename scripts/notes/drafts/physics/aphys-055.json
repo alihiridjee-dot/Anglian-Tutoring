@@ -3,33 +3,86 @@
   "concept_id": "aphys-055",
   "subject": "physics",
   "title": "The gas laws and the ideal gas equation",
-  "key_idea": "The gas laws link pressure, volume and temperature for a fixed mass of gas, and combine into pV = nRT or pV = NkT. Temperature must be in kelvin. An ideal gas obeys these equations at all pressures and temperatures.",
+  "key_idea": "For a fixed mass of gas, pressure, volume and kelvin temperature are linked by three gas laws. Together they give pV = nRT, or pV = NkT for N molecules. A gas that obeys pV ∝ T exactly is an ideal gas.",
   "sections": [
     {
-      "heading": "Amount of substance",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Gas calculations count particles in moles. This section covers the mole, the Avogadro constant and molar mass."
+          "text": "A gas is a huge number of molecules flying around a container. Four things describe it: its pressure, volume, temperature and how much gas there is. This note links all four in one equation."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
+              "term": "Pressure, p",
+              "meaning": "Force per unit area on the container walls, in pascals: 1 Pa = 1 N m⁻²."
+            },
+            {
               "term": "Mole",
-              "meaning": "The amount of substance containing the same number of particles as there are atoms in 12 g of carbon-12. Amount of substance is an SI base quantity, with unit mol."
+              "meaning": "The amount of substance holding 6.02 × 10²³ particles. The unit of amount of substance, mol."
             },
             {
-              "term": "Avogadro constant, N_A",
-              "meaning": "The number of particles in one mole: 6.02 × 10²³ mol⁻¹."
+              "term": "Thermodynamic temperature, T",
+              "meaning": "Temperature in kelvin, measured from absolute zero."
             },
             {
-              "term": "Molar mass, M",
-              "meaning": "The mass of one mole of a substance, in kg mol⁻¹ or g mol⁻¹."
+              "term": "Ideal gas",
+              "meaning": "A gas that obeys pV ∝ T at all pressures, volumes and temperatures, with T in kelvin."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these must always be in kelvin in a gas calculation?",
+          "options": [
+            "The pressure",
+            "The temperature",
+            "The volume"
+          ],
+          "answer": 1,
+          "right": "Right. The gas laws only work with temperature measured from absolute zero.",
+          "wrong": "Not quite. Which quantity has a scale that can start at a different zero?"
+        }
+      ]
+    },
+    {
+      "heading": "Counting particles",
+      "stop": {
+        "emoji": "🧮",
+        "word": "Moles and molecules"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how to count the particles in a gas, in moles or one by one."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📦",
+              "lead": "Amount of substance",
+              "text": "is an **SI base quantity**, like mass and time. Its base unit is the mole, mol."
             },
             {
-              "term": "Molecular mass, m",
-              "meaning": "The mass of one molecule: m = M / N_A."
+              "emoji": "🔢",
+              "lead": "One mole",
+              "text": "of anything holds N_A particles of it. N_A is the **Avogadro constant**, 6.02 × 10²³ mol⁻¹."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Molar mass, M,",
+              "text": "is the mass of one mole (kg mol⁻¹ or g mol⁻¹). **Molecular mass**, m, is the mass of one molecule."
             }
           ]
         },
@@ -51,99 +104,302 @@
               "point": "N_A",
               "label": "Avogadro constant (mol⁻¹)"
             }
+          ],
+          "where": [
+            "Also: n = mass ÷ M, and m = M ÷ N_A."
           ]
         },
         {
-          "type": "paragraph",
-          "text": "One mole of any substance contains N_A particles of that substance."
-        },
-        {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "One mole contains 6.02 × 10²³ particles.",
-            "Molar mass is per mole; molecular mass is per molecule."
+            "A tank holds **64 g** of oxygen gas, O₂. Its molar mass is 32 g mol⁻¹. Find the amount, the number of molecules and the mass of one molecule.",
+            "n = 64 ÷ 32 = 2.0 mol",
+            "N = 2.0 × 6.02 × 10²³ = **1.20 × 10²⁴** molecules",
+            "m = 0.032 ÷ (6.02 × 10²³) = **5.32 × 10⁻²⁶ kg**"
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Mixing grams and kilograms in M",
+              "right": "Use g with g mol⁻¹, or kg with kg mol⁻¹"
+            },
+            {
+              "wrong": "Confusing molar mass with molecular mass",
+              "right": "Molar mass is per mole; molecular mass is per molecule"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "How many molecules are in 0.50 mol of a gas?",
+          "options": [
+            "3.01 × 10²³",
+            "1.20 × 10²⁴",
+            "6.02 × 10²³"
+          ],
+          "answer": 0,
+          "right": "Right. N = 0.50 × 6.02 × 10²³.",
+          "wrong": "Not quite. Multiply the number of moles by the Avogadro constant."
         }
       ]
     },
     {
       "heading": "The gas laws",
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Fix one, change two"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The gas laws are experimental relationships between pressure p, volume V, thermodynamic temperature T and the mass of the gas."
+          "text": "The gas laws are **experimental** relationships. Each holds the mass of gas and one other quantity fixed."
         },
         {
           "type": "table",
-          "columns": ["Law", "Statement", "Held constant"],
+          "columns": [
+            "Law",
+            "Relationship",
+            "Held constant"
+          ],
           "rows": [
-            ["Boyle's law", "pV is constant (p ∝ 1/V)", "Temperature and mass of gas"],
-            ["Charles's law", "V / T is constant (V ∝ T)", "Pressure and mass of gas"],
-            ["Pressure law", "p / T is constant (p ∝ T)", "Volume and mass of gas"]
+            [
+              "Boyle's law",
+              "pV is constant (p ∝ 1/V)",
+              "Temperature and mass"
+            ],
+            [
+              "Charles's law",
+              "V ÷ T is constant (V ∝ T)",
+              "Pressure and mass"
+            ],
+            [
+              "Pressure law",
+              "p ÷ T is constant (p ∝ T)",
+              "Volume and mass"
+            ]
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Temperature T must be in **kelvin** for these relationships to hold.",
-            "Together they give pV ∝ T for a fixed mass of gas.",
-            "A gas that obeys pV ∝ T at all pressures and temperatures is called an **ideal gas**.",
-            "A graph of pressure against temperature in °C is a straight line. Extended back, it meets the temperature axis at about −273 °C. This leads to the idea of **absolute zero**."
+          "type": "equation",
+          "label": "All three together, for a fixed mass",
+          "formula": "p₁V₁ ÷ T₁ = p₂V₂ ÷ T₂",
+          "arrows": [
+            {
+              "point": "p₁V₁ ÷ T₁",
+              "label": "Before"
+            },
+            {
+              "point": "p₂V₂ ÷ T₂",
+              "label": "After"
+            }
+          ],
+          "where": [
+            "T must be in kelvin. p and V can be in any units, as long as both sides match."
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A syringe holds **60 cm³** of air at 102 kPa and 15 °C. It is squeezed to 25 cm³ and the air warms to 45 °C. Find the new pressure.",
+            "T₁ = 288 K and T₂ = 318 K",
+            "p₂ = p₁ × (V₁ ÷ V₂) × (T₂ ÷ T₁) = 102 × (60 ÷ 25) × (318 ÷ 288)",
+            "p₂ = **270 kPa**"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Investigating Boyle's law"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Trap the air",
+              "text": "Seal a fixed mass of air in a tube above oil, or in a syringe."
+            },
+            {
+              "lead": "Change the pressure",
+              "text": "Use a pump or press the plunger, and read the pressure from a gauge."
+            },
+            {
+              "lead": "Read the volume",
+              "text": "Read it from the length of the air column or the syringe scale."
+            },
+            {
+              "lead": "Wait",
+              "text": "Leave it a moment before each reading.",
+              "why": "Compressing warms the air, and Boyle's law needs a constant temperature."
+            },
+            {
+              "lead": "Plot",
+              "text": "A graph of p against 1/V is a straight line through the origin, and pV is the same for every reading."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Using °C in p ÷ T or V ÷ T",
+              "right": "Only kelvin gives proportion"
+            },
+            {
+              "wrong": "Expecting p against V to be a straight line",
+              "right": "p against 1/V is the straight line"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A fixed mass of gas in a rigid container is warmed from 200 K to 600 K. What happens to its pressure?",
+          "options": [
+            "It triples",
+            "It stays the same",
+            "It falls to a third"
+          ],
+          "answer": 0,
+          "right": "Right. At constant volume p ∝ T, and T has tripled.",
+          "wrong": "Not quite. Which law applies when the volume is fixed?"
+        }
+      ]
+    },
+    {
+      "heading": "Absolute zero",
+      "stop": {
+        "emoji": "🥶",
+        "word": "Follow the line"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how the gas laws point to the coldest possible temperature."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "Pressure against temperature in degrees Celsius for a fixed volume of gas. A straight line that, extended backwards, reaches zero pressure at about minus 273 degrees Celsius.",
-            "x": {
-              "label": "Temperature",
-              "min": -300,
-              "max": 100,
-              "ticks": [-300, -200, -100, 0, 100],
-              "unit": "°C"
-            },
-            "y": {
-              "label": "Pressure"
-            },
-            "series": [
-              {
-                "name": "Fixed volume of gas",
-                "points": [
-                  [-273, 0],
-                  [0, 0.7],
-                  [100, 0.96]
-                ]
-              }
-            ],
-            "markers": [
-              {
-                "x": -273,
-                "label": "Absolute zero"
-              }
-            ]
+            "kind": "figure",
+            "title": "Pressure of a fixed volume of gas",
+            "alt": "A graph of temperature in °C against pressure in kPa for a fixed mass of gas at constant volume. Five points have pressures 128.8, 137.6, 146.4, 155.2 and 164.0 kPa at 20, 40, 60, 80 and 100 °C. The straight line through them, extended back to zero pressure, meets the temperature axis at −273 °C.",
+            "brief": {
+              "kind": "scatter",
+              "x": {
+                "title": "pressure in kPa",
+                "min": 0,
+                "max": 180,
+                "step": 30
+              },
+              "y": {
+                "title": "temperature in °C",
+                "min": -300,
+                "max": 100,
+                "step": 100
+              },
+              "series": [
+                {
+                  "name": "results",
+                  "points": [
+                    [
+                      128.8,
+                      20
+                    ],
+                    [
+                      137.6,
+                      40
+                    ],
+                    [
+                      146.4,
+                      60
+                    ],
+                    [
+                      155.2,
+                      80
+                    ],
+                    [
+                      164.0,
+                      100
+                    ]
+                  ]
+                }
+              ],
+              "lines": [
+                {
+                  "from": [
+                    0,
+                    -273
+                  ],
+                  "to": [
+                    164.0,
+                    100
+                  ]
+                }
+              ]
+            }
           }
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Boyle: pV constant. Charles: V / T constant. Pressure law: p / T constant.",
-            "Use kelvin, and keep the mass of gas fixed.",
-            "Extending a p–θ graph back to zero pressure gives absolute zero."
+            {
+              "emoji": "📏",
+              "lead": "A straight line:",
+              "text": "pressure rises steadily with temperature at constant volume."
+            },
+            {
+              "emoji": "⬅️",
+              "lead": "Extend it back",
+              "text": "to zero pressure. It meets the temperature axis at about **−273 °C**, whatever the gas."
+            },
+            {
+              "emoji": "🥶",
+              "lead": "Absolute zero:",
+              "text": "the molecules would have no kinetic energy and exert no pressure. It is 0 K."
+            },
+            {
+              "emoji": "💧",
+              "lead": "Only an extrapolation:",
+              "text": "a real gas turns to liquid long before it gets that cold."
+            }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Use the line to find absolute zero. At 0 °C the line gives 120 kPa.",
+            "Gradient = (164.0 − 128.8) ÷ 80 = 0.44 kPa per °C",
+            "Zero pressure is 120 ÷ 0.44 = 273 °C below 0 °C",
+            "Absolute zero ≈ **−273 °C**"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does the extended line stop being real before it reaches −273 °C?",
+          "options": [
+            "The gauge breaks",
+            "The gas liquefies",
+            "The volume becomes zero"
+          ],
+          "answer": 1,
+          "right": "Right. A real gas condenses long before absolute zero, so the line is an extrapolation.",
+          "wrong": "Not quite. What happens to any real gas when it gets very cold?"
         }
       ]
     },
     {
       "heading": "The ideal gas equation",
+      "stop": {
+        "emoji": "🎈",
+        "word": "pV = nRT"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The three laws combine into one equation of state. It links the pressure, volume and temperature of a gas to the amount of gas."
+          "text": "The three laws combine into one equation of state. It links p, V and T to the amount of gas."
         },
         {
           "type": "equation",
-          "label": "Equation of state (moles)",
+          "label": "Equation of state, in moles",
           "formula": "pV = nRT",
           "arrows": [
             {
@@ -160,14 +416,16 @@
             },
             {
               "point": "T",
-              "label": "Thermodynamic temperature (K)"
+              "label": "Temperature (K)"
             }
           ],
-          "where": ["R is the molar gas constant, 8.31 J mol⁻¹ K⁻¹"]
+          "where": [
+            "R is the molar gas constant, 8.31 J mol⁻¹ K⁻¹."
+          ]
         },
         {
           "type": "equation",
-          "label": "Equation of state (molecules)",
+          "label": "Equation of state, in molecules",
           "formula": "pV = NkT",
           "arrows": [
             {
@@ -176,30 +434,53 @@
             },
             {
               "point": "k",
-              "label": "Boltzmann constant, 1.38 × 10⁻²³ J K⁻¹"
+              "label": "Boltzmann constant (J K⁻¹)"
             }
+          ],
+          "where": [
+            "k = 1.38 × 10⁻²³ J K⁻¹."
           ]
         },
         {
           "type": "equation",
           "label": "The Boltzmann constant",
-          "formula": "k = R / N_A",
+          "formula": "k = R ÷ N_A",
           "arrows": [
             {
               "point": "k",
-              "label": "Gas constant per molecule (J K⁻¹)"
+              "label": "Gas constant per particle (J K⁻¹)"
             }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "The two forms agree because N = nN_A, so NkT = nN_A × (R / N_A) × T = nRT."
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧩",
+              "lead": "Why they agree:",
+              "text": "N = nN_A, so NkT = nN_A × (R ÷ N_A) × T = nRT."
+            },
+            {
+              "emoji": "🧮",
+              "lead": "Finding k:",
+              "text": "8.31 ÷ (6.02 × 10²³) = 1.38 × 10⁻²³ J K⁻¹. R is per mole; k is per particle."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A **12 dm³** diving cylinder holds air at 2.0 × 10⁷ Pa and 15 °C. Find the amount of air and the number of molecules.",
+            "V = 12 × 10⁻³ = 0.012 m³ and T = 288 K",
+            "n = pV ÷ RT = 2.0 × 10⁷ × 0.012 ÷ (8.31 × 288) = **100 mol**",
+            "N = pV ÷ kT = 2.0 × 10⁷ × 0.012 ÷ (1.38 × 10⁻²³ × 288) = **6.04 × 10²⁵**"
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider that changes the amount of gas, its temperature and its volume to show the pressure from the ideal gas equation.",
+            "alt": "A slider that sets the amount of gas, its temperature and its volume and shows the pressure from pV = nRT, using R = 8.31 J mol⁻¹ K⁻¹.",
             "inputs": [
               {
                 "id": "n",
@@ -234,95 +515,377 @@
                 "label": "Pressure",
                 "unit": "kPa",
                 "formula": "n * 8.31 * T / V",
-                "decimals": 0,
+                "decimals": 1,
                 "bar": true
               }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "A practice question. Find the amount of gas in a cylinder from its pressure, volume and temperature.",
+            "question": "A cylinder of volume {V} × 10⁻³ m³ holds gas at {p} kPa and {T} K. Calculate the amount of gas in moles. R = 8.31 J mol⁻¹ K⁻¹.",
+            "variables": [
+              {
+                "id": "V",
+                "min": 2,
+                "max": 20,
+                "step": 1
+              },
+              {
+                "id": "p",
+                "min": 110,
+                "max": 385,
+                "step": 25
+              },
+              {
+                "id": "T",
+                "min": 255,
+                "max": 455,
+                "step": 20
+              }
+            ],
+            "answer": {
+              "formula": "p * V / (8.31 * T)",
+              "unit": "mol",
+              "decimals": 3,
+              "tolerance_percent": 2
+            },
+            "working": [
+              "n = pV ÷ RT",
+              "n = {p} × 10³ × {V} × 10⁻³ ÷ (8.31 × {T})",
+              "n = {answer} mol"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "pV = nRT and pV = NkT describe an ideal gas.",
-            "Use pascals, cubic metres and kelvin in the equation.",
-            "k = R / N_A links the two forms."
+            {
+              "wrong": "Putting cm³ or dm³ straight in",
+              "right": "1 cm³ = 10⁻⁶ m³ and 1 dm³ = 10⁻³ m³"
+            },
+            {
+              "wrong": "Putting kPa straight in",
+              "right": "1 kPa = 10³ Pa"
+            },
+            {
+              "wrong": "Using R with N, or k with n",
+              "right": "R goes with moles, k with molecules"
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Asked what an ideal gas is, give both parts: it obeys pV ∝ T, and T is the thermodynamic temperature. One mark scheme gives a mark for each."
+        },
+        {
+          "type": "quick-check",
+          "q": "Two samples of ideal gas have the same p, V and T. What must also be the same?",
+          "options": [
+            "Their mass",
+            "The number of molecules",
+            "Their density"
+          ],
+          "answer": 1,
+          "right": "Right. N = pV ÷ kT, which is the same for both, whatever the gas.",
+          "wrong": "Not quite. Rearrange pV = NkT. Does it mention the type of molecule?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A sample contains 0.25 mol of helium. Calculate the number of atoms in the sample. The Avogadro constant is 6.02 × 10²³ mol⁻¹.",
-      "a": "N = nN_A = 0.25 × 6.02 × 10²³ = 1.5 × 10²³ atoms.",
-      "marks": 2
+      "q": "Calculate the number of atoms in 3.0 g of helium. The molar mass of helium is 4.0 g mol⁻¹.",
+      "a": "n = 3.0 ÷ 4.0 = 0.75 mol. N = 0.75 × 6.02 × 10²³ = 4.5 × 10²³ atoms.",
+      "marks": 2,
+      "points": [
+        "n = **0.75 mol**",
+        "N = **4.5 × 10²³**"
+      ]
     },
     {
-      "q": "A gas at 300 K and a pressure of 1.0 × 10⁵ Pa occupies 2.0 × 10⁻³ m³. Calculate the amount of gas in moles. R = 8.31 J mol⁻¹ K⁻¹.",
-      "a": "n = pV / RT = (1.0 × 10⁵ × 2.0 × 10⁻³) / (8.31 × 300) = 0.080 mol.",
-      "marks": 3
+      "q": "Calculate the Boltzmann constant from R = 8.31 J mol⁻¹ K⁻¹ and N_A = 6.02 × 10²³ mol⁻¹, and state what it represents.",
+      "a": "k = R ÷ N_A = 1.38 × 10⁻²³ J K⁻¹. It is the gas constant per particle (molecule) rather than per mole.",
+      "marks": 2,
+      "points": [
+        "k = **1.38 × 10⁻²³ J K⁻¹**",
+        "The gas constant **per particle**"
+      ]
     },
     {
-      "q": "A fixed volume of gas is heated from 300 K to 450 K. Its initial pressure is 1.0 × 10⁵ Pa. Calculate the final pressure.",
-      "a": "p / T is constant, so p = 1.0 × 10⁵ × 450 / 300 = 1.5 × 10⁵ Pa.",
-      "marks": 2
+      "q": "A sealed rigid can holds air at 150 kPa and 12 °C. It is heated to 87 °C. Calculate the new pressure.",
+      "a": "At constant volume p ÷ T is constant. T₁ = 285 K, T₂ = 360 K. p₂ = 150 × 360 ÷ 285 = 189 kPa.",
+      "marks": 2,
+      "points": [
+        "Temperatures in kelvin: **285 K** and **360 K**",
+        "p₂ = **189 kPa**"
+      ]
+    },
+    {
+      "q": "Explain why the temperature must be in kelvin, not °C, when you use the pressure law.",
+      "a": "Pressure is proportional to the thermodynamic temperature, which is zero at absolute zero. On the Celsius scale 0 °C is not zero pressure, so p ÷ θ is not constant.",
+      "marks": 2,
+      "points": [
+        "p ∝ T only when T is measured from **absolute zero**",
+        "At 0 °C the pressure is **not zero**, so p ÷ θ is not constant"
+      ]
+    },
+    {
+      "q": "An ideal gas occupies 4.0 × 10⁻³ m³ at a pressure of 250 kPa and a temperature of 310 K. Calculate the number of molecules.",
+      "a": "N = pV ÷ kT = 250 × 10³ × 4.0 × 10⁻³ ÷ (1.38 × 10⁻²³ × 310) = 2.34 × 10²³.",
+      "marks": 2,
+      "points": [
+        "N = pV ÷ kT with p in Pa",
+        "N = **2.34 × 10²³**"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.6.2.2"],
+      "spec_codes": [
+        "AQA 3.6.2.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "091d4aba-7d71-4ff5-9cbf-ff31a2fa062b",
+        "source": "AQA sample null, Paper 2, Q03.3",
+        "question": "The ‘laws of football’ require the ball to have a circumference between 680 mm and 700 mm. The pressure of the air in the ball is required to be between 0.60 × 10⁵ Pa and 1.10 × 10⁵ Pa above atmospheric pressure.\n\nA ball is inflated when the atmospheric pressure is 1.00 × 10⁵ Pa and the temperature is 17 °C. When inflated the mass of air inside the ball is 11.4 g and the circumference of the ball is 690 mm.\n\nAssume that air behaves as an ideal gas and that the thickness of the material used for the ball is negligible.\n\nmolar mass of air = 29 g mol⁻¹\n\n**Deduce if the inflated ball satisfies the law of football about the pressure.**",
+        "marks": 6,
+        "think": [
+          "Radius from the circumference, then the volume of a sphere.",
+          "Moles from mass ÷ molar mass, and T in kelvin.",
+          "pV = nRT gives the total pressure inside.",
+          "Take off atmospheric pressure and compare with the allowed band."
+        ],
+        "answer_points": [
+          "r = 690 ÷ 2π = 110 mm, and T = **290 K**",
+          "V = ⁴⁄₃πr³ = **5.55 × 10⁻³ m³**",
+          "n = 11.4 ÷ 29 = **0.393 mol**",
+          "p = nRT ÷ V = 0.393 × 8.31 × 290 ÷ (5.55 × 10⁻³)",
+          "p = **1.7 × 10⁵ Pa**",
+          "About 0.7 × 10⁵ Pa above atmospheric, inside the band, so the ball **satisfies** the rule"
+        ],
+        "tip": "The rule is about pressure above atmospheric. Compare p − 1.00 × 10⁵ Pa with the band, not p itself."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Charles's law and work done",
+          "stop": {
+            "emoji": "🔥",
+            "word": "Volume and work"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Work done and required practical"
+              "type": "paragraph",
+              "text": "This stop covers the Charles's law practical and the work a gas does when it expands."
             },
             {
-              "type": "list",
+              "type": "steps",
               "items": [
-                "The work done by a gas expanding at constant pressure is pΔV.",
-                "Boyle's law: trap a fixed mass of air in a sealed tube above oil. Change the pressure with a pump and read it from a gauge.",
-                "Read the volume from the length of the air column. Wait each time for the temperature to settle.",
-                "A graph of p against 1 / V is a straight line through the origin.",
-                "Charles's law: trap a column of air in a capillary tube with a drop of acid, and put it in a water bath of known temperature.",
-                "Read the length of the air column as the water temperature changes. Keep the whole column under water and stir the bath.",
-                "A graph of length against temperature in °C is a straight line. Extended back, it meets the temperature axis at about −273 °C."
+                {
+                  "lead": "Trap the air",
+                  "text": "Trap a column of air in a capillary tube with a bead of liquid, closed at the bottom."
+                },
+                {
+                  "lead": "Heat in a bath",
+                  "text": "Stand the tube in a water bath. Keep the whole air column under water and stir.",
+                  "why": "The whole column must be at the bath's temperature."
+                },
+                {
+                  "lead": "Measure",
+                  "text": "Read the column length at several temperatures. The length stands for the volume."
+                },
+                {
+                  "lead": "Plot",
+                  "text": "Length against temperature in °C is a straight line. Extended back, it meets the axis near −273 °C."
+                }
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "Work done by a gas"
+            },
+            {
+              "type": "equation",
+              "label": "Work done at constant pressure",
+              "formula": "W = pΔV",
+              "arrows": [
+                {
+                  "point": "W",
+                  "label": "Work done (J)"
+                },
+                {
+                  "point": "p",
+                  "label": "Pressure (Pa)"
+                },
+                {
+                  "point": "ΔV",
+                  "label": "Change in volume (m³)"
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A gas at a steady **1.5 × 10⁵ Pa** expands from 2.0 × 10⁻³ m³ to 3.2 × 10⁻³ m³. Find the work it does.",
+                "ΔV = 3.2 × 10⁻³ − 2.0 × 10⁻³ = 1.2 × 10⁻³ m³",
+                "W = 1.5 × 10⁵ × 1.2 × 10⁻³ = **180 J**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A gas is compressed at constant pressure. Which is true?",
+              "options": [
+                "The gas does positive work",
+                "Work is done on the gas",
+                "No work is done"
+              ],
+              "answer": 1,
+              "right": "Right. ΔV is negative, so the surroundings do work on the gas.",
+              "wrong": "Not quite. Does the gas push its surroundings out, or are they pushing in?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 9.150"]
+      "spec_codes": [
+        "EDEX 9.150"
+      ],
+      "worked_example": {
+        "exemplar_id": "f33a1b77-5221-49df-8c79-3074d19813f5",
+        "source": "EDEXCEL jun 2023, Paper 2, Q14(b)(i)",
+        "question": "The fuel used in a camping stove is butane, which is stored in a canister. Some of the butane in the canister is in a liquid state, and some is a gas. The pressure inside the canister is 220 kPa and the temperature of the gas is 21 °C.\n\nThe canister is in the shape of a cylinder of length 0.23 m and radius 0.11 m.\n\n**Calculate the number of molecules of butane gas in the canister.** Assume the volume of liquid butane inside the canister is negligible.",
+        "marks": 4,
+        "think": [
+          "Volume of a cylinder: πr²l.",
+          "Change 21 °C to kelvin and 220 kPa to pascals.",
+          "Rearrange pV = NkT for N."
+        ],
+        "answer_points": [
+          "V = π × 0.11² × 0.23 = **8.74 × 10⁻³ m³**",
+          "pV = NkT used",
+          "T = 21 + 273 = **294 K**",
+          "N = 2.2 × 10⁵ × 8.74 × 10⁻³ ÷ (1.38 × 10⁻²³ × 294) = **4.7 × 10²³**"
+        ],
+        "tip": "Each step earns its own mark: the volume, the equation, the kelvin conversion and the answer. Show all four."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 15.1.1", "CAIE 15.1.2", "CAIE 15.2.1", "CAIE 15.2.2", "CAIE 15.2.3"]
+      "spec_codes": [
+        "CAIE 15.1.1",
+        "CAIE 15.1.2",
+        "CAIE 15.2.1",
+        "CAIE 15.2.2",
+        "CAIE 15.2.3"
+      ],
+      "worked_example": {
+        "exemplar_id": "5d491be8-bcb7-4121-90aa-d85da937c86e",
+        "source": "CAMBRIDGE jun 2024, Paper 42, Q2(b)(i)",
+        "question": "Two cylinders X and Y each contain a sample of an ideal gas. The samples are in thermal equilibrium with each other.\n\nX has a volume of 0.0260 m³ and contains 0.740 mol of gas at a pressure of 1.20 × 10⁵ Pa.\n\n**Show that the temperature of the gas in X is 234 °C.**",
+        "marks": 3,
+        "think": [
+          "You know p, V and n, so use pV = nRT.",
+          "Rearrange for T, which comes out in kelvin.",
+          "Subtract 273 to reach °C."
+        ],
+        "answer_points": [
+          "pV = nRT",
+          "T = 1.20 × 10⁵ × 0.0260 ÷ (0.740 × 8.31) = **507 K**",
+          "507 − 273 = **234 °C**"
+        ],
+        "tip": "In a show-that, give the kelvin value to more figures than the answer you are aiming for, then convert. Quoting 234 °C alone earns nothing."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 5.1.4a", "OCR 5.1.4d", "OCR 5.1.4g"],
+      "spec_codes": [
+        "OCR 5.1.4a",
+        "OCR 5.1.4d",
+        "OCR 5.1.4g"
+      ],
+      "worked_example": {
+        "exemplar_id": "091ff4fd-a163-4743-b548-eedec16094db",
+        "source": "OCR jun 2019, Paper 3, Q1(b)",
+        "question": "A toy rocket is made from a 1.5 litre plastic bottle with fins attached for stability. The bottle initially contains 0.30 litres of water, leaving 1.2 litres of trapped air at a temperature of 17 °C. A pump is used to increase the pressure of the air within the plastic bottle to 2.4 × 10⁵ Pa at the start of lift-off. (1 litre = 10⁻³ m³)\n\nThe trapped air pushes the water downwards out of the hole, causing the rocket to rise. The temperature of this air remains constant.\n\n**Calculate the final pressure of the trapped air just before all the water has been released.**",
+        "marks": 3,
+        "think": [
+          "Constant temperature and fixed mass: Boyle's law.",
+          "When the water has gone, the air fills the whole bottle: 1.5 litres.",
+          "p₂ = p₁V₁ ÷ V₂."
+        ],
+        "answer_points": [
+          "pV = constant, so p₁V₁ = p₂V₂",
+          "p₂ = 2.4 × 10⁵ × 1.2 ÷ 1.5",
+          "p₂ = **1.9 × 10⁵ Pa**"
+        ],
+        "tip": "Both volumes can stay in litres, since they cancel. The final volume is the whole bottle, not the water that left."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Estimating absolute zero",
+          "stop": {
+            "emoji": "🧪",
+            "word": "Pressure law practical"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Investigating the gas laws"
+              "type": "paragraph",
+              "text": "This stop covers the practical for p ÷ T and how it gives a value for absolute zero."
             },
             {
-              "type": "list",
+              "type": "steps",
               "items": [
-                "Boyle's law: change the volume of a fixed mass of gas and read the pressure. Check that pV is constant.",
-                "Pressure law: keep a fixed volume of gas in a flask in a water bath, with a pressure gauge.",
-                "Record the pressure at several temperatures and wait for the gas to reach each temperature.",
-                "Plot pressure against temperature in °C. Extend the line back to zero pressure to estimate absolute zero."
+                {
+                  "lead": "Set up",
+                  "text": "Seal a fixed mass of air in a flask joined to a pressure gauge by short tubing. Put the flask in a water bath."
+                },
+                {
+                  "lead": "Heat",
+                  "text": "Warm the bath in steps, stirring it."
+                },
+                {
+                  "lead": "Wait",
+                  "text": "At each step, wait until the gauge reading is steady before you read it.",
+                  "why": "The air must reach the bath's temperature, or its temperature is wrong."
+                },
+                {
+                  "lead": "Plot",
+                  "text": "Plot pressure against temperature in °C and draw the best straight line."
+                },
+                {
+                  "lead": "Extrapolate",
+                  "text": "Extend the line to zero pressure. Its intercept on the temperature axis estimates absolute zero."
+                }
               ]
             },
             {
-              "type": "paragraph",
-              "text": "The estimate comes out close to −273 °C. The extended line is an extrapolation, because a real gas liquefies before it reaches that temperature."
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "📐",
+                  "lead": "By calculation:",
+                  "text": "intercept = −(pressure at 0 °C) ÷ gradient."
+                },
+                {
+                  "emoji": "🎯",
+                  "lead": "A good result",
+                  "text": "is close to −273 °C."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In the pressure-law practical, why should the tubing to the gauge be short?",
+              "options": [
+                "So the gauge reads faster",
+                "So nearly all the air is at the bath's temperature",
+                "So the volume can change"
+              ],
+              "answer": 1,
+              "right": "Right. Air in the tubing sits outside the bath, at a different temperature.",
+              "wrong": "Not quite. Where is the air in the tubing, compared with the bath?"
             }
           ]
         }
@@ -330,11 +893,9 @@
     }
   },
   "meta": {
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11",
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "3fb9c8ff-dd6a-491c-a586-d4a974ed76e3",
       "5e688701-65e7-46ed-82df-a5180e6c4a95",
@@ -347,6 +908,11 @@
       "604efa88-b43f-4186-8b13-c47f56f0631b",
       "e19d10df-f71d-4b32-89c4-dc3a0607fb53"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "091d4aba-7d71-4ff5-9cbf-ff31a2fa062b",
+      "f33a1b77-5221-49df-8c79-3074d19813f5",
+      "5d491be8-bcb7-4121-90aa-d85da937c86e",
+      "091ff4fd-a163-4743-b548-eedec16094db"
+    ]
   }
 }

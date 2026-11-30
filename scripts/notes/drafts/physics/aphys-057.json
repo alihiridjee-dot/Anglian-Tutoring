@@ -3,209 +3,366 @@
   "concept_id": "aphys-057",
   "subject": "physics",
   "title": "Work done by a gas and the first law of thermodynamics",
-  "key_idea": "A gas that expands at constant pressure does work W = pΔV. The first law is energy conservation: heating a gas and doing work on it both increase its internal energy.",
+  "key_idea": "A gas that expands at constant pressure does work W = pΔV. The first law is energy conservation: heating a gas and doing work on it both raise its internal energy, and the gas doing work lowers it.",
   "sections": [
     {
-      "heading": "Work done by and on a gas",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A gas that changes volume against a pressure transfers energy by work. This section covers how to find that work and its direction."
+          "text": "Engines, fridges and pumps all push gases around. Energy goes into a gas or leaves it in only two ways: by heating and by work. The first law of thermodynamics keeps count of both."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of the gas as a bank account. Money can come in or go out by two routes, and the balance changes by whatever is left over.",
+          "map": [
+            { "emoji": "🏦", "lead": "The balance", "text": "is the gas's **internal energy**." },
+            { "emoji": "🔥", "lead": "Paying in by card", "text": "is energy transferred in by **heating**." },
+            { "emoji": "💪", "lead": "Paying in cash", "text": "is **work done on** the gas, for example squashing it." },
+            { "emoji": "💸", "lead": "Spending", "text": "is **work done by** the gas as it pushes outwards." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "System", "meaning": "The thing you are keeping count for, such as the gas in a cylinder." },
+            { "term": "Internal energy", "meaning": "The sum of the random kinetic and potential energies of all the molecules in the system." },
+            { "term": "Heating", "meaning": "Energy transfer caused by a temperature difference." },
+            { "term": "Work done", "meaning": "Energy transferred when a force moves something, such as a gas pushing a piston." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these raises the internal energy of a gas?",
+          "options": ["Doing work on the gas", "The gas doing work on its surroundings", "Energy leaving the gas by heating"],
+          "answer": 0,
+          "right": "Right. Work done on the gas is energy paid in.",
+          "wrong": "Not quite. Which one pays energy into the account?"
+        }
+      ]
+    },
+    {
+      "heading": "Work done by a gas",
+      "stop": { "emoji": "🎈", "word": "Push the piston" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how much work a gas does when its volume changes at constant pressure, and which way the energy goes."
         },
         {
           "type": "equation",
           "label": "Work done at constant pressure",
           "formula": "W = pΔV",
           "arrows": [
-            {
-              "point": "W",
-              "label": "Work done (J)"
-            },
-            {
-              "point": "p",
-              "label": "Constant pressure (Pa)"
-            },
-            {
-              "point": "ΔV",
-              "label": "Change in volume (m³)"
+            { "point": "W", "label": "Work done (J)" },
+            { "point": "p", "label": "Constant pressure (Pa)" },
+            { "point": "ΔV", "label": "Change in volume (m³)" }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⬆️", "lead": "Expanding:", "text": "the gas pushes its surroundings back, so the gas does work **on the surroundings**. It loses that energy." },
+            { "emoji": "⬇️", "lead": "Compressed:", "text": "the surroundings push the gas in, so work is done **on the gas**. It gains that energy." },
+            { "emoji": "⚖️", "lead": "Same size, opposite sign:", "text": "200 J of work done by the gas is −200 J of work done on it." },
+            { "emoji": "📐", "lead": "On a p–V graph,", "text": "the work done is the **area under the line**." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Expansion at constant pressure",
+            "alt": "A pressure–volume graph. The pressure stays at 1.2 × 10⁵ Pa while the volume rises from 4.0 × 10⁻³ m³ to 6.5 × 10⁻³ m³. The rectangle under the line has area 300 J.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "volume in 10⁻³ m³", "min": 0, "max": 8, "step": 1 },
+              "y": { "title": "pressure in 10⁵ Pa", "min": 0, "max": 1.5, "step": 0.5 },
+              "series": [{ "name": "gas", "points": [[4, 1.2], [6.5, 1.2]] }]
             }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A gas at a constant **1.2 × 10⁵ Pa** expands from 4.0 × 10⁻³ m³ to 6.5 × 10⁻³ m³. Find the work it does.",
+            "Change in volume: ΔV = 6.5 × 10⁻³ − 4.0 × 10⁻³ = 2.5 × 10⁻³ m³",
+            "W = pΔV = 1.2 × 10⁵ × 2.5 × 10⁻³ = 300 J",
+            "The gas expanded, so it did **300 J** of work on its surroundings."
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the work done by a gas expanding at constant pressure.",
+            "question": "A gas at a constant pressure of {p} × 10⁵ Pa expands by {dV} × 10⁻³ m³. Calculate the work done by the gas.",
+            "variables": [
+              { "id": "p", "min": 1.0, "max": 3.0, "step": 0.1 },
+              { "id": "dV", "min": 0.5, "max": 3.0, "step": 0.1 }
+            ],
+            "answer": { "formula": "100 * p * dV", "unit": "J", "decimals": 0, "tolerance_percent": 1 },
+            "working": ["W = pΔV", "W = {p} × 10⁵ × {dV} × 10⁻³", "W = {answer} J"]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "When a gas **expands**, it pushes back its surroundings, so the gas does work **on** the surroundings.",
-            "When a gas is **compressed**, the surroundings do work **on** the gas.",
-            "The work done by the gas and the work done on the gas have the same size and opposite signs.",
-            "On a pressure–volume graph, the work done is the area under the line."
+            { "wrong": "Using the volume in cm³ or litres", "right": "Change it to m³ first: 1 litre is 10⁻³ m³" },
+            { "wrong": "Multiplying p by the final volume", "right": "Multiply by the change in volume, ΔV" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "W = pΔV at constant pressure.",
-            "Expansion: the gas does work. Compression: work is done on the gas."
-          ]
+          "type": "quick-check",
+          "q": "A gas is squashed at constant pressure. Who does the work?",
+          "options": ["The surroundings do work on the gas", "The gas does work on the surroundings", "No work is done"],
+          "answer": 0,
+          "right": "Right. The volume falls, so the surroundings push the gas in.",
+          "wrong": "Not quite. Is the gas pushing out, or being pushed in?"
         }
       ]
     },
     {
-      "heading": "The first law of thermodynamics",
+      "heading": "The first law",
+      "stop": { "emoji": "🧾", "word": "Count the energy" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The first law is the conservation of energy applied to a gas. It links heating, work and the change in internal energy."
+          "text": "The first law of thermodynamics is conservation of energy for a system. Whatever goes in by heating and by work done on it must show up as a change in internal energy."
         },
         {
-          "type": "list",
+          "type": "equation",
+          "label": "The first law in words",
+          "formula": "increase in internal energy = energy in by heating + work done on the system"
+        },
+        {
+          "type": "rows",
           "items": [
-            "The internal energy of a gas increases when energy is transferred **to** it by heating.",
-            "It also increases when work is done **on** it, for example when it is compressed.",
-            "In words: increase in internal energy = energy transferred in by heating + work done on the gas.",
-            "Equivalently: energy transferred in by heating = increase in internal energy + work done by the gas.",
-            "For a fixed mass of ideal gas, internal energy depends only on temperature."
+            { "emoji": "➕", "lead": "Heating in, or work done on it:", "text": "internal energy rises." },
+            { "emoji": "➖", "lead": "Heat lost, or work done by it:", "text": "internal energy falls." },
+            { "emoji": "🔁", "lead": "Said the other way round:", "text": "energy in by heating = increase in internal energy + work done **by** the system." }
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Question",
-              "text": "A gas at constant pressure 1.0 × 10⁵ Pa expands from 2.0 × 10⁻³ m³ to 3.5 × 10⁻³ m³. 200 J is transferred to it by heating. Find the increase in internal energy."
-            },
-            {
-              "lead": "Work done by the gas",
-              "text": "W = pΔV = 1.0 × 10⁵ × 1.5 × 10⁻³ = 150 J"
-            },
-            {
-              "lead": "Apply the first law",
-              "text": "Increase in internal energy = 200 − 150"
-            },
-            {
-              "lead": "Answer",
-              "text": "Increase = 50 J"
-            }
+            "The gas above did 300 J of work while **450 J** was transferred to it by heating. Find the change in its internal energy.",
+            "Energy in by heating: +450 J. Work done on the gas: −300 J, because it expanded.",
+            "Increase in internal energy = 450 − 300 = 150 J",
+            "Its internal energy rises by **150 J**, so its temperature rises."
           ]
         },
         {
-          "type": "subheading",
-          "text": "Special cases for an ideal gas"
+          "type": "diagram",
+          "diagram": {
+            "kind": "slider",
+            "alt": "Set the energy transferred in by heating and the work done by the gas, and see the change in internal energy.",
+            "inputs": [
+              { "id": "Q", "label": "Energy in by heating", "unit": "J", "min": -500, "max": 500, "step": 10, "value": 400 },
+              { "id": "W", "label": "Work done by the gas", "unit": "J", "min": -500, "max": 500, "step": 10, "value": 150 }
+            ],
+            "outputs": [
+              { "label": "Increase in internal energy", "unit": "J", "formula": "Q - W", "decimals": 0 }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Not just gases" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧱", "lead": "A solid or liquid", "text": "obeys the same law. Heated at atmospheric pressure, it expands only a little, so the work it does is tiny and nearly all the energy in raises its internal energy." },
+            { "emoji": "💨", "lead": "A liquid turning to vapour", "text": "expands a great deal, so it does real work pushing back the atmosphere. Count that work too." }
+          ]
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "**Constant temperature**: internal energy is unchanged, so energy in by heating equals work done by the gas.",
-            "**Constant volume**: no work is done, so all the energy transferred in raises the internal energy.",
-            "**No energy transfer by heating**: the gas is insulated, so the work done on it increases its internal energy."
+            { "wrong": "Adding the work done by the gas to its internal energy", "right": "Work done by the gas is energy leaving it, so subtract it" },
+            { "wrong": "Writing \"heat supplied\" for the energy in", "right": "Write \"energy transferred to the system by heating\"" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "One mark scheme gives no mark for \"heat supplied\", or \"thermal energy\" on its own, as the meaning of Q. Write **energy transferred to the system by heating**."
+        },
+        {
+          "type": "quick-check",
+          "q": "A gas gains 90 J by heating and its internal energy rises by exactly 90 J. How much work was done?",
+          "options": ["None", "90 J by the gas", "180 J on the gas"],
+          "answer": 0,
+          "right": "Right. Heating alone accounts for the whole rise, so the work is zero.",
+          "wrong": "Not quite. What is left after the heating is counted?"
+        }
+      ]
+    },
+    {
+      "heading": "Special processes",
+      "stop": { "emoji": "🔀", "word": "Four special cases" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Exam questions put a gas through processes where one term in the first law is zero. Spot which one, and the rest follows."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Isothermal", "meaning": "At constant temperature." },
+            { "term": "Adiabatic", "meaning": "With no energy transferred by heating, so Q = 0." }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🌡️", "lead": "Ideal gas, constant temperature:", "text": "an ideal gas has no forces between its molecules, so its internal energy is all kinetic and depends only on temperature. Internal energy is unchanged, so energy in by heating equals work done by the gas." },
+            { "emoji": "📦", "lead": "Constant volume:", "text": "no work is done, so all the energy in by heating changes the internal energy." },
+            { "emoji": "🧤", "lead": "Adiabatic:", "text": "no heating, so the work alone changes the internal energy. Compress it and it warms; let it expand and it cools." },
+            { "emoji": "🎈", "lead": "Constant pressure:", "text": "the energy in by heating covers both the rise in internal energy and the work pΔV done by the gas." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Pick a process on a gas and see the work, the heating and the change in internal energy.",
+            "alt": "Pick a process on a fixed mass of ideal gas and see the heating, the work and the change in internal energy.",
             "prompt": "Choose a process for a fixed mass of ideal gas.",
             "result_labels": ["Heating", "Work", "Internal energy and temperature"],
             "options": [
               {
                 "label": "Expands slowly at constant temperature",
-                "results": [
-                  "Energy flows into the gas",
-                  "Gas does work on its surroundings",
-                  "Unchanged; temperature constant"
-                ],
+                "results": ["Energy flows into the gas", "Gas does work on its surroundings", "Unchanged; temperature constant"],
                 "explanation": "Internal energy depends only on temperature, so the energy in by heating equals the work done by the gas."
               },
               {
                 "label": "Heated at constant volume",
-                "results": [
-                  "Energy flows into the gas",
-                  "No work, because ΔV = 0",
-                  "Increases; temperature rises"
-                ],
+                "results": ["Energy flows into the gas", "No work, because ΔV = 0", "Increases; temperature rises"],
                 "explanation": "With no work, all the energy transferred in raises the internal energy."
               },
               {
                 "label": "Compressed in an insulated cylinder",
-                "results": [
-                  "No energy transferred by heating",
-                  "Work is done on the gas",
-                  "Increases; temperature rises"
-                ],
+                "results": ["No energy transferred by heating", "Work is done on the gas", "Increases; temperature rises"],
                 "explanation": "The work done on the gas is its only energy input, so its internal energy rises."
               },
               {
+                "label": "Expands in an insulated cylinder",
+                "results": ["No energy transferred by heating", "Gas does work on its surroundings", "Decreases; temperature falls"],
+                "explanation": "The work is paid for out of the gas's own internal energy."
+              },
+              {
                 "label": "Heated at constant pressure and expands",
-                "results": [
-                  "Energy flows into the gas",
-                  "Gas does work, W = pΔV",
-                  "Increases; temperature rises"
-                ],
+                "results": ["Energy flows into the gas", "Gas does work, W = pΔV", "Increases; temperature rises"],
                 "explanation": "The energy in by heating covers both the work done by the gas and the rise in internal energy."
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Heating and work done on a gas both raise its internal energy.",
-            "For an ideal gas at constant temperature, internal energy does not change."
-          ]
+          "type": "quick-check",
+          "q": "In which process is no work done on or by the gas?",
+          "options": ["Heating at constant volume", "Expansion at constant temperature", "Compression in an insulated cylinder"],
+          "answer": 0,
+          "right": "Right. W = pΔV, and ΔV is zero.",
+          "wrong": "Not quite. Work needs a change in volume."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A gas expands at a constant pressure of 2.0 × 10⁵ Pa from 1.0 × 10⁻³ m³ to 2.5 × 10⁻³ m³. Calculate the work done by the gas.",
-      "a": "W = pΔV = 2.0 × 10⁵ × 1.5 × 10⁻³ = 300 J.",
-      "marks": 2
+      "q": "A gas is compressed at a constant pressure of 2.4 × 10⁵ Pa from 5.0 × 10⁻³ m³ to 3.5 × 10⁻³ m³. Calculate the work done on the gas.",
+      "a": "ΔV = 1.5 × 10⁻³ m³. W = pΔV = 2.4 × 10⁵ × 1.5 × 10⁻³ = 360 J, done on the gas.",
+      "marks": 2,
+      "points": ["W = pΔV with ΔV = 1.5 × 10⁻³ m³", "= **360 J**"]
     },
     {
-      "q": "A gas receives 500 J by heating and does 200 J of work on its surroundings. Calculate the increase in its internal energy.",
-      "a": "Increase = 500 − 200 = 300 J.",
-      "marks": 2
+      "q": "A gas receives 820 J by heating and does 350 J of work on its surroundings. Calculate the increase in its internal energy.",
+      "a": "Increase = 820 − 350 = 470 J.",
+      "marks": 2,
+      "points": ["Subtracts the work done by the gas from the energy in", "= **470 J**"]
     },
     {
-      "q": "A fixed mass of ideal gas is compressed rapidly in an insulated cylinder. State and explain what happens to its temperature.",
-      "a": "The temperature rises. Work is done on the gas and no energy is transferred by heating, so the internal energy increases.",
-      "marks": 3
+      "q": "Explain the difference between work done by a gas and work done on a gas.",
+      "a": "Work is done by a gas when it expands and pushes its surroundings back; the gas loses energy. Work is done on a gas when it is compressed; the gas gains energy. They are equal in size and opposite in sign.",
+      "marks": 2,
+      "points": ["**By** the gas: it expands, energy leaves it", "**On** the gas: it is compressed, energy enters it"]
+    },
+    {
+      "q": "Explain why the internal energy of an ideal gas depends only on its temperature.",
+      "a": "There are no forces between the molecules of an ideal gas, so they have no potential energy. Internal energy is then only the random kinetic energy of the molecules, which depends on temperature.",
+      "marks": 2,
+      "points": ["No intermolecular forces, so **no potential energy**", "Internal energy is all **kinetic energy**, which depends on temperature"]
+    },
+    {
+      "q": "500 J of work is done on a gas and its internal energy rises by 320 J. Calculate the energy transferred by heating and state its direction.",
+      "a": "Energy in by heating = 320 − 500 = −180 J, so 180 J leaves the gas by heating.",
+      "marks": 2,
+      "points": ["Energy in by heating = 320 − 500 = −180 J", "So **180 J leaves** the gas"]
     }
   ],
   "boards": {
     "cambridge_alevel": {
       "spec_codes": ["CAIE 16.2.1", "CAIE 16.2.2"],
+      "worked_example": {
+        "exemplar_id": "8d8c46da-5f51-4e62-9506-fe2c4a7914c6",
+        "source": "CAMBRIDGE nov 2023, Paper 42, Q3(b)(ii)",
+        "question": "**Use the first law of thermodynamics to explain what happens to the internal energy of a sample of water when it evaporates from a rain puddle on a hot day.**",
+        "marks": 3,
+        "think": [
+          "Is energy going into the water by heating? It is a hot day.",
+          "Water turning to vapour expands a lot. Who does work on whom?",
+          "Compare the two and decide which is bigger."
+        ],
+        "answer_points": [
+          "Thermal energy is **transferred to the water**",
+          "The water **does work** as it expands against the atmosphere when it turns to vapour",
+          "More thermal energy goes in than work is done, so the internal energy **increases**"
+        ],
+        "tip": "The last mark needs the comparison: say the energy in by heating is bigger than the work done, so the internal energy rises."
+      },
       "extra": [
         {
-          "heading": "The first law with symbols",
+          "heading": "The first law in symbols",
+          "stop": { "emoji": "🔣", "word": "Work done on it" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course writes the first law with W as the work done on the system."
+            },
             {
               "type": "equation",
               "label": "First law of thermodynamics",
               "formula": "ΔU = q + W",
               "arrows": [
-                {
-                  "point": "ΔU",
-                  "label": "Increase in internal energy (J)"
-                },
-                {
-                  "point": "q",
-                  "label": "Energy transferred in by heating (J)"
-                },
-                {
-                  "point": "W",
-                  "label": "Work done on the system (J)"
-                }
+                { "point": "ΔU", "label": "Increase in internal energy (J)" },
+                { "point": "q", "label": "Energy in by heating (J)" },
+                { "point": "W", "label": "Work done on the system (J)" }
               ]
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Here W is work done **on** the gas. W is positive for compression and negative when the gas expands.",
-                "q is positive when energy is transferred into the gas by heating, and negative when energy leaves it.",
-                "For expansion at constant pressure, the work done on the gas is −pΔV."
+                { "emoji": "⬇️", "lead": "Compressed:", "text": "W is positive." },
+                { "emoji": "⬆️", "lead": "Expands:", "text": "W is negative. At constant pressure, W = −pΔV." },
+                { "emoji": "❄️", "lead": "Cooled:", "text": "q is negative, because energy leaves by heating." }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A gas expands by 2.0 × 10⁻³ m³ at a constant **1.6 × 10⁵ Pa** while 750 J is transferred to it by heating. Find ΔU.",
+                "pΔV = 1.6 × 10⁵ × 2.0 × 10⁻³ = 320 J, so W = −320 J",
+                "ΔU = q + W = 750 − 320 = 430 J",
+                "Internal energy rises by **430 J**."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Using ΔU = q + W, what is the sign of W while a gas expands?",
+              "options": ["Negative", "Positive", "Zero"],
+              "answer": 0,
+              "right": "Right. W is work done on the gas, and an expanding gas does work instead.",
+              "wrong": "Not quite. In this form, W is the work done on the gas."
             }
           ]
         }
@@ -213,48 +370,67 @@
     },
     "aqa_alevel": {
       "spec_codes": ["AQA 3.11.2.1"],
+      "worked_example": {
+        "exemplar_id": "52c632dc-2e7f-4940-a2da-d324b84307dd",
+        "source": "AQA jun 2024, Paper 3 (BC), Q04.2",
+        "question": "A system consists of a perfectly insulated room containing only an empty refrigerator. The refrigerator is connected to the mains electricity and the refrigerator door is open.\n\n**Deduce, by applying the first law of thermodynamics, whether the internal energy of the room increases, decreases or stays the same.**",
+        "marks": 3,
+        "think": [
+          "Write Q = ΔU + W and decide what each term is here.",
+          "The room is perfectly insulated: what is Q?",
+          "The mains supply does work on the system: what sign does W take?"
+        ],
+        "answer_points": [
+          "W comes from the electrical input and is **negative**, because work is done on the system",
+          "Q = 0 because the room is **insulated**",
+          "0 = ΔU + W, so ΔU = −W is positive: the internal energy **increases**"
+        ],
+        "tip": "Each term needs its reason. Q = 0 scores only with \"insulated\", and the answer only with the working that leads to it."
+      },
       "extra": [
         {
-          "heading": "The first law with symbols",
+          "heading": "The first law in symbols",
+          "stop": { "emoji": "🔣", "word": "Work done by it" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course writes the first law with W as the work done by the system."
+            },
             {
               "type": "equation",
               "label": "First law of thermodynamics",
               "formula": "Q = ΔU + W",
               "arrows": [
-                {
-                  "point": "Q",
-                  "label": "Energy transferred in by heating (J)"
-                },
-                {
-                  "point": "ΔU",
-                  "label": "Increase in internal energy (J)"
-                },
-                {
-                  "point": "W",
-                  "label": "Work done by the system (J)"
-                }
+                { "point": "Q", "label": "Energy in by heating (J)" },
+                { "point": "ΔU", "label": "Increase in internal energy (J)" },
+                { "point": "W", "label": "Work done by the system (J)" }
               ]
             },
             {
-              "type": "list",
+              "type": "worked",
               "items": [
-                "Here W is work done **by** the gas. W is positive when the gas expands and negative when it is compressed.",
-                "Q is positive when energy is transferred into the gas by heating, and negative when energy leaves it.",
-                "For expansion at constant pressure, the work done by the gas is pΔV."
+                "A gas expands by 2.0 × 10⁻³ m³ at a constant **1.6 × 10⁵ Pa** while 750 J is transferred to it by heating. Find ΔU.",
+                "W = pΔV = 1.6 × 10⁵ × 2.0 × 10⁻³ = 320 J, positive because the gas expands",
+                "ΔU = Q − W = 750 − 320 = 430 J",
+                "Internal energy rises by **430 J**."
               ]
             },
+            { "type": "subheading", "text": "Applications" },
             {
-              "type": "subheading",
-              "text": "Applications"
-            },
-            {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Constant temperature (ideal gas): ΔU = 0, so Q = W.",
-                "Constant volume: W = 0, so Q = ΔU.",
-                "Insulated gas: Q = 0, so ΔU = −W. A gas that expands without heating cools down."
+                { "emoji": "🌡️", "lead": "Isothermal:", "text": "ΔU = 0, so Q = W. The change must be **slow**, so there is time for energy to flow in by heating and keep the temperature steady." },
+                { "emoji": "🧤", "lead": "Adiabatic:", "text": "Q = 0, so W = −ΔU. A **fast** change is close to adiabatic: there is no time for heat transfer." },
+                { "emoji": "📦", "lead": "Constant volume:", "text": "W = 0, so Q = ΔU." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Using Q = ΔU + W, what is the sign of W while a gas is compressed?",
+              "options": ["Negative", "Positive", "Zero"],
+              "answer": 0,
+              "right": "Right. W is work done by the gas, and a compressed gas has work done on it.",
+              "wrong": "Not quite. In this form, W is the work done by the gas."
             }
           ]
         }
@@ -262,16 +438,14 @@
     }
   },
   "meta": {
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11",
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "2705d98a-891c-468f-9b98-3bea2fc516b2",
       "ff08c8e1-f319-4e30-a5e6-0e3579c4eb46",
       "36c7fb60-b81b-44d1-ba4f-f274d1ffe0f4"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": ["8d8c46da-5f51-4e62-9506-fe2c4a7914c6", "52c632dc-2e7f-4940-a2da-d324b84307dd"]
   }
 }

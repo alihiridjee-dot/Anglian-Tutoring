@@ -3,379 +3,469 @@
   "concept_id": "aphys-054",
   "subject": "physics",
   "title": "Specific heat capacity and latent heat",
-  "key_idea": "The energy to change a temperature depends on the mass, the specific heat capacity and the temperature change. The energy to change state depends on the mass and the specific latent heat. In a change of state the potential energy of the particles changes, not their kinetic energy.",
+  "key_idea": "Warming a substance takes ΔE = mcΔθ. Changing its state at constant temperature takes ΔE = LΔm. During a change of state the potential energy of the particles changes, not their kinetic energy.",
   "sections": [
     {
-      "heading": "Raising the temperature of a substance",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Heating a substance raises its internal energy and, usually, its temperature. This section covers how much energy a given temperature rise needs."
+          "text": "Supply energy to a substance and one of two things happens. Either its temperature rises, or it changes state at a steady temperature. This note gives you an equation for each, and shows how to join them."
         },
-        {
-          "type": "list",
-          "items": [
-            "Internal energy is the sum of the randomly distributed kinetic and potential energies of the particles in a body.",
-            "It increases when energy is transferred to the body by **heating**, or when **work** is done on it.",
-            "It decreases when energy is transferred out by heating, or when the body does work."
-          ]
-        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Specific heat capacity, c",
-              "meaning": "The energy needed to raise the temperature of 1 kg of a substance by 1 K, with no change of state."
-            }
+            { "term": "Specific heat capacity, c", "meaning": "The energy needed to raise the temperature of 1 kg of a substance by 1 K, with no change of state." },
+            { "term": "Specific latent heat, L", "meaning": "The energy needed to change the state of 1 kg of a substance with no change of temperature." },
+            { "term": "Fusion", "meaning": "Melting: solid to liquid (or freezing, liquid to solid)." },
+            { "term": "Vaporisation", "meaning": "Boiling: liquid to gas (or condensing, gas to liquid)." }
           ]
         },
+        {
+          "type": "quick-check",
+          "q": "A pan of water is boiling steadily at 100 °C. Which quantity decides how much energy boils off 1 kg of it?",
+          "options": ["Its specific heat capacity", "Its specific latent heat of vaporisation", "Its specific latent heat of fusion"],
+          "answer": 1,
+          "right": "Right. The temperature is steady and the state is changing from liquid to gas.",
+          "wrong": "Not quite. Is the temperature changing, or the state? Which change of state is it?"
+        }
+      ]
+    },
+    {
+      "heading": "Specific heat capacity",
+      "stop": { "emoji": "🌡️", "word": "Warming up" },
+      "blocks": [
+        { "type": "paragraph", "text": "This stop covers the energy needed to change a temperature, with no change of state." },
         {
           "type": "equation",
           "label": "Energy to change temperature",
           "formula": "ΔE = mcΔθ",
           "arrows": [
-            {
-              "point": "ΔE",
-              "label": "Energy transferred (J)"
-            },
-            {
-              "point": "m",
-              "label": "Mass (kg)"
-            },
-            {
-              "point": "c",
-              "label": "Specific heat capacity (J kg⁻¹ K⁻¹)"
-            },
-            {
-              "point": "Δθ",
-              "label": "Change in temperature (K or °C)"
-            }
+            { "point": "ΔE", "label": "Energy transferred (J)" },
+            { "point": "m", "label": "Mass (kg)" },
+            { "point": "c", "label": "Specific heat capacity (J kg⁻¹ K⁻¹)" },
+            { "point": "Δθ", "label": "Temperature change (K or °C)" }
+          ],
+          "where": ["Also written Q = mcΔθ or E = mcΔθ. Rearranged, c = ΔE ÷ (mΔθ)."]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🐢", "lead": "High c:", "text": "the substance needs a lot of energy for each kelvin, so it warms slowly." },
+            { "emoji": "🐇", "lead": "Low c:", "text": "a little energy gives a big rise." },
+            { "emoji": "🔌", "lead": "From a heater:", "text": "the energy supplied is ΔE = Pt, or VIt for an electric heater." }
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Question",
-              "text": "A 2.0 kg aluminium block is heated from 20 °C to 70 °C. Its specific heat capacity is 900 J kg⁻¹ K⁻¹. Calculate the energy transferred."
-            },
-            {
-              "lead": "Temperature change",
-              "text": "Δθ = 70 − 20 = 50 K"
-            },
-            {
-              "lead": "Substitute",
-              "text": "ΔE = 2.0 × 900 × 50"
-            },
-            {
-              "lead": "Answer",
-              "text": "ΔE = 9.0 × 10⁴ J"
-            }
+            "A **3.0 kg** concrete block warms from 12 °C to 31 °C. Its specific heat capacity is 880 J kg⁻¹ K⁻¹. Find the energy it gains.",
+            "Δθ = 31 − 12 = 19 K",
+            "ΔE = 3.0 × 880 × 19 = 50 160 J",
+            "ΔE = **5.0 × 10⁴ J**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A **60 W** heater runs for 240 s in 0.50 kg of a liquid. The liquid warms by 12 K. Find c, assuming no energy is lost.",
+            "ΔE = Pt = 60 × 240 = 14 400 J",
+            "c = ΔE ÷ (mΔθ) = 14 400 ÷ (0.50 × 12)",
+            "c = **2400 J kg⁻¹ K⁻¹**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice question. Find the energy needed to heat water through a temperature rise.",
-            "question": "Calculate the energy needed to raise the temperature of {m} kg of water by {dt} K. The specific heat capacity of water is 4200 J kg⁻¹ K⁻¹.",
+            "alt": "A practice question. Find how long a heater takes to warm some cooking oil.",
+            "question": "A {P} W heater warms {m} kg of cooking oil by {dt} K. The specific heat capacity of the oil is 2000 J kg⁻¹ K⁻¹. Assuming no energy is lost, calculate the time taken.",
             "variables": [
-              {
-                "id": "m",
-                "min": 0.5,
-                "max": 3,
-                "step": 0.5
-              },
-              {
-                "id": "dt",
-                "min": 10,
-                "max": 80,
-                "step": 5
-              }
+              { "id": "P", "min": 400, "max": 1200, "step": 100 },
+              { "id": "m", "min": 0.2, "max": 1.2, "step": 0.1 },
+              { "id": "dt", "min": 10, "max": 60, "step": 5 }
             ],
-            "answer": {
-              "formula": "m * 4200 * dt",
-              "unit": "J",
-              "decimals": 0
-            },
-            "working": ["ΔE = mcΔθ", "ΔE = {m} × 4200 × {dt}", "ΔE = {answer} J"]
+            "answer": { "formula": "m * 2000 * dt / P", "unit": "s", "decimals": 1, "tolerance_percent": 2 },
+            "working": ["ΔE = mcΔθ = {m} × 2000 × {dt}", "t = ΔE ÷ P", "t = {answer} s"]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "c is the energy per kilogram needed for a 1 K rise.",
-            "ΔE = mcΔθ applies while the substance stays in the same state."
+            { "wrong": "Putting the mass in grams", "right": "c is per kilogram, so change g to kg" },
+            { "wrong": "Using the final temperature as Δθ", "right": "Δθ is the change: final minus initial" },
+            { "wrong": "Adding 273 to Δθ", "right": "A change is the same number in K and °C" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The same energy is given to 1 kg of water (c = 4200 J kg⁻¹ K⁻¹) and 1 kg of sand (c = 800 J kg⁻¹ K⁻¹). Which warms more?",
+          "options": ["The water", "The sand", "Both warm the same"],
+          "answer": 1,
+          "right": "Right. Sand has the lower c, so each joule gives it a bigger rise.",
+          "wrong": "Not quite. Rearrange to Δθ = ΔE ÷ (mc). What does a smaller c do?"
         }
       ]
     },
     {
-      "heading": "Changing state",
+      "heading": "Specific latent heat",
+      "stop": { "emoji": "🧊", "word": "Changing state" },
       "blocks": [
-        {
-          "type": "paragraph",
-          "text": "During a change of state the temperature stays constant even though energy is supplied. The energy changes the arrangement of the particles."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Specific latent heat, L",
-              "meaning": "The energy needed to change the state of 1 kg of a substance with no change of temperature."
-            },
-            {
-              "term": "Specific latent heat of fusion",
-              "meaning": "The energy per kilogram to change a substance between solid and liquid."
-            },
-            {
-              "term": "Specific latent heat of vaporisation",
-              "meaning": "The energy per kilogram to change a substance between liquid and gas."
-            }
-          ]
-        },
+        { "type": "paragraph", "text": "This stop covers the energy needed to melt or boil a substance at a steady temperature." },
         {
           "type": "equation",
           "label": "Energy to change state",
           "formula": "ΔE = LΔm",
           "arrows": [
-            {
-              "point": "ΔE",
-              "label": "Energy transferred (J)"
-            },
-            {
-              "point": "L",
-              "label": "Specific latent heat (J kg⁻¹)"
-            },
-            {
-              "point": "Δm",
-              "label": "Mass that changes state (kg)"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "During a change of state the **potential energy** of the particles changes, because their separation changes.",
-            "The **kinetic energy** of the particles does not change, so the temperature stays constant.",
-            "Latent heat of vaporisation is much larger than that of fusion, because the particles move from close together to far apart."
-          ]
+            { "point": "ΔE", "label": "Energy transferred (J)" },
+            { "point": "L", "label": "Specific latent heat (J kg⁻¹)" },
+            { "point": "Δm", "label": "Mass that changes state (kg)" }
+          ],
+          "where": ["Also written Q = ml or E = ml, with l for the specific latent heat."]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "Temperature against energy supplied for a substance heated from solid to gas. It rises, flattens during melting, rises again, flattens during boiling, then rises as a gas.",
-            "x": {
-              "label": "Energy supplied",
-              "min": 0,
-              "max": 10,
-              "ticks": [0, 10],
-              "unit": "arbitrary units"
-            },
-            "y": {
-              "label": "Temperature"
-            },
-            "series": [
-              {
-                "name": "Heating curve",
-                "points": [
-                  [0, 0.05],
-                  [1.5, 0.25],
-                  [2.5, 0.25],
-                  [4, 0.5],
-                  [7, 0.5],
-                  [8, 0.65],
-                  [10, 0.85]
-                ]
-              }
-            ],
-            "bands": [
-              {
-                "from": 1.5,
-                "to": 2.5,
-                "label": "Melting"
-              },
-              {
-                "from": 4,
-                "to": 7,
-                "label": "Boiling"
-              }
-            ]
+            "kind": "figure",
+            "title": "Heating 0.20 kg of a solid",
+            "alt": "A graph of temperature in °C against energy supplied in kJ for 0.20 kg of a solid. The temperature rises from 20 °C to 80 °C over the first 18 kJ, stays at 80 °C from 18 kJ to 42 kJ while the solid melts, then rises to 120 °C at 58 kJ.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "energy supplied in kJ", "min": 0, "max": 60, "step": 10 },
+              "y": { "title": "temperature in °C", "min": 0, "max": 140, "step": 20 },
+              "series": [{ "name": "temperature", "points": [[0, 20], [18, 80], [42, 80], [58, 120]] }]
+            }
           }
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Latent heat changes the potential energy of the particles, not their kinetic energy.",
-            "Fusion is solid to liquid; vaporisation is liquid to gas.",
-            "Vaporisation needs far more energy per kilogram than fusion."
+            "Read the graph for the 0.20 kg sample.",
+            "Solid: 18 kJ for a rise of 60 K, so c = 18 000 ÷ (0.20 × 60) = **1500 J kg⁻¹ K⁻¹**",
+            "Melting: 42 − 18 = 24 kJ, so L = 24 000 ÷ 0.20 = **1.2 × 10⁵ J kg⁻¹**",
+            "Liquid: 16 kJ for a rise of 40 K, so c = 16 000 ÷ (0.20 × 40) = **2000 J kg⁻¹ K⁻¹**"
           ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "➖", "lead": "Flat part:", "text": "the temperature is constant, so the **kinetic energy** of the particles does not change." },
+            { "emoji": "🧲", "lead": "Where the energy goes:", "text": "it does work against the forces between the particles, so their **potential energy** rises. The internal energy rises." },
+            { "emoji": "📐", "lead": "Steeper slope, smaller c:", "text": "on an energy axis, the phase with the lower c warms faster." }
+          ]
+        },
+        { "type": "subheading", "text": "Why boiling needs more than melting" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "↔️", "lead": "Bigger change in spacing:", "text": "melting barely changes the spacing of the particles; boiling separates them completely, so the potential energy rises far more." },
+            { "emoji": "🎈", "lead": "Work against the air:", "text": "the gas takes up far more volume, so it does work pushing back the atmosphere." },
+            { "emoji": "⚖️", "lead": "So", "text": "the specific latent heat of vaporisation is usually much larger than that of fusion." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Using mcΔθ while the substance melts", "right": "Δθ is zero there: use LΔm" },
+            { "wrong": "Using the whole mass when only part has boiled", "right": "Δm is only the mass that changed state" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "On the graph, why is the melting part flat?",
+          "options": ["The heater has stopped", "The energy raises the potential energy, not the kinetic energy", "The particles lose kinetic energy as fast as they gain it"],
+          "answer": 1,
+          "right": "Right. The energy works against the forces between particles, so the temperature holds steady.",
+          "wrong": "Not quite. Energy is still going in. Which kind of particle energy changes when the forces between particles are overcome?"
+        }
+      ]
+    },
+    {
+      "heading": "Several stages",
+      "stop": { "emoji": "🔗", "word": "Add the stages" },
+      "blocks": [
+        { "type": "paragraph", "text": "Most questions join a warming and a change of state, or let a hot body warm a cold one. This stop shows both." },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Split", "text": "Break the process at each change of state: warm, change state, warm again." },
+            { "lead": "One equation per stage", "text": "Use mcΔθ for a warming stage and LΔm for a change of state.", "why": "Each stage has its own c or L." },
+            { "lead": "Add", "text": "The total energy is the sum of the stages. Compare it with Pt if a heater is involved." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "**2.0 kg** of lead at 17 °C is melted in a 1.6 kW furnace. Lead melts at 327 °C, c = 130 J kg⁻¹ K⁻¹ and L = 2.5 × 10⁴ J kg⁻¹. Find the least time needed.",
+            "Warm to 327 °C: 2.0 × 130 × 310 = 80 600 J",
+            "Melt: 2.0 × 2.5 × 10⁴ = 50 000 J",
+            "Total = 80 600 + 50 000 = 130 600 J",
+            "t = 130 600 ÷ 1600 = **82 s**"
+          ]
+        },
+        { "type": "subheading", "text": "Hot meets cold" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🤝", "lead": "In an insulated container,", "text": "the energy lost by the hot body equals the energy gained by the cold body." },
+            { "emoji": "🌡️", "lead": "Both end at one temperature,", "text": "so each body has its own Δθ, measured to the shared final temperature." },
+            { "emoji": "💨", "lead": "Losses to the air", "text": "make this an estimate. Stirring and insulating improve it." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "0.35 kg of water at 90 °C is poured into a **0.40 kg** metal pan at 12 °C. Both end at 75 °C. Find c for the pan. Water has c = 4200 J kg⁻¹ K⁻¹.",
+            "Water loses 0.35 × 4200 × 15 = 22 050 J",
+            "Pan gains 0.40 × c × 63 = 25.2c",
+            "25.2c = 22 050, so c = 22 050 ÷ 25.2 = **875 J kg⁻¹ K⁻¹**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Leaving out a stage, such as warming to the melting point", "right": "List every stage before you calculate" },
+            { "wrong": "Using one Δθ for both bodies", "right": "Each body changes from its own start to the shared final temperature" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Ice at −10 °C is turned into water at 30 °C. How many stages must you add?",
+          "options": ["One", "Two", "Three"],
+          "answer": 2,
+          "right": "Right. Warm the ice to 0 °C, melt it, then warm the water to 30 °C.",
+          "wrong": "Not quite. Can ice at −10 °C melt straight away?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Calculate the energy needed to raise the temperature of 0.50 kg of water from 20 °C to 100 °C. The specific heat capacity of water is 4200 J kg⁻¹ K⁻¹.",
-      "a": "ΔE = mcΔθ = 0.50 × 4200 × 80 = 1.7 × 10⁵ J (168 000 J).",
-      "marks": 2
+      "q": "Define specific heat capacity.",
+      "a": "The energy needed to raise the temperature of 1 kg of a substance by 1 K (or 1 °C), without a change of state.",
+      "marks": 2,
+      "points": ["Energy per **unit mass** (1 kg)", "For a temperature rise of **1 K**, with no change of state"]
     },
     {
-      "q": "A solid melts at a steady rate while a heater supplies energy at a constant rate. Explain why its temperature stays constant.",
-      "a": "The energy supplied increases the potential energy of the particles as they move apart. Their kinetic energy does not change, so the temperature stays constant.",
-      "marks": 2
+      "q": "A 1.5 kg granite block, specific heat capacity 790 J kg⁻¹ K⁻¹, warms from 9 °C to 31 °C in the sun. Calculate the energy it absorbs.",
+      "a": "Δθ = 22 K. ΔE = 1.5 × 790 × 22 = 26 070 J, about 2.6 × 10⁴ J.",
+      "marks": 2,
+      "points": ["Δθ = **22 K**", "ΔE = **2.6 × 10⁴ J**"]
     },
     {
-      "q": "Calculate the energy needed to boil away 0.10 kg of water already at 100 °C. The specific latent heat of vaporisation of water is 2.26 × 10⁶ J kg⁻¹.",
-      "a": "ΔE = LΔm = 2.26 × 10⁶ × 0.10 = 2.3 × 10⁵ J (226 000 J).",
-      "marks": 2
+      "q": "A 420 W heater keeps a beaker of ethanol boiling. Each second, 0.50 g of ethanol boils away. Calculate the specific latent heat of vaporisation of ethanol, assuming all the energy goes into the ethanol.",
+      "a": "In 1 s, ΔE = 420 J and Δm = 5.0 × 10⁻⁴ kg. L = 420 ÷ (5.0 × 10⁻⁴) = 8.4 × 10⁵ J kg⁻¹.",
+      "marks": 2,
+      "points": ["ΔE = 420 J for Δm = **5.0 × 10⁻⁴ kg**", "L = **8.4 × 10⁵ J kg⁻¹**"]
+    },
+    {
+      "q": "Energy is supplied at a steady rate to a liquid that is boiling. Explain why its temperature does not rise.",
+      "a": "The energy separates the particles, so their potential energy increases. Their kinetic energy does not change, so the temperature stays constant.",
+      "marks": 2,
+      "points": ["Energy increases the **potential energy** as particles separate", "**Kinetic energy** unchanged, so temperature constant"]
+    },
+    {
+      "q": "A 0.050 kg piece of gold at 14 °C is melted. Gold melts at 1064 °C, its specific heat capacity is 130 J kg⁻¹ K⁻¹ and its specific latent heat of fusion is 6.4 × 10⁴ J kg⁻¹. Calculate the total energy needed.",
+      "a": "Warm: 0.050 × 130 × 1050 = 6825 J. Melt: 0.050 × 6.4 × 10⁴ = 3200 J. Total = 10 025 J, about 1.0 × 10⁴ J.",
+      "marks": 3,
+      "points": ["Warming: 0.050 × 130 × 1050 = **6825 J**", "Melting: 0.050 × 6.4 × 10⁴ = **3200 J**", "Total = **1.0 × 10⁴ J** (10 025 J)"]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.6.2.1"],
+      "worked_example": {
+        "exemplar_id": "c7fc66c3-dbcd-4113-9185-7605627f9653",
+        "source": "AQA jun 2025, Paper 2, Q03.3",
+        "question": "A vehicle on Mars has a battery-powered laser that is used to vaporise small samples of ice. On Mars, ice changes directly from solid to vapour at a temperature of 0 °C. The ice does not form a liquid.\n\nThe energy required to vaporise 1.0 g of solid ice directly into water vapour is the same as the total energy required to melt 1.0 g of ice and then to vaporise the melted ice.\n\nThe laser produces an output power of 1.0 kW for a maximum time of 3.0 s before its battery needs to be recharged. The laser heats the ice from an initial temperature of −25 °C to a temperature of 0.0 °C. The laser then transfers energy to vaporise the ice at 0.0 °C.\n\nspecific heat capacity of ice = 2.1 kJ kg⁻¹ K⁻¹\nspecific latent heat of fusion of ice = 334 kJ kg⁻¹\nspecific latent heat of vaporisation = 2500 kJ kg⁻¹\n\n**Determine whether the laser is able to vaporise 1.0 g of the ice that is initially at −25 °C before the battery needs to be recharged.**",
+        "marks": 4,
+        "think": [
+          "Split it into three stages: warm the ice, melt it, vaporise it.",
+          "Use mcΔθ for the first and mL for the other two, with m in kg.",
+          "Add them and compare with the laser's energy, Pt."
+        ],
+        "answer_points": [
+          "Warm the ice: 1.0 × 10⁻³ × 2100 × 25 = **52.5 J**",
+          "Melt: 1.0 × 10⁻³ × 334 × 10³ = **334 J**; vaporise: 1.0 × 10⁻³ × 2500 × 10³ = **2500 J**",
+          "Laser supplies 1000 × 3.0 = **3000 J**",
+          "Total needed ≈ 2900 J, less than 3000 J, so **yes**, it can"
+        ],
+        "tip": "The last mark needs a comparison with a clear yes or no. Comparing energies, powers or times all earn it, as long as the numbers are yours."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Heating, work and flow",
+          "stop": { "emoji": "🚿", "word": "Energy in, flow through" },
           "blocks": [
+            { "type": "paragraph", "text": "This stop covers two ways to change internal energy, and fluids heated as they flow." },
             {
-              "type": "subheading",
-              "text": "Internal energy and the first law"
-            },
-            {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "The internal energy of a system is increased when energy is transferred to it by heating or when work is done on it, and decreased in the opposite cases.",
-                "This is a qualitative form of the first law of thermodynamics.",
-                "During a change of state the potential energies of the particles change but their kinetic energies do not.",
-                "The two equations are also written Q = mcΔθ and Q = ml, where Q is the energy transferred and l is the specific latent heat."
+                { "emoji": "🔥", "lead": "Heating it", "text": "or doing **work** on it (compressing a gas, rubbing a surface) increases a system's internal energy." },
+                { "emoji": "❄️", "lead": "Letting it lose heat", "text": "or letting it do work (a gas expanding) decreases it." },
+                { "emoji": "📜", "lead": "This is the first law", "text": "of thermodynamics, in words: the change in internal energy comes from heating plus work done on the system." }
               ]
             },
-            {
-              "type": "subheading",
-              "text": "Continuous flow"
-            },
-            {
-              "type": "paragraph",
-              "text": "In a continuous-flow heater a fluid passes over a heater at a steady rate. Use the energy transferred each second."
-            },
+            { "type": "subheading", "text": "Continuous flow" },
             {
               "type": "equation",
               "label": "Continuous flow heating",
-              "formula": "P = (Δm / Δt) c Δθ",
+              "formula": "P = (Δm ÷ Δt) c Δθ",
               "arrows": [
-                {
-                  "point": "P",
-                  "label": "Power of the heater (W)"
-                },
-                {
-                  "point": "(Δm / Δt)",
-                  "label": "Mass flowing each second (kg s⁻¹)"
-                },
-                {
-                  "point": "c",
-                  "label": "Specific heat capacity (J kg⁻¹ K⁻¹)"
-                },
-                {
-                  "point": "Δθ",
-                  "label": "Temperature rise of the fluid (K)"
-                }
+                { "point": "P", "label": "Power to the fluid (W)" },
+                { "point": "(Δm ÷ Δt)", "label": "Mass flow rate (kg s⁻¹)" },
+                { "point": "Δθ", "label": "Rise in temperature (K)" }
               ]
             },
             {
-              "type": "paragraph",
-              "text": "Equate the electrical power supplied to the energy gained by the fluid each second. Allow for any energy lost to the surroundings."
+              "type": "worked",
+              "items": [
+                "Cooling water flows through a car engine at **0.12 kg s⁻¹** and warms by 35 K. Water has c = 4200 J kg⁻¹ K⁻¹. Find the rate it carries energy away.",
+                "P = 0.12 × 4200 × 35 = 17 640 W",
+                "P = **18 kW** (17.6 kW)"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "The flow rate through a water heater doubles while its power stays the same. What happens to the temperature rise?",
+              "options": ["It doubles", "It halves", "It stays the same"],
+              "answer": 1,
+              "right": "Right. Δθ = P ÷ ((Δm ÷ Δt)c), so twice the flow gives half the rise.",
+              "wrong": "Not quite. The same energy each second is shared by twice the mass."
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 9.144"]
+      "spec_codes": ["EDEX 9.144"],
+      "worked_example": {
+        "exemplar_id": "0cb816f9-40fb-4ab3-b0ca-217aefbb9910",
+        "source": "EDEXCEL jun 2017, Paper 2, Q11",
+        "question": "An electric iron rated at 2600 W contains a steel plate which is heated to a working temperature of 215 °C. Room temperature is 18 °C.\n\nmass of steel plate = 890 g\nspecific heat capacity of steel = 450 J kg⁻¹ K⁻¹\n\n**Deduce whether the plate could reach its working temperature in less than 1 minute.**",
+        "marks": 3,
+        "think": [
+          "Find the energy the plate needs with ΔE = mcΔθ, mass in kg.",
+          "Use P = E ÷ t to find the time.",
+          "Compare the time with 60 s and say yes or no."
+        ],
+        "answer_points": [
+          "ΔE = 0.89 × 450 × (215 − 18) = **78 900 J**",
+          "t = 78 900 ÷ 2600 = **30 s**",
+          "30 s is less than 1 minute, so **yes**"
+        ],
+        "tip": "Any calculated quantity works for the comparison: a time, an energy, a power or a final temperature. The conclusion must agree with your own number."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 14.3.1", "CAIE 14.3.2"]
+      "spec_codes": ["CAIE 14.3.1", "CAIE 14.3.2"],
+      "worked_example": {
+        "exemplar_id": "08d7f933-3ca7-40c2-b8df-e287a1188865",
+        "source": "CAMBRIDGE mar 2023, Paper 42, Q2(c)",
+        "question": "The mass of nitrogen gas in a container is 24.0 g at a temperature of 27 °C. The gas is cooled to its boiling point of −196 °C. Assume all the gas condenses to a liquid.\n\nFor this change the specific heat capacity of nitrogen gas is 1.04 kJ kg⁻¹ K⁻¹. The specific latent heat of vaporisation of nitrogen is 199 kJ kg⁻¹.\n\n**Determine the thermal energy, in kJ, removed from the nitrogen gas.**",
+        "marks": 3,
+        "think": [
+          "Two stages: cool the gas to its boiling point, then condense it.",
+          "The temperature falls from 27 °C to −196 °C, a change of 27 + 196 K.",
+          "Keep c and L in kJ so the answer comes out in kJ."
+        ],
+        "answer_points": [
+          "E = mcΔθ and E = mL used",
+          "Δθ = 27 + 196 = **223 K**",
+          "E = 0.0240 × 1.04 × 223 + 0.0240 × 199 = **10.3 kJ**"
+        ],
+        "tip": "Crossing 0 °C, add the two sizes: 27 + 196. Taking 196 − 27 loses the middle mark and the answer."
+      }
     },
     "ocr_alevel": {
       "spec_codes": ["OCR 5.1.3a", "OCR 5.1.3b", "OCR 5.1.3c", "OCR 5.1.3d"],
+      "worked_example": {
+        "exemplar_id": "c56e8b8b-3695-43d0-b6b8-49d027ef3acc",
+        "source": "OCR jun 2017, Paper 1, Q20(b)",
+        "question": "A plastic kettle is filled with 0.60 kg of water at a temperature of 20 °C. A 2.2 kW electric heater is used to heat the water for a time of 4.0 minutes.\n\nThe specific heat capacity of water is 4200 J kg⁻¹ K⁻¹ and the specific latent heat of vaporisation of water is 2.3 × 10⁶ J kg⁻¹. The boiling point of water is 100 °C.\n\n**Calculate the mass of water remaining in the kettle after 4.0 minutes.** Assume that all the thermal energy from the heater is transferred to the water.",
+        "marks": 4,
+        "think": [
+          "Energy supplied: Pt with t in seconds.",
+          "Take off the energy to warm all the water to 100 °C.",
+          "The rest boils water away: mass = energy ÷ L. Subtract from 0.60 kg."
+        ],
+        "answer_points": [
+          "Energy to heat to 100 °C = 0.60 × 4200 × 80 = **201.6 kJ**",
+          "Energy left = 528 kJ − 201.6 kJ = **326.4 kJ**",
+          "Mass boiled away = 326.4 × 10³ ÷ 2.3 × 10⁶ = **0.142 kg**",
+          "Mass left = 0.60 − 0.142 = **0.46 kg**"
+        ],
+        "tip": "The question asks for the mass left, not the mass boiled away. Stopping at 0.142 kg loses the last mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Measuring c and L",
+          "stop": { "emoji": "🔬", "word": "In the lab" },
           "blocks": [
-            {
-              "type": "paragraph",
-              "text": "The two equations are also written E = mcΔθ and E = ml, where E is the energy transferred and l is the specific latent heat."
-            },
-            {
-              "type": "subheading",
-              "text": "Estimating c by the method of mixtures"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Heat a metal sample of known mass to a known temperature, for example in boiling water.",
-                "Transfer it quickly into a known mass of cool water in an insulated container and stir.",
-                "Record the final steady temperature.",
-                "Energy lost by the metal equals energy gained by the water, assuming no losses, so c can be found."
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Electrical method for a metal block"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Place an electric heater and a thermometer in holes in an insulated metal block of known mass. A drop of oil in the thermometer hole improves thermal contact.",
-                "Record the potential difference V, current I, and the time t, or read the energy from a joulemeter.",
-                "Record the temperature rise Δθ and find c using the equation below."
-              ]
-            },
+            { "type": "paragraph", "text": "This stop covers the electrical methods for c and L, and the method of mixtures." },
             {
               "type": "equation",
               "label": "Specific heat capacity, electrical method",
-              "formula": "c = VIt / (mΔθ)",
+              "formula": "c = VIt ÷ (mΔθ)",
               "arrows": [
-                {
-                  "point": "V",
-                  "label": "Potential difference (V)"
-                },
-                {
-                  "point": "I",
-                  "label": "Current (A)"
-                },
-                {
-                  "point": "t",
-                  "label": "Time (s)"
-                },
-                {
-                  "point": "m",
-                  "label": "Mass of the block (kg)"
-                }
+                { "point": "V", "label": "Potential difference (V)" },
+                { "point": "I", "label": "Current (A)" },
+                { "point": "t", "label": "Time (s)" },
+                { "point": "m", "label": "Mass (kg)" }
               ],
-              "where": ["Δθ is the temperature rise (K)"]
+              "where": ["Δθ is the temperature rise (K)."]
             },
             {
-              "type": "list",
+              "type": "steps",
               "items": [
-                "For a liquid, use a heater in a known mass of the liquid in an insulated container, and stir the liquid.",
-                "Lag the apparatus to reduce energy losses; losses make the calculated c too large.",
-                "A graph of temperature against time has a gradient of P / (mc) when the power P is steady."
+                { "lead": "Set up", "text": "Put a heater and a thermometer in holes in a metal block of known mass. Add a drop of oil to the thermometer hole.", "why": "The oil gives good thermal contact." },
+                { "lead": "Insulate", "text": "Wrap the block in lagging.", "why": "Energy lost to the air makes the calculated c too large." },
+                { "lead": "Measure", "text": "Record V and I, or use a joulemeter, and time the heating. Record the temperature rise." },
+                { "lead": "Liquid", "text": "For a liquid, put the heater in a known mass of it in an insulated cup, and stir." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Electrical method for latent heat"
+              "type": "worked",
+              "items": [
+                "A heater at **11.5 V** and 4.0 A runs for 500 s in a 1.00 kg block. The block warms by 23.0 K.",
+                "E = VIt = 11.5 × 4.0 × 500 = 23 000 J",
+                "c = 23 000 ÷ (1.00 × 23.0) = **1000 J kg⁻¹ K⁻¹**"
+              ]
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Fusion: a heater sits in ice in a funnel and the melted water is collected and weighed. A control run with the heater off finds the melting caused by the room.",
-                "Vaporisation: a heater boils a liquid on a balance, and the loss in mass is measured over a known time.",
-                "To remove the effect of energy losses, repeat at two different powers P₁ and P₂ for the same time t.",
-                "Then L = (P₁ − P₂)t / (m₁ − m₂), where m₁ and m₂ are the masses that changed state."
+                { "emoji": "📈", "lead": "Graph method:", "text": "with steady power P, a graph of temperature against time has gradient P ÷ (mc)." },
+                { "emoji": "🥣", "lead": "Method of mixtures:", "text": "heat a sample to a known temperature, drop it in cool water in an insulated cup, stir, and record the final steady temperature. Energy lost = energy gained gives c." }
               ]
+            },
+            { "type": "subheading", "text": "Latent heat" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🧊", "lead": "Fusion:", "text": "a heater sits in crushed ice in a funnel, and the meltwater is collected and weighed. A second funnel with no heater shows how much the room melts." },
+                { "emoji": "♨️", "lead": "Vaporisation:", "text": "a heater keeps a liquid boiling on a balance, and the mass lost in a measured time is recorded." },
+                { "emoji": "🔁", "lead": "Cancelling losses:", "text": "repeat at two powers P₁ and P₂ for the same time t. Then L = (P₁ − P₂)t ÷ (m₁ − m₂)." }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A **36 W** heater runs for 600 s and 0.075 kg of meltwater is collected. The funnel with no heater collects 0.010 kg.",
+                "E = 36 × 600 = 21 600 J",
+                "Mass melted by the heater = 0.075 − 0.010 = 0.065 kg",
+                "L = 21 600 ÷ 0.065 = **3.3 × 10⁵ J kg⁻¹**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does the fusion experiment use a second funnel with no heater?",
+              "options": ["To check the thermometer", "To find how much ice the room melts", "To keep the heater cool"],
+              "answer": 1,
+              "right": "Right. Taking that mass away leaves only the ice the heater melted.",
+              "wrong": "Not quite. Would the ice melt a little even with no heater?"
             }
           ]
         }
@@ -384,8 +474,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "358686c6-dc69-4273-96fb-83911a784503",
       "e3679861-41d7-4953-b15c-109e1a7cd919",
@@ -396,8 +486,11 @@
       "fb8ab505-0929-4807-8472-9eb6be4acb7c",
       "c62359af-2c2c-4ab7-a012-5c5adaed4708"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "c7fc66c3-dbcd-4113-9185-7605627f9653",
+      "0cb816f9-40fb-4ab3-b0ca-217aefbb9910",
+      "08d7f933-3ca7-40c2-b8df-e287a1188865",
+      "c56e8b8b-3695-43d0-b6b8-49d027ef3acc"
+    ]
   }
 }

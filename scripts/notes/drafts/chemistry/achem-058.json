@@ -3,366 +3,533 @@
   "concept_id": "achem-058",
   "subject": "chemistry",
   "title": "Tests for ions",
-  "key_idea": "Anions and ammonium ions are identified by simple test-tube reactions. Carbonate gives CO₂ with acid, sulfate gives a white precipitate with barium ions, halides give coloured precipitates with silver ions, and ammonium gives ammonia with warm alkali. The tests are done in the order carbonate, sulfate, halide.",
+  "key_idea": "Simple test-tube reactions identify the ions in an unknown compound. Carbonate fizzes with acid, sulfate gives white BaSO₄, halides give coloured silver precipitates, and ammonium gives ammonia with warm alkali. Test anions in the order carbonate, sulfate, halide.",
   "sections": [
     {
-      "heading": "Tests for anions",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Each anion has a test that gives a clear result. This section covers carbonate, sulfate and halide ions."
+          "text": "You are handed a white powder in an unlabelled jar. A few drops of the right solutions, added in the right order, tell you exactly which ions it contains."
+        },
+        {
+          "type": "analogy",
+          "text": "At airport security, bags pass through checks in a set order. Each check looks for one thing. An early check takes out items that would set off a later alarm by mistake.",
+          "map": [
+            { "emoji": "🛂", "lead": "Each check", "text": "is a **test** for one ion." },
+            { "emoji": "📋", "lead": "The set order", "text": "is **carbonate, then sulfate, then halide**." },
+            { "emoji": "🚨", "lead": "A false alarm", "text": "is an ion giving a precipitate in the wrong test. Earlier tests remove it first." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Anion", "meaning": "A negative ion, such as CO₃²⁻ or Cl⁻." },
+            { "term": "Cation", "meaning": "A positive ion, such as NH₄⁺ or Cu²⁺." },
+            { "term": "Precipitate", "meaning": "An insoluble solid that forms when two solutions are mixed." },
+            { "term": "Effervescence", "meaning": "Fizzing: bubbles of gas coming out of a solution." },
+            { "term": "Acidified", "meaning": "With a dilute acid added first, to remove ions that would interfere." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The order of tests on an unknown compound: carbonate first, then sulfate, then halide, with ammonium tested separately.",
+            "stops": [
+              { "emoji": "🫧", "label": "Carbonate", "word": "Acid: fizz" },
+              { "emoji": "🤍", "label": "Sulfate", "word": "Ba²⁺: white" },
+              { "emoji": "🥛", "label": "Halide", "word": "Ag⁺: colour" },
+              { "emoji": "🧪", "label": "Ammonium", "word": "Warm alkali" }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these is a cation?",
+          "options": ["NH₄⁺", "SO₄²⁻", "Br⁻"],
+          "answer": 0,
+          "right": "Right. It carries a positive charge.",
+          "wrong": "Not quite. A cation is positive."
+        }
+      ]
+    },
+    {
+      "heading": "Carbonate ions",
+      "stop": { "emoji": "🫧", "word": "Fizz with acid" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Add a dilute acid. Carbonate and hydrogencarbonate ions react to give carbon dioxide."
+        },
+        {
+          "type": "equation",
+          "label": "Carbonate with acid",
+          "formula": "CO₃²⁻(aq) + 2H⁺(aq) → H₂O(l) + CO₂(g)",
+          "arrows": [
+            { "point": "2H⁺(aq)", "label": "From any dilute acid" },
+            { "point": "CO₂(g)", "label": "The gas: you see fizzing" }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🫧", "lead": "You see:", "text": "**effervescence**." },
+            {
+              "emoji": "🥛",
+              "lead": "Confirm it:",
+              "text": "bubble the gas through limewater, which turns milky: Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)."
+            },
+            { "emoji": "➗", "lead": "Hydrogencarbonate:", "text": "fizzes too, needing one H⁺ per ion: HCO₃⁻ + H⁺ → H₂O + CO₂." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What makes limewater turn milky in this test?",
+          "options": ["Solid calcium carbonate forming", "Calcium hydroxide dissolving", "Hydrogen gas"],
+          "answer": 0,
+          "right": "Right. CO₂ reacts with Ca(OH)₂ to give insoluble CaCO₃.",
+          "wrong": "Not quite. Milky means a fine solid has formed. Which one?"
+        }
+      ]
+    },
+    {
+      "heading": "Sulfate ions",
+      "stop": { "emoji": "🤍", "word": "White with barium" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Add dilute acid, then a solution of barium ions. Sulfate gives a **white precipitate** of barium sulfate."
+        },
+        {
+          "type": "equation",
+          "label": "Sulfate with barium ions",
+          "formula": "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)",
+          "arrows": [{ "point": "BaSO₄(s)", "label": "White precipitate" }]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧹",
+              "lead": "Why acid first:",
+              "text": "it removes carbonate ions (and sulfite ions), which would also give a white precipitate with Ba²⁺, such as BaCO₃."
+            },
+            {
+              "emoji": "🧂",
+              "lead": "Which pair:",
+              "text": "dilute HCl with barium chloride, or dilute HNO₃ with barium nitrate."
+            },
+            { "emoji": "🚫", "lead": "Never H₂SO₄:", "text": "sulfuric acid adds sulfate ions, so every sample would give a precipitate." }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Name the acid. One mark scheme gives no mark for just \"acidified barium chloride\": say dilute hydrochloric acid and barium chloride solution."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why must you never acidify the sulfate test with sulfuric acid?",
+          "options": [
+            "It adds sulfate ions itself",
+            "It reacts with barium ions to give a gas",
+            "It is too weak an acid"
+          ],
+          "answer": 0,
+          "right": "Right. You would get white BaSO₄ whether or not the sample had sulfate.",
+          "wrong": "Not quite. Look at what ion sulfuric acid contains."
+        }
+      ]
+    },
+    {
+      "heading": "Halide ions",
+      "stop": { "emoji": "🥛", "word": "Silver and ammonia" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Add dilute nitric acid, then silver nitrate solution. Each halide gives a silver halide precipitate of its own colour."
+        },
+        {
+          "type": "equation",
+          "label": "Halide with silver ions",
+          "formula": "Ag⁺(aq) + X⁻(aq) → AgX(s)",
+          "arrows": [
+            { "point": "X⁻(aq)", "label": "Cl⁻, Br⁻ or I⁻" },
+            { "point": "AgX(s)", "label": "Coloured precipitate" }
+          ]
         },
         {
           "type": "table",
-          "columns": [
-            "Ion",
-            "Test",
-            "Result",
-            "Ionic equation"
-          ],
+          "columns": ["Halide", "Precipitate", "Dilute NH₃(aq)", "Concentrated NH₃(aq)"],
           "rows": [
-            [
-              "Carbonate, CO₃²⁻",
-              "Add dilute acid",
-              "Fizzing. The gas turns limewater milky",
-              "CO₃²⁻ + 2H⁺ → H₂O + CO₂"
-            ],
-            [
-              "Hydrogencarbonate, HCO₃⁻",
-              "Add dilute acid",
-              "Fizzing. The gas turns limewater milky",
-              "HCO₃⁻ + H⁺ → H₂O + CO₂"
-            ],
-            [
-              "Sulfate, SO₄²⁻",
-              "Add acidified barium chloride",
-              "White precipitate",
-              "Ba²⁺ + SO₄²⁻ → BaSO₄"
-            ],
-            [
-              "Chloride, Cl⁻",
-              "Add acidified silver nitrate",
-              "White precipitate, soluble in dilute ammonia",
-              "Ag⁺ + Cl⁻ → AgCl"
-            ],
-            [
-              "Bromide, Br⁻",
-              "Add acidified silver nitrate",
-              "Cream precipitate, soluble in concentrated ammonia",
-              "Ag⁺ + Br⁻ → AgBr"
-            ],
-            [
-              "Iodide, I⁻",
-              "Add acidified silver nitrate",
-              "Pale yellow precipitate, insoluble in ammonia",
-              "Ag⁺ + I⁻ → AgI"
-            ]
+            ["Chloride, Cl⁻", "White, AgCl", "Dissolves", "Dissolves"],
+            ["Bromide, Br⁻", "Cream, AgBr", "Doesn't dissolve", "Dissolves"],
+            ["Iodide, I⁻", "Yellow, AgI", "Doesn't dissolve", "Doesn't dissolve"]
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The barium chloride is acidified with hydrochloric acid to remove carbonate ions, which would give a white precipitate of BaCO₃.",
-            "The silver nitrate is acidified with nitric acid to remove carbonate ions, which would give a precipitate of Ag₂CO₃.",
-            "Ammonia is then used to tell the three halides apart."
+            { "emoji": "🧹", "lead": "Why nitric acid:", "text": "it removes carbonate ions, which would give a precipitate of Ag₂CO₃." },
+            { "emoji": "🚫", "lead": "Not hydrochloric acid:", "text": "it adds chloride ions, so every sample would give white AgCl." },
+            { "emoji": "🎨", "lead": "Why ammonia:", "text": "white, cream and yellow are hard to tell apart. How easily the precipitate dissolves settles it." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Carbonate gives CO₂ with acid. Sulfate gives a white precipitate with barium ions.",
-            "Halides give coloured precipitates with silver ions, and ammonia tells them apart."
-          ]
+          "type": "quick-check",
+          "q": "A precipitate with acidified silver nitrate dissolves in dilute ammonia. Which halide was there?",
+          "options": ["Chloride", "Bromide", "Iodide"],
+          "answer": 0,
+          "right": "Right. Only AgCl dissolves in dilute ammonia.",
+          "wrong": "Not quite. Which silver halide dissolves most easily?"
         }
       ]
     },
     {
       "heading": "The order of the tests",
+      "stop": { "emoji": "🔢", "word": "Carbonate, sulfate, halide" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "When you test an unknown compound for anions, the order matters. The order is carbonate, then sulfate, then halide."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Carbonate is tested first because it would give a precipitate in the sulfate and halide tests: BaCO₃ and Ag₂CO₃ are both insoluble.",
-            "Sulfate is tested before halide because silver sulfate is only sparingly soluble. Sulfate could give a precipitate with silver ions.",
-            "After the carbonate and sulfate are removed, a precipitate with silver nitrate must be due to a halide."
-          ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "sequence",
-            "alt": "A sequencing activity. Put the tests for the anions in the correct order.",
-            "prompt": "Put the tests in order.",
-            "steps": [
-              "Add dilute acid. Fizzing shows carbonate",
-              "Add acidified barium chloride. A white precipitate shows sulfate",
-              "Add acidified silver nitrate. A coloured precipitate shows a halide",
-              "Add ammonia. Dissolving tells you which halide"
-            ]
-          }
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Test for carbonate, then sulfate, then halide.",
-            "The earlier tests remove ions that would interfere with the later ones."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Test for ammonium ions",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Ammonium ions are the cation tested here. This section covers the test and the equation."
+          "text": "On an unknown, test for anions in the order **carbonate, sulfate, halide**. Each test clears the way for the next."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Add alkali",
-              "text": "Add sodium hydroxide solution to the sample."
+              "lead": "Carbonate",
+              "text": "Add dilute nitric acid until fizzing stops.",
+              "why": "BaCO₃ and Ag₂CO₃ are both insoluble, so carbonate would give a precipitate in both later tests."
             },
             {
-              "lead": "Warm",
-              "text": "Warm the mixture gently. Ammonia gas is given off."
+              "lead": "Sulfate",
+              "text": "Add barium nitrate solution. Filter off any BaSO₄.",
+              "why": "Ag₂SO₄ is insoluble too, so sulfate must be gone before silver ions go in."
             },
             {
-              "lead": "Test the gas",
-              "text": "Hold damp red litmus paper at the mouth of the tube. It turns blue."
+              "lead": "Halide",
+              "text": "Add silver nitrate solution to the filtrate, then ammonia.",
+              "why": "With carbonate and sulfate gone, a precipitate now can only be a silver halide."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "On one solution, use **nitric acid and barium nitrate**. Hydrochloric acid or barium chloride would leave Cl⁻ behind for the silver test."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the tests on one solution of an unknown in order.",
+            "prompt": "Put the tests in order",
+            "steps": [
+              "Add dilute nitric acid: fizzing means carbonate",
+              "Add barium nitrate: a white precipitate means sulfate",
+              "Add silver nitrate: a precipitate means a halide",
+              "Add ammonia: how it dissolves says which halide"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Silver nitrate before barium ions", "right": "Sulfate first: Ag₂SO₄ could fake a halide" },
+            { "wrong": "Barium chloride before the halide test", "right": "Use barium nitrate: no added Cl⁻" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The silver test is done first on a solution of sodium sulfate. What might you wrongly conclude?",
+          "options": ["That a halide is present", "That carbonate is present", "Nothing: no precipitate forms"],
+          "answer": 0,
+          "right": "Right. Silver sulfate can precipitate and look like a silver halide.",
+          "wrong": "Not quite. Is silver sulfate soluble?"
+        }
+      ]
+    },
+    {
+      "heading": "Ammonium ions",
+      "stop": { "emoji": "🧪", "word": "Warm with alkali" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The ammonium ion is the cation every course tests. Hydroxide ions take a proton from it and release ammonia gas."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Add", "text": "sodium hydroxide solution to the sample." },
+            { "lead": "Warm", "text": "the mixture gently.", "why": "Ammonia is very soluble; warming drives the gas out." },
+            {
+              "lead": "Test",
+              "text": "hold damp red litmus paper at the mouth of the tube. It turns **blue**.",
+              "why": "The gas must dissolve in the water on the paper to make OH⁻ ions."
             }
           ]
         },
         {
           "type": "equation",
-          "label": "Ammonium ions with hydroxide",
-          "formula": "NH₄⁺(aq) + OH⁻(aq) → NH₃(g) + H₂O(l)"
+          "label": "Ammonium with hydroxide",
+          "formula": "NH₄⁺(aq) + OH⁻(aq) → NH₃(g) + H₂O(l)",
+          "arrows": [{ "point": "NH₃(g)", "label": "Ammonia gas: alkaline" }]
         },
         {
-          "type": "paragraph",
-          "text": "Ammonia has a sharp smell. Hydrogen chloride from concentrated hydrochloric acid gives white smoke with it."
+          "type": "tip",
+          "text": "Call the gas **ammonia**, NH₃. One mark scheme gives no mark for calling the gas \"ammonium\"."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "A predictor. Pick an ion to see the test, the result and the ionic equation.",
-            "prompt": "Pick an ion.",
-            "result_labels": [
-              "Reagent",
-              "What you see",
-              "Ionic equation"
-            ],
+            "alt": "Pick an ion to see the reagent, what you see in the tube, and the ionic equation.",
+            "prompt": "Pick an ion",
+            "result_labels": ["Reagent", "What you see", "Ionic equation"],
             "options": [
               {
                 "label": "Carbonate",
-                "results": [
-                  "Dilute acid",
-                  "Fizzing, limewater turns milky",
-                  "CO₃²⁻ + 2H⁺ → H₂O + CO₂"
-                ]
+                "results": ["Dilute acid", "Fizzing; the gas turns limewater milky", "CO₃²⁻ + 2H⁺ → H₂O + CO₂"],
+                "scene": { "kind": "tubes", "tubes": [{ "label": "Add acid", "colour": "colourless", "bubbles": true }] }
               },
               {
                 "label": "Sulfate",
-                "results": [
-                  "Acidified barium chloride",
-                  "White precipitate",
-                  "Ba²⁺ + SO₄²⁻ → BaSO₄"
-                ]
+                "results": ["Dilute acid, then barium ions", "White precipitate", "Ba²⁺ + SO₄²⁻ → BaSO₄"],
+                "scene": { "kind": "tubes", "tubes": [{ "label": "Add Ba²⁺", "colour": "colourless", "precipitate": "white" }] }
               },
               {
                 "label": "Chloride",
-                "results": [
-                  "Acidified silver nitrate",
-                  "White precipitate",
-                  "Ag⁺ + Cl⁻ → AgCl"
-                ]
+                "results": ["Nitric acid, then silver nitrate", "White precipitate, dissolves in dilute NH₃", "Ag⁺ + Cl⁻ → AgCl"],
+                "scene": { "kind": "tubes", "tubes": [{ "label": "Add Ag⁺", "colour": "colourless", "precipitate": "white" }] }
               },
               {
                 "label": "Bromide",
-                "results": [
-                  "Acidified silver nitrate",
-                  "Cream precipitate",
-                  "Ag⁺ + Br⁻ → AgBr"
-                ]
+                "results": ["Nitric acid, then silver nitrate", "Cream precipitate, dissolves in concentrated NH₃", "Ag⁺ + Br⁻ → AgBr"],
+                "scene": { "kind": "tubes", "tubes": [{ "label": "Add Ag⁺", "colour": "colourless", "precipitate": "cream" }] }
               },
               {
                 "label": "Iodide",
-                "results": [
-                  "Acidified silver nitrate",
-                  "Pale yellow precipitate",
-                  "Ag⁺ + I⁻ → AgI"
-                ]
+                "results": ["Nitric acid, then silver nitrate", "Yellow precipitate, insoluble in NH₃", "Ag⁺ + I⁻ → AgI"],
+                "scene": { "kind": "tubes", "tubes": [{ "label": "Add Ag⁺", "colour": "colourless", "precipitate": "yellow" }] }
               },
               {
                 "label": "Ammonium",
-                "results": [
-                  "Sodium hydroxide, warmed",
-                  "Ammonia gas turns damp red litmus blue",
-                  "NH₄⁺ + OH⁻ → NH₃ + H₂O"
-                ]
+                "results": ["Sodium hydroxide, warmed", "Gas turns damp red litmus blue", "NH₄⁺ + OH⁻ → NH₃ + H₂O"],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    { "label": "Warm with OH⁻", "colour": "colourless" },
+                    { "label": "Red litmus after", "colour": "blue" }
+                  ]
+                }
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Ammonium ions give ammonia when warmed with alkali.",
-            "Ammonia turns damp red litmus paper blue."
-          ]
+          "type": "quick-check",
+          "q": "What does ammonia gas do to damp red litmus paper?",
+          "options": ["Turns it blue", "Bleaches it white", "Leaves it red"],
+          "answer": 0,
+          "right": "Right. Ammonia is alkaline, so red litmus goes blue.",
+          "wrong": "Not quite. Is ammonia acidic or alkaline?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe the test for sulfate ions and write the ionic equation.",
-      "a": "Add dilute hydrochloric acid, then barium chloride solution. A white precipitate forms. Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)",
-      "marks": 3
+      "q": "A solid dissolves to a colourless solution. It doesn't fizz with dilute nitric acid and gives no change with barium nitrate. With silver nitrate it gives a white precipitate that dissolves in dilute ammonia. Identify the anion and write the ionic equation, with state symbols, for the precipitate.",
+      "a": "Chloride. Ag⁺(aq) + Cl⁻(aq) → AgCl(s)",
+      "marks": 2,
+      "points": ["Anion: **chloride**, Cl⁻", "**Ag⁺(aq) + Cl⁻(aq) → AgCl(s)**"]
     },
     {
-      "q": "A solid gives bubbles with dilute acid, then a cream precipitate with acidified silver nitrate. Name the two anions.",
-      "a": "Carbonate, from the bubbles of CO₂. Bromide, from the cream precipitate.",
-      "marks": 2
+      "q": "One solution is tested for sulfate and then for halides. Explain why barium nitrate is used rather than barium chloride.",
+      "a": "Barium chloride adds Cl⁻ ions. These would give a white precipitate of AgCl in the halide test even if the sample had no chloride.",
+      "marks": 2,
+      "points": ["Barium chloride **adds Cl⁻**", "Gives **AgCl** with silver nitrate: a false chloride result"]
     },
     {
-      "q": "Explain why the test for carbonate is done before the test for halide ions.",
-      "a": "Carbonate ions give a precipitate of Ag₂CO₃ with silver nitrate, which could be mistaken for a halide. The acid removes the carbonate ions first.",
-      "marks": 2
+      "q": "A sample gives a cream precipitate with acidified silver nitrate. Describe how ammonia confirms which halide is present.",
+      "a": "Add dilute ammonia: the precipitate doesn't dissolve. Then concentrated ammonia: it dissolves. This shows bromide.",
+      "marks": 2,
+      "points": ["**Insoluble in dilute** NH₃, **soluble in concentrated** NH₃", "So the halide is **bromide**"]
+    },
+    {
+      "q": "Write the equation for carbon dioxide turning limewater milky.",
+      "a": "Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)",
+      "marks": 1,
+      "points": ["**Ca(OH)₂ + CO₂ → CaCO₃ + H₂O**"]
+    },
+    {
+      "q": "Explain why the red litmus paper must be damp in the test for ammonia.",
+      "a": "Ammonia must dissolve in water to form OH⁻ ions, which turn the litmus blue.",
+      "marks": 1,
+      "points": ["NH₃ **dissolves in the water** to form **OH⁻**, which turns it blue"]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 3.1.4a",
-        "OCR 5.3.2a"
-      ],
+      "spec_codes": ["OCR 3.1.4a", "OCR 5.3.2a"],
+      "worked_example": {
+        "exemplar_id": "2da45162-f8ce-41e9-b9f0-ae0530bb7909",
+        "source": "OCR jun 2023, Paper 3, Q4(c)(ii)",
+        "question": "(NH₄)₂Cu(SO₄)₂•6H₂O is a double salt that contains two cations. A student dissolves it in water and a pale blue solution forms.\n\nThe student adds NaOH(aq) to the solution and warms the mixture. A precipitate and a gas are formed.\n\n**Write the formulae of the precipitate and gas and suggest a test that could confirm the identity of the gas.**",
+        "marks": 3,
+        "think": [
+          "The two cations are Cu²⁺ and NH₄⁺. Each reacts with OH⁻.",
+          "Cu²⁺ gives a hydroxide precipitate; NH₄⁺ gives a gas when warmed.",
+          "Give the test for that gas, and what you would see."
+        ],
+        "answer_points": [
+          "Precipitate: **Cu(OH)₂**",
+          "Gas: **NH₃**",
+          "Damp red litmus paper turns **blue**"
+        ],
+        "tip": "The test mark needs the gas named as ammonia first: a test for the wrong gas earns nothing."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Transition metal ions",
+          "stop": { "emoji": "🎨", "word": "Coloured precipitates" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This part covers the test-tube tests for some transition metal ions. Each gives a hydroxide precipitate with sodium hydroxide."
+              "text": "Add sodium hydroxide, a little at a time. Transition metal ions give coloured hydroxide precipitates. Then see what excess hydroxide or excess ammonia does."
             },
             {
               "type": "table",
-              "columns": [
-                "Ion",
-                "With a little NaOH(aq)",
-                "With excess NaOH(aq)",
-                "With excess NH₃(aq)"
-              ],
+              "columns": ["Ion", "A little NaOH(aq) or NH₃(aq)", "Excess NaOH(aq)", "Excess NH₃(aq)"],
               "rows": [
-                [
-                  "Cu²⁺",
-                  "Pale blue precipitate",
-                  "Does not dissolve",
-                  "Dissolves to a deep blue solution"
-                ],
-                [
-                  "Fe²⁺",
-                  "Green precipitate, going brown in air",
-                  "Does not dissolve",
-                  "Does not dissolve"
-                ],
-                [
-                  "Fe³⁺",
-                  "Orange-brown precipitate",
-                  "Does not dissolve",
-                  "Does not dissolve"
-                ],
-                [
-                  "Mn²⁺",
-                  "Pale brown precipitate, darkening in air",
-                  "Does not dissolve",
-                  "Does not dissolve"
-                ],
-                [
-                  "Cr³⁺",
-                  "Grey-green precipitate",
-                  "Dissolves to a dark green solution",
-                  "Dissolves slightly"
-                ]
+                ["Cu²⁺", "Pale blue precipitate, Cu(OH)₂", "No change", "Dissolves: deep blue solution"],
+                ["Fe²⁺", "Green precipitate, Fe(OH)₂; goes orange-brown at the surface in air", "No change", "No change"],
+                ["Fe³⁺", "Orange-brown precipitate, Fe(OH)₃", "No change", "No change"],
+                ["Mn²⁺", "Light brown precipitate, Mn(OH)₂; darkens in air", "No change", "No change"],
+                ["Cr³⁺", "Grey-green precipitate, Cr(OH)₃", "Dissolves: dark green solution", "Dissolves: purple solution"]
               ]
             },
             {
               "type": "list",
               "items": [
-                "The precipitates are the metal hydroxides, for example Cu²⁺ + 2OH⁻ → Cu(OH)₂.",
-                "Cr(OH)₃ is amphoteric, so it dissolves in excess alkali.",
-                "Iron(II) and manganese(II) hydroxides are oxidised by air, so they darken on standing."
+                "Each precipitate is a hydroxide: Cu²⁺(aq) + 2OH⁻(aq) → Cu(OH)₂(s), and Fe³⁺(aq) + 3OH⁻(aq) → Fe(OH)₃(s).",
+                "Cr(OH)₃ dissolves in excess hydroxide: Cr(OH)₃(s) + 3OH⁻(aq) → [Cr(OH)₆]³⁻(aq).",
+                "Excess ammonia forms ammine complexes: deep blue [Cu(NH₃)₄(H₂O)₂]²⁺ and purple [Cr(NH₃)₆]³⁺.",
+                "Fe²⁺ and Mn²⁺ hydroxides are oxidised by air, so they darken on standing."
               ]
+            },
+            { "type": "subheading", "text": "Planning an analysis" },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Split", "text": "the solution into portions, so each test starts fresh." },
+                { "lead": "Cations", "text": "add NaOH(aq) to one portion: note any precipitate, then warm and test for ammonia." },
+                { "lead": "Anions", "text": "on another portion, run carbonate, sulfate, halide in order." },
+                { "lead": "Explain", "text": "each observation, with its ionic equation, and say which ion it proves." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A grey-green precipitate with NaOH(aq) dissolves in excess NaOH(aq). Which ion is it?",
+              "options": ["Cr³⁺", "Fe²⁺", "Cu²⁺"],
+              "answer": 0,
+              "right": "Right. Cr(OH)₃ dissolves in excess hydroxide to give a dark green solution.",
+              "wrong": "Not quite. Which of these hydroxides dissolves in excess alkali?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 4C.15"
-      ]
+      "spec_codes": ["EDEX 4C.15"],
+      "worked_example": {
+        "exemplar_id": "9d973f00-2e15-428e-b474-46e53b1c3dcc",
+        "source": "EDEXCEL jun 2024, Paper 1, Q3(c)",
+        "question": "Three containers of soluble white solids have lost their labels but are known to be calcium bromide, calcium iodide and potassium sulfate.\n\n**Describe a chemical test for the sulfate ion giving the positive result.**",
+        "marks": 2,
+        "think": [
+          "Dissolve the solid, then name the acid you add first.",
+          "Name the barium compound you add.",
+          "Say what you see if sulfate is there."
+        ],
+        "answer_points": [
+          "Add **dilute hydrochloric acid** and **barium chloride** solution",
+          "A **white precipitate** forms"
+        ],
+        "tip": "Name the acid: \"acidified\" alone loses the reagent mark. Get the formulae right too, because the precipitate mark depends on the reagent."
+      }
     },
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.2.6"
-      ],
+      "spec_codes": ["AQA 3.2.6"],
+      "worked_example": {
+        "exemplar_id": "5290ef93-bb8b-411c-a9a3-725a8c50b9ec",
+        "source": "AQA jun 2017, Paper 1, Q08.2",
+        "question": "This question is about ion testing.\n\n**Describe how a student could distinguish between aqueous solutions of magnesium chloride, MgCl₂, and aluminium chloride, AlCl₃, using one simple test-tube reaction.**",
+        "marks": 3,
+        "think": [
+          "Both are chlorides, so test the cations.",
+          "Both hydroxides are white, so one reagent must split them by what happens in excess.",
+          "Al(OH)₃ is amphoteric; Mg(OH)₂ is not."
+        ],
+        "answer_points": [
+          "Add **sodium hydroxide** solution",
+          "Both give a **white precipitate**",
+          "With AlCl₃ the precipitate **dissolves in excess** NaOH; with MgCl₂ it doesn't"
+        ],
+        "tip": "Name the reagent exactly. A wrong or missing reagent scores nothing for the whole answer."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Group 2 ions, hydroxide and metal ions",
+          "stop": { "emoji": "🧫", "word": "More cations" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This part covers simple test-tube reactions of some metal ions in aqueous solution."
+              "text": "This course's test-tube practical also identifies Group 2 cations and hydroxide ions."
             },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "⚪",
+                  "lead": "Group 2 with NaOH(aq):",
+                  "text": "Mg²⁺ gives a white precipitate of Mg(OH)₂. Ca²⁺ gives only a slight one, because Ca(OH)₂ is more soluble. Ba²⁺ gives none."
+                },
+                {
+                  "emoji": "🧪",
+                  "lead": "Hydroxide ions:",
+                  "text": "turn red litmus blue. Warm with an ammonium salt and ammonia is given off."
+                },
+                {
+                  "emoji": "🔄",
+                  "lead": "Mg²⁺ or Al³⁺:",
+                  "text": "both give white hydroxides, but only Al(OH)₃ dissolves in excess NaOH. It is **amphoteric**."
+                }
+              ]
+            },
+            { "type": "subheading", "text": "Metal ions with bases" },
             {
               "type": "table",
-              "columns": [
-                "Ion",
-                "With NaOH(aq)",
-                "With excess NH₃(aq)",
-                "With Na₂CO₃(aq)"
-              ],
+              "columns": ["Ion", "NaOH(aq)", "Excess NH₃(aq)", "Na₂CO₃(aq)"],
               "rows": [
-                [
-                  "Cu²⁺",
-                  "Pale blue precipitate, insoluble in excess",
-                  "Deep blue solution",
-                  "Blue-green precipitate of CuCO₃"
-                ],
-                [
-                  "Fe²⁺",
-                  "Green precipitate, insoluble in excess",
-                  "Green precipitate remains",
-                  "Green precipitate of FeCO₃"
-                ],
-                [
-                  "Fe³⁺",
-                  "Orange-brown precipitate, insoluble in excess",
-                  "Orange-brown precipitate remains",
-                  "Orange-brown precipitate and bubbles of CO₂"
-                ],
-                [
-                  "Al³⁺",
-                  "White precipitate, dissolves in excess",
-                  "White precipitate remains",
-                  "White precipitate and bubbles of CO₂"
-                ]
+                ["Cu²⁺", "Blue precipitate", "Deep blue solution", "Blue-green precipitate"],
+                ["Fe²⁺", "Green precipitate", "Green precipitate", "Green precipitate"],
+                ["Fe³⁺", "Brown precipitate", "Brown precipitate", "Brown precipitate and bubbles of CO₂"],
+                ["Al³⁺", "White precipitate, dissolves in excess", "White precipitate", "White precipitate and bubbles of CO₂"]
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "M³⁺ ions are more acidic than M²⁺ ions. Their carbonates are not formed, and CO₂ is given off instead.",
-                "The higher charge on M³⁺ makes the charge/size ratio larger, so it polarises the water ligands more and releases H⁺ more easily.",
-                "Al(OH)₃ is amphoteric: it dissolves in both acid and excess sodium hydroxide."
-              ]
+              "type": "paragraph",
+              "text": "The 3+ ions are more acidic, so with carbonate they release CO₂ instead of forming a carbonate. The full equations are in the note on metal ions in solution."
+            },
+            {
+              "type": "quick-check",
+              "q": "Sodium carbonate solution is added to a solution of Fe³⁺ ions. What do you see?",
+              "options": ["A brown precipitate and bubbles", "A green precipitate only", "No change"],
+              "answer": 0,
+              "right": "Right. The acidic 3+ ion gives the hydroxide and releases CO₂.",
+              "wrong": "Not quite. 3+ ions are acidic enough to react with carbonate. What gas forms?"
             }
           ]
         }
@@ -371,15 +538,17 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "27e5a7ff-d006-4e3c-93be-0eac4d4c7435",
       "483886ee-a49e-416e-8814-c94f5b412b5b",
       "8e57b864-9ec1-4a60-95bc-29cfc9e7a170"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "2da45162-f8ce-41e9-b9f0-ae0530bb7909",
+      "9d973f00-2e15-428e-b474-46e53b1c3dcc",
+      "5290ef93-bb8b-411c-a9a3-725a8c50b9ec"
+    ]
   }
 }

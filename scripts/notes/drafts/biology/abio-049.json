@@ -2,295 +2,426 @@
   "format": 1,
   "concept_id": "abio-049",
   "subject": "biology",
-  "title": "Speciation",
-  "key_idea": "Speciation is the formation of a new species from an existing one. Isolation stops gene flow between populations, so their gene pools drift apart. When members can no longer interbreed to produce fertile offspring, they are separate species.",
+  "title": "Variation, isolation and speciation",
+  "key_idea": "**Speciation** is the formation of a new species from an existing one. Isolation stops **gene flow** between two populations, so their gene pools change in different ways. When members can no longer interbreed to produce fertile offspring, they are separate species.",
   "sections": [
     {
-      "heading": "Variation, selection and evolution",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Evolution produces new species from pre-existing ones over time, as gene pools change from generation to generation."
+          "text": "There are millions of species alive today, and all of them came from earlier species. This note shows how one species becomes two: what has to separate them, and what changes while they are apart."
         },
         {
-          "type": "list",
+          "type": "analogy",
+          "text": "Two groups of people share one language. They move apart and stop talking to each other. Over centuries each group picks up new words and sounds of its own. In the end they can't understand each other at all.",
+          "map": [
+            { "emoji": "🗣️", "lead": "The shared language", "text": "is the **gene pool** of the original species." },
+            { "emoji": "🚧", "lead": "Not talking any more", "text": "is **isolation**: no gene flow." },
+            { "emoji": "🆕", "lead": "New words in each group", "text": "are new mutations and changes in allele frequency." },
+            { "emoji": "🤷", "lead": "No longer understanding each other", "text": "is **reproductive isolation**: two species." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
           "items": [
-            "Individuals in a population vary in phenotype because of genetic and environmental factors.",
-            "The primary source of genetic variation is mutation. Meiosis (crossing over and independent assortment) and random fertilisation add further variation.",
-            "Predation, disease and competition for the means of survival cause differential survival and reproduction. This is natural selection.",
-            "Organisms with advantageous phenotypes produce more offspring and pass on their favourable alleles, so allele frequencies change in the gene pool.",
-            "Stabilising, directional and disruptive selection each act on the range of phenotypes in a different way."
+            { "term": "Species", "meaning": "A group of similar organisms that can interbreed to produce fertile offspring." },
+            { "term": "Gene pool", "meaning": "All the alleles of all the genes in a population." },
+            { "term": "Gene flow", "meaning": "The movement of alleles from one population to another when individuals interbreed." },
+            { "term": "Reproductive isolation", "meaning": "When members of two populations can no longer interbreed to produce fertile offspring." },
+            { "term": "Speciation", "meaning": "The formation of a new species from an existing one." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Evolution is a change in allele frequencies in a population.",
-            "Mutation creates variation; selection and drift change how common it is.",
-            "Drift matters only in small populations, where chance has a large effect."
-          ]
+          "type": "quick-check",
+          "q": "A horse and a donkey can mate, but their offspring, mules, are sterile. What does this show?",
+          "options": [
+            "Horses and donkeys are separate species",
+            "Horses and donkeys are one species",
+            "Mules are a third species"
+          ],
+          "answer": 0,
+          "right": "Right. A species interbreeds to give fertile offspring; mules can't breed.",
+          "wrong": "Not quite. Look at the word fertile in the definition of a species."
         }
       ]
     },
     {
-      "heading": "Isolation and the formation of new species",
+      "heading": "How gene pools change",
+      "stop": { "emoji": "🔀", "word": "Frequencies on the move" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Isolation reduces gene flow between populations. Without gene flow, each population accumulates different alleles."
+          "text": "This stop covers what drives a gene pool to change. **Evolution** is a change in the allele frequencies of a population, and three things cause it."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🎲", "lead": "Mutation", "text": "makes new alleles at random. It is the first source of all genetic variation." },
+            { "emoji": "🏆", "lead": "Natural selection:", "text": "predation, disease and competition mean that individuals with advantageous phenotypes survive and reproduce more, so their alleles rise in frequency." },
+            { "emoji": "🪙", "lead": "Genetic drift:", "text": "chance changes in allele frequency, with a large effect in small populations." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **theory of evolution** says that new species form from pre-existing species over time, as their gene pools change from generation to generation. Over millions of years, repeated splits produce a great diversity of species."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The new environment caused the mutations", "right": "Mutations are random. The environment only selects among them" },
+            { "wrong": "One individual evolved", "right": "A **population** evolves, as its allele frequencies change" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "One mark scheme refuses any answer that says selection pressures caused the mutations. Keep the two apart: mutation first, then selection."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which change is evolution?",
+          "options": [
+            "The frequency of an allele in a population falls from 0.6 to 0.2",
+            "A lizard's skin darkens in the sun",
+            "A tree grows more leaves in a wet year"
+          ],
+          "answer": 0,
+          "right": "Right. Evolution is a change in allele frequency in a population.",
+          "wrong": "Not quite. Which option involves alleles, not one organism's response?"
+        }
+      ]
+    },
+    {
+      "heading": "How one species becomes two",
+      "stop": { "emoji": "🪓", "word": "Isolate, diverge, split" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the steps every speciation follows. What isolates the populations differs, but what happens next is always the same."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The steps of speciation: two populations are isolated, gene flow stops, each gets different mutations and faces different selection pressures, allele frequencies diverge, and finally they can't interbreed to produce fertile offspring.",
+            "stops": [
+              { "emoji": "🚧", "label": "Isolation", "word": "Two populations kept apart" },
+              { "emoji": "🚫", "label": "No gene flow", "word": "Alleles can't pass between them" },
+              { "emoji": "🎲", "label": "Different changes", "word": "Own mutations, own selection, drift" },
+              { "emoji": "📊", "label": "Gene pools diverge", "word": "Different allele frequencies" },
+              { "emoji": "🐣", "label": "New species", "word": "No fertile offspring together" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🚧", "lead": "Isolation reduces gene flow.", "text": "Without interbreeding, a new allele in one population can't spread to the other." },
+            { "emoji": "🎲", "lead": "Different mutations", "text": "arise in each population, at random." },
+            { "emoji": "🌦️", "lead": "Different selection pressures", "text": "favour different alleles if the two environments differ. Drift adds chance changes too." },
+            { "emoji": "🐣", "lead": "Reproductive isolation:", "text": "once the gene pools are different enough, the two can't produce fertile offspring even if they meet again." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Two isolated populations live in identical environments. Why can their gene pools still diverge?",
+          "options": [
+            "Different random mutations and drift happen in each",
+            "Identical environments cause identical mutations",
+            "Isolation itself makes new alleles"
+          ],
+          "answer": 0,
+          "right": "Right. Mutation and drift are random, so two populations change differently.",
+          "wrong": "Not quite. Which causes of change don't depend on the environment?"
+        }
+      ]
+    },
+    {
+      "heading": "Allopatric speciation",
+      "stop": { "emoji": "🏔️", "word": "Split by a barrier" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers speciation in different places. In **allopatric speciation**, a **geographical barrier** splits a population. It is the commonest kind."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Isolation.",
-              "text": "Two populations of one species are separated, so they no longer interbreed."
-            },
-            {
-              "lead": "Different selection.",
-              "text": "Different mutations arise in each population, and different selection pressures act on them."
-            },
-            {
-              "lead": "Divergence.",
-              "text": "Allele frequencies and phenotypes in the two gene pools become more and more different."
-            },
-            {
-              "lead": "Reproductive isolation.",
-              "text": "The populations can no longer interbreed to produce fertile offspring. They are now separate species."
-            }
+            { "lead": "Barrier", "text": "A glacier advances across a valley and splits a population of beetles in two." },
+            { "lead": "No gene flow", "text": "The two groups can't meet, so they can't interbreed." },
+            { "lead": "Different conditions", "text": "One side is colder and wetter. Different alleles are selected on each side, and different mutations arise.", "why": "Different selection pressures are a marking point on their own." },
+            { "lead": "Reproductive isolation", "text": "Thousands of generations later the glacier melts. The beetles meet again but can no longer produce fertile offspring: two species." }
           ]
         },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
-            {
-              "term": "Species",
-              "meaning": "A group of similar organisms that can interbreed to produce fertile offspring."
-            },
-            {
-              "term": "Gene flow",
-              "meaning": "The movement of alleles between populations when individuals interbreed."
-            },
-            {
-              "term": "Reproductive isolation",
-              "meaning": "The inability of members of different populations to interbreed and produce fertile offspring."
-            }
+            { "emoji": "🌊", "lead": "Other barriers:", "text": "a rising sea, a new mountain range, a desert spreading between two forests." },
+            { "emoji": "🏝️", "lead": "Islands:", "text": "a few individuals reaching a new island start a population cut off from the mainland." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Isolation reduces or stops gene flow.",
-            "Isolated gene pools diverge by mutation, selection and drift.",
-            "A new species arises when members can no longer produce fertile offspring together."
-          ]
+          "type": "quick-check",
+          "q": "Farmland spreads between two woods, and woodland mice never cross it. Which type of speciation could follow?",
+          "options": ["Allopatric", "Sympatric", "Neither: the mice are still one species"],
+          "answer": 0,
+          "right": "Right. A geographical barrier separates the populations.",
+          "wrong": "Not quite. Are the two populations in the same place or different places?"
         }
       ]
     },
     {
-      "heading": "Allopatric and sympatric speciation",
+      "heading": "Sympatric speciation",
+      "stop": { "emoji": "🌳", "word": "Same place, apart" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The two types of speciation differ in how the populations are first separated."
+          "text": "This stop covers speciation in one place. In **sympatric speciation** the populations share an area, but something other than geography stops them interbreeding. These are **reproductive isolating mechanisms**."
         },
         {
-          "type": "table",
-          "columns": [
-            "Feature",
-            "Allopatric speciation",
-            "Sympatric speciation"
-          ],
-          "rows": [
-            [
-              "Separation",
-              "Geographical: a barrier such as a mountain range, river or sea.",
-              "No physical barrier. The populations live in the same area."
-            ],
-            [
-              "Isolating mechanism",
-              "Geographical isolation",
-              "Ecological or behavioural isolation, or reproductive mechanisms"
-            ],
-            [
-              "Result",
-              "Populations differ because each experiences a different environment.",
-              "Populations differ because they use different niches or do not mate with each other."
-            ]
-          ]
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Allopatric example: a population is split when a river changes course. Each side has a different environment and gradually evolves differently.",
-            "Ecological isolation: two groups use different food or habitats in the same area and rarely meet to breed.",
-            "Behavioural isolation: groups have different courtship behaviour, calls or timing of breeding, so individuals do not recognise each other as mates.",
-            "Reproductive mechanisms in sympatric speciation include a change in chromosome number, so that offspring are infertile with the parent population."
+            { "emoji": "🍎", "lead": "Ecological:", "text": "groups use different habitats or food in the same area. Some fruit flies lay eggs on apples, others on hawthorn, and they mate on their own kind of tree." },
+            { "emoji": "💃", "lead": "Behavioural:", "text": "different courtship displays, calls or scents, so individuals don't recognise each other as mates." },
+            { "emoji": "📅", "lead": "Seasonal:", "text": "groups breed or flower at different times of year." },
+            { "emoji": "🐌", "lead": "Mechanical:", "text": "body parts don't fit. Snails whose shells coil opposite ways can't line up to mate." },
+            { "emoji": "🧪", "lead": "Hybrid sterility:", "text": "a hybrid is formed but is sterile." }
           ]
         },
+        { "type": "subheading", "text": "Polyploidy in plants" },
         {
           "type": "paragraph",
-          "text": "Sort each statement into the right group."
+          "text": "A mistake in meiosis can give a plant two full sets of chromosomes in each gamete. If two such gametes fuse, the new plant is **tetraploid**, with four sets. It can be a new species in a single generation."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A parent species has 2n = 14 chromosomes. The tetraploid has 4n = 28.",
+            "The tetraploid's gametes have 28 ÷ 2 = 14 chromosomes. The parent's gametes have 14 ÷ 2 = 7.",
+            "A cross gives offspring with 14 + 7 = 21 chromosomes: three sets.",
+            "Three sets can't pair up evenly in meiosis, so the offspring are sterile. The tetraploid is reproductively isolated."
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "A sorting activity: put statements about speciation under allopatric or sympatric speciation.",
-            "prompt": "Sort each description under the type of speciation it describes",
-            "groups": [
-              "Allopatric speciation",
-              "Sympatric speciation"
-            ],
+            "alt": "Sort six situations into allopatric and sympatric speciation.",
+            "prompt": "Which kind of speciation could each lead to?",
+            "groups": ["Allopatric", "Sympatric"],
             "items": [
-              {
-                "text": "A mountain range splits one population into two",
-                "group": 0
-              },
-              {
-                "text": "Two groups in the same lake eat different foods and rarely breed together",
-                "group": 1
-              },
-              {
-                "text": "A flood isolates a few animals on an island",
-                "group": 0
-              },
-              {
-                "text": "Two groups in one forest have different courtship songs",
-                "group": 1
-              },
-              {
-                "text": "The sea rises and separates two plant populations",
-                "group": 0
-              },
-              {
-                "text": "Plants flower at different times in the same field, so they do not cross-pollinate",
-                "group": 1
-              }
+              { "text": "A glacier divides a valley's beetles", "group": 0 },
+              { "text": "A desert spreads between two forests", "group": 0 },
+              { "text": "A few lizards drift to a far island on a log", "group": 0 },
+              { "text": "Flies in one orchard mate only on their own fruit tree", "group": 1 },
+              { "text": "A plant doubles its chromosome number", "group": 1 },
+              { "text": "Snails in one wood coil opposite ways", "group": 1 }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Allopatric speciation needs a geographical barrier.",
-            "Sympatric speciation happens in the same area through ecological, behavioural or reproductive separation.",
-            "In both, gene pools diverge until the populations cannot produce fertile offspring."
-          ]
+          "type": "quick-check",
+          "q": "Two groups of newts share a pond. Males of one group wave their tails in courtship; males of the other don't. Females respond only to their own group's display. Which mechanism is this?",
+          "options": ["Behavioural isolation", "Geographical isolation", "Mechanical isolation"],
+          "answer": 0,
+          "right": "Right. Courtship behaviour keeps them apart, though they live in one place.",
+          "wrong": "Not quite. They share a pond, so it isn't geography. What differs between them?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain how a new species can arise when a population is split by a river that changes course.",
-      "a": "The two groups are geographically isolated, so there is no gene flow between them. Different mutations arise and different selection pressures act in each environment, so allele frequencies change in different ways. Eventually the two groups cannot interbreed to produce fertile offspring, so they are separate species.",
-      "marks": 4
+      "q": "Define the term species.",
+      "a": "A group of similar organisms that can interbreed to produce fertile offspring.",
+      "marks": 2,
+      "points": ["Group of **similar organisms**.", "Can interbreed to produce **fertile offspring**."]
     },
     {
-      "q": "State the difference between allopatric and sympatric speciation.",
-      "a": "Allopatric speciation involves geographical separation by a barrier. Sympatric speciation happens in the same area, through ecological or behavioural separation.",
-      "marks": 2
+      "q": "Explain why isolation is needed for two populations to become separate species.",
+      "a": "Isolation stops gene flow between the populations. Without it, alleles that arise or are selected in one population would spread to the other, so their gene pools couldn't diverge.",
+      "marks": 2,
+      "points": ["Isolation stops **gene flow**.", "So the **gene pools** can diverge instead of mixing."]
     },
     {
-      "q": "Explain why genetic drift can contribute to speciation in a small isolated population.",
-      "a": "In a small population, chance changes allele frequency by a large amount. Because the population is isolated, the changes are not diluted by gene flow, so its gene pool diverges from the original population.",
-      "marks": 2
+      "q": "A plant species has 2n = 18. A tetraploid forms from it. Explain why the tetraploid can't produce fertile offspring with the parent species.",
+      "a": "The tetraploid's gametes have 18 chromosomes and the parent's have 9. Offspring have 27 chromosomes, three sets, which can't pair evenly in meiosis, so they are sterile.",
+      "marks": 3,
+      "points": ["Gametes of **18** and **9** chromosomes.", "Offspring have **27**, three sets.", "Chromosomes can't **pair in meiosis**, so offspring are sterile."]
+    },
+    {
+      "q": "A canal is cut through a forest, and the snails on each side can't cross it. Name the type of speciation that could follow, and the isolating mechanism.",
+      "a": "Allopatric speciation, by geographical isolation.",
+      "marks": 2,
+      "points": ["**Allopatric** speciation.", "**Geographical** isolation (a physical barrier)."]
+    },
+    {
+      "q": "Give two differences between allopatric and sympatric speciation.",
+      "a": "Allopatric populations are in different places; sympatric populations share an area. Allopatric populations are separated by a geographical barrier; sympatric populations by an ecological, behavioural or other reproductive mechanism.",
+      "marks": 2,
+      "points": ["**Different places** versus the **same area**.", "**Geographical barrier** versus ecological, behavioural or other reproductive mechanism."]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.7.3a",
-        "AQA 3.7.3b",
-        "AQA 3.7.3c",
-        "AQA 3.7.3d",
-        "AQA 3.7.3e",
-        "AQA 3.7.3f",
-        "AQA 3.7.3g",
-        "AQA 3.7.3h"
-      ],
+      "spec_codes": ["AQA 3.7.3a", "AQA 3.7.3b", "AQA 3.7.3c", "AQA 3.7.3d", "AQA 3.7.3e", "AQA 3.7.3f", "AQA 3.7.3g", "AQA 3.7.3h"],
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Variation, selection and drift",
+          "stop": { "emoji": "📊", "word": "Three ways to select" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks why individuals vary so much, how three types of selection change a population, and why drift matters in small populations."
+            },
+            { "type": "subheading", "text": "Why phenotypes vary" },
+            {
+              "type": "rows",
               "items": [
-                "Be able to explain why individuals in a population show a wide range of phenotypes: genetic factors (mutation, meiosis, random fertilisation) and environmental factors.",
-                "Explain why genetic drift is important only in small populations.",
-                "Explain how natural selection and isolation can change the allele and phenotype frequency and lead to a new species.",
-                "Explain how evolutionary change over a long time has produced a great diversity of species."
+                { "emoji": "🎲", "lead": "Mutation:", "text": "the primary source of new alleles." },
+                { "emoji": "🔀", "lead": "Meiosis:", "text": "crossing over and independent assortment give each gamete a new mix of alleles." },
+                { "emoji": "💑", "lead": "Random fertilisation:", "text": "any gamete can fuse with any other, so every offspring is a new combination." },
+                { "emoji": "🌤️", "lead": "Environment:", "text": "diet, light, temperature and more change how genes are expressed, adding further spread." }
               ]
+            },
+            { "type": "subheading", "text": "Three types of selection" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🎯", "lead": "Stabilising:", "text": "favours the mean. The mean stays about the same and the range narrows." },
+                { "emoji": "➡️", "lead": "Directional:", "text": "favours one extreme. The mean shifts that way." },
+                { "emoji": "↔️", "lead": "Disruptive:", "text": "favours both extremes over the mean. Two peaks form, which can lead to sympatric speciation." }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Disruptive selection",
+                "alt": "Number of beetles against body length from 6 to 14 mm. Before, one peak of 30 beetles at 10 mm. After many generations, two peaks of 22 beetles at 8 mm and 12 mm, with only 4 beetles at 10 mm.",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": { "title": "body length in mm", "min": 6, "max": 14, "step": 1 },
+                  "y": { "title": "number of beetles", "min": 0, "max": 35, "step": 5 },
+                  "curve": true,
+                  "series": [
+                    { "name": "before", "points": [[6, 0], [7, 2], [8, 8], [9, 20], [10, 30], [11, 20], [12, 8], [13, 2], [14, 0]] },
+                    { "name": "after", "points": [[6, 1], [7, 10], [8, 22], [9, 10], [10, 4], [11, 10], [12, 22], [13, 10], [14, 1]] }
+                  ]
+                }
+              }
+            },
+            { "type": "subheading", "text": "Drift in small populations" },
+            {
+              "type": "paragraph",
+              "text": "In a small population each individual carries a large share of the alleles. If a few die by chance, or happen to breed more, allele frequencies jump. In a large population such chance events balance out, so selection has the bigger effect."
+            },
+            {
+              "type": "quick-check",
+              "q": "Medium-sized individuals of a species are eaten most, and the smallest and largest survive. Which type of selection is this?",
+              "options": ["Disruptive", "Stabilising", "Directional"],
+              "answer": 0,
+              "right": "Right. Both extremes are favoured over the mean.",
+              "wrong": "Not quite. How many extremes are favoured?"
             }
           ]
         }
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "e11d5b88-1fda-484c-8e0d-476d7217d593",
+        "source": "AQA jun 2021, Paper 2, Q10.1",
+        "question": "Lake Malawi in East Africa has more species of fish than any other lake in the world. Many of these species have evolved from a common ancestor. Lake Malawi is one of the largest lakes in the world and was formed several million years ago. Since then, the water level has fluctuated greatly. As a result, what is now a large lake was at one time many smaller, separate lakes.\n\n**Suggest and explain how this speciation may have occurred.**",
+        "marks": 4,
+        "think": [
+          "Where does the variation come from?",
+          "What did the many small lakes do to the fish populations?",
+          "What happened in each lake, and what is the end point?"
+        ],
+        "answer_points": [
+          "Variation came from **mutations**.",
+          "**Allopatric** speciation: the smaller lakes kept populations apart.",
+          "The lakes had **different selection pressures** (environmental conditions).",
+          "**No gene flow**: the gene pools stayed separate.",
+          "Different alleles were selected, so **allele frequencies changed**.",
+          "Eventually the populations could not breed to produce **fertile offspring**."
+        ],
+        "tip": "Any four points score. Sympatric speciation gets no credit here: the passage describes separate lakes."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 5.19"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Say how isolation reduces gene flow between populations: individuals cannot mate, so alleles are not exchanged.",
-                "Reduced gene flow lets the populations diverge, leading to allopatric or sympatric speciation."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["EDEX 5.19"],
+      "worked_example": {
+        "exemplar_id": "28bea20f-8b42-4625-9ce1-6fa9c0015ccf",
+        "source": "EDEXCEL jun 2017, Paper 1, Q10(b)(ii)",
+        "question": "Scientists have studied two populations of African elephants. Forest elephants live in the tropical forest of central and West Africa and feed on leaves and fruits of high-growing plants such as shrubs and trees. Savannah elephants live on the African savannah and feed on grass and leaves of low-growing shrubs.\n\nScientists have concluded that the forest elephant and the savannah elephant are different species.\n\n**Explain how two species of African elephant could evolve from a common ancestor.**",
+        "marks": 3,
+        "think": [
+          "The two live in different places: what does that do to breeding?",
+          "What does that do to the movement of alleles?",
+          "What acts differently on each population, and what is this kind of speciation called?"
+        ],
+        "answer_points": [
+          "The two populations are **geographically isolated** from each other.",
+          "So there is **reduced gene flow** between them.",
+          "**Different selection pressures** lead to natural selection in each.",
+          "This leads to **allopatric speciation**."
+        ],
+        "tip": "Any three points score. A description of a geographical feature separating them counts for isolation."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 17.3.1",
-        "CAIE 17.3.3"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Outline the theory of evolution as the formation of new species from pre-existing species over time, as a result of changes to gene pools.",
-                "Genetic isolation by geographical separation is allopatric speciation.",
-                "Genetic isolation by ecological and behavioural separation is sympatric speciation."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["CAIE 17.3.1", "CAIE 17.3.3"],
+      "worked_example": {
+        "exemplar_id": "1439984d-b7b0-4245-8e22-804f20781fbc",
+        "source": "CAMBRIDGE jun 2025, Paper 43, Q4(a)",
+        "question": "The Grand Canyon is located in Arizona, USA. It is estimated to have formed over five million years ago as the Colorado River began to create a deep channel (canyon) in the surrounding rocks.\n\nBefore the canyon formed, an ancestral species of antelope squirrel lived in the area. It is estimated that around 3.6 million years ago, an ancestral species diverged into the two species that are present today.\n\nHarris's antelope squirrel, Ammospermophilus harrisii, has its habitat range extending from the south rim of the canyon. The white-tailed antelope squirrel, Ammospermophilus leucurus, has its habitat range extending from the north rim of the canyon.\n\n**Suggest and explain how A. harrisii and A. leucurus evolved from an ancestral species.**",
+        "marks": 4,
+        "think": [
+          "What separated the ancestral squirrels?",
+          "What could no longer pass between the two groups?",
+          "What changed in each group, and what was the result?"
+        ],
+        "answer_points": [
+          "**Geographical isolation**: the river and canyon walls were a barrier.",
+          "**No gene flow** between the isolated populations.",
+          "**Different selection pressures** and different random mutations in each population.",
+          "Different alleles selected, so **different gene pools**.",
+          "Leading to **reproductive isolation**: they can't interbreed to give fertile offspring.",
+          "This is **allopatric speciation**."
+        ],
+        "tip": "Any four points score. Name the barrier from the passage rather than just saying they were separated."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 6.1.2g"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Isolating mechanisms in the evolution of new species include geographical mechanisms (allopatric speciation) and reproductive mechanisms (sympatric speciation).",
-                "Reproductive mechanisms stop interbreeding without a physical barrier, for example by different breeding seasons or incompatible courtship."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["OCR 6.1.2g"],
+      "worked_example": {
+        "exemplar_id": "1f528e9c-747b-4dc1-8537-07e4bffdaebe",
+        "source": "OCR jun 2018, Paper 2, Q20(c)(ii)",
+        "question": "Madagascar is a large island off the coast of Africa that once formed part of the mainland. The fossa is the top predator on Madagascar. It shares many physical similarities with cats but it is not a member of the cat family, Felidae. It is related to the mongoose, a much smaller mammal that lives on the African mainland.\n\nWhen the island of Madagascar became separated from the African continent, there were no members of the cat family on the island.\n\n**Outline how a fossa could have evolved from a much smaller, mongoose-like ancestor.**",
+        "marks": 4,
+        "think": [
+          "What kind of speciation does an island splitting off give?",
+          "Where did the variation come from, and what was different on the island?",
+          "Which individuals did better, and what did they pass on?"
+        ],
+        "answer_points": [
+          "**Allopatric** speciation.",
+          "**Different selection pressures** or environmental conditions from the mainland.",
+          "Random **mutation** gave variation.",
+          "Individuals with the new feature **survived and reproduced**.",
+          "Beneficial **alleles** were passed on.",
+          "This was **directional selection**, towards larger size."
+        ],
+        "tip": "Any four points score. \"Best adapted\" or \"fittest\" alone earns nothing: say they survived and reproduced."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "f73f1881-8b36-4c8a-a32f-f66200c6ed0e",
       "3d2c7773-9f94-4e4c-90bf-8c0d1682ebea",
@@ -305,8 +436,11 @@
       "8b4b6223-b70f-4457-9114-6410030febea",
       "d89b8125-9fd0-4173-8c0e-c0968e41e7ae"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "e11d5b88-1fda-484c-8e0d-476d7217d593",
+      "28bea20f-8b42-4625-9ce1-6fa9c0015ccf",
+      "1439984d-b7b0-4245-8e22-804f20781fbc",
+      "1f528e9c-747b-4dc1-8537-07e4bffdaebe"
+    ]
   }
 }

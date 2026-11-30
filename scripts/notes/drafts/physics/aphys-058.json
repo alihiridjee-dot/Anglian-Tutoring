@@ -3,95 +3,178 @@
   "concept_id": "aphys-058",
   "subject": "physics",
   "title": "Required practicals: thermal physics",
-  "key_idea": "Specific latent heat is found from the electrical energy supplied and the mass that changed phase. Boyle's law is tested with a fixed mass of gas at constant temperature: pressure is inversely proportional to volume.",
+  "key_idea": "Specific latent heat is the energy supplied divided by the mass that changes phase. Boyle's law says that for a fixed mass of gas at constant temperature, pressure is inversely proportional to volume, so pV stays constant.",
   "sections": [
     {
-      "heading": "Specific latent heat of a phase change",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This practical finds the energy needed to change 1 kg of a substance from one phase to another, using an electric heater."
+          "text": "This note covers two practicals. In the first you measure how much energy it takes to boil or melt 1 kg of a substance. In the second you squeeze a trapped gas and see how its pressure follows its volume."
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Phase change", "meaning": "Melting, boiling, condensing or freezing. The temperature stays constant while it happens." },
+            { "term": "Specific latent heat", "meaning": "The energy needed to change the phase of 1 kg of a substance with no change in temperature (J kg⁻¹)." },
+            { "term": "Fixed mass of gas", "meaning": "No gas gets in or out, so the number of molecules stays the same." },
+            { "term": "Boyle's law", "meaning": "For a fixed mass of gas at constant temperature, pressure is inversely proportional to volume." }
+          ]
         },
         {
-          "type": "subheading",
-          "text": "Method"
+          "type": "quick-check",
+          "q": "Water is boiling at 100 °C. Energy keeps going in. What happens to its temperature?",
+          "options": ["It stays at 100 °C", "It rises steadily", "It falls"],
+          "answer": 0,
+          "right": "Right. The energy goes into the phase change, not into raising the temperature.",
+          "wrong": "Not quite. Look again at what happens during a phase change."
+        }
+      ]
+    },
+    {
+      "heading": "Latent heat with a heater",
+      "stop": { "emoji": "⚡", "word": "Heat and weigh" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop finds the specific latent heat of vaporisation of water from the electrical energy a heater supplies and the mass of water that boils away."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Set up",
-              "text": "Put an immersion heater in a well-insulated container of the substance on a balance, for example water just at its boiling point. For melting, put the heater in ice in a funnel above a beaker."
-            },
-            {
-              "lead": "Start",
-              "text": "Switch on the heater, and read the potential difference V and current I. Start a stopwatch."
-            },
-            {
-              "lead": "Measure",
-              "text": "After a set time t, find the mass of substance that changed phase: the mass lost as steam, or the mass of melted ice collected."
-            },
-            {
-              "lead": "Control",
-              "text": "For melting, repeat with the heater off for the same time to find the mass of ice melted by the room, and subtract it. For boiling, use the gradient of a graph instead."
-            },
-            {
-              "lead": "Repeat",
-              "text": "Repeat for different times or powers, and average the values of L."
-            }
+            { "lead": "Set up", "text": "Put an immersion heater in water in an insulated beaker on a balance. Connect a voltmeter across the heater and an ammeter in series with it." },
+            { "lead": "Wait", "text": "Switch on and wait until the water is **boiling steadily** before you start timing.", "why": "Until then, energy also goes into warming the water, and the mass lost is not all from boiling." },
+            { "lead": "Record", "text": "Start a stopwatch. Read V, I and the balance reading at regular intervals." },
+            { "lead": "Calculate", "text": "Electrical energy = VIt. Divide it by the mass that boiled away." }
           ]
         },
         {
           "type": "equation",
           "label": "Specific latent heat",
-          "formula": "L = VIt / Δm",
+          "formula": "L = VIt ÷ Δm",
           "arrows": [
-            {
-              "point": "L",
-              "label": "Specific latent heat (J kg⁻¹)"
-            },
-            {
-              "point": "V",
-              "label": "Heater potential difference (V)"
-            },
-            {
-              "point": "I",
-              "label": "Heater current (A)"
-            },
-            {
-              "point": "Δm",
-              "label": "Mass that changed phase (kg)"
-            }
+            { "point": "L", "label": "Specific latent heat (J kg⁻¹)" },
+            { "point": "V", "label": "Heater p.d. (V)" },
+            { "point": "I", "label": "Heater current (A)" },
+            { "point": "Δm", "label": "Mass boiled away (kg)" }
           ],
-          "where": ["t is the time (s)"]
+          "where": ["t is the heating time in seconds."]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "A graph of electrical energy VIt against mass changed Δm is a straight line. Its **gradient** is L.",
-            "Energy lost to the surroundings makes the measured L too large when boiling, so insulate the container.",
-            "Take care with hot water, steam and the heater: keep mains leads away from water and never switch the heater on in air."
+            "A heater runs at **24 V** and **3.5 A** for 5.0 minutes. The balance reading falls by 11.0 g. Find L.",
+            "Time in seconds: t = 5.0 × 60 = 300 s",
+            "Energy: VIt = 24 × 3.5 × 300 = 25 200 J",
+            "Mass in kg: Δm = 0.0110 kg",
+            "L = 25 200 ÷ 0.0110 = 2.29 × 10⁶ J kg⁻¹"
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Find L from the electrical energy supplied and the mass that changed phase.",
-            "Use a control run, or a gradient, to remove the effect of energy losses."
+            { "emoji": "📈", "lead": "Better, use a graph:", "text": "plot the mass lost against time. The gradient is the rate of mass loss, and L = VI ÷ gradient." },
+            { "emoji": "🌬️", "lead": "Energy losses:", "text": "some of the heater's energy goes to the surroundings, not into boiling. Less water boils, so the calculated L comes out **larger** than the true value." },
+            { "emoji": "🧊", "lead": "For melting ice,", "text": "put the heater in crushed ice in a funnel and weigh the water that drips out. Run a second funnel with the heater off for the same time, and subtract the mass the room melted." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the mass of water a heater boils away in a set time.",
+            "question": "A heater of power {P} W is in water that is already boiling. Calculate the mass of water it boils away in {t} s. Assume no energy is lost. Specific latent heat of vaporisation of water = 2.26 × 10⁶ J kg⁻¹.",
+            "variables": [
+              { "id": "P", "min": 100, "max": 400, "step": 10 },
+              { "id": "t", "min": 120, "max": 600, "step": 30 }
+            ],
+            "answer": { "formula": "1000 * P * t / 2.26e6", "unit": "g", "decimals": 2, "tolerance_percent": 1 },
+            "working": ["Energy = Pt = {P} × {t} J", "Δm = energy ÷ L", "Δm = {answer} g"]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Putting the time in minutes", "right": "VIt needs t in seconds" },
+            { "wrong": "Dividing by the mass in grams", "right": "Change it to kg first" },
+            { "wrong": "\"Energy is lost\" as the whole answer", "right": "Say where it goes and what it does to L" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes want the effect as well as the cause: energy transferred to the surroundings makes the **calculated L larger** than the true value."
+        },
+        {
+          "type": "quick-check",
+          "q": "A student forgets to insulate the beaker. How does this affect the value of L found?",
+          "options": ["It comes out too large", "It comes out too small", "It is not affected"],
+          "answer": 0,
+          "right": "Right. Energy escapes, so less water boils for the energy counted.",
+          "wrong": "Not quite. Does more or less water boil away for the same VIt?"
         }
       ]
     },
     {
-      "heading": "Pressure and volume of a gas at fixed temperature",
+      "heading": "Latent heat by mixing",
+      "stop": { "emoji": "♨️", "word": "Steam into water" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This practical shows that the pressure of a fixed mass of gas is inversely proportional to its volume when the temperature is constant."
+          "text": "A second way to find L is to bubble steam into cold water. The energy the steam gives out is gained by the water."
         },
         {
-          "type": "subheading",
-          "text": "Method"
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The steam's energy in three stages: steam condenses at 100 °C, the condensed water cools to the final temperature, and the cold water in the cup warms up by the same total energy.",
+            "stops": [
+              { "emoji": "♨️", "label": "Steam condenses", "word": "Gives out LΔm" },
+              { "emoji": "💧", "label": "Condensed water cools", "word": "To final temperature" },
+              { "emoji": "🥤", "label": "Cup water warms", "word": "Gains mcΔθ" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⚖️", "lead": "Δm", "text": "is the gain in mass of the cup: the steam that condensed." },
+            { "emoji": "🔥", "lead": "Boil first:", "text": "let steam run for a few minutes before the cup goes in, so the tubing is hot and steam does not condense on the way." },
+            { "emoji": "🧥", "lead": "Losses:", "text": "energy escapes from the tubing and the cup. Lag and shorten the tubing, and use an insulated cup." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Steam goes into **0.200 kg** of water at 15.0 °C until it reaches 21.0 °C. The cup gains 2.0 g. Take c = 4180 J kg⁻¹ K⁻¹.",
+            "Gained by the cup water: 0.200 × 4180 × 6.0 = 5016 J",
+            "Given out by the condensed water cooling from 100 °C: 0.0020 × 4180 × 79 = 660.44 J",
+            "So the condensing steam gave out 5016 − 660.44 = 4355.56 J",
+            "L = 4355.56 J ÷ 0.0020 kg = 2.18 × 10⁶ J kg⁻¹"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why must the condensed water's cooling be counted?",
+          "options": [
+            "It also gives energy to the cup water",
+            "It takes energy from the cup water",
+            "It changes the mass of the cup"
+          ],
+          "answer": 0,
+          "right": "Right. It cools from 100 °C to the final temperature, giving energy to the water.",
+          "wrong": "Not quite. The condensed water starts at 100 °C. Where does it end up?"
+        }
+      ]
+    },
+    {
+      "heading": "Pressure and volume of a gas",
+      "stop": { "emoji": "🫧", "word": "Squeeze the air" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop tests Boyle's law: trap some air, change its pressure, and measure its volume each time."
         },
         {
           "type": "diagram",
@@ -101,7 +184,7 @@
             "prompt": "Put the steps of the practical in the correct order.",
             "steps": [
               "Trap a fixed mass of air in a sealed tube above oil, connected to a pressure gauge and a pump.",
-              "Read the initial pressure and the length of the air column.",
+              "Read the starting pressure and the length of the air column.",
               "Use the pump to change the pressure slowly.",
               "Wait for the temperature to settle, then read the new pressure and length.",
               "Repeat for a range of pressures, then plot the results."
@@ -109,89 +192,143 @@
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The tube has a uniform cross-section, so the volume V is proportional to the length of the air column.",
-            "Change the pressure slowly and wait each time, so the temperature of the air stays the same as the room.",
-            "Plot a graph of p against 1 / V. A straight line through the origin shows that p ∝ 1 / V, so pV is constant.",
-            "Check by calculating pV for each reading; the values should agree within the uncertainty."
+            { "emoji": "📏", "lead": "Volume from length:", "text": "the tube has a uniform cross-section, so V is proportional to the length of the air column." },
+            { "emoji": "🐢", "lead": "Change it slowly:", "text": "compressing a gas warms it. Waiting lets it return to room temperature." },
+            { "emoji": "👁️", "lead": "Read at eye level", "text": "at the bottom of the oil's curved surface, to avoid parallax error." },
+            { "emoji": "🥽", "lead": "Safety:", "text": "stay below the gauge's maximum pressure and wear eye protection in case the tube fails." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "Pressure against one over volume for a fixed mass of gas at constant temperature. A straight line through the origin.",
-            "x": {
-              "label": "1 / volume",
-              "min": 0,
-              "max": 10,
-              "ticks": [0, 5, 10],
-              "unit": "m⁻³ (shape only)"
-            },
-            "y": {
-              "label": "Pressure"
-            },
-            "series": [
-              {
-                "name": "Constant temperature",
-                "points": [
-                  [0, 0],
-                  [10, 0.9]
-                ]
-              }
-            ]
+            "kind": "figure",
+            "title": "Pressure against 1/V",
+            "alt": "Pressure against one over volume for trapped air at constant temperature. Volumes of 50, 40, 25 and 20 cm³ give pressures of 0.8, 1.0, 1.6 and 2.0 × 10⁵ Pa. The points lie on a straight line through the origin.",
+            "brief": {
+              "kind": "scatter",
+              "x": { "title": "1/V in 10⁻² cm⁻³", "min": 0, "max": 6, "step": 1 },
+              "y": { "title": "pressure in 10⁵ Pa", "min": 0, "max": 2.5, "step": 0.5 },
+              "series": [{ "name": "results", "points": [[2, 0.8], [2.5, 1.0], [4, 1.6], [5, 2.0]] }],
+              "lines": [{ "from": [0, 0], "to": [6, 2.4] }]
+            }
           }
         },
         {
-          "type": "list",
-          "items": [
-            "Compression warms a gas, which is why the pressure must be changed slowly.",
-            "Do not go beyond the maximum pressure of the gauge or the tube. Wear eye protection, in case the tube fails."
+          "type": "paragraph",
+          "text": "A straight line through the origin shows p ∝ 1/V. Check it with pV for each reading: here every pair gives 40 × 10⁵ Pa cm³."
+        },
+        {
+          "type": "equation",
+          "label": "Boyle's law",
+          "formula": "p₁V₁ = p₂V₂",
+          "arrows": [
+            { "point": "p₁", "label": "Pressure before (Pa)" },
+            { "point": "V₂", "label": "Volume after (m³ or cm³)" }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "At constant temperature, p ∝ 1 / V, so a graph of p against 1 / V is a straight line through the origin.",
-            "Change the pressure slowly so the temperature stays constant."
+            "An air column is **30.0 cm** long at 1.0 × 10⁵ Pa. It is slowly squeezed to 24.0 cm. Find the new pressure.",
+            "The tube is uniform, so use lengths in place of volumes.",
+            "p₂ = p₁ × L₁ ÷ L₂ = 1.0 × 10⁵ × 30.0 ÷ 24.0",
+            "p₂ = 1.25 × 10⁵ Pa"
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Use Boyle's law to find the new pressure of a trapped air column.",
+            "question": "An air column in a uniform tube is {L1} cm long at {p} × 10⁵ Pa. It is slowly compressed at constant temperature to {L2} cm. Calculate the new pressure, in units of 10⁵ Pa.",
+            "variables": [
+              { "id": "p", "min": 1.0, "max": 2.0, "step": 0.1 },
+              { "id": "L1", "min": 20, "max": 40, "step": 1 },
+              { "id": "L2", "min": 10, "max": 19, "step": 1 }
+            ],
+            "answer": { "formula": "p * L1 / L2", "unit": "× 10⁵ Pa", "decimals": 2, "tolerance_percent": 1 },
+            "working": ["p₁L₁ = p₂L₂", "p₂ = {p} × {L1} ÷ {L2}", "p₂ = {answer} × 10⁵ Pa"]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Plotting p against V and expecting a straight line", "right": "p against V is a curve; plot p against 1/V" },
+            { "wrong": "Reading straight after pumping", "right": "Wait for the temperature to settle first" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The volume of a fixed mass of gas is halved at constant temperature. What happens to its pressure?",
+          "options": ["It doubles", "It halves", "It stays the same"],
+          "answer": 0,
+          "right": "Right. pV is constant, so halving V doubles p.",
+          "wrong": "Not quite. Keep pV the same."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "In an electrical experiment to find the specific latent heat of vaporisation of water, 0.015 kg of water is boiled away in 600 s by a 50 W heater. Calculate the specific latent heat. Assume no energy losses.",
-      "a": "Energy = Pt = 50 × 600 = 30 000 J. L = 30 000 / 0.015 = 2.0 × 10⁶ J kg⁻¹.",
-      "marks": 3
+      "q": "A 60 W heater runs for 8.0 minutes in crushed ice. After subtracting the control, 0.085 kg of ice has melted. Calculate the specific latent heat of fusion of ice.",
+      "a": "Energy = 60 × 480 = 28 800 J. L = 28 800 ÷ 0.085 = 3.4 × 10⁵ J kg⁻¹.",
+      "marks": 3,
+      "points": ["Energy = Pt with t = 480 s: 28 800 J", "L = energy ÷ mass", "= **3.4 × 10⁵ J kg⁻¹**"]
     },
     {
-      "q": "Describe how to show that the pressure and volume of a fixed mass of gas are inversely proportional at constant temperature.",
-      "a": "Trap a fixed mass of gas, change its pressure, and record the pressure and volume each time, waiting for the temperature to settle. Plot p against 1/V and obtain a straight line through the origin, or show that pV is constant.",
-      "marks": 3
+      "q": "In the heater method, explain why timing starts only once the water is boiling steadily.",
+      "a": "Before it boils, energy also goes into raising the water's temperature, so not all the energy supplied goes into the phase change.",
+      "marks": 2,
+      "points": ["Before boiling, energy also **raises the temperature**", "So VIt would not all go into **changing the phase**"]
     },
     {
-      "q": "Explain why the pressure in the gas experiment should be changed slowly.",
-      "a": "Compressing a gas does work on it and warms it. Changing the pressure slowly gives time for the gas to return to room temperature.",
-      "marks": 2
+      "q": "A fixed mass of gas has volume 45 cm³ at 1.2 × 10⁵ Pa. At the same temperature its volume becomes 30 cm³. Calculate its new pressure.",
+      "a": "p₂ = 1.2 × 10⁵ × 45 ÷ 30 = 1.8 × 10⁵ Pa.",
+      "marks": 2,
+      "points": ["Uses p₁V₁ = p₂V₂", "= **1.8 × 10⁵ Pa**"]
+    },
+    {
+      "q": "Describe how a graph of the results shows that pressure is inversely proportional to volume.",
+      "a": "Plot p against 1/V. A straight line through the origin shows p ∝ 1/V.",
+      "marks": 2,
+      "points": ["Plot **p against 1/V**", "**Straight line through the origin**"]
+    },
+    {
+      "q": "Explain why the pressure of the trapped air is changed slowly.",
+      "a": "Compressing a gas does work on it and warms it. Changing the pressure slowly lets it return to room temperature, so the temperature stays constant.",
+      "marks": 2,
+      "points": ["Compression **warms** the gas", "Slow change keeps the **temperature constant**"]
     }
   ],
   "boards": {
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 9.146", "EDEX 9.151"]
+      "spec_codes": ["EDEX 9.146", "EDEX 9.151"],
+      "worked_example": {
+        "exemplar_id": "dde1971d-8c95-4e4c-84e6-cafd8d8b2af6",
+        "source": "EDEXCEL jun 2023, Paper 3, Q3(b)(ii)",
+        "question": "A student determined the specific latent heat of vaporisation of water. An electric heater was placed in water in a beaker on a balance.\n\nThe heater was switched on for 6.0 minutes and the change in mass of water in the beaker was 7.5 g.\n\nV = 12 V\nI = 4.2 A\n\n**Calculate the specific latent heat of vaporisation of water, L.**",
+        "marks": 3,
+        "think": [
+          "Find the energy supplied with W = VIt, with t in seconds.",
+          "Change the mass to kg.",
+          "Divide the energy by the mass."
+        ],
+        "answer_points": [
+          "W = VIt = 12 × 4.2 × 360 = 18 144 J",
+          "ΔE = mL, so L = 18 144 ÷ 0.0075",
+          "L = **2.4 × 10⁶ J kg⁻¹**"
+        ],
+        "tip": "The first two marks are for using W = VIt and ΔE = mL, so show both steps, not just the final value."
+      }
     }
   },
   "meta": {
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11",
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
-    "spec_point_ids": [
-      "b109a2ec-0d61-4877-abea-90bb6b4d2a20",
-      "12f4e4cd-e88d-4f27-bdf2-d64901689980"
-    ],
-    "exemplar_ids": []
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "spec_point_ids": ["b109a2ec-0d61-4877-abea-90bb6b4d2a20", "12f4e4cd-e88d-4f27-bdf2-d64901689980"],
+    "exemplar_ids": ["dde1971d-8c95-4e4c-84e6-cafd8d8b2af6"]
   }
 }
