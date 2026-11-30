@@ -3,42 +3,33 @@
   "concept_id": "phys-009",
   "subject": "physics",
   "title": "Energy resources",
-  "key_idea": "Energy resources are **renewable** if they are replenished as they are used, and **non-renewable** if they are finite. They are used for transport, electricity generation and heating. Each has different reliability and environmental effects, and their use changes over time.",
+  "key_idea": "An energy resource is **renewable** if it is replenished as we use it, and **non-renewable** if it will run out. We use resources for transport, electricity and heating. Each one differs in how reliable it is and in the harm it does.",
   "sections": [
     {
-      "heading": "The main energy resources",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers the energy resources available on Earth and the difference between renewable and non-renewable."
+          "text": "Everything that moves, lights up or warms up needs energy from somewhere. An **energy resource** is a store of energy we can use. This note covers the main resources, how we use them, and the good and bad points of each."
+        },
+        {
+          "type": "analogy",
+          "text": "Picture a jar of sweets and an apple tree. Once you eat the sweets, the jar is empty for good. The tree grows new apples every year, so you can keep picking.",
+          "map": [
+            { "emoji": "🍬", "lead": "The jar of sweets", "text": "is a **non-renewable** resource, like coal. It runs out." },
+            { "emoji": "🍎", "lead": "The apple tree", "text": "is a **renewable** resource, like wind. It is replaced as you use it." }
+          ]
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Renewable resource",
-              "meaning": "One that is being, or can be, replenished as it is used."
-            },
-            {
-              "term": "Non-renewable resource",
-              "meaning": "One that is finite: it cannot be replaced as fast as it is used."
-            },
-            {
-              "term": "Fossil fuels",
-              "meaning": "Coal, oil and gas."
-            },
-            {
-              "term": "Bio-fuel",
-              "meaning": "Fuel made from plant or animal material."
-            },
-            {
-              "term": "Geothermal",
-              "meaning": "Energy from hot rocks underground."
-            },
-            {
-              "term": "Reliable",
-              "meaning": "A resource whose supply is predictable, so it can generate when needed."
-            }
+            { "term": "Renewable", "meaning": "Being, or able to be, replenished (replaced) as it is used." },
+            { "term": "Non-renewable", "meaning": "Finite: it will run out, because it is not replaced as fast as we use it." },
+            { "term": "Fossil fuels", "meaning": "Coal, oil and natural gas, formed from plants and animals over millions of years." },
+            { "term": "Nuclear fuel", "meaning": "Uranium or plutonium, used in a nuclear reactor. It is used up, so it is non-renewable." },
+            { "term": "Bio-fuel", "meaning": "A fuel made from plants or animal waste, such as wood or ethanol from sugar cane." },
+            { "term": "Geothermal", "meaning": "Energy from hot rocks under the ground." }
           ]
         },
         {
@@ -49,232 +40,355 @@
             "prompt": "Renewable or non-renewable?",
             "groups": ["Renewable", "Non-renewable"],
             "items": [
-              {
-                "text": "Wind",
-                "group": 0
-              },
-              {
-                "text": "Tides",
-                "group": 0
-              },
-              {
-                "text": "Water waves",
-                "group": 0
-              },
-              {
-                "text": "The Sun (solar)",
-                "group": 0
-              },
-              {
-                "text": "Hydroelectricity",
-                "group": 0
-              },
-              {
-                "text": "Geothermal",
-                "group": 0
-              },
-              {
-                "text": "Bio-fuel",
-                "group": 0
-              },
-              {
-                "text": "Coal",
-                "group": 1
-              },
-              {
-                "text": "Oil",
-                "group": 1
-              },
-              {
-                "text": "Natural gas",
-                "group": 1
-              },
-              {
-                "text": "Nuclear fuel (uranium)",
-                "group": 1
-              }
+              { "text": "Wind", "group": 0 },
+              { "text": "Tides", "group": 0 },
+              { "text": "Water waves", "group": 0 },
+              { "text": "The Sun", "group": 0 },
+              { "text": "Hydroelectricity", "group": 0 },
+              { "text": "Geothermal", "group": 0 },
+              { "text": "Bio-fuel", "group": 0 },
+              { "text": "Coal", "group": 1 },
+              { "text": "Oil", "group": 1 },
+              { "text": "Natural gas", "group": 1 },
+              { "text": "Nuclear fuel", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these is a fossil fuel?",
+          "options": ["Natural gas", "Uranium", "Sugar cane ethanol"],
+          "answer": 0,
+          "right": "Right. Coal, oil and natural gas are the fossil fuels.",
+          "wrong": "Not quite. Fossil fuels formed from living things millions of years ago."
+        }
+      ]
+    },
+    {
+      "heading": "How we use energy resources",
+      "stop": { "emoji": "⚙️", "word": "Turbine and generator" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the three big uses of energy resources, and how most of them make electricity."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🚗", "lead": "Transport:", "text": "petrol and diesel from oil, bio-fuels, or electricity stored in a battery." },
+            { "emoji": "🔌", "lead": "Electricity:", "text": "every resource in this note can generate it." },
+            { "emoji": "🔥", "lead": "Heating:", "text": "burning gas, oil or wood in a home, electric heaters, or solar heating panels on a roof." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Most power stations work the same way. Something makes a **turbine** spin. The turbine turns a **generator**, which makes electricity."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How a fuel-burning or nuclear power station works: the fuel heats water in a boiler, the water becomes steam, the steam turns a turbine, the turbine drives a generator, and the electricity goes to the grid.",
+            "stops": [
+              { "emoji": "🔥", "label": "Fuel", "word": "Heats water" },
+              { "emoji": "♨️", "label": "Boiler", "word": "Makes steam" },
+              { "emoji": "🌀", "label": "Turbine", "word": "Spun by steam" },
+              { "emoji": "🧲", "label": "Generator", "word": "Turned by turbine" },
+              { "emoji": "🔌", "label": "Grid", "word": "Electricity out" }
             ]
           }
         },
         {
           "type": "subheading",
-          "text": "What the resources are used for"
+          "text": "What turns the turbine"
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "**Transport:** petrol and diesel from oil, bio-fuels, and electricity for electric vehicles.",
-            "**Electricity generation:** fossil fuels, nuclear fuel, wind, hydroelectricity, tides, water waves, the Sun and others.",
-            "**Heating:** gas and other fuels burned directly, and electricity."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Renewable resources are replenished as they are used.",
-            "Non-renewable resources are finite: fossil fuels and nuclear fuel.",
-            "The uses are transport, electricity generation and heating."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Reliability and environmental impact",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Resources differ in how reliably they supply energy and in the harm they cause."
-        },
-        {
-          "type": "subheading",
-          "text": "Reliability"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Wind turbines do not turn when the wind is too weak or too strong.",
-            "Solar cells depend on sunlight, and fixed cells are not always pointed at the Sun.",
-            "Solar cells need a large area to generate much electricity, and the UK has limited daylight.",
-            "Fossil fuel and nuclear power stations burn or use stored fuel, so they can generate when needed, apart from maintenance. Their fuel is finite."
+            { "emoji": "🏭", "lead": "Fossil fuels and bio-fuels", "text": "are burned. The heat boils water in a boiler to make steam." },
+            { "emoji": "☢️", "lead": "Nuclear fuel", "text": "heats water by nuclear reactions. Nothing is burned." },
+            { "emoji": "🌋", "lead": "Geothermal:", "text": "hot rocks heat water into steam." },
+            { "emoji": "💨", "lead": "Wind", "text": "pushes the blades of a turbine round." },
+            { "emoji": "🏞️", "lead": "Hydroelectric dam:", "text": "water held high behind a dam flows down through turbines." },
+            { "emoji": "🌊", "lead": "Tides:", "text": "a barrage traps water at high tide, then lets it out through turbines." },
+            { "emoji": "〰️", "lead": "Waves", "text": "move up and down and drive a small turbine and generator." }
           ]
         },
         {
           "type": "subheading",
-          "text": "Environmental impact"
+          "text": "Using the Sun with no turbine"
         },
         {
-          "type": "table",
-          "columns": ["Resource", "Environmental impact"],
-          "rows": [
-            [
-              "Fossil fuels",
-              "Carbon dioxide increases global warming (the greenhouse effect). Sulfur dioxide and nitrogen oxides cause acid rain. Particulates can harm living organisms."
-            ],
-            [
-              "Nuclear fuel",
-              "No carbon dioxide produced. Radioactive waste is produced, stays dangerous for a long time and needs safe storage. There is a risk of accidents."
-            ],
-            ["Wind", "Visual pollution, noise pollution and danger to birds."],
-            ["Hydroelectricity", "Land is flooded behind the dam, causing loss of habitat."]
-          ]
-        },
-        {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Wind and solar are less reliable than fossil fuel and nuclear power stations.",
-            "Burning fossil fuels releases carbon dioxide, which increases global warming.",
-            "Nuclear power produces no carbon dioxide but does produce radioactive waste."
+            { "emoji": "☀️", "lead": "Solar cells", "text": "turn **light** straight into electricity." },
+            { "emoji": "🚿", "lead": "Solar heating panels", "text": "absorb **infrared** from the Sun and heat water. They make no electricity." }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "The energy stores"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Fuel: the **chemical store** (or nuclear store) heats water, filling its **thermal store**.",
+            "Steam, wind or falling water does work on the turbine, filling its **kinetic store**.",
+            "The turbine turns the generator, which transfers energy **electrically** to the grid.",
+            "Water behind a dam starts in a **gravitational potential store**.",
+            "Some energy is always wasted, mostly by heating the surroundings."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these makes electricity with no turbine at all?",
+          "options": ["Solar cells", "A wind farm", "A geothermal power station"],
+          "answer": 0,
+          "right": "Yes. Solar cells turn light straight into electricity.",
+          "wrong": "Not quite. Look for the one with no moving parts."
         }
       ]
     },
     {
-      "heading": "Patterns and trends in use",
+      "heading": "Reliable or not",
+      "stop": { "emoji": "🌦️", "word": "Weather and demand" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The mix of energy resources changes over time. Renewables now provide a growing fraction of electricity in many countries."
+          "text": "This stop covers why some resources can supply electricity whenever it is needed and others cannot. A **reliable** resource gives a supply you can predict and control."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🏭", "lead": "Fossil fuels and nuclear:", "text": "the fuel is stored, so the station runs whenever needed, apart from repairs." },
+            { "emoji": "🏞️", "lead": "Hydroelectric:", "text": "the water waits behind the dam, so it can start up in minutes." },
+            { "emoji": "🌋", "lead": "Geothermal:", "text": "the rocks are always hot, day and night." },
+            { "emoji": "🌊", "lead": "Tides:", "text": "come in and out at times you can predict, though the output still rises and falls." },
+            { "emoji": "💨", "lead": "Wind:", "text": "turbines stop if the wind is too weak, and are shut down if it is too strong." },
+            { "emoji": "☀️", "lead": "Solar:", "text": "nothing at night, and less on cloudy days and in winter." },
+            { "emoji": "〰️", "lead": "Waves:", "text": "depend on the weather, and calm seas give little." }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Scale and place"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Fossil fuel, nuclear and big hydroelectric stations supply electricity on a **large scale**.",
+            "Hydroelectric dams and tidal barrages need a **suitable site**: a valley or an estuary.",
+            "Geothermal only works where hot rocks are near the surface, such as volcanic areas.",
+            "Solar cells and wind turbines need a lot of space for a large output, but one small set can supply a single home."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Renewable means reliable", "right": "Wind and solar are renewable but not reliable" },
+            { "wrong": "Wind turbines work best in any strong wind", "right": "In very strong wind they are shut down to stop damage" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which resource is hardest to predict from one hour to the next?",
+          "options": ["Wind", "Nuclear fuel", "Coal"],
+          "answer": 0,
+          "right": "Right. The wind can drop or rise at any time.",
+          "wrong": "Not quite. Which one depends on the weather?"
+        }
+      ]
+    },
+    {
+      "heading": "Effects on the environment",
+      "stop": { "emoji": "🌍", "word": "Costs to the planet" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the harm each resource can do. Every resource has some effect, even renewable ones."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🏭", "lead": "Fossil fuels:", "text": "release **carbon dioxide**, which adds to **global warming**. Sulfur dioxide causes **acid rain**. Soot particles harm breathing." },
+            { "emoji": "☢️", "lead": "Nuclear:", "text": "no carbon dioxide, but **radioactive waste** stays dangerous for thousands of years and must be stored safely. An accident could spread radioactive material." },
+            { "emoji": "🌳", "lead": "Bio-fuels:", "text": "burning them releases carbon dioxide, and growing the crops can mean cutting down forests and losing habitats." },
+            { "emoji": "💨", "lead": "Wind:", "text": "noise, spoiled views, and danger to birds." },
+            { "emoji": "🏞️", "lead": "Hydroelectric:", "text": "a valley is flooded, so homes and habitats are lost." },
+            { "emoji": "🌊", "lead": "Tides and waves:", "text": "barrages change estuary habitats for birds and fish, and wave machines can harm sea life." },
+            { "emoji": "☀️", "lead": "Solar farms:", "text": "cover large areas of land that could be used for farming." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "People worry about nuclear power because of past accidents and the waste. It is still used because it gives a large, steady supply with no carbon dioxide."
+        },
+        {
+          "type": "tip",
+          "text": "Name the gas and its effect, such as carbon dioxide and global warming. One mark scheme gives no mark for just \"no greenhouse gases\", and one ignores a bare \"less pollution\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which gas from burning coal causes acid rain?",
+          "options": ["Sulfur dioxide", "Oxygen", "Water vapour"],
+          "answer": 0,
+          "right": "Yes. Sulfur dioxide dissolves in rain and makes it acidic.",
+          "wrong": "Not quite. Think of the gas with sulfur in its name."
+        }
+      ]
+    },
+    {
+      "heading": "Changes over time",
+      "stop": { "emoji": "📈", "word": "Trends and reasons" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how the mix of resources changes over the years, and why. The chart shows the UK's electricity."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "UK electricity from coal and renewables (government figures)",
-            "alt": "A bar chart of the share of the UK's electricity generated from coal and from renewable resources, from UK government figures (the Digest of UK Energy Statistics), rounded to whole per cents. In 2012 coal gave 39% and renewables 11%. In 2016 coal gave 9% and renewables 25%. In 2020 coal gave 2% and renewables 43%.",
+            "title": "UK electricity from coal and renewables",
+            "alt": "A bar chart of the share of the UK's electricity generated from coal and from renewable resources, from UK government figures rounded to whole per cents. In 2012 coal gave 39% and renewables 11%. In 2016 coal gave 9% and renewables 25%. In 2020 coal gave 2% and renewables 43%.",
             "brief": {
               "kind": "bar-chart",
-              "x": {
-                "title": "year",
-                "categories": ["2012", "2016", "2020"]
-              },
-              "y": {
-                "title": "share of UK electricity in %",
-                "min": 0,
-                "max": 70,
-                "step": 10
-              },
+              "x": { "title": "year", "categories": ["2012", "2016", "2020"] },
+              "y": { "title": "share of UK electricity in %", "min": 0, "max": 70, "step": 10 },
               "series": [
-                {
-                  "name": "coal",
-                  "values": [39, 9, 2]
-                },
-                {
-                  "name": "renewables",
-                  "values": [11, 25, 43]
-                }
+                { "name": "coal", "values": [39, 9, 2] },
+                { "name": "renewables", "values": [11, 25, 43] }
               ]
             }
           }
         },
         {
+          "type": "rows",
+          "items": [
+            { "emoji": "📉", "lead": "Coal fell", "text": "from 39% to 2% in eight years." },
+            { "emoji": "📈", "lead": "Renewables rose", "text": "from 11% to 43%." }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Why the mix is changing"
+        },
+        {
           "type": "list",
           "items": [
-            "Fossil fuels may run out, become costly or be in short supply.",
-            "Burning fossil fuels increases global warming and acid rain, so use of non-renewables is reduced.",
-            "Governments encourage solar panels with grants, and the technology is now cheaper and more efficient.",
-            "People install solar panels to reduce energy bills or sell electricity back to the National Grid."
+            "Fossil fuels will **run out**, and may become scarce or costly.",
+            "Burning them adds **carbon dioxide**, so governments set targets to cut it.",
+            "Wind turbines and solar cells have become **cheaper** and more efficient.",
+            "Governments give **grants** to fit solar panels, and people can sell spare electricity to the grid.",
+            "Nuclear stations are planned to give a steady supply with no carbon dioxide."
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Some governments close coal-fired power stations and plan nuclear ones. Nuclear power helps meet demand with less carbon dioxide."
-        },
-        {
-          "type": "key-points",
+          "type": "list",
           "items": [
-            "Use of renewables is increasing and use of non-renewables is decreasing in many countries.",
-            "Reasons include cost, grants, finite fossil fuels and environmental damage.",
-            "Give a named effect, such as global warming, not just 'pollution'."
+            "World demand for energy keeps **rising** as the population grows and countries develop.",
+            "So fossil fuels are still widely used, because they are reliable and power stations already exist."
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Use the chart. In which year did renewables first give a bigger share than coal?",
+          "options": ["2016", "2012", "2020"],
+          "answer": 0,
+          "right": "Right. In 2016 renewables gave 25% and coal only 9%.",
+          "wrong": "Not quite. Compare the two bars in each year."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe the difference between renewable and non-renewable energy resources.",
-      "a": "A renewable resource is replenished as it is used. A non-renewable resource is finite.",
-      "marks": 2
+      "q": "A hydroelectric dam can start generating within minutes when demand rises. A wave machine cannot be relied on in the same way. Explain why.",
+      "a": "The water is stored behind the dam and can be let out when it is needed. Waves depend on the weather, so the sea may be calm.",
+      "marks": 2,
+      "points": ["Water is **stored** behind the dam, ready to release when needed.", "Waves depend on the **weather** (the sea may be calm)."]
     },
     {
-      "q": "Suggest two reasons why wind power could not meet the UK demand for electricity on one day.",
-      "a": "Wind is unreliable, or it was not windy. Wind turbines do not turn when the wind is too strong or too weak, or there are not enough turbines.",
-      "marks": 2
+      "q": "On one winter evening the UK used 40 GW of electrical power. Wind turbines supplied 9 GW of it. Calculate the percentage supplied by wind.",
+      "a": "9 ÷ 40 × 100 = 22.5%",
+      "marks": 2,
+      "points": ["9 ÷ 40 × 100", "**22.5%**"]
     },
     {
-      "q": "State one harmful waste product from burning oil and one from nuclear fuel.",
-      "a": "Burning oil: carbon dioxide. Nuclear fuel: radioactive substances (nuclear waste).",
-      "marks": 2
+      "q": "Name one energy resource burned in homes for heating, and one way to heat water using the Sun.",
+      "a": "Natural gas (or oil, or wood). A solar heating panel on the roof.",
+      "marks": 2,
+      "points": ["Natural **gas** (or oil, or wood).", "A **solar heating panel**."]
+    },
+    {
+      "q": "Use the chart in this note. Describe how the share of UK electricity from renewables changed from 2012 to 2020. Use numbers from the chart.",
+      "a": "It rose at every date shown, from 11% in 2012 to 43% in 2020.",
+      "marks": 2,
+      "points": ["It **increased** each time.", "From **11%** to **43%**."]
+    },
+    {
+      "q": "Some cars run on a bio-fuel made from crops. Give one advantage and one disadvantage of this compared with petrol.",
+      "a": "Advantage: it is renewable, because new crops can be grown. Disadvantage: land is needed to grow the crops, so forests or habitats may be lost.",
+      "marks": 2,
+      "points": ["Advantage: **renewable** (new crops are grown).", "Disadvantage: needs **land**, so forests or habitats may be lost."]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.1.3", "AQA T 6.1.3"],
       "worked_example": {
-        "exemplar_id": "cd20cf5d-feec-44c3-8e28-504edd6ac784",
-        "source": "AQA jun 2022, Paper 1 (H), Q01.2",
-        "question": "On one day the demand for electricity in the UK was 34 000 MW.\n\nSuggest two reasons why wind power was not able to meet this demand.",
-        "marks": 2,
-        "answer_points": [
-          "Wind is unreliable (it was not windy on that day)",
-          "Wind turbines do not turn when the wind is too strong or too weak",
-          "There are not enough wind turbines in the UK"
+        "exemplar_id": "a041e607-2487-444b-b775-6368250f57f3",
+        "source": "AQA jun 2018, Paper 1 (H), Q08.1",
+        "question": "Nuclear power stations generate electricity through nuclear fission. Electricity can also be generated by burning shale gas. Shale gas is natural gas trapped in rocks. Shale gas can be extracted by a process called fracking.\n\nThere is some evidence that fracking causes minor earthquakes. Burning shale gas adds carbon dioxide to the atmosphere.\n\n**Describe the advantages of nuclear power compared with the use of shale gas to generate electricity.**",
+        "marks": 3,
+        "think": [
+          "Look at the harm the question says shale gas causes.",
+          "Nuclear power avoids each one. Then add what you know about nuclear fuel."
         ],
-        "tip": "Any two of these points score the 2 marks."
+        "answer_points": [
+          "Nuclear power emits no **carbon dioxide** when generating electricity.",
+          "So it does not add to **global warming**.",
+          "It does not cause earthquakes.",
+          "It releases more energy per kilogram of fuel."
+        ],
+        "tip": "Any three points score. Name carbon dioxide: \"no greenhouse gases\" on its own is not enough."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "What science can and can't fix",
+          "stop": { "emoji": "🏛️", "word": "Beyond the science" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Science can find the problems an energy resource causes. It cannot always solve them, because the choice also depends on other things."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🗳️", "lead": "Political:", "text": "governments must agree, and may change their minds." },
+                { "emoji": "👥", "lead": "Social:", "text": "people may not want a wind farm or power station near their homes." },
+                { "emoji": "⚖️", "lead": "Ethical:", "text": "is it fair to leave nuclear waste for future generations?" },
+                { "emoji": "💷", "lead": "Economic:", "text": "building enough renewable generators costs a huge amount and takes many years." }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Gas compared with coal"
+            },
             {
               "type": "list",
               "items": [
-                "Burning **bio-fuels** such as wood causes air pollution. Using wood as a fuel can lead to deforestation and destruction of habitats. Bio-fuels are described as carbon neutral.",
-                "Soot and particulates from burning fossil fuels cause **global dimming** and breathing problems.",
-                "For the same energy generated, a gas-fired power station releases less carbon dioxide than a coal-fired one, and no sulfur dioxide or particulates.",
-                "Science can identify the environmental problems an energy resource causes. It cannot always solve them, because of **political, social, ethical or economic** considerations.",
-                "For example, generating all electricity from renewables will take many years. So many generators are needed that it is very expensive."
+                "For the same energy, a gas-fired station releases **less carbon dioxide** than a coal-fired one.",
+                "It releases very little sulfur dioxide, so less acid rain, and almost no soot."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A town votes against a new wind farm because people dislike the view. What kind of reason is this?",
+              "options": ["A social reason", "A scientific reason", "A reason about reliability"],
+              "answer": 0,
+              "right": "Right. It is about what people want, not about the science.",
+              "wrong": "Not quite. Who is making the choice, and why?"
             }
           ]
         }
@@ -283,191 +397,123 @@
     "edexcel": {
       "spec_codes": ["EDEX 3.13", "EDEX 3.14", "EDEX 6.36P"],
       "worked_example": {
-        "exemplar_id": "bb32c6d5-6984-4c96-9168-3bfb3b035ca7",
-        "source": "EDEXCEL nov 2020, Paper 1 (F), Q7(c)",
-        "question": "Both using nuclear fuel and burning oil produce harmful waste products.\n\nState one harmful waste product from each process.",
+        "exemplar_id": "f4b3d117-f841-4a34-baec-14c3b0cc59e1",
+        "source": "EDEXCEL jun 2018, Paper 1 (H), Q7(b)",
+        "question": "**Explain why renewable sources provide an increasing fraction of the electricity supply for many countries.**",
         "marks": 2,
-        "answer_points": [
-          "Using nuclear fuel: radioactive substances (nuclear waste)",
-          "Burning oil: carbon dioxide (or greenhouse gases, a named pollutant, or toxic gases)"
+        "think": [
+          "Say what is changing: more renewables, fewer non-renewables.",
+          "Then give one reason, linked with \"because\"."
         ],
-        "tip": "One mark for each process."
+        "answer_points": [
+          "Countries are using more renewables and fewer non-renewables (fossil fuels).",
+          "Because fossil fuels are running out, or because burning them releases carbon dioxide, which adds to global warming."
+        ],
+        "tip": "One mark is for the change and one for a reason. A reason why renewables are good or why fossil fuels are bad both score."
       }
     },
     "ocr": {
       "spec_codes": ["OCR P8.2a", "OCR P8.2b"],
       "worked_example": {
-        "exemplar_id": "c5104231-d1d3-4459-bdec-43567165c2f8",
-        "source": "OCR jun 2018, Paper 4, Q16(b)(i)",
-        "question": "Scientists are researching the World's energy use for the future.\nThe future demand for fossil fuels is expected to increase.\n\nGive two reasons why scientists are worried about this increase in demand.",
+        "exemplar_id": "9e083544-2ca5-4f98-b8f6-2fe0101d8e99",
+        "source": "OCR nov 2021, Paper 4, Q17(b)(i)",
+        "question": "A solar cell changes light into electricity. Solar panels contain solar cells.\n\nMore people use solar panels to generate electricity compared to twenty years ago.\n\n**Suggest two reasons why.**",
         "marks": 2,
-        "answer_points": [
-          "Fossil fuel may run out / is non-renewable / may be in short supply / may become very costly",
-          "A named damage to the environment, for example greenhouse gases, global warming, carbon dioxide, climate change or acid rain"
+        "think": [
+          "Think about cost: what has changed for the person buying them?",
+          "Then think about the environment or fossil fuels."
         ],
-        "tip": "One mark for the supply problem and one for a named environmental damage."
+        "answer_points": [
+          "They are cheaper and more efficient than twenty years ago, or grants help pay for them.",
+          "They cut energy bills, or spare electricity can be sold to the grid.",
+          "They reduce the use of fossil fuels, so less carbon dioxide and global warming."
+        ],
+        "tip": "Any two different reasons score. Saying people are \"greener\" now scores nothing: say what the panels do."
       }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 1.7.3.1",
-        "CAIE 1.7.3.2",
-        "CAIE 1.7.3.4S"
-      ],
+      "spec_codes": ["CAIE 1.7.3.1", "CAIE 1.7.3.2", "CAIE 1.7.3.4S"],
       "worked_example": {
-        "exemplar_id": "71a16360-3be5-4856-839c-de0829a464ca",
-        "source": "CAMBRIDGE nov 2023, Paper 42, Q8(c)(i)",
-        "question": "Describe how thermal energy from nuclear reactions is used to generate electricity in a power station.",
+        "exemplar_id": "703b54db-b595-4d74-9c72-2085cb34a1f1",
+        "source": "CAMBRIDGE nov 2023, Paper 41, Q5(a)",
+        "question": "Many methods of generating electrical power involve the use of water.\n\n**Describe one method of generating electrical power from energy stored in water.**",
         "marks": 3,
-        "answer_points": [
-          "The thermal energy is used to heat water and make steam.",
-          "The steam is at high pressure and drives a turbine.",
-          "The turbine is connected to a generator and drives it, so a coil moves in a magnetic field."
+        "think": [
+          "Pick one method and name it: a hydroelectric dam is the easiest.",
+          "Follow the energy: where it is stored, then the turbine, then the generator."
         ],
-        "tip": "Any three points score. Say what the steam does as well as how it is made."
+        "answer_points": [
+          "Hydroelectric: water held behind a dam has a gravitational potential store.",
+          "The water is released and flows down, so its kinetic store increases.",
+          "The moving water turns a **turbine**.",
+          "The turbine drives a **generator**."
+        ],
+        "tip": "Any three points score. Name your method, then say what the water turns and what that turns."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The Sun behind it all (Supplement)",
+          "stop": { "emoji": "🌞", "word": "Most comes from Sun" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Describe how each resource gives useful energy or electricity. Name the boiler, turbine and generator where they are used."
+              "text": "(Supplement) Radiation from the Sun is the main source of energy for nearly all our resources. Only three are not."
             },
             {
-              "type": "table",
-              "columns": [
-                "Resource",
-                "How it gives useful energy or electricity"
-              ],
-              "rows": [
-                [
-                  "Fossil fuels and biofuels",
-                  "The fuel is burned. Its chemical store heats water in a boiler to make steam. The steam turns a turbine, which turns a generator."
-                ],
-                [
-                  "Nuclear fuel",
-                  "Nuclear reactions heat water to make steam. The steam turns a turbine, which turns a generator."
-                ],
-                [
-                  "Geothermal",
-                  "Hot rocks heat water to make steam. The steam turns a turbine, which turns a generator."
-                ],
-                [
-                  "Wind",
-                  "Moving air turns the blades of a turbine, which turns a generator."
-                ],
-                [
-                  "Waves",
-                  "Moving waves drive a turbine connected to a generator."
-                ],
-                [
-                  "Tides",
-                  "Water flows in and out as the tide rises and falls, and turns a turbine connected to a generator."
-                ],
-                [
-                  "Hydroelectric dam",
-                  "Water stored behind a dam has gravitational potential energy. It flows down and turns a turbine, which turns a generator."
-                ],
-                [
-                  "Solar cells",
-                  "Light from the Sun is transferred directly to electrical energy. No turbine is used."
-                ],
-                [
-                  "Solar panels",
-                  "Infrared and other electromagnetic waves from the Sun heat water in the panel. No turbine is used."
-                ]
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "(Supplement) Radiation from the Sun is the main source of energy for all these resources except geothermal, nuclear and tidal."
-            },
-            {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Compare resources by renewability, availability, reliability, scale and environmental impact.",
-                "Availability and scale: hydroelectric and tidal schemes need a suitable site. Fossil fuel, nuclear and hydroelectric stations can supply electricity on a large scale. Solar cells can supply a single home."
+                { "emoji": "🪨", "lead": "Fossil fuels:", "text": "made from plants that grew using sunlight long ago." },
+                { "emoji": "🌾", "lead": "Bio-fuels:", "text": "plants grow using sunlight." },
+                { "emoji": "💨", "lead": "Wind and waves:", "text": "the Sun heats air unevenly, making wind; wind makes waves." },
+                { "emoji": "🌧️", "lead": "Hydroelectric:", "text": "the Sun evaporates water, which falls as rain and fills the reservoir." }
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🌋", "lead": "Geothermal:", "text": "heat from inside the Earth." },
+                { "emoji": "☢️", "lead": "Nuclear:", "text": "energy stored in uranium nuclei." },
+                { "emoji": "🌙", "lead": "Tides:", "text": "caused mainly by the Moon's gravity." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Where did the energy stored in coal first come from?",
+              "options": ["The Sun", "Hot rocks inside the Earth", "The Moon"],
+              "answer": 0,
+              "right": "Yes. Coal formed from plants, and plants grow using sunlight.",
+              "wrong": "Not quite. What was coal before it was rock?"
             }
           ]
         }
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": [
-        "IGCSE 4.18P",
-        "IGCSE 4.19P"
-      ],
+      "spec_codes": ["IGCSE 4.18P", "IGCSE 4.19P"],
       "worked_example": {
-        "exemplar_id": "0293a40f-81d6-4749-95ea-80990c98f026",
-        "source": "EDEXCEL jan 2022, Paper 2 (P), Q7(b)",
-        "question": "Describe the energy transfers that are involved in generating electricity in a hydroelectric power station.",
-        "marks": 3,
-        "answer_points": [
-          "The gravitational potential store of the water decreases.",
-          "The water does mechanical work on the turbine, so the kinetic store of the turbine increases.",
-          "The turbine does mechanical work on the generator, so the kinetic store of the generator increases.",
-          "Energy is transferred electrically to the grid."
+        "exemplar_id": "f4722134-7e5c-4a7d-a29c-ab1367c6af0c",
+        "source": "EDEXCEL nov 2020, Paper 2 (P), Q4(a)",
+        "question": "**Discuss the advantages and disadvantages of using solar power rather than fossil fuels to generate electricity.**",
+        "marks": 4,
+        "think": [
+          "Give at least one advantage and one disadvantage.",
+          "Advantages: what does burning fossil fuels do that solar does not?",
+          "Disadvantages: when and where does solar not work well?"
         ],
-        "tip": "Any three points score. Name the store each time and say how the energy is transferred."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Describe how each resource generates electricity and the energy transfers involved."
-            },
-            {
-              "type": "table",
-              "columns": [
-                "Resource",
-                "How it generates electricity"
-              ],
-              "rows": [
-                [
-                  "Fossil fuels",
-                  "The chemical store of the fuel is transferred by heating to the thermal store of water, which becomes steam. The steam turns a turbine, which turns a generator."
-                ],
-                [
-                  "Nuclear power",
-                  "The nuclear store of the fuel is transferred by heating to water, which becomes steam. The steam turns a turbine, which turns a generator."
-                ],
-                [
-                  "Geothermal",
-                  "Hot rocks transfer energy by heating to water, which becomes steam. The steam turns a turbine, which turns a generator."
-                ],
-                [
-                  "Wind",
-                  "The kinetic store of moving air turns a turbine, which turns a generator."
-                ],
-                [
-                  "Water",
-                  "Water in a dam, or the tides and waves, transfers its gravitational or kinetic energy to a turbine, which turns a generator."
-                ],
-                [
-                  "Solar cells",
-                  "Light is transferred by radiation to the cells, which transfer energy electrically. No turbine is used."
-                ],
-                [
-                  "Solar heating",
-                  "Radiation from the Sun heats water in a panel. No turbine is used."
-                ]
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Advantage: no **carbon dioxide** emissions, so no added global warming or acid rain.",
+          "Advantage: it is renewable, and has no moving parts to maintain.",
+          "Disadvantage: it does not work at night and needs a sunny climate.",
+          "Disadvantage: it needs a lot of space, and cannot be turned up when demand rises."
+        ],
+        "tip": "Any four points score. Name carbon dioxide: \"greenhouse gases\" without a name is ignored."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08",
-    "checked_at": "2026-11-09",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "a8e6bb33-445e-477e-8e46-2fa0b75aeeee",
       "0b389449-9047-4c4b-a6e7-6927800f4b38",
@@ -482,11 +528,11 @@
       "136a23ab-f7bb-4892-84e6-12046c71347b"
     ],
     "exemplar_ids": [
-      "cd20cf5d-feec-44c3-8e28-504edd6ac784",
-      "bb32c6d5-6984-4c96-9168-3bfb3b035ca7",
-      "c5104231-d1d3-4459-bdec-43567165c2f8",
-      "71a16360-3be5-4856-839c-de0829a464ca",
-      "0293a40f-81d6-4749-95ea-80990c98f026"
+      "a041e607-2487-444b-b775-6368250f57f3",
+      "f4b3d117-f841-4a34-baec-14c3b0cc59e1",
+      "9e083544-2ca5-4f98-b8f6-2fe0101d8e99",
+      "703b54db-b595-4d74-9c72-2085cb34a1f1",
+      "f4722134-7e5c-4a7d-a29c-ab1367c6af0c"
     ]
   }
 }

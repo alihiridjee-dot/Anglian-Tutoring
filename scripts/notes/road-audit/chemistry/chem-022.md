@@ -9,3 +9,11 @@
 - **Science to state carefully**: melting a polymer without cross-links overcomes forces between chains; the covalent bonds in the chains do not break. The note never says so, and one mark scheme refuses any answer that breaks covalent bonds.
 - **Road rules**: no stops, no quick checks, key-points blocks used, checks have no marking points, the Cambridge extra has no stop.
 - **Worked examples**: Cambridge has no usable question (both are multiple choice without their options), so no worked example there. Edexcel gets the calculation; AQA and OCR keep theirs with think lines.
+
+## Check
+
+- Audit lines all fixed: new checks, own examples, the Mr working and average Mr, how to spot a polymer diagram, ethene to poly(ethene) trail and monomer picture, intermolecular forces defined and "relatively strong" reconciled, melting keeps chains whole, stops and quick checks throughout.
+- Ethene figure regenerated with smiles-figure.ts: identical, SMILES "C=C" unchanged. Repeat unit –(CH₂–CH₂)ₙ– and its displayed formula are right.
+- Worked the sums: 2 × 12 + 4 × 1 = 28, 5000 × 28 = 140000; Edexcel 24 + 3 + 35.5 = 62.5, 2850 × 62.5 = 178125 → 178000.
+- Stop 3 tip said a scheme refuses any answer about covalent bonds breaking, but another AQA scheme credits overcoming covalent cross-links; now limited to the bonds in the chains of a polymer without cross-links.
+- Checked every check, quick check and sort against all pack questions: none restages one. "(Chemistry only)" on the Mr part matches the separate-science code; no board names shown. Signed.

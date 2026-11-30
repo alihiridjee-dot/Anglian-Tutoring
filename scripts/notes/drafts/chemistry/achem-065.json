@@ -556,15 +556,11 @@
         },
         {
           "type": "quick-check",
-          "q": "A few crystals of a manganese(II) salt are added to the mixture at the start. What happens to the slow start?",
-          "options": [
-            "It disappears: the reaction is fast from the beginning",
-            "It lasts longer",
-            "Nothing changes"
-          ],
+          "q": "Starting from Mn²⁺, which manganese ion is the intermediate in the catalysed route?",
+          "options": ["Mn³⁺", "MnO₄⁻", "Mn⁴⁺"],
           "answer": 0,
-          "right": "Right. The catalyst is there from the start, so there is no waiting for it to build up.",
-          "wrong": "Not quite. Why was the start slow in the first place?"
+          "right": "Right. MnO₄⁻ oxidises Mn²⁺ to Mn³⁺, and ethanedioate reduces Mn³⁺ back to Mn²⁺.",
+          "wrong": "Not quite. Look for the ion made in the first step and used up in the second."
         }
       ]
     }
@@ -580,13 +576,13 @@
       ]
     },
     {
-      "q": "Eᶿ for Cr³⁺ + e⁻ → Cr²⁺ is −0.41 V. Use this and the values for S₂O₈²⁻ (+2.01 V) and I₂ (+0.54 V) to decide whether Cr²⁺ could catalyse the S₂O₈²⁻/I⁻ reaction.",
-      "a": "S₂O₈²⁻ can oxidise Cr²⁺: 2.01 − (−0.41) = +2.42 V. But Cr³⁺ cannot oxidise I⁻: −0.41 − 0.54 = −0.95 V. Cr²⁺ is not regenerated, so it cannot catalyse.",
+      "q": "A metal ion X²⁺ has Eᶿ = +2.20 V for X³⁺ + e⁻ → X²⁺. Use this and the values for S₂O₈²⁻ (+2.01 V) and I₂ (+0.54 V) to decide whether X²⁺ could catalyse the S₂O₈²⁻/I⁻ reaction.",
+      "a": "S₂O₈²⁻ cannot oxidise X²⁺: 2.01 − 2.20 = −0.19 V. X³⁺ could oxidise I⁻ (2.20 − 0.54 = +1.66 V), but the X²⁺ formed can't be turned back into X³⁺. The ion is not regenerated, so it cannot catalyse.",
       "marks": 3,
       "points": [
-        "Step 1 feasible: 2.01 − (−0.41) = **+2.42 V**",
-        "Step 2 not feasible: −0.41 − 0.54 = **−0.95 V**",
-        "Cr²⁺ is **not regenerated**, so it is not a catalyst"
+        "Step with S₂O₈²⁻ not feasible: 2.01 − 2.20 = **−0.19 V**",
+        "Step with I⁻ feasible: 2.20 − 0.54 = **+1.66 V**",
+        "X²⁺ is **not regenerated**, so it is not a catalyst"
       ]
     },
     {
@@ -599,12 +595,12 @@
       ]
     },
     {
-      "q": "Describe the shape of a graph of [MnO₄⁻] against time for the reaction of MnO₄⁻ with C₂O₄²⁻, and explain the first part of the curve.",
-      "a": "The concentration falls slowly at first, then steeply, then levels off. At the start there is no Mn²⁺ catalyst and the reactant ions are both negative and repel.",
+      "q": "A little Mn²⁺ is added to a mixture of MnO₄⁻ and C₂O₄²⁻ at the start. Describe and explain how the graph of [MnO₄⁻] against time differs from the one with no Mn²⁺ added.",
+      "a": "There is no slow start: [MnO₄⁻] falls steeply from the beginning, then levels off, instead of an S-shape. The catalyst is present from the start, so the reaction need not wait for Mn²⁺ to build up.",
       "marks": 2,
       "points": [
-        "**Shallow, then steep**, then levelling off (an S-shape)",
-        "At first **no Mn²⁺** catalyst, and both reactants are **negative ions** that repel"
+        "**No slow start**: steepest at the beginning, not an S-shape",
+        "**Mn²⁺ catalyst** is present from the start, so no wait for it to form"
       ]
     },
     {
@@ -695,7 +691,7 @@
           "2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂",
           "Iron has **variable oxidation states**, or each step is between **oppositely charged ions**"
         ],
-        "tip": "Give the equations in order: the right pair in the wrong order earns only one of the two equation marks."
+        "tip": "Give the oxidation of Fe²⁺ first. Here the right pair in the wrong order earns only one of the two equation marks, though some schemes allow either order."
       }
     },
     "aqa_alevel": {
@@ -886,6 +882,8 @@
       "c46cff3d-11f4-47a3-bfcd-b7cd6a54676c",
       "d26f5c59-75d1-49ec-ae4a-1cea2cb0eb90",
       "26e7fda1-7029-4492-83be-7d7b0d307bc7"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

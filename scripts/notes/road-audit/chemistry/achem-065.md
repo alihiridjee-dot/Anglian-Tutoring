@@ -9,3 +9,13 @@
 - **Hard for a beginner**: "adsorb" is never contrasted with "absorb"; "phase" is not explained; no picture of the homogeneous cycle.
 - **Checks**: no marking points; two checks (V₂O₅ equations, the slow-then-fast manganate reaction) restage past questions.
 - **Road**: no stops, key-points throughout, extras headed "Detail this course asks for", no quick checks and no worked examples, though three courses have usable questions. The one non-primary course's questions are option-less multiple choice, so it gets no worked example.
+
+## Check
+
+- Science checked: heterogeneous vs homogeneous by phase, adsorb–weaken–desorb, Fe in Haber, V₂O₅ (+5 → +4 → +5), Pt/Pd/Rh converter, support medium, poisoning, vacant d orbitals, NO/NO₂ with SO₂. All correct.
+- Every equation balanced for atoms and charge: S₂O₈²⁻/I⁻ overall and both Fe steps, the overall MnO₄⁻/C₂O₄²⁻ and both Mn²⁺/Mn³⁺ steps, the two V₂O₅ steps, 2CO + 2NO. Eᶿcell sums (+1.24 V, +0.23 V) right. Autocatalysis graph is shape only.
+- Check 2 restaged a past multiple-choice question (same Cr³⁺/Cr²⁺ data, same "which ion cannot catalyse" answer); replaced with a made-up ion X (+2.20 V) that fails at the other step.
+- Check 4 and the autocatalysis quick check asked for the slow start, which the worked past question asks; check 4 now asks how the curve changes when Mn²⁺ is added at the start, and the quick check now asks for the Mn³⁺ intermediate.
+- Edexcel worked tip overclaimed: said the wrong order loses a mark, but other schemes in the pack allow either order. Reworded to say this question's scheme does, others don't.
+- "Absorption" tip checked: every scheme that mentions it refuses it. AQA tip on "attraction, not lowering Ea" matches its scheme.
+- Worked examples match their pack questions and schemes. Every audit line is fixed. Signed.

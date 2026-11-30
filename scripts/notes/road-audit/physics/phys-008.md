@@ -11,3 +11,14 @@
 - **Hard for a beginner**: no stops, no quick checks, no analogy and no picture of input against useful and wasted energy.
 - **Maths**: the slider's default (250 J) is a pack number; otherwise the slider and practice are right.
 - **Exam tips**: the AQA, OCR and Edexcel International tips only list the marks; the schemes' real advice (power-of-ten slips, a bare number with no % sign) is missing.
+
+## Check
+
+- Audit line on what "25% efficient" means was not fixed: added the plain-words line (25% transferred usefully, 75% wasted) to the power worked example.
+- The power form of the equation was shown to every student with no label. It is Higher tier on a tiered course and Supplement on a core/Supplement course, so it now says so, and the TV example is marked (Higher tier).
+- The audit wrongly called ways to raise efficiency Higher tier on all three GCSE courses; on one course every student learns them. The stop keeps its (Higher tier) label and now says plainly that some courses need it for everyone.
+- Replaced the stop's "(Higher tier)" quick check on why efficiency can't pass 1: that is not Higher tier content and the first stop already checks it. It now checks a way to raise efficiency (insulating a kettle).
+- Replaced the gas-cooker check: it asked the same thing as a worked example (wasted energy from efficiency and input). It now finds efficiency from useful and wasted energy: 15 300 ÷ 18 000 = 0.85.
+- Worked every number: 1170 ÷ 1800 = 0.65; 30 ÷ 120 = 0.25; 0.35 × 9000 = 3150, 5850 wasted; 34 000 ÷ 0.80 = 42 500; 450 ÷ 500 = 0.9; 640 J; 48 ÷ 0.60 = 80 W; 3300 ÷ 5000 = 0.66; 76 364 J, 0.18 W, 6 J, 55%, 0.29 in the worked examples. Bar chart values match.
+- Slider: useful output tops out at 90 J and input starts at 100 J, so efficiency runs from 0.02 to 0.90 and never passes 1. Practice gives whole joules from 20 J to 1800 J.
+- Tips checked against every scheme: the bare-number tip says "some" schemes, which is true (one accepts a bare 57). Signed.

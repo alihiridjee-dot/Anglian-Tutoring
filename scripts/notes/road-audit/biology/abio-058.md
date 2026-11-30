@@ -10,3 +10,12 @@
 - **Mark-scheme wording**: nothing says schemes want a **net** gain of ATP from glycolysis, or what NAD and FAD carry (hydrogen atoms, or protons and electrons).
 - **Maths**: the products table is given but never worked, so students can't see where 2, 3 or 6 per glucose come from. The rebuild works the glycolysis ATP and the reduced NAD tally, and adds a practice.
 - **Format**: no stops, key-points used, checks with no marking points, and no worked examples though every course has a usable question.
+
+## Check
+
+- Worked every tally: glycolysis net 2 ATP (4 − 2), 2 reduced NAD; link reaction 2 CO₂, 2 reduced NAD per glucose; Krebs 4 CO₂, 6 reduced NAD, 2 reduced FAD, 2 ATP per glucose; carbons 6 → 2 × 3 → 2 → 6 → 4. All right, as are sites, both checks with sums (8 and 6) and the practice at n = 2 (20) and n = 15 (150).
+- Audit lines all fixed: tally kept to these stages, active transport in the AQA extra, chemiosmosis, substrates, RP9, micrographs, lactate and the overall reaction taught, terms defined in the first stop.
+- Edexcel worked-example tip said "carbon dioxide is produced" earns nothing, but a Cambridge scheme credits "carbon dioxide released"; now it says this scheme ignores it.
+- OCR worked example: the last answer point now names the 5C to 4C step, as the scheme does.
+- RP9 list: "leave the culture to settle" could be read as letting the yeast sink; now says let it reach the new temperature.
+- Checked every check and quick check against all 31 pack questions: none restages one. Signed.

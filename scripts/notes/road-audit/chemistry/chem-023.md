@@ -10,3 +10,12 @@
 - **Wrong emphasis**: "many strong bonds must be broken" for graphite's melting point is right, but the note never warns that melting graphite is not about the weak forces between layers, or that intermolecular forces must never be used for diamond (schemes refuse it, one scores the whole answer zero).
 - **Hard for a beginner**: "lattice", "allotrope" and "delocalised" are defined at the top, away from where they are used; no picture of carbon's four bonds; no stops or quick checks; key-points used.
 - **Edexcel IGCSE C₆₀ extra**: correct but has no stop and no check; keep it short, as chem-024 teaches fullerenes in full.
+
+## Check
+
+- Audit lines all fixed: new checks (boron nitride, oven hinge, SiO₂ atom count, atoms vs bulk), no invented melting points in the Cambridge example, carbon's four bonds shown with methane, diagram-spotting list, electrode reasons, SiO₂ taught once in the shared stops, intermolecular-force warnings for diamond and graphite, terms defined where used, C₆₀ extra has a stop and a quick check.
+- Methane dot-and-cross regenerated with smiles-figure.ts: identical, SMILES "C" unchanged.
+- No rule over-generalises: graphite conducts and diamond and SiO₂ don't; SiO₂ is Si four bonds, O two bonds, 3D lattice; 600 × 2 = 1200 is right. The only temperature given (oven, 250 °C) is far below silica's melting point.
+- The Supplement line on SiO₂ told students "learn it if your course has no Supplement", which reads as a rule for every other course; now says plainly it is Supplement on one course and core on others.
+- Tips checked against every scheme: no scheme credits intermolecular forces in diamond, and graphite's layers are held by "weak forces", which every scheme accepts.
+- All five worked examples match their pack questions and schemes. Checks and quick checks restage no pack question. OCR C2.3c's fullerenes and graphene are left to chem-024. Signed.

@@ -10,3 +10,12 @@
 - **Hard for a beginner**: no stops, no quick checks, no analogy; "rate of cooling" is defined but never calculated.
 - **Exam tips**: the AQA tip says convection and radiation are "ignored" as if for every scheme; it is one scheme's rule for that question.
 - **Extras**: both IGCSE extras are headed "Detail this course asks for" with no stop.
+
+## Check
+
+- Every audit line ticked off against the note: stops, streamlining, thickness and conductivity sort, Cambridge worked example, trapped air, AQA tip scoped to one scheme, low-resistance wires in the Edexcel extra marked (Higher tier), extras as stops.
+- Replaced the treadmill check: it asked the same thing as the bicycle-oil worked example and the gearbox question. It is now a streamlining check (lorry roof panel).
+- Rewrote the lubrication tip: it said a scheme refuses friction with the ground, but another scheme in the pack credits friction between car and track. It now points at what every scheme credits.
+- Added one line on why the cooling curves bend (fast at first, slower near room temperature), which a pack scheme credits and the note only showed in a figure.
+- Worked the sums: 27 ÷ 20 = 1.35 and 13 ÷ 20 = 0.65 °C per minute; the check's 21 ÷ 14 = 1.5 °C per minute. Figure points match the alt text and curve with a falling rate.
+- Worked examples match their pack questions and schemes; no board, year or paper where a student reads. Signed.

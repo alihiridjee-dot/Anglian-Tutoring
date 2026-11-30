@@ -10,3 +10,13 @@
 - **Hard for a beginner**: "the rate levels off, so another factor is limiting" is stated without showing how to read which factor limits each part of a curve.
 - **Maths**: light intensity ∝ 1 ÷ distance² is stated but never worked, and no rate is ever calculated. The rebuild works both and adds a practice.
 - **Format**: no stops, key-points used, checks with no marking points, and no worked examples though every course has a usable question.
+
+## Check
+
+- Science checked: the three limiting factors, reading rise and plateau on the graph, enzyme kinetics and denaturing, the pondweed and DCPIP/methylene blue methods, water stress through stomata, and GP/RuBP/TP changes (agree with the Calvin cycle note). All correct.
+- Graph points match the alt text (lines rise together, low CO₂ levels at 0.42, high at 0.92). Rate 0.6 ÷ 5 = 0.12 and inverse-square sums right; practice gives 100.0 at d = 10 and 4.0 at d = 50, inside its 2% tolerance.
+- Temperature quick check was ambiguous (in dim light, light could still be limiting at 5 °C); reworded so the plant is already in bright light.
+- Cambridge extra: added an isotonic extraction medium, with why, to the chloroplast method.
+- Tips checked against the schemes ("inhibits"/"reduces" refused, "sunlight" rejected, example earns both marks). All true.
+- Worked examples match their pack questions and schemes. No check or quick check restages a pack question.
+- Every audit line is fixed. Signed.

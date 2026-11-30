@@ -3,209 +3,477 @@
   "concept_id": "aphys-069",
   "subject": "physics",
   "title": "Electric potential and comparing fields",
-  "key_idea": "Electric potential at a point is the work done per unit positive charge in bringing a small test charge from infinity to the point. For a point charge V = Q/(4πε₀r). Field strength is minus the potential gradient, and electric and gravitational fields share many features.",
+  "key_idea": "Electric potential is the work done per unit positive charge bringing a small charge from infinity to a point. Round a point charge V = Q ÷ (4πε₀r). The field is minus the potential gradient. Electric fields work like gravitational fields, but charges can repel.",
   "sections": [
     {
-      "heading": "Electric potential",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Electric potential describes the energy per unit charge at a point in a field, measured from a zero at infinity."
+          "text": "Field strength tells you the force on a charge. Potential tells you about energy: how much work it takes to bring a charge to a point. Energy is often the quicker way to solve a problem."
         },
+        {
+          "type": "analogy",
+          "text": "Think of a hill drawn on a map. Height tells you the energy needed to carry a ball up to a spot. Contour lines join spots at the same height. Where they crowd together the slope is steep, and a ball rolls downhill.",
+          "map": [
+            {
+              "emoji": "⛰️",
+              "lead": "Height on the hill",
+              "text": "is the **electric potential** at a point."
+            },
+            {
+              "emoji": "🗺️",
+              "lead": "Contour lines",
+              "text": "are **equipotentials**: everywhere on one is at the same potential."
+            },
+            {
+              "emoji": "⛷️",
+              "lead": "The steepness",
+              "text": "is the **field strength**. A positive charge is pushed downhill, to lower potential."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
             {
+              "term": "Infinity",
+              "meaning": "So far from every charge that the field there is zero. Potential is zero there."
+            },
+            {
+              "term": "Test charge",
+              "meaning": "A small positive charge, so small that it doesn't change the field it is put in."
+            },
+            {
               "term": "Electric potential, V",
-              "meaning": "The work done per unit positive charge in bringing a small test charge from infinity to the point."
+              "meaning": "The work done per unit positive charge in bringing a small test charge from infinity to the point. Unit: volt, V = J C⁻¹."
             },
             {
               "term": "Potential difference, ΔV",
-              "meaning": "The change in electric potential between two points."
+              "meaning": "The difference in potential between two points: the work done per unit charge moving between them."
             },
             {
               "term": "Equipotential",
-              "meaning": "A surface on which every point is at the same potential."
+              "meaning": "A line or surface joining points at the same potential."
+            },
+            {
+              "term": "Scalar",
+              "meaning": "A quantity with size and sign but no direction. Potential is a scalar; field strength is a vector."
             }
           ]
         },
         {
-          "type": "equation",
-          "label": "Potential of a point charge",
-          "formula": "V = Q / (4π ε₀ r)",
-          "arrows": [
-            {
-              "point": "V",
-              "label": "Electric potential (V)"
-            },
-            {
-              "point": "Q",
-              "label": "The point charge (C)"
-            },
-            {
-              "point": "ε₀",
-              "label": "Permittivity of free space"
-            },
-            {
-              "point": "r",
-              "label": "Distance from the charge (m)"
-            }
-          ],
-          "where": ["ε₀ = 8.85 × 10⁻¹² F/m"]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Potential is **zero at infinity**.",
-            "V is positive near a positive charge and negative near a negative charge, so its sign matters.",
-            "V is a scalar and falls as 1/r, but the field E falls as 1/r².",
-            "The work done moving a charge Q through a potential difference ΔV is ΔW = QΔV.",
-            "No work is done moving a charge along an equipotential."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "V is work done per unit positive charge from infinity, and V = Q/(4πε₀r).",
-            "V is a scalar, zero at infinity; its sign follows the sign of Q.",
-            "ΔW = QΔV, and no work is done along an equipotential."
-          ]
+          "type": "quick-check",
+          "q": "Where is the electric potential taken as zero?",
+          "options": ["At the charge itself", "At infinity", "At the Earth's surface"],
+          "answer": 1,
+          "right": "Right. Far enough away there is no field, and that is the zero of potential.",
+          "wrong": "Not quite. Where would a charge feel no force at all?"
         }
       ]
     },
     {
-      "heading": "Fields, potential and graphs",
+      "heading": "Potential round a point charge",
+      "stop": { "emoji": "⚡", "word": "Work from infinity" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Field strength and potential are linked: the field points in the direction in which the potential falls most steeply."
+          "text": "This stop gives the potential at any distance from a point charge, and what its sign means."
         },
         {
           "type": "equation",
-          "label": "Field strength from the potential gradient",
-          "formula": "E = −ΔV / Δr",
+          "label": "Potential of a point charge",
+          "formula": "V = Q ÷ (4πε₀r)",
           "arrows": [
+            { "point": "V", "label": "Electric potential (V)" },
+            { "point": "Q", "label": "The point charge, with its sign (C)" },
+            { "point": "ε₀", "label": "8.85 × 10⁻¹² F m⁻¹" },
+            { "point": "r", "label": "Distance from the charge's centre (m)" }
+          ],
+          "where": ["1 ÷ (4πε₀) = 8.99 × 10⁹ N m² C⁻²"]
+        },
+        {
+          "type": "rows",
+          "items": [
             {
-              "point": "E",
-              "label": "Electric field strength (V/m)"
+              "emoji": "➕",
+              "lead": "Positive Q, positive V.",
+              "text": "A positive test charge is repelled, so you must do work on it to bring it in."
             },
             {
-              "point": "ΔV",
-              "label": "Change in potential (V)"
+              "emoji": "➖",
+              "lead": "Negative Q, negative V.",
+              "text": "The test charge is attracted. The field does the work, and you would have to do work to pull it back out to infinity."
             },
             {
-              "point": "Δr",
-              "label": "Change in distance (m)"
+              "emoji": "📉",
+              "lead": "V falls as 1 ÷ r,",
+              "text": "not 1 ÷ r². Double the distance and the potential halves."
+            },
+            {
+              "emoji": "🔢",
+              "lead": "Potential is a scalar.",
+              "text": "Near two charges, add their potentials as plain numbers, signs included."
+            },
+            {
+              "emoji": "🔮",
+              "lead": "A charged sphere",
+              "text": "acts like a point charge at its centre, at its surface and outside it. Use r from the centre."
             }
           ]
         },
+        { "type": "subheading", "text": "Step by step" },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "On a graph of V against r, the **gradient** at a point gives −E.",
-            "On a graph of E against r, the **area under the graph** between two distances is the change in potential ΔV.",
-            "On a graph of force against distance for a point or spherical charge, the area under the graph is the work done.",
-            "Between parallel plates the potential changes uniformly, so the gradient is constant and E = V/d."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Field lines and equipotentials"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Equipotentials are always at right angles to the field lines.",
-            "Around a point charge the equipotentials are **concentric spheres**, and they get further apart as r increases.",
-            "Between parallel plates the equipotentials are **equally spaced planes** parallel to the plates.",
-            "Field lines point from high to low potential."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Electric potential energy"
-        },
-        {
-          "type": "equation",
-          "label": "Electric potential energy",
-          "formula": "E_P = Q q / (4π ε₀ r) = q V",
-          "arrows": [
-            {
-              "point": "E_P",
-              "label": "Electric potential energy (J)"
-            },
-            {
-              "point": "Q",
-              "label": "Charge producing the field (C)"
-            },
-            {
-              "point": "q",
-              "in": "Q q",
-              "label": "Charge placed in the field (C)"
-            },
-            {
-              "point": "r",
-              "label": "Separation of the charges (m)"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Like charges: E_P is positive and increases as they are pushed closer.",
-            "Unlike charges: E_P is negative and becomes more negative as they come closer.",
-            "E_P is zero when the charges are infinitely far apart."
+            "Find the potential **3.0 cm** from a point charge of **+4.0 nC**.",
+            "Convert: r = 0.030 m and Q = 4.0 × 10⁻⁹ C",
+            "8.99 × 10⁹ × 4.0 × 10⁻⁹ = 35.96 V m",
+            "35.96 ÷ 0.030 = 1198.7 V",
+            "V = **1.20 × 10³ V**, positive because the charge is positive"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A calculation of the electric potential at a distance from a point charge, with new numbers each time.",
-            "question": "Calculate the electric potential {r} cm from a point charge of {Q} nC in air. (1/(4πε₀) = 8.99 × 10⁹ N m² C⁻²) Give your answer in volts.",
+            "alt": "Calculate the electric potential at a distance from a point charge, with new numbers each time.",
+            "question": "Calculate the electric potential {r} cm from a point charge of +{Q} nC. Use 1 ÷ (4πε₀) = 8.99 × 10⁹ N m² C⁻². Give your answer in volts.",
             "variables": [
-              {
-                "id": "Q",
-                "min": 1,
-                "max": 10,
-                "step": 1
-              },
-              {
-                "id": "r",
-                "min": 2,
-                "max": 20,
-                "step": 1
-              }
+              { "id": "Q", "min": 1, "max": 10, "step": 1 },
+              { "id": "r", "min": 2, "max": 20, "step": 1 }
             ],
-            "answer": {
-              "formula": "899 * Q / r",
-              "unit": "V",
-              "decimals": 0,
-              "tolerance_percent": 3
-            },
+            "answer": { "formula": "899 * Q / r", "unit": "V", "decimals": 0, "tolerance_percent": 3 },
             "working": [
-              "V = Q / (4πε₀r)",
-              "V = 8.99 × 10⁹ × ({Q} × 10⁻⁹) ÷ ({r} × 10⁻²)",
+              "V = Q ÷ (4πε₀r)",
+              "V = 8.99 × 10⁹ × {Q} × 10⁻⁹ ÷ ({r} × 10⁻²)",
               "V = {answer} V"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "E = −ΔV/Δr; ΔV is the area under an E–r graph.",
-            "Equipotentials cross field lines at right angles.",
-            "E_P = Qq/(4πε₀r) = qV."
+            { "wrong": "Leaving r in cm", "right": "Convert to metres first" },
+            { "wrong": "Using r² as in the field equation", "right": "Potential has r, not r²" },
+            { "wrong": "Dropping the minus sign of a negative charge", "right": "V takes the sign of Q" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Define potential as **work done per unit positive charge** moving it **from infinity** to the point. One mark scheme gives no mark for saying only \"potential energy\", and none for writing volts where it means joules of work."
+        },
+        {
+          "type": "quick-check",
+          "q": "The potential 5 cm from a charge is 600 V. What is it 10 cm away?",
+          "options": ["150 V", "300 V", "1200 V"],
+          "answer": 1,
+          "right": "Right. V ∝ 1 ÷ r, so twice as far gives half the potential.",
+          "wrong": "Not quite. Potential goes with 1 ÷ r, not 1 ÷ r²."
         }
       ]
     },
     {
-      "heading": "Comparing electric and gravitational fields",
+      "heading": "Moving charges and equipotentials",
+      "stop": { "emoji": "🗺️", "word": "Work = QΔV" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Electric and gravitational fields are two forms of field that give rise to a force. They have the same mathematical structure but differ in important ways."
+          "text": "Moving a charge between two potentials takes work. This stop works it out, and shows where it takes none."
+        },
+        {
+          "type": "equation",
+          "label": "Work done moving a charge",
+          "formula": "ΔW = QΔV",
+          "arrows": [
+            { "point": "ΔW", "label": "Work done (J)" },
+            { "point": "Q", "label": "Charge moved (C)" },
+            { "point": "ΔV", "label": "Potential difference crossed (V)" }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⬆️",
+              "lead": "Positive charge to higher potential:",
+              "text": "work is done on it, and its potential energy rises."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Positive charge to lower potential:",
+              "text": "the field does the work, and its potential energy falls."
+            },
+            {
+              "emoji": "🔄",
+              "lead": "Negative charge:",
+              "text": "everything flips. It gains potential energy moving to lower potential."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A **+2.0 nC** charge is moved from 6.0 cm to 3.0 cm from the +4.0 nC charge above.",
+            "V at 6.0 cm = 35.96 ÷ 0.060 = 599.3 V",
+            "ΔV = 1198.7 − 599.3 = 599.4 V",
+            "ΔW = QΔV = 2.0 × 10⁻⁹ × 599.4 = **1.20 × 10⁻⁶ J** of work done on it"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the work done moving a charge through a potential difference, with new numbers each time.",
+            "question": "A charge of +{q} μC moves to a point whose potential is {d} V higher. Calculate the work done on it, in mJ.",
+            "variables": [
+              { "id": "q", "min": 1, "max": 9, "step": 1 },
+              { "id": "d", "min": 100, "max": 900, "step": 100 }
+            ],
+            "answer": { "formula": "q * d / 1000", "unit": "mJ", "decimals": 2 },
+            "working": [
+              "ΔW = QΔV",
+              "ΔW = {q} × 10⁻⁶ × {d} J",
+              "ΔW = {answer} mJ"
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Equipotentials" },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🚶",
+              "lead": "No work along an equipotential:",
+              "text": "ΔV = 0, so ΔW = QΔV = 0."
+            },
+            {
+              "emoji": "📐",
+              "lead": "Always at right angles to field lines.",
+              "text": "The force is along the field line, so it does no work across it."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "Point charge:",
+              "text": "the equipotentials are **concentric spheres**. For equal steps of V they get further apart as you go out, because V ∝ 1 ÷ r."
+            },
+            {
+              "emoji": "🟰",
+              "lead": "Parallel plates:",
+              "text": "the field is uniform, so the equipotentials are **equally spaced planes** parallel to the plates."
+            },
+            {
+              "emoji": "↘️",
+              "lead": "Field lines point",
+              "text": "from high potential to low potential."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Field lines of a positive charge",
+            "alt": "Field lines round a positive point charge: straight lines pointing away from it in every direction. The equipotentials, not drawn, are circles centred on the charge, crossing every line at right angles.",
+            "brief": { "kind": "field-pattern", "field": "point-charge", "charge": "+", "labelled": true, "points": [] }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Round the +4.0 nC charge, the 1800 V, 1200 V and 600 V equipotentials sit about 2.0 cm, 3.0 cm and 6.0 cm out. The steps in V are equal, but the gaps grow."
+        },
+        {
+          "type": "quick-check",
+          "q": "A charge is carried once round a circle centred on a point charge. How much work is done on it?",
+          "options": ["None", "QV", "It depends on the circle's size"],
+          "answer": 0,
+          "right": "Right. The circle is an equipotential, so ΔV = 0 and no work is done.",
+          "wrong": "Not quite. What is the potential at every point on that circle?"
+        }
+      ]
+    },
+    {
+      "heading": "Field is the potential gradient",
+      "stop": { "emoji": "📉", "word": "Downhill is the field" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The field strength at a point is how steeply the potential changes there. This stop links the two."
+        },
+        {
+          "type": "equation",
+          "label": "Field strength and potential gradient",
+          "formula": "E = −ΔV ÷ Δr",
+          "arrows": [
+            { "point": "E", "label": "Electric field strength (V m⁻¹)" },
+            { "point": "ΔV", "label": "Change in potential (V)" },
+            { "point": "Δr", "label": "Distance moved along the field (m)" }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📈",
+              "lead": "On a V–r graph,",
+              "text": "the gradient of the tangent at a point is −E there."
+            },
+            {
+              "emoji": "➖",
+              "lead": "The minus sign",
+              "text": "says the field points the way the potential falls."
+            },
+            {
+              "emoji": "🧗",
+              "lead": "Steeper means stronger.",
+              "text": "Close to the charge, V changes fast, so E is large."
+            },
+            {
+              "emoji": "🟰",
+              "lead": "In a uniform field,",
+              "text": "V changes evenly, so E = V ÷ d between plates."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Potential round a +4.0 nC charge",
+            "alt": "Potential V against distance r from a +4.0 nC point charge, from 1798 V at 2 cm down to 300 V at 12 cm, following V = Q ÷ (4πε₀r). A tangent touches the curve at 4 cm, where V is 899 V, and runs from 1348.5 V at 2 cm to 449.5 V at 6 cm.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "distance r in cm", "min": 0, "max": 12, "step": 2 },
+              "y": { "title": "potential V in V", "min": 0, "max": 2000, "step": 250 },
+              "series": [
+                {
+                  "name": "V = Q ÷ (4πε₀r)",
+                  "points": [
+                    [2, 1798],
+                    [2.5, 1438.4],
+                    [3, 1198.7],
+                    [4, 899],
+                    [5, 719.2],
+                    [6, 599.3],
+                    [8, 449.5],
+                    [10, 359.6],
+                    [12, 299.7]
+                  ]
+                }
+              ],
+              "curve": true,
+              "lines": [{ "from": [2, 1348.5], "to": [6, 449.5] }]
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Read two points on the tangent: (2.0 cm, 1348.5 V) and (6.0 cm, 449.5 V).",
+            "Gradient = (449.5 − 1348.5) ÷ 0.040 = −22475 V m⁻¹",
+            "E = −gradient = **2.25 × 10⁴ V m⁻¹**, pointing away from the charge",
+            "Check with E = Q ÷ (4πε₀r²): 35.96 ÷ 0.0016 = 22475 V m⁻¹"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Divide V = Q ÷ (4πε₀r) by E = Q ÷ (4πε₀r²) and you get V ÷ E = r. So at any point round a point charge, or on a charged sphere's surface, E = V ÷ r."
+        },
+        {
+          "type": "tip",
+          "text": "Asked how field and potential are related, say the field equals the **potential gradient** and mention the **minus sign**. Each earns a mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "Potential drops by 50 V over 2.0 mm along a field line. What is the field strength?",
+          "options": ["100 V m⁻¹", "2.5 × 10⁴ V m⁻¹", "25 V m⁻¹"],
+          "answer": 1,
+          "right": "Right. 50 ÷ 0.0020 = 2.5 × 10⁴ V m⁻¹.",
+          "wrong": "Not quite. Put the distance in metres before you divide."
+        }
+      ]
+    },
+    {
+      "heading": "Potential energy of two charges",
+      "stop": { "emoji": "🤝", "word": "Energy of a pair" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Put a charge q at a point where the potential is V and the pair have potential energy qV. Using V for a point charge gives the potential energy of two charges."
+        },
+        {
+          "type": "equation",
+          "label": "Electric potential energy",
+          "formula": "Eₚ = Qq ÷ (4πε₀r)",
+          "arrows": [
+            { "point": "Eₚ", "label": "Electric potential energy (J)" },
+            { "point": "Q", "label": "One charge (C)" },
+            { "point": "q", "label": "The other charge (C)" },
+            { "point": "r", "label": "Distance between centres (m)" }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🙅",
+              "lead": "Like charges:",
+              "text": "Eₚ is positive, and rises as you push them closer."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "Unlike charges:",
+              "text": "Eₚ is negative, and gets more negative as they come closer."
+            },
+            {
+              "emoji": "♾️",
+              "lead": "Infinitely far apart,",
+              "text": "Eₚ = 0."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Closest approach" },
+        {
+          "type": "paragraph",
+          "text": "A positive particle fired straight at a positive nucleus slows down. Its kinetic energy turns into potential energy. It stops, for an instant, when all its kinetic energy has become Eₚ."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A proton with **2.0 MeV** of kinetic energy heads straight for a fixed carbon nucleus, charge **+6e**. How close does it get?",
+            "Eₖ = 2.0 × 10⁶ × 1.60 × 10⁻¹⁹ = 3.2 × 10⁻¹³ J",
+            "Qq = 6 × 1.60 × 10⁻¹⁹ × 1.60 × 10⁻¹⁹ = 1.536 × 10⁻³⁷ C²",
+            "Set Eₖ = Eₚ: 3.2 × 10⁻¹³ = 8.99 × 10⁹ × 1.536 × 10⁻³⁷ ÷ r",
+            "r = 8.99 × 10⁹ × 1.536 × 10⁻³⁷ ÷ (3.2 × 10⁻¹³) = **4.3 × 10⁻¹⁵ m**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Using 6 for the nucleus's charge", "right": "Multiply by e: 6 × 1.60 × 10⁻¹⁹ C" },
+            { "wrong": "Using only one of the two charges", "right": "Eₚ needs both: Qq" },
+            { "wrong": "Leaving the energy in MeV", "right": "Multiply by 1.60 × 10⁻¹³ J per MeV" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Two electrons are pushed closer together. What happens to their electric potential energy?",
+          "options": ["It increases", "It decreases", "It stays the same"],
+          "answer": 0,
+          "right": "Right. Like charges repel, so work is done pushing them together and Eₚ rises.",
+          "wrong": "Not quite. Do two electrons attract or repel?"
+        }
+      ]
+    },
+    {
+      "heading": "Comparing the two fields",
+      "stop": { "emoji": "🌍", "word": "Mass versus charge" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Gravitational and electric fields are both fields that give rise to a force. Their equations have the same shape, so most of what you know about one carries over."
         },
         {
           "type": "diagram",
@@ -214,126 +482,308 @@
             "alt": "A comparison of the gravitational field of a point mass and the electric field of a point charge.",
             "items": ["Gravitational field", "Electric field"],
             "rows": [
-              {
-                "feature": "Source",
-                "values": ["Mass", "Charge"]
-              },
-              {
-                "feature": "Force law",
-                "values": ["F = Gm₁m₂/r²", "F = Q₁Q₂/(4πε₀r²)"]
-              },
-              {
-                "feature": "Field strength of a point source",
-                "values": ["g = GM/r²", "E = Q/(4πε₀r²)"]
-              },
-              {
-                "feature": "Potential of a point source",
-                "values": ["V = −GM/r", "V = Q/(4πε₀r)"]
-              },
-              {
-                "feature": "Direction of force",
-                "values": ["Always attractive", "Attractive or repulsive"]
-              },
-              {
-                "feature": "Field strength defined as",
-                "values": ["Force per unit mass", "Force per unit positive charge"]
-              },
-              {
-                "feature": "Uniform field",
-                "values": ["Close to a planet's surface", "Between parallel plates"]
-              }
+              { "feature": "Acts on", "values": ["Mass", "Charge"] },
+              { "feature": "Force between points", "values": ["F = Gm₁m₂ ÷ r²", "F = Q₁Q₂ ÷ (4πε₀r²)"] },
+              { "feature": "Field strength", "values": ["g = GM ÷ r², per unit mass", "E = Q ÷ (4πε₀r²), per unit positive charge"] },
+              { "feature": "Potential", "values": ["V = −GM ÷ r", "V = Q ÷ (4πε₀r)"] },
+              { "feature": "Force", "values": ["Always attractive", "Attractive or repulsive"] },
+              { "feature": "Sign of potential", "values": ["Always negative", "Positive or negative"] }
             ]
           }
         },
+        { "type": "subheading", "text": "The same" },
         {
           "type": "list",
           "items": [
-            "Both have inverse-square force laws, so field strength and force fall as 1/r².",
-            "Both use field lines, potential and equipotential surfaces.",
-            "Both potentials are zero at infinity, and the potential falls as 1/r.",
-            "Gravity is always attractive, so gravitational potential is always negative; electric potential can be positive or negative.",
-            "Electric forces are far stronger than gravitational forces between particles."
+            "Force and field strength follow an **inverse-square law**: both ∝ 1 ÷ r².",
+            "Round a point source both fields are **radial**, and potential ∝ 1 ÷ r.",
+            "Both potentials are **zero at infinity**, and equipotentials round a point are concentric spheres."
+          ]
+        },
+        { "type": "subheading", "text": "Different" },
+        {
+          "type": "list",
+          "items": [
+            "Gravity comes from **mass**; an electric field comes from **charge**.",
+            "Masses only **attract**. Charges **attract or repel**.",
+            "So gravitational potential is never positive, but electric potential can be either sign.",
+            "Between particles the electric force is far stronger: gravity is negligible inside atoms."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Same form: inverse-square laws, field lines, potential and equipotentials.",
-            "Masses always attract; charges can attract or repel.",
-            "The constants are different: G for gravity, 1/(4πε₀) for electric fields."
-          ]
+          "type": "tip",
+          "text": "Mark schemes credit \"always attractive\" against \"attractive or repulsive\" as a difference. Give a matching pair, not a fact about only one field."
+        },
+        {
+          "type": "quick-check",
+          "q": "In the electric field equations, what takes the place of G?",
+          "options": ["ε₀", "1 ÷ (4πε₀)", "e"],
+          "answer": 1,
+          "right": "Right. Compare F = Gm₁m₂ ÷ r² with F = Q₁Q₂ ÷ (4πε₀r²).",
+          "wrong": "Not quite. Line the two force laws up side by side."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Define electric potential at a point.",
-      "a": "The work done per unit positive charge in bringing a small positive test charge from infinity to that point.",
-      "marks": 2
+      "q": "Calculate the electric potential 5.0 cm from a point charge of −6.0 nC.",
+      "a": "V = Q ÷ (4πε₀r) = 8.99 × 10⁹ × (−6.0 × 10⁻⁹) ÷ 0.050 = −1.08 × 10³ V",
+      "marks": 2,
+      "points": [
+        "V = 8.99 × 10⁹ × (−6.0 × 10⁻⁹) ÷ 0.050",
+        "V = **−1.08 × 10³ V**, negative because the charge is negative"
+      ]
     },
     {
-      "q": "A graph shows electric field strength E against distance r from a point charge. State how to find the potential difference between two distances.",
-      "a": "Find the area under the graph between the two values of r. This area equals the potential difference.",
-      "marks": 2
+      "q": "A +4.0 μC charge is moved from a point at 250 V to a point at 900 V. How much work is done on it?",
+      "a": "ΔW = QΔV = 4.0 × 10⁻⁶ × 650 = 2.6 × 10⁻³ J",
+      "marks": 2,
+      "points": ["ΔV = 900 − 250 = 650 V", "ΔW = 4.0 × 10⁻⁶ × 650 = **2.6 × 10⁻³ J**"]
     },
     {
-      "q": "State two similarities and two differences between the gravitational field of a point mass and the electric field of a point charge.",
-      "a": "Similarities: both obey an inverse-square law for force and field strength; both can be shown by field lines and equipotentials; both potentials fall as 1/r and are zero at infinity. Differences: gravity is always attractive but electric forces may attract or repel; gravitational field strength is force per unit mass but electric field strength is force per unit charge.",
-      "marks": 4
+      "q": "Explain why no work is done moving a charge along an equipotential.",
+      "a": "The potential is the same everywhere on it, so ΔV = 0 and ΔW = QΔV = 0. The force is at right angles to the motion.",
+      "marks": 2,
+      "points": [
+        "**ΔV = 0** along an equipotential, so ΔW = QΔV = 0",
+        "The field, and so the force, is **at right angles** to the equipotential"
+      ]
+    },
+    {
+      "q": "Along a field line the potential falls from 300 V to 180 V over 4.0 mm. Find the average field strength there.",
+      "a": "E = −ΔV ÷ Δr = 120 ÷ 0.0040 = 3.0 × 10⁴ V m⁻¹, pointing towards the lower potential.",
+      "marks": 2,
+      "points": ["E = ΔV ÷ Δr = 120 ÷ 0.0040", "E = **3.0 × 10⁴ V m⁻¹**, towards the lower potential"]
+    },
+    {
+      "q": "In a hydrogen atom the electron is about 5.3 × 10⁻¹¹ m from the proton. Calculate their electric potential energy.",
+      "a": "Eₚ = Qq ÷ (4πε₀r) = 8.99 × 10⁹ × (1.60 × 10⁻¹⁹) × (−1.60 × 10⁻¹⁹) ÷ (5.3 × 10⁻¹¹) = −4.3 × 10⁻¹⁸ J",
+      "marks": 2,
+      "points": [
+        "Eₚ = 8.99 × 10⁹ × 1.60 × 10⁻¹⁹ × (−1.60 × 10⁻¹⁹) ÷ (5.3 × 10⁻¹¹)",
+        "Eₚ = **−4.3 × 10⁻¹⁸ J**: negative, because the charges are unlike"
+      ]
+    },
+    {
+      "q": "Equipotentials are drawn round a point charge at equal steps of potential. Explain why they get further apart further from the charge.",
+      "a": "V ∝ 1 ÷ r, so the potential changes more slowly further out. The field is weaker there, so a bigger distance is needed for the same change in V.",
+      "marks": 2,
+      "points": [
+        "**V ∝ 1 ÷ r**: the potential gradient, and so E, gets smaller further out",
+        "So a **bigger distance** is needed for each equal step in V"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.7.3.3"]
-    },
-    "edexcel_alevel": {
-      "spec_codes": ["EDEX 7.112", "EDEX 7.114", "EDEX 7.115", "EDEX 12.179"]
-    },
-    "cambridge_alevel": {
-      "spec_codes": ["CAIE 18.5.1", "CAIE 18.5.2", "CAIE 18.5.3", "CAIE 18.5.4"],
+      "spec_codes": ["AQA 3.7.3.3"],
+      "worked_example": {
+        "exemplar_id": "fc0d6fbe-9341-4398-abeb-91339f3a7722",
+        "source": "AQA jun 2024, Paper 2, Q06.1",
+        "question": "The electric potential at a point in an electric field is −4.0 V.\n\n**Explain what is meant by this statement.**",
+        "marks": 3,
+        "think": [
+          "Potential is work done **per unit charge**, so −4.0 V means 4 J of work per coulomb.",
+          "It is measured from **infinity**, so say where the charge moves from and to.",
+          "The sign: a negative potential means the field does the work when a positive charge comes in from infinity."
+        ],
+        "answer_points": [
+          "**4 J of work** is done **per coulomb** (per unit charge).",
+          "When the charge moves **between infinity and the point**.",
+          "Linking sign and direction: **−4 J** of work is done bringing **+1 C from infinity** to the point (or 4 J of work is needed to take +1 C from the point to infinity)."
+        ],
+        "tip": "Write joules for the work, not volts: 4 V in place of 4 J loses the first mark. Saying only \"potential energy\" isn't enough for it either."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Potential difference from an E–r graph",
+          "stop": { "emoji": "📐", "word": "Area gives ΔV" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The electric field at a point equals the negative of the potential gradient at that point. Potential energy of two point charges follows from the potential."
+              "text": "Your course also asks you to find ΔV from a graph of field strength against distance. Since E = −ΔV ÷ Δr, the **area under an E–r graph** between two distances is the potential difference between them."
             },
             {
-              "type": "list",
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Field round the +4.0 nC charge",
+                "alt": "Field strength E against distance r from a +4.0 nC point charge, following E = Q ÷ (4πε₀r²): 89.9 kV/m at 2 cm, 40.0 kV/m at 3 cm, 10.0 kV/m at 6 cm and 2.5 kV/m at 12 cm. It falls much faster than the potential.",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": { "title": "distance r in cm", "min": 0, "max": 12, "step": 2 },
+                  "y": { "title": "field strength E in kV/m", "min": 0, "max": 100, "step": 10 },
+                  "series": [
+                    {
+                      "name": "E = Q ÷ (4πε₀r²)",
+                      "points": [
+                        [2, 89.9],
+                        [2.5, 57.5],
+                        [3, 40],
+                        [4, 22.5],
+                        [5, 14.4],
+                        [6, 10],
+                        [8, 5.6],
+                        [10, 3.6],
+                        [12, 2.5]
+                      ]
+                    }
+                  ],
+                  "curve": true
+                }
+              }
+            },
+            {
+              "type": "worked",
               "items": [
-                "Use E = −dV/dr, the negative of the gradient of the V–r graph.",
-                "E_P = Qq/(4πε₀r) follows because the potential energy of a charge q at potential V is qV."
+                "Count the area under the curve between **3.0 cm** and **6.0 cm**, with r in metres.",
+                "It comes to about 600 V.",
+                "Check with the potentials: 1198.7 − 599.3 = 599.4 V"
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "📉", "lead": "E falls as 1 ÷ r²,", "text": "V as 1 ÷ r: the E–r curve drops much faster." },
+                { "emoji": "📏", "lead": "Convert the r axis", "text": "to metres before you count the area." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "What does the area under an E–r graph between two distances give?",
+              "options": ["The force on a charge", "The potential difference between them", "The charge"],
+              "answer": 1,
+              "right": "Right. E is the potential gradient, so the area under it is ΔV.",
+              "wrong": "Not quite. Multiply V m⁻¹ by m. What unit do you get?"
             }
           ]
         }
       ]
     },
+    "edexcel_alevel": {
+      "spec_codes": ["EDEX 7.112", "EDEX 7.114", "EDEX 7.115", "EDEX 12.179"],
+      "worked_example": {
+        "exemplar_id": "c489e24e-e3f5-4525-aefb-dc93cd6cfddc",
+        "source": "EDEXCEL jun 2025, Paper 1, Q14(b)(i)",
+        "question": "Flowers can attract bees by being colourful or by producing a scent. Some flowers also attract bees by producing an electric field.\n\nWhen a bee gets close to a flower it can detect the electric field. The charge on the flower acts as a point charge at the centre of the flower.\n\nAt a distance of 0.06 m from the centre of a particular flower the potential is −16 V.\n\n**Show that the charge on this flower is about −0.1 nC.**",
+        "marks": 3,
+        "think": [
+          "The flower is a point charge, so use **V = Q ÷ (4πε₀r)** and rearrange for Q.",
+          "Q = 4πε₀rV = 4π × 8.85 × 10⁻¹² × 0.06 × (−16).",
+          "The answer is in coulombs. Convert to nC: 1 nC = 10⁻⁹ C."
+        ],
+        "answer_points": [
+          "Use of **V = Q ÷ (4πε₀r)**.",
+          "Q = −16 × 4π × 8.85 × 10⁻¹² × 0.06 = **−1.07 × 10⁻¹⁰ C**.",
+          "Converted: Q = **−0.11 nC**."
+        ],
+        "tip": "In a \"show that\", give more figures than the value you are shown: the scheme's answer is −0.11 nC."
+      }
+    },
+    "cambridge_alevel": {
+      "spec_codes": ["CAIE 18.5.1", "CAIE 18.5.2", "CAIE 18.5.3", "CAIE 18.5.4"],
+      "worked_example": {
+        "exemplar_id": "8d806590-a11b-4b08-92ba-4d09b9f16977",
+        "source": "CAMBRIDGE jun 2025, Paper 44, Q5(b)(ii)",
+        "question": "An isolated solid metal sphere of radius r is given a positive charge.\n\nThe potential at the surface of the sphere is 9.0 × 10⁴ V. At a distance of 3r from the centre of the sphere, the electric field strength is 2.0 × 10⁵ N C⁻¹.\n\n**Show that the radius of the sphere is 5.0 cm.**",
+        "marks": 2,
+        "think": [
+          "The sphere acts as a point charge at its centre, so V = Q ÷ (4πε₀r) and E = Q ÷ (4πε₀r²). Dividing gives **E = V ÷ r** at the surface.",
+          "E falls as 1 ÷ r². At 3r it is a ninth of its surface value, so at the surface E = 9 × 2.0 × 10⁵ = 1.8 × 10⁶ N C⁻¹.",
+          "r = V ÷ E at the surface."
+        ],
+        "answer_points": [
+          "V = Q ÷ (4πε₀r) and E = Q ÷ (4πε₀r²), so **E = V ÷ r** (surface field 1.8 × 10⁶ N C⁻¹).",
+          "r = 9.0 × 10⁴ ÷ (1.8 × 10⁶) = 0.050 m = **5.0 cm**."
+        ],
+        "tip": "Show where E = V ÷ r comes from: both formulas are needed for the first mark."
+      }
+    },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 6.2.2c",
-        "OCR 6.2.2d",
-        "OCR 6.2.4a",
-        "OCR 6.2.4b",
-        "OCR 6.2.4d",
-        "OCR 6.2.4e"
-      ],
+      "spec_codes": ["OCR 6.2.2c", "OCR 6.2.2d", "OCR 6.2.4a", "OCR 6.2.4b", "OCR 6.2.4d", "OCR 6.2.4e"],
+      "worked_example": {
+        "exemplar_id": "73c74e27-765f-480a-99d6-1942461bbe1f",
+        "source": "OCR sample null, Paper 2, Q21(a)",
+        "question": "**Describe the similarities and the differences between the gravitational field of a point mass and the electric field of a point charge.**",
+        "marks": 3,
+        "think": [
+          "Three marks: one similarity and two differences is a safe plan.",
+          "Similarity: the force laws have the **same shape**.",
+          "Differences: what each field **acts on**, and whether it can **repel**."
+        ],
+        "answer_points": [
+          "Similarity: field strength (or force) **∝ 1 ÷ r²**, or both fields are **radial**.",
+          "Difference: a gravitational field is linked to **mass**; an electric field is linked to **charge**.",
+          "Difference: gravity is **always attractive**; an electric force can be **attractive or repulsive**."
+        ],
+        "tip": "Each difference should compare both fields in one sentence."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Work from a force–distance graph",
+          "stop": { "emoji": "📊", "word": "Area gives work" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Link electric fields with gravitational fields as two of several forms of field that give rise to a force."
+              "text": "Your course also asks you to find work done from a graph of force against distance for a point or spherical charge. The **area under the F–r graph** is the work done, which is the change in potential energy."
             },
             {
-              "type": "list",
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Force on a +2.0 nC charge",
+                "alt": "Force F on a +2.0 nC charge against its distance r from a +4.0 nC point charge: 179.8 μN at 2 cm, 79.9 μN at 3 cm, 20.0 μN at 6 cm and 5.0 μN at 12 cm. The curve follows F = Qq ÷ (4πε₀r²).",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": { "title": "distance r in cm", "min": 0, "max": 12, "step": 2 },
+                  "y": { "title": "force F in μN", "min": 0, "max": 200, "step": 20 },
+                  "series": [
+                    {
+                      "name": "F = Qq ÷ (4πε₀r²)",
+                      "points": [
+                        [2, 179.8],
+                        [2.5, 115.1],
+                        [3, 79.9],
+                        [4, 45],
+                        [5, 28.8],
+                        [6, 20],
+                        [8, 11.2],
+                        [10, 7.2],
+                        [12, 5]
+                      ]
+                    }
+                  ],
+                  "curve": true
+                }
+              }
+            },
+            {
+              "type": "worked",
               "items": [
-                "Electric potential energy is Vq = Qq/(4πε₀r) at distance r from a point charge Q.",
-                "You may be asked to compare the field of a point mass with the field of a point charge."
+                "Find the work done pushing the +2.0 nC charge in from 6.0 cm to 3.0 cm.",
+                "Count the area under the curve between 3.0 cm and 6.0 cm, with r in metres: about 1.2 × 10⁻⁶ J.",
+                "Check with ΔW = QΔV: 2.0 × 10⁻⁹ × 599.4 = 1.20 × 10⁻⁶ J"
               ]
+            },
+            { "type": "subheading", "text": "One of several fields" },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🧲",
+                  "lead": "A field is a region where something feels a force.",
+                  "text": "Gravitational fields act on mass, electric fields on charge, and magnetic fields on moving charge."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "On a force–distance graph for two charges, what does the area under the curve give?",
+              "options": ["The work done", "The field strength", "The potential"],
+              "answer": 0,
+              "right": "Right. Force × distance is work, so the area is the change in potential energy.",
+              "wrong": "Not quite. Multiply newtons by metres. What do you get?"
             }
           ]
         }
@@ -342,8 +792,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "367ee607-da1f-4f43-bc09-df36c34f1cc7",
       "83a91bc7-810d-4337-a47f-cff8b0cb82c1",
@@ -361,8 +811,11 @@
       "61db4e5e-5eb5-42f4-9e0e-84aece354042",
       "4a46e18a-6e77-482a-83f0-c69644ce5026"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "fc0d6fbe-9341-4398-abeb-91339f3a7722",
+      "c489e24e-e3f5-4525-aefb-dc93cd6cfddc",
+      "8d806590-a11b-4b08-92ba-4d09b9f16977",
+      "73c74e27-765f-480a-99d6-1942461bbe1f"
+    ]
   }
 }
