@@ -11,3 +11,12 @@
 - **Hard for a beginner**: half-cell, electrode, emf and "oxidised form" are used before they are explained. No picture shows a half-cell or the cell set-up; only the slider.
 - **Hard for a beginner**: cell diagrams with platinum list species without saying the order rule (each side reads in the direction of its reaction).
 - **Maths**: no worked calculation set out line by line and no practice for Eᶿcell = Eᶿ(positive) − Eᶿ(negative). Old checks have no marking points.
+
+## Check
+
+- Every audit line is fixed in the note: per-course pressure, negative slider reading, voltmeter reason, equilibrium shift, reading Eᶿ against hydrogen, salt bridge choice, direction of reaction and RP8, metal not ion, beginner key words.
+- Science, Eᶿ values, cell diagrams, the practice (both ends) and the slider (both ends) all check out.
+- Quick check on lowering the ion concentration moved from Ag⁺/Ag to Zn²⁺/Zn, so it no longer restages a past question's half-cell.
+- AQA worked example tip no longer claims the scheme demands Pt; it now says both accepted answers end with Pt(s).
+- Cambridge worked example tip now says what the scheme needs (all three conditions together), not a claim about units.
+- Validator passes; signed.

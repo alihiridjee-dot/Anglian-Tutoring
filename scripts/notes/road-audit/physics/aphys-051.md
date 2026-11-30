@@ -10,3 +10,12 @@
 - **Hard for a beginner**: no stops, no starting picture, "Detail this course asks for" headings, and key-points blocks the road format drops.
 - **Hard for a beginner**: mass-defect equation arrows give no units, and the nuclear mass symbol is only explained in a `where` line.
 - **Maths**: the old check's mass loss and energy sit close to a past question's numbers; all checks and worked sums are replaced with new nuclides and new values.
+
+## Check
+
+- Check 1 asked the binding-energy definition in a past paper's exact words; replaced with a mass-defect definition question linked to E = c²Δm.
+- Check 4 restaged a past "use the curve to explain fission/fusion" question; replaced with a uranium fission question using rough curve values.
+- Mass-defect equation: arrows now name Δm, the proton and neutron masses and the nuclear mass M with units (the audit line was only half fixed).
+- Added working back from energy to mass, Δm = ΔE ÷ c², which the OCR point asks for.
+- OCR worked-example tip claimed the c² step "must be seen"; the scheme only fixes 3 s.f. and ignores sign, so the tip now says just that.
+- Every sum, the curve, the sort and both practices re-worked at both ends; all correct. Signed.

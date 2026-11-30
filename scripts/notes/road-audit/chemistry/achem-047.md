@@ -10,3 +10,11 @@
 - **Hard for a beginner**: "thermodynamically feasible" and "kinetic inhibition" are used before they are explained. Only one picture, and nothing shows why a feasible reaction can still not happen.
 - **Hard for a beginner**: no tip that some mark schemes ignore "higher" and "lower" for electrode potentials, so students lose marks for the wrong comparison words.
 - **Maths**: no practice for any equation; the old checks have no marking points.
+
+## Check
+
+- Audit lines ticked against the note: Br₂ at +1.09 V, equilibrium-shift language, concentration example (MnO₂ and concentrated HCl), Nernst worked with numbers for Cu²⁺ and Fe³⁺/Fe²⁺, J to kJ, Edexcel-only content in its extra, key words, higher/lower tip, practice and marking points.
+- Two audit lines were only half done. Added a line to the chlorine and bromide worked example naming the positive electrode and the direction of electron flow (CAIE 24.2.5).
+- Added a worked rearrangement, Eᶿcell = −ΔGᶿ ÷ nF (−386 kJ mol⁻¹, n = 2, so +2.00 V), for CAIE 24.2.10.
+- Every Eᶿ value, cell potential, the predictor's five options, the Nernst sums and the ΔGᶿ practice at both ends check out. The worked examples match their pack questions and schemes. No check restages a past question.
+- Validator passes; signed.

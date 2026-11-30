@@ -11,3 +11,12 @@
 - **Hard for a beginner**: phenotype, genotype, locus and polygenic are used before they are explained; no picture of either kind of distribution.
 - **Maths**: the note has no calculation. The rebuild adds a worked three-gene example, two bar charts and a 2ⁿ practice.
 - **Format**: no stops, key-points used, tables, extras headed "Detail this course asks for", checks without marking points, and no worked examples though Cambridge and OCR have usable questions.
+
+## Check
+
+- Every audit line is fixed in the note: codominant HbS, no direction on the le amino acid swap, the four 16.2.6 chains, GA 3β-hydroxylase and GA₂₀ → GA₁, the three-gene worked example, 2ⁿ with a practice, intraspecific and interspecific with a check, Edexcel has no extra.
+- Replaced the quick check on a measured range with no gaps: it restaged a past question that gives a range and asks which variation it shows. It now asks which graph suits blood groups.
+- Microorganism row: colony size is no longer called environmental outright; it now compares one strain at different temperatures, so the cause is clear.
+- Worked sums checked: 1, 6, 15, 20, 15, 6, 1 sums to 64; 20 + 6 × 4 = 44 cm; 2 genes give 5 classes; 46 g and 52 g; bar chart totals 200. Practice gives 8 at n = 3 and 128 at n = 7, never the past paper's haploid number.
+- Both worked examples match their pack questions and schemes; the cheetah tip matches "ignore mutation". Haemophilia notation agrees with abio-044 (Xᴴ, Xʰ).
+- Signed.

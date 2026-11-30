@@ -100,12 +100,12 @@
             {
               "emoji": "➕",
               "lead": "At the anode:",
-              "text": "the species that is most easily oxidised loses electrons. Usually that is water, giving **oxygen**. A **concentrated** halide gives the halogen instead."
+              "text": "the species that is most easily oxidised loses electrons. Iodide and bromide give the **halogen**. Sulfate and nitrate are never oxidised, so water gives **oxygen**. Chloride gives **chlorine** only when concentrated."
             },
             {
               "emoji": "📈",
               "lead": "Why concentration matters:",
-              "text": "more of an ion shifts its equilibrium and changes its E. So Cl⁻ is discharged from concentrated NaCl, but oxygen forms from dilute NaCl."
+              "text": "more of an ion shifts its equilibrium and changes its E. Cl₂/Cl⁻ (+1.36 V) and O₂/H₂O (+1.23 V) are close, so Cl⁻ is discharged from concentrated NaCl, but oxygen forms from dilute NaCl."
             }
           ]
         },
@@ -113,7 +113,8 @@
           "type": "list",
           "items": [
             "Hydrogen at the cathode: **2H⁺(aq) + 2e⁻ → H₂(g)**, or 2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq) in a neutral solution.",
-            "Oxygen at the anode: **2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻**. Some books write 4OH⁻ → O₂ + 2H₂O + 4e⁻; both give 1 mol O₂ per 4 mol of electrons.",
+            "Oxygen at the anode: **2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻** in acidic or neutral solution, where water is the source.",
+            "In an alkaline solution OH⁻ ions are plentiful, so write **4OH⁻(aq) → O₂(g) + 2H₂O(l) + 4e⁻**. Both give 1 mol of O₂ per 4 mol of electrons.",
             "A **copper anode** is not inert. It dissolves, Cu → Cu²⁺ + 2e⁻, so it loses mass and no gas forms."
           ]
         },
@@ -271,8 +272,8 @@
           "items": [
             "Time in seconds: 25.0 × 60 = 1500 s",
             "Q = 0.800 × 1500 = 1200 C",
-            "Moles of electrons = 1200 ÷ 96500 = 0.012435 mol",
-            "Cu²⁺ + 2e⁻ → Cu, so moles of Cu = 0.012435 ÷ 2 = 0.0062176 mol",
+            "Moles of electrons = 1200 ÷ 96500 = 0.0124352 mol",
+            "Cu²⁺ + 2e⁻ → Cu, so moles of Cu = 0.0124352 ÷ 2 = 0.0062176 mol",
             "Mass = 0.0062176 × 63.5 = 0.39482 g, so **0.395 g**"
           ]
         },
@@ -284,6 +285,7 @@
         {
           "type": "worked",
           "items": [
+            "Time in seconds: 10.0 × 60 = 600 s",
             "Q = 2.50 × 600 = 1500 C",
             "Moles of electrons = 1500 ÷ 96500 = 0.015544 mol",
             "2H⁺ + 2e⁻ → H₂, so moles of H₂ = 0.015544 ÷ 2 = 0.0077720 mol",
@@ -292,7 +294,21 @@
         },
         {
           "type": "paragraph",
-          "text": "Working backwards is the same route in reverse. From a mass, find moles of product, then moles of electrons, then Q = n(e⁻) × F, then I = Q ÷ t."
+          "text": "Working backwards is the same route in reverse. From a mass, find moles of product, then moles of electrons, then Q = n(e⁻) × F, then I = Q ÷ t or t = Q ÷ I."
+        },
+        { "type": "subheading", "text": "Step by step: working backwards to a time" },
+        {
+          "type": "paragraph",
+          "text": "How long must 0.500 A flow through copper(II) sulfate solution to deposit 1.00 g of copper? Ar(Cu) = 63.5."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Moles of Cu = 1.00 ÷ 63.5 = 0.015748 mol",
+            "Cu²⁺ + 2e⁻ → Cu, so moles of electrons = 0.015748 × 2 = 0.031496 mol",
+            "Q = 0.031496 × 96500 = 3039.4 C",
+            "t = Q ÷ I = 3039.4 ÷ 0.500 = 6078.8 s, so **6080 s** (about 101 minutes)"
+          ]
         },
         {
           "type": "mistakes",
@@ -365,6 +381,7 @@
         {
           "type": "worked",
           "items": [
+            "Time in seconds: 30.0 × 60 = 1800 s",
             "Q = 0.500 × 1800 = 900 C",
             "Number of electrons = 900 ÷ (1.60 × 10⁻¹⁹) = 5.625 × 10²¹",
             "Each Cu²⁺ takes 2 electrons, so atoms of Cu = 2.8125 × 10²¹",
@@ -410,12 +427,12 @@
     },
     {
       "q": "0.540 g of silver is deposited in 20.0 minutes. Calculate the current. F = 96500 C mol⁻¹, Ar(Ag) = 107.9.",
-      "a": "Moles of Ag = 0.540 ÷ 107.9 = 0.005005. Q = 0.005005 × 96500 = 482.98 C. I = 482.98 ÷ 1200 = 0.402 A.",
+      "a": "Moles of Ag = 0.540 ÷ 107.9 = 0.0050046. Q = 0.0050046 × 96500 = 482.94 C. Time = 20.0 × 60 = 1200 s. I = 482.94 ÷ 1200 = 0.402 A.",
       "marks": 3,
       "points": [
-        "Moles of Ag = 0.540 ÷ 107.9 = 0.005005 mol = moles of e⁻",
-        "Q = 0.005005 × 96500 = 482.98 C",
-        "I = 482.98 ÷ 1200 = **0.402 A**"
+        "Moles of Ag = 0.540 ÷ 107.9 = 0.0050046 mol = moles of e⁻",
+        "Q = 0.0050046 × 96500 = 482.94 C",
+        "I = 482.94 ÷ 1200 = **0.402 A**"
       ]
     },
     {
@@ -458,6 +475,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "2f892c97-5e4e-4411-bcc5-800ada3a1d61",
       "a935287d-e086-4b3c-82b9-50730e93ea0f",

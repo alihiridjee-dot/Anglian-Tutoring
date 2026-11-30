@@ -9,3 +9,11 @@
 - **Hard for a beginner**: "storage cell", "electrolyte" and "porous electrode" are used without being explained; recharging has no picture of the reactions running backwards.
 - **Hard for a beginner**: no tip on the mark-scheme traps: "more efficient" alone earns nothing, and the difference between a fuel cell and a storage cell is the continuous supply, not pollution.
 - **Maths**: no emf worked through for a storage cell and no practice for finding an unknown electrode potential. Old checks have no marking points, and one copies a past question.
+
+## Check
+
+- Audit lines ticked against the note: water-only row now limited to hydrogen, lead–acid worked from data, method and hydrazine example for a missing half-equation and Eᶿ, methanol half-equation, current-generation trail shared, lithium cell moved to the AQA extra, key words, both mark-scheme tips, practice and marking points.
+- The recharging audit line asked for a picture; added a two-stop trail showing discharge and recharge of the lead–acid cell.
+- Replaced the check on a benefit and risk of hydrogen fuel cells in cars, which restaged a past question on fuel cells in vehicles, with one on lithium cells in phones.
+- Every half-equation and overall equation balances in atoms and charge (lead–acid, hydrazine, methanol, ethanol, NaBH₄). The emf values, the hydrazine Eᶿ of −1.16 V and the practice at both ends (−0.10 V and −2.30 V) are right. Worked examples match the pack and their schemes.
+- Validator passes; signed.

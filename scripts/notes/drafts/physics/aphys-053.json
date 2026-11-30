@@ -3,68 +3,209 @@
   "concept_id": "aphys-053",
   "subject": "physics",
   "title": "Temperature and internal energy",
-  "key_idea": "Energy flows from hot to cold until two regions are in thermal equilibrium. The kelvin scale starts at absolute zero. Internal energy is the sum of the random kinetic and potential energies of the molecules.",
+  "key_idea": "Energy flows from hot to cold until both regions are at the same temperature: thermal equilibrium. The kelvin scale starts at absolute zero. Internal energy is the sum of the random kinetic and potential energies of the molecules.",
   "sections": [
     {
-      "heading": "Temperature and thermal equilibrium",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Thermal energy moves between regions at different temperatures. This section covers the direction of the transfer and what equilibrium means."
+          "text": "Every object is made of molecules that jiggle and pull on each other. **Temperature** tells you which way energy will flow. **Internal energy** is the total energy hidden in all those molecules."
         },
         {
-          "type": "list",
-          "items": [
-            "Thermal energy is transferred from a region of **higher temperature** to a region of lower temperature.",
-            "The transfer continues until both regions are at the same temperature.",
-            "Regions at equal temperature are in **thermal equilibrium**: there is no net transfer of energy between them.",
-            "If A is in thermal equilibrium with B, and B is in thermal equilibrium with C, then A is in thermal equilibrium with C. This is why a thermometer works."
+          "type": "analogy",
+          "text": "Think of two water tanks joined by a pipe at the bottom. Water flows from the tank with the higher level until the levels match, whatever the size of each tank.",
+          "map": [
+            {
+              "emoji": "📏",
+              "lead": "The water level",
+              "text": "is the **temperature**."
+            },
+            {
+              "emoji": "💧",
+              "lead": "The water flowing",
+              "text": "is the **thermal energy** transferred."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Equal levels, no flow",
+              "text": "is **thermal equilibrium**."
+            },
+            {
+              "emoji": "🛢️",
+              "lead": "A big tank holding more water",
+              "text": "is a big object with more **internal energy**, at the same temperature."
+            }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Thermal equilibrium",
-              "meaning": "Two regions at the same temperature, with no net energy transfer between them."
-            },
-            {
               "term": "Temperature",
               "meaning": "The property that decides the direction of net thermal energy transfer between two regions."
+            },
+            {
+              "term": "Thermal equilibrium",
+              "meaning": "Two regions at the same temperature, with no net transfer of thermal energy between them."
+            },
+            {
+              "term": "Absolute zero",
+              "meaning": "0 K, the lowest possible temperature."
+            },
+            {
+              "term": "Internal energy",
+              "meaning": "The sum of the random distribution of kinetic and potential energies of the molecules in a system."
             }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Net energy flows from higher to lower temperature.",
-            "Equal temperature means thermal equilibrium and no net energy transfer."
-          ]
+          "type": "quick-check",
+          "q": "Two objects are put in contact. What decides which way the net energy flows?",
+          "options": [
+            "Their masses",
+            "Their temperatures",
+            "Their internal energies"
+          ],
+          "answer": 1,
+          "right": "Right. Net energy always flows from the higher temperature to the lower.",
+          "wrong": "Not quite. Look again at the water tanks: is it the amount of water or the level?"
         }
       ]
     },
     {
-      "heading": "Measuring temperature",
+      "heading": "Thermal equilibrium",
+      "stop": {
+        "emoji": "🤝",
+        "word": "Hot to cold"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Temperature is measured on the thermodynamic scale, which does not depend on any one substance. This section covers the kelvin scale and converting from degrees Celsius."
+          "text": "This stop covers which way thermal energy moves, and when it stops."
         },
         {
-          "type": "subheading",
-          "text": "The thermodynamic scale"
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A hot object touches a cold one. Net energy flows from hot to cold, the hot one cools and the cold one warms, until both reach the same temperature: thermal equilibrium.",
+            "stops": [
+              {
+                "emoji": "🔥",
+                "label": "Hot meets cold",
+                "word": "Touching"
+              },
+              {
+                "emoji": "➡️",
+                "label": "Energy flows",
+                "word": "Hot to cold"
+              },
+              {
+                "emoji": "📉",
+                "label": "Gap shrinks",
+                "word": "One cools, one warms"
+              },
+              {
+                "emoji": "🤝",
+                "label": "Same temperature",
+                "word": "Equilibrium"
+              }
+            ]
+          }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The thermodynamic (absolute) scale of temperature does not depend on the property of any particular substance.",
-            "Its unit is the kelvin (K).",
-            "The lowest possible temperature is 0 K, called **absolute zero**."
+            {
+              "emoji": "➡️",
+              "lead": "Direction:",
+              "text": "thermal energy is transferred from a region of **higher temperature** to a region of lower temperature."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Net means overall.",
+              "text": "Molecules still pass energy both ways, but at equilibrium the two flows are equal, so the net transfer is zero."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "Why a thermometer works:",
+              "text": "if A is in equilibrium with B, and B with C, then A is in equilibrium with C. The thermometer is B."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Cold flows into the warm object",
+              "right": "Only energy flows, and the net flow is from hot to cold"
+            },
+            {
+              "wrong": "At equilibrium no energy moves at all",
+              "right": "Energy still moves both ways, but there is no net transfer"
+            },
+            {
+              "wrong": "Energy flows from the object with more internal energy",
+              "right": "Temperature decides the direction, not the amount of internal energy"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A large bath at 30 °C touches a small nail at 90 °C. Which way is the net energy transfer?",
+          "options": [
+            "From the bath to the nail",
+            "From the nail to the bath",
+            "None, as the bath holds more energy"
+          ],
+          "answer": 1,
+          "right": "Right. The nail is hotter, so net energy leaves it, even though the bath holds far more internal energy.",
+          "wrong": "Not quite. Which one has the higher temperature?"
+        }
+      ]
+    },
+    {
+      "heading": "The kelvin scale",
+      "stop": {
+        "emoji": "📏",
+        "word": "Start from zero"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the thermodynamic scale and how to convert to and from degrees Celsius."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🌐",
+              "lead": "Any substance:",
+              "text": "the **thermodynamic scale** does not depend on the property of any particular substance. Thermometers based on different properties can disagree; this scale cannot."
+            },
+            {
+              "emoji": "🥶",
+              "lead": "Its zero",
+              "text": "is **absolute zero**, 0 K, the lowest possible temperature. Nothing can be colder."
+            },
+            {
+              "emoji": "📐",
+              "lead": "Same step size:",
+              "text": "a change of 1 K is the same as a change of 1 °C."
+            }
           ]
         },
         {
           "type": "equation",
-          "label": "Converting between kelvin and degrees Celsius",
+          "label": "Kelvin and degrees Celsius",
           "formula": "T / K = θ / °C + 273.15",
           "arrows": [
             {
@@ -73,116 +214,473 @@
             },
             {
               "point": "θ",
-              "label": "Temperature in degrees Celsius (°C)"
+              "label": "Celsius temperature (°C)"
             }
+          ],
+          "where": [
+            "Using 273 instead of 273.15 is accepted in most calculations."
           ]
         },
         {
-          "type": "paragraph",
-          "text": "A change of 1 K is the same size as a change of 1 °C. Temperatures in gas calculations must always be in kelvin."
+          "type": "worked",
+          "items": [
+            "Convert **−40 °C** to kelvin, and **600 K** to degrees Celsius.",
+            "T = −40 + 273.15 = **233.15 K**",
+            "θ = 600 − 273.15 = **326.85 °C**",
+            "A rise from −40 °C to 10 °C is a rise of 50 °C, which is also **50 K**."
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice question. Convert a temperature from degrees Celsius to kelvin.",
-            "question": "A gas is at {theta} °C. Calculate its thermodynamic temperature in kelvin.",
+            "alt": "A practice question. Convert a temperature in kelvin to degrees Celsius.",
+            "question": "A furnace thermometer reads {T} K. Calculate the temperature in degrees Celsius.",
             "variables": [
               {
-                "id": "theta",
-                "min": -50,
-                "max": 150,
-                "step": 5
+                "id": "T",
+                "min": 105,
+                "max": 980,
+                "step": 25
               }
             ],
             "answer": {
-              "formula": "theta + 273.15",
-              "unit": "K",
+              "formula": "T - 273.15",
+              "unit": "°C",
               "decimals": 2
             },
-            "working": ["T = θ + 273.15", "T = {theta} + 273.15", "T = {answer} K"]
+            "working": [
+              "θ = T − 273.15",
+              "θ = {T} − 273.15",
+              "θ = {answer} °C"
+            ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "The thermodynamic scale is independent of any substance and starts at absolute zero.",
-            "T / K = θ / °C + 273.15."
+            {
+              "wrong": "Adding 273 to a temperature change",
+              "right": "A change is the same number in K and °C"
+            },
+            {
+              "wrong": "Writing °K",
+              "right": "The unit is the kelvin, K, with no degree sign"
+            },
+            {
+              "wrong": "Leaving °C in a gas calculation",
+              "right": "Change every temperature to kelvin first"
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "One mark scheme gives no marks after a temperature is left in °C in a gas equation. Convert to kelvin on the first line."
+        },
+        {
+          "type": "quick-check",
+          "q": "A liquid warms from 288 K to 318 K. What is its rise in degrees Celsius?",
+          "options": [
+            "30 °C",
+            "303 °C",
+            "45 °C"
+          ],
+          "answer": 0,
+          "right": "Right. A change of 30 K is a change of 30 °C.",
+          "wrong": "Not quite. Is the step size different on the two scales?"
         }
       ]
     },
     {
       "heading": "Internal energy",
+      "stop": {
+        "emoji": "⚡",
+        "word": "Kinetic plus potential"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every body has energy stored in its molecules. This section covers what that energy is made of and how it changes with temperature."
+          "text": "This stop covers what internal energy is made of, and what makes each part change."
         },
         {
-          "type": "definitions",
+          "type": "equation",
+          "label": "Internal energy",
+          "formula": "U = ΣEₖ + ΣEₚ",
+          "arrows": [
+            {
+              "point": "U",
+              "label": "Internal energy (J)"
+            },
+            {
+              "point": "ΣEₖ",
+              "label": "Total random kinetic energy"
+            },
+            {
+              "point": "ΣEₚ",
+              "label": "Total potential energy"
+            }
+          ]
+        },
+        {
+          "type": "rows",
           "items": [
             {
-              "term": "Internal energy",
-              "meaning": "The sum of the random distribution of kinetic and potential energies of the molecules of a system."
+              "emoji": "🏃",
+              "lead": "Kinetic energy",
+              "text": "comes from the random motion of the molecules. It goes up when the **temperature** goes up."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "Potential energy",
+              "text": "comes from the forces between molecules. It changes when their **separation** changes."
+            },
+            {
+              "emoji": "🎲",
+              "lead": "Random distribution:",
+              "text": "at any instant some molecules are fast and some slow. Internal energy is the total, shared out at random."
+            },
+            {
+              "emoji": "📋",
+              "lead": "Set by the state:",
+              "text": "the temperature, phase and spacing of the system fix its internal energy, not how it got there."
             }
           ]
         },
         {
           "type": "list",
           "items": [
-            "The **kinetic** energy comes from the random motion of the molecules.",
-            "The **potential** energy comes from the forces between the molecules.",
-            "Internal energy is determined by the state of the system.",
-            "When the temperature of an object rises, its internal energy increases.",
-            "At absolute zero a substance has its minimum internal energy."
+            "When an object's temperature rises, its molecules' kinetic energy rises, so its **internal energy increases**.",
+            "At absolute zero a substance has its **minimum** internal energy.",
+            "In an **ideal gas** there are no forces between molecules, so the potential energy is zero and the internal energy is all kinetic."
           ]
         },
         {
-          "type": "key-points",
+          "type": "steps",
           "items": [
-            "Internal energy is the sum of random kinetic and potential energies.",
-            "A rise in temperature means an increase in internal energy."
+            {
+              "lead": "Temperature",
+              "text": "Has it changed? Then the kinetic energy has changed the same way.",
+              "why": "Temperature measures the mean kinetic energy of the molecules."
+            },
+            {
+              "lead": "Spacing",
+              "text": "Has the separation of the molecules changed? Then the potential energy has changed.",
+              "why": "Potential energy depends on the forces, which depend on separation."
+            },
+            {
+              "lead": "Add up",
+              "text": "Combine the two to say what the internal energy does."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Neon behaves as an ideal gas. What is the total potential energy of its molecules?",
+          "options": [
+            "Zero",
+            "Large and positive",
+            "It rises with temperature"
+          ],
+          "answer": 0,
+          "right": "Right. An ideal gas has no forces between its molecules, so its internal energy is all kinetic.",
+          "wrong": "Not quite. Potential energy comes from forces between molecules. Does an ideal gas have any?"
+        }
+      ]
+    },
+    {
+      "heading": "Changing phase",
+      "stop": {
+        "emoji": "🧊",
+        "word": "Flat lines"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers what happens to the internal energy when a substance melts, boils, freezes or evaporates."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Heating ice at a steady rate",
+            "alt": "A graph of temperature in °C against time in minutes for ice heated at a steady rate. The temperature rises from −20 °C to 0 °C in the first half minute, stays at 0 °C from 0.5 to 4.5 minutes while the ice melts, rises to 100 °C at 9.5 minutes, then stays at 100 °C while the water boils.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in min",
+                "min": 0,
+                "max": 12,
+                "step": 1
+              },
+              "y": {
+                "title": "temperature in °C",
+                "min": -20,
+                "max": 120,
+                "step": 20
+              },
+              "series": [
+                {
+                  "name": "temperature",
+                  "points": [
+                    [
+                      0,
+                      -20
+                    ],
+                    [
+                      0.5,
+                      0
+                    ],
+                    [
+                      4.5,
+                      0
+                    ],
+                    [
+                      9.5,
+                      100
+                    ],
+                    [
+                      12,
+                      100
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📈",
+              "lead": "Sloping parts:",
+              "text": "the temperature rises, so the **kinetic energy** of the molecules rises."
+            },
+            {
+              "emoji": "➖",
+              "lead": "Flat parts:",
+              "text": "the substance changes phase at **constant temperature**, so the kinetic energy does not change."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "Where the energy goes:",
+              "text": "it breaks bonds and pulls molecules further apart, so the **potential energy** rises."
+            },
+            {
+              "emoji": "⬆️",
+              "lead": "So during melting and boiling,",
+              "text": "the internal energy increases, even though the temperature is steady."
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⬇️",
+              "lead": "Freezing and condensing",
+              "text": "run the other way: potential energy falls, kinetic energy stays the same, and internal energy falls."
+            },
+            {
+              "emoji": "💨",
+              "lead": "Evaporation cools a liquid.",
+              "text": "Only the fastest molecules have enough energy to escape. The mean kinetic energy of those left falls, so the liquid's temperature falls."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each change by whether the internal energy of the substance goes up or down.",
+            "prompt": "Does the internal energy of the substance go up or down?",
+            "groups": [
+              "Goes up",
+              "Goes down"
+            ],
+            "items": [
+              {
+                "text": "Molten lead solidifying at its melting point",
+                "group": 1
+              },
+              {
+                "text": "Water boiling at 100 °C",
+                "group": 0
+              },
+              {
+                "text": "Steam condensing on a cold window",
+                "group": 1
+              },
+              {
+                "text": "An iron bar warming in the sun",
+                "group": 0
+              },
+              {
+                "text": "Chocolate melting at constant temperature",
+                "group": 0
+              },
+              {
+                "text": "A cup of soup cooling on a table",
+                "group": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "The temperature is constant, so the internal energy is constant",
+              "right": "The potential energy still changes, so the internal energy changes"
+            },
+            {
+              "wrong": "During melting the molecules speed up",
+              "right": "Their kinetic energy is unchanged; their separation and potential energy change"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Say the kinetic energy \"does not change\" or \"is constant\". One mark scheme refuses \"does not increase\", because it leaves room for a fall."
+        },
+        {
+          "type": "quick-check",
+          "q": "Liquid nitrogen boils at a steady −196 °C while energy is supplied. What happens to its molecules?",
+          "options": [
+            "Kinetic energy rises, potential energy constant",
+            "Kinetic energy constant, potential energy rises",
+            "Both stay constant"
+          ],
+          "answer": 1,
+          "right": "Right. The temperature is steady, so kinetic energy is constant, and the energy separates the molecules.",
+          "wrong": "Not quite. The temperature is not changing. What does that tell you about the kinetic energy?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Two blocks, one at 80 °C and one at 20 °C, are placed in contact and kept isolated. Describe what happens to the energy and state what is true when thermal equilibrium is reached.",
-      "a": "Net energy is transferred from the 80 °C block to the 20 °C block. At thermal equilibrium the blocks are at the same temperature and there is no net transfer of energy.",
-      "marks": 2
+      "q": "A metal spoon at 18 °C is put in a well-insulated flask of soup at 65 °C. State the direction of the net energy transfer, and state when the spoon and soup reach thermal equilibrium.",
+      "a": "Net energy flows from the soup to the spoon. They are in thermal equilibrium when both are at the same temperature, so there is no net transfer of energy.",
+      "marks": 2,
+      "points": [
+        "Net energy transfer from the **soup to the spoon**",
+        "Equilibrium when they reach the **same temperature**, with no net transfer"
+      ]
     },
     {
-      "q": "Define internal energy and explain why it increases when a solid is heated and its temperature rises.",
-      "a": "Internal energy is the sum of the random distribution of kinetic and potential energies of the molecules. A temperature rise means the molecules' kinetic energy increases, so the internal energy increases.",
-      "marks": 3
+      "q": "Define internal energy.",
+      "a": "The sum of the random distribution of kinetic and potential energies of the molecules of a system.",
+      "marks": 2,
+      "points": [
+        "Sum of **kinetic and potential** energies of the molecules",
+        "**Randomly** distributed"
+      ]
     },
     {
-      "q": "Convert 37 °C to kelvin, and state the value of absolute zero in kelvin.",
-      "a": "37 + 273.15 = 310.15 K (310 K). Absolute zero is 0 K.",
-      "marks": 2
+      "q": "Liquid helium boils at 4.2 K and gold melts at 1064 °C. Convert the first to degrees Celsius and the second to kelvin.",
+      "a": "4.2 − 273.15 = −268.95 °C, about −269 °C. 1064 + 273.15 = 1337.15 K, about 1337 K.",
+      "marks": 2,
+      "points": [
+        "4.2 K = **−268.95 °C** (−269 °C)",
+        "1064 °C = **1337.15 K** (1337 K)"
+      ]
+    },
+    {
+      "q": "Steam condenses into water at a constant 100 °C. Describe and explain what happens to the kinetic energy, the potential energy and the internal energy of the molecules.",
+      "a": "The temperature is constant, so the kinetic energy does not change. The molecules move closer together, so their potential energy decreases. So the internal energy decreases.",
+      "marks": 3,
+      "points": [
+        "Temperature constant, so **kinetic energy unchanged**",
+        "Molecules closer together, so **potential energy decreases**",
+        "So the **internal energy decreases**"
+      ]
+    },
+    {
+      "q": "Two thermometers, one using the resistance of a wire and one using the volume of a liquid, agree at 0 °C and 100 °C but give different readings at 50 °C. Explain why physicists define temperature on the thermodynamic scale.",
+      "a": "Different properties do not vary with temperature in the same way, so scales based on them disagree between the fixed points. The thermodynamic scale does not depend on the property of any particular substance.",
+      "marks": 2,
+      "points": [
+        "Properties of different substances **vary differently** with temperature",
+        "Thermodynamic scale **does not depend on any substance**"
+      ]
     }
   ],
   "boards": {
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 9.147", "EDEX 9.148"],
+      "spec_codes": [
+        "EDEX 9.147",
+        "EDEX 9.148"
+      ],
+      "worked_example": {
+        "exemplar_id": "5eb90856-7bf5-403a-8bba-866613de4fb6",
+        "source": "EDEXCEL jun 2023, Paper 2, Q14(a)",
+        "question": "The fuel used in a camping stove is butane, which is stored in a canister. Some of the butane in the canister is in a liquid state, and some is a gas.\n\nWhen the stove uses the butane gas, some of the liquid butane evaporates.\n\n**Explain why the temperature of the canister decreases when the stove is used.**",
+        "marks": 3,
+        "think": [
+          "Evaporating needs energy: the molecules that leave gain potential energy.",
+          "Only the fastest molecules escape, so those left have less kinetic energy on average.",
+          "Lower mean kinetic energy means a lower temperature."
+        ],
+        "answer_points": [
+          "Molecules leaving the liquid gain **potential energy** (latent heat must be supplied), or only the **fastest** molecules escape",
+          "The internal energy of the liquid decreases, or the **mean kinetic energy** of the molecules left behind decreases",
+          "So the **temperature** of the liquid, and the canister, decreases"
+        ],
+        "tip": "Link each step with \"so\". The last mark needs the fall in temperature tied to the energy taken from the liquid or canister."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Absolute zero and molecular energy",
+          "stop": {
+            "emoji": "🥶",
+            "word": "Kinetic energy and T"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Absolute zero and molecular energy"
+              "type": "paragraph",
+              "text": "This stop links the mean kinetic energy of the molecules to the temperature in kelvin."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "The average kinetic energy of the molecules is proportional to the absolute temperature T.",
-                "Doubling the temperature in kelvin doubles the average kinetic energy of the molecules.",
-                "At absolute zero the average kinetic energy is at its minimum."
+                {
+                  "emoji": "📏",
+                  "lead": "Proportional:",
+                  "text": "the **mean kinetic energy** of the molecules is proportional to the absolute temperature T."
+                },
+                {
+                  "emoji": "✖️",
+                  "lead": "Double T in kelvin,",
+                  "text": "double the mean kinetic energy. This only works in kelvin, never in °C."
+                },
+                {
+                  "emoji": "🥶",
+                  "lead": "Absolute zero",
+                  "text": "is the temperature at which the mean molecular kinetic energy is **zero**. Nothing can be colder."
+                }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A gas is heated from **27 °C** to **327 °C**. By what factor does the mean kinetic energy of its molecules change?",
+                "T₁ = 27 + 273 = 300 K",
+                "T₂ = 327 + 273 = 600 K",
+                "600 ÷ 300 = 2, so the mean kinetic energy **doubles**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A gas cools from 480 K to 120 K. What happens to the mean kinetic energy of its molecules?",
+              "options": [
+                "It falls to a quarter",
+                "It falls to a half",
+                "It falls by 360 J"
+              ],
+              "answer": 0,
+              "right": "Right. 120 ÷ 480 is a quarter, and mean kinetic energy is proportional to T.",
+              "wrong": "Not quite. Find the ratio of the two kelvin temperatures."
             }
           ]
         }
@@ -199,22 +697,78 @@
         "CAIE 16.1.1",
         "CAIE 16.1.2"
       ],
+      "worked_example": {
+        "exemplar_id": "5493db35-a6d6-44b4-98f3-d7acc105801b",
+        "source": "CAMBRIDGE jun 2024, Paper 42, Q3(b)(i)",
+        "question": "With reference to molecular kinetic and potential energies, **describe and explain how the internal energy of the system changes when a gas is heated at constant volume so that its temperature increases.**",
+        "marks": 3,
+        "think": [
+          "Constant volume: has the spacing of the molecules changed?",
+          "The temperature rises: what does that do to the kinetic energy?",
+          "Add the two parts to get the internal energy."
+        ],
+        "answer_points": [
+          "No change in separation, so **no change in potential energy**",
+          "Temperature increases, so the **kinetic energy** of the molecules **increases**",
+          "Kinetic energy up and potential energy unchanged, so the **internal energy increases**"
+        ],
+        "tip": "Give a reason for each energy: separation for the potential energy and temperature for the kinetic energy. A bare \"it increases\" earns only the last mark at best."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Measuring temperature",
+          "stop": {
+            "emoji": "🌡️",
+            "word": "Properties that change"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A thermometer uses a physical property that varies with temperature. Examples of such properties are listed below."
+              "text": "Any physical property that varies with temperature can be used to measure temperature."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🧪",
+                  "lead": "Density of a liquid:",
+                  "text": "the liquid expands and climbs a narrow tube."
+                },
+                {
+                  "emoji": "🎈",
+                  "lead": "Volume of a gas at constant pressure:",
+                  "text": "the gas expands as it warms."
+                },
+                {
+                  "emoji": "🔌",
+                  "lead": "Resistance of a metal:",
+                  "text": "a metal wire's resistance rises with temperature."
+                },
+                {
+                  "emoji": "🔗",
+                  "lead": "E.m.f. of a thermocouple:",
+                  "text": "two different metals joined at two junctions give an e.m.f. that depends on the temperature difference between the junctions."
+                }
+              ]
             },
             {
               "type": "list",
               "items": [
-                "The **density** of a liquid.",
-                "The **volume** of a gas at constant pressure.",
-                "The **resistance** of a metal.",
-                "The e.m.f. of a thermocouple."
+                "Each property gives its own scale, and the scales can disagree between their fixed points.",
+                "That is why the thermodynamic scale, which depends on no substance, is the standard."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which of these could be used as the property in a thermometer?",
+              "options": [
+                "The mass of a metal block",
+                "The resistance of a platinum wire",
+                "The number of atoms in a gas"
+              ],
+              "answer": 1,
+              "right": "Right. A metal's resistance varies with temperature.",
+              "wrong": "Not quite. The property must change when the temperature changes."
             }
           ]
         }
@@ -234,66 +788,164 @@
         "OCR 5.1.2f",
         "OCR 5.1.2g"
       ],
+      "worked_example": {
+        "exemplar_id": "e179d7be-ee93-400a-9d1c-1cf211c1cb60",
+        "source": "OCR jun 2017, Paper 1, Q22(b)",
+        "question": "A block of paraffin wax is melting at a constant temperature of 52 °C.\n\n**Use the behaviour of paraffin molecules to describe and explain the changes to the internal energy of the molecules of the paraffin wax as it melts.**",
+        "marks": 4,
+        "think": [
+          "The temperature is constant: what does that say about the kinetic energy?",
+          "Melting separates the molecules: what happens to the potential energy?",
+          "Add the two to conclude about the internal energy."
+        ],
+        "answer_points": [
+          "**No change in kinetic energy**",
+          "because the **temperature is constant** during melting",
+          "The **potential energy** of the molecules **increases**",
+          "So the **internal energy increases**"
+        ],
+        "tip": "The last mark needs both energy statements first. Write \"the kinetic energy is not changing\": \"not increasing\" is refused."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Particles and Brownian motion",
+          "stop": {
+            "emoji": "🔬",
+            "word": "Molecules in motion"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Temperatures may be given in degrees Celsius or in kelvin, and the approximation T / K ≈ θ / °C + 273 is accepted."
+              "text": "This stop uses the kinetic model: matter is made of atoms or molecules in constant motion."
             },
             {
-              "type": "subheading",
-              "text": "Solids, liquids and gases"
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Solid, liquid and gas",
+                "alt": "Three boxes of identical particles. A, a solid: particles touching in regular rows. B, a liquid: particles touching in an irregular arrangement. C, a gas: a few particles far apart.",
+                "brief": {
+                  "kind": "particle-diagram",
+                  "boxes": [
+                    {
+                      "arrangement": "solid",
+                      "particles": [
+                        {
+                          "atoms": [
+                            "shaded"
+                          ],
+                          "count": 16
+                        }
+                      ]
+                    },
+                    {
+                      "arrangement": "liquid",
+                      "particles": [
+                        {
+                          "atoms": [
+                            "shaded"
+                          ],
+                          "count": 14
+                        }
+                      ]
+                    },
+                    {
+                      "arrangement": "gas",
+                      "particles": [
+                        {
+                          "atoms": [
+                            "shaded"
+                          ],
+                          "count": 6
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
             },
             {
               "type": "table",
-              "columns": ["State", "Spacing", "Ordering", "Motion"],
+              "columns": [
+                "State",
+                "Spacing",
+                "Ordering",
+                "Motion"
+              ],
               "rows": [
                 [
-                  "Solid",
+                  "Solid (A)",
                   "Close together",
-                  "Regular, fixed pattern",
+                  "Regular lattice",
                   "Vibrate about fixed positions"
                 ],
-                ["Liquid", "Close together", "No regular pattern", "Move past each other randomly"],
                 [
-                  "Gas",
+                  "Liquid (B)",
+                  "Close together",
+                  "No regular pattern",
+                  "Move around and past each other"
+                ],
+                [
+                  "Gas (C)",
                   "Far apart",
                   "No pattern",
-                  "Rapid random motion in straight lines between collisions"
+                  "Fast, random, straight lines between collisions"
                 ]
               ]
             },
             {
-              "type": "paragraph",
-              "text": "The simple kinetic model explains each state in terms of the spacing, ordering and motion of its atoms or molecules."
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🧱",
+                  "lead": "A solid keeps its shape",
+                  "text": "because strong forces hold the particles in fixed positions."
+                },
+                {
+                  "emoji": "🌊",
+                  "lead": "A liquid flows",
+                  "text": "because the particles can slide past each other, though they stay close."
+                },
+                {
+                  "emoji": "💨",
+                  "lead": "A gas fills its container",
+                  "text": "because the forces between far-apart particles are tiny."
+                }
+              ]
             },
             {
               "type": "subheading",
               "text": "Brownian motion"
             },
             {
-              "type": "list",
+              "type": "steps",
               "items": [
-                "In a smoke cell, smoke particles are lit from the side and viewed through a microscope.",
-                "The particles are seen as bright specks that move in random zigzag paths.",
-                "Air molecules are too small to see, but they collide with the smoke particles at random.",
-                "At any instant more molecules hit one side, so there is a small net force and the particle changes direction.",
-                "This is evidence that molecules are in continuous, random motion."
+                {
+                  "lead": "Set up",
+                  "text": "Put smoke in a small glass cell, light it from the side, and view it through a microscope."
+                },
+                {
+                  "lead": "See",
+                  "text": "The smoke particles show as bright specks moving in random zigzag paths."
+                },
+                {
+                  "lead": "Explain",
+                  "text": "Invisible air molecules hit each smoke particle at random. At any instant more hit one side, so there is a net force and the particle changes direction.",
+                  "why": "This is evidence that air molecules are in continuous, random motion."
+                }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Change of phase"
-            },
-            {
-              "type": "list",
-              "items": [
-                "The temperature stays constant while a substance changes phase.",
-                "The energy supplied changes the potential energy of the molecules as the bonds are broken or formed.",
-                "The kinetic energy does not change, so the internal energy still changes."
-              ]
+              "type": "quick-check",
+              "q": "Why can't you see the air molecules in the smoke cell, only the smoke?",
+              "options": [
+                "Air molecules are too small to see",
+                "Air molecules are not moving",
+                "Air molecules are stuck to the glass"
+              ],
+              "answer": 0,
+              "right": "Right. You see their effect on the much larger smoke particles.",
+              "wrong": "Not quite. What would make the smoke move if the air were still?"
             }
           ]
         }
@@ -302,8 +954,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "ba1bea6d-9dc1-46dc-bfa9-28fb08ef449c",
       "e81dd5ba-dcd3-47ed-a4bb-4da8d0ae7dc2",
@@ -327,8 +979,10 @@
       "1afdb991-65b1-4a16-b4a7-44241b26ba12",
       "3c3c7201-5261-47ff-ad45-b0a14180df3c"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "5eb90856-7bf5-403a-8bba-866613de4fb6",
+      "5493db35-a6d6-44b4-98f3-d7acc105801b",
+      "e179d7be-ee93-400a-9d1c-1cf211c1cb60"
+    ]
   }
 }

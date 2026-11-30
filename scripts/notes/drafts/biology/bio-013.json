@@ -85,7 +85,7 @@
             { "emoji": "🛑", "lead": "Safety:", "text": "cut on a white tile, and keep your fingers away from the blade." },
             { "emoji": "🫙", "lead": "Cover the tubes:", "text": "a stopper or cling film stops water evaporating, which would change the concentration." },
             { "emoji": "⬇️", "lead": "Keep it under:", "text": "a piece that floats is only partly in the solution, so push it down or use more solution." },
-            { "emoji": "📏", "lead": "Length works too:", "text": "you can measure each chip with a ruler instead of weighing it. Mass shows the whole change, so it is usually better." }
+            { "emoji": "📏", "lead": "Length works too:", "text": "you can measure each chip with a ruler as well as, or instead of, weighing it. The same percentage sum works for both." }
           ]
         },
         { "type": "subheading", "text": "Making the solutions" },
@@ -177,8 +177,8 @@
             "alt": "Calculate the percentage change in length of a potato chip.",
             "question": "A potato chip is {s} mm long. After soaking, it is {f} mm long. Calculate the percentage change in length, to 1 decimal place.",
             "variables": [
-              { "id": "s", "min": 40, "max": 60, "step": 1 },
-              { "id": "f", "min": 36, "max": 64, "step": 1 }
+              { "id": "s", "min": 42, "max": 48, "step": 1 },
+              { "id": "f", "min": 38, "max": 52, "step": 1 }
             ],
             "answer": { "formula": "(f - s) / s * 100", "unit": "%", "decimals": 1 },
             "working": [
@@ -213,10 +213,10 @@
         },
         {
           "type": "quick-check",
-          "q": "A piece goes from 3.00 g to 2.70 g. What is its percentage change in mass?",
-          "options": ["−10%", "+10%", "−11%"],
+          "q": "A piece goes from 3.00 g to 2.76 g. What is its percentage change in mass?",
+          "options": ["−8%", "+8%", "−8.7%"],
           "answer": 0,
-          "right": "Right. −0.30 ÷ 3.00 × 100 = −10%. It lost mass, so the sign is minus.",
+          "right": "Right. −0.24 ÷ 3.00 × 100 = −8%. It lost mass, so the sign is minus.",
           "wrong": "Not quite. Divide the change by the starting mass, and check the sign."
         }
       ]
@@ -260,6 +260,7 @@
             { "emoji": "⬆️", "lead": "Above zero:", "text": "the pieces gained mass. The solution was more dilute than the cells, so water moved **in**." },
             { "emoji": "⬇️", "lead": "Below zero:", "text": "the pieces lost mass. The solution was more concentrated, so water moved **out**." },
             { "emoji": "🎯", "lead": "At the crossing:", "text": "no net movement of water. Here, 0.3 mol/dm³ matches the concentration inside the cells." },
+            { "emoji": "🤏", "lead": "Feel the pieces:", "text": "pieces that gained water are firm, because their cells are **turgid**. Pieces that lost a lot of water go soft, because their cells are **plasmolysed**." },
             { "emoji": "🔍", "lead": "To pin it down:", "text": "repeat with more concentrations close to the crossing, such as 0.25 and 0.35 mol/dm³." }
           ]
         },
@@ -269,11 +270,11 @@
         },
         {
           "type": "quick-check",
-          "q": "On this graph, what happened to the pieces in 0.6 mol/dm³ solution?",
-          "options": ["They lost water, because the solution was more concentrated than the cells", "They gained water, because the solution was more dilute", "Nothing, because the solution matched the cells"],
+          "q": "Use the line on this graph. What would happen to a piece left in 0.1 mol/dm³ solution?",
+          "options": ["It would gain water, because the solution is more dilute than the cells", "It would lose water, because the solution is more concentrated than the cells", "Nothing, because the solution matches the cells"],
           "answer": 0,
-          "right": "Yes. The point is at −12%, below zero, so water moved out.",
-          "wrong": "Not quite. Is the point at 0.6 above or below zero?"
+          "right": "Yes. At 0.1 the line is at about +8%, above zero, so water moves in.",
+          "wrong": "Not quite. Is 0.1 to the left or right of the crossing at 0.3?"
         }
       ]
     },
@@ -358,10 +359,10 @@
       "points": ["**8 cm³** of stock and **32 cm³** of distilled water.", "Measured with a measuring cylinder, pipette or syringe."]
     },
     {
-      "q": "Give two variables that should be kept the same, and say why one of them matters.",
-      "a": "Any two of: size of piece, volume of solution, time, temperature, type of potato. For example, temperature changes how fast water moves, so it must be kept the same.",
-      "marks": 3,
-      "points": ["First control variable, such as **time** or volume of solution.", "Second control variable, such as **temperature** or size of piece.", "A reason, such as a larger piece has more surface for water to cross."]
+      "q": "Explain why you compare the percentage change in mass of each piece, not its change in grams.",
+      "a": "The pieces start at slightly different masses. A bigger piece can gain more grams in the same solution, so the percentage makes the pieces fair to compare.",
+      "marks": 2,
+      "points": ["The pieces have different **starting masses**.", "Percentage change lets you **compare** them fairly."]
     }
   ],
   "boards": {
@@ -380,7 +381,8 @@
         ],
         "answer_points": [
           "Strengths: one potato, all pieces cubes, mass recorded before and after, change calculated, different concentrations used.",
-          "Use the **same potato** for every piece, and **peel** it, because the skin may still be on.",
+          "Use the **same potato** for every piece, because different potatoes may have been used.",
+          "**Peel** the potato, because the skin may still be on.",
           "**Blot** each cube dry before weighing, because there will be solution on its surface.",
           "Use the **same size** of cube each time, because size was not controlled.",
           "Repeat each concentration and calculate a **mean**, to spot anomalies.",
@@ -404,7 +406,7 @@
         ],
         "answer_points": [
           "Substitution: (0.8 ÷ 4.2) × 100.",
-          "Evaluation: **19.05**.",
+          "Evaluation: **19.048** (19.05 is accepted).",
           "To 2 significant figures: **19%**."
         ],
         "tip": "The right answer with no working gets full marks. A wrong answer rounded correctly to 2 significant figures still earns a mark."
@@ -513,6 +515,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "3db3bfea-0af0-42f4-9e96-4a91a32e659f",
       "7b945151-4e26-455b-b86c-b2d0b0b4d77f",

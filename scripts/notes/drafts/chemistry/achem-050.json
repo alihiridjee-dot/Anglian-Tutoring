@@ -64,15 +64,15 @@
         },
         {
           "type": "quick-check",
-          "q": "What decides an element's place in the modern Periodic Table?",
+          "q": "Lithium and sodium sit in the same group. What do their atoms share?",
           "options": [
-            "Its relative atomic mass",
-            "Its proton number",
-            "Its melting point"
+            "The same number of shells",
+            "One electron in an outer s sub-shell",
+            "The same proton number"
           ],
           "answer": 1,
-          "right": "Right. Each element has one more proton than the one before it.",
-          "wrong": "Not quite. Which number goes up by exactly one from each element to the next?"
+          "right": "Right. Li is 2s¹ and Na is 3s¹: the same outer arrangement, one shell apart.",
+          "wrong": "Not quite. A group is a column. What stays the same down a column?"
         }
       ]
     },
@@ -278,6 +278,64 @@
           ]
         },
         {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Atomic radius across Period 3",
+            "alt": "A line graph of atomic radius in picometres against atomic number from sodium to chlorine: Na (11) 186, Mg (12) 160, Al (13) 143, Si (14) 117, P (15) 110, S (16) 104 and Cl (17) 99. It falls all the way across.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "atomic number",
+                "min": 11,
+                "max": 17,
+                "step": 1
+              },
+              "y": {
+                "title": "atomic radius in pm",
+                "min": 0,
+                "max": 200,
+                "step": 50
+              },
+              "series": [
+                {
+                  "name": "Na to Cl",
+                  "points": [
+                    [
+                      11,
+                      186
+                    ],
+                    [
+                      12,
+                      160
+                    ],
+                    [
+                      13,
+                      143
+                    ],
+                    [
+                      14,
+                      117
+                    ],
+                    [
+                      15,
+                      110
+                    ],
+                    [
+                      16,
+                      104
+                    ],
+                    [
+                      17,
+                      99
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "tip",
           "text": "Talk about **atoms**, not molecules or ions. One mark scheme gives no marks at all to an answer about molecules."
         },
@@ -344,65 +402,63 @@
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "Line graph of first ionisation energy against atomic number for sodium to argon. It rises overall, with small dips at aluminium and sulfur.",
-            "x": {
-              "label": "Atomic number",
-              "min": 11,
-              "max": 18,
-              "ticks": [
-                11,
-                12,
-                13,
-                14,
-                15,
-                16,
-                17,
-                18
-              ]
-            },
-            "y": {
-              "label": "First ionisation energy (shape only)"
-            },
-            "series": [
-              {
-                "name": "Na to Ar",
-                "points": [
-                  [
-                    11,
-                    0.31
-                  ],
-                  [
-                    12,
-                    0.46
-                  ],
-                  [
-                    13,
-                    0.36
-                  ],
-                  [
-                    14,
-                    0.49
-                  ],
-                  [
-                    15,
-                    0.63
-                  ],
-                  [
-                    16,
-                    0.62
-                  ],
-                  [
-                    17,
-                    0.78
-                  ],
-                  [
-                    18,
-                    0.95
+            "kind": "figure",
+            "title": "First ionisation energy across Period 3",
+            "alt": "A line graph of first ionisation energy in kJ mol⁻¹ against atomic number for sodium to argon: Na (11) 496, Mg (12) 738, Al (13) 578, Si (14) 787, P (15) 1012, S (16) 1000, Cl (17) 1251 and Ar (18) 1521. It rises overall, with dips at aluminium and sulfur.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "atomic number",
+                "min": 11,
+                "max": 18,
+                "step": 1
+              },
+              "y": {
+                "title": "energy in kJ mol⁻¹",
+                "min": 0,
+                "max": 1600,
+                "step": 200
+              },
+              "series": [
+                {
+                  "name": "Na to Ar",
+                  "points": [
+                    [
+                      11,
+                      496
+                    ],
+                    [
+                      12,
+                      738
+                    ],
+                    [
+                      13,
+                      578
+                    ],
+                    [
+                      14,
+                      787
+                    ],
+                    [
+                      15,
+                      1012
+                    ],
+                    [
+                      16,
+                      1000
+                    ],
+                    [
+                      17,
+                      1251
+                    ],
+                    [
+                      18,
+                      1521
+                    ]
                   ]
-                ]
-              }
-            ]
+                }
+              ]
+            }
           }
         },
         {
@@ -426,7 +482,7 @@
             {
               "emoji": "🔁",
               "lead": "Period 2 does the same:",
-              "text": "dips at Be to B and at N to O, for the same two reasons."
+              "text": "dips at Be to B, because boron's electron is in **2p**, and at N to O, because oxygen's is **paired** in a 2p orbital."
             },
             {
               "emoji": "🧗",
@@ -647,7 +703,7 @@
         },
         {
           "type": "tip",
-          "text": "Name the structure, then say what is broken or overcome. Never write about intermolecular forces for a metal or for silicon: one mark scheme takes a mark away for that."
+          "text": "Name the structure, then say what is broken or overcome. Never write about intermolecular forces for aluminium or any metal: one mark scheme takes a mark away for that."
         },
         {
           "type": "mistakes",
@@ -738,12 +794,12 @@
       ]
     },
     {
-      "q": "Explain why a fluorine atom is smaller than a lithium atom.",
-      "a": "Fluorine has more protons, so a greater nuclear charge. Its outer electrons are in the same shell as lithium's, with similar shielding, so they are pulled in more strongly.",
+      "q": "Explain why the first ionisation energy drops sharply from neon to sodium.",
+      "a": "Sodium's outer electron is in a new shell, 3s. It is further from the nucleus and shielded by more inner electrons, so it is attracted less strongly, even though sodium has more protons.",
       "marks": 2,
       "points": [
-        "Fluorine has **more protons** (a greater nuclear charge).",
-        "Its electrons are in the **same shell** with similar shielding, so they are attracted more strongly."
+        "Sodium's electron is in a **new shell** (3s), further from the nucleus.",
+        "More **shielding**, so weaker attraction and less energy needed to remove it."
       ]
     },
     {
@@ -756,11 +812,11 @@
       ]
     },
     {
-      "q": "Explain why the first ionisation energy of oxygen is lower than that of nitrogen.",
-      "a": "In oxygen the electron removed is paired with another in a 2p orbital. The two repel, so it is easier to remove.",
+      "q": "Explain why the first ionisation energy of sulfur is lower than that of phosphorus.",
+      "a": "Phosphorus has one electron in each 3p orbital. In sulfur the electron removed is paired with another in a 3p orbital. The two repel, so it is easier to remove.",
       "marks": 2,
       "points": [
-        "Oxygen's electron is in a 2p orbital with **two electrons** (paired).",
+        "Sulfur's electron is in a 3p orbital with **two electrons** (paired).",
         "The **repulsion** between them makes it easier to remove."
       ]
     },
@@ -775,12 +831,12 @@
       ]
     },
     {
-      "q": "Explain why sulfur, S₈, has a higher melting point than chlorine, Cl₂.",
-      "a": "Both are simple molecular, so London forces between molecules are overcome. S₈ has more electrons, so its London forces are stronger and need more energy to overcome.",
+      "q": "Explain why argon has the lowest melting point in Period 3.",
+      "a": "Argon exists as single atoms. Only weak London forces between atoms are overcome, and with only 18 electrons per particle these are the weakest in the period.",
       "marks": 2,
       "points": [
-        "S₈ molecules are **bigger, with more electrons**, than Cl₂ molecules.",
-        "So the **London forces** between S₈ molecules are stronger."
+        "Argon is **single atoms**: only weak **London forces** are overcome.",
+        "Fewest electrons per particle, so the **weakest** forces in the period."
       ]
     }
   ],
@@ -1073,6 +1129,8 @@
       "17546da7-7be0-405e-9742-63d174b43c74",
       "87753997-bb95-4cdb-a44a-79744867a8bc",
       "9c77a198-0fdb-45e4-af26-ff31cb7269a2"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

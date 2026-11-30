@@ -7,7 +7,10 @@
   "sections": [
     {
       "heading": "Start here",
-      "stop": { "emoji": "🧭", "word": "The big picture" },
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -17,26 +20,60 @@
           "type": "analogy",
           "text": "Picture a huge crowd, each person tossing a coin once a minute and sitting down on heads. Nobody knows when they personally will sit. But every minute, about half of those still standing sit down.",
           "map": [
-            { "emoji": "🧍", "lead": "Each person standing", "text": "is an **undecayed nucleus**." },
-            { "emoji": "🪙", "lead": "The coin's fixed chance", "text": "is the **decay constant**: the same for everyone, every time." },
-            { "emoji": "⏱️", "lead": "One minute", "text": "is the **half-life**: the time for half of them to go." }
+            {
+              "emoji": "🧍",
+              "lead": "Each person standing",
+              "text": "is an **undecayed nucleus**."
+            },
+            {
+              "emoji": "🪙",
+              "lead": "The coin's fixed chance",
+              "text": "is the **decay constant**: the same for everyone, every time."
+            },
+            {
+              "emoji": "⏱️",
+              "lead": "One minute",
+              "text": "is the **half-life**: the time for half of them to go."
+            }
           ]
         },
-        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
         {
           "type": "definitions",
           "items": [
-            { "term": "Spontaneous", "meaning": "Not triggered or changed by anything outside the nucleus, such as temperature, pressure or chemical bonds." },
-            { "term": "Random", "meaning": "You cannot predict when a given nucleus will decay, only the probability that it will in a given time." },
-            { "term": "Activity A", "meaning": "The number of nuclei that decay per second, in becquerels (Bq). 1 Bq is one decay per second." },
-            { "term": "Decay constant λ", "meaning": "The probability that a given nucleus decays per unit time, in s⁻¹." },
-            { "term": "Half-life t½", "meaning": "The time for the number of undecayed nuclei, or the activity, to fall to half." }
+            {
+              "term": "Spontaneous",
+              "meaning": "Not triggered or changed by anything outside the nucleus, such as temperature, pressure or chemical bonds."
+            },
+            {
+              "term": "Random",
+              "meaning": "You cannot predict when a given nucleus will decay, only the probability that it will in a given time."
+            },
+            {
+              "term": "Activity A",
+              "meaning": "The number of nuclei that decay per second, in becquerels (Bq). 1 Bq is one decay per second."
+            },
+            {
+              "term": "Decay constant λ",
+              "meaning": "The probability that a given nucleus decays per unit time, in s⁻¹."
+            },
+            {
+              "term": "Half-life t½",
+              "meaning": "The time for the number of undecayed nuclei, or the activity, to fall to half."
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "A sample of a radioactive isotope is heated strongly. What happens to its rate of decay?",
-          "options": ["It speeds up", "It slows down", "It stays the same"],
+          "options": [
+            "It speeds up",
+            "It slows down",
+            "It stays the same"
+          ],
           "answer": 2,
           "right": "Right. Decay is spontaneous: outside conditions don't affect it.",
           "wrong": "Not quite. What does spontaneous mean?"
@@ -45,7 +82,10 @@
     },
     {
       "heading": "Random but predictable",
-      "stop": { "emoji": "🎲", "word": "Chance per second" },
+      "stop": {
+        "emoji": "🎲",
+        "word": "Chance per second"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -54,12 +94,27 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "📈", "lead": "Evidence for randomness:", "text": "count a steady source for equal times and the counts **fluctuate** about an average. They are never all the same." },
-            { "emoji": "👥", "lead": "Large numbers:", "text": "the average behaviour of billions of nuclei is very predictable, even though each one is not." },
-            { "emoji": "🔢", "lead": "λ = 0.010 s⁻¹", "text": "means each nucleus has a 1% chance of decaying in the next second. Out of 5000 nuclei, about 50 decay in that second." }
+            {
+              "emoji": "📈",
+              "lead": "Evidence for randomness:",
+              "text": "count a steady source for equal times and the counts **fluctuate** about an average. They are never all the same."
+            },
+            {
+              "emoji": "👥",
+              "lead": "Large numbers:",
+              "text": "the average behaviour of billions of nuclei is very predictable, even though each one is not."
+            },
+            {
+              "emoji": "🔢",
+              "lead": "λ = 0.010 s⁻¹",
+              "text": "means each nucleus has a 1% chance of decaying in the next second. Out of 5000 nuclei, about 50 decay in that second."
+            }
           ]
         },
-        { "type": "subheading", "text": "Modelling it" },
+        {
+          "type": "subheading",
+          "text": "Modelling it"
+        },
         {
           "type": "list",
           "items": [
@@ -80,7 +135,11 @@
         {
           "type": "quick-check",
           "q": "A nucleus has not decayed for ten half-lives. What is its chance of decaying in the next half-life?",
-          "options": ["One half", "Much more than a half", "Almost zero"],
+          "options": [
+            "One half",
+            "Much more than a half",
+            "Almost zero"
+          ],
           "answer": 0,
           "right": "Right. Its chance per unit time never changes: it has no memory.",
           "wrong": "Not quite. Does a coin remember its last ten tosses?"
@@ -89,7 +148,10 @@
     },
     {
       "heading": "Activity and the decay constant",
-      "stop": { "emoji": "⚡", "word": "A = λN" },
+      "stop": {
+        "emoji": "⚡",
+        "word": "A = λN"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -100,9 +162,18 @@
           "label": "Activity",
           "formula": "A = λN",
           "arrows": [
-            { "point": "A", "label": "Activity (Bq)" },
-            { "point": "λ", "label": "Decay constant (s⁻¹)" },
-            { "point": "N", "label": "Number of undecayed nuclei" }
+            {
+              "point": "A",
+              "label": "Activity (Bq)"
+            },
+            {
+              "point": "λ",
+              "label": "Decay constant (s⁻¹)"
+            },
+            {
+              "point": "N",
+              "label": "Number of undecayed nuclei"
+            }
           ]
         },
         {
@@ -110,16 +181,29 @@
           "label": "Rate of decay",
           "formula": "ΔN ÷ Δt = −λN",
           "arrows": [
-            { "point": "ΔN ÷ Δt", "label": "Rate of change of N (s⁻¹)" },
-            { "point": "−", "label": "N goes down" }
+            {
+              "point": "ΔN ÷ Δt",
+              "label": "Rate of change of N (s⁻¹)"
+            },
+            {
+              "point": "−",
+              "label": "N goes down"
+            }
           ]
         },
         {
           "type": "equation",
           "label": "Half-life",
           "formula": "λt½ = ln 2",
-          "arrows": [{ "point": "t½", "label": "Half-life (same time unit as λ)" }],
-          "where": ["ln 2 = 0.693. A short half-life means a large λ."]
+          "arrows": [
+            {
+              "point": "t½",
+              "label": "Half-life (same time unit as λ)"
+            }
+          ],
+          "where": [
+            "ln 2 = 0.693. A short half-life means a large λ."
+          ]
         },
         {
           "type": "worked",
@@ -130,12 +214,22 @@
             "A = λN = 1.003 × 10⁻⁶ × 5.0 × 10¹² = **5.0 × 10⁶ Bq**"
           ]
         },
-        { "type": "subheading", "text": "N from a mass" },
+        {
+          "type": "subheading",
+          "text": "N from a mass"
+        },
         {
           "type": "steps",
           "items": [
-            { "lead": "Moles", "text": "Divide the mass in grams by the molar mass in g mol⁻¹." },
-            { "lead": "Nuclei", "text": "Multiply by the Avogadro constant, 6.02 × 10²³ mol⁻¹.", "why": "Or divide the mass in kg by the mass of one atom, using 1 u = 1.66 × 10⁻²⁷ kg." }
+            {
+              "lead": "Moles",
+              "text": "Divide the mass in grams by the molar mass in g mol⁻¹."
+            },
+            {
+              "lead": "Nuclei",
+              "text": "Multiply by the Avogadro constant, 6.02 × 10²³ mol⁻¹.",
+              "why": "Or divide the mass in kg by the mass of one atom, using 1 u = 1.66 × 10⁻²⁷ kg."
+            }
           ]
         },
         {
@@ -154,8 +248,20 @@
             "kind": "practice",
             "alt": "A practice calculation. Turn a half-life in hours into a decay constant in s⁻¹.",
             "question": "An isotope has a half-life of {T} hours. Calculate its decay constant, giving your answer in units of 10⁻⁵ s⁻¹.",
-            "variables": [{ "id": "T", "min": 1, "max": 24, "step": 1 }],
-            "answer": { "formula": "69300 / (T * 3600)", "unit": "× 10⁻⁵ s⁻¹", "decimals": 2, "tolerance_percent": 1 },
+            "variables": [
+              {
+                "id": "T",
+                "min": 1,
+                "max": 24,
+                "step": 1
+              }
+            ],
+            "answer": {
+              "formula": "69300 / (T * 3600)",
+              "unit": "× 10⁻⁵ s⁻¹",
+              "decimals": 2,
+              "tolerance_percent": 1
+            },
             "working": [
               "t½ = {T} × 3600 s",
               "λ = 0.693 ÷ t½ = {answer} × 10⁻⁵ s⁻¹"
@@ -165,8 +271,14 @@
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "λ in h⁻¹ used with A = λN to get Bq", "right": "For A in Bq, λ must be in s⁻¹" },
-            { "wrong": "Using the mass in kg with a molar mass in g mol⁻¹", "right": "Keep the units matched: grams with g mol⁻¹" }
+            {
+              "wrong": "λ in h⁻¹ used with A = λN to get Bq",
+              "right": "For A in Bq, λ must be in s⁻¹"
+            },
+            {
+              "wrong": "Using the mass in kg with a molar mass in g mol⁻¹",
+              "right": "Keep the units matched: grams with g mol⁻¹"
+            }
           ]
         },
         {
@@ -176,7 +288,11 @@
         {
           "type": "quick-check",
           "q": "Isotope X has twice the half-life of isotope Y. Samples of each have the same number of nuclei. Which has the greater activity?",
-          "options": ["X", "Y", "They are equal"],
+          "options": [
+            "X",
+            "Y",
+            "They are equal"
+          ],
           "answer": 1,
           "right": "Right. Y's shorter half-life means a bigger λ, so a bigger λN.",
           "wrong": "Not quite. Is λ bigger for a short half-life or a long one?"
@@ -185,7 +301,10 @@
     },
     {
       "heading": "Exponential decay",
-      "stop": { "emoji": "📉", "word": "Halving again" },
+      "stop": {
+        "emoji": "📉",
+        "word": "Halving again"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -196,12 +315,75 @@
           "diagram": {
             "kind": "line-graph",
             "alt": "The fraction of nuclei left plotted against time in half-lives. It starts at 1, falls to 0.5 after one half-life, 0.25 after two, 0.125 after three and 0.0625 after four, flattening towards zero without reaching it.",
-            "x": { "label": "Time", "min": 0, "max": 4, "ticks": [0, 1, 2, 3, 4], "unit": "half-lives" },
-            "y": { "label": "Fraction left, N ÷ N₀" },
+            "x": {
+              "label": "Time",
+              "min": 0,
+              "max": 4,
+              "ticks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "unit": "half-lives"
+            },
+            "y": {
+              "label": "Fraction left, N ÷ N₀"
+            },
             "series": [
-              { "name": "N ÷ N₀", "points": [[0, 1], [0.5, 0.7071], [1, 0.5], [1.5, 0.3536], [2, 0.25], [2.5, 0.1768], [3, 0.125], [3.5, 0.0884], [4, 0.0625]] }
+              {
+                "name": "N ÷ N₀",
+                "points": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0.5,
+                    0.7071
+                  ],
+                  [
+                    1,
+                    0.5
+                  ],
+                  [
+                    1.5,
+                    0.3536
+                  ],
+                  [
+                    2,
+                    0.25
+                  ],
+                  [
+                    2.5,
+                    0.1768
+                  ],
+                  [
+                    3,
+                    0.125
+                  ],
+                  [
+                    3.5,
+                    0.0884
+                  ],
+                  [
+                    4,
+                    0.0625
+                  ]
+                ]
+              }
             ],
-            "markers": [{ "x": 1, "label": "Half left" }, { "x": 2, "label": "Quarter left" }]
+            "markers": [
+              {
+                "x": 1,
+                "label": "Half left"
+              },
+              {
+                "x": 2,
+                "label": "Quarter left"
+              }
+            ]
           }
         },
         {
@@ -209,12 +391,27 @@
           "label": "Exponential decay",
           "formula": "x = x₀e^(−λt)",
           "arrows": [
-            { "point": "x", "in": "x =", "label": "N, A or count rate now" },
-            { "point": "x₀", "label": "Its value at t = 0" },
-            { "point": "λ", "label": "Decay constant" },
-            { "point": "t", "label": "Time, in units to match λ" }
+            {
+              "point": "x",
+              "in": "x =",
+              "label": "N, A or count rate now"
+            },
+            {
+              "point": "x₀",
+              "label": "Its value at t = 0"
+            },
+            {
+              "point": "λ",
+              "label": "Decay constant"
+            },
+            {
+              "point": "t",
+              "label": "Time, in units to match λ"
+            }
           ],
-          "where": ["So N = N₀e^(−λt) and A = A₀e^(−λt). After n half-lives, (½)ⁿ is left."]
+          "where": [
+            "So N = N₀e^(−λt) and A = A₀e^(−λt). After n half-lives, (½)ⁿ is left."
+          ]
         },
         {
           "type": "worked",
@@ -231,13 +428,36 @@
             "kind": "slider",
             "alt": "A slider for time in a sample of iodine-131, half-life 8.0 days. Moving it shows the percentage of nuclei left and the percentage that have decayed.",
             "inputs": [
-              { "id": "t", "label": "Time", "unit": "days", "min": 0, "max": 40, "step": 2, "value": 8 }
+              {
+                "id": "t",
+                "label": "Time",
+                "unit": "days",
+                "min": 0,
+                "max": 40,
+                "step": 2,
+                "value": 8
+              }
             ],
             "outputs": [
-              { "label": "Undecayed nuclei left", "unit": "%", "formula": "100 * 0.5 ^ (t / 8)", "decimals": 1 },
-              { "label": "Decayed", "unit": "%", "formula": "100 - 100 * 0.5 ^ (t / 8)", "decimals": 1, "bar": true }
+              {
+                "label": "Undecayed nuclei left",
+                "unit": "%",
+                "formula": "100 * 0.5 ^ (t / 8)",
+                "decimals": 1
+              },
+              {
+                "label": "Decayed",
+                "unit": "%",
+                "formula": "100 - 100 * 0.5 ^ (t / 8)",
+                "decimals": 1,
+                "bar": true
+              }
             ],
-            "scene": { "kind": "half-life", "time": "t", "half_life": 8 }
+            "scene": {
+              "kind": "half-life",
+              "time": "t",
+              "half_life": 8
+            }
           }
         },
         {
@@ -247,18 +467,41 @@
             "alt": "A practice calculation. Find a source's activity after a given time from its half-life.",
             "question": "A source has an initial activity of {A0} kBq and a half-life of {T} hours. Calculate its activity after {t} hours.",
             "variables": [
-              { "id": "A0", "min": 400, "max": 2000, "step": 200 },
-              { "id": "T", "min": 2, "max": 8, "step": 2 },
-              { "id": "t", "min": 2, "max": 12, "step": 2 }
+              {
+                "id": "A0",
+                "min": 400,
+                "max": 2000,
+                "step": 200
+              },
+              {
+                "id": "T",
+                "min": 2,
+                "max": 8,
+                "step": 2
+              },
+              {
+                "id": "t",
+                "min": 2,
+                "max": 12,
+                "step": 2
+              }
             ],
-            "answer": { "formula": "A0 * 0.5 ^ (t / T)", "unit": "kBq", "decimals": 1, "tolerance_percent": 2 },
+            "answer": {
+              "formula": "A0 * 0.5 ^ (t / T)",
+              "unit": "kBq",
+              "decimals": 1,
+              "tolerance_percent": 2
+            },
             "working": [
               "λ = 0.693 ÷ {T} h⁻¹, or count half-lives: {t} ÷ {T}",
               "A = {A0} × e^(−λ × {t}) = {A0} × 0.5^({t} ÷ {T}) = {answer} kBq"
             ]
           }
         },
-        { "type": "subheading", "text": "Finding a time" },
+        {
+          "type": "subheading",
+          "text": "Finding a time"
+        },
         {
           "type": "worked",
           "items": [
@@ -271,7 +514,11 @@
         {
           "type": "quick-check",
           "q": "A source's activity falls from 1200 Bq to 150 Bq in 24 hours. What is its half-life?",
-          "options": ["6 hours", "8 hours", "12 hours"],
+          "options": [
+            "6 hours",
+            "8 hours",
+            "12 hours"
+          ],
           "answer": 1,
           "right": "Right. 1200 → 600 → 300 → 150 is 3 half-lives, and 24 ÷ 3 = 8 hours.",
           "wrong": "Not quite. Count how many halvings take 1200 down to 150."
@@ -280,7 +527,10 @@
     },
     {
       "heading": "Half-life from data",
-      "stop": { "emoji": "📊", "word": "Curves and logs" },
+      "stop": {
+        "emoji": "📊",
+        "word": "Curves and logs"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -289,9 +539,19 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "Measure", "text": "Record the count rate at equal time intervals, and subtract the background from each." },
-            { "lead": "Decay curve", "text": "Plot corrected count rate against time. Read the time to fall from any value to half of it.", "why": "Repeat from two or three starting points and take a mean: a fair reading of a scattered curve." },
-            { "lead": "Log graph", "text": "Or plot ln(count rate) against time. It is a straight line." }
+            {
+              "lead": "Measure",
+              "text": "Record the count rate at equal time intervals, and subtract the background from each."
+            },
+            {
+              "lead": "Decay curve",
+              "text": "Plot corrected count rate against time. Read the time to fall from any value to half of it.",
+              "why": "Repeat from two or three starting points and take a mean: a fair reading of a scattered curve."
+            },
+            {
+              "lead": "Log graph",
+              "text": "Or plot ln(count rate) against time. It is a straight line."
+            }
           ]
         },
         {
@@ -299,11 +559,23 @@
           "label": "The log form",
           "formula": "ln A = ln A₀ − λt",
           "arrows": [
-            { "point": "ln A", "in": "ln A =", "label": "Plotted on the y axis" },
-            { "point": "λ", "label": "Gradient is −λ" },
-            { "point": "ln A₀", "label": "Intercept on the y axis" }
+            {
+              "point": "ln A",
+              "in": "ln A =",
+              "label": "Plotted on the y axis"
+            },
+            {
+              "point": "λ",
+              "label": "Gradient is −λ"
+            },
+            {
+              "point": "ln A₀",
+              "label": "Intercept on the y axis"
+            }
           ],
-          "where": ["It comes from taking ln of both sides of A = A₀e^(−λt). The same works for N."]
+          "where": [
+            "It comes from taking ln of both sides of A = A₀e^(−λt). The same works for N."
+          ]
         },
         {
           "type": "worked",
@@ -313,7 +585,10 @@
             "t½ = 0.693 ÷ 0.050 = **13.9 min**"
           ]
         },
-        { "type": "subheading", "text": "Radioactive dating" },
+        {
+          "type": "subheading",
+          "text": "Radioactive dating"
+        },
         {
           "type": "list",
           "items": [
@@ -334,7 +609,11 @@
         {
           "type": "quick-check",
           "q": "A graph of ln A against time has a gradient of −0.020 s⁻¹. What is the decay constant?",
-          "options": ["0.020 s⁻¹", "−0.020 s⁻¹", "50 s⁻¹"],
+          "options": [
+            "0.020 s⁻¹",
+            "−0.020 s⁻¹",
+            "50 s⁻¹"
+          ],
           "answer": 0,
           "right": "Right. The gradient is −λ, so λ = 0.020 s⁻¹.",
           "wrong": "Not quite. The gradient is −λ, and λ itself is positive."
@@ -347,42 +626,62 @@
       "q": "Explain what is meant by radioactive decay being spontaneous and random.",
       "a": "Spontaneous: it is not affected by outside conditions such as temperature. Random: you cannot predict when a particular nucleus will decay, only the probability of decay in a given time.",
       "marks": 2,
-      "points": ["Spontaneous: **not affected by outside conditions**", "Random: **cannot predict** when a given nucleus decays; only the probability is fixed"]
+      "points": [
+        "Spontaneous: **not affected by outside conditions**",
+        "Random: **cannot predict** when a given nucleus decays; only the probability is fixed"
+      ]
     },
     {
       "q": "An isotope has a half-life of 2.5 hours. Calculate its decay constant in s⁻¹.",
       "a": "t½ = 2.5 × 3600 = 9000 s. λ = 0.693 ÷ 9000 = 7.7 × 10⁻⁵ s⁻¹.",
       "marks": 2,
-      "points": ["t½ = 9000 s", "λ = 0.693 ÷ 9000 = **7.7 × 10⁻⁵ s⁻¹**"]
+      "points": [
+        "t½ = 9000 s",
+        "λ = 0.693 ÷ 9000 = **7.7 × 10⁻⁵ s⁻¹**"
+      ]
     },
     {
       "q": "A sample contains 3.0 × 10¹⁴ undecayed nuclei with a decay constant of 4.0 × 10⁻⁶ s⁻¹. Calculate its activity.",
       "a": "A = λN = 4.0 × 10⁻⁶ × 3.0 × 10¹⁴ = 1.2 × 10⁹ Bq.",
       "marks": 1,
-      "points": ["A = λN = **1.2 × 10⁹ Bq**"]
+      "points": [
+        "A = λN = **1.2 × 10⁹ Bq**"
+      ]
     },
     {
       "q": "A source's activity falls from 960 Bq to 60 Bq in 36 minutes. Find its half-life.",
       "a": "960 ÷ 60 = 16 = 2⁴, so 4 half-lives. t½ = 36 ÷ 4 = 9 minutes.",
       "marks": 2,
-      "points": ["960 ÷ 60 = 16, so **4 half-lives**", "t½ = 36 ÷ 4 = **9 min**"]
+      "points": [
+        "960 ÷ 60 = 16, so **4 half-lives**",
+        "t½ = 36 ÷ 4 = **9 min**"
+      ]
     },
     {
       "q": "A wooden tool's carbon-14 activity per gram of carbon is 40% of that in living wood. The half-life of carbon-14 is 5730 years. Estimate its age.",
       "a": "λ = ln 2 ÷ t½ = 1.209 × 10⁻⁴ year⁻¹. 0.40 = e^(−λt), so t = ln(2.5) ÷ λ = 0.916 ÷ (1.209 × 10⁻⁴) = 7600 years.",
       "marks": 3,
-      "points": ["λ = 1.209 × 10⁻⁴ year⁻¹", "0.40 = e^(−λt)", "t = **7600 years**"]
+      "points": [
+        "λ = 1.209 × 10⁻⁴ year⁻¹",
+        "0.40 = e^(−λt)",
+        "t = **7600 years**"
+      ]
     },
     {
       "q": "Explain why a graph of ln A against time for a radioactive source is a straight line, and state what its gradient gives.",
       "a": "Taking ln of A = A₀e^(−λt) gives ln A = ln A₀ − λt, which has the form y = c + mx. The gradient is −λ.",
       "marks": 2,
-      "points": ["ln A = ln A₀ − λt is a **straight-line** equation", "Gradient = **−λ**"]
+      "points": [
+        "ln A = ln A₀ − λt is a **straight-line** equation",
+        "Gradient = **−λ**"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.8.1.3"],
+      "spec_codes": [
+        "AQA 3.8.1.3"
+      ],
       "worked_example": {
         "exemplar_id": "ca82137f-1148-47fa-9471-0d443e833491",
         "source": "AQA jun 2018, Paper 2, Q06.5",
@@ -398,12 +697,15 @@
           "m₀ = 1.23 × 10⁻³ × e^(0.0635) = 1.31 × 10⁻³ g",
           "Given to **3 significant figures**"
         ],
-        "tip": "The answer is asked for in g, not mg. The significant-figures mark needs a final mass from a real exponential calculation."
+        "tip": "The scheme credits 1.31 × 10⁻³ g or 1.31 mg, as long as the unit matches the number. The significant-figures mark needs a final mass from a real exponential calculation."
       },
       "extra": [
         {
           "heading": "Half-life and storing waste",
-          "stop": { "emoji": "🛢️", "word": "Waste and choice" },
+          "stop": {
+            "emoji": "🛢️",
+            "word": "Waste and choice"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -412,9 +714,21 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🏔️", "lead": "Long half-life waste", "text": "stays radioactive for thousands of years, so it must be stored securely and sealed, deep underground." },
-                { "emoji": "🔥", "lead": "Short half-life waste", "text": "has a high activity at first, so it is hot and dangerous, but it soon decays. It is stored until its activity is low." },
-                { "emoji": "🩺", "lead": "Medical tracers", "text": "need a half-life of hours: long enough to do the scan, short enough that the dose to the patient stays small." }
+                {
+                  "emoji": "🏔️",
+                  "lead": "Long half-life waste",
+                  "text": "stays radioactive for thousands of years, so it must be stored securely and sealed, deep underground."
+                },
+                {
+                  "emoji": "🔥",
+                  "lead": "Short half-life waste",
+                  "text": "has a high activity at first, so it is hot and dangerous, but it soon decays. It is stored until its activity is low."
+                },
+                {
+                  "emoji": "🩺",
+                  "lead": "Medical tracers",
+                  "text": "need a half-life of hours: long enough to do the scan, short enough that the dose to the patient stays small."
+                }
               ]
             },
             {
@@ -434,7 +748,10 @@
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 11.172", "EDEX 11.173"],
+      "spec_codes": [
+        "EDEX 11.172",
+        "EDEX 11.173"
+      ],
       "worked_example": {
         "exemplar_id": "46cce2a0-aaa9-4051-98a4-b5b432d45394",
         "source": "EDEXCEL jun 2022, Paper 2, Q13",
@@ -456,7 +773,14 @@
       }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 23.2.1", "CAIE 23.2.2", "CAIE 23.2.3", "CAIE 23.2.4", "CAIE 23.2.5", "CAIE 23.2.6"],
+      "spec_codes": [
+        "CAIE 23.2.1",
+        "CAIE 23.2.2",
+        "CAIE 23.2.3",
+        "CAIE 23.2.4",
+        "CAIE 23.2.5",
+        "CAIE 23.2.6"
+      ],
       "worked_example": {
         "exemplar_id": "95bdcafa-cef1-4a61-b29f-308ecc48b959",
         "source": "CAMBRIDGE jun 2025, Paper 41, Q9(b)",
@@ -477,7 +801,10 @@
       "extra": [
         {
           "heading": "Count rate and activity",
-          "stop": { "emoji": "📟", "word": "What a detector sees" },
+          "stop": {
+            "emoji": "📟",
+            "word": "What a detector sees"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -486,9 +813,21 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🌐", "lead": "Every direction:", "text": "the source emits all round, but the detector only catches the radiation heading its way." },
-                { "emoji": "🧱", "lead": "Absorption:", "text": "some radiation is absorbed in the source, the air or the detector's window." },
-                { "emoji": "🙈", "lead": "Missed counts:", "text": "some radiation passes through the detector without ionising it." }
+                {
+                  "emoji": "🌐",
+                  "lead": "Every direction:",
+                  "text": "the source emits all round, but the detector only catches the radiation heading its way."
+                },
+                {
+                  "emoji": "🧱",
+                  "lead": "Absorption:",
+                  "text": "some radiation is absorbed in the source, the air or the detector's window."
+                },
+                {
+                  "emoji": "🙈",
+                  "lead": "Missed counts:",
+                  "text": "some radiation passes through the detector without ionising it."
+                }
               ]
             },
             {
@@ -498,7 +837,11 @@
             {
               "type": "quick-check",
               "q": "A sample has twice as many nuclei as another of the same isotope. How do their half-lives compare?",
-              "options": ["The bigger sample's is twice as long", "They are the same", "The bigger sample's is half as long"],
+              "options": [
+                "The bigger sample's is twice as long",
+                "They are the same",
+                "The bigger sample's is half as long"
+              ],
               "answer": 1,
               "right": "Right. Half-life depends only on λ, not on how much you have.",
               "wrong": "Not quite. Does λt½ = ln 2 contain N?"
@@ -508,7 +851,14 @@
       ]
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 6.4.3a", "OCR 6.4.3d", "OCR 6.4.3e", "OCR 6.4.3f", "OCR 6.4.3g", "OCR 6.4.3h"],
+      "spec_codes": [
+        "OCR 6.4.3a",
+        "OCR 6.4.3d",
+        "OCR 6.4.3e",
+        "OCR 6.4.3f",
+        "OCR 6.4.3g",
+        "OCR 6.4.3h"
+      ],
       "worked_example": {
         "exemplar_id": "43d4b4d0-28b6-494f-8e03-b2380d286546",
         "source": "OCR jun 2025, Paper 2, Q19(c)",
@@ -529,7 +879,10 @@
       "extra": [
         {
           "heading": "Measuring a half-life in class",
-          "stop": { "emoji": "🧪", "word": "Time a decay" },
+          "stop": {
+            "emoji": "🧪",
+            "word": "Time a decay"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -538,10 +891,22 @@
             {
               "type": "steps",
               "items": [
-                { "lead": "Background", "text": "Measure the background count rate first." },
-                { "lead": "Separate", "text": "Shake the sealed bottle so the protactinium collects in the top layer, next to the GM tube." },
-                { "lead": "Count", "text": "Record the count in each 10 s interval for a few minutes." },
-                { "lead": "Analyse", "text": "Subtract the background, then plot ln(count rate) against time. λ = −gradient, and t½ = ln 2 ÷ λ." }
+                {
+                  "lead": "Background",
+                  "text": "Measure the background count rate first."
+                },
+                {
+                  "lead": "Separate",
+                  "text": "Shake the sealed bottle so the protactinium collects in the top layer, next to the GM tube."
+                },
+                {
+                  "lead": "Count",
+                  "text": "Record the count in each 10 s interval for a few minutes."
+                },
+                {
+                  "lead": "Analyse",
+                  "text": "Subtract the background, then plot ln(count rate) against time. λ = −gradient, and t½ = ln 2 ÷ λ."
+                }
               ]
             },
             {
@@ -587,6 +952,8 @@
       "46cce2a0-aaa9-4051-98a4-b5b432d45394",
       "95bdcafa-cef1-4a61-b29f-308ecc48b959",
       "43d4b4d0-28b6-494f-8e03-b2380d286546"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

@@ -11,3 +11,12 @@
 - **Hard for a beginner**: carrier, heterozygous, PGD and prenatal used before they are explained; no picture of how the allele passes through a family.
 - **Maths**: the 1 in 4 is stated with no cross. The rebuild adds a worked carrier cross and a worked test-accuracy evaluation.
 - **Format**: no stops, key-points and tables used, extras headed "Detail this course asks for", checks without marking points, and no worked examples though all three courses have usable questions.
+
+## Check
+
+- Every audit line is fixed in the note: sodium follows chloride with the active-transport warning, CVS and amniocentesis both a small risk with timing first, oxygen uptake and bile flow, the PGD/CVS/amniocentesis compare, the probe method with PCR and UV, test-accuracy evaluation, BRCA/Huntington's/CF advantages and gene therapy issues, organ detail moved to the Edexcel extra.
+- Replaced the last check (one argument for and one against screening IVF embryos): its answer was the same as a past question's scheme on social issues of PGD. It now asks how sanctity-of-life and utilitarian views differ on PGD.
+- Added to the probe stop why the DNA is made single-stranded (so the probe can base pair), which the method trail named but never explained.
+- Sums checked: 291 ÷ 300 = 97%, 40 ÷ 8000 = 0.5%, 0.75 × 0.75 = 0.5625; Ff × FF gives no affected child.
+- All three worked examples match their pack questions and schemes. Carrier and X-linked wording agrees with abio-044.
+- Signed.

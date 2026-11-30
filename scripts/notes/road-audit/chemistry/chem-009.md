@@ -8,3 +8,13 @@
 - **Misplaced**: the Cambridge extra is headed "Detail this course asks for", lists Group 6/7 ion charges without Group 5, and doesn't say Cambridge numbers groups I to VIII.
 - **Hard for a beginner**: no stops; "outer electrons" used before it is defined; no picture of an electron arrangement beside the group and period rules. Electron-shell figure and a sort added.
 - **Format**: key-points in every section; checks have no marking points; worked-example command sentences not in bold.
+
+## Check
+
+- Every audit line ticked off against the note: own examples in place of the restaged ones, sharing and the noble gases' full shell, the reactivity reason with its table, electrons equal to atomic number, the Supplement data part, Cambridge Groups I to VIII with Group V charges, the shell figure and sort, no key-points, marked checks and bold command sentences.
+- All five layers are complete: each has a worked example from its pack; Cambridge has its extra; the other layers' points are all taught in the shared stops.
+- Edexcel IGCSE worked example had "Any two." inside an answer point; moved into a tip.
+- OCR worked example had no tip; added what the scheme allows for the reason.
+- Cambridge ion-charge rows called all of Groups I to III metals; they now say metal atoms lose and non-metal atoms gain electrons.
+- "Shells fill 2, 8, 8" now says it holds for the first 20 elements.
+- No check or quick check copies a pack question; melting-point data (Li 181, Na 98, K 63, Cs 28, Rb 39 °C) confirmed. Signed.

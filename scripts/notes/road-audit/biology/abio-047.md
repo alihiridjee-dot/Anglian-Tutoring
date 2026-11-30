@@ -10,3 +10,5 @@
 - **Misplaced**: disruptive selection (Cambridge only) sits in the shared predictor; fossils and Darwin and Wallace (OCR only) and peer review (Edexcel only) sit in the shared evidence stop; pesticide resistance (OCR only) sits in the shared resistance stop.
 - **Hard for a beginner**: allele frequency, selection pressure and genetic diversity come before they are explained; no picture of a population's distribution moving.
 - **Format**: no stops, key-points and a table used, extras headed "Detail this course asks for" that restate the spec, checks without marking points, no worked examples though every course has usable questions.
+- **Checked 30 Nov against the note and pack**: every line above holds. Also misplaced: molecular (DNA and protein) evidence is asked by Edexcel and OCR, so it stays shared, but genetic diversity (AQA 3.4.4a) is only a sentence and needs a definition and a worked allele-frequency sum.
+- **Mark-scheme wording**: checks and tips must ask for allele **frequency** or proportion, not number, and "allele" not "gene"; the old checks write neither consistently.
