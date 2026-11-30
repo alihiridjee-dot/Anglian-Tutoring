@@ -12,3 +12,14 @@
 - **Supplement**: O₂, CO₂, N₂, ethene and methanol are Supplement for Cambridge (CAIE 2.5.4S); nothing says so.
 - **Wrong science**: nothing false, but the models table gives only limits, while one scheme rewards what each model shows (lone pairs, bond order, relative size, 3D shape). Teach strengths and limits side by side.
 - **Hard for a beginner**: no stops, no quick checks, two key-points blocks; "lone pair" is never defined, yet the predictor counts them; double bonds appear before a single bond has been drawn.
+
+## Check
+
+- Figures: 13 was a wall, since each figure draws full width. Dropped ethane and chloromethane from the Edexcel International extra: each repeats a point that methane and HCl already show. Each now has a short row saying how to draw it.
+- Added Cl₂, drawn from SMILES (`ClCl`). Cambridge names it, Edexcel International asks for the halogens, and the Edexcel worked example is about chlorine. That leaves 12 figures, grouped by stop: H₂, Cl₂, HCl (one shared pair); H₂O, NH₃, CH₄ (lone pairs); O₂, CO₂, N₂, C₂H₄ (multiple bonds); then MgO and methanol in their courses' extras. Every SMILES matches its title. I rendered MgO and checked its 6 dots and 2 crosses against the quick check.
+- Fixed: the double-bond stop called O₂, N₂, CO₂ and ethene Supplement molecules. Edexcel and Edexcel International ask every student for them, so I reversed that audit line. Methanol keeps its (Supplement) label.
+- Fixed: "Metals and non-metals swap electrons" (only the metal gives electrons). Now "A metal gives electrons to a non-metal".
+- Fixed: check 3 asked for the total number of shared electrons in a molecule, which restages a pack question that asks for shared electrons in N₂ and ethene. It now asks for the lone pairs in CO₂.
+- Fixed: the AQA quick check used propane (C₃H₈), a pack question's molecule. Now C₄H₁₀.
+- Worked examples: all five match their pack questions. The OCR answer points follow the scheme's indicative content, and the "nuclei, plural" tips match the Edexcel International schemes.
+- Every other audit line is fixed. Predictor counts of bonds and lone pairs are all correct. Signed.

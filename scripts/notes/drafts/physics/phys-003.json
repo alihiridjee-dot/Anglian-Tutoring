@@ -73,7 +73,7 @@
         {
           "type": "worked",
           "items": [
-            "A 4.0 kg trolley has 50 J of kinetic energy. Find its speed.",
+            "A 4.0 kg cat has 50 J of kinetic energy. Find its speed.",
             "50 = 0.5 × 4.0 × v², so 50 = 2.0 × v²",
             "v² = 50 ÷ 2.0 = 25",
             "Take the square root: v = **5.0 m/s**"
@@ -83,11 +83,11 @@
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the kinetic energy of a cyclist and bike.",
-            "question": "A cyclist and bike have a total mass of {m} kg and ride at {v} m/s. Calculate their kinetic energy.",
+            "alt": "Calculate the kinetic energy of a horse and rider.",
+            "question": "A horse and rider have a total mass of {m} kg and canter at {v} m/s. Calculate their kinetic energy.",
             "variables": [
-              { "id": "m", "min": 50, "max": 100, "step": 10 },
-              { "id": "v", "min": 3, "max": 9, "step": 2 }
+              { "id": "m", "min": 450, "max": 700, "step": 50 },
+              { "id": "v", "min": 4, "max": 8, "step": 1 }
             ],
             "answer": { "formula": "0.5 * m * v * v", "unit": "J", "decimals": 0 },
             "working": [
@@ -149,14 +149,14 @@
         {
           "type": "worked",
           "items": [
-            "A 60 kg student climbs stairs 3.5 m high. g = 9.8 N/kg.",
-            "ΔEₚ = 60 × 9.8 × 3.5 = **2058 J**"
+            "A 25 kg sack of flour is winched up 3.5 m. g = 9.8 N/kg.",
+            "ΔEₚ = 25 × 9.8 × 3.5 = **857.5 J**"
           ]
         },
         {
           "type": "worked",
           "items": [
-            "A 1.5 kg book gains 30 J when lifted. g = 10 N/kg. Find the height.",
+            "A 1.5 kg plant pot gains 30 J when lifted. g = 10 N/kg. Find the height.",
             "30 = 1.5 × 10 × Δh, so 30 = 15 × Δh",
             "Δh = 30 ÷ 15 = **2.0 m**"
           ]
@@ -165,11 +165,11 @@
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the gravitational potential energy gained by a bag lifted onto a shelf.",
-            "question": "A {m} kg bag is lifted onto a shelf {h} m higher. g = 9.8 N/kg. Calculate the gravitational potential energy it gains.",
+            "alt": "Calculate the gravitational potential energy gained by a bucket of sand hauled up to a scaffold.",
+            "question": "A builder hauls a {m} kg bucket of sand {h} m up to a scaffold. g = 9.8 N/kg. Calculate the gravitational potential energy it gains.",
             "variables": [
-              { "id": "m", "min": 1, "max": 10, "step": 1 },
-              { "id": "h", "min": 0.5, "max": 2.5, "step": 0.5 }
+              { "id": "m", "min": 2, "max": 12, "step": 2 },
+              { "id": "h", "min": 2, "max": 8, "step": 1 }
             ],
             "answer": { "formula": "m * 9.8 * h", "unit": "J", "decimals": 1 },
             "working": [
@@ -181,11 +181,11 @@
         },
         {
           "type": "quick-check",
-          "q": "A crate is lifted 1.2 m. It is then lifted another 1.2 m. How does its total GPE gain compare with the first lift?",
-          "options": ["It is doubled", "It is four times bigger", "It is the same"],
+          "q": "Which change doubles the GPE a box gains when it is lifted?",
+          "options": ["Lifting it twice as high", "Lifting it twice as fast", "Lifting it half as high"],
           "answer": 0,
-          "right": "Yes. GPE is proportional to height, so twice the height gives twice the energy.",
-          "wrong": "Not quite. Is the height squared in this equation?"
+          "right": "Yes. GPE is proportional to the height. How fast you lift it does not appear in the equation.",
+          "wrong": "Not quite. Which quantities are in m × g × Δh?"
         }
       ]
     },
@@ -256,7 +256,7 @@
           "type": "rows",
           "items": [
             { "emoji": "⬇️", "lead": "Falling:", "text": "GPE lost = kinetic energy gained, if no energy is wasted." },
-            { "emoji": "⬆️", "lead": "Thrown upwards:", "text": "kinetic energy lost = GPE gained. At the top, the speed is zero." },
+            { "emoji": "⬆️", "lead": "Rising:", "text": "kinetic energy lost = GPE gained. Thrown straight up, it stops for a moment at the top." },
             { "emoji": "🌬️", "lead": "In real life:", "text": "air resistance and friction waste some energy to the **thermal store** of the surroundings, so the speed is a little lower." }
           ]
         },
@@ -323,16 +323,16 @@
   ],
   "checks": [
     {
-      "q": "Calculate the kinetic energy of a 1200 kg car moving at 15 m/s.",
-      "a": "Eₖ = ½ × 1200 × 15² = 0.5 × 1200 × 225 = 135 000 J",
+      "q": "Calculate the kinetic energy of a 900 kg car moving at 20 m/s.",
+      "a": "Eₖ = ½ × 900 × 20² = 0.5 × 900 × 400 = 180 000 J",
       "marks": 3,
-      "points": ["Eₖ = ½ × m × v²", "0.5 × 1200 × 15²", "**135 000 J**"]
+      "points": ["Eₖ = ½ × m × v²", "0.5 × 900 × 20²", "**180 000 J**"]
     },
     {
-      "q": "A 55 kg climber climbs 12 m up a wall. g = 9.8 N/kg. Calculate the gravitational potential energy she gains.",
-      "a": "ΔEₚ = 55 × 9.8 × 12 = 6468 J",
+      "q": "A crane lifts a 450 kg steel beam 18 m. g = 9.8 N/kg. Calculate the gravitational potential energy the beam gains.",
+      "a": "ΔEₚ = 450 × 9.8 × 18 = 79 380 J",
       "marks": 2,
-      "points": ["55 × 9.8 × 12", "**6468 J** (about 6500 J)"]
+      "points": ["450 × 9.8 × 18", "**79 380 J** (about 79 000 J)"]
     },
     {
       "q": "A 0.50 kg ball has 25 J of kinetic energy. Calculate its speed.",
@@ -347,10 +347,10 @@
       "points": ["Kinetic energy depends on **speed squared**.", "So doubling speed gives **4 times** the energy; doubling mass gives 2 times."]
     },
     {
-      "q": "A 3.0 kg rock falls 45 m from a cliff. g = 10 N/kg. Ignoring air resistance, calculate its speed just before it lands.",
-      "a": "GPE lost = 3.0 × 10 × 45 = 1350 J. 1350 = 0.5 × 3.0 × v², so v² = 900 and v = 30 m/s.",
+      "q": "A 1.6 kg coconut falls 20 m from a palm. g = 10 N/kg. Ignoring air resistance, calculate its speed just before it lands.",
+      "a": "GPE lost = 1.6 × 10 × 20 = 320 J. 320 = 0.5 × 1.6 × v², so v² = 400 and v = 20 m/s.",
       "marks": 3,
-      "points": ["GPE lost = 1350 J = kinetic energy gained", "v² = 1350 ÷ 1.5 = 900", "**30 m/s**"]
+      "points": ["GPE lost = 320 J = kinetic energy gained", "v² = 320 ÷ 0.8 = 400", "**20 m/s**"]
     }
   ],
   "boards": {
@@ -413,7 +413,7 @@
           "v² = 64",
           "v = **8 m/s**"
         ],
-        "tip": "Writing a general motion equation without numbers in it scores nothing. Marks come from putting the values in."
+        "tip": "A correct final answer of 8 m/s scores all four marks. Still write each line: if you slip, the earlier lines earn marks."
       },
       "extra": [
         {
@@ -452,10 +452,10 @@
             },
             {
               "type": "quick-check",
-              "q": "A 1.5 kW oven is on for 2 hours. How much energy does it transfer?",
-              "options": ["3.0 kW h", "0.75 kW h", "3000 kW h"],
+              "q": "A 0.8 kW microwave runs for 0.5 hours. How much energy does it transfer?",
+              "options": ["0.4 kW h", "1.6 kW h", "400 kW h"],
               "answer": 0,
-              "right": "Yes. 1.5 × 2 = 3.0 kW h.",
+              "right": "Yes. 0.8 × 0.5 = 0.4 kW h.",
               "wrong": "Not quite. Keep power in kW and time in hours, then multiply."
             }
           ]
@@ -571,6 +571,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": ["3935c4ff-9b82-43c4-b0bf-3f449aad4b54", "ea51afaf-a074-4966-93cd-4c4be6f0a597", "1f6ec2e2-d5dc-407f-a215-25574f3012fc", "5a342841-9fb9-4d06-9d43-aa2e0093278e", "3069050d-0049-4288-9942-1cab60c7907c", "b1101cb7-109a-4c11-bd18-c7819198355e", "c22e8b32-25bd-4134-9e44-95e9bd70178d", "51fa129d-2332-4b81-8904-f50cba35fc11", "d8c439dc-3ec0-4506-9eef-1b6f059dda21", "2ef54813-c79b-49ce-b5bd-d242cd87a6fe", "2a716b32-705a-429f-a970-0e70a2c9001d", "29df38c3-b6fc-4d11-9bd7-26aafbc0d411", "f852eeb0-f264-4e3e-b50e-10e414cf245f"],
     "exemplar_ids": ["0574e305-7f96-44f0-b4e2-53bba93a42ad", "31707d30-5208-4d50-a4f3-cfd9a39c3402", "34343219-c774-467e-9d3b-e5d733e23867", "92628cae-d2c5-4dd7-a758-9712e53a8d27", "4362aebf-5402-46d6-ac98-3e34ef5bc06e"]
   }

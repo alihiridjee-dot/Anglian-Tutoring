@@ -3,150 +3,169 @@
   "concept_id": "phys-005",
   "subject": "physics",
   "title": "Power",
-  "key_idea": "**Power** is the rate at which energy is transferred or work is done. Power equals energy transferred divided by time, or work done divided by time. One watt is one joule per second. A more powerful device transfers the same energy more quickly.",
+  "key_idea": "**Power** is how fast energy is transferred, or how fast work is done. Power = energy transferred ÷ time. One watt is one joule per second. A more powerful device transfers the same energy in less time.",
   "sections": [
     {
-      "heading": "What power means",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Power tells you how fast energy is transferred, not how much. This section covers the idea and the unit."
+          "text": "Some devices transfer energy slowly, like a phone charger. Others transfer it fast, like an electric shower. **Power** tells you how fast. This note covers what power means and how to calculate it."
+        },
+        {
+          "type": "analogy",
+          "text": "Two taps fill the same bath. One is turned on full and fills it in 5 minutes. The other trickles and takes 20 minutes. Both baths end up with the same water.",
+          "map": [
+            { "emoji": "💧", "lead": "The water", "text": "is the **energy** transferred." },
+            { "emoji": "🚰", "lead": "How fast the tap fills the bath", "text": "is the **power**." },
+            { "emoji": "⏱️", "lead": "The time to fill it", "text": "is shorter when the power is bigger." }
+          ]
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Power",
-              "meaning": "The rate at which energy is transferred, or the rate at which work is done."
-            },
-            {
-              "term": "Watt (W)",
-              "meaning": "The unit of power. 1 watt is an energy transfer of 1 joule per second (1 W = 1 J/s)."
-            },
-            {
-              "term": "Kilowatt (kW)",
-              "meaning": "1000 watts."
-            }
+            { "term": "Power", "meaning": "The rate at which energy is transferred, or the rate at which work is done." },
+            { "term": "Watt (W)", "meaning": "The unit of power. 1 watt is 1 joule of energy transferred per second (1 W = 1 J/s)." },
+            { "term": "Kilowatt (kW)", "meaning": "1000 watts. A megawatt (MW) is 1 000 000 watts." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "An example"
+          "type": "quick-check",
+          "q": "What does power measure?",
+          "options": ["How fast energy is transferred", "How much energy something stores", "How big a force is"],
+          "answer": 0,
+          "right": "Right. Power is a rate: energy transferred each second.",
+          "wrong": "Not quite. Think of the taps. Power is about how fast, not how much."
+        }
+      ]
+    },
+    {
+      "heading": "Same job, different speed",
+      "stop": { "emoji": "🏗️", "word": "Faster is more powerful" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the example every course uses to explain power."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🐢", "lead": "Motor B", "text": "lifts a load to the top of a building in 8 s." },
+            { "emoji": "🐇", "lead": "Motor A", "text": "lifts the same load the same height in 4 s." },
+            { "emoji": "⚖️", "lead": "Same work done:", "text": "both transfer the same energy to the load." },
+            { "emoji": "⚡", "lead": "More power:", "text": "motor A does it in half the time, so it has **twice the power**." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Energy transferred by two motors",
+            "alt": "A graph of energy transferred in joules against time in seconds for two motors. Both lines start at zero. Motor A rises to 1200 J after 8 s, so it transfers 150 J each second. Motor B rises to 600 J after 8 s, so it transfers 75 J each second. The steeper line is the more powerful motor.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "time in s", "min": 0, "max": 8, "step": 1 },
+              "y": { "title": "energy transferred in J", "min": 0, "max": 1200, "step": 200 },
+              "series": [
+                { "name": "motor A", "points": [[0, 0], [8, 1200]] },
+                { "name": "motor B", "points": [[0, 0], [8, 600]] }
+              ]
+            }
+          }
         },
         {
           "type": "list",
           "items": [
-            "Two electric motors lift the same weight through the same height.",
-            "Both transfer the same energy.",
-            "The motor that does it faster has the greater power."
+            "The **steeper** the line, the more energy each second, so the greater the power.",
+            "Motor A: 1200 ÷ 8 = 150 J every second, so 150 W.",
+            "Motor B: 600 ÷ 8 = 75 J every second, so 75 W."
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Power is the rate of energy transfer or the rate of doing work.",
-            "A greater power transfers the same energy in less time.",
-            "1 W = 1 J/s."
+            { "emoji": "💇", "lead": "A 2000 W hair dryer", "text": "transfers twice as much energy each second as a 1000 W one." },
+            { "emoji": "💡", "lead": "A 5 W bulb", "text": "transfers 5 J every second." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Motor X and motor Y each transfer 3000 J. X takes 20 s and Y takes 60 s. Which is more powerful?",
+          "options": ["Motor X", "Motor Y", "They have the same power"],
+          "answer": 0,
+          "right": "Yes. X transfers the same energy in less time: 150 W against 50 W.",
+          "wrong": "Not quite. The same energy in less time means more energy each second."
         }
       ]
     },
     {
       "heading": "Calculating power",
+      "stop": { "emoji": "🧮", "word": "Energy over time" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "There are two forms of the equation. Use the one that matches the quantity you are given."
+          "text": "This stop covers the power equation, which you must learn and use. It comes in two forms that work the same way."
         },
         {
           "type": "equation",
-          "label": "Power from energy transferred",
-          "formula": "P = E ÷ t",
+          "label": "power = energy transferred ÷ time",
+          "formula": "P = E / t",
           "arrows": [
-            {
-              "point": "P",
-              "label": "Power (W)"
-            },
-            {
-              "point": "E",
-              "label": "Energy transferred (J)"
-            },
-            {
-              "point": "t",
-              "label": "Time (s)"
-            }
-          ]
+            { "point": "P", "label": "Power (W)" },
+            { "point": "E", "label": "Energy transferred (J)" },
+            { "point": "t", "label": "Time (s)" }
+          ],
+          "where": ["Energy transferred is sometimes written ΔE."]
         },
         {
           "type": "equation",
-          "label": "Power from work done",
-          "formula": "P = W ÷ t",
-          "arrows": [
-            {
-              "point": "W",
-              "label": "Work done (J)"
-            }
-          ]
+          "label": "power = work done ÷ time",
+          "formula": "P = W / t",
+          "arrows": [{ "point": "W", "label": "Work done (J)" }]
         },
         {
-          "type": "steps",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Four steps for a power calculation: convert to joules and seconds, substitute, calculate, then give the unit.",
+            "stops": [
+              { "emoji": "🔁", "label": "Convert", "word": "J and s" },
+              { "emoji": "✏️", "label": "Substitute", "word": "Numbers in" },
+              { "emoji": "🧮", "label": "Calculate", "word": "Divide" },
+              { "emoji": "🏷️", "label": "Unit", "word": "Watts" }
+            ]
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            {
-              "lead": "Convert units.",
-              "text": "A boiler transfers 15 MJ in 10 minutes. 15 MJ = 15 000 000 J and 10 min = 600 s."
-            },
-            {
-              "lead": "Substitute.",
-              "text": "P = 15 000 000 ÷ 600"
-            },
-            {
-              "lead": "Evaluate.",
-              "text": "P = 25 000 W."
-            }
+            "A hair dryer transfers **48 000 J** in **30 s**. Find its power.",
+            "P = E / t = 48 000 ÷ 30",
+            "P = **1600 W**"
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Change the energy and the time to see the power."
+          "type": "worked",
+          "items": [
+            "An electric drill does **34 kJ** of work in **1.5 minutes**. Find its power to 2 significant figures.",
+            "Convert: 34 kJ = 34 000 J and 1.5 min = 90 s",
+            "P = W / t = 34 000 ÷ 90 = 377.8 W",
+            "To 2 significant figures: P = **380 W**"
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Change the energy transferred and the time taken to see the power.",
+            "alt": "Change the energy transferred and the time taken to see the power in watts and kilowatts.",
             "inputs": [
-              {
-                "id": "E",
-                "label": "Energy transferred",
-                "unit": "J",
-                "min": 1000,
-                "max": 100000,
-                "step": 1000,
-                "value": 50000
-              },
-              {
-                "id": "t",
-                "label": "Time taken",
-                "unit": "s",
-                "min": 1,
-                "max": 60,
-                "step": 1,
-                "value": 12
-              }
+              { "id": "E", "label": "Energy transferred", "unit": "J", "min": 1000, "max": 100000, "step": 1000, "value": 42000 },
+              { "id": "t", "label": "Time taken", "unit": "s", "min": 1, "max": 60, "step": 1, "value": 20 }
             ],
             "outputs": [
-              {
-                "label": "Power",
-                "unit": "W",
-                "formula": "E / t",
-                "decimals": 0
-              },
-              {
-                "label": "Power",
-                "unit": "kW",
-                "formula": "E / t / 1000",
-                "decimals": 2
-              }
+              { "label": "Power", "unit": "W", "formula": "E / t", "decimals": 0 },
+              { "label": "Power", "unit": "kW", "formula": "E / t / 1000", "decimals": 2 }
             ]
           }
         },
@@ -154,46 +173,45 @@
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate power from energy transferred and time.",
-            "question": "A lift motor does {W} J of work in {t} s. Calculate the power of the motor.",
+            "alt": "Calculate the power of a vacuum cleaner from the energy it transfers and the time.",
+            "question": "A vacuum cleaner transfers {E} J of energy in {t} s. Calculate its power.",
             "variables": [
-              {
-                "id": "W",
-                "min": 40000,
-                "max": 200000,
-                "step": 20000
-              },
-              {
-                "id": "t",
-                "min": 4,
-                "max": 20,
-                "step": 2
-              }
+              { "id": "E", "min": 12000, "max": 36000, "step": 2000 },
+              { "id": "t", "min": 15, "max": 40, "step": 5 }
             ],
-            "answer": {
-              "formula": "W / t",
-              "unit": "W",
-              "decimals": 0
-            },
-            "working": ["P = W ÷ t", "P = {W} ÷ {t}", "P = {answer} W"]
+            "answer": { "formula": "E / t", "unit": "W", "decimals": 0 },
+            "working": ["P = E / t", "P = {E} ÷ {t}", "P = {answer} W"]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Power is found from energy transferred or work done, divided by time.",
-            "Convert minutes to seconds and kilojoules or megajoules to joules before you divide.",
-            "Give the unit: W, or J/s."
+            { "wrong": "Using a time in minutes or hours", "right": "Change it to seconds first: × 60 for minutes, × 3600 for hours" },
+            { "wrong": "Using kJ or MJ as they stand", "right": "Change to joules: × 1000 for kJ, × 1 000 000 for MJ" },
+            { "wrong": "Working out t ÷ E", "right": "Energy goes on top: P = E / t" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "When a question asks for the unit, it is a mark of its own. Write **W** or watts; one mark scheme also allows J/s."
+        },
+        {
+          "type": "quick-check",
+          "q": "A games console transfers 8400 J in 60 s. What is its power?",
+          "options": ["140 W", "504 000 W", "0.0071 W"],
+          "answer": 0,
+          "right": "Right. 8400 ÷ 60 = 140 W.",
+          "wrong": "Not quite. Divide the energy by the time."
         }
       ]
     },
     {
-      "heading": "Finding time or energy",
+      "heading": "Finding energy or time",
+      "stop": { "emoji": "🔄", "word": "Rearrange it" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Rearrange the equation when power is given. The same steps apply."
+          "text": "This stop covers questions that give you the power and ask for the energy or the time."
         },
         {
           "type": "equation",
@@ -203,45 +221,130 @@
         {
           "type": "equation",
           "label": "Time taken",
-          "formula": "t = E ÷ P"
+          "formula": "t = E / P"
         },
+        {
+          "type": "worked",
+          "items": [
+            "A **2.4 kW** fan heater runs for **25 minutes**. Find the energy transferred.",
+            "Convert: 2.4 kW = 2400 W and 25 min = 1500 s",
+            "E = P × t = 2400 × 1500 = **3 600 000 J** (3.6 MJ)"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "An electric bike motor has a power of **300 W**. How long does it take to transfer **36 000 J**?",
+            "t = E / P = 36 000 ÷ 300 = **120 s**",
+            "That is 120 ÷ 60 = **2.0 minutes**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A **2.0 kW** storage heater transfers **25.2 MJ**. Give the time in hours.",
+            "Convert: 2.0 kW = 2000 W and 25.2 MJ = 25 200 000 J",
+            "t = 25 200 000 ÷ 2000 = 12 600 s",
+            "In hours: 12 600 ÷ 3600 = **3.5 h**"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A 20 W speaker plays for 2 minutes. How much energy does it transfer?",
+          "options": ["2400 J", "40 J", "10 J"],
+          "answer": 0,
+          "right": "Yes. 2 minutes is 120 s, and 20 × 120 = 2400 J.",
+          "wrong": "Not quite. Change the minutes to seconds, then multiply power by time."
+        }
+      ]
+    },
+    {
+      "heading": "Measuring your own power",
+      "stop": { "emoji": "🏃", "word": "Stairs and stopwatch" },
+      "blocks": [
         {
           "type": "paragraph",
-          "text": "Example: a 7200 W charger transfers 162 000 000 J. Time = 162 000 000 ÷ 7200 = 22 500 s."
+          "text": "This stop covers how to measure the power of a person running up stairs. You lift your own weight, so you do work against gravity."
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "If the power is in kilowatts, change it to watts first. 17.5 kW is 17 500 W.",
-            "If the answer is needed in hours, divide seconds by 3600. 7200 s is 2.0 h."
+            { "lead": "Weigh.", "text": "Measure your mass on **scales**. Weight = mass × g, where g = 9.8 N/kg.", "why": "Guessing your weight adds a big error." },
+            { "lead": "Height.", "text": "Measure the **vertical height** of the stairs with a tape measure.", "why": "Work against gravity depends on the height straight up, not the length of the stairs." },
+            { "lead": "Time.", "text": "Time the run with a **stopwatch**. Repeat and take the mean." },
+            { "lead": "Calculate.", "text": "Work done = weight × height. Power = work done ÷ time." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "To find the time, divide energy by power.",
-            "To find the energy, multiply power by time.",
-            "Increasing the power of a motor lets the same energy be transferred more quickly."
+            "A student of mass 55 kg runs up stairs 3.6 m high in 4.0 s.",
+            "Weight = 55 × 9.8 = 539 N",
+            "Work done = 539 × 3.6 = 1940.4 J",
+            "P = 1940.4 ÷ 4.0 = 485.1 W, about **490 W**"
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps for measuring your power running up stairs into order.",
+            "prompt": "Put the method in order.",
+            "steps": [
+              "Measure your mass on scales",
+              "Measure the vertical height of the stairs",
+              "Time your run up the stairs",
+              "Work out the work done: weight × height",
+              "Divide the work done by the time"
+            ],
+            "free": [[0, 2]]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why do you measure the height of the stairs straight up, and not along the slope?",
+          "options": [
+            "Work done against gravity depends on the vertical height",
+            "The slope is too hard to measure",
+            "Power does not depend on distance"
+          ],
+          "answer": 0,
+          "right": "Right. Gravity pulls straight down, so only the height you rise counts.",
+          "wrong": "Not quite. Which way does gravity pull?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "The motor in a lift does 120 000 J of work in 8.0 s. Calculate its power.",
-      "a": "P = 120 000 ÷ 8.0 = 15 000 W.",
-      "marks": 2
+      "q": "Two cranes lift identical loads to the top of the same building. Crane X takes 40 s and crane Y takes 25 s. Explain which crane has the greater power.",
+      "a": "Crane Y. Both do the same work, but Y does it in less time, so it transfers more energy each second.",
+      "marks": 2,
+      "points": ["**Same work done** (same energy transferred) by both.", "Y takes **less time**, so it has the greater power."]
     },
     {
-      "q": "State what is meant by a power of 1 watt.",
-      "a": "An energy transfer of 1 joule per second.",
-      "marks": 1
+      "q": "An electric scooter motor does 27 000 J of work in 60 s. Calculate its power.",
+      "a": "P = W / t = 27 000 ÷ 60 = 450 W",
+      "marks": 2,
+      "points": ["P = 27 000 ÷ 60", "**450 W**"]
     },
     {
-      "q": "A heater has a power of 50 W. Calculate the time it takes to transfer 4750 J.",
-      "a": "t = E ÷ P = 4750 ÷ 50 = 95 s.",
-      "marks": 3
+      "q": "A 2.5 kW pressure washer runs for 4.0 minutes. Calculate the energy it transfers.",
+      "a": "2.5 kW = 2500 W and 4.0 min = 240 s. E = 2500 × 240 = 600 000 J.",
+      "marks": 3,
+      "points": ["2500 W and 240 s", "E = 2500 × 240", "**600 000 J**"]
+    },
+    {
+      "q": "A 40 W soldering iron must transfer 5200 J. Calculate how long this takes.",
+      "a": "t = E / P = 5200 ÷ 40 = 130 s",
+      "marks": 2,
+      "points": ["t = 5200 ÷ 40", "**130 s**"]
+    },
+    {
+      "q": "State what is meant by one watt.",
+      "a": "One joule of energy transferred every second.",
+      "marks": 1,
+      "points": ["**1 joule per second** (1 J/s)."]
     }
   ],
   "boards": {
@@ -250,15 +353,19 @@
       "worked_example": {
         "exemplar_id": "24909b91-f2e8-4175-8ee0-979ebd3346ad",
         "source": "AQA jun 2018, Paper 1 (H), Q05.4",
-        "question": "To heat a house, the boiler transfers 15 MJ of energy in 10 minutes.\n\nCalculate the power of the boiler.\nWrite any equation that you use.",
+        "question": "To heat the house, the boiler transfers 15 MJ of energy in 10 minutes.\n\n**Calculate the power of the boiler.**\n\nWrite any equation that you use.",
         "marks": 4,
-        "answer_points": [
-          "E = 15 000 000 (J)",
-          "t = 600 (s)",
-          "P = 15 000 000 / 600",
-          "P = 25 000 (W)"
+        "think": [
+          "Change MJ to joules and minutes to seconds.",
+          "Then P = E / t."
         ],
-        "tip": "One mark each for converting the energy, converting the time, the substitution and the answer. A correct answer of 25 000 scores all 4 marks."
+        "answer_points": [
+          "E = **15 000 000 J**",
+          "t = **600 s**",
+          "P = 15 000 000 ÷ 600",
+          "P = **25 000 W**"
+        ],
+        "tip": "Each conversion is a mark of its own. If one slips, a right substitution and calculation with your numbers still score."
       }
     },
     "edexcel": {
@@ -266,14 +373,18 @@
       "worked_example": {
         "exemplar_id": "b328dd3d-9770-4041-b493-7c7fe302abed",
         "source": "EDEXCEL jun 2024, Paper 2 (F), Q6(b)(i)",
-        "question": "A cooker supplies 130 000 J of energy in a time of 87 s.\n\nCalculate the power supplied by the cooker.\nUse the equation: P = E / t\nGive your answer to 2 significant figures.",
+        "question": "The cooker supplies 130 000 J of energy in a time of 87 s.\n\n**Calculate the power supplied by the cooker.**\n\nUse the equation\n\nP = E / t\n\nGive your answer to 2 significant figures.",
         "marks": 3,
-        "answer_points": [
-          "Substitution: (P =) 130 000 / 87",
-          "Evaluation: (P =) 1494 (W)",
-          "Value to 2 significant figures: 1500 (W)"
+        "think": [
+          "Put the energy and the time into P = E / t.",
+          "Work it out, then round to 2 significant figures."
         ],
-        "tip": "The 2 significant figures mark is independent: any number given to 2 significant figures earns it."
+        "answer_points": [
+          "P = 130 000 ÷ 87",
+          "P = 1494 W",
+          "To 2 significant figures: **1500 W**"
+        ],
+        "tip": "The 2 significant figures mark is separate: any answer correctly given to 2 significant figures earns it."
       }
     },
     "ocr": {
@@ -281,10 +392,14 @@
       "worked_example": {
         "exemplar_id": "d8c71318-91cf-492e-8736-555c92c40e78",
         "source": "OCR jun 2024, Paper 1, Q19(b)(ii)",
-        "question": "A water rocket does 12 500 J of work in 5 seconds when it rises upwards.\n\nCalculate the power of this water rocket.\nUse the equation: power = work done ÷ time\nInclude the correct unit.",
+        "question": "A water rocket does 12 500 J of work in 5 seconds when it rises upwards.\n\n**Calculate the power of this water rocket.**\n\nUse the equation: power = work done / time\n\nInclude the correct unit.",
         "marks": 3,
-        "answer_points": ["(P = E / t) P = 12 500 / 5", "P = 2500", "Unit: W or watts"],
-        "tip": "A correct answer of 2500 W scores all 3 marks. J/s is also allowed for the unit."
+        "think": [
+          "Divide the work done by the time.",
+          "Then add the unit: it is worth a mark on its own."
+        ],
+        "answer_points": ["P = 12 500 ÷ 5", "P = **2500**", "Unit: **W** (watts, or J/s)"],
+        "tip": "The unit mark is independent, so a wrong number with W still earns it."
       }
     },
     "cambridge_igcse": {
@@ -292,34 +407,52 @@
       "worked_example": {
         "exemplar_id": "498bf19d-f47c-4553-9ab9-238f87333600",
         "source": "CAMBRIDGE mar 2023, Paper 42, Q3(b)(ii)",
-        "question": "A wind turbine has a maximum output power of 1.8 MW. The turbine operates at maximum power for 4.0 h.\n\nCalculate the energy produced by the wind turbine operating at maximum power for 4.0 h. Give your answer in kW h.",
+        "question": "A wind turbine has a maximum output power of 1.8 MW. The turbine operates at maximum power for 4.0 h.\n\n**Calculate the energy produced by the wind turbine operating at maximum power for 4.0 h. Give your answer in kW h.**",
         "marks": 2,
-        "answer_points": ["E = P × t", "1.8 MW = 1800 kW, so E = 1800 × 4.0 = 7200 kW h"],
-        "tip": "Working in kW and hours gives the answer in kW h directly. No conversion to joules is needed."
+        "think": [
+          "The answer is wanted in kW h, so use power in kW and time in hours.",
+          "1.8 MW = 1800 kW. Then E = P × t."
+        ],
+        "answer_points": ["E = P × t = 1800 × 4.0", "E = **7200 kW h**"],
+        "tip": "Writing E = Pt, or 1800 × 4.0, earns the first mark even if the final answer slips."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Kilowatt-hours and cost",
+          "stop": { "emoji": "🧾", "word": "Paying for energy" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Energy can be given in kilowatt-hours instead of joules. Use power in kilowatts and time in hours."
+              "text": "Your course also measures energy in kilowatt-hours, the unit on an electricity bill."
             },
             {
               "type": "definitions",
               "items": [
-                {
-                  "term": "Kilowatt-hour (kW h)",
-                  "meaning": "The energy transferred by a 1 kW device in 1 hour. 1 kW h = 3 600 000 J."
-                }
+                { "term": "Kilowatt-hour (kW h)", "meaning": "The energy transferred by a 1 kW device in 1 hour. 1 kW h = 3 600 000 J." }
               ]
             },
             {
               "type": "list",
               "items": [
-                "Energy in kW h = power in kW × time in hours.",
-                "Cost = energy in kW h × cost of one kW h."
+                "Energy in kW h = power in **kW** × time in **hours**.",
+                "Cost = energy in kW h × cost of 1 kW h."
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A 2.0 kW oven runs for 3.0 hours. 1 kW h costs 28p.",
+                "Energy = 2.0 × 3.0 = 6.0 kW h",
+                "Cost = 6.0 × 28 = **168p** (£1.68)"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A 500 W fridge runs for 4 hours. How many kW h does it use?",
+              "options": ["2 kW h", "2000 kW h", "125 kW h"],
+              "answer": 0,
+              "right": "Yes. 500 W is 0.5 kW, and 0.5 × 4 = 2 kW h.",
+              "wrong": "Not quite. Change watts to kilowatts first, then multiply by the hours."
             }
           ]
         }
@@ -330,22 +463,25 @@
       "worked_example": {
         "exemplar_id": "215fa979-435f-4d2c-b5bf-d32d8a952c52",
         "source": "EDEXCEL jun 2023, Paper 1 (P), Q3(a)",
-        "question": "A television set has a low power mode called standby.\nWhen on standby, the power rating of the television set is 0.27 W.\n\nCalculate the energy transferred to the television set on standby in 12 hours.",
+        "question": "A family has a television set.\n\nThe television set has a low power mode called standby. When on standby, the power rating of the television set is 0.27 W.\n\n**Calculate the energy transferred to the television set on standby in 12 hours.**",
         "marks": 3,
-        "answer_points": [
-          "Convert the time: 12 h = 12 × 3600 = 43 200 s",
-          "Substitute: 0.27 = energy ÷ 43 200",
-          "Rearrange: energy = 0.27 × 43 200",
-          "energy = 12 000 J (11 664 J)"
+        "think": [
+          "Change 12 hours to seconds: × 3600.",
+          "Put the numbers into P = W / t, then rearrange for the energy."
         ],
-        "tip": "One mark each for substitution, rearrangement and evaluation. Not converting hours to seconds loses a mark."
+        "answer_points": [
+          "12 h = 12 × 3600 = 43 200 s, so 0.27 = energy ÷ 43 200",
+          "energy = 0.27 × 43 200",
+          "energy = **12 000 J** (11 664 J is fine too)"
+        ],
+        "tip": "Leaving the time in hours costs one mark, so convert to seconds first."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "df53252b-9c3e-4677-8422-d55f935fa497",
       "c9c4562d-74ae-48b9-846e-d74709c02a4a",
@@ -363,8 +499,6 @@
       "d8c71318-91cf-492e-8736-555c92c40e78",
       "498bf19d-f47c-4553-9ab9-238f87333600",
       "215fa979-435f-4d2c-b5bf-d32d8a952c52"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-06"
+    ]
   }
 }

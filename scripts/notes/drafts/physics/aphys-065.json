@@ -3,367 +3,1057 @@
   "concept_id": "aphys-065",
   "subject": "physics",
   "title": "Gravitational potential and energy",
-  "key_idea": "Gravitational potential at a point is the work done per unit mass in bringing a small mass from infinity to that point. It is negative, V = −GM/r, and zero at infinity. The potential energy of a mass is E = mV = −GMm/r.",
+  "key_idea": "Gravitational potential is the work done per kilogram to bring a mass in from infinity, where it is zero. Near a mass it is negative, V = −GM ÷ r. A mass m there has potential energy E = mV, and moving it takes work mΔV.",
   "sections": [
     {
-      "heading": "Gravitational potential",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Potential tells you how much energy each kilogram has at a point in a field, measured from a zero at infinity."
+          "text": "Gravitational potential tells you how much energy each kilogram has at a point in a field. It lets you work out the energy needed to move a mass, or the speed it gains when it falls."
+        },
+        {
+          "type": "analogy",
+          "text": "Picture a deep well dug into flat ground. Ground level is zero height. Anywhere inside the well is below zero, and climbing out takes energy.",
+          "map": [
+            {
+              "emoji": "🕳️",
+              "lead": "The well",
+              "text": "is the field round a planet."
+            },
+            {
+              "emoji": "🌾",
+              "lead": "Ground level",
+              "text": "is **infinity**, where the potential is zero."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Depth down the well",
+              "text": "is how **negative** the potential is. Deeper means closer to the planet."
+            },
+            {
+              "emoji": "🧗",
+              "lead": "Climbing out",
+              "text": "is the work you must do to take a mass away to infinity."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
+              "term": "Infinity",
+              "meaning": "So far from every mass that the field there is zero."
+            },
+            {
+              "term": "Test mass",
+              "meaning": "A mass small enough not to change the field it is placed in."
+            },
+            {
               "term": "Gravitational potential, V",
-              "meaning": "The work done per unit mass in bringing a small test mass from infinity to the point."
+              "meaning": "The work done per unit mass in bringing a small test mass from infinity to the point. Unit J kg⁻¹."
             },
             {
               "term": "Potential difference, ΔV",
               "meaning": "The change in potential between two points."
             },
             {
-              "term": "Equipotential surface",
-              "meaning": "A surface on which every point has the same potential."
+              "term": "Gravitational potential energy, E",
+              "meaning": "The work done in bringing a mass from infinity to the point: mass × potential."
             }
           ]
         },
         {
-          "type": "equation",
-          "label": "Potential of a point mass",
-          "formula": "V = −G M / r",
-          "arrows": [
-            {
-              "point": "V",
-              "label": "Gravitational potential (J/kg)"
-            },
-            {
-              "point": "G",
-              "label": "Gravitational constant"
-            },
-            {
-              "point": "M",
-              "label": "Mass producing the field (kg)"
-            },
-            {
-              "point": "r",
-              "label": "Distance from the centre of M (m)"
-            }
+          "type": "quick-check",
+          "q": "Where is the gravitational potential of a planet zero?",
+          "options": [
+            "At its surface",
+            "At its centre",
+            "At infinity"
           ],
-          "where": ["G = 6.67 × 10⁻¹¹ N m² kg⁻²"]
-        },
+          "answer": 2,
+          "right": "Right. Infinity is the zero, so every point nearer the planet has a negative potential.",
+          "wrong": "Not quite. Think of the well: where is ground level?"
+        }
+      ]
+    },
+    {
+      "heading": "The potential of a point mass",
+      "stop": {
+        "emoji": "🕳️",
+        "word": "Zero at infinity"
+      },
+      "blocks": [
         {
-          "type": "list",
-          "items": [
-            "Potential is **zero at infinity**, the point furthest from every mass.",
-            "The negative sign appears because gravity is attractive: the field does the work as a mass comes in from infinity, so potential falls below zero.",
-            "The closer to the mass, the more negative V becomes.",
-            "Potential is a scalar: it has size and sign but no direction."
-          ]
+          "type": "paragraph",
+          "text": "This stop gives the potential near a planet or star, and explains its minus sign."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "A graph of gravitational potential against distance from the centre of a planet. It starts strongly negative at the surface and rises towards zero as distance increases.",
-            "x": {
-              "label": "Distance from centre of planet",
-              "min": 1,
-              "max": 8,
-              "ticks": [1, 2, 3, 4, 5, 6, 7, 8],
-              "unit": "R"
-            },
-            "y": {
-              "label": "Gravitational potential V",
-              "zero": 0.9
-            },
-            "series": [
+            "kind": "trail",
+            "alt": "A small mass brought in from infinity towards a planet: at infinity the potential is zero, as it falls in the field does the work, near the planet the potential is negative.",
+            "stops": [
               {
-                "name": "V = −GM/r",
-                "points": [
-                  [1, 0.1],
-                  [1.5, 0.37],
-                  [2, 0.5],
-                  [3, 0.63],
-                  [4, 0.7],
-                  [6, 0.79],
-                  [8, 0.82]
-                ]
+                "emoji": "🌌",
+                "label": "At infinity",
+                "word": "V = 0"
+              },
+              {
+                "emoji": "☄️",
+                "label": "Falling in",
+                "word": "Field does work"
+              },
+              {
+                "emoji": "🪐",
+                "label": "Near the planet",
+                "word": "V below zero"
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "V is work done per unit mass from infinity, and V = −GM/r.",
-            "V is zero at infinity and negative everywhere else.",
-            "V is a scalar; equipotentials are surfaces of equal V."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Work, equipotentials and graphs",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Moving a mass between points of different potential needs work. Potential and field strength are linked by a gradient."
-        },
-        {
-          "type": "equation",
-          "label": "Work done moving a mass",
-          "formula": "ΔW = m ΔV",
-          "arrows": [
-            {
-              "point": "ΔW",
-              "label": "Work done (J)"
-            },
-            {
-              "point": "m",
-              "label": "Mass moved (kg)"
-            },
-            {
-              "point": "ΔV",
-              "label": "Potential difference (J/kg)"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "No work is done moving a mass along an **equipotential** surface, because ΔV = 0.",
-            "Around a point mass the equipotentials are spheres centred on the mass.",
-            "Field lines cross equipotentials at right angles."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Field strength from the potential gradient",
-          "formula": "g = −ΔV / Δr",
-          "arrows": [
-            {
-              "point": "g",
-              "label": "Gravitational field strength (N/kg)"
-            },
-            {
-              "point": "ΔV",
-              "label": "Change in potential (J/kg)"
-            },
-            {
-              "point": "Δr",
-              "label": "Change in distance (m)"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "On a graph of V against r, the **gradient** is minus the field strength: g is the size of the slope.",
-            "On a graph of g against r, the **area under the graph** between two distances is the change in potential ΔV.",
-            "Both g and the size of V fall as r increases, but V falls as 1/r and g as 1/r²."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "ΔW = mΔV; no work is done along an equipotential.",
-            "g = −ΔV/Δr: field strength is the negative of the potential gradient.",
-            "ΔV is the area under a graph of g against r."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Potential energy and escape velocity",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A mass m at potential V has gravitational potential energy mV. This is the energy needed to move it to infinity with no energy left over."
-        },
-        {
-          "type": "equation",
-          "label": "Gravitational potential energy",
-          "formula": "E = m V = −G M m / r",
-          "arrows": [
-            {
-              "point": "E",
-              "label": "Gravitational potential energy (J)"
-            },
-            {
-              "point": "m",
-              "in": "m V",
-              "label": "The small mass (kg)"
-            },
-            {
-              "point": "r",
-              "label": "Separation of the centres (m)"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "On a graph of force against distance for a point or spherical mass, the **area under the graph** is the work done between two distances.",
-            "The change in potential energy as r changes is ΔE = mΔV.",
-            "To escape, a mass must be given at least enough kinetic energy to reach infinity, where its potential energy is zero."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "At the minimum escape speed the kinetic energy just equals the size of the potential energy. The mass arrives at infinity with no speed left."
-        },
-        {
-          "type": "steps",
+          "type": "rows",
           "items": [
             {
-              "lead": "Energy balance",
-              "text": "Kinetic energy + potential energy = 0 at the escape speed."
+              "emoji": "🧲",
+              "lead": "Gravity always attracts.",
+              "text": "A mass brought in from infinity is pulled in, so the field does the work, not you."
             },
             {
-              "lead": "Substitute",
-              "text": "½mv² − GMm/r = 0."
+              "emoji": "➖",
+              "lead": "So the work you do is negative,",
+              "text": "and V is negative everywhere except at infinity."
             },
             {
-              "lead": "Rearrange",
-              "text": "The mass m cancels, so v² = 2GM/r."
+              "emoji": "📉",
+              "lead": "Closer in, V is more negative.",
+              "text": "You would have to do more work to climb back out."
+            },
+            {
+              "emoji": "🔢",
+              "lead": "V is a scalar.",
+              "text": "It has a size and a sign, but no direction. Potentials from two masses simply add."
             }
           ]
         },
         {
           "type": "equation",
-          "label": "Escape velocity",
-          "formula": "v = √(2 G M / r)",
+          "label": "Potential at distance r from a point mass",
+          "formula": "V = −GM ÷ r",
           "arrows": [
             {
-              "point": "v",
-              "label": "Escape speed (m/s)"
+              "point": "V",
+              "label": "Gravitational potential (J kg⁻¹)"
+            },
+            {
+              "point": "G",
+              "label": "6.67 × 10⁻¹¹ N m² kg⁻²"
             },
             {
               "point": "M",
-              "label": "Mass of the planet (kg)"
+              "label": "Mass making the field (kg)"
             },
             {
               "point": "r",
               "label": "Distance from its centre (m)"
             }
+          ],
+          "where": [
+            "A uniform sphere acts as a point mass at its centre, for any r at or beyond its surface. Some courses write V as Vg, Vgrav or φ."
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Potential round a planet",
+            "alt": "Gravitational potential against distance from the centre of a planet of mass 2.0 × 10²⁴ kg and radius 4.0 × 10⁶ m. The curve starts at −33.4 MJ kg⁻¹ at the surface and rises towards zero, reaching −6.7 MJ kg⁻¹ at 20 × 10⁶ m. It never reaches zero.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "distance r in 10⁶ m",
+                "min": 0,
+                "max": 20,
+                "step": 2
+              },
+              "y": {
+                "title": "potential V in MJ kg⁻¹",
+                "min": -35,
+                "max": 0,
+                "step": 5
+              },
+              "series": [
+                {
+                  "name": "V = −GM ÷ r",
+                  "points": [
+                    [
+                      4,
+                      -33.35
+                    ],
+                    [
+                      5,
+                      -26.68
+                    ],
+                    [
+                      6,
+                      -22.23
+                    ],
+                    [
+                      8,
+                      -16.68
+                    ],
+                    [
+                      10,
+                      -13.34
+                    ],
+                    [
+                      12,
+                      -11.12
+                    ],
+                    [
+                      14,
+                      -9.53
+                    ],
+                    [
+                      16,
+                      -8.34
+                    ],
+                    [
+                      18,
+                      -7.41
+                    ],
+                    [
+                      20,
+                      -6.67
+                    ]
+                  ]
+                }
+              ],
+              "curve": true
+            }
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "Escape velocity does not depend on the mass of the escaping object.",
-            "Atoms in a planet's atmosphere can escape if their speed is above the escape velocity. Light, fast atoms such as hydrogen escape from small planets more easily than heavy ones."
+            {
+              "emoji": "📈",
+              "lead": "The curve rises towards zero",
+              "text": "but never reaches it: V ∝ 1 ÷ r."
+            },
+            {
+              "emoji": "✖️",
+              "lead": "Treble the distance,",
+              "text": "and V is a third as negative: −33.4 MJ kg⁻¹ at 4.0 × 10⁶ m, −11.1 MJ kg⁻¹ at 12 × 10⁶ m."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The planet in the graph has M = **2.0 × 10²⁴ kg** and radius **4.0 × 10⁶ m**. Find V at its surface.",
+            "V = −GM ÷ r",
+            "V = −(6.67 × 10⁻¹¹ × 2.0 × 10²⁴) ÷ (4.0 × 10⁶)",
+            "V = −1.334 × 10¹⁴ ÷ (4.0 × 10⁶) = −3.335 × 10⁷ J kg⁻¹",
+            "V = **−3.34 × 10⁷ J kg⁻¹**, or −33.4 MJ kg⁻¹"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A calculation of the escape velocity from a planet, with new numbers each time.",
-            "question": "A planet has mass {M} × 10²⁴ kg and radius {r} × 10⁶ m. Calculate the escape velocity from its surface in km/s. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+            "alt": "Calculate the gravitational potential at a distance from the centre of a planet.",
+            "question": "A planet has mass {M} × 10²⁴ kg. Calculate the gravitational potential at a point {r} × 10⁶ m from its centre, in MJ kg⁻¹. Use G = 6.67 × 10⁻¹¹ N m² kg⁻².",
             "variables": [
               {
                 "id": "M",
-                "min": 1,
-                "max": 10,
+                "min": 2,
+                "max": 8,
                 "step": 0.5
               },
               {
                 "id": "r",
-                "min": 3,
-                "max": 10,
-                "step": 0.5
+                "min": 8,
+                "max": 40,
+                "step": 2
               }
             ],
             "answer": {
-              "formula": "sqrt(2 * 6.67 * 10 * M / r) ",
-              "unit": "km/s",
+              "formula": "-66.7 * M / r",
+              "unit": "MJ kg⁻¹",
               "decimals": 1,
-              "tolerance_percent": 3
+              "tolerance_percent": 2
             },
             "working": [
-              "v = √(2GM/r)",
-              "v² = 2 × 6.67 × 10⁻¹¹ × {M} × 10²⁴ ÷ ({r} × 10⁶)",
-              "v = {answer} km/s"
+              "V = −GM ÷ r",
+              "V = −6.67 × 10⁻¹¹ × {M} × 10²⁴ ÷ ({r} × 10⁶) J kg⁻¹",
+              "V = {answer}"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "You move three times further from a planet's centre. What happens to the potential?",
+          "options": [
+            "It becomes a third as negative",
+            "It becomes a ninth as negative",
+            "It becomes three times more negative"
+          ],
+          "answer": 0,
+          "right": "Right. V ∝ 1 ÷ r, so it is a third of its old value, still negative.",
+          "wrong": "Not quite. Is V proportional to 1 ÷ r or to 1 ÷ r²?"
+        }
+      ]
+    },
+    {
+      "heading": "Potential energy",
+      "stop": {
+        "emoji": "🔋",
+        "word": "Mass times potential"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Potential is energy per kilogram. This stop turns it into the energy of a real mass."
+        },
+        {
+          "type": "rows",
           "items": [
-            "E = mV = −GMm/r, and E is zero at infinity.",
-            "The area under a force–distance graph is the work done.",
-            "Escape velocity: ½mv² = GMm/r, so v = √(2GM/r)."
+            {
+              "emoji": "⚖️",
+              "lead": "Each kilogram",
+              "text": "at the point has potential energy V, by the definition of potential."
+            },
+            {
+              "emoji": "✖️",
+              "lead": "So a mass m",
+              "text": "has m times as much: E = mV."
+            },
+            {
+              "emoji": "🔗",
+              "lead": "Put in V = −GM ÷ r",
+              "text": "to get the energy of two point masses a distance r apart."
+            },
+            {
+              "emoji": "0️⃣",
+              "lead": "E is zero",
+              "text": "when the masses are infinitely far apart, and negative at every closer distance."
+            }
           ]
+        },
+        {
+          "type": "equation",
+          "label": "Gravitational potential energy of two point masses",
+          "formula": "E = mV = −GMm ÷ r",
+          "arrows": [
+            {
+              "point": "E",
+              "label": "Potential energy (J)"
+            },
+            {
+              "point": "m",
+              "in": "mV",
+              "label": "The smaller mass (kg)"
+            },
+            {
+              "point": "r",
+              "label": "Distance between centres (m)"
+            }
+          ],
+          "where": [
+            "Some courses write E as Eₚ."
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A **500 kg** probe rests on the surface of the planet above, where V = −3.335 × 10⁷ J kg⁻¹.",
+            "E = mV = 500 × (−3.335 × 10⁷)",
+            "E = **−1.67 × 10¹⁰ J**"
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "One mark scheme gives the answer mark for a potential energy only with its minus sign. Always write it."
+        },
+        {
+          "type": "quick-check",
+          "q": "A 3.0 kg mass sits where the potential is −20 MJ kg⁻¹. What is its potential energy?",
+          "options": [
+            "−60 MJ",
+            "+60 MJ",
+            "−6.7 MJ"
+          ],
+          "answer": 0,
+          "right": "Right. E = mV = 3.0 × (−20) = −60 MJ.",
+          "wrong": "Not quite. Multiply the mass by the potential, and keep the sign."
+        }
+      ]
+    },
+    {
+      "heading": "Moving between two points",
+      "stop": {
+        "emoji": "🚀",
+        "word": "Work equals m ΔV"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop finds the work needed to move a mass outwards, and the speed a mass gains as it falls inwards."
+        },
+        {
+          "type": "equation",
+          "label": "Work done moving a mass",
+          "formula": "ΔW = mΔV",
+          "arrows": [
+            {
+              "point": "ΔW",
+              "label": "Work done (J)"
+            },
+            {
+              "point": "ΔV",
+              "label": "Change in potential (J kg⁻¹)"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⬆️",
+              "lead": "Moving outwards,",
+              "text": "V becomes less negative, so ΔV is positive. You must do work, and the potential energy rises."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Moving inwards,",
+              "text": "the field does the work. The potential energy falls, and if nothing else acts the kinetic energy rises by the same amount."
+            },
+            {
+              "emoji": "📏",
+              "lead": "Use distances from the centre.",
+              "text": "A height above the surface needs the radius added first."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Lift the **500 kg** probe from the surface, r₁ = 4.0 × 10⁶ m, to r₂ = 1.2 × 10⁷ m from the centre. GM = 1.334 × 10¹⁴ N m² kg⁻¹.",
+            "ΔV = GM(1 ÷ r₁ − 1 ÷ r₂)",
+            "ΔV = 1.334 × 10¹⁴ × (2.5 × 10⁻⁷ − 8.333 × 10⁻⁸) = 2.223 × 10⁷ J kg⁻¹",
+            "ΔW = mΔV = 500 × 2.223 × 10⁷ = **1.11 × 10¹⁰ J**"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Energy is conserved"
+        },
+        {
+          "type": "paragraph",
+          "text": "When gravity is the only force, the kinetic energy gained equals the potential energy lost. Per kilogram, the mass cancels."
+        },
+        {
+          "type": "equation",
+          "label": "Speed change in a field",
+          "formula": "½(v₂² − v₁²) = V₁ − V₂",
+          "arrows": [
+            {
+              "point": "v₂",
+              "label": "Speed at point 2 (m s⁻¹)"
+            },
+            {
+              "point": "V₁",
+              "label": "Potential at point 1 (J kg⁻¹)"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Find both potentials",
+              "text": "with V = −GM ÷ r, using distances from the centre."
+            },
+            {
+              "lead": "Subtract",
+              "text": "to get the potential lost, V₁ − V₂.",
+              "why": "A mass falling inwards loses potential, so this is positive."
+            },
+            {
+              "lead": "Set it equal to ½(v₂² − v₁²)",
+              "text": "and solve for the unknown speed."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the increase in potential energy when a probe moves away from a planet.",
+            "question": "A probe of mass {m} kg is {a} × 10⁶ m from the centre of a planet of mass 5.0 × 10²⁴ kg. It moves to a point {d} × 10⁶ m further out. Calculate the increase in its potential energy, in GJ. Use G = 6.67 × 10⁻¹¹ N m² kg⁻².",
+            "variables": [
+              {
+                "id": "m",
+                "min": 100,
+                "max": 1000,
+                "step": 50
+              },
+              {
+                "id": "a",
+                "min": 7,
+                "max": 15,
+                "step": 1
+              },
+              {
+                "id": "d",
+                "min": 2,
+                "max": 20,
+                "step": 2
+              }
+            ],
+            "answer": {
+              "formula": "m * 0.3335 * (1 / a - 1 / (a + d))",
+              "unit": "GJ",
+              "decimals": 2,
+              "tolerance_percent": 2
+            },
+            "working": [
+              "r₂ = r₁ + the extra distance",
+              "ΔE = GMm(1 ÷ r₁ − 1 ÷ r₂)",
+              "ΔE = 6.67 × 10⁻¹¹ × 5.0 × 10²⁴ × {m} × (1 ÷ r₁ − 1 ÷ r₂), with r in metres",
+              "ΔE = {answer}"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Putting the height above the surface in for r",
+              "right": "Add the planet's radius: r is from the centre"
+            },
+            {
+              "wrong": "Using mgh for a large change in distance",
+              "right": "g changes with r, so use the change in V"
+            },
+            {
+              "wrong": "Stopping at ΔV",
+              "right": "Multiply by the mass to get an energy in joules"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes credit working per kilogram: the potential lost equals ½(v₂² − v₁²), because the mass cancels."
+        },
+        {
+          "type": "quick-check",
+          "q": "A mass moves to a point where the potential is less negative. What happens to its potential energy?",
+          "options": [
+            "It increases",
+            "It decreases",
+            "It stays the same"
+          ],
+          "answer": 0,
+          "right": "Right. Less negative means higher: work was done on the mass to move it outwards.",
+          "wrong": "Not quite. Is −10 MJ kg⁻¹ higher or lower than −30 MJ kg⁻¹?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Define gravitational potential at a point and state why it is negative.",
-      "a": "The work done per unit mass in bringing a small test mass from infinity to the point. It is negative because gravity is attractive and potential is defined as zero at infinity, so work is done by the field as the mass comes in.",
-      "marks": 3
+      "q": "Calculate the gravitational potential 2.0 × 10⁷ m from the centre of a planet of mass 4.5 × 10²⁴ kg.",
+      "a": "V = −GM ÷ r = −6.67 × 10⁻¹¹ × 4.5 × 10²⁴ ÷ (2.0 × 10⁷) = −1.5 × 10⁷ J kg⁻¹.",
+      "marks": 2,
+      "points": [
+        "V = −GM ÷ r with the values substituted",
+        "V = **−1.5 × 10⁷ J kg⁻¹**, with the minus sign"
+      ]
     },
     {
-      "q": "A graph shows gravitational field strength g against distance r. State how to find the change in potential between two distances.",
-      "a": "Find the area under the graph between the two values of r. This area equals ΔV.",
-      "marks": 2
+      "q": "At distance r from a planet's centre the potential is −40 MJ kg⁻¹. State the potential at 4r, and the work needed to move a 2.0 kg mass from r to 4r.",
+      "a": "V ∝ 1 ÷ r, so at 4r V = −10 MJ kg⁻¹. ΔV = 30 MJ kg⁻¹, so the work done = 2.0 × 30 = 60 MJ.",
+      "marks": 2,
+      "points": [
+        "V at 4r = **−10 MJ kg⁻¹**",
+        "Work = mΔV = **60 MJ**"
+      ]
     },
     {
-      "q": "Show that the escape velocity from a planet of mass M and radius R is √(2GM/R).",
-      "a": "Escape needs the kinetic energy to equal the size of the potential energy: ½mv² = GMm/R. Cancel m and rearrange to get v² = 2GM/R, so v = √(2GM/R).",
-      "marks": 3
+      "q": "A 250 kg probe moves from 8.0 × 10⁶ m to 1.2 × 10⁷ m from the centre of a planet of mass 3.0 × 10²⁴ kg. Calculate the increase in its potential energy.",
+      "a": "ΔE = GMm(1 ÷ r₁ − 1 ÷ r₂) = 6.67 × 10⁻¹¹ × 3.0 × 10²⁴ × 250 × (1.25 × 10⁻⁷ − 8.33 × 10⁻⁸) = 2.1 × 10⁹ J.",
+      "marks": 3,
+      "points": [
+        "ΔE = GMm(1 ÷ r₁ − 1 ÷ r₂), or m × the change in V",
+        "Correct substitution with r from the centre",
+        "ΔE = **2.1 × 10⁹ J**"
+      ]
+    },
+    {
+      "q": "Explain why a mass falling towards a planet speeds up, in terms of potential energy.",
+      "a": "As it moves inwards its potential becomes more negative, so its potential energy decreases. The field does work on it, and the energy lost as potential energy is gained as kinetic energy.",
+      "marks": 2,
+      "points": [
+        "Potential energy decreases, becoming more negative, as r falls",
+        "The field does work: potential energy lost = **kinetic energy gained**"
+      ]
+    },
+    {
+      "q": "Calculate the gravitational potential energy of a 600 kg rock 9.0 × 10⁶ m from the centre of a planet of mass 4.5 × 10²⁴ kg.",
+      "a": "E = −GMm ÷ r = −6.67 × 10⁻¹¹ × 4.5 × 10²⁴ × 600 ÷ (9.0 × 10⁶) = −2.0 × 10¹⁰ J.",
+      "marks": 2,
+      "points": [
+        "E = −GMm ÷ r with the values substituted",
+        "E = **−2.0 × 10¹⁰ J**"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.7.2.3"]
-    },
-    "edexcel_alevel": {
-      "spec_codes": ["EDEX 12.178"]
-    },
-    "cambridge_alevel": {
-      "spec_codes": ["CAIE 13.4.1", "CAIE 13.4.2", "CAIE 13.4.3"],
+      "spec_codes": [
+        "AQA 3.7.2.3"
+      ],
+      "worked_example": {
+        "exemplar_id": "43c91aca-9e04-4c04-bbe9-7c4c21232d72",
+        "source": "AQA jun 2023, Paper 2, Q03.5",
+        "question": "A space probe reaches a point where the gravitational influence of the Solar System is negligible. The probe is unpowered as it approaches an isolated interstellar body X. The gravitational field of X changes the kinetic energy of the space probe.\n\nAt position A the probe is 6.0 × 10⁶ m from the centre of mass of X, and its speed is 1.1 × 10³ m s⁻¹. At position B it is 0.17 × 10⁶ m from the centre of mass of X, and its speed is 1.3 × 10³ m s⁻¹.\n\nThe space probe has a mass of 4.9 × 10⁴ kg.\n\n**Calculate the mass of X.**",
+        "marks": 4,
+        "think": [
+          "The probe is unpowered, so the kinetic energy it gains equals the potential energy it loses.",
+          "Work per kilogram: the probe's mass cancels.",
+          "Set ½(v_B² − v_A²) equal to GM(1 ÷ r_B − 1 ÷ r_A) and solve for M."
+        ],
+        "answer_points": [
+          "Gain in kinetic energy per kilogram = ½(1300² − 1100²) = 2.40 × 10⁵ J kg⁻¹",
+          "Loss in potential = GM(1 ÷ 1.7 × 10⁵ − 1 ÷ 6.0 × 10⁶) = GM × 5.72 × 10⁻⁶",
+          "Equate them: 2.40 × 10⁵ = 6.67 × 10⁻¹¹ × M × 5.72 × 10⁻⁶",
+          "M = **6.3 × 10²⁰ kg**"
+        ],
+        "tip": "A mark is given just for setting your change in kinetic energy equal to your change in potential energy, even if you don't finish. Write that line."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Equipotentials and graphs",
+          "stop": {
+            "emoji": "🗺️",
+            "word": "Gradients and areas"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This course writes gravitational potential with the symbol φ and potential energy as E_P."
+              "text": "Your course also asks for equipotential surfaces, and how the graphs of g and V against r are linked."
             },
             {
-              "type": "list",
+              "type": "definitions",
               "items": [
-                "φ = −GM/r is used for the potential in the field of a point mass.",
-                "E_P = −GMm/r follows from the definition of potential: the potential energy of two point masses is the mass multiplied by the potential."
+                {
+                  "term": "Equipotential surface",
+                  "meaning": "A surface on which every point has the same potential."
+                }
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🫧",
+                  "lead": "Round a point mass",
+                  "text": "the equipotentials are spheres centred on it."
+                },
+                {
+                  "emoji": "🚫",
+                  "lead": "No work is done",
+                  "text": "moving a mass along an equipotential, because ΔV = 0 there."
+                },
+                {
+                  "emoji": "📐",
+                  "lead": "Field lines cross equipotentials",
+                  "text": "at right angles, pointing from higher potential to lower."
+                },
+                {
+                  "emoji": "↔️",
+                  "lead": "Equal steps of V",
+                  "text": "give equipotentials that spread further apart as you go out, because the field weakens."
+                }
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "Field strength from potential",
+              "formula": "g = −ΔV ÷ Δr",
+              "arrows": [
+                {
+                  "point": "g",
+                  "label": "Field strength (N kg⁻¹)"
+                },
+                {
+                  "point": "ΔV",
+                  "label": "Change in potential (J kg⁻¹)"
+                },
+                {
+                  "point": "Δr",
+                  "label": "Change in distance (m)"
+                }
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "📈",
+                  "lead": "On a graph of V against r,",
+                  "text": "the gradient at a point is −g. Its size is the field strength there."
+                },
+                {
+                  "emoji": "🟦",
+                  "lead": "On a graph of g against r,",
+                  "text": "the area under the curve between two distances is ΔV."
+                },
+                {
+                  "emoji": "➖",
+                  "lead": "The minus sign",
+                  "text": "says g points the way V falls: inwards, towards the mass."
+                },
+                {
+                  "emoji": "🔍",
+                  "lead": "Both curves fall off,",
+                  "text": "V as 1 ÷ r and g as 1 ÷ r², so g fades faster."
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "On the planet's graph, V = −13.34 MJ kg⁻¹ at 1.0 × 10⁷ m and −11.12 MJ kg⁻¹ at 1.2 × 10⁷ m.",
+                "ΔV = −11.12 − (−13.34) = 2.22 MJ kg⁻¹ = 2.22 × 10⁶ J kg⁻¹",
+                "g = −ΔV ÷ Δr = −2.22 × 10⁶ ÷ (2.0 × 10⁶) = **−1.11 N kg⁻¹**, so 1.11 N kg⁻¹ inwards",
+                "Check: GM ÷ r² at 1.1 × 10⁷ m gives 1.10 N kg⁻¹"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Equipotentials are drawn round a planet in equal steps of potential. How are they spaced?",
+              "options": [
+                "Further apart further out",
+                "Closer together further out",
+                "Evenly spaced"
+              ],
+              "answer": 0,
+              "right": "Right. The field is weaker further out, so you must go further for the same change in V.",
+              "wrong": "Not quite. Use g = −ΔV ÷ Δr: where g is small, Δr is big."
             }
           ]
         }
       ]
     },
+    "edexcel_alevel": {
+      "spec_codes": [
+        "EDEX 12.178"
+      ],
+      "worked_example": {
+        "exemplar_id": "517792f4-212f-4940-b200-aa835fb4abbf",
+        "source": "EDEXCEL jun 2018, Paper 2, Q15(b)",
+        "question": "The Messenger spacecraft orbited the planet Mercury for four years, observing its surface. Messenger's orbit was highly elliptical, varying between 200 km and 15 000 km above the surface of Mercury.\n\nmass of planet Mercury = 3.30 × 10²³ kg\nradius of planet Mercury = 2430 km\n\n**Calculate the velocity an object would have as it reached the surface of Mercury if it was released from Messenger's maximum orbital height.**\n\nAssume the object is released from rest and that Mercury has no atmosphere.",
+        "marks": 4,
+        "think": [
+          "Distances must be from Mercury's centre: 2430 km and 2430 + 15 000 = 17 430 km.",
+          "Find the potential at each distance with V = −GM ÷ r and subtract.",
+          "The potential lost per kilogram equals ½v², since the object starts at rest."
+        ],
+        "answer_points": [
+          "V = −GM ÷ r at r = 2.43 × 10⁶ m and at r = 1.743 × 10⁷ m",
+          "ΔV = 6.67 × 10⁻¹¹ × 3.30 × 10²³ × (1 ÷ 2.43 × 10⁶ − 1 ÷ 1.743 × 10⁷) = 7.80 × 10⁶ J kg⁻¹",
+          "½v² = 7.80 × 10⁶ J kg⁻¹",
+          "v = **3.95 × 10³ m s⁻¹**"
+        ],
+        "tip": "You may work per kilogram, or assume a 1 kg object: the mark scheme accepts either, because the mass cancels."
+      }
+    },
+    "cambridge_alevel": {
+      "spec_codes": [
+        "CAIE 13.4.1",
+        "CAIE 13.4.2",
+        "CAIE 13.4.3"
+      ],
+      "worked_example": {
+        "exemplar_id": "946d893a-de67-4439-986a-bb9ac82e261f",
+        "source": "CAMBRIDGE jun 2025, Paper 43, Q1(b)(i)",
+        "question": "Mars is a planet that may be considered to be an isolated uniform sphere of radius 3.4 × 10⁶ m.\n\nA satellite of mass 122 kg is in orbit around Mars at a constant height of 1.7 × 10⁶ m above the surface of the planet.\n\nThe height of the orbit is increased to 6.8 × 10⁶ m above the surface. This increases the gravitational potential energy of the satellite by 5.1 × 10⁸ J.\n\n**Show that the mass of Mars is 6.4 × 10²³ kg.**",
+        "marks": 3,
+        "think": [
+          "Turn both heights into distances from the centre by adding the radius.",
+          "The rise in potential energy is GMm(1 ÷ r₁ − 1 ÷ r₂).",
+          "Set that equal to 5.1 × 10⁸ J and solve for M."
+        ],
+        "answer_points": [
+          "r₁ = 3.4 × 10⁶ + 1.7 × 10⁶ = 5.1 × 10⁶ m and r₂ = 3.4 × 10⁶ + 6.8 × 10⁶ = 10.2 × 10⁶ m",
+          "ΔE = GM × 122 × (1 ÷ 5.1 × 10⁶ − 1 ÷ 10.2 × 10⁶)",
+          "6.67 × 10⁻¹¹ × M × 122 × 9.80 × 10⁻⁸ = 5.1 × 10⁸, so M = **6.39 × 10²³ kg**"
+        ],
+        "tip": "The first mark is for adding the radius to the heights. Then write the full substitution and a final value to more figures than the 6.4 you were given."
+      }
+    },
     "ocr_alevel": {
-      "spec_codes": ["OCR 5.4.4a", "OCR 5.4.4b", "OCR 5.4.4c", "OCR 5.4.4d", "OCR 5.4.4e"],
+      "spec_codes": [
+        "OCR 5.4.4a",
+        "OCR 5.4.4b",
+        "OCR 5.4.4c",
+        "OCR 5.4.4d",
+        "OCR 5.4.4e"
+      ],
+      "worked_example": {
+        "exemplar_id": "eb7794ce-e9b4-4437-83a3-2cfda22f0023",
+        "source": "OCR jun 2022, Paper 1, Q23(b)(ii)",
+        "question": "The Solar Orbiter satellite moves around the Sun in an elliptical orbit with a period of 168 days.\n\nThe closest distance of the satellite to the Sun is 4.20 × 10¹⁰ m and its furthest distance from the Sun is 1.37 × 10¹¹ m.\n\nThe mass of the Sun is 2.0 × 10³⁰ kg and the mass of the satellite is 209 kg.\n\nThe total kinetic and gravitational potential energy of the satellite in its orbit remains constant.\n\n**Calculate the change in the kinetic energy of the satellite as it travels from its furthest point from the Sun to its closest point to the Sun.**",
+        "marks": 3,
+        "think": [
+          "The total energy is constant, so the gain in kinetic energy equals the loss in potential energy.",
+          "The loss in potential energy is GMm(1 ÷ r_close − 1 ÷ r_far).",
+          "The period is not needed."
+        ],
+        "answer_points": [
+          "Change in kinetic energy = change in potential energy = GMm(1 ÷ 4.20 × 10¹⁰ − 1 ÷ 1.37 × 10¹¹)",
+          "= 6.67 × 10⁻¹¹ × 2.0 × 10³⁰ × 209 × (1 ÷ 4.20 × 10¹⁰ − 1 ÷ 1.37 × 10¹¹)",
+          "= **4.6 × 10¹¹ J**"
+        ],
+        "tip": "Multiply by the satellite's mass at the end. Stopping at the change in potential, 2.2 × 10⁹ J kg⁻¹, loses the answer mark. The sign is ignored."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Force graphs and escaping",
+          "stop": {
+            "emoji": "🌠",
+            "word": "Area and escape"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This course uses the symbol Vg for gravitational potential and links the energy to the force–distance graph."
+              "text": "Your course also asks for the force–distance graph, escape velocity and why some planets lose their atmosphere."
             },
             {
-              "type": "list",
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Force on a 100 kg probe",
+                "alt": "Gravitational force on a 100 kg probe against distance from the centre of the same planet. The force is 834 N at the surface, 4 × 10⁶ m, and falls steeply, to 208 N at 8 × 10⁶ m and 33 N at 20 × 10⁶ m.",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": {
+                    "title": "distance r in 10⁶ m",
+                    "min": 0,
+                    "max": 20,
+                    "step": 2
+                  },
+                  "y": {
+                    "title": "force F in N",
+                    "min": 0,
+                    "max": 900,
+                    "step": 100
+                  },
+                  "series": [
+                    {
+                      "name": "F = GMm ÷ r²",
+                      "points": [
+                        [
+                          4,
+                          833.8
+                        ],
+                        [
+                          5,
+                          533.6
+                        ],
+                        [
+                          6,
+                          370.6
+                        ],
+                        [
+                          8,
+                          208.4
+                        ],
+                        [
+                          10,
+                          133.4
+                        ],
+                        [
+                          12,
+                          92.6
+                        ],
+                        [
+                          14,
+                          68.1
+                        ],
+                        [
+                          16,
+                          52.1
+                        ],
+                        [
+                          18,
+                          41.2
+                        ],
+                        [
+                          20,
+                          33.4
+                        ]
+                      ]
+                    }
+                  ],
+                  "curve": true
+                }
+              }
+            },
+            {
+              "type": "rows",
               "items": [
-                "Vg = −GM/r at distance r from a point mass M, and changes in potential are ΔVg.",
-                "E = mVg = −GMm/r at distance r from a point mass M.",
-                "For the graph of force against distance for a point or spherical mass, work done is the area under the graph.",
-                "You may be asked to predict whether atoms can escape from the atmosphere of a planet, using escape velocity."
+                {
+                  "emoji": "🟦",
+                  "lead": "The area under the curve",
+                  "text": "between two distances is the work done moving the mass between them."
+                },
+                {
+                  "emoji": "🔢",
+                  "lead": "From 4 to 8 × 10⁶ m",
+                  "text": "the area is GMm(1 ÷ r₁ − 1 ÷ r₂) = 1.67 × 10⁹ J, the same as mΔV."
+                }
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "Escape velocity"
+            },
+            {
+              "type": "paragraph",
+              "text": "The escape velocity is the least speed that lets a mass reach infinity, with no engine. It arrives there with zero speed, so its total energy is zero."
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Total energy is zero",
+                  "text": "½mv² + (−GMm ÷ r) = 0"
+                },
+                {
+                  "lead": "The mass cancels",
+                  "text": "v² = 2GM ÷ r",
+                  "why": "So the escape speed is the same for a dust grain and a rocket."
+                }
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "Escape velocity",
+              "formula": "v = √(2GM ÷ r)",
+              "arrows": [
+                {
+                  "point": "v",
+                  "label": "Escape speed (m s⁻¹)"
+                },
+                {
+                  "point": "r",
+                  "label": "Launch distance from the centre (m)"
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "From the surface of the planet above, GM = 1.334 × 10¹⁴ N m² kg⁻¹ and r = 4.0 × 10⁶ m.",
+                "v² = 2 × 1.334 × 10¹⁴ ÷ (4.0 × 10⁶) = 6.67 × 10⁷ m² s⁻²",
+                "v = **8.17 × 10³ m s⁻¹**, about 8.2 km s⁻¹"
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Calculate the escape velocity from the surface of a planet.",
+                "question": "A planet has mass {M} × 10²⁴ kg and radius {r} × 10⁶ m. Calculate the escape velocity from its surface, in km s⁻¹. Use G = 6.67 × 10⁻¹¹ N m² kg⁻².",
+                "variables": [
+                  {
+                    "id": "M",
+                    "min": 2,
+                    "max": 6,
+                    "step": 0.5
+                  },
+                  {
+                    "id": "r",
+                    "min": 5,
+                    "max": 8,
+                    "step": 0.5
+                  }
+                ],
+                "answer": {
+                  "formula": "sqrt(133.4 * M / r)",
+                  "unit": "km s⁻¹",
+                  "decimals": 1,
+                  "tolerance_percent": 2
+                },
+                "working": [
+                  "v = √(2GM ÷ r)",
+                  "v = √(2 × 6.67 × 10⁻¹¹ × {M} × 10²⁴ ÷ ({r} × 10⁶)) m s⁻¹",
+                  "v = {answer}"
+                ]
+              }
+            },
+            {
+              "type": "subheading",
+              "text": "Can a gas escape?"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🌡️",
+                  "lead": "Same temperature, same mean energy.",
+                  "text": "Every gas has mean kinetic energy 3kT ÷ 2 per molecule, so lighter molecules move faster: c(rms) = √(3kT ÷ m)."
+                },
+                {
+                  "emoji": "📊",
+                  "lead": "Speeds are spread out.",
+                  "text": "The rms speed may be well below the escape speed, but a few molecules in the fast tail exceed it and escape."
+                },
+                {
+                  "emoji": "⏳",
+                  "lead": "Over millions of years",
+                  "text": "those losses add up, so a light gas can leak away completely."
+                },
+                {
+                  "emoji": "🔥",
+                  "lead": "Losing gas is likeliest",
+                  "text": "for light molecules, a hot planet and a small escape speed."
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Hydrogen molecules, m = 3.34 × 10⁻²⁷ kg, at 400 K on the planet above:",
+                "c(rms) = √(3 × 1.38 × 10⁻²³ × 400 ÷ (3.34 × 10⁻²⁷)) = 2.23 × 10³ m s⁻¹",
+                "That is about a quarter of 8.17 km s⁻¹, so the fast tail escapes and the hydrogen slowly leaks away.",
+                "Carbon dioxide, 22 times heavier, has c(rms) = 476 m s⁻¹, so almost none escapes."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A 1 kg probe and a 1000 kg probe are launched from the same planet. Which needs the greater escape speed?",
+              "options": [
+                "The 1000 kg probe",
+                "The 1 kg probe",
+                "Both need the same"
+              ],
+              "answer": 2,
+              "right": "Right. The mass cancels, so v = √(2GM ÷ r) for both.",
+              "wrong": "Not quite. Look for the probe's mass in v = √(2GM ÷ r)."
             }
           ]
         }
@@ -372,8 +1062,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "7804de5c-a213-420e-b706-0ede23ea769f",
       "6350f022-cdd9-4dc6-84ba-976435929ad9",
@@ -386,8 +1076,11 @@
       "4f6f5751-9e13-411f-b6b5-21d2a7a6a3c2",
       "9b984fde-d473-41a5-b039-70907107faea"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "43c91aca-9e04-4c04-bbe9-7c4c21232d72",
+      "517792f4-212f-4940-b200-aa835fb4abbf",
+      "946d893a-de67-4439-986a-bb9ac82e261f",
+      "eb7794ce-e9b4-4437-83a3-2cfda22f0023"
+    ]
   }
 }

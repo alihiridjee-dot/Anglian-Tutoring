@@ -10,3 +10,12 @@
 - **Supplement**: CAIE 2.4.7S (explaining the properties) is Supplement, and nothing says so.
 - **Exam wording**: one scheme in the pack ignores "strong ionic bonds" for the force mark while another allows it, and schemes reject electrons and intermolecular forces for an ionic compound. The note warns about neither.
 - **Hard for a beginner**: no stops, no quick checks, two key-points blocks, and no picture of the three states; "delocalised electrons" appears without explanation.
+
+## Check
+
+- Dissolving: every course's spec states that ionic compounds conduct when dissolved (AQA 4.2.2.3, EDEX 1.33, CAIE 2.4.4, IGCSE 1.43 and 1.56C). The note says so in the first stop, the compare figure and the conduction rows; kept.
+- Fixed: the melting-point stop called its explanation (Supplement). AQA, Edexcel and Edexcel International all ask every student to explain it, so the label was wrong. Removed.
+- Fixed: check 2 (make solid potassium iodide conduct) restaged the pack's "one other change to make solid magnesium fluoride conduct" question, and potassium iodide is a pack compound. Now asks about strontium bromide in all three states.
+- Fixed: the metal row said metals have a high melting point; now "usually", since some do not.
+- Worked examples: all five match their pack questions; answer points and tips follow each scheme. The stop-2 tip holds against every scheme in the pack.
+- Every audit line is fixed except the Supplement one, which this check reverses for the reason above. Sort data, quick checks and checks share no numbers with the pack. Signed.
