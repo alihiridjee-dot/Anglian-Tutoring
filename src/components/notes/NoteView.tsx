@@ -697,7 +697,13 @@ function Figure({ d }: { d: FigureDiagram }) {
 }
 
 function Diagram({ d }: { d: NoteDiagram }) {
-  if (d.kind === "tlc" || d.kind === "chromatogram" || d.kind === "animation" || d.kind === "trail")
+  if (
+    d.kind === "tlc" ||
+    d.kind === "chromatogram" ||
+    d.kind === "nmr" ||
+    d.kind === "animation" ||
+    d.kind === "trail"
+  )
     return <RoadDiagram d={d} />;
   if (d.kind === "figure") return <Figure d={d} />;
   if (d.kind === "line-graph") return <LineGraph d={d} />;

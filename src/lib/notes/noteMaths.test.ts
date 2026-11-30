@@ -4,10 +4,14 @@ import {
   isRoadNote,
   validateNote,
   type ChromatogramDiagram,
+  type NmrDiagram,
   type Note,
   type TlcDiagram,
 } from "./noteFormat";
 import {
+  atomCount,
+  nmrGeometry,
+  nmrPeaks,
   noteMathsProblems,
   peakShares,
   rfOf,
@@ -112,6 +116,86 @@ describe("chromatogram maths", () => {
     const errs = noteMathsProblems(noteWith([{ type: "diagram", diagram: bad }]));
     expect(errs.some((e) => e.includes("P and Q overlap"))).toBe(true);
     expect(errs.some((e) => e.includes("add up to 100"))).toBe(true);
+  });
+});
+
+const ethanol: NmrDiagram = {
+  kind: "nmr",
+  alt: "An NMR spectrum",
+  title: "Tap a peak",
+  nucleus: "1H",
+  max: 6,
+  tms: true,
+  formula: [
+    { text: "CH₃", peak: 0 },
+    { text: "CH₂", peak: 1 },
+    { text: "OH", peak: 2 },
+  ],
+  peaks: [
+    { shift: 1.2, why: "Far from the O.", next: [1] },
+    { shift: 3.7, why: "Next to the O.", next: [0] },
+    { shift: 2.6, why: "An O–H.", alone: "O–H protons don't split.", swap: true },
+  ],
+};
+
+describe("NMR maths", () => {
+  test("atoms are counted from a formula", () => {
+    expect(atomCount("CH₃", "H")).toBe(3);
+    expect(atomCount("(CH₃)₂", "H")).toBe(6);
+    expect(atomCount("C₆H₅", "C")).toBe(6);
+    expect(atomCount("CH₂Cl", "C")).toBe(1);
+    expect(atomCount("COO", "H")).toBe(0);
+  });
+
+  test("area and splitting come from the formula", () => {
+    const [ch3, ch2, oh] = nmrPeaks(ethanol);
+    expect([ch3.h, ch3.n, ch3.split]).toEqual([3, 2, "triplet"]);
+    expect([ch2.h, ch2.n, ch2.split]).toEqual([2, 3, "quartet"]);
+    expect([oh.h, oh.n, oh.split]).toEqual([1, 0, "singlet"]);
+  });
+
+  test("a multiplet's lines hold its area, and the scale runs right to left", () => {
+    const g = nmrGeometry(ethanol);
+    // CH₃ (3 H, 1 : 2 : 1) is the tallest line in the spectrum.
+    expect(g.peaks[0].map((l) => l.height)).toEqual([0.5, 1, 0.5]);
+    // CH₂ (2 H, 1 : 3 : 3 : 1) is 2 H shared out over 8 parts.
+    expect(g.peaks[1].map((l) => +l.height.toFixed(3))).toEqual([0.167, 0.5, 0.5, 0.167]);
+    expect(g.x(6)).toBeLessThan(g.x(0));
+  });
+
+  test("a good spectrum passes", () => {
+    expect(noteMathsProblems(noteWith([{ type: "diagram", diagram: ethanol }]))).toEqual([]);
+  });
+
+  test("splitting by a group with no H, a split O–H and crowded peaks are caught", () => {
+    const bad: NmrDiagram = {
+      ...ethanol,
+      formula: [...ethanol.formula, { text: "CO" }],
+      peaks: [
+        { shift: 1.2, why: "x", next: [3] },
+        { shift: 1.3, why: "x", next: [0] },
+        { shift: 2.6, why: "x", next: [1], swap: true },
+      ],
+    };
+    const errs = noteMathsProblems(noteWith([{ type: "diagram", diagram: bad }]));
+    expect(errs.some((e) => e.includes("which has no H atoms"))).toBe(true);
+    expect(errs.some((e) => e.includes("must be an unsplit O–H"))).toBe(true);
+    expect(errs.some((e) => e.includes("too close together"))).toBe(true);
+  });
+
+  test("a ¹³C peak must come from a carbon", () => {
+    const c13: NmrDiagram = {
+      ...ethanol,
+      nucleus: "13C",
+      max: 100,
+      peaks: [
+        { shift: 18, why: "x" },
+        { shift: 58, why: "x" },
+        { shift: 80, why: "x" },
+      ],
+    };
+    const errs = noteMathsProblems(noteWith([{ type: "diagram", diagram: c13 }]));
+    expect(errs.some((e) => e.includes("from a part with no carbon"))).toBe(true);
   });
 });
 

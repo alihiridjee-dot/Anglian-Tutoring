@@ -6913,6 +6913,47 @@ html[data-tour="dock"] [data-guide="page-content"] {
   fill: transparent;
   cursor: pointer;
 }
+/* NMR: a molecule written in parts you tap, over a spectrum of thin lines. */
+.nr-formula {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.6rem;
+  line-height: 1.2;
+}
+.nr-formula > * {
+  padding: 0.2rem 0.08rem;
+}
+.nr-formula button {
+  border-radius: 0.5rem;
+  color: var(--nr-ink);
+  text-decoration: underline dotted color-mix(in oklab, var(--tint) 60%, transparent);
+  text-underline-offset: 0.3em;
+  text-decoration-thickness: 2px;
+}
+.nr-formula button[aria-pressed="true"] {
+  background: var(--pop);
+  color: var(--pop-ink);
+  text-decoration: none;
+}
+.nr-s-line {
+  fill: none;
+  stroke: var(--tint);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+.nr-s-band {
+  fill: color-mix(in oklab, var(--pop) 70%, transparent);
+}
+.nr-s-tms .nr-s-line {
+  stroke: color-mix(in oklab, var(--foreground) 45%, transparent);
+}
+.nr-s-gone {
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
 .nr-s-shop {
   fill: color-mix(in oklab, var(--tint) 12%, var(--card));
   stroke: color-mix(in oklab, var(--tint) 30%, transparent);

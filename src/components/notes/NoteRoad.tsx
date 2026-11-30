@@ -7,6 +7,7 @@ import {
   type AnimationDiagram,
   type ChromatogramDiagram,
   type EmojiRow,
+  type NmrDiagram,
   type Note,
   type NoteBlock,
   type NoteBoard,
@@ -17,7 +18,11 @@ import {
   type TrailDiagram,
 } from "@/lib/notes/noteFormat";
 import {
+  atomCount,
   f1,
+  NMR,
+  nmrGeometry,
+  nmrPeaks,
   peakShares,
   peakSignal,
   rfOf,
@@ -575,6 +580,179 @@ export function ChromatogramFigure({ d }: { d: ChromatogramDiagram }) {
   );
 }
 
+/** The H atoms in a group, written with D once D₂O has swapped them: OH → OD, NH₂ → ND₂. */
+const deuterate = (text: string) => text.replace(/([ON])H/g, "$1D");
+
+export function NmrFigure({ d }: { d: NmrDiagram }) {
+  const info = nmrPeaks(d);
+  const g = nmrGeometry(d);
+  const proton = d.nucleus === "1H";
+  const [sel, setSel] = useState(0);
+  const [shaken, setShaken] = useState(false);
+  const canShake = proton && d.peaks.some((p) => p.swap);
+  const gone = (i: number) => shaken && !!d.peaks[i].swap;
+  const step = proton ? 1 : d.max <= 100 ? 10 : 20;
+  const ticks = Array.from({ length: Math.floor(d.max / step) + 1 }, (_, i) => i * step);
+  const spike = (x: number, h: number) => {
+    const y = NMR.Y0 - h * NMR.H;
+    return `M${(x - 2.6).toFixed(1)} ${NMR.Y0} C${(x - 0.8).toFixed(1)} ${NMR.Y0} ${(x - 0.5).toFixed(1)} ${y.toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)} C${(x + 0.5).toFixed(1)} ${y.toFixed(1)} ${(x + 0.8).toFixed(1)} ${NMR.Y0} ${(x + 2.6).toFixed(1)} ${NMR.Y0}`;
+  };
+  const p = d.peaks[sel];
+  const it = info[sel];
+  const shift = proton ? f1(p.shift) : String(p.shift);
+  const rows: EmojiRow[] = gone(sel)
+    ? [
+        {
+          emoji: "💧",
+          lead: "Gone.",
+          text: `D₂O swapped the H in ${it.group} for D, and D gives no peak.`,
+        },
+      ]
+    : [
+        { emoji: "📍", lead: `δ ${shift}.`, text: p.why },
+        ...(proton
+          ? [
+              {
+                emoji: "⛰️",
+                lead: `Area ${it.h}.`,
+                text: `${it.h} H ${it.h === 1 ? "atom is" : "atoms are"} in this environment.`,
+              },
+              {
+                emoji: "🔱",
+                lead: `${it.split[0].toUpperCase()}${it.split.slice(1)}${it.n >= 4 ? ", or multiplet" : ""}.`,
+                text: it.n
+                  ? `The ${it.nextGroup} next door ${p.next && p.next.length > 1 ? "have" : "has"} ${it.n} H, so ${it.n} + 1 = ${it.lines} lines.`
+                  : (p.alone ?? "No H on the carbon next door, so it stays one line."),
+              },
+            ]
+          : []),
+      ];
+
+  return (
+    <figure className="premium-card nr-fig" aria-label={d.alt}>
+      <h3>
+        <SciText text={d.title} />
+      </h3>
+      <p className="nr-formula" role="group" aria-label="Pick a group">
+        {d.formula.map((f, k) => {
+          const text = f.peak != null && gone(f.peak) ? deuterate(f.text) : f.text;
+          return f.peak == null ? (
+            <span key={k}>
+              <SciText text={text} />
+            </span>
+          ) : (
+            <button
+              key={k}
+              type="button"
+              aria-pressed={sel === f.peak}
+              onClick={() => setSel(f.peak!)}
+            >
+              <SciText text={text} />
+            </button>
+          );
+        })}
+      </p>
+      <svg className="nr-fig-svg nr-chart" viewBox="0 0 400 262" role="img" aria-label={d.alt}>
+        {g.peaks.map((ls, i) => {
+          const tall = Math.max(...ls.map((l) => l.height));
+          const y = NMR.Y0 - tall * NMR.H;
+          const x = (ls[0].x + ls[ls.length - 1].x) / 2;
+          return (
+            <g key={i} className={gone(i) ? "nr-s-gone" : undefined}>
+              {sel === i && !gone(i) ? (
+                <rect
+                  className="nr-s-band"
+                  x={ls[0].x - 9}
+                  y={y - 8}
+                  width={ls[ls.length - 1].x - ls[0].x + 18}
+                  height={NMR.Y0 - y + 8}
+                  rx="8"
+                />
+              ) : null}
+              {ls.map((l, k) => (
+                <path key={k} className="nr-s-line" d={spike(l.x, l.height)} />
+              ))}
+              <text className="nr-s-small" x={x} y={y - 14} textAnchor="middle">
+                {proton ? `${info[i].h}H` : d.peaks[i].shift}
+              </text>
+              <rect
+                className="nr-s-hit"
+                x={x - 18}
+                y={y - 34}
+                width={36}
+                height={NMR.Y0 - y + 34}
+                onClick={() => setSel(i)}
+              />
+            </g>
+          );
+        })}
+        {g.tms != null ? (
+          <g className="nr-s-tms">
+            <path className="nr-s-line" d={spike(g.tms, 0.45)} />
+            <text
+              className="nr-s-small"
+              x={g.tms}
+              y={NMR.Y0 - 0.45 * NMR.H - 14}
+              textAnchor="middle"
+            >
+              TMS
+            </text>
+          </g>
+        ) : null}
+        <path className="nr-s-axis" d={`M${NMR.X0 - 8} ${NMR.Y0} H${NMR.X1 + 12}`} />
+        {ticks.map((t) => (
+          <g key={t}>
+            <line className="nr-s-axis" x1={g.x(t)} y1={NMR.Y0} x2={g.x(t)} y2={NMR.Y0 + 6} />
+            {proton || t % (step * (d.max > 120 ? 2 : 1)) === 0 ? (
+              <text className="nr-s-small" x={g.x(t)} y={NMR.Y0 + 23} textAnchor="middle">
+                {t}
+              </text>
+            ) : null}
+          </g>
+        ))}
+        <text className="nr-s-text" x={(NMR.X0 + NMR.X1) / 2} y={NMR.Y0 + 54} textAnchor="middle">
+          Chemical shift, δ / ppm
+        </text>
+      </svg>
+      {canShake ? (
+        <div className="flex flex-wrap gap-2">
+          <button type="button" className="btn-soft nr-btn" onClick={() => setShaken((s) => !s)}>
+            {shaken ? "↺ Back to before D₂O" : "💧 Shake with D₂O"}
+          </button>
+        </div>
+      ) : null}
+      <div aria-live="polite">
+        <p className="nr-readout">
+          {gone(sel) ? (
+            <>
+              <b>
+                <SciText text={deuterate(it.group)} />
+              </b>{" "}
+              after D₂O
+            </>
+          ) : (
+            <>
+              The{" "}
+              {proton
+                ? it.h === 1
+                  ? "proton"
+                  : "protons"
+                : atomCount(it.group, "C") === 1
+                  ? "carbon"
+                  : "carbons"}{" "}
+              in{" "}
+              <b>
+                <SciText text={it.group} />
+              </b>
+            </>
+          )}
+        </p>
+        <Rows items={rows} />
+      </div>
+    </figure>
+  );
+}
+
 function Walkway({ alt }: { alt: string }) {
   return (
     <svg className="nr-fig-svg nr-wide" viewBox="0 0 400 122" role="img" aria-label={alt}>
@@ -748,6 +926,7 @@ export function TrailFigure({ d }: { d: TrailDiagram }) {
 export const ROAD_KINDS = new Set<NoteDiagram["kind"]>([
   "tlc",
   "chromatogram",
+  "nmr",
   "animation",
   "trail",
 ]);
@@ -755,6 +934,7 @@ export const ROAD_KINDS = new Set<NoteDiagram["kind"]>([
 export function RoadDiagram({ d }: { d: NoteDiagram }) {
   if (d.kind === "tlc") return <TlcFigure d={d} />;
   if (d.kind === "chromatogram") return <ChromatogramFigure d={d} />;
+  if (d.kind === "nmr") return <NmrFigure d={d} />;
   if (d.kind === "animation") return <AnimationFigure d={d} />;
   if (d.kind === "trail") return <TrailFigure d={d} />;
   return null;
