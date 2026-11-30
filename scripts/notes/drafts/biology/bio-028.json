@@ -3,36 +3,76 @@
   "concept_id": "bio-028",
   "subject": "biology",
   "title": "Cardiac output",
-  "key_idea": "Cardiac output is the volume of blood the heart pumps out each minute. It equals the stroke volume multiplied by the heart rate. During exercise cardiac output rises, so more oxygen and glucose reach the muscles.",
+  "key_idea": "**Cardiac output** is the volume of blood the heart pumps out each minute. It equals stroke volume multiplied by heart rate. In exercise it rises, so more oxygen and glucose reach the muscles.",
   "sections": [
     {
-      "heading": "Heart rate, stroke volume and cardiac output",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "How hard it pumps" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Three quantities describe how hard the heart is working. This section defines them and gives the equation that links them."
+          "text": "Your muscles need a steady supply of blood. How much blood the heart sends out depends on two things: how much it pumps in each beat, and how often it beats."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of filling a tank by carrying water in a jug.",
+          "map": [
+            { "emoji": "🫗", "lead": "The size of the jug:", "text": "stroke volume, the blood pumped in one beat." },
+            { "emoji": "🏃", "lead": "Trips per minute:", "text": "heart rate, the beats per minute." },
+            { "emoji": "🛢️", "lead": "Water delivered per minute:", "text": "cardiac output. A bigger jug or more trips both deliver more." }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Heart rate",
-              "meaning": "The number of times the heart beats each minute, in beats per minute."
-            },
-            {
-              "term": "Stroke volume",
-              "meaning": "The volume of blood pumped out of the heart each time it beats, for example in cm³."
-            },
-            {
-              "term": "Cardiac output",
-              "meaning": "The total volume of blood pumped out of the heart each minute, for example in cm³ per minute."
-            }
+            { "term": "Heart rate", "meaning": "How many times the heart beats each minute, in beats per minute." },
+            { "term": "Stroke volume", "meaning": "The volume of blood pumped out of the heart in one beat, in cm³." },
+            { "term": "Cardiac output", "meaning": "The volume of blood pumped out of the heart each minute, in cm³ per minute." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which one is measured per beat, not per minute?",
+          "options": ["Stroke volume", "Cardiac output", "Heart rate"],
+          "answer": 0,
+          "right": "Yes. Stroke volume is the jug: the blood pumped in a single beat.",
+          "wrong": "Not quite. Two of these are counted over a minute. Which is just one beat?"
+        }
+      ]
+    },
+    {
+      "heading": "The equation",
+      "stop": { "emoji": "🧮", "word": "Multiply to find" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the equation and how to use it."
         },
         {
           "type": "equation",
           "label": "Cardiac output",
-          "formula": "cardiac output = stroke volume × heart rate"
+          "formula": "cardiac output = stroke volume × heart rate",
+          "arrows": [
+            { "point": "cardiac output", "label": "Volume per minute (cm³/min)" },
+            { "point": "stroke volume", "label": "Volume per beat (cm³)" },
+            { "point": "heart rate", "label": "Beats per minute" }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "At rest, a student's heart pumps 64 cm³ per beat at 75 beats per minute."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Write the equation: cardiac output = stroke volume × heart rate",
+            "Put in the numbers: 64 × 75 = **4800**",
+            "Add the unit: **4800 cm³ per minute**"
+          ]
         },
         {
           "type": "diagram",
@@ -40,255 +80,202 @@
             "kind": "slider",
             "alt": "Change the heart rate and the stroke volume and watch the cardiac output.",
             "inputs": [
-              {
-                "id": "HR",
-                "label": "Heart rate",
-                "unit": "beats per minute",
-                "min": 40,
-                "max": 200,
-                "step": 4,
-                "value": 68
-              },
-              {
-                "id": "SV",
-                "label": "Stroke volume",
-                "unit": "cm³",
-                "min": 50,
-                "max": 150,
-                "step": 2,
-                "value": 72
-              }
+              { "id": "HR", "label": "Heart rate", "unit": "beats per minute", "min": 40, "max": 200, "step": 4, "value": 76 },
+              { "id": "SV", "label": "Stroke volume", "unit": "cm³", "min": 50, "max": 150, "step": 2, "value": 64 }
             ],
             "outputs": [
-              {
-                "label": "Cardiac output",
-                "unit": "cm³ per minute",
-                "formula": "HR * SV",
-                "decimals": 0
-              },
-              {
-                "label": "Cardiac output",
-                "unit": "dm³ per minute",
-                "formula": "HR * SV / 1000",
-                "decimals": 1
-              }
+              { "label": "Cardiac output", "unit": "cm³ per minute", "formula": "HR * SV", "decimals": 0 },
+              { "label": "Cardiac output", "unit": "dm³ per minute", "formula": "HR * SV / 1000", "decimals": 1 }
             ]
           }
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Cardiac output = stroke volume × heart rate.",
-            "Cardiac output is the volume pumped each minute. Stroke volume is the volume pumped each beat."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Calculations",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Substitute the numbers, then check the units and the number of significant figures."
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "At rest.",
-              "text": "68 beats per minute × 72 cm³ = 4896 cm³ per minute."
-            },
-            {
-              "lead": "Exercising.",
-              "text": "112 beats per minute × 124 cm³ = 13 888 cm³ per minute."
-            },
-            {
-              "lead": "Difference.",
-              "text": "13 888 − 4896 = 8992 cm³ per minute."
-            },
-            {
-              "lead": "Round.",
-              "text": "To 3 significant figures this is 8990 cm³ per minute."
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Rearranging the equation"
-        },
-        {
-          "type": "equation",
-          "label": "Heart rate",
-          "formula": "heart rate = cardiac output ÷ stroke volume"
-        },
-        {
-          "type": "equation",
-          "label": "Stroke volume",
-          "formula": "stroke volume = cardiac output ÷ heart rate"
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Heart rate.",
-              "text": "A person has a cardiac output of 4.9 litres per minute and a stroke volume of 70 ml. Calculate the heart rate."
-            },
-            {
-              "lead": "Units.",
-              "text": "Convert 4.9 litres to 4900 ml."
-            },
-            {
-              "lead": "Calculate.",
-              "text": "4900 ÷ 70 = 70 beats per minute."
-            }
-          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise calculating heart rate from cardiac output and stroke volume.",
-            "question": "A person has a cardiac output of **{CO} litres per minute**. The stroke volume of each heart beat is **{SV} ml**. Calculate the heart rate in beats per minute. Give your answer to the nearest whole number.",
+            "alt": "Practise calculating cardiac output from stroke volume and heart rate.",
+            "question": "A person's stroke volume is **{SV} cm³** and their heart rate is **{HR} beats per minute**. Calculate their cardiac output in cm³ per minute.",
             "variables": [
-              {
-                "id": "CO",
-                "min": 4,
-                "max": 6,
-                "step": 0.5
-              },
-              {
-                "id": "SV",
-                "min": 65,
-                "max": 85,
-                "step": 5
-              }
+              { "id": "SV", "min": 57, "max": 105, "step": 4 },
+              { "id": "HR", "min": 61, "max": 145, "step": 6 }
             ],
-            "answer": {
-              "formula": "CO * 1000 / SV",
-              "unit": "beats per minute",
-              "decimals": 0
-            },
+            "answer": { "formula": "SV * HR", "unit": "cm³ per minute", "decimals": 0 },
             "working": [
-              "Heart rate = cardiac output ÷ stroke volume",
-              "Convert litres to ml: {CO} litres = {CO} × 1000 ml",
-              "Heart rate = {CO} × 1000 ÷ {SV} = **{answer}** beats per minute"
+              "Cardiac output = stroke volume × heart rate",
+              "Cardiac output = {SV} × {HR} = **{answer}** cm³ per minute"
             ]
           }
+        },
+        {
+          "type": "quick-check",
+          "q": "Heart rate stays the same, but stroke volume doubles. What happens to cardiac output?",
+          "options": ["It doubles", "It halves", "It stays the same"],
+          "answer": 0,
+          "right": "Right. Twice as much blood per beat, at the same number of beats, is twice as much per minute.",
+          "wrong": "Not quite. Think of the jug: same number of trips, but each jug holds twice as much."
+        }
+      ]
+    },
+    {
+      "heading": "Rearranging",
+      "stop": { "emoji": "🔀", "word": "Divide to find" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers finding heart rate or stroke volume when you know the cardiac output."
+        },
+        {
+          "type": "fraction",
+          "lhs": "heart rate",
+          "top": "cardiac output",
+          "bottom": "stroke volume"
+        },
+        {
+          "type": "fraction",
+          "lhs": "stroke volume",
+          "top": "cardiac output",
+          "bottom": "heart rate"
+        },
+        {
+          "type": "paragraph",
+          "text": "A runner's cardiac output is 7.2 dm³ per minute at a heart rate of 120 beats per minute. Find the stroke volume."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Match the units: 7.2 dm³ = 7.2 × 1000 = **7200 cm³**",
+            "Divide by heart rate: 7200 ÷ 120 = **60**",
+            "Stroke volume = **60 cm³**"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Rounding at the end"
+        },
+        {
+          "type": "paragraph",
+          "text": "Another person's cardiac output is 5.2 dm³ per minute at 78 beats per minute. Give the stroke volume to 2 significant figures."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Match the units: 5.2 dm³ = **5200 cm³**",
+            "Divide 5200 by 78. Your calculator shows 66.666…, so keep every digit",
+            "Round only now, to 2 significant figures: **67 cm³**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Dividing dm³ by cm³", "right": "Change dm³ to cm³ first: multiply by 1000" },
+            { "wrong": "Rounding halfway through a sum", "right": "Keep every digit until the final answer" },
+            { "wrong": "Leaving out the unit", "right": "Cardiac output is in cm³ per minute; stroke volume in cm³" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Cardiac output is 4.5 dm³ per minute and stroke volume is 75 cm³. What is the heart rate?",
+          "options": ["60 beats per minute", "0.06 beats per minute", "337 beats per minute"],
+          "answer": 0,
+          "right": "Yes. 4500 ÷ 75 = 60 beats per minute.",
+          "wrong": "Not quite. Change 4.5 dm³ into cm³ first, then divide by the stroke volume."
+        }
+      ]
+    },
+    {
+      "heading": "Exercise",
+      "stop": { "emoji": "🏃", "word": "Working muscles" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why cardiac output rises when you exercise, and how to measure heart rate."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) The effect of exercise on heart rate is Supplement if your course splits into Core and Supplement. If your course has no Supplement, it is **core** for you: learn it."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Heart rate before, during and after exercise",
+            "alt": "A line graph of heart rate against time. It is 64 beats per minute at rest, rises to 132 beats per minute during exercise from 8 to 14 minutes, then falls back to 64 beats per minute by 24 minutes.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "time in minutes", "min": 0, "max": 24, "step": 4 },
+              "y": { "title": "heart rate in beats per min", "min": 56, "max": 144, "step": 8 },
+              "series": [
+                { "name": "heart rate", "points": [[0, 64], [4, 64], [6, 110], [8, 132], [14, 132], [16, 104], [18, 86], [20, 72], [24, 64]] }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "💓", "lead": "Heart beats faster and harder:", "text": "both heart rate and stroke volume rise, so cardiac output rises." },
+            { "emoji": "🫁", "lead": "More oxygen and glucose:", "text": "reach the muscles for faster **aerobic respiration**, which releases more energy for contraction." },
+            { "emoji": "🧹", "lead": "More waste removed:", "text": "extra carbon dioxide and lactic acid are carried away from the muscles." },
+            { "emoji": "⏳", "lead": "After exercise:", "text": "heart rate stays high for a while to remove lactic acid, then falls back to resting." }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Write that respiration **releases** energy. Mark schemes give no mark for \"produces energy\"."
         },
         {
           "type": "subheading",
           "text": "Measuring heart rate"
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "Count the beats at a pulse point, such as the carotid artery, for 10 seconds.",
-            "Multiply the number of beats by 6 to get beats per minute.",
-            "To improve the method, use a heart rate monitor, take readings more often, record the pulse for longer, or repeat and calculate a mean."
+            { "lead": "Find a pulse.", "text": "Press two fingers on the wrist or the side of the neck." },
+            { "lead": "Count.", "text": "Count the beats for a set time, such as 30 seconds." },
+            { "lead": "Scale up.", "text": "Work out beats per minute: beats in 30 seconds × 2.", "why": "Heart rate is always given per minute." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Check the units. Convert litres to ml, or ml to litres, before dividing.",
-            "Beats in 10 seconds × 6 = beats per minute.",
-            "Give the answer to the number of significant figures asked, with units."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Cardiac output and exercise",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "During exercise the muscles need more oxygen and glucose. The heart meets this by increasing the cardiac output."
-        },
-        {
-          "type": "list",
-          "items": [
-            "A higher cardiac output delivers more oxygen and glucose to the muscles.",
-            "This increases the rate of aerobic respiration, so more energy is released.",
-            "It also removes more carbon dioxide and prevents the build-up of lactic acid.",
-            "Cardiac output rises when the heart rate increases, when the stroke volume increases, or both."
-          ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "figure",
-            "title": "Heart rate and exercise",
-            "alt": "A line graph of heart rate against time. It is 68 beats per minute at rest, rises to 112 beats per minute during exercise from 4 to 14 minutes, then falls back to 68 beats per minute by 24 minutes.",
-            "brief": {
-              "kind": "line-graph",
-              "x": {
-                "title": "time in minutes",
-                "min": 0,
-                "max": 24,
-                "step": 4
-              },
-              "y": {
-                "title": "heart rate in beats per min",
-                "min": 56,
-                "max": 120,
-                "step": 8
-              },
-              "series": [
-                {
-                  "name": "heart rate",
-                  "points": [
-                    [0, 68],
-                    [4, 68],
-                    [6, 100],
-                    [8, 112],
-                    [14, 112],
-                    [16, 92],
-                    [18, 80],
-                    [20, 72],
-                    [24, 68]
-                  ]
-                }
-              ]
-            }
-          }
-        },
-        {
-          "type": "subheading",
-          "text": "Regular exercise"
-        },
-        {
-          "type": "list",
-          "items": [
-            "A person who does not exercise regularly has a lower stroke volume.",
-            "Each beat pumps out less blood, so they need a higher heart rate to get a similar cardiac output.",
-            "This supplies oxygen and glucose to the muscles at the same intensity of exercise."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Exercise needs more oxygen and glucose, so cardiac output increases.",
-            "A lower stroke volume needs a higher heart rate for the same cardiac output."
-          ]
+          "type": "quick-check",
+          "q": "On the graph, how long after exercise stops does heart rate take to get back to 64 beats per minute?",
+          "options": ["10 minutes", "2 minutes", "24 minutes"],
+          "answer": 0,
+          "right": "Right. Exercise stops at 14 minutes and the rate is back to resting at 24 minutes: 24 − 14 = 10 minutes.",
+          "wrong": "Not quite. Find when the flat top ends, then when the line is back down at 64."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A person has a heart rate of 70 beats per minute and a stroke volume of 75 cm³. Calculate the cardiac output.",
-      "a": "70 × 75 = 5250 cm³ per minute.",
-      "marks": 2
+      "q": "A person's heart rate is 84 beats per minute and their stroke volume is 65 cm³. Calculate the cardiac output in dm³ per minute.",
+      "a": "84 × 65 = 5460 cm³ per minute. 5460 ÷ 1000 = 5.46 dm³ per minute.",
+      "marks": 2,
+      "points": ["84 × 65 = **5460 cm³** per minute.", "5460 ÷ 1000 = **5.46 dm³** per minute."]
     },
     {
-      "q": "Explain why the cardiac output needs to increase during exercise.",
-      "a": "To deliver more oxygen and glucose to the muscles, so aerobic respiration increases and more energy is released. Also to remove more carbon dioxide and prevent a build-up of lactic acid.",
-      "marks": 3
+      "q": "A cyclist's cardiac output is 6.6 dm³ per minute and her heart rate is 110 beats per minute. Calculate her stroke volume.",
+      "a": "6.6 dm³ = 6600 cm³. 6600 ÷ 110 = 60 cm³.",
+      "marks": 2,
+      "points": ["Convert: 6.6 dm³ = **6600 cm³**.", "6600 ÷ 110 = **60 cm³**."]
     },
     {
-      "q": "The heart rate was found by counting 14 beats in 10 seconds. What was the heart rate?",
-      "a": "14 × 6 = 84 beats per minute.",
-      "marks": 1
+      "q": "Give two ways the heart can increase its cardiac output.",
+      "a": "Beat faster (raise the heart rate), and pump more blood per beat (raise the stroke volume).",
+      "marks": 2,
+      "points": ["Increase the **heart rate**.", "Increase the **stroke volume**."]
+    },
+    {
+      "q": "A student counts 23 beats in 15 seconds. Calculate her heart rate.",
+      "a": "There are four lots of 15 seconds in a minute: 23 × 4 = 92 beats per minute.",
+      "marks": 1,
+      "points": ["23 × 4 = **92 beats per minute**."]
+    },
+    {
+      "q": "Explain why heart rate stays high for a few minutes after exercise stops.",
+      "a": "Lactic acid built up in the muscles during exercise. Extra blood flow carries it away to be broken down using oxygen, and removes extra carbon dioxide.",
+      "marks": 2,
+      "points": ["**Lactic acid** must be carried away from the muscles (to repay the oxygen debt).", "Extra **carbon dioxide** is still being removed."]
     }
   ],
   "boards": {
@@ -297,15 +284,20 @@
       "worked_example": {
         "exemplar_id": "28c9872d-5954-498f-8183-0acc83dfdfa2",
         "source": "EDEXCEL jun 2024, Paper 2 (H), Q8(b)(i)",
-        "question": "The table shows the heart rate and stroke volume of a person when at rest and when doing exercise.\n\nAt rest: heart rate 68 beats per minute, stroke volume 72 cm³.\nDuring exercise: heart rate 112 beats per minute, stroke volume 124 cm³.\n\nCalculate the difference in cardiac output when at rest and when doing exercise.\n\nGive your answer to 3 significant figures and include units in your answer.",
+        "question": "The table shows the heart rate and stroke volume of a person when at rest and when doing exercise.\n\nAt rest: heart rate 68 beats per minute, stroke volume 72 cm³.\n\nDuring exercise: heart rate 112 beats per minute, stroke volume 124 cm³.\n\n**Calculate the difference in cardiac output when at rest and when doing exercise.**\n\nGive your answer to 3 significant figures and include units in your answer.",
         "marks": 4,
-        "answer_points": [
-          "At rest: 68 × 72 = 4896. During exercise: 112 × 124 = 13 888.",
-          "Difference: 13 888 − 4896 = 8992.",
-          "To 3 significant figures: 8990.",
-          "Units: cm³ per minute (cm³/min, ml/min and per minute are accepted)."
+        "think": [
+          "Work out the cardiac output at rest and during exercise.",
+          "Subtract the smaller from the larger.",
+          "Round only at the end, to 3 significant figures, and add the unit."
         ],
-        "tip": "One mark for each step. 8992 gets 2 marks. 8990 with no working gets 3 marks, and the units give the fourth."
+        "answer_points": [
+          "At rest: 68 × 72 = 4896. During exercise: 112 × 124 = 13888.",
+          "Difference: 13888 − 4896 = 8992.",
+          "To 3 significant figures: **8990**.",
+          "Units: **cm³ per minute** (cm³/min or ml/min are accepted)."
+        ],
+        "tip": "8992 scores 2 marks and 8990 scores 3. The unit gives the fourth mark."
       }
     },
     "cambridge_igcse": {
@@ -313,34 +305,48 @@
       "worked_example": {
         "exemplar_id": "9d2a3714-2c01-42dd-ac0c-abf8dac2b8a0",
         "source": "CAMBRIDGE jun 2023, Paper 43, Q3(d)(iii)",
-        "question": "An athlete measured her heart rate during a running race. She recorded it before the race, during the race and during her recovery.\nExplain why heart rate must increase during exercise.",
+        "question": "An athlete measured her heart rate during a running race. She recorded it before the race, during the race and during her recovery.\n\n**Explain why heart rate must increase during exercise.**",
         "marks": 3,
+        "think": [
+          "What are the muscles doing faster during exercise?",
+          "What do they need more of, and what do they make more of?",
+          "How does a faster heart rate help with both?"
+        ],
         "answer_points": [
-          "To increase blood flow to the muscles.",
-          "To provide more oxygen for aerobic respiration.",
+          "To increase blood flow to the **muscles**.",
+          "To provide more **oxygen** for aerobic respiration.",
           "To provide more glucose for respiration.",
           "To release more energy for muscle contraction.",
-          "To remove excess carbon dioxide.",
+          "To remove the extra **carbon dioxide** produced.",
           "To remove lactic acid from the muscles.",
           "To remove heat from the muscles."
         ],
-        "tip": "Any three of these points score the marks."
+        "tip": "(Supplement) Any three of these points score the marks. \"Produce energy\" is rejected."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Monitoring the heart",
+          "stop": { "emoji": "🩺", "word": "Three ways" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The activity of the heart can be monitored in three ways."
+              "text": "Your course asks how a doctor or athlete can check the heart's activity."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "**Pulse rate:** count the beats at a pulse point, such as the wrist or neck.",
-                "**ECG:** an electrocardiogram records the electrical activity of the heart.",
-                "**Listening to the sounds of the valves closing:** the heart makes a sound each time its valves shut."
+                { "emoji": "⌚", "lead": "Pulse rate:", "text": "count the beats at the wrist or neck, or use a heart rate monitor." },
+                { "emoji": "📈", "lead": "ECG:", "text": "an electrocardiogram records the heart's electrical activity as a trace." },
+                { "emoji": "🩺", "lead": "Valve sounds:", "text": "listen with a stethoscope to the sounds of the valves closing." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A doctor uses a stethoscope on a patient's chest. What is she listening to?",
+              "options": ["The valves closing", "Blood clotting", "Air in the alveoli"],
+              "answer": 0,
+              "right": "Yes. Each heartbeat makes two sounds as the two sets of valves shut.",
+              "wrong": "Not quite. She is checking the heart. Which part of it makes a sound?"
             }
           ]
         }
@@ -349,10 +355,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "1f7c5270-8833-44b9-964e-fd60583ea125",
       "3e82fa45-4986-4d95-ad2f-3252ca095d48"

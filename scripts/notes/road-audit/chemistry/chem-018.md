@@ -10,3 +10,14 @@
 - **Gaps (AQA 4.2.1.3, CAIE 3.1.6S)**: deducing that a structure is ionic from a diagram gets one line, and working back from a formula to an ion's charge is never taught.
 - **Hard for a beginner**: no stops, no quick checks, three key-points blocks; "electrostatic" is never explained; no picture of a lattice layer; why brackets are needed is asserted, not shown.
 - **Maths**: the ratio sums are right; keep every charge sum checked in the rebuild.
+
+## Check
+
+- Every audit line is fixed: no titanium, phosphate or other pack compound left in the predictor, sums or checks; OCR and Edexcel worked examples swapped as asked; -ide/-ate and model limits moved to their courses' extras.
+- Worked examples: all five match their pack questions (MgF₂ is in the full pack); answer points and tips follow each scheme.
+- Fixed: "Formula from a diagram" was marked (Supplement), but AQA 4.2.1.3 asks every student to work out a formula from a model. Label removed.
+- Fixed: H⁺ sat under the heading "Ions made of several atoms". Heading now "More ions to learn".
+- Fixed: check 5 restaged the "explain why the formula is (NH₄)₂SO₄, refer to the charges" question. Now a spot-the-error check on CaOH₂.
+- Fixed: the Edexcel extra's quick check used sodium sulfate and sodium sulfide, both pack compounds. Now calcium nitrate and nitride.
+- Worked every charge sum, ratio and lattice count (8 Na⁺ and 8 Cl⁻ in the drawn layer): all right.
+- Signed.

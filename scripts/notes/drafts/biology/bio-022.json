@@ -84,7 +84,7 @@
         },
         {
           "type": "tip",
-          "text": "Name control variables fully: **volume** or **concentration** of amylase. Two mark schemes ignore the word \"amount\"."
+          "text": "Name control variables fully: **volume** or **concentration** of amylase. Some mark schemes ignore the word \"amount\"."
         },
         {
           "type": "quick-check",
@@ -154,9 +154,9 @@
           "diagram": {
             "kind": "practice",
             "alt": "Practise turning the time for the starch to disappear into a rate.",
-            "question": "The iodine first stays orange-brown after **{t} seconds**. Calculate the rate using rate = 1 ÷ time, in s⁻¹. Give your answer to 3 decimal places.",
+            "question": "The iodine first stays orange-brown after **{t} seconds**. Calculate the rate using rate = 1 ÷ time, in s⁻¹. Give your answer to 4 decimal places.",
             "variables": [{ "id": "t", "min": 60, "max": 270, "step": 30 }],
-            "answer": { "formula": "1 / t", "unit": "s⁻¹", "decimals": 3 },
+            "answer": { "formula": "1 / t", "unit": "s⁻¹", "decimals": 4 },
             "working": ["Rate = 1 ÷ time", "Rate = 1 ÷ {t} = **{answer}**"]
           }
         },
@@ -182,7 +182,7 @@
           "type": "rows",
           "items": [
             { "emoji": "⏱️", "lead": "Sample more often:", "text": "the starch could vanish any time between two samples, so a shorter gap gives a more exact time." },
-            { "emoji": "🔎", "lead": "Close in on the optimum:", "text": "test more pH values near the fastest one, such as 6.5, 7.0 and 7.5." },
+            { "emoji": "🔎", "lead": "Close in on the optimum:", "text": "test more pH values close to the fastest one, such as 6.6, 7.0 and 7.4." },
             { "emoji": "👁️", "lead": "Judging colour is **subjective**:", "text": "two people may see it differently. Use the same person each time, or a colorimeter that measures colour." },
             { "emoji": "🔁", "lead": "Repeat:", "text": "do each pH at least three times and find the mean. Leave out any anomaly." },
             { "emoji": "🚫", "lead": "Control tube:", "text": "starch with water instead of amylase. It shows the starch does not break down without the enzyme." },
@@ -241,10 +241,10 @@
       "points": ["1 ÷ 3.0 = 0.333…", "Rate = **0.33 per minute**."]
     },
     {
-      "q": "A student samples every 30 seconds. The iodine first stays orange-brown at 2.5 minutes. Explain why the starch may really have gone before 2.5 minutes.",
-      "a": "The last blue-black test was at 2.0 minutes. The starch could have gone at any moment between 2.0 and 2.5 minutes, so the gap between samples limits how exact the time is.",
+      "q": "Explain why the time for the starch to disappear can be used as a measure of the rate of reaction.",
+      "a": "Each tube starts with the same amount of starch. A shorter time means that starch was broken down faster, so the rate is higher.",
       "marks": 2,
-      "points": ["The previous sample, at **2.0 minutes**, still had starch.", "It could have gone any time **between samples**, so the interval limits the precision."]
+      "points": ["Every tube has the **same amount of starch** to break down.", "A **shorter time** means a faster rate (rate = 1 ÷ time)."]
     },
     {
       "q": "Explain why each drop of the mixture goes into a new well of iodine.",
@@ -346,11 +346,11 @@
             },
             {
               "type": "quick-check",
-              "q": "Why is an electric water bath better than a beaker heated by a Bunsen burner?",
-              "options": ["It holds one steady temperature", "It makes the enzyme work faster", "It stops gas dissolving"],
+              "q": "A reaction uses water up. What do you measure to follow its rate?",
+              "options": ["The volume of water taken up in a set time", "The colour of iodine solution", "The mass of the enzyme"],
               "answer": 0,
-              "right": "Yes. Its thermostat keeps the temperature even and steady.",
-              "wrong": "Not quite. Think about what a flame does to a beaker of water."
+              "right": "Yes. More water used in the same time means a faster rate.",
+              "wrong": "Not quite. The enzyme is not used up. What does the reaction take in?"
             }
           ]
         }
@@ -402,6 +402,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "82a928db-f5de-4bed-9b60-5b76834c399c",
       "3309e2ec-798f-4f59-a638-f9dba7f0248f",

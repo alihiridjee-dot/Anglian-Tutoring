@@ -10,3 +10,14 @@
 - **Hard for a beginner**: nothing shows which units are SI and which must be converted before an equation.
 - **Exam tips**: the AQA tip only repeats the marks. The Edexcel International tip about the symbol I is right and is kept.
 - **Maths**: the sums are right, but the km/h practice gives only multiples of 18, so every answer is a whole number and never needs rounding.
+
+## Check
+
+- Audit lines all fixed: no check, quick check or practice restages a pack question; the unit table is shared; OCR, Edexcel and IGCSE gaps are taught; stops, quick checks and pictures are in.
+- Compared every number with all 134 pack questions: no copied wording, context, numbers or answers.
+- Worked examples match their pack questions (all four ids are in the pack) and their schemes; every sum and the practice at 5 and 11 m/s (18.0 and 39.6 km/h) are right.
+- The pence analogy said pence are like millimetres; 100p = £1 matches centimetres, so it now says centimetre.
+- Standard form said "from 1 to 10"; now "at least 1 and less than 10" in the definition and the mistake row.
+- The significant-figures rule now says to match the value with the fewest figures, as the schemes credit.
+- The OCR rate definition no longer says rates are always per second.
+- Signed.

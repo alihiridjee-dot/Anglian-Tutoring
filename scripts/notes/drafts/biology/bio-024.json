@@ -3,48 +3,62 @@
   "concept_id": "bio-024",
   "subject": "biology",
   "title": "Required practical: food tests",
-  "key_idea": "Chemical reagents identify the main nutrients in food. Iodine tests for starch, Benedict's for sugars, Biuret for protein and the ethanol emulsion test for lipids. Each gives a colour change that you must be able to describe.",
+  "key_idea": "Each food test adds a **reagent** and looks for a colour change. Iodine finds starch, Benedict's finds reducing sugars, Biuret finds protein and the ethanol emulsion test finds lipids. Always give the colour you would see.",
   "sections": [
     {
-      "heading": "The four food tests",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Four tests" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Each test uses one reagent and gives a colour change for a positive result. Learn the table, then use the predictor to check it."
+          "text": "You cannot see which nutrients a food holds. A food test turns that into a colour you can see."
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Reagent", "meaning": "A chemical you add to cause a reaction you can see." },
+            { "term": "Positive result", "meaning": "The colour change that shows the nutrient is there." },
+            { "term": "Reducing sugar", "meaning": "A sugar, such as glucose, that Benedict's can detect." },
+            { "term": "Emulsion", "meaning": "Tiny droplets of fat spread through water. It looks white and cloudy." }
+          ]
         },
         {
           "type": "table",
-          "columns": [
-            "Nutrient",
-            "Reagent",
-            "Positive result",
-            "Negative result"
-          ],
+          "columns": ["Nutrient", "Reagent", "Positive result", "Negative result"],
           "rows": [
-            [
-              "Starch",
-              "Iodine solution",
-              "Orange-brown to blue-black",
-              "Stays orange or brown"
-            ],
-            [
-              "Sugar (glucose, a reducing sugar)",
-              "Benedict's solution, heated",
-              "Blue to green, yellow, orange or brick red",
-              "Stays blue"
-            ],
-            [
-              "Protein",
-              "Biuret solution",
-              "Blue to purple or lilac",
-              "Stays blue"
-            ],
-            [
-              "Lipid (fat)",
-              "Ethanol, then water",
-              "A white cloudy emulsion forms",
-              "Stays clear"
-            ]
+            ["Starch", "Iodine solution", "Orange-brown to blue-black", "Stays orange-brown"],
+            ["Reducing sugar", "Benedict's solution, heated", "Blue to green, yellow, orange or brick-red", "Stays blue"],
+            ["Protein", "Biuret solution", "Blue to purple (lilac)", "Stays blue"],
+            ["Lipid (fat or oil)", "Ethanol, then water", "A white cloudy emulsion", "Stays clear"]
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which test needs heating?",
+          "options": ["Benedict's, for reducing sugars", "Biuret, for protein", "Iodine, for starch"],
+          "answer": 0,
+          "right": "Yes. Benedict's only changes colour when it is hot.",
+          "wrong": "Not quite. Only one reagent in the table says 'heated'."
+        }
+      ]
+    },
+    {
+      "heading": "Doing the tests",
+      "stop": { "emoji": "🧪", "word": "Prepare, add, look" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how to carry out each test. Use a fresh portion of the food for each one."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Prepare.", "text": "Grind the food with a little water using a pestle and mortar.", "why": "This breaks the food up so the nutrients dissolve and meet the reagent." },
+            { "lead": "Starch.", "text": "Add a few drops of iodine solution. Blue-black means starch." },
+            { "lead": "Reducing sugar.", "text": "Add Benedict's solution and stand the tube in a hot water bath, about 75 °C, for a few minutes. A change from blue means a reducing sugar." },
+            { "lead": "Protein.", "text": "Add Biuret solution, or sodium hydroxide then copper sulfate solution. Do not heat. Purple means protein." },
+            { "lead": "Lipid.", "text": "Shake the food with ethanol, then pour the liquid into water and shake again. A white cloudy emulsion means lipid." }
           ]
         },
         {
@@ -53,398 +67,280 @@
             "kind": "predictor",
             "alt": "Pick a nutrient to see the reagent used and the colours seen before and after the test.",
             "prompt": "Pick a nutrient in the food",
-            "result_labels": [
-              "Reagent",
-              "How to do the test",
-              "Positive result"
-            ],
+            "result_labels": ["Reagent", "How to do the test", "Positive result"],
             "options": [
-              {
-                "label": "Starch",
-                "results": [
-                  "Iodine solution",
-                  "Add iodine solution to the food",
-                  "Orange-brown to blue-black"
-                ],
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Before",
-                      "colour": "orange"
-                    },
-                    {
-                      "label": "Starch present",
-                      "colour": "blue-black"
-                    }
-                  ]
-                }
-              },
-              {
-                "label": "Sugar (glucose)",
-                "results": [
-                  "Benedict's solution",
-                  "Add Benedict's solution and heat in a water bath",
-                  "Blue to green, yellow, orange or brick red"
-                ],
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Before",
-                      "colour": "blue"
-                    },
-                    {
-                      "label": "A little sugar",
-                      "colour": "green"
-                    },
-                    {
-                      "label": "A lot of sugar",
-                      "colour": "brick-red"
-                    }
-                  ]
-                }
-              },
-              {
-                "label": "Protein",
-                "results": [
-                  "Biuret solution",
-                  "Add Biuret solution to the food. Do not heat",
-                  "Blue to purple or lilac"
-                ],
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Before",
-                      "colour": "blue"
-                    },
-                    {
-                      "label": "Protein present",
-                      "colour": "purple"
-                    }
-                  ]
-                }
-              },
-              {
-                "label": "Lipid (fat)",
-                "results": [
-                  "Ethanol",
-                  "Mix the food in ethanol, then pour the liquid into water",
-                  "A white cloudy emulsion forms"
-                ],
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Before",
-                      "colour": "colourless"
-                    },
-                    {
-                      "label": "Lipid present",
-                      "colour": "white"
-                    }
-                  ]
-                }
-              },
-              {
-                "label": "None of these",
-                "results": [
-                  "Any of the reagents",
-                  "Carry out each test",
-                  "No colour change"
-                ],
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Iodine",
-                      "colour": "orange"
-                    },
-                    {
-                      "label": "Benedict's",
-                      "colour": "blue"
-                    },
-                    {
-                      "label": "Biuret",
-                      "colour": "blue"
-                    }
-                  ]
-                }
-              }
+              { "label": "Starch", "results": ["Iodine solution", "Add iodine solution to the food", "Orange-brown to blue-black"], "scene": { "kind": "tubes", "tubes": [{ "label": "Before", "colour": "orange" }, { "label": "Starch present", "colour": "blue-black" }] } },
+              { "label": "Reducing sugar", "results": ["Benedict's solution", "Add Benedict's solution and heat in a hot water bath", "Blue to green, yellow, orange or brick-red"], "scene": { "kind": "tubes", "tubes": [{ "label": "Before", "colour": "blue" }, { "label": "A little sugar", "colour": "green" }, { "label": "A lot of sugar", "colour": "brick-red" }] } },
+              { "label": "Protein", "results": ["Biuret solution", "Add Biuret solution to the food. Do not heat", "Blue to purple"], "scene": { "kind": "tubes", "tubes": [{ "label": "Before", "colour": "blue" }, { "label": "Protein present", "colour": "purple" }] } },
+              { "label": "Lipid (fat)", "results": ["Ethanol, then water", "Shake the food with ethanol, then pour into water", "A white cloudy emulsion forms"], "scene": { "kind": "tubes", "tubes": [{ "label": "Before", "colour": "colourless" }, { "label": "Lipid present", "colour": "white" }] } },
+              { "label": "None of these", "results": ["Any of the reagents", "Carry out each test", "No colour change"], "scene": { "kind": "tubes", "tubes": [{ "label": "Iodine", "colour": "orange" }, { "label": "Benedict's", "colour": "blue" }, { "label": "Biuret", "colour": "blue" }] } }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Starch: iodine, blue-black. Sugar: Benedict's and heat, green to brick red.",
-            "Protein: Biuret, purple. Lipid: ethanol then water, white emulsion.",
-            "Say the starting colour as well as the colour of a positive result."
+            { "wrong": "Heating the Biuret test", "right": "Only Benedict's is heated" },
+            { "wrong": "Starch turns iodine purple", "right": "It turns blue-black" },
+            { "wrong": "Testing every nutrient in one tube", "right": "Use a separate portion for each test" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Write **blue-black** for starch. Some mark schemes ignore plain \"blue\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "Table sugar is sucrose. It is dissolved and heated with Benedict's. What colour is it?",
+          "options": ["It stays blue", "Brick-red", "Purple"],
+          "answer": 0,
+          "right": "Right. Sucrose is not a reducing sugar, so Benedict's does not change.",
+          "wrong": "Not quite. Benedict's detects reducing sugars only. Is sucrose one?"
         }
       ]
     },
     {
-      "heading": "Carrying out the tests",
+      "heading": "How much sugar?",
+      "stop": { "emoji": "🌈", "word": "Colour shows amount" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Prepare a sample of the food first. Then test a separate portion for each nutrient."
+          "text": "Benedict's tells you roughly how much reducing sugar there is, not just whether it is there."
         },
         {
-          "type": "steps",
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the Benedict's colours in order from no reducing sugar to the most.",
+            "prompt": "Order the colours: no sugar to most sugar",
+            "steps": ["Blue", "Green", "Yellow", "Orange", "Brick-red"]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            {
-              "lead": "Prepare.",
-              "text": "Grind up the food and mix it with water. Put some of the mixture in a test tube."
-            },
-            {
-              "lead": "Starch.",
-              "text": "Add a few drops of iodine solution. Black, blue-black or dark blue means starch is present."
-            },
-            {
-              "lead": "Sugar.",
-              "text": "Add Benedict's solution. Heat in a water bath at 60 °C or above. Look for a colour change from blue."
-            },
-            {
-              "lead": "Protein.",
-              "text": "Add Biuret solution, or copper sulfate and sodium hydroxide solutions. Purple or lilac means protein is present."
-            },
-            {
-              "lead": "Lipid.",
-              "text": "Mix the food with ethanol. Pour the liquid into water. A white emulsion means lipid is present."
-            }
+            { "emoji": "🎨", "lead": "Colour chart:", "text": "test solutions of known sugar concentration, then match your sample's colour to them." },
+            { "emoji": "📟", "lead": "Colorimeter:", "text": "measures the colour as a number, so it is not down to anyone's judgement." },
+            { "emoji": "⚖️", "lead": "Keep it fair:", "text": "the same volumes of sample and Benedict's, the same temperature and the same heating time." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Benedict's needs heating. Iodine and Biuret do not.",
-            "Use a water bath to heat, not a direct flame.",
-            "Always give the colour of the positive result and the negative result."
-          ]
+          "type": "quick-check",
+          "q": "Sample X turns yellow and sample Y turns brick-red, tested the same way. Which has more reducing sugar?",
+          "options": ["Sample Y", "Sample X", "They have the same"],
+          "answer": 0,
+          "right": "Yes. Brick-red is the far end of the colour range.",
+          "wrong": "Not quite. Use the order you just sorted."
         }
       ]
     },
     {
-      "heading": "Safety and interpreting results",
+      "heading": "Working safely",
+      "stop": { "emoji": "🥽", "word": "Hazard, then precaution" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Exam questions ask about risks and about what the colours show."
+          "text": "This stop covers the risks in each test. Name the hazard and the precaution together."
         },
         {
-          "type": "subheading",
-          "text": "Safety"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Wear eye protection. Benedict's solution can spit when heated, so point the tube away from faces.",
-            "Benedict's solution is an irritant to skin, and Biuret solution contains sodium hydroxide, which can burn. Wear gloves and wash spills immediately.",
-            "Use a water bath and tongs, and wait for equipment to cool, to avoid burns and scalds."
+            { "emoji": "♨️", "lead": "Hot Benedict's:", "text": "it can spit, and it is an irritant. Heat it in a water bath, point the tube away from people and wear eye protection." },
+            { "emoji": "🧤", "lead": "Biuret:", "text": "it contains sodium hydroxide, which is corrosive. Wear eye protection and wash any spills off skin at once." },
+            { "emoji": "🔥", "lead": "Ethanol:", "text": "it is **flammable**. Keep it away from naked flames: turn off any Bunsen burner first." },
+            { "emoji": "🫕", "lead": "Hot water bath:", "text": "it can scald. Use tongs or a test-tube holder." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Interpreting results"
-        },
-        {
-          "type": "list",
-          "items": [
-            "A food can contain more than one nutrient, so one food can give several positive tests.",
-            "Benedict's solution gives a measure of how much sugar there is. Green is a small amount and brick red is a large amount.",
-            "To compare concentrations, use a colour chart or a colorimeter."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Name the hazard and the precaution together, such as spitting and eye protection.",
-            "A food can contain more than one nutrient.",
-            "The Benedict's colour shows roughly how much sugar there is."
-          ]
+          "type": "quick-check",
+          "q": "Why must the Bunsen burner be off during the emulsion test?",
+          "options": ["Ethanol is flammable", "Biuret is corrosive", "Heat stops the emulsion forming"],
+          "answer": 0,
+          "right": "Right. Ethanol vapour can catch fire from a flame.",
+          "wrong": "Not quite. Which chemical in the emulsion test could catch fire?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe the chemical test for starch.",
-      "a": "Add iodine solution. It changes from brown or orange to blue-black if starch is present.",
-      "marks": 2
+      "q": "A student adds Biuret solution and Benedict's solution to the same tube of food and heats it. Give two things wrong with this method.",
+      "a": "Each test needs its own portion of food, and the Biuret test must not be heated.",
+      "marks": 2,
+      "points": ["Use a **separate portion** of food for each test.", "The Biuret test is **not heated**."]
     },
     {
-      "q": "Describe how to test a food for glucose.",
-      "a": "Add Benedict's solution and heat it (in a water bath). It turns from blue to green, yellow, orange or brick red if glucose is present.",
-      "marks": 3
+      "q": "Table sugar (sucrose) stays blue in the Benedict's test, though it is a sugar. Explain why.",
+      "a": "Benedict's detects only reducing sugars. Sucrose is not a reducing sugar, so there is no colour change.",
+      "marks": 2,
+      "points": ["Benedict's detects **reducing sugars** only.", "Sucrose is **not** a reducing sugar."]
     },
     {
-      "q": "A food turns purple with Biuret solution. What does it contain?",
-      "a": "Protein.",
-      "marks": 1
+      "q": "Give one hazard in the emulsion test for lipids, and how to reduce the risk.",
+      "a": "Ethanol is flammable, so keep it away from naked flames.",
+      "marks": 2,
+      "points": ["Ethanol is **flammable**.", "Keep it away from **naked flames**, such as a lit Bunsen burner."]
+    },
+    {
+      "q": "Explain why food is ground with water before it is tested.",
+      "a": "Grinding breaks the food into small pieces and releases its contents. The nutrients dissolve in the water, so the reagent can reach and react with them.",
+      "marks": 2,
+      "points": ["Grinding breaks the food up and **releases** its nutrients.", "They **dissolve** in the water, so the reagent can react with them."]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": [
-        "AQA 2.2",
-        "AQA T 4.2.2.1"
-      ],
+      "spec_codes": ["AQA 2.2", "AQA T 4.2.2.1"],
       "worked_example": {
-        "exemplar_id": "731a0901-151b-4b3e-8cb9-5ab3c43aed0a",
-        "source": "AQA jun 2024, Paper 1 (F), Q04.1",
-        "question": "Starch and sugar are two types of carbohydrate.\n\nDescribe the chemical tests that a student could use to show if bread contains:\n- starch\n- sugar.\n\nYou should include the results of a positive test and a negative test for each type of carbohydrate.",
-        "marks": 4,
-        "answer_points": [
-          "Starch: iodine (solution) tests for starch.",
-          "Iodine turns blue-black, black or dark blue if starch is present. It remains unchanged, yellow, orange or brown if there is no starch.",
-          "Sugar: Benedict's (reagent) tests for sugar. Boil or heat to at least 60 °C.",
-          "Benedict's turns green, yellow, orange, brown or (brick) red if sugar is present. It remains blue if there is no sugar."
+        "exemplar_id": "343dd1be-817a-4ff3-9d87-00a7b9d6bdae",
+        "source": "AQA jun 2021, Paper 1 (F), Q06",
+        "question": "**Describe how to test a sample of food for protein, starch and sugar.**\n\nGive the colours that would be seen if the food sample contained protein, starch and sugar.",
+        "marks": 6,
+        "think": [
+          "How do you get the food ready to test?",
+          "Which reagent goes with each nutrient, and which test needs heat?",
+          "What colour shows each nutrient is there?"
         ],
-        "tip": "A levelled answer. For the top level in this question, give details of both tests, with a positive and a negative result for each."
+        "answer_points": [
+          "Grind up the food and mix it with water.",
+          "Protein: add **Biuret** solution (or sodium hydroxide and copper sulfate). It turns purple or lilac.",
+          "Starch: add **iodine** solution. It turns blue-black or black.",
+          "Sugar: add **Benedict's** solution and heat in a water bath, at 65 °C or more.",
+          "Benedict's turns green, yellow, orange or brick-red."
+        ],
+        "tip": "The top level needs all three tests, in a sensible order. \"Blue\" or \"purple\" for starch is ignored."
       }
     },
     "edexcel": {
-      "spec_codes": [
-        "EDEX 1.13B"
-      ],
+      "spec_codes": ["EDEX 1.13B"],
       "worked_example": {
         "exemplar_id": "edd9c9b9-621f-4bf5-9d4d-17491498c280",
         "source": "EDEXCEL nov 2021, Paper 2 (H), Q4(d)",
-        "question": "Describe how to test for glucose in the dialysis fluid.",
+        "question": "**Describe how to test for glucose in the dialysis fluid.**",
         "marks": 3,
-        "answer_points": [
-          "Add Benedict's solution (to some dialysis fluid).",
-          "Heat, boil or put in a water bath.",
-          "See if it turns green, yellow, orange or red (brown is accepted)."
+        "think": [
+          "Which reagent detects glucose?",
+          "What must you do to the mixture?",
+          "What colour shows glucose is present?"
         ],
-        "tip": "One mark for each step: the reagent, the heating and the colour change."
-      },
-      "extra": [
-        {
-          "heading": "(Separate science) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The Biuret test uses two solutions. Add potassium hydroxide to a solution of the food, then add copper sulfate. Sodium hydroxide can be used instead of potassium hydroxide. Purple shows protein.",
-                "A second test for fat: rub the food on filter paper. A translucent mark shows fat is present."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Add **Benedict's** solution to some of the dialysis fluid.",
+          "**Heat** it, for example in a water bath.",
+          "See if it turns green, yellow, orange or red."
+        ],
+        "tip": "One mark each for the reagent, the heating and the colour. Brown is also accepted."
+      }
     },
     "ocr": {
-      "spec_codes": [
-        "OCR 7.3"
-      ],
+      "spec_codes": ["OCR 7.3"],
       "worked_example": {
-        "exemplar_id": "a09c53e2-d393-4a81-8cfd-f62e87028c24",
-        "source": "OCR jun 2023, Paper 1, Q21(c)",
-        "question": "A class is discussing how to test food to see if it contains carbohydrates.\n\nA student says 'You need to do two different named tests to see if carbohydrates are present'.\n\nExplain why this student is correct.",
-        "marks": 2,
-        "answer_points": [
-          "Starch and sugar are both carbohydrates.",
-          "To test for starch, you need to use the iodine test.",
-          "To test for sugar, you need to use the Benedict's test."
+        "exemplar_id": "6a8c7961-1f4d-46de-82ec-a2060d190f60",
+        "source": "OCR jun 2024, Paper 3, Q24(b)",
+        "question": "Glucose is often found in the urine of people who have diabetes. Benedict's solution is used to detect glucose in the urine. It is also used to give a measure of the concentration of glucose in a sample.\n\n**Describe how the results of the Benedict's test can give a measure of the concentration of glucose in a sample.**",
+        "marks": 3,
+        "think": [
+          "Name at least two colours Benedict's can turn.",
+          "Which colour means the most glucose?",
+          "How could you turn a colour into a concentration?"
         ],
-        "tip": "Any two points score one mark each. If no other marks are awarded, naming the starch test and the sugar test, iodine and Benedict's, gets one mark."
+        "answer_points": [
+          "It can form different colours, such as green, yellow, orange and red.",
+          "**Brick-red** shows the highest concentration of glucose; green the lowest.",
+          "Compare the colour with a **colour chart** of known concentrations, or use a colorimeter."
+        ],
+        "tip": "Orange-red counts as one colour, so name two clearly different ones."
       }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 4.1.3"
-      ],
+      "spec_codes": ["CAIE 4.1.3"],
       "worked_example": {
         "exemplar_id": "f56a17ea-40e4-4deb-8ace-e586fdbacbd3",
         "source": "CAMBRIDGE jun 2024, Paper 62, Q2(b)",
-        "question": "When a seed germinates it grows into a seedling.\nAs seedlings grow, they change starch into reducing sugars.\nDescribe the methods you would use to test a sample of seedlings for starch and reducing sugars.",
+        "question": "When a seed germinates it grows into a seedling. As seedlings grow, they change starch into reducing sugars.\n\n**Describe the methods you would use to test a sample of seedlings for starch and reducing sugars.**",
         "marks": 3,
-        "answer_points": [
-          "Starch: use iodine solution.",
-          "Reducing sugar: use Benedict's solution.",
-          "Heat the Benedict's solution mixture."
+        "think": [
+          "Which reagent tests for starch?",
+          "Which reagent tests for reducing sugars?",
+          "What extra step does the sugar test need?"
         ],
-        "tip": "One mark for each point."
+        "answer_points": [
+          "Starch: add **iodine** solution.",
+          "Reducing sugar: add **Benedict's** solution.",
+          "**Heat** the Benedict's mixture."
+        ],
+        "tip": "One mark for each point. The heating is a mark on its own, so never leave it out."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Testing for vitamin C",
+          "stop": { "emoji": "🍊", "word": "Blue to colourless" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Vitamin C has its own test. It uses DCPIP, a blue dye that vitamin C turns colourless."
+              "text": "Your course also tests for vitamin C. It uses **DCPIP**, a blue dye that vitamin C turns colourless."
             },
             {
               "type": "steps",
               "items": [
-                {
-                  "lead": "Set up.",
-                  "text": "Put a measured volume of blue DCPIP solution in a test tube."
-                },
-                {
-                  "lead": "Add the sample.",
-                  "text": "Add the food or juice one drop at a time, shaking after each drop."
-                },
-                {
-                  "lead": "Look.",
-                  "text": "Positive: the blue colour disappears and the mixture goes colourless."
-                }
+                { "lead": "Set up.", "text": "Put a measured volume of blue DCPIP solution in a test tube." },
+                { "lead": "Add the sample.", "text": "Add the juice a drop at a time, shaking after each drop." },
+                { "lead": "Look.", "text": "Stop when the blue disappears. Count the drops." }
               ]
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "The more vitamin C a sample has, the fewer drops are needed to turn the DCPIP colourless.",
-                "A sample with no vitamin C leaves the DCPIP blue."
+                { "emoji": "💧", "lead": "Fewer drops needed:", "text": "more vitamin C in the sample." },
+                { "emoji": "🔵", "lead": "Stays blue:", "text": "no vitamin C." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Juice P decolourises the DCPIP after 4 drops. Juice Q takes 12 drops. Which has more vitamin C?",
+              "options": ["Juice P", "Juice Q", "They have the same"],
+              "answer": 0,
+              "right": "Yes. Juice P needed fewer drops, so each drop holds more vitamin C.",
+              "wrong": "Not quite. If each drop carries a lot of vitamin C, do you need many drops or few?"
             }
           ]
         }
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": [
-        "IGCSE 2.9"
-      ],
+      "spec_codes": ["IGCSE 2.9"],
       "worked_example": {
         "exemplar_id": "2ee86c49-ae8a-4222-b3c4-273690ade87b",
         "source": "EDEXCEL jun 2019, Paper 2 (B), Q2(a)",
-        "question": "The leaves of plants make starch.\nDescribe how you would test a leaf to show that it contains starch.",
+        "question": "The leaves of plants make starch.\n\n**Describe how you would test a leaf to show that it contains starch.**",
         "marks": 3,
-        "answer_points": [
-          "Use warm or hot ethanol (in a water bath).",
-          "Use iodine solution.",
-          "The leaf turns blue-black."
+        "think": [
+          "What hides the colour of a leaf, and what removes it?",
+          "Which reagent tests for starch?",
+          "What colour shows starch?"
         ],
-        "tip": "One mark for each point."
+        "answer_points": [
+          "Warm the leaf in hot **ethanol**, in a water bath.",
+          "Add **iodine** solution.",
+          "It turns blue-black."
+        ],
+        "tip": "One mark for each point. Using Benedict's instead of iodine, with blue-black, scores only one mark."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Testing a leaf for starch",
+          "stop": { "emoji": "🍃", "word": "Decolour, then iodine" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A leaf can be tested for starch, but its green colour hides the result. The leaf is treated first."
+              "text": "A leaf's green colour hides the iodine result, so the leaf is treated first."
             },
             {
               "type": "steps",
               "items": [
-                {
-                  "lead": "Soften.",
-                  "text": "Dip the leaf in boiling water to kill it and soften it."
-                },
-                {
-                  "lead": "Remove the colour.",
-                  "text": "Warm the leaf in hot ethanol in a water bath. The ethanol removes the chlorophyll."
-                },
-                {
-                  "lead": "Test.",
-                  "text": "Rinse the leaf, then add iodine solution. Blue-black means starch is present."
-                }
+                { "lead": "Boil.", "text": "Dip the leaf in boiling water for about a minute.", "why": "This kills the cells and softens the leaf." },
+                { "lead": "Remove the colour.", "text": "Turn off the Bunsen burner. Put the leaf in a tube of ethanol, standing in the hot water bath.", "why": "Ethanol removes the chlorophyll. It is flammable, so no flame." },
+                { "lead": "Rinse.", "text": "Dip the leaf in warm water.", "why": "Ethanol makes the leaf brittle; the water softens it." },
+                { "lead": "Test.", "text": "Spread it on a white tile and add iodine solution. Blue-black means starch." }
               ]
             }
           ]
@@ -454,8 +350,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "0fd10bd0-40f0-46b1-a99e-db67016da703",
       "ad90945e-a5b4-4dfc-bf6e-135f086e2387",
@@ -463,13 +359,11 @@
       "36ba5859-45f4-456c-a361-14124e724428"
     ],
     "exemplar_ids": [
-      "731a0901-151b-4b3e-8cb9-5ab3c43aed0a",
+      "343dd1be-817a-4ff3-9d87-00a7b9d6bdae",
       "edd9c9b9-621f-4bf5-9d4d-17491498c280",
-      "a09c53e2-d393-4a81-8cfd-f62e87028c24",
+      "6a8c7961-1f4d-46de-82ec-a2060d190f60",
       "f56a17ea-40e4-4deb-8ace-e586fdbacbd3",
       "2ee86c49-ae8a-4222-b3c4-273690ade87b"
-    ],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-27"
+    ]
   }
 }

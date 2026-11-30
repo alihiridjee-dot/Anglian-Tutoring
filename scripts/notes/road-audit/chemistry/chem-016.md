@@ -10,3 +10,13 @@
 - **Hard for a beginner**: no stops, no quick checks, key-points blocks; "delocalised" and "electrostatic" never defined; no picture of ionic bonding.
 - **Exam tip missing**: schemes credit weak forces between molecules, not covalent bonds breaking, for simple molecular substances. Say so.
 - **Checks**: no marking points.
+
+## Check
+
+- Audit lines all fixed in the note: new checks, no Mg/O row in the predictor, water dot-and-cross and NaCl ions drawn from SMILES, electrostatic wording for each bond, a structures stop, conduction for each type, polymers and bulk properties in the OCR extra, quick checks, definitions of delocalised and electrostatic, the intermolecular-forces tip, marking points.
+- Check 1 (brass: describe the particles and force) restaged the "describe the structure and bonding in a metal" question. Replaced with where a metal's bonding electrons are compared with a covalent bond.
+- Check 4 ("a new material" with data, name its structure) restaged the identify-the-structure-from-data questions. Replaced with a simple molecular compound at −95 °C: why it melts low and does not conduct.
+- Check 5 (one thing a space-filling model shows and hides) restaged the ammonia models question. Replaced with why neither dot-and-cross nor ball-and-stick shows both water's bent shape and its lone pairs.
+- "Simple molecules never conduct" over-generalised: hydrogen chloride's solution conducts. Row now says so; sort item changed to "Does not conduct when melted".
+- Tip said saying covalent bonds break "gets no mark"; one scheme's energy-comparison mark does not need the attractions named correctly. Tip now says it does not earn the intermolecular-forces mark.
+- Worked examples match their pack questions and schemes. Validator passes. Signed.
