@@ -18,6 +18,12 @@ describe("science text keeps the layout it was written with", () => {
     );
   });
 
+  test("a nuclide with letters for its numbers (ᴬ_ZY) is stacked like one with figures", () => {
+    expect(html(<SciText text={"ᴬ_ZY"} />)).toBe(
+      '<span class="sci-nuclide"><sup>A</sup><sub>Z</sub></span>Y',
+    );
+  });
+
   test("a one-line preview joins its lines with spaces", () => {
     expect(html(<SciText text={"See you\n  tomorrow"} oneLine />)).toBe("See you tomorrow");
     expect(html(<SciText text={"one \r\n\n two\nthree"} oneLine />)).toBe("one two three");

@@ -458,18 +458,51 @@ export function toSciNotationTogether(texts: string[]): string[] {
 export type SciRun = { text: string; kind: "text" | "sub" | "sup" };
 
 /**
+ * A label written with _ straight after a small raised one: ᴬ_ZY, ²⁰⁶_X Pb,
+ * v²_B, v²_max. There is no small capital Z (or X, or C) to store, so the
+ * underscore stands for one. A capital is one letter, so ᴬ_ZY is Z under A
+ * in front of Y.
+ */
+const UNDER_LABEL = /_(?:\{([^{}\s]{1,4})\}|([A-Z]|\d+|[a-z]+))/y;
+/** The top half typed with ^ in front of one of those: ^A_Z X. */
+const OVER_LABEL = /\^(?:\{([^{}\s]{1,4})\}|([A-Za-z]|\d+))(?=_)/y;
+
+/**
  * Text split into ordinary, subscript and superscript runs, each with
  * ordinary characters, so the page can draw the small ones in the site's own
  * font (the web fonts carry no subscript figures).
  */
 export function sciRuns(text: string, context = ""): SciRun[] {
   const runs: SciRun[] = [];
-  for (const ch of toSciNotation(text ?? "", context)) {
-    const kind = SUB_CHARS.has(ch) ? "sub" : SUP_CHARS.has(ch) ? "sup" : "text";
-    const plain = kind === "text" ? ch : PLAIN[ch];
+  const push = (plain: string, kind: SciRun["kind"]) => {
     const last = runs[runs.length - 1];
     if (last && last.kind === kind) last.text += plain;
     else runs.push({ text: plain, kind });
+  };
+  const s = toSciNotation(text ?? "", context);
+  let i = 0;
+  while (i < s.length) {
+    OVER_LABEL.lastIndex = i;
+    const over = OVER_LABEL.exec(s);
+    if (over) {
+      push(over[1] ?? over[2], "sup");
+      i = OVER_LABEL.lastIndex;
+      continue;
+    }
+    UNDER_LABEL.lastIndex = i;
+    const under = runs[runs.length - 1]?.kind === "sup" ? UNDER_LABEL.exec(s) : null;
+    if (under) {
+      const label = under[1] ?? under[2];
+      push(label, "sub");
+      i = UNDER_LABEL.lastIndex;
+      // A nuclide sits against its symbol: ²⁰⁶_X Pb is ²⁰⁶ₓPb.
+      if (/^([A-Z]|\d+)$/.test(label) && s[i] === " " && /[A-Z]/.test(s[i + 1] ?? "")) i++;
+      continue;
+    }
+    const ch = String.fromCodePoint(s.codePointAt(i)!);
+    const kind = SUB_CHARS.has(ch) ? "sub" : SUP_CHARS.has(ch) ? "sup" : "text";
+    push(kind === "text" ? ch : PLAIN[ch], kind);
+    i += ch.length;
   }
   return runs;
 }
