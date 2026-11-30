@@ -257,6 +257,45 @@ describe("sciRuns", () => {
     expect(scriptTyped("I", "IA", 2, "sup").value).toBe("IA");
   });
 
+  test("a label written with _ after a raised one is drawn low (no small capital Z exists)", () => {
+    expect(sciRuns("⁹⁰₃₈Sr → ᴬ_ZY + ᴮ_CX")).toEqual([
+      { text: "90", kind: "sup" },
+      { text: "38", kind: "sub" },
+      { text: "Sr → ", kind: "text" },
+      { text: "A", kind: "sup" },
+      { text: "Z", kind: "sub" },
+      { text: "Y + ", kind: "text" },
+      { text: "B", kind: "sup" },
+      { text: "C", kind: "sub" },
+      { text: "X", kind: "text" },
+    ]);
+    // Typed with ^ too, and a nuclide sits against its symbol.
+    expect(sciRuns("in the form ^A_Z X")).toEqual([
+      { text: "in the form ", kind: "text" },
+      { text: "A", kind: "sup" },
+      { text: "Z", kind: "sub" },
+      { text: "X", kind: "text" },
+    ]);
+    expect(sciRuns("²⁰⁶_X Pb")).toEqual([
+      { text: "206", kind: "sup" },
+      { text: "X", kind: "sub" },
+      { text: "Pb", kind: "text" },
+    ]);
+    // Physics labels: v²_B − v²_A, ½mv²_max.
+    expect(sciRuns("v²_B − v²_max")).toEqual([
+      { text: "v", kind: "text" },
+      { text: "2", kind: "sup" },
+      { text: "B", kind: "sub" },
+      { text: " − v", kind: "text" },
+      { text: "2", kind: "sup" },
+      { text: "max", kind: "sub" },
+    ]);
+    // An underscore anywhere else is left as typed.
+    expect(sciRuns("E_k and file_name and x^A")).toEqual([
+      { text: "E_k and file_name and x^A", kind: "text" },
+    ]);
+  });
+
   test("plain text is one run", () => {
     expect(sciRuns("Left blank")).toEqual([{ text: "Left blank", kind: "text" }]);
     expect(sciRuns("")).toEqual([]);
