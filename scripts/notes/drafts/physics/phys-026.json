@@ -3,62 +3,102 @@
   "concept_id": "phys-026",
   "subject": "physics",
   "title": "Internal energy",
-  "key_idea": "Internal energy is the total kinetic energy and potential energy of all the particles in a system. Heating increases it. This either raises the temperature or produces a change of state.",
+  "key_idea": "Internal energy is the total kinetic energy and potential energy of all the particles in a system. Heating increases it. That either raises the temperature or changes the state.",
   "sections": [
     {
-      "heading": "What internal energy is",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Energy inside" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A system stores energy inside it, in its particles (atoms and molecules). This is its internal energy."
+          "text": "Everything is made of particles: atoms and molecules. The particles store energy, and together that is the object's **internal energy**. Heating an object adds to it."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Internal energy",
-              "meaning": "The total kinetic energy and potential energy of all the particles that make up a system."
-            },
-            {
-              "term": "Kinetic energy",
-              "meaning": "The energy a particle has because it is moving. Faster particles have more."
-            },
-            {
-              "term": "Potential energy",
-              "meaning": "The energy stored in the particles because of the forces between them and how far apart they are."
-            }
+            { "term": "System", "meaning": "The object or group of objects you are studying, such as the water in a kettle." },
+            { "term": "Kinetic energy (of a particle)", "meaning": "Energy a particle has because it moves. Faster means more." },
+            { "term": "Potential energy (of a particle)", "meaning": "Energy stored because of the forces between particles and how far apart they are." }
           ]
+        },
+        {
+          "type": "equation",
+          "label": "Internal energy",
+          "formula": "internal energy = total kinetic energy + total potential energy",
+          "where": ["Both totals are for **all** the particles in the system."]
+        },
+        {
+          "type": "quick-check",
+          "q": "Internal energy is the total of which two energies of the particles?",
+          "options": ["Kinetic and potential", "Kinetic and chemical", "Thermal and sound"],
+          "answer": 0,
+          "right": "Right. Add the kinetic energy and the potential energy of every particle.",
+          "wrong": "Not quite. One comes from moving, the other from the forces between the particles."
+        }
+      ]
+    },
+    {
+      "heading": "Two kinds of particle energy",
+      "stop": { "emoji": "⚡", "word": "Moving and pulled apart" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each kind of particle energy is linked to something you can see."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🏃", "lead": "Kinetic energy goes with temperature.", "text": "The faster the particles move on average, the **higher the temperature**." },
+            { "emoji": "🧲", "lead": "Potential energy goes with state.", "text": "Pulling particles further apart, against the forces between them, raises their potential energy. That happens when a substance **changes state**." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A rise in temperature means a rise in the **average kinetic energy** of all the particles. (Supplement) This wording is Supplement on one course; the other courses credit it too."
         },
         {
           "type": "list",
           "items": [
-            "The temperature of a substance depends on the average kinetic energy of its particles.",
-            "Changes in potential energy do not change the temperature.",
-            "Heating a system increases the energy of its particles, so its internal energy increases.",
-            "Cooling a system decreases the energy of its particles."
+            "Temperature rises, so internal energy **increases**.",
+            "Temperature falls, so internal energy **decreases**: the particles slow down."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Internal energy = total kinetic energy + total potential energy of all the particles.",
-            "Faster particles mean more kinetic energy and a higher temperature."
-          ]
+          "type": "quick-check",
+          "q": "The particles in a cup of soup are moving faster, on average, than a minute ago. What has happened to the soup?",
+          "options": ["Its temperature has risen", "It has started to freeze", "Its mass has increased"],
+          "answer": 0,
+          "right": "Yes. Faster particles means more kinetic energy, and that is a higher temperature.",
+          "wrong": "Not quite. Average kinetic energy is linked to one thing you can measure. Which?"
         }
       ]
     },
     {
       "heading": "What heating does",
+      "stop": { "emoji": "🔥", "word": "Hotter or new state" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Heating a system changes the energy stored in it. There are two possible results."
+          "text": "Heating gives energy to the particles, so the internal energy goes up. It then does one of two things."
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Heating transfers energy to the particles. Their internal energy increases. Either the temperature rises, or the state changes.",
+            "stops": [
+              { "emoji": "🔥", "label": "Heating", "word": "Energy goes in" },
+              { "emoji": "⚛️", "label": "Particles", "word": "Internal energy rises" },
+              { "emoji": "🌡️", "label": "Either", "word": "Temperature rises" },
+              { "emoji": "🫠", "label": "Or", "word": "State changes" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "The temperature rises. The particles move faster, so their kinetic energy increases.",
-            "There is a change of state. The temperature stays constant. The potential energy of the particles increases and their kinetic energy does not change."
+            { "emoji": "🌡️", "lead": "Temperature rises", "text": "the particles move faster, so their **kinetic energy** increases." },
+            { "emoji": "🫠", "lead": "State changes", "text": "the particles are pulled apart, so their **potential energy** increases. Their kinetic energy, and the temperature, stay the same." }
           ]
         },
         {
@@ -66,127 +106,127 @@
           "diagram": {
             "kind": "line-graph",
             "alt": "Temperature against time as a block of ice is heated until it melts, the water warms, boils and becomes steam. The line is flat while the ice melts and while the water boils.",
-            "x": {
-              "label": "Time",
-              "min": 0,
-              "max": 10,
-              "ticks": [0, 2, 4, 6, 8, 10],
-              "unit": "min"
-            },
-            "y": {
-              "label": "Temperature"
-            },
+            "x": { "label": "Time", "min": 0, "max": 10, "ticks": [0, 2, 4, 6, 8, 10], "unit": "min" },
+            "y": { "label": "Temperature" },
             "series": [
-              {
-                "name": "Temperature",
-                "points": [
-                  [0, 0.1],
-                  [1.5, 0.3],
-                  [3, 0.3],
-                  [6, 0.7],
-                  [8.5, 0.7],
-                  [10, 0.9]
-                ]
-              }
+              { "name": "Temperature", "points": [[0, 0.1], [1.5, 0.3], [3, 0.3], [6, 0.7], [8.5, 0.7], [10, 0.9]] }
             ],
             "bands": [
-              {
-                "from": 0,
-                "to": 1.5,
-                "label": "Solid warms"
-              },
-              {
-                "from": 1.5,
-                "to": 3,
-                "label": "Melting"
-              },
-              {
-                "from": 3,
-                "to": 6,
-                "label": "Liquid warms"
-              },
-              {
-                "from": 6,
-                "to": 8.5,
-                "label": "Boiling"
-              },
-              {
-                "from": 8.5,
-                "to": 10,
-                "label": "Gas warms"
-              }
+              { "from": 0, "to": 1.5, "label": "Solid warms" },
+              { "from": 1.5, "to": 3, "label": "Melting" },
+              { "from": 3, "to": 6, "label": "Liquid warms" },
+              { "from": 6, "to": 8.5, "label": "Boiling" },
+              { "from": 8.5, "to": 10, "label": "Gas warms" }
             ]
           }
         },
         {
           "type": "list",
           "items": [
-            "On the sloping parts, energy raises the kinetic energy of the particles.",
-            "On the flat parts, energy increases the potential energy. The particles are pulled apart against the forces between them.",
-            "Heating by an electric heater transfers energy to the thermal energy store of the heater and then of the water."
+            "On the **sloping** parts, the energy raises the kinetic energy of the particles.",
+            "On the **flat** parts, the energy raises their potential energy. The heater is still on, but the temperature doesn't change."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "Sort each change into kinetic energy changing or potential energy changing.",
-            "prompt": "Which energy of the particles changes? Sort each example.",
-            "groups": ["Kinetic energy changes", "Potential energy changes"],
+            "alt": "Sort each change by whether the kinetic energy or the potential energy of the particles changes.",
+            "prompt": "Which energy of the particles changes?",
+            "groups": ["Kinetic energy", "Potential energy"],
             "items": [
-              {
-                "text": "Water warms from 20 °C to 25 °C",
-                "group": 0
-              },
-              {
-                "text": "Air in a balloon cools down",
-                "group": 0
-              },
-              {
-                "text": "A metal block is heated from 20 °C to 50 °C",
-                "group": 0
-              },
-              {
-                "text": "Ice melts at 0 °C",
-                "group": 1
-              },
-              {
-                "text": "Water boils at 100 °C",
-                "group": 1
-              },
-              {
-                "text": "Steam condenses at 100 °C",
-                "group": 1
-              }
+              { "text": "Soup warms from 40 °C to 70 °C", "group": 0 },
+              { "text": "A radiator cools down overnight", "group": 0 },
+              { "text": "An iron nail is warmed in a flame", "group": 0 },
+              { "text": "Butter melts in a hot pan", "group": 1 },
+              { "text": "Water in a kettle boils at 100 °C", "group": 1 },
+              { "text": "Steam turns to droplets at 100 °C", "group": 1 }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Heating either raises the temperature or changes the state.",
-            "Temperature rises: the kinetic energy of the particles increases.",
-            "Change of state: the potential energy increases and the temperature is constant."
+            { "wrong": "The temperature isn't rising, so no energy is going in", "right": "Energy is going in; it raises the potential energy while the state changes" },
+            { "wrong": "Internal energy and temperature are the same thing", "right": "Temperature tracks kinetic energy only; internal energy also includes potential energy" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Name the particles. Write that the **particles'** kinetic energy increases, or that the particles move faster, not just \"kinetic energy increases\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "In the Boiling part of the graph, which energy of the particles is increasing?",
+          "options": ["Potential energy", "Kinetic energy", "Neither"],
+          "answer": 0,
+          "right": "Right. The line is flat, so kinetic energy is steady. The energy pulls the particles apart.",
+          "wrong": "Not quite. The temperature is flat there. Which energy goes with temperature, and which with state?"
+        }
+      ]
+    },
+    {
+      "heading": "Heating with energy stores",
+      "stop": { "emoji": "🫖", "word": "Store to store" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Exam questions often ask you to describe heating using energy stores. An electric heater in water is the usual example."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Supply to element", "text": "Energy is transferred **electrically** from the mains to the heating element." },
+            { "lead": "Element warms", "text": "The **thermal energy store** of the element increases." },
+            { "lead": "Element to water", "text": "Energy is transferred **by heating** to the water." },
+            { "lead": "Water warms", "text": "The **thermal energy store** of the water increases, so its temperature rises." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rubbing your hands together works too. Work done against friction raises the internal energy of your skin, so it warms up."
+        },
+        {
+          "type": "quick-check",
+          "q": "A fan heater warms the air in a room. Which store increases first?",
+          "options": ["The thermal store of the heating element", "The thermal store of the room's walls", "The chemical store of the mains"],
+          "answer": 0,
+          "right": "Yes. The element heats up first, then passes energy to the air.",
+          "wrong": "Not quite. Follow the energy from the plug. What does it reach first?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "What is meant by internal energy?",
+      "q": "What is meant by the internal energy of a system?",
       "a": "The total kinetic energy and potential energy of all the particles that make up the system.",
-      "marks": 1
+      "marks": 2,
+      "points": ["Total **kinetic + potential** energy", "Of **all the particles** in the system"]
     },
     {
-      "q": "Ice at 0 °C is melting. What happens to the kinetic energy and the potential energy of its particles?",
-      "a": "The kinetic energy stays the same, because the temperature is constant. The potential energy increases.",
-      "marks": 2
+      "q": "Two identical mugs hold the same mass of tea. One is at 30 °C and the other at 70 °C. Which tea has more internal energy? Explain.",
+      "a": "The tea at 70 °C. Its particles have a higher average kinetic energy, so the total energy of its particles is greater.",
+      "marks": 2,
+      "points": ["The tea at **70 °C**", "Its particles have a higher **average kinetic energy** (move faster)"]
     },
     {
-      "q": "Explain how the internal energy of water changes as it is heated from 20 °C to 25 °C.",
-      "a": "The mean kinetic energy of the particles increases, which increases the internal energy of the water.",
-      "marks": 2
+      "q": "A pan of water boils on a hob. The hob stays on, but the thermometer reading stays at 100 °C. Explain where the energy is going.",
+      "a": "The energy increases the potential energy of the particles, pulling them apart as the water turns to steam. Their kinetic energy does not change, so the temperature stays the same.",
+      "marks": 2,
+      "points": ["It raises the **potential energy** of the particles / changes the state", "Kinetic energy is unchanged, so the **temperature is constant**"]
+    },
+    {
+      "q": "State the two things that heating a system can do.",
+      "a": "It can raise the temperature of the system, or it can change its state.",
+      "marks": 2,
+      "points": ["Raise the **temperature**", "Change the **state**"]
+    },
+    {
+      "q": "A block of ice is warmed from −10 °C to −2 °C. It does not melt. Which energy of its particles changes, and how?",
+      "a": "Their kinetic energy increases. The temperature rises and there is no change of state, so the particles vibrate faster.",
+      "marks": 2,
+      "points": ["**Kinetic energy** increases", "The temperature rises with no change of state, so the particles **vibrate faster**"]
     }
   ],
   "boards": {
@@ -195,14 +235,19 @@
       "worked_example": {
         "exemplar_id": "1cf92678-08bd-4447-b537-420412b41df3",
         "source": "AQA jun 2025, Paper 1 (H), Q08.2",
-        "question": "A scientist poured some liquid nitrogen into a container. The container was then sealed. Explain how the internal energy of the nitrogen changed as the nitrogen turned from a liquid to a gas.",
+        "question": "A scientist poured some liquid nitrogen into a container. The container was then sealed.\n\n**Explain how the internal energy of the nitrogen changed as the nitrogen turned from a liquid to a gas.**",
         "marks": 3,
-        "answer_points": [
-          "the potential energy of the particles increases",
-          "but the kinetic energy of the particles does not change, as the temperature does not change",
-          "so the internal energy increases"
+        "think": [
+          "This is a change of state. Which energy of the particles changes?",
+          "Does the temperature change while it boils? So what about kinetic energy?",
+          "Add the two up to get the internal energy."
         ],
-        "tip": "The third mark depends on the first two."
+        "answer_points": [
+          "The potential energy of the particles increases…",
+          "…but their kinetic energy does not change, because the temperature does not change…",
+          "…so the internal energy increases."
+        ],
+        "tip": "The last mark only comes with the first two: say what happens to both energies before the total."
       }
     },
     "edexcel": {
@@ -211,16 +256,20 @@
     "ocr": {
       "spec_codes": ["OCR P1.2c"],
       "worked_example": {
-        "exemplar_id": "76ee8714-93df-4842-8e63-b1bdf8862fac",
-        "source": "OCR jun 2023, Paper 3, Q23(b)(i)",
-        "question": "A vaccine is a solid. Its temperature is first raised to its melting point, but it remains as a solid. Explain two reasons why more energy is needed to change the solid vaccine into a liquid at its melting point.",
+        "exemplar_id": "37ef076b-d906-40cc-b717-fe1a7182a0fc",
+        "source": "OCR jun 2022, Paper 2, Q19(a)",
+        "question": "An electric water heater is used to make hot water for drinks. The water heater is plugged into the mains supply and turned on.\n\n**Explain why the temperature of the water increases.**\n\nWrite about energy stores in your answer.",
         "marks": 2,
-        "answer_points": [
-          "energy is needed to change the state of a material",
-          "energy is needed to break or weaken the bonds between the molecules (overcome the attractive forces between the solid molecules)",
-          "or: some heat transfer with the surroundings or the container"
+        "think": [
+          "Where does the energy start, and how does it reach the element?",
+          "Which stores increase, in order?"
         ],
-        "tip": "Any two of these points score. Energy needed to increase the separation of the molecules is also allowed."
+        "answer_points": [
+          "Energy is transferred electrically from the supply to the heating element, or by heating from the element to the water.",
+          "The thermal energy store of the element increases.",
+          "The thermal energy store of the water increases. (Any two.)"
+        ],
+        "tip": "Conduction and convection are ignored here: the question asks about energy stores."
       }
     },
     "cambridge_igcse": {
@@ -228,33 +277,71 @@
       "worked_example": {
         "exemplar_id": "4c1a056d-ddc6-438d-91ac-2bd768cd29d2",
         "source": "CAMBRIDGE jun 2024, Paper 41, Q3(b)(iv)",
-        "question": "The temperature of the water in a beaker decreases. State what happens to the internal energy of the water. Describe the change in terms of the energy of the particles.",
+        "question": "A small block of ice floats in a beaker of warm water.\n\n**State what happens to the internal energy of the water as the temperature of the water decreases. Describe the change in terms of the energy of the particles.**",
         "marks": 2,
+        "think": [
+          "Temperature falls: does internal energy go up or down?",
+          "Which energy of the particles goes with temperature?"
+        ],
         "answer_points": [
-          "The internal energy decreases",
-          "The (average) kinetic energy of the particles decreases"
-        ]
+          "The internal energy decreases…",
+          "…and the average kinetic energy of the particles decreases."
+        ],
+        "tip": "Both parts together earn both marks. Saying only that kinetic energy decreases earns one."
       }
     },
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 5.8P", "IGCSE 5.9P", "IGCSE 5.19"],
       "worked_example": {
-        "exemplar_id": "090cd840-0066-4f4d-a8be-62cb77844203",
-        "source": "EDEXCEL nov 2020, Paper 2 (P), Q1(c)",
-        "question": "Liquid nitrogen warms up and changes state from a liquid into a gas. Describe the changes to the arrangement and motion of particles when the liquid nitrogen changes state.",
-        "marks": 3,
+        "exemplar_id": "483bb9b2-df19-459b-bc92-2559849575fe",
+        "source": "EDEXCEL nov 2021, Paper 2 (P), Q3(b)(i)",
+        "question": "A sealed metal flask contains air at room temperature. The flask is then heated.\n\n**Explain how heating the flask increases the temperature of the air inside the flask.**",
+        "marks": 2,
+        "think": [
+          "Where does the energy go when the flask is heated?",
+          "What do the air particles do with that energy?",
+          "How is that linked to temperature?"
+        ],
         "answer_points": [
-          "The particles are much further apart",
-          "The particles move with a much higher speed (higher kinetic energy)",
-          "The particles move more randomly"
-        ]
-      }
+          "Energy is transferred to the air particles by heating.",
+          "The particles move faster: they gain kinetic energy.",
+          "The temperature in kelvin is proportional to the average kinetic energy of the particles. (Any two.)"
+        ],
+        "tip": "Molecules is allowed in place of particles."
+      },
+      "extra": [
+        {
+          "heading": "Temperature in kelvin",
+          "stop": { "emoji": "🧊", "word": "Kelvin and speed" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course links a gas's temperature to its particles exactly. Measured in kelvin (K), the temperature is **proportional** to the average kinetic energy of the particles."
+            },
+            {
+              "type": "list",
+              "items": [
+                "Double the kelvin temperature and you double the average kinetic energy.",
+                "To change °C to K, add 273: 27 °C is 27 + 273 = 300 K."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A gas is heated from 200 K to 400 K. What happens to the average kinetic energy of its particles?",
+              "options": ["It doubles", "It halves", "It stays the same"],
+              "answer": 0,
+              "right": "Right. 400 K is twice 200 K, so the average kinetic energy doubles.",
+              "wrong": "Not quite. Kelvin temperature and average kinetic energy are proportional."
+            }
+          ]
+        }
+      ]
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "38ac1ccd-c458-450d-832a-78dff68182f3",
       "ab072255-4ced-4e4f-a518-e8aedc1316b9",
@@ -266,11 +353,9 @@
     ],
     "exemplar_ids": [
       "1cf92678-08bd-4447-b537-420412b41df3",
-      "76ee8714-93df-4842-8e63-b1bdf8862fac",
+      "37ef076b-d906-40cc-b717-fe1a7182a0fc",
       "4c1a056d-ddc6-438d-91ac-2bd768cd29d2",
-      "090cd840-0066-4f4d-a8be-62cb77844203"
-    ],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-06"
+      "483bb9b2-df19-459b-bc92-2559849575fe"
+    ]
   }
 }

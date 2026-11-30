@@ -8,3 +8,13 @@
 - **Misplaced**: the one IGCSE extra repeats step-down safety, which is shared content; the turns-ratio line is shared by two courses' Higher-tier points but sits in one extra.
 - **Hard for a beginner**: "transformer" is never explained in plain words, and the four-step argument comes before the student has seen a picture of the grid.
 - **Maths**: the step-down practice can ask for 10 000 A at 200 V, which is unrealistic; the slider's made-up cable resistance gives no realistic sense of scale.
+
+## Check
+
+- Every audit line ticked off: stops and quick checks in place, no board names, "(Physics only)" used, no 25 kV/400 kV/16-times values, a.c. and local step-down taught in a shared stop, thinner cables core in the extra, turns ratio shared and marked (Higher tier) (Physics only), realistic practice ranges.
+- The Supplement line said P = I² × R reasoning is core on every other course, which overclaims (most GCSE courses only need the current-heating chain); rewritten to say the chain is the core idea everywhere.
+- Check 5 asked the same thing as the step-down quick check; replaced with a new check on the two reasons for lowering the p.d. (safety, appliances built for 230 V).
+- Worked sums checked: 6 MW at 20 kV = 300 A, 180 000 W; at 120 kV = 50 A, 5000 W; ratio 36. Checks: 300 A/100 A, 40 000 W/10 000 W, 200 A. Quick checks: 0.50 A, 120 kV.
+- Slider ends: 10 MW at 200 kV = 50 A, 0.00125 MW wasted; 50 MW at 10 kV = 5000 A, 12.5 MW (25%). Practice ends: 10 000 × 100 ÷ 300 000 = 3.3 A; 30 000 × 500 ÷ 100 000 = 150 A; every combination is step-up.
+- Worked examples and tips checked against their schemes (resistance ignored on the one scheme, "no energy lost" refused on all that mention it, any-three/any-five rules): right.
+- Signed.

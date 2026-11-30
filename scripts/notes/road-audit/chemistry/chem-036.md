@@ -9,3 +9,12 @@
 - **Worked examples**: the OCR layer used a g/dm³ question that depends on an earlier part, so it is not usable as given. OCR's only usable questions in the pack are g/dm³ ones or multiple choice without options; use the three-mark barium chloride question, which tests mass = concentration × volume. Cambridge had no worked example though the pack has a clean three-mark question on moles from a solution. AQA moves to the six-mark question that asks for both mol/dm³ and g/dm³, which tests the whole note.
 - **Hard for a beginner**: no "Start here", no picture of how mass, moles and concentration link, `Mr` written without a subscript, and the practice gives four-decimal answers that round.
 - **Road format**: no stops, `key-points` used, no quick checks, checks lack marking points, no bold command sentences or `think` lines.
+
+## Check
+
+- Every audit line confirmed fixed against the note; all sums, the two practices and the slider worked at both ends of their ranges.
+- OCR worked example: the barium chloride question was a g/dm³ question and is chem-035's own worked example. Replaced it with the pack's mol/dm³ dilution question (100 cm³ of 1.0 mol/dm³ to 0.2 mol/dm³, answer 500 cm³), which tests C5.1a directly.
+- Stop 4 quick check started from 100 cm³ like that dilution question; moved it to 40 cm³ to 120 cm³.
+- Moles practice: 50 cm³ with 0.2 mol/dm³ reproduced a Cambridge question's pair (0.01 mol); volume range now 20 to 80 cm³.
+- Course line said "Higher tier" for every other course, but one has no tiers; now marked "(Supplement)" for the Supplement course and Higher tier only where a course has tiers.
+- Signed.

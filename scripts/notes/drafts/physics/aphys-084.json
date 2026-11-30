@@ -3,315 +3,402 @@
   "concept_id": "aphys-084",
   "subject": "physics",
   "title": "The ear and hearing",
-  "key_idea": "The ear passes sound from air to the fluid of the inner ear, which turns it into nerve signals. Loudness follows the logarithm of intensity, so levels are measured in decibels. Equal loudness curves show how sensitivity changes with frequency and how damage or age raises the threshold.",
+  "key_idea": "The ear turns tiny air-pressure changes into nerve signals, raising the pressure on the way. Loudness follows the logarithm of intensity, so we use intensity level = 10 log (I ÷ I₀) in decibels. Age and noise raise the threshold of hearing, mostly at high frequencies.",
   "sections": [
     {
-      "heading": "How the ear detects sound",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The ear is a detector that collects sound waves in air and turns them into electrical signals for the brain. It has three parts: the outer ear, the middle ear and the inner ear."
+          "text": "Your ear detects pressure changes far smaller than a breath of wind, and copes with sounds a million million times more intense. This note shows how it does both, and what goes wrong with age and noise."
+        },
+        {
+          "type": "analogy",
+          "text": "Push a drawing pin into a board. Your thumb presses on a wide head, but the same force comes out at a tiny point, so the pressure there is huge. The middle ear works the same way.",
+          "map": [
+            { "emoji": "👍", "lead": "The wide head", "text": "is the **eardrum**, with a large area." },
+            { "emoji": "📌", "lead": "The sharp point", "text": "is the **oval window**, with a tiny area." },
+            { "emoji": "🦴", "lead": "The pin's shaft", "text": "is the **ossicles**, passing the force from one to the other." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Intensity, I", "meaning": "The power per unit area at right angles to the direction the wave travels. Unit: W m⁻²." },
+            { "term": "Threshold of hearing, I₀", "meaning": "The lowest intensity a normal ear can hear at 1 kHz: 1.0 × 10⁻¹² W m⁻²." },
+            { "term": "Intensity level", "meaning": "How a sound's intensity compares with I₀ on a logarithmic scale, in decibels (dB)." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does the drawing pin give a big pressure at its point?",
+          "options": ["The same force acts on a much smaller area", "The point adds extra force", "The board pushes back harder"],
+          "answer": 0,
+          "right": "Right. Pressure = force ÷ area, so a smaller area means a larger pressure.",
+          "wrong": "Not quite. Think about pressure = force ÷ area."
+        }
+      ]
+    },
+    {
+      "heading": "Inside the ear",
+      "stop": { "emoji": "👂", "word": "From air to nerve" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The ear has three parts: outer, middle and inner. Tap each part to learn its job."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "explorer",
-            "alt": "An interactive ear. Tap a part to see its job, then test yourself.",
+            "alt": "Tap a part of the ear to see its job: pinna, ear canal, eardrum, ossicles, oval window, cochlea, hair cells and auditory nerve.",
             "prompt": "Tap a part of the ear to see what it does.",
             "parts": [
-              {
-                "name": "Pinna",
-                "detail": "Collects sound from the surroundings and directs it into the ear canal."
-              },
-              {
-                "name": "Ear canal",
-                "detail": "Carries sound to the eardrum. It resonates at about 3 kHz, which makes the ear most sensitive near that frequency."
-              },
-              {
-                "name": "Eardrum",
-                "detail": "A thin membrane that vibrates with the pressure changes of the sound wave."
-              },
-              {
-                "name": "Ossicles",
-                "detail": "Three small bones that pass the vibrations across the middle ear and act as a lever, increasing the force."
-              },
-              {
-                "name": "Oval window",
-                "detail": "A small membrane that passes the vibrations into the fluid of the cochlea. It is much smaller than the eardrum, so the pressure is greater."
-              },
-              {
-                "name": "Cochlea",
-                "detail": "A fluid-filled spiral. Different places on its basilar membrane vibrate for different frequencies."
-              },
-              {
-                "name": "Hair cells",
-                "detail": "Detect the movement of the basilar membrane and produce electrical impulses."
-              },
-              {
-                "name": "Auditory nerve",
-                "detail": "Carries the electrical impulses to the brain."
-              }
+              { "name": "Pinna", "detail": "The outer flap. It collects sound and directs it into the ear canal." },
+              { "name": "Ear canal", "detail": "Carries sound to the eardrum. It resonates at about 3 kHz, so the ear is most sensitive near there." },
+              { "name": "Eardrum", "detail": "A thin membrane that vibrates with the pressure changes of the sound wave." },
+              { "name": "Ossicles", "detail": "Three tiny bones across the middle ear. They act as a lever and increase the force." },
+              { "name": "Oval window", "detail": "A small membrane into the inner ear. Much smaller than the eardrum, so the pressure is greater." },
+              { "name": "Cochlea", "detail": "A fluid-filled spiral. Different places on its basilar membrane vibrate for different frequencies." },
+              { "name": "Hair cells", "detail": "Sit on the basilar membrane. They turn its movement into electrical impulses." },
+              { "name": "Auditory nerve", "detail": "Carries the impulses to the brain." }
             ]
           }
         },
         {
-          "type": "steps",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How sound passes through the ear: the eardrum vibrates; the ossicles pass and lever the vibration; the oval window pushes the cochlear fluid; hair cells make impulses; the auditory nerve carries them to the brain.",
+            "stops": [
+              { "emoji": "🥁", "label": "Eardrum", "word": "Vibrates" },
+              { "emoji": "🦴", "label": "Ossicles", "word": "Lever the force" },
+              { "emoji": "🪟", "label": "Oval window", "word": "Pushes the fluid" },
+              { "emoji": "🐚", "label": "Cochlea", "word": "Hair cells fire" },
+              { "emoji": "🧠", "label": "Auditory nerve", "word": "To the brain" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            {
-              "lead": "Outer ear",
-              "text": "Sound travels down the ear canal and makes the eardrum vibrate."
-            },
-            {
-              "lead": "Middle ear",
-              "text": "The ossicles pass the vibrations on to the oval window of the inner ear."
-            },
-            {
-              "lead": "Inner ear",
-              "text": "The oval window makes the fluid in the cochlea move, which makes the basilar membrane vibrate."
-            },
-            {
-              "lead": "Detection",
-              "text": "Hair cells convert the movement into electrical impulses, which pass along the auditory nerve to the brain."
-            }
+            { "emoji": "🎹", "lead": "Telling pitches apart:", "text": "high frequencies vibrate the basilar membrane near the oval window; low frequencies vibrate it further along." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The middle ear **matches the impedance** of air to the fluid in the cochlea. Without it, most of the sound would be reflected at the oval window.",
-            "The eardrum is about twenty times the area of the oval window, and the ossicles act as a lever, so the pressure at the oval window is much larger than at the eardrum.",
-            "High frequencies make the basilar membrane vibrate near the oval window, and low frequencies make it vibrate further along, so the ear can tell frequencies apart."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Sound passes from the eardrum through the ossicles to the cochlea.",
-            "Hair cells in the cochlea produce the electrical impulses.",
-            "The middle ear increases the pressure and matches air to the fluid."
-          ]
+          "type": "quick-check",
+          "q": "Which part turns the sound's vibrations into electrical signals?",
+          "options": ["The hair cells in the cochlea", "The ossicles", "The eardrum"],
+          "answer": 0,
+          "right": "Right. Hair cells on the basilar membrane produce the impulses.",
+          "wrong": "Not quite. The others only pass vibrations on. Which part makes a signal?"
         }
       ]
     },
     {
-      "heading": "Intensity, loudness and the decibel",
+      "heading": "Raising the pressure",
+      "stop": { "emoji": "🔊", "word": "Small window, big push" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The ear can detect sounds over a huge range of intensities. Our sense of loudness follows the logarithm of the intensity, so levels are given on a logarithmic scale."
+          "text": "Sound in air hitting a liquid mostly bounces off. The middle ear stops that by raising the pressure before the vibration reaches the cochlear fluid."
         },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
-            {
-              "term": "Intensity",
-              "meaning": "The power of a wave passing through a surface, per unit area perpendicular to the direction of travel. Unit: W m⁻²."
-            },
-            {
-              "term": "Threshold of hearing, I₀",
-              "meaning": "The quietest sound a normal ear can detect at 1 kHz: 1.0 × 10⁻¹² W m⁻²."
-            },
-            {
-              "term": "Intensity level",
-              "meaning": "How the intensity of a sound compares with the threshold of hearing, on a logarithmic scale, in decibels (dB)."
-            }
+            { "emoji": "🦴", "lead": "Lever:", "text": "the ossicles increase the **force** by a factor of about 1.3 to 1.5." },
+            { "emoji": "📐", "lead": "Area:", "text": "the eardrum's area is roughly **15 to 20 times** the oval window's." },
+            { "emoji": "⬆️", "lead": "Pressure = force ÷ area:", "text": "more force on less area gives a much larger pressure at the oval window." }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Eardrum area **6.0 × 10⁻⁵ m²**, oval window area **3.2 × 10⁻⁶ m²**, lever factor **1.3**.",
+            "Area ratio = 6.0 × 10⁻⁵ ÷ (3.2 × 10⁻⁶) = 18.75",
+            "Pressure gain = 18.75 × 1.3 = **24**"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "If the oval window were larger, what would happen to the pressure in the cochlear fluid?",
+          "options": ["It would be smaller", "It would be larger", "It would not change"],
+          "answer": 0,
+          "right": "Right. The same force over a larger area gives less pressure.",
+          "wrong": "Not quite. Pressure = force ÷ area. What happens if the area grows?"
+        }
+      ]
+    },
+    {
+      "heading": "Intensity and decibels",
+      "stop": { "emoji": "📊", "word": "Ten times, ten dB" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop turns intensities into decibels and back, and compares two sounds."
         },
         {
           "type": "equation",
           "label": "Intensity",
           "formula": "I = P ÷ A",
           "arrows": [
-            {
-              "point": "I",
-              "label": "Intensity (W m⁻²)"
-            },
-            {
-              "point": "P",
-              "label": "Power passing through the surface (W)"
-            },
-            {
-              "point": "A",
-              "label": "Area of the surface (m²)"
-            }
+            { "point": "I", "label": "Intensity (W m⁻²)" },
+            { "point": "P", "label": "Power (W)" },
+            { "point": "A", "label": "Area the wave crosses (m²)" }
+          ],
+          "where": ["For a point source at distance r, A = 4πr²"]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📏", "lead": "A huge range:", "text": "from I₀ to a painful sound is a factor of about **10¹²**." },
+            { "emoji": "👂", "lead": "Loudness is logarithmic:", "text": "ten times the intensity sounds only about twice as loud. Equal **ratios** of intensity feel like equal steps." },
+            { "emoji": "🧮", "lead": "So we use a log scale,", "text": "which squeezes the range into about 0 to 120 dB and matches what we hear." }
           ]
         },
         {
           "type": "equation",
           "label": "Intensity level",
-          "formula": "intensity level = 10 log (I ÷ I₀)",
+          "formula": "level = 10 log (I ÷ I₀)",
           "arrows": [
-            {
-              "point": "intensity level",
-              "label": "Measured in decibels (dB)"
-            },
-            {
-              "point": "I",
-              "in": "(I ÷",
-              "label": "Intensity of the sound (W m⁻²)"
-            },
-            {
-              "point": "I₀",
-              "label": "Threshold of hearing (W m⁻²)"
-            }
+            { "point": "level", "label": "Intensity level (dB)" },
+            { "point": "I", "in": "(I ÷", "label": "Intensity of the sound (W m⁻²)" },
+            { "point": "I₀", "label": "1.0 × 10⁻¹² W m⁻²" }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "A sound ten times more intense is only about twice as loud. The ear's response is roughly logarithmic.",
-            "The range from the threshold of hearing to the loudest sounds is a factor of about 10¹² in intensity. A logarithmic scale fits this range into 0 to about 120 dB.",
-            "A rise of 10 dB means the intensity is ten times greater.",
-            "A rise of 3 dB roughly doubles the intensity."
+            "**Intensity to level:** I = 2.5 × 10⁻⁵ W m⁻².",
+            "I ÷ I₀ = 2.5 × 10⁻⁵ ÷ (1.0 × 10⁻¹²) = 2.5 × 10⁷",
+            "level = 10 × log (2.5 × 10⁷) = **74 dB**",
+            "**Level to intensity:** a sound is at 68 dB.",
+            "I = 1.0 × 10⁻¹² × 10^(68 ÷ 10) = **6.3 × 10⁻⁶ W m⁻²**"
           ]
         },
+        { "type": "subheading", "text": "Comparing two sounds" },
         {
-          "type": "paragraph",
-          "text": "To compare two sounds, use the difference in their levels. The relative intensity level of sound 2 compared with sound 1 is 10 log (I₂ ÷ I₁)."
+          "type": "rows",
+          "items": [
+            { "emoji": "⚖️", "lead": "Relative level:", "text": "level₂ − level₁ = 10 log (I₂ ÷ I₁). I₀ cancels out." },
+            { "emoji": "✖️", "lead": "Double the intensity:", "text": "the level rises by 10 log 2 = **3 dB**." },
+            { "emoji": "🔟", "lead": "Ten times the intensity:", "text": "the level rises by **10 dB**." }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice question on decibels. Work out the factor by which intensity increases for a given rise in intensity level.",
-            "question": "A sound's intensity level is raised by {L} dB. By what factor does its intensity increase?",
-            "variables": [
-              {
-                "id": "L",
-                "min": 10,
-                "max": 50,
-                "step": 10
-              }
-            ],
-            "answer": {
-              "formula": "10 ^ (L / 10)",
-              "decimals": 0
-            },
-            "working": [
-              "Rise in level = 10 log (I₂ ÷ I₁) = {L} dB",
-              "log (I₂ ÷ I₁) = {L} ÷ 10",
-              "I₂ ÷ I₁ = 10^({L} ÷ 10) = {answer}"
-            ]
+            "alt": "Find the intensity of a sound from its intensity level.",
+            "question": "A sound has an intensity level of {L} dB. Calculate its intensity, in units of 10⁻⁶ W m⁻². I₀ = 1.0 × 10⁻¹² W m⁻².",
+            "variables": [{ "id": "L", "min": 60, "max": 80, "step": 1 }],
+            "answer": { "formula": "10 ^ ((L - 60) / 10)", "unit": "× 10⁻⁶ W m⁻²", "decimals": 2, "tolerance_percent": 1 },
+            "working": ["I = I₀ × 10^(level ÷ 10)", "I = 1.0 × 10⁻¹² × 10^({L} ÷ 10)", "I = {answer}"]
           }
         },
         {
-          "type": "subheading",
-          "text": "dB and dBA"
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the factor by which the intensity rises for a given rise in intensity level.",
+            "question": "A sound's intensity level rises by {L} dB. By what factor does its intensity increase?",
+            "variables": [{ "id": "L", "min": 1, "max": 20, "step": 1 }],
+            "answer": { "formula": "10 ^ (L / 10)", "decimals": 2, "tolerance_percent": 1 },
+            "working": ["{L} = 10 log (I₂ ÷ I₁)", "I₂ ÷ I₁ = 10^({L} ÷ 10)", "I₂ ÷ I₁ = {answer}"]
+          }
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "A sound-level meter measures the intensity level in **dB** with every frequency counted equally.",
-            "The ear is not equally sensitive at all frequencies, so a sound of 60 dB at 100 Hz does not seem as loud as 60 dB at 3 kHz.",
-            "The **dBA** scale uses a filter that reduces the reading at frequencies where the ear is less sensitive.",
-            "A dBA reading therefore matches how loud the sound seems to a human ear, and is used to assess noise at work."
+            { "wrong": "Putting a level (dB) into I ÷ I₀", "right": "Only an intensity in W m⁻² goes in the log" },
+            { "wrong": "Adding levels: 60 dB + 60 dB = 120 dB", "right": "Two equal sounds give 60 + 3 = 63 dB" },
+            { "wrong": "Using 2πr² for a point source", "right": "Sound spreads over a sphere: 4πr²" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Intensity is power per unit area, in W m⁻².",
-            "Intensity level = 10 log (I ÷ I₀), measured in dB.",
-            "dBA weights the reading to match the ear's sensitivity."
-          ]
+          "type": "quick-check",
+          "q": "One machine makes 70 dB. What level do two identical machines together make?",
+          "options": ["73 dB", "140 dB", "80 dB"],
+          "answer": 0,
+          "right": "Right. Double the intensity adds 10 log 2 = 3 dB.",
+          "wrong": "Not quite. Intensities add, not levels. What does doubling the intensity do?"
         }
       ]
     },
     {
-      "heading": "Equal loudness curves and hearing loss",
+      "heading": "Equal loudness and dBA",
+      "stop": { "emoji": "🎚️", "word": "Not all pitches equal" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An equal loudness curve shows the intensity level needed at each frequency for a sound to seem as loud as a reference tone. It shows how the ear's sensitivity changes with frequency."
+          "text": "The ear is not equally sensitive at every frequency. Equal loudness curves show this."
         },
+        { "type": "subheading", "text": "Making the curves" },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Reference tone",
-              "text": "A listener hears a 1 kHz tone at a chosen intensity level."
-            },
-            {
-              "lead": "Match",
-              "text": "The listener adjusts a tone of another frequency until it seems equally loud."
-            },
-            {
-              "lead": "Record",
-              "text": "The intensity level needed is plotted against frequency, on a log frequency axis."
-            },
-            {
-              "lead": "Repeat",
-              "text": "Repeating at other reference levels gives a family of curves. The lowest is the threshold of hearing."
+            { "lead": "Reference", "text": "Play a 1 kHz tone at a set intensity level through headphones." },
+            { "lead": "Match", "text": "Play a tone of another frequency. The listener changes its level until it sounds **as loud** as the reference." },
+            { "lead": "Plot", "text": "Plot that level against frequency, with frequency on a log scale." },
+            { "lead": "Repeat", "text": "Repeat for other reference levels. The lowest curve is the threshold of hearing." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Equal loudness curves",
+            "alt": "Two equal loudness curves against the log of frequency in hertz, where 2 means 100 Hz, 3 means 1 kHz and 4 means 10 kHz. The threshold of hearing falls from 62 dB at about 30 Hz to 0 dB at 1 kHz and a low of −5 dB near 4 kHz, then rises to 30 dB near 16 kHz. A louder curve through 60 dB at 1 kHz has the same shape but is flatter.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "log₁₀(frequency / Hz)", "min": 1, "max": 4.5, "step": 0.5 },
+              "y": { "title": "intensity level in dB", "min": -20, "max": 120, "step": 20 },
+              "curve": true,
+              "series": [
+                { "name": "threshold", "points": [[1.5, 62], [1.7, 44], [2, 26], [2.3, 14], [2.7, 5], [3, 0], [3.3, -2], [3.6, -5], [3.9, 12], [4.1, 15], [4.2, 30]] },
+                { "name": "60 dB at 1 kHz", "points": [[1.5, 100], [1.7, 88], [2, 79], [2.3, 69], [2.7, 62], [3, 60], [3.3, 59], [3.6, 56], [3.9, 67], [4.1, 69], [4.2, 74]] }
+              ]
             }
-          ]
+          }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The ear is most sensitive between about 2 kHz and 4 kHz, where the curves dip lowest.",
-            "At low frequencies, much greater intensity is needed for the same loudness.",
-            "At high frequencies above about 10 kHz, the curves also rise steeply.",
-            "The curves become flatter at high levels, so a very loud sound seems about equally loud at all frequencies."
+            { "emoji": "🎯", "lead": "Most sensitive at 2 to 4 kHz,", "text": "where the curves dip lowest. The ear canal's resonance helps here." },
+            { "emoji": "🐘", "lead": "Low frequencies", "text": "need a much higher level to sound equally loud." },
+            { "emoji": "📈", "lead": "Louder curves are flatter:", "text": "at high levels, different frequencies sound more nearly equal." }
           ]
         },
+        { "type": "subheading", "text": "dB and dBA" },
         {
-          "type": "subheading",
-          "text": "Defects of hearing"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "**Hearing loss** means the threshold of hearing is raised: the equal loudness curves move upwards.",
-            "The loss in dB at a frequency is how far the person's threshold is above the normal threshold at that frequency.",
-            "Exposure to excessive noise damages the hair cells. The damage is often largest near 4 kHz, which makes a dip in the person's curve.",
-            "With longer exposure, the loss spreads over a wider range of frequencies and does not recover.",
-            "With age the threshold rises at high frequencies first, so high-pitched sounds are no longer heard and the upper limit of hearing falls."
+            { "emoji": "📟", "lead": "dB scale:", "text": "a sound-level meter counts every frequency **equally**." },
+            { "emoji": "👂", "lead": "dBA scale:", "text": "the meter **filters** the reading to weight frequencies as the ear does, reducing those it hears poorly." },
+            { "emoji": "🏭", "lead": "So dBA", "text": "matches how loud a sound seems, and is used to judge noise at work." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "A 50 Hz hum and a 3 kHz whistle both read 40 dB. Which sounds louder?",
+          "options": ["The 3 kHz whistle", "The 50 Hz hum", "They sound the same"],
+          "answer": 0,
+          "right": "Right. The ear is far more sensitive near 3 kHz, so the whistle sounds louder.",
+          "wrong": "Not quite. Look at how high the curves are at 50 Hz compared with 3 kHz."
+        }
+      ]
+    },
+    {
+      "heading": "Hearing loss",
+      "stop": { "emoji": "🦻", "word": "Age and noise" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hearing loss means the threshold of hearing rises: a sound must be more intense to be heard. The loss in dB is how far the threshold sits above normal at each frequency."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Two kinds of hearing loss",
+            "alt": "Hearing loss, the rise of the threshold above normal, against the log of frequency in hertz, where 3 means 1 kHz and 4 means 10 kHz. Loss with age is small below 1 kHz and grows steadily with frequency, to 55 dB near 12 kHz. Loss from noise peaks at 50 dB near 4 kHz and falls back to under 10 dB at 12 kHz.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "log₁₀(frequency / Hz)", "min": 2, "max": 4.5, "step": 0.5 },
+              "y": { "title": "hearing loss in dB", "min": 0, "max": 60, "step": 10 },
+              "curve": true,
+              "series": [
+                { "name": "age", "points": [[2, 2], [2.3, 2], [2.7, 3], [3, 5], [3.3, 12], [3.6, 30], [3.9, 38], [4.1, 55]] },
+                { "name": "noise", "points": [[2, 1], [2.3, 1], [2.7, 1], [3, 5], [3.3, 17], [3.6, 50], [3.9, 13], [4.1, 7]] }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "Equal loudness curves are made by matching tones to a 1 kHz reference.",
-            "The ear is most sensitive at about 2 to 4 kHz.",
-            "Noise damage and age move the curves up, so the sound must be more intense to be heard."
+            { "emoji": "👵", "lead": "With age:", "text": "the threshold rises most at **high frequencies**. High pitches go first, and the upper limit of hearing falls." },
+            { "emoji": "🔨", "lead": "Excessive noise:", "text": "damaged hair cells give a raised threshold with a peak loss near **4 kHz**." },
+            { "emoji": "⏳", "lead": "Long exposure:", "text": "the noise loss deepens and spreads to more frequencies, and does not recover." },
+            { "emoji": "🔉", "lead": "What it's like:", "text": "every affected sound seems quieter, and some disappear altogether." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Someone's threshold is normal up to 1 kHz and rises steadily above it. What is the most likely cause?",
+          "options": ["Ageing", "A single loud blast", "Years in a noisy factory"],
+          "answer": 0,
+          "right": "Right. Age-related loss grows with frequency, worst at the top.",
+          "wrong": "Not quite. Noise damage peaks near one frequency. Which loss grows steadily with frequency?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A sound has intensity 4.0 × 10⁻⁶ W m⁻². Calculate its intensity level.",
-      "a": "Level = 10 log (4.0 × 10⁻⁶ ÷ 1.0 × 10⁻¹²) = 10 log (4.0 × 10⁶) = 66 dB.",
-      "marks": 2
+      "q": "A sound has an intensity of 8.0 × 10⁻⁴ W m⁻². Calculate its intensity level.",
+      "a": "Level = 10 log (8.0 × 10⁻⁴ ÷ 1.0 × 10⁻¹²) = 10 log (8.0 × 10⁸) = 89 dB.",
+      "marks": 2,
+      "points": ["10 log (I ÷ I₀) with I₀ = 1.0 × 10⁻¹² W m⁻²", "89 dB"]
     },
     {
-      "q": "Explain why a decibel scale is used for the loudness of sounds instead of intensity in W m⁻².",
-      "a": "The ear detects a huge range of intensities, about 10¹² to one. Perceived loudness changes roughly with the logarithm of the intensity, so a logarithmic scale fits the range into small numbers and matches the ear's response.",
-      "marks": 2
+      "q": "A cover on a machine lowers the intensity level from 85 dB to 72 dB. By what factor has the intensity been reduced?",
+      "a": "Change in level = 13 dB = 10 log (I₁ ÷ I₂), so log (I₁ ÷ I₂) = 1.3 and I₁ ÷ I₂ = 20.",
+      "marks": 2,
+      "points": ["13 = 10 log (I₁ ÷ I₂)", "Factor of 20"]
     },
     {
-      "q": "Describe how an equal loudness curve is obtained, and how the curves of a person with noise-induced hearing loss differ from normal.",
-      "a": "A 1 kHz tone is set at a level. The listener adjusts the intensity level of tones at other frequencies until they sound equally loud, and the levels are plotted against frequency. For noise damage, the curves are higher, especially around 4 kHz, because more intensity is needed for the sound to be heard.",
-      "marks": 4
+      "q": "Explain why noise at work is measured in dBA rather than dB.",
+      "a": "The ear is not equally sensitive at all frequencies. The dBA scale filters the reading to match the ear's response, so it shows how loud the noise seems and how harmful it is to hearing.",
+      "marks": 2,
+      "points": ["Ear's sensitivity depends on frequency", "dBA weights the reading to match the ear's response"]
+    },
+    {
+      "q": "A worker's threshold of hearing at 4 kHz is 35 dB above normal. By what factor must the intensity of a 4 kHz tone be raised for the worker to just hear it? Suggest the likely cause.",
+      "a": "35 = 10 log (I ÷ I_normal), so log (ratio) = 3.5 and the factor is 3.2 × 10³. A loss centred near 4 kHz suggests damage from exposure to excessive noise.",
+      "marks": 3,
+      "points": ["35 = 10 log (ratio)", "Factor = 3.2 × 10³", "Excessive noise exposure"]
+    },
+    {
+      "q": "Explain why the loudness of sounds is described with a logarithmic scale.",
+      "a": "The ear responds to a huge range of intensities, about 10¹² to 1. Perceived loudness rises with the logarithm of intensity, so equal ratios sound like equal steps. A log scale fits the range into small numbers and matches what we hear.",
+      "marks": 2,
+      "points": ["Huge range of intensities (about 10¹²)", "Loudness depends on the log of intensity / equal ratios sound like equal steps"]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.10.2.1", "AQA 3.10.2.2", "AQA 3.10.2.3"]
+      "spec_codes": ["AQA 3.10.2.1", "AQA 3.10.2.2", "AQA 3.10.2.3"],
+      "worked_example": {
+        "exemplar_id": "2b53f753-dd06-4566-8483-4a96baf7b19b",
+        "source": "AQA jun 2021, Paper 3 (BB), Q03.1",
+        "question": "A point source of sound has a power of 17 W.\n\n**Calculate, in dB, the intensity level at a distance of 12 m from the source.**",
+        "marks": 3,
+        "think": [
+          "Sound spreads equally over a sphere, area 4πr².",
+          "Intensity = power ÷ area.",
+          "Put I into 10 log (I ÷ I₀)."
+        ],
+        "answer_points": [
+          "**A = 4πr²** = 4π × 12² = 1810 m²",
+          "**I = P ÷ A** = 17 ÷ (1.81 × 10³) = 9.39 × 10⁻³ W m⁻²",
+          "Level = 10 log (9.39 × 10⁻³ ÷ 1.0 × 10⁻¹²) = **100 dB**"
+        ],
+        "tip": "The last mark is still given if your area slipped, as long as you take 10 log of your own intensity ÷ I₀."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "12d575d9-e937-4d79-a8a8-9e1f1e62a684",
       "0d1493f2-1581-4464-b66d-840ddf2a034b",
       "0e3d873c-dc5e-45e9-ba75-829245ad56ae"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": ["2b53f753-dd06-4566-8483-4a96baf7b19b"]
   }
 }

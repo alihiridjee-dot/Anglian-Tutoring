@@ -3,148 +3,77 @@
   "concept_id": "phys-028",
   "subject": "physics",
   "title": "Specific latent heat",
-  "key_idea": "A change of state needs energy, but the temperature does not change while it happens. The energy changes the **internal energy** of the substance. The **specific latent heat** is the energy needed to change the state of 1 kg. Energy equals mass multiplied by specific latent heat.",
+  "key_idea": "Changing state takes energy, but the temperature stays the same while it happens. The specific latent heat is the energy needed to change the state of 1 kg. Energy = mass × specific latent heat: E = m × L.",
   "sections": [
     {
-      "heading": "Latent heat and changes of state",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Energy, no warming" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers what latent heat is and why the temperature stays constant during a change of state."
+          "text": "Put a pan of ice on a hob. The ice gets energy all the time it melts, yet it stays at 0 °C. That hidden energy is **latent heat**. It changes the state, not the temperature."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Latent heat",
-              "meaning": "The energy needed for a substance to change state."
-            },
-            {
-              "term": "Internal energy",
-              "meaning": "The total kinetic energy and potential energy of all the particles in a substance."
-            },
-            {
-              "term": "Specific heat capacity",
-              "meaning": "The energy needed to raise the temperature of 1 kg of a substance by 1 °C."
-            },
-            {
-              "term": "Specific latent heat",
-              "meaning": "The energy needed to change the state of 1 kg of a substance with no change in temperature."
-            },
-            {
-              "term": "Specific latent heat of fusion",
-              "meaning": "The specific latent heat for a change from solid to liquid."
-            },
-            {
-              "term": "Specific latent heat of vaporisation",
-              "meaning": "The specific latent heat for a change from liquid to vapour."
-            }
+            { "term": "Latent heat", "meaning": "The energy needed for a substance to change state." },
+            { "term": "Specific latent heat (L)", "meaning": "The energy needed to change the state of **1 kg** of a substance with **no change in temperature**." },
+            { "term": "Specific latent heat of fusion", "meaning": "For melting (solid to liquid), or freezing." },
+            { "term": "Specific latent heat of vaporisation", "meaning": "For boiling (liquid to gas), or condensing." }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "While a substance changes state, the energy supplied changes its internal energy.",
-            "The temperature does not change during the change of state.",
-            "When a substance is heated and its temperature rises, the kinetic energy of its particles increases.",
-            "So the internal energy increases when the temperature rises and when the state changes."
+            { "emoji": "🔥", "lead": "Where the energy goes", "text": "it raises the **internal energy**: the particles are pulled apart, so their potential energy rises." },
+            { "emoji": "🌡️", "lead": "Why the temperature stays put", "text": "the particles' kinetic energy doesn't change until the change of state is complete." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Specific heat capacity and specific latent heat"
-        },
-        {
-          "type": "table",
-          "columns": ["Feature", "Specific heat capacity", "Specific latent heat"],
-          "rows": [
-            ["Concerns", "Change in temperature", "Change of state"],
-            ["Temperature while energy is supplied", "Changes", "Stays the same"],
-            ["Examples", "Heating up or cooling down", "Melting, freezing, boiling or condensing"]
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Latent heat is the energy needed to change state.",
-            "During a change of state the energy changes the internal energy, not the temperature.",
-            "Fusion is solid to liquid. Vaporisation is liquid to vapour."
-          ]
+          "type": "quick-check",
+          "q": "Water is boiling at 100 °C and the heater stays on. What happens to its temperature?",
+          "options": ["It stays at 100 °C", "It keeps rising", "It falls"],
+          "answer": 0,
+          "right": "Right. The energy goes into changing the state, so the temperature holds steady until all the water has boiled.",
+          "wrong": "Not quite. While a substance changes state, where does the energy go?"
         }
       ]
     },
     {
-      "heading": "Heating and cooling curves",
+      "heading": "Reading a heating curve",
+      "stop": { "emoji": "📈", "word": "Flat means changing" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A heating curve shows temperature against time as a substance is heated at a steady rate. It has sloping parts and flat parts."
+          "text": "This graph shows **0.050 kg** of ice at −20 °C being heated. Along the bottom is the total energy supplied, so the length of each flat part is the latent heat for that change."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "A heating curve for ice. The temperature rises as a solid, is flat while melting, rises as a liquid, is flat while boiling, then rises as a gas.",
-            "x": {
-              "label": "Time heated at a steady rate",
-              "unit": "min",
-              "min": 0,
-              "max": 10,
-              "ticks": [0, 2, 4, 6, 8, 10]
-            },
-            "y": {
-              "label": "Temperature"
-            },
-            "series": [
-              {
-                "name": "Heating curve",
-                "points": [
-                  [0, 0.1],
-                  [1.5, 0.35],
-                  [3.5, 0.35],
-                  [6, 0.7],
-                  [8.5, 0.7],
-                  [10, 0.9]
-                ]
-              }
-            ],
-            "bands": [
-              {
-                "from": 0,
-                "to": 1.5,
-                "label": "Solid"
-              },
-              {
-                "from": 1.5,
-                "to": 3.5,
-                "label": "Melting"
-              },
-              {
-                "from": 3.5,
-                "to": 6,
-                "label": "Liquid"
-              },
-              {
-                "from": 6,
-                "to": 8.5,
-                "label": "Boiling"
-              },
-              {
-                "from": 8.5,
-                "to": 10,
-                "label": "Gas"
-              }
-            ]
+            "kind": "figure",
+            "title": "Heating 0.050 kg of ice",
+            "alt": "Temperature against energy supplied for 0.050 kg of ice. The ice warms from −20 °C to 0 °C with the first 2.1 kJ. The line is flat at 0 °C from 2.1 kJ to 18.8 kJ while it melts. The water warms to 100 °C by 39.8 kJ, then the line is flat at 100 °C from 39.8 kJ to 152.8 kJ while it boils.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "energy supplied in kJ", "min": 0, "max": 160, "step": 20 },
+              "y": { "title": "temperature in °C", "min": -20, "max": 120, "step": 20 },
+              "series": [
+                { "name": "water", "points": [[0, -20], [2.1, 0], [18.8, 0], [39.8, 100], [152.8, 100]] }
+              ]
+            }
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Sloping parts: the temperature rises. The energy increases the kinetic energy of the particles.",
-            "Flat parts: the substance is changing state. The temperature stays the same.",
-            "The first flat part is the melting point. The second flat part is the boiling point.",
-            "Cooling is the reverse. The temperature stays constant while the substance condenses or freezes."
+            { "emoji": "📈", "lead": "Sloping parts", "text": "one state warms up. The energy raises the particles' **kinetic energy**." },
+            { "emoji": "🫠", "lead": "First flat part, 0 °C", "text": "melting: 18.8 − 2.1 = 16.7 kJ." },
+            { "emoji": "♨️", "lead": "Second flat part, 100 °C", "text": "boiling: 152.8 − 39.8 = 113 kJ. Far longer than melting." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Cooling is the same in reverse. The temperature stays constant while a gas condenses or a liquid freezes, and the substance gives out its latent heat."
         },
         {
           "type": "diagram",
@@ -154,158 +83,201 @@
             "alt": "A cooling curve for water in a freezer, with example times. The temperature falls from 20 °C to 0 °C in the first 10 minutes. It stays at 0 °C from 10 to 50 minutes while the water freezes, then falls below 0 °C as the ice cools.",
             "brief": {
               "kind": "line-graph",
-              "x": {
-                "title": "time in min",
-                "min": 0,
-                "max": 60,
-                "step": 10
-              },
-              "y": {
-                "title": "temperature in °C",
-                "min": -15,
-                "max": 20,
-                "step": 5
-              },
+              "x": { "title": "time in min", "min": 0, "max": 60, "step": 10 },
+              "y": { "title": "temperature in °C", "min": -15, "max": 20, "step": 5 },
               "curve": true,
               "series": [
-                {
-                  "name": "water",
-                  "points": [
-                    [0, 20],
-                    [2.5, 13.5],
-                    [5, 8],
-                    [7.5, 3.5],
-                    [10, 0],
-                    [50, 0],
-                    [52.5, -5],
-                    [55, -9.5],
-                    [57.5, -12.5],
-                    [60, -14]
-                  ]
-                }
+                { "name": "water", "points": [[0, 20], [2.5, 13.5], [5, 8], [7.5, 3.5], [10, 0], [50, 0], [52.5, -5], [55, -9.5], [57.5, -12.5], [60, -14]] }
               ]
             }
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Flat parts of a heating curve show a change of state.",
-            "Sloping parts show the temperature changing.",
-            "On cooling, the temperature is constant while a vapour condenses or a liquid freezes."
-          ]
+          "type": "quick-check",
+          "q": "On the heating curve, how much energy does the 0.050 kg of ice need to melt?",
+          "options": ["16.7 kJ", "18.8 kJ", "2.1 kJ"],
+          "answer": 0,
+          "right": "Yes. The flat part at 0 °C runs from 2.1 kJ to 18.8 kJ: 18.8 − 2.1 = 16.7 kJ.",
+          "wrong": "Not quite. Read where the flat part at 0 °C starts and ends, and subtract."
         }
       ]
     },
     {
-      "heading": "Calculating the energy for a change of state",
+      "heading": "Energy for a change of state",
+      "stop": { "emoji": "🧮", "word": "Mass times L" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The energy for a change of state depends on the mass and the specific latent heat of the substance."
+          "text": "The energy needed depends on how much changes state and what the substance is."
         },
         {
           "type": "equation",
-          "label": "Energy for a change of state",
+          "label": "energy for a change of state = mass × specific latent heat",
           "formula": "E = m × L",
           "arrows": [
-            {
-              "point": "E",
-              "label": "Energy transferred (J)"
-            },
-            {
-              "point": "m",
-              "label": "Mass that changes state (kg)"
-            },
-            {
-              "point": "L",
-              "label": "Specific latent heat (J/kg)"
-            }
+            { "point": "E", "label": "Energy (J)" },
+            { "point": "m", "label": "Mass that changes state (kg)" },
+            { "point": "L", "label": "Specific latent heat (J/kg)" }
+          ],
+          "where": ["You may also see it as Q = m × L."]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧊", "lead": "Water, fusion:", "text": "about **3.34 × 10⁵ J/kg** (334 000 J/kg)." },
+            { "emoji": "♨️", "lead": "Water, vaporisation:", "text": "about **2.26 × 10⁶ J/kg** (2 260 000 J/kg)." },
+            { "emoji": "↔️", "lead": "Why boiling takes more:", "text": "melting only loosens the particles. Boiling pulls them **completely apart**, which takes about 7 times as much energy." }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Convert the mass to kilograms and the energy to joules before you substitute.",
-            "Only the mass that changes state counts.",
-            "Do not use a temperature in this equation.",
-            "To find L or the mass, rearrange the equation."
+            "Melt **0.050 kg** of ice at 0 °C. L = 334 000 J/kg.",
+            "E = m × L = 0.050 × 334 000",
+            "E = **16 700 J**, the first flat part on the graph."
           ]
         },
         {
-          "type": "equation",
-          "label": "Rearranged to find L or m",
-          "formula": "L = E ÷ m   or   m = E ÷ L"
+          "type": "worked",
+          "items": [
+            "**12 600 J** melts **0.060 kg** of wax at its melting point. Find L.",
+            "Rearrange: L = E ÷ m",
+            "L = 12 600 ÷ 0.060 = **210 000 J/kg**"
+          ]
         },
         {
-          "type": "steps",
+          "type": "subheading",
+          "text": "Warming up, then changing state"
+        },
+        {
+          "type": "paragraph",
+          "text": "If a substance has to warm up before it changes state, work out each part and add them. Use ΔE = m × c × Δθ for the warming, and E = m × L for the change of state."
+        },
+        {
+          "type": "worked",
           "items": [
-            {
-              "lead": "Question",
-              "text": "Calculate the energy to melt 0.50 kg of ice at 0 °C. The specific latent heat of fusion of ice is 334 000 J/kg."
-            },
-            {
-              "lead": "Substitute",
-              "text": "E = 0.50 × 334 000"
-            },
-            {
-              "lead": "Answer",
-              "text": "E = 167 000 J"
-            }
+            "Take **0.050 kg** of ice from −20 °C and melt it. c of ice = 2100 J/kg °C.",
+            "Warm to 0 °C: 0.050 × 2100 × 20 = 2100 J",
+            "Melt: 0.050 × 334 000 = 16 700 J",
+            "Total: 2100 + 16 700 = **18 800 J**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the energy needed to turn water at 100 degrees Celsius into steam.",
-            "question": "Water at 100 °C has a mass of {m} g. The specific latent heat of vaporisation of water is 2 260 000 J/kg. Calculate the energy needed to turn all of the water into steam.",
+            "alt": "Calculate the energy needed to turn boiling water into steam, with new numbers each time.",
+            "question": "{m} g of water is boiling at 100 °C. The specific latent heat of vaporisation of water is 2 260 000 J/kg. Calculate the energy needed to turn it all into steam.",
             "variables": [
-              {
-                "id": "m",
-                "min": 10,
-                "max": 200,
-                "step": 10
-              }
+              { "id": "m", "min": 25, "max": 175, "step": 25 }
             ],
-            "answer": {
-              "formula": "m / 1000 * 2260000",
-              "unit": "J",
-              "decimals": 0
-            },
+            "answer": { "formula": "m / 1000 * 2260000", "unit": "J", "decimals": 0 },
             "working": [
-              "Mass = {m} ÷ 1000 kg",
+              "m = {m} ÷ 1000 kg",
               "E = m × L = ({m} ÷ 1000) × 2 260 000",
               "E = {answer} J"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "L is in J/kg, so the mass must be in kg and the energy in J.",
-            "Only the mass that changes state is used, and no temperature.",
-            "Rearrange the equation to find L or the mass when needed."
+            { "wrong": "Multiplying by a temperature", "right": "E = m × L has no temperature in it" },
+            { "wrong": "Using the whole mass when only some boils", "right": "Use only the mass that changes state" },
+            { "wrong": "Using a mass in grams", "right": "Divide by 1000: 60 g = 0.060 kg" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which needs more energy: melting 1 kg of ice, or boiling away 1 kg of water?",
+          "options": ["Boiling away 1 kg of water", "Melting 1 kg of ice", "They need the same"],
+          "answer": 0,
+          "right": "Right. 2 260 000 J is far more than 334 000 J, because boiling pulls the particles right apart.",
+          "wrong": "Not quite. Compare the two values of L for water."
+        }
+      ]
+    },
+    {
+      "heading": "Practicals with changes of state",
+      "stop": { "emoji": "🧪", "word": "Graph it, weigh it" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Two practicals use latent heat. One shows the flat part on a graph. The other measures L."
+        },
+        {
+          "type": "subheading",
+          "text": "A temperature–time graph for melting ice"
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Set up", "text": "Put crushed ice in a beaker with a thermometer. Heat it with an electric heater kept covered by the ice, or in a water bath.", "why": "Crushed ice touches the thermometer and heater well, so the reading is the ice's real temperature." },
+            { "lead": "Keep it steady", "text": "Keep the p.d. across the heater constant, and put a lid on the beaker.", "why": "The ice then gets energy at a steady rate, and less escapes." },
+            { "lead": "Record", "text": "Read the temperature every 30 s. Stir once some ice has melted.", "why": "Stirring keeps the temperature the same all through." },
+            { "lead": "Plot", "text": "Plot temperature against time.", "why": "The flat part at 0 °C shows the temperature is constant while the ice melts." }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Measuring the latent heat of vaporisation"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Heat water in a beaker on a balance with an immersion heater until it boils.",
+            "Once it is boiling, zero a **joulemeter** and note the mass.",
+            "Let it boil for a few minutes, then read the energy and the new mass.",
+            "Mass boiled away = starting mass − final mass. Then L = E ÷ m."
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📈", "lead": "Why L often comes out too high", "text": "some energy escapes to the surroundings instead of boiling the water." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A beaker of boiling water drops from 0.350 kg to 0.330 kg. What mass changed state?",
+          "options": ["0.020 kg", "0.330 kg", "0.350 kg"],
+          "answer": 0,
+          "right": "Yes. 0.350 − 0.330 = 0.020 kg boiled away.",
+          "wrong": "Not quite. Only the mass that was lost became steam. Subtract."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "What is meant by the specific latent heat of fusion of a substance?",
-      "a": "The energy needed to change 1 kg of the substance from solid to liquid with no change in temperature.",
-      "marks": 2
+      "q": "What is meant by the specific latent heat of vaporisation of a substance?",
+      "a": "The energy needed to change 1 kg of the substance from liquid to gas with no change in temperature.",
+      "marks": 2,
+      "points": ["Energy to change **1 kg** from liquid to gas", "With **no change in temperature**"]
     },
     {
-      "q": "Explain why the temperature of ice stays the same while it melts, even though energy is being supplied.",
-      "a": "The energy is used to overcome the forces between the particles, so their potential energy increases. Their kinetic energy does not change, so the temperature stays the same.",
-      "marks": 2
+      "q": "A 0.35 kg block of wax at its melting point melts completely. The specific latent heat of fusion of the wax is 210 000 J/kg. Calculate the energy needed.",
+      "a": "E = m × L = 0.35 × 210 000 = 73 500 J.",
+      "marks": 2,
+      "points": ["E = 0.35 × 210 000", "= **73 500 J**"]
     },
     {
-      "q": "Calculate the energy needed to change 0.30 kg of water at 100 °C to steam. The specific latent heat of vaporisation of water is 2 260 000 J/kg.",
-      "a": "E = 0.30 × 2 260 000 = 678 000 J.",
-      "marks": 2
+      "q": "A kettle supplies 339 000 J to water that is already boiling. Calculate the mass of water turned into steam. The specific latent heat of vaporisation of water is 2.26 × 10⁶ J/kg.",
+      "a": "m = E ÷ L = 339 000 ÷ 2 260 000 = 0.15 kg.",
+      "marks": 3,
+      "points": ["m = E ÷ L", "m = 339 000 ÷ 2 260 000", "= **0.15 kg**"]
+    },
+    {
+      "q": "A heater keeps supplying energy to a pan of boiling water, but its temperature stays at 100 °C. Explain why.",
+      "a": "The energy is changing the state. It raises the internal energy by increasing the potential energy of the particles as they are pulled apart. Their kinetic energy doesn't change, so the temperature stays the same.",
+      "marks": 2,
+      "points": ["The energy changes the **state** (raises the particles' potential energy / internal energy)", "The kinetic energy of the particles doesn't change, so the **temperature is constant**"]
+    },
+    {
+      "q": "Explain why the specific latent heat of vaporisation of water is much bigger than its specific latent heat of fusion.",
+      "a": "Melting only loosens the particles, which stay touching. Boiling pulls them completely apart, far from each other, so much more energy is needed against the forces between them.",
+      "marks": 2,
+      "points": ["Melting only loosens the particles; they stay **close together**", "Boiling pulls them **completely apart**, which needs much more energy"]
     }
   ],
   "boards": {
@@ -314,8 +286,13 @@
       "worked_example": {
         "exemplar_id": "65006db0-806b-4806-9085-83fdd5f806e2",
         "source": "AQA jun 2021, Paper 1 (H), Q11.4",
-        "question": "When water was boiling, 0.030 kg of water turned into steam. The energy transferred to the water was 69 kJ. Calculate the specific latent heat of vaporisation of water. Give the unit.",
+        "question": "A student investigated how the temperature of a lump of ice varied as the ice was heated. The student recorded the temperature until the ice melted and then the water produced boiled.\n\nWhen the water was boiling, 0.030 kg of water turned into steam. The energy transferred to the water was 69 kJ.\n\n**Calculate the specific latent heat of vaporisation of water.**\n\nGive the unit.",
         "marks": 5,
+        "think": [
+          "Change 69 kJ into joules.",
+          "Put E and m into E = m × L.",
+          "Rearrange for L, and give its unit."
+        ],
         "answer_points": [
           "E = 69 000 J",
           "69 000 = 0.030 × L",
@@ -323,53 +300,45 @@
           "L = 2 300 000 (2.3 × 10⁶)",
           "Unit: J/kg"
         ],
-        "tip": "One mark for each step, including converting 69 kJ to 69 000 J and giving the unit. A unit that matches your number, such as 2300 kJ/kg, is allowed."
-      },
-      "extra": [
-        {
-          "heading": "Measuring latent heat in an experiment",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "In an experiment on boiling water, the mass that changes state is the fall in mass of the beaker and water. Two sources of error change the value of L."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Mass changed to steam = initial mass − final mass.",
-                "Some energy is transferred to the surroundings. Less energy reaches the water, so the value of L is too high.",
-                "Some water evaporates before it reaches 100 °C. The measured change in mass is too high for the energy supplied, so the value of L is too low."
-              ]
-            }
-          ]
-        }
-      ]
+        "tip": "If you forget to convert 69 kJ, the substitution, rearrangement and answer marks can still be scored with that value."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 14.9", "EDEX 14.7", "EDEX 14.11"],
       "worked_example": {
         "exemplar_id": "f6a34268-34f9-4017-9d0d-6d75e0a3fcd4",
         "source": "EDEXCEL nov 2021, Paper 2 (H), Q10(a)(ii)",
-        "question": "An electric kettle contains 1.41 kg of water at its boiling point. The kettle is kept switched on and the water continues to boil. After a while, the mass of the water in the kettle has decreased to 1.21 kg. The thermal energy supplied to the water during this time was 450 000 J. Calculate the specific latent heat of vaporisation of water.",
+        "question": "An electric kettle contains 1.41 kg of water at 25 °C. The kettle is switched on. After a while, the water reaches boiling point at 100 °C.\n\nThe kettle is kept switched on and the water continues to boil. After a while, the mass of the water in the kettle has decreased to 1.21 kg. The thermal energy supplied to the water during this time was 450 000 J.\n\n**Calculate the specific latent heat of vaporisation of water.**",
         "marks": 3,
-        "answer_points": [
-          "Mass changed to steam = 1.41 − 1.21 = 0.20 kg.",
-          "Substitute: 450 000 = 0.20 × L",
-          "Rearrange: L = 450 000 ÷ 0.20",
-          "L = 2 250 000 J/kg (2 200 000 is also accepted)"
+        "think": [
+          "Only the water that boiled away changed state: 1.41 − 1.21.",
+          "Put that mass and the energy into Q = m × L.",
+          "Rearrange for L."
         ],
-        "tip": "One mark each for the substitution, the rearrangement and the answer. Using the full 1.41 kg is a wrong mass."
+        "answer_points": [
+          "450 000 = (1.41 − 1.21) × L",
+          "L = 450 000 ÷ 0.20",
+          "L = 2 250 000 J/kg (2 200 000 J/kg is also accepted)"
+        ],
+        "tip": "Using 1.21 kg as the mass, instead of the mass that boiled away, earns only 1 mark."
       }
     },
     "ocr": {
       "spec_codes": ["OCR P1.2f"],
       "worked_example": {
-        "exemplar_id": "df7fbf44-6169-414e-83bb-0764439c4e55",
-        "source": "OCR jun 2018, Paper 3, Q21(b)",
-        "question": "Two students design an experiment to find the specific latent heat of water. The students find that 250 g of ice takes 95 kJ of energy to change state. Calculate the specific latent heat.",
-        "marks": 3,
-        "answer_points": ["Specific latent heat = E ÷ m", "= 95 000 ÷ 0.25", "= 380 000 J/kg"],
-        "tip": "A correct answer of 380 000 J/kg scores all three marks. Rearranging the equation is rewarded."
+        "exemplar_id": "e05c1be1-1352-49dc-973f-2f2036ce1d4b",
+        "source": "OCR nov 2021, Paper 3, Q18(a)(ii)",
+        "question": "A student heats 0.20 kg of water in a beaker until it evaporates into steam. The starting temperature of the water is 20 °C.\n\nThe specific latent heat of vaporisation of water is 2 260 000 J/kg.\n\n**Calculate the energy needed to turn all the water at 100 °C into steam.**",
+        "marks": 2,
+        "think": [
+          "The water is already at 100 °C, so this is only the change of state.",
+          "Use E = m × L. The 20 °C is not needed here."
+        ],
+        "answer_points": [
+          "E = 0.20 × 2 260 000",
+          "E = 452 000 J (450 000 J is also allowed)"
+        ],
+        "tip": "Putting a temperature into this sum scores zero, so leave the 20 °C out."
       }
     },
     "cambridge_igcse": {
@@ -380,49 +349,23 @@
       "worked_example": {
         "exemplar_id": "c1f5e899-ed87-421b-8838-6dd292f44ec8",
         "source": "EDEXCEL jan 2020, Paper 2 (PR), Q5(a)(ii)",
-        "question": "A student plots a temperature–time graph for ice as it is heated and melts to liquid water. Suggest a precaution the student should take to obtain high quality data.",
+        "question": "A student does an investigation to determine the temperature–time graph for water as it changes state from ice to liquid water.\n\nThe ice has an initial temperature of −17 °C. After 5 minutes, the ice begins to melt. After a further 6 minutes, all the ice has melted. The investigation continues for a total time of 20 minutes.\n\n**Suggest a precaution the student should take to obtain high quality data.**",
         "marks": 1,
-        "answer_points": [
-          "Any one from: keep the heater submerged, check that the voltage stays constant, keep the lid on, stir once some ice has melted, or repeat and average"
+        "think": [
+          "What could make the energy supply uneven, or the reading wrong?",
+          "Pick one thing that fixes it."
         ],
-        "tip": "Give one clear precaution."
-      },
-      "extra": [
-        {
-          "heading": "Obtaining a temperature–time graph",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "This practical shows that the temperature stays constant while a substance changes state."
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Set up.",
-                  "text": "Put crushed ice and a thermometer in a beaker. Heat it gently with a steady heater or a water bath."
-                },
-                {
-                  "lead": "Record.",
-                  "text": "Stir the ice. Read the temperature at regular times, such as every 30 s, with a stopwatch."
-                },
-                {
-                  "lead": "Plot.",
-                  "text": "Plot temperature against time. The graph is flat while the ice melts, because the energy changes the state and not the temperature."
-                }
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Any one from: keep the heater covered by the ice or water; check the p.d. stays constant; keep the lid on; stir once some ice has melted; repeat and find the mean."
+        ],
+        "tip": "Adding more insulation or using a digital thermometer earns nothing here."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "489b9fc2-422a-4a00-8341-769cb1de00b9",
       "db7c1503-b881-470f-8081-2e75a8049eb4",
@@ -433,17 +376,8 @@
     ],
     "exemplar_ids": [
       "65006db0-806b-4806-9085-83fdd5f806e2",
-      "eb1ddeba-12c4-4ea2-86ff-bef23da24c88",
-      "031530f8-a318-4017-900f-9a60d21a9e43",
-      "d64f1171-433a-4e88-a27f-7d116f0f5bb4",
-      "e06e156e-6721-45e6-8c5c-c5b2c1dc2397",
-      "d143eb9c-ad42-4d59-95db-87e24b4f9308",
       "f6a34268-34f9-4017-9d0d-6d75e0a3fcd4",
-      "e817e455-9f42-4b95-8d31-3ffd54f19a67",
-      "f74e781c-077d-49e8-a620-2d7241c0296b",
-      "df7fbf44-6169-414e-83bb-0764439c4e55",
       "e05c1be1-1352-49dc-973f-2f2036ce1d4b",
-      "db26006f-6fd6-4b27-bb78-af4b63138a96",
       "c1f5e899-ed87-421b-8838-6dd292f44ec8"
     ]
   }

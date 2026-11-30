@@ -3,40 +3,133 @@
   "concept_id": "phys-025",
   "subject": "physics",
   "title": "Changes of state",
-  "key_idea": "Melting, freezing, boiling, evaporating, condensing and sublimating are changes of state. They are physical changes. The particles stay the same, so the mass is conserved and the material recovers its original properties if the change is reversed.",
+  "key_idea": "Melting, freezing, boiling, evaporating, condensing and sublimating are changes of state. They are physical changes: the particles are only rearranged, so mass is conserved. While a substance changes state, its temperature stays constant.",
   "sections": [
     {
-      "heading": "The six changes of state",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Solid, liquid, gas"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A change of state turns a solid, liquid or gas into another state. This section names the six changes and shows what happens to the particles as a substance is heated."
+          "text": "Matter can be a solid, a liquid or a gas. Heat it or cool it and it can change from one state to another. Ice melting in a drink and steam fogging a mirror are both changes of state."
         },
         {
-          "type": "table",
-          "columns": ["Change", "Starts as", "Ends as"],
-          "rows": [
-            ["Melting", "Solid", "Liquid"],
-            ["Freezing", "Liquid", "Solid"],
-            ["Boiling", "Liquid", "Gas"],
-            ["Evaporating", "Liquid", "Gas"],
-            ["Condensing", "Gas", "Liquid"],
-            ["Sublimating", "Solid", "Gas, directly, without becoming a liquid"]
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Heating moves a substance from solid to liquid to gas. Cooling moves it back the other way.",
+            "stops": [
+              {
+                "emoji": "🧊",
+                "label": "Solid",
+                "word": "Fixed shape"
+              },
+              {
+                "emoji": "💧",
+                "label": "Liquid",
+                "word": "Flows"
+              },
+              {
+                "emoji": "☁️",
+                "label": "Gas",
+                "word": "Fills its container"
+              }
+            ]
+          }
         },
         {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "Heating can cause melting, boiling, evaporating and sublimating.",
-            "Cooling can cause freezing and condensing.",
-            "Sublimation can also run in reverse, from a gas directly to a solid."
+            {
+              "term": "Change of state",
+              "meaning": "A substance changing between solid, liquid and gas."
+            },
+            {
+              "term": "Melting point",
+              "meaning": "The temperature at which a solid melts. The liquid freezes at the same temperature."
+            },
+            {
+              "term": "Boiling point",
+              "meaning": "The temperature at which a liquid boils."
+            },
+            {
+              "term": "Physical change",
+              "meaning": "A change that can be reversed, and the material gets back its original properties."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "To turn a liquid into a solid, what must you do to it?",
+          "options": [
+            "Cool it",
+            "Heat it",
+            "Squash it"
+          ],
+          "answer": 0,
+          "right": "Right. Cooling moves a substance back along the trail, from liquid to solid.",
+          "wrong": "Not quite. Heating moves a substance towards gas. Which way is solid?"
+        }
+      ]
+    },
+    {
+      "heading": "The six changes",
+      "stop": {
+        "emoji": "🔄",
+        "word": "Name each change"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each change of state has its own name. Learn which way each one goes."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🫠",
+              "lead": "Melting",
+              "text": "solid to liquid."
+            },
+            {
+              "emoji": "🧊",
+              "lead": "Freezing",
+              "text": "liquid to solid. Also called **solidifying**."
+            },
+            {
+              "emoji": "♨️",
+              "lead": "Boiling",
+              "text": "liquid to gas, with bubbles all through the liquid."
+            },
+            {
+              "emoji": "🌬️",
+              "lead": "Evaporating",
+              "text": "liquid to gas, from the surface only."
+            },
+            {
+              "emoji": "🪞",
+              "lead": "Condensing",
+              "text": "gas to liquid."
+            },
+            {
+              "emoji": "🌫️",
+              "lead": "Sublimating",
+              "text": "solid **straight to gas**, without becoming a liquid. Solid carbon dioxide (dry ice) does this."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "At standard atmospheric pressure, pure water melts at **0 °C** and boils at **100 °C**. Move the slider to watch its particles change."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Change the temperature of water and watch its particles change state.",
+            "alt": "Change the temperature of water and watch its particles change state at 0 °C and 100 °C.",
             "inputs": [
               {
                 "id": "T",
@@ -65,85 +158,97 @@
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Melting: solid to liquid. Freezing: liquid to solid.",
-            "Boiling and evaporating: liquid to gas. Condensing: gas to liquid.",
-            "Sublimating: solid directly to gas."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each change of state by whether heating or cooling causes it.",
+            "prompt": "Does heating or cooling cause each change?",
+            "groups": [
+              "Heating",
+              "Cooling"
+            ],
+            "items": [
+              {
+                "text": "Melting",
+                "group": 0
+              },
+              {
+                "text": "Boiling",
+                "group": 0
+              },
+              {
+                "text": "Evaporating",
+                "group": 0
+              },
+              {
+                "text": "Sublimating",
+                "group": 0
+              },
+              {
+                "text": "Freezing",
+                "group": 1
+              },
+              {
+                "text": "Condensing",
+                "group": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Droplets of water appear on the outside of a cold can of drink. Which change of state made them?",
+          "options": [
+            "Condensing",
+            "Evaporating",
+            "Melting"
+          ],
+          "answer": 0,
+          "right": "Yes. Water vapour in the air cools on the can and turns back into a liquid.",
+          "wrong": "Not quite. The water came out of the air as a gas. What turns a gas into a liquid?"
         }
       ]
     },
     {
-      "heading": "What the particles do",
+      "heading": "Mass is conserved",
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Same particles, same mass"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The arrangement and movement of the particles change with the state. The particles themselves do not change."
+          "text": "When a substance changes state, its particles are **rearranged**. None are gained and none are lost."
         },
         {
-          "type": "subheading",
-          "text": "Heating a solid to a liquid"
-        },
-        {
-          "type": "list",
-          "items": [
-            "In a solid, the particles are in a regular pattern, vibrating about fixed positions.",
-            "In a liquid, the particles are in a random arrangement and move freely.",
-            "While the solid melts, the temperature stays constant. The energy goes into the potential energy of the particles.",
-            "Once it has melted, more heating makes the particles move faster, so the temperature rises again."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Cooling a gas to a solid"
-        },
-        {
-          "type": "list",
-          "items": [
-            "As a gas cools, the particles slow down.",
-            "Gas to liquid: the particles change from being spread apart to touching each other.",
-            "Liquid to solid: the particles change from a random arrangement to a regular pattern, and from moving freely to vibrating in fixed positions.",
-            "Attractive forces between the particles are stronger in a solid than in a liquid. In a gas the forces are negligible."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "While a substance melts or boils, its temperature stays constant.",
-            "Solid: regular pattern, vibrating in fixed positions. Liquid: random arrangement, moving freely.",
-            "Cooling slows the particles down. The energy changes are in the internal energy note."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Physical changes and conservation of mass",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Changes of state are physical changes. This section covers why the mass stays the same and how a physical change differs from a chemical change."
-        },
-        {
-          "type": "list",
-          "items": [
-            "The particles are rearranged, but none are gained or lost. The number of particles stays the same.",
-            "So the mass is conserved. Mass before = mass after.",
-            "For example, 40 g of ice that melts makes 40 g of water.",
-            "The volume and the density do change, because the particles are arranged differently."
-          ]
-        },
-        {
-          "type": "definitions",
+          "type": "rows",
           "items": [
             {
-              "term": "Physical change",
-              "meaning": "A change where the material recovers its original properties if the change is reversed."
+              "emoji": "🔢",
+              "lead": "Same number of particles",
+              "text": "so the **mass is conserved**: mass before = mass after."
             },
             {
-              "term": "Chemical change",
-              "meaning": "A change that makes new substances. It cannot easily be reversed."
+              "emoji": "📦",
+              "lead": "Different spacing",
+              "text": "so the volume and the density can change. The mass does not."
+            },
+            {
+              "emoji": "🧈",
+              "lead": "Example",
+              "text": "250 g of butter melts in a pan. You get 250 g of melted butter."
             }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Physical, not chemical"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A change of state is a **physical change**. Reverse it and the material gets back its original properties: melted candle wax sets into solid wax again.",
+            "A **chemical change** makes new substances. Toast never turns back into bread."
           ]
         },
         {
@@ -151,23 +256,26 @@
           "diagram": {
             "kind": "sort",
             "alt": "Sort each change into physical or chemical.",
-            "prompt": "Sort each change into physical or chemical.",
-            "groups": ["Physical change", "Chemical change"],
+            "prompt": "Is each change physical or chemical?",
+            "groups": [
+              "Physical change",
+              "Chemical change"
+            ],
             "items": [
               {
-                "text": "Ice melting",
+                "text": "A lolly melting",
                 "group": 0
               },
               {
-                "text": "Steam condensing on a cold window",
+                "text": "Steam misting a cold window",
                 "group": 0
               },
               {
-                "text": "Water freezing",
+                "text": "A pond freezing over",
                 "group": 0
               },
               {
-                "text": "Dry ice turning directly into gas",
+                "text": "Dry ice turning straight into gas",
                 "group": 0
               },
               {
@@ -182,75 +290,366 @@
           }
         },
         {
-          "type": "key-points",
+          "type": "tip",
+          "text": "To explain why the mass stays the same, give the reason in particles: they are only **rearranged**, and the **number of particles** does not change."
+        },
+        {
+          "type": "quick-check",
+          "q": "A sealed jar holds 5.0 g of iodine crystals. It is warmed and the crystals turn into a purple gas. What is the mass of the iodine now?",
+          "options": [
+            "5.0 g",
+            "Less than 5.0 g",
+            "More than 5.0 g"
+          ],
+          "answer": 0,
+          "right": "Right. The particles are rearranged, but none escape from the sealed jar, so the mass stays 5.0 g.",
+          "wrong": "Not quite. Are any iodine particles gained or lost?"
+        }
+      ]
+    },
+    {
+      "heading": "What the particles do",
+      "stop": {
+        "emoji": "🔬",
+        "word": "Particles rearrange"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how the particles are arranged and move in each state, and what happens to the temperature while the state changes."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Mass is conserved in every change of state, because the particles are only rearranged.",
-            "Physical change: the original properties return when the change is reversed.",
-            "Chemical change: new substances form and it cannot easily be reversed."
+            {
+              "emoji": "🧊",
+              "lead": "Solid",
+              "text": "particles touching in a **regular pattern**. They vibrate about **fixed positions**. Strong forces hold them."
+            },
+            {
+              "emoji": "💧",
+              "lead": "Liquid",
+              "text": "particles still touching, in a random arrangement. They **slide past each other**."
+            },
+            {
+              "emoji": "☁️",
+              "lead": "Gas",
+              "text": "particles **far apart**. They move fast and randomly, in straight lines. The forces between them are very weak."
+            }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Heating"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Melting**: the forces between the particles are weakened. The particles leave their fixed positions and start to slide past each other.",
+            "**Boiling**: the particles break away from each other and spread far apart."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Cooling"
+        },
+        {
+          "type": "list",
+          "items": [
+            "As a gas cools, its particles lose energy and **slow down**.",
+            "**Condensing**: attractive forces pull the slow particles together, so they go from far apart to touching.",
+            "**Solidifying**: the particles slow down even more. They settle into a regular pattern and only vibrate about fixed positions."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Flat parts on a heating curve"
+        },
+        {
+          "type": "paragraph",
+          "text": "Here, ice from a freezer is heated at a steady rate. The temperature is recorded every minute."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Heating curve for ice",
+            "alt": "A temperature–time graph. Ice warms from −20 °C to 0 °C in the first minute. The line is flat at 0 °C from 1 to 9 minutes while the ice melts. The water then warms to 100 °C at 19 minutes, and the line is flat at 100 °C from 19 to 30 minutes while it boils.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in minutes",
+                "min": 0,
+                "max": 30,
+                "step": 5
+              },
+              "y": {
+                "title": "temperature in °C",
+                "min": -20,
+                "max": 120,
+                "step": 20
+              },
+              "series": [
+                {
+                  "name": "water",
+                  "points": [
+                    [
+                      0,
+                      -20
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      9,
+                      0
+                    ],
+                    [
+                      19,
+                      100
+                    ],
+                    [
+                      30,
+                      100
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📈",
+              "lead": "Sloping parts",
+              "text": "one state is warming up, so the temperature rises."
+            },
+            {
+              "emoji": "➖",
+              "lead": "Flat parts",
+              "text": "the state is changing. The temperature stays **constant** until all of it has changed."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "Where the energy goes",
+              "text": "during a flat part, the energy pulls the particles apart, not speeding them up."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "The particles speed up while ice melts",
+              "right": "The temperature is constant, so their speed doesn't rise until melting ends"
+            },
+            {
+              "wrong": "The particles get bigger when a solid melts",
+              "right": "The particles stay the same size; the spaces and the movement change"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "On the heating curve, how long does it take for all the ice to melt?",
+          "options": [
+            "8 minutes",
+            "9 minutes",
+            "1 minute"
+          ],
+          "answer": 0,
+          "right": "Yes. The line is flat at 0 °C from 1 minute to 9 minutes: 9 − 1 = 8 minutes.",
+          "wrong": "Not quite. Find where the flat part at 0 °C starts and where it ends."
+        }
+      ]
+    },
+    {
+      "heading": "Evaporating and boiling",
+      "stop": {
+        "emoji": "💨",
+        "word": "Surface or throughout"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Evaporating and boiling both turn a liquid into a gas. They happen in different ways."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Evaporation",
+              "meaning": "The **more energetic particles** escape from the **surface** of a liquid."
+            },
+            {
+              "term": "Boiling",
+              "meaning": "Bubbles of gas form all through the liquid, at its boiling point."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Particles in a liquid move at different speeds. The fastest ones near the surface have enough energy to escape. That's why a puddle dries on a cool day."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) The differences below are Supplement on one course. On another course they are core."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🌡️",
+              "lead": "Temperature",
+              "text": "evaporation happens at **any temperature**. Boiling happens only at the **boiling point**."
+            },
+            {
+              "emoji": "📍",
+              "lead": "Where",
+              "text": "evaporation happens at the **surface** only. Boiling happens **throughout** the liquid."
+            },
+            {
+              "emoji": "🐢",
+              "lead": "Speed",
+              "text": "evaporation is slow. Boiling is fast."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Evaporation also cools the liquid left behind, because the most energetic particles are the ones that leave."
+        },
+        {
+          "type": "quick-check",
+          "q": "A puddle at 12 °C slowly shrinks. Why can this not be boiling?",
+          "options": [
+            "It is far below water's boiling point",
+            "No gas is made",
+            "Boiling only happens at the surface"
+          ],
+          "answer": 0,
+          "right": "Right. Water boils at 100 °C. At 12 °C only the most energetic particles escape, from the surface.",
+          "wrong": "Not quite. At what temperature does water boil?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "What is the name of the change of state from a solid directly to a gas?",
-      "a": "Sublimation (sublimating).",
-      "marks": 1
+      "q": "Name the change of state when a gas turns into a liquid.",
+      "a": "Condensing (condensation).",
+      "marks": 1,
+      "points": [
+        "**Condensing**"
+      ]
     },
     {
-      "q": "100 g of steam condenses. What is the mass of the water formed? Explain your answer.",
-      "a": "100 g. Mass is conserved because the particles are only rearranged and the number of particles stays the same.",
-      "marks": 2
+      "q": "A sealed bag holds 60 g of liquid ethanol. The bag is warmed until all the ethanol has evaporated. State the mass of the ethanol gas, and explain your answer.",
+      "a": "60 g. Mass is conserved, because the particles are only rearranged and no particles are gained or lost.",
+      "marks": 2,
+      "points": [
+        "**60 g**: mass is conserved",
+        "The particles are only rearranged; the **number of particles** stays the same"
+      ]
     },
     {
-      "q": "How is a physical change different from a chemical change?",
-      "a": "In a physical change the material recovers its original properties if the change is reversed. A chemical change cannot easily be reversed.",
-      "marks": 1
+      "q": "A pure solid is heated steadily. Its temperature rises to 80 °C, stays at 80 °C for 5 minutes, then rises again. State the melting point of the solid, and what is happening during those 5 minutes.",
+      "a": "The melting point is 80 °C. During the 5 minutes the solid is melting, so its temperature stays constant.",
+      "marks": 2,
+      "points": [
+        "Melting point = **80 °C**",
+        "The solid is **melting** (changing state), so the temperature stays constant"
+      ]
+    },
+    {
+      "q": "Steam cools and condenses into liquid water. Describe how the movement and spacing of the particles change.",
+      "a": "The particles lose energy and slow down. Attractive forces pull them together, so they go from far apart to touching. They still move, sliding past each other.",
+      "marks": 3,
+      "points": [
+        "The particles **slow down** (lose energy)",
+        "They go from **far apart** to **touching**",
+        "They now slide past each other instead of moving freely"
+      ]
+    },
+    {
+      "q": "State the melting point and the boiling point of pure water at standard atmospheric pressure.",
+      "a": "It melts at 0 °C and boils at 100 °C.",
+      "marks": 2,
+      "points": [
+        "Melting point **0 °C**",
+        "Boiling point **100 °C**"
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.3.1.2", "AQA T 6.3.1.2"],
+      "spec_codes": [
+        "AQA 4.3.1.2",
+        "AQA T 6.3.1.2"
+      ],
       "worked_example": {
         "exemplar_id": "58eb63d0-0573-4cdf-87e9-7dc255b216e3",
         "source": "AQA jun 2019, Paper 1 (F), Q07.4",
-        "question": "Argon in the air changed from a gas to a liquid to a solid as the temperature decreased from 20 °C to –190 °C. Explain the changes in the arrangement and movement of the particles of the argon as the temperature of the air decreased.",
+        "question": "A scientist cooled the air inside a container. The air also contained a small amount of argon.\n\nAs the temperature of the air decreased from 20 °C to –190 °C the argon changed from a gas to a liquid to a solid.\n\n**Explain the changes in the arrangement and movement of the particles of the argon as the temperature of the air decreased.**",
         "marks": 6,
-        "answer_points": [
-          "as the argon cools the particles slow down",
-          "gas to liquid: the particles change from being spread apart to touching each other",
-          "liquid to solid: the particles change from a random arrangement to a regular pattern",
-          "liquid to solid: the particles change from moving freely to vibrating in fixed positions",
-          "the (kinetic) energy of the particles decreases with temperature",
-          "attractive forces between the particles are stronger in a solid than in a liquid"
+        "think": [
+          "Start with cooling: what happens to the speed of the particles?",
+          "Gas to liquid: how does the spacing change?",
+          "Liquid to solid: how do the arrangement and the movement change?",
+          "Link each change to the forces between the particles."
         ],
-        "tip": "For the top level, explain the changes in arrangement and movement during either cooling or a change of state, and link the points logically."
+        "answer_points": [
+          "As the argon cools, its particles slow down: their kinetic energy falls.",
+          "Gas to liquid: the particles go from being far apart to touching each other.",
+          "Liquid to solid: the particles go from a random arrangement to a regular pattern.",
+          "Liquid to solid: they go from moving past each other to vibrating about fixed positions.",
+          "The attractive forces between the particles are stronger in the solid than in the liquid."
+        ],
+        "tip": "This is marked in levels. For the top level, describe the changes in order and link each one to the cooling, rather than listing facts."
       }
     },
     "edexcel": {
-      "spec_codes": ["EDEX 14.5"],
+      "spec_codes": [
+        "EDEX 14.5"
+      ],
       "worked_example": {
         "exemplar_id": "2cce56c7-9b48-4ce9-94fe-73cc8abecf93",
         "source": "EDEXCEL jun 2022, Paper 2 (H), Q3(d)",
-        "question": "Describe what happens when a substance experiences sublimation.",
+        "question": "**Describe what happens when a substance experiences sublimation.**",
         "marks": 2,
-        "answer_points": ["a change of state: a solid changes", "directly to a gas / vapour"],
-        "tip": "The reverse, gas to solid, is also accepted. An example such as ice to water vapour also scores."
+        "think": [
+          "Sublimation is a change of state. Which state does it start in?",
+          "Which state does it skip?"
+        ],
+        "answer_points": [
+          "It is a change of state: a solid changes…",
+          "…directly into a gas (vapour), without becoming a liquid."
+        ],
+        "tip": "The reverse, gas straight to solid, also scores, and so does a correct example."
       }
     },
     "ocr": {
-      "spec_codes": ["OCR P1.2a", "OCR P1.2b"],
+      "spec_codes": [
+        "OCR P1.2a",
+        "OCR P1.2b"
+      ],
       "worked_example": {
         "exemplar_id": "6893cbf4-b2b2-48ec-90da-31c14ab520d4",
         "source": "OCR jun 2019, Paper 1, Q22(a)(ii)",
-        "question": "A student puts an ice cube of mass 40 g into a beaker. The ice cube melts. The mass of the water produced is 40 g. Explain why.",
+        "question": "A student puts an ice cube into a beaker. The mass of the ice cube is 40 g.\n\nThe ice cube melts. The mass of the water produced is 40 g.\n\n**Explain why.**",
         "marks": 2,
-        "answer_points": [
-          "mass before = mass after / mass is conserved",
-          "the particles are rearranged, and the number of particles stays the same"
+        "think": [
+          "What happens to the mass in a change of state?",
+          "Give the reason in terms of particles."
         ],
-        "tip": "One mark for the idea that mass is conserved and one for the explanation in terms of particles. Atoms or molecules are accepted for particles."
+        "answer_points": [
+          "Mass is conserved: mass before = mass after.",
+          "The particles are only rearranged; the number of particles stays the same."
+        ],
+        "tip": "Atoms or molecules are allowed in place of particles."
       }
     },
     "cambridge_igcse": {
@@ -265,76 +664,46 @@
       "worked_example": {
         "exemplar_id": "2c949b9d-7424-4213-b50a-e723692746d5",
         "source": "CAMBRIDGE nov 2024, Paper 41, Q4(b)(iii)",
-        "question": "The water in a dish evaporates. Explain, in terms of the water molecules, what is meant by evaporation.",
+        "question": "Boiling water is poured into an aluminium dish. The water in the dish evaporates.\n\n**Explain, in terms of the water molecules, what is meant by evaporation.**",
         "marks": 2,
-        "answer_points": [
-          "Water molecules with more energy (enough energy) escape",
-          "They escape from the surface of the water"
+        "think": [
+          "Which molecules leave: all of them, or only some?",
+          "Where do they leave from?"
         ],
-        "tip": "Say that the more energetic molecules leave, and that they leave from the surface."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "At standard atmospheric pressure, pure water melts (and freezes) at 0 °C and boils at 100 °C.",
-                "Condensation: gas particles slow down as they lose energy. Attractive forces pull them together into a liquid.",
-                "Solidification: liquid particles slow down further and settle into fixed positions in a solid."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Evaporation and boiling",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Evaporation is the escape of the more energetic particles from the surface of a liquid. Boiling is a different way for a liquid to become a gas."
-            },
-            {
-              "type": "table",
-              "columns": ["Feature", "Evaporation", "Boiling"],
-              "rows": [
-                ["Where it happens", "At the surface only", "Throughout the liquid, with bubbles"],
-                [
-                  "Temperature",
-                  "At any temperature below the boiling point",
-                  "At one fixed temperature, the boiling point"
-                ],
-                ["Speed", "Slow", "Fast"]
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "(Supplement) Evaporation cools the liquid left behind, because the particles that escape are the ones with the most energy."
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Water molecules with more energy (enough energy) escape…",
+          "…from the surface of the water."
+        ],
+        "tip": "Both ideas are needed for both marks: the more energetic molecules, and the surface."
+      }
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 5.9P"],
+      "spec_codes": [
+        "IGCSE 5.9P"
+      ],
       "worked_example": {
         "exemplar_id": "9177142c-16ac-4520-b90f-753445060934",
         "source": "EDEXCEL jun 2022, Paper 2 (PR), Q4(d)",
-        "question": "When water boils, the liquid water becomes a gas called steam. Describe the changes in arrangement and motion of the molecules in liquid water and the molecules in steam.",
+        "question": "A student heats a sample of water. When water boils, the liquid water becomes a gas called steam.\n\n**Describe the changes in arrangement and motion of the molecules in liquid water and the molecules in steam.**",
         "marks": 4,
+        "think": [
+          "Arrangement: how close are the molecules in each state?",
+          "Motion: how do they move in each state?"
+        ],
         "answer_points": [
-          "Liquid: the molecules are close together",
-          "Gas: the molecules are widely spaced",
-          "Liquid: the molecules move (slide) past each other",
-          "Gas: the molecules move faster, freely and randomly in straight lines"
-        ]
+          "Liquid: the molecules are close together.",
+          "Steam: the molecules are widely spaced.",
+          "Liquid: the molecules slide past each other.",
+          "Steam: the molecules move faster, freely and randomly, in straight lines."
+        ],
+        "tip": "Saying the arrangement is random earns nothing here. Describe how close together the molecules are."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "ba0c62ba-0791-4e31-a302-988c0b7b9730",
       "36e24922-8e21-4c0e-b87d-f16f2fa8643e",
@@ -352,8 +721,6 @@
       "6893cbf4-b2b2-48ec-90da-31c14ab520d4",
       "2c949b9d-7424-4213-b50a-e723692746d5",
       "9177142c-16ac-4520-b90f-753445060934"
-    ],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-06"
+    ]
   }
 }

@@ -10,3 +10,14 @@
 - **Maths**: no calculation anywhere. Added a worked theoretical-yield sum (cyclohexene to cyclohexanol, 4.10 g → 5.00 g) and a check (7.00 kg ethene → 11.5 kg ethanol).
 - **Copying**: the old check classified a pack-style isomer and examples overlapped pack compounds (propanols, butanols). Teaching and checks now use methanol, ethane-1,2-diol, cyclohexanol, the 2-methylpropanols and compounds no pack question uses; ethene and ethanol stay as the spec's own examples.
 - **Worked examples**: none before. Added one each for OCR (combustion), AQA (bioethanol evaluation) and Cambridge (acidity). Edexcel has no question in the pack, so none.
+
+## Check
+
+- Course split verified against the pack: classification (OCR, Edexcel, Cambridge) and industrial hydration (AQA, Cambridge) are the only content two courses share, so three shared stops is right; polarity and combustion are OCR-only, fermentation AQA-only, routes, diols, dichromate test and acidity Cambridge-only.
+- Every audit line is fixed in the note: mechanism arrow by arrow with four structures, six routes with equations, propane-1,2-diol drawn and classified, both acidity reasons, sort and mistakes, worked yield.
+- All 11 skeletal formulae re-run through smiles-figure.ts: each matches fresh output, and each SMILES is the compound named.
+- The hydration stop said H⁺ attacks the C=C; the electrophile is attacked by the π bond, so it now says the C=C attacks H⁺, matching the mechanism steps.
+- The OCR volatility row said more energy is needed to separate alcohol molecules, wording that scheme ignores; it now says to break the hydrogen bonds, and the tip lists separating molecules among the wording that earns nothing.
+- Conditions right: steam, H₃PO₄, about 300 °C, 60–70 atm; fermentation with yeast, about 35 °C, anaerobic, then fractional distillation; dichromate orange → green.
+- Sums right: 4.10 ÷ 82.0 = 0.0500 mol → 5.00 g; 7.00 kg ethene → 11.5 kg; C₆H₁₁OH + 8½O₂, CH₃OH + 1½O₂, C₂H₆O₂ + 2½O₂ all balance.
+- No check, quick check or sort restages a pack question; worked examples match their questions and schemes. Signed.

@@ -10,3 +10,13 @@
 - **Hard for a beginner**: no "Start here", no everyday picture, and the first example is in kilograms with 37.0 against 37.5 mol. Start with particles and whole moles, then masses.
 - **Road format**: no stops, `key-points` used, no quick checks, checks lack marking points, "Ar" and "Mr" written without subscripts, and the worked examples have no bold command sentence or `think` lines.
 - **OCR worked example**: the magnesium carbonate question needs a mole ratio the question never gives, so it can't be given in full. Use the copper oxide and hydrogen question, which is complete.
+
+## Check
+
+- Every audit line ticked off: own reactions and numbers in the teaching (Na + Cl₂, Fe + S), no aluminium/iron oxide or copper chloride sums, no 60 cm³ marble chip graph, mass-of-product teaching with a graph and a sort, the reason for an excess, a Cambridge worked example with the Supplement line, shared "solid left over" stop, Start here with an analogy and particle picture, Aᵣ/Mᵣ written properly, the copper oxide OCR question.
+- The limiting reactant is found from moles and the equation ratio throughout; the "smaller mass" slip is in the mistakes. Excess is explained. (Higher tier) marked on every stop, and the Supplement line covers the other course.
+- Cambridge tip said to "name the reactant in full", which its scheme does not ask for; rewritten to the reasoning the scheme rewards.
+- Worked sums checked: 4.6 ÷ 23 = 0.2, 14.2 ÷ 71 = 0.2, 0.1 mol Cl₂ needed, 11.7 g NaCl, 7.1 g Cl₂ left, 23.4 g doubled; particle boxes conserve atoms (6 H, 10 Cl); graph lines level at 48 and 96 cm³ as labelled.
+- Checks: 1 mol O₂ excess; 3.0 g Li₂O; 1.6 g S left. Quick checks right. Practice ends: 2.8 g Fe → 4.4 g FeS; 8.4 g Fe (sulfur limiting) → 8.8 g; no rounding partway.
+- Worked-example answers (4 and 8.996 mol, 381 g; 0.25 mol Mg; four 0.02/0.1 mol values) and the other tips match their schemes. No check restages a pack question or a worked example.
+- Signed.

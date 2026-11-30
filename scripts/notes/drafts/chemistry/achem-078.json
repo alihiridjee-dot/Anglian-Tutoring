@@ -3,505 +3,1823 @@
   "concept_id": "achem-078",
   "subject": "chemistry",
   "title": "Aldehydes and ketones",
-  "key_idea": "Aldehydes and ketones contain a polar C=O group. Aldehydes are easily oxidised, ketones are not, and both are reduced to alcohols. Their carbon atom is attacked by nucleophiles such as H⁻ and CN⁻, which is nucleophilic addition.",
+  "key_idea": "Aldehydes and ketones share the polar C=O group. Aldehydes are oxidised to carboxylic acids; ketones resist, which Tollens' and Fehling's tests show. Nucleophiles such as H⁻ and CN⁻ attack the δ+ carbon: nucleophilic addition. 2,4-DNPH detects any C=O.",
   "sections": [
     {
-      "heading": "The carbonyl group and physical properties",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Both families contain the carbonyl group, C=O. This section covers how to tell them apart and how the group affects boiling point and solubility."
+          "text": "Aldehydes and ketones give many foods and perfumes their smells. Both contain the **carbonyl group**, C=O. Where it sits decides which family a compound is in, and how it reacts."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔚",
+              "lead": "Aldehyde:",
+              "text": "C=O at the **end** of the chain, with an H on the carbonyl carbon: R–CHO. Name ends -al."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "Ketone:",
+              "text": "C=O **inside** the chain, joined to two carbons: R–CO–R′. Name ends -one."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of hexanal: a six-carbon chain with C=O at the end.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCCC=O",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    176.6691823720255,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 2,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Hexanal, an aldehyde"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of hexan-2-one: a six-carbon chain with C=O on carbon 2.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCC(C)=O",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    6
+                  ],
+                  "order": 2,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Hexan-2-one, a ketone"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Oxygen is more electronegative than carbon, so the C=O is **polar**: Cδ+ and Oδ−. The δ+ carbon is what most reagents in this note attack."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Aldehyde",
-              "meaning": "The C=O group is at the end of the chain, so the carbon has one H attached: R–CHO."
+              "term": "Carbonyl group",
+              "meaning": "C=O, in both aldehydes and ketones."
             },
             {
-              "term": "Ketone",
-              "meaning": "The C=O group is inside the chain, joined to two carbon atoms: R–CO–R'."
+              "term": "Nucleophile",
+              "meaning": "An electron-pair donor, attracted to a δ+ atom."
+            },
+            {
+              "term": "Nucleophilic addition",
+              "meaning": "A nucleophile adds to the C=O carbon and the π bond breaks."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Oxygen is more electronegative than carbon, so C=O is **polar**: Cδ+ and Oδ−.",
-            "Aldehydes and ketones have no O–H or N–H bond, so they do **not** form hydrogen bonds with each other.",
-            "Their molecules attract each other by permanent dipole–dipole forces and London forces.",
-            "Boiling points are higher than alkanes of similar size, but lower than alcohols, which do hydrogen bond."
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "The lone pair on the oxygen can form a hydrogen bond with a δ+ hydrogen in water.",
-            "Short-chain aldehydes and ketones are therefore **soluble** in water.",
-            "Solubility falls as the hydrocarbon chain gets longer."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Aldehyde: R–CHO at the end of the chain. Ketone: R–CO–R' inside the chain.",
-            "No intermolecular hydrogen bonds, so boiling points are lower than alcohols.",
-            "They hydrogen bond with water, so small ones dissolve."
-          ]
+          "type": "quick-check",
+          "q": "Which is an aldehyde?",
+          "options": [
+            "CH₃CH₂COCH₃",
+            "CH₃CH₂CH₂CHO",
+            "CH₃COOH"
+          ],
+          "answer": 1,
+          "right": "Right. CHO means C=O at the end, with an H.",
+          "wrong": "Not quite. Look for the C=O carbon carrying an H: CHO."
         }
       ]
     },
     {
-      "heading": "Making and oxidising carbonyl compounds",
+      "heading": "Aldehydes oxidise, ketones don't",
+      "stop": {
+        "emoji": "🪞",
+        "word": "Silver mirror test"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Alcohols are oxidised to carbonyl compounds. Only aldehydes can be oxidised further."
-        },
-        {
-          "type": "table",
-          "columns": ["Starting material", "Product", "Conditions"],
-          "rows": [
-            [
-              "Primary alcohol",
-              "Aldehyde",
-              "Acidified dichromate(VI), heat and distil off the aldehyde as it forms"
-            ],
-            ["Secondary alcohol", "Ketone", "Acidified dichromate(VI), heat and distil"],
-            ["Aldehyde", "Carboxylic acid", "Acidified dichromate(VI), heat under reflux"],
-            ["Ketone", "No reaction", "Not oxidised under these conditions"]
-          ]
+          "text": "An aldehyde still has an H on its carbonyl carbon, so it can be oxidised to a **carboxylic acid**. A ketone can't. Three oxidising agents use this difference."
         },
         {
           "type": "equation",
-          "label": "Oxidation of an aldehyde",
-          "formula": "RCHO + [O] → RCOOH",
+          "label": "Oxidising an aldehyde",
+          "formula": "CH₃(CH₂)₄CHO + [O] → CH₃(CH₂)₄COOH",
           "arrows": [
             {
               "point": "[O]",
-              "label": "Oxygen from the oxidising agent"
+              "label": "From the oxidising agent"
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Distilling the aldehyde out as it forms stops it being oxidised to the acid.",
-            "Refluxing with excess oxidant gives the carboxylic acid.",
-            "A ketone has no hydrogen on its carbonyl carbon, so it resists oxidation.",
-            "Acidified dichromate(VI) turns from **orange** to **green** (Cr³⁺) when it oxidises something."
+          "type": "table",
+          "columns": [
+            "Reagent",
+            "Aldehyde (warm)",
+            "Ketone"
+          ],
+          "rows": [
+            [
+              "Acidified dichromate(VI)",
+              "Orange to green",
+              "Stays orange"
+            ],
+            [
+              "Tollens' reagent (ammoniacal silver nitrate)",
+              "Silver mirror",
+              "No change"
+            ],
+            [
+              "Fehling's or Benedict's solution",
+              "Blue solution to brick-red precipitate",
+              "Stays blue"
+            ]
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Primary alcohol gives an aldehyde, then a carboxylic acid.",
-            "Secondary alcohol gives a ketone, which is not oxidised further.",
-            "Distil to stop at the aldehyde, reflux to reach the acid."
+            {
+              "emoji": "🪞",
+              "lead": "Tollens':",
+              "text": "the aldehyde is oxidised, and **Ag⁺ is reduced to silver**: Ag⁺ + e⁻ → Ag. The silver coats the tube."
+            },
+            {
+              "emoji": "🧱",
+              "lead": "Fehling's:",
+              "text": "the aldehyde is oxidised, and blue **Cu²⁺ is reduced** to brick-red Cu₂O."
+            },
+            {
+              "emoji": "🟢",
+              "lead": "Dichromate:",
+              "text": "orange Cr₂O₇²⁻ is reduced to green **Cr³⁺**."
+            }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In each test the aldehyde is the reducing agent: it is oxidised while the metal ion is reduced."
+        },
+        {
+          "type": "quick-check",
+          "q": "Hexan-2-one is warmed with Tollens' reagent. What do you see?",
+          "options": [
+            "A silver mirror",
+            "No change",
+            "A brick-red precipitate"
+          ],
+          "answer": 1,
+          "right": "Right. A ketone isn't oxidised, so Ag⁺ isn't reduced.",
+          "wrong": "Not quite. Is hexan-2-one an aldehyde or a ketone?"
         }
       ]
     },
     {
-      "heading": "Reduction and nucleophilic addition",
+      "heading": "Reduction with hydride",
+      "stop": {
+        "emoji": "⬇️",
+        "word": "H⁻ attacks"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Carbonyl compounds are reduced to alcohols and react with cyanide. Both are nucleophilic addition, because the nucleophile attacks the δ+ carbon."
+          "text": "Reducing agents turn aldehydes and ketones back into alcohols. In equations, [H] stands for a hydrogen atom from the reducing agent."
         },
         {
-          "type": "subheading",
-          "text": "Reduction to alcohols"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Reducing agents: NaBH₄ in aqueous solution, or LiAlH₄ in dry ether.",
-            "Aldehydes are reduced to **primary** alcohols.",
-            "Ketones are reduced to **secondary** alcohols."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Reduction of a carbonyl compound",
-          "formula": "CH₃CHO + 2[H] → CH₃CH₂OH     CH₃COCH₃ + 2[H] → CH₃CH(OH)CH₃",
-          "arrows": [
-            {
-              "point": "[H]",
-              "in": "CH₃CHO + 2[H]",
-              "label": "Hydrogen from the reducing agent"
-            }
-          ]
-        },
-        {
-          "type": "steps",
+          "type": "rows",
           "items": [
             {
-              "lead": "Attack.",
-              "text": "A hydride ion, H⁻, from the reducing agent uses its lone pair to attack the δ+ carbon."
+              "emoji": "💧",
+              "lead": "NaBH₄",
+              "text": "in **aqueous** (or alcoholic) solution: mild and safe to use."
             },
             {
-              "lead": "Bond breaks.",
-              "text": "The C=O π bond breaks. Both electrons move onto oxygen, giving a negative intermediate."
+              "emoji": "🏜️",
+              "lead": "LiAlH₄",
+              "text": "in **dry ether**: stronger, and reacts violently with water."
             },
             {
-              "lead": "Protonation.",
-              "text": "The O⁻ takes a hydrogen ion from water (or dilute acid) to form the alcohol."
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Addition of hydrogen cyanide"
-        },
-        {
-          "type": "paragraph",
-          "text": "Aldehydes and ketones react with HCN, with KCN as a catalyst, to form hydroxynitriles. The attacking nucleophile is the cyanide ion, CN⁻."
-        },
-        {
-          "type": "equation",
-          "label": "Hydroxynitrile formation",
-          "formula": "CH₃CHO + HCN → CH₃CH(OH)CN     CH₃COCH₃ + HCN → (CH₃)₂C(OH)CN"
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Attack.",
-              "text": "CN⁻ uses its lone pair on carbon to attack the δ+ carbon of C=O."
+              "emoji": "1️⃣",
+              "lead": "Aldehyde",
+              "text": "gives a **primary** alcohol."
             },
             {
-              "lead": "Bond breaks.",
-              "text": "The C=O π bond breaks and its electrons move onto oxygen, giving an O⁻ intermediate."
-            },
-            {
-              "lead": "Protonation.",
-              "text": "The O⁻ takes H⁺ from water or HCN, forming the hydroxynitrile and regenerating CN⁻."
+              "emoji": "2️⃣",
+              "lead": "Ketone",
+              "text": "gives a **secondary** alcohol."
             }
           ]
         },
         {
           "type": "list",
           "items": [
-            "The C=O group is planar, so CN⁻ can attack from either side with equal chance.",
-            "Aldehydes and **unsymmetrical** ketones give a new chiral carbon, so two enantiomers form in equal amounts.",
-            "This racemic mixture does not rotate plane-polarised light, so it has no optical activity.",
-            "A symmetrical ketone such as propanone gives a product with no chiral carbon."
+            "CH₃(CH₂)₄CHO + 2[H] → CH₃(CH₂)₄CH₂OH",
+            "CH₃(CH₂)₃COCH₃ + 2[H] → CH₃(CH₂)₃CH(OH)CH₃"
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Aldehyde gives a primary alcohol, ketone a secondary alcohol.",
-            "Both reductions and the HCN reaction are nucleophilic addition.",
-            "Attack from either side of the planar C=O gives a racemic mixture."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Chemical tests for carbonyl compounds",
-      "blocks": [
+          "type": "subheading",
+          "text": "The mechanism"
+        },
         {
           "type": "paragraph",
-          "text": "Four tests identify carbonyl compounds. Pick a compound to see what each test gives."
+          "text": "The nucleophile is the **hydride ion, H⁻**. Each curly arrow starts at a lone pair or a bond. Here it is for hexan-2-one."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "predictor",
-            "alt": "A predictor. Pick a carbonyl compound to see the result of Tollens' reagent, Fehling's solution, 2,4-DNPH and alkaline iodine.",
-            "prompt": "Pick a carbonyl compound.",
-            "result_labels": [
-              "Tollens' reagent (warm)",
-              "Fehling's solution (warm)",
-              "2,4-DNPH",
-              "Alkaline iodine"
+            "kind": "figure",
+            "alt": "Skeletal formula of hexan-2-one.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCC(C)=O",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    6
+                  ],
+                  "order": 2,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Hexan-2-one"
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "1. Arrow from H⁻",
+              "text": "A curly arrow goes from the **lone pair on H⁻** to the δ+ carbon of C=O."
+            },
+            {
+              "lead": "2. Arrow from the C=O",
+              "text": "A curly arrow goes from the C=O π bond onto the O. The O now carries a **negative charge**.",
+              "why": "Carbon can only have four bonds, so the π pair must move."
+            },
+            {
+              "lead": "3. Arrow from O⁻",
+              "text": "A curly arrow goes from a **lone pair on O⁻** to an H of water. A second arrow goes from that O–H bond onto its O, and OH⁻ leaves."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of the alkoxide intermediate: carbon 2 carries a negatively charged oxygen.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCC(C)[O-]",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": -1
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "The intermediate"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of hexan-2-ol: a six-carbon chain with OH on carbon 2.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCC(C)O",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Hexan-2-ol, a secondary alcohol"
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Starting the first arrow at the minus sign of H⁻.",
+              "right": "Start it at the **lone pair** on H⁻."
+            },
+            {
+              "wrong": "Drawing the arrow to the O of C=O.",
+              "right": "The nucleophile attacks the **δ+ carbon**."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which alcohol forms when hexanal is reduced with NaBH₄?",
+          "options": [
+            "Hexan-1-ol",
+            "Hexan-2-ol",
+            "Hexanoic acid"
+          ],
+          "answer": 0,
+          "right": "Right. An aldehyde gives a primary alcohol.",
+          "wrong": "Not quite. Reduction adds hydrogen; it doesn't move the C=O carbon."
+        }
+      ]
+    },
+    {
+      "heading": "Adding HCN",
+      "stop": {
+        "emoji": "🔗",
+        "word": "CN⁻ attacks"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "HCN adds across the C=O to make a **hydroxynitrile**: an OH and a C≡N on the same carbon. It adds a carbon to the chain."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧪",
+              "lead": "Reagents:",
+              "text": "HCN with KCN (or NaCN) present, or KCN followed by dilute acid. The cyanide salt supplies **CN⁻**, the nucleophile."
+            },
+            {
+              "emoji": "☠️",
+              "lead": "Hazard:",
+              "text": "cyanide and HCN are **highly toxic**. Use a fume cupboard."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Hexanal + HCN",
+          "formula": "CH₃(CH₂)₄CHO + HCN → CH₃(CH₂)₄CH(OH)CN",
+          "arrows": [
+            {
+              "point": "CH(OH)CN",
+              "label": "OH and CN on one carbon"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of hexanal.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCCC=O",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    176.6691823720255,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 2,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Hexanal"
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "1. Arrow from CN⁻",
+              "text": "A curly arrow goes from the **lone pair on the carbon** of CN⁻ to the δ+ carbon of C=O. A new C–C bond forms."
+            },
+            {
+              "lead": "2. Arrow from the C=O",
+              "text": "A curly arrow goes from the C=O π bond onto the O, giving an **O⁻ intermediate**."
+            },
+            {
+              "lead": "3. Arrow from O⁻",
+              "text": "A curly arrow goes from a lone pair on O⁻ to the H of HCN (or to H⁺). If HCN is used, a second arrow goes from the H–C bond onto the C, and **CN⁻ is regenerated**."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of the intermediate: carbon 2 carries a negatively charged oxygen and a nitrile group.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCCC([O-])C#N",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    -8.327598234202001e-15,
+                    51
+                  ],
+                  "h": 0,
+                  "charge": -1
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670903,
+                    -1.509903313490213e-14
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "N",
+                  "at": [
+                    -58.889727457341806,
+                    -17.00000000000003
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    7
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    7,
+                    8
+                  ],
+                  "order": 3,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "The intermediate"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 2-hydroxyheptanenitrile: a seven-carbon chain counting the nitrile carbon, with OH on carbon 2.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCCC(O)C#N",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    -8.327598234202001e-15,
+                    51
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670903,
+                    -1.509903313490213e-14
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "N",
+                  "at": [
+                    -58.889727457341806,
+                    -17.00000000000003
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    7
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    7,
+                    8
+                  ],
+                  "order": 3,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "2-hydroxyheptanenitrile"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Name it from the nitrile carbon, which is carbon 1. Hexanal has six carbons; the product has seven."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which atom of CN⁻ bonds to the carbonyl carbon?",
+          "options": [
+            "Nitrogen",
+            "Carbon",
+            "Either, at random"
+          ],
+          "answer": 1,
+          "right": "Right. The lone pair on carbon attacks, so a C–C bond forms.",
+          "wrong": "Not quite. The product is a nitrile, C≡N, joined through C."
+        }
+      ]
+    },
+    {
+      "heading": "Two mirror-image products",
+      "stop": {
+        "emoji": "🫱",
+        "word": "Planar, both sides"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "HCN often makes a new **chiral centre**: a carbon with four different groups. Which enantiomer forms depends on which face CN⁻ attacks."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "1. Planar",
+              "text": "The C=O carbon is **trigonal planar**."
+            },
+            {
+              "lead": "2. Either side",
+              "text": "CN⁻ can attack from **above or below** the plane, with **equal probability**."
+            },
+            {
+              "lead": "3. Equal amounts",
+              "text": "So the two enantiomers form 50 : 50: a **racemic mixture**.",
+              "why": "The rotations of plane-polarised light cancel, so the mixture is optically inactive."
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "✅",
+              "lead": "Chiral product:",
+              "text": "from any aldehyde except methanal, and from an **unsymmetrical** ketone such as hexan-2-one."
+            },
+            {
+              "emoji": "❌",
+              "lead": "No chiral centre:",
+              "text": "from a symmetrical ketone, where two groups on the carbon are the same."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Say the **carbonyl group** is planar. Saying the molecule is planar earns no mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which carbonyl compound gives a racemic mixture when it reacts with HCN?",
+          "options": [
+            "Propanone",
+            "Heptan-4-one",
+            "Butanal"
+          ],
+          "answer": 2,
+          "right": "Right. The new carbon carries H, OH, CN and C₃H₇: four different groups, made 50 : 50.",
+          "wrong": "Not quite. A symmetrical ketone puts two identical groups on the new carbon, so there is no chiral centre."
+        }
+      ]
+    },
+    {
+      "heading": "Tests for the carbonyl group",
+      "stop": {
+        "emoji": "🧪",
+        "word": "Spot the C=O"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Two more tests: one for any C=O, and one for a methyl next to it."
+        },
+        {
+          "type": "subheading",
+          "text": "2,4-DNPH: any aldehyde or ketone"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "1. Precipitate",
+              "text": "Add **2,4-dinitrophenylhydrazine**. An **orange or yellow precipitate** shows a C=O group."
+            },
+            {
+              "lead": "2. Purify",
+              "text": "Filter the solid and **recrystallise** it.",
+              "why": "Impurities lower the melting point."
+            },
+            {
+              "lead": "3. Melt",
+              "text": "Measure its **melting point** and compare it with a table of known derivatives. That identifies the compound."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Compare **melting** points. Boiling points earn no marks here."
+        },
+        {
+          "type": "subheading",
+          "text": "Alkaline iodine: a CH₃CO group"
+        },
+        {
+          "type": "paragraph",
+          "text": "Warm with iodine and NaOH(aq). A **pale yellow precipitate** of tri-iodomethane, CHI₃, shows a CH₃CO group, as in CH₃COR."
+        },
+        {
+          "type": "equation",
+          "label": "Tri-iodomethane test",
+          "formula": "CH₃COR + 3I₂ + 4OH⁻ → CHI₃ + RCO₂⁻ + 3I⁻ + 3H₂O",
+          "arrows": [
+            {
+              "point": "CHI₃",
+              "label": "Pale yellow precipitate"
+            },
+            {
+              "point": "RCO₂⁻",
+              "label": "R keeps its carbons, now as RCO₂⁻"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Hexan-2-one is positive: it gives CHI₃ and the pentanoate ion, C₄H₉CO₂⁻. Hexan-3-one and hexanal are negative."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort six carbonyl compounds by whether they give a yellow precipitate with alkaline iodine.",
+            "prompt": "Does it give CHI₃ with alkaline iodine?",
+            "groups": [
+              "Yellow precipitate",
+              "No precipitate"
             ],
-            "options": [
+            "items": [
               {
-                "label": "Ethanal, CH₃CHO",
-                "results": [
-                  "Silver mirror",
-                  "Brick-red precipitate",
-                  "Orange precipitate",
-                  "Yellow precipitate"
-                ],
-                "explanation": "An aldehyde, so it is oxidised by Tollens' and Fehling's. It contains CH₃CO, so it gives the iodine test.",
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Tollens'",
-                      "colour": "colourless",
-                      "precipitate": "grey"
-                    },
-                    {
-                      "label": "Fehling's",
-                      "colour": "blue",
-                      "precipitate": "brick-red"
-                    },
-                    {
-                      "label": "2,4-DNPH",
-                      "colour": "orange",
-                      "precipitate": "orange"
-                    },
-                    {
-                      "label": "I₂/OH⁻",
-                      "colour": "pale-yellow",
-                      "precipitate": "yellow"
-                    }
-                  ]
-                }
+                "text": "Hexan-2-one",
+                "group": 0
               },
               {
-                "label": "Propanal, CH₃CH₂CHO",
-                "results": [
-                  "Silver mirror",
-                  "Brick-red precipitate",
-                  "Orange precipitate",
-                  "No yellow precipitate"
-                ],
-                "explanation": "An aldehyde, so it is oxidised. It has no CH₃CO group, so the iodine test is negative.",
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Tollens'",
-                      "colour": "colourless",
-                      "precipitate": "grey"
-                    },
-                    {
-                      "label": "Fehling's",
-                      "colour": "blue",
-                      "precipitate": "brick-red"
-                    },
-                    {
-                      "label": "2,4-DNPH",
-                      "colour": "orange",
-                      "precipitate": "orange"
-                    },
-                    {
-                      "label": "I₂/OH⁻",
-                      "colour": "pale-yellow"
-                    }
-                  ]
-                }
+                "text": "Heptan-2-one",
+                "group": 0
               },
               {
-                "label": "Propanone, CH₃COCH₃",
-                "results": [
-                  "No change",
-                  "No change (stays blue)",
-                  "Orange precipitate",
-                  "Yellow precipitate"
-                ],
-                "explanation": "A ketone, so it is not oxidised. It contains CH₃CO, so it gives the iodine test.",
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Tollens'",
-                      "colour": "colourless"
-                    },
-                    {
-                      "label": "Fehling's",
-                      "colour": "blue"
-                    },
-                    {
-                      "label": "2,4-DNPH",
-                      "colour": "orange",
-                      "precipitate": "orange"
-                    },
-                    {
-                      "label": "I₂/OH⁻",
-                      "colour": "pale-yellow",
-                      "precipitate": "yellow"
-                    }
-                  ]
-                }
+                "text": "Phenylpropan-2-one, C₆H₅CH₂COCH₃",
+                "group": 0
               },
               {
-                "label": "Pentan-3-one, CH₃CH₂COCH₂CH₃",
-                "results": [
-                  "No change",
-                  "No change (stays blue)",
-                  "Orange precipitate",
-                  "No yellow precipitate"
-                ],
-                "explanation": "A ketone, so it is not oxidised. It has no CH₃CO group, so the iodine test is negative.",
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Tollens'",
-                      "colour": "colourless"
-                    },
-                    {
-                      "label": "Fehling's",
-                      "colour": "blue"
-                    },
-                    {
-                      "label": "2,4-DNPH",
-                      "colour": "orange",
-                      "precipitate": "orange"
-                    },
-                    {
-                      "label": "I₂/OH⁻",
-                      "colour": "pale-yellow"
-                    }
-                  ]
-                }
+                "text": "Hexan-3-one",
+                "group": 1
+              },
+              {
+                "text": "Hexanal",
+                "group": 1
+              },
+              {
+                "text": "Heptan-4-one",
+                "group": 1
               }
             ]
           }
         },
         {
-          "type": "table",
-          "columns": ["Test", "Detects", "Positive result"],
-          "rows": [
-            [
-              "2,4-dinitrophenylhydrazine (2,4-DNPH)",
-              "Any carbonyl group",
-              "Orange or yellow precipitate"
-            ],
-            ["Tollens' reagent (ammoniacal silver nitrate)", "Aldehyde only", "Silver mirror"],
-            [
-              "Fehling's or Benedict's solution",
-              "Aldehyde only",
-              "Blue solution to brick-red precipitate"
-            ],
-            ["Alkaline iodine", "CH₃CO group", "Pale yellow precipitate of CHI₃"]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Tollens' reagent: the aldehyde is oxidised to a carboxylic acid and Ag⁺ is reduced to silver: Ag⁺ + e⁻ → Ag.",
-            "Fehling's or Benedict's: the aldehyde is oxidised and blue Cu²⁺ is reduced to red Cu₂O.",
-            "Ketones give no change with Tollens' or Fehling's, because they are not easily oxidised.",
-            "2,4-DNPH gives a precipitate with aldehydes and ketones, so it does not tell them apart."
-          ]
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Precipitate.",
-              "text": "Add 2,4-DNPH. An orange or yellow solid shows a carbonyl group."
-            },
-            {
-              "lead": "Purify.",
-              "text": "Filter and recrystallise the solid, then dry it."
-            },
-            {
-              "lead": "Melt.",
-              "text": "Measure its melting point and compare it with a data table of derivatives to identify the carbonyl compound."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Alkaline iodine is I₂ with NaOH. A yellow precipitate of tri-iodomethane, CHI₃, shows a CH₃CO group in an aldehyde or ketone, CH₃CO–R.",
-            "Ethanal is the only aldehyde that gives it. Propanone and butanone are examples of ketones that do."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "2,4-DNPH detects C=O. Tollens' and Fehling's separate aldehydes from ketones.",
-            "Aldehydes reduce the reagent, so they are oxidised to carboxylic acids.",
-            "A yellow precipitate with alkaline iodine shows CH₃CO."
-          ]
+          "type": "quick-check",
+          "q": "A compound gives a silver mirror with Tollens' reagent. What happens when you add 2,4-DNPH to it?",
+          "options": [
+            "An orange precipitate forms",
+            "No change",
+            "A silver mirror forms"
+          ],
+          "answer": 0,
+          "right": "Right. It is an aldehyde, so it has a C=O, and 2,4-DNPH detects any C=O.",
+          "wrong": "Not quite. A silver mirror means an aldehyde. Does an aldehyde have a C=O group?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why propanone is soluble in water but does not form hydrogen bonds with other propanone molecules.",
-      "a": "The oxygen lone pair forms hydrogen bonds with the δ+ hydrogen of water, so it dissolves. Propanone has no O–H or N–H bond, so it has no δ+ hydrogen to hydrogen bond with another propanone molecule.",
-      "marks": 3
+      "q": "Name the product when cyclopentanone is reduced with NaBH₄, and classify it.",
+      "a": "Cyclopentanol, a secondary alcohol.",
+      "marks": 2,
+      "points": [
+        "**Cyclopentanol**",
+        "**Secondary** alcohol"
+      ]
     },
     {
-      "q": "Describe a test that distinguishes pentanal from pentan-2-one, and give the observation with each.",
-      "a": "Warm with Tollens' reagent (or Fehling's solution). Pentanal gives a silver mirror (brick-red precipitate); pentan-2-one gives no change.",
-      "marks": 3
+      "q": "Name the nucleophile in the reduction of a ketone by NaBH₄.",
+      "a": "The hydride ion, H⁻.",
+      "marks": 1,
+      "points": [
+        "**Hydride ion, H⁻**"
+      ]
     },
     {
-      "q": "Outline the mechanism for the reaction of ethanal with HCN and KCN, and explain why the product is a racemic mixture.",
-      "a": "CN⁻ attacks the δ+ carbon of C=O with its lone pair. The C=O π bond breaks and the electrons move onto oxygen, giving an O⁻ intermediate, which is protonated by H₂O or HCN to give CH₃CH(OH)CN. C=O is planar, so CN⁻ attacks from either side equally, giving equal amounts of two enantiomers.",
-      "marks": 5
+      "q": "Explain, in terms of redox, why an aldehyde gives a silver mirror with Tollens' reagent but a ketone does not.",
+      "a": "The aldehyde is oxidised to a carboxylic acid (carboxylate) and Ag⁺ is reduced to silver. A ketone is not oxidised, so no silver forms.",
+      "marks": 3,
+      "points": [
+        "Aldehyde **oxidised** to a carboxylic acid",
+        "**Ag⁺ reduced** to Ag",
+        "Ketone **not oxidised**"
+      ]
+    },
+    {
+      "q": "Heptan-4-one, (CH₃CH₂CH₂)₂CO, reacts with HCN. Explain why the product is not optically active.",
+      "a": "The carbon bonded to OH and CN also carries two identical propyl groups, so it is not a chiral centre.",
+      "marks": 2,
+      "points": [
+        "Two **identical propyl groups** on that carbon",
+        "So **no chiral centre**"
+      ]
+    },
+    {
+      "q": "4-methylpentan-2-one, CH₃COCH₂CH(CH₃)₂, is warmed with alkaline iodine. Give the observation and the formula of the organic ion that forms.",
+      "a": "A pale yellow precipitate of tri-iodomethane, CHI₃. The ion is (CH₃)₂CHCH₂CO₂⁻.",
+      "marks": 2,
+      "points": [
+        "**Pale yellow precipitate** (CHI₃)",
+        "**(CH₃)₂CHCH₂CO₂⁻**"
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 6.1.2a", "OCR 6.1.2b", "OCR 6.1.2c", "OCR 6.1.2d", "OCR 6.1.2e"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "This part covers the reagents in the form they are written in equations."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Oxidising agent: Cr₂O₇²⁻/H⁺, which is K₂Cr₂O₇ with H₂SO₄. Write [O] in equations.",
-                "NaBH₄ reduces the carbonyl to an alcohol. The nucleophile is the hydride ion, H⁻, and the intermediate is protonated by H₂O.",
-                "HCN is made from NaCN(aq)/H⁺(aq). The first attack is by CN⁻, then the intermediate is protonated by H₂O or H⁺.",
-                "For Tollens' reagent, [O] is acceptable in equations."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "OCR 6.1.2a",
+        "OCR 6.1.2b",
+        "OCR 6.1.2c",
+        "OCR 6.1.2d",
+        "OCR 6.1.2e"
+      ],
+      "worked_example": {
+        "exemplar_id": "6c87bac7-9642-4c39-9155-d4397d25137a",
+        "source": "OCR jun 2022, Paper 2, Q18(a)(i)",
+        "question": "This question is about carbonyl compounds.\n\n**Describe a chemical test to confirm the presence of a carbonyl group.**\n\n**How could the product of this test be used to identify the carbonyl compound?**\n\nYour answer should not include spectroscopy.",
+        "marks": 3,
+        "think": [
+          "Which reagent reacts with every aldehyde and ketone? 2,4-DNP.",
+          "Give the observation: a coloured precipitate.",
+          "Each carbonyl compound gives a derivative with its own melting point: measure it and compare."
+        ],
+        "answer_points": [
+          "Add **2,4-dinitrophenylhydrazine**: an **orange/yellow/red precipitate** forms.",
+          "Take the **melting point** of the crystals.",
+          "**Compare** it with known values or a database."
+        ],
+        "tip": "Boiling points or chromatograms earn neither of the last two marks. Those two marks are given even if the reagent is wrong."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 17B.6", "EDEX 17B.7", "EDEX 17B.8"],
+      "spec_codes": [
+        "EDEX 17B.6",
+        "EDEX 17B.7",
+        "EDEX 17B.8"
+      ],
+      "worked_example": {
+        "exemplar_id": "98cf0cf3-5453-4544-9994-ba7b5606f6a7",
+        "source": "EDEXCEL jun 2023, Paper 2, Q7(b)(ii)",
+        "question": "This question is about carbonyl compounds.\n\nPropanal reacts with hydrogen cyanide in the presence of potassium cyanide to form 2‑hydroxybutanenitrile.\n\n**Explain whether or not the 2‑hydroxybutanenitrile formed will be a racemic mixture.**",
+        "marks": 3,
+        "think": [
+          "2-hydroxybutanenitrile has a carbon with H, OH, CN and C₂H₅: a chiral centre.",
+          "Look at the shape round the C=O carbon of propanal: trigonal planar.",
+          "CN⁻ can attack either face equally, so both enantiomers form equally."
+        ],
+        "answer_points": [
+          "A racemic mixture forms, because the compound is **planar around the C=O** group.",
+          "The **CN⁻ ion can attack from either side** (above and below the plane).",
+          "So **equal amounts** of the two enantiomers form."
+        ],
+        "tip": "Saying only that the molecule, propanal or the intermediate is planar doesn't earn the first mark. Say the C=O group is planar."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Boiling points and solubility",
+          "stop": {
+            "emoji": "🌡️",
+            "word": "No hydrogen bonds"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This part covers how to show the HCN mechanism and the reagents for each test."
+              "text": "Your course asks how the C=O group affects physical properties."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Draw the mechanism with curly arrows, the lone pair on CN⁻ and the dipole on C=O.",
-                "Optical activity is the evidence: the product mixture does not rotate plane-polarised light, because the two enantiomers are equal in amount.",
-                "Lithium aluminium hydride (LiAlH₄) in dry ether reduces the carbonyl. It reacts with water, so the ether must be dry.",
-                "Benedict's solution can be used in place of Fehling's solution."
+                {
+                  "emoji": "🚫",
+                  "lead": "No hydrogen bonds between molecules:",
+                  "text": "there is no H on O or N, so there is no δ+ H to bond to another molecule."
+                },
+                {
+                  "emoji": "🧲",
+                  "lead": "Permanent dipole forces:",
+                  "text": "the polar C=O gives permanent dipole–dipole forces as well as London forces."
+                },
+                {
+                  "emoji": "📊",
+                  "lead": "Boiling points:",
+                  "text": "higher than alkanes of similar Mᵣ, but **lower than alcohols**, which hydrogen bond."
+                },
+                {
+                  "emoji": "💧",
+                  "lead": "Solubility:",
+                  "text": "a **lone pair on the O** accepts a hydrogen bond from water, so small ones dissolve. Longer chains are less soluble."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Your course also uses LiAlH₄ in dry ether as the reducing agent. Write it as [H] in equations."
+            },
+            {
+              "type": "quick-check",
+              "q": "Hexanal boils at 131 °C and hexan-1-ol at 157 °C. Why is hexanal lower?",
+              "options": [
+                "It has weaker London forces",
+                "Its molecules can't hydrogen bond to each other",
+                "Its C=O bond is weaker"
+              ],
+              "answer": 1,
+              "right": "Right. The alcohol's O–H gives hydrogen bonds; hexanal has only dipole forces.",
+              "wrong": "Not quite. Their masses are almost the same. Which strong force does the alcohol have?"
             }
           ]
         }
       ]
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.3.8"],
+      "spec_codes": [
+        "AQA 3.3.8"
+      ],
+      "worked_example": {
+        "exemplar_id": "1a18063a-e224-46cf-8c41-1f56b0d0338e",
+        "source": "AQA jun 2019, Paper 2, Q13.2",
+        "question": "Aqueous NaBH₄ reduces aldehydes but does not reduce alkenes.\n\nA student attempted to reduce a sample of 2-methylbutanal but added insufficient NaBH₄\n\nThe student confirmed that the reduction was incomplete by using a chemical test.\n\n**Give the reagent and observation for the chemical test.**",
+        "marks": 2,
+        "think": [
+          "If the reduction is incomplete, some aldehyde is left over.",
+          "So test for an aldehyde: one that the alcohol product won't give.",
+          "Tollens' or Fehling's, with its positive result."
+        ],
+        "answer_points": [
+          "**Tollens' reagent**: a **silver mirror** (or black precipitate).",
+          "Or **Fehling's/Benedict's solution**: a **red precipitate**."
+        ],
+        "tip": "Acidified dichromate is not accepted: the alcohol product would turn it green too."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Working safely with KCN",
+          "stop": {
+            "emoji": "☠️",
+            "word": "Toxic cyanide"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This part covers the hazards of KCN and how to write the overall equations."
+              "text": "Your course makes hydroxynitriles with **KCN followed by dilute acid**, and asks about the hazard."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "KCN is **highly toxic**. It releases poisonous HCN gas on contact with acid, so it must be handled in a fume cupboard with gloves.",
-                "Write overall reduction equations with [H], as shown above.",
-                "Write the HCN equations as carbonyl + HCN → hydroxynitrile.",
-                "In the hydride mechanism, show H⁻ as the nucleophile attacking the C=O carbon.",
-                "The hydroxynitrile is made with KCN followed by dilute acid. The cyanide ion attacks first, and the dilute acid then supplies the H⁺ that protonates the intermediate."
+                {
+                  "emoji": "☠️",
+                  "lead": "Hazard:",
+                  "text": "KCN is **toxic**. With acid it gives HCN, a toxic gas."
+                },
+                {
+                  "emoji": "🧤",
+                  "lead": "Control:",
+                  "text": "work in a fume cupboard, wear gloves, and never add acid to solid KCN."
+                },
+                {
+                  "emoji": "1️⃣",
+                  "lead": "Step 1:",
+                  "text": "CN⁻ from KCN attacks the C=O carbon."
+                },
+                {
+                  "emoji": "2️⃣",
+                  "lead": "Step 2:",
+                  "text": "the dilute acid supplies **H⁺** to the O⁻ intermediate."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Write the overall equation with HCN, as in the shared stop. Show the reduction mechanism with **H⁻** as the nucleophile."
+            },
+            {
+              "type": "quick-check",
+              "q": "In the KCN route, what does the dilute acid do?",
+              "options": [
+                "Attacks the C=O carbon",
+                "Protonates the O⁻ intermediate",
+                "Oxidises the aldehyde"
+              ],
+              "answer": 1,
+              "right": "Right. The acid adds H⁺ in the second step.",
+              "wrong": "Not quite. CN⁻ does the attacking. What does the O⁻ need?"
             }
           ]
         }
@@ -516,37 +1834,74 @@
         "CAIE 17.1.5",
         "CAIE 17.1.6"
       ],
+      "worked_example": {
+        "exemplar_id": "c8f7c4b1-8de7-40fa-bcb0-b092d902ce2d",
+        "source": "CAMBRIDGE jun 2025, Paper 21, Q6(c)(i)",
+        "question": "Three bottles of colourless liquids labelled F, G and H contain separate pure samples of the compounds ethanal, propanal or propanone but not necessarily in that order.\n\nSeparate samples of F, G and H are each tested with Tollens' reagent and with alkaline I₂(aq). The observations are:\n\nF: Tollens' reagent, no observable change; alkaline I₂(aq), pale yellow precipitate.\nG: Tollens' reagent, silver mirror; alkaline I₂(aq), pale yellow precipitate.\nH: Tollens' reagent, silver mirror; alkaline I₂(aq), no precipitate.\n\n**Use these results to name the organic compounds in bottles F, G and H.**",
+        "marks": 2,
+        "think": [
+          "Tollens': a silver mirror means an aldehyde. F gives none, so F is the ketone.",
+          "Alkaline iodine needs a CH₃CO group. Ethanal, CH₃CHO, has one; propanal, CH₃CH₂CHO, doesn't.",
+          "G is the aldehyde with CH₃CO; H is the aldehyde without."
+        ],
+        "answer_points": [
+          "F = **propanone**",
+          "G = **ethanal**",
+          "H = **propanal**"
+        ]
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Making them, and the conditions",
+          "stop": {
+            "emoji": "🏭",
+            "word": "Distil them out"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This part covers the reagents and conditions, and the full iodine test equation."
+              "text": "Your course asks how aldehydes and ketones are made, and the exact conditions for each reaction."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Acidified KMnO₄ can be used instead of acidified K₂Cr₂O₇ to oxidise alcohols. Distil to obtain an aldehyde or a ketone.",
-                "NaBH₄ or LiAlH₄ reduce aldehydes and ketones to alcohols.",
-                "HCN needs a little KCN as catalyst, and heat. The examples are ethanal and propanone.",
-                "Ease of oxidation, together with Fehling's and Tollens' reagents, is used to deduce whether an unknown carbonyl compound is an aldehyde or a ketone."
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "Tri-iodomethane test",
-              "formula": "CH₃COR + 3I₂ + 4OH⁻ → CHI₃ + RCO₂⁻ + 3I⁻ + 3H₂O",
-              "arrows": [
                 {
-                  "point": "CHI₃",
-                  "label": "Pale yellow precipitate"
+                  "emoji": "1️⃣",
+                  "lead": "Aldehydes:",
+                  "text": "oxidise a **primary** alcohol with acidified K₂Cr₂O₇ or acidified KMnO₄, and **distil** the aldehyde off."
                 },
                 {
-                  "point": "RCO₂⁻",
-                  "label": "Stays in solution"
+                  "emoji": "2️⃣",
+                  "lead": "Ketones:",
+                  "text": "oxidise a **secondary** alcohol the same way, with distillation."
+                },
+                {
+                  "emoji": "⬇️",
+                  "lead": "Reduction:",
+                  "text": "NaBH₄ or LiAlH₄ both reduce aldehydes and ketones."
+                },
+                {
+                  "emoji": "🔥",
+                  "lead": "HCN addition:",
+                  "text": "HCN with a little **KCN as catalyst**, and heat. Your course's examples are ethanal and propanone."
                 }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "To tell an unknown apart, combine the results: Fehling's and Tollens' show an aldehyde, and alkaline iodine shows CH₃CO."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is KCN described as a catalyst in the HCN reaction?",
+              "options": [
+                "It supplies CN⁻, which is regenerated in the last step",
+                "It protonates the O⁻ intermediate",
+                "It is used up to form KOH"
+              ],
+              "answer": 0,
+              "right": "Right. CN⁻ attacks first and is given back when HCN protonates the O⁻.",
+              "wrong": "Not quite. Follow the CN⁻ through the mechanism."
             }
           ]
         }
@@ -555,8 +1910,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "a76206c6-0597-4dec-9fdd-422a28c88da4",
       "510b279d-264d-4f6f-9abb-2945d0fb19d9",
@@ -574,8 +1931,11 @@
       "68f0f091-3dd7-4652-afd6-824857531e87",
       "57cb69cb-4f16-40f9-a563-9050df7d37d0"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "6c87bac7-9642-4c39-9155-d4397d25137a",
+      "98cf0cf3-5453-4544-9994-ba7b5606f6a7",
+      "1a18063a-e224-46cf-8c41-1f56b0d0338e",
+      "c8f7c4b1-8de7-40fa-bcb0-b092d902ce2d"
+    ]
   }
 }

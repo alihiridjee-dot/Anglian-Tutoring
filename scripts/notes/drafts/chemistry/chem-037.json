@@ -3,28 +3,44 @@
   "concept_id": "chem-037",
   "subject": "chemistry",
   "title": "Titration calculations",
-  "key_idea": "(Separate chemistry) A titration finds the volumes of an acid and an alkali that react exactly. (Higher tier) Find the moles of the solution you know, use the equation ratio to get the moles of the other, then divide by its volume.",
+  "key_idea": "A **titration** finds the exact volumes of an acid and an alkali that react. (Higher tier) Find the moles of the solution you know, use the equation's ratio, then divide by the other volume in dm³.",
   "sections": [
     {
-      "heading": "Carrying out a titration",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Find the unknown"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A titration measures the volume of one solution needed to react completely with a fixed volume of another. This section covers how it is done and which results to use."
+          "text": "(Chemistry only) A titration lets you find the concentration of a solution you don't know. You react it with a solution you do know, and measure exactly how much is needed."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) The method is for everyone. On one course the calculations are Supplement content. On a course with tiers, they are Higher tier."
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Titration",
-              "meaning": "A method to find the volumes of two solutions that react exactly, using an indicator."
+              "meaning": "A method that finds the exact volumes of two solutions that react together."
+            },
+            {
+              "term": "Indicator",
+              "meaning": "A dye that changes colour when the reaction is just complete."
+            },
+            {
+              "term": "End point",
+              "meaning": "The moment the indicator changes colour."
             },
             {
               "term": "Titre",
-              "meaning": "The volume added from the burette, read from the burette scale."
+              "meaning": "The volume added from the burette to reach the end point."
             },
             {
-              "term": "Concordant results",
+              "term": "Concordant",
               "meaning": "Titres within 0.10 cm³ of each other."
             }
           ]
@@ -32,73 +48,220 @@
         {
           "type": "diagram",
           "diagram": {
-            "alt": "Put the steps of a titration into the correct order.",
-            "kind": "sequence",
-            "steps": [
-              "Use a pipette to put 25.0 cm³ of alkali into a conical flask",
-              "Add a few drops of indicator",
-              "Read the starting volume on the burette, then add the acid while swirling the flask",
-              "Add the acid drop by drop near the end",
-              "Stop when the colour changes",
-              "Read the final volume from the burette and repeat"
-            ],
-            "prompt": "The burette has been filled with acid. Put the rest of the titration in order"
+            "kind": "trail",
+            "alt": "Measure a fixed volume with a pipette, add from the burette to the end point, pick the concordant titres, then calculate the unknown.",
+            "stops": [
+              { "emoji": "🧪", "label": "Pipette", "word": "Fixed volume" },
+              { "emoji": "💧", "label": "Burette", "word": "Add to end point" },
+              { "emoji": "📋", "label": "Results", "word": "Concordant titres" },
+              { "emoji": "🧮", "label": "Calculate", "word": "The unknown" }
+            ]
           }
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "What is the titre?",
+          "options": [
+            "The volume added from the burette",
+            "The volume measured into the flask",
+            "The volume of indicator added"
+          ],
+          "answer": 0,
+          "right": "Yes. It is read from the burette at the end point.",
+          "wrong": "Not quite. Which piece of kit adds the solution a little at a time?"
+        }
+      ]
+    },
+    {
+      "heading": "Doing a titration",
+      "stop": {
+        "emoji": "🧪",
+        "word": "Pipette, burette, swirl"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Chemistry only) Each piece of kit is there to make the volumes accurate. Learn the reason for each."
+        },
+        {
+          "type": "steps",
           "items": [
-            "Stand the flask on a white tile to see the colour change clearly.",
-            "Use an indicator with a sharp colour change, such as phenolphthalein or methyl orange. Universal indicator changes colour too gradually.",
-            "A rough first titration shows roughly where the end point is.",
-            "Repeat the titration until you have concordant results.",
-            "Ignore any result that is not concordant, such as a rough first titration.",
-            "Use the **mean** of the concordant titres in the calculation."
+            {
+              "lead": "Fill the burette.",
+              "text": "Fill it with one solution, often the acid. Read the start volume at the bottom of the meniscus, at eye level.",
+              "why": "The titre is the final reading minus this start reading."
+            },
+            {
+              "lead": "Pipette the other solution.",
+              "text": "Use a pipette to put a fixed volume, such as 25.0 cm³, into a conical flask.",
+              "why": "A pipette gives an **exact volume**, more precisely than a measuring cylinder."
+            },
+            {
+              "lead": "Add a few drops of indicator.",
+              "text": "Use one with a single, sharp colour change, such as methyl orange or phenolphthalein.",
+              "why": "Universal indicator changes colour gradually, so the end point is hard to see."
+            },
+            {
+              "lead": "Stand the flask on a white tile.",
+              "text": "Then add from the burette while you swirl the flask.",
+              "why": "The tile makes the colour change easy to see. Swirling mixes the solutions."
+            },
+            {
+              "lead": "Go drop by drop near the end.",
+              "text": "Stop as soon as the indicator changes colour, and read the burette.",
+              "why": "Adding faster can **overshoot** the end point."
+            },
+            {
+              "lead": "Repeat.",
+              "text": "The first run is a rough one. Repeat until your titres are concordant.",
+              "why": "Concordant results show the titre is reliable."
+            }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps of a titration into the correct order.",
+            "prompt": "The burette has been filled with acid. Put the rest of the titration in order",
+            "steps": [
+              "Use a pipette to put a fixed volume of alkali into a conical flask",
+              "Add a few drops of indicator",
+              "Read the starting volume on the burette, then add acid while swirling the flask",
+              "Add the acid drop by drop near the end",
+              "Stop when the colour changes",
+              "Read the final volume and repeat until results are concordant"
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Reading the titre"
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
             "title": "Reading a burette",
-            "alt": "Part of a burette scale from 21 to 25 cm³, marked every 0.1 cm³, with the bottom of the meniscus halfway between 22.1 and 22.2: the reading is 22.15 cm³.",
+            "alt": "Part of a burette scale from 11 to 15 cm³, marked every 0.1 cm³, with the bottom of the meniscus halfway between 12.8 and 12.9: the reading is 12.85 cm³.",
             "brief": {
               "kind": "scale-reading",
               "instrument": "burette",
-              "min": 21,
-              "max": 25,
+              "min": 11,
+              "max": 15,
               "step": 1,
               "minor": 10,
-              "readings": [22.15],
+              "readings": [12.85],
               "unit": "cm³"
             }
           }
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Add acid, drop by drop near the end, until the indicator just changes colour.",
-            "Concordant results are within 0.10 cm³.",
-            "Use the mean of the concordant titres."
+            "Read the bottom of the meniscus, at eye level. A burette is read to the nearest 0.05 cm³",
+            "Start reading 0.40 cm³. Final reading 12.85 cm³",
+            "Titre = 12.85 − 0.40 = **12.45 cm³**"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A burette reads 1.20 cm³ at the start and 15.05 cm³ at the end point. What is the titre?",
+          "options": [
+            "13.85 cm³",
+            "16.25 cm³",
+            "15.05 cm³"
+          ],
+          "answer": 0,
+          "right": "Right. 15.05 − 1.20 = 13.85.",
+          "wrong": "Not quite. The titre is the final reading minus the start reading."
         }
       ]
     },
     {
-      "heading": "Calculating a concentration",
+      "heading": "Choosing the results",
+      "stop": {
+        "emoji": "📋",
+        "word": "Concordant only"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) The calculation always follows the same four steps. The equation ratio links the two solutions."
+          "text": "One titre is not enough. You repeat until the results agree, then average only the ones that agree."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Run",
+            "Titre in cm³",
+            "Use it?"
+          ],
+          "rows": [
+            ["Rough", "13.20", "No: a first guess"],
+            ["1", "12.50", "Yes"],
+            ["2", "12.85", "No: too far from the rest"],
+            ["3", "12.45", "Yes"],
+            ["4", "12.55", "Yes"]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "The rough run finds roughly where the end point is. It usually overshoots.",
+            "Runs 1, 3 and 4 are all within 0.10 cm³ of each other, so they are **concordant**.",
+            "Mean titre = (12.50 + 12.45 + 12.55) ÷ 3 = **12.50 cm³**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Averaging every titre, rough run included",
+              "right": "Use the **concordant** titres only."
+            },
+            {
+              "wrong": "Stopping after one good run",
+              "right": "Repeat until at least two titres agree within **0.10 cm³**."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Titres: 9.80 (rough), 9.35, 9.40, 9.30. What is the mean of the concordant titres?",
+          "options": [
+            "9.35 cm³",
+            "9.46 cm³",
+            "9.40 cm³"
+          ],
+          "answer": 0,
+          "right": "Yes. Leave out the rough run: (9.35 + 9.40 + 9.30) ÷ 3 = 9.35.",
+          "wrong": "Not quite. Which result is the rough run? Leave it out."
+        }
+      ]
+    },
+    {
+      "heading": "Finding a concentration",
+      "stop": {
+        "emoji": "🧮",
+        "word": "Moles, ratio, divide"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) The sum always runs the same way. You know one solution fully, so start there."
         },
         {
           "type": "equation",
           "label": "Moles in a solution",
-          "formula": "moles = concentration (mol/dm³) × volume (cm³) ÷ 1000",
+          "formula": "moles = concentration × volume",
           "arrows": [
             {
-              "point": "÷ 1000",
-              "label": "Turns cm³ into dm³"
+              "point": "concentration",
+              "label": "mol/dm³"
+            },
+            {
+              "point": "volume",
+              "label": "dm³: divide cm³ by 1000"
             }
           ]
         },
@@ -106,99 +269,191 @@
           "type": "steps",
           "items": [
             {
-              "lead": "Choose the concordant titres.",
-              "text": "Titres: 23.50, 21.10, 22.10, 22.15, 22.15. The last three are within 0.10 cm³. The mean is 22.13 cm³."
-            },
-            {
               "lead": "Moles of the known solution.",
-              "text": "0.105 mol/dm³ NaOH: 22.13 ÷ 1000 × 0.105 = 0.002324 mol."
+              "text": "Its concentration × its volume in dm³."
             },
             {
-              "lead": "Use the equation ratio.",
-              "text": "2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O. The ratio is 2 NaOH : 1 H₂SO₄, so moles of H₂SO₄ = 0.002324 ÷ 2 = 0.001162 mol."
+              "lead": "Use the ratio.",
+              "text": "Read the big numbers in the balanced equation to get the moles of the other solution.",
+              "why": "Skipping the ratio is the commonest lost mark."
             },
             {
-              "lead": "Concentration of the unknown.",
-              "text": "The acid volume is 25.0 cm³. 0.001162 × 1000 ÷ 25.0 = 0.0465 mol/dm³."
+              "lead": "Divide.",
+              "text": "Concentration = moles ÷ the other volume in dm³."
+            },
+            {
+              "lead": "For g/dm³,",
+              "text": "multiply the mol/dm³ by the Mᵣ of the solute."
             }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "H₂SO₄ + 2LiOH → Li₂SO₄ + 2H₂O. 20.0 cm³ of lithium hydroxide needs a mean titre of 12.50 cm³ of 0.120 mol/dm³ sulfuric acid",
+            "Moles of H₂SO₄: 0.120 × 0.01250 = 0.00150 mol",
+            "Ratio H₂SO₄ : LiOH = 1 : 2, so moles of LiOH = 2 × 0.00150 = 0.00300 mol",
+            "Concentration of LiOH: 0.00300 ÷ 0.0200 = **0.150 mol/dm³**",
+            "In g/dm³: Mᵣ of LiOH = 7 + 16 + 1 = 24, and 0.150 × 24 = **3.6 g/dm³**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "alt": "Practise calculating the concentration of sulfuric acid from a titration result.",
             "kind": "practice",
+            "alt": "Practise finding the concentration of potassium hydroxide from a titre of sulfuric acid.",
+            "question": "H₂SO₄ + 2KOH → K₂SO₄ + 2H₂O. **{V} cm³** of 0.150 mol/dm³ sulfuric acid neutralises 20.0 cm³ of potassium hydroxide solution. What is the concentration of the potassium hydroxide?",
+            "variables": [
+              { "id": "V", "min": 10, "max": 30, "step": 2 }
+            ],
             "answer": {
+              "formula": "V / 1000 * 0.15 * 2 / 0.02",
               "unit": "mol/dm³",
-              "formula": "V / 1000 * 0.2 / 2 / 0.025",
               "decimals": 3
             },
             "working": [
-              "Moles of NaOH = {V} ÷ 1000 × 0.200",
-              "Ratio H₂SO₄ : NaOH = 1 : 2, so moles of H₂SO₄ = moles of NaOH ÷ 2",
-              "Concentration = moles ÷ 0.0250 dm³ = **{answer} mol/dm³**"
-            ],
-            "question": "25.0 cm³ of sulfuric acid is neutralised by **{V} cm³** of 0.200 mol/dm³ sodium hydroxide solution. H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. Calculate the concentration of the sulfuric acid in mol/dm³.",
-            "variables": [
-              {
-                "id": "V",
-                "max": 30,
-                "min": 20,
-                "step": 0.5
-              }
+              "Moles of H₂SO₄ = 0.150 × ({V} ÷ 1000)",
+              "Ratio 1 : 2, so moles of KOH = 2 × moles of H₂SO₄",
+              "Concentration = moles of KOH ÷ 0.0200 = **{answer} mol/dm³**"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Moles = concentration × volume in dm³.",
-            "Use the ratio from the equation to change moles.",
-            "Divide the moles by the volume (dm³) of the unknown solution."
+            {
+              "wrong": "Leaving volumes in cm³",
+              "right": "Divide every volume by **1000**, or the answer is 1000 times out."
+            },
+            {
+              "wrong": "Halving when you should double",
+              "right": "Check which side of the equation has the **2**."
+            },
+            {
+              "wrong": "Dividing by the known solution's volume",
+              "right": "Divide by the volume of the solution you are **finding**."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "2HCl + Ca(OH)₂ → CaCl₂ + 2H₂O. 0.0040 mol of HCl reacts. How many moles of Ca(OH)₂ react with it?",
+          "options": [
+            "0.0020 mol",
+            "0.0080 mol",
+            "0.0040 mol"
+          ],
+          "answer": 0,
+          "right": "Yes. Two HCl react with one Ca(OH)₂, so halve it.",
+          "wrong": "Not quite. Look at the big numbers in front of each formula."
         }
       ]
     },
     {
-      "heading": "Other things the titration can find",
+      "heading": "Finding a volume",
+      "stop": {
+        "emoji": "📐",
+        "word": "Predict the titre"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) The same method can find a volume, or a concentration in g/dm³."
+          "text": "(Higher tier) If you know both concentrations, you can work out the volume needed before you start."
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "To find a volume: find the moles needed, then volume = moles ÷ concentration. For 0.003 mol of NaOH at 0.4 mol/dm³: 0.003 ÷ 0.4 = 0.0075 dm³ = 7.5 cm³.",
-            "To give g/dm³, multiply the concentration in mol/dm³ by Mr. For H₂SO₄ at 0.048 mol/dm³ (Mr = 98): 0.048 × 98 = 4.7 g/dm³."
+            "H₂SO₄ + 2KOH → K₂SO₄ + 2H₂O. What volume of 0.0500 mol/dm³ sulfuric acid reacts with 10.0 cm³ of 0.300 mol/dm³ KOH?",
+            "Moles of KOH: 0.300 × 0.0100 = 0.00300 mol",
+            "Ratio 1 : 2, so moles of H₂SO₄ = 0.00300 ÷ 2 = 0.00150 mol",
+            "Volume = moles ÷ concentration = 0.00150 ÷ 0.0500 = 0.0300 dm³",
+            "In cm³: 0.0300 × 1000 = **30.0 cm³**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Volume = moles ÷ concentration.",
-            "g/dm³ = mol/dm³ × Mr.",
-            "Check the units and significant figures asked for."
+            {
+              "emoji": "⬆️",
+              "lead": "A stronger burette solution",
+              "text": "means fewer cm³ are needed. Twice the concentration gives **half the titre**."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "More solution in the flask",
+              "text": "means more moles to react, so the titre goes **up** in proportion."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A titration is repeated with the burette solution made twice as concentrated. What happens to the titre?",
+          "options": [
+            "It halves",
+            "It doubles",
+            "It stays the same"
+          ],
+          "answer": 0,
+          "right": "Right. Each cm³ now carries twice the moles, so half the volume is enough.",
+          "wrong": "Not quite. Each cm³ now holds more moles. Do you need more or fewer cm³?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "What is meant by concordant results?",
-      "a": "Titres that are within 0.10 cm³ of each other.",
-      "marks": 1
+      "q": "Titres: 15.20 (rough), 14.60, 14.95, 14.65, 14.70 cm³. Which titres are concordant, and what is their mean?",
+      "a": "14.60, 14.65 and 14.70 are within 0.10 cm³ of each other. Mean = (14.60 + 14.65 + 14.70) ÷ 3 = 14.65 cm³.",
+      "marks": 2,
+      "points": [
+        "Uses **14.60, 14.65 and 14.70** only",
+        "Mean = **14.65 cm³**"
+      ]
     },
     {
-      "q": "(Higher tier) 25.0 cm³ of 0.124 mol/dm³ sodium carbonate is neutralised by 23.6 cm³ of nitric acid: Na₂CO₃ + 2HNO₃ → 2NaNO₃ + CO₂ + H₂O. Calculate the concentration of the nitric acid to 3 significant figures.",
-      "a": "Moles Na₂CO₃ = 25.0 ÷ 1000 × 0.124 = 0.0031. Moles HNO₃ = 2 × 0.0031 = 0.0062. Concentration = 0.0062 × 1000 ÷ 23.6 = 0.263 mol/dm³.",
-      "marks": 5
+      "q": "Why is the solution from the burette added drop by drop near the end point?",
+      "a": "So that you don't add too much past the end point, and the titre is accurate.",
+      "marks": 1,
+      "points": [
+        "To stop at the exact end point and **not overshoot**"
+      ]
     },
     {
-      "q": "(Higher tier) Why is the volume of the titre divided by 1000 in the calculation?",
-      "a": "To convert cm³ to dm³, because concentration is in mol/dm³.",
-      "marks": 1
+      "q": "(Higher tier) HNO₃ + KOH → KNO₃ + H₂O. 18.0 cm³ of 0.0500 mol/dm³ nitric acid neutralises 15.0 cm³ of potassium hydroxide. Calculate the concentration of the potassium hydroxide.",
+      "a": "Moles of HNO₃ = 0.0500 × 0.0180 = 0.000900 mol. Ratio 1 : 1, so KOH = 0.000900 mol. Concentration = 0.000900 ÷ 0.0150 = 0.0600 mol/dm³.",
+      "marks": 3,
+      "points": [
+        "Moles of HNO₃ = **0.000900 mol**",
+        "Moles of KOH = 0.000900 (1 : 1)",
+        "Concentration = 0.000900 ÷ 0.0150 = **0.0600 mol/dm³**"
+      ]
+    },
+    {
+      "q": "(Higher tier) H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. 10.0 cm³ of sulfuric acid is neutralised by 18.0 cm³ of 0.250 mol/dm³ sodium hydroxide. Calculate the concentration of the acid.",
+      "a": "Moles of NaOH = 0.250 × 0.0180 = 0.00450 mol. Moles of H₂SO₄ = 0.00450 ÷ 2 = 0.00225 mol. Concentration = 0.00225 ÷ 0.0100 = 0.225 mol/dm³.",
+      "marks": 3,
+      "points": [
+        "Moles of NaOH = **0.00450 mol**",
+        "Moles of H₂SO₄ = 0.00450 ÷ 2 = **0.00225 mol**",
+        "Concentration = 0.00225 ÷ 0.0100 = **0.225 mol/dm³**"
+      ]
+    },
+    {
+      "q": "(Higher tier) Hydrochloric acid is 0.400 mol/dm³. Give its concentration in g/dm³. (Mᵣ of HCl = 36.5)",
+      "a": "0.400 × 36.5 = 14.6 g/dm³.",
+      "marks": 1,
+      "points": [
+        "0.400 × 36.5 = **14.6 g/dm³**"
+      ]
+    },
+    {
+      "q": "(Higher tier) HNO₃ + KOH → KNO₃ + H₂O. What volume of 0.200 mol/dm³ nitric acid reacts with 0.00250 mol of potassium hydroxide?",
+      "a": "Moles of HNO₃ = 0.00250 mol. Volume = 0.00250 ÷ 0.200 = 0.0125 dm³, which is 12.5 cm³.",
+      "marks": 2,
+      "points": [
+        "Volume = 0.00250 ÷ 0.200 = **0.0125 dm³**",
+        "= **12.5 cm³**"
+      ]
     }
   ],
   "boards": {
@@ -207,78 +462,115 @@
       "worked_example": {
         "exemplar_id": "e83a9801-b77e-4169-b58c-d8abd41fabcf",
         "source": "AQA jun 2018, Paper 1 (H), Q09.3",
-        "question": "A student titrated 25.0 cm³ portions of dilute sulfuric acid with a 0.105 mol/dm³ sodium hydroxide solution.\n\nVolume of sodium hydroxide solution used:\nTitration 1: 23.50 cm³\nTitration 2: 21.10 cm³\nTitration 3: 22.10 cm³\nTitration 4: 22.15 cm³\nTitration 5: 22.15 cm³\n\nThe equation for the reaction is: 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O\n\nCalculate the concentration of the sulfuric acid in mol/dm³.\n\nUse only the student's concordant results.\n\nConcordant results are those within 0.10 cm³ of each other.",
+        "question": "A student titrated 25.0 cm³ portions of dilute sulfuric acid with a 0.105 mol/dm³ sodium hydroxide solution.\n\nThe student's results were:\n\nTitration 1: 23.50 cm³\nTitration 2: 21.10 cm³\nTitration 3: 22.10 cm³\nTitration 4: 22.15 cm³\nTitration 5: 22.15 cm³\n\nThe equation for the reaction is:\n\n2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O\n\n**Calculate the concentration of the sulfuric acid in mol/dm³.**\n\nUse only the student's concordant results.\n\nConcordant results are those within 0.10 cm³ of each other.",
         "marks": 5,
-        "answer_points": [
-          "Chooses titrations 3, 4 and 5 (1)",
-          "Average titre = 22.13 cm³ (1)",
-          "Moles of NaOH = 22.13 ÷ 1000 × 0.105 = 0.002324 (1)",
-          "Moles of H₂SO₄ = 1/2 × 0.002324 = 0.001162 (1)",
-          "Concentration = 0.001162 × 1000 ÷ 25 = 0.0465 mol/dm³ (1)"
+        "think": [
+          "Pick the titres within 0.10 cm³ of each other and average them.",
+          "Moles of NaOH = 0.105 × mean titre in dm³.",
+          "The ratio is 2 NaOH : 1 H₂SO₄, so halve it, then divide by 0.0250 dm³."
         ],
-        "tip": "Marks follow your own working, so a mistake in one step does not lose the later marks."
-      },
-      "extra": [
-        {
-          "heading": "(Separate science) Required practical: titration",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The required practical uses only strong acids (sulfuric, hydrochloric or nitric acid) with strong alkalis.",
-                "A **pipette** measures a fixed volume of alkali accurately. A **burette** adds variable volumes, drop by drop. Both are more accurate than a measuring cylinder.",
-                "With acid added to alkali, methyl orange changes from yellow to red. Phenolphthalein changes from pink to colourless. Adding alkali to acid reverses each change.",
-                "Rinse the burette with the solution it will hold and the pipette with the solution it will measure. Read the burette at eye level, at the bottom of the meniscus.",
-                "An anomalous titre can come from adding the acid too fast, not swirling, not rinsing the apparatus or misreading the burette."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Chooses titrations 3, 4 and 5",
+          "Mean titre = (22.10 + 22.15 + 22.15) ÷ 3 = 22.13 cm³",
+          "Moles of NaOH = 22.13 ÷ 1000 × 0.105 = 0.002324",
+          "Moles of H₂SO₄ = 0.002324 ÷ 2 = 0.001162",
+          "Concentration = 0.001162 × 1000 ÷ 25.0 = **0.0465 mol/dm³**"
+        ],
+        "tip": "Marks follow your own working, so a slip in one step does not lose the later marks."
+      }
     },
     "edexcel": {
-      "spec_codes": ["EDEX 5.10C"]
+      "spec_codes": ["EDEX 5.10C"],
+      "worked_example": {
+        "exemplar_id": "e5a93403-ca67-463d-b8ec-71583f304fe1",
+        "source": "EDEXCEL jun 2018, Paper 1 (H), Q10(c)",
+        "question": "The concentration of dilute sulfuric acid can be determined by titration with sodium hydroxide solution of known concentration.\n\nIn the titration, 25.00 cm³ of dilute sulfuric acid reacted with 24.25 cm³ of 0.200 mol dm⁻³ sodium hydroxide solution, NaOH.\n\nH₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O\n\n**Calculate the concentration of the dilute sulfuric acid, H₂SO₄, in mol dm⁻³.**",
+        "marks": 4,
+        "think": [
+          "Moles of NaOH = concentration × volume in dm³.",
+          "One H₂SO₄ reacts with two NaOH, so halve it.",
+          "Divide by the acid's volume, 0.02500 dm³."
+        ],
+        "answer_points": [
+          "Moles of NaOH = 24.25 × 0.200 ÷ 1000 = 0.00485",
+          "Moles of H₂SO₄ = ½ × 0.00485 = 0.002425",
+          "Concentration = 0.002425 × 1000 ÷ 25.00",
+          "= **0.097 mol dm⁻³**"
+        ],
+        "tip": "Doubling instead of halving gives 0.388, and leaving out the ratio gives 0.194. Each still scores three of the four marks."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR C5.1c"],
       "worked_example": {
         "exemplar_id": "9e1c49d9-cd43-400a-a45b-a0ffc770a244",
         "source": "OCR jun 2019, Paper 4, Q22(c)",
-        "question": "In another titration 25.0 cm³ of potassium hydroxide solution, KOH, are titrated with 0.200 mol / dm³ sulfuric acid, H₂SO₄.\n\n2KOH + H₂SO₄ → K₂SO₄ + 2H₂O\n\n24.80 cm³ of sulfuric acid are needed to neutralise 25.0 cm³ of the potassium hydroxide solution.\n\nCalculate the concentration of the potassium hydroxide solution in mol / dm³.",
+        "question": "In another titration 25.0 cm³ of potassium hydroxide solution, KOH, are titrated with 0.200 mol / dm³ sulfuric acid, H₂SO₄.\n\n2KOH + H₂SO₄ → K₂SO₄ + 2H₂O\n\n24.80 cm³ of sulfuric acid are needed to neutralise 25.0 cm³ of the potassium hydroxide solution.\n\n**Calculate the concentration of the potassium hydroxide solution in mol / dm³.**",
         "marks": 4,
-        "answer_points": [
-          "Moles of acid = 0.200 × 24.80 ÷ 1000 = 0.00496 (1)",
-          "Moles of KOH = 2 × 0.00496 = 0.00992 (1)",
-          "Concentration of KOH = 0.00992 × 1000 ÷ 25.0 = 0.3968 mol / dm³, or 0.40 (2)"
+        "think": [
+          "Moles of acid = 0.200 × 24.80 ÷ 1000.",
+          "Two KOH react with each H₂SO₄, so double it.",
+          "Divide by 0.0250 dm³."
         ],
-        "tip": "0.3968, 0.397 and 0.40 are all accepted. The unit is not needed on the answer line."
+        "answer_points": [
+          "Moles of acid = 0.200 × 24.80 ÷ 1000 = 0.00496",
+          "Moles of KOH = 2 × 0.00496 = 0.00992",
+          "Concentration of KOH = 0.00992 × 1000 ÷ 25.0",
+          "= **0.3968 mol / dm³** (0.397 or 0.40)"
+        ],
+        "tip": "0.3968, 0.397 and 0.40 all score full marks."
       }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 3.3.6S"],
       "worked_example": {
-        "exemplar_id": "d6877b45-0c73-4ce7-a3ee-4144c1ba8d55",
-        "source": "CAMBRIDGE nov 2024, Paper 43, Q4(b)",
-        "question": "25.0 cm³ of aqueous sodium hydroxide, NaOH, of concentration 0.100 mol/dm³ is neutralised by 20.0 cm³ of dilute sulfuric acid, H₂SO₄.\n\nThe equation for the reaction is shown.\n\n2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O\n\nCalculate the concentration of H₂SO₄ using the following steps.\n● Calculate the number of moles of NaOH used.\n● Determine the number of moles of H₂SO₄ that react with the NaOH.\n● Calculate the concentration of H₂SO₄.",
-        "marks": 3,
-        "answer_points": [
-          "Moles of NaOH = 0.100 × 25.0 ÷ 1000 = 0.0025 mol",
-          "Moles of H₂SO₄ = 0.0025 ÷ 2 = 0.00125 mol",
-          "Concentration of H₂SO₄ = 0.00125 ÷ 0.0200 = 0.0625 mol/dm³"
+        "exemplar_id": "ccc749cc-2fdf-4194-b6ae-c111caad0a3b",
+        "source": "CAMBRIDGE mar 2024, Paper 42, Q3(g)",
+        "question": "Dilute nitric acid, HNO₃(aq), reacts with aqueous calcium hydroxide, Ca(OH)₂(aq), as shown.\n\n2HNO₃(aq) + Ca(OH)₂(aq) → Ca(NO₃)₂(aq) + 2H₂O(l)\n\n20.0 cm³ of 0.0150 mol / dm³ Ca(OH)₂(aq) reacts with 25.0 cm³ of HNO₃(aq).\n\n**Calculate the concentration of HNO₃(aq) in g / dm³.**\n\nUse the following steps.\n\n● Calculate the number of moles of Ca(OH)₂(aq) used.\n\n● Determine the number of moles of HNO₃(aq) which react with the Ca(OH)₂(aq).\n\n● Calculate the concentration of HNO₃(aq) in mol / dm³.\n\n● Calculate the concentration of HNO₃(aq) in g / dm³.",
+        "marks": 5,
+        "think": [
+          "Moles of Ca(OH)₂ = concentration × volume in dm³.",
+          "Two HNO₃ react with each Ca(OH)₂, so double it.",
+          "Divide by 0.0250 dm³, then multiply by the Mᵣ of HNO₃ (1 + 14 + 48 = 63)."
         ],
-        "tip": "(Supplement) One mark for each step."
+        "answer_points": [
+          "Moles of Ca(OH)₂ = 0.0150 × 20.0 ÷ 1000 = 0.000300 mol",
+          "Moles of HNO₃ = 2 × 0.000300 = 0.000600 mol",
+          "Concentration = 0.000600 × 1000 ÷ 25.0 = 0.0240 mol / dm³",
+          "Mᵣ of HNO₃ = 63",
+          "0.0240 × 63 = **1.512 g / dm³** (1.51)"
+        ],
+        "tip": "Each step scores its own mark, and the Mᵣ of 63 is a mark too, so write it down."
       }
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 1.34C", "IGCSE 2.33C"]
+      "spec_codes": ["IGCSE 2.33C", "IGCSE 1.34C"],
+      "worked_example": {
+        "exemplar_id": "4cf63d6d-43d4-4c9f-a812-5c74e2ac3f96",
+        "source": "EDEXCEL jun 2022, Paper 2 (CR), Q6(b)",
+        "question": "A student uses this method to do a titration.\n\n• use a measuring cylinder to obtain 25 cm³ of sodium hydroxide solution\n• transfer the solution to a conical flask\n• add a few drops of universal indicator to the flask\n• fill a burette with dilute sulfuric acid and record the initial burette reading\n• add the acid to the flask, swirling the flask continuously\n• add the acid slowly near the end-point\n• record the final burette reading at the end-point\n\nThe student repeats the titration until at least two concordant results are obtained.\n\n**Explain two improvements to the student's method so that more accurate results are obtained.**",
+        "marks": 4,
+        "think": [
+          "Look at each piece of kit and each chemical the student used.",
+          "Which one measures a volume less precisely than it could?",
+          "Which one gives a colour change that is hard to pin down?"
+        ],
+        "answer_points": [
+          "Use a **pipette** instead of a measuring cylinder to measure the sodium hydroxide",
+          "Because a pipette is more precise",
+          "Use **methyl orange or phenolphthalein** instead of universal indicator",
+          "Because it gives a sharp colour change at the end point"
+        ],
+        "tip": "Each improvement needs its reason for the second mark. A white tile, so the colour change is easier to see, is another accepted pair."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "19496611-84af-48ef-b817-792c74c97d0c",
       "be26760a-35b6-42e8-89aa-b9bab69676dd",
@@ -288,8 +580,10 @@
     ],
     "exemplar_ids": [
       "e83a9801-b77e-4169-b58c-d8abd41fabcf",
+      "e5a93403-ca67-463d-b8ec-71583f304fe1",
       "9e1c49d9-cd43-400a-a45b-a0ffc770a244",
-      "d6877b45-0c73-4ce7-a3ee-4144c1ba8d55"
+      "ccc749cc-2fdf-4194-b6ae-c111caad0a3b",
+      "4cf63d6d-43d4-4c9f-a812-5c74e2ac3f96"
     ]
   }
 }
