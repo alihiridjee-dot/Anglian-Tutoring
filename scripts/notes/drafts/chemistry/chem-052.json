@@ -2,351 +2,353 @@
   "format": 1,
   "concept_id": "chem-052",
   "subject": "chemistry",
-  "title": "Required practical: acid-alkali titration",
-  "key_idea": "A titration finds the volumes of an acid and an alkali that react exactly. A pipette measures a fixed volume of one solution into a flask with an indicator. A burette adds the other until the colour changes. Repeat until results agree.",
+  "title": "Required practical: acid–alkali titration",
+  "key_idea": "A **titration** measures exactly how much acid reacts with a fixed volume of alkali. Rinse, pipette, add indicator, then add from the burette while swirling, drop by drop near the end. Repeat until your titres are **concordant**.",
   "sections": [
     {
-      "heading": "The apparatus and the indicator",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Exact volumes" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers what each piece of apparatus does and which indicators to use. The acids used are hydrochloric, sulfuric or nitric acid, with an alkali such as sodium hydroxide."
+          "text": "A titration finds the exact volume of one solution that reacts with a measured volume of another. You use it with strong acids, such as hydrochloric, sulfuric and nitric acid, and strong alkalis."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Chemistry only) On one course this practical is chemistry-only content. On the others it is for everyone. Working out a concentration from the result is in the titration calculations note."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Titration",
-              "meaning": "A method that finds the volumes of an acid and an alkali that react exactly with each other."
-            },
-            {
-              "term": "End-point",
-              "meaning": "The point at which the indicator just changes colour and the solution is neutralised."
-            },
-            {
-              "term": "Concordant results",
-              "meaning": "Repeat titres that agree closely, within 0.10 cm³ of each other."
-            },
-            {
-              "term": "Anomalous result",
-              "meaning": "A result that does not fit the pattern of the others."
-            }
+            { "term": "Burette", "meaning": "A long tube with a tap and a scale. It adds a solution and measures how much you added." },
+            { "term": "Volumetric pipette", "meaning": "Measures one fixed volume, such as 25.0 cm³, very accurately." },
+            { "term": "End point", "meaning": "The moment the indicator first changes colour for good." },
+            { "term": "Titre", "meaning": "The volume added from the burette to reach the end point." },
+            { "term": "Concordant", "meaning": "Titres within 0.10 cm³ of each other." }
           ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Pipette:** measures a fixed volume accurately, such as 25.0 cm³. Use a pipette filler.",
-            "**Burette:** measures variable volumes. It can add a solution drop by drop and is more accurate than a measuring cylinder.",
-            "**Conical flask:** holds the solution being titrated. Stand it on a white tile to see the colour change.",
-            "**Indicator:** a few drops show the end-point."
-          ]
-        },
-        {
-          "type": "table",
-          "columns": ["Indicator", "Acid added to alkali", "Alkali added to acid"],
-          "rows": [
-            ["Methyl orange", "Yellow to red (or orange)", "Red to yellow"],
-            ["Phenolphthalein", "Pink to colourless", "Colourless to pink"],
-            ["Litmus", "Blue to red", "Red to blue"]
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Do not use universal indicator. It changes colour gradually, so it does not show a sharp end-point."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A pipette measures a fixed volume. A burette measures variable volumes.",
-            "Use a single indicator such as methyl orange or phenolphthalein, not universal indicator."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "The method",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Here the alkali is in the flask and the acid is in the burette. It works the other way round too."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sequence",
-            "alt": "Put the steps of a titration in order.",
-            "prompt": "Put the titration method in order",
-            "steps": [
-              "Rinse the pipette with the alkali, and rinse and fill the burette with the acid",
-              "Use a pipette and filler to put 25.0 cm³ of alkali into a conical flask",
-              "Add a few drops of indicator and stand the flask on a white tile",
-              "Record the initial burette reading, then add acid from the burette, swirling the flask",
-              "Add the acid drop by drop near the end-point, until the indicator just changes colour",
-              "Record the final burette reading",
-              "Repeat until you have concordant results"
+            "kind": "trail",
+            "alt": "The titration in five stages: rinse the glassware, pipette the alkali, add indicator, titrate with the acid, then repeat until the titres are concordant.",
+            "stops": [
+              { "emoji": "🚿", "label": "Rinse", "word": "Own solution" },
+              { "emoji": "🧪", "label": "Pipette", "word": "Fixed volume" },
+              { "emoji": "🎨", "label": "Indicator", "word": "A few drops" },
+              { "emoji": "💧", "label": "Titrate", "word": "Swirl, then drops" },
+              { "emoji": "🔁", "label": "Repeat", "word": "Until concordant" }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "Which piece of glassware measures one fixed volume of alkali into the flask?",
+          "options": ["Volumetric pipette", "Burette", "Measuring cylinder"],
+          "answer": 0,
+          "right": "Yes. A pipette delivers one exact volume.",
+          "wrong": "Not quite. Which one is made for a single, exact volume?"
+        }
+      ]
+    },
+    {
+      "heading": "Getting ready",
+      "stop": { "emoji": "🚿", "word": "Rinse and fill" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Here the alkali goes in the flask and the acid in the burette. It works the other way round too."
+        },
+        {
+          "type": "steps",
           "items": [
-            "The first titration is a rough titration. It finds the approximate end-point quickly.",
-            "In the accurate titrations, add the acid slowly near the end-point, drop by drop.",
-            "Read the burette at eye level, at the bottom of the meniscus, with no bubbles in it.",
-            "To make a pure, dry salt, mix the same volumes again without the indicator, then evaporate and crystallise."
+            { "lead": "Rinse the burette with the acid.", "text": "Run a little acid through it and throw it away.", "why": "Water left inside would **dilute** the acid, so you would need more of it." },
+            { "lead": "Fill the burette.", "text": "Use a small funnel, then take the funnel out. Run some acid through the tap.", "why": "Drips from the funnel would change the reading. Running acid through clears the **air bubble** below the tap." },
+            { "lead": "Rinse the pipette with the alkali.", "text": "Draw a little alkali up and let it run out.", "why": "Water inside would dilute the alkali, so the flask would hold less of it." },
+            { "lead": "Pipette the alkali.", "text": "Use a **pipette filler** to draw up exactly 25.0 cm³ and run it into a conical flask.", "why": "Never pipette by mouth: alkalis can burn." },
+            { "lead": "Add the indicator.", "text": "Add a few drops, and stand the flask on a **white tile**.", "why": "The tile makes the colour change easy to see." }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Choosing an indicator"
+        },
+        {
+          "type": "table",
+          "columns": ["Indicator", "In the alkali", "In the acid"],
+          "rows": [
+            ["Methyl orange", "Yellow", "Red"],
+            ["Phenolphthalein", "Pink", "Colourless"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "With acid running into alkali, methyl orange turns from yellow to red, and phenolphthalein from pink to colourless."
+        },
+        {
+          "type": "tip",
+          "text": "Never use universal indicator in a titration. It changes colour gradually, so there is no sharp end point."
+        },
+        {
+          "type": "quick-check",
+          "q": "Phenolphthalein is in the alkali in the flask. What colour is it before any acid is added?",
+          "options": ["Pink", "Colourless", "Yellow"],
+          "answer": 0,
+          "right": "Right. Phenolphthalein is pink in alkali and turns colourless at the end point.",
+          "wrong": "Not quite. Look at the table: the flask holds alkali."
+        }
+      ]
+    },
+    {
+      "heading": "Doing the titration",
+      "stop": { "emoji": "💧", "word": "Swirl, then drops" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Now add the acid, watching the indicator closely."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Read the start volume.", "text": "Read it at **eye level**, at the **bottom of the meniscus**.", "why": "Looking from above or below gives a wrong reading." },
+            { "lead": "Add acid and swirl.", "text": "Open the tap with one hand and **swirl** the flask with the other.", "why": "Swirling mixes the acid and alkali so they react." },
+            { "lead": "Go drop by drop near the end.", "text": "When the colour starts to change where the acid lands, slow down to single drops.", "why": "One drop too many **overshoots** the end point." },
+            { "lead": "Stop at the end point.", "text": "Close the tap when the colour changes for good after swirling." },
+            { "lead": "Read the final volume.", "text": "Read it the same way as the start volume." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Reading a burette at the meniscus",
-            "alt": "Part of a burette scale from 23 to 27 cm³, marked every 0.1 cm³, with the bottom of the meniscus halfway between 24.8 and 24.9: the reading is 24.85 cm³.",
+            "title": "The burette at the end point",
+            "alt": "Part of a burette scale from 16 to 20 cm³, marked every 0.1 cm³. The bottom of the meniscus is halfway between 18.3 and 18.4: the reading is 18.35 cm³.",
             "brief": {
               "kind": "scale-reading",
               "instrument": "burette",
-              "min": 23,
-              "max": 27,
+              "min": 16,
+              "max": 20,
               "step": 1,
               "minor": 10,
-              "readings": [24.85],
+              "readings": [18.35],
               "unit": "cm³"
             }
           }
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Pipette in the alkali, add indicator, then add acid from the burette until the colour changes.",
-            "Do a rough titration first, then repeat accurately until the results agree."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Accurate results and the mean",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Careful technique and repeats give an accurate titre. The titre is the volume of acid added from the burette."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Swirl the flask while adding the acid, to mix the reactants.",
-            "Use a white tile to see the end-point more clearly.",
-            "Add slowly near the end-point, so you do not overshoot.",
-            "Remove the funnel from the burette before starting, so no extra drop falls in.",
-            "Rinse the burette with the acid first. Water would dilute the acid and give an inaccurate result.",
-            "Repeat the titration and take a mean of the concordant results."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Leave out the rough titration and any anomalous result when calculating the mean."
-        },
-        {
-          "type": "equation",
-          "label": "Mean titre",
-          "formula": "mean titre = (titre 1 + titre 2 + ...) ÷ number of titres used",
-          "arrows": [
-            {
-              "point": "(titre 1 + titre 2 + ...)",
-              "label": "Each titre in cm³"
-            },
-            {
-              "point": "number of titres used",
-              "label": "Only the accurate, concordant titres"
-            }
+            "Start reading: 0.60 cm³. Final reading, from the burette above: 18.35 cm³",
+            "A burette is read to the nearest 0.05 cm³, so write both to 2 decimal places",
+            "Titre = 18.35 − 0.60 = **17.75 cm³**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the mean titre from two accurate titrations, leaving out the rough titration.",
-            "question": "A rough titration needed {r} cm³ of acid. Two accurate titrations needed {a} cm³ and {b} cm³. Calculate the mean titre using the accurate titrations only.",
+            "alt": "Practise finding a titre from the start and final burette readings.",
+            "question": "The burette reads **{a} cm³** at the start and **{b} cm³** at the end point. What is the titre?",
             "variables": [
-              {
-                "id": "r",
-                "min": 25,
-                "max": 27,
-                "step": 0.1
-              },
-              {
-                "id": "a",
-                "min": 24,
-                "max": 24.1,
-                "step": 0.1
-              },
-              {
-                "id": "b",
-                "min": 24,
-                "max": 24.1,
-                "step": 0.1
-              }
+              { "id": "a", "min": 0.1, "max": 2, "step": 0.05 },
+              { "id": "b", "min": 15, "max": 30, "step": 0.05 }
             ],
-            "answer": {
-              "formula": "(a + b) / 2",
-              "unit": "cm³",
-              "decimals": 2
-            },
+            "answer": { "formula": "b - a", "unit": "cm³", "decimals": 2 },
             "working": [
-              "Leave out the rough titre of {r} cm³.",
-              "Add the accurate titres: {a} + {b}.",
-              "Divide by 2 to get the mean: {answer}"
+              "Titre = final reading − start reading",
+              "= {b} − {a} = **{answer} cm³**"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "Why do you slow down to single drops near the end point?",
+          "options": ["So you don't add more acid than is needed", "So the indicator has time to dissolve", "So the burette doesn't empty"],
+          "answer": 0,
+          "right": "Yes. One extra drop past the end point makes the titre too big.",
+          "wrong": "Not quite. What happens if you go past the colour change?"
+        }
+      ]
+    },
+    {
+      "heading": "Repeating it",
+      "stop": { "emoji": "🔁", "word": "Rough, then concordant" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "One titre is never enough. The first run is a quick **rough** one, then you repeat with care."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Swirl, use a white tile and add drop by drop near the end-point.",
-            "The mean uses only the accurate, concordant titres."
+            { "emoji": "🏃", "lead": "The rough titre", "text": "is done fast to find roughly where the end point is. It usually overshoots, so you leave it out." },
+            { "emoji": "🎯", "lead": "The accurate titres", "text": "go quickly to about 1 cm³ short of the rough value, then drop by drop." },
+            { "emoji": "🤝", "lead": "Keep going", "text": "until at least two titres are **within 0.10 cm³**." }
           ]
+        },
+        {
+          "type": "table",
+          "columns": ["Run", "Titre in cm³", "Use it?"],
+          "rows": [
+            ["Rough", "18.40", "No: a quick first try"],
+            ["1", "17.75", "Yes"],
+            ["2", "17.95", "No: too far from the rest"],
+            ["3", "17.80", "Yes"],
+            ["4", "17.70", "Yes"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Runs 1, 3 and 4 are concordant. Their mean is (17.75 + 17.80 + 17.70) ÷ 3 = 17.75 cm³."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps of an accurate titration in order.",
+            "prompt": "Put the titration in order",
+            "steps": [
+              "Rinse the burette with acid, then fill it",
+              "Rinse the pipette with alkali, then pipette 25.0 cm³ into a conical flask",
+              "Add a few drops of indicator and stand the flask on a white tile",
+              "Read the burette at eye level",
+              "Add acid while swirling, then drop by drop near the end point",
+              "Read the burette again and repeat until titres are concordant"
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Using the result to make a salt"
+        },
+        {
+          "type": "paragraph",
+          "text": "To make a pure salt, mix the same two volumes again **without the indicator**. Then crystallise the salt from the solution, as in the soluble salts practical."
+        },
+        {
+          "type": "quick-check",
+          "q": "Titres: 21.30 (rough), 20.85, 20.60, 20.65 cm³. Which are concordant?",
+          "options": ["20.60 and 20.65", "21.30 and 20.85", "All four"],
+          "answer": 0,
+          "right": "Right. They are within 0.10 cm³ of each other.",
+          "wrong": "Not quite. Leave out the rough run, then find two within 0.10 cm³."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Give two reasons why a burette is used to add the acid.",
-      "a": "Any two from: it can add the acid in small increments (drop by drop), it can measure variable volumes, it is more accurate than a measuring cylinder.",
-      "marks": 2
+      "q": "Give two reasons why acid is added from a burette rather than a measuring cylinder.",
+      "a": "A burette can add the acid a drop at a time, and it measures the volume added more precisely, to the nearest 0.05 cm³.",
+      "marks": 2,
+      "points": ["Adds acid **drop by drop** / tap controls the flow", "Measures volume more **precisely** (to 0.05 cm³)"]
     },
     {
-      "q": "Name an indicator for a titration and give its colour change when acid is added to the alkali in the flask.",
-      "a": "Methyl orange, from yellow to red (or orange). Or phenolphthalein, from pink to colourless.",
-      "marks": 2
+      "q": "A student reads the burette while looking down at it from above. What is wrong, and how should it be read?",
+      "a": "The reading will be wrong because of parallax. Read it with your eye level with the liquid, at the bottom of the meniscus.",
+      "marks": 2,
+      "points": ["Reading is **inaccurate** (parallax)", "Read at **eye level**, at the bottom of the meniscus"]
     },
     {
-      "q": "A titration gives titres of 24.80, 24.45, 24.50 and 24.55 cm³. The first is anomalous. Calculate the mean titre.",
-      "a": "(24.45 + 24.50 + 24.55) ÷ 3 = 73.50 ÷ 3 = 24.50 cm³.",
-      "marks": 2
+      "q": "The burette reads 2.35 cm³ at the start and 21.15 cm³ at the end point. Calculate the titre.",
+      "a": "21.15 − 2.35 = 18.80 cm³",
+      "marks": 1,
+      "points": ["21.15 − 2.35 = **18.80 cm³**"]
+    },
+    {
+      "q": "Why is the first titration done roughly, and why is it left out of the mean?",
+      "a": "It quickly finds roughly where the end point is. It usually overshoots, so its titre is too big to use.",
+      "marks": 2,
+      "points": ["Finds the **approximate** end point quickly", "It **overshoots**, so it is inaccurate"]
+    },
+    {
+      "q": "An air bubble is left in the burette below the tap. Explain how this affects the titre.",
+      "a": "As the acid runs out, the bubble fills with acid. The burette reading drops by more than the volume that reached the flask, so the titre recorded is too big.",
+      "marks": 2,
+      "points": ["The bubble fills with acid during the titration", "So the recorded titre is **too big**"]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.4.2.5"],
       "worked_example": {
-        "exemplar_id": "3f7a713f-bbfc-405a-8ba8-fde0dec9d0b5",
-        "source": "AQA jun 2020, Paper 1 (H), Q09.5",
-        "question": "This is part of the method the student used for the titration.\n\n1. Measure 25.0 cm³ of the sodium hydroxide solution into a conical flask using a pipette.\n2. Add a few drops of indicator to the flask.\n3. Fill a burette with citric acid solution.\n\nDescribe how the student would complete the titration.",
-        "marks": 3,
-        "answer_points": [
-          "Add the citric acid (to the flask) until there is a permanent colour change.",
-          "Measure or record the volume of citric acid added, by taking the final and initial burette readings.",
-          "Any one from: swirl; use a white tile; add the acid dropwise or slowly near the end-point; repeat and calculate a mean."
+        "exemplar_id": "9d5bea82-7f88-4efe-a1dd-ef571113d646",
+        "source": "AQA jun 2025, Paper 1 (H), Q08.2",
+        "question": "A student planned a titration experiment to determine the concentration of a sodium hydroxide solution. This is the student's plan:\n\n1. Measure 25.0 cm³ of sulfuric acid of known concentration using a pipette.\n2. Add the sulfuric acid to a conical flask.\n3. Add 3 drops of universal indicator to the conical flask.\n4. Place the conical flask on a white tile.\n5. Fill a burette with sodium hydroxide solution to the 0.00 cm³ mark.\n6. Add sodium hydroxide solution to the conical flask and swirl the flask.\n7. Stop adding sodium hydroxide solution when there is a colour change.\n8. Record the volume of sodium hydroxide solution used.\n9. Repeat steps 1 to 8 until consistent results are obtained.\n\n**Suggest two improvements to the plan.**\n\n**Give one reason for each improvement.**",
+        "marks": 4,
+        "think": [
+          "Check each step against the method you know.",
+          "Step 3 uses the wrong indicator. Step 7 has no slow approach to the end point.",
+          "Give each improvement its own reason."
         ],
-        "tip": "One mark each. The colours of the indicator are not needed."
-      },
-      "extra": [
-        {
-          "heading": "(Separate science) and (Higher tier) content",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "(Separate science) Titration is assessed in the GCSE Chemistry course only, not in the combined science course."
-            },
-            {
-              "type": "paragraph",
-              "text": "(Higher tier) You may also be asked for calculations of concentration in mol/dm³ and g/dm³ from titration results. This note covers the practical technique only."
-            }
-          ]
-        },
-        {
-          "heading": "(Separate science) Comparing concentrations by titration",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "To compare two samples of the same acid, titrate the same volume of each against the same alkali.",
-                "The sample that needs the greater volume of alkali to reach the end-point is the **more concentrated**."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Use **phenolphthalein** or methyl orange instead of universal indicator",
+          "So the colour change is **sharp**",
+          "Add the sodium hydroxide **drop by drop** near the end point",
+          "So the volume used is more **accurate**"
+        ],
+        "tip": "Each reason must go with its own improvement. Reading the burette at eye level, or rinsing the burette and pipette with their own solutions, are other accepted pairs."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 3.18", "EDEX 5.9C"],
       "worked_example": {
         "exemplar_id": "d50165cb-15bb-481d-a332-2394ebecb19e",
         "source": "EDEXCEL jun 2022, Paper 1 (H), Q7(c)",
-        "question": "The volume of dilute sulfuric acid required to neutralise 25.0 cm³ of ammonia solution can be found by titration.\n\nIn the titration, a few drops of methyl orange indicator were added to the ammonia solution in a conical flask before adding the dilute sulfuric acid.\n\nThe titration was repeated to obtain a mean volume of dilute sulfuric acid required to neutralise the 25.0 cm³ of ammonia solution.\n\nThe volumes of the two solutions were measured accurately.\n\nExplain two other practical steps that should be used in the titration to ensure that an accurate titre volume is obtained.",
+        "question": "The volume of dilute sulfuric acid required to neutralise 25.0 cm³ of ammonia solution can be found by titration.\n\nIn the titration, a few drops of methyl orange indicator were added to the ammonia solution in a conical flask before adding the dilute sulfuric acid.\n\nThe titration was repeated to obtain a mean volume of dilute sulfuric acid required to neutralise the 25.0 cm³ of ammonia solution.\n\nThe volumes of the two solutions were measured accurately.\n\n**Explain two other practical steps that should be used in the titration to ensure that an accurate titre volume is obtained.**",
         "marks": 4,
-        "answer_points": [
-          "Use a white tile, because it is easier to see precisely when the indicator changes colour.",
-          "Near the end point add the acid slowly, in small quantities each time, so it is easier to stop before excess acid is added.",
-          "Alternatively, swirl the flask when adding the acid, to ensure complete mixing of both reactants.",
-          "Alternatively, rinse the burette with acid, the pipette with ammonia and the flask with water beforehand, so there are no impurities to affect the result."
+        "think": [
+          "The volumes are already accurate, so think about the end point.",
+          "What helps you see it, and what stops you going past it?",
+          "Two steps, each with a reason."
         ],
-        "tip": "Choose two steps. Each needs its reason to score both marks."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Draw the solution into the pipette until the bottom of the **meniscus** touches the line.",
-                "The conical flask can be rinsed with distilled water and used wet. The amount of reactant in it does not change, so the titre is **unchanged**.",
-                "Water left in the pipette would dilute the solution it measures, so the titre would be lower. Rinse the pipette with that solution first.",
-                "Touch the tip of the burette against the inside of the flask, or wash the walls with a little distilled water, so that all the acid reacts."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Stand the flask on a **white tile**",
+          "So it is easier to see exactly when the indicator changes colour",
+          "Add the acid **slowly near the end point**",
+          "So that no excess acid is added once the colour changes"
+        ],
+        "tip": "Swirling the flask so the reactants mix fully is another accepted pair. \"Stir\" gets no mark, and drop by drop only counts if you say near the end point."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR C5.1b"],
       "worked_example": {
-        "exemplar_id": "d2ffd94b-d633-4501-9f64-d9c48398f4ad",
-        "source": "OCR jun 2018, Paper 4, Q20(a)",
-        "question": "Student A does a titration with an acid and an alkali.\nHe uses dilute sulfuric acid, sodium hydroxide solution and an indicator solution.\nThe student adds sodium hydroxide solution from the burette to the sulfuric acid until the indicator changes colour.\nHe then adds a few more drops of sodium hydroxide to be certain the sulfuric acid is neutralised.\nHe takes the final volume reading on the burette to find out how much acid reacts with 25.0 cm³ of sodium hydroxide solution.\n\nDescribe and explain how the student could improve his experiment to get a more accurate value.",
-        "marks": 4,
-        "answer_points": [
-          "Do not add more sodium hydroxide after the indicator changes colour, because the indicator changes colour at the end-point and extra alkali makes the solution alkaline.",
-          "Add the sodium hydroxide dropwise or slowly towards the end-point, because the indicator should change colour on one drop.",
-          "Use a single indicator rather than a mixed indicator such as universal indicator, because a single indicator gives a sharp end-point.",
-          "Swirl the flask during the addition, to mix the acid and alkali. Or use a white tile, to see the end-point more clearly."
+        "exemplar_id": "c187623d-d420-4078-8972-68305e74c82a",
+        "source": "OCR jun 2024, Paper 4, Q21(a)",
+        "question": "A student investigates the neutralisation reaction between sodium hydroxide solution and dilute hydrochloric acid.\n\nThey do a titration experiment.\n\n**Describe how the student uses the apparatus to do the titration.**\n\n**Include the name of a suitable indicator and state the colour change that would be seen.**",
+        "marks": 5,
+        "think": [
+          "Go through the method in order, from indicator to end point.",
+          "Here the acid is in the flask, so the indicator starts in acid.",
+          "Name one indicator and give its colour in acid, then in alkali."
         ],
-        "tip": "Any four points score. Each improvement is paired with its reason."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "A pipette filler is a safety precaution. Alkalis such as potassium hydroxide are **caustic** and can burn the skin.",
-                "A pH probe or pH meter can be used instead of an indicator. It gives a **pH value**, so finding the end-point does not depend on judging a colour change."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Add a named **indicator**, such as phenolphthalein, to the acid in the conical flask",
+          "Add sodium hydroxide from the **burette**",
+          "**Swirl** the flask",
+          "Add it **drop by drop** near the end point, until the indicator just changes colour",
+          "Phenolphthalein goes **colourless to pink** (methyl orange: red to yellow)"
+        ],
+        "tip": "Universal indicator gets no mark here. Swirl, shake or mix is accepted, but \"stir\" is not."
+      }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 12.2.1", "CAIE 12.2.2", "CAIE 7.3.1"],
       "worked_example": {
-        "exemplar_id": "0312ca1d-5f08-485c-86c9-7e1dda657303",
-        "source": "CAMBRIDGE nov 2024, Paper 62, Q4",
-        "question": "Limes and lemons are citrus fruits which contain aqueous citric acid in their juice. Citric acid reacts with alkalis such as aqueous sodium hydroxide.\nPlan an investigation to find which of lime juice and lemon juice contains the most concentrated aqueous citric acid. Assume that citric acid is the only acid present in the juices.\nYour plan must include:\n● the method to use\n● how the results are used to determine which juice contains the most concentrated aqueous citric acid.\nYou are provided with lime juice, lemon juice, aqueous sodium hydroxide and common laboratory apparatus and chemicals.",
-        "marks": 6,
-        "answer_points": [
-          "Measure the same known volume of each juice into a suitable container, such as a conical flask.",
-          "Add a named acid-alkali indicator to the juice.",
-          "Add aqueous sodium hydroxide from a burette.",
-          "Swirl the flask to mix.",
-          "Stop when the indicator changes colour.",
-          "The juice that needs the most sodium hydroxide to reach the end-point is the most concentrated."
+        "exemplar_id": "2fd8739e-b668-4a74-b6e0-5bd96c59b32b",
+        "source": "CAMBRIDGE nov 2023, Paper 63, Q2(d)(iii)",
+        "question": "A student investigates the reaction between dilute hydrochloric acid and aqueous sodium hydroxide.\n\n● Fill a burette with aqueous sodium hydroxide and run some out so that the level is on the burette scale.\n● Record the initial burette reading.\n● Use a measuring cylinder to pour 25 cm³ of dilute hydrochloric acid into a conical flask.\n● Stand the conical flask on a white tile.\n● Add five drops of methyl orange indicator to the conical flask.\n● Slowly add aqueous sodium hydroxide from the burette, while swirling the flask, until the solution just changes colour.\n● Record the final burette reading.\n\nThe conical flask is then emptied and rinsed with distilled water before the next experiment.\n\nThe conical flask is not dried after being rinsed with water.\n\n**State how drying the conical flask affects the volume of aqueous sodium hydroxide needed to reach the end-point. Explain your answer.**",
+        "marks": 2,
+        "think": [
+          "What decides how much sodium hydroxide is needed? The amount of acid in the flask.",
+          "Does a little water in the flask change how much acid is poured in?"
         ],
-        "tip": "Any six points score. You can instead put the sodium hydroxide in the flask and add juice from the burette: then the juice that needs the smallest volume is the most concentrated."
+        "answer_points": [
+          "**No change** to the volume",
+          "The water does not change the **amount of acid**, which is measured into the flask"
+        ],
+        "tip": "Water in the flask is different from water in the burette or pipette: there it dilutes a solution before you measure it."
       }
     },
     "edexcel_igcse": {
@@ -354,25 +356,28 @@
       "worked_example": {
         "exemplar_id": "cb934861-b6e2-4921-a338-1e8360e40eac",
         "source": "EDEXCEL jun 2024, Paper 2 (CR), Q5(a)(ii)",
-        "question": "Sodium sulfate can be prepared by the reaction between sodium hydroxide solution and sodium hydrogensulfate (NaHSO₄) solution.\nNaOH(aq) + NaHSO₄(aq) → Na₂SO₄(aq) + H₂O(l)\nSodium hydrogensulfate solution is acidic.\nA student adds 25.0 cm³ of sodium hydroxide solution to a conical flask and adds two drops of indicator. The student does a titration.\nDescribe the method the student should use to find the accurate volume of sodium hydrogensulfate solution needed to neutralise the 25.0 cm³ of sodium hydroxide solution.",
+        "question": "Sodium sulfate can be prepared by the reaction between sodium hydroxide solution and sodium hydrogensulfate (NaHSO₄) solution.\n\nNaOH(aq) + NaHSO₄(aq) → Na₂SO₄(aq) + H₂O(l)\n\nSodium hydrogensulfate solution is acidic.\n\nA student adds 25.0 cm³ of sodium hydroxide solution to a conical flask and adds two drops of indicator.\n\nThe student does a titration.\n\n**Describe the method the student should use to find the accurate volume of sodium hydrogensulfate solution needed to neutralise the 25.0 cm³ of sodium hydroxide solution.**",
         "marks": 5,
-        "answer_points": [
-          "Fill a burette with sodium hydrogensulfate solution.",
-          "Add the sodium hydrogensulfate solution until the indicator changes colour.",
-          "Swirl the conical flask as you add it.",
-          "Add the solution drop by drop near the end-point.",
-          "Repeat until the results are concordant."
+        "think": [
+          "The sodium hydroxide is already in the flask, so the acidic solution goes in the burette.",
+          "Then: add, swirl, slow down, stop at the colour change.",
+          "\"Accurate\" means repeating."
         ],
-        "tip": "The acid goes in the burette here, because the alkali is already in the flask."
+        "answer_points": [
+          "Fill a **burette** with the sodium hydrogensulfate solution",
+          "Add it to the flask until the indicator **changes colour**",
+          "**Swirl** the flask",
+          "Add it **dropwise** near the end point",
+          "Repeat until the results are **concordant**"
+        ],
+        "tip": "Putting the sodium hydroxide in the burette loses the first mark: it is already in the flask."
       }
     }
   },
   "meta": {
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09",
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "324d052b-e81e-400b-bee3-e0be1dd3c57e",
       "c9ea421c-a5bd-4f57-8e01-7e24ff51f9bc",
@@ -383,24 +388,10 @@
       "6b599758-f2a6-4fc1-bb10-ae9d1a99a43e"
     ],
     "exemplar_ids": [
-      "3f7a713f-bbfc-405a-8ba8-fde0dec9d0b5",
-      "9783d12e-151a-4db2-aefc-22c4dbd68047",
-      "17914722-e63e-4cec-9feb-f10cef53e3e6",
-      "fc3aa862-b168-4979-af52-2d988f0e58c9",
-      "ae4caef9-05f9-41d0-818b-3cd9a303ddf3",
-      "b90885c2-5542-452e-88f0-6ed914c444ce",
-      "d19e75d9-a086-4454-acb2-81e7c4440ae2",
+      "9d5bea82-7f88-4efe-a1dd-ef571113d646",
       "d50165cb-15bb-481d-a332-2394ebecb19e",
-      "58706f82-cc78-4051-84ff-dd0bd6e0fdc1",
-      "aa1a5efe-6e99-46c2-9dd9-e97787102024",
-      "fae05232-ea20-4dd2-aa8e-3528565b5208",
-      "ccc6fe0e-5f9d-46a7-9830-890bc7266381",
-      "b6b040ac-b271-4dbd-a69f-a52d2918a3d7",
-      "d2ffd94b-d633-4501-9f64-d9c48398f4ad",
       "c187623d-d420-4078-8972-68305e74c82a",
-      "85a9b8f3-2d26-4722-9ecc-e8ba1441941d",
-      "9123e46d-a3c0-487d-91bb-1cf5d5b2f5d4",
-      "0312ca1d-5f08-485c-86c9-7e1dda657303",
+      "2fd8739e-b668-4a74-b6e0-5bd96c59b32b",
       "cb934861-b6e2-4921-a338-1e8360e40eac"
     ]
   }

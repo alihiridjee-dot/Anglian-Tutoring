@@ -63,7 +63,7 @@
             { "point": "₂₄", "label": "Atomic number Z: protons" },
             { "point": "Cr", "label": "Chemical symbol: the element" }
           ],
-          "where": ["The mass number is always the bigger number, on top."]
+          "where": ["The mass number is never smaller than the atomic number. It goes on top."]
         },
         {
           "type": "paragraph",
@@ -94,8 +94,8 @@
             "alt": "Work out the number of neutrons in a nucleus from its mass number and atomic number, with new numbers each time.",
             "question": "A nucleus has atomic number {Z} and mass number {A}. Calculate the number of neutrons in it.",
             "variables": [
-              { "id": "Z", "min": 30, "max": 35, "step": 1 },
-              { "id": "A", "min": 70, "max": 84, "step": 1 }
+              { "id": "Z", "min": 46, "max": 50, "step": 1 },
+              { "id": "A", "min": 108, "max": 120, "step": 1 }
             ],
             "answer": { "formula": "A - Z", "decimals": 0 },
             "working": [
@@ -115,7 +115,7 @@
         },
         {
           "type": "tip",
-          "text": "Asked what a number in the symbol means, say what it counts: **the number of protons**, or **the number of protons and neutrons**. One mark scheme gave no mark for only naming it the atomic number."
+          "text": "Asked what a number in the symbol means, say what it counts: **the number of protons**, or **the number of protons and neutrons**. That earns the mark everywhere. A bare name such as \"atomic number\" is not always enough."
         },
         {
           "type": "quick-check",
@@ -206,7 +206,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) If your IGCSE course has Core and Supplement, this stop is Supplement. Other courses include it in the main topic."
+          "text": "(Supplement) If your course splits topics into Core and Supplement, this stop is Supplement."
         },
         {
           "type": "rows",
@@ -231,11 +231,11 @@
         },
         {
           "type": "quick-check",
-          "q": "Nucleus P has relative charge +12 and relative mass 24. Nucleus Q has relative charge +12 and relative mass 26. What is true about Q?",
-          "options": ["It has 2 more neutrons than P", "It has 2 more protons than P", "It is a different element from P"],
+          "q": "A nucleus has relative charge +12 and relative mass 25. How many neutrons does it have?",
+          "options": ["13", "12", "25"],
           "answer": 0,
-          "right": "Yes. Same charge means same protons, so the extra mass of 2 is 2 neutrons.",
-          "wrong": "Not quite. The charge is the same. What does that tell you about the protons?"
+          "right": "Yes. The charge gives 12 protons, and 25 − 12 = 13 neutrons.",
+          "wrong": "Not quite. The charge counts the protons and the mass counts all the nucleons. Take one from the other."
         }
       ]
     },
@@ -430,6 +430,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "4214a5da-b95b-420c-a248-d29d6aa0384c",
       "acd7d4d4-03e3-4a81-99e3-435d86d8e979",

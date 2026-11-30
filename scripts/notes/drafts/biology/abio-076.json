@@ -3,256 +3,559 @@
   "concept_id": "abio-076",
   "subject": "biology",
   "title": "The liver and excretion",
-  "key_idea": "Excretion removes the waste products of metabolism. The liver deaminates excess amino acids and converts the ammonia to urea, stores glycogen and detoxifies harmful substances. Kidney failure is treated by dialysis or transplant.",
+  "key_idea": "**Excretion** removes the waste products of metabolism. The body can't store spare amino acids, so the liver **deaminates** them. The toxic ammonia this makes is turned into **urea**, which the kidneys excrete.",
   "sections": [
     {
-      "heading": "Excretion",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Metabolism makes waste products that would harm the body if they built up. This section covers what excretion is and why it matters."
+          "text": "Every reaction in your cells makes something. Some of it is waste, and some waste is toxic. This topic covers how the body gets rid of metabolic waste, and the liver's part in turning spare protein into urea."
         },
+        {
+          "type": "analogy",
+          "text": "A restaurant kitchen makes meals all day, and scraps pile up. If nobody took the bins out, the kitchen would soon stop working. Some scraps are dangerous, so they are bagged safely before they go.",
+          "map": [
+            {
+              "emoji": "🍳",
+              "lead": "Cooking",
+              "text": "is **metabolism**: all the reactions in your cells."
+            },
+            {
+              "emoji": "🗑️",
+              "lead": "Taking the bins out",
+              "text": "is **excretion**."
+            },
+            {
+              "emoji": "🛍️",
+              "lead": "Bagging dangerous scraps",
+              "text": "is the liver turning toxic **ammonia** into safer **urea**."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Excretion",
-              "meaning": "Removal of the waste products of metabolism from the body."
+              "meaning": "Removing the waste products of metabolism from the body."
+            },
+            {
+              "term": "Egestion",
+              "meaning": "Getting rid of undigested food as faeces. It was never absorbed, so it is not excretion."
             },
             {
               "term": "Nitrogenous waste",
-              "meaning": "Waste containing nitrogen, made when excess amino acids are broken down, such as ammonia and urea."
+              "meaning": "Waste containing nitrogen, made when spare amino acids are broken down."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "**Carbon dioxide** is made by respiration. It is excreted by the lungs.",
-            "**Nitrogenous waste** is excreted as urea, mainly by the kidneys.",
-            "If carbon dioxide builds up, blood pH falls, which alters enzyme activity.",
-            "Urea and other wastes are toxic or alter the water potential of body fluids, so removal protects metabolism and homeostasis."
+            {
+              "emoji": "🫁",
+              "lead": "Carbon dioxide",
+              "text": "comes from respiration and leaves by the lungs. Left to build up, it lowers blood pH, which disrupts enzymes."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "Urea",
+              "text": "comes from spare amino acids, is made in the liver, and leaves in urine."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Excretion removes the waste products of metabolism.",
-            "Carbon dioxide and nitrogenous waste must both be removed to keep conditions steady."
-          ]
+          "type": "quick-check",
+          "q": "Which of these is excretion?",
+          "options": [
+            "Breathing out carbon dioxide",
+            "Passing undigested fibre in faeces",
+            "Sweating out water you just drank"
+          ],
+          "answer": 0,
+          "right": "Right. Carbon dioxide is made by respiration, a metabolic reaction.",
+          "wrong": "Not quite. Which one was made by a reaction in your cells?"
         }
       ]
     },
     {
-      "heading": "The liver",
+      "heading": "Deamination",
+      "stop": { "emoji": "✂️", "word": "Cut off nitrogen" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The liver is the largest internal organ and carries out many metabolic jobs. This section covers its structure and its roles in urea formation, storage and detoxification."
+          "text": "This stop covers what the liver does with amino acids you don't need."
         },
         {
-          "type": "subheading",
-          "text": "Structure"
+          "type": "paragraph",
+          "text": "You eat more protein than you need to build new proteins. Amino acids can't be stored, but they still hold useful energy. So the liver removes the part with nitrogen and keeps the rest."
+        },
+        {
+          "type": "equation",
+          "label": "Deamination",
+          "formula": "amino acid + oxygen → keto acid + ammonia",
+          "arrows": [
+            { "point": "keto acid", "label": "Respired, or made into glucose or fat" },
+            { "point": "ammonia", "label": "NH₃: very toxic" }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "✂️",
+              "lead": "Deamination",
+              "text": "removes the **amine group** (–NH₂) from an amino acid. It happens in liver cells."
+            },
+            {
+              "emoji": "🔋",
+              "lead": "The keto acid",
+              "text": "can enter respiration to make ATP, or be turned into glucose or fat for storage."
+            },
+            {
+              "emoji": "☠️",
+              "lead": "Ammonia",
+              "text": "is very soluble and very toxic. Even a little raises the pH of body fluids, so it can't be left in the blood."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does the liver deaminate spare amino acids instead of storing them?",
+          "options": [
+            "The body has no way to store amino acids",
+            "Amino acids are too big to enter liver cells",
+            "Deamination makes new proteins"
+          ],
+          "answer": 0,
+          "right": "Right. So the nitrogen is removed and the rest is used for energy.",
+          "wrong": "Not quite. Think about where fat and glucose are stored. Is there a store for amino acids?"
+        }
+      ]
+    },
+    {
+      "heading": "Making urea",
+      "stop": { "emoji": "🔄", "word": "Ornithine cycle" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how the liver makes ammonia safe, and where the urea goes next."
+        },
+        {
+          "type": "equation",
+          "label": "The ornithine cycle, overall",
+          "formula": "2NH₃ + CO₂ → CO(NH₂)₂ + H₂O",
+          "arrows": [
+            { "point": "2NH₃", "label": "Ammonia from deamination" },
+            { "point": "CO(NH₂)₂", "label": "Urea" }
+          ]
         },
         {
           "type": "list",
           "items": [
-            "Blood arrives from two vessels: the **hepatic artery** (oxygenated) and the **hepatic portal vein** (from the gut, rich in absorbed nutrients).",
-            "Blood leaves in the **hepatic vein**. The **bile duct** carries bile away.",
-            "The liver is made of lobules. Blood flows through wide capillaries called **sinusoids** between rows of liver cells (hepatocytes).",
-            "Kupffer cells in the sinusoids remove old red blood cells and bacteria.",
-            "Blood from the sinusoids drains into a central vein at the middle of each lobule, which joins the hepatic vein."
+            "In liver cells, ammonia reacts with **carbon dioxide** to make **urea**.",
+            "This happens in a cycle of reactions called the **ornithine cycle**. Ornithine is made again at the end of each turn, so it is reused.",
+            "Urea is far less toxic than ammonia, so it can be carried safely in the blood plasma."
           ]
-        },
-        {
-          "type": "subheading",
-          "text": "Roles"
-        },
-        {
-          "type": "table",
-          "columns": [
-            "Role",
-            "What happens"
-          ],
-          "rows": [
-            [
-              "Storage of glycogen",
-              "Glucose is converted to glycogen when blood glucose is high and glycogen is broken down when it is low"
-            ],
-            [
-              "Detoxification",
-              "Harmful substances such as alcohol and drugs are broken down into less harmful ones"
-            ],
-            [
-              "Urea formation",
-              "Excess amino acids are deaminated and the ammonia is converted to urea"
-            ]
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Deamination and urea"
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "flow",
-            "alt": "From excess amino acid to urea in urine.",
-            "steps": [
-              "Excess amino acid in liver cell",
-              "Deamination removes the amine group",
-              "Ammonia made (toxic)",
-              "Ammonia + carbon dioxide make urea",
-              "Urea carried in blood to kidneys",
-              "Urea excreted in urine"
+            "kind": "trail",
+            "alt": "A spare amino acid in a liver cell is deaminated. The ammonia made enters the ornithine cycle and becomes urea. Urea travels in the blood to the kidneys, which excrete it in urine.",
+            "stops": [
+              { "emoji": "🥩", "label": "Amino acid", "word": "Spare" },
+              { "emoji": "✂️", "label": "Deamination", "word": "In the liver" },
+              { "emoji": "☠️", "label": "Ammonia", "word": "Toxic" },
+              { "emoji": "🔄", "label": "Ornithine cycle", "word": "Makes urea" },
+              { "emoji": "🩸", "label": "Blood", "word": "Carries urea" },
+              { "emoji": "🚽", "label": "Kidneys", "word": "Urine" }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "**Deamination** removes the amine group (NH₂) from an amino acid, leaving a carbohydrate-like part that can be used in respiration or stored.",
-            "The amine group becomes ammonia, which is very toxic.",
-            "Ammonia reacts with carbon dioxide to make **urea**, which is far less toxic. This happens in the ornithine cycle, whose detail is not needed."
+            {
+              "wrong": "The kidneys make urea.",
+              "right": "The **liver** makes urea. The kidneys only filter it out."
+            },
+            {
+              "wrong": "Deamination makes urea.",
+              "right": "Deamination makes **ammonia**. The ornithine cycle then turns it into urea."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "The liver is supplied with blood by the hepatic artery and hepatic portal vein.",
-            "It stores glycogen, detoxifies harmful substances and makes urea.",
-            "Urea is made from the ammonia produced by deamination of excess amino acids."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Kidney failure",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Kidneys remove urea and keep the balance of salts and water. This section covers what goes wrong in kidney failure and how it is treated."
-        },
-        {
-          "type": "list",
-          "items": [
-            "The **glomerular filtration rate (GFR)** falls, so less filtrate is formed.",
-            "Urea and other wastes build up in the blood.",
-            "Electrolytes such as sodium and potassium ions are not balanced. Too much potassium can disturb the heart.",
-            "Water is retained, which causes swelling (oedema) and raised blood pressure."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Treatments"
-        },
-        {
-          "type": "table",
-          "columns": [
-            "Feature",
-            "Haemodialysis",
-            "Kidney transplant"
-          ],
-          "rows": [
-            [
-              "How it works",
-              "Blood passes through a dialysis machine. Waste moves across a partially permeable membrane into dialysis fluid by diffusion",
-              "A healthy kidney from a donor is placed in the body"
-            ],
-            [
-              "Maintaining gradients",
-              "Dialysis fluid flows in the opposite direction to blood, and has no urea but normal glucose and salt concentrations",
-              "Not needed"
-            ],
-            [
-              "Drawbacks",
-              "Several hours, a few times a week; strict diet",
-              "Needs a matching donor; immunosuppressant drugs; risk of rejection"
-            ]
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Kidney failure lowers GFR and upsets electrolyte balance.",
-            "Haemodialysis removes waste by diffusion across a membrane.",
-            "A transplant restores kidney function but carries a risk of rejection."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Using urine in diagnosis",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Urine contains substances that show what is happening in the body. This section covers tests on urine samples."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Urine is easy to collect without surgery.",
-            "A **pregnancy test** detects the hormone hCG. Monoclonal antibodies on the test strip bind specifically to hCG, which causes a colour change.",
-            "Testing for **anabolic steroids** and other drugs uses antibodies or laboratory analysis that recognise the drug or its breakdown products in the urine.",
-            "A urine sample that contains glucose or protein can also point to a disease."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Urine tests use specific antibodies to detect hormones and drugs.",
-            "Monoclonal antibodies make the test specific."
-          ]
+          "type": "quick-check",
+          "q": "Which molecule joins ammonia in the ornithine cycle to make urea?",
+          "options": ["Carbon dioxide", "Oxygen", "Glucose"],
+          "answer": 0,
+          "right": "Right. Two ammonia and one carbon dioxide give one urea and one water.",
+          "wrong": "Not quite. Urea contains carbon. Which of these is a waste gas from respiration?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why excess amino acids must be deaminated rather than stored.",
-      "a": "The body cannot store amino acids. Deamination removes the amine group, which becomes ammonia and then urea, and the remainder can be used in respiration.",
-      "marks": 2
+      "q": "Explain why the liver converts ammonia into urea.",
+      "a": "Ammonia is very toxic and raises the pH of body fluids. Urea is much less toxic, so it can be carried in the blood to the kidneys.",
+      "marks": 2,
+      "points": [
+        "Ammonia is **very toxic**, or raises pH.",
+        "Urea is **less toxic**, so it can be carried safely in the blood."
+      ]
     },
     {
-      "q": "Describe how urea is formed in the liver.",
-      "a": "Excess amino acids are deaminated, producing ammonia. The ammonia reacts with carbon dioxide to form urea.",
-      "marks": 3
+      "q": "Describe what happens to the rest of an amino acid after its amine group is removed.",
+      "a": "It becomes a keto acid, which is respired to make ATP or converted to glucose or fat to be stored.",
+      "marks": 2,
+      "points": [
+        "It forms a **keto acid**.",
+        "This is **respired**, or converted to **glucose or fat**."
+      ]
     },
     {
-      "q": "Explain why dialysis fluid flows in the opposite direction to the blood.",
-      "a": "This maintains a concentration gradient along the whole membrane, so urea diffuses out of the blood all along its length.",
-      "marks": 2
+      "q": "Urea has the formula CO(NH₂)₂ and an Mr of 60. A person excretes 30 g of urea in a day. Calculate the mass of nitrogen this contains. (Ar of N = 14)",
+      "a": "Each urea has 2 × 14 = 28 g of nitrogen per 60 g. 30 × 28 ÷ 60 = 14 g.",
+      "marks": 2,
+      "points": ["Nitrogen in urea = 2 × 14 = **28** per 60", "30 × 28 ÷ 60 = **14 g**"]
+    },
+    {
+      "q": "Explain why carbon dioxide must be excreted and not allowed to build up.",
+      "a": "It is a waste product of respiration. If it builds up, it forms carbonic acid, lowering blood pH, which changes the shape of enzymes and other proteins.",
+      "marks": 2,
+      "points": [
+        "Carbon dioxide **lowers blood pH**.",
+        "This disrupts **enzymes**, changing their shape and slowing reactions."
+      ]
     }
   ],
   "boards": {
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 14.1.3"
-      ]
+      "spec_codes": ["CAIE 14.1.3"],
+      "worked_example": {
+        "exemplar_id": "70032737-1cbd-46d7-ab98-38c91b25683f",
+        "source": "CAMBRIDGE nov 2024, Paper 43, Q6(a)(i)",
+        "question": "The mammalian kidney is responsible for:\n\n• the excretion of urea\n• osmoregulation (the homeostatic control of the water potential of the blood).\n\n**Outline how and where the excretory product urea is made in the body.**",
+        "marks": 2,
+        "think": [
+          "The question asks two things: how, and where. Give one point for each.",
+          "How: what happens to amino acids the body doesn't need?",
+          "Where: which organ does it?"
+        ],
+        "answer_points": [
+          "Excess amino acids are **deaminated**: their amino group is removed.",
+          "This happens in the **liver**."
+        ],
+        "tip": "Answer both parts. Saying only \"in the liver\" scores one mark at most."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 5.1.2a",
-        "OCR 5.1.2b",
-        "OCR 5.1.2e",
-        "OCR 5.1.2f"
-      ],
+      "spec_codes": ["OCR 5.1.2a", "OCR 5.1.2b", "OCR 5.1.2e", "OCR 5.1.2f"],
+      "worked_example": {
+        "exemplar_id": "e733298f-6544-411c-aa68-70351266686c",
+        "source": "OCR nov 2020, Paper 3, Q6(c)",
+        "question": "When old red blood cells are broken down, each haem group is converted to a molecule called bilirubin. Bilirubin passes through the digestive system. Bilirubin gives faeces their characteristic colour.\n\n**Explain why bilirubin production and processing is an example of excretion.**",
+        "marks": 2,
+        "think": [
+          "Recall the definition of excretion: what kind of substance, and what happens to it?",
+          "Is bilirubin made by a reaction in the body, or is it undigested food?",
+          "Does it leave the body?"
+        ],
+        "answer_points": [
+          "Bilirubin is a **metabolic waste product**, made from haem when red blood cells are broken down.",
+          "It is **removed from the body**, in faeces."
+        ],
+        "tip": "Leaving in faeces doesn't make it egestion. Bilirubin was made by the body's own metabolism, so it counts as excretion."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Inside the liver",
+          "stop": { "emoji": "🔬", "word": "Lobules and sinusoids" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Liver histology"
+              "type": "paragraph",
+              "text": "This stop covers how blood reaches and leaves the liver, how a lobule is built, and how to draw a liver section."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🔴",
+                  "lead": "Hepatic artery:",
+                  "text": "brings **oxygenated** blood from the aorta."
+                },
+                {
+                  "emoji": "🟣",
+                  "lead": "Hepatic portal vein:",
+                  "text": "brings blood from the gut, low in oxygen but rich in the **products of digestion**."
+                },
+                {
+                  "emoji": "🔵",
+                  "lead": "Hepatic vein:",
+                  "text": "takes blood away to the vena cava."
+                },
+                {
+                  "emoji": "🟢",
+                  "lead": "Bile duct:",
+                  "text": "takes bile to the gall bladder and small intestine."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The liver is made of many **lobules**. Blood from both vessels mixes in **sinusoids**, wide spaces lined by liver cells, and flows to a central vein in the middle of each lobule."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "explorer",
+                "alt": "Tap the parts of a liver lobule to learn what each one does.",
+                "prompt": "Tap a part of a liver lobule",
+                "parts": [
+                  {
+                    "name": "Hepatocyte",
+                    "detail": "A liver cell. Microvilli give it a large surface area for exchange with the blood in the sinusoids."
+                  },
+                  {
+                    "name": "Sinusoid",
+                    "detail": "A wide space where blood from the hepatic artery and portal vein mixes and flows past the hepatocytes."
+                  },
+                  {
+                    "name": "Kupffer cell",
+                    "detail": "A macrophage in the sinusoids. It ingests bacteria and breaks down old red blood cells."
+                  },
+                  {
+                    "name": "Central vein",
+                    "detail": "Collects blood from the sinusoids. Central veins join to form the hepatic vein."
+                  },
+                  {
+                    "name": "Bile canaliculus",
+                    "detail": "A tiny channel between hepatocytes. Bile flows along it the opposite way to the blood, into a bile duct."
+                  },
+                  {
+                    "name": "Inter-lobular vessels",
+                    "detail": "Branches of the hepatic artery and hepatic portal vein, with a bile duct, at the edge of each lobule."
+                  }
+                ]
+              }
             },
             {
               "type": "list",
               "items": [
-                "In a stained section, hepatocytes form radiating rows around a central vein.",
-                "Sinusoids appear as spaces between the rows.",
-                "The portal tract holds a branch of the hepatic artery, the portal vein and a bile duct.",
-                "Draw what you see: label sinusoids, hepatocytes and the central vein, and do not shade."
+                "Liver cells also **store glycogen**, made from glucose when blood glucose is high.",
+                "In a stained section, hepatocytes form rows radiating out from a central vein, with sinusoids as pale gaps between them.",
+                "Draw in sharp pencil with clear lines and no shading. Label with straight lines that don't cross, and give the magnification."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which vessel brings blood rich in absorbed glucose and amino acids to the liver?",
+              "options": ["The hepatic portal vein", "The hepatic artery", "The hepatic vein"],
+              "answer": 0,
+              "right": "Right. It comes straight from the gut.",
+              "wrong": "Not quite. Which vessel comes from the gut?"
+            }
+          ]
+        },
+        {
+          "heading": "Detoxification",
+          "stop": { "emoji": "🍷", "word": "Making poisons safe" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This stop covers how liver cells break down harmful substances, using alcohol and hydrogen peroxide as examples."
+            },
+            { "type": "subheading", "text": "Hydrogen peroxide" },
+            {
+              "type": "equation",
+              "label": "Catalysed by catalase",
+              "formula": "2H₂O₂ → 2H₂O + O₂",
+              "arrows": [{ "point": "2H₂O₂", "label": "Toxic by-product of metabolism" }]
+            },
+            {
+              "type": "paragraph",
+              "text": "Liver cells have a lot of **catalase**, one of the fastest enzymes known, so hydrogen peroxide is broken down almost as soon as it forms."
+            },
+            { "type": "subheading", "text": "Alcohol" },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Ethanol is oxidised to ethanal by ethanol dehydrogenase. Ethanal is oxidised to ethanoate by ethanal dehydrogenase. Ethanoate joins coenzyme A to make acetyl coenzyme A, which enters respiration.",
+                "stops": [
+                  { "emoji": "🍺", "label": "Ethanol", "word": "Drunk" },
+                  { "emoji": "⚗️", "label": "Ethanal", "word": "Still toxic" },
+                  { "emoji": "🧪", "label": "Ethanoate", "word": "Acetate" },
+                  { "emoji": "🔥", "label": "Acetyl CoA", "word": "Into respiration" }
+                ]
+              }
+            },
+            {
+              "type": "list",
+              "items": [
+                "**Ethanol dehydrogenase** turns ethanol into ethanal. **Ethanal dehydrogenase** turns ethanal into ethanoate.",
+                "Each step removes hydrogen, which reduces NAD.",
+                "That leaves less NAD to break down fatty acids, so fat builds up in liver cells. Over time this can cause **fatty liver** and cirrhosis."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why can heavy drinking make fat build up in liver cells?",
+              "options": [
+                "Breaking down ethanol uses up NAD needed to break down fatty acids",
+                "Ethanol is turned directly into fat",
+                "Catalase stops working when ethanol is present"
+              ],
+              "answer": 0,
+              "right": "Right. NAD is reduced as ethanol is oxidised, so less is free for fatty acids.",
+              "wrong": "Not quite. What does each step of alcohol breakdown do to NAD?"
+            }
+          ]
+        },
+        {
+          "heading": "Kidney failure",
+          "stop": { "emoji": "🩺", "word": "Dialysis or transplant" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This stop covers what goes wrong when the kidneys fail, and the two treatments."
+            },
+            {
+              "type": "definitions",
+              "items": [
+                {
+                  "term": "Glomerular filtration rate (GFR)",
+                  "meaning": "The volume of blood plasma filtered by the kidneys each minute."
+                }
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "📉",
+                  "lead": "GFR falls,",
+                  "text": "so less waste is filtered out. **Urea** and creatinine build up in the blood."
+                },
+                {
+                  "emoji": "⚡",
+                  "lead": "Electrolytes go out of balance.",
+                  "text": "K⁺ rises, which can upset the heart's rhythm. Na⁺ and water are kept, causing swelling and high blood pressure."
+                },
+                {
+                  "emoji": "🧫",
+                  "lead": "Protein in the urine",
+                  "text": "shows the glomeruli are damaged, because protein is normally too large to be filtered."
+                }
+              ]
+            },
+            { "type": "subheading", "text": "Haemodialysis" },
+            {
+              "type": "list",
+              "items": [
+                "Blood flows from an arm vein through a dialyser, past a **partially permeable membrane**, and back.",
+                "Dialysis fluid on the other side has **no urea**, and normal concentrations of glucose and ions.",
+                "Urea and excess ions diffuse out of the blood. Glucose and useful ions stay, because there is no gradient for them.",
+                "The fluid flows the **opposite way** to the blood, keeping a gradient all along the membrane.",
+                "Heparin is added so the blood doesn't clot. Sessions take a few hours, about three times a week."
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "sort",
+                "alt": "Sort six statements into haemodialysis and kidney transplant.",
+                "prompt": "Is each statement about haemodialysis or a transplant?",
+                "groups": ["Haemodialysis", "Transplant"],
+                "items": [
+                  { "text": "Several hours, a few times a week", "group": 0 },
+                  { "text": "Strict limits on salt and fluid", "group": 0 },
+                  { "text": "Heparin stops the blood clotting", "group": 0 },
+                  { "text": "Needs a donor with a close tissue match", "group": 1 },
+                  { "text": "Immunosuppressant drugs for life", "group": 1 },
+                  { "text": "Risk of rejection", "group": 1 }
+                ]
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "A transplant lets the patient live and eat more normally, and costs less over time. But donors are scarce, and immunosuppressants raise the risk of infection."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does dialysis fluid contain glucose at the normal blood concentration?",
+              "options": [
+                "So glucose doesn't diffuse out of the blood",
+                "So glucose diffuses into the blood",
+                "To feed the dialysis membrane"
+              ],
+              "answer": 0,
+              "right": "Right. With no gradient, the blood keeps its glucose.",
+              "wrong": "Not quite. Diffusion needs a gradient. What happens when there isn't one?"
+            }
+          ]
+        },
+        {
+          "heading": "Urine tests",
+          "stop": { "emoji": "🧫", "word": "Clues in urine" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Urine carries small molecules out of the blood, so testing it is quick and needs no surgery. This stop covers pregnancy tests and drug tests."
+            },
+            { "type": "subheading", "text": "Pregnancy tests" },
+            {
+              "type": "paragraph",
+              "text": "From early pregnancy, the embryo makes the hormone **hCG**. It is small enough to be filtered, so it appears in urine. The test uses **monoclonal antibodies**: identical antibodies that bind to one shape only."
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Soak",
+                  "text": "Urine soaks onto the end of the stick and moves along it."
+                },
+                {
+                  "lead": "Bind",
+                  "text": "Any hCG binds to free monoclonal antibodies attached to coloured beads."
+                },
+                {
+                  "lead": "Test line",
+                  "text": "Antibodies fixed to the strip bind the hCG–antibody complex, so the beads collect as a coloured line.",
+                  "why": "No hCG means nothing to hold the beads here, so no line."
+                },
+                {
+                  "lead": "Control line",
+                  "text": "Fixed antibodies here bind the free bead antibodies themselves.",
+                  "why": "This line always shows, proving the test worked."
+                }
+              ]
+            },
+            { "type": "subheading", "text": "Drug tests" },
+            {
+              "type": "list",
+              "items": [
+                "**Anabolic steroids** build muscle, so they are banned in sport. Urine is tested by **gas chromatography–mass spectrometry** (GC–MS), which finds the steroid or its breakdown products.",
+                "Other drugs can be screened with test strips that use monoclonal antibodies, then confirmed by GC–MS."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A pregnancy test shows only the control line. What does this mean?",
+              "options": [
+                "The test worked and no hCG was found",
+                "The test failed",
+                "The woman is pregnant"
+              ],
+              "answer": 0,
+              "right": "Right. The control line shows the beads ran along the strip, and no hCG held them at the test line.",
+              "wrong": "Not quite. The control line always appears if the test worked. Which line needs hCG?"
             }
           ]
         }
@@ -261,8 +564,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "a64c7df1-f818-4118-b449-e93f3bf04dd7",
       "95b774df-f2fc-4fdb-8618-f1fe59f62a97",
@@ -270,8 +573,6 @@
       "0a4b4bb0-8455-435a-9b1a-81895c96dba0",
       "6d882c1e-06ef-491f-9455-f1ea374c0492"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": ["70032737-1cbd-46d7-ab98-38c91b25683f", "e733298f-6544-411c-aa68-70351266686c"]
   }
 }

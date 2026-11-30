@@ -161,15 +161,15 @@
         },
         {
           "type": "quick-check",
-          "q": "Why must the crystal stop vibrating quickly after each pulse?",
+          "q": "A crystal with a higher natural frequency is fitted in the probe. What changes?",
           "options": [
-            "So it is ready to detect echoes from nearby boundaries",
-            "So the crystal does not overheat",
-            "So the pulse has a higher frequency"
+            "The ultrasound it sends has a higher frequency",
+            "The pulses get louder",
+            "It can no longer detect echoes"
           ],
           "answer": 0,
-          "right": "Right. The same crystal sends and receives, so a lingering vibration would hide early echoes.",
-          "wrong": "Not quite. Think about the crystal's second job."
+          "right": "Right. The crystal resonates at its natural frequency, so that sets the frequency of the ultrasound.",
+          "wrong": "Not quite. Think about the frequency at which the crystal resonates."
         }
       ]
     },
@@ -583,6 +583,14 @@
           }
         },
         {
+          "type": "worked",
+          "items": [
+            "Read the two echoes off the A-scan: front at **26 μs**, back at **66 μs**. Take c = **1500 m s⁻¹**.",
+            "Time between them: 66 − 26 = 40 μs",
+            "Thickness = 1500 × 40 × 10⁻⁶ ÷ 2 = **0.030 m**, so 3.0 cm"
+          ]
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "compare",
@@ -649,15 +657,15 @@
         },
         {
           "type": "quick-check",
-          "q": "A sonographer wants a sharper image of a structure close to the skin. What should they change?",
+          "q": "On a B-scan, one spot is much brighter than those around it. What does it show?",
           "options": [
-            "Use a higher frequency",
-            "Use a lower frequency",
-            "Use longer pulses"
+            "A strong echo from a boundary where Z changes a lot",
+            "A boundary very deep in the body",
+            "A region where nothing reflects"
           ],
           "answer": 0,
-          "right": "Right. A shorter wavelength resolves finer detail, and a shallow target does not need deep penetration.",
-          "wrong": "Not quite. Think about what wavelength does to the smallest detail you can see."
+          "right": "Right. On a B-scan, brightness shows how strong each echo is.",
+          "wrong": "Not quite. Think about what the brightness of each dot stands for."
         }
       ]
     }
@@ -674,12 +682,13 @@
       ]
     },
     {
-      "q": "On an A-scan of a kidney, the echoes from its near and far edges arrive 40 μs and 172 μs after the pulse. The speed of ultrasound in the kidney is 1580 m s⁻¹. Calculate the width of the kidney.",
-      "a": "Time between echoes = 132 μs. Width = 1580 × 132 × 10⁻⁶ ÷ 2 = 0.104 m, about 10 cm.",
-      "marks": 2,
+      "q": "A scanner sends pulses lasting 1.5 μs into soft tissue, where ultrasound travels at 1540 m s⁻¹. Calculate the length of each pulse in the tissue. Explain why two boundaries 0.5 mm apart give one merged echo.",
+      "a": "Pulse length = 1540 × 1.5 × 10⁻⁶ = 2.3 × 10⁻³ m, about 2.3 mm. The echo from the far boundary travels an extra 2 × 0.5 = 1 mm, which is less than the pulse length, so the two echoes overlap.",
+      "marks": 3,
       "points": [
-        "Uses the time difference, halved: ct ÷ 2",
-        "0.10 m"
+        "Length = c × pulse duration = 1540 × 1.5 × 10⁻⁶",
+        "2.3 × 10⁻³ m (2.3 mm)",
+        "Extra path there and back (1 mm) is shorter than the pulse, so the echoes overlap"
       ]
     },
     {
@@ -701,12 +710,12 @@
       ]
     },
     {
-      "q": "Explain why a scanner sends short pulses rather than a continuous ultrasound wave.",
-      "a": "The same crystal sends and receives, so it must stop sending to detect the echoes. A pulse also gives a start time, so the echo time and the depth can be measured, and short pulses keep echoes from close boundaries apart.",
+      "q": "Describe the piezoelectric effect, in both directions.",
+      "a": "A p.d. applied across a piezoelectric crystal makes it change shape. When the crystal's shape is changed, by squeezing or stretching it, it generates an e.m.f.",
       "marks": 2,
       "points": [
-        "The transducer must stop sending to receive echoes",
-        "A pulse gives a timing reference / short pulses stop close echoes overlapping"
+        "A p.d. across the crystal changes its shape",
+        "Changing the crystal's shape generates an e.m.f."
       ]
     }
   ],
@@ -895,13 +904,13 @@
                 "variables": [
                   {
                     "id": "x",
-                    "min": 1,
+                    "min": 5,
                     "max": 8,
                     "step": 0.5
                   },
                   {
                     "id": "mu",
-                    "min": 0.1,
+                    "min": 0.14,
                     "max": 0.4,
                     "step": 0.02
                   }
@@ -1055,9 +1064,9 @@
                 "variables": [
                   {
                     "id": "df",
-                    "min": 400,
-                    "max": 2400,
-                    "step": 100
+                    "min": 700,
+                    "max": 2300,
+                    "step": 200
                   }
                 ],
                 "answer": {
@@ -1117,6 +1126,8 @@
       "15d9a6de-1207-4aec-91d7-e04dc96ed216",
       "65356ac3-1c6f-406d-b6bb-41246bff851c",
       "d67f414d-bb14-4fe4-a88a-bbd9d9f1d70c"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

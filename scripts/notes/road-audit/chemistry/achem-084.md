@@ -8,3 +8,13 @@
 - **Gap (EDEX 18B.13, CAIE 34.1.2)**: why two moles of ammonia or amine are needed, and why the reaction counts as a condensation, are in arrow labels only. Now taught with a balanced equation and a short add-then-eliminate trail.
 - **Hard for a beginner**: "acyl chloride", "condensation" and "delocalised" are used before they are explained; no structures at all.
 - **Road format**: no stops, `key-points` used, no quick checks, no worked examples. Added one per course from each pack.
+
+## Check
+
+- All audit lines confirmed fixed: no pack question restaged, single-course moves in the extra, class figures, basicity reasons, acid hydrolysis of an N-substituted amide, two-moles and condensation taught.
+- All five skeletal formulae re-run through smiles-figure.ts: atoms and bonds match, and each SMILES is the compound named.
+- Equations balanced (formation, acid and alkaline hydrolysis, LiAlH₄ reduction); worked examples match their pack questions and schemes.
+- Making amides: "ammonia or a primary amine" widened to "ammonia or an amine", since the predictor shows a secondary amine giving a tertiary amide.
+- Extra quick check on alkaline hydrolysis asked about the compound in the equation just above; moved to N-methylhexanamide (answer methylamine).
+- Reduction product now named butan-1-amine (butylamine), keeping the neighbour note's common name.
+- Signed.

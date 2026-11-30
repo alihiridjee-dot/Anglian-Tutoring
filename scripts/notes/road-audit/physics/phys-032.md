@@ -10,3 +10,11 @@
 - **Worked example**: the β-decay question lacked the context a student needs (what the neutron becomes).
 - **Hard for a beginner**: no sense of scale (no analogy for how small the nucleus is), and a fussy "ratio" equation box.
 - **Format**: no stops, `key-points` used, no quick checks, checks have no marking points, and "Detail this course asks for" headings.
+
+## Check
+
+- Isotope stop trimmed to a one-line pointer: none of this note's spec points, on any course, asks for isotopes (they sit in the next note). The isotope row and the lithium example are gone; the nuclear symbol stays, because one course's point asks for it. Stop renamed "Ions and nuclear symbols", and check 5 no longer says "isotope".
+- Every other audit line is fixed in the note: new practice ranges, a ratio sum (2 × 10⁴) that doesn't give away the worked example's 10⁵, nuclear symbols and negative ions shared, fluorescence in the energy-level stop, molecule size, "excited" and ionisation defined, Supplement nuclear charge kept in its extra, β-decay context added, stadium analogy.
+- Practice ends checked: 15 atoms of radius 1.2 × 10⁻¹⁰ m give 3.6 nm, 45 of radius 2.0 × 10⁻¹⁰ m give 18 nm; no combination lands on a pack answer (4.0 or 5.0 nm).
+- Sums checked: 1.4 × 10⁻¹⁰ ÷ 7 × 10⁻¹⁵ = 2 × 10⁴; 12 × 3.0 × 10⁻¹⁰ = 3.6 × 10⁻⁹ m; 1.2 × 10⁻¹⁰ ÷ 20 000 = 6.0 × 10⁻¹⁵ m; charges and relative masses right; atom about 1 × 10⁻¹⁰ m and nucleus under 1/10 000 of it.
+- Worked examples, answer points and tips checked against their schemes: right. No board or course named where a student reads.

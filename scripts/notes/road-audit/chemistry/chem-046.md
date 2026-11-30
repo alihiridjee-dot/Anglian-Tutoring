@@ -10,3 +10,12 @@
 - **Maths**: the slider's "pH after diluting 10 times" output gives 7 for a pH 6 acid, which a beginner reads as a rule; replaced with a slider that stays well below pH 7.
 - **Marking**: every point here is Higher tier (GCSE) and Supplement (Cambridge); the note says Higher tier but never Supplement.
 - **Road rules**: the extra is headed "Detail this course asks for"; `checked_by` and `checked_at` must go.
+
+## Check
+
+- Every audit line ticked off against the note: copied numbers and checks gone, state symbols and both arrows shown, "dissociate" taught beside "ionise", the collision reason given, no extra, quick checks in every stop.
+- Copied numbers: the dilution worked sum (hydrochloric acid made up tenfold, one pH step) restaged a pack question; now 2 cm³ of nitric acid of pH 3 made up to 2000 cm³, factor 1000, pH 6.
+- Copied check: "nitric acid of pH 2, water added, by what factor" restaged two pack questions (and the nitric acid at pH 2); replaced with a comparison of pH 1 and a millionfold fewer H⁺ ions, giving pH 7, neutral.
+- Gap (neutrality, AQA 4.4.2.6): added a row saying pH 7 is neutral and lower pH is more acidic.
+- Marking: removed the paragraph that explained tiers and Supplements by course type; the start, strong/weak and same-concentration stops now open "(Higher tier) (Supplement)", the concentration and pH stops "(Higher tier)" only, matching the Cambridge points (7.1.10S–7.1.12S cover definitions and equations, not the tenfold rule).
+- Worked examples, slider (pH 1 to 6 against pH 6), sort, particle diagrams and the remaining checks re-worked and correct. Signed.

@@ -75,8 +75,7 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🌡️", "lead": "About 1% efficient:", "text": "about **99%** of the electrons' energy becomes heat in the target." },
-            { "emoji": "🔄", "lead": "Rotating anode:", "text": "the anode spins, so the beam hits a fresh part of the target and the heat spreads over a large area. The target does not melt." }
+            { "emoji": "🌡️", "lead": "About 1% efficient:", "text": "about **99%** of the electrons' energy becomes heat in the target, so it must withstand great heat." }
           ]
         },
         {
@@ -235,7 +234,7 @@
             "alt": "Calculate the percentage of an X-ray beam's intensity transmitted through a thickness of material.",
             "question": "An X-ray beam passes through {x} cm of material with μ = {mu} cm⁻¹. Calculate the percentage of the intensity transmitted.",
             "variables": [
-              { "id": "mu", "min": 0.1, "max": 0.5, "step": 0.1 },
+              { "id": "mu", "min": 0.36, "max": 0.44, "step": 0.08 },
               { "id": "x", "min": 1, "max": 8, "step": 1 }
             ],
             "answer": { "formula": "100 * 2.718281828 ^ (0 - mu * x)", "unit": "%", "decimals": 1, "tolerance_percent": 3 },
@@ -298,11 +297,11 @@
         },
         {
           "type": "quick-check",
-          "q": "Which property makes iodine a good contrast medium?",
-          "options": ["Its large atomic number", "Its low density", "It is a gas"],
+          "q": "Which pair would be hardest to tell apart on a plain X-ray?",
+          "options": ["The liver and the kidney beside it", "A rib and the muscle round it", "A lung and the chest wall"],
           "answer": 0,
-          "right": "Right. Atoms with a large atomic number absorb X-rays strongly.",
-          "wrong": "Not quite. Think about what makes bone show up."
+          "right": "Right. Two soft tissues have similar μ, so they transmit similar intensities.",
+          "wrong": "Not quite. Look for two tissues that absorb X-rays by similar amounts."
         }
       ]
     },
@@ -364,16 +363,16 @@
   ],
   "checks": [
     {
-      "q": "An X-ray tube operates at 45 kV. Calculate the minimum wavelength of the X-rays it produces.",
-      "a": "λₘᵢₙ = hc ÷ eV = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (1.60 × 10⁻¹⁹ × 45 × 10³) = 2.8 × 10⁻¹¹ m.",
+      "q": "The shortest wavelength in the spectrum from an X-ray tube is 31 pm. Calculate the tube voltage.",
+      "a": "V = hc ÷ eλₘᵢₙ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (1.60 × 10⁻¹⁹ × 31 × 10⁻¹²) = 4.0 × 10⁴ V, so 40 kV.",
       "marks": 2,
-      "points": ["eV = hc ÷ λ with V = 45 × 10³ V", "2.8 × 10⁻¹¹ m"]
+      "points": ["eV = hc ÷ λₘᵢₙ with λ = 31 × 10⁻¹² m", "4.0 × 10⁴ V (40 kV)"]
     },
     {
-      "q": "A material has an attenuation coefficient of 0.35 cm⁻¹. Calculate the thickness that lets 20% of an X-ray beam's intensity through.",
-      "a": "0.20 = e^(−0.35x), so 0.35x = ln 5 = 1.61 and x = 4.6 cm.",
+      "q": "A material has an attenuation coefficient of 0.30 cm⁻¹. Calculate the thickness that lets 20% of an X-ray beam's intensity through.",
+      "a": "0.20 = e^(−0.30x), so 0.30x = ln 5 = 1.61 and x = 5.4 cm.",
       "marks": 3,
-      "points": ["I ÷ I₀ = 0.20 = e^(−0.35x)", "Takes logs: 0.35x = ln 5", "x = 4.6 cm"]
+      "points": ["I ÷ I₀ = 0.20 = e^(−0.30x)", "Takes logs: 0.30x = ln 5", "x = 5.4 cm"]
     },
     {
       "q": "Explain why a patient swallows a barium meal before an X-ray image of the gut.",
@@ -388,10 +387,10 @@
       "points": ["Advantage: slices / 3D / no overlap / better soft-tissue detail", "Disadvantage: larger dose / more expensive / slower"]
     },
     {
-      "q": "Explain why the anode in an X-ray tube is made to rotate.",
-      "a": "About 99% of the electrons' energy becomes heat in the target. Rotating it means the beam hits a fresh part each moment, so the heat spreads over a larger area and the target does not melt.",
+      "q": "Explain why tungsten is used as the target metal in an X-ray tube.",
+      "a": "About 99% of the electrons' energy becomes heat in the target, so it needs a very high melting point, which tungsten has. Tungsten also has a large atomic number, which makes it a good producer of X-rays.",
       "marks": 2,
-      "points": ["Most of the energy (about 99%) becomes heat", "Heat spread over a larger area / target does not overheat or melt"]
+      "points": ["Most of the energy becomes heat, so a high melting point is needed", "Large atomic number"]
     }
   ],
   "boards": {
@@ -423,6 +422,13 @@
             {
               "type": "paragraph",
               "text": "Your course also asks how the beam is controlled, two more attenuation quantities, and how the image is detected."
+            },
+            { "type": "subheading", "text": "The rotating anode" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🔄", "lead": "Why it spins:", "text": "the electron beam hits a fresh part of the target each moment, so the heat spreads over a large area and the target does not melt." }
+              ]
             },
             { "type": "subheading", "text": "Controlling the beam" },
             {
@@ -584,6 +590,8 @@
       "ae857ef8-2f3a-4b69-91be-ef683fe2a411",
       "2ad0d291-1635-4497-a056-2aa5e3dbb57a",
       "f1f04522-766c-40fd-b674-2bb34a85164c"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

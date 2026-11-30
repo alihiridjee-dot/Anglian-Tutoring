@@ -11,3 +11,13 @@
 - **Hard for a beginner**: no picture of the chain heat → faster → more and harder hits → more pressure, no analogy, and a line of meta text ("Learn this as a qualitative link only").
 - **Maths**: no practice for p₁/T₁ = p₂/T₂ in the one course that uses it.
 - **Format**: no stops, `key-points` used, no quick checks, checks have no marking points, and a generic "Detail this course asks for" heading.
+
+## Check
+
+- Every audit line is fixed in the note: new kelvin numbers, absolute zero as both "least kinetic energy" and "no movement", figure explained, smaller volume, energy into the kinetic store, random directions, force per unit area marked, picture chain, pressure-law practice.
+- Quick check in "Heating a sealed gas" replaced: it restaged a pack question (a sealed can warmed, which quantity does not change). It now asks which reason is not part of the pressure rise.
+- Check 1 now converts −58 °C (215 K): −40 °C is a figure from a pack question.
+- Supplement line reworded so it names no course.
+- Pressure law and "kelvin temperature ∝ average kinetic energy" sit only in the extra whose course asks for them.
+- Figure points match p = 100 × (θ + 273) ÷ 273 to the nearest kPa, and the line meets zero pressure at −273 °C. Practice ends: 100 kPa, 30 → 50 °C gives 107 kPa; 200 kPa, 0 → 150 °C gives 310 kPa. Kelvin practice −150 to 250 °C misses every pack value.
+- Worked examples, answer points and tips checked against their schemes: right.

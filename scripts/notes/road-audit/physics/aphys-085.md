@@ -9,3 +9,13 @@
 - **Hard for a beginner**: "p.d.", "depolarise" and "precess" arrive before any picture or plain meaning; no analogy for why a coherent bundle keeps an image.
 - **Road format**: no stops, `key-points` in every section, a table where a compare fits, no quick checks, and checks have no marking points.
 - **Maths**: the critical-angle box has no worked numbers; add one checked sum.
+
+## Check
+
+- Every audit line ticked off against the note: absorption overclaim gone, field aligns spins, electrode positions with right-leg reference, skin preparation and gel, ECG trace figure, cladding for the image bundle, short fibres need no anti-dispersion measures, MR strengths and drawbacks, critical-angle worked sum, road format.
+- ECG figure checked point by point: P 0.15 mV at 0.08 s, QRS 0.16–0.27 s with R 1.0 mV at 0.21 s, T 0.3 mV at 0.42 s, time in s; rows quote the same times. PR 0.12 s, beat 0.8 s: realistic.
+- Sums checked: 1.48 ÷ 1.52 = 0.974, C = 76.8°; 1.50 ÷ 1.55 = 0.968, C = 75.4°; 60 ÷ 0.6 = 100 beats per minute.
+- Worked example matches its pack question; answer points follow its scheme; the "transmits light" tip matches that scheme's guidance.
+- Tip on "makes the protons spin" and "hydrogen atoms" checked against the field question's scheme: both refused there.
+- Replaced check 4 (job of the gradient coils), which asked the same thing as the MR stop's quick check, with a pacemaker and drawbacks check.
+- No pack question copied by any check or quick check; no board or course name where a student reads. Signed.

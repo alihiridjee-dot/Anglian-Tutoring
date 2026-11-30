@@ -18,7 +18,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Physics only) This whole topic is for separate physics, not combined science."
+          "text": "(Physics only) On a GCSE course, this whole topic is in separate physics, not combined science."
         },
         {
           "type": "analogy",
@@ -98,8 +98,8 @@
             },
             {
               "emoji": "🎈",
-              "lead": "Inside and outside push against each other.",
-              "text": "A balloon grows until the pressure inside matches the pressure outside."
+              "lead": "A syringe shows it.",
+              "text": "Block the end and push the plunger: the air is compressed. Pull the plunger out: the air expands."
             }
           ]
         },
@@ -198,7 +198,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) On one course this equation is Supplement."
+          "text": "(Supplement) If your course has core and Supplement parts, this equation is Supplement."
         },
         {
           "type": "equation",
@@ -246,10 +246,10 @@
         {
           "type": "worked",
           "items": [
-            "A gas at **80 kPa** fills **0.45 m³**. It is slowly squeezed into **0.18 m³**.",
+            "A gas at **80 kPa** fills **0.45 m³**. It is slowly squeezed into **0.15 m³**.",
             "p₁ × V₁ = 80 × 0.45 = 36",
-            "p₂ × 0.18 = 36",
-            "p₂ = 36 ÷ 0.18 = **200 kPa**"
+            "p₂ × 0.15 = 36",
+            "p₂ = 36 ÷ 0.15 = **240 kPa**"
           ]
         },
         {
@@ -260,7 +260,7 @@
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Change the volume of a fixed mass of gas at constant temperature. The pressure changes, but pressure × volume stays at 60.",
+            "alt": "Change the volume of a fixed mass of gas at constant temperature. The pressure changes, but pressure × volume stays at 90.",
             "inputs": [
               {
                 "id": "V",
@@ -276,13 +276,13 @@
               {
                 "label": "Pressure",
                 "unit": "kPa",
-                "formula": "60 / V",
+                "formula": "90 / V",
                 "decimals": 0
               },
               {
                 "label": "Pressure × volume",
                 "unit": "kPa m³",
-                "formula": "60 / V * V",
+                "formula": "90 / V * V",
                 "decimals": 0
               }
             ]
@@ -579,14 +579,14 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Your course also asks you to show pV = constant on a graph. Both graphs below are for the same gas as the slider, where p × V = 60."
+              "text": "(Supplement) Your course also asks you to show pV = constant on a graph. Both graphs below are for the same gas as the slider, where p × V = 90."
             },
             {
               "type": "diagram",
               "diagram": {
                 "kind": "figure",
                 "title": "Pressure against volume",
-                "alt": "A fixed mass of gas at constant temperature: its pressure falls as its volume rises, 300 kPa at 0.2 m³, 150 kPa at 0.4 m³ and 100 kPa at 0.6 m³. Pressure × volume is the same at every point, and the curve never reaches zero.",
+                "alt": "A fixed mass of gas at constant temperature: its pressure falls as its volume rises, 450 kPa at 0.2 m³, 225 kPa at 0.4 m³ and 150 kPa at 0.6 m³. Pressure × volume is the same at every point, and the curve never reaches zero.",
                 "brief": {
                   "kind": "line-graph",
                   "x": {
@@ -598,20 +598,20 @@
                   "y": {
                     "title": "pressure in kPa",
                     "min": 0,
-                    "max": 300,
-                    "step": 50
+                    "max": 500,
+                    "step": 100
                   },
                   "curve": true,
                   "series": [
                     {
                       "name": "gas",
                       "points": [
-                        [0.2, 300],
-                        [0.25, 240],
-                        [0.3, 200],
-                        [0.4, 150],
-                        [0.5, 120],
-                        [0.6, 100]
+                        [0.2, 450],
+                        [0.25, 360],
+                        [0.3, 300],
+                        [0.4, 225],
+                        [0.5, 180],
+                        [0.6, 150]
                       ]
                     }
                   ]
@@ -630,7 +630,7 @@
               "diagram": {
                 "kind": "figure",
                 "title": "Pressure against 1 ÷ volume",
-                "alt": "The same gas plotted as pressure against 1 ÷ volume: the points lie on a straight line through the origin, from 100 kPa at 1.67 per m³ to 300 kPa at 5 per m³. So pressure is inversely proportional to volume.",
+                "alt": "The same gas plotted as pressure against 1 ÷ volume: the points lie on a straight line through the origin, from 150 kPa at 1.67 per m³ to 450 kPa at 5 per m³. So pressure is inversely proportional to volume.",
                 "brief": {
                   "kind": "scatter",
                   "x": {
@@ -642,26 +642,26 @@
                   "y": {
                     "title": "pressure in kPa",
                     "min": 0,
-                    "max": 300,
-                    "step": 50
+                    "max": 500,
+                    "step": 100
                   },
                   "series": [
                     {
                       "name": "gas",
                       "points": [
-                        [1.67, 100],
-                        [2, 120],
-                        [2.5, 150],
-                        [3.33, 200],
-                        [4, 240],
-                        [5, 300]
+                        [1.67, 150],
+                        [2, 180],
+                        [2.5, 225],
+                        [3.33, 300],
+                        [4, 360],
+                        [5, 450]
                       ]
                     }
                   ],
                   "lines": [
                     {
                       "from": [0, 0],
-                      "to": [5, 300]
+                      "to": [5, 450]
                     }
                   ]
                 }
@@ -711,6 +711,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "74f5ee80-2911-4c81-8ca5-c0fb92292aa2",
       "98b26a14-d04e-45be-9b21-aae970dfea06",

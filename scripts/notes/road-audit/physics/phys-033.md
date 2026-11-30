@@ -11,3 +11,13 @@
 - **Meta**: `exemplar_ids` lists eight questions, but only five were used; the Cambridge spec codes put non-primary points among the primary ones.
 - **Maths**: the old sums are right (238 − 92 = 146, 197 − 79 = 118); all are replaced with isotopes no pack question uses.
 - **Overlap**: the structure-of-the-atom note now introduces ions, isotopes and the symbol with aluminium-27, lithium-6 and -7, chlorine-37 and carbon; this note teaches them fully with none of those examples (chromium-52, silicon-28 and -30, copper, potassium), and the particle table is cut to three short rows.
+
+## Check
+
+- Every audit line is fixed in the note; all five worked examples match their pack questions and schemes.
+- Neutron practice could land on 52, the strontium-90 pack answer: ranges moved to Z 46–50, A 108–120 (real nuclei, 58 to 74 neutrons, no pack answer).
+- Relative charge and mass quick check asked the same thing as the phosphorus worked example: now asks for the neutron count from +12 and 25 (13).
+- Notation tip said a scheme refused "atomic number"; another scheme accepts it, so it now says only that a bare name is not always enough.
+- The Supplement line named the course type; reworded with no course name.
+- "Mass number is always the bigger number" is wrong for hydrogen-1: now "never smaller".
+- Every isotope is real with the right numbers (Cr-52, Si-26 to 32, Cu-63/65, Ne-20/22, Ar-36/40, Br-81, Ag-107, K-39/40); no isotope or answer matches a pack question.

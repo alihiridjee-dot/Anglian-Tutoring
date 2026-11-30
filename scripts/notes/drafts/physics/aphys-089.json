@@ -3,80 +3,199 @@
   "concept_id": "aphys-089",
   "subject": "physics",
   "title": "Radiotherapy with X-rays and implants",
-  "key_idea": "Radiotherapy uses ionising radiation to kill cancer cells. High-energy X-rays from outside the body are aimed at the tumour from many directions. Beta-emitting implants are placed inside the tumour, so the radiation is absorbed close by. Both aim to keep the dose to healthy cells low.",
+  "key_idea": "Radiotherapy kills cancer cells by ionising them. High-energy X-rays come from outside, aimed at the tumour from many directions. A beta-emitting implant sits inside, next to the tumour, so its radiation is absorbed close by. Both aim to keep the dose to healthy cells small.",
   "sections": [
     {
-      "heading": "Treating a tumour with high-energy X-rays",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "External radiotherapy uses a beam of high-energy X-rays aimed at a tumour from outside the body. The photons ionise atoms in the cells, which damages their DNA so that the cells cannot divide."
+          "text": "Radiotherapy treats cancer with ionising radiation. The radiation can come from a machine outside the body, or from a small source placed inside it. Either way, the hard part is hitting the tumour hard while sparing the healthy cells around it."
         },
         {
-          "type": "list",
+          "type": "analogy",
+          "text": "Shine several torches at one spot on a wall, each from a different side. The spot where the beams cross gets the light of every torch. Each path to the wall carries only one torch's light.",
+          "map": [
+            { "emoji": "🔦", "lead": "Each torch", "text": "is one **beam** of X-rays, from one direction." },
+            { "emoji": "🎯", "lead": "The bright spot", "text": "is the **tumour**, where every beam overlaps." },
+            { "emoji": "🧱", "lead": "Each path", "text": "is **healthy tissue**, crossed by only one beam." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
           "items": [
-            "The photons have energies of the order of MeV, much higher than diagnostic X-rays, so they penetrate deep into the body.",
-            "Cancer cells divide quickly, so they are more likely to be damaged and killed than healthy cells.",
-            "The beam also passes through healthy tissue, which can be damaged. The aim is to give a large dose to the tumour and a small dose to everything else."
+            { "term": "Tumour", "meaning": "A lump of cells that keep dividing out of control." },
+            { "term": "Ionisation", "meaning": "Knocking electrons out of atoms, which breaks molecules such as DNA." },
+            { "term": "Dose", "meaning": "The energy of radiation absorbed by each kilogram of tissue." },
+            { "term": "Radiotherapy", "meaning": "Using ionising radiation to kill or shrink a tumour." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Limiting the exposure of healthy cells"
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Many directions:** the source rotates around the patient, so the beam always passes through the tumour but spreads the dose over a large area of healthy tissue.",
-            "**Shaped beam:** collimators and lead shielding shape the beam to match the outline of the tumour.",
-            "**Accurate aim:** scans are used to plan the position of the tumour, and the patient is held still.",
-            "**Fractions:** the treatment is given in small doses over several days or weeks, so healthy cells have time to repair themselves between them.",
-            "**Higher energy:** high-energy photons deposit less of their energy near the skin, so the surface is protected."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "High-energy X-rays kill cells by ionising them and damaging their DNA.",
-            "A rotating source, a shaped beam and divided doses spare healthy tissue."
-          ]
+          "type": "quick-check",
+          "q": "Why do beams from several directions help?",
+          "options": [
+            "Only the tumour gets the dose of every beam",
+            "Each beam becomes more penetrating",
+            "The beams cancel out in healthy tissue"
+          ],
+          "answer": 0,
+          "right": "Right. The beams overlap only at the tumour, so healthy tissue gets a share of the dose.",
+          "wrong": "Not quite. Think about where the torch beams cross."
         }
       ]
     },
     {
-      "heading": "Treating a tumour with implants",
+      "heading": "X-rays from outside",
+      "stop": { "emoji": "⚡", "word": "Beam from outside" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Internal radiotherapy places a small radioactive source inside or next to the tumour. The source is a beta emitter, so nearly all of its radiation is absorbed close to it."
+          "text": "This stop covers what the X-ray beam does to cells, and why its photon energy matters."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "☢️", "lead": "Ionising:", "text": "the photons ionise atoms in the cells. This damages the **DNA**, so the cells die or can no longer divide." },
+            { "emoji": "🔁", "lead": "Cancer cells divide fast,", "text": "so they are hit harder than most healthy cells, which also repair damage better." },
+            { "emoji": "💪", "lead": "High energy:", "text": "treatment photons have energies of about an **MeV**, far more than the keV photons used for imaging." },
+            { "emoji": "🩻", "lead": "Healthy tissue in the way:", "text": "the beam must cross healthy tissue to reach a deep tumour, and some photons are absorbed there." }
+          ]
+        },
+        { "type": "subheading", "text": "Which photon energy?" },
+        {
+          "type": "paragraph",
+          "text": "A beam loses intensity as it passes through tissue: I = I₀e^(−μx). Higher-energy photons have a smaller attenuation coefficient μ. So more of the beam reaches a deep tumour, and less is absorbed on the way."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Two beams going into tissue",
+            "alt": "The percentage of a beam's intensity left against depth in tissue in cm, for two beams. Beam A, of lower energy, with μ = 0.25 cm⁻¹, falls from 100% at 0 cm to 61% at 2 cm, 37% at 4 cm, 22% at 6 cm, 14% at 8 cm and 8% at 10 cm. Beam B, of higher energy, with μ = 0.10 cm⁻¹, falls from 100% to 82%, 67%, 55%, 45% and 37% at the same depths.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "depth in tissue in cm", "min": 0, "max": 10, "step": 2 },
+              "y": { "title": "intensity left in %", "min": 0, "max": 100, "step": 20 },
+              "curve": true,
+              "series": [
+                { "name": "beam A", "points": [[0, 100], [2, 61], [4, 37], [6, 22], [8, 14], [10, 8]] },
+                { "name": "beam B", "points": [[0, 100], [2, 82], [4, 67], [6, 55], [8, 45], [10, 37]] }
+              ]
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A tumour is **6.0 cm** deep. Beam A has μ = **0.25 cm⁻¹** in the tissue; beam B has μ = **0.10 cm⁻¹**.",
+            "Beam A: μx = 0.25 × 6.0 = 1.5, and I ÷ I₀ = e^(−1.5) = 0.22",
+            "Beam B: μx = 0.10 × 6.0 = 0.60, and I ÷ I₀ = e^(−0.60) = 0.55",
+            "Beam B gets **55%** of its intensity to the tumour, against 22% for A. The tissue in front absorbs less of it, so B does less harm on the way."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A beam's attenuation coefficient in tissue falls. What happens to the share of it that reaches a deep tumour?",
+          "options": ["It rises", "It falls", "It stays the same"],
+          "answer": 0,
+          "right": "Right. A smaller μ means less is absorbed per centimetre, so more gets through.",
+          "wrong": "Not quite. μ tells you how much is absorbed per centimetre."
+        }
+      ]
+    },
+    {
+      "heading": "Sparing healthy cells",
+      "stop": { "emoji": "🛡️", "word": "Aim, shape, spread" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each way of protecting healthy cells comes with a reason. Learn them as pairs."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A course of X-ray treatment: scan to find the tumour, plan the beams by computer, position the patient, treat from many angles, and repeat in small doses over weeks.",
+            "stops": [
+              { "emoji": "🔍", "label": "Scan", "word": "Find the tumour" },
+              { "emoji": "💻", "label": "Plan", "word": "Set the beams" },
+              { "emoji": "🛏️", "label": "Position", "word": "Hold still" },
+              { "emoji": "🔄", "label": "Treat", "word": "Many angles" },
+              { "emoji": "📅", "label": "Repeat", "word": "Small doses" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔍", "lead": "Scans first:", "text": "they find the tumour's exact position and size, so the beam can be **targeted** accurately and the right photon energy chosen." },
+            { "emoji": "💻", "lead": "Computer positioning:", "text": "it lines the beam up with the tumour, so less healthy tissue is hit." },
+            { "emoji": "🔄", "lead": "Rotating or several beams:", "text": "the dose is **spread** over a large area of healthy tissue, so each part gets a small dose. Only the tumour gets it all." },
+            { "emoji": "📐", "lead": "Collimator:", "text": "metal plates shape the beam to the tumour's outline, so it does not spread beyond it." },
+            { "emoji": "🧱", "lead": "Lead shielding:", "text": "it blocks X-rays from healthy parts of the body." },
+            { "emoji": "🧲", "lead": "Metal filter:", "text": "it absorbs the low-energy photons, which would be absorbed by healthy tissue before they reached the tumour." },
+            { "emoji": "📅", "lead": "Small doses, short times:", "text": "the treatment is split into **fractions** over weeks. Healthy cells repair between them better than cancer cells do." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "\"The beam is weaker so it is safer\"", "right": "Say how: spread over more tissue, shaped to the tumour, or blocked by shielding" },
+            { "wrong": "Giving a contrast medium as a way to protect cells", "right": "That only helps make an image; it does nothing for treatment" },
+            { "wrong": "\"The filter removes harmful rays\"", "right": "It removes the low-energy photons that never reach the tumour" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "When asked for a method and a reason, the reason only scores if it matches the method you gave."
+        },
+        {
+          "type": "quick-check",
+          "q": "What does a collimator do in X-ray treatment?",
+          "options": [
+            "It shapes the beam to the outline of the tumour",
+            "It makes the photons more energetic",
+            "It finds where the tumour is"
+          ],
+          "answer": 0,
+          "right": "Right. It stops the beam spreading beyond the tumour.",
+          "wrong": "Not quite. It is a set of metal plates in the beam's path."
+        }
+      ]
+    },
+    {
+      "heading": "Implants inside the body",
+      "stop": { "emoji": "💊", "word": "Beta from within" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An implant is a small sealed radioactive source, such as a seed or a wire, placed inside the tumour or right next to it. The source emits **beta** radiation, so the dose stays close to the implant."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "A predictor. Pick a type of radiation and see whether it is suitable for an implant in a tumour.",
+            "alt": "Pick a type of radiation and see whether it suits an implant in a tumour.",
             "prompt": "Pick a type of radiation to see if it suits an implant.",
-            "result_labels": [
-              "Range in tissue",
-              "Leaves the body?",
-              "Suitable for an implant?"
-            ],
+            "result_labels": ["Range in tissue", "Ionising?", "Suits an implant?"],
             "options": [
               {
                 "label": "Alpha",
                 "results": [
                   "A fraction of a millimetre",
-                  "No",
-                  "No. It cannot get out of the casing of the implant to reach the tumour."
+                  "Very strongly",
+                  "No. It is absorbed by the implant's own casing, so it never reaches the tumour."
                 ],
-                "explanation": "Alpha particles are stopped by a thin layer of material, including the wall of the implant itself."
+                "explanation": "Alpha particles are stopped by a very thin layer of material, including the wall of the sealed source."
               },
               {
                 "label": "Beta",
                 "results": [
                   "A few millimetres",
-                  "No",
-                  "Yes. The dose goes to the tumour and little reaches healthy tissue."
+                  "Strongly",
+                  "Yes. It gets out of the casing, then ionises the tumour and is absorbed before it reaches much healthy tissue."
                 ],
                 "explanation": "Beta particles pass out of the implant but are absorbed within a few millimetres of tissue."
               },
@@ -84,120 +203,133 @@
                 "label": "Gamma",
                 "results": [
                   "Passes through the body",
-                  "Yes",
-                  "No. Most of it would pass out of the tumour and expose healthy tissue and other people."
+                  "Weakly",
+                  "No. Most of it passes out of the tumour, ionising healthy tissue and even reaching other people."
                 ],
-                "explanation": "Gamma rays are very penetrating, so little of the energy is absorbed in the tumour."
+                "explanation": "Gamma rays are very penetrating, so little of their energy is absorbed in a small tumour."
               }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The implant is a small seed, wire or bead that stays in place, so the source does not spread round the body.",
-            "The source has a half-life of days, so most of the dose is delivered within a reasonably short time. It is either removed after treatment or left in place to decay.",
-            "Radiation is delivered continuously at the tumour, without the patient having to be positioned beneath a machine."
+            { "emoji": "🎯", "lead": "More ionising than gamma:", "text": "beta gives up its energy in a short distance, so the **ionisation is localised** in the tumour." },
+            { "emoji": "🔋", "lead": "A weaker source will do:", "text": "each beta particle ionises more of the tumour, so a lower activity gives the same effect." },
+            { "emoji": "📍", "lead": "It stays put:", "text": "the sealed source does not spread round the body, and it works all the time it is in place." },
+            { "emoji": "⏳", "lead": "Afterwards:", "text": "the source is taken out after a set time, or left in place until its activity has died away." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Beta emitters are used because beta radiation has a short range in tissue.",
-            "Alpha cannot leave the implant. Gamma passes through the body and gives little dose to the tumour."
-          ]
+          "type": "quick-check",
+          "q": "Why would a gamma source make a poor implant for a small tumour?",
+          "options": [
+            "Most of its radiation passes out of the tumour",
+            "It cannot get out of the casing",
+            "It is too strongly ionising"
+          ],
+          "answer": 0,
+          "right": "Right. Gamma is weakly ionising and very penetrating, so it spreads its dose beyond the tumour.",
+          "wrong": "Not quite. Think about how far gamma travels in tissue."
         }
       ]
     },
     {
-      "heading": "Comparing the two treatments",
+      "heading": "Outside or inside",
+      "stop": { "emoji": "⚖️", "word": "Two ways compared" },
       "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Both treatments kill cells by ionisation. They protect healthy tissue in different ways."
+        },
         {
           "type": "diagram",
           "diagram": {
             "kind": "compare",
-            "alt": "A comparison of external treatment with high-energy X-rays and internal treatment with beta-emitting implants.",
-            "items": [
-              "High-energy X-rays",
-              "Beta implant"
-            ],
+            "alt": "External treatment with high-energy X-rays compared with internal treatment with a beta-emitting implant.",
+            "items": ["High-energy X-rays", "Beta implant"],
             "rows": [
-              {
-                "feature": "Source",
-                "values": [
-                  "Machine outside the body",
-                  "Radioactive source placed in the body"
-                ]
-              },
-              {
-                "feature": "Radiation",
-                "values": [
-                  "High-energy photons that pass through the body",
-                  "Beta particles absorbed within a few millimetres"
-                ]
-              },
-              {
-                "feature": "Sparing healthy cells",
-                "values": [
-                  "Beam from many directions, shaped to the tumour, given in fractions",
-                  "The short range keeps the dose inside the tumour"
-                ]
-              },
-              {
-                "feature": "Suited to",
-                "values": [
-                  "Tumours deep in the body, treated from outside",
-                  "Tumours that can be reached by the implant"
-                ]
-              }
+              { "feature": "Source", "values": ["A machine outside the body", "A sealed source inside the body"] },
+              { "feature": "Radiation", "values": ["MeV photons that pass through the body", "Beta particles absorbed within a few millimetres"] },
+              { "feature": "Sparing healthy cells", "values": ["Many angles, shaped beam, shielding, filters, small doses", "The short range keeps the ionisation in the tumour"] },
+              { "feature": "Suited to", "values": ["Deep or large tumours", "Small tumours the implant can reach"] }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Both methods kill cancer cells by ionisation and try to keep the dose to healthy cells small.",
-            "X-rays reduce the dose to healthy tissue with geometry, and implants do it with the short range of beta radiation."
-          ]
+          "type": "quick-check",
+          "q": "Which treatment relies mainly on the short range of its radiation to protect healthy tissue?",
+          "options": ["The beta implant", "High-energy X-rays", "Both equally"],
+          "answer": 0,
+          "right": "Right. The X-ray beam protects tissue with geometry; the implant with range.",
+          "wrong": "Not quite. Which radiation is absorbed within a few millimetres?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe two ways of limiting the dose to healthy tissue when using an external beam of high-energy X-rays.",
-      "a": "The source is rotated so the beam passes through the tumour from many directions and spreads the dose over healthy tissue. The beam is shaped to the tumour, or the treatment is given in fractions so healthy cells can repair between doses.",
-      "marks": 2
+      "q": "Explain how radiation from either treatment kills cancer cells.",
+      "a": "The radiation ionises atoms in the cells. This damages their DNA, so the cells die or can no longer divide.",
+      "marks": 2,
+      "points": ["Radiation ionises atoms or molecules in the cells", "Damages DNA, so cells die or cannot divide"]
     },
     {
-      "q": "Explain why a beta emitter is used for an implant in a tumour, rather than an alpha emitter or a gamma emitter.",
-      "a": "Beta radiation can leave the implant but is absorbed within a few millimetres, so the dose goes to the tumour and little reaches healthy tissue. Alpha would be absorbed by the implant itself. Gamma is very penetrating and would pass through, giving a small dose to the tumour and exposing healthy tissue.",
-      "marks": 3
+      "q": "X-ray treatment is often given as many small doses over several weeks rather than in one session. Explain why.",
+      "a": "Healthy cells repair radiation damage between doses better than cancer cells do. So the tumour is killed over the course while healthy tissue recovers.",
+      "marks": 2,
+      "points": ["Healthy cells repair between doses", "Better than cancer cells, so less overall harm to healthy tissue"]
     },
     {
-      "q": "State why radiation kills cancer cells.",
-      "a": "The radiation ionises atoms and molecules in the cells and damages their DNA, so they cannot divide or work.",
-      "marks": 2
+      "q": "A treatment beam has an attenuation coefficient of 0.18 cm⁻¹ in soft tissue. Calculate the percentage of its intensity absorbed in the first 5.0 cm.",
+      "a": "μx = 0.18 × 5.0 = 0.90. I ÷ I₀ = e^(−0.90) = 0.41, so 41% gets through and 59% is absorbed.",
+      "marks": 2,
+      "points": ["I ÷ I₀ = e^(−0.90) = 0.41", "Absorbed = 59%"]
+    },
+    {
+      "q": "Explain why an implant uses a beta emitter rather than an alpha emitter.",
+      "a": "Alpha would be absorbed by the implant's casing, so it would not reach the tumour. Beta passes out of the casing but is absorbed within a few millimetres, so it ionises the tumour.",
+      "marks": 2,
+      "points": ["Alpha is absorbed by the casing or source itself", "Beta escapes the casing but has a short range, so it ionises the tumour"]
+    },
+    {
+      "q": "Give one advantage and one disadvantage of treating a tumour with an implant rather than an external X-ray beam.",
+      "a": "Advantage: the dose is concentrated in the tumour, with little reaching healthy tissue. Disadvantage: the source must be placed inside the body, so the tumour must be small and reachable.",
+      "marks": 2,
+      "points": ["Advantage: dose localised in the tumour, less to healthy tissue", "Disadvantage: needs surgery or placement inside the body; only for small, reachable tumours"]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.10.6.4",
-        "AQA 3.10.6.5"
-      ]
+      "spec_codes": ["AQA 3.10.6.4", "AQA 3.10.6.5"],
+      "worked_example": {
+        "exemplar_id": "a8ff8a54-0267-4996-9c09-0992ffcab2e2",
+        "source": "AQA jun 2020, Paper 3 (BB), Q03.1",
+        "question": "X-ray photons can be used to treat cancerous tumours in radiotherapy. Some photons are absorbed by healthy tissue before they reach the tumour. Photons with a range of energies are generated in an X-ray machine.\n\nThe linear attenuation coefficient of brain tissue is 0.15 cm⁻¹ for photons of energy 100 keV, and 0.087 cm⁻¹ for photons of energy 500 keV.\n\n**Deduce whether photons of energy 100 keV or 500 keV are better for treating a brain tumour at a depth of 11 cm.**",
+        "marks": 4,
+        "think": [
+          "Use I = I₀e^(−μx) with x = 11 cm for each energy.",
+          "Find the fraction I ÷ I₀ that reaches the tumour each time.",
+          "The better beam gets more to the tumour and less into the brain on the way."
+        ],
+        "answer_points": [
+          "Use **I = I₀e^(−μx)**",
+          "100 keV: e^(−0.15 × 11) = **0.19**; 500 keV: e^(−0.087 × 11) = **0.38**",
+          "More of the 500 keV radiation reaches the tumour, so **500 keV** is better (less is absorbed by the brain)",
+          "So there is **less damage** to the surrounding healthy tissue"
+        ],
+        "tip": "Comparing half-value thicknesses, ln 2 ÷ μ, earns the first two marks too. Putting 100 or 500 in for I₀ does not."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "5b67df2d-6389-499b-86df-0fa0242d8c85",
       "0c2c2faf-f365-4e90-bf6b-5589197f014b"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": ["a8ff8a54-0267-4996-9c09-0992ffcab2e2"]
   }
 }
