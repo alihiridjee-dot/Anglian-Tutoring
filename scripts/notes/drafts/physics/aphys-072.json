@@ -294,6 +294,9 @@
               "point": "I₀",
               "label": "Start current, E ÷ R (A)"
             }
+          ],
+          "where": [
+            "I = V_R ÷ R, so the current falls in the same shape as the resistor's curve."
           ]
         },
         {
@@ -1060,13 +1063,13 @@
       ]
     },
     {
-      "q": "A 2200 μF capacitor charges through a 10 kΩ resistor from a 12 V supply. How long does the p.d. across it take to reach 9.0 V?",
-      "a": "RC = 22 s. 9.0 = 12(1 − e^(−t/22)), so e^(−t/22) = 0.25 and t = 22 ln 4 = 30 s.",
+      "q": "A 1000 μF capacitor charges through a 22 kΩ resistor from a 6.0 V supply. Calculate the p.d. across the resistor 11 s after switching on.",
+      "a": "RC = 22 s. V_R = E − V_C = Ee^(−t/RC) = 6.0 × e^(−0.5) = 3.6 V.",
       "marks": 3,
       "points": [
-        "RC = 10 × 10³ × 2200 × 10⁻⁶ = **22 s**",
-        "9.0 = 12(1 − e^(−t/22)), so e^(−t/22) = 0.25",
-        "t = 22 ln 4 = **30 s**"
+        "RC = 22 × 10³ × 1000 × 10⁻⁶ = **22 s**",
+        "V_R = Ee^(−t/RC) = 6.0 × e^(−11/22)",
+        "V_R = **3.6 V**"
       ]
     },
     {
@@ -1229,11 +1232,11 @@
             {
               "type": "worked",
               "items": [
-                "Take CR = 10 s, a step Δt = 1.0 s, and Q = 500 μC at the start.",
-                "Step 1: ΔQ = −(500 ÷ 10) × 1.0 = −50 μC, so Q = 450 μC",
-                "Step 2: ΔQ = −(450 ÷ 10) × 1.0 = −45 μC, so Q = 405 μC",
-                "Step 3: ΔQ = −(405 ÷ 10) × 1.0 = −40.5 μC, so Q = 364.5 μC",
-                "Each step multiplies Q by 0.9: the constant ratio. A smaller Δt follows the true exponential more closely."
+                "Take CR = 20 s, a step Δt = 1.0 s, and Q = 400 μC at the start.",
+                "Step 1: ΔQ = −(400 ÷ 20) × 1.0 = −20 μC, so Q = 380 μC",
+                "Step 2: ΔQ = −(380 ÷ 20) × 1.0 = −19 μC, so Q = 361 μC",
+                "Step 3: ΔQ = −(361 ÷ 20) × 1.0 = −18.05 μC, so Q = 342.95 μC",
+                "Each step multiplies Q by 0.95: the constant ratio. A smaller Δt follows the true exponential more closely."
               ]
             },
             {
@@ -1257,6 +1260,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "ad70ed70-47a4-474a-bb90-7c19f30fd118",
       "350e1436-2218-4527-a9d1-9af0cefd3c49",

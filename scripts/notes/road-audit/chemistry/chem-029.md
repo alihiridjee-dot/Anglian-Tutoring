@@ -10,3 +10,13 @@
 - **Accuracy**: the Edexcel International question had data added in brackets that the question does not print. Give the Mr as context from the earlier part instead, and say what the student must find.
 - **Hard for a beginner**: no stops, no quick checks, key-points used, and the long percentage formula is written in one line with no picture of what "share of the mass" means.
 - **Maths**: every sum is rechecked digit by digit with data-sheet Aᵣ values (Cu = 63.5, Cl = 35.5); answers are rounded only at the last line.
+
+## Check
+
+- Every audit line confirmed fixed; all five worked examples match their pack questions and follow their schemes; every tip matches its scheme (including two of three marks for using 14 in the nitrogen sum).
+- The ammonium sulfate question's "relative formula mass is 132" is accurate context from the part before, and the answer (212 g) follows the scheme.
+- Every Mᵣ and percentage reworked with data-sheet Aᵣ (Cu = 63.5, Cl = 35.5), rounded only at the end; pie slices total 100.0%; practice checked at both ends (9.4 g and 37.8 g) within its tolerance.
+- Supplement line reworded so it is accurate for every course that teaches percentage by mass; no tier or board name shown.
+- Check 3 (find X in X₂SO₄) asked the same as the note's XBr₂ steps and echoed a past M₃PO₄ question: replaced with why MgCl₂ has a relative formula mass, not a relative molecular mass.
+- Check 4 reused a past question's equation (2H₂O₂ → 2H₂O + O₂): replaced with 2Na + Cl₂ → 2NaCl (117 = 117).
+- Signed.

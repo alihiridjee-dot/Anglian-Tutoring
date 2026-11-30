@@ -3,94 +3,276 @@
   "concept_id": "aphys-073",
   "subject": "physics",
   "title": "Magnetic fields and force on a current",
-  "key_idea": "Moving charges and magnets make magnetic fields, drawn as field lines. A current-carrying wire in a field feels a force F = BIL sin θ, with direction from Fleming's left-hand rule. B is the force per unit current per unit length.",
+  "key_idea": "Moving charges and magnets make magnetic fields. A current-carrying wire in a field feels a force F = BIL sin θ, its direction given by Fleming's left-hand rule. Flux density B is the force per unit current per unit length, in tesla.",
   "sections": [
     {
-      "heading": "Magnetic fields and field lines",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A magnetic field is a region where a magnet or a moving charge feels a force. We draw it with field lines."
+          "text": "A magnetic field is a region where a magnet, or a moving charge, feels a force. Put a current in that field and the wire is pushed. That push drives every electric motor and loudspeaker."
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Magnetic field",
-              "meaning": "A field of force produced by moving charges (currents) or by permanent magnets."
+              "meaning": "A field of force made by moving charges (a current) or by permanent magnets."
             },
             {
               "term": "Field line",
-              "meaning": "A line whose tangent shows the direction of the field. It points the way a free north pole would move."
+              "meaning": "A line whose arrow shows the direction of the force on a north pole placed there."
+            },
+            {
+              "term": "Magnetic flux density, B",
+              "meaning": "How strong the field is. Its unit is the tesla, T."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The field of a bar magnet",
+            "alt": "Field lines round a bar magnet. They leave the north pole, curve round outside the magnet and enter the south pole. They are closest together near the poles, where the field is strongest.",
+            "brief": {
+              "kind": "field-pattern",
+              "field": "bar-magnet",
+              "poles": {
+                "left": "N",
+                "right": "S"
+              },
+              "labelled": true,
+              "points": []
+            }
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "Outside a magnet, field lines run from the north pole to the south pole.",
-            "Where lines are closer together the field is stronger.",
-            "Field lines never cross.",
-            "A uniform field has parallel, equally spaced lines."
+            {
+              "emoji": "➡️",
+              "lead": "Arrows:",
+              "text": "outside a magnet the lines run from **north to south**."
+            },
+            {
+              "emoji": "🔍",
+              "lead": "Spacing:",
+              "text": "lines closer together mean a **stronger field**."
+            },
+            {
+              "emoji": "🚫",
+              "lead": "Never cross:",
+              "text": "the field has one direction at each point."
+            },
+            {
+              "emoji": "🟰",
+              "lead": "Uniform field:",
+              "text": "parallel lines, equally spaced, all the same way."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Moving charges and permanent magnets both produce magnetic fields.",
-            "Field lines show direction and, by their spacing, strength."
-          ]
+          "type": "quick-check",
+          "q": "Round a bar magnet, where is the field strongest?",
+          "options": [
+            "Near the poles",
+            "Halfway along the side",
+            "Far from the magnet"
+          ],
+          "answer": 0,
+          "right": "Right. The lines crowd together at the poles, and closer lines mean a stronger field.",
+          "wrong": "Not quite. Look for where the lines are closest together."
         }
       ]
     },
     {
-      "heading": "Field patterns of currents",
+      "heading": "Fields made by currents",
+      "stop": {
+        "emoji": "🌀",
+        "word": "Wires, coils, solenoids"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A current in a wire makes its own magnetic field. The shape depends on how the wire is arranged."
+          "text": "A current makes its own magnetic field. Its shape depends on how the wire is laid out."
         },
         {
-          "type": "table",
-          "columns": ["Source", "Field pattern"],
-          "rows": [
-            [
-              "Long straight wire",
-              "Concentric circles around the wire, getting further apart away from it"
-            ],
-            [
-              "Flat circular coil",
-              "Circles around each part of the wire. Straight and strongest along the axis through the centre"
-            ],
-            [
-              "Long solenoid",
-              "Strong, uniform and parallel to the axis inside. Outside, like a bar magnet"
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A straight wire, seen end-on",
+            "alt": "A long straight wire seen end-on, carrying a current out of the page. The field lines are circles centred on the wire, going anticlockwise, and further apart further from the wire.",
+            "brief": {
+              "kind": "field-pattern",
+              "field": "wire",
+              "current": "out of the page",
+              "labelled": true,
+              "points": []
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📍",
+              "lead": "Long straight wire:",
+              "text": "**concentric circles** round the wire, spreading out as the field weakens with distance."
+            },
+            {
+              "emoji": "⭕",
+              "lead": "Flat circular coil:",
+              "text": "circles round each side of the coil. Through the centre the lines are straight and close together, along the axis."
+            },
+            {
+              "emoji": "🌀",
+              "lead": "Long solenoid:",
+              "text": "inside, **strong, uniform** and parallel to the axis. Outside, the same shape as a bar magnet's field."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Which way round"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Straight wire",
+              "text": "Grip the wire in your right hand, thumb along the conventional current. Your fingers curl the way the field lines go."
+            },
+            {
+              "lead": "Coil or solenoid",
+              "text": "Curl the fingers of your right hand the way the current goes round. Your thumb points to the **north** end."
+            },
+            {
+              "lead": "Check",
+              "text": "Field lines leave the north end of a solenoid, just as they leave a bar magnet's north pole."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A wire carries a current into the page. Seen from the front, which way do its field lines go round?",
+          "options": [
+            "Clockwise",
+            "Anticlockwise",
+            "Straight out from the wire"
+          ],
+          "answer": 0,
+          "right": "Right. Point your right thumb into the page and your fingers curl clockwise.",
+          "wrong": "Not quite. Point your right thumb along the current and look at your fingers."
+        }
+      ]
+    },
+    {
+      "heading": "Which way the wire is pushed",
+      "stop": {
+        "emoji": "🖐️",
+        "word": "Left-hand rule"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A wire carrying a current across a magnetic field feels a force. The wire's own field and the magnet's field combine, and the wire is pushed sideways."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "explorer",
+            "alt": "Fleming's left-hand rule. Tap the thumb, first finger and second finger of the left hand to see what each one shows.",
+            "prompt": "Hold your left hand with the thumb, first finger and second finger all at right angles. Tap each part to see what it shows.",
+            "parts": [
+              {
+                "name": "First finger",
+                "detail": "The magnetic field, from north to south."
+              },
+              {
+                "name": "Second finger",
+                "detail": "The conventional current, from + to −."
+              },
+              {
+                "name": "Thumb",
+                "detail": "The force on the wire, and so the way it moves."
+              },
+              {
+                "name": "All three",
+                "detail": "They are at right angles. If the wire is at an angle to the field, line the first finger up with the part of the field at right angles to the wire."
+              }
             ]
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A wire runs north to south. The current flows **north**. The field points **vertically downwards**.",
+            "First finger down, second finger north.",
+            "Your thumb points **west**: that is the force on the wire."
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Right-hand grip for a straight wire: thumb along the current, curled fingers show the field direction.",
-            "For a coil or solenoid: curl the fingers of the right hand the way the current goes round. The thumb points to the north end.",
-            "A solenoid has a north pole at one end and a south pole at the other."
+            {
+              "emoji": "↔️",
+              "lead": "The force is at right angles",
+              "text": "to both the field and the current."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Reverse the current or the field",
+              "text": "and the force reverses. Reverse both and it stays the same."
+            },
+            {
+              "emoji": "🟰",
+              "lead": "Wire parallel to the field:",
+              "text": "no force at all."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "A straight wire gives circular field lines.",
-            "A solenoid has a uniform field inside and a bar-magnet field outside."
+            {
+              "wrong": "Using the right hand",
+              "right": "The force on a current is the **left** hand"
+            },
+            {
+              "wrong": "Pointing the second finger the way the electrons flow",
+              "right": "It points along the conventional current, + to −"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The field points to the right across the page. The current flows into the page. Which way is the force on the wire?",
+          "options": [
+            "Up the page",
+            "Down the page",
+            "To the left"
+          ],
+          "answer": 1,
+          "right": "Right. First finger right, second finger into the page, and your thumb points down.",
+          "wrong": "Not quite. Set your first finger right and your second finger into the page, then read your thumb."
         }
       ]
     },
     {
-      "heading": "Force on a current-carrying wire",
+      "heading": "How big the force is",
+      "stop": {
+        "emoji": "📐",
+        "word": "Field, current, length"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A wire carrying a current in a magnetic field feels a force. The wire's own field interacts with the external field."
+          "text": "The force grows with the field, the current and the length of wire in the field. Only the part of the wire across the field counts."
         },
         {
           "type": "equation",
@@ -111,51 +293,41 @@
             },
             {
               "point": "θ",
-              "label": "Angle between the wire and the field"
+              "label": "Angle between wire and field"
             }
           ],
-          "where": ["F = force on the wire (N)"]
+          "where": [
+            "F is the force on the wire (N)"
+          ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The force is greatest, F = BIL, when the wire is at right angles to the field.",
-            "The force is zero when the wire is parallel to the field.",
-            "Reversing the current or the field reverses the force.",
-            "The force is at right angles to both the field and the wire."
+            {
+              "emoji": "⬆️",
+              "lead": "At 90°:",
+              "text": "sin θ = 1, so the force is biggest: **F = BIL**."
+            },
+            {
+              "emoji": "0️⃣",
+              "lead": "At 0°:",
+              "text": "the wire lies along the field, sin θ = 0, and there is no force."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A 0.25 m wire carries **4.0 A** at right angles to a **0.060 T** field.",
+            "F = BIL = 0.060 × 4.0 × 0.25 = **0.060 N**",
+            "Turn the wire to 40° to the field: F = 0.060 × sin 40° = 0.060 × 0.643 = **0.039 N**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "explorer",
-            "alt": "An explorer activity on Fleming's left-hand rule. Tap each part of the left hand to see what it represents.",
-            "prompt": "Hold your left hand with the thumb, first finger and second finger at right angles. Tap each part to see what it shows.",
-            "parts": [
-              {
-                "name": "Thumb",
-                "detail": "Points in the direction of the force (and so the motion) on the wire."
-              },
-              {
-                "name": "First finger",
-                "detail": "Points in the direction of the magnetic field, from north to south."
-              },
-              {
-                "name": "Second finger",
-                "detail": "Points in the direction of the conventional current, from positive to negative."
-              },
-              {
-                "name": "The three together",
-                "detail": "They must be at right angles. If the wire is not at right angles to the field, use only the component of the field at right angles to the wire."
-              }
-            ]
-          }
-        },
-        {
-          "type": "diagram",
-          "diagram": {
             "kind": "slider",
-            "alt": "A slider activity. Change the flux density, the current, the length of wire and the angle to the field and see the force on the wire.",
+            "alt": "Change the flux density, the current, the length of wire in the field and the angle between wire and field, and watch the force on the wire change.",
             "inputs": [
               {
                 "id": "b",
@@ -222,117 +394,342 @@
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "F = BIL sin θ.",
-            "Use Fleming's left-hand rule: thumb force, first finger field, second finger current."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Magnetic flux density and the tesla",
-      "blocks": [
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the force on a wire at right angles to a magnetic field.",
+            "question": "A wire carries {I} A at right angles to a field of {B} mT. {L} cm of the wire is in the field. Calculate the force on the wire, in mN.",
+            "variables": [
+              {
+                "id": "B",
+                "min": 20,
+                "max": 200,
+                "step": 20
+              },
+              {
+                "id": "I",
+                "min": 1,
+                "max": 8,
+                "step": 0.5
+              },
+              {
+                "id": "L",
+                "min": 2,
+                "max": 20,
+                "step": 1
+              }
+            ],
+            "answer": {
+              "formula": "0.01*B*I*L",
+              "unit": "mN",
+              "decimals": 1
+            },
+            "working": [
+              "F = BIL",
+              "F = {B} × 10⁻³ T × {I} A × {L} × 10⁻² m",
+              "F = {answer}"
+            ]
+          }
+        },
         {
-          "type": "paragraph",
-          "text": "The strength of a magnetic field is its magnetic flux density B. It is defined from the force on a wire."
+          "type": "subheading",
+          "text": "What B means"
         },
         {
           "type": "equation",
           "label": "Magnetic flux density (wire at right angles to the field)",
-          "formula": "B = F / (IL)"
+          "formula": "B = F ÷ IL"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Magnetic flux density",
-              "meaning": "The force acting per unit current per unit length on a wire placed at right angles to the field."
+              "meaning": "The force per unit current per unit length on a wire at right angles to the field."
             },
             {
-              "term": "Tesla (T)",
-              "meaning": "The flux density when a 1 m wire carrying 1 A at right angles to the field feels a force of 1 N. 1 T = 1 N A⁻¹ m⁻¹."
+              "term": "Tesla, T",
+              "meaning": "The flux density that gives a force of 1 N on each metre of wire carrying 1 A at right angles to the field. 1 T = 1 N A⁻¹ m⁻¹."
             }
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "B is force per unit current per unit length, at right angles to the field.",
-            "The unit is the tesla, 1 T = 1 N A⁻¹ m⁻¹."
+            {
+              "emoji": "🔄",
+              "lead": "A coil in a field:",
+              "text": "the two sides across the field are pushed opposite ways. The two forces make a **couple**, which turns the coil. That is how a motor works."
+            }
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Leaving L in cm or B in mT",
+              "right": "Use metres and tesla: 1 mT = 10⁻³ T"
+            },
+            {
+              "wrong": "Using the whole length of the wire",
+              "right": "L is only the length inside the field"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "A definition of B needs all three parts: force **per unit current**, **per unit length**, with the wire **at right angles** to the field. Mark schemes give one of two marks for any two."
+        },
+        {
+          "type": "quick-check",
+          "q": "A wire at right angles to a field feels a force F. The current is halved and the flux density is tripled. What is the new force?",
+          "options": [
+            "1.5F",
+            "6F",
+            "0.67F"
+          ],
+          "answer": 0,
+          "right": "Right. F ∝ BI, so the force is 3 × 0.5 = 1.5 times bigger.",
+          "wrong": "Not quite. Multiply the two factors together."
         }
       ]
     },
     {
-      "heading": "Measuring the force on a wire",
+      "heading": "Measuring B with a balance",
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Weigh the force"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A top-pan balance can measure a force on a wire, because the wire exerts an equal and opposite force on the magnets."
+          "text": "You can find B by weighing the force on a wire. A top-pan balance reads tiny forces as a change in mass."
         },
         {
           "type": "steps",
           "items": [
             {
               "lead": "Set up",
-              "text": "Put a pair of magnets on a yoke on the balance. Hold a straight wire horizontally between the poles, not touching the magnets."
+              "text": "Stand a pair of magnets on a steel yoke on the balance. Clamp a straight wire horizontally between the poles, at right angles to the field, not touching them."
             },
             {
               "lead": "Zero",
-              "text": "Zero the balance with no current."
+              "text": "With no current, zero the balance."
             },
             {
               "lead": "Current on",
-              "text": "Pass a current through the wire. The reading changes by a mass m, so the force is F = mg."
+              "text": "Read the current on an ammeter and the new balance reading, m.",
+              "why": "The magnets push the wire, so the wire pushes the magnets equally and oppositely (Newton's third law). The balance feels that push."
+            },
+            {
+              "lead": "Convert",
+              "text": "Turn the reading into kilograms, then F = mg."
             },
             {
               "lead": "Vary",
-              "text": "Change the current, or the length of wire in the field, or the number of magnets, one at a time."
+              "text": "Change the current in steps, keeping the same length of wire in the field. Plot F against I."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How a balance reading becomes a flux density: read the mass, multiply by g to get the force, then divide by the current and the length.",
+            "stops": [
+              {
+                "emoji": "⚖️",
+                "label": "Reading",
+                "word": "Mass in kg"
+              },
+              {
+                "emoji": "🌍",
+                "label": "× g",
+                "word": "Force F"
+              },
+              {
+                "emoji": "➗",
+                "label": "÷ IL",
+                "word": "Flux density B"
+              }
+            ]
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            "A graph of F against I is a straight line through the origin. Its gradient is BL.",
-            "A graph of F against L is a straight line through the origin. Its gradient is BI.",
-            "From the gradient, B = gradient ÷ L (or ÷ I)."
+            "The magnets are **4.0 cm** long. With **2.5 A** in the wire, the reading rises by **0.85 g**.",
+            "F = mg = 0.85 × 10⁻³ × 9.81 = 8.34 × 10⁻³ N",
+            "B = F ÷ IL = 8.34 × 10⁻³ ÷ (2.5 × 0.040) = **0.083 T**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the flux density between two magnets from the change in a balance reading.",
+            "question": "The balance reading rises by {m} g when {I} A flows. {L} cm of the wire is in the field, at right angles to it. Calculate B in mT. Use g = 9.81 N kg⁻¹.",
+            "variables": [
+              {
+                "id": "m",
+                "min": 0.5,
+                "max": 2.5,
+                "step": 0.1
+              },
+              {
+                "id": "I",
+                "min": 1.5,
+                "max": 4.5,
+                "step": 0.5
+              },
+              {
+                "id": "L",
+                "min": 3,
+                "max": 8,
+                "step": 1
+              }
+            ],
+            "answer": {
+              "formula": "981*m/(I*L)",
+              "unit": "mT",
+              "decimals": 0
+            },
+            "working": [
+              "F = mg = {m} × 10⁻³ kg × 9.81 N kg⁻¹",
+              "B = F ÷ IL, with L = {L} × 10⁻² m",
+              "B = {answer}"
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "The force on the wire is found from the change in balance reading, F = mg.",
-            "Straight-line graphs through the origin confirm F = BIL."
+            {
+              "emoji": "📈",
+              "lead": "F against I:",
+              "text": "a straight line through the origin. Its **gradient is BL**, so B = gradient ÷ L."
+            },
+            {
+              "emoji": "📏",
+              "lead": "Biggest uncertainty:",
+              "text": "the length of wire in the field. It is short, and the field's edge is hard to see."
+            },
+            {
+              "emoji": "➕",
+              "lead": "Uncertainty in B:",
+              "text": "add the percentage uncertainties in F, I and L."
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "The balance reads a mass, not a force. One mark scheme gives no marks for a value of B worked out without multiplying by g."
+        },
+        {
+          "type": "quick-check",
+          "q": "The balance reading goes up when the current is switched on. Which way is the force on the wire?",
+          "options": [
+            "Upwards",
+            "Downwards",
+            "There is no force on the wire"
+          ],
+          "answer": 0,
+          "right": "Right. The magnets are pushed down, so by Newton's third law the wire is pushed up.",
+          "wrong": "Not quite. The balance feels the force on the magnets. The force on the wire is equal and opposite."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A straight wire of length 0.15 m carries a current of 4.0 A at right angles to a uniform field of flux density 0.20 T. Calculate the force on the wire.",
-      "a": "F = BIL = 0.20 × 4.0 × 0.15 = 0.12 N.",
-      "marks": 2
+      "q": "A wire carries 2.5 A at right angles to a uniform field of 0.080 T. 0.15 m of the wire is in the field. Calculate the force on the wire.",
+      "a": "F = BIL = 0.080 × 2.5 × 0.15 = 0.030 N.",
+      "marks": 2,
+      "points": [
+        "F = BIL used",
+        "F = 0.030 N"
+      ]
     },
     {
-      "q": "A wire of length 0.20 m carries 6.0 A in a uniform field of 0.50 T. The wire makes an angle of 30° with the field. Calculate the force on the wire.",
-      "a": "F = BIL sin θ = 0.50 × 6.0 × 0.20 × sin 30° = 0.30 N.",
-      "marks": 2
+      "q": "0.40 m of a wire carrying 3.0 A lies in a 0.25 T field, at 50° to the field. Calculate the force on the wire.",
+      "a": "F = BIL sin θ = 0.25 × 3.0 × 0.40 × sin 50° = 0.23 N.",
+      "marks": 2,
+      "points": [
+        "F = BIL sin θ with θ = 50°",
+        "F = 0.23 N"
+      ]
     },
     {
-      "q": "Define the tesla.",
-      "a": "The tesla is the magnetic flux density at which a wire of length 1 m carrying a current of 1 A at right angles to the field experiences a force of 1 N.",
-      "marks": 2
+      "q": "A horizontal wire carries a current due north. The magnetic field points vertically downwards. State the direction of the force on the wire.",
+      "a": "West.",
+      "marks": 1,
+      "points": [
+        "West (by Fleming's left-hand rule)"
+      ]
+    },
+    {
+      "q": "In the balance experiment the wire is clamped and never touches the magnets. Explain why the balance reading changes when a current flows.",
+      "a": "The field exerts a force on the current-carrying wire. By Newton's third law the wire exerts an equal and opposite force on the magnets, which rest on the balance.",
+      "marks": 2,
+      "points": [
+        "Force on the wire from the field (F = BIL)",
+        "Equal and opposite force on the magnets (Newton's third law), so the reading changes"
+      ]
+    },
+    {
+      "q": "Describe the magnetic field inside a long solenoid and say how you find which end is north.",
+      "a": "Inside, the field is strong and uniform: parallel, equally spaced lines along the axis. Curl the right-hand fingers the way the current goes round; the thumb points to the north end.",
+      "marks": 2,
+      "points": [
+        "Uniform (parallel, equally spaced lines) along the axis inside",
+        "Right-hand grip: thumb points to the north end"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.7.5.1"]
+      "spec_codes": [
+        "AQA 3.7.5.1"
+      ],
+      "worked_example": {
+        "exemplar_id": "2fac612d-f654-4699-a255-5d44f0f0b21d",
+        "source": "AQA jun 2017, Paper 2, Q02.4",
+        "question": "Two magnets, supported on a yoke, are placed on an electronic balance. They produce a uniform horizontal magnetic field in the region between them. A copper wire is clamped horizontally at right angles to the field.\n\nWith the switch open, the balance reading is set to 0.000 g. The reading changes to a positive value when the switch is closed.\n\nThe magnets are 5.00 cm long. When the current in the wire is 3.43 A the reading on the electronic balance is 0.620 g. Assume the field is uniform and is zero beyond the length of the magnets.\n\n**Calculate the magnetic flux density between the magnets.**",
+        "marks": 2,
+        "think": [
+          "The balance reads a mass. Turn it into a force with F = mg, with m in kg.",
+          "The wire in the field is as long as the magnets: L = 0.0500 m.",
+          "Rearrange F = BIL to B = F ÷ IL."
+        ],
+        "answer_points": [
+          "Use of **B = F ÷ IL = mg ÷ IL**",
+          "B = 0.620 × 10⁻³ × 9.81 ÷ (3.43 × 0.0500) = **0.035 T** (0.035 or 0.036 T)"
+        ],
+        "tip": "Leaving out g scores nothing. A power-of-ten slip, such as using grams, loses one mark."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 7.123"]
+      "spec_codes": [
+        "EDEX 7.123"
+      ],
+      "worked_example": {
+        "exemplar_id": "b80f190a-c573-4379-b994-f60376078db6",
+        "source": "EDEXCEL nov 2021, Paper 1, Q17(a)(ii)",
+        "question": "In a moving coil ammeter, a fixed soft iron cylinder and magnets produce a uniform magnetic field of magnetic flux density B. A rectangular coil can rotate within this field. The coil has width w and length l, and there is a current I in it.\n\nThe coil pivots about an axis through its centre, parallel to its sides of length l. Those two sides are at right angles to the field, each a distance w/2 from the pivot.\n\n**Show that the moment M on the coil about the pivot, due to the magnetic field, is given by**\n\n**M = BAIN**\n\nwhere A is the cross-sectional area of the coil and N is the number of turns of wire on the coil.",
+        "marks": 4,
+        "think": [
+          "Each side of length l feels a force F = BIl, and the two forces point opposite ways.",
+          "Each force acts w/2 from the pivot, so each has a moment F × w/2.",
+          "Add the two moments, then multiply by N turns and spot that lw is the area."
+        ],
+        "answer_points": [
+          "Moment of one force about the pivot = **F × w/2**",
+          "Use of **F = BIl**",
+          "Moment from both sides = 2 × BIl × w/2 = BIlw",
+          "With **N turns** and **lw = A**, total moment M = BAIN"
+        ],
+        "tip": "Seeing the two forces as a couple works too: torque = F × w, then use F = BIl and multiply by N."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
@@ -345,60 +742,122 @@
         "CAIE 20.4.2",
         "CAIE 20.4.3"
       ],
+      "worked_example": {
+        "exemplar_id": "2eb86227-9fa0-43af-b1f7-99325455e231",
+        "source": "CAMBRIDGE mar 2024, Paper 42, Q6(b)",
+        "question": "A metal spring rests on a smooth table. The turns of the spring are equally spaced. The ends of the spring are connected to a d.c. power supply using flexible leads. The spring is not under tension.\n\n**With reference to magnetic fields, describe and explain the change in the distance between the turns of the spring when the power supply is first switched on.**",
+        "marks": 3,
+        "think": [
+          "The current makes a magnetic field round the spring.",
+          "Each turn carries a current in the field of the turn next to it, so it feels a force.",
+          "Neighbouring turns carry current the same way round, and currents in the same direction attract."
+        ],
+        "answer_points": [
+          "The current in the spring makes a **magnetic field** round it.",
+          "The current in one turn sits in the **field of the next turn**, so a force acts between the turns.",
+          "The force is **attractive**, so the distance between the turns **decreases**."
+        ],
+        "tip": "Say what happens and why: the last mark needs both \"attractive\" and \"the turns move closer\"."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Iron cores and parallel wires",
+          "stop": {
+            "emoji": "🧲",
+            "word": "Wires pull, push"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "A ferrous core"
+              "type": "paragraph",
+              "text": "Your course also asks how an iron core strengthens a solenoid, and why two currents push or pull each other."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "A solenoid with a ferrous (iron) core has a much stronger field than the same solenoid with air inside.",
-                "The iron is magnetised by the current's field, and its own field adds to it."
+                {
+                  "emoji": "🔩",
+                  "lead": "A ferrous (iron) core",
+                  "text": "inside a solenoid makes its field **much stronger**. The iron is magnetised by the current's field, and its field adds to it."
+                }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Forces between current-carrying conductors"
-            },
-            {
-              "type": "paragraph",
-              "text": "Two long parallel wires each sit in the field of the other. That is the origin of the force between them."
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Why two parallel currents exert forces on each other: wire 1 makes a field; wire 2 sits in that field with a current across it; so wire 2 feels a force; wire 1 feels an equal and opposite force.",
+                "stops": [
+                  {
+                    "emoji": "🌀",
+                    "label": "Wire 1",
+                    "word": "Makes a field"
+                  },
+                  {
+                    "emoji": "📍",
+                    "label": "Wire 2",
+                    "word": "Sits in it"
+                  },
+                  {
+                    "emoji": "👉",
+                    "label": "Force",
+                    "word": "On wire 2"
+                  },
+                  {
+                    "emoji": "🔁",
+                    "label": "Newton III",
+                    "word": "Equal, opposite"
+                  }
+                ]
+              }
             },
             {
               "type": "steps",
               "items": [
                 {
                   "lead": "Field of wire 1",
-                  "text": "Wire 1 makes a circular field. At wire 2 it is at right angles to the wire."
+                  "text": "Wire 1's circular field crosses wire 2 at right angles to its current."
                 },
                 {
                   "lead": "Force on wire 2",
-                  "text": "Wire 2 carries a current in that field, so it feels a force. Fleming's left-hand rule gives its direction."
+                  "text": "A current across a field feels a force, F = BIL. Fleming's left-hand rule gives its direction."
                 },
                 {
-                  "lead": "Equal and opposite",
-                  "text": "Wire 2's field acts on wire 1 in the same way. The two forces are equal and opposite, by Newton's third law."
+                  "lead": "Force on wire 1",
+                  "text": "Wire 2's field acts on wire 1 the same way. The two forces are **equal and opposite**, even if the currents differ."
                 }
               ]
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Currents in the same direction: the wires attract.",
-                "Currents in opposite directions: the wires repel.",
-                "The force gets smaller as the wires move further apart, because the field of a wire weakens with distance."
+                {
+                  "emoji": "🤝",
+                  "lead": "Currents the same way:",
+                  "text": "the wires **attract**."
+                },
+                {
+                  "emoji": "↔️",
+                  "lead": "Currents opposite ways:",
+                  "text": "the wires **repel**."
+                },
+                {
+                  "emoji": "📉",
+                  "lead": "Further apart:",
+                  "text": "a weaker force, because each wire's field weakens with distance."
+                }
               ]
             },
             {
-              "type": "key-points",
-              "items": [
-                "Each wire is in the other's field, so each feels a force.",
-                "Parallel currents attract. Opposite currents repel."
-              ]
+              "type": "quick-check",
+              "q": "Two long parallel wires carry currents in opposite directions. What happens to them?",
+              "options": [
+                "They attract",
+                "They repel",
+                "No force acts"
+              ],
+              "answer": 1,
+              "right": "Right. Opposite currents repel; currents the same way attract.",
+              "wrong": "Not quite. Use the left-hand rule on one wire in the other's field."
             }
           ]
         }
@@ -412,13 +871,31 @@
         "OCR 6.3.1d",
         "OCR 6.3.1e",
         "OCR 6.3.1f"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "72ec5005-e001-40f5-b1d3-302625674416",
+        "source": "OCR nov 2021, Paper 2, Q19(b)",
+        "question": "A permanent magnet is placed on a digital balance. A fixed, current-carrying wire is horizontal and at right angles to the magnetic field between the poles of the magnet. The following results are collected.\n\n• length of the wire in the uniform field of the magnet = 6.0 ± 0.2 cm\n• balance reading with no current in wire = 80.0 g\n• balance reading with current in wire = 82.2 g\n• current in wire = 5.0 ± 0.1 A\n\n**Calculate the magnetic flux density B, including the absolute uncertainty.** Ignore the absolute uncertainty in the balance readings. Write your value for B to 2 significant figures and the absolute uncertainty to 1 significant figure.",
+        "marks": 4,
+        "think": [
+          "The change in reading is 2.2 g. Turn it into a force with F = mg.",
+          "B = F ÷ IL, with L = 0.060 m.",
+          "Add the fractional uncertainties in L and I, then multiply by B."
+        ],
+        "answer_points": [
+          "Force = 2.2 × 10⁻³ × 9.81 = **0.0216 N**",
+          "0.0216 = B × 5.0 × 0.060, so **B = 0.072 T**",
+          "Fractional uncertainty = 0.2 ÷ 6.0 + 0.1 ÷ 5.0 = 0.053, so 0.053 × 0.072 = 0.0038 T",
+          "**B = 0.072 ± 0.004 T**"
+        ],
+        "tip": "Giving the percentage uncertainty, 5.3%, also earns the third mark. The final mark needs B to 2 s.f. and the uncertainty to 1 s.f."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "54f333cd-0730-411d-95ef-ae7bac3a2b03",
       "2f1011d3-e7ec-4782-93ef-76d3a9941939",
@@ -437,8 +914,11 @@
       "3a1ec3e7-2c26-4b91-b265-55d011da37db",
       "29ff62fe-0d87-4db9-b73e-edd0c7c52b09"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "2fac612d-f654-4699-a255-5d44f0f0b21d",
+      "b80f190a-c573-4379-b994-f60376078db6",
+      "2eb86227-9fa0-43af-b1f7-99325455e231",
+      "72ec5005-e001-40f5-b1d3-302625674416"
+    ]
   }
 }

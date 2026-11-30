@@ -10,3 +10,13 @@
 - **Hard for a beginner**: habitat and niche, and intra- and interspecific competition, are easy to mix up and are given side by side with no picture or contrast.
 - **Maths**: no numbers at all; the rebuild adds a percentage sum on carrying capacity in the checks.
 - **Format**: no stops, key-points used, checks with no marking points, no worked examples though every course has a usable question.
+
+## Check
+
+- Every audit line is fixed in the note: ecosystem definition, vacant niche, secondary succession, abiotic changes, conservation examples, both graphs, OCR-only deflected succession in the OCR extra.
+- AQA worked-example tip quoted guidance from a different question's scheme ("less harsh", "more hospitable"); rewritten to this scheme: change caused by organisms with an example, out-competed accepted, genetic diversity ignored.
+- Deflected succession definition: "usually by human activity", since grazing by wild animals can also deflect it.
+- Worked examples match their pack questions and schemes; checks and quick checks restage no pack question; 400 − 260 = 140, 140 ÷ 400 × 100 = 35% is right.
+- Graphs: population levels off and fluctuates near carrying capacity; predator peaks (t = 6, 18) lag prey peaks (t = 4, 16) and sit lower.
+- No sampling sums in this note (quadrats and mark-release-recapture are not primary points here). Conservation examples (grazing chalk grassland, coppicing, heath burning) are real practice.
+- Validates. Signed.

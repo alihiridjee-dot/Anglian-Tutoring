@@ -292,6 +292,15 @@
           ]
         },
         {
+          "type": "worked",
+          "items": [
+            "The **470 μF** capacitor now discharges from **9.0 V** to **3.0 V**. Find the energy it gives out.",
+            "Energy at 9.0 V: 0.5 × 470 × 10⁻⁶ × 81 = 0.019035 J",
+            "Energy at 3.0 V: 0.5 × 470 × 10⁻⁶ × 9 = 0.002115 J",
+            "Energy given out = 0.019035 − 0.002115 = 0.01692 J = **1.69 × 10⁻² J**"
+          ]
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
@@ -327,7 +336,7 @@
                 "label": "Energy stored",
                 "unit": "mJ",
                 "formula": "0.5 * c * v * v / 1000",
-                "decimals": 1
+                "decimals": 2
               }
             ]
           }
@@ -480,12 +489,12 @@
   ],
   "checks": [
     {
-      "q": "A 2200 μF capacitor is charged to 9.0 V. Calculate the energy stored.",
-      "a": "W = ½CV² = 0.5 × 2200 × 10⁻⁶ × 81 = 0.0891 J",
+      "q": "A 2200 μF capacitor stores 0.11 J. Calculate the p.d. across it.",
+      "a": "W = ½CV², so V² = 2W ÷ C = 0.22 ÷ (2.2 × 10⁻³) = 100, and V = 10 V.",
       "marks": 2,
       "points": [
-        "W = ½CV² = 0.5 × 2200 × 10⁻⁶ × 9.0²",
-        "W = **8.9 × 10⁻² J**"
+        "V² = 2W ÷ C = 0.22 ÷ (2.2 × 10⁻³) = 100",
+        "V = **10 V**"
       ]
     },
     {
@@ -499,12 +508,13 @@
       ]
     },
     {
-      "q": "A 2000 μF capacitor holds a charge of 6.0 mC. Calculate the energy stored.",
-      "a": "W = ½Q² ÷ C = 0.5 × (6.0 × 10⁻³)² ÷ (2.0 × 10⁻³) = 9.0 × 10⁻³ J",
-      "marks": 2,
+      "q": "A 0.50 F back-up capacitor is charged to 5.0 V. Calculate the energy it stores, and how long it could supply a clock that uses 2.0 mW.",
+      "a": "W = ½CV² = 0.5 × 0.50 × 25 = 6.25 J. Time = energy ÷ power = 6.25 ÷ (2.0 × 10⁻³) = 3125 s, about 3.1 × 10³ s.",
+      "marks": 3,
       "points": [
-        "W = ½Q² ÷ C = 0.5 × (6.0 × 10⁻³)² ÷ (2.0 × 10⁻³)",
-        "W = **9.0 × 10⁻³ J**"
+        "W = ½CV² = 0.5 × 0.50 × 5.0²",
+        "W = **6.25 J**",
+        "t = W ÷ P = 6.25 ÷ (2.0 × 10⁻³) = **3.1 × 10³ s**"
       ]
     },
     {
@@ -675,6 +685,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "bcbea574-0ef8-4438-99c1-4dbde2c0b61d",
       "70e52009-4b9f-4229-9552-716f78e3cadc",

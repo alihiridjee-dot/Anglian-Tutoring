@@ -11,3 +11,12 @@
 - **Gaps (CAIE 4.3.3.2S)**: the potential divider is two sentences with no numbers, and the variable divider has no example.
 - **Hard for a beginner**: "potential difference", "terminal" and "series/parallel" are used before they are explained; there is no picture anywhere.
 - **No figures possible for circuits**: figure code cannot draw circuit diagrams, so each symbol is described in words inside tap-to-learn explorers, and the meter dial is drawn as a scale reading.
+
+## Check
+
+- Every audit line ticked off: the Edexcel International worked example is now this pack's fuse-tester LED question; stops, quick checks and marking points throughout; symbols taught in two explorers with d.c. supply and open/closed switch; test circuit built step by step; NTC named in the shared stop; plain Supplement line for diodes and LEDs; range reading, analogue vs digital and the potential divider with numbers in the Cambridge extras.
+- Test-circuit quick check replaced: "higher resistance, so the current goes down" restages a question in the next concept's pack. New one asks how to get readings the other way for a diode (swap the supply).
+- First check replaced: three 1.2 V cells in series restaged a pack question (cells in series, total voltage). New check: how the LED and LDR symbols differ.
+- Symbols checked: cell long line +, lamp with a cross, M for motor, A and V meters, diode triangle to bar, LED arrows out, LDR arrows in, variable resistor arrow, NTC thermistor. Ammeter in series and voltmeter in parallel stated correctly everywhere.
+- Meter figure checked against the scale-reading code: step 0.2 A with 4 divisions gives 0.05 A each, so 0.65 A sits on a tick. Divider sums: 9.0 × 30 ÷ 90 = 3.0 V, 9.0 × 60 ÷ 90 = 6.0 V.
+- Tips follow their schemes (Edexcel second mark conditional on the component; Cambridge any two ideas; OCR allows LED). No board names where a student reads. Signed.

@@ -10,3 +10,11 @@
 - **Hard for a beginner**: no analogy, no pictures, key-points blocks instead of quick checks. Rebuilt as stops with an analogy, sorts and quick checks.
 - **Maths / copying**: the C₅H₁₂ isomer count gives the same answer as a pack question; replaced with C₆H₁₄ (five isomers). Example pairs no longer reuse pack compounds.
 - **Exam data**: no worked examples and no exemplar ids. Each course now has one from its pack.
+
+## Check
+
+- Every audit line is fixed: CIP by atomic number, structures from SMILES, E-but-cis and tie-break examples, π-bond restricted rotation, the four-move trail, displayed formulae, Cambridge-only extra, C₆H₁₄ set.
+- All 15 figures re-run through smiles-figure.ts: every brief matches fresh output with its smiles unchanged. Stereo SMILES checked by hand against their names (E/Z pairs, Z-3-methylhex-3-ene, E-2-bromobut-2-ene, cis/trans 1,2-dimethylcyclobutane).
+- The first 2-chlorobutane figure draws Cl on a hashed bond, but its alt said wedge; both enantiomer alts now name the bond the figure really draws.
+- Two tips overclaimed: the schemes accept equivalents of "priority" (such as highest atomic number), so both now say so.
+- Names, formulae, sorts and isomer counts checked; checks and quick checks restage no pack question; naming agrees with achem-066/067.

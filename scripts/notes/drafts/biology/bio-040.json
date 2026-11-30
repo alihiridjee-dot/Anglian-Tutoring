@@ -37,7 +37,7 @@
             { "term": "Pathogen", "meaning": "A microorganism that causes disease." },
             { "term": "Host", "meaning": "The organism a pathogen lives in or on." },
             { "term": "Communicable disease", "meaning": "A disease caused by a pathogen that can pass from one host to another. Also called infectious or transmissible." },
-            { "term": "Vector", "meaning": "An organism that carries a pathogen from one host to another without being harmed by it." },
+            { "term": "Vector", "meaning": "An organism that carries a pathogen from one host to another." },
             { "term": "Toxin", "meaning": "A poison made by some bacteria." }
           ]
         },
@@ -120,8 +120,8 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🤝", "lead": "Direct contact:", "text": "touching an infected person, or swapping body fluids such as blood or semen. HIV and Ebola spread this way." },
-            { "emoji": "💨", "lead": "Air:", "text": "droplets from coughs and sneezes are breathed in. Measles, flu and tuberculosis spread this way." },
+            { "emoji": "🤝", "lead": "Direct contact:", "text": "touching an infected person, or swapping body fluids such as blood or semen. HIV spreads this way." },
+            { "emoji": "💨", "lead": "Air:", "text": "droplets from coughs and sneezes are breathed in. Measles and flu spread this way." },
             { "emoji": "🚰", "lead": "Water:", "text": "drinking water polluted with faeces. Cholera spreads this way." },
             { "emoji": "🍗", "lead": "Food:", "text": "undercooked or badly stored food, or food handled with dirty hands. Salmonella spreads this way." },
             { "emoji": "🦟", "lead": "Vectors:", "text": "an animal carries the pathogen. Mosquitoes carry malaria from person to person when they feed on blood." }
@@ -269,6 +269,21 @@
         },
         {
           "type": "subheading",
+          "text": "Estimating from a sample"
+        },
+        {
+          "type": "paragraph",
+          "text": "Testing every animal takes too long, so you test a sample. A vet tests 200 of a farm's 5000 sheep and finds 14 infected. Estimate the number infected on the whole farm."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Fraction infected in the sample = 14 ÷ 200 = 0.07",
+            "Estimate for the farm = 0.07 × 5000 = 350 sheep"
+          ]
+        },
+        {
+          "type": "subheading",
           "text": "Percentage increase"
         },
         {
@@ -307,10 +322,10 @@
       "points": ["240 ÷ 30 = 8 divisions", "5 × 2⁸ = **1280** bacteria"]
     },
     {
-      "q": "A farm has 2500 goats. 6% are infected with a disease. Calculate the number of infected goats.",
-      "a": "2500 × 6 ÷ 100 = 150 goats.",
-      "marks": 1,
-      "points": ["2500 × 6 ÷ 100 = **150** goats"]
+      "q": "A wood has 12 000 ash trees. A survey of 400 of them finds 18 with a fungal disease. Estimate how many trees in the wood have the disease.",
+      "a": "18 ÷ 400 = 0.045 of the sample is infected. 0.045 × 12 000 = 540 trees.",
+      "marks": 2,
+      "points": ["18 ÷ 400 = 0.045", "0.045 × 12 000 = **540** trees"]
     },
     {
       "q": "Cases of a disease in a city rose from 350 one year to 434 the next. Calculate the percentage increase.",
@@ -374,9 +389,9 @@
               "type": "rows",
               "items": [
                 { "emoji": "🚰", "lead": "Cholera:", "text": "a bacterium, spread in water. Clean drinking water and treating sewage stop it." },
-                { "emoji": "💨", "lead": "Tuberculosis:", "text": "a bacterium, spread through the air." },
+                { "emoji": "💨", "lead": "Tuberculosis:", "text": "a bacterium, spread through the air in droplets. Covering coughs and isolating infected people reduce it." },
                 { "emoji": "🌳", "lead": "Chalara ash dieback:", "text": "a fungus, its spores carried in the air. Removing infected young trees and limiting their movement slow it." },
-                { "emoji": "🦟", "lead": "Malaria:", "text": "a protist, carried by an animal vector, the mosquito." },
+                { "emoji": "🦟", "lead": "Malaria:", "text": "a protist, carried by an animal vector, the mosquito. Insecticides and mosquito nets reduce it." },
                 { "emoji": "🍽️", "lead": "Stomach ulcers:", "text": "caused by the bacterium Helicobacter, spread by **oral transmission**: taken in through the mouth. Clean food and water reduce it; antibiotics treat it." },
                 { "emoji": "🩸", "lead": "Ebola:", "text": "a virus, spread in body fluids. Isolating patients and protective clothing for carers reduce it." }
               ]
@@ -462,7 +477,7 @@
           "Air.",
           "An animal, such as a vector."
         ],
-        "tip": "Any two score. Body fluids and blood are direct contact, so they do not count here."
+        "tip": "Any two from the list score. Blood and body fluids are not on it: they are direct contact."
       },
       "extra": [
         {
@@ -528,7 +543,7 @@
           "Protoctists: microscopic single cells, such as Plasmodium.",
           "A protoctist disease: malaria."
         ],
-        "tip": "Each type earns one mark for a feature and one for a matching disease. A disease given for the wrong type earns nothing."
+        "tip": "Six of the eight points score: a feature and a matching disease for each type. A disease given for the wrong type earns nothing."
       },
       "extra": [
         {
@@ -577,6 +592,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "1a607c00-7c89-4589-ad0d-7c9e02fb3212",
       "aa46379b-0f22-47fa-b631-c37f2979f91e",
