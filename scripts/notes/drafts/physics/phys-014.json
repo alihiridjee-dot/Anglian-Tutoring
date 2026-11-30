@@ -7,7 +7,10 @@
   "sections": [
     {
       "heading": "Start here",
-      "stop": { "emoji": "🧭", "word": "Measure, divide" },
+      "stop": {
+        "emoji": "🧭",
+        "word": "Measure, divide"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -16,12 +19,30 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Ammeter", "meaning": "Measures current. It goes **in series** with the component." },
-            { "term": "Voltmeter", "meaning": "Measures p.d. It goes **in parallel**, across the component." },
-            { "term": "Variable resistor", "meaning": "A resistor you can adjust, to change the current in the circuit." },
-            { "term": "Independent variable", "meaning": "The one you change on purpose." },
-            { "term": "Dependent variable", "meaning": "The one you measure each time." },
-            { "term": "Control variable", "meaning": "One you keep the same, so the test is fair." }
+            {
+              "term": "Ammeter",
+              "meaning": "Measures current. It goes **in series** with the component."
+            },
+            {
+              "term": "Voltmeter",
+              "meaning": "Measures p.d. It goes **in parallel**, across the component."
+            },
+            {
+              "term": "Variable resistor",
+              "meaning": "A resistor you can adjust, to change the current in the circuit."
+            },
+            {
+              "term": "Independent variable",
+              "meaning": "The one you change on purpose."
+            },
+            {
+              "term": "Dependent variable",
+              "meaning": "The one you measure each time."
+            },
+            {
+              "term": "Control variable",
+              "meaning": "One you keep the same, so the test is fair."
+            }
           ]
         },
         {
@@ -29,9 +50,18 @@
           "label": "Resistance",
           "formula": "R = V ÷ I",
           "arrows": [
-            { "point": "R", "label": "Resistance (Ω)" },
-            { "point": "V", "label": "Potential difference (V)" },
-            { "point": "I", "label": "Current (A)" }
+            {
+              "point": "R",
+              "label": "Resistance (Ω)"
+            },
+            {
+              "point": "V",
+              "label": "Potential difference (V)"
+            },
+            {
+              "point": "I",
+              "label": "Current (A)"
+            }
           ]
         },
         {
@@ -49,17 +79,39 @@
             "alt": "Calculate a resistance from a voltmeter reading and an ammeter reading.",
             "question": "The voltmeter reads {V} V and the ammeter reads {I} A. Calculate the resistance of the component.",
             "variables": [
-              { "id": "V", "min": 1.3, "max": 4.3, "step": 0.6 },
-              { "id": "I", "min": 0.12, "max": 0.52, "step": 0.08 }
+              {
+                "id": "V",
+                "min": 1.3,
+                "max": 4.3,
+                "step": 0.6
+              },
+              {
+                "id": "I",
+                "min": 0.12,
+                "max": 0.52,
+                "step": 0.08
+              }
             ],
-            "answer": { "formula": "V / I", "unit": "Ω", "decimals": 1 },
-            "working": ["R = V ÷ I", "R = {V} ÷ {I}", "R = {answer} Ω"]
+            "answer": {
+              "formula": "V / I",
+              "unit": "Ω",
+              "decimals": 1
+            },
+            "working": [
+              "R = V ÷ I",
+              "R = {V} ÷ {I}",
+              "R = {answer} Ω"
+            ]
           }
         },
         {
           "type": "quick-check",
           "q": "A voltmeter reads 2.4 V and an ammeter reads 0.16 A. What is the resistance?",
-          "options": ["15 Ω", "0.067 Ω", "0.38 Ω"],
+          "options": [
+            "15 Ω",
+            "0.067 Ω",
+            "0.38 Ω"
+          ],
           "answer": 0,
           "right": "Yes. 2.4 ÷ 0.16 = 15 Ω.",
           "wrong": "Not quite. Put the p.d. on top: R = V ÷ I."
@@ -68,7 +120,10 @@
     },
     {
       "heading": "Resistance and the length of a wire",
-      "stop": { "emoji": "📏", "word": "Longer wire" },
+      "stop": {
+        "emoji": "📏",
+        "word": "Longer wire"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -77,9 +132,21 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🎯", "lead": "Change", "text": "the length of wire between the clips." },
-            { "emoji": "📐", "lead": "Measure", "text": "the current and the p.d. for each length, then work out R." },
-            { "emoji": "🔒", "lead": "Keep the same", "text": "the wire's material and thickness, and its **temperature**." }
+            {
+              "emoji": "🎯",
+              "lead": "Change",
+              "text": "the length of wire between the clips."
+            },
+            {
+              "emoji": "📐",
+              "lead": "Measure",
+              "text": "the current and the p.d. for each length, then work out R."
+            },
+            {
+              "emoji": "🔒",
+              "lead": "Keep the same",
+              "text": "the wire's material and thickness, and its **temperature**."
+            }
           ]
         },
         {
@@ -97,7 +164,12 @@
               "Work out R = V ÷ I for each length and find the mean of repeats.",
               "Plot a graph of resistance against length."
             ],
-            "free": [[0, 1]]
+            "free": [
+              [
+                0,
+                1
+              ]
+            ]
           }
         },
         {
@@ -108,10 +180,57 @@
             "alt": "Example results: a scatter graph of the resistance of a wire against its length, 1.1 Ω at 20 cm, 1.9 Ω at 40 cm, 3.1 Ω at 60 cm, 4.0 Ω at 80 cm and 4.9 Ω at 100 cm. The line of best fit is straight and passes through the origin, so resistance is directly proportional to length.",
             "brief": {
               "kind": "scatter",
-              "x": { "title": "length of wire in cm", "min": 0, "max": 100, "step": 20 },
-              "y": { "title": "resistance in Ω", "min": 0, "max": 5, "step": 1 },
-              "series": [{ "name": "wire", "points": [[20, 1.1], [40, 1.9], [60, 3.1], [80, 4.0], [100, 4.9]] }],
-              "lines": [{ "from": [0, 0], "to": [100, 5] }]
+              "x": {
+                "title": "length of wire in cm",
+                "min": 0,
+                "max": 100,
+                "step": 20
+              },
+              "y": {
+                "title": "resistance in Ω",
+                "min": 0,
+                "max": 5,
+                "step": 1
+              },
+              "series": [
+                {
+                  "name": "wire",
+                  "points": [
+                    [
+                      20,
+                      1.1
+                    ],
+                    [
+                      40,
+                      1.9
+                    ],
+                    [
+                      60,
+                      3.1
+                    ],
+                    [
+                      80,
+                      4.0
+                    ],
+                    [
+                      100,
+                      4.9
+                    ]
+                  ]
+                }
+              ],
+              "lines": [
+                {
+                  "from": [
+                    0,
+                    0
+                  ],
+                  "to": [
+                    100,
+                    5
+                  ]
+                }
+              ]
             }
           }
         },
@@ -144,14 +263,24 @@
         {
           "type": "mistakes",
           "items": [
-            { "wrong": "Measuring the whole wire's length", "right": "Measure only the length between the clips" },
-            { "wrong": "Leaving the circuit on while you write", "right": "Switch off between readings so the wire stays cool" }
+            {
+              "wrong": "Measuring the whole wire's length",
+              "right": "Measure only the length between the clips"
+            },
+            {
+              "wrong": "Leaving the circuit on while you write",
+              "right": "Switch off between readings so the wire stays cool"
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "Which of these must stay the same in the wire-length test?",
-          "options": ["The material and thickness of the wire", "The length between the clips", "The resistance of the wire"],
+          "options": [
+            "The material and thickness of the wire",
+            "The length between the clips",
+            "The resistance of the wire"
+          ],
           "answer": 0,
           "right": "Right. Change only the length, so any change in resistance is caused by length.",
           "wrong": "Not quite. One of these you change, one you work out. Which one is left?"
@@ -160,7 +289,10 @@
     },
     {
       "heading": "Finding an I–V graph",
-      "stop": { "emoji": "📈", "word": "Plot I against V" },
+      "stop": {
+        "emoji": "📈",
+        "word": "Plot I against V"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -172,40 +304,86 @@
             "kind": "trail",
             "alt": "The I–V method: build the loop, add the voltmeter across the component, step the p.d. up, reverse the supply, then plot.",
             "stops": [
-              { "emoji": "🔋", "label": "Loop", "word": "Supply, resistor, ammeter" },
-              { "emoji": "📐", "label": "Voltmeter", "word": "Across the component" },
-              { "emoji": "🪜", "label": "Step up", "word": "Many p.d. values" },
-              { "emoji": "🔄", "label": "Reverse", "word": "Negative values" },
-              { "emoji": "📈", "label": "Plot", "word": "I against V" }
+              {
+                "emoji": "🔋",
+                "label": "Loop",
+                "word": "Supply, resistor, ammeter"
+              },
+              {
+                "emoji": "📐",
+                "label": "Voltmeter",
+                "word": "Across the component"
+              },
+              {
+                "emoji": "🪜",
+                "label": "Step up",
+                "word": "Many p.d. values"
+              },
+              {
+                "emoji": "🔄",
+                "label": "Reverse",
+                "word": "Negative values"
+              },
+              {
+                "emoji": "📈",
+                "label": "Plot",
+                "word": "I against V"
+              }
             ]
           }
         },
         {
           "type": "steps",
           "items": [
-            { "lead": "Loop.", "text": "Join the supply, a switch, a **variable resistor**, an ammeter and the component in series." },
-            { "lead": "Voltmeter.", "text": "Connect the voltmeter across the component only." },
-            { "lead": "Step.", "text": "Use the variable resistor (or a variable supply, or more cells) to set the p.d. Go from 0 V up to about 6 V in 1 V steps.", "why": "Equal steps over a wide range show the shape of the graph." },
-            { "lead": "Repeat.", "text": "Take each reading three times. Ignore any anomaly, then find the mean.", "why": "Means reduce the effect of random errors." },
-            { "lead": "Reverse.", "text": "Swap the connections to the supply and repeat.", "why": "You need the negative half, which matters most for a diode." },
-            { "lead": "Plot.", "text": "Plot current up the side against p.d. along the bottom. Work out R = V ÷ I at any point." }
+            {
+              "lead": "Loop.",
+              "text": "Join the supply, a switch, a **variable resistor**, an ammeter and the component in series."
+            },
+            {
+              "lead": "Voltmeter.",
+              "text": "Connect the voltmeter across the component only."
+            },
+            {
+              "lead": "Step.",
+              "text": "Use the variable resistor (or a variable supply, or more cells) to set the p.d. Go from 0 V up to about 6 V in 1 V steps.",
+              "why": "Equal steps over a wide range show the shape of the graph."
+            },
+            {
+              "lead": "Repeat.",
+              "text": "Take each reading three times. Ignore any anomaly, then find the mean.",
+              "why": "Means reduce the effect of random errors."
+            },
+            {
+              "lead": "Reverse.",
+              "text": "Swap the connections to the supply and repeat.",
+              "why": "You need the negative half, which matters most for a diode."
+            },
+            {
+              "lead": "Plot.",
+              "text": "Plot current up the side against p.d. along the bottom. Work out R = V ÷ I at any point."
+            }
           ]
         },
         {
           "type": "list",
           "items": [
             "For a diode, take extra readings close together where the current starts to rise. That is where the graph bends sharply.",
+            "Switch off between readings, so the component does not warm up and change its resistance.",
             "To test a different component, swap it in and repeat the same readings."
           ]
         },
         {
           "type": "tip",
-          "text": "In a 6-mark method, the top level needs a method that would work and a way to get negative values. Say how you reverse the supply."
+          "text": "Mark schemes for an I–V method list reversing the connections to the supply to get negative values. So say how you reverse it."
         },
         {
           "type": "quick-check",
           "q": "Which graph do you plot for an I–V characteristic?",
-          "options": ["Current against p.d.", "Resistance against length", "p.d. against time"],
+          "options": [
+            "Current against p.d.",
+            "Resistance against length",
+            "p.d. against time"
+          ],
           "answer": 0,
           "right": "Right. I up the side, V along the bottom.",
           "wrong": "Not quite. The letters say which quantities are on the axes."
@@ -214,7 +392,10 @@
     },
     {
       "heading": "Thermistors and LDRs",
-      "stop": { "emoji": "🌡️", "word": "Change the surroundings" },
+      "stop": {
+        "emoji": "🌡️",
+        "word": "Change the surroundings"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -223,9 +404,21 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🌡️", "lead": "Thermistor", "text": "Put it in a beaker of water with a thermometer. Heat the water and take readings every 10 °C." },
-            { "emoji": "🔦", "lead": "LDR", "text": "Shine a lamp on it from different distances, or measure the light with a light meter." },
-            { "emoji": "📊", "lead": "Plot", "text": "Resistance against temperature, or resistance against light intensity." }
+            {
+              "emoji": "🌡️",
+              "lead": "Thermistor",
+              "text": "Put it in a beaker of water with a thermometer. Heat the water and take readings every 10 °C."
+            },
+            {
+              "emoji": "🔦",
+              "lead": "LDR",
+              "text": "Shine a lamp on it from different distances, or measure the light with a light meter."
+            },
+            {
+              "emoji": "📊",
+              "lead": "Plot",
+              "text": "Resistance against temperature, or resistance against light intensity."
+            }
           ]
         },
         {
@@ -238,7 +431,11 @@
         {
           "type": "quick-check",
           "q": "In the thermistor test, what do you change on purpose?",
-          "options": ["The temperature of the water", "The supply p.d.", "The length of the wires"],
+          "options": [
+            "The temperature of the water",
+            "The supply p.d.",
+            "The length of the wires"
+          ],
           "answer": 0,
           "right": "Yes. Temperature is the independent variable here.",
           "wrong": "Not quite. What does a thermistor respond to?"
@@ -247,7 +444,10 @@
     },
     {
       "heading": "Resistors in series and parallel",
-      "stop": { "emoji": "➕", "word": "Add resistors" },
+      "stop": {
+        "emoji": "➕",
+        "word": "Add resistors"
+      },
       "blocks": [
         {
           "type": "paragraph",
@@ -257,15 +457,65 @@
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Total resistance of 10 Ω resistors",
-            "alt": "Total resistance against the number of identical 10 Ω resistors. In series it rises in equal steps: 10, 20, 30 and 40 Ω for one to four resistors. In parallel it falls: 10, 5.0, 3.3 and 2.5 Ω.",
+            "title": "Total resistance of 12 Ω resistors",
+            "alt": "Total resistance against the number of identical 12 Ω resistors. In series it rises in equal steps: 12, 24, 36 and 48 Ω for one to four resistors. In parallel it falls: 12, 6, 4 and 3 Ω.",
             "brief": {
               "kind": "line-graph",
-              "x": { "title": "number of resistors", "min": 0, "max": 4, "step": 1 },
-              "y": { "title": "total resistance in Ω", "min": 0, "max": 40, "step": 10 },
+              "x": {
+                "title": "number of resistors",
+                "min": 0,
+                "max": 4,
+                "step": 1
+              },
+              "y": {
+                "title": "total resistance in Ω",
+                "min": 0,
+                "max": 50,
+                "step": 10
+              },
               "series": [
-                { "name": "series", "points": [[1, 10], [2, 20], [3, 30], [4, 40]] },
-                { "name": "parallel", "points": [[1, 10], [2, 5], [3, 3.3], [4, 2.5]] }
+                {
+                  "name": "series",
+                  "points": [
+                    [
+                      1,
+                      12
+                    ],
+                    [
+                      2,
+                      24
+                    ],
+                    [
+                      3,
+                      36
+                    ],
+                    [
+                      4,
+                      48
+                    ]
+                  ]
+                },
+                {
+                  "name": "parallel",
+                  "points": [
+                    [
+                      1,
+                      12
+                    ],
+                    [
+                      2,
+                      6
+                    ],
+                    [
+                      3,
+                      4
+                    ],
+                    [
+                      4,
+                      3
+                    ]
+                  ]
+                }
               ]
             }
           }
@@ -273,14 +523,26 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🔗", "lead": "Series", "text": "Each resistor added makes the total **bigger**. The current has to pass through every one." },
-            { "emoji": "🔀", "lead": "Parallel", "text": "Each resistor added makes the total **smaller**. It gives the current another path." }
+            {
+              "emoji": "🔗",
+              "lead": "Series",
+              "text": "Each resistor added makes the total **bigger**. The current has to pass through every one."
+            },
+            {
+              "emoji": "🔀",
+              "lead": "Parallel",
+              "text": "Each resistor added makes the total **smaller**. It gives the current another path."
+            }
           ]
         },
         {
           "type": "quick-check",
           "q": "You add a third identical resistor in parallel with two others. What happens to the total resistance?",
-          "options": ["It decreases", "It increases", "It stays the same"],
+          "options": [
+            "It decreases",
+            "It increases",
+            "It stays the same"
+          ],
           "answer": 0,
           "right": "Right. Another path lets more current through for the same p.d.",
           "wrong": "Not quite. Does a new branch give the current more paths or fewer?"
@@ -290,39 +552,62 @@
   ],
   "checks": [
     {
-      "q": "In a wire test, the p.d. across 40 cm of wire is 0.75 V and the current is 0.30 A. Calculate the resistance of this length.",
-      "a": "R = V ÷ I = 0.75 ÷ 0.30 = 2.5 Ω",
+      "q": "A thermistor in warm water has a p.d. of 2.4 V across it and a current of 3.0 mA through it. Calculate its resistance.",
+      "a": "I = 3.0 ÷ 1000 = 0.0030 A. R = 2.4 ÷ 0.0030 = 800 Ω",
       "marks": 2,
-      "points": ["0.75 ÷ 0.30", "**2.5 Ω**"]
+      "points": [
+        "Convert: 3.0 mA = 0.0030 A",
+        "R = 2.4 ÷ 0.0030 = **800 Ω**"
+      ]
     },
     {
       "q": "A wire has a resistance of 0.8 Ω for 20 cm and 3.2 Ω for 80 cm. Predict its resistance for 50 cm, and state what you are assuming.",
       "a": "Resistance per cm = 3.2 ÷ 80 = 0.04 Ω, so 50 cm has 50 × 0.04 = 2.0 Ω. This assumes resistance is directly proportional to length (a straight line through the origin).",
       "marks": 3,
-      "points": ["3.2 ÷ 80 = 0.04 Ω per cm", "50 × 0.04 = **2.0 Ω**", "Assumes R is **directly proportional** to length"]
+      "points": [
+        "3.2 ÷ 80 = 0.04 Ω per cm",
+        "50 × 0.04 = **2.0 Ω**",
+        "Assumes R is **directly proportional** to length"
+      ]
     },
     {
-      "q": "A student finds how a thermistor's resistance depends on temperature. State what she must measure at each temperature, and how she uses the readings.",
-      "a": "She measures the current with an ammeter and the p.d. with a voltmeter. She works out R = V ÷ I, then plots resistance against temperature.",
+      "q": "A student finds how an LDR's resistance depends on light intensity. State what she must measure at each light setting, and how she uses the readings.",
+      "a": "She measures the current with an ammeter and the p.d. with a voltmeter. She works out R = V ÷ I, then plots resistance against light intensity.",
       "marks": 3,
-      "points": ["Current (ammeter) and p.d. (voltmeter)", "R = V ÷ I at each temperature", "Plot **resistance against temperature**"]
+      "points": [
+        "Current (ammeter) and p.d. (voltmeter)",
+        "R = V ÷ I at each setting",
+        "Plot **resistance against light intensity**"
+      ]
     },
     {
       "q": "A student joins three identical 22 Ω resistors in series. State their total resistance. Explain why two of them in parallel would have a total below 22 Ω.",
       "a": "In series: 22 + 22 + 22 = 66 Ω. In parallel, the second resistor gives the current an extra path, so more current flows for the same p.d. and the total resistance is lower.",
       "marks": 3,
-      "points": ["**66 Ω**", "Parallel gives an **extra path** for the current", "More current for the same p.d., so lower resistance"]
+      "points": [
+        "**66 Ω**",
+        "Parallel gives an **extra path** for the current",
+        "More current for the same p.d., so lower resistance"
+      ]
     },
     {
       "q": "When finding a diode's I–V graph, why should readings be taken closer together where the current starts to rise?",
       "a": "The graph bends sharply there. Readings close together show the shape of the curve accurately.",
       "marks": 2,
-      "points": ["The current changes quickly / the graph bends sharply there", "More readings show the **shape** of the curve"]
+      "points": [
+        "The current changes quickly / the graph bends sharply there",
+        "More readings show the **shape** of the curve"
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.2.1.3", "AQA T 6.2.1.3", "AQA 4.2.1.4", "AQA T 6.2.1.4"],
+      "spec_codes": [
+        "AQA 4.2.1.3",
+        "AQA T 6.2.1.3",
+        "AQA 4.2.1.4",
+        "AQA T 6.2.1.4"
+      ],
       "worked_example": {
         "exemplar_id": "7037f0ee-91cf-411b-a5e4-c4ecfb1bb758",
         "source": "AQA jun 2024, Paper 1 (F), Q11.1",
@@ -345,7 +630,10 @@
       }
     },
     "edexcel": {
-      "spec_codes": ["EDEX 10.17", "EDEX 10.21"],
+      "spec_codes": [
+        "EDEX 10.17",
+        "EDEX 10.21"
+      ],
       "worked_example": {
         "exemplar_id": "c0e5817a-c56f-4424-9175-411299ad70a5",
         "source": "EDEXCEL jun 2018, Paper 2 (H), Q10(b)",
@@ -369,7 +657,10 @@
       "extra": [
         {
           "heading": "Data loggers",
-          "stop": { "emoji": "💻", "word": "Sensors, not meters" },
+          "stop": {
+            "emoji": "💻",
+            "word": "Sensors, not meters"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -385,18 +676,24 @@
             },
             {
               "type": "quick-check",
-              "q": "A lamp heats up within seconds of switching on. Why does a data logger help here?",
-              "options": ["It takes many readings quickly, before the lamp changes much", "It makes the lamp heat up more slowly", "It makes each reading more accurate"],
+              "q": "What does a data logger use in place of an ammeter and a voltmeter?",
+              "options": [
+                "Sensors joined to a computer",
+                "A stopwatch and a ruler",
+                "A second power supply"
+              ],
               "answer": 0,
-              "right": "Right. Its speed is the advantage.",
-              "wrong": "Not quite. A data logger doesn't change the lamp. What is it better at than a person reading meters?"
+              "right": "Right. The sensors feed readings straight to the computer.",
+              "wrong": "Not quite. It still has to measure current and p.d. somehow."
             }
           ]
         }
       ]
     },
     "ocr": {
-      "spec_codes": ["OCR P3.2f"],
+      "spec_codes": [
+        "OCR P3.2f"
+      ],
       "worked_example": {
         "exemplar_id": "02d778ff-a56f-4799-8ed5-69069b84ae04",
         "source": "OCR jun 2024, Paper 3, Q18(c)",
@@ -417,14 +714,18 @@
       }
     },
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 4.2.4.2", "CAIE 4.2.4.3", "CAIE 4.2.4.5S"],
+      "spec_codes": [
+        "CAIE 4.2.4.2",
+        "CAIE 4.2.4.3",
+        "CAIE 4.2.4.5S"
+      ],
       "worked_example": {
         "exemplar_id": "3ca57c51-a02c-4241-b477-4c2526a3ff91",
         "source": "CAMBRIDGE jun 2023, Paper 43, Q6(b)",
         "question": "An electric heater uses a resistance wire of resistance 26 Ω. The power dissipated in the resistance wire is 2500 W.\n\nThe resistance wire of the heater has a length of 1.2 m and a cross-sectional area of 7.9 × 10⁻⁷ m².\n\nA new heater is designed using wire of the same material with length 1.8 m and cross-sectional area 5.8 × 10⁻⁷ m².\n\n**Calculate the resistance of this wire.**",
         "marks": 3,
         "think": [
-          "Longer wire: resistance goes up by 1.8 ÷ 1.2.",
+          "(Supplement) Longer wire: resistance goes up by 1.8 ÷ 1.2.",
           "Thinner wire: resistance goes up by 7.9 ÷ 5.8.",
           "Multiply both factors onto 26 Ω, and round only at the end. The power is not needed."
         ],
@@ -438,7 +739,10 @@
       "extra": [
         {
           "heading": "Length and thickness of a wire",
-          "stop": { "emoji": "🧵", "word": "Long and thin" },
+          "stop": {
+            "emoji": "🧵",
+            "word": "Long and thin"
+          },
           "blocks": [
             {
               "type": "paragraph",
@@ -447,8 +751,16 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "📏", "lead": "Longer wire", "text": "more resistance." },
-                { "emoji": "🪢", "lead": "Thicker wire", "text": "(a larger cross-sectional area) less resistance." }
+                {
+                  "emoji": "📏",
+                  "lead": "Longer wire",
+                  "text": "more resistance."
+                },
+                {
+                  "emoji": "🪢",
+                  "lead": "Thicker wire",
+                  "text": "(a larger cross-sectional area) less resistance."
+                }
               ]
             },
             {
@@ -469,7 +781,11 @@
             {
               "type": "quick-check",
               "q": "(Supplement) A 12 Ω wire is swapped for one of the same metal and length, with three times the cross-sectional area. What is its resistance?",
-              "options": ["4 Ω", "36 Ω", "12 Ω"],
+              "options": [
+                "4 Ω",
+                "36 Ω",
+                "12 Ω"
+              ],
               "answer": 0,
               "right": "Yes. Three times the area gives a third of the resistance: 12 ÷ 3 = 4 Ω.",
               "wrong": "Not quite. Does a thicker wire have more or less resistance?"
@@ -479,7 +795,9 @@
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 2.9"],
+      "spec_codes": [
+        "IGCSE 2.9"
+      ],
       "worked_example": {
         "exemplar_id": "a19a2454-1869-467f-964f-41e574f5154c",
         "source": "EDEXCEL jun 2023, Paper 1 (PR), Q6(b)",
@@ -504,6 +822,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "19c14528-29bf-4fe9-bd88-7699d2e6bd92",
       "29879cad-ff9a-4e20-a0a9-b5d6e91f033c",

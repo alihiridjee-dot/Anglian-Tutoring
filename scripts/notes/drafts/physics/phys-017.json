@@ -3,220 +3,315 @@
   "concept_id": "phys-017",
   "subject": "physics",
   "title": "Mains electricity and plug safety",
-  "key_idea": "Mains appliances use a **live**, a **neutral** and an **earth** wire. The live wire is at about 230 V and is dangerous. The earth wire and a fuse (or circuit breaker) make a fault safe.",
+  "key_idea": "Mains appliances connect through a **live**, a **neutral** and an **earth** wire. The live wire is at about 230 V, so touching it can kill. The earth wire and a fuse or circuit breaker make a fault safe.",
   "sections": [
     {
-      "heading": "The three wires",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Three wires" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Most appliances connect to the mains through a three-core cable. Each wire has colour-coded insulation and a different job."
+          "text": "The sockets in a UK home give **alternating current** (a.c.) at about 230 V and 50 Hz. Most appliances connect to them with a three-core cable and a plug."
+        },
+        {
+          "type": "paragraph",
+          "text": "That supply can give a deadly shock. This note shows what each wire does, and how a plug keeps you safe when something goes wrong."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Live wire",
-              "meaning": "Carries the alternating potential difference from the supply."
-            },
-            {
-              "term": "Neutral wire",
-              "meaning": "Completes the circuit."
-            },
-            {
-              "term": "Earth wire",
-              "meaning": "A safety wire that stops the appliance becoming live."
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "columns": ["Wire", "Insulation colour", "Potential difference to earth"],
-          "rows": [
-            ["Live", "brown", "about 230 V"],
-            ["Neutral", "blue", "0 V, or close to it"],
-            ["Earth", "green and yellow stripes", "0 V"]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "The UK mains supply is about 230 V and has a frequency of 50 Hz.",
-            "The potential difference between the live and neutral wires is 230 V.",
-            "The earth wire only carries a current if there is a fault."
+            { "term": "Three-core cable", "meaning": "A cable with three wires inside, each in its own coloured insulation." },
+            { "term": "Earth potential", "meaning": "0 V: the potential of the ground, and of a person standing on it." },
+            { "term": "Insulation", "meaning": "Plastic that does not conduct, wrapped round each wire and the whole cable." },
+            { "term": "Fuse", "meaning": "A thin wire in the plug that melts if the current gets too large." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "explorer",
-            "alt": "Tap each part of a mains plug and cable to see what it does, then test yourself.",
-            "prompt": "Tap a part of the plug circuit to see its job.",
+            "alt": "Tap each part inside a three-pin plug to learn its colour and job, then test yourself.",
+            "prompt": "Tap a part of the plug to see its job.",
             "parts": [
-              {
-                "name": "Live wire (brown)",
-                "detail": "Carries the alternating potential difference from the supply. It is at about 230 V compared with earth."
-              },
-              {
-                "name": "Neutral wire (blue)",
-                "detail": "Completes the circuit. It is at, or close to, 0 V."
-              },
-              {
-                "name": "Earth wire (green and yellow)",
-                "detail": "A safety wire at 0 V. It carries a current only if there is a fault, and stops the case becoming live."
-              },
-              {
-                "name": "Fuse",
-                "detail": "A thin wire in the live wire. It melts and breaks the circuit when the current is too large."
-              },
-              {
-                "name": "Switch",
-                "detail": "Fitted in the live wire, so that an appliance that is switched off is disconnected from the 230 V."
-              }
+              { "name": "Live wire", "detail": "Brown. It carries the alternating p.d. from the supply, at about 230 V compared with earth." },
+              { "name": "Neutral wire", "detail": "Blue. It completes the circuit, so current flows back to the supply. It is at, or close to, 0 V." },
+              { "name": "Earth wire", "detail": "Green and yellow stripes. A safety wire joined to a metal case. It is at 0 V and carries a current only if there is a fault." },
+              { "name": "Fuse", "detail": "Connected to the live pin. Its thin wire melts if the current is too large, which cuts off the live supply." },
+              { "name": "Insulation", "detail": "Plastic round each wire and round the whole cable. It stops a wire touching another wire, the case or a person." }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Live is brown at about 230 V. Neutral is blue at about 0 V. Earth is green and yellow at 0 V.",
-            "The live wire carries the supply and the neutral wire completes the circuit.",
-            "The earth wire is only a safety wire."
-          ]
+          "type": "quick-check",
+          "q": "Which of these describes the mains supply in a UK home?",
+          "options": ["a.c. at about 230 V", "d.c. at about 230 V", "a.c. at about 12 V"],
+          "answer": 0,
+          "right": "Right. UK mains is alternating, at about 230 V and 50 Hz.",
+          "wrong": "Not quite. Mains current keeps changing direction, and the voltage is high."
         }
       ]
     },
     {
-      "heading": "Earth wires, fuses and circuit breakers",
+      "heading": "What each wire does",
+      "stop": { "emoji": "🔌", "word": "Three jobs" },
       "blocks": [
+        { "type": "paragraph", "text": "This stop gives each wire's job and its potential difference (p.d.) compared with earth." },
         {
-          "type": "paragraph",
-          "text": "This section covers what happens in a fault, and how the safety features protect the user and the wiring."
-        },
-        {
-          "type": "definitions",
+          "type": "rows",
           "items": [
-            {
-              "term": "Fuse",
-              "meaning": "A wire that melts when the current gets too great, breaking the circuit."
-            },
-            {
-              "term": "Circuit breaker",
-              "meaning": "A switch that turns the circuit off when the current is too large. It can be reset."
-            }
+            { "emoji": "🟤", "lead": "Live (brown)", "text": "Carries the alternating p.d. from the supply. About **230 V** compared with earth." },
+            { "emoji": "🔵", "lead": "Neutral (blue)", "text": "**Completes the circuit**. It carries the current back in normal use, but sits at about **0 V**." },
+            { "emoji": "🟢", "lead": "Earth (green and yellow)", "text": "A **safety wire** at 0 V. It stops the appliance becoming live, and carries a current only in a fault." }
           ]
-        },
-        {
-          "type": "subheading",
-          "text": "A fault with a metal case"
         },
         {
           "type": "list",
           "items": [
-            "The earth wire is connected to the metal case of the appliance.",
-            "If the live wire touches the case, the charge flows through the earth wire instead of through the person.",
-            "The earth wire has a much lower resistance than a person, so a large current flows to earth.",
-            "The case is kept at earth potential, so a person who touches it does not get a shock."
+            "Live to neutral: about **230 V**. This p.d. drives the current through the appliance.",
+            "Live to earth: about **230 V** too, because the neutral sits near 0 V.",
+            "Neutral to earth: about **0 V**."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "flow",
-            "alt": "What happens when the live wire touches the metal case of an earthed appliance.",
-            "steps": [
-              "Live wire touches the metal case",
-              "Large current flows through the earth wire",
-              "Fuse wire heats up and melts",
-              "Mains supply is disconnected"
+            "kind": "sort",
+            "alt": "Sort each statement into live, neutral or earth wire.",
+            "prompt": "Which wire does each statement describe?",
+            "groups": ["Live", "Neutral", "Earth"],
+            "items": [
+              { "text": "Brown insulation", "group": 0 },
+              { "text": "About 230 V compared with the ground", "group": 0 },
+              { "text": "Blue insulation", "group": 1 },
+              { "text": "Takes the current back to the supply", "group": 1 },
+              { "text": "Striped insulation", "group": 2 },
+              { "text": "Joined to a metal case", "group": 2 }
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "How a fuse or circuit breaker protects"
-        },
-        {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "A fuse is a thin wire between the live pin and the appliance.",
-            "A larger current heats the wire more. When the current is too large, the wire melts.",
-            "This disconnects the appliance from the mains and prevents overheating of the wiring.",
-            "Choose the fuse rated just above the normal current. UK plug fuses are usually 3 A, 5 A or 13 A, so a current of 2.3 A needs a 3 A fuse and a current of 4.2 A needs a 5 A fuse."
+            { "wrong": "The neutral wire carries no current", "right": "It carries the current back; it is the **earth** that carries none in normal use" },
+            { "wrong": "The neutral wire is at 230 V", "right": "Neutral is at about 0 V; only the live is at 230 V" },
+            { "wrong": "Calling the wires positive and negative", "right": "Mains wires are live, neutral and earth" }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Fuses and switches go in the live wire. If they were in the neutral wire, the appliance would still be connected to the live wire when it is off."
-        },
-        {
-          "type": "subheading",
-          "text": "Appliances without an earth wire"
-        },
-        {
-          "type": "list",
-          "items": [
-            "An appliance with a plastic case does not need an earth wire.",
-            "Plastic is an insulator, so there is little or no chance of an electric shock.",
-            "These appliances are often double insulated."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "The earth wire keeps a metal case at earth potential, so a person cannot get a shock.",
-            "A large current melts the fuse wire, which disconnects the appliance.",
-            "Switches and fuses are fitted in the live wire."
-          ]
+          "type": "quick-check",
+          "q": "A metal-cased fridge is working normally. Which wire has no current in it?",
+          "options": ["Earth", "Neutral", "Live"],
+          "answer": 0,
+          "right": "Right. The earth wire only carries a current when there is a fault.",
+          "wrong": "Not quite. Current flows in through one wire and back through another. Which wire is only for faults?"
         }
       ]
     },
     {
       "heading": "Why the live wire is dangerous",
+      "stop": { "emoji": "⚠️", "word": "Live danger" },
       "blocks": [
+        { "type": "paragraph", "text": "This stop explains how a shock happens, and why switches and fuses go in the live wire." },
         {
-          "type": "paragraph",
-          "text": "The live wire is at about 230 V and the person touching it is at earth potential. This section covers why that matters."
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How a shock happens: you stand at 0 V, you touch the live wire at 230 V, there is a large p.d. across you, a current flows through you to earth, and you get a shock.",
+            "stops": [
+              { "emoji": "🧍", "label": "You", "word": "At 0 V" },
+              { "emoji": "✋", "label": "Touch live", "word": "At 230 V" },
+              { "emoji": "📏", "label": "Large p.d.", "word": "Across your body" },
+              { "emoji": "⚡", "label": "Current", "word": "Through you to earth" },
+              { "emoji": "🚑", "label": "Shock", "word": "Can kill" }
+            ]
+          }
         },
         {
           "type": "list",
           "items": [
-            "A person is at earth potential, so there is a large potential difference between the live wire and the person.",
-            "If the person touches the live wire, there is a current in the person and they can get an electric shock.",
-            "A live wire can be dangerous even when a switch in the circuit is open. The part of the circuit on the live side of the switch is still at 230 V.",
-            "Any connection between the live wire and earth is dangerous, because a large current can flow through whatever makes the connection."
+            "A live wire can be dangerous **even when a switch is open**. Every wire on the supply side of the switch is still at 230 V.",
+            "**Any connection** between the live wire and earth is dangerous. A large current flows through whatever makes it: a person, a tool, or a wet surface.",
+            "A large current can also heat the wiring and start a fire.",
+            "So switch off at the mains before working on any part of a circuit."
           ]
         },
+        { "type": "subheading", "text": "Switches and fuses go in the live wire" },
         {
-          "type": "paragraph",
-          "text": "This is why a circuit should be disconnected from the mains before anyone works on a switch or other part of it."
-        },
-        {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "A person at earth potential touching a live wire has a large potential difference across them and gets a shock.",
-            "A live wire is still dangerous when a switch is open.",
-            "Never provide a connection between the live wire and earth, except through the safety features."
+            { "emoji": "✅", "lead": "In the live wire", "text": "Opening the switch, or melting the fuse, cuts the appliance off from the 230 V. Nothing inside it stays live." },
+            { "emoji": "❌", "lead": "In the neutral wire", "text": "The current stops, but the appliance is still joined to the live. Touch a part inside and you could get a shock." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A ceiling light is switched off at its switch. Which part could still give you a shock?",
+          "options": ["The wire from the supply to the switch", "None of it, because the switch is off", "Only the bulb"],
+          "answer": 0,
+          "right": "Yes. The live wire up to the open switch is still at 230 V.",
+          "wrong": "Not quite. An open switch stops the current, but which side of it is still joined to the supply?"
+        }
+      ]
+    },
+    {
+      "heading": "Earth wire, fuse and circuit breaker",
+      "stop": { "emoji": "🛡️", "word": "Faults made safe" },
+      "blocks": [
+        { "type": "paragraph", "text": "This stop follows a fault in a metal-cased appliance, and shows how each safety feature protects you or the wiring." },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A fault in an earthed appliance: the live wire touches the metal case, a large current flows down the low-resistance earth wire, the fuse wire heats and melts, and the live supply is cut off.",
+            "stops": [
+              { "emoji": "🔧", "label": "Fault", "word": "Live touches case" },
+              { "emoji": "🟢", "label": "Earth wire", "word": "Low resistance path" },
+              { "emoji": "📈", "label": "Large current", "word": "Flows to earth" },
+              { "emoji": "🔥", "label": "Fuse", "word": "Heats and melts" },
+              { "emoji": "✂️", "label": "Cut off", "word": "Live disconnected" }
+            ]
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Earth wire.", "text": "It joins the metal case to earth, so the case is kept at 0 V.", "why": "A person touching the case then has no p.d. across them." },
+            { "lead": "Low resistance.", "text": "The earth wire has a much lower resistance than a person, so the charge flows through it instead.", "why": "That gives a very large current." },
+            { "lead": "Fuse melts.", "text": "The large current heats the thin fuse wire past its melting point, so it melts and breaks the circuit.", "why": "The appliance is cut off from the live supply." }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧵", "lead": "Fuse", "text": "Thin wire in the live side of the plug. Melts when the current is too large. It must be **replaced** after it melts." },
+            { "emoji": "🔘", "lead": "Circuit breaker", "text": "An automatic switch, also called a **trip switch**. It switches off when the current is too large. Switch it back on to reset it. It also acts faster than a fuse." },
+            { "emoji": "🏠", "lead": "Protects the wiring", "text": "Both stop a large current overheating the cables, which could start a fire." }
+          ]
+        },
+        { "type": "subheading", "text": "Insulation and double insulation" },
+        {
+          "type": "list",
+          "items": [
+            "**Insulation** round each wire stops the live touching the case, another wire or a person.",
+            "A casing must be either **earthed** (metal) or **non-conducting**.",
+            "A **double-insulated** appliance has a plastic case that does not conduct, so it needs no earth wire. Its cable has just a live and a neutral.",
+            "It still has a fuse. The fuse protects the circuit and the cable, so they cannot overheat."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The earth wire makes the fuse melt by carrying a large p.d.", "right": "It carries a large **current**; the current heats the fuse" },
+            { "wrong": "The fuse protects you from the shock itself", "right": "The earth wire stops the shock; the fuse cuts the supply and protects the wiring" },
+            { "wrong": "A plastic-cased appliance needs no fuse", "right": "It needs no earth wire, but its fuse still protects the cable" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Explaining a fuse, write about the current. One mark scheme ignores answers about p.d. or voltage, and another ignores \"the fuse burns\": say it melts."
+        },
+        {
+          "type": "quick-check",
+          "q": "In a metal desk lamp, a loose live wire touches the case. What makes the fuse melt?",
+          "options": ["A large current through the earth wire", "A large p.d. across the earth wire", "The case getting hot"],
+          "answer": 0,
+          "right": "Right. The earth wire's low resistance lets a large current flow, and that heats the fuse.",
+          "wrong": "Not quite. A fuse responds to one quantity only. Which one heats a wire?"
+        }
+      ]
+    },
+    {
+      "heading": "Choosing a fuse",
+      "stop": { "emoji": "🔢", "word": "Pick the fuse" },
+      "blocks": [
+        { "type": "paragraph", "text": "This stop shows how to work out an appliance's normal current, then pick the right fuse." },
+        {
+          "type": "equation",
+          "label": "power = current × potential difference",
+          "formula": "P = I × V",
+          "arrows": [
+            { "point": "P", "label": "Power (W)" },
+            { "point": "I", "label": "Current (A)" },
+            { "point": "V", "label": "Potential difference (V)" }
+          ]
+        },
+        { "type": "equation", "label": "Current", "formula": "I = P ÷ V" },
+        {
+          "type": "list",
+          "items": [
+            "UK plug fuses are often **3 A, 5 A or 13 A**.",
+            "Pick the **smallest rating above** the normal current.",
+            "Too small, and the fuse melts in normal use. Too big, and the cable could overheat before it melts."
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A blender is rated **920 W** and runs on 230 V mains.",
+            "I = P ÷ V = 920 ÷ 230 = **4.0 A**",
+            "3 A is too small. The smallest fuse above 4.0 A is **5 A**."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the normal current in a mains appliance from its power, with new numbers each time.",
+            "question": "An appliance has a power of {P} W on the 230 V mains. Calculate its normal current.",
+            "variables": [{ "id": "P", "min": 200, "max": 2900, "step": 150 }],
+            "answer": { "formula": "P / 230", "unit": "A", "decimals": 2 },
+            "working": ["I = P ÷ V", "I = {P} ÷ 230", "I = {answer} A"]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Choosing a fuse just below the current", "right": "It would melt in normal use: go just above" },
+            { "wrong": "Using 13 A for everything", "right": "A small appliance needs a small fuse, or a fault may never melt it" },
+            { "wrong": "Using the power in kW with 230 V", "right": "Change kW to W first: 1.5 kW = 1500 W" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A 1.38 kW microwave runs on 230 V. Which fuse should its plug have: 3 A, 5 A or 13 A?",
+          "options": ["13 A", "5 A", "3 A"],
+          "answer": 0,
+          "right": "Yes. I = 1380 ÷ 230 = 6.0 A, so 13 A is the smallest fuse above it.",
+          "wrong": "Not quite. Change 1.38 kW to watts, divide by 230, then pick the smallest fuse above that."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Give the colour of the insulation on the live wire, the neutral wire and the earth wire.",
-      "a": "Live: brown. Neutral: blue. Earth: green and yellow.",
-      "marks": 3
+      "q": "A student says the neutral wire carries no current, because it is at 0 V. Explain why the student is wrong.",
+      "a": "The neutral wire completes the circuit, so in normal use the current flows back to the supply through it. Being at about 0 V does not mean there is no current; the earth wire is the one that carries no current.",
+      "marks": 2,
+      "points": ["The neutral **completes the circuit**: the current returns through it", "It is the **earth** wire that carries no current in normal use"]
     },
     {
-      "q": "Explain how an earth wire and a fuse protect a person if the live wire touches the metal case of an appliance.",
-      "a": "The charge flows through the earth wire instead of the person because its resistance is much lower. The large current melts the fuse wire, which disconnects the appliance from the mains.",
-      "marks": 3
+      "q": "A food mixer has a power of 460 W on the 230 V mains. Fuses of 3 A, 5 A and 13 A are available. Calculate the normal current and choose the fuse.",
+      "a": "I = P ÷ V = 460 ÷ 230 = 2.0 A. Use the 3 A fuse, the smallest rating above 2.0 A.",
+      "marks": 3,
+      "points": ["I = 460 ÷ 230", "= **2.0 A**", "**3 A** fuse: the smallest above the normal current"]
     },
     {
-      "q": "Why can a live wire still be dangerous when the switch is open?",
-      "a": "The live wire is still at about 230 V, so there is a large potential difference between it and a person at earth potential, and they can get an electric shock.",
-      "marks": 2
+      "q": "A lamp's switch has been wired into the neutral wire by mistake. The lamp goes off when switched off. Explain why changing the bulb is still dangerous.",
+      "a": "The switch only breaks the neutral side. The lamp holder is still joined to the live wire at 230 V, so touching it could give a shock.",
+      "marks": 2,
+      "points": ["The lamp is still connected to the **live** wire (230 V)", "Touching it gives a p.d. across you, so a **shock**"]
+    },
+    {
+      "q": "A hair straightener has a plastic case and a two-core cable. Explain why its plug still has a fuse.",
+      "a": "It needs no earth wire because its case does not conduct. But a fault could still draw a large current, and the fuse melts to stop the cable and circuit overheating.",
+      "marks": 2,
+      "points": ["The plastic case does not conduct, so **no earth wire** is needed", "The fuse still protects the **cable and circuit** from overheating"]
+    },
+    {
+      "q": "A child standing on the floor pushes a metal key into the live hole of a socket. Explain why they could get a shock.",
+      "a": "The child is at earth potential (0 V) and the live is at about 230 V. That large p.d. drives a current through the key and the child's body to earth.",
+      "marks": 2,
+      "points": ["Child at **0 V**, live at about **230 V**: a large p.d.", "A **current** flows through the child to earth"]
     }
   ],
   "boards": {
@@ -225,28 +320,43 @@
       "worked_example": {
         "exemplar_id": "9067ff27-e96d-4c2c-88df-d5a2eb8908be",
         "source": "AQA jun 2020, Paper 1 (H), Q09.2",
-        "question": "An electrician replaced the switch. The electrician would have received an electric shock unless the circuit was disconnected from the mains supply. Explain why.",
+        "question": "Part of a mains electricity lighting circuit in a house includes a light switch.\n\nAn electrician replaced the switch. The electrician would have received an electric shock unless the circuit was disconnected from the mains supply.\n\n**Explain why.**",
         "marks": 3,
+        "think": [
+          "Which wire runs to a light switch? The live.",
+          "What potential is the electrician at, standing on the floor?",
+          "Put the two together: a p.d. across a person means a shock."
+        ],
         "answer_points": [
           "One wire in the switch is live.",
-          "The electrician is earthed, so is at earth potential.",
-          "So there will be a (large) potential difference between the live wire and the electrician (or earth) if the electrician touched the wire."
+          "The electrician is earthed (at earth potential).",
+          "So there would be a large potential difference between the live wire and the electrician if they touched it."
         ],
-        "tip": "One mark each for the live wire, the electrician at earth potential, and the potential difference between them."
+        "tip": "The scheme also accepts \"one wire is at a potential of 230 V\" for the first mark."
       }
     },
     "edexcel": {
       "spec_codes": ["EDEX 10.37", "EDEX 10.38", "EDEX 10.39", "EDEX 10.40", "EDEX 10.41"],
       "worked_example": {
-        "exemplar_id": "d464d7e7-e7c4-4042-badc-610414999d28",
-        "source": "EDEXCEL jun 2024, Paper 2 (F), Q6(c)(ii)",
-        "question": "The wiring for a cooker has safety features. Explain how a fuse can prevent overheating of the wiring for the cooker.",
-        "marks": 2,
-        "answer_points": [
-          "If the current is too large, the fuse melts or breaks.",
-          "This stops the current, or switches off the circuit."
+        "exemplar_id": "0298ff60-ecc8-4a8c-8af3-724c9d81dcc0",
+        "source": "EDEXCEL jun 2019, Paper 2 (H), Q10(b)",
+        "question": "A kettle is connected to the mains with a three-pin plug.\n\nA fault occurs in the kettle causing the live wire to touch the metal case of the kettle.\n\n**Explain how the safety features of the plug operate when this fault occurs.**",
+        "marks": 6,
+        "think": [
+          "There are two features: the earth wire and the fuse. Explain both.",
+          "Earth: low resistance path, large current, case kept at 0 V.",
+          "Fuse: large current heats the thin wire, it melts, the supply is cut off.",
+          "Link them: the large current down the earth wire is what melts the fuse."
         ],
-        "tip": "Link two points from: the current is too large, the fuse melts, the current stops. Do not write about p.d. or voltage."
+        "answer_points": [
+          "The earth wire is connected to the metal case, which is a conductor.",
+          "When the live touches the case, the resistance between live and earth is very low, so a very large current flows to earth through the earth wire.",
+          "The case is kept at earth potential, so a person touching it does not get a shock.",
+          "The fuse is a thin wire between the live pin and the kettle.",
+          "The large current heats the fuse wire above its melting point, so it melts and breaks.",
+          "This disconnects the mains supply, so the kettle can no longer be at mains voltage and the house wiring is protected."
+        ],
+        "tip": "The top marks need both the earth wire and the fuse, linked into one chain of events."
       }
     },
     "ocr": {
@@ -254,111 +364,66 @@
       "worked_example": {
         "exemplar_id": "edd5008d-566d-480a-989e-fce3f8528126",
         "source": "OCR nov 2020, Paper 2, Q21(c)(ii)",
-        "question": "A projector with a plastic case does not need an earth wire. A projector with a metal case needs an earth wire. Explain why.",
+        "question": "A projector is used to create a larger image of an object.\n\nA projector with a plastic case does not need an earth wire. A projector with a metal case needs an earth wire.\n\n**Explain why.**",
         "marks": 2,
-        "answer_points": [
-          "The earth wire (together with a fuse) prevents the user getting an electric shock if there is a fault.",
-          "A plastic case is an insulator, so an earth wire is not required."
+        "think": [
+          "What could happen to a metal case if the live touched it?",
+          "Does a plastic case conduct?"
         ],
-        "tip": "One mark for the earth wire preventing a shock with a metal case, and one for the plastic case being an insulator."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "**Insulation** around each wire stops the live wire touching the case, another wire or a person.",
-                "A **double-insulated** appliance has insulated wiring inside a case that does not conduct, so no part a person can touch can become live."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "The earth wire (with the fuse) stops the user getting an electric shock if there is a fault with a metal case.",
+          "A plastic case is an insulator, so an earth wire is not needed."
+        ],
+        "tip": "Saying the plastic projector is double insulated also earns the second mark."
+      }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 4.4.1", "CAIE 4.4.2", "CAIE 4.4.3", "CAIE 4.4.4", "CAIE 4.4.5"],
       "worked_example": {
         "exemplar_id": "11f38769-1626-434c-8f22-a4aafc80f5ec",
         "source": "CAMBRIDGE jun 2025, Paper 41, Q4(b)(ii)",
-        "question": "A heater has a power of 2.0 kW when it is connected to the mains supply with an e.m.f. of 230 V. The plug connecting the heater to the mains supply is fitted with a fuse.\n\nFuse ratings of 3 A, 5 A, 10 A and 13 A are available.\n\nState which fuse is used. Explain your answer.",
+        "question": "The power of a heater is 2.0 kW when it is connected to the mains supply with an e.m.f. of 230 V.\n\nThe plug connecting the heater to the mains supply is fitted with a fuse. Fuse ratings of 3 A, 5 A, 10 A and 13 A are available.\n\n**State which fuse is used. Explain your answer.**",
         "marks": 2,
-        "answer_points": [
-          "10 A.",
-          "The fuse rating must be higher than the normal current in the heater, which is about 8.7 A.",
-          "A smaller fuse would melt in normal use.",
-          "A larger fuse might not melt before the wiring is damaged."
+        "think": [
+          "Find the normal current: I = P ÷ V, with P in watts.",
+          "Pick the smallest fuse above that current."
         ],
-        "tip": "One mark for the correct fuse and one for any one valid reason."
+        "answer_points": [
+          "10 A fuse.",
+          "The fuse rating must be higher than the normal current, 2000 ÷ 230 = 8.7 A, so a smaller fuse would melt in normal use."
+        ],
+        "tip": "13 A with a reason earns only one mark. The smallest fuse above the current earns both."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Mains hazards and trip settings",
+          "stop": { "emoji": "🧯", "word": "Hazards" },
           "blocks": [
+            { "type": "paragraph", "text": "Your course also asks you to name the hazards of using the mains, and to choose a trip switch setting." },
             {
-              "type": "subheading",
-              "text": "Mains hazards"
-            },
-            {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "**Damaged insulation** can expose a live wire, so a person can get an electric shock.",
-                "**Overheating cables** can start a fire.",
-                "**Damp conditions** make a shock more likely, because water conducts electricity.",
-                "**Overloading** plugs, extension leads and sockets draws an excess current, which overheats the cables."
+                { "emoji": "✂️", "lead": "Damaged insulation", "text": "Exposes the live wire, so touching it gives an electric shock." },
+                { "emoji": "🔥", "lead": "Overheating cables", "text": "Can melt the insulation and start a fire." },
+                { "emoji": "💧", "lead": "Damp conditions", "text": "Water conducts, so a current can reach you more easily: a shock is more likely." },
+                { "emoji": "🔌", "lead": "Overloading", "text": "Too many appliances on one plug, extension lead or socket draw an excess current. The cables overheat, which can start a fire." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Double-insulated appliances"
-            },
-            {
-              "type": "list",
+              "type": "worked",
               "items": [
-                "The outer casing of an appliance must be either earthed or non-conducting (double-insulated).",
-                "A double-insulated appliance has a non-conducting casing, so it has no earth wire.",
-                "Its fuse still protects the circuit and the cabling."
+                "A kitchen circuit normally carries **18 A**.",
+                "Trip settings of 6 A, 16 A, 20 A and 32 A are available.",
+                "16 A would trip in normal use. Choose **20 A**, the smallest setting above 18 A."
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "A trip switch (circuit breaker) switches the circuit off when the current is too large. It is reset by switching it back on.",
-                "Set the trip switch just above the normal current, in the same way as a fuse rating."
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "Electrical power",
-              "formula": "P = I × V",
-              "arrows": [
-                {
-                  "point": "P",
-                  "label": "Power (W)"
-                },
-                {
-                  "point": "I",
-                  "label": "Current (A)"
-                },
-                {
-                  "point": "V",
-                  "label": "Potential difference (V)"
-                }
-              ]
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Find the current.",
-                  "text": "A 920 W kettle works from 230 V. I = P ÷ V = 920 ÷ 230 = 4.0 A."
-                },
-                {
-                  "lead": "Choose the fuse.",
-                  "text": "Fuses of 3 A, 5 A and 13 A are available. Use the 5 A fuse, the smallest rating above 4.0 A."
-                }
-              ]
+              "type": "quick-check",
+              "q": "A 2.3 kW kettle and a 1.15 kW toaster run together from one extension lead with a 13 A fuse. What happens?",
+              "options": ["The total current is 15 A, so the fuse melts", "The total current is 10 A, so nothing happens", "The voltage doubles to 460 V"],
+              "answer": 0,
+              "right": "Right. 2300 ÷ 230 = 10 A and 1150 ÷ 230 = 5 A, so 15 A in all. That is more than 13 A.",
+              "wrong": "Not quite. Find each current with I = P ÷ V, then add them."
             }
           ]
         }
@@ -369,75 +434,26 @@
       "worked_example": {
         "exemplar_id": "e41ae140-0c35-47aa-98c3-2cb285c0c93a",
         "source": "EDEXCEL jun 2023, Paper 1 (P), Q3(b)(i)",
-        "question": "A family has a television set. In normal use, the current in the television set is 0.31 A.\n\nExplain how a fuse works to protect the television set if there is a fault.",
+        "question": "A family has a television set. In normal use, the current in the television set is 0.31 A.\n\n**Explain how a fuse works to protect the television set if there is a fault.**",
         "marks": 3,
+        "think": [
+          "What goes wrong with the current in a fault?",
+          "What does that current do to the fuse wire?",
+          "What does that do to the circuit?"
+        ],
         "answer_points": [
           "The current becomes greater than the fuse rating.",
           "The fuse wire melts.",
-          "This breaks the circuit, so the television set is isolated from the mains."
+          "The circuit is broken, so the television set is isolated from the mains."
         ],
-        "tip": "One mark for each stage: too much current, the wire melting and the circuit breaking."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Double insulation, earthing, fuses and circuit breakers protect the user or the device."
-            },
-            {
-              "type": "list",
-              "items": [
-                "A double-insulated appliance has a plastic outer case and no earth wire.",
-                "A fuse or circuit breaker switches off the current if it is too large, which protects the wiring and the appliance."
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "Use power, current and potential difference to choose a fuse. The rating must be just above the normal current."
-            },
-            {
-              "type": "equation",
-              "label": "Electrical power",
-              "formula": "P = I × V",
-              "arrows": [
-                {
-                  "point": "P",
-                  "label": "Power (W)"
-                },
-                {
-                  "point": "I",
-                  "label": "Current (A)"
-                },
-                {
-                  "point": "V",
-                  "label": "Potential difference (V)"
-                }
-              ]
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Find the current.",
-                  "text": "A 920 W kettle works from 230 V. I = P ÷ V = 920 ÷ 230 = 4.0 A."
-                },
-                {
-                  "lead": "Choose the fuse.",
-                  "text": "Fuses of 3 A, 5 A and 13 A are available. Use the 5 A fuse, the smallest rating above 4.0 A."
-                }
-              ]
-            }
-          ]
-        }
-      ]
+        "tip": "Write that the fuse melts. \"The fuse burns\" earns no mark."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "29dc0b1e-f9e2-4b24-9ef9-af9aca956979",
       "4146f63c-747a-424f-9d5e-0482d11a4003",
@@ -455,11 +471,9 @@
       "394618bc-8539-4f5c-a91a-89aab4a4c549",
       "bc371361-fced-4bc7-8657-a11dbc873751"
     ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09",
     "exemplar_ids": [
       "9067ff27-e96d-4c2c-88df-d5a2eb8908be",
-      "d464d7e7-e7c4-4042-badc-610414999d28",
+      "0298ff60-ecc8-4a8c-8af3-724c9d81dcc0",
       "edd5008d-566d-480a-989e-fce3f8528126",
       "11f38769-1626-434c-8f22-a4aafc80f5ec",
       "e41ae140-0c35-47aa-98c3-2cb285c0c93a"

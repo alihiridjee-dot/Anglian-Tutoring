@@ -3,21 +3,130 @@
   "concept_id": "phys-015",
   "subject": "physics",
   "title": "Series and parallel circuits",
-  "key_idea": "In a series circuit the current is the same everywhere, the potential difference is shared and resistances add. In a parallel circuit each branch has the same potential difference, the currents add and the total resistance is smaller.",
+  "key_idea": "In **series** there is one path: the current is the same everywhere, the p.d. is shared and resistances add. In **parallel** each branch has the full p.d., the branch currents add up, and the total resistance is less than the smallest resistor.",
   "sections": [
     {
-      "heading": "Series circuits",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Two ways to join"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In a series circuit the components are joined one after another in a single loop. There is only one path for the current."
+          "text": "There are two ways to join components. In **series** they sit one after another in a single loop. In **parallel** they sit on separate branches, side by side. Some circuits have both."
         },
         {
-          "type": "list",
+          "type": "analogy",
+          "text": "Think of people walking from a car park to a stadium. A single path through two gates is series. A path that splits to pass two gates side by side, then joins again, is parallel.",
+          "map": [
+            {
+              "emoji": "🚶",
+              "lead": "The people",
+              "text": "are the **charge** flowing round."
+            },
+            {
+              "emoji": "🚪",
+              "lead": "Gates one after another",
+              "text": "are components in **series**: everyone passes through both."
+            },
+            {
+              "emoji": "🔀",
+              "lead": "Gates side by side",
+              "text": "are components in **parallel**: each person passes through only one."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "explorer",
+            "alt": "Tap each part of a circuit layout to learn what it means.",
+            "prompt": "Tap a part to see what it means.",
+            "parts": [
+              {
+                "name": "Series loop",
+                "detail": "Components joined end to end in one loop. Break it anywhere and everything stops."
+              },
+              {
+                "name": "Parallel branches",
+                "detail": "The wire splits into two or more branches, each with its own component, then joins again."
+              },
+              {
+                "name": "Junction",
+                "detail": "A point where wires meet and the current splits or joins."
+              },
+              {
+                "name": "Ammeter",
+                "detail": "Placed in series, in the loop or in a branch, to measure the current there."
+              },
+              {
+                "name": "Voltmeter",
+                "detail": "Placed in parallel, across one component, to measure the p.d. across it."
+              },
+              {
+                "name": "Cells in series",
+                "detail": "Joined + to −, their p.d.s add: two 1.5 V cells give 3.0 V."
+              }
+            ]
+          }
+        },
+        {
+          "type": "definitions",
           "items": [
-            "The **current** is the same through each component.",
-            "The total **potential difference** of the power supply is shared between the components.",
-            "The total **resistance** is the sum of the resistances of the components."
+            {
+              "term": "Junction",
+              "meaning": "A point where the current splits into branches or joins again."
+            },
+            {
+              "term": "Total resistance",
+              "meaning": "The single resistance that would draw the same current from the supply."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Two lamps are wired so that unscrewing one makes the other go out. How are they joined?",
+          "options": [
+            "In series",
+            "In parallel",
+            "It can't be told"
+          ],
+          "answer": 0,
+          "right": "Right. Unscrewing one breaks the only loop, so the current stops everywhere.",
+          "wrong": "Not quite. In which layout does every charge pass through both lamps?"
+        }
+      ]
+    },
+    {
+      "heading": "Series circuits",
+      "stop": {
+        "emoji": "🔗",
+        "word": "One path"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the three rules for components in series, and how to use them."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "➡️",
+              "lead": "Current",
+              "text": "is the **same** at every point in the loop."
+            },
+            {
+              "emoji": "🍰",
+              "lead": "Potential difference",
+              "text": "from the supply is **shared**. The p.d.s across the components add up to the supply p.d."
+            },
+            {
+              "emoji": "➕",
+              "lead": "Resistance",
+              "text": "adds up: the total is the sum of the resistances."
+            }
           ]
         },
         {
@@ -40,61 +149,32 @@
           ]
         },
         {
-          "type": "equation",
-          "label": "Potential difference, current and resistance",
-          "formula": "V = I × R",
-          "arrows": [
-            {
-              "point": "V",
-              "label": "Potential difference (V)"
-            },
-            {
-              "point": "I",
-              "label": "Current (A)"
-            },
-            {
-              "point": "R",
-              "label": "Resistance (Ω)"
-            }
-          ]
-        },
-        {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Know the rule.",
-              "text": "In series the supply potential difference is shared between the components."
-            },
-            {
-              "lead": "Write down what you know.",
-              "text": "A 3.0 V battery is connected in series to a 22 Ω resistor and a resistor X. The potential difference across X is 2.1 V."
-            },
-            {
-              "lead": "Subtract.",
-              "text": "Across the 22 Ω resistor: 3.0 − 2.1 = 0.9 V."
-            }
+            "A **12 V** supply is in series with a **5.0 Ω** and a **15 Ω** resistor.",
+            "R_total = 5.0 + 15 = **20 Ω**",
+            "I = V ÷ R = 12 ÷ 20 = **0.60 A**, the same through both.",
+            "p.d. across 5.0 Ω: 0.60 × 5.0 = **3.0 V**. Across 15 Ω: 0.60 × 15 = **9.0 V**",
+            "Check: 3.0 + 9.0 = 12 V, the supply p.d."
           ]
-        },
-        {
-          "type": "subheading",
-          "text": "Measuring instruments"
         },
         {
           "type": "list",
           "items": [
-            "An **ammeter** is connected in series with the component, so the same current passes through it.",
-            "A **voltmeter** is connected in parallel across the component."
+            "The bigger resistor gets the **bigger share** of the p.d.: at the same current, more resistance means more p.d.",
+            "Why resistance adds: the current must pass through every resistor, so each one opposes it again.",
+            "A higher supply p.d. pushes a bigger current. More components, or bigger ones, give a smaller current."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Change the supply and two resistors in series to see the total resistance, current and potential difference across the second resistor.",
+            "alt": "Change the supply and two resistors in series to see the total resistance, the current and the p.d. across each resistor.",
             "inputs": [
               {
                 "id": "V",
-                "label": "Supply potential difference",
+                "label": "Supply p.d.",
                 "unit": "V",
                 "min": 3,
                 "max": 12,
@@ -128,16 +208,24 @@
                 "decimals": 0
               },
               {
-                "label": "Current in the circuit",
+                "label": "Current",
                 "unit": "A",
                 "formula": "V / (R1 + R2)",
                 "decimals": 2
               },
               {
-                "label": "Potential difference across resistor 2",
+                "label": "p.d. across resistor 1",
+                "unit": "V",
+                "formula": "V * R1 / (R1 + R2)",
+                "decimals": 2,
+                "bar": true
+              },
+              {
+                "label": "p.d. across resistor 2",
                 "unit": "V",
                 "formula": "V * R2 / (R1 + R2)",
-                "decimals": 2
+                "decimals": 2,
+                "bar": true
               }
             ]
           }
@@ -147,7 +235,7 @@
           "diagram": {
             "kind": "practice",
             "alt": "Find the current in a series circuit of two resistors.",
-            "question": "Two resistors of {R1} Ω and {R2} Ω are connected in series to a {V} V battery. Calculate the current in the circuit.",
+            "question": "Resistors of {R1} Ω and {R2} Ω are in series with a {V} V supply. Calculate the current.",
             "variables": [
               {
                 "id": "R1",
@@ -174,189 +262,429 @@
               "decimals": 3
             },
             "working": [
-              "Total resistance = {R1} + {R2}",
-              "I = V ÷ R = {V} ÷ (total resistance)",
+              "R_total = {R1} + {R2}",
+              "I = V ÷ R_total",
               "I = {answer} A"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Series: same current, shared potential difference, resistances add.",
-            "Adding another resistor in series increases the total resistance.",
-            "A switch in a series circuit must be closed for the current to flow."
+            {
+              "wrong": "The current gets used up along the loop",
+              "right": "The current is the same at every point in series"
+            },
+            {
+              "wrong": "Each resistor gets the whole supply p.d.",
+              "right": "In series the p.d. is shared; the shares add to the supply"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A 4.5 V battery is in series with two resistors. One has 1.5 V across it. What is the p.d. across the other?",
+          "options": [
+            "3.0 V",
+            "4.5 V",
+            "6.0 V"
+          ],
+          "answer": 0,
+          "right": "Yes. The shares add to the supply: 4.5 − 1.5 = 3.0 V.",
+          "wrong": "Not quite. In series the p.d.s add up to the supply p.d."
         }
       ]
     },
     {
       "heading": "Parallel circuits",
+      "stop": {
+        "emoji": "🔀",
+        "word": "Many paths"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In a parallel circuit the components are on separate branches. There is more than one path for the current. Some circuits have both series and parallel parts."
+          "text": "This stop covers the rules for branches in parallel, and why adding a branch lowers the total resistance."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⚡",
+              "lead": "Potential difference",
+              "text": "across each branch is the **same** as across the supply."
+            },
+            {
+              "emoji": "➕",
+              "lead": "Current",
+              "text": "splits at a junction. The branch currents **add up** to the supply current."
+            },
+            {
+              "emoji": "📉",
+              "lead": "Resistance",
+              "text": "in total is **less than the smallest** resistor."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Currents at a junction"
         },
         {
           "type": "list",
           "items": [
-            "The **potential difference** across each component is the same.",
-            "The total **current** through the whole circuit is the sum of the currents through the separate components.",
-            "The total **resistance** of two resistors is less than the resistance of the smallest individual resistor."
+            "Current is **conserved** at a junction: the current in equals the current out.",
+            "Why: charge is not used up or stored at a point. Every charge that arrives must leave.",
+            "So the current from the supply is bigger than the current in any one branch."
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "**0.80 A** flows into a junction. One branch takes **0.35 A**.",
+            "Other branch = 0.80 − 0.35 = **0.45 A**"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Branch currents and total resistance"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "An **18 Ω** and a **9.0 Ω** resistor are in parallel on a **9.0 V** supply.",
+            "Each branch has 9.0 V. I₁ = 9.0 ÷ 18 = **0.50 A**. I₂ = 9.0 ÷ 9.0 = **1.0 A**",
+            "Supply current = 0.50 + 1.0 = **1.5 A**",
+            "Total resistance = 9.0 ÷ 1.5 = **6.0 Ω**, less than 9.0 Ω."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Branch currents add up",
+            "alt": "A bar chart of current: 0.50 A in the 18 Ω branch, 1.0 A in the 9.0 Ω branch and 1.5 A from the supply. The supply bar equals the two branch bars added together.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "branch or supply",
+                "categories": [
+                  "18 Ω",
+                  "9.0 Ω",
+                  "supply"
+                ]
+              },
+              "y": {
+                "title": "current in A",
+                "min": 0,
+                "max": 1.5,
+                "step": 0.5
+              },
+              "series": [
+                {
+                  "name": "current",
+                  "values": [
+                    0.5,
+                    1.0,
+                    1.5
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "list",
           "items": [
-            "Current is conserved at a junction. The current going in equals the current coming out.",
-            "For example, 6.0 A flows into a junction and 3.5 A flows out along one wire. The current in the other wire is 6.0 − 3.5 = 2.5 A."
+            "Why the total falls: a new branch gives the charge **another path**. More current flows for the same p.d., so the total resistance is lower.",
+            "The junction rule, its reason, and using the current and p.d. rules in calculations are core for most students. If your course has Supplement content, they are Supplement content for you."
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Parallel: same potential difference across each branch, currents add.",
-            "The total resistance is less than the smallest resistor.",
-            "Current is conserved at a junction."
+            {
+              "wrong": "Adding parallel resistances",
+              "right": "The total in parallel is less than the smallest one"
+            },
+            {
+              "wrong": "Sharing the supply p.d. between branches",
+              "right": "Each branch gets the full supply p.d."
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "When asked why the total resistance falls in parallel, say there are more paths for the current, so the current is bigger for the same p.d."
+        },
+        {
+          "type": "quick-check",
+          "q": "A lamp is on its own across a cell. A second lamp is connected on a new branch beside it. How does the current from the cell change?",
+          "options": [
+            "It increases",
+            "It decreases",
+            "It stays the same"
+          ],
+          "answer": 0,
+          "right": "Right. The new branch adds a path, so more current flows from the cell.",
+          "wrong": "Not quite. Does the first lamp still get the full p.d.? What does the new branch add?"
         }
       ]
     },
     {
-      "heading": "Why the total resistance changes",
+      "heading": "Choosing series or parallel",
+      "stop": {
+        "emoji": "🏠",
+        "word": "Pick the layout"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Adding resistors in series raises the total resistance. Adding resistors in parallel lowers it. The reasons are different."
+          "text": "Each layout suits different jobs. Lights in a house are wired in parallel."
         },
         {
-          "type": "table",
-          "columns": ["Feature", "Series", "Parallel"],
-          "rows": [
-            ["Paths for current", "One path", "More than one path"],
-            ["Current", "Same everywhere", "Splits between branches and adds up"],
-            ["Potential difference", "Shared between components", "Same across each branch"],
-            ["Adding another resistor", "Total resistance increases", "Total resistance decreases"]
-          ]
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "In series the current must pass through every resistor, so each one adds to the resistance.",
-            "In parallel the extra branch gives the charge another path. More current flows for the same potential difference, so the total resistance falls."
+            {
+              "emoji": "💡",
+              "lead": "Full p.d.",
+              "text": "Each lamp in parallel gets the whole supply p.d., so it shines at full brightness."
+            },
+            {
+              "emoji": "🔘",
+              "lead": "Own switch",
+              "text": "Each branch can be switched on and off on its own."
+            },
+            {
+              "emoji": "🛟",
+              "lead": "Keeps going",
+              "text": "If one lamp breaks, the others stay lit."
+            },
+            {
+              "emoji": "🔗",
+              "lead": "Series suits",
+              "text": "a set where one switch controls everything, and each part needs only a small p.d."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "More resistors in series: total resistance increases.",
-            "More resistors in parallel: total resistance decreases, because there are more paths for the current."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each statement into series or parallel.",
+            "prompt": "Is each statement true of series or of parallel?",
+            "groups": [
+              "Series",
+              "Parallel"
+            ],
+            "items": [
+              {
+                "text": "Same current through every component",
+                "group": 0
+              },
+              {
+                "text": "Supply p.d. is shared out",
+                "group": 0
+              },
+              {
+                "text": "Total resistance is the sum",
+                "group": 0
+              },
+              {
+                "text": "One break stops everything",
+                "group": 0
+              },
+              {
+                "text": "Same p.d. across every branch",
+                "group": 1
+              },
+              {
+                "text": "Branch currents add up",
+                "group": 1
+              },
+              {
+                "text": "Total resistance below the smallest",
+                "group": 1
+              },
+              {
+                "text": "Each part can be switched alone",
+                "group": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A fridge and a television plug into sockets on the same house supply. Why are the sockets wired in parallel?",
+          "options": [
+            "Each gets the full supply p.d. and works on its own",
+            "They share the supply p.d. equally",
+            "The same current passes through both"
+          ],
+          "answer": 0,
+          "right": "Right. Each appliance gets the full p.d., and one can run without the other.",
+          "wrong": "Not quite. Two of these describe series."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Two resistors of 10 Ω and 15 Ω are in series. State their total resistance.",
-      "a": "10 + 15 = 25 Ω.",
-      "marks": 1
+      "q": "Resistors of 3.0 Ω, 5.0 Ω and 10 Ω are in series with a 9.0 V battery. Calculate the current, then the p.d. across the 10 Ω resistor.",
+      "a": "R_total = 3.0 + 5.0 + 10 = 18 Ω. I = 9.0 ÷ 18 = 0.50 A. V = 0.50 × 10 = 5.0 V.",
+      "marks": 3,
+      "points": [
+        "R_total = **18 Ω**",
+        "I = 9.0 ÷ 18 = **0.50 A**",
+        "V = 0.50 × 10 = **5.0 V**"
+      ]
     },
     {
-      "q": "Explain why the total resistance of two resistors in parallel is less than the smallest resistance.",
-      "a": "There are more paths for the current. More current flows for the same potential difference, so the total resistance is lower.",
-      "marks": 2
+      "q": "Two lamps are in parallel on a 4.5 V supply. The supply current is 0.90 A and lamp A carries 0.25 A. State the current in lamp B and the p.d. across it.",
+      "a": "Lamp B: 0.90 − 0.25 = 0.65 A. The p.d. across it is 4.5 V, the same as the supply.",
+      "marks": 2,
+      "points": [
+        "I = 0.90 − 0.25 = **0.65 A**",
+        "p.d. = **4.5 V** (same as each parallel branch)"
+      ]
     },
     {
-      "q": "A 3.0 V battery is connected across two resistors in series. The potential difference across one is 2.1 V. State the potential difference across the other.",
-      "a": "3.0 − 2.1 = 0.9 V.",
-      "marks": 1
+      "q": "Currents of 0.20 A and 0.35 A flow into a junction along two wires. One wire carries current away. State its current and explain why.",
+      "a": "0.55 A. Current is conserved at a junction: charge is not used up or stored there, so all the charge flowing in must flow out.",
+      "marks": 2,
+      "points": [
+        "**0.55 A**",
+        "Charge is not used up or stored at a junction, so current in = current out"
+      ]
+    },
+    {
+      "q": "A buzzer and a resistor are in series with a battery. A second resistor is added in series. Explain what happens to the current in the buzzer.",
+      "a": "The current decreases. The total resistance increases because the current must pass through one more resistor, and the battery p.d. is the same.",
+      "marks": 2,
+      "points": [
+        "Current **decreases**",
+        "Total resistance **increases** for the same p.d."
+      ]
+    },
+    {
+      "q": "A 15 Ω and a 10 Ω resistor are in parallel on a 6.0 V supply. Calculate the supply current and the total resistance.",
+      "a": "I₁ = 6.0 ÷ 15 = 0.40 A. I₂ = 6.0 ÷ 10 = 0.60 A. Supply current = 1.0 A. Total R = 6.0 ÷ 1.0 = 6.0 Ω.",
+      "marks": 3,
+      "points": [
+        "0.40 A and 0.60 A in the branches",
+        "Supply current = **1.0 A**",
+        "R_total = 6.0 ÷ 1.0 = **6.0 Ω**"
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.2.2", "AQA T 6.2.2"],
+      "spec_codes": [
+        "AQA 4.2.2",
+        "AQA T 6.2.2"
+      ],
       "worked_example": {
         "exemplar_id": "45b284db-52e1-4035-81a6-09d4e4512395",
         "source": "AQA jun 2023, Paper 1 (F), Q06.2",
-        "question": "A student used resistors to model solid tissue and water in a person's legs. The student connected a 20 Ω resistor in parallel with a resistor, R.\n\nThe student calculated the total resistance of the two resistors. The student's answer was 26 Ω.\n\nExplain why the student's answer cannot be correct.",
+        "question": "The person's legs contain both solid tissue and water.\n\nA student used resistors to model the solid tissue and water. The student connected a 20 Ω resistor in parallel with a resistor, R.\n\nThe student calculated the total resistance of the two resistors. The student's answer was 26 Ω.\n\n**Explain why the student's answer cannot be correct.**",
         "marks": 2,
+        "think": [
+          "The resistors are in parallel, not series.",
+          "In parallel the total is less than the smallest resistor.",
+          "So compare 26 Ω with 20 Ω."
+        ],
         "answer_points": [
           "The total resistance must be less than 20 Ω.",
           "Because the total resistance of resistors in parallel is less than the resistance of the smallest resistor."
         ],
-        "tip": "One mark for the statement and one for the reason."
+        "tip": "One mark is for the limit, below 20 Ω, and one for the reason."
       }
     },
     "edexcel": {
-      "spec_codes": ["EDEX 10.3", "EDEX 10.11", "EDEX 10.14", "EDEX 10.15"],
+      "spec_codes": [
+        "EDEX 10.3",
+        "EDEX 10.11",
+        "EDEX 10.14",
+        "EDEX 10.15"
+      ],
       "worked_example": {
-        "exemplar_id": "6f0a5b52-95a0-4080-bced-01ea8fd4d76a",
-        "source": "EDEXCEL jun 2024, Paper 2 (F), Q8(b)(iv)",
-        "question": "Some students investigate resistors in parallel.\n\nThe students set up a circuit containing four identical resistors. They measure the current from the power supply and the voltage (p.d.) across the resistors. They remove one resistor and measure again, then repeat with 2 resistors and with 1 resistor.\n\nnumber of resistors | current in mA | voltage in V\n4 | (not recorded) | 6.00\n3 | 27.3 | 6.00\n2 | 18.2 | 6.00\n1 | 9.1 | 6.00\n\nUsing data from the table, explain what happens to the total resistance of the circuit as the number of resistors in parallel decreases.",
+        "exemplar_id": "b1733521-745e-4a70-86dc-db2b819b5da9",
+        "source": "EDEXCEL jun 2018, Paper 2 (H), Q8(c)",
+        "question": "A cardboard tube has a wire coming out from each end, P and Q.\n\nThere are two 10 ohm resistors inside the cardboard tube.\n\nA potential difference of 6.0 V is connected between P and Q.\n\nThere is a current of 1.2 A in the wires.\n\n**Deduce how the resistors have been arranged inside the cardboard tube.**",
         "marks": 3,
-        "answer_points": [
-          "The total resistance increases.",
-          "Because the current decreases.",
-          "And the voltage stays the same."
+        "think": [
+          "Work out the resistance between P and Q from V and I.",
+          "In series, two 10 Ω would give 20 Ω.",
+          "In parallel the total is less than 10 Ω."
         ],
-        "tip": "Link the three points: current falls while the voltage is constant, so the resistance rises. Fewer paths for the current is also credited."
+        "answer_points": [
+          "R = V ÷ I = 6.0 ÷ 1.2 = 5.0 Ω",
+          "This is less than one 10 Ω resistor (two in series would be 20 Ω).",
+          "So the resistors must be connected in parallel."
+        ],
+        "tip": "Other routes earn the marks too: in series the current would be only 6.0 ÷ 20 = 0.30 A, so 1.2 A means parallel."
       }
     },
     "ocr": {
-      "spec_codes": ["OCR P3.2a", "OCR P3.2i", "OCR P3.2j", "OCR P3.2m"],
+      "spec_codes": [
+        "OCR P3.2a",
+        "OCR P3.2i",
+        "OCR P3.2j",
+        "OCR P3.2m"
+      ],
       "worked_example": {
         "exemplar_id": "e9b7d429-55ab-47ce-bf81-924e59ae85f5",
-        "source": "OCR sample, Paper 3, Q19(b)",
-        "question": "A student takes voltage and current measurements for four resistors.\n\nResistor A: 12.0 V, 2.0 A\nResistor B: 6.0 V, 1.5 A\nResistor C: 7.5 V, 1.5 A\nResistor D: 8.0 V, 2.0 A\n\nCalculate the maximum resistance that can be made using all four resistors.",
+        "source": "OCR sample null, Paper 3, Q19(b)",
+        "question": "A student takes voltage and current measurements for four resistors.\n\nResistor A: 12.0 V, 2.0 A\nResistor B: 6.0 V, 1.5 A\nResistor C: 7.5 V, 1.5 A\nResistor D: 8.0 V, 2.0 A\n\n**Calculate the maximum resistance that can be made using all four resistors.**",
         "marks": 1,
-        "answer_points": [
-          "Find each resistance from R = V ÷ I: A = 6 Ω, B = 4 Ω, C = 5 Ω, D = 4 Ω.",
-          "The maximum is with all four in series: 6 + 4 + 5 + 4 = 19 Ω."
+        "think": [
+          "Find each resistance with R = V ÷ I.",
+          "The biggest total comes from putting all four in series."
         ],
-        "tip": "Error carried forward is allowed from the earlier resistance values."
+        "answer_points": [
+          "A = 6.0 Ω, B = 4.0 Ω, C = 5.0 Ω, D = 4.0 Ω",
+          "All in series: 6.0 + 4.0 + 5.0 + 4.0 = **19 Ω**"
+        ],
+        "tip": "If an earlier resistance is wrong, the mark can still come from adding your own values correctly."
       },
       "extra": [
         {
-          "heading": "Energy in series and parallel circuits",
+          "heading": "Energy in series and parallel",
+          "stop": {
+            "emoji": "🔋",
+            "word": "Energy per charge"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Potential difference is the energy transferred per unit of charge. The path each charge takes decides how that energy is shared."
+              "text": "Your course also describes the circuits in terms of energy. Potential difference is the energy transferred per coulomb of charge."
             },
             {
-              "type": "list",
-              "items": [
-                "In series, each charge passes through every component. The energy it gets from the supply is **shared** between the components, so the potential difference is shared.",
-                "In parallel, each charge passes through only one branch. It transfers all its energy in that branch, so each branch has the full supply potential difference.",
-                "In both, the total energy transferred in the components equals the energy transferred by the supply."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Calculating currents in a parallel circuit",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Use V = I × R for each branch, then add the currents."
-            },
-            {
-              "type": "steps",
+              "type": "rows",
               "items": [
                 {
-                  "lead": "Branch currents",
-                  "text": "Each branch has the supply potential difference across it. Find each branch current with I = V ÷ R."
+                  "emoji": "🔗",
+                  "lead": "Series",
+                  "text": "Each charge passes through every component. The energy it gets from the supply is **shared** between them, so the p.d. is shared."
                 },
                 {
-                  "lead": "Total current",
-                  "text": "Add the branch currents to find the current from the supply."
-                },
-                {
-                  "lead": "Total resistance",
-                  "text": "Divide the supply potential difference by the total current, R = V ÷ I. The answer is less than the smallest branch resistance."
+                  "emoji": "🔀",
+                  "lead": "Parallel",
+                  "text": "Each charge passes through only one branch. It transfers all its energy there, so each branch has the full supply p.d."
                 }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Each coulomb gets 9 J from a battery and passes through two lamps in series. One lamp takes 4 J per coulomb. How much does the other take?",
+              "options": [
+                "5 J",
+                "9 J",
+                "13 J"
+              ],
+              "answer": 0,
+              "right": "Yes. The energy is shared: 9 − 4 = 5 J per coulomb, so that lamp has 5 V across it.",
+              "wrong": "Not quite. In series each coulomb shares its energy between the lamps."
             }
           ]
         }
@@ -380,57 +708,40 @@
       "worked_example": {
         "exemplar_id": "cce5b00e-9dc5-4e99-a83c-80f33dc12fde",
         "source": "CAMBRIDGE nov 2024, Paper 41, Q6(c)(ii)",
-        "question": "(Supplement) A potential divider is made by connecting a light-dependent resistor (LDR) and a thermistor in series with a direct current (d.c.) power supply. A voltmeter measures the potential difference (p.d.) across the LDR.\n\nThe resistance of the LDR decreases and the resistance of the thermistor increases.\n\nExplain what happens to the reading on the voltmeter.",
+        "question": "(Supplement) A potential divider is made by connecting a light-dependent resistor (LDR) and a thermistor in series with a direct current (d.c.) power supply. A voltmeter measures the potential difference (p.d.) across the LDR.\n\nThe resistance of the LDR decreases and the resistance of the thermistor increases.\n\n**Explain what happens to the reading on the voltmeter.**",
         "marks": 3,
-        "answer_points": [
-          "The reading on the voltmeter decreases.",
-          "The e.m.f. of the supply is constant.",
-          "The LDR is now a smaller proportion of the total resistance, so its share of the e.m.f. is smaller (R₁ ÷ R₂ = V₁ ÷ V₂)."
+        "think": [
+          "The two components share the supply e.m.f., which stays the same.",
+          "Each gets a share in proportion to its resistance.",
+          "The LDR's share of the total resistance falls."
         ],
-        "tip": "One mark for the decrease, then any two of the three reasons."
+        "answer_points": [
+          "The voltmeter reading decreases.",
+          "The e.m.f. of the supply is constant.",
+          "The LDR is now a smaller proportion of the total resistance, so it gets a smaller share of the e.m.f. (R₁ ÷ R₂ = V₁ ÷ V₂)."
+        ],
+        "tip": "One mark is for saying the reading decreases; the other two come from any two reasons."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Parallel resistors and potential dividers (Supplement)",
+          "stop": {
+            "emoji": "🧮",
+            "word": "Two more equations"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Lamps in a lighting circuit"
-            },
-            {
               "type": "paragraph",
-              "text": "Lamps in a lighting circuit are connected in parallel. This has three advantages."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Each lamp has the full potential difference of the supply.",
-                "Each lamp works independently, so it can be switched on and off on its own.",
-                "If one lamp fails, the others stay lit."
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Cells in series and parallel resistors"
-            },
-            {
-              "type": "list",
-              "items": [
-                "The combined e.m.f. of cells connected in series is the sum of their e.m.f.s.",
-                "The current from the source is larger than the current in each branch of a parallel circuit."
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "(Supplement) The combined resistance of two resistors in parallel comes from this equation."
+              "text": "(Supplement) Your course also calculates the combined resistance of two resistors in parallel, and uses a potential divider."
             },
             {
               "type": "equation",
-              "label": "Resistors in parallel",
-              "formula": "1 ÷ R_total = 1 ÷ R₁ + 1 ÷ R₂",
+              "label": "Two resistors in parallel",
+              "formula": "1/R = 1/R₁ + 1/R₂",
               "arrows": [
                 {
-                  "point": "R_total",
+                  "point": "R",
+                  "in": "1/R =",
                   "label": "Combined resistance (Ω)"
                 },
                 {
@@ -444,25 +755,14 @@
               ]
             },
             {
-              "type": "steps",
+              "type": "worked",
               "items": [
-                {
-                  "lead": "Write down.",
-                  "text": "A 6.0 Ω resistor and a 12 Ω resistor are in parallel."
-                },
-                {
-                  "lead": "Add the fractions.",
-                  "text": "1 ÷ R_total = 1 ÷ 6.0 + 1 ÷ 12 = 3 ÷ 12."
-                },
-                {
-                  "lead": "Invert.",
-                  "text": "R_total = 12 ÷ 3 = 4.0 Ω. This is less than 6.0 Ω, as it must be."
-                }
+                "(Supplement) A **30 Ω** and a **60 Ω** resistor are in parallel.",
+                "1/R = 1/30 + 1/60 = 2/60 + 1/60 = 3/60",
+                "R = 60 ÷ 3 = **20 Ω**",
+                "Shortcut for two resistors: R = (30 × 60) ÷ (30 + 60) = 1800 ÷ 90 = 20 Ω",
+                "20 Ω is less than 30 Ω, as it must be."
               ]
-            },
-            {
-              "type": "paragraph",
-              "text": "(Supplement) Two resistors in series share the supply potential difference in the ratio of their resistances."
             },
             {
               "type": "equation",
@@ -471,68 +771,80 @@
               "arrows": [
                 {
                   "point": "R₁",
-                  "label": "First resistance (Ω)"
+                  "label": "Resistance 1 (Ω)"
                 },
                 {
                   "point": "R₂",
-                  "label": "Second resistance (Ω)"
+                  "label": "Resistance 2 (Ω)"
                 },
                 {
                   "point": "V₁",
-                  "label": "Potential difference across R₁ (V)"
+                  "label": "p.d. across R₁ (V)"
                 },
                 {
                   "point": "V₂",
-                  "label": "Potential difference across R₂ (V)"
+                  "label": "p.d. across R₂ (V)"
                 }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "(Supplement) A **3.0 kΩ** and a **9.0 kΩ** resistor are in series on a **12 V** supply.",
+                "The p.d.s are in the ratio 3.0 : 9.0, which is 1 : 3. So the supply splits into 4 equal parts of 3.0 V.",
+                "V₁ = **3.0 V** and V₂ = **9.0 V**. Check: 3.0 + 9.0 = 12 V."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "(Supplement) If one resistor's share of the total resistance rises, its share of the p.d. rises too. An LDR or a thermistor in a divider makes the p.d. change with light or temperature."
+            },
+            {
+              "type": "quick-check",
+              "q": "(Supplement) What is the combined resistance of a 12 Ω and a 24 Ω resistor in parallel?",
+              "options": [
+                "8.0 Ω",
+                "36 Ω",
+                "18 Ω"
+              ],
+              "answer": 0,
+              "right": "Yes. (12 × 24) ÷ (12 + 24) = 288 ÷ 36 = 8.0 Ω, less than 12 Ω.",
+              "wrong": "Not quite. In parallel the answer must be less than the smallest resistor."
             }
           ]
         }
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 2.7", "IGCSE 2.8", "IGCSE 2.17", "IGCSE 2.18", "IGCSE 2.19"],
+      "spec_codes": [
+        "IGCSE 2.7",
+        "IGCSE 2.8",
+        "IGCSE 2.17",
+        "IGCSE 2.18",
+        "IGCSE 2.19"
+      ],
       "worked_example": {
         "exemplar_id": "215339b1-9ac0-4831-bcd4-e90527af237e",
         "source": "EDEXCEL jan 2020, Paper 1 (PR), Q6(b)(iii)",
-        "question": "A light dependent resistor (LDR) and a 73 Ω resistor are connected in series with a 1.5 V cell. The current in the circuit is 7.8 mA.\n\nCalculate the voltage across the LDR.",
+        "question": "A light dependent resistor (LDR) and a 73 Ω resistor are connected in series with a 1.5 V cell.\n\nThe current in the circuit is 7.8 mA.\n\n**Calculate the voltage across the LDR.**",
         "marks": 2,
-        "answer_points": [
-          "Voltage across the resistor: V = I × R = 7.8 × 10⁻³ × 73 = 0.57 V.",
-          "The voltages across components in series add up to the supply voltage.",
-          "Voltage across the LDR = 1.5 − 0.57 = 0.93 V."
+        "think": [
+          "Find the voltage across the 73 Ω resistor with V = I × R, in amps.",
+          "In series the two voltages add up to the cell's 1.5 V."
         ],
-        "tip": "One mark for the idea that the voltages add to the supply voltage and one for the correct value."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Lamps in a house are wired in parallel, not in series."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Each lamp gets the full mains voltage, so it is as bright as it should be.",
-                "Each lamp works independently. One can be switched off without affecting the others.",
-                "If one lamp fails, the others stay lit. In series, one failed lamp would break the whole circuit.",
-                "In a series circuit, more resistors or a larger resistance make the current smaller for the same supply voltage."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Voltage across the resistor = 0.0078 × 73 = 0.5694 V",
+          "The voltages in series add up to the supply: 1.5 = V(LDR) + 0.5694",
+          "V(LDR) = 1.5 − 0.5694 = **0.93 V**"
+        ],
+        "tip": "One mark is for the idea that the two voltages add up to the supply voltage, and one for the value."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check, opus-5-5-diagram-audit, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "dd2dfc70-cca6-469a-ae6b-c4c7ce98c051",
       "487305da-ab95-4fe7-93b1-5d565e3bed14",
@@ -561,16 +873,8 @@
     ],
     "exemplar_ids": [
       "45b284db-52e1-4035-81a6-09d4e4512395",
-      "432d82cf-f28a-4851-8014-35bd3b6bfe39",
-      "5e24fb59-d226-46a2-95a1-ded1f8725fa0",
-      "5adeffb1-bf17-4fe8-90ca-ad28443af901",
-      "6f0a5b52-95a0-4080-bced-01ea8fd4d76a",
-      "bf42a3e0-de4e-4000-98e5-509fd864a1d2",
-      "8fb30ff5-df74-4686-bb7e-053e948475d9",
-      "90271eb6-cbf3-4cb2-9720-def27a60bc8b",
+      "b1733521-745e-4a70-86dc-db2b819b5da9",
       "e9b7d429-55ab-47ce-bf81-924e59ae85f5",
-      "50695906-3e1b-43b3-b24e-13e0723ac315",
-      "01b0b068-ec8e-43f5-9a31-ac38e86b54d0",
       "cce5b00e-9dc5-4e99-a83c-80f33dc12fde",
       "215339b1-9ac0-4831-bcd4-e90527af237e"
     ]

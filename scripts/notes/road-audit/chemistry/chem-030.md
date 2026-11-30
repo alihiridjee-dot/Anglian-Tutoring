@@ -10,3 +10,13 @@
 - **Misplaced**: the Edexcel IGCSE extra is headed "Detail this course asks for" and is a block of text with no worked numbers. Teach the hydrated salt and the reduction method with the note's own worked sums.
 - **Worked examples**: the Edexcel layer used a 3-mark question whose numbers also sat in the shared text; move to the 4-mark phosphorus oxide question, which tests both formulae. The OCR layer used a multiple choice whose options the pack lacks, so it is not usable; every OCR question in the pack is like that, so OCR has no worked example. AQA has only non-primary points on ionic structure, so it gets no layer.
 - **Hard for a beginner**: no stops, no quick checks, key-points everywhere; "Ar" and "Mr" written without subscripts.
+
+## Check
+
+- Every audit line ticked off against the note: checks, teaching sums, figure and practice now use the note's own compounds and numbers; no check or quick check restages a question in either pack (full pack's 85.7%, 40.0%/6.7%, CH₂ Mr 70/126, sodium oxide, titanium, butene and caffeine items compared).
+- Worked every sum: Al₂O₃ (1 : 1.5), SO₃, C₆H₁₀, S₄N₄, MgO, NO₂, CH₄, C₂H₄Cl₂, C₂H₆ from burning, MgSO₄.7H₂O, Cu₂O, P₄O₁₀, C₅H₁₀O₂, x = 12; ratio table (×2, ×3, ×4) right; practice m ÷ 16 gives 0.02 to 0.30 mol exactly at 2 dp.
+- Worked-example tips read against their schemes (1 : 2.5 allowed; 12 with no working scores 4; 2.5 : 5 : 1 is M2): all true.
+- The Supplement line began with "(Supplement)" although it is the plain line; rewrote it to say the empirical formula and every calculation in the note are Supplement on one course and core on the others.
+- Moved "Formulae from burning" from the Edexcel extra into the shared stops (marked Supplement), since both Edexcel courses' questions use combustion data; Edexcel now has no extra.
+- Edexcel IGCSE 1.31 asks for the formula of water by experiment: added a line to the reduction stop on weighing the water formed.
+- No Higher-tier marking needed: these points are on both tiers. No board or course name where a student reads. Signed.

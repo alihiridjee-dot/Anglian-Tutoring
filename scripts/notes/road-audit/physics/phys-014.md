@@ -10,3 +10,15 @@
 - **Gaps (CAIE 4.2.4.3, 4.2.4.5S)**: the cross-section rule sits in a plain list with no picture, no worked use and no quick check.
 - **Hard for a beginner**: independent, dependent and control variables are used without a definitions panel; the I–V section is two lists with no picture of the order of the method; nothing says what a data logger adds.
 - **Practice**: the ranges (0.5 to 3 V, 0.2 to 1 A) allow pack pairs such as 0.32 V or 0.50 A readings, and decimals 1 with no tolerance can mark a correctly rounded answer wrong.
+
+## Check
+
+- Every audit line ticked off against the note: stops and quick checks throughout, no key-points, checks with marking points, plain extra headings, five exemplar ids; thermistor/LDR and series/parallel tests now shared; diode readings, the worked R = V ÷ I line, the cross-section worked use and quick check, the variables panel, the I–V trail and the data logger extra are all there.
+- Worked every number: 1.4 ÷ 0.28 = 5.0 Ω, 2.4 ÷ 0.16 = 15 Ω, 800 Ω, 0.04 Ω/cm → 2.0 Ω, 66 Ω, 15 → 60 → 30 Ω, 12 ÷ 3 = 4 Ω, 26 × 1.5 × 7.9 ÷ 5.8 = 53 Ω (rounded only at the end); the series/parallel figure (12, 24, 36, 48 and 12, 6, 4, 3 Ω) is right.
+- Resistance–length figure: points sit on the drawn line through the origin (best-fit slope 0.050 Ω/cm), matching the "0.05 Ω per cm" and 70 cm → 3.5 Ω lines.
+- Practice: R from 2.5 Ω to 35.8 Ω across the ranges; the default tolerance (±0.05) accepts every correctly rounded 1 dp answer; no pack reading pair is reused.
+- Compared every check and quick check with both packs, multiple choice included: none restages a question.
+- The I–V tip said one scheme's top level "needs" negative values; the scheme only lists reversing the supply as indicative content, so reworded it.
+- The I–V method had no "switch off between readings" (credited by a scheme, and in the neighbour I–V note): added it with its reason.
+- The Cambridge worked example tests a Supplement point: marked its first think line "(Supplement)".
+- No Higher-tier or separate-science marking needed; no board or course name where a student reads. Signed.

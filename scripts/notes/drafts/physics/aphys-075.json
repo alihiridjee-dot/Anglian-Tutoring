@@ -3,31 +3,84 @@
   "concept_id": "aphys-075",
   "subject": "physics",
   "title": "Electromagnetic induction",
-  "key_idea": "A changing magnetic flux linkage induces an e.m.f. Faraday's law gives its size, ε = −Δ(NΦ)/Δt, and Lenz's law gives its direction: it opposes the change that causes it.",
+  "key_idea": "Changing the flux linkage of a circuit induces an e.m.f. Faraday's law gives its size, the rate of change of flux linkage. Lenz's law gives its direction: it opposes the change that causes it. Together, ε = −Δ(NΦ) ÷ Δt.",
   "sections": [
     {
-      "heading": "Magnetic flux and flux linkage",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Flux measures how much magnetic field passes through an area. Only the part of the field at right angles to the area counts."
+          "text": "Move a magnet near a coil and a voltage appears across the coil. This is **electromagnetic induction**. Every power station generator, transformer and induction hob works this way."
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Magnetic flux, Φ",
-              "meaning": "The product of the magnetic flux density and the area at right angles to it."
+              "term": "Induced e.m.f.",
+              "meaning": "An e.m.f. made in a conductor by a changing magnetic field through it, or by its motion across a field."
             },
             {
-              "term": "Weber (Wb)",
+              "term": "Magnetic flux, Φ",
+              "meaning": "Flux density × the area at right angles to the field. It measures how much field passes through a loop."
+            },
+            {
+              "term": "Weber, Wb",
               "meaning": "The unit of flux. 1 Wb = 1 T m²."
             },
             {
               "term": "Flux linkage, NΦ",
-              "meaning": "The flux multiplied by the number of turns N of the coil that it passes through."
+              "meaning": "The flux through a coil × its number of turns. Also in Wb (or Wb-turns)."
             }
           ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔁",
+              "lead": "Change is the key:",
+              "text": "an e.m.f. appears only while the flux linkage is **changing**."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "A still magnet in a coil:",
+              "text": "no e.m.f., however strong it is."
+            },
+            {
+              "emoji": "💡",
+              "lead": "Complete circuit:",
+              "text": "the e.m.f. drives an induced current."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A strong magnet rests inside a coil joined to a voltmeter. What does the voltmeter read?",
+          "options": [
+            "Zero",
+            "A steady reading",
+            "A reading that grows"
+          ],
+          "answer": 0,
+          "right": "Right. The flux linkage is not changing, so no e.m.f. is induced.",
+          "wrong": "Not quite. Induction needs a change in flux linkage."
+        }
+      ]
+    },
+    {
+      "heading": "Flux and flux linkage",
+      "stop": {
+        "emoji": "🧮",
+        "word": "Field through a loop"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Flux counts how much field goes through a loop. Only the part of the field along the loop's **normal**, the line at right angles to its face, passes through."
         },
         {
           "type": "equation",
@@ -44,14 +97,13 @@
             },
             {
               "point": "A",
-              "label": "Area of the coil (m²)"
+              "label": "Area of the loop (m²)"
             },
             {
               "point": "θ",
-              "label": "Angle between field and normal to coil"
+              "label": "Angle between field and normal"
             }
-          ],
-          "where": ["The normal is the line at right angles to the coil"]
+          ]
         },
         {
           "type": "equation",
@@ -65,51 +117,76 @@
             {
               "point": "N",
               "in": "AN",
-              "label": "Number of turns on the coil"
+              "label": "Number of turns"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "When the field is at right angles to the coil's face, θ = 0 and the flux is BA, the greatest value.",
-            "When the field is parallel to the face of the coil, θ = 90° and the flux is zero.",
-            "So rotating a coil in a field makes the flux linkage change."
+            {
+              "emoji": "⬆️",
+              "lead": "Field along the normal (θ = 0):",
+              "text": "the face is square-on to the field, and the flux is biggest, **Φ = BA**."
+            },
+            {
+              "emoji": "0️⃣",
+              "lead": "Field along the face (θ = 90°):",
+              "text": "no field passes through, and **Φ = 0**."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Φ = BA cos θ, measured in webers.",
-            "Flux linkage is NΦ, the flux times the number of turns."
+            "A **50-turn** coil of area **6.0 × 10⁻⁴ m²** faces square-on to a **0.25 T** field.",
+            "Φ = BA = 0.25 × 6.0 × 10⁻⁴ = 1.5 × 10⁻⁴ Wb",
+            "NΦ = 50 × 1.5 × 10⁻⁴ = **7.5 × 10⁻³ Wb**",
+            "Tilt it so the normal is at 60° to the field: NΦ = 7.5 × 10⁻³ × cos 60° = 3.75 × 10⁻³ Wb"
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Measuring θ from the coil's face",
+              "right": "θ in cos θ is from the **normal**. From the face, use sin"
+            },
+            {
+              "wrong": "Area in cm²",
+              "right": "1 cm² = 10⁻⁴ m²"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A coil turns until its face lies along the field lines. What is the flux through it?",
+          "options": [
+            "Zero",
+            "BA",
+            "BAN"
+          ],
+          "answer": 0,
+          "right": "Right. The normal is now at 90° to the field, and cos 90° = 0.",
+          "wrong": "Not quite. How much field passes through a loop seen edge-on?"
         }
       ]
     },
     {
-      "heading": "Faraday's and Lenz's laws",
+      "heading": "Faraday's law",
+      "stop": {
+        "emoji": "⚡",
+        "word": "Change makes e.m.f."
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Changing the flux linkage induces an e.m.f. Two laws give its size and its direction."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Faraday's law",
-              "meaning": "The magnitude of the induced e.m.f. is equal to the rate of change of flux linkage."
-            },
-            {
-              "term": "Lenz's law",
-              "meaning": "The induced e.m.f. is in a direction that opposes the change that produces it."
-            }
-          ]
+          "text": "Faraday's law gives the size of the induced e.m.f. It is equal to the **rate of change of flux linkage**: the faster the change, the bigger the e.m.f."
         },
         {
           "type": "equation",
-          "label": "Induced e.m.f.",
-          "formula": "ε = −Δ(NΦ) / Δt = −N ΔΦ / Δt",
+          "label": "Faraday's and Lenz's laws together",
+          "formula": "ε = −Δ(NΦ) ÷ Δt",
           "arrows": [
             {
               "point": "ε",
@@ -117,8 +194,7 @@
             },
             {
               "point": "−",
-              "in": "−Δ(",
-              "label": "Lenz's law: opposes the change"
+              "label": "Lenz's law: it opposes the change"
             },
             {
               "point": "Δ(NΦ)",
@@ -126,119 +202,52 @@
             },
             {
               "point": "Δt",
-              "in": "Δ(NΦ) / Δt",
-              "label": "Time taken for the change (s)"
+              "label": "Time the change takes (s)"
             }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "In calculus form, ε = −d(NΦ)/dt. This is the gradient of a graph of flux linkage against time.",
-            "If the circuit is complete, the e.m.f. drives a current."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Lenz's law and energy"
-        },
-        {
-          "type": "list",
-          "items": [
-            "An induced current that helped the change would make the change bigger, which would make more current, and so on. Energy would be created from nothing.",
-            "Instead, work is done against the opposing force, such as pushing a magnet into a coil.",
-            "That work is transferred to electrical energy in the circuit."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "predictor",
-            "alt": "A prediction activity. Choose what the magnet does and see which pole the coil makes at the end nearest the magnet, and the force on the magnet.",
-            "prompt": "A bar magnet moves near one end of a coil connected to a closed circuit. What does it do?",
-            "result_labels": [
-              "Pole induced at the end of the coil nearest the magnet",
-              "Force on the magnet",
-              "Why"
-            ],
-            "options": [
+            "kind": "trail",
+            "alt": "Four ways to change the flux linkage of a coil: move a magnet in or out, rotate the coil, change the current in a nearby linked coil, or move a wire across a field.",
+            "stops": [
               {
-                "label": "North pole moves towards the coil",
-                "results": [
-                  "North",
-                  "Repulsion, opposing the motion",
-                  "The flux linkage is increasing, so the coil makes a field to push the magnet back"
-                ]
+                "emoji": "🧲",
+                "label": "Move a magnet",
+                "word": "In or out"
               },
               {
-                "label": "North pole moves away from the coil",
-                "results": [
-                  "South",
-                  "Attraction, opposing the motion",
-                  "The flux linkage is decreasing, so the coil makes a field to hold the magnet back"
-                ]
+                "emoji": "🔄",
+                "label": "Rotate the coil",
+                "word": "Angle changes"
               },
               {
-                "label": "South pole moves towards the coil",
-                "results": [
-                  "South",
-                  "Repulsion, opposing the motion",
-                  "The flux linkage is increasing, so the coil makes a field to push the magnet back"
-                ]
+                "emoji": "🔌",
+                "label": "Linked coil",
+                "word": "Current changes"
               },
               {
-                "label": "South pole moves away from the coil",
-                "results": [
-                  "North",
-                  "Attraction, opposing the motion",
-                  "The flux linkage is decreasing, so the coil makes a field to hold the magnet back"
-                ]
+                "emoji": "✂️",
+                "label": "Move a wire",
+                "word": "Cuts flux"
               }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Size of e.m.f. = rate of change of flux linkage.",
-            "Direction: the induced current opposes the change causing it. This is conservation of energy."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Experiments on induced e.m.f.",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Moving a magnet into a coil connected to a sensitive voltmeter shows the effects."
-        },
-        {
-          "type": "list",
-          "items": [
-            "An e.m.f. is induced only while the magnet is moving, that is, while the flux linkage is changing. A stationary magnet gives none.",
-            "Pushing the magnet in or pulling it out gives e.m.f.s of opposite sign.",
-            "Reversing the magnet gives the opposite sign again."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "What makes the e.m.f. larger"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Moving the magnet faster, which makes the rate of change of flux larger.",
-            "A stronger magnet, which makes B larger.",
-            "More turns on the coil, which makes N larger.",
-            "A coil with a larger area."
+            "The 50-turn coil above has NΦ = 7.5 × 10⁻³ Wb. The field is switched off in **0.050 s**.",
+            "ε = Δ(NΦ) ÷ Δt = 7.5 × 10⁻³ ÷ 0.050",
+            "ε = **0.15 V** (an average, over the 0.050 s)"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider activity. A magnetic field through a coil is reduced to zero. Change the number of turns, the flux density, the area and the time taken and see the average induced e.m.f.",
+            "alt": "A magnetic field through a coil is reduced to zero. Change the number of turns, the flux density, the area and the time taken, and see the flux linkage removed and the average induced e.m.f.",
             "inputs": [
               {
                 "id": "n",
@@ -293,115 +302,524 @@
           }
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the average e.m.f. induced when the field through a coil falls to zero.",
+            "question": "A {N}-turn coil of area {A} cm² is square-on to a {B} mT field. The field falls steadily to zero in {t} ms. Calculate the average induced e.m.f. in mV.",
+            "variables": [
+              {
+                "id": "N",
+                "min": 100,
+                "max": 500,
+                "step": 100
+              },
+              {
+                "id": "A",
+                "min": 4,
+                "max": 20,
+                "step": 4
+              },
+              {
+                "id": "B",
+                "min": 50,
+                "max": 250,
+                "step": 50
+              },
+              {
+                "id": "t",
+                "min": 10,
+                "max": 100,
+                "step": 10
+              }
+            ],
+            "answer": {
+              "formula": "0.1*N*A*B/t",
+              "unit": "mV",
+              "decimals": 0
+            },
+            "working": [
+              "Δ(NΦ) = NBA = {N} × {B} × 10⁻³ × {A} × 10⁻⁴",
+              "ε = Δ(NΦ) ÷ ({t} × 10⁻³)",
+              "ε = {answer}"
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "A changing flux linkage induces an e.m.f. A steady one does not.",
-            "The e.m.f. is larger for a faster change, a stronger field, more turns or a larger area."
+            {
+              "emoji": "📈",
+              "lead": "On a graph of NΦ against t,",
+              "text": "the e.m.f. is the **gradient** (with a minus sign): ε = −d(NΦ) ÷ dt."
+            },
+            {
+              "emoji": "⏩",
+              "lead": "Bigger e.m.f.:",
+              "text": "a faster change, a stronger field, more turns or a bigger area."
+            },
+            {
+              "emoji": "🔌",
+              "lead": "Two coils on one iron core:",
+              "text": "switching the first coil's current on or off changes the flux through the second, so an e.m.f. flashes up in it. A steady current induces nothing."
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "When asked to explain, say it in words: the e.m.f. is proportional to the **rate of change of flux linkage**. One mark scheme gives no credit for the equation alone."
+        },
+        {
+          "type": "quick-check",
+          "q": "The same change in flux linkage happens in half the time. What happens to the average e.m.f.?",
+          "options": [
+            "It doubles",
+            "It halves",
+            "It stays the same"
+          ],
+          "answer": 0,
+          "right": "Right. The rate of change is twice as big, so the e.m.f. doubles.",
+          "wrong": "Not quite. ε = Δ(NΦ) ÷ Δt. What happens when Δt halves?"
         }
       ]
     },
     {
-      "heading": "Investigating flux with a search coil",
+      "heading": "Lenz's law",
+      "stop": {
+        "emoji": "🛡️",
+        "word": "Oppose the change"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A search coil is a small coil of many turns. It samples the flux in a region by the e.m.f. induced in it."
+          "text": "Lenz's law gives the direction. The induced e.m.f. always acts to **oppose the change** that produces it."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Alternating field",
-              "text": "Place the search coil in the changing field of a coil connected to an a.c. supply."
+              "lead": "Spot the change",
+              "text": "Is the flux linkage rising or falling?"
             },
             {
-              "lead": "Measure",
-              "text": "Connect the search coil to an oscilloscope. Read the peak value of the induced e.m.f."
+              "lead": "Oppose it",
+              "text": "The induced current makes a field that fights the change: against a rising flux, or topping up a falling one."
             },
             {
-              "lead": "Rotate",
-              "text": "Turn the search coil in steps of about 10° and record the peak e.m.f. each time."
-            },
-            {
-              "lead": "Plot",
-              "text": "Graph the peak e.m.f. against the angle θ between the coil's axis and the field."
+              "lead": "Find the current",
+              "text": "Use the right-hand grip rule: thumb along the coil's own field, fingers give the current."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Choose what a bar magnet does near one end of a coil in a closed circuit, and see which pole the coil makes at that end and the force on the magnet.",
+            "prompt": "A bar magnet moves near one end of a coil connected to a closed circuit. What does it do?",
+            "result_labels": [
+              "Pole induced at the end of the coil nearest the magnet",
+              "Force on the magnet",
+              "Why"
+            ],
+            "options": [
+              {
+                "label": "North pole moves towards the coil",
+                "results": [
+                  "North",
+                  "Repulsion, opposing the motion",
+                  "The flux linkage is increasing, so the coil makes a field to push the magnet back"
+                ]
+              },
+              {
+                "label": "North pole moves away from the coil",
+                "results": [
+                  "South",
+                  "Attraction, opposing the motion",
+                  "The flux linkage is decreasing, so the coil makes a field to hold the magnet back"
+                ]
+              },
+              {
+                "label": "South pole moves towards the coil",
+                "results": [
+                  "South",
+                  "Repulsion, opposing the motion",
+                  "The flux linkage is increasing, so the coil makes a field to push the magnet back"
+                ]
+              },
+              {
+                "label": "South pole moves away from the coil",
+                "results": [
+                  "North",
+                  "Attraction, opposing the motion",
+                  "The flux linkage is decreasing, so the coil makes a field to hold the magnet back"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Why it must oppose"
+        },
+        {
+          "type": "rows",
           "items": [
-            "The peak e.m.f. is greatest when the axis of the search coil is along the field (θ = 0).",
-            "It is zero when the axis is at right angles to the field (θ = 90°).",
-            "The graph follows cos θ, because the flux linkage is BAN cos θ."
+            {
+              "emoji": "🚫",
+              "lead": "If it helped,",
+              "text": "the magnet would speed up, making more current, and so on. Energy would come from nothing."
+            },
+            {
+              "emoji": "💪",
+              "lead": "Because it opposes,",
+              "text": "you must do **work** against the force to keep the change going."
+            },
+            {
+              "emoji": "🔋",
+              "lead": "That work",
+              "text": "becomes electrical energy, and then heat in the circuit. Lenz's law is **conservation of energy**."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "Currents in solid metal"
+        },
+        {
+          "type": "rows",
           "items": [
-            "The e.m.f. in a search coil is proportional to the rate of change of flux linkage.",
-            "It varies as cos θ as the coil is rotated."
+            {
+              "emoji": "🌀",
+              "lead": "Eddy currents:",
+              "text": "a changing flux through a solid sheet or disc induces currents that swirl inside the metal."
+            },
+            {
+              "emoji": "🛑",
+              "lead": "Braking and damping:",
+              "text": "those currents sit in the field, so they feel a force that opposes the motion. Kinetic energy becomes heat."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "Heating:",
+              "text": "an alternating field induces eddy currents in a metal object, and their heating warms it."
+            }
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Saying the induced field always opposes the magnet's field",
+              "right": "It opposes the **change** in flux. A leaving magnet is attracted back"
+            },
+            {
+              "wrong": "Opposes the motion, so stops it",
+              "right": "It slows the change; it can never reverse it"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "State Lenz's law about the **direction** of the induced e.m.f. or current, and say it **opposes the change** that causes it."
+        },
+        {
+          "type": "quick-check",
+          "q": "The north pole of a magnet is pulled away from one end of a coil in a closed circuit. What pole forms at that end?",
+          "options": [
+            "South",
+            "North",
+            "No pole"
+          ],
+          "answer": 0,
+          "right": "Right. A south pole attracts the leaving north pole, opposing the fall in flux.",
+          "wrong": "Not quite. The coil tries to stop the flux falling. Would it push or pull the magnet?"
+        }
+      ]
+    },
+    {
+      "heading": "Moving wires cut flux",
+      "stop": {
+        "emoji": "✂️",
+        "word": "Cutting flux"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A straight wire moving across a field sweeps out an area, so it cuts flux. The e.m.f. is the flux it cuts each second."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Area swept",
+              "text": "A wire of length L moving at speed v sweeps an area Lv each second."
+            },
+            {
+              "lead": "Flux cut",
+              "text": "Each second it cuts a flux BLv."
+            },
+            {
+              "lead": "Faraday",
+              "text": "ε = flux cut per second = BLv, for a wire at right angles to the field and to its motion."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "E.m.f. across a moving wire",
+          "formula": "ε = BLv",
+          "arrows": [
+            {
+              "point": "ε",
+              "label": "Induced e.m.f. (V)"
+            },
+            {
+              "point": "B",
+              "label": "Magnetic flux density (T)"
+            },
+            {
+              "point": "L",
+              "label": "Length of wire in the field (m)"
+            },
+            {
+              "point": "v",
+              "label": "Speed across the field (m s⁻¹)"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A **0.30 m** rod moves at **2.0 m s⁻¹** across a **0.50 T** field.",
+            "Area swept each second = 0.30 × 2.0 = 0.60 m²",
+            "ε = BLv = 0.50 × 0.60 = **0.30 V**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the e.m.f. across a rod moving at right angles to a magnetic field.",
+            "question": "A rod {L} cm long moves at {v} m s⁻¹ at right angles to a {B} mT field. Calculate the e.m.f. across its ends in mV.",
+            "variables": [
+              {
+                "id": "L",
+                "min": 10,
+                "max": 50,
+                "step": 5
+              },
+              {
+                "id": "v",
+                "min": 1,
+                "max": 10,
+                "step": 1
+              },
+              {
+                "id": "B",
+                "min": 20,
+                "max": 200,
+                "step": 20
+              }
+            ],
+            "answer": {
+              "formula": "0.01*B*L*v",
+              "unit": "mV",
+              "decimals": 1
+            },
+            "working": [
+              "ε = BLv",
+              "ε = {B} × 10⁻³ × {L} × 10⁻² × {v}",
+              "ε = {answer}"
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🎡",
+              "lead": "A spinning disc or spoke",
+              "text": "cuts flux too. In one turn a radius sweeps the whole circle, so it cuts a flux B × πr² each revolution."
+            },
+            {
+              "emoji": "🔄",
+              "lead": "No complete circuit?",
+              "text": "There is still an e.m.f. between the ends, just no current."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A rod moves along the field lines instead of across them. What e.m.f. is induced?",
+          "options": [
+            "Zero",
+            "BLv",
+            "Half of BLv"
+          ],
+          "answer": 0,
+          "right": "Right. It cuts no field lines, so no flux is cut.",
+          "wrong": "Not quite. Does a rod moving along the lines cut any of them?"
+        }
+      ]
+    },
+    {
+      "heading": "Measuring with a search coil",
+      "stop": {
+        "emoji": "🔎",
+        "word": "Search coil"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A search coil is a small, flat coil of many turns. Its induced e.m.f. tells you about the flux through it."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Changing field",
+              "text": "Put the search coil in the field of a coil fed with a.c., so the flux keeps changing.",
+              "why": "In a steady field the flux linkage does not change, so no e.m.f. is induced."
+            },
+            {
+              "lead": "Measure",
+              "text": "Connect it to an oscilloscope and read the peak e.m.f."
+            },
+            {
+              "lead": "Rotate",
+              "text": "Turn the search coil in steps, say 10°, recording the peak e.m.f. each time."
+            },
+            {
+              "lead": "Plot",
+              "text": "Plot peak e.m.f. against cos θ, where θ is the angle between the coil's normal and the field."
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📏",
+              "lead": "A straight line through the origin:",
+              "text": "the peak e.m.f. ∝ cos θ, because NΦ = BAN cos θ."
+            },
+            {
+              "emoji": "⬆️",
+              "lead": "Biggest",
+              "text": "with the normal along the field; **zero** with it at 90°."
+            },
+            {
+              "emoji": "↩️",
+              "lead": "Angle from the plane instead?",
+              "text": "Then the e.m.f. ∝ sin θ."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A search coil sits still in the steady field of a permanent magnet. What does the oscilloscope show?",
+          "options": [
+            "No e.m.f.",
+            "A steady e.m.f.",
+            "An alternating e.m.f."
+          ],
+          "answer": 0,
+          "right": "Right. The flux linkage isn't changing, so nothing is induced.",
+          "wrong": "Not quite. What has to change for an e.m.f. to be induced?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A coil of 200 turns and area 4.0 × 10⁻³ m² is at right angles to a field of flux density 0.30 T. Calculate the flux linkage.",
-      "a": "NΦ = BAN = 0.30 × 4.0 × 10⁻³ × 200 = 0.24 Wb.",
-      "marks": 2
+      "q": "A loop of area 2.0 × 10⁻³ m² sits in a 0.15 T field. The normal to the loop is at 40° to the field. Calculate the flux through the loop.",
+      "a": "Φ = BA cos θ = 0.15 × 2.0 × 10⁻³ × cos 40° = 2.3 × 10⁻⁴ Wb.",
+      "marks": 2,
+      "points": [
+        "Φ = BA cos θ with θ = 40°",
+        "Φ = 2.3 × 10⁻⁴ Wb"
+      ]
     },
     {
-      "q": "The field in the previous coil falls uniformly to zero in 0.050 s. Calculate the average e.m.f. induced.",
-      "a": "ε = Δ(NΦ)/Δt = 0.24 ÷ 0.050 = 4.8 V.",
-      "marks": 2
+      "q": "A 150-turn coil of area 4.0 × 10⁻⁴ m² faces square-on to a field. The field falls steadily from 0.40 T to 0.10 T in 0.025 s. Calculate the average e.m.f. induced.",
+      "a": "Δ(NΦ) = 150 × 4.0 × 10⁻⁴ × 0.30 = 0.018 Wb, so ε = 0.018 ÷ 0.025 = 0.72 V.",
+      "marks": 3,
+      "points": [
+        "Change in B = 0.30 T",
+        "Δ(NΦ) = 0.018 Wb",
+        "ε = 0.72 V"
+      ]
     },
     {
-      "q": "Explain how Lenz's law is an example of the conservation of energy.",
-      "a": "The induced current opposes the change that causes it, for example by exerting a force on a moving magnet. Work has to be done against this force and the work is transferred into electrical energy. If the current helped the motion, energy would be created from nothing.",
-      "marks": 3
+      "q": "A metal rod 0.50 m long moves at 4.0 m s⁻¹ at right angles to a 0.060 T field. Calculate the e.m.f. between its ends.",
+      "a": "ε = BLv = 0.060 × 0.50 × 4.0 = 0.12 V.",
+      "marks": 2,
+      "points": [
+        "ε = BLv",
+        "ε = 0.12 V"
+      ]
+    },
+    {
+      "q": "A student says the current induced when a magnet is pushed into a coil should pull the magnet further in. Explain why this cannot be true.",
+      "a": "If the current helped the motion, the magnet would speed up and induce more current with no work done, creating energy from nothing. So the induced current must oppose the motion, and work done pushing the magnet becomes electrical energy.",
+      "marks": 3,
+      "points": [
+        "Helping the motion would create energy from nothing",
+        "So the induced current opposes the change (Lenz's law)",
+        "Work done against the opposing force becomes electrical energy"
+      ]
+    },
+    {
+      "q": "A magnet is pushed into a coil joined to a voltmeter. State two changes that would give a bigger induced e.m.f.",
+      "a": "Any two: move the magnet faster; use a stronger magnet; use a coil with more turns; use a coil of larger area.",
+      "marks": 2,
+      "points": [
+        "Any one of: faster motion, stronger magnet, more turns, larger area",
+        "A second, different one"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.7.5.3", "AQA 3.7.5.4"],
+      "spec_codes": [
+        "AQA 3.7.5.3",
+        "AQA 3.7.5.4"
+      ],
+      "worked_example": {
+        "exemplar_id": "15a09d44-46a0-44d1-8c77-006945644814",
+        "source": "AQA jun 2018, Paper 2, Q04.5",
+        "question": "A uniform vertical magnetic field is confined to the gap between the poles of a magnet. A square coil of conducting wire, with a single turn, is attached by flexible wire to an oscilloscope.\n\nLength of side of square coil = 32 mm\n\nMagnetic flux density of uniform magnetic field = 0.38 T\n\nThe square coil is rotated through 360° at a constant angular speed about a horizontal axis, inside the field.\n\n**Calculate the angular speed of the coil when the maximum reading on the oscilloscope is 5.1 mV.**",
+        "marks": 2,
+        "think": [
+          "A coil turning steadily gives ε = BANω sin ωt.",
+          "The maximum reading is when sin ωt = 1, so ε₀ = BANω.",
+          "Here N = 1 and A = 0.032², so ω = ε₀ ÷ BAN."
+        ],
+        "answer_points": [
+          "ω = ε_max ÷ BAN = 5.1 × 10⁻³ ÷ (0.38 × 0.032²)",
+          "**ω = 13 rad s⁻¹**"
+        ],
+        "tip": "Use the peak, sin ωt = 1. Answers that never remove the sin ωt get no marks."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "A coil turning in a field",
+          "stop": {
+            "emoji": "🔄",
+            "word": "Rotating coil"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "A straight conductor moving in a field"
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Area swept",
-                  "text": "A conductor of length l moves at speed v at right angles to a field B. In time Δt it sweeps an area lvΔt."
-                },
-                {
-                  "lead": "Flux cut",
-                  "text": "The flux cut is ΔΦ = B l v Δt."
-                },
-                {
-                  "lead": "Faraday",
-                  "text": "ε = ΔΦ/Δt = Blv, for one conductor (N = 1)."
-                }
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "A coil rotating in a field"
+              "type": "paragraph",
+              "text": "Your course also asks for the e.m.f. of a coil spinning steadily in a uniform field. This is how a simple generator makes a.c."
             },
             {
               "type": "steps",
               "items": [
                 {
                   "lead": "Angle",
-                  "text": "A coil rotating at constant angular speed ω has θ = ωt."
+                  "text": "At angular speed ω, the angle between the normal and the field is θ = ωt."
                 },
                 {
                   "lead": "Flux linkage",
@@ -409,72 +827,157 @@
                 },
                 {
                   "lead": "Rate of change",
-                  "text": "Differentiating, ε = −d(NΦ)/dt = BANω sin ωt."
+                  "text": "ε = −d(NΦ) ÷ dt = BANω sin ωt."
                 }
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "The peak e.m.f. is BANω, when the plane of the coil is parallel to the field and the sides cut the field fastest.",
-                "The e.m.f. is zero when the plane of the coil is at right angles to the field.",
-                "The e.m.f. is sinusoidal, with frequency f = ω/2π."
+              "type": "equation",
+              "label": "E.m.f. of a rotating coil",
+              "formula": "ε = BANω sin ωt",
+              "arrows": [
+                {
+                  "point": "BAN",
+                  "label": "Biggest flux linkage (Wb)"
+                },
+                {
+                  "point": "ω",
+                  "in": "Nω",
+                  "label": "Angular speed (rad s⁻¹)"
+                },
+                {
+                  "point": "t",
+                  "label": "Time (s)"
+                }
               ]
             },
             {
-              "type": "key-points",
-              "items": ["Straight conductor: ε = Blv.", "Rotating coil: ε = BANω sin ωt."]
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "⬆️",
+                  "lead": "Peak e.m.f. BANω",
+                  "text": "when the coil's plane lies **along** the field: the flux linkage is zero but changing fastest."
+                },
+                {
+                  "emoji": "0️⃣",
+                  "lead": "Zero e.m.f.",
+                  "text": "when the plane is at right angles to the field: the flux linkage is biggest but not changing."
+                },
+                {
+                  "emoji": "〰️",
+                  "lead": "A quarter-cycle apart:",
+                  "text": "flux linkage follows cos ωt, the e.m.f. sin ωt. The frequency is f = ω ÷ 2π."
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "An **80-turn** coil of area **4.0 × 10⁻³ m²** spins at **20 revolutions per second** in a **0.050 T** field.",
+                "ω = 2π × 20 = 126 rad s⁻¹",
+                "ε₀ = BANω = 0.050 × 4.0 × 10⁻³ × 80 × 126 = **2.0 V**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A generator coil is spun twice as fast. What happens to its peak e.m.f.?",
+              "options": [
+                "It doubles",
+                "It stays the same",
+                "It quadruples"
+              ],
+              "answer": 0,
+              "right": "Right. The peak is BANω, so it is proportional to ω. The frequency doubles too.",
+              "wrong": "Not quite. Where does ω appear in the peak e.m.f.?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 7.121", "EDEX 7.124", "EDEX 7.125", "EDEX 7.126", "EDEX 7.127"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "subheading",
-              "text": "A changing current in a linked coil"
-            },
-            {
-              "type": "paragraph",
-              "text": "A coil carrying a current makes a magnetic field. If its current changes, the flux through a second coil linked with it changes too."
-            },
-            {
-              "type": "list",
-              "items": [
-                "The changing flux linkage in the second coil induces an e.m.f. in it.",
-                "A constant current in the first coil induces no e.m.f.",
-                "A faster change of current gives a larger e.m.f.",
-                "More turns on the second coil, or a coil that shares more of the flux (such as one wound on the same iron core), gives a larger e.m.f.",
-                "Lenz's law gives the direction: it opposes the change of flux."
-              ]
-            },
-            {
-              "type": "key-points",
-              "items": [
-                "A changing current in one coil induces an e.m.f. in a linked coil.",
-                "The e.m.f. depends on how fast the current changes and how well the coils are linked."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "EDEX 7.121",
+        "EDEX 7.124",
+        "EDEX 7.125",
+        "EDEX 7.126",
+        "EDEX 7.127"
+      ],
+      "worked_example": {
+        "exemplar_id": "c45ccdb7-1087-4b7d-a52a-89fb037c87ce",
+        "source": "EDEXCEL jun 2023, Paper 1, Q11(a)",
+        "question": "An induction hob consists of a coil beneath a sheet of ceramic material. The coil is connected to an alternating current (a.c.) supply.\n\nA steel pan containing water is placed on the induction hob.\n\n**Explain why the pan becomes hot when the supply is switched on.**",
+        "marks": 4,
+        "think": [
+          "The current in the coil makes a magnetic field.",
+          "The current alternates, so the flux through the pan keeps changing.",
+          "A changing flux linkage induces an e.m.f. in the pan, and the steel conducts, so currents flow and heat it."
+        ],
+        "answer_points": [
+          "The current in the coil produces a **magnetic field**.",
+          "The a.c. makes the **flux through the pan change**.",
+          "This **induces an e.m.f.** in the pan.",
+          "The pan conducts, so there is a **current** in it, which heats it."
+        ],
+        "tip": "Each point after the first must be about the pan. The current mark needs the changing flux through the pan first."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 20.5.1", "CAIE 20.5.2", "CAIE 20.5.3", "CAIE 20.5.4", "CAIE 20.5.5"]
+      "spec_codes": [
+        "CAIE 20.5.1",
+        "CAIE 20.5.2",
+        "CAIE 20.5.3",
+        "CAIE 20.5.4",
+        "CAIE 20.5.5"
+      ],
+      "worked_example": {
+        "exemplar_id": "c6824f6f-2693-480d-8004-65fbf7655ba6",
+        "source": "CAMBRIDGE jun 2023, Paper 42, Q6(b)",
+        "question": "A heavy aluminium disc has a radius of 0.36 m. The disc rotates with the wheels of a vehicle and forms part of an electromagnetic braking system on the vehicle.\n\nTo activate the braking system, a uniform magnetic field of flux density 0.17 T is switched on. This magnetic field is perpendicular to the plane of rotation of the disc.\n\nThe disc is rotating at a rate of 25 revolutions per second.\n\n**Calculate the magnitude of the electromotive force (e.m.f.) induced between the axle and the rim of the disc.**",
+        "marks": 3,
+        "think": [
+          "A radius from axle to rim sweeps the whole disc in one revolution, so it cuts flux BA = B × πr².",
+          "One revolution takes 1 ÷ 25 s.",
+          "The e.m.f. is the flux cut per second."
+        ],
+        "answer_points": [
+          "Time for one revolution = **1 ÷ 25 s**",
+          "E.m.f. = rate of cutting flux = **ΔΦ ÷ Δt**, with ΔΦ = 0.17 × π × 0.36² = 0.069 Wb",
+          "E.m.f. = 0.069 × 25 = **1.7 V**"
+        ],
+        "tip": "Show the time for one turn: it earns a mark on its own, before the e.m.f."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 6.3.3a", "OCR 6.3.3b", "OCR 6.3.3c", "OCR 6.3.3d"]
+      "spec_codes": [
+        "OCR 6.3.3a",
+        "OCR 6.3.3b",
+        "OCR 6.3.3c",
+        "OCR 6.3.3d"
+      ],
+      "worked_example": {
+        "exemplar_id": "2591bb3a-9b99-418c-bc7f-99a81d5beac5",
+        "source": "OCR jun 2022, Paper 2, Q21(a)",
+        "question": "Two insulated-copper coils A and B are both individually wrapped around the same iron rod.\n\nCoil A is connected to a cell and a switch. Coil B is connected to a filament lamp.\n\nThe switch is initially closed and the lamp is off. The switch is then opened. The lamp flashes on for a brief time, and then remains off.\n\n**Explain these observations in terms of magnetic flux.**",
+        "marks": 3,
+        "think": [
+          "With the switch closed, A's steady current gives a constant flux in the rod.",
+          "Opening the switch makes the current, and so the flux, fall. That flux links coil B.",
+          "Once the flux has gone, nothing is changing again."
+        ],
+        "answer_points": [
+          "When the switch is opened, the **flux (linkage) changes**, which induces an e.m.f. and a current.",
+          "The flux **links coil B**, so the current flows through the lamp and it lights.",
+          "Before and after, the flux is **constant**, so no e.m.f. is induced and the lamp is off."
+        ],
+        "tip": "Just stating Faraday's law is not enough. Say that the flux through coil B changes, and that it is constant before and after."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "e95bf99c-54f3-47ad-bd07-ff2b4314f930",
       "dc0972e7-fb7e-4fbe-9a78-d20eb661080b",
@@ -493,8 +996,11 @@
       "58a4a4f3-ac97-4bdf-a67d-d1a302d66076",
       "d39efdff-5206-4039-b6a8-10bc6b45f0a3"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "15a09d44-46a0-44d1-8c77-006945644814",
+      "c45ccdb7-1087-4b7d-a52a-89fb037c87ce",
+      "c6824f6f-2693-480d-8004-65fbf7655ba6",
+      "2591bb3a-9b99-418c-bc7f-99a81d5beac5"
+    ]
   }
 }

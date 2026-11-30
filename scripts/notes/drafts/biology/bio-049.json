@@ -3,257 +3,411 @@
   "concept_id": "bio-049",
   "subject": "biology",
   "title": "Antibiotics and painkillers",
-  "key_idea": "Antibiotics kill bacteria inside the body but do not kill viruses. Painkillers only treat symptoms and do not kill pathogens. Overusing antibiotics leads to resistant bacteria, so doctors prescribe them carefully.",
+  "key_idea": "**Antibiotics** kill bacteria inside the body, but they do not affect viruses. **Painkillers** only ease symptoms; they kill no pathogens. Some bacteria are now **resistant** to antibiotics, so some infections are harder to treat.",
   "sections": [
     {
-      "heading": "Antibiotics",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Cure or comfort" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Antibiotics are medicines used to cure bacterial disease. This section covers how they work and why they do not work against viruses."
+          "text": "When you are ill, a doctor can give you medicines. Some kill the pathogen and cure you. Others only make you feel better while your body fights it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Picking the right one matters. The wrong medicine does nothing to the pathogen, and overusing antibiotics helps resistant bacteria spread."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Antibiotic",
-              "meaning": "A chemical, usually made by fungi or microbes, that kills bacteria inside the body."
-            },
-            {
-              "term": "Antibiotic resistance",
-              "meaning": "When bacteria are no longer killed by an antibiotic."
-            }
+            { "term": "Pathogen", "meaning": "A microorganism that causes disease, such as a bacterium or a virus." },
+            { "term": "Antibiotic", "meaning": "A medicine that kills bacteria, or stops them growing, inside the body." },
+            { "term": "Painkiller", "meaning": "A medicine that eases pain and other symptoms but kills no pathogens." },
+            { "term": "Antiviral", "meaning": "A medicine used to treat an infection caused by a virus." },
+            { "term": "Host", "meaning": "The person (or other living thing) the pathogen is living in." },
+            { "term": "Strain", "meaning": "One type within a species of bacterium, with its own features." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Antibiotics, such as **penicillin**, cure bacterial disease by killing the bacteria inside the body.",
-            "They inhibit processes in the bacteria, for example by disrupting cell walls, so the bacteria are killed or stop reproducing.",
-            "They do not damage the body's own (host) cells.",
-            "Specific bacteria must be treated with specific antibiotics.",
-            "The use of antibiotics has greatly reduced deaths from bacterial diseases.",
-            "Antibiotics do not kill **viruses**. Viruses live inside cells, and it is difficult to make drugs that kill viruses without also damaging the body's tissues."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Antibiotics kill bacteria. They do not work on viruses.",
-            "Each type of bacterium needs the correct antibiotic.",
-            "Antibiotics have greatly reduced deaths from bacterial diseases."
-          ]
+          "type": "quick-check",
+          "q": "Which of these medicines gets rid of the pathogen itself?",
+          "options": [
+            "An antibiotic, for an infection caused by bacteria",
+            "A painkiller, for a headache",
+            "A soothing syrup, for a sore throat"
+          ],
+          "answer": 0,
+          "right": "Yes. The antibiotic kills the bacteria. The other two only make you feel better.",
+          "wrong": "Not quite. Two of these just ease how you feel. Which one attacks the cause?"
         }
       ]
     },
     {
-      "heading": "Painkillers, antivirals and antiseptics",
+      "heading": "How antibiotics work",
+      "stop": { "emoji": "💊", "word": "Kill the bacteria" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Not every medicine kills a pathogen. This section compares the other types that you need to know."
+          "text": "This stop covers what antibiotics do inside you, and why they leave your own cells alone."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🎯", "lead": "They kill bacteria inside the body:", "text": "so they help to **cure** a bacterial disease. **Penicillin** was the first antibiotic." },
+            { "emoji": "⚙️", "lead": "They stop processes in the bacteria:", "text": "for example, some stop bacteria building their **cell wall**. The bacteria die, or stop growing and reproducing." },
+            { "emoji": "🛡️", "lead": "Your cells are safe:", "text": "they block a process or part that bacteria have and human cells don't. Human cells have no cell wall, so they are not harmed." },
+            { "emoji": "🔑", "lead": "Specific:", "text": "each antibiotic works on certain bacteria. A doctor must pick the right one for the bacterium causing the infection." },
+            { "emoji": "📉", "lead": "Lives saved:", "text": "since antibiotics came into use, far fewer people die of bacterial diseases." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How an antibiotic works: it is taken into the body, reaches the bacteria, stops a process such as building the cell wall, and the bacteria die while human cells are not harmed.",
+            "stops": [
+              { "emoji": "💊", "label": "Taken in", "word": "Tablet or injection" },
+              { "emoji": "🦠", "label": "Reaches bacteria", "word": "Inside the body" },
+              { "emoji": "🧱", "label": "Blocks a process", "word": "Such as wall-building" },
+              { "emoji": "💀", "label": "Bacteria die", "word": "Host cells unharmed" }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "An antibiotic stops bacteria making their cell walls. Why doesn't it harm your own cells?",
+          "options": [
+            "Human cells don't have a cell wall",
+            "Human cells are too large for it to enter",
+            "It only works outside the body"
+          ],
+          "answer": 0,
+          "right": "Right. It attacks something only bacteria have, so your cells are left alone.",
+          "wrong": "Not quite. Think about which part of a bacterium it attacks. Do human cells have that part?"
+        }
+      ]
+    },
+    {
+      "heading": "When antibiotics won't work",
+      "stop": { "emoji": "🤧", "word": "Viruses and symptoms" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why antibiotics do nothing to viruses, and the medicines used instead."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "❌", "lead": "Antibiotics don't affect viruses:", "text": "viruses have no cell wall and no processes of their own for the antibiotic to block." },
+            { "emoji": "🏠", "lead": "Viruses hide inside your cells:", "text": "they reproduce inside body cells. So it is hard to make a drug that kills viruses **without damaging your own tissues**." },
+            { "emoji": "🧪", "lead": "Antivirals:", "text": "some viral infections are treated with antiviral drugs instead. They slow down the virus." },
+            { "emoji": "🤕", "lead": "Painkillers:", "text": "such as paracetamol, ease the **symptoms**, like pain and fever. They do not kill the pathogen, so they do not cure the disease." }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "Sort each statement into the type of medicine it describes: antibiotic, painkiller or antiseptic.",
-            "prompt": "Which type of medicine does each statement describe?",
-            "groups": [
-              "Antibiotic",
-              "Painkiller",
-              "Antiseptic"
-            ],
+            "alt": "A sorting activity: sort each description into antibiotic, antiviral or painkiller.",
+            "prompt": "Which kind of medicine is each one?",
+            "groups": ["Antibiotic", "Antiviral", "Painkiller"],
             "items": [
-              {
-                "text": "Kills bacteria inside the body",
-                "group": 0
-              },
-              {
-                "text": "Kills bacteria but not viruses",
-                "group": 0
-              },
-              {
-                "text": "Overuse leads to resistant bacteria",
-                "group": 0
-              },
-              {
-                "text": "Treats the symptoms of a disease",
-                "group": 1
-              },
-              {
-                "text": "Does not kill pathogens",
-                "group": 1
-              },
-              {
-                "text": "Wiped on the skin before surgery to kill bacteria",
-                "group": 2
-              },
-              {
-                "text": "Used on living tissue, not taken inside the body",
-                "group": 2
-              }
+              { "text": "Kills the bacteria causing a chest infection", "group": 0 },
+              { "text": "Stops bacteria building their cell walls", "group": 0 },
+              { "text": "Must be matched to the type of bacterium", "group": 0 },
+              { "text": "Slows a virus from multiplying", "group": 1 },
+              { "text": "Given for a viral infection instead of an antibiotic", "group": 1 },
+              { "text": "Eases a headache", "group": 2 },
+              { "text": "Lowers a fever but leaves the pathogen alive", "group": 2 },
+              { "text": "Paracetamol", "group": 2 }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "**Painkillers** and other medicines treat the symptoms of disease. They do not kill pathogens.",
-            "**Antivirals** are used to treat viral infections. Antibiotics would not be given.",
-            "Antiseptics are used outside the body, for example on the skin before surgery, to kill bacteria."
+            { "wrong": "Painkillers cure the infection", "right": "They only ease symptoms. Your immune system, or an antibiotic, gets rid of the pathogen" },
+            { "wrong": "Antibiotics kill all pathogens", "right": "They kill bacteria only, not viruses" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Painkillers treat symptoms. They do not cure the disease.",
-            "A viral infection is treated with an antiviral, not an antibiotic.",
-            "Antibiotics are used inside the body. Antiseptics are not."
-          ]
+          "type": "tip",
+          "text": "One mark scheme gives no mark for saying viruses become resistant to antibiotics. Antibiotics never worked on viruses in the first place."
+        },
+        {
+          "type": "quick-check",
+          "q": "Your sore throat is caused by a virus. Which medicine could ease the pain while your body clears the virus?",
+          "options": [
+            "A painkiller",
+            "An antibiotic"
+          ],
+          "answer": 0,
+          "right": "Yes. It won't touch the virus, but it eases the symptom while your immune system does the work.",
+          "wrong": "Not quite. Would an antibiotic affect a virus at all?"
         }
       ]
     },
     {
       "heading": "Antibiotic resistance",
+      "stop": { "emoji": "🧬", "word": "Survivors take over" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "New strains of bacteria have become resistant to antibiotics. This is of great concern to doctors."
+          "text": "Some strains of bacteria are no longer killed by an antibiotic. They are **resistant**. This stop shows how that happens and why doctors worry about it."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How a resistant strain spreads: a random mutation makes one bacterium resistant, the antibiotic kills the others, the resistant bacteria survive and reproduce, and a resistant strain spreads.",
+            "stops": [
+              { "emoji": "🎲", "label": "Random mutation", "word": "One becomes resistant" },
+              { "emoji": "💊", "label": "Antibiotic used", "word": "Others killed" },
+              { "emoji": "🦠", "label": "Resistant survive", "word": "Less competition" },
+              { "emoji": "➗", "label": "They reproduce", "word": "Pass on the gene" },
+              { "emoji": "🌍", "label": "Resistant strain", "word": "Spreads" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🎲", "lead": "It starts by chance:", "text": "a random **mutation** in a bacterium's DNA happens to make it resistant. The antibiotic does not cause it." },
+            { "emoji": "⚖️", "lead": "The antibiotic selects:", "text": "it kills the bacteria that are not resistant. The resistant ones survive and reproduce. This is **natural selection**." },
+            { "emoji": "📈", "lead": "More use, faster spread:", "text": "every time an antibiotic is used, resistant bacteria gain an advantage. So antibiotics should be used only when really needed." }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Why it is a worry"
         },
         {
           "type": "list",
           "items": [
-            "Bacteria that develop resistance survive the antibiotic and reproduce, so a resistant strain spreads.",
-            "Current antibiotics do not kill resistant bacteria.",
-            "Some diseases become more difficult to treat, and new antibiotics take time and money to develop.",
-            "Doctors do not prescribe antibiotics for viral infections or mild infections, which the body's immune system can deal with.",
-            "Patients must finish the course. Any bacteria left may develop resistance, survive and reproduce.",
-            "Doctors only prescribe the antibiotic that kills a resistant strain when the patient has that strain, because routine use would lead to more resistant bacteria.",
-            "Hospitals use antibacterial or alcohol hand wash between patients, disinfectant on wards, and isolate patients with the resistant strain."
+            "The antibiotics we have now do not kill resistant strains, so they become **less effective**.",
+            "Some diseases become harder to treat, and a few may not be treatable at all.",
+            "Developing a new antibiotic takes many years and a lot of money."
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Resistant bacteria survive antibiotics and reproduce.",
-            "Antibiotics should only be prescribed for bacterial infections that need them.",
-            "Finish the whole course."
+            { "wrong": "The bacteria get used to the antibiotic", "right": "A random mutation made some resistant already. The antibiotic kills the rest, so the resistant ones take over" },
+            { "wrong": "The person becomes resistant", "right": "The bacteria are resistant, not the person" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes give no mark for saying the bacteria are immune. Say they are **resistant**."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does a resistant strain become more common when an antibiotic is used a lot?",
+          "options": [
+            "The antibiotic kills the others, so the resistant bacteria survive and reproduce",
+            "The bacteria slowly get used to the antibiotic",
+            "The patient becomes immune to the antibiotic"
+          ],
+          "answer": 0,
+          "right": "Right. The antibiotic does the selecting; it does not change the bacteria.",
+          "wrong": "Not quite. Was the resistance already there before the antibiotic was used?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why antibiotics cannot be used to treat a viral disease.",
-      "a": "Antibiotics only kill bacteria. They do not destroy viruses, which live inside cells.",
-      "marks": 2
+      "q": "A woman takes a painkiller for an ear infection caused by bacteria. Her earache goes. Explain why she may still need another medicine.",
+      "a": "The painkiller only eased the symptom; it did not kill the bacteria. An antibiotic would kill the bacteria and cure the infection.",
+      "marks": 2,
+      "points": [
+        "Painkillers treat **symptoms** only and do not kill the bacteria.",
+        "An **antibiotic** is needed to kill the bacteria."
+      ]
     },
     {
-      "q": "Give one reason why a patient with a cold caused by a virus should not be given antibiotics.",
-      "a": "Antibiotics do not kill viruses, and using them unnecessarily helps antibiotic-resistant bacteria to spread.",
-      "marks": 1
+      "q": "Describe how a strain of bacteria that is resistant to an antibiotic can become common.",
+      "a": "A random mutation makes some bacteria resistant. The antibiotic kills the bacteria that are not resistant. The resistant ones survive, reproduce and pass on the gene for resistance.",
+      "marks": 3,
+      "points": [
+        "A random **mutation** makes some bacteria resistant.",
+        "The antibiotic kills the non-resistant bacteria.",
+        "Resistant bacteria **survive and reproduce**, passing on the resistance gene."
+      ]
     },
     {
-      "q": "State what painkillers do in the treatment of disease.",
-      "a": "They treat the symptoms of the disease but do not kill the pathogens.",
-      "marks": 1
+      "q": "A sample holds 5000 bacteria. 20 of them carry a mutation that makes them resistant to an antibiotic. The antibiotic kills all the others. What percentage of the bacteria survive?",
+      "a": "20 ÷ 5000 × 100 = 0.4%",
+      "marks": 2,
+      "points": [
+        "20 ÷ 5000 × 100",
+        "= **0.4%**"
+      ]
+    },
+    {
+      "q": "Explain why far fewer people die of bacterial diseases now than before antibiotics were used.",
+      "a": "Antibiotics kill the infective bacteria inside the body, so infections that used to kill people can now be cured.",
+      "marks": 2,
+      "points": [
+        "Antibiotics **kill bacteria** inside the body.",
+        "So bacterial infections are **cured** before they cause death."
+      ]
+    },
+    {
+      "q": "Explain why a doctor should find out which bacterium is causing an infection before choosing an antibiotic.",
+      "a": "Each antibiotic works only on certain bacteria. The wrong one would not kill the bacteria, so the infection would not clear.",
+      "marks": 2,
+      "points": [
+        "Specific bacteria are killed by **specific antibiotics**.",
+        "The wrong antibiotic would not kill the bacteria, so the infection carries on."
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": [
-        "AQA 3.5",
-        "AQA T 4.3.1.8"
-      ],
+      "spec_codes": ["AQA 3.5", "AQA T 4.3.1.8"],
       "worked_example": {
         "exemplar_id": "d3b68048-13ea-48ee-93d9-dda812ec9ed8",
         "source": "AQA jun 2018, Paper 2 (H), Q02",
-        "question": "Pseudomonas bacteria cause infections in hospital patients. A new strain of Pseudomonas bacteria has evolved. This new strain can only be killed by one antibiotic called fluroquinolone. Scientists want to prevent the new strain of Pseudomonas from spreading in the human population.\n\nExplain the advice doctors should be given to prevent the spread of the new strain.",
+        "question": "Pseudomonas bacteria cause infections in hospital patients.\n\nA new strain of Pseudomonas bacteria has evolved. This new strain can only be killed by one antibiotic called fluroquinolone.\n\nScientists want to prevent the new strain of Pseudomonas from spreading in the human population.\n\n**Explain the advice doctors should be given to prevent the spread of the new strain.**",
         "marks": 6,
-        "answer_points": [
-          "Do not prescribe fluroquinolone or antibiotics for mild infections, because they will get better due to the body's normal immune system.",
-          "Do not prescribe antibiotics for viral infections such as colds or flu, because antibiotics do not kill viruses.",
-          "If antibiotics are prescribed, make sure the patient finishes the course, because any bacteria left may develop resistance, survive and reproduce.",
-          "Only prescribe fluroquinolone if the patient has the new strain, because routine use would lead to an increase in resistant bacteria.",
-          "Use antibacterial or alcohol hand wash between each patient and disinfectant to clean wards, to kill resistant bacteria.",
-          "Isolate patients with this strain, to prevent other patients getting the resistant infection."
+        "think": [
+          "Each time an antibiotic is used, resistant bacteria gain an advantage. So most advice is about using antibiotics less.",
+          "Think of the cases where an antibiotic is not needed or would not work.",
+          "Then think about stopping the bacteria passing from patient to patient.",
+          "Give a reason with every piece of advice."
         ],
-        "tip": "This is a levelled question. Give advice and a linked reason for each point to reach the top level."
+        "answer_points": [
+          "Don't prescribe fluroquinolone, or any antibiotic, for **mild infections**, because the body's immune system will clear them.",
+          "Don't prescribe antibiotics for **viral infections** such as colds or flu, because antibiotics do not kill viruses.",
+          "If antibiotics are prescribed, the patient must **finish the course**, because bacteria left alive may be resistant, survive and reproduce.",
+          "Only prescribe fluroquinolone if the patient has the **new strain**, because routine use would increase resistant bacteria.",
+          "Use antibacterial or alcohol **hand wash** between patients, and disinfect wards, to kill the bacteria.",
+          "**Isolate** patients with the new strain, so it does not pass to other patients."
+        ],
+        "tip": "For the top level, link each piece of advice to its reason. A list of advice with no reasons stays in the lower levels."
       }
     },
     "edexcel": {
-      "spec_codes": [
-        "EDEX 5.16"
-      ],
+      "spec_codes": ["EDEX 5.16"],
       "worked_example": {
-        "exemplar_id": "79039139-54d2-4d9a-8b34-c010b3e0e2a3",
-        "source": "EDEXCEL jun 2023, Paper 1 (H), Q3(b)(ii)",
-        "question": "Some bacteria are pathogens.\n\nExplain why antibiotics can be used to treat bacterial infections.",
+        "exemplar_id": "c4de56b6-6e0c-4ef4-937b-8563a6b9968b",
+        "source": "EDEXCEL jun 2022, Paper 1 (F), Q9(a)(v)",
+        "question": "The table shows the number of people diagnosed with sexually transmitted infections (STIs) in the UK during 2017, per 1000 of the population.\n\nChlamydia: 3.7\nGonorrhoea: 0.8\nGenital herpes: 0.6\nGenital warts: 1.1\nSyphilis: 0.1\n\n**Explain why chlamydia can be treated with antibiotics.**",
         "marks": 2,
-        "answer_points": [
-          "They inhibit processes in the bacteria.",
-          "So the bacteria are destroyed or killed (growth or reproduction stops).",
-          "But antibiotics do not affect or damage the host cell."
+        "think": [
+          "Ask what kind of pathogen causes chlamydia.",
+          "Then say what antibiotics do to that kind of pathogen."
         ],
-        "tip": "Any two of these points score. Named processes, such as disrupting cell walls, are accepted."
+        "answer_points": [
+          "Chlamydia is killed (or its growth is stopped) by antibiotics.",
+          "Because chlamydia is caused by **bacteria**."
+        ],
+        "tip": "The scheme gives both marks for saying antibiotics are used to kill bacteria, so name the bacteria clearly."
       }
     },
     "ocr": {
-      "spec_codes": [
-        "OCR 6.3o"
-      ],
+      "spec_codes": ["OCR 6.3o"],
       "worked_example": {
-        "exemplar_id": "cc614c10-dad0-42f5-b10c-9cb377c4fae1",
-        "source": "OCR jun 2025, Paper 2, Q22(b)(ii)",
-        "question": "Many different bacteria can cause disease. A patient in hospital has a bacterial disease. A doctor tells the patient:\n\n\"Some time ago, bacteria entered your body. Your body detected chemicals on the surface of the bacteria. This made your body produce protein molecules to help kill the bacteria. I will give you a tablet containing a medicine that will also kill the bacteria. You should not get this disease again because cells in your body will now provide you with immunity.\"\n\nThe doctor would change the type of medicine given to the patient if the disease was caused by a virus.\n\nState the change the doctor would make. Give a reason for your answer.",
+        "exemplar_id": "1bd80c8e-1be1-49d8-b30e-7f047aa22803",
+        "source": "OCR jun 2023, Paper 2, Q18(b)",
+        "question": "Hepatitis is the name given to diseases that cause the liver to be inflamed. The table gives information about four types of hepatitis.\n\nHepatitis A. Cause: virus. Details of cause: virus is taken in through food and drink contaminated with faeces. Effect on the body: usually lasts for two months, then a person cannot develop the disease again.\n\nHepatitis B. Cause: virus. Details of cause: virus is taken in through contaminated blood. Effect on the body: usually lasts for one to three months, then a person cannot develop the disease again.\n\nHepatitis D. Cause: virus. Details of cause: virus is taken in through contaminated blood. Effect on the body: can only develop symptoms if a person has hepatitis B.\n\nAlcoholic hepatitis. Cause: drinking alcohol. Details of cause: excessive alcohol consumption over some time. Effect on the body: can cause liver failure and death.\n\n**Explain why hepatitis A cannot be treated using antibiotics. Use information from the table.**",
         "marks": 2,
-        "answer_points": [
-          "Change: the doctor would not give antibiotics, and would give an antiviral.",
-          "Reason: viruses are not destroyed by antibiotics (antibiotics only kill bacteria)."
+        "think": [
+          "Find hepatitis A in the table and read its cause.",
+          "Say what antibiotics can and can't kill."
         ],
-        "tip": "One mark for the change and one for the reason. Mentioning a vaccine is ignored."
-      }
-    },
-    "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 15.1.1",
-        "CAIE 15.1.2",
-        "CAIE 15.1.4",
-        "CAIE 15.1.3"
-      ],
-      "worked_example": {
-        "exemplar_id": "de6a6827-6d08-455c-a487-55d41fe1b73e",
-        "source": "CAMBRIDGE nov 2024, Paper 41, Q2(c)",
-        "question": "Complete the sentences about drug resistance and genetic variation by writing a suitable word or phrase in the spaces provided.\n\nBacteria can be killed by drugs called ______. The development of strains of bacteria that are resistant to these drugs is an example of ______ selection.\n\nResistant strains of bacteria have gene mutations that enable them to survive drug treatment.\n\nGene mutations are caused by random changes in the ______ of bases in DNA and result in the formation of new ______ in the bacteria. Mutation rates can be increased by ______ radiation and some chemicals.\n\nIn animals and plants, another source of genetic variation is a type of nuclear division called ______.",
-        "marks": 6,
         "answer_points": [
-          "Gap 1: antibiotics.",
-          "Gap 2: natural.",
-          "Gap 3: sequence.",
-          "Gap 4: alleles.",
-          "Gap 5: ionising.",
-          "Gap 6: meiosis."
+          "Hepatitis A is caused by a **virus**, not by bacteria.",
+          "Antibiotics do not affect viruses; they only kill **bacteria**."
         ],
-        "tip": "One mark for each word."
+        "tip": "One mark is for using the table (the cause), the other for what antibiotics do. Give both."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Antiseptics",
+          "stop": { "emoji": "🧴", "word": "On the outside" },
           "blocks": [
             {
-              "type": "definitions",
+              "type": "paragraph",
+              "text": "Your course also asks about **antiseptics**, which kill microbes too, but in a different place."
+            },
+            {
+              "type": "rows",
               "items": [
-                {
-                  "term": "Drug",
-                  "meaning": "Any substance taken into the body that modifies or affects chemical reactions in the body."
-                }
+                { "emoji": "🧴", "lead": "Antiseptic:", "text": "a chemical that kills microbes on the outside of the body, such as on skin or in a wound." },
+                { "emoji": "💊", "lead": "Antibiotic:", "text": "a medicine taken into the body, to kill bacteria inside it." },
+                { "emoji": "🚫", "lead": "Prevention, not cure:", "text": "antiseptics stop pathogens getting in. They don't cure an infection already inside you." }
               ]
             },
             {
+              "type": "quick-check",
+              "q": "You graze your knee on a path. What would you dab on the wound to kill bacteria there?",
+              "options": [
+                "An antiseptic",
+                "A painkiller",
+                "An antiviral"
+              ],
+              "answer": 0,
+              "right": "Yes. It kills microbes on the skin, before they can get in.",
+              "wrong": "Not quite. Which one kills microbes on the outside of the body?"
+            }
+          ]
+        }
+      ]
+    },
+    "cambridge_igcse": {
+      "spec_codes": ["CAIE 15.1.1", "CAIE 15.1.2", "CAIE 15.1.4", "CAIE 15.1.3"],
+      "worked_example": {
+        "exemplar_id": "03f38c6b-d66b-4c67-9d1c-afb781ecf81d",
+        "source": "CAMBRIDGE jun 2025, Paper 43, Q5(a)(i)",
+        "question": "Penicillin is an antibiotic.\n\n**State the type of organism that antibiotics are used to kill.**",
+        "marks": 1,
+        "think": [
+          "Antibiotics are used to treat one kind of infection.",
+          "Name the organism that causes it."
+        ],
+        "answer_points": [
+          "**Bacteria** (prokaryotes)."
+        ],
+        "tip": "Bacteria or prokaryotes both score. Never say viruses."
+      },
+      "extra": [
+        {
+          "heading": "What a drug is",
+          "stop": { "emoji": "⚗️", "word": "Changes reactions" },
+          "blocks": [
+            {
               "type": "paragraph",
-              "text": "Resistance starts with a **mutation**: a random change in the sequence of bases in DNA, which forms a new allele. Ionising radiation and some chemicals increase the mutation rate. Resistant bacteria survive treatment and reproduce. This is natural selection."
+              "text": "Your course also asks you to describe what a **drug** is. Antibiotics are just one kind."
+            },
+            {
+              "type": "definitions",
+              "items": [
+                { "term": "Drug", "meaning": "Any substance taken into the body that modifies or affects chemical reactions in the body." }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                "Medicines such as antibiotics and painkillers are drugs.",
+                "So are substances that are not medicines, such as caffeine and alcohol."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Caffeine in coffee speeds up some reactions in your body. Is caffeine a drug?",
+              "options": [
+                "Yes: it is taken into the body and affects its reactions",
+                "No: only medicines are drugs"
+              ],
+              "answer": 0,
+              "right": "Right. Any substance that changes the body's reactions counts, medicine or not.",
+              "wrong": "Not quite. Look at the definition: does it say a drug must be a medicine?"
             }
           ]
         }
@@ -262,8 +416,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "d96f39cd-ff37-42f5-a7c4-4ab82e5d93c1",
       "9316cc03-c9d2-4de1-8075-1cabad1438f8",
@@ -275,11 +429,9 @@
     ],
     "exemplar_ids": [
       "d3b68048-13ea-48ee-93d9-dda812ec9ed8",
-      "79039139-54d2-4d9a-8b34-c010b3e0e2a3",
-      "cc614c10-dad0-42f5-b10c-9cb377c4fae1",
-      "de6a6827-6d08-455c-a487-55d41fe1b73e"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08",
-    "checked_at": "2026-11-09"
+      "c4de56b6-6e0c-4ef4-937b-8563a6b9968b",
+      "1bd80c8e-1be1-49d8-b30e-7f047aa22803",
+      "03f38c6b-d66b-4c67-9d1c-afb781ecf81d"
+    ]
   }
 }

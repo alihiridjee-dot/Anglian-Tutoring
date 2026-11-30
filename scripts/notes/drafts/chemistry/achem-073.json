@@ -3,54 +3,556 @@
   "concept_id": "achem-073",
   "subject": "chemistry",
   "title": "Halogenoalkanes and nucleophilic substitution",
-  "key_idea": "A halogenoalkane has a polar carbon–halogen bond. The δ+ carbon is attacked by nucleophiles, which replace the halogen. The weaker the carbon–halogen bond, the faster the reaction. Primary, secondary and tertiary halogenoalkanes differ in how they react.",
+  "key_idea": "In a halogenoalkane the C–X bond is polar, so the carbon is **δ+**. A **nucleophile** donates a lone pair to that carbon and replaces the halogen. The weaker the C–X bond, the faster the reaction, so iodoalkanes react fastest.",
   "sections": [
     {
-      "heading": "Classifying halogenoalkanes",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Halogenoalkanes are alkanes with one or more hydrogen atoms replaced by a halogen. This section covers their polar bond and how they are classified."
+          "text": "A **halogenoalkane** is an alkane with a halogen atom in place of a hydrogen. The carbon–halogen bond makes them reactive, so chemists use them to make alcohols, nitriles and amines. This note shows how, and why some react faster than others."
         },
         {
-          "type": "list",
-          "items": [
-            "The halogen is more electronegative than carbon, so the C–X bond is **polar**.",
-            "The carbon carries a partial positive charge (δ+). The halogen carries a partial negative charge (δ–).",
-            "The δ+ carbon is the site that nucleophiles attack."
+          "type": "analogy",
+          "text": "Think of a seat swap on a bus. Someone is sitting in a seat but ready to leave. A newcomer arrives with their own bag and takes the seat. The person who leaves takes the shared armrest with them.",
+          "map": [
+            {
+              "emoji": "💺",
+              "lead": "The seat",
+              "text": "is the **δ+ carbon**, the target."
+            },
+            {
+              "emoji": "🧳",
+              "lead": "The newcomer with a bag",
+              "text": "is the **nucleophile**, bringing its own lone pair."
+            },
+            {
+              "emoji": "🚶",
+              "lead": "The person leaving",
+              "text": "is the **halide ion**, which takes both electrons of the old bond."
+            }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Halogenoalkane",
+              "meaning": "An alkane with one or more H atoms replaced by F, Cl, Br or I. Written R–X."
+            },
+            {
+              "term": "Nucleophile",
+              "meaning": "An **electron pair donor**. It uses a lone pair to form a bond to an electron-deficient carbon."
+            },
+            {
+              "term": "Nucleophilic substitution",
+              "meaning": "A nucleophile replaces the halogen on the carbon."
+            },
+            {
+              "term": "Hydrolysis",
+              "meaning": "Splitting a bond by reaction with water or hydroxide ions. Here it swaps X for OH."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What does a nucleophile give to the carbon it attacks?",
+          "options": [
+            "A proton",
+            "A pair of electrons",
+            "A single electron"
+          ],
+          "answer": 1,
+          "right": "Right. A nucleophile is an electron pair donor.",
+          "wrong": "Not quite. Look again at the definition of a nucleophile."
+        }
+      ]
+    },
+    {
+      "heading": "The polar bond and three classes",
+      "stop": {
+        "emoji": "🧲",
+        "word": "δ+ carbon, three classes"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows why the carbon is the target, and how to sort halogenoalkanes into three classes."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⚖️",
+              "lead": "The halogen is more electronegative",
+              "text": "than carbon, so it pulls the bonding pair towards itself."
+            },
+            {
+              "emoji": "➕",
+              "lead": "The carbon becomes δ+,",
+              "text": "short of electrons. The halogen becomes **δ−**."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "The δ+ carbon is the target.",
+              "text": "A nucleophile's lone pair is attracted to it."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "The polar bond",
+          "formula": "Cᵟ⁺–Brᵟ⁻",
+          "arrows": [
+            {
+              "point": "Cᵟ⁺",
+              "label": "Electron-poor carbon"
+            },
+            {
+              "point": "Brᵟ⁻",
+              "label": "More electronegative"
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Primary, secondary, tertiary"
+        },
+        {
+          "type": "paragraph",
+          "text": "Find the carbon that carries the halogen. Count how many **other carbons** are bonded to it."
         },
         {
           "type": "table",
           "columns": [
-            "Type",
-            "Carbon bonded to the halogen is attached to",
+            "Class",
+            "Carbons on the C–X carbon",
             "Example"
           ],
           "rows": [
             [
               "Primary",
-              "one other carbon atom (or none)",
-              "1-bromobutane, CH₃CH₂CH₂CH₂Br"
+              "One (or none)",
+              "1-bromohexane"
             ],
             [
               "Secondary",
-              "two other carbon atoms",
-              "2-bromobutane, CH₃CH₂CHBrCH₃"
+              "Two",
+              "Bromocyclohexane"
             ],
             [
               "Tertiary",
-              "three other carbon atoms",
-              "2-bromo-2-methylpropane, (CH₃)₃CBr"
+              "Three",
+              "3-bromo-3-methylpentane"
             ]
           ]
         },
         {
           "type": "diagram",
           "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 1-bromohexane: a six-carbon chain with bromine on the end carbon.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCCCBr",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    176.6691823720255,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "Br",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "1-bromohexane (primary)"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of bromocyclohexane: a six-membered ring with one bromine.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "BrC1CCCCC1",
+              "atoms": [
+                {
+                  "symbol": "Br",
+                  "at": [
+                    29.44486372867092,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17.000000000000004
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670896,
+                    -3.774758283725533e-14
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.889727457341834,
+                    16.99999999999994
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -58.88972745734186,
+                    50.999999999999964
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670985,
+                    67.99999999999996
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -3.852566450400625e-14,
+                    50.99999999999999
+                  ],
+                  "h": 2,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Bromocyclohexane (secondary)"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 3-bromo-3-methylpentane: a five-carbon chain whose middle carbon carries both a methyl group and a bromine.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCC(C)(Br)CC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.78031864652155,
+                    17.000124668952278
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33523898489116,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.890159323260775,
+                    17.000124668952278
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    41.8900346543085,
+                    46.44434059557763
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "Br",
+                  "at": [
+                    75.89028399221306,
+                    46.44434059557763
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.445079661630388,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17.000124668952278
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "3-bromo-3-methylpentane (tertiary)"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "sort",
-            "alt": "A sorting activity: put six halogenoalkanes into primary, secondary and tertiary groups.",
-            "prompt": "Sort each halogenoalkane by the carbon that carries the halogen.",
+            "alt": "Sort six halogenoalkanes into primary, secondary and tertiary.",
+            "prompt": "Primary, secondary or tertiary?",
             "groups": [
               "Primary",
               "Secondary",
@@ -58,123 +560,1097 @@
             ],
             "items": [
               {
-                "text": "1-bromobutane",
+                "text": "1-iodopentane",
                 "group": 0
               },
               {
-                "text": "chloroethane",
+                "text": "1-bromo-3-methylbutane",
                 "group": 0
               },
               {
-                "text": "2-bromobutane",
+                "text": "3-chloropentane",
                 "group": 1
               },
               {
-                "text": "2-chloropropane",
+                "text": "2-iodobutane",
                 "group": 1
               },
               {
-                "text": "2-bromo-2-methylpropane",
+                "text": "2-chloro-2-methylpentane",
                 "group": 2
               },
               {
-                "text": "2-iodo-2-methylbutane",
+                "text": "3-bromo-3-ethylpentane",
                 "group": 2
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "The C–X bond is polar, so the carbon is δ+.",
-            "Classify by the number of carbon atoms attached to the carbon that carries the halogen."
-          ]
+          "type": "quick-check",
+          "q": "What class is 1-chloro-2-methylpentane, with Cl on carbon 1?",
+          "options": [
+            "Primary",
+            "Secondary",
+            "Tertiary"
+          ],
+          "answer": 0,
+          "right": "Right. Carbon 1 is bonded to only one other carbon. The branch is on carbon 2.",
+          "wrong": "Not quite. Count only the carbons bonded to the carbon that holds the Cl."
         }
       ]
     },
     {
-      "heading": "Reactions with nucleophiles",
+      "heading": "Three nucleophiles",
+      "stop": {
+        "emoji": "🧪",
+        "word": "OH⁻, CN⁻ and NH₃"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A nucleophile attacks the δ+ carbon and replaces the halogen. This is nucleophilic substitution. This section covers the reagents and conditions."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Nucleophile",
-              "meaning": "An electron pair donor. It uses a lone pair to form a new covalent bond."
-            },
-            {
-              "term": "Nucleophilic substitution",
-              "meaning": "A reaction in which a nucleophile replaces an atom or group on a molecule."
-            },
-            {
-              "term": "Hydrolysis",
-              "meaning": "A reaction with water or hydroxide ions that breaks a bond and adds OH."
-            }
-          ]
+          "text": "Each nucleophile swaps the halogen for a new group. This stop gives the reagent, the conditions and the product for each."
         },
         {
           "type": "table",
           "columns": [
             "Nucleophile",
             "Reagent and conditions",
-            "Organic product"
+            "Product"
           ],
           "rows": [
             [
               "OH⁻",
-              "aqueous NaOH or KOH, heat",
-              "alcohol"
+              "NaOH or KOH in **water**, heat under reflux",
+              "Alcohol"
             ],
             [
               "CN⁻",
-              "KCN in ethanol, heat",
-              "nitrile (carbon chain one longer)"
+              "KCN in **ethanol** with a little water, heat under reflux",
+              "Nitrile, one carbon longer"
             ],
             [
               "NH₃",
-              "excess ammonia in ethanol, heat under pressure",
-              "primary amine"
-            ],
-            [
-              "H₂O",
-              "aqueous silver nitrate in ethanol",
-              "alcohol, plus a silver halide precipitate"
+              "**Excess** ammonia in ethanol, heated under pressure",
+              "Primary amine"
             ]
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Example: CH₃CH₂Br + OH⁻ → CH₃CH₂OH + Br⁻",
-            "Example: CH₃CH₂Br + CN⁻ → CH₃CH₂CN + Br⁻. The new C–C bond makes the carbon chain longer.",
-            "Example: CH₃CH₂Br + 2NH₃ → CH₃CH₂NH₂ + NH₄Br. A second ammonia molecule removes H⁺."
+          "type": "equation",
+          "label": "Hydroxide gives an alcohol",
+          "formula": "CH₃(CH₂)₅Br + OH⁻ → CH₃(CH₂)₅OH + Br⁻",
+          "arrows": [
+            {
+              "point": "OH⁻",
+              "label": "Nucleophile"
+            },
+            {
+              "point": "Br⁻",
+              "label": "Leaves as a halide ion"
+            }
           ]
         },
         {
+          "type": "equation",
+          "label": "Cyanide gives a nitrile",
+          "formula": "CH₃(CH₂)₄Cl + CN⁻ → CH₃(CH₂)₄CN + Cl⁻",
+          "arrows": [
+            {
+              "point": "CN",
+              "label": "New C–C bond: chain grows",
+              "in": "CH₃(CH₂)₄CN +"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 1-chloropentane: a five-carbon chain with chlorine on the end carbon.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCCCl",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "Cl",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "1-chloropentane"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of hexanenitrile: a five-carbon chain ending in a carbon triple-bonded to nitrogen.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCCC#N",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -3.852566450400626e-14,
+                    51
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "N",
+                  "at": [
+                    -7.705132900801252e-14,
+                    85
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 3,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Hexanenitrile"
+          }
+        },
+        {
           "type": "paragraph",
-          "text": "Water is a weak nucleophile, so hydrolysis with silver nitrate is slow. The halide ion that leaves is at once precipitated by Ag⁺. The colour of the precipitate shows which halogen was present."
+          "text": "1-chloropentane has five carbons. Hexanenitrile has six, because the CN brings one. That is why cyanide is used to **lengthen a carbon chain**."
+        },
+        {
+          "type": "equation",
+          "label": "Ammonia gives an amine",
+          "formula": "CH₃(CH₂)₅Br + 2NH₃ → CH₃(CH₂)₅NH₂ + NH₄Br",
+          "arrows": [
+            {
+              "point": "2NH₃",
+              "label": "Two are used"
+            },
+            {
+              "point": "NH₄Br",
+              "label": "Ammonium bromide"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "💧",
+              "lead": "Water as solvent:",
+              "text": "OH⁻ acts as a nucleophile, giving **substitution**."
+            },
+            {
+              "emoji": "🍸",
+              "lead": "Ethanol as solvent:",
+              "text": "OH⁻ acts as a **base** instead, giving an alkene by elimination. That is in the elimination note."
+            },
+            {
+              "emoji": "🔒",
+              "lead": "Ammonia in excess:",
+              "text": "the amine made is itself a nucleophile, so excess NH₃ makes further substitution less likely."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "For cyanide, give KCN or NaCN with ethanol. One mark scheme refuses HCN, or any mention of acid, for this step."
+        },
+        {
+          "type": "quick-check",
+          "q": "You want to turn a C₅ halogenoalkane into a C₆ compound. Which reagent?",
+          "options": [
+            "NaOH(aq)",
+            "KCN in ethanol",
+            "NH₃ in ethanol"
+          ],
+          "answer": 1,
+          "right": "Right. The cyanide carbon joins the chain.",
+          "wrong": "Not quite. Which nucleophile brings a carbon atom with it?"
+        }
+      ]
+    },
+    {
+      "heading": "The mechanism",
+      "stop": {
+        "emoji": "↪️",
+        "word": "Lone pair attacks"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every curly arrow shows a **pair of electrons** moving. An arrow starts at a lone pair or a bond, never at an atom on its own. Here is hydroxide with 1-bromohexane, a primary halogenoalkane."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 1-bromohexane: a six-carbon chain with bromine on the end carbon.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCCCBr",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    176.6691823720255,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "Br",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "1-bromohexane (primary)"
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "1. Show the dipole",
+              "text": "Mark the C–Br bond: **δ+** on carbon, **δ−** on bromine."
+            },
+            {
+              "lead": "2. Arrow from the lone pair",
+              "text": "A curly arrow goes from a **lone pair on the O** of OH⁻ to the δ+ carbon.",
+              "why": "The nucleophile donates the pair that makes the new C–O bond."
+            },
+            {
+              "lead": "3. Arrow from the C–Br bond",
+              "text": "A curly arrow goes from the **C–Br bond** to the Br.",
+              "why": "Both electrons go to bromine, so it leaves as Br⁻."
+            },
+            {
+              "lead": "4. The products",
+              "text": "The new C–O bond forms as the C–Br bond breaks, in **one step**. You get hexan-1-ol and Br⁻."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of hexan-1-ol: a six-carbon chain with OH on the end carbon.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCCCO",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    176.6691823720255,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Hexan-1-ol"
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "With cyanide"
+        },
+        {
+          "type": "paragraph",
+          "text": "The arrows are the same. The curly arrow starts at the **lone pair on the carbon** of CN⁻, because carbon forms the new bond."
+        },
+        {
+          "type": "subheading",
+          "text": "With ammonia"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "1. Attack",
+              "text": "A curly arrow goes from the **lone pair on N** of NH₃ to the δ+ carbon. A second arrow goes from the C–Br bond to Br."
+            },
+            {
+              "lead": "2. The intermediate",
+              "text": "Nitrogen now has four bonds and a **positive charge**: CH₃(CH₂)₅NH₃⁺."
+            },
+            {
+              "lead": "3. A second NH₃ acts as a base",
+              "text": "A curly arrow goes from the lone pair on a second NH₃ to an H on the N⁺. Another arrow goes from that N–H bond to the N⁺.",
+              "why": "The second ammonia removes H⁺."
+            },
+            {
+              "lead": "4. The products",
+              "text": "Hexan-1-amine and NH₄⁺. With the Br⁻, that is ammonium bromide."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of the intermediate ion: a six-carbon chain ending in NH₃ with a positive charge on nitrogen.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCCC[NH3+]",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    176.6691823720255,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "N",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 1
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "The intermediate ion"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of hexan-1-amine: a six-carbon chain with NH₂ on the end carbon.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCCCN",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    176.6691823720255,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "N",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Hexan-1-amine"
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Arrow starting at the H of OH⁻",
+              "right": "Start at a lone pair on the oxygen"
+            },
+            {
+              "wrong": "Arrow from the N of CN⁻",
+              "right": "Start at the lone pair on the carbon"
+            },
+            {
+              "wrong": "One NH₃ in the equation",
+              "right": "Two: one attacks, one removes H⁺"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In the ammonia mechanism, what does the second NH₃ molecule do?",
+          "options": [
+            "It attacks the δ+ carbon",
+            "It removes H⁺ from the intermediate",
+            "It takes the bromide ion"
+          ],
+          "answer": 1,
+          "right": "Right. It acts as a base on the N⁺ ion.",
+          "wrong": "Not quite. Look at what is left on the nitrogen after the first step."
+        }
+      ]
+    },
+    {
+      "heading": "Which reacts faster",
+      "stop": {
+        "emoji": "⏱️",
+        "word": "Weakest bond breaks first"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how to compare rates in the lab, then explains the trend."
+        },
+        {
+          "type": "subheading",
+          "text": "The silver nitrate test"
+        },
+        {
+          "type": "paragraph",
+          "text": "Warm the halogenoalkane with **aqueous silver nitrate in ethanol**. Water is the nucleophile. As each halide ion is released, Ag⁺ catches it as a precipitate."
+        },
+        {
+          "type": "equation",
+          "label": "Hydrolysis by water",
+          "formula": "R–X + H₂O → R–OH + H⁺ + X⁻",
+          "arrows": [
+            {
+              "point": "H₂O",
+              "label": "Nucleophile"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "The precipitate",
+          "formula": "Ag⁺ + X⁻ → AgX",
+          "arrows": [
+            {
+              "point": "AgX",
+              "label": "Silver halide: solid"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "1. Same amounts",
+              "text": "Use equal amounts of each halogenoalkane and of silver nitrate solution.",
+              "why": "Only the halogenoalkane should change."
+            },
+            {
+              "lead": "2. Ethanol",
+              "text": "Add ethanol to each tube.",
+              "why": "Halogenoalkanes do not mix with water; ethanol dissolves both."
+            },
+            {
+              "lead": "3. Water bath",
+              "text": "Stand every tube in the same warm water bath.",
+              "why": "Temperature changes rate, so it must be the same for all."
+            },
+            {
+              "lead": "4. Time it",
+              "text": "Time how long a precipitate takes to appear. Shorter time means a faster reaction."
+            }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Pick a halogenoalkane and see the precipitate formed with warm aqueous silver nitrate in ethanol, and how fast it forms.",
-            "prompt": "Pick a halogenoalkane to hydrolyse with silver nitrate in ethanol.",
+            "alt": "Pick a halogenoalkane and see the precipitate it forms with warm silver nitrate in ethanol, and how fast it forms.",
+            "prompt": "Pick a halogenoalkane to warm with silver nitrate in ethanol",
             "result_labels": [
               "Precipitate",
-              "Speed of reaction"
+              "Speed"
             ],
             "options": [
               {
                 "label": "Chloroalkane",
                 "results": [
                   "White silver chloride, AgCl",
-                  "Slowest. The C–Cl bond is the strongest of the three."
+                  "Slowest of the three"
                 ],
                 "scene": {
                   "kind": "tubes",
@@ -191,7 +1667,7 @@
                 "label": "Bromoalkane",
                 "results": [
                   "Cream silver bromide, AgBr",
-                  "Intermediate."
+                  "In between"
                 ],
                 "scene": {
                   "kind": "tubes",
@@ -208,7 +1684,7 @@
                 "label": "Iodoalkane",
                 "results": [
                   "Yellow silver iodide, AgI",
-                  "Fastest. The C–I bond is the weakest."
+                  "Fastest"
                 ],
                 "scene": {
                   "kind": "tubes",
@@ -225,113 +1701,146 @@
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "A nucleophile donates a lone pair to the δ+ carbon.",
-            "Aqueous hydroxide gives an alcohol, cyanide a nitrile and ammonia an amine.",
-            "Silver nitrate in ethanol shows which halogen is present, from the colour of the precipitate."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "The mechanism",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Primary halogenoalkanes react in one step, called SN₂. This section covers the mechanism using hydroxide as the nucleophile."
+          "type": "subheading",
+          "text": "Why the halogen matters"
         },
         {
-          "type": "steps",
+          "type": "table",
+          "columns": [
+            "Bond",
+            "Bond enthalpy (kJ mol⁻¹)",
+            "Rate of hydrolysis"
+          ],
+          "rows": [
+            [
+              "C–F",
+              "467",
+              "Hardly reacts"
+            ],
+            [
+              "C–Cl",
+              "346",
+              "Slow"
+            ],
+            [
+              "C–Br",
+              "290",
+              "Faster"
+            ],
+            [
+              "C–I",
+              "228",
+              "Fastest"
+            ]
+          ]
+        },
+        {
+          "type": "rows",
           "items": [
             {
-              "lead": "Approach",
-              "text": "The hydroxide ion uses a lone pair on oxygen to attack the δ+ carbon, from the side opposite the halogen."
+              "emoji": "✂️",
+              "lead": "The C–X bond must break",
+              "text": "for the halide to leave."
             },
             {
-              "lead": "One step",
-              "text": "A curly arrow goes from the lone pair on OH⁻ to the carbon. A second curly arrow goes from the C–Br bond to the bromine atom."
+              "emoji": "📉",
+              "lead": "Bond enthalpy falls down the group,",
+              "text": "so less energy is needed to break the bond."
             },
             {
-              "lead": "Result",
-              "text": "A new C–O bond forms as the C–Br bond breaks. The products are an alcohol and a bromide ion, Br⁻."
+              "emoji": "⚡",
+              "lead": "So the rate rises:",
+              "text": "C–F < C–Cl < C–Br < C–I."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The same mechanism works with CN⁻ and with NH₃ as the nucleophile.",
-            "With ammonia the first product is an ion, RNH₃⁺. A second ammonia removes H⁺ to give RNH₂.",
-            "Curly arrows start from a lone pair or a bond and end at the atom that receives the pair."
-          ]
+          "type": "paragraph",
+          "text": "C–F is the **most polar** bond, yet it reacts slowest. So polarity does not decide the rate: **bond enthalpy** does."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Primary halogenoalkanes react by a one-step mechanism.",
-            "The curly arrow from the nucleophile starts at its lone pair."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Why some halogenoalkanes react faster",
-      "blocks": [
+          "type": "tip",
+          "text": "Explain the halogen trend with C–X bond enthalpy. Mark schemes give no credit for polarity or electronegativity alone here."
+        },
+        {
+          "type": "subheading",
+          "text": "Why the class matters"
+        },
         {
           "type": "paragraph",
-          "text": "The rate of hydrolysis depends on the halogen and on the type of halogenoalkane. This section explains each trend."
+          "text": "With silver nitrate in ethanol, a **tertiary** halogenoalkane gives a precipitate fastest, then secondary, then primary."
         },
         {
-          "type": "subheading",
-          "text": "The halogen"
+          "type": "quick-check",
+          "q": "1-iodohexane is warmed with aqueous silver nitrate in ethanol. What do you see?",
+          "options": [
+            "A white precipitate",
+            "A cream precipitate",
+            "A yellow precipitate"
+          ],
+          "answer": 2,
+          "right": "Right. Silver iodide is yellow.",
+          "wrong": "Not quite. Each silver halide has its own colour. Which one is iodide?"
         },
         {
-          "type": "list",
-          "items": [
-            "The C–X bond must break in the rate-determining step.",
-            "The bond gets weaker down the group: C–F is strongest and C–I is weakest. Approximate values are C–Cl 346, C–Br 290 and C–I 228 kJ/mol.",
-            "Less energy is needed to break the bond, so the rate of hydrolysis increases: RCl < RBr < RI.",
-            "Bond polarity is not the deciding factor. C–F is the most polar bond but the slowest to react."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "The type of halogenoalkane"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Tertiary halogenoalkanes hydrolyse fastest. Primary are slowest. Secondary lie between.",
-            "Tertiary halogenoalkanes form a more stable carbocation, because three alkyl groups push electron density towards the positive carbon.",
-            "Alkyl groups also hinder the approach of a nucleophile, which slows the one-step mechanism for tertiary compounds."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Weaker C–X bonds react faster, so iodoalkanes are the most reactive.",
-            "The order of hydrolysis rate is tertiary, then secondary, then primary."
-          ]
+          "type": "quick-check",
+          "q": "Which is hydrolysed fastest by water?",
+          "options": [
+            "1-bromohexane",
+            "Bromocyclohexane",
+            "3-bromo-3-methylpentane"
+          ],
+          "answer": 2,
+          "right": "Right. It is tertiary, the fastest class.",
+          "wrong": "Not quite. Classify each one first."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State what is meant by the term nucleophile and give two examples.",
-      "a": "An electron pair donor. Examples: OH⁻, CN⁻, NH₃ or H₂O.",
-      "marks": 2
+      "q": "State what is meant by a nucleophile, and explain why a cyanide ion can act as one.",
+      "a": "An electron pair donor. CN⁻ has a lone pair (on carbon) that it can donate to a δ+ carbon.",
+      "marks": 2,
+      "points": [
+        "A nucleophile is an **electron pair donor**.",
+        "CN⁻ has a **lone pair** it can donate to form a new bond."
+      ]
     },
     {
-      "q": "1-bromopropane is warmed with aqueous sodium hydroxide. Write the equation and name the type of mechanism and the organic product.",
-      "a": "CH₃CH₂CH₂Br + OH⁻ → CH₃CH₂CH₂OH + Br⁻. Nucleophilic substitution. The product is propan-1-ol.",
-      "marks": 3
+      "q": "1-chloropentane is heated under reflux with KCN in ethanol. Give the equation and name the organic product.",
+      "a": "CH₃(CH₂)₄Cl + CN⁻ → CH₃(CH₂)₄CN + Cl⁻. The product is hexanenitrile.",
+      "marks": 2,
+      "points": [
+        "CH₃(CH₂)₄Cl + CN⁻ → **CH₃(CH₂)₄CN** + Cl⁻",
+        "The product is **hexanenitrile**."
+      ]
     },
     {
-      "q": "Explain why 1-iodobutane is hydrolysed faster than 1-chlorobutane.",
-      "a": "The C–I bond is weaker (has a lower bond enthalpy) than the C–Cl bond. Less energy is needed to break it, so the reaction is faster.",
-      "marks": 2
+      "q": "Classify 1-bromo-2,2-dimethylpropane, (CH₃)₃CCH₂Br.",
+      "a": "Primary: the carbon holding Br is bonded to only one other carbon.",
+      "marks": 1,
+      "points": [
+        "**Primary**: the C–Br carbon is bonded to one other carbon."
+      ]
+    },
+    {
+      "q": "A student says 1-fluorohexane should be hydrolysed fastest because its C–F bond is the most polar. Explain why the student is wrong.",
+      "a": "The rate depends on breaking the C–X bond. C–F has the highest bond enthalpy, so it is hardest to break and is hydrolysed slowest.",
+      "marks": 2,
+      "points": [
+        "The C–X bond must **break**, so bond enthalpy decides the rate.",
+        "C–F has the **highest bond enthalpy**, so it is hydrolysed slowest."
+      ]
+    },
+    {
+      "q": "0.100 mol of 1-bromohexane is hydrolysed and gives 7.65 g of hexan-1-ol (Mᵣ 102.0). Calculate the percentage yield.",
+      "a": "Theoretical mass = 0.100 × 102.0 = 10.2 g. Yield = 7.65 ÷ 10.2 × 100 = 75.0%.",
+      "marks": 2,
+      "points": [
+        "Theoretical mass = 0.100 × 102.0 = **10.2 g**",
+        "Yield = 7.65 ÷ 10.2 × 100 = **75.0%**"
+      ]
     }
   ],
   "boards": {
@@ -342,22 +1851,22 @@
         "OCR 4.2.2c",
         "OCR 4.2.2d"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Compare rates of hydrolysis experimentally. Warm the halogenoalkane in ethanol with aqueous silver nitrate at the same temperature.",
-                "Time how long the precipitate takes to appear. A shorter time means a faster reaction.",
-                "Explain the trend for C–F, C–Cl, C–Br and C–I in terms of bond enthalpy. C–F is so strong that it hardly reacts.",
-                "Know the mechanism for the hydrolysis of a primary halogenoalkane with aqueous alkali."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "24853472-1ff2-412e-b93e-92f890e41c0a",
+        "source": "OCR jun 2018, Paper 2, Q19(a)",
+        "question": "This question is about the hydrolysis of haloalkanes.\n\nThe rate of hydrolysis of a haloalkane depends on the halogen present.\n\n**State and explain how the halogen in the haloalkane affects the rate of hydrolysis.**",
+        "marks": 2,
+        "think": [
+          "Hydrolysis needs the C–X bond to break.",
+          "Link the rate to how **strong** that bond is.",
+          "Then compare at least two of the C–X bonds."
+        ],
+        "answer_points": [
+          "The **weaker** the C–X bond (the lower its bond enthalpy), the **faster** the hydrolysis.",
+          "For example, C–I is the weakest bond, so it is hydrolysed fastest; C–F is the strongest, so it is slowest."
+        ],
+        "tip": "Each mark needs a comparison. Talk about the C–X bond, not chloride, bromide or iodide ions; bond length, polarity and electronegativity are ignored."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": [
@@ -369,19 +1878,183 @@
         "EDEX 6D.35",
         "EDEX 6D.36"
       ],
+      "worked_example": {
+        "exemplar_id": "3a4f8828-11ec-471d-9c8b-17d98d18e21c",
+        "source": "EDEXCEL jun 2024, Paper 2, Q1(c)(i)",
+        "question": "This question is about organic compounds that contain a halogen atom or a nitrogen atom.\n\nAmmonia reacts with bromoethane as shown.\n\n2NH₃ + CH₃CH₂Br → NH₄Br + CH₃CH₂NH₂\n\n**Explain, by referring to the reaction mechanism, the roles of ammonia in the formation of each of the products of this reaction.**",
+        "marks": 3,
+        "think": [
+          "Two NH₃ molecules are used, and each has a different job.",
+          "The first uses its lone pair on the δ+ carbon.",
+          "The second takes H⁺ from the positive intermediate, making NH₄⁺."
+        ],
+        "answer_points": [
+          "One ammonia molecule acts as a **nucleophile**.",
+          "It attacks the carbon with a **partial positive charge**.",
+          "A second ammonia molecule acts as a **base**, removing H⁺ from the intermediate."
+        ],
+        "tip": "Use the words nucleophile and base. A correct mechanism drawn without them scores at most 2."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Hydroxide as a base",
+          "stop": {
+            "emoji": "🔀",
+            "word": "Water or ethanol"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "The same hydroxide ion can do two jobs. The solvent decides which."
+            },
+            {
+              "type": "rows",
               "items": [
-                "In the silver nitrate reaction, water acts as the nucleophile. The reaction compares chloro-, bromo- and iodoalkanes, and also primary, secondary and tertiary compounds.",
-                "Experimental data can show the order: iodoalkane > bromoalkane > chloroalkane, and tertiary > secondary > primary.",
-                "Know the reaction with potassium cyanide as an example of lengthening the carbon chain.",
-                "Know the mechanisms for primary halogenoalkanes with aqueous potassium hydroxide and with ammonia.",
-                "Know that ethanolic potassium hydroxide makes an alkene, where hydroxide acts as a base. This is covered under elimination."
+                {
+                  "emoji": "💧",
+                  "lead": "KOH in water, heat:",
+                  "text": "OH⁻ is a **nucleophile**. It attacks the δ+ carbon and you get an alcohol."
+                },
+                {
+                  "emoji": "🍸",
+                  "lead": "KOH in ethanol, heat:",
+                  "text": "OH⁻ is a **base**. It removes an H⁺ from the carbon next to the C–X carbon, and you get an alkene."
+                }
               ]
+            },
+            {
+              "type": "equation",
+              "label": "Elimination from 1-bromohexane",
+              "formula": "CH₃(CH₂)₅Br + KOH → C₆H₁₂ + KBr + H₂O",
+              "arrows": [
+                {
+                  "point": "C₆H₁₂",
+                  "label": "Hex-1-ene"
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of hex-1-ene: a six-carbon chain with a double bond between carbons 1 and 2.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "C=CCCCC",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        147.2243186433546,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        117.77945491468367,
+                        17
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601274,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "Hex-1-ene"
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "1-bromohexane is heated with KOH dissolved in ethanol. What is the organic product?",
+              "options": [
+                "Hexan-1-ol",
+                "Hex-1-ene",
+                "Hexan-1-amine"
+              ],
+              "answer": 1,
+              "right": "Right. In ethanol, hydroxide acts as a base, so HBr is eliminated.",
+              "wrong": "Not quite. In ethanol, does OH⁻ act as a nucleophile or a base?"
             }
           ]
         }
@@ -391,21 +2064,23 @@
       "spec_codes": [
         "AQA 3.3.3.1"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Outline the nucleophilic substitution mechanisms with OH⁻, CN⁻ and NH₃.",
-                "With ammonia, draw the intermediate in which nitrogen has a positive charge, then show a second ammonia molecule removing H⁺.",
-                "Explain why the carbon–halogen bond enthalpy influences the rate of reaction."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "28f6a8ea-8e2b-4293-8fe1-d007fcdf7f85",
+        "source": "AQA jun 2018, Paper 2, Q02.2",
+        "question": "Halogenoalkanes are useful compounds in synthesis. In Reaction 1, CH₂(OH)CH(CH₃)CH₂Br reacts with NaOH to give CH₂(OH)CH(CH₃)CH₂OH.\n\nReaction 1 occurs via a nucleophilic substitution mechanism.\n\n**Explain why the halogenoalkane is attacked by the nucleophile in this reaction.**",
+        "marks": 3,
+        "think": [
+          "Start with the C–Br bond: which atom is more electronegative?",
+          "That makes the carbon electron deficient.",
+          "So the nucleophile's lone pair is drawn to that carbon."
+        ],
+        "answer_points": [
+          "Bromine is **more electronegative** than carbon.",
+          "So the carbon is **δ+** (electron deficient).",
+          "A **lone pair** on the nucleophile is donated to the δ+ carbon."
+        ],
+        "tip": "The last two marks can come from a diagram that shows the δ+ carbon and an arrow from the nucleophile's lone pair."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
@@ -416,55 +2091,370 @@
         "CAIE 15.1.6",
         "CAIE 15.1.7"
       ],
+      "worked_example": {
+        "exemplar_id": "fe313c14-0737-4010-a485-899f478726be",
+        "source": "CAMBRIDGE jun 2024, Paper 23, Q4(f)(ii)",
+        "question": "Two halogenoalkanes are 2-bromobutane and 2-bromo-2-methylpropane.\n\n**Identify the halogenoalkane that has the greater tendency to react using the SN₁ mechanism. Explain your answer.**",
+        "marks": 2,
+        "think": [
+          "SN₁ goes through a carbocation, so the one with the more stable carbocation wins.",
+          "2-bromobutane is secondary; 2-bromo-2-methylpropane is tertiary.",
+          "A tertiary carbocation has three alkyl groups pushing electrons onto it."
+        ],
+        "answer_points": [
+          "**2-bromo-2-methylpropane**, because it forms a **more stable carbocation**.",
+          "Alkyl groups have an **inductive effect**, and it has more alkyl groups attached to the C⁺."
+        ],
+        "tip": "Say both why the carbocation is more stable (inductive effect) and that this compound has more alkyl groups on the C⁺."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Making them, and two mechanisms",
+          "stop": {
+            "emoji": "🛠️",
+            "word": "Make them, two routes"
+          },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This stop covers how halogenoalkanes are made, then the two mechanisms of substitution."
+            },
             {
               "type": "subheading",
               "text": "Making halogenoalkanes"
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "From alkanes: free-radical substitution with Cl₂ or Br₂ and ultraviolet light, for example C₂H₆ + Cl₂ → C₂H₅Cl + HCl.",
-                "From alkenes: electrophilic addition of X₂ or HX(g) at room temperature.",
-                "From alcohols: substitution using HX(g); KCl with concentrated H₂SO₄ or concentrated H₃PO₄; PCl₃ and heat; PCl₅; or SOCl₂."
+                {
+                  "emoji": "☀️",
+                  "lead": "From an alkane:",
+                  "text": "Cl₂ or Br₂ with **UV light**, by free-radical substitution. For ethane: C₂H₆ + Cl₂ → C₂H₅Cl + HCl."
+                },
+                {
+                  "emoji": "➕",
+                  "lead": "From an alkene:",
+                  "text": "add X₂, or HX gas, at **room temperature** by electrophilic addition."
+                },
+                {
+                  "emoji": "🍶",
+                  "lead": "From an alcohol:",
+                  "text": "swap OH for X with HX gas; KCl with concentrated H₂SO₄ or H₃PO₄; PCl₃ and heat; PCl₅; or SOCl₂."
+                }
               ]
             },
             {
+              "type": "equation",
+              "label": "With PCl₅",
+              "formula": "ROH + PCl₅ → RCl + POCl₃ + HCl"
+            },
+            {
+              "type": "equation",
+              "label": "With SOCl₂",
+              "formula": "ROH + SOCl₂ → RCl + SO₂ + HCl"
+            },
+            {
               "type": "subheading",
-              "text": "SN₁ and SN₂"
+              "text": "SN₂ and SN₁"
             },
             {
               "type": "paragraph",
-              "text": "SN stands for substitution, nucleophilic. The number is the molecularity of the rate-determining step: 2 means two species collide in it, 1 means only one."
+              "text": "In SN₂ and SN₁, **S** means substitution and **N** nucleophilic. The number is how many species take part in the slow step."
             },
             {
               "type": "steps",
               "items": [
                 {
-                  "lead": "SN₂ (one step)",
-                  "text": "The nucleophile attacks the δ+ carbon as the C–X bond breaks. The transition state has both the nucleophile and the halogen partly bonded. The rate depends on both reactants."
+                  "lead": "SN₂: one step",
+                  "text": "The nucleophile attacks as the C–X bond breaks. For a moment both are half-bonded to carbon: the **transition state**.",
+                  "why": "Two species are in the slow step, so rate = k[RX][Nu⁻]."
                 },
                 {
-                  "lead": "SN₁ step 1",
-                  "text": "The C–X bond breaks heterolytically, slowly, to give a carbocation and X⁻. The rate depends only on the halogenoalkane."
+                  "lead": "SN₁ step 1: slow",
+                  "text": "The C–X bond breaks heterolytically on its own, giving a **carbocation** and X⁻.",
+                  "why": "Only the halogenoalkane is in the slow step, so rate = k[RX]."
                 },
                 {
-                  "lead": "SN₁ step 2",
-                  "text": "The nucleophile attacks the planar carbocation and bonds to the carbon quickly."
+                  "lead": "SN₁ step 2: fast",
+                  "text": "The nucleophile's lone pair attacks the flat, positive carbon."
                 }
               ]
             },
             {
-              "type": "list",
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of the tertiary carbocation: a five-carbon chain whose middle carbon has a methyl group and a positive charge.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CC[C+](C)CC",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        117.77945491468367,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601274,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": 1
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        51
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "The tertiary carbocation"
+              }
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of 3-methylpentan-3-ol: the middle carbon of a five-carbon chain carries a methyl group and an OH.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CCC(C)(O)CC",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        117.78031864652155,
+                        17.000124668952278
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33523898489116,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.890159323260775,
+                        17.000124668952278
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        41.8900346543085,
+                        46.44434059557763
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        75.89028399221306,
+                        46.44434059557763
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.445079661630388,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17.000124668952278
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        5,
+                        6
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "3-methylpentan-3-ol"
+              }
+            },
+            {
+              "type": "rows",
               "items": [
-                "Primary halogenoalkanes tend to react by SN₂. Tertiary react by SN₁. Secondary react by a mixture of the two, depending on structure.",
-                "Alkyl groups are electron-donating (the inductive effect). Three of them stabilise the tertiary carbocation, which favours SN₁.",
-                "Bulky alkyl groups around the carbon also block the nucleophile, which disfavours SN₂.",
-                "Reactions with NaOH(aq) and heat give an alcohol, KCN in ethanol and heat a nitrile, and NH₃ in ethanol heated under pressure an amine."
+                {
+                  "emoji": "🫸",
+                  "lead": "Alkyl groups push electrons",
+                  "text": "towards the positive carbon. This is the **inductive effect**."
+                },
+                {
+                  "emoji": "🏔️",
+                  "lead": "Three alkyl groups",
+                  "text": "make a tertiary carbocation the most stable, so tertiary halogenoalkanes react by **SN₁**."
+                },
+                {
+                  "emoji": "🚧",
+                  "lead": "Primary halogenoalkanes",
+                  "text": "would give an unstable carbocation, and their carbon is easy to reach, so they react by **SN₂**."
+                },
+                {
+                  "emoji": "⚖️",
+                  "lead": "Secondary halogenoalkanes",
+                  "text": "react by a mixture of the two, depending on their structure."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does a primary halogenoalkane rarely react by SN₁?",
+              "options": [
+                "Its carbocation would be too unstable",
+                "Its C–X bond is too strong",
+                "It has no lone pair"
+              ],
+              "answer": 0,
+              "right": "Right. With only one alkyl group, little electron density reaches the positive carbon.",
+              "wrong": "Not quite. Think about the intermediate SN₁ needs."
             }
           ]
         }
@@ -473,8 +2463,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "04e3ca79-eb13-447b-a168-ddb0417b68d0",
       "6e4d5e38-4905-4b93-b10a-f31808534e3c",
@@ -495,8 +2485,11 @@
       "fd0c0226-d21e-451b-8730-d0ab64be40a2",
       "132050f6-30a2-4e30-965f-cb8901c694b2"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "24853472-1ff2-412e-b93e-92f890e41c0a",
+      "3a4f8828-11ec-471d-9c8b-17d98d18e21c",
+      "28f6a8ea-8e2b-4293-8fe1-d007fcdf7f85",
+      "fe313c14-0737-4010-a485-899f478726be"
+    ]
   }
 }

@@ -11,3 +11,16 @@
 - **Hard for a beginner**: no analogy, the π bond not linked to why alkenes react. Added an analogy and a bonding stop with the π bond enthalpy worked out.
 - **Copying**: the old check on HBr and propene's major product and the old predictor's but-1-ene option restaged pack questions. Checks and the predictor now use 2-methylbut-1-ene, pent-1-ene and 1-methylcyclohexene.
 - **Exam data**: no worked examples. Each course now has one from its pack.
+
+## Check
+
+- All 13 skeletal formulae re-run through smiles-figure.ts: each matches tool output exactly (SMILES, H counts, charges); carbocations [CH2+]CBr, C[CH+]C and [CH2+]CC are right.
+- Br₂, HBr and H₂SO₄ mechanisms: every arrow starts at the C=C, a bond or a lone pair, and ends where the pair goes; heterolytic fission, intermediates and products right. Markovnikov taught through carbocation stability and the inductive effect.
+- Bromine-water test (orange to colourless, "clear" refused) matches the schemes; IUPAC names checked, including 1-chloro-2-iodoethane and 1-bromo-1-methylcyclohexane.
+- Check on moles of H₂ to count C=C bonds replaced: it restaged a pack hydrogenation question and repeated the note's own worked sum. New check: hexa-1,5-diene, 2 × 0.0300 = 0.0600 mol, 1.44 dm³.
+- Mechanism check cut from 4 marks to 3 to fit the 1 to 3 mark range; points merged, nothing lost.
+- Cambridge worked-example tip overclaimed ("both marks need the carbocation"): reworded to the scheme's two marks, carbocation and inductive effect.
+- Edexcel tip said "the two carbocations"; the scheme credits either one with a stability comment. Reworded.
+- Practice checked at both ends: 0.35 g → 120 cm³, 2.1 g → 720 cm³; Mᵣ 70.0. Worked sums (1.80 ÷ 24.0, 612 − 347) right.
+- Every audit line ticked off against the note; no board, year or paper where a student reads.
+- Signed.

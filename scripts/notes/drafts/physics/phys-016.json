@@ -3,170 +3,288 @@
   "concept_id": "phys-016",
   "subject": "physics",
   "title": "Direct and alternating current",
-  "key_idea": "In direct current (d.c.) charge flows in one direction only. In alternating current (a.c.) the movement of charge keeps changing direction. UK mains electricity is a.c. at a frequency of 50 Hz and about 230 V.",
+  "key_idea": "In **direct current** (d.c.) charge flows in one direction only. In **alternating current** (a.c.) the charge keeps changing direction. UK mains electricity is a.c., with a frequency of 50 Hz and a p.d. of about 230 V.",
   "sections": [
     {
-      "heading": "Direct and alternating current",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "One way or both"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A current can flow one way, or it can keep changing direction. The two types are named by what the charge does."
+          "text": "A current can flow one way all the time, or keep reversing. Cells and batteries give the first kind. The mains sockets at home give the second."
+        },
+        {
+          "type": "analogy",
+          "text": "A hand saw cuts wood by moving back and forth. It never travels anywhere overall, yet it still does the job.",
+          "map": [
+            {
+              "emoji": "🪚",
+              "lead": "The saw's teeth",
+              "text": "are the **charges** in the wire."
+            },
+            {
+              "emoji": "↔️",
+              "lead": "The push and pull",
+              "text": "is the **alternating** p.d., reversing over and over."
+            },
+            {
+              "emoji": "🪵",
+              "lead": "The cut in the wood",
+              "text": "is the **energy transferred**, even though the charges just move back and forth."
+            }
+          ]
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Direct current (d.c.)",
-              "meaning": "The movement of charge in one direction only. Cells and batteries supply direct current."
+              "meaning": "Charge flows in **one direction only**."
             },
             {
               "term": "Alternating current (a.c.)",
-              "meaning": "The movement of charge changes direction, over and over."
+              "meaning": "The flow of charge **keeps changing direction**."
+            },
+            {
+              "term": "Direct p.d.",
+              "meaning": "A p.d. that is always in the same direction. It drives a direct current."
+            },
+            {
+              "term": "Alternating p.d.",
+              "meaning": "A p.d. that keeps changing direction. It drives an alternating current."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these supplies direct current?",
+          "options": [
+            "A car battery",
+            "A wall socket at home",
+            "Both of them"
+          ],
+          "answer": 0,
+          "right": "Right. Batteries and cells push charge one way only.",
+          "wrong": "Not quite. The mains supply at home reverses direction."
+        }
+      ]
+    },
+    {
+      "heading": "Seeing the difference",
+      "stop": {
+        "emoji": "📈",
+        "word": "Graph it"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A graph of p.d. against time shows the difference at a glance. Here is a 4 V battery beside a low-voltage a.c. supply."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "d.c. and a.c. against time",
+            "alt": "A graph of p.d. against time from 0 to 40 ms. The d.c. line is flat at +4 V. The a.c. line is a wave that rises to +6 V, falls through zero to −6 V and back, completing one cycle every 20 ms.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in ms",
+                "min": 0,
+                "max": 40,
+                "step": 10
+              },
+              "y": {
+                "title": "p.d. in V",
+                "min": -8,
+                "max": 8,
+                "step": 2
+              },
+              "curve": true,
+              "series": [
+                {
+                  "name": "a.c.",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      2.5,
+                      4.24
+                    ],
+                    [
+                      5,
+                      6
+                    ],
+                    [
+                      7.5,
+                      4.24
+                    ],
+                    [
+                      10,
+                      0
+                    ],
+                    [
+                      12.5,
+                      -4.24
+                    ],
+                    [
+                      15,
+                      -6
+                    ],
+                    [
+                      17.5,
+                      -4.24
+                    ],
+                    [
+                      20,
+                      0
+                    ],
+                    [
+                      22.5,
+                      4.24
+                    ],
+                    [
+                      25,
+                      6
+                    ],
+                    [
+                      27.5,
+                      4.24
+                    ],
+                    [
+                      30,
+                      0
+                    ],
+                    [
+                      32.5,
+                      -4.24
+                    ],
+                    [
+                      35,
+                      -6
+                    ],
+                    [
+                      37.5,
+                      -4.24
+                    ],
+                    [
+                      40,
+                      0
+                    ]
+                  ]
+                },
+                {
+                  "name": "d.c.",
+                  "points": [
+                    [
+                      0,
+                      4
+                    ],
+                    [
+                      40,
+                      4
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "➡️",
+              "lead": "d.c. line",
+              "text": "stays on **one side** of zero. The electrons drift one way round the circuit."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "a.c. line",
+              "text": "**crosses zero**: positive, then negative, then positive. The electrons move back and forth."
+            },
+            {
+              "emoji": "⏱️",
+              "lead": "One cycle",
+              "text": "here takes 20 ms. That is 50 cycles every second."
             }
           ]
         },
         {
           "type": "list",
           "items": [
-            "The same difference applies to potential difference. A direct potential difference is always in the same direction.",
-            "An alternating potential difference continuously changes direction.",
-            "A phone charger changes the 230 V a.c. from the mains to a smaller d.c. output."
+            "What makes it a.c. is the change of **direction**, not a change of size.",
+            "A d.c. that gets bigger and smaller is still d.c., as long as it never reverses."
           ]
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "line-graph",
-            "alt": "A direct potential difference stays constant in one direction. An alternating potential difference swings positive and negative over time.",
-            "x": {
-              "label": "Time",
-              "min": 0,
-              "max": 0.04,
-              "ticks": [
-                0,
-                0.01,
-                0.02,
-                0.03,
-                0.04
-              ],
-              "unit": "s"
-            },
-            "y": {
-              "label": "Potential difference",
-              "zero": 0.5
-            },
-            "series": [
-              {
-                "name": "d.c.",
-                "points": [
-                  [
-                    0,
-                    0.8
-                  ],
-                  [
-                    0.04,
-                    0.8
-                  ]
-                ]
-              },
-              {
-                "name": "a.c.",
-                "points": [
-                  [
-                    0,
-                    0.5
-                  ],
-                  [
-                    0.0025,
-                    0.783
-                  ],
-                  [
-                    0.005,
-                    0.9
-                  ],
-                  [
-                    0.0075,
-                    0.783
-                  ],
-                  [
-                    0.01,
-                    0.5
-                  ],
-                  [
-                    0.0125,
-                    0.217
-                  ],
-                  [
-                    0.015,
-                    0.1
-                  ],
-                  [
-                    0.0175,
-                    0.217
-                  ],
-                  [
-                    0.02,
-                    0.5
-                  ],
-                  [
-                    0.0225,
-                    0.783
-                  ],
-                  [
-                    0.025,
-                    0.9
-                  ],
-                  [
-                    0.0275,
-                    0.783
-                  ],
-                  [
-                    0.03,
-                    0.5
-                  ],
-                  [
-                    0.0325,
-                    0.217
-                  ],
-                  [
-                    0.035,
-                    0.1
-                  ],
-                  [
-                    0.0375,
-                    0.217
-                  ],
-                  [
-                    0.04,
-                    0.5
-                  ]
-                ]
-              }
-            ]
-          }
-        },
-        {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "d.c.: charge moves in one direction only. Cells and batteries supply d.c.",
-            "a.c.: the movement of charge keeps changing direction.",
-            "Say current, potential difference or charge flow, not just electricity."
+            {
+              "wrong": "a.c. means the current changes size",
+              "right": "a.c. means the current changes **direction**"
+            },
+            {
+              "wrong": "In a.c. the charges travel round the circuit",
+              "right": "They move back and forth, but energy is still transferred"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A supply's p.d.–time graph keeps dipping below zero. What does that tell you?",
+          "options": [
+            "It is a.c.: the p.d. reverses direction",
+            "It is d.c. that is running down",
+            "The supply is faulty"
+          ],
+          "answer": 0,
+          "right": "Yes. Below zero means the p.d. points the other way, so it alternates.",
+          "wrong": "Not quite. What does a negative p.d. mean about its direction?"
         }
       ]
     },
     {
       "heading": "The UK mains supply",
+      "stop": {
+        "emoji": "🔌",
+        "word": "230 V, 50 Hz"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The electricity supplied to homes in the UK is a.c. Two values describe it."
+          "text": "The supply to UK homes is a.c. Two numbers describe it."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔁",
+              "lead": "Frequency: 50 Hz",
+              "text": "50 complete cycles every second. The **hertz** (Hz) means cycles per second."
+            },
+            {
+              "emoji": "⚡",
+              "lead": "p.d.: about 230 V",
+              "text": "between the live wire and neutral."
+            },
+            {
+              "emoji": "🔄",
+              "lead": "Direction",
+              "text": "changes twice in each cycle, so 100 times every second."
+            }
+          ]
         },
         {
           "type": "list",
           "items": [
-            "Frequency: **50 Hz**. The unit is the hertz.",
-            "Potential difference: about **230 V**."
+            "A phone or laptop charger changes the mains a.c. into a small direct p.d. for the battery.",
+            "Batteries need d.c. to charge, because charge must be pushed one way into them."
           ]
         },
         {
@@ -181,57 +299,101 @@
             ],
             "items": [
               {
-                "text": "Charge flows in one direction only",
+                "text": "Charge flows one way only",
                 "group": 0
               },
               {
-                "text": "Supplied by a cell or battery",
+                "text": "Given by a cell or a solar cell",
                 "group": 0
               },
               {
-                "text": "The output of a phone charger",
+                "text": "Graph stays on one side of zero",
                 "group": 0
               },
               {
-                "text": "The movement of charge changes direction",
+                "text": "Flow of charge keeps reversing",
                 "group": 1
               },
               {
-                "text": "The UK domestic mains supply",
+                "text": "What the wall sockets supply",
                 "group": 1
               },
               {
-                "text": "50 Hz and about 230 V",
+                "text": "Graph crosses zero again and again",
                 "group": 1
               }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "UK mains: a.c., 50 Hz, about 230 V.",
-            "Do not swap the two numbers: the frequency is 50 Hz and the potential difference is 230 V."
+            {
+              "wrong": "Swapping the numbers: 50 V and 230 Hz",
+              "right": "The frequency is 50 Hz; the p.d. is about 230 V"
+            },
+            {
+              "wrong": "Writing 50 with no unit",
+              "right": "Give the unit: 50 Hz"
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Describe a.c. and d.c. with current, p.d. or charge flow. One mark scheme ignores the word electricity on its own."
+        },
+        {
+          "type": "quick-check",
+          "q": "How many complete cycles does the UK mains p.d. go through in 2 seconds?",
+          "options": [
+            "100",
+            "50",
+            "460"
+          ],
+          "answer": 0,
+          "right": "Yes. 50 cycles each second, so 50 × 2 = 100 cycles.",
+          "wrong": "Not quite. Hertz means cycles per second. How many seconds are there?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe the difference between direct current and alternating current.",
-      "a": "In direct current the charge flows in one direction only. In alternating current the movement of charge changes direction.",
-      "marks": 2
+      "q": "A student says a current is a.c. because it gets bigger and smaller. Explain why this is not enough to make it a.c.",
+      "a": "A.c. means the current changes direction. A current that only changes size but always flows the same way is still d.c.",
+      "marks": 2,
+      "points": [
+        "a.c. must **change direction**",
+        "A current that only changes size, always one way, is d.c."
+      ]
     },
     {
-      "q": "Give the frequency and the potential difference of the UK mains supply.",
-      "a": "50 Hz and about 230 V.",
-      "marks": 2
+      "q": "Describe how the electrons in a wire move when it carries (a) d.c. and (b) a.c.",
+      "a": "(a) They drift in one direction round the circuit. (b) They move back and forth, changing direction over and over.",
+      "marks": 2,
+      "points": [
+        "d.c.: drift **one way** round the circuit",
+        "a.c.: move **back and forth**, reversing over and over"
+      ]
     },
     {
-      "q": "State the type of current supplied by a battery.",
-      "a": "Direct current (d.c.).",
-      "marks": 1
+      "q": "Describe the p.d.–time graph for (a) a 1.5 V cell and (b) an a.c. supply.",
+      "a": "(a) A flat horizontal line at 1.5 V. (b) A wave that goes above and below zero, repeating.",
+      "marks": 2,
+      "points": [
+        "Cell: **flat line** at 1.5 V, on one side of zero",
+        "a.c.: a **wave crossing zero**, positive then negative"
+      ]
+    },
+    {
+      "q": "How long does one complete cycle of the UK mains supply take? How many times does the current change direction in 0.10 s?",
+      "a": "50 cycles each second, so one cycle takes 1 ÷ 50 = 0.020 s. In 0.10 s there are 5 cycles, and the direction changes twice per cycle, so 10 times.",
+      "marks": 3,
+      "points": [
+        "1 ÷ 50 = **0.020 s** per cycle",
+        "0.10 ÷ 0.020 = 5 cycles",
+        "2 changes per cycle: **10** times"
+      ]
     }
   ],
   "boards": {
@@ -243,13 +405,17 @@
       "worked_example": {
         "exemplar_id": "ca0e6a9f-38a5-4712-83a8-3e2d7d418839",
         "source": "AQA jun 2019, Paper 1 (H), Q03.3",
-        "question": "Mains electricity is an a.c. supply.\n\nExplain the difference between direct and alternating potential difference.",
+        "question": "A hybrid car has an electric motor and a petrol engine.\n\nMains electricity is an ac supply.\n\n**Explain the difference between direct and alternating potential difference.**",
         "marks": 2,
-        "answer_points": [
-          "Direct potential difference is always in the same direction.",
-          "Alternating potential difference changes direction."
+        "think": [
+          "Give one sentence for each kind.",
+          "The key word for both is direction."
         ],
-        "tip": "One mark for each type. Direct current or alternating current is allowed in place of potential difference."
+        "answer_points": [
+          "A direct potential difference is always in the same direction.",
+          "An alternating potential difference changes direction."
+        ],
+        "tip": "Writing about direct and alternating current, instead of potential difference, is also accepted."
       }
     },
     "edexcel": {
@@ -262,13 +428,17 @@
       "worked_example": {
         "exemplar_id": "5f660e5e-0fc8-4b47-9168-827b95feabca",
         "source": "EDEXCEL jun 2022, Paper 2 (F), Q8(d)",
-        "question": "Describe the difference between direct current (d.c.) and alternating current (a.c.) in electrical circuits.",
+        "question": "**Describe the difference between direct current (d.c.) and alternating current (a.c.) in electrical circuits.**",
         "marks": 2,
+        "think": [
+          "Say what the current does in d.c.",
+          "Then say what changes in a.c."
+        ],
         "answer_points": [
           "d.c.: the current is in one direction only.",
           "a.c.: the current changes direction."
         ],
-        "tip": "One way and both ways are accepted for the directions."
+        "tip": "One way for d.c. and both ways for a.c. are also accepted."
       }
     },
     "ocr": {
@@ -279,13 +449,17 @@
       "worked_example": {
         "exemplar_id": "43da21ff-d900-4611-bde4-1ee0965438ca",
         "source": "OCR jun 2018, Paper 2, Q23(c)(iii)",
-        "question": "The high voltages across the power lines are reduced to 230 V a.c. for use in the home.\n\nA phone charger changes the 230 V a.c. to a 5 V d.c.\n\nExplain the difference between d.c. and a.c.",
+        "question": "Power stations in the UK generate electricity at 25 kV a.c. The voltage is then increased to 400 kV a.c. and distributed by power lines.\n\nThe high voltages across the power lines are reduced to 230 V a.c. for use in the home.\n\nA phone charger changes the 230 V a.c. to a 5 V d.c.\n\n**Explain the difference between d.c. and a.c.**",
         "marks": 2,
-        "answer_points": [
-          "d.c.: the current (or voltage or charge flow) has one direction or polarity.",
-          "a.c.: the current (or voltage or charge flow) continually changes direction or polarity."
+        "think": [
+          "Ignore the numbers: the question is about direction.",
+          "Use current, voltage or charge flow, not just electricity."
         ],
-        "tip": "d.c. only positive or only negative is allowed, and a.c. alternates between positive and negative."
+        "answer_points": [
+          "d.c.: the current (or voltage, or charge flow) has one direction.",
+          "a.c.: the current (or voltage, or charge flow) continually changes direction."
+        ],
+        "tip": "Saying d.c. is only positive and a.c. goes positive and negative also scores."
       }
     },
     "cambridge_igcse": {
@@ -298,24 +472,26 @@
         "IGCSE 2.6"
       ],
       "worked_example": {
-        "exemplar_id": "d0c22fdc-bd8d-4cb0-9250-c38b57f58de4",
-        "source": "EDEXCEL nov 2020, Paper 2 (P), Q4(b)",
-        "question": "Solar panels produce direct current (d.c.). The National Grid in many countries operates on alternating current (a.c.).\n\nDescribe the difference between direct current (d.c.) and alternating current (a.c.).",
+        "exemplar_id": "6bbd648f-bbc4-4d5c-ab9a-a2f7c2ecc66d",
+        "source": "EDEXCEL jun 2024, Paper 1 (PR), Q10(b)(i)",
+        "question": "The generator in a wind turbine acts as an alternating current (a.c.) power supply. The generator is used in a circuit to charge a mobile phone battery. The circuit contains a diode.\n\nDirect current (d.c.) is needed to charge the battery.\n\n**Explain why there is a diode in the circuit.**",
         "marks": 2,
-        "answer_points": [
-          "In d.c. the current is in one direction only.",
-          "In a.c. the current changes direction frequently (continuously)."
+        "think": [
+          "What does d.c. mean?",
+          "What does a diode allow?"
         ],
-        "tip": "One mark for each type of current."
+        "answer_points": [
+          "d.c. is a current in one direction only.",
+          "A diode allows current to flow in one direction only, so the battery gets d.c."
+        ],
+        "tip": "One mark is for what d.c. is and one for what the diode does."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-06",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "dbe2ebcc-b375-4696-a42d-696b747c9834",
       "2e48e850-95fc-4f51-a5d2-513a9aec7de5",
@@ -332,12 +508,7 @@
       "ca0e6a9f-38a5-4712-83a8-3e2d7d418839",
       "5f660e5e-0fc8-4b47-9168-827b95feabca",
       "43da21ff-d900-4611-bde4-1ee0965438ca",
-      "9a002515-4ab4-4e32-bea2-d6e497223309",
-      "a3c9cf7f-7ced-427f-bb59-e5af755898f0",
-      "e6678730-dacb-48a8-b467-31e157b97872",
-      "2638ba2c-84f2-43b1-85a0-64836716a5e9",
-      "c1d2908d-4248-49d0-835b-d2e6b8f9e335",
-      "d0c22fdc-bd8d-4cb0-9250-c38b57f58de4"
+      "6bbd648f-bbc4-4d5c-ab9a-a2f7c2ecc66d"
     ]
   }
 }

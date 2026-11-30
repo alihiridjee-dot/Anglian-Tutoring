@@ -10,3 +10,13 @@
 - **Supplement**: the Cambridge point (sketch and explain the three graphs) is Supplement, but nothing marks it or says it is core elsewhere.
 - **Misplaced**: the Edexcel IGCSE extra repeats "switch off between readings", which is shared method; the OCR extra mixes the wire-length graph with general method.
 - **Maths**: no worked numbers anywhere in the note.
+
+## Check
+
+- Every audit line is fixed in the note: stops and quick checks, numbered I–V graph with R = V ÷ I worked at points, steeper versus flattening lines, diode reverse and LED, lower resistance means more current, Supplement marked, extras cleaned.
+- Sort restaged a pack matching question (thermistor to heating system, LDR to lights at dusk); those two items now use a car-engine temperature sensor and a room-brightness sensor.
+- Check 2 repeated the lamp stop's worked example and quick check (two readings, find both resistances, explain); replaced with 2.0 ÷ 0.16 = 12.5 Ω and 8.0 ÷ 40 = 0.20 A, resistance increased.
+- "Resistance changes with the current" now also names temperature and light, so it is true for thermistors and LDRs.
+- Graphs: lamp curve flattens (10 Ω at 1 V, 30 Ω at 6 V), resistor 6.0 ÷ 0.20 = 30 Ω at every point, diode zero for all negative p.d.; thermistor and LDR curves fall and match their alt text.
+- No higher-tier or physics-only content here; Supplement marking matches phys-010; no board name where a student reads.
+- Worked examples match their pack questions and schemes. Validates. Signed.
