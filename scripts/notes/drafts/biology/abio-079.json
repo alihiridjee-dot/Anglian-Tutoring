@@ -240,15 +240,15 @@
         },
         {
           "type": "quick-check",
-          "q": "Why must a vaccine be checked against the sequenced genome of a new strain?",
+          "q": "A sequenced gene ends with the triplet TAA. Why does TAA add no amino acid to the polypeptide?",
           "options": [
-            "Mutations may have changed the shape of its antigens",
-            "The new strain has no proteins",
-            "Vaccines contain the pathogen's DNA"
+            "It is a stop codon, so translation ends there",
+            "It is an intron that is cut out",
+            "It is where the primer binds"
           ],
           "answer": 0,
-          "right": "Right. A changed base sequence can change the amino acids, and so the antigen.",
-          "wrong": "Not quite. What does a change in the base sequence do to the protein?"
+          "right": "Right. A stop codon codes for no amino acid, so you leave it out when you count.",
+          "wrong": "Not quite. Look again at what ends a polypeptide."
         }
       ]
     },
@@ -286,7 +286,7 @@
         {
           "type": "worked",
           "items": [
-            "A gene 1200 bases long is compared in three species of frog, P, Q and R.",
+            "A gene 1200 bases long is compared in three species of newt, P, Q and R.",
             "P and Q differ at 18 bases: 18 ÷ 1200 × 100 = 1.5%.",
             "P and R differ at 96 bases: 96 ÷ 1200 × 100 = 8%.",
             "P and Q differ less, so they are **more closely related**."
@@ -324,11 +324,11 @@
                 "group": 1
               },
               {
-                "text": "Checking whether two beetles are one species",
+                "text": "Finding how closely lions and tigers are related",
                 "group": 1
               },
               {
-                "text": "Finding a human gene's partner in mice",
+                "text": "Finding the mouse version of a human gene",
                 "group": 1
               }
             ]
@@ -390,15 +390,15 @@
         },
         {
           "type": "quick-check",
-          "q": "Why is a computer essential for comparing the genomes of 500 people?",
+          "q": "Software aligns a 40-base stretch of a gene from two species and finds 6 differences. What percentage of the bases differ?",
           "options": [
-            "There is far too much data to align and compare by hand",
-            "Computers can sequence DNA without any sample",
-            "Genomes can only be stored on paper"
+            "15%",
+            "6%",
+            "85%"
           ],
           "answer": 0,
-          "right": "Right. Billions of bases per person can only be stored and compared by software.",
-          "wrong": "Not quite. Think about how many bases there are in each genome."
+          "right": "Right. 6 ÷ 40 × 100 = 15%.",
+          "wrong": "Not quite. Divide the differences by the bases compared, then multiply by 100."
         }
       ]
     }
@@ -413,12 +413,12 @@
       ]
     },
     {
-      "q": "Give two ways in which DNA sequencing methods have changed since the first genomes were read.",
-      "a": "They have become automated, and they now read millions of fragments at the same time, so they are much faster and cheaper.",
+      "q": "A sequencing machine reads millions of short fragments cut from one genome. Explain how the full sequence is rebuilt from them.",
+      "a": "The fragments overlap. A computer matches the overlapping ends and joins the reads into one continuous sequence.",
       "marks": 2,
       "points": [
-        "**Automated**, or done by machine and computer.",
-        "**High-throughput**: many fragments read at once, so faster or cheaper."
+        "The fragments **overlap**: the end of one read matches the start of another.",
+        "A **computer** lines up the overlaps and joins the reads into one sequence."
       ]
     },
     {
@@ -796,7 +796,7 @@
           "Use **software**, algorithms or statistical models to compare them.",
           "Identify the **differences and similarities** in the DNA sequences, or alleles."
         ],
-        "tip": "Three marks from four points. Name the software or algorithms: that is the computational biology."
+        "tip": "Three marks, from any of these points. Name the software or algorithms: that is the computational biology."
       },
       "extra": [
         {
@@ -894,6 +894,8 @@
       "f566cd91-9dda-4d79-aaa5-60892ed56fff",
       "10094e13-4a59-458c-ad46-56fa677e0d01",
       "c31b31bd-a90d-4556-8480-84741a63e513"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }

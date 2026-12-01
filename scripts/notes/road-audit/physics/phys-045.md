@@ -9,3 +9,13 @@
 - **Marking**: CAIE 1.3.5S (weight as the effect of a field on a mass) is not marked "(Supplement)", and the Physics-only Edexcel point is not marked either.
 - **Hard for a beginner**: no stops, `key-points` used, no quick checks, no unit-conversion step (grams to kilograms), and no "mistakes".
 - **Misplaced**: the Edexcel and OCR extras only repeat the shared idea that weight is proportional to g. Those extras go; Cambridge keeps comparing masses on a balance.
+
+## Check
+
+- Every audit line ticked off: swimmer, 400 N student, Moon rock and 710 N engineer numbers gone from the stops and checks; Callisto sum keeps 36.875 kg; g as force per unit mass, free fall, why g differs and centre of mass are all in shared stops; Supplement and Physics-only lines marked; OCR `source` matches the pack.
+- Copied numbers the rebuild still had: the 230 N suitcase giving 23 kg reversed a pack question (23 kg bin, 230 N), so it is now 180 N and 18 kg. The grams example (250 g, 2.45 N) was a pack question's load and answer, so it is now 350 g and 3.43 N. The 2.5 kg probe at 8.8 N/kg matched a pack planet table, so it is now 4.0 kg, 16.8 N and 4.2 N/kg.
+- Slider: masses 5 to 95 in 15s could land on 80 kg on the Moon, a pack question's 128 N. Now 11 to 91 in 20s, default 51 kg; no mass or weight it can show is a pack number.
+- Check 5 (which planet a hammer falls faster on) restaged a pack question about which planet an object falls fastest on. Replaced with a field-strength comparison for a planet with three times the Earth's mass.
+- "Things fall faster where g is bigger" reworded to "a falling object speeds up faster", which is what the schemes credit (greater acceleration).
+- Worked all sums, the practice ends (2.2 kg gives 21.6 N, 9.4 kg gives 92.1 N, inside 1% tolerance), the force diagram (9.8 N each way for 1.0 kg) and the newtonmeter (3.4 N on a 0.1 N scale). All five worked examples match their pack questions and schemes; no board, year or paper shows.
+- Signed.

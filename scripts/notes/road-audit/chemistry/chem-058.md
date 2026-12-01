@@ -11,3 +11,13 @@
 - **Maths**: no mass-change sum at all. Add a worked before-and-after example with the note's own numbers and a practice.
 - **Worked examples**: Edexcel's is a three-observation question whose answer the shared section prints line for line; OCR's is two marks while a four-mark method question exists. Switch Edexcel to the four-mark results question and OCR to the improvements question. None has `think` or a bold command sentence.
 - **Road format**: `key-points` used, no quick checks, checks lack marking points, Cambridge extra headed "Detail this course asks for".
+
+## Check
+
+- Science, half equations, predictor, worked sums (8.86 − 9.40, 9.69 − 9.15), practice range and the mass–time figure all checked and right; every audit line is fixed in the note.
+- Calls verified: copper-electrode mass changes and observations are in the shared stops for every course; purifying copper sits only in the extra of the one course whose spec asks for it.
+- The half-equation paragraph said "international course": reworded to name no course type.
+- Check 1 (identify the electrode from a before/after mass and explain in terms of ions) restaged the worked example's mass-table question: replaced with an own-numbers time-scaling sum (0.36 g, 0.72 g).
+- Check 4 (double the current, explain) gave the same answer as two pack questions on current and mass: replaced with "why no bubbles at a copper anode".
+- Check 5 asked the same thing as the stop's quick check (Cu → Cu²⁺ + 2e⁻ is oxidation): replaced with the graphite-anode half equation.
+- Worked examples match their pack questions and schemes; Supplement and Higher tier lines don't hide core content. Signed.

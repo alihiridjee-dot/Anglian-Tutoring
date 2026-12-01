@@ -10,3 +10,12 @@
 - **Weak science:** immobilised enzymes are called "more stable" with no reason; schemes want the support holding the tertiary structure and active site in shape.
 - **Hard for a beginner:** "log phase", "exponential" and "secondary metabolite" are used without meaning.
 - **Maths:** the practice working writes 2^{n} in plain text, not as a power; add worked sums for N = N₀ × 2ⁿ and for a serial dilution, with numbers unlike the pack's.
+
+## Check
+
+- Every audit line is fixed in the note: stops and quick checks, single-course content moved to its extra, alginate beads shared, each growth condition explained, aseptic method, serial dilution, metabolites, growth curve with phases, immobilisation methods and downsides, the fair-test comparison, and the stability reason.
+- Quick check on why microbes suit industry gave the same answer as a past question (short life cycle): replaced with one on fermenters running whatever the season or climate.
+- Fermenter quick check restaged a past question's aerobic fungus context: now an aerobic bacterium.
+- Check on growth at two temperatures used a past question's 20 °C: now 16 °C and 34 °C.
+- Worked through: 200 × 2⁸ = 51 200, 400 × 2⁶ = 25 600, 64 ÷ 0.5 × 1000 = 1.28 × 10⁵, the practice formula a × 2^(3h) at both ends (100 and 2 048 000), and 22 × 10⁴ × 50 = 1.1 × 10⁷ against the scheme's alternative route. The trypsin table matches the pack, and both worked examples follow their schemes.
+- No course name shown; growth curve labels match its plotted points.

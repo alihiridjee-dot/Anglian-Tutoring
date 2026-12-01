@@ -68,15 +68,15 @@
         },
         {
           "type": "quick-check",
-          "q": "Why is a forensic DNA sample usually amplified before anything else is done?",
+          "q": "PCR is described as an in vitro method. What does that mean?",
           "options": [
-            "There is too little DNA to analyse as it is",
-            "Amplifying removes the other person's DNA",
-            "PCR cuts the DNA into fragments"
+            "It happens in a tube or machine, not inside living cells",
+            "It happens inside bacteria",
+            "It copies the whole genome"
           ],
           "answer": 0,
-          "right": "Right. PCR turns a trace into enough DNA to work with.",
-          "wrong": "Not quite. Think about how much DNA a single hair carries."
+          "right": "Right. No cells are needed: just DNA, primers, nucleotides and the enzyme in a tube.",
+          "wrong": "Not quite. Look again at the key words."
         }
       ]
     },
@@ -667,12 +667,12 @@
       ]
     },
     {
-      "q": "Starting from one DNA molecule, how many PCR cycles are needed, in theory, to make at least one million copies?",
-      "a": "2¹⁹ = 524288, which is too few. 2²⁰ = 1048576, which is over a million. So 20 cycles.",
+      "q": "A sample holds 5 DNA molecules. How many PCR cycles are needed, in theory, to make at least 50 000 copies?",
+      "a": "5 × 2¹³ = 40960, which is too few. 5 × 2¹⁴ = 81920, which is over 50 000. So 14 cycles.",
       "marks": 2,
       "points": [
-        "2¹⁹ = 524288 is under a million; 2²⁰ = 1048576 is over.",
-        "So **20 cycles**."
+        "5 × 2¹³ = 40960 is under 50 000; 5 × 2¹⁴ = 81920 is over.",
+        "So **14 cycles**."
       ]
     },
     {
@@ -829,15 +829,15 @@
             },
             {
               "type": "quick-check",
-              "q": "Two oak trees share most of their bands, and a third shares very few with either. What do you conclude?",
+              "q": "A nursery says a sapling was grown from a cutting of a prized apple tree. Its bands differ from the tree's at several loci. What do you conclude?",
               "options": [
-                "The first two are more closely related to each other",
-                "All three are equally related",
-                "The third tree is the parent of the other two"
+                "It was not grown from that tree",
+                "It was, because apple trees vary a lot",
+                "It is the parent of that tree"
               ],
               "answer": 0,
-              "right": "Right. More shared bands means a closer relationship.",
-              "wrong": "Not quite. A parent would share many bands with its offspring."
+              "right": "Right. A cutting is a clone, so its profile would match the tree's at every locus.",
+              "wrong": "Not quite. How does a cutting's DNA compare with the tree it was cut from?"
             }
           ]
         }
@@ -887,10 +887,11 @@
           "**Amplify** the DNA with PCR.",
           "**Cut** it with restriction enzymes.",
           "**Separate** the fragments by electrophoresis.",
-          "Transfer the fragments to a **membrane** and add radioactive or fluorescent **probes**.",
+          "Transfer the fragments to a **membrane**.",
+          "Add radioactive or fluorescent **probes**.",
           "View the bands with **X-rays or UV light**."
         ],
-        "tip": "Four marks from five steps. Make the viewing method match the probe: X-rays for radioactive, UV for fluorescent."
+        "tip": "Four marks, from any of these steps. Make the viewing method match the probe: X-rays for radioactive, UV for fluorescent."
       },
       "extra": [
         {
@@ -926,15 +927,15 @@
             },
             {
               "type": "quick-check",
-              "q": "Why can two proteins of the same mass end up at different places on a gel?",
+              "q": "In a genetic disease, a faulty protein is much shorter than the normal one. Where is its band, compared with the normal protein's?",
               "options": [
-                "Their R groups give them different charges",
-                "They have different numbers of phosphate groups",
-                "They have different numbers of bases"
+                "Further from the wells",
+                "Nearer the wells",
+                "In the same place"
               ],
               "answer": 0,
-              "right": "Right. The R groups set each protein's overall charge.",
-              "wrong": "Not quite. Proteins are made of amino acids. Which part of an amino acid differs?"
+              "right": "Right. A shorter chain has less mass, so it moves further through the gel.",
+              "wrong": "Not quite. Which moves faster through the mesh: a long chain or a short one?"
             }
           ]
         }
@@ -962,6 +963,8 @@
       "757df650-6849-44ce-a1a3-226ff05686d8",
       "cbc4422c-011e-4bd1-ba33-12b34888db95",
       "a740e134-742c-4ed2-aaf9-04fcb0a39450"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }

@@ -3,196 +3,226 @@
   "concept_id": "bio-079",
   "subject": "biology",
   "title": "Treating kidney failure: dialysis and transplants",
-  "key_idea": "(Separate science) When the kidneys fail, urea and excess ions build up in the blood. A dialysis machine removes them by diffusion, or a healthy donor kidney can be transplanted. Each treatment has advantages and disadvantages.",
+  "key_idea": "If the kidneys fail, urea and excess ions build up in the blood. **Dialysis** cleans the blood across a partially permeable membrane, several times a week. A **transplant** gives a working kidney, but it needs a matched donor and drugs to stop rejection.",
   "sections": [
     {
-      "heading": "How dialysis works",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "When kidneys fail" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In kidney failure the kidneys can no longer remove enough urea from the blood. A dialysis machine does this job instead."
+          "text": "When both kidneys stop working, urea and excess ions and water stay in the blood. Urea is toxic, so without treatment the person would die. There are two treatments: **dialysis** and a **kidney transplant**."
         },
+        {
+          "type": "paragraph",
+          "text": "(Biology only) This topic is Biology only."
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Dialysis",
-              "meaning": "Cleaning the blood of a person with kidney failure by passing it through a machine."
-            },
-            {
-              "term": "Dialysis fluid",
-              "meaning": "The solution on the other side of the membrane. Unwanted substances diffuse into it."
-            }
+            { "term": "Kidney failure", "meaning": "The kidneys can no longer remove enough urea and excess ions from the blood." },
+            { "term": "Dialysis", "meaning": "A machine cleans the blood by letting waste diffuse across a partially permeable membrane." },
+            { "term": "Transplant", "meaning": "An operation to put a healthy kidney from a donor into the patient." },
+            { "term": "Rejection", "meaning": "The patient's immune system attacks the donated kidney." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which substance builds up in the blood when the kidneys fail?",
+          "options": ["Urea", "Glucose", "Oxygen"],
+          "answer": 0,
+          "right": "Right. The liver keeps making urea, and nothing removes it.",
+          "wrong": "Not quite. Which waste do healthy kidneys remove?"
+        }
+      ]
+    },
+    {
+      "heading": "How dialysis works",
+      "stop": { "emoji": "🩸", "word": "Across a membrane" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how a dialysis machine does the kidneys' job."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "flow",
-            "alt": "Dialysis in four steps: blood leaves the arm, passes the membrane in the machine, urea and excess ions diffuse into the dialysis fluid, and the cleaned blood returns to the body.",
-            "steps": [
-              "Blood is taken from the arm into the dialysis machine",
-              "Blood and dialysis fluid are separated by a partially permeable membrane",
-              "Urea and excess ions diffuse into the dialysis fluid",
-              "Cleaned blood is returned to the body"
+            "kind": "trail",
+            "alt": "Four stops: blood leaves a vein in the arm, flows into the machine, passes a partially permeable membrane with dialysis fluid on the other side, and returns to the body.",
+            "stops": [
+              { "emoji": "💪", "label": "Arm", "word": "Blood out" },
+              { "emoji": "🏥", "label": "Machine", "word": "Blood in tubes" },
+              { "emoji": "🧻", "label": "Membrane", "word": "Waste diffuses" },
+              { "emoji": "↩️", "label": "Body", "word": "Blood back" }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Unwanted substances include urea and excess ions, such as sodium and chloride.",
-            "They diffuse across the membrane, down their concentration gradient, from the blood into the dialysis fluid.",
-            "Fresh dialysis fluid is pumped through to keep the concentration gradient steep.",
-            "The dialysis fluid has the same concentration of useful substances as healthy blood, so these are not lost from the blood.",
-            "A patient usually needs dialysis about three times a week. Each session lasts several hours and is often in hospital."
+            { "emoji": "🧻", "lead": "The membrane:", "text": "**partially permeable**. Small molecules such as urea, glucose, ions and water can cross. Blood cells and proteins can't." },
+            { "emoji": "🧪", "lead": "Dialysis fluid:", "text": "flows past on the other side of the membrane." },
+            { "emoji": "🔄", "lead": "Fresh fluid:", "text": "keeps flowing in, so a **concentration gradient** is always there." }
           ]
         },
+        { "type": "subheading", "text": "What's in the dialysis fluid" },
         {
-          "type": "key-points",
-          "items": [
-            "Urea and excess ions diffuse from the blood into the dialysis fluid.",
-            "A partially permeable membrane separates blood and dialysis fluid.",
-            "Fresh fluid keeps the concentration gradient steep."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "The patient's blood compared with fresh dialysis fluid. Glucose: normal in the blood, the same as normal blood in the fluid. Ions: too high in the blood, the same as normal blood in the fluid. Urea: high in the blood, none in the fluid.",
+            "items": ["Patient's blood", "Fresh dialysis fluid"],
+            "rows": [
+              { "feature": "Glucose", "values": ["Normal level", "Same as normal blood"] },
+              { "feature": "Ions", "values": ["Too high", "Same as normal blood"] },
+              { "feature": "Urea", "values": ["High", "None"] }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Substances **diffuse** from a higher to a lower concentration. Urea is high in the blood and absent from the fluid, so it diffuses out. Only the **excess** ions diffuse out, until the blood matches the fluid."
+        },
+        {
+          "type": "paragraph",
+          "text": "Glucose is at the same concentration on both sides. There is no gradient, so the blood keeps its glucose."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick a substance in the blood to see whether it crosses the dialysis membrane, and why.",
+            "prompt": "Pick a substance in the patient's blood",
+            "result_labels": ["Can it cross the membrane?", "Gradient into the fluid?", "What happens"],
+            "options": [
+              { "label": "Urea", "results": ["Yes, it is small", "Yes, there is none in the fluid", "Diffuses out of the blood"] },
+              { "label": "Excess sodium ions", "results": ["Yes, they are small", "Yes, until the blood matches the fluid", "The extra diffuse out"] },
+              { "label": "Glucose", "results": ["Yes, it is small", "No, the levels match", "No overall loss"] },
+              { "label": "Red blood cells", "results": ["No, too large", "Not relevant", "Stay in the blood"] }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Suppose the dialysis fluid contained no ions at all. What would go wrong?",
+          "options": ["The blood would lose too many ions", "Urea would stop diffusing out", "Glucose would build up in the blood"],
+          "answer": 0,
+          "right": "Right. Ions would keep diffusing out, even the ones the body needs.",
+          "wrong": "Not quite. Think about the ion gradient if the fluid had none."
         }
       ]
     },
     {
       "heading": "Kidney transplants",
+      "stop": { "emoji": "🫘", "word": "A new kidney" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A transplant replaces the failed kidney with a healthy kidney from a donor, in a surgical operation."
+          "text": "A transplant replaces the failed kidneys with one healthy kidney from a donor. One working kidney is enough to live a normal life."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A person can live well with only one kidney, so a living donor can give one.",
-            "The donor kidney must be a tissue match, or the patient's immune system may attack it. This is **rejection**.",
-            "An identical twin has the same genes, so a kidney from an identical twin is less likely to be rejected.",
-            "The patient takes **immunosuppressant** drugs to reduce the chance of rejection.",
-            "A suitable donor kidney may not be available, so patients may have to wait."
+            { "emoji": "🎁", "lead": "Donors:", "text": "a person who has died, or a living donor, often a relative. A living donor can manage with one kidney." },
+            { "emoji": "🧬", "lead": "Tissue matching:", "text": "the donor's tissue must be as **similar** as possible to the patient's. Close relatives are more likely to match." },
+            { "emoji": "🛡️", "lead": "Rejection:", "text": "the patient's **immune system** may treat the new kidney as foreign and attack it." },
+            { "emoji": "💊", "lead": "Immunosuppressant drugs:", "text": "taken for life to lower the risk of rejection. They also weaken defence against infections." },
+            { "emoji": "⏳", "lead": "Waiting:", "text": "there are not enough donor kidneys, so many patients wait years on dialysis." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "A transplant needs a donor kidney with a tissue match.",
-            "Immunosuppressant drugs reduce the risk of rejection.",
-            "Donor kidneys are in short supply."
-          ]
+          "type": "quick-check",
+          "q": "What happens when a donated kidney is rejected?",
+          "options": ["The patient's immune system attacks it", "It stops filtering because it is too small", "The donor's body takes it back"],
+          "answer": 0,
+          "right": "Right. The kidney's cells are treated as foreign, as if they were a pathogen.",
+          "wrong": "Not quite. Rejection is a defence response. Which body system defends you?"
         }
       ]
     },
     {
       "heading": "Dialysis or transplant?",
+      "stop": { "emoji": "⚖️", "word": "Weigh them up" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Exam questions ask you to weigh the two treatments. Use points for and against each, and reach a judgement."
+          "text": "Exam questions ask you to weigh the two treatments. Here are the points on each side."
         },
         {
-          "type": "table",
-          "columns": ["Feature", "Dialysis", "Kidney transplant"],
-          "rows": [
-            [
-              "Time and travel",
-              "Regular, long hospital visits",
-              "No regular visits, so more flexible"
-            ],
-            [
-              "Blood chemistry",
-              "Urea level changes between sessions",
-              "A working kidney keeps substances at the correct level"
-            ],
-            [
-              "Infection and clots",
-              "Skin is punctured repeatedly and blood meets a machine, so infection and blood clots are possible",
-              "One operation, with a risk from surgery and the anaesthetic"
-            ],
-            ["Diet", "Diet is restricted", "Less or no restriction"],
-            [
-              "Drugs",
-              "May need anti-clotting drugs",
-              "Immunosuppressants for the rest of life, which can lead to other infections"
-            ],
-            [
-              "Lasting",
-              "Needed for as long as the kidneys are failed",
-              "May be rejected or need replacing eventually"
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Dialysis compared with a transplant on time, blood levels, infection, diet, drugs and availability.",
+            "items": ["Dialysis", "Transplant"],
+            "rows": [
+              { "feature": "Time", "values": ["Several long sessions every week, often in hospital", "No regular sessions once recovered"] },
+              { "feature": "Blood levels", "values": ["Urea and ions build up between sessions", "Kept steady all the time"] },
+              { "feature": "Infection and clots", "values": ["Needles and the machine bring a risk of both", "One operation, with its own risks"] },
+              { "feature": "Diet", "values": ["Salt and protein must be limited", "Little or no restriction"] },
+              { "feature": "Drugs", "values": ["May need drugs to stop clotting", "Immunosuppressants for life"] },
+              { "feature": "Availability", "values": ["Can start as soon as needed", "Needs a matching donor, and may be rejected"] }
             ]
-          ]
+          }
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "Sort statements into dialysis and kidney transplant.",
+            "alt": "Sort each statement into dialysis or a kidney transplant.",
             "prompt": "Which treatment does each statement describe?",
-            "groups": ["Dialysis", "Kidney transplant"],
+            "groups": ["Dialysis", "Transplant"],
             "items": [
-              {
-                "text": "Needs regular, long visits to hospital",
-                "group": 0
-              },
-              {
-                "text": "Blood and fluid are separated by a partially permeable membrane",
-                "group": 0
-              },
-              {
-                "text": "Diet is restricted",
-                "group": 0
-              },
-              {
-                "text": "Skin is punctured repeatedly, so infection is possible",
-                "group": 0
-              },
-              {
-                "text": "Needs immunosuppressant drugs",
-                "group": 1
-              },
-              {
-                "text": "The kidney may be rejected",
-                "group": 1
-              },
-              {
-                "text": "Needs a donor with a tissue match",
-                "group": 1
-              },
-              {
-                "text": "Needs an operation with an anaesthetic",
-                "group": 1
-              }
+              { "text": "Blood and fluid meet across a membrane", "group": 0 },
+              { "text": "Urea levels rise again between sessions", "group": 0 },
+              { "text": "Needles go in several times a week", "group": 0 },
+              { "text": "Protein and salt in the diet are limited", "group": 0 },
+              { "text": "Needs a tissue match", "group": 1 },
+              { "text": "Drugs suppress the immune system", "group": 1 },
+              { "text": "Patients may wait years for one", "group": 1 },
+              { "text": "Needs one major operation", "group": 1 }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "A transplant gives a more constant blood chemistry and a more flexible life.",
-            "A transplant risks rejection, surgery problems and a shortage of donors.",
-            "A good evaluation gives points for both treatments, then a judgement."
-          ]
+          "type": "tip",
+          "text": "Evaluate questions on this topic save the top marks for points **for and against**, linked into a **judgement**."
+        },
+        {
+          "type": "quick-check",
+          "q": "A patient's tissue type matches no donor on the list. Which treatment can they have now?",
+          "options": ["Dialysis", "A transplant"],
+          "answer": 0,
+          "right": "Right. Dialysis needs no donor, so it can start at once.",
+          "wrong": "Not quite. Which treatment needs a matching donor?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe how dialysis removes urea from the blood.",
-      "a": "Blood passes through a machine, where it is separated from dialysis fluid by a partially permeable membrane. Urea diffuses across the membrane, down its concentration gradient, into the dialysis fluid.",
-      "marks": 3
+      "q": "Name two substances that fresh dialysis fluid contains at the same concentration as normal blood.",
+      "a": "Glucose and ions (such as sodium ions).",
+      "marks": 2,
+      "points": ["**Glucose**.", "**Ions**, such as sodium ions."]
     },
     {
-      "q": "Why must a donor kidney be a tissue match?",
-      "a": "If it is not, the patient's immune system may attack it and the kidney is rejected.",
-      "marks": 2
+      "q": "During dialysis, urea leaves the blood but glucose does not. Explain why.",
+      "a": "Dialysis fluid has no urea, so urea diffuses down its concentration gradient into the fluid. The fluid has the same glucose concentration as the blood, so there is no gradient and no overall movement.",
+      "marks": 3,
+      "points": ["The fluid has **no urea**, so urea **diffuses** out of the blood.", "It moves down a **concentration gradient**.", "Glucose is at the **same concentration** on both sides, so there is no overall movement."]
     },
     {
-      "q": "Give two disadvantages of a kidney transplant compared with dialysis.",
-      "a": "Any two from: the kidney may be rejected; immunosuppressant drugs must be taken; a suitable donor may not be available; risk from surgery; it may need replacing eventually.",
-      "marks": 2
+      "q": "Explain why a patient must take immunosuppressant drugs after a kidney transplant, and give one drawback of the drugs.",
+      "a": "They stop the immune system attacking the donated kidney, so it is not rejected. But the patient is more likely to catch infections.",
+      "marks": 3,
+      "points": ["The immune system may **attack** the donated kidney.", "The drugs suppress it, so the kidney is **not rejected**.", "Drawback: the patient catches **infections** more easily."]
+    },
+    {
+      "q": "A patient's urea level is high again two days after a dialysis session. Explain why.",
+      "a": "Their kidneys still don't work. Urea is made all the time from excess amino acids, so it builds up again between sessions.",
+      "marks": 2,
+      "points": ["The kidneys **still don't remove** urea.", "Urea is **made all the time**, so it builds up between sessions."]
     }
   ],
   "boards": {
@@ -201,26 +231,53 @@
       "worked_example": {
         "exemplar_id": "f9487938-3e54-433d-819c-f0c87c63217e",
         "source": "AQA jun 2019, Paper 2 (H), Q06.4",
-        "question": "Some people have kidney failure. Doctors may treat patients with kidney failure by either dialysis or a kidney transplant. Explain two biological reasons why most doctors think that a kidney transplant is a better method of treatment than dialysis. Do not refer to cost or convenience.",
+        "question": "Water conservation is important to the human body.\n\nSome people have kidney failure. Doctors may treat patients with kidney failure by either dialysis or a kidney transplant.\n\n**Explain two biological reasons why most doctors think that a kidney transplant is a better method of treatment than dialysis.**\n\nDo not refer to cost or convenience.",
         "marks": 4,
-        "answer_points": [
-          "Reason 1: the concentrations of urea and other substances in the blood change less (or not at all) (1).",
-          "So there is less or no damage to body cells and tissues, for example they are not poisoned by urea (1).",
-          "Reason 2: the skin is not repeatedly punctured, or the blood does not leave the body or meet a machine (1).",
-          "So there is less chance of infection or blood clots, or no need to take anti-clotting drugs (1)."
+        "think": [
+          "What happens to urea and ion levels between dialysis sessions, and what does a working kidney do instead?",
+          "What happens to the skin and the blood at every dialysis session?",
+          "For each reason, say what it saves the body from."
         ],
-        "tip": "Each reason scores one mark and its explanation scores one more. The explanation must match the reason."
+        "answer_points": [
+          "Reason 1: changes in the levels of **urea** and other substances are kept small.",
+          "So there is less chance of **damage to body cells**, for example from urea.",
+          "Reason 2: the skin is not **repeatedly punctured**, and blood doesn't meet a machine.",
+          "So there is less chance of **infection** or blood clots."
+        ],
+        "tip": "Each reason scores a mark, and its explanation scores one more. The explanation must match its own reason."
       },
       "extra": [
         {
-          "heading": "(Separate science) Detail this course asks for",
+          "heading": "Cost and recovery",
+          "stop": { "emoji": "💷", "word": "Cost over time" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also weighs cost and recovery. A transplant costs a lot at first, then much less each year. Dialysis costs the same large amount every year."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Dialysis: £30 000 a year. Over 4 years: 4 × 30 000 = £120 000",
+                "Transplant: £20 000 in year 1, then £6 000 a year for drugs. Years 2 to 4: 3 × 6 000 = £18 000",
+                "Transplant total over 4 years: 20 000 + 18 000 = £38 000",
+                "So the transplant is cheaper by 120 000 − 38 000 = £82 000"
+              ]
+            },
             {
               "type": "list",
               "items": [
-                "Cost: a transplant is cheaper in the long term. Dialysis costs more each year than the drugs needed after a transplant.",
-                "Recovery from the transplant operation takes a long time."
+                "Recovery from a transplant operation takes a long time.",
+                "A donated kidney does not last for ever, so it may need replacing."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Over many years, which treatment usually costs less?",
+              "options": ["A transplant", "Dialysis"],
+              "answer": 0,
+              "right": "Right. After the first year, only the drugs need paying for.",
+              "wrong": "Not quite. Which one keeps the same high cost every year?"
             }
           ]
         }
@@ -231,37 +288,32 @@
       "worked_example": {
         "exemplar_id": "1ad5e0f1-cbe9-4bf9-984c-dca0306740fe",
         "source": "EDEXCEL jun 2018, Paper 2 (F), Q7(c)",
-        "question": "Describe how dialysis removes unwanted substances from the blood. Include examples of unwanted substances in your answer.",
+        "question": "**Describe how dialysis removes unwanted substances from the blood.**\n\nInclude examples of unwanted substances in your answer.",
         "marks": 6,
-        "answer_points": [
-          "Dialysis is used when the kidneys are damaged and do not remove urea from the blood.",
-          "Blood is taken from the arm and passes into the dialysis machine.",
-          "The blood is separated from the dialysis solution by a partially permeable membrane.",
-          "Unwanted substances include urea and excess ions, such as sodium and chloride.",
-          "These move into the dialysis fluid by diffusion across the membrane, down a concentration gradient.",
-          "Fresh dialysis fluid is pumped through to maintain the concentration gradient, and the blood is returned to the body."
+        "think": [
+          "Follow the blood: where does it go, and what separates it from the fluid?",
+          "Name the unwanted substances.",
+          "How do they move, and what keeps them moving?"
         ],
-        "tip": "Cover the route of the blood, examples of unwanted substances and how they move. Keep the answer in a clear order."
+        "answer_points": [
+          "Dialysis is used when the kidneys don't remove **urea** from the blood.",
+          "Blood is taken from the arm and passes into the **dialysis machine**.",
+          "The blood is separated from the dialysis fluid by a **partially permeable membrane**.",
+          "Unwanted substances: **urea** and **excess ions**, such as sodium and chloride.",
+          "They move into the fluid by **diffusion**, down a concentration gradient.",
+          "Fresh fluid keeps the gradient, and the blood is returned to the body."
+        ],
+        "tip": "Marked in levels. Cover the blood's route, named unwanted substances, and how they move, in a clear order."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "spec_point_ids": [
-      "ca3aac33-9cb9-4fee-81ed-302a157fe2cd",
-      "aacbfa4b-8173-4d2c-8a04-15ed8ebb1adf"
-    ],
-    "exemplar_ids": [
-      "f9487938-3e54-433d-819c-f0c87c63217e",
-      "1ad5e0f1-cbe9-4bf9-984c-dca0306740fe",
-      "34a3dded-4f92-4b9b-9ead-f5aba251dc49",
-      "a5520bee-dc18-4fdf-83a2-d5c5155fdb93",
-      "ca690e38-04b3-43f1-ba4a-084dbc382b5a",
-      "9c5fcd13-1370-4837-9843-2627cfe825ce"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08",
-    "checked_at": "2026-11-09"
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01",
+    "spec_point_ids": ["ca3aac33-9cb9-4fee-81ed-302a157fe2cd", "aacbfa4b-8173-4d2c-8a04-15ed8ebb1adf"],
+    "exemplar_ids": ["f9487938-3e54-433d-819c-f0c87c63217e", "1ad5e0f1-cbe9-4bf9-984c-dca0306740fe"]
   }
 }

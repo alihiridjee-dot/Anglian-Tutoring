@@ -3,408 +3,812 @@
   "concept_id": "achem-098",
   "subject": "chemistry",
   "title": "Practical apparatus and techniques",
-  "key_idea": "Each technique has a correct way to be set up and used, and a hazard to control. Know which apparatus measures which quantity, how titration, heating under reflux, distillation, filtration and recrystallisation are done, and how to handle hazardous substances safely.",
+  "key_idea": "Every lab technique has a set way of doing it, and every detail has a reason. Learn the steps for heating, separating, purifying and measuring, and the reason for each one: that is what practical questions ask for.",
   "sections": [
     {
-      "heading": "Measuring and heating",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Choose apparatus to match the quantity and the precision needed. This section covers measurements and heating methods."
+          "text": "Making a compound is only half the job. You heat it safely, separate it from everything else in the flask, purify it and check it is pure. In other experiments you measure amounts so precisely that a calculation can trust them."
+        },
+        {
+          "type": "paragraph",
+          "text": "Exam questions ask you to describe these techniques and to give a reason for each step. So this note teaches each one as steps, with the why beside them."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of a kitchen. You simmer a stew with the lid on so it doesn't boil dry. You strain pasta through a colander. You skim fat off the top of a soup. Chemists do the same jobs with glassware.",
+          "map": [
+            {
+              "emoji": "🍲",
+              "lead": "The lid on the pan",
+              "text": "is **heating under reflux**: the steam drips back in."
+            },
+            {
+              "emoji": "🍝",
+              "lead": "The colander",
+              "text": "is **filtration**: it keeps the solid and lets the liquid through."
+            },
+            {
+              "emoji": "🥣",
+              "lead": "Skimming fat",
+              "text": "is the **separating funnel**: two liquids that don't mix sit in layers."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Volatile", "meaning": "Evaporates easily, because it has a low boiling point." },
+            { "term": "Immiscible", "meaning": "Two liquids that don't mix, so they form two layers." },
+            { "term": "Filtrate", "meaning": "The liquid that passes through the filter paper." },
+            { "term": "Residue", "meaning": "The solid left on the filter paper." },
+            { "term": "Standard solution", "meaning": "A solution whose concentration is known accurately." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Water and an oily organic liquid form two layers in a flask. What word describes them?",
+          "options": ["Volatile", "Immiscible", "Concordant"],
+          "answer": 1,
+          "right": "Right. Immiscible liquids don't mix, so they settle into layers.",
+          "wrong": "Not quite. Which word means the liquids don't mix?"
+        }
+      ]
+    },
+    {
+      "heading": "Measuring, heating and staying safe",
+      "stop": { "emoji": "⚖️", "word": "Pick the kit" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Choose apparatus to match what you are measuring and how precisely you need it."
         },
         {
           "type": "table",
-          "columns": [
-            "Quantity",
-            "Apparatus"
-          ],
+          "columns": ["To measure", "Use"],
           "rows": [
-            [
-              "Mass",
-              "Balance, reading to 0.001 g or 0.01 g"
-            ],
-            [
-              "Time",
-              "Stopwatch, or a data logger for fast or long reactions"
-            ],
-            [
-              "Volume of liquid",
-              "Pipette (fixed volume, most precise), burette (variable volume), measuring cylinder (least precise)"
-            ],
-            [
-              "Volume of gas",
-              "Gas syringe, or an upturned measuring cylinder or burette over water"
-            ],
-            [
-              "Temperature",
-              "Thermometer or temperature probe on a data logger"
+            ["Mass", "A balance reading to 0.01 g or 0.001 g"],
+            ["A fixed volume of liquid", "A volumetric pipette: the most precise"],
+            ["A variable volume of liquid", "A burette"],
+            ["A rough volume of liquid", "A measuring cylinder: the least precise"],
+            ["Volume of gas", "A gas syringe, or an upturned measuring cylinder or burette full of water"],
+            ["Temperature", "A thermometer or a temperature probe"],
+            ["Time", "A stopwatch, or a data logger"]
+          ]
+        },
+        { "type": "subheading", "text": "Heating" },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "♨️",
+              "lead": "Water bath:",
+              "text": "even heating to a set temperature, up to 100 °C. No flame, so it is safe with flammable liquids."
+            },
+            {
+              "emoji": "🔌",
+              "lead": "Electric heater:",
+              "text": "a heating mantle or hot plate. Goes above 100 °C with **no naked flame**."
+            },
+            {
+              "emoji": "🏖️",
+              "lead": "Sand bath:",
+              "text": "a tray of sand on a heater. Heats gently and evenly above 100 °C."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "Bunsen burner:",
+              "text": "never near a flammable organic liquid, whose vapour could catch fire."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Measuring pH" },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🌈",
+              "lead": "Indicator paper and a pH chart:",
+              "text": "quick, but only to the nearest whole number."
+            },
+            {
+              "emoji": "📟",
+              "lead": "pH meter:",
+              "text": "reads to 0.01. **Calibrate** it first with buffer solutions of known pH, and rinse the probe with distilled water between solutions."
+            },
+            {
+              "emoji": "💻",
+              "lead": "pH probe on a data logger:",
+              "text": "records pH all the way through a titration, so you can plot the curve."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Handling hazards" },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧤",
+              "lead": "Corrosive or irritant:",
+              "text": "wear gloves and eye protection. To dilute a concentrated acid, add the acid slowly to water."
+            },
+            {
+              "emoji": "🌬️",
+              "lead": "Toxic or harmful vapour:",
+              "text": "work in a **fume cupboard**."
+            },
+            {
+              "emoji": "🚫",
+              "lead": "Flammable:",
+              "text": "keep away from naked flames; heat with a water bath or mantle."
+            },
+            {
+              "emoji": "🤏",
+              "lead": "Any hazard:",
+              "text": "use the smallest amount and the lowest concentration that still works."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A safety answer needs the **hazard** and the **precaution** together, such as \"the solvent is flammable, so heat it with a water bath\". Planning and risk assessment has its own note."
+        },
+        { "type": "subheading", "text": "Kit taught in other notes" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧫", "lead": "Thin-layer and paper chromatography:", "text": "spot the sample on a pencil line, stand the plate in a little solvent below the line, cover, then compare Rf values with known samples. The chromatography note has the full method." },
+            { "emoji": "🔋", "lead": "Electrochemical cells:", "text": "join two half-cells with a **salt bridge** and connect the electrodes to a high-resistance voltmeter. The physical core practicals note has the full method." },
+            { "emoji": "⏱️", "lead": "Rates by two methods:", "text": "an **initial rate** method, such as a clock reaction timed to a fixed point, or **continuous monitoring**, such as gas volume read every 30 s. Both are in the physical core practicals note." },
+            { "emoji": "🧪", "lead": "Tests for ions and functional groups:", "text": "the identifying unknowns note." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You need to heat a flammable liquid to 120 °C. Which is best?",
+          "options": ["A Bunsen burner", "A water bath", "A heating mantle"],
+          "answer": 2,
+          "right": "Yes. A mantle has no flame and goes above 100 °C.",
+          "wrong": "Not quite. Check the temperature, and whether there's a flame."
+        }
+      ]
+    },
+    {
+      "heading": "Reflux and distillation",
+      "stop": { "emoji": "🔁", "word": "Boil and condense" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Organic reactions are slow, so you heat them for a long time. Reflux lets you do that without losing anything. Distillation then boils off the liquid you want and collects it."
+        },
+        { "type": "subheading", "text": "Heating under reflux" },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Flask",
+              "text": "Put the reactants in a **round-bottomed flask** with a few **anti-bumping granules**. Clamp the flask to a retort stand.",
+              "why": "The granules make the boiling smooth instead of violent bumps."
+            },
+            {
+              "lead": "Condenser",
+              "text": "Fit a condenser **upright** in the neck of the flask. Water goes **in at the bottom** and out at the top.",
+              "why": "Vapour condenses and drips back, so no reactant or product escapes. Water in at the bottom keeps the jacket full and the condenser cold."
+            },
+            {
+              "lead": "Leave it open",
+              "text": "Never put a stopper in the top of the condenser.",
+              "why": "Heating a sealed system builds up pressure, and it could burst."
+            },
+            {
+              "lead": "Heat",
+              "text": "Heat with a water bath or heating mantle for the time the method gives.",
+              "why": "Organic liquids are flammable, so no flame. Long heating lets the slow reaction finish."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Distillation" },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Still head",
+              "text": "Fit a still head to the flask. Put the thermometer bulb **level with the side arm**.",
+              "why": "That is where the vapour leaves, so you read the boiling point of what is being collected."
+            },
+            {
+              "lead": "Condenser",
+              "text": "Fit the condenser sloping **down** from the side arm, water in at the lower end.",
+              "why": "The liquid runs away from the flask into the collecting vessel."
+            },
+            {
+              "lead": "Collect",
+              "text": "Heat gently. Collect only what comes over within a degree or two of the product's boiling point.",
+              "why": "Liquids with other boiling points come over at other temperatures, so they are left out."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Distilling straight from the reaction is also used to take a product out **as soon as it forms**. Oxidising a primary alcohol to an aldehyde works like this, so the aldehyde isn't oxidised further."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Water into the top of the condenser", "right": "Water in at the bottom, so the jacket stays full" },
+            { "wrong": "A stopper on the reflux condenser", "right": "Leave it open to the air" },
+            { "wrong": "Thermometer bulb in the boiling liquid during distillation", "right": "Bulb level with the side arm" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is a reaction heated under reflux rather than in an open flask?",
+          "options": [
+            "So the volatile substances condense and return, and none is lost",
+            "So the mixture can't boil",
+            "So the product distils off as it forms"
+          ],
+          "answer": 0,
+          "right": "Right. The upright condenser sends the vapour back down.",
+          "wrong": "Not quite. Think about where the vapour goes in an upright condenser."
+        }
+      ]
+    },
+    {
+      "heading": "Purifying a liquid",
+      "stop": { "emoji": "🫗", "word": "Wash, dry, redistil" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A liquid product usually comes out mixed with water, acid and leftover reactants. Four steps clean it up."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Purifying a liquid: wash it in a separating funnel, run off the layers, dry the organic layer with a drying agent, then redistil.",
+            "stops": [
+              { "emoji": "🫧", "label": "Wash", "word": "Shake with water" },
+              { "emoji": "🫗", "label": "Separate", "word": "Run off layers" },
+              { "emoji": "🧂", "label": "Dry", "word": "Anhydrous salt" },
+              { "emoji": "🌡️", "label": "Redistil", "word": "At the boiling point" }
             ]
+          }
+        },
+        { "type": "subheading", "text": "The separating funnel" },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Fill",
+              "text": "Close the tap. Pour in the impure liquid and an aqueous wash: water, or sodium hydrogencarbonate solution if acid needs removing.",
+              "why": "Soluble impurities move into the water layer. The hydrogencarbonate reacts with the acid."
+            },
+            {
+              "lead": "Shake",
+              "text": "Stopper it, turn it upside down, shake gently and **open the tap** every few seconds.",
+              "why": "This lets out pressure from vapour, or from carbon dioxide made by the hydrogencarbonate."
+            },
+            {
+              "lead": "Settle",
+              "text": "Stand it in a clamp and wait until two clear layers form. Take the stopper out.",
+              "why": "Without the stopper, air can get in, so the liquid runs out smoothly."
+            },
+            {
+              "lead": "Run off",
+              "text": "Run the **lower** layer out through the tap. Keep the layer that holds your product.",
+              "why": "The **denser** liquid is always the lower layer."
+            }
           ]
         },
         {
-          "type": "list",
+          "type": "tip",
+          "text": "Not sure which layer is which? Compare densities: the denser liquid is at the bottom. Or add a little water and see which layer grows."
+        },
+        { "type": "subheading", "text": "Drying, then redistilling" },
+        {
+          "type": "steps",
           "items": [
-            "A **water bath** heats evenly to a set temperature below 100 °C. It is safe for flammable liquids.",
-            "An **electric heater** (heating mantle or hot plate) is used for flammable liquids, because there is no naked flame.",
-            "A **sand bath** heats gently and evenly to temperatures above 100 °C.",
-            "Never heat a closed system, and never heat a flammable liquid with a Bunsen flame."
+            {
+              "lead": "Add a drying agent",
+              "text": "Add an anhydrous salt, such as **anhydrous magnesium sulfate** or calcium chloride, to the organic layer in a flask. Swirl and stopper it.",
+              "why": "The salt takes up the last traces of water."
+            },
+            {
+              "lead": "Check it's dry",
+              "text": "Keep adding a little more until the liquid is **clear**, not cloudy, and fresh solid moves freely instead of clumping.",
+              "why": "Clumping means the salt is still soaking up water."
+            },
+            {
+              "lead": "Remove it",
+              "text": "Decant or filter the liquid off the solid, through fluted filter paper.",
+              "why": "Fluted paper has a larger area, so it filters faster."
+            },
+            {
+              "lead": "Redistil",
+              "text": "Distil again and collect the liquid that boils within a degree or two of the product's boiling point.",
+              "why": "This removes impurities with other boiling points."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "A pipette is the most precise way to deliver a fixed volume of liquid.",
-            "Use a water bath, electric heater or sand bath for even, safe heating."
-          ]
+          "type": "quick-check",
+          "q": "An organic liquid is shaken with sodium hydrogencarbonate solution in a separating funnel. Why must the tap be opened often?",
+          "options": [
+            "To let out carbon dioxide gas",
+            "To let the layers mix",
+            "To drain the water layer early"
+          ],
+          "answer": 0,
+          "right": "Yes. The hydrogencarbonate reacts with acid and gives off CO₂, which builds up pressure.",
+          "wrong": "Not quite. What gas does a hydrogencarbonate give with an acid?"
         }
       ]
     },
     {
-      "heading": "Measuring pH, and titration",
+      "heading": "Purifying a solid",
+      "stop": { "emoji": "💎", "word": "Grow pure crystals" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Acid–base work depends on measuring pH and finding end points. This section covers pH measurement, titration and standard solutions."
+          "text": "A solid product is purified by recrystallisation. It relies on one fact: the solid is **much more soluble in hot solvent than in cold**, while the impurities are present in only small amounts."
         },
         {
-          "type": "list",
-          "items": [
-            "Measure pH with a pH chart and indicator paper, a pH meter or a pH probe on a data logger.",
-            "Calibrate a pH meter with buffer solutions of known pH before use. Rinse the probe with distilled water between solutions.",
-            "A pH meter or probe is more precise than indicator paper, and can follow pH during a titration."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Making a standard solution"
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Recrystallisation: dissolve in the minimum hot solvent, cool to form crystals, filter under reduced pressure, wash with a little cold solvent, then leave to dry.",
+            "stops": [
+              { "emoji": "🔥", "label": "Dissolve", "word": "Minimum hot solvent" },
+              { "emoji": "❄️", "label": "Cool", "word": "Crystals form" },
+              { "emoji": "🌀", "label": "Filter", "word": "Reduced pressure" },
+              { "emoji": "💧", "label": "Wash", "word": "Cold solvent" },
+              { "emoji": "☀️", "label": "Dry", "word": "Leave to dry" }
+            ]
+          }
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Weigh.",
-              "text": "Weigh the solid by difference into a weighing bottle or beaker, and record the mass."
+              "lead": "Dissolve",
+              "text": "Add hot solvent bit by bit until the solid just dissolves: the **minimum** amount.",
+              "why": "The solution is then saturated, so as much as possible crystallises on cooling."
             },
             {
-              "lead": "Dissolve.",
-              "text": "Dissolve it in a small volume of distilled water in a beaker."
+              "lead": "Hot filter, if needed",
+              "text": "If insoluble bits remain, filter the hot solution through fluted paper in a warm funnel.",
+              "why": "This removes insoluble impurities before the product can crystallise in the funnel."
             },
             {
-              "lead": "Transfer.",
-              "text": "Pour into a volumetric flask through a funnel. Rinse the beaker and funnel into the flask."
+              "lead": "Cool",
+              "text": "Let it cool, then stand it in ice.",
+              "why": "The product crystallises. The small amount of soluble impurity stays dissolved."
             },
             {
-              "lead": "Make up.",
-              "text": "Add distilled water until the bottom of the meniscus is on the mark. Add the last drops with a dropping pipette."
+              "lead": "Filter",
+              "text": "Filter off the crystals under reduced pressure.",
+              "why": "Fast, and it sucks most of the solvent out of the crystals."
             },
             {
-              "lead": "Mix.",
-              "text": "Stopper the flask and invert it several times."
+              "lead": "Wash",
+              "text": "Pour a little **ice-cold** solvent over the crystals.",
+              "why": "It washes off the impure solution on their surface without dissolving much product."
+            },
+            {
+              "lead": "Dry",
+              "text": "Leave the crystals to dry in air, in a low oven or in a desiccator.",
+              "why": "The solvent evaporates and leaves the pure solid."
             }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Titration"
+          "type": "tip",
+          "text": "Dry crystals by leaving them to dry. Mark schemes give no mark for drying crystals with a drying agent such as magnesium sulfate: that is for drying liquids."
         },
+        { "type": "subheading", "text": "Filtration under reduced pressure" },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Pipette.",
-              "text": "Fill the pipette to the mark with the solution of unknown or known concentration and run it into a conical flask."
+              "lead": "Set up",
+              "text": "Put a **Büchner funnel** in a **Büchner flask** (it has a side arm). Join the side arm to a vacuum pump or water pump.",
+              "why": "The pump lowers the pressure inside the flask, so air pushes the liquid through."
             },
             {
-              "lead": "Add indicator.",
-              "text": "Add a few drops of a suitable indicator."
+              "lead": "Seal the paper",
+              "text": "Lay filter paper flat over all the holes and wet it with a little solvent.",
+              "why": "Wet paper seals against the funnel, so no solid slips round the edge."
             },
             {
-              "lead": "Titrate.",
-              "text": "Run the solution from the burette into the flask, swirling. Slow to drop by drop near the end point."
+              "lead": "Pour",
+              "text": "Turn on the pump, then pour in the mixture.",
+              "why": "The crystals stay on the paper and the filtrate collects in the flask."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Checking purity: melting point" },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Load",
+              "text": "Push a little dry, powdered sample into a capillary tube sealed at one end, to a depth of a few mm.",
+              "why": "A small, packed sample heats evenly."
             },
             {
-              "lead": "Record.",
-              "text": "Read the burette at eye level to the bottom of the meniscus. Repeat until two titres agree within 0.10 cm³ (concordant)."
+              "lead": "Heat slowly",
+              "text": "Heat it in melting point apparatus, slowly near the melting point.",
+              "why": "Slow heating keeps the thermometer at the same temperature as the sample."
+            },
+            {
+              "lead": "Record",
+              "text": "Record the temperature when it starts to melt and when it is all liquid. Compare with the data book value.",
+              "why": "The range shows how pure it is."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Strong acid with strong alkali: either methyl orange or phenolphthalein can be used.",
-            "Weak acid with strong alkali: phenolphthalein, because the end point is above pH 7.",
-            "Strong acid with weak alkali: methyl orange, because the end point is below pH 7.",
-            "Weak acid with weak alkali: no indicator gives a sharp change. Use a pH meter."
+            { "emoji": "✅", "lead": "Pure:", "text": "melts **sharply**, over a degree or so, at the data book value." },
+            { "emoji": "⚠️", "lead": "Impure:", "text": "melts **lower** than the data book value, and over a **wider range**." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Use a volumetric flask for an accurate standard solution, with the meniscus on the mark.",
-            "Match the indicator to the strengths of the acid and alkali."
-          ]
+          "type": "quick-check",
+          "q": "Why is the minimum amount of hot solvent used?",
+          "options": [
+            "So the most product crystallises when it cools",
+            "So the impurities crystallise first",
+            "So the crystals dry faster"
+          ],
+          "answer": 0,
+          "right": "Right. A saturated hot solution gives the biggest crop of crystals.",
+          "wrong": "Not quite. Extra solvent keeps product dissolved. What does that do to the yield?"
         }
       ]
     },
     {
-      "heading": "Organic techniques: reflux, distillation and purification",
+      "heading": "Standard solutions and titration",
+      "stop": { "emoji": "🧪", "word": "Measure exactly" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Organic preparations need heating, separating and purifying steps. This section covers the glassware and the purpose of each step."
+          "text": "A titration finds an unknown concentration from a known one. Everything rests on knowing the standard solution's concentration exactly, and on reading volumes precisely."
         },
-        {
-          "type": "list",
-          "items": [
-            "**Heating under reflux** keeps a volatile mixture boiling without losing it. A condenser stands vertically above the flask, and the vapour condenses and runs back.",
-            "**Distillation** separates liquids by boiling point. The condenser is set sloping down, with the thermometer bulb level with the side arm.",
-            "Set glassware up using a retort stand and clamps. Add anti-bumping granules to the flask, and never seal the apparatus.",
-            "Water enters a condenser at the bottom and leaves at the top, so the jacket stays full.",
-            "A **separating funnel** separates two immiscible liquids. Shake, vent, let the layers settle, and run off the lower layer.",
-            "**Filtration** removes a solid. Use fluted filter paper for speed, or filtration under reduced pressure (a Buchner flask and funnel) to dry the solid quickly."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Recrystallisation of a solid"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Dissolve the impure solid in the minimum amount of hot solvent.",
-            "Filter hot to remove insoluble impurities, then cool so that crystals form and soluble impurities stay in solution.",
-            "Filter off the crystals under reduced pressure, wash with a little cold solvent and dry.",
-            "Test purity with a **melting point apparatus**. A pure solid melts sharply at the data-book value. An impure one melts lower and over a range."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Reflux heats without loss. Distillation separates by boiling point.",
-            "Recrystallisation purifies a solid, and melting point tests its purity."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Chromatography, electrochemical cells and rates",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Some techniques separate mixtures or measure electrical or rate data. This section covers chromatography, cells and rate experiments."
-        },
-        {
-          "type": "list",
-          "items": [
-            "In thin layer or paper chromatography, draw the baseline in pencil, spot the samples on it and place the plate in solvent below the baseline. Remove it before the solvent reaches the top, mark the solvent front and dry it.",
-            "Colourless spots are shown with a locating agent or ultraviolet light.",
-            "To set up an **electrochemical cell**, place each metal in a solution of its own ions, join the solutions with a salt bridge, and measure the voltage with a high-resistance voltmeter.",
-            "Measure rates by at least two methods: an initial rate method, such as a clock reaction, and a continuous monitoring method, such as collecting gas or following colour change."
-          ]
-        },
+        { "type": "subheading", "text": "Work out the mass first" },
         {
           "type": "equation",
-          "label": "Rf value",
-          "formula": "Rf = distance moved by the spot ÷ distance moved by the solvent front",
-          "where": [
-            "both distances measured from the baseline, in the same unit"
+          "label": "Mass to weigh out",
+          "formula": "m = c × V × M",
+          "arrows": [
+            { "point": "m", "label": "Mass (g)" },
+            { "point": "c", "label": "Concentration (mol dm⁻³)" },
+            { "point": "V", "label": "Volume (dm³)" },
+            { "point": "M", "label": "Molar mass (g mol⁻¹)" }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Handling hazardous substances"
-        },
-        {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Wear eye protection. Use gloves for corrosive or irritant substances.",
-            "Use a fume cupboard for toxic, irritant or volatile substances.",
-            "Keep flammable liquids away from naked flames.",
-            "Dilute concentrated acids by adding acid slowly to water, with stirring.",
-            "Identify the hazards before starting and use the smallest quantities and lowest concentrations that work."
+            "You want 500.0 cm³ of 0.0800 mol dm⁻³ sodium carbonate, Na₂CO₃.",
+            "Volume in dm³: 500.0 ÷ 1000 = 0.5000 dm³",
+            "Moles needed: 0.0800 × 0.5000 = 0.0400 mol",
+            "Molar mass: (2 × 23.0) + 12.0 + (3 × 16.0) = 106.0 g mol⁻¹",
+            "Mass: 0.0400 × 106.0 = 4.24 g"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "explorer",
-            "alt": "Tap each technique to see what it is used for and the key detail to remember.",
-            "prompt": "Tap a technique to learn what it is for, then test yourself.",
-            "parts": [
-              {
-                "name": "Volumetric flask",
-                "detail": "Makes an accurate standard solution. Fill until the bottom of the meniscus is on the mark, then invert to mix."
-              },
-              {
-                "name": "Pipette",
-                "detail": "Delivers a fixed volume of solution accurately into a conical flask, for example 25.0 cm³."
-              },
-              {
-                "name": "Burette",
-                "detail": "Delivers a variable volume in a titration. Read at eye level to the bottom of the meniscus."
-              },
-              {
-                "name": "Reflux",
-                "detail": "Heats a volatile mixture for a long time without loss. The vapour condenses and returns to the flask."
-              },
-              {
-                "name": "Distillation",
-                "detail": "Separates liquids by boiling point. The thermometer bulb is level with the side arm of the still head."
-              },
-              {
-                "name": "Separating funnel",
-                "detail": "Separates two immiscible liquids. Run off the lower layer and keep the one you need."
-              },
-              {
-                "name": "Recrystallisation",
-                "detail": "Purifies a solid. Dissolve in minimum hot solvent, cool, filter and wash with cold solvent."
-              },
-              {
-                "name": "Melting point apparatus",
-                "detail": "Tests the purity of a solid. A pure solid melts sharply at a fixed temperature."
-              },
-              {
-                "name": "Chromatography",
-                "detail": "Separates a mixture on a plate or paper. Compare Rf values with known substances."
-              },
-              {
-                "name": "Salt bridge",
-                "detail": "Completes the circuit of an electrochemical cell by letting ions move between the half-cells."
-              }
+            "kind": "practice",
+            "alt": "Calculate the mass of sodium carbonate needed for a standard solution.",
+            "question": "You need {v} cm³ of {c} mol dm⁻³ sodium carbonate solution. M(Na₂CO₃) = 106.0 g mol⁻¹. Calculate the mass of sodium carbonate to weigh out.",
+            "variables": [
+              { "id": "v", "min": 100, "max": 500, "step": 100 },
+              { "id": "c", "min": 0.05, "max": 0.12, "step": 0.005 }
+            ],
+            "answer": { "formula": "c * v / 1000 * 106.0", "unit": "g", "decimals": 2 },
+            "working": [
+              "n = c × V = {c} × {v} ÷ 1000",
+              "m = n × M = n × 106.0 = {answer} g"
             ]
           }
         },
+        { "type": "subheading", "text": "Make it up" },
         {
-          "type": "key-points",
+          "type": "steps",
           "items": [
-            "Measure rate by an initial rate method and by continuous monitoring.",
-            "A salt bridge joins the half-cells and a high-resistance voltmeter measures the voltage."
+            {
+              "lead": "Weigh",
+              "text": "Weigh the solid in a weighing bottle, tip it into a beaker, then reweigh the bottle.",
+              "why": "The difference is exactly the mass that went into the beaker."
+            },
+            {
+              "lead": "Dissolve",
+              "text": "Dissolve it in distilled water, **less** than the final volume, stirring.",
+              "why": "There must be room to rinse everything into the flask."
+            },
+            {
+              "lead": "Transfer",
+              "text": "Pour it through a funnel into a **volumetric flask**. Rinse the beaker, rod and funnel into the flask.",
+              "why": "Every bit of solute must end up in the flask."
+            },
+            {
+              "lead": "Make up",
+              "text": "Add distilled water until the **bottom of the meniscus** sits on the line, the last drops from a dropping pipette.",
+              "why": "The flask holds its stated volume only when filled exactly to the line."
+            },
+            {
+              "lead": "Mix",
+              "text": "Stopper it and turn it upside down several times.",
+              "why": "Otherwise the bottom is more concentrated than the top."
+            }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps for making a standard solution in order.",
+            "prompt": "Put these steps for making a standard solution in order.",
+            "steps": [
+              "Weigh the solid by difference",
+              "Dissolve it in a little distilled water in a beaker",
+              "Pour into a volumetric flask and rinse in the washings",
+              "Add distilled water until the meniscus is on the line",
+              "Stopper and invert several times"
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Using a pipette and a burette" },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Rinse",
+              "text": "Rinse the pipette and the burette with a little of the solution each will hold. Rinse the conical flask with distilled water only.",
+              "why": "Leftover water would dilute the solutions. Water in the flask adds no moles, so it doesn't matter."
+            },
+            {
+              "lead": "Pipette",
+              "text": "Use a pipette filler to fill the pipette until the meniscus is on the line, then run it into the conical flask.",
+              "why": "A pipette delivers one fixed volume very precisely."
+            },
+            {
+              "lead": "Fill the burette",
+              "text": "Fill it with a funnel below eye level, then **take the funnel out**. Run a little through so the tip has **no air bubble**.",
+              "why": "Drips from the funnel or a bubble in the tip would make the reading wrong."
+            },
+            {
+              "lead": "Read",
+              "text": "Read the bottom of the meniscus at eye level, to the nearest **0.05 cm³**, before and after.",
+              "why": "Reading from above or below gives a false value."
+            },
+            {
+              "lead": "Titrate",
+              "text": "Add a few drops of indicator and stand the flask on a white tile. Do a rough run, then add drop by drop near the end point, swirling.",
+              "why": "The tile shows the colour change. Going drop by drop stops you overshooting."
+            },
+            {
+              "lead": "Repeat",
+              "text": "Repeat until you have **concordant** titres, within 0.10 cm³ of each other. Average only those.",
+              "why": "Agreeing results show the value is reliable."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Rough: 23.00 cm³. Accurate runs: 22.65, 22.30 and 22.35 cm³.",
+            "22.30 and 22.35 agree to within 0.10 cm³. 22.65 doesn't, so leave it out.",
+            "Mean titre: (22.30 + 22.35) ÷ 2 = 22.325 cm³"
+          ]
+        },
+        { "type": "subheading", "text": "Choosing an indicator" },
+        {
+          "type": "paragraph",
+          "text": "Near the end point the pH jumps sharply. The indicator must change colour **within that steep, vertical part** of the pH curve, so one drop changes its colour."
+        },
+        {
+          "type": "table",
+          "columns": ["Titration", "Steep part", "Indicator"],
+          "rows": [
+            ["Strong acid, strong base", "About pH 3 to 10", "Methyl orange or phenolphthalein"],
+            ["Weak acid, strong base", "Above pH 7", "Phenolphthalein (changes at pH 8.3 to 10)"],
+            ["Strong acid, weak base", "Below pH 7", "Methyl orange (changes at pH 3.1 to 4.4)"],
+            ["Weak acid, weak base", "No steep part", "No indicator works; use a pH meter"]
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "To justify an indicator, say its **pH range falls within the vertical part of the pH curve**. That is the reason mark schemes reward."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which indicator suits a titration of ammonia solution (a weak base) with hydrochloric acid?",
+          "options": ["Phenolphthalein", "Methyl orange", "Either one"],
+          "answer": 1,
+          "right": "Yes. The steep part is below pH 7, where methyl orange changes.",
+          "wrong": "Not quite. With a weak base, is the steep part above or below pH 7?"
+        }
+      ]
+    },
+    {
+      "heading": "Tap through the kit",
+      "stop": { "emoji": "🔎", "word": "Know each piece" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tap each piece of apparatus to remind yourself what it does, then test yourself."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "explorer",
+            "alt": "Tap each piece of apparatus or technique to see what it is used for and the key detail to remember.",
+            "prompt": "Tap a piece of kit to learn what it is for, then test yourself.",
+            "parts": [
+              { "name": "Volumetric flask", "detail": "Makes an accurate standard solution. Fill until the bottom of the meniscus is on the line, then invert to mix." },
+              { "name": "Pipette", "detail": "Delivers one fixed volume very precisely, for example 25.0 cm³, into a conical flask." },
+              { "name": "Burette", "detail": "Delivers a variable volume in a titration. Read the bottom of the meniscus at eye level, to 0.05 cm³." },
+              { "name": "Reflux condenser", "detail": "Stands upright on the flask. Vapour condenses and runs back, so a volatile mixture can be heated for a long time without loss." },
+              { "name": "Still head and thermometer", "detail": "Used in distillation. The thermometer bulb sits level with the side arm to read the boiling point of what is collected." },
+              { "name": "Separating funnel", "detail": "Separates two immiscible liquids. The denser layer is run off from the bottom through the tap." },
+              { "name": "Drying agent", "detail": "An anhydrous salt such as magnesium sulfate. Removes water from an organic liquid until it is clear." },
+              { "name": "Büchner funnel and flask", "detail": "Filtration under reduced pressure. Fast, and leaves the crystals fairly dry." },
+              { "name": "Melting point apparatus", "detail": "Tests purity. A pure solid melts sharply at the data book value; an impure one melts lower and over a range." }
+            ]
+          }
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A student makes up a standard solution in a volumetric flask. Give two details of good technique.",
-      "a": "Rinse the beaker and funnel into the flask so that all the solid is transferred; add distilled water until the bottom of the meniscus is on the mark (adding the last drops with a dropping pipette); stopper and invert to mix.",
-      "marks": 2
+      "q": "In heating under reflux, why does the cooling water enter the condenser at the bottom?",
+      "a": "So the condenser jacket fills completely with water and stays cold all the way up.",
+      "marks": 1,
+      "points": ["The jacket stays **full of cold water**, so all the vapour condenses."]
     },
     {
-      "q": "Give the reason for using phenolphthalein in the titration of ethanoic acid with sodium hydroxide.",
-      "a": "The end point lies above pH 7 (the pH changes sharply in the range of phenolphthalein, 8.3–10), because ethanoic acid is weak and sodium hydroxide is strong.",
-      "marks": 2
+      "q": "How can you tell that enough anhydrous magnesium sulfate has been added to dry an organic liquid?",
+      "a": "The liquid turns clear, and newly added solid no longer clumps but moves freely.",
+      "marks": 1,
+      "points": ["The liquid is **clear** (not cloudy) **or** fresh solid stays free-flowing and doesn't clump."]
     },
     {
-      "q": "A pure solid and an impure sample of the same solid are tested in a melting point apparatus. State the difference expected.",
-      "a": "The pure solid melts sharply at the data-book temperature; the impure sample melts at a lower temperature and over a range.",
-      "marks": 2
+      "q": "A student tests a sample of a solid in melting point apparatus. It melts over 6 °C, starting below the data book value. What does this show, and what should the student do next?",
+      "a": "The solid is impure. Recrystallise it again, dry it, and retest the melting point.",
+      "marks": 2,
+      "points": [
+        "The sample is **impure** (melts low and over a range).",
+        "**Recrystallise** it again, dry it and measure the melting point again."
+      ]
+    },
+    {
+      "q": "Explain why methyl orange is a poor choice for titrating ethanoic acid with sodium hydroxide solution.",
+      "a": "Ethanoic acid is weak, so the steep part of the pH curve is above pH 7. Methyl orange changes colour at about pH 3 to 4, outside the steep part, so it would change gradually before the end point.",
+      "marks": 2,
+      "points": [
+        "Weak acid with strong base: the **vertical section is above pH 7**.",
+        "Methyl orange's **pH range is below** it, so it doesn't change sharply at the end point."
+      ]
+    },
+    {
+      "q": "Give two things a student should do to the burette before taking the first reading in a titration.",
+      "a": "Rinse it with the solution it will hold; remove the funnel; run some solution through so there is no air bubble in the tip.",
+      "marks": 2,
+      "points": [
+        "**Rinse** it with the solution it will hold.",
+        "**Remove the funnel**, **or** make sure there is **no air bubble** in the tip."
+      ]
+    },
+    {
+      "q": "Calculate the mass of potassium hydrogencarbonate, KHCO₃, needed to make 200.0 cm³ of a 0.120 mol dm⁻³ solution. (K = 39.1, H = 1.0, C = 12.0, O = 16.0)",
+      "a": "M = 39.1 + 1.0 + 12.0 + 48.0 = 100.1 g mol⁻¹. n = 0.120 × 0.2000 = 0.0240 mol. Mass = 0.0240 × 100.1 = 2.4024 g, so 2.40 g.",
+      "marks": 2,
+      "points": [
+        "n = 0.120 × 200.0 ÷ 1000 = **0.0240 mol**",
+        "Mass = 0.0240 × 100.1 = **2.40 g**"
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 1.1.2a",
-        "OCR 1.2.1b",
-        "OCR 1.2.1j",
-        "OCR 1.2.2a",
-        "OCR 1.2.2b",
-        "OCR 1.2.2c",
-        "OCR 1.2.2d",
-        "OCR 1.2.2e",
-        "OCR 1.2.2f",
-        "OCR 1.2.2g",
-        "OCR 1.2.2h",
-        "OCR 1.2.2i",
-        "OCR 1.2.2j",
-        "OCR 1.2.2k",
-        "OCR 1.2.2l"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Know the full list of techniques the course expects, and how to use them safely."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Use a wide range of apparatus and techniques correctly, safely and with the hazards identified.",
-                "Use apparatus to record mass, time, volume of liquids and gases, and temperature.",
-                "Use a water bath, electric heater or sand bath for heating.",
-                "Measure pH using pH charts, a pH meter or a pH probe on a data logger.",
-                "Titrate with a burette and pipette, distil and heat under reflux, carry out qualitative tests for ions and organic functional groups, and filter with fluted filter paper or under reduced pressure.",
-                "Use acid–base indicators in titrations of weak and strong acids with weak and strong alkalis.",
-                "Purify a solid product by recrystallisation and a liquid product with a separating funnel.",
-                "Use melting point apparatus, thin layer or paper chromatography, and electrochemical cells with voltage measurement.",
-                "Handle corrosive, irritant, flammable and toxic substances safely.",
-                "Measure rates of reaction by at least two methods, for example an initial rate method such as a clock reaction and a continuous monitoring method."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["OCR 1.1.2a", "OCR 1.2.1b", "OCR 1.2.1j", "OCR 1.2.2a", "OCR 1.2.2b", "OCR 1.2.2c", "OCR 1.2.2d", "OCR 1.2.2e", "OCR 1.2.2f", "OCR 1.2.2g", "OCR 1.2.2h", "OCR 1.2.2i", "OCR 1.2.2j", "OCR 1.2.2k", "OCR 1.2.2l"],
+      "worked_example": {
+        "exemplar_id": "611a6723-8864-43b9-8a88-ea4f3794df8d",
+        "source": "OCR jun 2023, Paper 2, Q18(c)",
+        "question": "1,3-Dinitrobenzene is a solid at room temperature. A chemist prepares it in three steps.\n\nStep 1: 12.5 cm³ of nitrobenzene is refluxed with concentrated nitric acid, with concentrated sulfuric acid as a catalyst.\n\nStep 2: The mixture is cooled. Impure crystals of 1,3-dinitrobenzene appear.\n\nStep 3: The impure crystals are purified to obtain pure 1,3-dinitrobenzene.\n\n**Describe how to purify the impure crystals in Step 3.**",
+        "marks": 3,
+        "think": [
+          "A solid is purified by **recrystallisation**. Three marks: dissolve, crystallise and collect, dry.",
+          "Dissolve in the **minimum** hot solvent, so the most product comes back out on cooling.",
+          "Cool so crystals form, then filter them off, ideally under reduced pressure.",
+          "Finish by leaving them to dry. Don't reach for a drying agent: that is for liquids."
+        ],
+        "answer_points": [
+          "Dissolve in the **minimum** quantity of **hot** solvent (such as water).",
+          "**Cool** so crystals form, **then filter** (under reduced pressure).",
+          "Leave the crystals to **dry**."
+        ],
+        "tip": "Any solvent is accepted. Drying the crystals with a drying agent such as magnesium sulfate gets no mark."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 5.15"
-      ],
+      "spec_codes": ["EDEX 5.15"],
+      "worked_example": {
+        "exemplar_id": "fb5dc3d6-f6c4-498f-a99a-548e66b6f2e2",
+        "source": "EDEXCEL jun 2017, Paper 3, Q6(e)",
+        "question": "A student finds the value of x in hydrated magnesium nitrate(III), Mg(NO₂)₂•xH₂O, by precipitation.\n\nA known mass of the pure hydrated salt is dissolved in distilled water. Excess aqueous sodium carbonate is added, giving a precipitate of magnesium carbonate:\n\nMg²⁺(aq) + CO₃²⁻(aq) → MgCO₃(s)\n\nThe precipitate is filtered off on pre-weighed filter paper, washed with distilled water, dried in a desiccator and weighed. The value of x is calculated from the results.\n\nThe value of x differs from that found by another method, though no errors in technique were made. A data book shows that magnesium carbonate is very slightly soluble in water.\n\n**Explain how, if at all, the very slight solubility of magnesium carbonate in water would affect the value calculated for x.**",
+        "marks": 2,
+        "think": [
+          "If some MgCO₃ dissolves, it passes through the filter paper, so the mass you weigh is a little too small.",
+          "Fewer moles of MgCO₃ means fewer moles of the hydrated salt worked out from it.",
+          "The same mass divided by fewer moles gives an M_r that is too big, so x comes out too high."
+        ],
+        "answer_points": [
+          "The calculated value of x would be **too high**.",
+          "Because the **moles of MgCO₃** (and so of the hydrated salt) would be **too low**, making its **M_r too high**."
+        ],
+        "tip": "The scheme also accepts the other view: so little dissolves that x is unchanged. Either way, the second mark needs the first, so state the effect on x plainly."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Equations from test-tube reactions",
+          "stop": { "emoji": "🧫", "word": "See it, write it" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Know how to relate equations to observations in simple test tube reactions."
+              "text": "You need to link what you see in a test tube to a full equation and an ionic equation, both with state symbols. Three kinds of reaction come up."
             },
             {
               "type": "table",
-              "columns": [
-                "Type of reaction",
-                "Equation",
-                "Observation"
-              ],
+              "columns": ["Reaction", "Full equation", "Ionic equation", "What you see"],
               "rows": [
-                [
-                  "Displacement",
-                  "Cl₂(aq) + 2Br⁻(aq) → 2Cl⁻(aq) + Br₂(aq)",
-                  "Colourless solution turns orange"
-                ],
-                [
-                  "Displacement",
-                  "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)",
-                  "Blue solution fades; brown solid forms"
-                ],
-                [
-                  "Acid with metal",
-                  "Mg(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂(g)",
-                  "Effervescence; metal dissolves"
-                ],
-                [
-                  "Acid with carbonate",
-                  "CO₃²⁻(aq) + 2H⁺(aq) → CO₂(g) + H₂O(l)",
-                  "Effervescence; gas turns limewater milky"
-                ],
-                [
-                  "Precipitation",
-                  "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)",
-                  "White precipitate"
-                ],
-                [
-                  "Precipitation",
-                  "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)",
-                  "White precipitate"
-                ]
+                ["Displacement", "Cl₂(aq) + 2KBr(aq) → 2KCl(aq) + Br₂(aq)", "Cl₂(aq) + 2Br⁻(aq) → 2Cl⁻(aq) + Br₂(aq)", "Colourless solution turns orange"],
+                ["Displacement", "Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s)", "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)", "Blue colour fades; pink-brown solid forms"],
+                ["Acid and metal", "Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)", "Mg(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂(g)", "Fizzing; the metal disappears"],
+                ["Acid and carbonate", "CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g)", "CaCO₃(s) + 2H⁺(aq) → Ca²⁺(aq) + H₂O(l) + CO₂(g)", "Fizzing; the solid disappears; the gas turns limewater cloudy"],
+                ["Precipitation", "AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)", "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)", "White precipitate"],
+                ["Precipitation", "BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaCl(aq)", "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)", "White precipitate"]
+              ]
+            },
+            { "type": "subheading", "text": "From full equation to ionic equation" },
+            {
+              "type": "worked",
+              "items": [
+                "Full equation: CuSO₄(aq) + 2NaOH(aq) → Cu(OH)₂(s) + Na₂SO₄(aq)",
+                "Split every aqueous ionic compound into its ions: Cu²⁺ + SO₄²⁻ + 2Na⁺ + 2OH⁻ → Cu(OH)₂(s) + 2Na⁺ + SO₄²⁻",
+                "Cross out the **spectator ions**, the ones the same on both sides: Na⁺ and SO₄²⁻",
+                "Ionic equation: Cu²⁺(aq) + 2OH⁻(aq) → Cu(OH)₂(s). You see a blue precipitate."
               ]
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Write the ionic equation with state symbols, and also the full equation with formulae for the whole compounds.",
-                "Leave out spectator ions from an ionic equation."
+                { "emoji": "🧊", "lead": "Solids, liquids and gases", "text": "stay whole in an ionic equation: (s), (l) and (g)." },
+                { "emoji": "💦", "lead": "Only (aq) ionic compounds", "text": "split into ions." },
+                { "emoji": "🫧", "lead": "Fizzing", "text": "means a gas, so the equation needs a (g) product." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Silver nitrate solution is added to potassium iodide solution and a yellow precipitate forms. Which is the ionic equation?",
+              "options": [
+                "Ag⁺(aq) + I⁻(aq) → AgI(s)",
+                "AgNO₃(aq) + KI(aq) → AgI(s) + KNO₃(aq)",
+                "K⁺(aq) + NO₃⁻(aq) → KNO₃(aq)"
+              ],
+              "answer": 0,
+              "right": "Right. K⁺ and NO₃⁻ are spectators, so they drop out.",
+              "wrong": "Not quite. Which ions actually change? Leave the spectators out."
             }
           ]
         }
@@ -413,28 +817,11 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
-    "spec_point_ids": [
-      "1f3c1c8f-04f8-4f47-a655-ae1aed69aad4",
-      "8f90de05-45e3-40f4-9ceb-9823b410c75b",
-      "8d5369e8-b81a-4395-be81-a725d9b43d02",
-      "fc0dd967-2196-4fe6-b524-f22d397ba656",
-      "aea7cf9e-144d-415b-8858-d0732caf43f7",
-      "2f244796-0262-4213-aff7-2309ab5081e4",
-      "890191d1-bf66-4880-8465-9f99871eb893",
-      "e840960c-7197-4597-8b57-e7f58dff6089",
-      "24a8839f-8c3b-41ee-ad02-491334e9bb67",
-      "73b36886-7b41-4b69-a807-2f798feea204",
-      "65d1ad07-9a5e-483f-a85c-e750c81fe818",
-      "6f735162-ed92-47fb-85ff-afe5ffbb97e9",
-      "77e895cf-d33c-44dd-992f-fde1004e417b",
-      "5d4a85d5-14d2-4d3c-9da3-97c9cf5809e6",
-      "25111dec-bc08-4427-8ac7-1efce74fe6e4",
-      "b408e2f1-deb4-440e-8368-7823ae1c1f85"
-    ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
+    "spec_point_ids": ["1f3c1c8f-04f8-4f47-a655-ae1aed69aad4", "8f90de05-45e3-40f4-9ceb-9823b410c75b", "8d5369e8-b81a-4395-be81-a725d9b43d02", "fc0dd967-2196-4fe6-b524-f22d397ba656", "aea7cf9e-144d-415b-8858-d0732caf43f7", "2f244796-0262-4213-aff7-2309ab5081e4", "890191d1-bf66-4880-8465-9f99871eb893", "e840960c-7197-4597-8b57-e7f58dff6089", "24a8839f-8c3b-41ee-ad02-491334e9bb67", "73b36886-7b41-4b69-a807-2f798feea204", "65d1ad07-9a5e-483f-a85c-e750c81fe818", "6f735162-ed92-47fb-85ff-afe5ffbb97e9", "77e895cf-d33c-44dd-992f-fde1004e417b", "5d4a85d5-14d2-4d3c-9da3-97c9cf5809e6", "25111dec-bc08-4427-8ac7-1efce74fe6e4", "b408e2f1-deb4-440e-8368-7823ae1c1f85"],
+    "exemplar_ids": ["611a6723-8864-43b9-8a88-ea4f3794df8d", "fb5dc3d6-f6c4-498f-a99a-548e66b6f2e2"],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }

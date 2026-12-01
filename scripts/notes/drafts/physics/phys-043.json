@@ -156,10 +156,10 @@
         },
         {
           "type": "quick-check",
-          "q": "A swimmer swims 50 m down the pool and 50 m back to where she started. What is her displacement?",
-          "options": ["0 m", "50 m", "100 m"],
+          "q": "A swimmer swims 50 m down the pool, then turns and swims 20 m back. What is her displacement?",
+          "options": ["30 m from the start", "70 m from the start", "50 m from the start"],
           "answer": 0,
-          "right": "Right. She ends where she started. Her distance, though, is 100 m.",
+          "right": "Right. 50 − 20 = 30 m, in the direction she first swam. Her distance, though, is 70 m.",
           "wrong": "Not quite. Displacement only compares the start and the finish."
         }
       ]
@@ -246,10 +246,10 @@
       "points": ["Distance **2.4 km**", "Displacement **1.5 km north**: size and direction"]
     },
     {
-      "q": "Two students push a box. One pushes with 35 N to the right; the other pushes with 50 N to the left. Find the resultant force on the box.",
-      "a": "The forces are opposite, so 50 − 35 = 15 N. The resultant is 15 N to the left.",
+      "q": "Two children pull a sled forwards, one with 40 N and one with 25 N. Friction acts backwards with 30 N. Find the resultant force on the sled.",
+      "a": "The two pulls act the same way, so add them: 40 + 25 = 65 N forwards. Friction is opposite, so 65 − 30 = 35 N. The resultant is 35 N forwards.",
       "marks": 2,
-      "points": ["50 − 35 = **15 N**", "Direction: **to the left**"]
+      "points": ["Add the pulls: 40 + 25 = 65 N, then 65 − 30 = **35 N**", "Direction: **forwards**"]
     },
     {
       "q": "Explain why weight is a vector but mass is a scalar.",
@@ -264,10 +264,10 @@
       "points": ["**Same speed** but **opposite directions**", "Velocity includes direction, so the velocities are **different**"]
     },
     {
-      "q": "On a force diagram an arrow 3 cm long stands for 15 N. How long should the arrow for a 40 N force be?",
-      "a": "15 ÷ 3 = 5 N per cm. 40 ÷ 5 = 8 cm.",
+      "q": "On a force diagram, a 12 N force is drawn as an arrow 4 cm long. A second arrow is 10 cm long and points the opposite way. Describe the force it shows.",
+      "a": "12 ÷ 4 = 3 N per cm, so 10 cm shows 10 × 3 = 30 N. It acts in the opposite direction to the 12 N force.",
       "marks": 2,
-      "points": ["Scale: **5 N per cm**", "Arrow length **8 cm**"]
+      "points": ["10 × 3 = **30 N**", "Acting in the **opposite direction** to the 12 N force"]
     }
   ],
   "boards": {
@@ -417,7 +417,7 @@
               "diagram": {
                 "kind": "practice",
                 "alt": "Find the size of the resultant of two forces at right angles, with new numbers each time.",
-                "question": "Two dogs pull a sledge across ice. One pulls with {a} N east, the other with {b} N north. Calculate the size of the resultant force.",
+                "question": "Two tractors pull on a tree stump with ropes. One pulls with {a} N east, the other with {b} N north. Calculate the size of the resultant force.",
                 "variables": [
                   { "id": "a", "min": 20, "max": 60, "step": 5 },
                   { "id": "b", "min": 15, "max": 45, "step": 5 }
@@ -464,6 +464,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01",
     "spec_point_ids": [
       "ab8d07a6-d0a9-4065-937f-08f668332dbb",
       "c882c9fd-d41e-4082-8163-d314075073bd",

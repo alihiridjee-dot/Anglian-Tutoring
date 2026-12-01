@@ -11,3 +11,13 @@
 - **Hard for a beginner**: no everyday picture of why direction matters, two dense tables, no quick checks.
 - **Format**: no stops, `key-points` used, checks have no marking points, extras headed "Detail this course asks for".
 - **Scope**: scale drawings of forces at an angle for the higher tier belong to the resultant-forces note; no scheme in this pack marks anything here "(Higher tier)" except circular motion.
+
+## Check
+
+- Every audit line is fixed in the note: no lap-of-a-track worked idea, the International worked example no longer given away, circle motion moved to one course's extra and marked "(Higher tier)" (that course's pack marks it HT only), Cambridge Supplement stated, arrows drawn to scale (60 N and 20 N, one third as long), velocity reversal taught, Pythagoras method with worked sum (5, 12, 13) and practice, time and temperature in the shared sort.
+- Verified: right-angle resultants are asked only by Cambridge (1.1.7S, Supplement); no point in this pack marks scale drawing "(Higher tier)".
+- Quick check on displacement: swimming 50 m and back to the start gave 0 m, the same answer and "back at the start" idea as two pack questions. Now 50 m out and 20 m back: 30 m.
+- Check 2 asked the same thing as the practice (two opposite forces). Now three forces: 40 + 25 − 30 = 35 N forwards.
+- Check 5 asked the same thing as the scale quick check (force to arrow length). Now arrow length to force with direction: 3 N per cm, 30 N, opposite way.
+- Right-angle practice moved off a dog sled (a pack context) onto two tractors; range 20 to 60 N by 15 to 45 N cannot reach a pack question's numbers or answers.
+- Worked examples match their pack questions and schemes; tips checked.

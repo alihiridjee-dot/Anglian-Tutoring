@@ -11,3 +11,11 @@
 - **Embryo twinning** is oversimplified: the split pieces are grown into embryos in the lab before implanting.
 - **Hard for a beginner:** callus, enucleation and somatic cell are used before they are explained, and there is no picture of either method.
 - **Maths:** nothing; add a sum on how dividing a callus multiplies the plantlets.
+
+## Check
+
+- Every audit line is fixed in the note: stops, free pair on the nuclear transfer order, natural clones and growers' methods, the full cutting method with reasons, explant, auxin and cytokinin, callus division, twins, armadillos, budding, longevity, and no course extra.
+- Quick check on cuttings restaged a past paper's lavender context: changed to a geranium.
+- The callus step now says auxin and cytokinin in the medium stimulate mitosis, as the schemes credit; before it taught hormones only for shoots and roots.
+- Worked-example tip reworded to match the scheme: hormones named only before the callus forms don't score, and naming a nutrient is its own mark.
+- Checked: 6 → 36 → 216 and 5⁴ = 625; the sequence accepts either order of the first two steps; worked example matches its pack question and scheme; checks are not past questions; no course name shown.

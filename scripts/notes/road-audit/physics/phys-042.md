@@ -11,3 +11,13 @@
 - **Gaps (EDEX 6.43P, IGCSE 7.25, CAIE 1.7.3.5S)**: fusion in stars is a single line, with nothing on stable stars turning hydrogen into helium in the core.
 - **Hard for a beginner**: no picture of two nuclei joining, no analogy for getting past the repulsion, no quick checks.
 - **Format**: no stops, `key-points` used, checks have no marking points, extras headed "Detail this course asks for".
+
+## Check
+
+- Every audit line is fixed in the note: new numbers, no restaged table, a helium-3 equation in the Cambridge extra (6 = 4 + 2, 4 = 2 + 2) instead of the worked example's answer, the OCR "1.3 times" slip gone, the Edexcel International question has its equation, repulsion and the temperature-and-pressure chain are in the shared stops, stars and research are taught.
+- Removed the word "GCSE" from the "(Physics only)" line.
+- Removed "(Higher tier)" from the E = mc² extra: the pack marks none of that course's points Higher tier.
+- E = mc² practice range now 1.2 to 4.0 in steps of 0.4, so it can no longer use the 3 × 10⁻¹² J a pack question gives (or land on 4.5 × 10⁻¹² J); answers run 1.3 to 4.4 × 10⁻²⁹ kg. Worked sum checked: 2.7 × 10⁻¹² ÷ 9.0 × 10¹⁶ = 3.0 × 10⁻²⁹ kg.
+- Replaced check 1: it asked where fusion energy comes from, the same as a quick check and the AQA worked example. It now asks why "hydrogen burns" is wrong for the Sun (fusion of hydrogen nuclei into helium).
+- Replaced check 5: benefits against difficulties overlapped the OCR worked example and the sort. It now asks how the conditions make a power station hard to build.
+- Checked: nuclide equations balance (³₂He + ²₁H → ⁴₂He + ¹₁H; ¹₁H + ³₁H → ⁴₂He + γ); tips on "nuclei not atoms" say "some" schemes, true; Cambridge Supplement marking right.

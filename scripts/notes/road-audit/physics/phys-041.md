@@ -11,3 +11,12 @@
 - **Hard for a beginner**: no picture of one fission or of the chain, no analogy for the chain reaction, no quick checks; a reactor table with no way to try "rods in, rods out".
 - **Maths**: the old sum was right, but energy per fission and fissions per second need a worked example with the powers of ten shown one line at a time.
 - **Format**: no stops, `key-points` used, checks have no marking points, extras headed "Detail this course asks for".
+
+## Check
+
+- Every audit line is fixed in the note: new practice and worked numbers, a caesium and rubidium split (236 = 144 + 90 + 2, 92 = 55 + 37), a 1, 2, 4 chain, Pu-239, "nucleus not atom", steady state, graphite and boron, shielding with what it absorbs, steam chain moved to its one course's extra.
+- Removed the word "GCSE" from the "(Physics only)" line; it now says the topic is physics only where a course splits physics from combined science.
+- Replaced check 3: it asked the same thing as the worked example (number of fissions from energy). It now asks for the energy of one fission, 1.4 × 10⁹ ÷ (4.0 × 10¹⁹) = 3.5 × 10⁻¹¹ J, a value the note doesn't print and no pack question uses.
+- Verified: shielding is asked only by the Edexcel International course, so it rightly sits in that extra; Cambridge's point is Supplement and the extra is marked so.
+- Tips checked against the schemes: the "nucleus, not atom" tip says "some" schemes, true (one negates atoms, others allow them); the level-marked tip matches the full scheme's Level 3 wording.
+- Practice: n × 300 MJ from 300 to 1050 MJ; no setting gives a pack answer.

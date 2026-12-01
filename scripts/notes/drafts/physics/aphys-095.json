@@ -3,106 +3,253 @@
   "concept_id": "aphys-095",
   "subject": "physics",
   "title": "Special relativity",
-  "key_idea": "The speed of light is the same for every observer. Einstein built special relativity on this and on the idea that physics is the same in every inertial frame. Moving clocks run slow, moving lengths shorten, and mass and energy are equivalent.",
+  "key_idea": "Michelson and Morley found no motion through an ether. Einstein said the laws of physics and the speed of light are the same in every inertial frame. So moving clocks run slow, moving lengths shrink, and E = mc² links mass and energy.",
   "sections": [
     {
-      "heading": "The Michelson–Morley experiment",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Nineteenth-century physicists thought light waves needed a medium, the ether. The experiment tried to detect the Earth's motion through it."
+          "text": "Everyone who measures the speed of light gets the same answer, however fast they are moving. That one fact means time and length can't be the same for everybody. Special relativity works out by how much."
         },
         {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Split.",
-              "text": "Light from a source meets a half-silvered mirror, which splits it into two beams at right angles."
-            },
-            {
-              "lead": "Reflect.",
-              "text": "Each beam travels along an arm of equal length to a mirror and is reflected back."
-            },
-            {
-              "lead": "Recombine.",
-              "text": "The beams meet again and superpose, giving interference fringes."
-            },
-            {
-              "lead": "Rotate.",
-              "text": "If the Earth moves through the ether, light would take different times along the two arms. Turning the apparatus through 90° should shift the fringes."
-            }
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The road through special relativity: the search for the ether, Einstein's two postulates, time dilation, length contraction, and mass and energy.",
+            "stops": [
+              {
+                "emoji": "🔭",
+                "label": "Ether hunt",
+                "word": "Nothing found"
+              },
+              {
+                "emoji": "⚖️",
+                "label": "Postulates",
+                "word": "Two rules"
+              },
+              {
+                "emoji": "⏱️",
+                "label": "Time",
+                "word": "Runs slow"
+              },
+              {
+                "emoji": "📏",
+                "label": "Length",
+                "word": "Shrinks"
+              },
+              {
+                "emoji": "⚡",
+                "label": "Energy",
+                "word": "E = mc²"
+              }
+            ]
+          }
         },
         {
-          "type": "list",
-          "items": [
-            "No fringe shift of the expected size was seen. The result was a **null result**.",
-            "So absolute motion through the ether could not be detected, and there was no evidence for an ether.",
-            "The speed of light is the same in every direction and does not depend on the motion of the observer or the source. This is the **invariance** of the speed of light."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "The interferometer compares light times along two perpendicular arms.",
-            "The null result shows no absolute motion could be detected.",
-            "The speed of light is invariant."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Einstein's postulates",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Einstein used two postulates to build the theory. They apply to inertial frames of reference."
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Inertial frame of reference",
-              "meaning": "A frame that is not accelerating. Newton's first law holds in it: a body with no resultant force moves at constant velocity."
+              "term": "Frame of reference",
+              "meaning": "The point of view, with its own rulers and clocks, that you measure from."
+            },
+            {
+              "term": "Inertial frame",
+              "meaning": "A frame that isn't accelerating: it moves at constant velocity, so Newton's first law holds in it."
+            },
+            {
+              "term": "Ether",
+              "meaning": "The medium people once thought light waves travelled through."
+            },
+            {
+              "term": "Rest mass, m₀",
+              "meaning": "The mass of an object measured by someone moving with it."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "Which of these is an inertial frame?",
+          "options": [
+            "A train moving in a straight line at a steady speed",
+            "A car going round a roundabout at a steady speed",
+            "A rocket speeding up"
+          ],
+          "answer": 0,
+          "right": "Right. Steady speed in a straight line is constant velocity, so there's no acceleration.",
+          "wrong": "Not quite. Changing direction is still accelerating."
+        }
+      ]
+    },
+    {
+      "heading": "The Michelson–Morley experiment",
+      "stop": {
+        "emoji": "🔭",
+        "word": "Hunting the ether"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In the 1880s, light was thought to travel through the ether, which filled space and stayed still. The Earth moves through it at about 30 km s⁻¹. Michelson and Morley set out to detect that **absolute motion**."
+        },
+        {
+          "type": "subheading",
+          "text": "The interferometer"
+        },
+        {
+          "type": "steps",
           "items": [
-            "**Postulate 1:** the laws of physics have the same form in all inertial frames.",
-            "**Postulate 2:** the speed of light in free space is the same for all observers, whatever their motion."
+            {
+              "lead": "Split",
+              "text": "Light from a monochromatic source hits a semi-silvered glass block. Half goes straight on and half is reflected, at right angles."
+            },
+            {
+              "lead": "There and back",
+              "text": "Each beam travels along an arm of the same length to a mirror and back."
+            },
+            {
+              "lead": "Recombine",
+              "text": "The beams meet again and go into a telescope. They interfere, giving **fringes**."
+            },
+            {
+              "lead": "Rotate",
+              "text": "Turn the whole apparatus through 90° and watch the fringes.",
+              "why": "Turning it swaps which arm points along the Earth's motion."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "What they expected"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🏊",
+              "lead": "Like swimming in a river:",
+              "text": "light along the Earth's motion should take a little **longer** to go there and back than light across it."
+            },
+            {
+              "emoji": "🔄",
+              "lead": "Rotate by 90°:",
+              "text": "the arms swap roles, so the time difference reverses. The fringes should **shift**, by a predicted and measurable amount."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "What they saw"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "0️⃣",
+              "lead": "No shift:",
+              "text": "at any angle, at any time of day or year. This is the **null result**."
+            },
+            {
+              "emoji": "🚫",
+              "lead": "Conclusion:",
+              "text": "the Earth's **absolute motion** through an ether can't be detected. There is no evidence for an ether."
+            },
+            {
+              "emoji": "💡",
+              "lead": "What it means:",
+              "text": "the speed of light is the same in every direction and doesn't depend on how the observer moves: it is **invariant**."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why did the experiment use two arms at right angles?",
+          "options": [
+            "So one arm could point along the Earth's motion and one across it",
+            "So the light would travel twice as far",
+            "So the apparatus would fit in the lab"
+          ],
+          "answer": 0,
+          "right": "Right. The ether idea predicted different times along and across the motion, so you need one arm each way.",
+          "wrong": "Not quite. The ether idea says direction matters. How would you compare two directions?"
+        }
+      ]
+    },
+    {
+      "heading": "Einstein's postulates",
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Two rules"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In 1905 Einstein took the null result at face value. He built special relativity on two **postulates**, starting assumptions, for inertial frames."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "1️⃣",
+              "lead": "Postulate 1:",
+              "text": "physical laws have the **same form** in all inertial frames."
+            },
+            {
+              "emoji": "2️⃣",
+              "lead": "Postulate 2:",
+              "text": "the speed of light in free space is **invariant**: the same for every observer, however the source or observer moves."
+            }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Everyone measures the same speed for light. So time and length must differ between observers in relative motion."
+          "text": "Two observers moving apart must still agree on c. Speed is distance ÷ time, so they must disagree about **time** and **distance** instead."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Physical laws are the same in every inertial frame.",
-            "The speed of light in free space is invariant.",
-            "Time and length are not the same for all observers."
-          ]
+          "type": "quick-check",
+          "q": "A lamp on a rocket moving at 0.6c points forwards. What speed does an observer on the ground measure for its light?",
+          "options": [
+            "c",
+            "1.6c",
+            "0.4c"
+          ],
+          "answer": 0,
+          "right": "Right. Postulate 2: light's speed doesn't depend on how the source moves.",
+          "wrong": "Not quite. Which postulate is about the speed of light?"
         }
       ]
     },
     {
       "heading": "Time dilation",
+      "stop": {
+        "emoji": "⏱️",
+        "word": "Moving clocks run slow"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A clock that moves relative to an observer runs slow, as measured by that observer."
+          "text": "A clock moving past you ticks more slowly than your own, as you measure it. The faster it moves, the bigger the effect."
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Proper time, t₀",
-              "meaning": "The time between two events measured by a clock at rest relative to both events, so they happen at the same place for it."
+              "meaning": "The time between two events measured by a clock that is present at both: for it, they happen in the same place."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "To find the proper time, ask: who is there for both events? For a particle's lifetime, it's the particle's own clock. Proper time is always the **shortest**."
         },
         {
           "type": "equation",
@@ -115,25 +262,36 @@
             },
             {
               "point": "v",
-              "label": "Relative speed (m/s)"
+              "label": "Relative speed (m s⁻¹)"
             },
             {
               "point": "c",
-              "label": "Speed of light, 3.00 × 10⁸ m/s"
+              "label": "Speed of light (m s⁻¹)"
             }
           ],
-          "where": ["t = time measured by an observer for whom the clock moves (s)"]
+          "where": [
+            "t is the time measured by the observer the clock moves past.",
+            "c = 3.00 × 10⁸ m s⁻¹"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A particle lives **4.0 μs** in its own frame and moves at **0.60c**.",
+            "√(1 − 0.60²) = √0.64 = 0.80",
+            "t = 4.0 ÷ 0.80 = **5.0 μs** in the lab."
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider activity. Change the speed as a fraction of the speed of light and read the dilated time.",
+            "alt": "Change the proper time and the speed as a fraction of c, and read the dilated time.",
             "inputs": [
               {
                 "id": "t0",
                 "label": "Proper time",
-                "unit": "µs",
+                "unit": "μs",
                 "min": 1,
                 "max": 10,
                 "step": 0.1,
@@ -145,13 +303,13 @@
                 "min": 0,
                 "max": 0.99,
                 "step": 0.01,
-                "value": 0.5
+                "value": 0.8
               }
             ],
             "outputs": [
               {
                 "label": "Dilated time",
-                "unit": "µs",
+                "unit": "μs",
                 "formula": "t0 / sqrt(1 - b * b)",
                 "decimals": 2
               },
@@ -164,106 +322,180 @@
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "At everyday speeds v² ÷ c² is tiny, so the effect cannot be noticed.",
-            "As v approaches c, the dilated time becomes very large.",
-            "t is always greater than t₀."
+            {
+              "emoji": "✈️",
+              "lead": "Everyday speeds:",
+              "text": "for a jet, v² ÷ c² is about 10⁻¹². The effect is far too small to notice."
+            },
+            {
+              "emoji": "🚀",
+              "lead": "Close to c:",
+              "text": "the effect is large. That's why it matters for fast unstable particles, such as muons from cosmic rays and particles in accelerators."
+            }
           ]
         },
         {
           "type": "subheading",
-          "text": "Evidence: muon decay"
+          "text": "Evidence: muons"
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "Cosmic rays make **muons** high in the atmosphere. At rest, half of any group of muons decay in about 1.5 μs. Count them on a mountain top, then at sea level."
+        },
+        {
+          "type": "worked",
           "items": [
-            "Muons are made high in the atmosphere, about 10 km up, by cosmic rays. At rest a muon lasts only about 2.2 µs on average.",
-            "Even at nearly the speed of light a muon would travel only about 660 m in that time, so very few should reach the ground.",
-            "Many do reach the ground. In the Earth's frame the muon's lifetime is dilated, so it lives long enough to arrive."
+            "Muons fall **2400 m** at **0.995c**. Time in the Earth's frame: 2400 ÷ (0.995 × 3.00 × 10⁸) = 8.04 × 10⁻⁶ s",
+            "**Without relativity**: 8.04 ÷ 1.5 = 5.36 half-lives, so only (½)⁵·³⁶ = **2.4%** should survive.",
+            "**With relativity**: the half-life in the Earth's frame is 1.5 ÷ √(1 − 0.995²) = 15.0 μs",
+            "8.04 ÷ 15.0 = 0.536 half-lives, so (½)⁰·⁵³⁶ = **69%** survive.",
+            "Far more muons reach sea level than 2.4%, as relativity predicts."
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Proper time is the shortest time. Moving clocks run slow.",
-            "t = t₀ ÷ √(1 − v² ÷ c²).",
-            "Muons reaching the ground confirm time dilation."
+            {
+              "wrong": "Multiplying the proper time by √(1 − v² ÷ c²)",
+              "right": "Divide: the dilated time is always longer"
+            },
+            {
+              "wrong": "Using the lab time as t₀",
+              "right": "t₀ is measured by the clock present at both events"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A particle's lifetime is measured in the lab. Is that the proper time?",
+          "options": [
+            "No: the lab sees the particle move",
+            "Yes: the lab clock is at rest"
+          ],
+          "answer": 0,
+          "right": "Right. The particle is born and dies in different places in the lab. Only its own clock is at both events.",
+          "wrong": "Not quite. Which clock is present when the particle is made and when it decays?"
         }
       ]
     },
     {
       "heading": "Length contraction",
+      "stop": {
+        "emoji": "📏",
+        "word": "Shorter on the move"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An object moving relative to an observer is measured to be shorter, in the direction of its motion."
+          "text": "An object moving past you is measured as shorter, but only along the direction it moves."
         },
         {
           "type": "equation",
           "label": "Length contraction",
-          "formula": "l = l₀ √(1 − v² ÷ c²)",
+          "formula": "l = l₀√(1 − v² ÷ c²)",
           "arrows": [
             {
               "point": "l₀",
-              "label": "Proper length, in its rest frame (m)"
+              "label": "Length in its own rest frame (m)"
+            },
+            {
+              "point": "l",
+              "in": "l =",
+              "label": "Length seen moving at v (m)"
             }
-          ],
-          "where": ["l = length measured by an observer who sees the object move (m)"]
+          ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Only the length **along the direction of motion** changes.",
-            "The proper length l₀ is the largest length.",
-            "The effect is the same one as time dilation seen from the other side. For the muon, the atmosphere appears shorter in its own frame."
+            {
+              "emoji": "↔️",
+              "lead": "Along the motion only:",
+              "text": "a moving rocket gets shorter, not thinner."
+            },
+            {
+              "emoji": "📐",
+              "lead": "Proper length l₀",
+              "text": "is the **longest**: it is measured by someone at rest with the object."
+            }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A probe is **80 m** long at rest. As it flies past, it is measured as **48 m**. How fast is it going?",
+            "√(1 − v² ÷ c²) = 48 ÷ 80 = 0.60",
+            "1 − v² ÷ c² = 0.36, so v² ÷ c² = 0.64",
+            "v = **0.80c**, or 2.4 × 10⁸ m s⁻¹"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "The muon's view"
+        },
+        {
+          "type": "paragraph",
+          "text": "In the muon's own frame, its half-life is 1.5 μs. Instead, the **atmosphere** rushes past and is contracted: 2400 × √(1 − 0.995²) = 240 m. The trip takes only 0.536 half-lives, so the same 69% survive. Both frames agree on what is counted."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice question. Work out the contracted length of an object moving at a fraction of the speed of light, with new numbers each time.",
-            "question": "A rod has a proper length of {L} m. It moves along its length at {b} c relative to an observer. Calculate the length the observer measures.",
+            "alt": "Work out the contracted length of an object moving at a fraction of the speed of light.",
+            "question": "A rod is {L} m long in its own rest frame. It moves along its length at {b}c past an observer. Calculate the length the observer measures.",
             "variables": [
               {
                 "id": "L",
-                "min": 20,
-                "max": 200,
+                "min": 30,
+                "max": 150,
                 "step": 10
               },
               {
                 "id": "b",
-                "min": 0.5,
-                "max": 0.95,
-                "step": 0.05
+                "min": 0.6,
+                "max": 0.9,
+                "step": 0.1
               }
             ],
             "answer": {
               "formula": "L * sqrt(1 - b * b)",
               "unit": "m",
-              "decimals": 1
+              "decimals": 1,
+              "tolerance_percent": 1
             },
-            "working": ["l = l₀ √(1 − v² ÷ c²)", "l = {L} × √(1 − {b}²) = {answer} m"]
+            "working": [
+              "l = l₀√(1 − v² ÷ c²)",
+              "l = {L} × √(1 − {b}²)",
+              "l = {answer} m"
+            ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "l = l₀ √(1 − v² ÷ c²), so l is less than l₀.",
-            "Only lengths along the motion contract.",
-            "Proper length is measured in the rest frame."
-          ]
+          "type": "quick-check",
+          "q": "A cube flies past you at 0.9c, moving along one of its edges. What shape do you measure?",
+          "options": [
+            "A box shorter along the direction of motion",
+            "A smaller cube, every edge shorter",
+            "A cube the same size"
+          ],
+          "answer": 0,
+          "right": "Right. Only the length along the motion contracts.",
+          "wrong": "Not quite. Which lengths does contraction affect?"
         }
       ]
     },
     {
       "heading": "Mass and energy",
+      "stop": {
+        "emoji": "⚡",
+        "word": "E = mc²"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Mass and energy are equivalent. This section covers rest energy, total energy and the evidence for how kinetic energy changes with speed."
+          "text": "Mass and energy are the same thing measured in different units. Give an object energy and its mass goes up."
         },
         {
           "type": "equation",
@@ -277,10 +509,6 @@
             {
               "point": "m",
               "label": "Mass (kg)"
-            },
-            {
-              "point": "c",
-              "label": "Speed of light (m/s)"
             }
           ]
         },
@@ -290,38 +518,166 @@
           "formula": "E = m₀c² ÷ √(1 − v² ÷ c²)",
           "arrows": [
             {
-              "point": "E",
-              "label": "Total energy (J)"
-            },
-            {
               "point": "m₀c²",
               "label": "Rest energy (J)"
             },
             {
               "point": "v",
-              "label": "Speed of the particle (m/s)"
+              "label": "Speed of the particle (m s⁻¹)"
             }
-          ],
-          "where": ["m₀ = rest mass (kg)"]
+          ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The **kinetic energy** is the total energy minus the rest energy.",
-            "As v approaches c, the energy and the effective mass grow without limit.",
-            "So no particle with mass can reach the speed of light."
+            {
+              "emoji": "🧱",
+              "lead": "Rest energy",
+              "text": "is m₀c²: the energy the particle has standing still."
+            },
+            {
+              "emoji": "🏃",
+              "lead": "Kinetic energy",
+              "text": "is **total energy − rest energy**, never ½mv² at high speed."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Mass",
+              "text": "rises with speed too: m = m₀ ÷ √(1 − v² ÷ c²)."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A proton (m₀ = 1.67 × 10⁻²⁷ kg) moves at **0.60c**.",
+            "Rest energy = 1.67 × 10⁻²⁷ × (3.00 × 10⁸)² = 1.503 × 10⁻¹⁰ J",
+            "Total energy = 1.503 × 10⁻¹⁰ ÷ 0.80 = 1.879 × 10⁻¹⁰ J",
+            "Kinetic energy = 1.879 × 10⁻¹⁰ − 1.503 × 10⁻¹⁰ = **3.8 × 10⁻¹¹ J**"
           ]
         },
         {
           "type": "subheading",
-          "text": "Graphs"
+          "text": "The graphs"
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Kinetic energy against speed",
+            "alt": "Kinetic energy in units of m₀c² against speed as a fraction of c. The relativistic curve is 0.02 at 0.2, 0.25 at 0.6, 0.67 at 0.8, 1.29 at 0.9 and 1.55 at 0.92, rising steeply. The classical curve, ½m₀v², is 0.02 at 0.2, 0.18 at 0.6, 0.32 at 0.8 and 0.42 at 0.92.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "speed ÷ c",
+                "min": 0,
+                "max": 1,
+                "step": 0.2
+              },
+              "y": {
+                "title": "kinetic energy ÷ m₀c²",
+                "min": 0,
+                "max": 2.5,
+                "step": 0.5
+              },
+              "curve": true,
+              "series": [
+                {
+                  "name": "relativity",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.2,
+                      0.02
+                    ],
+                    [
+                      0.4,
+                      0.09
+                    ],
+                    [
+                      0.6,
+                      0.25
+                    ],
+                    [
+                      0.7,
+                      0.4
+                    ],
+                    [
+                      0.8,
+                      0.67
+                    ],
+                    [
+                      0.9,
+                      1.29
+                    ],
+                    [
+                      0.92,
+                      1.55
+                    ]
+                  ]
+                },
+                {
+                  "name": "½m₀v²",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.2,
+                      0.02
+                    ],
+                    [
+                      0.4,
+                      0.08
+                    ],
+                    [
+                      0.6,
+                      0.18
+                    ],
+                    [
+                      0.7,
+                      0.24
+                    ],
+                    [
+                      0.8,
+                      0.32
+                    ],
+                    [
+                      0.9,
+                      0.41
+                    ],
+                    [
+                      0.92,
+                      0.42
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "The graph of mass against speed is nearly flat at low speed, then rises steeply and tends to infinity as v approaches c.",
-            "The graph of kinetic energy against speed follows the classical ½m₀v² at low speed, then rises much faster and tends to infinity at c.",
-            "At low speed the relativistic and classical curves agree."
+            {
+              "emoji": "🤝",
+              "lead": "Low speed:",
+              "text": "both curves agree. Classical physics works."
+            },
+            {
+              "emoji": "🧗",
+              "lead": "Close to c:",
+              "text": "kinetic energy, and mass, rise **without limit**. The mass graph has the same shape, starting from m₀."
+            },
+            {
+              "emoji": "🚧",
+              "lead": "So:",
+              "text": "no particle with mass can reach c. It would need infinite energy."
+            }
           ]
         },
         {
@@ -329,73 +685,130 @@
           "text": "Bertozzi's experiment"
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "Electrons were accelerated through known pds, so their kinetic energy was known.",
-            "Their speeds were measured by timing them over a fixed distance.",
-            "The speed approached c but never passed it, however large the energy became.",
-            "This is direct evidence that kinetic energy does not vary as ½mv², and agrees with the relativistic prediction."
+            {
+              "lead": "Accelerate",
+              "text": "Electrons are given a known kinetic energy by a known accelerating pd: Eₖ = eV."
+            },
+            {
+              "lead": "Time",
+              "text": "Their speed is found by timing pulses of electrons over a measured distance."
+            },
+            {
+              "lead": "Check the energy",
+              "text": "They stop in an aluminium block. Its temperature rise confirms the energy they carried."
+            },
+            {
+              "lead": "Compare",
+              "text": "As the energy grows, the speed creeps towards c but never reaches it. Eₖ is not ½mv²; it fits the relativistic equation."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "E = mc², with total energy m₀c² ÷ √(1 − v² ÷ c²).",
-            "Kinetic energy = total energy − rest energy.",
-            "Bertozzi showed electrons cannot reach c, as relativity predicts."
-          ]
+          "type": "tip",
+          "text": "Describing Bertozzi's results, say the speed has an **upper limit** of c while the kinetic energy keeps rising. That first point earns a mark on its own."
+        },
+        {
+          "type": "quick-check",
+          "q": "A particle's kinetic energy is three times its rest energy. What is its total energy?",
+          "options": [
+            "4m₀c²",
+            "3m₀c²",
+            "2m₀c²"
+          ],
+          "answer": 0,
+          "right": "Right. Total = rest + kinetic = m₀c² + 3m₀c².",
+          "wrong": "Not quite. Kinetic energy is total minus rest. Add them back."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe the null result of the Michelson–Morley experiment and state what it showed.",
-      "a": "No shift in the interference fringes was seen when the apparatus was rotated. So the expected difference in light travel times along the two arms did not exist, absolute motion could not be detected, and the speed of light is invariant.",
-      "marks": 3
+      "q": "A spacecraft clock records a journey of 6.0 hours. The craft moves at 0.80c relative to the Earth. How long does the journey take as measured on the Earth?",
+      "a": "t = t₀ ÷ √(1 − 0.80²) = 6.0 ÷ 0.60 = 10 hours",
+      "marks": 2,
+      "points": [
+        "√(1 − 0.80²) = 0.60",
+        "t = 6.0 ÷ 0.60 = **10 hours**"
+      ]
     },
     {
-      "q": "A muon has a proper lifetime of 2.2 µs and moves at 0.98c. Calculate its lifetime as measured on Earth.",
-      "a": "t = t₀ ÷ √(1 − v² ÷ c²) = 2.2 ÷ √(1 − 0.98²) = 2.2 ÷ 0.199 = 11 µs.",
-      "marks": 3
+      "q": "A rod moving along its length is measured to be 44% of its proper length. Calculate its speed as a fraction of c.",
+      "a": "√(1 − v² ÷ c²) = 0.44, so v² ÷ c² = 1 − 0.1936 = 0.8064 and v = 0.90c",
+      "marks": 2,
+      "points": [
+        "1 − v² ÷ c² = 0.44² = 0.1936",
+        "v = **0.90c**"
+      ]
     },
     {
-      "q": "A particle moves at 0.80c. Calculate the ratio of its total energy to its rest energy, and state its kinetic energy in terms of m₀c².",
-      "a": "E ÷ m₀c² = 1 ÷ √(1 − 0.80²) = 1 ÷ 0.60 = 1.7. Kinetic energy = total − rest = 0.67 m₀c².",
-      "marks": 3
+      "q": "Calculate the total energy of a proton moving at 0.70c. Its rest mass is 1.67 × 10⁻²⁷ kg.",
+      "a": "Rest energy = 1.67 × 10⁻²⁷ × (3.00 × 10⁸)² = 1.503 × 10⁻¹⁰ J. E = 1.503 × 10⁻¹⁰ ÷ √(1 − 0.70²) = 2.1 × 10⁻¹⁰ J.",
+      "marks": 2,
+      "points": [
+        "Rest energy m₀c² = 1.503 × 10⁻¹⁰ J",
+        "E = m₀c² ÷ √(1 − 0.70²) = **2.1 × 10⁻¹⁰ J**"
+      ]
+    },
+    {
+      "q": "Explain why no particle with mass can be accelerated to the speed of light.",
+      "a": "As v approaches c, √(1 − v² ÷ c²) approaches zero, so the particle's energy and mass grow without limit. Reaching c would need infinite energy.",
+      "marks": 2,
+      "points": [
+        "As v → c, the energy (and mass) **increases without limit**.",
+        "So reaching c would need **infinite energy**."
+      ]
+    },
+    {
+      "q": "Explain why time dilation is not noticed for an aircraft flying at 250 m s⁻¹.",
+      "a": "v² ÷ c² is only about 7 × 10⁻¹³, so √(1 − v² ÷ c²) is almost exactly 1. The dilated time differs from the proper time by far too little to notice.",
+      "marks": 2,
+      "points": [
+        "v² ÷ c² is tiny (about 7 × 10⁻¹³).",
+        "So t is **almost exactly t₀**: the difference is far too small to notice."
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.12.3.1", "AQA 3.12.3.2", "AQA 3.12.3.3", "AQA 3.12.3.4", "AQA 3.12.3.5"]
+      "spec_codes": [
+        "AQA 3.12.3.1",
+        "AQA 3.12.3.2",
+        "AQA 3.12.3.3",
+        "AQA 3.12.3.4",
+        "AQA 3.12.3.5"
+      ],
+      "worked_example": {
+        "exemplar_id": "75b3b234-399a-4a8b-802b-10ad1fec3cc9",
+        "source": "AQA jun 2025, Paper 3 (BD), Q04.2",
+        "question": "In a science-fiction novel, spaceship A transports cargo from planet O to planet P. A travels at a constant speed of 0.50c in the reference frame of an observer on P.\n\nThe observer on P measures the length of a cargo at rest on P to be 210 m. There is a cargo hold along the full length of A. The observer on P measures the length of A to be 200 m in the direction of travel while the spaceship is moving at 0.50c.\n\n**Determine whether the cargo will fit into the cargo hold of A.**",
+        "marks": 4,
+        "think": [
+          "Compare the two lengths in the same frame. 200 m is A's length while moving, so it is contracted.",
+          "The cargo's 210 m is measured at rest, so it is a proper length.",
+          "Find A's proper length, l₀ = l ÷ √(1 − v² ÷ c²), and compare it with 210 m."
+        ],
+        "answer_points": [
+          "√(1 − 0.50²) = √0.75 = 0.866",
+          "l = 200 m for the moving ship; l₀ = 210 m for the cargo at rest",
+          "Ship's proper length l₀ = 200 ÷ 0.866 = **231 m** (or the cargo, moving, would measure 210 × 0.866 = 182 m)",
+          "**Yes**, it fits: 231 m > 210 m (or 182 m < 200 m)."
+        ],
+        "tip": "Show the squares when you substitute: √(1 − 0.5²), not √(1 − 0.5). The first mark needs them."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 8.139"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Know when the increase in a particle's lifetime matters. The relativistic equations are not needed."
-            },
-            {
-              "type": "list",
-              "items": [
-                "The increase is significant only when the particle moves at a speed close to the speed of light.",
-                "Fast unstable particles, such as muons from cosmic rays or particles in accelerators, live longer as measured in the laboratory than their lifetime at rest.",
-                "At everyday speeds the increase is far too small to measure."
-              ]
-            }
-          ]
-        }
+      "spec_codes": [
+        "EDEX 8.139"
       ]
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
     "spec_point_ids": [
       "5b6219ee-9d93-4e76-b59b-a4928b054e5a",
       "7632a61b-c807-41ed-bb49-c0c5944f111f",
@@ -403,8 +816,8 @@
       "01950f4d-3d86-4b9e-9ca2-6e8a86f3725b",
       "d9310b34-9bab-4a02-86fe-33d7f884944a"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "75b3b234-399a-4a8b-802b-10ad1fec3cc9"
+    ]
   }
 }

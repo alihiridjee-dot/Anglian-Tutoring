@@ -3,334 +3,323 @@
   "concept_id": "phys-046",
   "subject": "physics",
   "title": "Resultant forces and free body diagrams",
-  "key_idea": "Several forces on an object can be replaced by one resultant force. Forces in a straight line are added or subtracted. When the resultant force is zero, the forces are balanced. A free body diagram shows every force on one object.",
+  "key_idea": "All the forces on an object can be replaced by one **resultant force** with the same effect. Along a line, add forces going the same way and subtract opposite ones. If the resultant is zero, the forces are **balanced**.",
   "sections": [
     {
-      "heading": "Resultant forces",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "One force instead" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A number of forces on an object can be replaced by one force with the same effect. This section covers how to find it for forces in a straight line."
+          "text": "Most objects have several forces on them at once. To know what the object will do, you only need one number: the resultant force."
         },
+        {
+          "type": "analogy",
+          "text": "Two teams pull on a rope in a tug of war. The rope doesn't care who is pulling. It only feels the difference between the two teams, and moves the way the stronger team pulls.",
+          "map": [
+            { "emoji": "🪢", "lead": "The rope", "text": "is the object." },
+            { "emoji": "💪", "lead": "Each team's pull", "text": "is one force on it." },
+            { "emoji": "➡️", "lead": "The difference between the pulls", "text": "is the **resultant force**." },
+            { "emoji": "🟰", "lead": "Two equal teams", "text": "means **balanced** forces: the rope doesn't move." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Resultant force",
-              "meaning": "The single force that has the same effect as all the original forces acting together."
-            },
-            {
-              "term": "Balanced forces",
-              "meaning": "Forces that cancel out, so the resultant force is zero."
-            }
+            { "term": "Resultant force", "meaning": "The **single force** that has the same effect as all the forces acting together. Also called the **net force**." },
+            { "term": "Balanced forces", "meaning": "Forces that cancel out, so the resultant force is **zero**." },
+            { "term": "Free body diagram", "meaning": "A drawing of one object on its own, with an arrow for every force acting on it." }
           ]
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "A force is a **vector**: it has a size and a direction. The note on scalars and vectors explains this. Here you use it to combine forces."
+        },
+        {
+          "type": "quick-check",
+          "q": "What does a resultant force of zero mean?",
+          "options": ["There are no forces on the object", "The forces on the object are balanced", "The object must be still"],
+          "answer": 1,
+          "right": "Right. There can be many forces, but they cancel out.",
+          "wrong": "Not quite. Think of the tug of war with two equal teams. Are there forces on the rope?"
+        }
+      ]
+    },
+    {
+      "heading": "Forces along a line",
+      "stop": { "emoji": "↔️", "word": "Add or subtract" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how to find the resultant when every force acts along the same straight line."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Forces in the same direction are added.",
-            "Forces in opposite directions are subtracted.",
-            "The resultant acts in the direction of the larger force.",
-            "If the forces are equal and opposite, the resultant force is zero."
+            { "emoji": "➕", "lead": "Same direction:", "text": "**add** the forces." },
+            { "emoji": "➖", "lead": "Opposite directions:", "text": "**subtract** the smaller total from the bigger one." },
+            { "emoji": "🧭", "lead": "Always give a direction.", "text": "The resultant points the way of the bigger total." }
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Add the forces in one direction",
-              "text": "6 dogs each pull a sled forwards with 370 N: 6 × 370 = 2220 N."
-            },
-            {
-              "lead": "Subtract the force the other way",
-              "text": "Friction pulls backwards with 520 N: 2220 − 520."
-            },
-            {
-              "lead": "State the resultant",
-              "text": "The resultant force is 1700 N forwards."
-            }
+            "In a tug of war, team A pulls left with **650 N**. Team B pulls right with **580 N**.",
+            "Opposite directions, so subtract: 650 − 580 = 70",
+            "Resultant force = **70 N to the left**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A go-kart's engine pushes it forwards with **900 N**. Air resistance is **340 N** backwards, and friction is **160 N** backwards.",
+            "Add the backward forces: 340 + 160 = 500",
+            "Subtract: 900 − 500 = 400",
+            "Resultant force = **400 N forwards**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Adding every force, whichever way it points", "right": "Subtract forces that point the opposite way" },
+            { "wrong": "Giving only a number", "right": "Give the size and the direction" }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the resultant force on a sled pulled by several dogs against friction. New numbers each time.",
-            "question": "{n} dogs each pull a sled forwards with a force of {F} N. Friction acts backwards on the sled with a force of {R} N. Calculate the resultant force on the sled.",
+            "alt": "Find the resultant of two forces acting in opposite directions along a line.",
+            "question": "A crate is pulled to the right with a force of {P} N. Friction acts on it to the left with a force of {f} N. Calculate the resultant force on the crate.",
             "variables": [
-              {
-                "id": "n",
-                "min": 4,
-                "max": 8,
-                "step": 1
-              },
-              {
-                "id": "F",
-                "min": 300,
-                "max": 400,
-                "step": 10
-              },
-              {
-                "id": "R",
-                "min": 400,
-                "max": 600,
-                "step": 50
-              }
+              { "id": "P", "min": 42, "max": 98, "step": 7 },
+              { "id": "f", "min": 12, "max": 33, "step": 3 }
             ],
-            "answer": {
-              "formula": "n * F - R",
-              "unit": "N",
-              "decimals": 0
-            },
-            "working": [
-              "Total forward force = {n} × {F}",
-              "Resultant = total forward force − {R}",
-              "Resultant = {answer} N forwards"
-            ]
+            "answer": { "formula": "P - f", "unit": "N", "decimals": 0 },
+            "working": ["Opposite directions, so subtract", "Resultant = {P} − {f}", "Resultant = {answer} N to the right"]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Add forces in the same direction and subtract forces in opposite directions.",
-            "The resultant force is the single force with the same effect.",
-            "Balanced forces give a resultant force of zero."
-          ]
+          "type": "quick-check",
+          "q": "Forces of 25 N and 10 N act on a box in the same direction. What is the resultant?",
+          "options": ["15 N", "35 N", "250 N"],
+          "answer": 1,
+          "right": "Yes. Same direction, so add them: 35 N.",
+          "wrong": "Not quite. Do the two forces point the same way or opposite ways?"
         }
       ]
     },
     {
-      "heading": "Free body diagrams (AQA and Edexcel: Higher tier)",
+      "heading": "Free body diagrams",
+      "stop": { "emoji": "✏️", "word": "Draw every force" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A free body diagram shows one object on its own, with an arrow for every force acting on it. It helps you work out the resultant force."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Draw the object as a simple shape or a dot.",
-            "Draw each force as an arrow starting on the object.",
-            "Point each arrow in the direction of the force.",
-            "Make longer arrows for larger forces.",
-            "Label every arrow with the name of the force."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Balanced forces: resultant force of zero (Higher tier)"
-        },
-        {
-          "type": "list",
-          "items": [
-            "A stationary object on a table: weight downwards equals the normal contact force upwards.",
-            "A block moving at constant velocity across a table: the pull of the string equals friction, and weight equals the normal contact force.",
-            "A brick at rest at the bottom of a pool: upthrust and the normal contact force act upwards, and together they equal the weight."
-          ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "figure",
-            "title": "Balanced forces on a block",
-            "alt": "A free body diagram, drawn to scale, of a block pulled across a table at constant velocity: normal contact force 20 N up, weight 20 N down, pull of the string 5 N to the right and friction 5 N to the left. The forces balance, so the resultant force is zero.",
-            "brief": {
-              "kind": "forces",
-              "object": "block",
-              "forces": [
-                {
-                  "direction": "up",
-                  "name": "normal contact force",
-                  "size": 20
-                },
-                {
-                  "direction": "down",
-                  "name": "weight",
-                  "size": 20
-                },
-                {
-                  "direction": "right",
-                  "name": "pull of string",
-                  "size": 5
-                },
-                {
-                  "direction": "left",
-                  "name": "friction",
-                  "size": 5
-                }
-              ],
-              "toScale": true
-            }
-          }
-        },
-        {
-          "type": "subheading",
-          "text": "Unbalanced forces: a resultant force (Higher tier)"
-        },
-        {
-          "type": "list",
-          "items": [
-            "A car accelerates when the driving force is greater than air resistance.",
-            "As the speed increases, air resistance increases, so the resultant force decreases.",
-            "At maximum speed, air resistance equals the driving force, so the resultant force is zero.",
-            "A falling object reaches terminal velocity when air resistance equals its weight."
-          ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "figure",
-            "title": "Unbalanced forces on a car",
-            "alt": "A free body diagram, drawn to scale, of a car speeding up: normal contact force 10 000 N up, weight 10 000 N down, driving force 4000 N forwards and air resistance 2500 N backwards. The resultant force is 1500 N forwards.",
-            "brief": {
-              "kind": "forces",
-              "object": "car",
-              "forces": [
-                {
-                  "direction": "up",
-                  "name": "normal contact force",
-                  "size": 10000
-                },
-                {
-                  "direction": "down",
-                  "name": "weight",
-                  "size": 10000
-                },
-                {
-                  "direction": "right",
-                  "name": "driving force",
-                  "size": 4000
-                },
-                {
-                  "direction": "left",
-                  "name": "air resistance",
-                  "size": 2500
-                }
-              ],
-              "toScale": true
-            }
-          }
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "slider",
-            "alt": "Change the driving force and air resistance on a car and see the resultant force.",
-            "inputs": [
-              {
-                "id": "d",
-                "label": "Driving force",
-                "unit": "N",
-                "min": 1000,
-                "max": 3000,
-                "step": 500,
-                "value": 2000
-              },
-              {
-                "id": "r",
-                "label": "Air resistance",
-                "unit": "N",
-                "min": 500,
-                "max": 1000,
-                "step": 250,
-                "value": 750
-              }
-            ],
-            "outputs": [
-              {
-                "label": "Resultant forward force",
-                "unit": "N",
-                "formula": "d - r",
-                "decimals": 0
-              }
-            ]
-          }
-        },
-        {
-          "type": "paragraph",
-          "text": "The resultant forward force is the driving force minus the air resistance. It falls to zero when air resistance catches up with the driving force."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A free body diagram has one object and an arrow for each force on it.",
-            "(Higher tier) Balanced forces mean no resultant force and no change in velocity.",
-            "(Higher tier) Unbalanced forces mean a resultant force and a change in velocity."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Forces at right angles",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "(Higher tier) Forces do not always act in a straight line. This section covers scale drawings for two forces at right angles."
-        },
-        {
-          "type": "list",
-          "items": [
-            "A single force can be resolved into two components at right angles to each other.",
-            "The two components together have the same effect as the single force.",
-            "The resultant of two forces at right angles can be found with a scale vector diagram.",
-            "If the forces form a closed shape when drawn tip to tail, the resultant force is zero and the object is in equilibrium."
-          ]
+          "text": "This stop shows how to draw all the forces on one object, and what they tell you. (Higher tier) On some courses, using these diagrams to explain balanced and unbalanced forces is Higher tier only."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Choose a scale",
-              "text": "For example, 1 cm for every 40 N."
-            },
-            {
-              "lead": "Draw the first force",
-              "text": "Draw an arrow to scale in its direction, such as 240 N upwards."
-            },
-            {
-              "lead": "Draw the second force",
-              "text": "Start it at the tip of the first, at a right angle, to scale: 200 N to the left."
-            },
-            {
-              "lead": "Draw the resultant",
-              "text": "Join the start of the first arrow to the tip of the second."
-            },
-            {
-              "lead": "Measure",
-              "text": "Measure its length and convert with the scale. Measure its angle with a protractor. For 240 N and 200 N the resultant is about 312 N, at about 40° to the 240 N force."
-            }
+            { "lead": "Draw the object.", "text": "A simple box or a dot is enough. Draw only this one object." },
+            { "lead": "Add an arrow for each force.", "text": "Start each arrow on the object and point it the way the force acts." },
+            { "lead": "Size the arrows.", "text": "A bigger force gets a **longer arrow**. Equal forces get equal arrows." },
+            { "lead": "Label every arrow.", "text": "Name the force: weight, normal contact force, friction, air resistance, thrust, tension." }
           ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⬇️", "lead": "Weight", "text": "always points straight down." },
+            { "emoji": "🛑", "lead": "Friction and air resistance", "text": "**oppose motion**: they point the opposite way to the way the object moves." }
+          ]
+        },
+        { "type": "subheading", "text": "Balanced: resultant zero" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A cyclist at a steady speed",
+            "alt": "Free body diagram of a cyclist on a flat road at a steady speed: normal contact force 800 N up, weight 800 N down, driving force 45 N forwards, air resistance 45 N backwards.",
+            "brief": {
+              "kind": "forces",
+              "object": "cyclist",
+              "forces": [
+                { "direction": "up", "name": "normal contact force", "size": 800 },
+                { "direction": "down", "name": "weight", "size": 800 },
+                { "direction": "right", "name": "driving force", "size": 45 },
+                { "direction": "left", "name": "air resistance", "size": 45 }
+              ],
+              "toScale": false
+            }
+          }
         },
         {
           "type": "paragraph",
-          "text": "A boat has 3000 N to the west and 1000 N to the south. If the force to the south increases, the resultant gets bigger and its direction turns towards the south."
+          "text": "Up and down cancel, and forwards and backwards cancel. The resultant force is zero, so the cyclist keeps the **same velocity**. Balanced forces don't mean an object is still: it may be moving steadily."
+        },
+        { "type": "subheading", "text": "Unbalanced: a resultant force" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A skydiver soon after jumping",
+            "alt": "Free body diagram, to scale, of a skydiver: weight 720 N down, air resistance 300 N up. The resultant is 420 N downwards.",
+            "brief": {
+              "kind": "forces",
+              "object": "skydiver",
+              "forces": [
+                { "direction": "down", "name": "weight", "size": 720 },
+                { "direction": "up", "name": "air resistance", "size": 300 }
+              ],
+              "toScale": true
+            }
+          }
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "Here 720 − 300 = 420, so the resultant is 420 N downwards. The skydiver speeds up. A resultant force changes an object's speed or direction."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How the forces on a falling skydiver change: at first only weight, then air resistance grows with speed, until it equals the weight and the speed stays constant.",
+            "stops": [
+              { "emoji": "🪂", "label": "Jump", "word": "Weight only" },
+              { "emoji": "💨", "label": "Faster", "word": "Air resistance grows" },
+              { "emoji": "📉", "label": "Resultant", "word": "Gets smaller" },
+              { "emoji": "🟰", "label": "Balanced", "word": "Terminal velocity" }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) The same idea works for a car. Its air resistance grows as it speeds up, until it equals the driving force. Then the car is at its top speed."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort everyday situations by whether the resultant force on the object is zero.",
+            "prompt": "Is the resultant force zero?",
+            "groups": ["Zero: balanced", "Not zero: unbalanced"],
+            "items": [
+              { "text": "A book resting on a shelf", "group": 0 },
+              { "text": "A lamp hanging still from a ceiling", "group": 0 },
+              { "text": "A train at a steady speed on a straight track", "group": 0 },
+              { "text": "A skydiver at terminal velocity", "group": 0 },
+              { "text": "An apple just after it drops", "group": 1 },
+              { "text": "A rocket lifting off", "group": 1 },
+              { "text": "A bus slowing down at a stop", "group": 1 },
+              { "text": "A ball rolling to a stop on grass", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A lift moves up at a steady speed. How does the upward pull of the cable compare with the lift's weight?",
+          "options": ["Bigger than the weight", "Equal to the weight", "Smaller than the weight"],
+          "answer": 1,
+          "right": "Right. Steady speed means the resultant force is zero, so the forces are equal.",
+          "wrong": "Not quite. Is the lift speeding up, slowing down, or neither?"
+        }
+      ]
+    },
+    {
+      "heading": "Forces at right angles (Higher tier)",
+      "stop": { "emoji": "📐", "word": "Draw to scale" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) When two forces act at right angles, you can't just add them. You find the resultant with a **scale drawing**."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) Finding the resultant of two forces at right angles is Supplement content on one course."
+        },
+        { "type": "subheading", "text": "Finding a resultant" },
+        {
+          "type": "steps",
           "items": [
-            "Draw forces to scale, tip to tail, to find a resultant at an angle.",
-            "The resultant gives both a magnitude and a direction.",
-            "A closed vector diagram means equilibrium."
+            { "lead": "Pick a scale.", "text": "A crate is pulled **75 N east** and **40 N north**. Use 1 cm for 10 N.", "why": "A scale that makes the drawing big gives a more accurate answer." },
+            { "lead": "Draw the first force.", "text": "Draw an arrow 7.5 cm long, pointing east." },
+            { "lead": "Draw the second, tip to tail.", "text": "From the tip of the first arrow, draw 4.0 cm north, at a right angle." },
+            { "lead": "Draw the resultant.", "text": "Join the start of the first arrow to the tip of the second. Put an arrowhead on it." },
+            { "lead": "Measure it.", "text": "It is 8.5 cm long, and 8.5 × 10 = 85, so the resultant is **85 N**." },
+            { "lead": "Measure the angle.", "text": "Use a protractor at the start of the first arrow: about **28° north of east**.", "why": "A force needs a direction as well as a size, and marks are given for both." }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Draw a neat triangle or a parallelogram, and put an arrowhead on the resultant. Schemes give marks for the diagram and for both the size and the angle, each within a small range."
+        },
+        { "type": "subheading", "text": "Resolving a force" },
+        {
+          "type": "paragraph",
+          "text": "Resolving works the other way: one force is split into **two components** at right angles. Together, the two components have the same effect as the one force."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Draw the force to scale.", "text": "A rope pulls a sledge with **60 N** at 30° above the ground. At 1 cm for 10 N, draw 6.0 cm at 30°." },
+            { "lead": "Make a rectangle.", "text": "Draw a horizontal and a vertical line from the start. From the tip, drop lines at right angles onto each one." },
+            { "lead": "Measure each side.", "text": "Horizontal side: about 5.2 cm, so about **52 N** along the ground. Vertical side: 3.0 cm, so **30 N** upwards." }
+          ]
+        },
+        { "type": "subheading", "text": "Equilibrium" },
+        {
+          "type": "paragraph",
+          "text": "Draw all the forces tip to tail. If the last arrow ends exactly where the first one began, the shape is closed. The resultant is zero, and the object is in **equilibrium**."
+        },
+        {
+          "type": "quick-check",
+          "q": "Two forces act at right angles: 24 N and 7 N. Which could be their resultant?",
+          "options": ["17 N", "25 N", "31 N"],
+          "answer": 1,
+          "right": "Yes. The resultant is longer than either force, but shorter than the two added together.",
+          "wrong": "Not quite. Draw them tip to tail. The resultant is the long side of a right-angled triangle."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A sled is pulled forwards by a total force of 2220 N. Friction acts backwards with a force of 520 N. Calculate the resultant force.",
-      "a": "2220 − 520 = 1700 N forwards.",
-      "marks": 2
+      "q": "What is meant by the resultant force on an object?",
+      "a": "The single force that has the same effect as all the forces acting on the object together.",
+      "marks": 1,
+      "points": ["A **single force** with the **same effect** as all the forces together"]
     },
     {
-      "q": "(Higher tier) A car accelerates to its maximum speed. Explain why the car stops accelerating.",
-      "a": "As speed increases, air resistance increases. At maximum speed air resistance equals the driving force. The resultant force is zero, so there is no acceleration.",
-      "marks": 3
+      "q": "A box has three forces on it: 35 N to the right, 15 N to the left and 12 N to the left. Calculate the resultant force.",
+      "a": "Forces to the left: 15 + 12 = 27 N. Resultant = 35 − 27 = 8 N to the right.",
+      "marks": 2,
+      "points": ["35 − (15 + 12)", "**8 N to the right**"]
     },
     {
-      "q": "(Higher tier) A block stays at rest on a table. Name the two forces acting on it and compare their sizes.",
-      "a": "The weight acts downwards and the normal contact force acts upwards. They are equal in size and opposite in direction.",
-      "marks": 2
+      "q": "(Higher tier) A book rests on a table. Describe the free body diagram for the book.",
+      "a": "Weight acting downwards and the normal contact force acting upwards, drawn as equal-length arrows because they are equal in size.",
+      "marks": 2,
+      "points": [
+        "**Weight** down and **normal contact force** up",
+        "Arrows of **equal length**: the forces are balanced"
+      ]
+    },
+    {
+      "q": "(Higher tier) Forces of 20 N north and 21 N east act on a buoy. Use a scale drawing to find the size of the resultant force.",
+      "a": "With 1 cm for 2 N, draw 10.0 cm north and 10.5 cm east, tip to tail. The resultant measures 14.5 cm, so it is about 29 N.",
+      "marks": 3,
+      "points": [
+        "Both forces drawn **to scale**, tip to tail, at a right angle",
+        "Resultant drawn from the start of the first to the tip of the second",
+        "Resultant ≈ **29 N**"
+      ]
+    },
+    {
+      "q": "A delivery bike rides along a straight, flat road at a steady speed. Its driving force is 180 N. What is the total of the resistive forces on it? Explain your answer.",
+      "a": "180 N. The speed is steady, so the resultant force is zero and the resistive forces must balance the driving force.",
+      "marks": 2,
+      "points": ["**180 N**", "Steady speed, so **resultant force is zero**"]
     }
   ],
   "boards": {
@@ -339,268 +328,143 @@
       "worked_example": {
         "exemplar_id": "df76daf2-b485-4384-97e7-79e26b2e22dd",
         "source": "AQA jun 2025, Paper 2 (H), Q05.5",
-        "question": "The skydiver opened his parachute. A few seconds after opening the parachute, the resultant vertical force on the skydiver was 240 N upwards. The wind caused a resultant horizontal force of 200 N to the left on the skydiver. Draw a vector diagram to determine the resultant force on the skydiver.",
+        "question": "The skydiver opened his parachute. A few seconds after opening the parachute, the resultant vertical force on the skydiver was 240 N upwards. The wind caused a resultant horizontal force of 200 N to the left on the skydiver.\n\n**Draw a vector diagram to determine the resultant force on the skydiver.**",
         "marks": 4,
-        "answer_points": [
-          "Draw a triangle or parallelogram with the vertical line (240 N) longer than the horizontal line (200 N).",
-          "Draw the resultant force arrow in the correct direction, upwards and to the left.",
-          "The magnitude of the resultant is between 300 N and 320 N (a calculation gives about 312 N).",
-          "The angle of the resultant to the vertical is between 38° and 42° (a calculation gives about 40°)."
+        "think": [
+          "Pick a scale, such as 1 cm for 40 N.",
+          "Draw 240 N up, then 200 N left from its tip, at a right angle.",
+          "Join start to finish for the resultant, then measure its length and its angle to the vertical."
         ],
-        "tip": "(Higher tier) Choose a scale such as 1 cm to 40 N. One mark each for the diagram, the arrow direction, the magnitude and the angle."
-      },
-      "extra": [
-        {
-          "heading": "(Higher tier) Resolving a force",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "A single force can be split into two components at right angles by scale drawing."
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Draw the force.",
-                  "text": "Choose a scale. Draw the force as an arrow to scale, at its correct angle."
-                },
-                {
-                  "lead": "Draw the two directions.",
-                  "text": "From the start of the arrow, draw two lines at right angles to each other, such as one horizontal and one vertical."
-                },
-                {
-                  "lead": "Complete the rectangle.",
-                  "text": "From the tip of the arrow, draw a line at right angles to each of these lines. The force is now the diagonal of a rectangle."
-                },
-                {
-                  "lead": "Measure.",
-                  "text": "Measure the two sides of the rectangle and convert them with the scale. These are the two components."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "On a slope, a **component of the weight** acts parallel to the slope, down it. So raising one end of a runway increases the resultant force on a trolley moving down it, and its acceleration increases."
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "A triangle or parallelogram, with the vertical line longer than the horizontal line",
+          "The resultant arrow pointing the right way: up and to the left",
+          "Size of the resultant between 300 N and 320 N",
+          "Angle of the resultant to the vertical between 38° and 42°"
+        ],
+        "tip": "The size and the angle each score only if they fall inside the scheme's range, so draw carefully and big."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 9.3", "EDEX 9.4", "EDEX 9.5"],
       "worked_example": {
         "exemplar_id": "9ee52bef-9b64-41f2-ab3f-714e72c9a860",
         "source": "EDEXCEL nov 2020, Paper 2 (H), Q9(c)",
-        "question": "A wooden block is connected to a weight by a string. The string goes over a pulley. The surfaces of the table and the wooden block are both rough. The wooden block moves across the table at a constant horizontal velocity. Several vertical and horizontal forces act on the wooden block as it moves. Explain how the forces keep the wooden block moving across the table at a constant horizontal velocity. Your answer should refer to all forces acting on the wooden block.",
+        "question": "A wooden block is connected to a weight by a string. The string goes over a pulley. The surfaces of the table and the wooden block are both rough.\n\nThe wooden block moves across the table at a constant horizontal velocity. Several vertical and horizontal forces act on the wooden block as it moves.\n\n**Explain how the forces keep the wooden block moving across the table at a constant horizontal velocity.**\n\nYour answer should refer to all forces acting on the wooden block.",
         "marks": 6,
-        "answer_points": [
-          "Horizontal: the tension in the string pulls the block.",
-          "Friction between the table and the block acts in the opposite direction to the tension and opposes motion.",
-          "The friction and the tension are equal, so the forces are balanced and there is no resultant force.",
-          "So the block moves at a constant horizontal velocity.",
-          "Vertical: the weight of the block acts downwards and the normal reaction from the table acts upwards.",
-          "The weight and the reaction are equal and opposite, so the block does not move up or down."
+        "think": [
+          "List the forces on the block in two pairs: horizontal and vertical.",
+          "Say which way each force acts, and which one it balances.",
+          "Link balanced forces to no resultant force, so no change in velocity."
         ],
-        "tip": "This is a level-marked answer. Link the forces in one direction and also deal with the other direction to reach the top level."
-      },
-      "extra": [
-        {
-          "heading": "(Higher tier) Resolving a force",
-          "blocks": [
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Net force",
-                  "meaning": "Another name for the resultant force."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "A single force can be split into two components at right angles by scale drawing."
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Draw the force.",
-                  "text": "Choose a scale. Draw the force as an arrow to scale, at its correct angle."
-                },
-                {
-                  "lead": "Draw the two directions.",
-                  "text": "From the start of the arrow, draw two lines at right angles to each other, such as one horizontal and one vertical."
-                },
-                {
-                  "lead": "Complete the rectangle.",
-                  "text": "From the tip of the arrow, draw a line at right angles to each of these lines. The force is now the diagonal of a rectangle."
-                },
-                {
-                  "lead": "Measure.",
-                  "text": "Measure the two sides of the rectangle and convert them with the scale. These are the two components."
-                }
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Horizontal: the tension (pull) of the string acts on the block",
+          "Friction between the table and the block acts the opposite way, opposing motion",
+          "Friction equals the tension, so the horizontal forces are balanced",
+          "No resultant force, so the block keeps a constant horizontal velocity",
+          "Vertical: the weight of the block acts down; the normal reaction from the table acts up",
+          "Weight and reaction are equal and opposite, so the block doesn't move up or down"
+        ],
+        "tip": "This is level-marked. The top level needs both pairs of forces, each linked to what the block does."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR P2.2c", "OCR P2.2e", "OCR P2.2f", "OCR P2.2g", "OCR P2.2h"],
       "worked_example": {
         "exemplar_id": "198adfb1-befe-4211-a073-2467d4eb37cb",
         "source": "OCR jun 2024, Paper 3, Q23(a)",
-        "question": "A badminton player drops a shuttlecock and records its velocity as it falls vertically to the ground. Explain why the shuttlecock reaches a maximum velocity.",
+        "question": "A badminton player investigates how the velocity of a shuttlecock varies as it falls vertically to the ground. The player drops the shuttlecock and records the velocity of the shuttlecock as it falls.\n\n**Explain why the shuttlecock reaches a maximum velocity.**",
         "marks": 3,
-        "answer_points": [
-          "As the velocity increases, air resistance increases.",
-          "Until the weight balances the air resistance.",
-          "There is no resultant force.",
-          "So there is no acceleration, and no further increase in velocity."
+        "think": [
+          "Which two forces act on the falling shuttlecock?",
+          "Which one changes as it speeds up?",
+          "What happens when they become equal?"
         ],
-        "tip": "Any three of the four marking points score. Drag is accepted for air resistance."
-      },
-      "extra": [
-        {
-          "heading": "(Higher tier) Resolving a force",
-          "blocks": [
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Net force",
-                  "meaning": "Another name for the resultant force."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "A single force can be split into two components at right angles by scale drawing."
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Draw the force.",
-                  "text": "Choose a scale. Draw the force as an arrow to scale, at its correct angle."
-                },
-                {
-                  "lead": "Draw the two directions.",
-                  "text": "From the start of the arrow, draw two lines at right angles to each other, such as one horizontal and one vertical."
-                },
-                {
-                  "lead": "Complete the rectangle.",
-                  "text": "From the tip of the arrow, draw a line at right angles to each of these lines. The force is now the diagonal of a rectangle."
-                },
-                {
-                  "lead": "Measure.",
-                  "text": "Measure the two sides of the rectangle and convert them with the scale. These are the two components."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "(Higher tier) A skydiver and terminal velocity",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Before the parachute opens, the skydiver speeds up until air resistance equals the weight, at **terminal velocity**.",
-                "Opening the parachute increases the area, so **air resistance** becomes greater than the weight.",
-                "The resultant force is now upwards, opposite to the motion, so the skydiver slows down.",
-                "As the speed falls, air resistance decreases until it equals the weight again. The skydiver then falls at a lower terminal velocity."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "As the velocity increases, air resistance increases",
+          "Until the air resistance balances the weight",
+          "There is no resultant force",
+          "So there is no acceleration, and the velocity stops increasing"
+        ],
+        "tip": "Any three of the four points score. Drag is accepted for air resistance."
+      }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 1.1.7S", "CAIE 1.5.1.3", "CAIE 1.2.13S", "CAIE 1.5.2.4"],
       "worked_example": {
         "exemplar_id": "0ca7d2b3-ba05-4520-b99d-df0ec5f4d6d0",
         "source": "CAMBRIDGE mar 2023, Paper 42, Q1(a)",
-        "question": "A boat crosses a river. The boat points at right angles to the river bank and it travels at a speed of 3.5 m/s relative to the water. A river current acts at right angles to the direction the boat points. The river current has a speed of 2.5 m/s. By drawing a scale diagram or by calculation, determine the speed and direction of the boat relative to the river bank.",
+        "question": "A boat crosses a river. The boat points at right angles to the river bank and it travels at a speed of 3.5 m/s relative to the water.\n\nA river current acts at right angles to the direction the boat points. The river current has a speed of 2.5 m/s.\n\n**By drawing a scale diagram or by calculation, determine the speed and direction of the boat relative to the river bank.**",
         "marks": 4,
-        "answer_points": [
-          "Speed: use Pythagoras, √(2.5² + 3.5²) = 4.3 m/s.",
-          "Direction: use trigonometry, tan θ = 3.5 ÷ 2.5, so θ is about 54° to the river bank.",
-          "A correct scale diagram, drawn as a right-angled triangle with the resultant arrow, also earns the method marks."
+        "think": [
+          "The two velocities are at right angles, so they make two sides of a right-angled triangle.",
+          "The resultant speed is the long side: draw it to scale, or use Pythagoras.",
+          "Measure the angle between the resultant and the bank with a protractor."
         ],
-        "tip": "Draw the two velocities as the sides of a right-angled triangle. The resultant is the longest side."
+        "answer_points": [
+          "Speed = √(2.5² + 3.5²), or measured from a correct scale triangle",
+          "Speed = 4.3 m/s",
+          "Resultant drawn with its arrow, and its angle to the bank measured",
+          "Direction = 54° to 55° to the river bank"
+        ],
+        "tip": "A correct triangle or rectangle earns the method mark even if the final measurement is a little out."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Calculating a resultant (Supplement)",
+          "stop": { "emoji": "🔺", "word": "Pythagoras does it" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) The resultant of two forces or two velocities at right angles can be calculated instead of drawn."
+              "text": "(Supplement) Your course lets you calculate the resultant of two forces or two velocities at right angles, instead of drawing it."
             },
             {
               "type": "equation",
               "label": "Resultant of two vectors at right angles",
               "formula": "R = √(a² + b²)",
               "arrows": [
-                {
-                  "point": "R",
-                  "label": "Resultant: N for forces, m/s for velocities"
-                },
-                {
-                  "point": "a",
-                  "label": "First vector (same unit)"
-                },
-                {
-                  "point": "b",
-                  "label": "Second vector (same unit)"
-                }
+                { "point": "R", "label": "Resultant" },
+                { "point": "a", "label": "First vector" },
+                { "point": "b", "label": "Second vector, same unit" }
               ]
             },
             {
-              "type": "equation",
-              "label": "Direction of the resultant",
-              "formula": "tan θ = b ÷ a",
-              "arrows": [
-                {
-                  "point": "θ",
-                  "label": "Angle between the resultant and a"
-                },
-                {
-                  "point": "b",
-                  "label": "Side opposite θ"
-                },
-                {
-                  "point": "a",
-                  "in": "÷ a",
-                  "label": "Side next to θ"
-                }
-              ]
-            },
-            {
-              "type": "steps",
+              "type": "worked",
               "items": [
-                {
-                  "lead": "Find the resultant.",
-                  "text": "Forces of 3.0 N and 4.0 N at right angles: R = √(3.0² + 4.0²) = 5.0 N."
-                },
-                {
-                  "lead": "Find the angle.",
-                  "text": "tan θ = 4.0 ÷ 3.0, so θ = 53° to the 3.0 N force."
-                }
+                "A sledge is pulled by two ropes: **40 N** east and **9 N** north. Find the resultant force.",
+                "R = √(40² + 9²)",
+                "R = √(1600 + 81) = √1681",
+                "R = **41 N**"
               ]
             },
             {
-              "type": "subheading",
-              "text": "Equilibrium and falling objects"
+              "type": "paragraph",
+              "text": "You still need the direction. Draw the triangle to scale and measure the angle with a protractor."
             },
             {
-              "type": "list",
-              "items": [
-                "An object is in equilibrium when there is no resultant force and no resultant moment.",
-                "(Supplement) Without air resistance, an object falls with a constant acceleration, g.",
-                "(Supplement) With air resistance, the resultant force and the acceleration fall to zero as the speed rises. The object then falls at a constant terminal velocity."
-              ]
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Calculate the resultant of two forces at right angles using Pythagoras.",
+                "question": "Two forces act on an object at right angles to each other: {a} N and {b} N. Calculate the size of the resultant force.",
+                "variables": [
+                  { "id": "a", "min": 6, "max": 20, "step": 2 },
+                  { "id": "b", "min": 7, "max": 21, "step": 2 }
+                ],
+                "answer": { "formula": "sqrt(a * a + b * b)", "unit": "N", "decimals": 1, "tolerance_percent": 1 },
+                "working": ["R = √(a² + b²)", "R = √({a}² + {b}²)", "R = {answer} N"]
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "An object is in **equilibrium** when there is no resultant force and no resultant moment on it."
+            },
+            {
+              "type": "quick-check",
+              "q": "Two velocities at right angles are 8 m/s and 15 m/s. What is the resultant speed?",
+              "options": ["7 m/s", "17 m/s", "23 m/s"],
+              "answer": 1,
+              "right": "Right. √(64 + 225) = √289 = 17 m/s.",
+              "wrong": "Not quite. Square each one, add, then take the square root."
             }
           ]
         }
@@ -609,45 +473,26 @@
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 1.15", "IGCSE 1.16", "IGCSE 1.21"],
       "worked_example": {
-        "exemplar_id": "dab36435-90fa-447a-b7a4-49946c66228c",
-        "source": "EDEXCEL jun 2019, Paper 1 (P), Q8(a)(ii)",
-        "question": "A spacecraft slows down as it falls vertically through the atmosphere of Mars. The spacecraft then opens a parachute to slow down. Explain how the spacecraft reached a low terminal velocity after opening its parachute. Use ideas about forces in your answer.",
-        "marks": 4,
-        "answer_points": [
-          "Air resistance increases greatly when the parachute opens.",
-          "Air resistance is greater than the weight, so the resultant force is upwards.",
-          "As the speed decreases, air resistance decreases.",
-          "The resultant force eventually becomes zero, with air resistance equal to weight.",
-          "The speed is then constant, which is the terminal velocity."
+        "exemplar_id": "14c197f0-3eae-4ea2-bc1f-6aee6e21c0ed",
+        "source": "EDEXCEL jun 2025, Paper 1 (P), Q1(b)(ii)",
+        "question": "A puck is travelling across some rough ice. The rough ice exerts a frictional force on the puck.\n\n**Explain how the force of friction changes the velocity of the puck.**",
+        "marks": 2,
+        "think": [
+          "Which way does friction act compared with the way the puck moves?",
+          "A resultant force against the motion does what to the speed?"
         ],
-        "tip": "Any four of these points earn the marks. Drag can be written for air resistance."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "How a falling object reaches terminal velocity."
-            },
-            {
-              "type": "list",
-              "items": [
-                "At first only weight acts, so the object accelerates downwards.",
-                "As the speed increases, air resistance increases, so the resultant force decreases.",
-                "When air resistance equals weight, the resultant force is zero.",
-                "The object then falls at a constant speed, the terminal velocity."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "The puck's velocity decreases: it slows down",
+          "Because the (resultant) force acts in the opposite direction to its velocity"
+        ],
+        "tip": "Saying only that kinetic energy decreases gets no credit. Say which way the force acts."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
     "spec_point_ids": [
       "b0d9a55a-9249-47d5-96c7-f2e36a8b41a5",
       "92ea1a28-b181-4954-836b-9208bd224587",
@@ -669,9 +514,9 @@
       "9ee52bef-9b64-41f2-ab3f-714e72c9a860",
       "198adfb1-befe-4211-a073-2467d4eb37cb",
       "0ca7d2b3-ba05-4520-b99d-df0ec5f4d6d0",
-      "dab36435-90fa-447a-b7a4-49946c66228c"
+      "14c197f0-3eae-4ea2-bc1f-6aee6e21c0ed"
     ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }

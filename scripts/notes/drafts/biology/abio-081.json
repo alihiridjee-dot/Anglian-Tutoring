@@ -73,15 +73,15 @@
         },
         {
           "type": "quick-check",
-          "q": "Why can a bacterium make a human protein from a human gene?",
+          "q": "Which of these is recombinant DNA?",
           "options": [
-            "The genetic code is the same in both",
-            "Bacteria and humans have the same genes",
-            "The bacterium changes the gene into bacterial DNA"
+            "A bacterial plasmid carrying a human gene",
+            "A human chromosome copied by PCR",
+            "mRNA made in a bacterium from its own gene"
           ],
           "answer": 0,
-          "right": "Right. The same triplets code for the same amino acids in every organism.",
-          "wrong": "Not quite. Think about how the bacterium reads the triplets."
+          "right": "Right. It joins DNA from two different sources into one molecule.",
+          "wrong": "Not quite. Look for DNA from two different sources in one molecule."
         }
       ]
     },
@@ -107,7 +107,7 @@
             {
               "emoji": "🔑",
               "lead": "Why so specific:",
-              "text": "the recognition site is **complementary** to the enzyme's active site."
+              "text": "the **shape** of the recognition site is complementary to the enzyme's active site."
             },
             {
               "emoji": "🔄",
@@ -194,7 +194,7 @@
         {
           "type": "list",
           "items": [
-            "Choose cells that make lots of the protein, such as pancreas β cells for insulin. They hold lots of its **mRNA**.",
+            "Choose cells that make lots of the protein, such as plasma cells for an antibody. They hold lots of its **mRNA**.",
             "**Reverse transcriptase** uses the mRNA as a template to make a single strand of **complementary DNA (cDNA)**.",
             "**DNA polymerase** then builds the second strand, giving double-stranded DNA.",
             "The mRNA has already been spliced, so the cDNA has **no introns**. Bacteria can't remove introns, so this matters."
@@ -253,15 +253,15 @@
         },
         {
           "type": "quick-check",
-          "q": "Why is cDNA a better choice than DNA cut from a human chromosome when a gene is going into a bacterium?",
+          "q": "Why is mRNA taken from cells that make lots of the protein?",
           "options": [
-            "It has no introns, which a bacterium could not remove",
-            "It is single-stranded, so it joins more easily",
-            "It contains the promoter already"
+            "They hold many copies of that protein's mRNA",
+            "Their DNA has no introns",
+            "They already contain reverse transcriptase"
           ],
           "answer": 0,
-          "right": "Right. cDNA is copied from spliced mRNA, so the introns are already gone.",
-          "wrong": "Not quite. What has been removed from mRNA before it leaves the nucleus?"
+          "right": "Right. A cell busy making the protein is transcribing its gene, so its mRNA is plentiful.",
+          "wrong": "Not quite. What does a cell make lots of when it is making lots of one protein?"
         }
       ]
     },
@@ -282,7 +282,7 @@
             {
               "emoji": "⭕",
               "lead": "Plasmids:",
-              "text": "small rings of DNA in bacteria. They **replicate** inside the host and are easy to put back into bacteria."
+              "text": "small rings of DNA in bacteria. They **replicate** inside the host, have a **restriction site** that can be cut open, and are easy to put back into bacteria."
             },
             {
               "emoji": "🚦",
@@ -345,15 +345,15 @@
         },
         {
           "type": "quick-check",
-          "q": "A gene is put into a bacterium without a promoter. What happens?",
+          "q": "What does the terminator added after the gene do?",
           "options": [
-            "It is not transcribed, so no protein is made",
-            "It is transcribed but not translated",
-            "It is made into protein, but more slowly"
+            "It stops transcription at the end of the gene",
+            "It stops translation at the stop codon",
+            "It stops the plasmid replicating"
           ],
           "answer": 0,
-          "right": "Right. RNA polymerase has nowhere to bind, so transcription never starts.",
-          "wrong": "Not quite. What does RNA polymerase bind to before it starts transcribing?"
+          "right": "Right. RNA polymerase stops there, so the mRNA ends in the right place.",
+          "wrong": "Not quite. The promoter starts transcription. What ends it?"
         }
       ]
     },
@@ -528,47 +528,39 @@
   ],
   "checks": [
     {
-      "q": "State what is meant by recombinant DNA.",
-      "a": "DNA made by combining DNA from two or more different sources into a single molecule.",
-      "marks": 1,
+      "q": "Give two features of a plasmid that make it useful as a vector.",
+      "a": "It replicates inside the host cell, so the gene is copied every time the cell divides. It has a site that a restriction enzyme can cut, and it can carry a marker gene.",
+      "marks": 2,
       "points": [
-        "DNA from **two or more different sources**, often different species, joined into **one molecule**."
+        "It **replicates** inside the host, so the gene is copied when the cell divides.",
+        "It has a **restriction site** to cut open, or it carries a **marker gene**."
       ]
     },
     {
-      "q": "Explain why a human gene can be expressed in a bacterium.",
-      "a": "The genetic code is universal, so each triplet codes for the same amino acid in both. Transcription and translation also work the same way, so the bacterium makes the same polypeptide.",
+      "q": "Complementary sticky ends on a gene and a plasmid have paired up. Explain why DNA ligase is still needed.",
+      "a": "The sticky ends are held only by hydrogen bonds between bases. The sugar–phosphate backbone of each strand still has a gap. Ligase forms phosphodiester bonds to seal those gaps, so the gene is joined permanently.",
       "marks": 2,
       "points": [
-        "The genetic code is **universal**: the same triplets code for the same amino acids.",
-        "**Transcription and translation** work the same way, so the same polypeptide is made."
+        "Paired sticky ends are held only by **hydrogen bonds**; the backbone still has gaps.",
+        "Ligase forms **phosphodiester bonds** that seal the **sugar–phosphate backbone**."
       ]
     },
     {
-      "q": "Explain why the gene for human growth hormone is usually made from mRNA, not cut from a chromosome, before it is put into bacteria.",
-      "a": "The chromosomal gene contains introns. Bacteria cannot remove introns, so they would make the wrong protein. mRNA has already been spliced, so cDNA made from it has no introns.",
+      "q": "Give two advantages of making a gene in a gene machine rather than from mRNA.",
+      "a": "No donor cells or mRNA are needed, only the sequence from a database. The sequence can be designed or changed, for example to alter an amino acid.",
       "marks": 2,
       "points": [
-        "The gene on a chromosome has **introns**, which bacteria **cannot remove**.",
-        "cDNA made from spliced **mRNA** has no introns."
+        "No **donor cells** or mRNA needed: only the **sequence** from a database.",
+        "The sequence can be **designed or changed** at will."
       ]
     },
     {
-      "q": "Explain why a bacterial promoter is joined to a human gene before it goes into a bacterium.",
-      "a": "Bacterial RNA polymerase must bind to a promoter to start transcription. It does not recognise the human promoter, so without a bacterial one the gene would not be transcribed.",
+      "q": "Bacteria are grown on agar containing an antibiotic, and the plasmid carries a gene for resistance to it. Some colonies grow but make none of the human protein. Suggest why.",
+      "a": "Those bacteria took up a plasmid that closed up without the human gene. It still carries the resistance gene, so they survive, but they have no gene for the protein.",
       "marks": 2,
       "points": [
-        "**RNA polymerase** binds to the promoter to start **transcription**.",
-        "The bacterium's RNA polymerase **won't recognise** the human promoter."
-      ]
-    },
-    {
-      "q": "Give two advantages of treating diabetes with recombinant human insulin instead of insulin from pigs.",
-      "a": "It is identical to human insulin, so it is less likely to cause an immune response. It can be made in large amounts, and it avoids ethical or religious objections to using pigs.",
-      "marks": 2,
-      "points": [
-        "**Identical** to human insulin, so less chance of an **immune response**.",
-        "Made in **large amounts**, or fewer **ethical or religious** objections."
+        "They took up a plasmid that **closed up without the gene**.",
+        "It still has the **resistance gene**, so they survive but cannot make the protein."
       ]
     }
   ],
@@ -920,6 +912,8 @@
       "f4e8cb82-5f92-4c4d-80a4-0992a6cadd96",
       "4e99268f-ca98-456c-ac60-5212595d8a94",
       "d07da560-f059-400e-8b8c-0759325f1761"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }

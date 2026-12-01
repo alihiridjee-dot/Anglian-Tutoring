@@ -10,3 +10,11 @@
 - **Hard for a beginner**: no "Start here", no picture of the method as a trail, `key-points` used, and the anomalous-result sum sits far from the errors it explains.
 - **Maths**: the mean example (9.1, 9.3, 12.0, 9.2 °C) is right, and the extra's 25 × 4.2 × 7.0 = 735 J is right. Keep the sums, checked.
 - **Worked examples**: none has `think` or a bold command sentence, and the Edexcel IGCSE question's answer is the same polystyrene point as check 1.
+
+## Check
+
+- Science, the polystyrene cup and lid, every `steps` why, the variables sort, both means (27.6 ÷ 3 = 9.2, 31.8 ÷ 3 = 10.6), 26.8 − 20.0 = 6.8, 25 × 4.2 × 7.0 = 735 J and the practice range all right; every audit line is fixed.
+- The maximum-change graph added acid to alkali in portions and read the volume at the peak, which restaged a pack question's context and answer: redrawn as temperature against time after one mixing (peak 26.8 °C at 1.5 minutes), with the rows and quick check rewritten to match. The +6.8 °C sum is unchanged.
+- The "what you can test" table used calcium chloride dissolving (rises), the reaction and answer of a pack question: swapped for sodium hydroxide pellets.
+- The combustion extra's method used 100 cm³ of water in a copper can, as a pack question's method does: now "a measured volume of water".
+- Worked examples match their pack questions and schemes; no board, course, tier or Supplement wording needed. Signed.

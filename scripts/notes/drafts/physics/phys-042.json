@@ -34,7 +34,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Physics only) On a GCSE course, this whole topic is in separate physics, not combined science."
+          "text": "(Physics only) If your course splits physics from combined science, this whole topic is physics only."
         },
         {
           "type": "paragraph",
@@ -232,10 +232,10 @@
   ],
   "checks": [
     {
-      "q": "Two helium-3 nuclei fuse to make a helium-4 nucleus and two protons. The total mass afterwards is less than before. Explain what has happened to the missing mass.",
-      "a": "The missing mass has been converted into energy. It is released as radiation and as the kinetic energy of the products.",
+      "q": "A student writes: \"The Sun shines because hydrogen burns in oxygen.\" Explain what is wrong, and say what really happens in the Sun's core.",
+      "a": "It is not burning, which is a chemical reaction. In the core, hydrogen nuclei fuse to make helium nuclei, and the mass lost is released as energy.",
       "marks": 2,
-      "points": ["The mass is **converted into energy**", "Released as **radiation** / kinetic energy of the products"]
+      "points": ["Not burning: it is **nuclear fusion**, not a chemical reaction", "**Hydrogen nuclei** fuse into **helium nuclei**, releasing energy"]
     },
     {
       "q": "Fission in a reactor happens at a few hundred degrees, but fusion needs millions of degrees. Explain why.",
@@ -256,10 +256,10 @@
       "points": ["Mass number 1 and atomic number 1", "X is a **proton**, ¹₁H"]
     },
     {
-      "q": "Explain one reason scientists want fusion power stations, and one reason there are none making electricity yet.",
-      "a": "Want: the fuel is plentiful and it gives out no carbon dioxide (or no long-lived radioactive waste). None yet: the very high temperature and pressure needed are very hard to reach, keep and contain.",
+      "q": "Explain how the conditions fusion needs make a practical, economic fusion power station so hard to build.",
+      "a": "Fusion needs millions of degrees and a very high pressure. These are very hard and costly to reach and to keep for long. No material container can touch fuel that hot, and so far more energy goes in than comes out.",
       "marks": 2,
-      "points": ["A benefit, e.g. **plentiful fuel**, no CO₂, little radioactive waste", "The **high temperature and pressure** are very hard to reach and keep"]
+      "points": ["Needs a **very high temperature and pressure**, which are hard to reach and keep", "No container can touch fuel that hot / so far **more energy goes in** than comes out"]
     }
   ],
   "boards": {
@@ -304,12 +304,12 @@
       },
       "extra": [
         {
-          "heading": "Mass and energy as a sum (Higher tier)",
+          "heading": "Mass and energy as a sum",
           "stop": { "emoji": "🧮", "word": "E equals mc²" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Higher tier) A question may give you this equation, linking the mass lost in a nuclear reaction to the energy released."
+              "text": "A question may give you this equation, linking the mass lost in a nuclear reaction to the energy released."
             },
             {
               "type": "equation",
@@ -337,7 +337,7 @@
                 "kind": "practice",
                 "alt": "Work out the mass lost in one fusion from the energy it releases, with new numbers each time.",
                 "question": "One fusion releases {E} × 10⁻¹² J. The speed of light is 3.0 × 10⁸ m/s. Calculate the mass lost, in units of 10⁻²⁹ kg.",
-                "variables": [{ "id": "E", "min": 1, "max": 4, "step": 0.5 }],
+                "variables": [{ "id": "E", "min": 1.2, "max": 4, "step": 0.4 }],
                 "answer": { "formula": "E / 0.9", "unit": "× 10⁻²⁹ kg", "decimals": 1 },
                 "working": [
                   "m = E ÷ c²",
@@ -469,6 +469,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01",
     "spec_point_ids": [
       "25eb4194-b3a4-491a-81d8-634c00837ce1",
       "27e00b33-6cb2-4531-ae2a-cfb72b39a5f4",

@@ -10,3 +10,12 @@
 - **Gaps (AQA 4.5.1.2)**: the normal contact force is defined only in passing; upthrust and thrust, which a scheme accepts as contact forces, aren't mentioned.
 - **Hard for a beginner**: three lists and a table with no picture of contact against non-contact, no analogy for "forces come in pairs", no quick checks.
 - **Format**: no stops, `key-points` used, a table where rows would do, checks have no marking points, extras headed "Detail this course asks for".
+
+## Check
+
+- Every audit line is fixed in the note: no mug and table, wheel and axle or ball-area teaching; no orbit, comb, rocket or scales contexts; a Cambridge worked example from its pack; fields moved to the one course's extra; the interaction pair pinned down (same size, opposite, different objects, same type) with an Earth and apple non-contact pair and a lamp warning; force as a vector with a box force figure; friction heating; normal contact force, upthrust and thrust.
+- Quick check on the shelf: its answer, the normal contact force on a resting object, was a pack question's answer. Now asks for tension along a sledge rope.
+- Check 2 opened with the same question as the "Start here" quick check (magnet across a gap is non-contact). Now an electrostatic pair: charged ruler and a stream of water.
+- Fields quick check restaged a pack context (charged object picking up small bits). Now two magnets repelling.
+- Pair tip said naming both objects "is what scores"; one scheme also credits "gravity" and "normal contact force". Now says the "force of A on B" wording always scores.
+- Checked: Earth and apple figures show 1 N each way on different objects, same type; worked examples match their pack questions and schemes.

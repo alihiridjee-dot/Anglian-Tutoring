@@ -10,3 +10,13 @@
 - **Hard for a beginner**: "vector", "liposome" and "precursor" appear without a picture of how therapy works; no quick checks; the risks are a dense table.
 - **Road format**: no stops, `key-points` used, extras headed "Detail this course asks for", no worked examples, checks without marking points.
 - **Maths**: none in the note or the spec points; nothing added.
+
+## Check
+
+- Replaced the check naming two vectors: a past question asks for a method of inserting a gene, with the same answer (virus or liposome). It now asks how a liposome gets the allele into a cell.
+- Replaced the check on patents and poorer farmers, which asked what a past question on one company holding a patent asks. It now asks why somatic therapy on short-lived skin cells must be repeated, set away from a past question's airway context.
+- Replaced the sterile-salmon quick check, which asked the same thing as the check on escaping GM salmon; it now asks why GM food is labelled.
+- Replaced the Cambridge extra's quick check on killing marrow stem cells to make space, which was one mark of a past SCID procedure question; it now asks why a retrovirus suits the stem cells.
+- Placement verified: AQA's only point here (3.8.4.1a) is non-primary and primary in the recombinant DNA note, so no AQA layer is right. Somatic versus germ line is only in OCR 6.1.3h, so in OCR's extra; the SCID steps are only in CAIE 19.2.3.
+- Science checked: somatic changes not inherited, germ line changes inherited by every cell and later generations; virus and liposome vectors; immune response, short-lived effect, insertion in the wrong place, recessive conditions only; GM salmon, glyphosate-resistant soybean, Bt cotton; pollen spread, Bt resistance, marker genes, labelling.
+- Worked examples match their pack questions and schemes. Every audit line is fixed; no board name where a student reads; no maths in the spec points.

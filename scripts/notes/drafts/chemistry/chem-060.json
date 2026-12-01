@@ -73,7 +73,7 @@
           "columns": ["Type of change", "Example", "Temperature"],
           "rows": [
             ["A salt dissolving", "Ammonium chloride in water", "Falls"],
-            ["A salt dissolving", "Calcium chloride in water", "Rises"],
+            ["A salt dissolving", "Sodium hydroxide pellets in water", "Rises"],
             ["Neutralisation", "Sulfuric acid with potassium hydroxide", "Rises"],
             ["Displacement", "Magnesium powder with iron(II) sulfate", "Rises"],
             ["Precipitation", "Two salt solutions forming a solid", "Small change, either way"]
@@ -162,22 +162,22 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Sometimes you add one solution a little at a time and take the temperature after each addition. The graph then shows where the reaction finishes."
+          "text": "You can also read the thermometer every 30 seconds after mixing and plot a graph. The highest point on the line is the maximum temperature."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Temperature as acid is added",
-            "alt": "Temperature against the volume of hydrochloric acid added to 25 cm³ of sodium hydroxide solution: the temperature rises from 20.0 °C to a peak of 26.8 °C at 25 cm³, where neutralisation is complete, then falls as more acid is added.",
+            "title": "Temperature after mixing",
+            "alt": "Temperature of a neutralisation mixture against time after mixing: it rises from 20.0 °C to a peak of 26.8 °C at 1.5 minutes, when the reaction has finished, then slowly falls as the mixture loses heat.",
             "brief": {
               "kind": "line-graph",
-              "x": { "title": "volume of acid in cm³", "min": 0, "max": 50, "step": 5 },
+              "x": { "title": "time after mixing in min", "min": 0, "max": 5, "step": 1 },
               "y": { "title": "temperature in °C", "min": 20, "max": 28, "step": 1 },
               "series": [
                 {
                   "name": "temperature",
-                  "points": [[0, 20.0], [5, 22.3], [10, 23.9], [15, 25.1], [20, 26.1], [25, 26.8], [30, 26.2], [35, 25.7], [40, 25.2], [45, 24.9], [50, 24.5]]
+                  "points": [[0, 20.0], [0.5, 24.1], [1, 26.2], [1.5, 26.8], [2, 26.6], [2.5, 26.3], [3, 26.0], [3.5, 25.7], [4, 25.4], [4.5, 25.1], [5, 24.8]]
                 }
               ]
             }
@@ -186,9 +186,9 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "⬆️", "lead": "Rising part:", "text": "each portion of acid reacts and gives out more energy." },
-            { "emoji": "🔝", "lead": "The peak:", "text": "all the alkali has been neutralised. This is the **maximum temperature**." },
-            { "emoji": "⬇️", "lead": "Falling part:", "text": "the extra acid doesn't react. It is cooler, so it cools the mixture, and heat escapes too." }
+            { "emoji": "⬆️", "lead": "Rising part:", "text": "the reaction is still going, giving out energy to the solution." },
+            { "emoji": "🔝", "lead": "The peak:", "text": "the reaction has finished. This is the **maximum temperature**." },
+            { "emoji": "⬇️", "lead": "Falling part:", "text": "no more energy is given out, so the mixture **loses heat** to the surroundings and cools." }
           ]
         },
         {
@@ -217,10 +217,10 @@
         },
         {
           "type": "quick-check",
-          "q": "On the graph, how much acid has been added when the reaction is just complete?",
-          "options": ["25 cm³", "50 cm³", "0 cm³"],
+          "q": "On the graph, about when has the reaction just finished?",
+          "options": ["At 1.5 minutes", "At 5 minutes", "At 0 minutes"],
           "answer": 0,
-          "right": "Yes. The peak is at 25 cm³: after that, nothing is left to react.",
+          "right": "Yes. The peak is at 1.5 minutes: after that, the mixture only cools.",
           "wrong": "Not quite. Find the highest point on the line."
         }
       ]
@@ -447,7 +447,7 @@
               "type": "steps",
               "items": [
                 { "lead": "Weigh the burner.", "text": "Weigh the spirit burner with its fuel.", "why": "You need the mass of fuel burned." },
-                { "lead": "Heat the water.", "text": "Put 100 cm³ of water in a copper can, take its temperature, then light the burner under it and stir.", "why": "A metal can conducts heat into the water well." },
+                { "lead": "Heat the water.", "text": "Put a measured volume of water in a copper can and take its temperature. Then light the burner under it and stir.", "why": "A metal can conducts heat into the water well." },
                 { "lead": "Stop and reweigh.", "text": "Put out the flame after a set temperature rise, then reweigh the burner." }
               ]
             },
@@ -484,6 +484,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01",
     "spec_point_ids": [
       "a77f540b-93d3-446c-8381-522171c2c53e",
       "b7d1e919-98ea-4827-a7d3-fe7d3198aa19",
