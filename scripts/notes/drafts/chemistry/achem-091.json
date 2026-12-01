@@ -3,257 +3,639 @@
   "concept_id": "achem-091",
   "subject": "chemistry",
   "title": "Infrared spectroscopy",
-  "key_idea": "Bonds absorb infrared radiation at characteristic wavenumbers. An IR spectrum shows which bonds, and so which functional groups, a compound contains.",
+  "key_idea": "Bonds absorb infrared radiation whose frequency matches their vibration. Each bond absorbs at its own wavenumber, so the troughs in an IR spectrum show which functional groups a compound has. The same absorption by CO₂, H₂O and CH₄ warms the atmosphere.",
   "sections": [
     {
-      "heading": "How bonds absorb infrared",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Covalent bonds are not rigid. They stretch and bend all the time. This section covers why infrared radiation is absorbed and what an IR spectrum shows."
+          "text": "Shine infrared (IR) light through a compound and some of it is absorbed. Which wavelengths go missing tells you which **bonds** are there, and so which **functional groups**."
+        },
+        {
+          "type": "analogy",
+          "text": "Each bond is like a guitar string tuned to its own note. Play every note at once and each string picks out only its own note and starts to ring.",
+          "map": [
+            {
+              "emoji": "🎸",
+              "lead": "Each string",
+              "text": "is a **bond**, with its own natural vibration frequency."
+            },
+            {
+              "emoji": "🎶",
+              "lead": "All the notes",
+              "text": "are the **IR radiation**, a range of frequencies."
+            },
+            {
+              "emoji": "🔇",
+              "lead": "The notes that go quiet",
+              "text": "are the **absorptions** you see as troughs."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Infrared (IR) radiation",
-              "meaning": "Electromagnetic radiation with a lower frequency than visible light, but one that matches the vibration of covalent bonds."
+              "term": "Infrared radiation",
+              "meaning": "Electromagnetic radiation with less energy than visible light."
             },
             {
               "term": "Wavenumber",
-              "meaning": "The number of waves per centimetre, in cm⁻¹. IR spectra are plotted against wavenumber."
+              "meaning": "Waves per centimetre, in cm⁻¹. IR spectra run from about 4000 down to 500 cm⁻¹."
             },
             {
               "term": "Transmittance",
-              "meaning": "The percentage of radiation that passes through the sample. A dip is an absorption."
+              "meaning": "The % of IR that passes through. An absorption is a **trough**, pointing down."
+            },
+            {
+              "term": "Fingerprint region",
+              "meaning": "Below about 1500 cm⁻¹: many overlapping troughs that belong to the whole molecule."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "A bond absorbs IR radiation when the radiation's frequency matches the bond's natural vibration frequency.",
-            "The bond then vibrates with more energy.",
-            "Each type of bond (O–H, C=O, C–H) absorbs at its own **characteristic wavenumber**, depending on the atoms and the bond strength.",
-            "The spectrum is a plot of transmittance against wavenumber. Each trough is an absorption by a bond."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A bond absorbs IR when the radiation's frequency matches the bond's vibration.",
-            "Different bonds absorb at different wavenumbers, so troughs identify bonds."
-          ]
+          "type": "quick-check",
+          "q": "On an IR spectrum, how does an absorption show up?",
+          "options": [
+            "A trough where transmittance drops",
+            "A peak where transmittance rises",
+            "A gap with no line"
+          ],
+          "answer": 0,
+          "right": "Right. Less radiation gets through, so the line dips.",
+          "wrong": "Not quite. The y-axis is how much passes through. What happens when a bond absorbs?"
         }
       ]
     },
     {
-      "heading": "Reading an IR spectrum",
+      "heading": "Why bonds absorb",
+      "stop": {
+        "emoji": "🎸",
+        "word": "Vibrate to match"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Use a data sheet to match each strong absorption to a bond. This section covers the bonds in the functional groups you need."
+          "text": "Covalent bonds are always stretching and bending. Each bond vibrates at its own natural frequency."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🎯",
+              "lead": "IR is absorbed",
+              "text": "when its frequency **matches** a bond's vibration frequency."
+            },
+            {
+              "emoji": "📈",
+              "lead": "The bond then vibrates more:",
+              "text": "it has absorbed energy."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "The frequency depends on",
+              "text": "the **masses of the atoms** and the **strength of the bond**. So O–H, C=O and C–H each absorb at their own wavenumber."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does C=O absorb at a different wavenumber from C–O?",
+          "options": [
+            "The bond strengths differ",
+            "C=O contains no carbon",
+            "Only C=O is polar"
+          ],
+          "answer": 0,
+          "right": "Right. A double bond is stronger, so it vibrates at a higher frequency.",
+          "wrong": "Not quite. The atoms are the same. What else sets the vibration frequency?"
+        }
+      ]
+    },
+    {
+      "heading": "Reading a spectrum",
+      "stop": {
+        "emoji": "🔍",
+        "word": "Match the troughs"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Exams give you a data table. Match each strong trough to a bond. These are the ones you will use most."
         },
         {
           "type": "table",
           "columns": [
             "Bond",
-            "Where it is found",
-            "Wavenumber / cm⁻¹"
+            "Found in",
+            "Wavenumber / cm⁻¹",
+            "What it looks like"
           ],
           "rows": [
             [
               "O–H",
-              "Alcohols, broad",
-              "3230–3550"
+              "Alcohols",
+              "3230–3550",
+              "Broad"
             ],
             [
               "O–H",
-              "Carboxylic acids, very broad",
-              "2500–3300"
+              "Carboxylic acids",
+              "2500–3000",
+              "Very broad, wide"
             ],
             [
               "N–H",
               "Amines",
-              "3300–3500"
+              "3300–3500",
+              "Medium, sharper than O–H"
             ],
             [
               "C–H",
-              "Alkanes, alkenes, arenes",
-              "2850–3100"
-            ],
-            [
-              "C–H",
-              "Aldehydes, as well as the C=O",
-              "2700–2900"
-            ],
-            [
-              "C≡N",
-              "Nitriles",
-              "2200–2260"
+              "Almost all organics",
+              "2850–3300",
+              "Medium to strong"
             ],
             [
               "C=O",
               "Aldehydes, ketones, acids, esters",
-              "1680–1750"
+              "1680–1750",
+              "Strong, sharp"
             ],
             [
               "C=C",
               "Alkenes",
-              "1620–1680"
+              "1620–1680",
+              "Medium"
             ],
             [
               "C–O",
-              "Alcohols, esters, acids",
-              "1000–1300"
+              "Alcohols, acids, esters",
+              "1000–1300",
+              "In the fingerprint region"
             ]
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Almost every organic compound shows C–H absorption near 3000 cm⁻¹, so it does not help to tell them apart.",
-            "A strong, sharp peak at about 1700 cm⁻¹ shows **C=O**. Aldehyde, ketone, acid and ester all show it.",
-            "A broad peak at about 3300 cm⁻¹ shows an **alcohol** O–H.",
-            "A carboxylic acid has both C=O and a very broad O–H, which stretches under the C–H peaks.",
-            "A C=O peak with no broad O–H peak points to an aldehyde, ketone or ester."
-          ]
+          "type": "paragraph",
+          "text": "Data sheets differ a little at the ends of a range. Always quote the range on the one you are given."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "predictor",
-            "alt": "Pick a compound and see its main IR absorptions.",
-            "prompt": "Pick a compound",
-            "result_labels": [
+            "kind": "sort",
+            "alt": "Sort each absorption into the region of the spectrum where it is found.",
+            "prompt": "Where on the spectrum is each absorption?",
+            "groups": [
               "Above 2500 cm⁻¹",
-              "Near 1700 cm⁻¹",
-              "Other key absorption"
+              "1500–2500 cm⁻¹",
+              "Below 1500 cm⁻¹"
             ],
-            "options": [
+            "items": [
               {
-                "label": "Ethanol",
-                "results": [
-                  "Broad O–H at 3230–3550",
-                  "None",
-                  "C–O at 1000–1300"
-                ]
+                "text": "O–H in an alcohol",
+                "group": 0
               },
               {
-                "label": "Ethanal",
-                "results": [
-                  "C–H at 2700–2900 as well as 2850–3000",
-                  "C=O, strong, 1680–1750",
-                  "None other"
-                ]
+                "text": "O–H in an acid",
+                "group": 0
               },
               {
-                "label": "Propanone",
-                "results": [
-                  "C–H only, 2850–3000",
-                  "C=O, strong, 1680–1750",
-                  "None other"
-                ]
+                "text": "N–H in an amine",
+                "group": 0
               },
               {
-                "label": "Ethanoic acid",
-                "results": [
-                  "Very broad O–H, 2500–3300",
-                  "C=O, strong, 1680–1750",
-                  "C–O at 1000–1300"
-                ]
+                "text": "C–H",
+                "group": 0
               },
               {
-                "label": "Ethylamine",
-                "results": [
-                  "N–H at 3300–3500",
-                  "None",
-                  "C–H at 2850–3100"
-                ]
+                "text": "C=O",
+                "group": 1
               },
               {
-                "label": "But-1-ene",
-                "results": [
-                  "C–H at 2850–3100",
-                  "None. C=C is at 1620–1680",
-                  "C=C at 1620–1680"
-                ]
+                "text": "C=C",
+                "group": 1
+              },
+              {
+                "text": "C–O",
+                "group": 2
+              },
+              {
+                "text": "The fingerprint region",
+                "group": 2
               }
             ]
           }
         },
         {
           "type": "subheading",
-          "text": "Predicting a spectrum"
+          "text": "A route through any spectrum"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Above 3000",
+              "text": "Is there a **broad O–H**? Very broad and reaching down to 2500 means a carboxylic acid."
+            },
+            {
+              "lead": "Near 1700",
+              "text": "Is there a **strong, sharp C=O**? With the very broad O–H it is an acid; without, an aldehyde, ketone or ester."
+            },
+            {
+              "lead": "Near 1650",
+              "text": "A medium trough suggests **C=C**."
+            },
+            {
+              "lead": "Ignore 3000 on its own",
+              "text": "Almost every organic compound has C–H, so it tells you little.",
+              "why": "It can't tell one organic compound from another."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Try one"
+        },
+        {
+          "type": "paragraph",
+          "text": "A compound gives a strong trough at 1715 cm⁻¹ and a medium one at 1645 cm⁻¹. There is no broad trough above 3000. So it has **C=O** and **C=C**, but no O–H."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of hex-5-en-2-one: a six-carbon chain with C=O on carbon 2 and C=C at the far end.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "C=CCCC(C)=O",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    6
+                  ],
+                  "order": 2,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Hex-5-en-2-one fits"
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A spectrum shows a broad trough at 3350 cm⁻¹ and nothing between 1680 and 1750 cm⁻¹. Which compound fits?",
+          "options": [
+            "Pentan-1-ol",
+            "Pentanal",
+            "Pentanoic acid"
+          ],
+          "answer": 0,
+          "right": "Right. A broad O–H near 3350 and no C=O: an alcohol.",
+          "wrong": "Not quite. Is there a C=O trough? Which of these has no C=O?"
+        }
+      ]
+    },
+    {
+      "heading": "Predicting a spectrum",
+      "stop": {
+        "emoji": "🔮",
+        "word": "Bonds to troughs"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "You can work the other way: draw the molecule, list its bonds, and say which troughs you expect."
         },
         {
           "type": "steps",
           "items": [
             {
               "lead": "List the bonds",
-              "text": "Write down every bond type in the molecule."
+              "text": "Write every bond type: O–H, C=O, C=C, N–H, C–H, C–O."
             },
             {
               "lead": "Match",
-              "text": "Find each bond's wavenumber range on the data sheet."
+              "text": "Find each one's range in the table."
             },
             {
-              "lead": "Check",
-              "text": "Note whether any O–H is broad, and whether any C=O is present."
+              "lead": "Say what's missing",
+              "text": "A missing trough is evidence too: no C=O near 1700 rules out a carbonyl."
             }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Look first for the O–H region, then for C=O near 1700, then for C=C.",
-            "Broad O–H plus C=O means carboxylic acid.",
-            "Use ranges from the data sheet to name each peak."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick a compound and see the IR troughs it should show.",
+            "prompt": "Pick a compound to predict its spectrum.",
+            "result_labels": [
+              "Above 2500 cm⁻¹",
+              "1500–2000 cm⁻¹"
+            ],
+            "options": [
+              {
+                "label": "Pentan-1-ol",
+                "results": [
+                  "Broad O–H, 3230–3550; C–H",
+                  "None"
+                ],
+                "explanation": "An alcohol: O–H, no C=O."
+              },
+              {
+                "label": "Pentan-2-one",
+                "results": [
+                  "C–H only",
+                  "Strong C=O, 1680–1750"
+                ],
+                "explanation": "A ketone: C=O but no O–H."
+              },
+              {
+                "label": "Pentanoic acid",
+                "results": [
+                  "Very broad O–H, 2500–3000; C–H",
+                  "Strong C=O, 1680–1750"
+                ],
+                "explanation": "An acid shows both."
+              },
+              {
+                "label": "Pent-1-ene",
+                "results": [
+                  "C–H only",
+                  "C=C, 1620–1680"
+                ],
+                "explanation": "An alkene: no O–H and no C=O."
+              },
+              {
+                "label": "Pentylamine",
+                "results": [
+                  "N–H, 3300–3500; C–H",
+                  "None"
+                ],
+                "explanation": "An amine: N–H, sharper than an alcohol's O–H."
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Following a reaction works the same way. When an alcohol is oxidised to a ketone, the broad O–H trough goes and a sharp C=O trough appears."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which trough would show that an alkene has been fully hydrated to an alcohol?",
+          "options": [
+            "A broad O–H appears and the C=C trough goes",
+            "A C=O trough appears",
+            "Only the C–H trough changes"
+          ],
+          "answer": 0,
+          "right": "Right. Hydration adds H and OH across C=C, so C=C goes and O–H appears.",
+          "wrong": "Not quite. Which bond is lost and which is made in hydration?"
         }
       ]
     },
     {
-      "heading": "Infrared and the atmosphere",
+      "heading": "IR and global warming",
+      "stop": {
+        "emoji": "🌍",
+        "word": "Gases trap heat"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Some gases in the atmosphere absorb IR. This section covers why that matters for climate."
+          "text": "Some gases in the air absorb IR too. That is why they warm the planet."
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How greenhouse gases warm the air: the Sun warms the Earth, the Earth emits IR, bonds in gases absorb it, and the energy spreads by collisions.",
+            "stops": [
+              {
+                "emoji": "☀️",
+                "label": "Sun warms the Earth",
+                "word": "Visible light"
+              },
+              {
+                "emoji": "🌡️",
+                "label": "Earth emits IR",
+                "word": "Long wavelengths"
+              },
+              {
+                "emoji": "🎸",
+                "label": "Bonds absorb it",
+                "word": "C=O, O–H, C–H"
+              },
+              {
+                "emoji": "💥",
+                "label": "Energy shared",
+                "word": "Collisions"
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "Gases whose molecules contain **C=O**, **O–H** or **C–H** bonds absorb IR. Examples are CO₂, H₂O and CH₄.",
-            "The Earth's surface emits IR radiation. These gases absorb some of it before it escapes to space.",
-            "The absorbed energy is re-emitted in all directions, which warms the lower atmosphere.",
-            "Rising levels of these gases are linked to global warming. This is the main reason for efforts to reduce fossil fuel use and cut energy demand."
+            {
+              "emoji": "🫧",
+              "lead": "CO₂, H₂O and CH₄",
+              "text": "contain **C=O**, **O–H** and **C–H** bonds, whose vibrations match IR frequencies."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "They absorb IR",
+              "text": "from the Earth's surface, so less escapes to space."
+            },
+            {
+              "emoji": "💥",
+              "lead": "The energy passes on",
+              "text": "to other molecules in collisions, warming the whole atmosphere."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "CO₂, H₂O and CH₄ absorb IR because their bonds vibrate.",
-            "More of these gases traps more heat."
-          ]
+          "type": "paragraph",
+          "text": "More of these gases means more warming. This suspected link is why countries are cutting fossil fuel use and changing how they use energy."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does water vapour absorb IR radiation?",
+          "options": [
+            "Its O–H bonds vibrate at IR frequencies",
+            "It is a liquid in clouds",
+            "It reflects sunlight"
+          ],
+          "answer": 0,
+          "right": "Right. The O–H bonds absorb IR whose frequency matches their vibration.",
+          "wrong": "Not quite. Think about the bonds in H₂O."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "An IR spectrum has a strong peak at 1715 cm⁻¹ and a very broad absorption from 2500 to 3300 cm⁻¹. Which functional group is present?",
-      "a": "A carboxylic acid: C=O at about 1700 cm⁻¹ and a very broad O–H.",
-      "marks": 2
+      "q": "Butan-1-ol is oxidised to butanal and distilled. How would IR show that the distillate contains no butan-1-ol?",
+      "a": "No broad O–H trough at 3230–3550 cm⁻¹; a strong C=O at 1680–1750 cm⁻¹ shows the aldehyde.",
+      "marks": 2,
+      "points": [
+        "**No broad O–H** at 3230–3550 cm⁻¹",
+        "A strong **C=O** at 1680–1750 cm⁻¹ from butanal"
+      ]
     },
     {
-      "q": "Explain why a molecule's bonds absorb infrared radiation.",
-      "a": "The frequency of the IR matches the natural vibration frequency of the bond. The bond absorbs the energy and vibrates more.",
-      "marks": 2
+      "q": "A compound shows troughs at 3300–3500 cm⁻¹ and none between 1680 and 1750 cm⁻¹. Is it propanamide, propylamine or propanoic acid? Explain.",
+      "a": "Propylamine. N–H at 3300–3500 and no C=O; the amide and the acid would both show C=O.",
+      "marks": 2,
+      "points": [
+        "**Propylamine**: N–H at 3300–3500 cm⁻¹",
+        "No C=O, so not the amide or the acid"
+      ]
     },
     {
-      "q": "Explain why methane is a greenhouse gas.",
-      "a": "Its C–H bonds absorb IR radiation emitted from the Earth's surface, which warms the atmosphere.",
-      "marks": 2
+      "q": "Predict three troughs in the IR spectrum of pent-4-en-1-ol, CH₂=CHCH₂CH₂CH₂OH.",
+      "a": "Broad O–H at 3230–3550; C=C at 1620–1680; C–H at 2850–3300 cm⁻¹ (also C–O at 1000–1300).",
+      "marks": 3,
+      "points": [
+        "**Broad O–H**, 3230–3550 cm⁻¹",
+        "**C=C**, 1620–1680 cm⁻¹",
+        "**C–H**, 2850–3300 cm⁻¹ (or C–O, 1000–1300)"
+      ]
+    },
+    {
+      "q": "Explain why a trough near 3000 cm⁻¹ is of little use in telling organic compounds apart.",
+      "a": "It is C–H, and almost every organic compound has C–H bonds.",
+      "marks": 1,
+      "points": [
+        "It is **C–H**, found in almost every organic compound"
+      ]
+    },
+    {
+      "q": "State what happens to a bond when it absorbs IR radiation, and what decides the wavenumber it absorbs.",
+      "a": "It vibrates more (stretches or bends with more energy). The wavenumber depends on the bond strength and the masses of the atoms.",
+      "marks": 2,
+      "points": [
+        "The bond **vibrates more**",
+        "Wavenumber depends on **bond strength** and **atom masses**"
+      ]
     }
   ],
   "boards": {
@@ -265,21 +647,62 @@
         "OCR 4.2.4d",
         "OCR 4.2.4e"
       ],
+      "worked_example": {
+        "exemplar_id": "a9c331ab-b0d9-4504-9843-66fe17b2b58f",
+        "source": "OCR sample null, Paper 3, Q1(g)",
+        "question": "Give a chemical explanation for the following statement.\n\n**IR spectroscopy distinguishes ketones from carboxylic acids.**",
+        "marks": 1,
+        "think": [
+          "Both have C=O, so C=O can't tell them apart.",
+          "Only the acid has an O–H, and an acid's O–H gives a very broad trough."
+        ],
+        "answer_points": [
+          "Carboxylic acids show a **broad O–H absorption at 2500–3300 cm⁻¹**, which ketones don't."
+        ],
+        "tip": "The reverse also scores: ketones have no broad O–H absorption."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "IR in the real world",
+          "stop": {
+            "emoji": "🚗",
+            "word": "Exhausts and breath"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "IR spectroscopy is used to monitor air quality and to test breath."
+              "text": "Your course adds two uses of IR, both measuring how much of a gas is present."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "**Air pollution**: CO and NO from car exhausts absorb IR at known wavenumbers, so their amounts can be measured in the air.",
-                "**Breathalysers**: ethanol in the breath absorbs IR through its C–H and O–H bonds. The amount of absorption gives the concentration of ethanol.",
-                "In examinations, the IR absorption data are provided on the data sheet."
+                {
+                  "emoji": "💨",
+                  "lead": "Air pollution:",
+                  "text": "**CO** and **NO** from car engines absorb IR at their own wavenumbers. How much is absorbed gives their concentration in the air."
+                },
+                {
+                  "emoji": "🍺",
+                  "lead": "Breathalysers:",
+                  "text": "pass IR through breath and measure ethanol's **C–H** absorption. More absorption means more ethanol."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The breathalyser uses C–H rather than O–H, because the water vapour in breath also absorbs in the O–H region."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does a breathalyser measure ethanol's C–H trough rather than its O–H trough?",
+              "options": [
+                "Water vapour in breath absorbs in the O–H region",
+                "Ethanol has no O–H",
+                "C–H troughs are always broad"
+              ],
+              "answer": 0,
+              "right": "Right. Water would add to the O–H reading and give a false result.",
+              "wrong": "Not quite. What else in breath has O–H bonds?"
             }
           ]
         }
@@ -288,27 +711,84 @@
     "edexcel_alevel": {
       "spec_codes": [
         "EDEX 7B.2"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "8341441f-676e-4cef-90e0-dc1c73d98560",
+        "source": "EDEXCEL jun 2018, Paper 3, Q6(a)(i)",
+        "question": "Three students analyse an unknown carboxylic acid X. Its mass spectrum has a molecular ion peak at m/z = 116. They propose three structures:\n\nStructure 1: HOOCCH=CHCOOH\nStructure 2: HOCH₂CH=CHCH₂COOH\nStructure 3: CH₃CH₂CH₂CH₂CH₂COOH\n\nThe students are given the infrared spectrum of X.\n\n**State two wavenumber ranges of the infrared absorptions providing evidence that compound X is a carboxylic acid. Include the bonds responsible.**",
+        "marks": 2,
+        "think": [
+          "A carboxylic acid has COOH: an O–H and a C=O.",
+          "Give the acid's O–H range, not the alcohol's, and the acid's C=O range from the data booklet."
+        ],
+        "answer_points": [
+          "**O–H**: 3300–2500 cm⁻¹",
+          "**C=O**: 1725–1700 cm⁻¹"
+        ],
+        "tip": "Any value inside each range scores. C–O at 1320–1210 cm⁻¹ is also accepted as one of the two."
+      }
     },
     "aqa_alevel": {
       "spec_codes": [
         "AQA 3.3.6.3"
       ],
+      "worked_example": {
+        "exemplar_id": "4a4a7a2a-d0de-44fb-8454-656657f89a38",
+        "source": "AQA jun 2019, Paper 2, Q11.6",
+        "question": "This question is about esters, including biodiesel.\n\n**Explain how carbon dioxide causes global warming.**",
+        "marks": 2,
+        "think": [
+          "Start with the bond: CO₂ has C=O bonds that absorb IR.",
+          "Then say where that IR came from and what happens to it."
+        ],
+        "answer_points": [
+          "The **C=O bonds** in CO₂ **absorb infrared** radiation.",
+          "So IR emitted by the Earth **does not escape**; or the energy passes to other molecules by **collisions**, warming the atmosphere."
+        ],
+        "tip": "Talk about IR being absorbed. IR being reflected gets no credit."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Fingerprints and impurities",
+          "stop": {
+            "emoji": "🖐️",
+            "word": "Match the whole spectrum"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Spectra are used to identify bonds, to identify a substance and to spot impurities."
+              "text": "Your course also uses the whole spectrum, not just single troughs."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "The part of the spectrum below about 1500 cm⁻¹ is the **fingerprint region**. It contains many absorptions unique to each molecule.",
-                "A sample is identified by comparing its whole spectrum with a database of known spectra.",
-                "A peak in the spectrum that does not belong to the pure compound shows an **impurity**. For example, a broad O–H absorption in a sample of an ester points to water or alcohol."
+                {
+                  "emoji": "🖐️",
+                  "lead": "Fingerprinting:",
+                  "text": "the region below about 1500 cm⁻¹ is unique to each molecule. Match it to a database spectrum to **identify** the compound."
+                },
+                {
+                  "emoji": "🧹",
+                  "lead": "Impurities:",
+                  "text": "a trough the pure compound shouldn't have shows an impurity. A broad O–H in an ester sample points to leftover alcohol or water."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Two isomers with the same functional groups, such as butan-1-ol and butan-2-ol, look alike above 1500 cm⁻¹. Their fingerprint regions still differ."
+            },
+            {
+              "type": "quick-check",
+              "q": "A sample of ethyl ethanoate shows a very broad trough from 2500 to 3000 cm⁻¹. What impurity is likely?",
+              "options": [
+                "Ethanoic acid",
+                "Ethanol",
+                "Water only"
+              ],
+              "answer": 0,
+              "right": "Right. The very broad O–H down to 2500 is typical of a carboxylic acid.",
+              "wrong": "Not quite. Which group gives an O–H that broad and that low?"
             }
           ]
         }
@@ -322,8 +802,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "db39f3f9-3920-4fba-8e2d-bc3c6a6fed91",
       "22e7bbf3-bd7e-4cd7-8abc-076bd33e09ca",
@@ -334,8 +814,10 @@
       "a3a6a7eb-1ea3-4246-8e4c-b81ce20d2cc0",
       "98f50ac4-3b4d-416a-a8a1-1df6b98e873d"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "a9c331ab-b0d9-4504-9843-66fe17b2b58f",
+      "8341441f-676e-4cef-90e0-dc1c73d98560",
+      "4a4a7a2a-d0de-44fb-8454-656657f89a38"
+    ]
   }
 }

@@ -3,223 +3,525 @@
   "concept_id": "phys-040",
   "subject": "physics",
   "title": "Uses of nuclear radiation",
-  "key_idea": "(Separate science) Nuclear radiation is used to explore inside the body and to destroy unwanted tissue. The source chosen depends on the type of radiation and the half-life. It is also used in smoke alarms, food irradiation and thickness gauges.",
+  "key_idea": "Radiation finds and treats cancer, sterilises equipment, sets off smoke alarms and gauges thickness. Each job needs the right **radiation**, chosen by how far it penetrates, and the right **half-life**: long for a source that must last, short for one that goes inside a person.",
   "sections": [
     {
-      "heading": "Exploring inside the body",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Pick the right source"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) Doctors can follow a radioactive isotope around the body. This section covers tracers and the properties a good one needs."
+          "text": "Nuclear radiation is dangerous, but used carefully it finds cancer, kills germs and keeps factories running. Every use needs the right source."
+        },
+        {
+          "type": "list",
+          "items": [
+            "(Physics only) On a GCSE course, this whole topic is in separate physics, not combined science.",
+            "(Supplement) On a course with core and Supplement parts, choosing an isotope by its radiation and half-life is Supplement. On other courses everyone needs it."
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "☢️",
+              "lead": "Which radiation?",
+              "text": "How far does it need to get? Alpha is stopped by paper or skin, beta by a few mm of aluminium, and gamma passes through almost anything."
+            },
+            {
+              "emoji": "⏳",
+              "lead": "What half-life?",
+              "text": "Should the source last for years, or be gone in hours?"
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Tracer",
-              "meaning": "A radioactive isotope that is injected or swallowed so that its radiation can be detected."
+              "meaning": "A radioactive isotope put into something so its radiation can be followed from outside."
             },
             {
-              "term": "Half-life",
-              "meaning": "The time for the activity of a source to fall to half."
+              "term": "Radiotherapy",
+              "meaning": "Using radiation to kill cancer cells."
+            },
+            {
+              "term": "Sterilise",
+              "meaning": "Kill all the bacteria and other microorganisms on something."
+            },
+            {
+              "term": "Gauge",
+              "meaning": "Measure and control the thickness of a material."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The isotope is **injected** into the patient or swallowed.",
-            "It travels around the body, for example in the blood.",
-            "A detector or camera **outside** the body detects the radiation.",
-            "The result shows how an organ is working or where the isotope collects."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "The ideal tracer"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Emits **gamma radiation**: it is highly penetrating, so it can be detected outside the body.",
-            "Low ionising power, so less damage to cells, tissues and organs.",
-            "A **short half-life**, of a few hours, so the patient is not radioactive for long.",
-            "A half-life long enough to circulate around the body and be detected."
-          ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "slider",
-            "alt": "Change the time after injection and see how much of a sodium-24 tracer, with a half-life of 15 hours, is left.",
-            "inputs": [
-              {
-                "id": "t",
-                "label": "Time after injection",
-                "unit": "hours",
-                "min": 0,
-                "max": 75,
-                "step": 5,
-                "value": 15
-              }
-            ],
-            "outputs": [
-              {
-                "label": "Half-lives passed",
-                "formula": "t / 15",
-                "decimals": 1
-              },
-              {
-                "label": "Radioactive nuclei left",
-                "unit": "%",
-                "formula": "100 * 0.5^(t / 15)",
-                "decimals": 1
-              }
-            ],
-            "scene": {
-              "kind": "half-life",
-              "time": "t",
-              "half_life": 15
-            }
-          }
-        },
-        {
-          "type": "paragraph",
-          "text": "This shows sodium-24, a tracer with a half-life of 15 hours. It lasts long enough for readings to be taken, but not so long that the surroundings stay radioactive."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A tracer is detected outside the body, so it should emit gamma radiation.",
-            "A short half-life means less damage to the patient.",
-            "The half-life must be long enough to circulate and be detected."
-          ]
+          "type": "quick-check",
+          "q": "Which radiation can pass right through a person?",
+          "options": [
+            "Gamma",
+            "Alpha",
+            "Beta"
+          ],
+          "answer": 0,
+          "right": "Right. Gamma is the most penetrating.",
+          "wrong": "Not quite. Which one is stopped by neither skin nor a few mm of metal?"
         }
       ]
     },
     {
-      "heading": "Destroying unwanted tissue",
+      "heading": "Looking inside the body",
+      "stop": {
+        "emoji": "🩻",
+        "word": "Tracers"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) Radiation can kill cancer cells. The source can be outside the body or placed inside it."
+          "text": "A tracer lets doctors see how an organ is working, without surgery."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Using a medical tracer: the isotope is injected, it travels in the blood, it collects in the organ, and a gamma camera outside the body detects it.",
+            "stops": [
+              {
+                "emoji": "💉",
+                "label": "Inject",
+                "word": "Or swallow"
+              },
+              {
+                "emoji": "🩸",
+                "label": "Travel",
+                "word": "In the blood"
+              },
+              {
+                "emoji": "🫘",
+                "label": "Collect",
+                "word": "In the organ"
+              },
+              {
+                "emoji": "📷",
+                "label": "Detect",
+                "word": "Camera outside"
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🌈",
+              "lead": "Gamma (or sometimes beta):",
+              "text": "it must **pass out of the body** to reach the camera. Gamma is also **weakly ionising**, so it does little damage on the way."
+            },
+            {
+              "emoji": "⏱️",
+              "lead": "A half-life of a few hours:",
+              "text": "**long enough** to reach the organ and take the scan, **short enough** that the activity soon falls and the patient's dose stays low."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "An alpha tracer, because it is strongly ionising",
+              "right": "Alpha can't get out of the body, and it would damage cells"
+            },
+            {
+              "wrong": "A tracer with a half-life of years",
+              "right": "The patient would stay radioactive far too long"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A tracer has a half-life of 20 seconds. What is the problem?",
+          "options": [
+            "It decays before the scan is done",
+            "It stays in the body for years",
+            "It can't be detected outside the body"
+          ],
+          "answer": 0,
+          "right": "Right. Its activity falls almost to nothing in a few minutes.",
+          "wrong": "Not quite. Think about how long a scan takes."
+        }
+      ]
+    },
+    {
+      "heading": "Treating cancer",
+      "stop": {
+        "emoji": "🎯",
+        "word": "Kill cancer cells"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Radiation kills cells, so it can destroy a **tumour**. The source can be outside the body or inside it."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "compare",
-            "alt": "A table comparing treating a tumour with a source outside the body and with a source inside the body.",
+            "alt": "Radiotherapy compared. Source outside the body: gamma rays, which are penetrating, aimed at the tumour from several directions. Source inside the body: a beta or alpha source with a short range, placed in or next to the tumour, so it damages little else.",
             "items": [
-              "Source outside the body",
-              "Source inside the body"
+              "Outside the body",
+              "Inside the body"
             ],
             "rows": [
               {
-                "feature": "Radiation used",
+                "feature": "Radiation",
                 "values": [
-                  "Gamma rays or X-rays",
-                  "Such as alpha, which has a short range"
+                  "Gamma rays",
+                  "Beta or alpha"
                 ]
               },
               {
                 "feature": "Why it works",
                 "values": [
-                  "High penetration, so it passes through the body to the tumour",
-                  "Short range, so the source must be close to the tumour"
+                  "Penetrating, so it reaches deep tumours",
+                  "Short range, so it acts only nearby"
                 ]
               },
               {
-                "feature": "How it is aimed",
+                "feature": "How",
                 "values": [
-                  "From different directions, at a small area of the body",
-                  "Placed next to or inside the tumour"
+                  "Beams from several directions meet at the tumour",
+                  "Placed in or next to the tumour"
                 ]
               }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The radiation kills the cancer cells.",
-            "Healthy cells can also be damaged, so the dose is limited.",
-            "The activity of a gamma source keeps falling, so it is checked before use.",
-            "A source inside the body with a short half-life, such as yttrium-90, loses its activity quickly, so there is less damage to other tissue.",
-            "Treatments can have side effects, but the benefits can outweigh the risks."
+            {
+              "emoji": "🔦",
+              "lead": "Several beams:",
+              "text": "each beam passes through healthy tissue on a different path, so healthy cells get a small dose. Where they meet, the tumour gets a big one."
+            },
+            {
+              "emoji": "📉",
+              "lead": "Check the source:",
+              "text": "its activity keeps falling, so it is measured before each use to get the dose right."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "Weighing it up"
+        },
+        {
+          "type": "rows",
           "items": [
-            "Radiation destroys unwanted tissue, such as a tumour.",
-            "Gamma can be used from outside the body. Alpha must be inside because of its short range.",
-            "Doctors weigh the benefits against the risks."
+            {
+              "emoji": "✅",
+              "lead": "Benefit:",
+              "text": "it can cure cancer or slow it down, and finds disease early."
+            },
+            {
+              "emoji": "⚠️",
+              "lead": "Risk:",
+              "text": "healthy cells are damaged too, which causes side effects and a small chance of a new cancer."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "The judgement:",
+              "text": "doctors use radiation when the **benefits outweigh the risks**, with the smallest dose that works."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why are gamma beams aimed at a tumour from several directions?",
+          "options": [
+            "The tumour gets a big dose but healthy tissue only a small one",
+            "Gamma can only travel a short way",
+            "It makes the source last longer"
+          ],
+          "answer": 0,
+          "right": "Yes. The beams add up only where they cross, at the tumour.",
+          "wrong": "Not quite. Think about the healthy tissue each beam passes through."
         }
       ]
     },
     {
-      "heading": "Other uses of radiation",
+      "heading": "At home and in industry",
+      "stop": {
+        "emoji": "🏭",
+        "word": "Alarms, gauges, germs"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) Radiation has everyday uses as well. The source is chosen for its radiation type and half-life."
+          "text": "The same rules pick the source for everyday uses."
         },
         {
-          "type": "table",
-          "columns": [
-            "Use",
-            "How it works"
-          ],
-          "rows": [
-            [
-              "Smoke alarm",
-              "An alpha source ionises the air in the detector, so a current flows. Smoke reduces the current and sets off the alarm. Alpha cannot get out of the detector, and a long half-life means the source does not run out."
-            ],
-            [
-              "Irradiating food",
-              "Gamma rays kill bacteria and slow decay, so the food lasts longer."
-            ],
-            [
-              "Sterilising equipment",
-              "Gamma rays kill bacteria and other microorganisms on the equipment."
-            ],
-            [
-              "Gauging thickness",
-              "Radiation passes through a material, such as paper. A change in the count rate shows the thickness has changed. A lower count rate means thicker material."
-            ],
-            [
-              "Detecting leaks",
-              "A tracer is added to the water in a pipe. A detector above ground gives a higher reading above the leak."
-            ]
-          ]
+          "type": "subheading",
+          "text": "Smoke alarms"
         },
         {
-          "type": "key-points",
+          "type": "steps",
           "items": [
-            "Alpha is used in smoke alarms because it cannot leave the detector.",
-            "Gamma rays kill bacteria, so they sterilise equipment and make food last longer.",
-            "A tracer in a pipe shows a leak where the reading goes up."
+            {
+              "lead": "Ionise.",
+              "text": "An **alpha** source ionises the air between two plates, so a small current flows."
+            },
+            {
+              "lead": "Block.",
+              "text": "Smoke gets in and absorbs the alpha particles."
+            },
+            {
+              "lead": "Alarm.",
+              "text": "Fewer ions means the current falls, and that sets off the alarm."
+            }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Alpha is ideal: it is strongly ionising, and it can't get out of the alarm. A half-life of hundreds of years means it never needs replacing."
+        },
+        {
+          "type": "subheading",
+          "text": "Thickness gauges"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Shine.",
+              "text": "A source sits on one side of the sheet and a detector on the other."
+            },
+            {
+              "lead": "Measure.",
+              "text": "A thicker sheet absorbs more, so the **count rate falls**. A thinner sheet lets more through."
+            },
+            {
+              "lead": "Control.",
+              "text": "A computer moves the rollers to put the thickness right."
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📄",
+              "lead": "Paper, plastic, foil:",
+              "text": "use **beta**. Some gets through, and how much depends on the thickness."
+            },
+            {
+              "emoji": "🔩",
+              "lead": "Thick steel:",
+              "text": "use **gamma**, because beta can't get through."
+            },
+            {
+              "emoji": "🚫",
+              "lead": "Never alpha:",
+              "text": "the sheet stops it all, whatever the thickness."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Sterilising and food"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Gamma** rays kill bacteria and other microorganisms on medical equipment, even through sealed packaging.",
+            "Irradiating food the same way kills bacteria, so it keeps for longer.",
+            "Irradiated things do **not** become radioactive: no radioactive atoms are left on them."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Finding leaks"
+        },
+        {
+          "type": "paragraph",
+          "text": "A gamma tracer is added to water in an underground pipe. A detector is moved along the ground above it, and the count rate rises where water leaks out."
+        },
+        {
+          "type": "quick-check",
+          "q": "A thickness gauge's count rate rises. What has happened to the sheet?",
+          "options": [
+            "It has got thinner",
+            "It has got thicker",
+            "Nothing; the source is decaying"
+          ],
+          "answer": 0,
+          "right": "Right. A thinner sheet absorbs less, so more reaches the detector.",
+          "wrong": "Not quite. Does a thicker sheet absorb more or less radiation?"
+        }
+      ]
+    },
+    {
+      "heading": "Choosing an isotope",
+      "stop": {
+        "emoji": "🧩",
+        "word": "Type and half-life"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Put the two questions together and you can pick the source for any job."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🏠",
+              "lead": "Must keep working for years:",
+              "text": "alarms, gauges, sterilisers. Choose a **long half-life**, so the activity stays nearly constant and the source needn't be replaced."
+            },
+            {
+              "emoji": "🧍",
+              "lead": "Goes inside a person:",
+              "text": "choose a **short half-life**, hours or days, so the dose stays low."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick a use of radiation and see which radiation and half-life suit it, and why.",
+            "prompt": "Pick a job",
+            "result_labels": [
+              "Radiation",
+              "Half-life",
+              "Why"
+            ],
+            "options": [
+              {
+                "label": "Smoke alarm",
+                "results": [
+                  "Alpha",
+                  "Hundreds of years",
+                  "Ionises air strongly but can't escape the alarm; never runs out"
+                ]
+              },
+              {
+                "label": "Medical tracer",
+                "results": [
+                  "Gamma",
+                  "A few hours",
+                  "Gets out of the body to the camera; dose stays low"
+                ]
+              },
+              {
+                "label": "Gauging thin plastic",
+                "results": [
+                  "Beta",
+                  "Years",
+                  "Partly absorbed, so the count depends on thickness; steady readings"
+                ]
+              },
+              {
+                "label": "Gauging thick steel",
+                "results": [
+                  "Gamma",
+                  "Years",
+                  "Only gamma gets through thick metal"
+                ]
+              },
+              {
+                "label": "Sterilising equipment",
+                "results": [
+                  "Gamma",
+                  "Years",
+                  "Passes through packaging to kill bacteria"
+                ]
+              },
+              {
+                "label": "Implant in a tumour",
+                "results": [
+                  "Beta or alpha",
+                  "Days",
+                  "Short range, so it damages little else; activity soon falls"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "For a choice like this, name the **radiation** and give a reason from penetration or ionising, then the **half-life** and why it suits. Each part usually earns its own mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "A gauge's source has a half-life of only 3 hours. What goes wrong?",
+          "options": [
+            "The count rate falls even when the thickness is right",
+            "The source can't get through the sheet",
+            "Nothing; a short half-life is best"
+          ],
+          "answer": 0,
+          "right": "Right. The falling activity looks like the sheet getting thicker.",
+          "wrong": "Not quite. What happens to the activity over a working day?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Give two properties of a radioactive source used as a tracer in the body.",
-      "a": "It emits gamma radiation, so it can be detected outside the body. It has a short half-life, so there is less damage to the body.",
-      "marks": 2
+      "q": "Explain how smoke sets off a smoke alarm that contains an alpha source.",
+      "a": "The alpha particles ionise the air, so a current flows. Smoke absorbs the alpha particles, so fewer ions are made and the current falls. The drop in current sets off the alarm.",
+      "marks": 3,
+      "points": [
+        "Alpha **ionises the air**, so a current flows",
+        "Smoke **absorbs the alpha** particles",
+        "The **current falls**, which sets off the alarm"
+      ]
     },
     {
-      "q": "Explain why a source of alpha radiation is placed inside the body to treat a tumour but a source of gamma radiation can be outside.",
-      "a": "Alpha has a short range, so it must be close to the tumour. Gamma is highly penetrating, so it can reach the tumour from outside the body.",
-      "marks": 2
+      "q": "In a factory, the count rate behind a sheet of plastic drops. What has happened to the sheet, and what should the rollers do?",
+      "a": "The sheet has got thicker, because it absorbs more beta. The rollers should press closer together to make it thinner.",
+      "marks": 2,
+      "points": [
+        "The sheet is **thicker**: it absorbs more",
+        "The rollers move **closer together**"
+      ]
     },
     {
-      "q": "Explain how gamma rays can make herbs and spices last longer.",
-      "a": "The gamma rays kill bacteria. This slows food decay.",
-      "marks": 2
+      "q": "Surgical instruments are sealed in plastic packs and then sterilised. Explain why a gamma source is used rather than beta.",
+      "a": "Gamma is very penetrating, so it passes through the packaging and the instruments and kills all the bacteria. Beta would be partly absorbed by the packaging and metal.",
+      "marks": 2,
+      "points": [
+        "Gamma is **very penetrating**, so it gets through the pack and reaches every surface",
+        "It **kills the bacteria**; beta would be absorbed"
+      ]
+    },
+    {
+      "q": "Give one benefit and one risk of treating cancer with radiation.",
+      "a": "Benefit: it kills cancer cells. Risk: it also damages healthy cells, causing side effects or a small chance of another cancer.",
+      "marks": 2,
+      "points": [
+        "Benefit: it **kills cancer cells**",
+        "Risk: it **damages healthy cells** too"
+      ]
+    },
+    {
+      "q": "Explain why a gamma source used to sterilise equipment should have a long half-life.",
+      "a": "Its activity stays almost constant, so every batch gets the same dose and the source doesn't need replacing often.",
+      "marks": 2,
+      "points": [
+        "The **activity stays nearly constant**, so each batch gets the same dose",
+        "It **doesn't need replacing** often"
+      ]
     }
   ],
   "boards": {
@@ -230,7 +532,7 @@
       "worked_example": {
         "exemplar_id": "97544f5f-97cc-4a92-84e7-2c67e30f9967",
         "source": "AQA jun 2018, Paper 1 (H), Q06.5",
-        "question": "A patient has been injected with a radioactive source for medical diagnosis. Explain the ideal properties of a radioactive source for use in medical diagnosis.",
+        "question": "A patient has been injected with a radioactive source for medical diagnosis.\n\n**Explain the ideal properties of a radioactive source for use in medical diagnosis.**",
         "marks": 4,
         "answer_points": [
           "It has a short half-life, of a few hours, so there is less damage to cells, tissues and organs.",
@@ -238,7 +540,12 @@
           "It is highly penetrating, so it can be detected outside the body.",
           "It emits gamma radiation."
         ],
-        "tip": "Level-marked. Give each property with its reason, linked together, to reach the top level."
+        "tip": "Level-marked. Give each property with its reason, linked together, to reach the top level.",
+        "think": [
+          "Which radiation can be detected outside the body?",
+          "What half-life keeps the patient's dose low but allows the scan?",
+          "Give each property with its reason."
+        ]
       }
     },
     "edexcel": {
@@ -251,7 +558,7 @@
       "worked_example": {
         "exemplar_id": "9f6f0a72-69dc-46fb-9d6c-248bd578f50f",
         "source": "EDEXCEL jun 2019, Paper 1 (H), Q8(a)(ii)",
-        "question": "Some tumours inside the body can be treated by using either alpha radiation or gamma radiation. Explain why the source of alpha radiation is usually inside the body but the source of gamma radiation can be outside the body.",
+        "question": "Some tumours inside the body can be treated by using either alpha radiation or gamma radiation.\n\n**Explain why the source of alpha radiation is usually inside the body but the source of gamma radiation can be outside the body.**",
         "marks": 4,
         "answer_points": [
           "Alpha has a short range or low penetration.",
@@ -259,55 +566,72 @@
           "Gamma has a long range or high penetration.",
           "So it can get into the body from outside."
         ],
-        "tip": "Say alpha is highly ionising and gamma is weakly ionising for extra support. The ionising idea alone scores one mark."
+        "tip": "Saying alpha is more ionising than gamma scores one mark on its own; the range of each earns the rest.",
+        "think": [
+          "How far can alpha travel through the body?",
+          "How far can gamma travel?",
+          "Link each range to where the source must be."
+        ]
       },
       "extra": [
         {
-          "heading": "PET scanners (Separate science)",
+          "heading": "PET scanners",
+          "stop": {
+            "emoji": "🌀",
+            "word": "Two gamma rays"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A PET scanner uses an isotope that emits positrons. It is injected into the patient and collects in the tumour."
+              "text": "A PET scanner finds tumours using an isotope that emits **positrons**. The positron is the electron's antiparticle: same mass, positive charge."
             },
             {
               "type": "steps",
               "items": [
                 {
-                  "lead": "Positron emitted.",
-                  "text": "The isotope in the tumour emits a positron."
+                  "lead": "Collect.",
+                  "text": "The isotope is injected and collects in the tumour, which takes it up fast."
                 },
                 {
-                  "lead": "Annihilation.",
-                  "text": "The positron meets an electron and they annihilate."
+                  "lead": "Annihilate.",
+                  "text": "A positron meets an electron and both are destroyed. This is **annihilation**."
                 },
                 {
-                  "lead": "Gamma rays.",
-                  "text": "Two gamma rays leave in opposite directions, at 180°."
+                  "lead": "Two gamma rays.",
+                  "text": "Two gamma rays shoot out in **opposite directions**."
                 },
                 {
-                  "lead": "Detection.",
-                  "text": "A ring of detectors picks them up at almost the same time. The time difference gives the position."
+                  "lead": "Locate.",
+                  "text": "A ring of detectors picks up both at almost the same time. The tiny time difference shows where they came from."
                 }
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "The isotope has a short half-life, so it must be produced near the hospital and used soon after it is made.",
-                "Fluorine-18 is an example."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "(Separate science) Detail this course asks for",
-          "blocks": [
+              "type": "paragraph",
+              "text": "PET isotopes have a **short half-life**, often minutes to a couple of hours. They must be made **near the hospital** and used straight away, or they decay before they can be used."
+            },
+            {
+              "type": "subheading",
+              "text": "Gamma inside the body too"
+            },
             {
               "type": "list",
               "items": [
-                "A thickness gauge for paper uses **beta** radiation. Alpha would be stopped by the paper and gamma would pass through almost unchanged, so neither would show a change in thickness.",
-                "A **gamma** source can also be placed inside the body, next to the tumour. X-rays are applied only from outside the body."
+                "A gamma source can also be placed inside the body, next to a tumour.",
+                "Inside or outside, the aim is the same: a big dose to the tumour and a small one to everything else."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In a PET scan, what is given off when a positron meets an electron?",
+              "options": [
+                "Two gamma rays in opposite directions",
+                "An alpha particle",
+                "A beta particle"
+              ],
+              "answer": 0,
+              "right": "Right. They annihilate, and two gamma rays fly apart.",
+              "wrong": "Not quite. The particles are destroyed. What carries their energy away?"
             }
           ]
         }
@@ -320,14 +644,19 @@
       "worked_example": {
         "exemplar_id": "c89f0847-b817-4acc-9e42-aa91fe32ae94",
         "source": "OCR sample null, Paper 4, Q18(b)",
-        "question": "The information below shows information on radioactive isotopes.\n\nRadioactive isotope | Type of radiation | Half-life | Penetration through human flesh\nA | alpha | 300 years | 2 mm\nB | beta | 7 hours | 60 mm\nC | gamma | 7 hours | > 10 m\nD | alpha | 9 seconds | 2 mm\nE | gamma | 3 years | > 10 m\n\nA doctor implants radioactive isotope A into a patient to treat a localised cancer which is a few mm in size.\n\nShe intends to remove the isotope in a few weeks.\n\nUse the data to suggest two reasons why the doctor uses isotope A.",
+        "question": "The table shows information on radioactive isotopes.\n\nRadioactive isotope | Type of radiation | Half-life | Penetration through human flesh\nA | alpha | 300 years | 2 mm\nB | beta | 7 hours | 60 mm\nC | gamma | 7 hours | > 10 m\nD | alpha | 9 seconds | 2 mm\nE | gamma | 3 years | > 10 m\n\nA doctor implants radioactive isotope A into a patient to treat a localised cancer which is a few mm in size. She intends to remove the isotope in a few weeks.\n\n**Use the data to suggest two reasons why the doctor uses isotope A.**",
         "marks": 2,
         "answer_points": [
           "Alpha has a short range: it travels only 2 mm through flesh, so it stays within the small cancer.",
           "Alpha has the highest ionising power, so it does the most damage to the cancer cells.",
           "Its half-life (300 years) is longer than isotope D's (9 seconds), so it stays active for the few weeks of treatment."
         ],
-        "tip": "Any two of these reasons score, one mark each. Each reason should come from the data in the table."
+        "tip": "Any two of these reasons score, one mark each. Each reason should come from the data in the table.",
+        "think": [
+          "Compare A's range in flesh with the size of the cancer.",
+          "How ionising is alpha?",
+          "Compare A's half-life with the other alpha source, D."
+        ]
       }
     },
     "cambridge_igcse": {
@@ -337,30 +666,19 @@
       "worked_example": {
         "exemplar_id": "aeb30d5e-da23-4adb-92c3-e94cc64303dc",
         "source": "CAMBRIDGE nov 2023, Paper 43, Q9(a)(i)",
-        "question": "For a household smoke alarm, state and explain which type of radioactive emission is suitable and suggest an appropriate half-life for the isotope.",
+        "question": "For a household smoke alarm, **state and explain which type of radioactive emission is suitable and suggest an appropriate half-life for the isotope.**",
         "marks": 3,
         "answer_points": [
           "Alpha radiation.",
           "It is highly ionising and not very penetrating.",
           "A half-life of any value between 10 and 500 years."
-        ]
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "(Supplement) In a thickness gauge the source and detector sit on opposite sides of the material. For thin sheets, such as paper, plastic or aluminium foil, use beta radiation: it passes through, and the amount absorbed depends on the thickness.",
-                "(Supplement) Alpha is no use for a thickness gauge because the material stops it. Gamma is used for thick material, because beta cannot pass through.",
-                "(Supplement) The count rate can be used to control the thickness: if the count rate falls, the material is too thick and the rollers are moved closer together.",
-                "(Supplement) A source used in a smoke alarm, a thickness gauge or to sterilise equipment needs a half-life of years, so that it keeps working and does not need replacing often. A medical tracer needs a half-life of only hours."
-              ]
-            }
-          ]
-        }
-      ]
+        ],
+        "think": [
+          "Which radiation ionises air best and can't escape the alarm?",
+          "How long should the alarm work without a new source?"
+        ],
+        "tip": "Any half-life from about 10 to 500 years is accepted."
+      }
     },
     "edexcel_igcse": {
       "spec_codes": [
@@ -369,20 +687,24 @@
       "worked_example": {
         "exemplar_id": "0c379822-ca8a-43de-97ed-96351d3b9353",
         "source": "EDEXCEL jan 2020, Paper 1 (P), Q11(b)(ii)",
-        "question": "Technetium-99m is an isotope of the element technetium. It has a half-life of 6 hours and can be used as a medical tracer.\n\nIt is injected into a patient's blood and moves around the patient's body. Technetium-99m emits gamma radiation, which is used to locate the position of the tracer in the patient's body.\n\nExplain why technetium-99m is an effective isotope to use as a medical tracer.",
+        "question": "Technetium-99m is an isotope of the element technetium. It has a half-life of 6 hours and can be used as a medical tracer.\n\nIt is injected into a patient's blood and moves around the patient's body. Technetium-99m emits gamma radiation, which is used to locate the position of the tracer in the patient's body.\n\n**Explain why technetium-99m is an effective isotope to use as a medical tracer.**",
         "marks": 2,
         "answer_points": [
           "Gamma radiation can penetrate out of the body, so it can be detected outside the body.",
           "The half-life is long enough to complete the procedure, but the activity falls to a safe level quickly, so it is not in the body for long."
         ],
-        "tip": "One mark comes from the type of radiation and one from the half-life."
+        "tip": "One mark comes from the type of radiation and one from the half-life.",
+        "think": [
+          "What does the gamma radiation need to do?",
+          "Is 6 hours long enough, and short enough?"
+        ]
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "94cae484-1de3-47c6-96ef-65917a912122",
       "a190224d-e829-4be9-a786-bb6d1a81b7dd",
@@ -399,8 +721,6 @@
       "c89f0847-b817-4acc-9e42-aa91fe32ae94",
       "aeb30d5e-da23-4adb-92c3-e94cc64303dc",
       "0c379822-ca8a-43de-97ed-96351d3b9353"
-    ],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-27"
+    ]
   }
 }

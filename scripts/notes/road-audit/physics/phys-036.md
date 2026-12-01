@@ -9,3 +9,11 @@
 - **Hard for a beginner**: the balancing "equations" are sentences, not sums; the −1 on a beta particle is never shown making the bottom row add up (84 + (−1) = 83).
 - **Meta**: `exemplar_ids` is missing; five worked examples now cite their ids.
 - **Maths**: the old sums are right (230 − 4 = 226; 238 = 234 + 4); all examples are replaced by nuclei no pack question uses, and every new sum is checked.
+
+## Check
+
+- Every audit line is fixed in the note; the five worked examples match their pack questions and schemes, and their tips match what each scheme credits.
+- Every equation in the stops balances in A and Z and is a real decay (Th-228 to Ra-224, Cs-137 to Ba-137, He-5 to He-4, Au-198 to Hg-198, Pt-190 to Os-186, Gd-148 to Sm-144, C-11 to B-11); beta is a neutron turning into a proton and an electron, and gamma changes nothing.
+- Practice (one alpha then one beta, Z 60 to 80) gives 59 to 79: right at both ends and never a pack answer.
+- Four checks asked the same as the note's own teaching: check 1 (write an alpha equation) matched the platinum worked sum, check 2 (A and Z after beta) the beta worked example, check 4 the neutron option in the predictor, check 5 (identify X as beta) the gold worked sum. Replaced with curium-244 alpha then gamma (240, 94), a beryllium-13 neutron equation, why alpha changes the element but neutron emission doesn't, and spotting a wrong yttrium-90 beta equation.
+- The Supplement line named the course type; reworded with no course name.

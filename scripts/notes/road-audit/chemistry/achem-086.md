@@ -8,3 +8,12 @@
 - **Misplaced**: the drug-synthesis detail (CAIE 29.4.4) and the SN1/SN2 evidence (EDEX 17A.5) are correctly in extras but in list form with a "Detail this course asks for" heading; rebuilt as stops with figures and quick checks.
 - **Hard for a beginner**: no picture at all and no everyday analogy for mirror images; added hands as the analogy and structures throughout.
 - **Road format**: no stops, `key-points` used, no quick checks, no worked examples.
+
+## Check
+
+- All audit lines confirmed fixed: new example molecules, "nothing chiral present" up front, 3D drawings, two-centre example, light trail, drug and SN₁/SN₂ extras as stops.
+- All seven skeletal formulae re-run through smiles-figure.ts: atoms and bonds match, each SMILES is the compound named, and every flagged carbon really carries four different groups.
+- The butan-2-ol pair drawn with @ and @@ shows a hashed bond in one and a wedge in the other on the same layout, so the pair genuinely shows two enantiomers and is kept.
+- Racemic tip overclaimed one wording: one scheme refuses a bare "planar C=O". Tip and the matching step now say "the carbonyl group is planar" / "bonds round the carbonyl carbon are trigonal planar".
+- "Polarimeter" now named where the light test is taught, as the audit promised.
+- Checks, quick checks, sort and worked examples compared with every pack question: none restages one. Signed.

@@ -3,282 +3,431 @@
   "concept_id": "abio-078",
   "subject": "biology",
   "title": "Plant responses and hormones",
-  "key_idea": "Plants respond to stimuli by changing how they grow, using hormones. Auxin makes cells elongate by acid growth and bends shoots and roots. Gibberellin and abscisic acid control stem growth, germination and stomata.",
+  "key_idea": "Plants respond by changing how they grow, using hormones. **IAA** makes cells elongate, and moving to one side of a shoot or root makes it bend: a **tropism**. **Gibberellin** switches on the enzymes a seed needs to germinate.",
   "sections": [
     {
-      "heading": "How plants respond",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Plants cannot move away from danger, so they respond by growing. This section covers the main types of response."
+          "text": "A plant can't walk towards light or water. Instead, it changes how it grows. This topic covers the chemicals that control plant growth, and how they make shoots and roots bend."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
+              "term": "Plant growth factor",
+              "meaning": "A chemical made in one part of a plant, often a growing tip, that moves to other tissues and controls their growth. Also called a plant hormone."
+            },
+            {
               "term": "Tropism",
-              "meaning": "A growth response towards or away from a directional stimulus."
+              "meaning": "A growth response to a stimulus that comes from one direction."
             },
             {
-              "term": "Phototropism",
-              "meaning": "Growth in response to the direction of light."
+              "term": "Positive or negative",
+              "meaning": "Positive means growing towards the stimulus; negative means growing away."
             },
             {
-              "term": "Gravitropism (geotropism)",
-              "meaning": "Growth in response to the direction of gravity."
-            },
-            {
-              "term": "Growth factor",
-              "meaning": "A chemical made in one part of a plant that moves to another part and regulates its growth."
+              "term": "IAA",
+              "meaning": "Indoleacetic acid, the main **auxin**: a growth factor that makes cells elongate."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A positive tropism is growth towards the stimulus; a negative tropism is growth away from it.",
-            "Shoots are positively phototropic and negatively gravitropic.",
-            "Roots are positively gravitropic. Other tropisms include hydrotropism (water) and thigmotropism (touch).",
-            "Plants also respond to **abiotic stress**, such as drought, cold and flooding, and to attack by herbivores."
+            {
+              "emoji": "🐢",
+              "lead": "Plant growth factors",
+              "text": "act slowly, over hours or days, but their effects last."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "They act on target cells",
+              "text": "with the right receptors, often changing which genes are transcribed."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "A tropism is a directional growth response.",
-            "Growth factors move from growing regions to other tissues to regulate growth."
-          ]
+          "type": "quick-check",
+          "q": "Why do plants respond to their surroundings by growing?",
+          "options": [
+            "They can't move their whole body to a better place",
+            "Growth is faster than any other response",
+            "They have no nervous tissue, so can't respond in any other way at all"
+          ],
+          "answer": 0,
+          "right": "Right. Growing towards light or water is how a plant reaches it.",
+          "wrong": "Not quite. Think about what an animal does that a plant can't."
         }
       ]
     },
     {
-      "heading": "Auxin (IAA)",
+      "heading": "Tropisms",
+      "stop": {
+        "emoji": "🌱",
+        "word": "Towards or away"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Indoleacetic acid (IAA) is the main auxin. This section covers how it produces tropisms and apical dominance."
+          "text": "This stop covers the main tropisms, and which way shoots and roots respond."
         },
         {
-          "type": "subheading",
-          "text": "Elongation growth"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Auxin is made in the shoot and root tips and moves to other cells.",
-            "It stimulates cells to pump hydrogen ions (protons) into the cell wall using proton pumps.",
-            "The wall becomes acidic, which loosens the bonds between cellulose fibres. This is the **acid growth** effect.",
-            "Water enters by osmosis, the cell becomes turgid and it elongates."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Tropisms"
-        },
-        {
-          "type": "list",
-          "items": [
-            "In a shoot, IAA moves to the shaded side (phototropism) or the lower side (gravitropism).",
-            "A high concentration on that side stimulates more elongation, so the shoot bends towards the light or upwards.",
-            "In a root, the same high concentration on the lower side **inhibits** elongation. The upper side grows faster, so the root bends downwards.",
-            "This is why the same hormone gives opposite responses in roots and shoots."
+            {
+              "emoji": "☀️",
+              "lead": "Phototropism:",
+              "text": "a response to light. Shoots are **positively** phototropic, so their leaves get more light for photosynthesis."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Gravitropism (geotropism):",
+              "text": "a response to gravity. Roots are **positively** gravitropic and grow down into the soil; shoots are negatively gravitropic and grow up."
+            },
+            {
+              "emoji": "💧",
+              "lead": "Hydrotropism:",
+              "text": "a response to water. Roots grow towards moist soil."
+            },
+            {
+              "emoji": "🧗",
+              "lead": "Thigmotropism:",
+              "text": "a response to touch. Climbing stems and tendrils coil round a support."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "predictor",
-            "alt": "Predict how a plant organ responds to a one-sided stimulus.",
-            "prompt": "Pick an organ and stimulus",
-            "result_labels": [
-              "IAA concentration",
-              "Growth",
-              "Response"
+            "kind": "sort",
+            "alt": "Sort six responses into positive and negative tropisms.",
+            "prompt": "Is each response a positive or a negative tropism?",
+            "groups": [
+              "Positive",
+              "Negative"
             ],
-            "options": [
+            "items": [
               {
-                "label": "Shoot, light from the right",
-                "results": [
-                  "Higher on the shaded (left) side",
-                  "Left side elongates more",
-                  "Bends towards the light"
-                ],
-                "explanation": "IAA moves to the shaded side of a shoot, where it stimulates more elongation."
+                "text": "A shoot bending towards a window",
+                "group": 0
               },
               {
-                "label": "Shoot lying horizontally",
-                "results": [
-                  "Higher on the lower side",
-                  "Lower side elongates more",
-                  "Bends upwards"
-                ],
-                "explanation": "Gravity moves IAA to the lower side, so the shoot grows up."
+                "text": "A root growing down into soil",
+                "group": 0
               },
               {
-                "label": "Root lying horizontally",
-                "results": [
-                  "Higher on the lower side",
-                  "Lower side grows less; upper side more",
-                  "Bends downwards"
-                ],
-                "explanation": "High IAA inhibits elongation in roots, so the lower side lengthens less."
+                "text": "A root growing towards a damp patch",
+                "group": 0
+              },
+              {
+                "text": "A shoot growing up, away from gravity",
+                "group": 1
+              },
+              {
+                "text": "A root growing away from light",
+                "group": 1
+              },
+              {
+                "text": "A shoot curving up after the pot falls over",
+                "group": 1
               }
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Apical dominance"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Auxin made in the **apical bud** passes down the stem and inhibits the growth of lateral buds.",
-            "If the apical bud is removed, lateral buds grow and the plant becomes bushy.",
-            "If auxin is applied to the cut end, the lateral buds stay inhibited. This is the experimental evidence for auxin's role.",
-            "Higher auxin concentrations inhibit lateral buds more strongly."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Auxin loosens cell walls by acid growth, so cells elongate.",
-            "High auxin stimulates elongation in shoots but inhibits it in roots.",
-            "Auxin from the apical bud inhibits lateral buds."
-          ]
+          "type": "quick-check",
+          "q": "A bean root growing straight down is showing which response?",
+          "options": [
+            "Positive gravitropism",
+            "Negative gravitropism",
+            "Positive phototropism"
+          ],
+          "answer": 0,
+          "right": "Right. It grows towards the pull of gravity.",
+          "wrong": "Not quite. Which stimulus pulls downwards, and is the root growing towards it?"
         }
       ]
     },
     {
-      "heading": "Gibberellin and other plant hormones",
+      "heading": "How cells elongate",
+      "stop": {
+        "emoji": "🎈",
+        "word": "Acid growth"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Several hormones work together. This section covers gibberellin, abscisic acid and their effects on growth, germination and leaf loss."
+          "text": "Plants bend because cells on one side get longer than on the other. This stop covers how IAA makes a cell elongate."
         },
         {
-          "type": "subheading",
-          "text": "Gibberellin"
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "IAA from the tip reaches a cell. The cell pumps protons into its wall. The acidic wall loosens. Water enters by osmosis and the cell stretches longer.",
+            "stops": [
+              {
+                "emoji": "🌿",
+                "label": "IAA",
+                "word": "From the tip"
+              },
+              {
+                "emoji": "⛽",
+                "label": "H⁺ pumped",
+                "word": "Into the wall"
+              },
+              {
+                "emoji": "🧶",
+                "label": "Wall loosens",
+                "word": "Acidic"
+              },
+              {
+                "emoji": "💧",
+                "label": "Water in",
+                "word": "Osmosis"
+              },
+              {
+                "emoji": "📏",
+                "label": "Cell",
+                "word": "Elongates"
+              }
+            ]
+          }
         },
         {
           "type": "list",
           "items": [
-            "Gibberellins stimulate **stem elongation**. Dwarf varieties lack gibberellin and grow tall when it is applied.",
-            "A higher gibberellin concentration gives more stem elongation, up to a limit.",
-            "They also stimulate **seed germination**, by switching on the production of enzymes in the seed."
+            "IAA is made in the **tips** of shoots and roots, where cells divide. It diffuses back to the region just behind the tip.",
+            "There it makes cells pump **H⁺ ions** (protons) out of the cytoplasm into the cell wall, so the wall becomes acidic.",
+            "In acid conditions, bonds between the cellulose fibres are loosened, so the wall becomes more **plastic**: it can stretch.",
+            "Water enters by osmosis, and the cell's turgor stretches the loosened wall. The cell **elongates**."
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does an acidic cell wall let a cell grow longer?",
+          "options": [
+            "Bonds between cellulose fibres loosen, so the wall can stretch",
+            "The acid dissolves the cell membrane",
+            "The acid makes new cellulose faster"
+          ],
+          "answer": 0,
+          "right": "Right. A looser wall stretches as water pushes on it.",
+          "wrong": "Not quite. What has to happen to a rigid wall before the cell can get longer?"
+        }
+      ]
+    },
+    {
+      "heading": "Bending to light and gravity",
+      "stop": {
+        "emoji": "🌻",
+        "word": "IAA moves sideways"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how uneven IAA makes shoots and roots bend, and why the same hormone has opposite effects in each."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "☀️",
+              "lead": "Light from one side:",
+              "text": "IAA moves to the **shaded side** of the shoot tip. Cells there elongate more, so the shoot bends towards the light."
+            },
+            {
+              "emoji": "🪴",
+              "lead": "Shoot lying flat:",
+              "text": "IAA builds up on the **lower side**. Those cells elongate more, so the shoot curves upwards."
+            },
+            {
+              "emoji": "🥕",
+              "lead": "Root lying flat:",
+              "text": "IAA also builds up on the lower side. But in roots, a high IAA concentration **inhibits** elongation, so the upper side grows more and the root curves down."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "So the effect depends on the concentration and on the organ. Concentrations that stimulate elongation in shoots inhibit it in roots, which respond to far lower concentrations."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Predict how a shoot or root responds to a stimulus from one side.",
+            "prompt": "Pick an organ and a stimulus",
+            "result_labels": [
+              "Where IAA builds up",
+              "Which side elongates more",
+              "Response"
+            ],
+            "options": [
+              {
+                "label": "Shoot, light from the left",
+                "results": [
+                  "The right, shaded side",
+                  "The right side",
+                  "Bends to the left, towards the light"
+                ],
+                "explanation": "IAA moves to the shaded side of a shoot, where it stimulates elongation."
+              },
+              {
+                "label": "Shoot lying on its side",
+                "results": [
+                  "The lower side",
+                  "The lower side",
+                  "Curves upwards"
+                ],
+                "explanation": "In a shoot, more IAA means more elongation, so the lower side grows longer."
+              },
+              {
+                "label": "Root lying on its side",
+                "results": [
+                  "The lower side",
+                  "The upper side",
+                  "Curves downwards"
+                ],
+                "explanation": "In a root, high IAA inhibits elongation, so the upper side grows longer."
+              }
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "The light side grows more, so the shoot bends towards it.",
+              "right": "The **shaded** side grows more, pushing the tip towards the light."
+            },
+            {
+              "wrong": "IAA makes cells divide faster on one side.",
+              "right": "IAA makes cells **elongate**: get longer, not more numerous."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A seedling in the dark gets the same IAA on all sides. What does its shoot do?",
+          "options": [
+            "Grows straight",
+            "Bends to one side",
+            "Stops growing"
+          ],
+          "answer": 0,
+          "right": "Right. Even IAA means even elongation, so there is no bend.",
+          "wrong": "Not quite. A bend needs one side to grow more than the other."
+        }
+      ]
+    },
+    {
+      "heading": "Gibberellin and germination",
+      "stop": {
+        "emoji": "🌾",
+        "word": "Wake the seed"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A dry seed is dormant. Its embryo needs sugar to grow, but its food store is starch. This stop covers how gibberellin unlocks that store in a cereal seed such as barley."
         },
         {
           "type": "steps",
           "items": [
             {
               "lead": "Water",
-              "text": "A seed takes up water."
+              "text": "The seed absorbs water, which activates the embryo."
             },
             {
               "lead": "Gibberellin",
-              "text": "The embryo releases gibberellin."
+              "text": "The embryo releases **gibberellin**, which diffuses to the **aleurone layer**, a layer of cells round the starch store."
             },
             {
-              "lead": "Enzyme gene",
-              "text": "Gibberellin stimulates transcription of the gene for amylase in the aleurone layer."
+              "lead": "Genes on",
+              "text": "In the aleurone cells, gibberellin switches on transcription of the gene for **amylase**.",
+              "why": "Without the enzyme, the starch can't be used."
             },
             {
-              "lead": "Amylase",
-              "text": "Amylase hydrolyses the stored starch to maltose, which is broken down to glucose."
+              "lead": "Starch broken down",
+              "text": "Amylase is secreted into the endosperm and hydrolyses starch to maltose, then glucose."
             },
             {
               "lead": "Growth",
-              "text": "The embryo uses the sugars for respiration and growth."
+              "text": "The embryo uses the glucose for respiration and to build new cells."
             }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Abscisic acid and others"
-        },
-        {
-          "type": "table",
-          "columns": [
-            "Hormone",
-            "Effect"
+          "type": "quick-check",
+          "q": "Which cells make amylase when gibberellin reaches them?",
+          "options": [
+            "Aleurone layer cells",
+            "Embryo cells",
+            "Starch-storing endosperm cells"
           ],
-          "rows": [
-            [
-              "Abscisic acid (ABA)",
-              "Closes stomata in water stress; maintains seed dormancy"
-            ],
-            [
-              "Gibberellin",
-              "Breaks dormancy and stimulates germination; stem elongation"
-            ],
-            [
-              "Auxin and ethene",
-              "Leaf loss in deciduous trees: falling auxin and rising ethene form an abscission layer at the base of the leaf stalk"
-            ],
-            [
-              "Ethene",
-              "Stimulates fruit ripening"
-            ]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "In drought, **ABA** is made and moves to the guard cells. Potassium ions leave them, water leaves by osmosis and the guard cells become flaccid, so the stomata close.",
-            "Closing stomata reduces water loss by transpiration."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Gibberellin stimulates stem elongation and germination.",
-            "ABA closes stomata and maintains dormancy.",
-            "Leaf loss depends on a change in the balance of hormones."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Commercial uses of plant hormones",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Plant hormones and synthetic versions are used in farming and horticulture."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Ripening:** ethene makes fruit ripen, so unripe fruit can be transported and ripened with ethene on arrival.",
-            "**Rooting powder:** auxin applied to cuttings makes them grow roots.",
-            "**Weed killers:** synthetic auxins are selective, killing broad-leaved weeds in cereals by causing uncontrolled growth."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Hormones control ripening and rooting.",
-            "Synthetic auxins are used as selective weed killers."
-          ]
+          "answer": 0,
+          "right": "Right. The embryo sends the signal; the aleurone layer makes the enzyme.",
+          "wrong": "Not quite. Which layer surrounds the starch store?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why a shoot grows towards light from one side.",
-      "a": "Auxin (IAA) moves to the shaded side of the shoot. A higher concentration there stimulates greater cell elongation on the shaded side, so the shoot bends towards the light.",
-      "marks": 3
+      "q": "A root is laid on its side. Explain why it curves downwards.",
+      "a": "IAA builds up on the lower side. In roots, a high IAA concentration inhibits elongation, so cells on the upper side elongate more and the root curves down.",
+      "marks": 3,
+      "points": [
+        "IAA builds up on the **lower side**.",
+        "In roots, high IAA **inhibits** cell elongation.",
+        "The **upper side** elongates more, so the root curves down."
+      ]
     },
     {
-      "q": "Explain the role of gibberellin in the germination of a seed.",
-      "a": "The embryo releases gibberellin, which stimulates transcription of the amylase gene. Amylase hydrolyses starch to sugars, which the embryo uses for respiration and growth.",
-      "marks": 3
+      "q": "Explain how pumping protons into the cell wall lets a plant cell elongate.",
+      "a": "The wall becomes acidic, which loosens the bonds between cellulose fibres. Water enters by osmosis, and the cell's turgor stretches the looser wall.",
+      "marks": 2,
+      "points": [
+        "Acid **loosens bonds** between cellulose fibres, so the wall can stretch.",
+        "Water enters by **osmosis** and stretches the cell."
+      ]
     },
     {
-      "q": "Describe the effect of removing the apical bud on a plant, and explain it.",
-      "a": "Lateral buds grow because the apical bud no longer supplies the auxin that inhibits them. The plant becomes bushy.",
-      "marks": 2
+      "q": "Explain how gibberellin lets a cereal embryo use its starch store.",
+      "a": "Gibberellin from the embryo reaches the aleurone layer and switches on transcription of the amylase gene. Amylase hydrolyses starch to maltose and glucose, which the embryo respires.",
+      "marks": 3,
+      "points": [
+        "Gibberellin reaches the **aleurone layer**.",
+        "It switches on transcription of the **amylase** gene.",
+        "Amylase hydrolyses **starch** to sugars for respiration."
+      ]
+    },
+    {
+      "q": "A student starts with an 80 ppm IAA solution and makes a 1 in 2 dilution three times in a row. Calculate the concentration of the last solution.",
+      "a": "80 ÷ 2 = 40, 40 ÷ 2 = 20, 20 ÷ 2 = 10 ppm.",
+      "marks": 1,
+      "points": [
+        "80 ÷ 2 ÷ 2 ÷ 2 = **10 ppm**"
+      ]
+    },
+    {
+      "q": "Explain how positive phototropism helps a young shoot survive.",
+      "a": "It grows towards the light, so its leaves absorb more light for photosynthesis and make more sugar.",
+      "marks": 2,
+      "points": [
+        "The shoot grows **towards light**.",
+        "More light for **photosynthesis**."
+      ]
     }
   ],
   "boards": {
@@ -287,54 +436,92 @@
         "AQA 3.6.1.1b",
         "AQA 3.6.1.1c"
       ],
-      "extra": [
-        {
-          "heading": "Simple responses in animals",
-          "blocks": [
-            {
-              "type": "subheading",
-              "text": "Taxes and kineses"
-            },
-            {
-              "type": "list",
-              "items": [
-                "A **taxis** is a directional movement of a whole organism towards or away from a stimulus.",
-                "A **kinesis** is a change in the rate of movement or turning, in response to the intensity of a stimulus, with no direction.",
-                "Both keep a mobile organism in a favourable environment."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "2dd413a8-df2b-42ee-a9d2-b98af715aa5f",
+        "source": "AQA jun 2019, Paper 2, Q03.1",
+        "question": "A student investigated the effects of indoleacetic acid (IAA) on the growth of oat seedlings (young plants). The student removed the shoot tip from each seedling and cut out a 10 mm length of shoot. Lengths of shoot were then left in different concentrations of IAA solution.\n\n**Explain why the student removed the shoot tip from each seedling.**",
+        "marks": 2,
+        "think": [
+          "What does a shoot tip make?",
+          "If the tip stayed on, how would that change the IAA the cells receive?",
+          "Each reason needs its effect: say what it would do to the results."
+        ],
+        "answer_points": [
+          "The tip **produces IAA**.",
+          "Leaving it on would change the **IAA concentration** in the shoot, so its growth wouldn't depend only on the solution."
+        ],
+        "tip": "The marks come as a pair: a reason, then its effect. \"The tip contains IAA\" alone scores nothing; say the tip produces it."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": [
         "EDEX 8.6"
       ],
+      "worked_example": {
+        "exemplar_id": "8411ba8c-1f68-4b6c-991d-ec55959cce4a",
+        "source": "EDEXCEL jun 2024, Paper 2, Q8(b)(ii)",
+        "question": "Phytochromes are photosensitive pigments in plants that absorb light. The non-protein part of phytochrome is a light absorbing pigment. Light of a suitable wavelength and duration can stimulate plant growth.\n\n**Explain how the response of phytochrome to a light stimulus can cause an increase in plant growth.**",
+        "marks": 3,
+        "think": [
+          "Which form of phytochrome does light produce?",
+          "Which form is active?",
+          "What does the active form do inside the cell, and what growth does that lead to?"
+        ],
+        "answer_points": [
+          "In light, **Pfr** (phytochrome far red) is formed.",
+          "Pfr is the **active** form.",
+          "Pfr activates **transcription factors**, so genes for growth are expressed, stimulating cell division or elongation."
+        ],
+        "tip": "Any three of these score. You may write Pfr for phytochrome far red."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Phytochrome and genes",
+          "stop": {
+            "emoji": "🔴",
+            "word": "Red and far red"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Phytochrome"
+              "type": "paragraph",
+              "text": "This stop covers how a plant senses light and day length, and how phytochrome and IAA change which genes are transcribed."
             },
             {
               "type": "definitions",
               "items": [
                 {
                   "term": "Phytochrome",
-                  "meaning": "A pigment protein in plants that exists in two forms, Pr and Pfr, and detects red and far-red light."
+                  "meaning": "A light-absorbing protein that flips between two forms, Pr and Pfr."
+                }
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🔴",
+                  "lead": "Pr",
+                  "text": "absorbs **red light** (about 660 nm) and turns into Pfr."
+                },
+                {
+                  "emoji": "🟤",
+                  "lead": "Pfr",
+                  "text": "absorbs **far-red light** (about 730 nm) and turns back into Pr. It also slowly turns back to Pr **in the dark**."
+                },
+                {
+                  "emoji": "⚡",
+                  "lead": "Pfr is the active form.",
+                  "text": "It moves into the nucleus and activates **transcription factors**, switching genes on or off."
                 }
               ]
             },
             {
               "type": "list",
               "items": [
-                "**Pr** absorbs red light and is converted to **Pfr**. Pfr absorbs far-red light and changes back to Pr.",
-                "Pfr is the active form. In sunlight there is more red than far-red light, so more Pfr is formed. In shade there is more far-red, so Pfr falls.",
-                "Active Pfr moves into the nucleus and activates transcription factors.",
-                "This switches genes on or off, and leads to responses such as seed germination, flowering and stem growth."
+                "Daylight holds more red than far-red light, so Pfr builds up by day and falls at night.",
+                "**Long-day plants** flower when nights are short: too little time in the dark for Pfr to fall, so enough Pfr is left to switch on flowering genes.",
+                "Pfr also triggers germination in many small seeds, and the greening of leaves.",
+                "Under other plants' leaves, the light holds more far red, so Pfr falls. This switches on genes for making **auxin**, and the stem grows taller towards the light."
               ]
             },
             {
@@ -344,10 +531,21 @@
             {
               "type": "list",
               "items": [
-                "IAA binds to a receptor and this leads to the breakdown of proteins that hold back transcription factors.",
-                "Freed transcription factors turn on genes for cell elongation.",
-                "Responses to environmental cues are therefore changes in gene expression, controlled by phytochrome and IAA."
+                "IAA binds to a receptor protein in the cell.",
+                "This leads to the breakdown of repressor proteins that were blocking transcription factors.",
+                "The freed transcription factors switch on genes for cell elongation."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A plant is given a flash of far-red light. Which form of phytochrome increases?",
+              "options": [
+                "Pr",
+                "Pfr"
+              ],
+              "answer": 0,
+              "right": "Right. Far-red light turns Pfr back into Pr.",
+              "wrong": "Not quite. Each form is named after the light it absorbs. What does it turn into?"
             }
           ]
         }
@@ -359,23 +557,124 @@
         "CAIE 15.2.2",
         "CAIE 15.2.3"
       ],
+      "worked_example": {
+        "exemplar_id": "dac17bc2-2d23-443c-b3d0-02bc79338c32",
+        "source": "CAMBRIDGE nov 2024, Paper 41, Q4(a)",
+        "question": "The leaves of Mimosa pudica plants are made of a number of structures known as pinnae. The pinnae fold when the leaf is touched. This closes the leaf.\n\nA touch stimulus to an M. pudica leaf causes an action potential to be generated. In M. pudica cells this leads to: protons pumped into extensor cells → Cl⁻ and K⁺ ions move out of cells → water moves out of cells by osmosis → cells become flaccid.\n\nThe leaves of M. pudica and the leaves of Venus fly traps move in response to touch stimuli, but the mechanisms that cause the responses are different.\n\n**Describe the differences between the mechanism in M. pudica and the mechanism that causes the closure of the modified leaves in Venus fly traps.**",
+        "marks": 3,
+        "think": [
+          "How many hairs must be touched before a fly trap closes?",
+          "Which way do protons move in the hinge cells, and which ion moves in?",
+          "Mimosa cells lose water and go flaccid. What happens to the hinge cells instead?"
+        ],
+        "answer_points": [
+          "In a Venus fly trap, **two** sensory hairs must be touched.",
+          "Protons leave the hinge cells, into their walls.",
+          "**Ca²⁺** ions move into the hinge cells.",
+          "**Water moves into** the hinge cells, which swell and become turgid."
+        ],
+        "tip": "Any three points score. Every point is about the fly trap, so name it each time."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The Venus fly trap",
+          "stop": {
+            "emoji": "🪤",
+            "word": "Snap shut"
+          },
           "blocks": [
             {
+              "type": "paragraph",
+              "text": "This stop covers a plant response that takes a fraction of a second: the Venus fly trap catching an insect."
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Touch",
+                  "text": "The trap is a modified leaf with two lobes. Each lobe has sensitive hairs. An insect must bend **two hairs**, or one hair twice, within about 20 seconds.",
+                  "why": "One touch could be a raindrop, so the trap doesn't waste energy closing on nothing."
+                },
+                {
+                  "lead": "Action potential",
+                  "text": "Bending a hair opens ion channels, and an **action potential** spreads across the lobes."
+                },
+                {
+                  "lead": "Hinge cells",
+                  "text": "Protons are pumped out of cells in the hinge region into their walls, loosening them. **Ca²⁺** ions enter the cells."
+                },
+                {
+                  "lead": "Swell",
+                  "text": "Water rushes into the hinge cells by osmosis. They swell quickly and the lobes flip from curving out to curving in.",
+                  "why": "The trap snaps shut in about a tenth of a second."
+                },
+                {
+                  "lead": "Digest",
+                  "text": "The insect's struggling keeps stimulating the hairs. The trap seals and secretes enzymes that digest it."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does the trap need more than one hair touched before it closes?",
+              "options": [
+                "To avoid closing on raindrops or debris and wasting energy",
+                "One touch is too weak to make an action potential",
+                "The hairs only work in pairs"
+              ],
+              "answer": 0,
+              "right": "Right. A second touch shows it is probably a moving insect.",
+              "wrong": "Not quite. Think about what else might brush one hair once."
+            }
+          ]
+        },
+        {
+          "heading": "Auxin and gibberellin up close",
+          "stop": {
+            "emoji": "🔍",
+            "word": "Inside the cell"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This stop adds the molecular detail of acid growth, and of how gibberellin switches on the amylase gene in barley."
+            },
+            {
               "type": "subheading",
-              "text": "The Venus fly trap"
+              "text": "Acid growth"
             },
             {
               "type": "list",
               "items": [
-                "The trap is a modified leaf with two lobes and trigger hairs on their inner surfaces.",
-                "A trigger hair has to be touched twice within about 20 seconds, which prevents false alarms.",
-                "Touch generates action potentials that spread over the lobes.",
-                "Ions and water move rapidly between cells, which changes their turgor and the shape of the lobes. The lobes snap shut and trap the insect.",
-                "This is a rapid response, far faster than a tropism."
+                "Auxin binds to a receptor on the cell surface membrane and stimulates **proton pumps**.",
+                "Protons move into the cell wall, lowering its pH.",
+                "The low pH activates proteins called **expansins**. They break hydrogen bonds between **cellulose microfibrils**, loosening the wall.",
+                "K⁺ channels open and K⁺ enters, lowering the cell's water potential. Water enters by osmosis and the cell expands."
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "Gibberellin in barley"
+            },
+            {
+              "type": "list",
+              "items": [
+                "In aleurone cells, **DELLA proteins** bind to a transcription factor and stop it working.",
+                "Gibberellin binds to its receptor, which leads to the DELLA proteins being broken down.",
+                "The freed transcription factor switches on transcription of the **amylase** gene."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "What do DELLA proteins do before gibberellin arrives?",
+              "options": [
+                "Block the transcription factor for the amylase gene",
+                "Break down starch",
+                "Pump protons into the cell wall"
+              ],
+              "answer": 0,
+              "right": "Right. Gibberellin removes this block by having DELLA broken down.",
+              "wrong": "Not quite. Gibberellin works by removing an inhibitor. What does DELLA inhibit?"
             }
           ]
         }
@@ -390,34 +689,301 @@
         "OCR 5.1.5e",
         "OCR 5.1.5f"
       ],
+      "worked_example": {
+        "exemplar_id": "decf3547-8a6e-48d5-a7bd-62d06c87c81e",
+        "source": "OCR jun 2019, Paper 1, Q17(a)",
+        "question": "Gibberellin causes stem elongation in plants. Gibberellin causes an increase in the distance between the leaves on the stem, which is known as the internodal length.\n\n**Explain why gibberellin is classed as a plant hormone.**",
+        "marks": 3,
+        "think": [
+          "What kind of molecule is a hormone?",
+          "Where is it made, compared with where it acts?",
+          "What does it do to the cells it reaches?"
+        ],
+        "answer_points": [
+          "It is a **chemical messenger**.",
+          "It is made in one part of the plant but has its **effect in another** part.",
+          "It changes the activity of **target cells**, and its effects are long-lasting and widespread."
+        ],
+        "tip": "Describe what makes it a hormone, not what gibberellin does. Its functions get no marks here."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Stomata, leaf fall and ripening",
+          "stop": {
+            "emoji": "🍂",
+            "word": "More hormones"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Other responses"
+              "type": "paragraph",
+              "text": "This stop covers three more jobs plant hormones do: closing stomata, dropping leaves and ripening fruit."
             },
             {
-              "type": "list",
+              "type": "subheading",
+              "text": "Abscisic acid closes stomata"
+            },
+            {
+              "type": "steps",
               "items": [
-                "Herbivory is met with chemical defences: **alkaloids** are bitter or toxic and pheromones warn nearby plants.",
-                "Some plants fold their leaves in response to touch, which reduces damage and may deter a herbivore.",
-                "Abiotic stress, such as drought, triggers ABA production."
+                {
+                  "lead": "Drought",
+                  "text": "Roots and leaves short of water make **abscisic acid (ABA)**."
+                },
+                {
+                  "lead": "Bind",
+                  "text": "ABA binds to receptors on guard cell membranes. It stops their proton pumps and lets Ca²⁺ in."
+                },
+                {
+                  "lead": "Ions out",
+                  "text": "K⁺ and other ions leave the guard cells, raising their water potential."
+                },
+                {
+                  "lead": "Close",
+                  "text": "Water leaves the guard cells by osmosis. They become flaccid and the stoma closes.",
+                  "why": "Less water is lost by transpiration."
+                }
               ]
             },
             {
               "type": "subheading",
-              "text": "Practical investigations"
+              "text": "Leaf fall and ripening"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🍁",
+                  "lead": "Leaf fall:",
+                  "text": "as days shorten, leaves make less **auxin** and more **ethene**. Cells at the base of the leaf stalk make enzymes such as cellulase, which weaken the **abscission layer**, and the leaf falls."
+                },
+                {
+                  "emoji": "🍌",
+                  "lead": "Ripening:",
+                  "text": "**ethene** triggers enzymes that soften fruit, turn starch to sugar and change its colour."
+                },
+                {
+                  "emoji": "🌾",
+                  "lead": "Germination:",
+                  "text": "gibberellin breaks seed dormancy, and ABA keeps seeds dormant."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "What makes guard cells lose water when ABA arrives?",
+              "options": [
+                "Ions leave them, so their water potential rises above the cells around",
+                "ABA pumps water out of them",
+                "Their cell walls dissolve"
+              ],
+              "answer": 0,
+              "right": "Right. With fewer ions inside, water leaves by osmosis.",
+              "wrong": "Not quite. Water moves by osmosis. What changes the guard cells' water potential?"
+            }
+          ]
+        },
+        {
+          "heading": "The evidence",
+          "stop": {
+            "emoji": "🔬",
+            "word": "Read the experiment"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "You won't be asked to recall specific experiments, but you must explain new ones. This stop covers the two kinds of evidence you'll meet."
+            },
+            {
+              "type": "subheading",
+              "text": "Auxin and apical dominance"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🌳",
+                  "lead": "Apical dominance:",
+                  "text": "auxin from the growing tip, the **apical bud**, inhibits the side buds below it."
+                },
+                {
+                  "emoji": "✂️",
+                  "lead": "Cut the tip off:",
+                  "text": "the side buds grow, and the plant gets bushy."
+                },
+                {
+                  "emoji": "🧴",
+                  "lead": "Cut the tip, add auxin paste:",
+                  "text": "the side buds stay inhibited. So auxin, not the tip itself, is what does it."
+                },
+                {
+                  "emoji": "⚪",
+                  "lead": "Control, plain paste:",
+                  "text": "the side buds grow. So the paste alone has no effect."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "A higher auxin concentration inhibits the side buds more strongly."
+            },
+            {
+              "type": "subheading",
+              "text": "Gibberellin and stem length"
             },
             {
               "type": "list",
               "items": [
-                "Phototropism and gravitropism are investigated using seedlings with a one-sided stimulus, with the control of no stimulus.",
-                "The effect of plant hormones on growth is investigated using different concentrations of hormone solution, made by **serial dilution**.",
-                "Measure growth, such as stem length, after a set time, and repeat for reliable results.",
-                "Be ready to interpret new experiments on auxin and apical dominance, and gibberellin and stem length."
+                "Dwarf varieties of pea and maize make little active gibberellin. Given gibberellin, they grow to normal height.",
+                "Gibberellin stimulates cell elongation and division in the internodes, the stem between the leaves.",
+                "Up to a point, a higher gibberellin concentration gives longer stems."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does an apical dominance experiment include a cut stem given plain paste with no auxin?",
+              "options": [
+                "To show the paste itself doesn't inhibit the side buds",
+                "To give the side buds extra auxin",
+                "To keep the stem from drying out"
+              ],
+              "answer": 0,
+              "right": "Right. Only then can you say the auxin caused the effect.",
+              "wrong": "Not quite. What would you wonder about the paste if it weren't there?"
+            }
+          ]
+        },
+        {
+          "heading": "Investigating and using hormones",
+          "stop": {
+            "emoji": "🧪",
+            "word": "Lab and farm"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This stop covers how to investigate a hormone's effect on growth, how plants defend themselves, and how growers use hormones."
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Dilute",
+                  "text": "Make a range of hormone concentrations by **serial dilution**, plus distilled water as a control."
+                },
+                {
+                  "lead": "Set up",
+                  "text": "Put the same number of seedlings or stem segments of the same species, age and size in each."
+                },
+                {
+                  "lead": "Control",
+                  "text": "Keep temperature, light and time the same for all.",
+                  "why": "So only the hormone concentration changes."
+                },
+                {
+                  "lead": "Measure",
+                  "text": "Measure length at the start and end, and work out the mean percentage change for each concentration."
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A stem segment grows from **12.0 mm** to **15.6 mm**.",
+                "Change = 15.6 − 12.0 = **3.6 mm**",
+                "Percentage change = 3.6 ÷ 12.0 × 100 = **30%**"
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Calculate the percentage change in length of a stem segment.",
+                "question": "A stem segment grows from {a} mm to {b} mm. Calculate the percentage change in length.",
+                "variables": [
+                  {
+                    "id": "a",
+                    "min": 10,
+                    "max": 14,
+                    "step": 0.5
+                  },
+                  {
+                    "id": "b",
+                    "min": 17,
+                    "max": 22,
+                    "step": 0.5
+                  }
+                ],
+                "answer": {
+                  "formula": "(b - a) / a * 100",
+                  "unit": "%",
+                  "decimals": 1,
+                  "tolerance_percent": 1
+                },
+                "working": [
+                  "Change = {b} − {a}",
+                  "Percentage change = change ÷ {a} × 100 = {answer}%"
+                ]
+              }
+            },
+            {
+              "type": "subheading",
+              "text": "Defences"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "☠️",
+                  "lead": "Alkaloids,",
+                  "text": "such as nicotine and caffeine, taste bitter or are toxic to herbivores."
+                },
+                {
+                  "emoji": "📢",
+                  "lead": "Pheromones",
+                  "text": "released by a damaged plant can warn nearby plants to make defences, or attract the herbivores' predators."
+                },
+                {
+                  "emoji": "🌿",
+                  "lead": "Folding when touched,",
+                  "text": "as in Mimosa, can knock insects off and make the plant look less tasty."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Commercial uses"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🚚",
+                  "lead": "Ripening:",
+                  "text": "fruit is picked unripe, stored with little ethene, then exposed to **ethene** so it ripens at the shop."
+                },
+                {
+                  "emoji": "🌱",
+                  "lead": "Rooting powder:",
+                  "text": "**auxin** on a cutting makes it grow roots."
+                },
+                {
+                  "emoji": "🚫",
+                  "lead": "Weed killers:",
+                  "text": "synthetic auxins make broad-leaved weeds grow so fast they die, but leave narrow-leaved cereals and grasses."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does a synthetic auxin weed killer leave a wheat crop unharmed?",
+              "options": [
+                "It affects broad-leaved plants far more than narrow-leaved cereals",
+                "Wheat has no cell walls",
+                "Wheat makes no auxin of its own"
+              ],
+              "answer": 0,
+              "right": "Right. It is selective, so the weeds die and the cereal is left.",
+              "wrong": "Not quite. Is wheat broad-leaved or narrow-leaved?"
             }
           ]
         }
@@ -426,8 +992,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "edbfb557-ba32-4856-90f6-08ad096c62f5",
       "f00f50a4-142e-466b-8974-900e1fb921cb",
@@ -442,8 +1008,11 @@
       "5a7dfcb4-2753-4093-b1f3-00c341f54162",
       "8ce2a4e7-78f7-46ee-8a5c-e9bdf98044db"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "2dd413a8-df2b-42ee-a9d2-b98af715aa5f",
+      "8411ba8c-1f68-4b6c-991d-ec55959cce4a",
+      "dac17bc2-2d23-443c-b3d0-02bc79338c32",
+      "decf3547-8a6e-48d5-a7bd-62d06c87c81e"
+    ]
   }
 }

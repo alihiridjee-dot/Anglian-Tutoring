@@ -8,3 +8,13 @@
 - **Gap (OCR 6.2.3c, CAIE 35.2.2)**: no worked example of going from a polymer section back to monomers. Added one with a new polyester.
 - **Hard for a beginner**: "dioyl chloride" and "repeat unit" were used before they were explained.
 - **Road format**: no stops, `key-points` used, no quick checks, no worked examples.
+
+## Check
+
+- All audit lines confirmed fixed: checks use new monomers, monomers drawn, self-condensing monomers taught, AQA and Cambridge extras in place, chain-to-monomer method added, key words defined.
+- All seven skeletal formulae re-run through smiles-figure.ts: atoms and bonds match and each SMILES is the compound named. Every repeat unit, the chain-to-monomer example and the OCR sum (27600 − 199 × 18 = 24018) checked.
+- Hydrolysis: "water, H⁺ or OH⁻ can attack" the δ+ carbon was wrong for H⁺; now "a nucleophile such as water or OH⁻". "Nothing attacks" poly(alkenes) narrowed to nucleophiles.
+- Alkaline hydrolysis salt now shows both Na⁺ ions.
+- Amino-acid repeat unit (needed for one course's spec point) given with glycine, –[NHCH₂CO]–.
+- OCR tip claimed a slip the scheme doesn't name; now says what the scheme does: forgetting the water scores one mark.
+- Signed.

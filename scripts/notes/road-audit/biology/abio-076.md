@@ -9,3 +9,11 @@
 - **Misplaced:** liver structure, detoxification, kidney failure and diagnosis are OCR-only but sit in the shared sections; only urea from deamination is shared with Cambridge, whose layer is empty.
 - **Hard for a beginner:** no picture of a lobule to explore, and "ornithine cycle" appears with no idea of what goes in and out.
 - **Maths:** nothing to calculate; add a nitrogen-in-urea check worked from the formula.
+
+## Check
+
+- No changes needed. Every audit line is fixed: keto acid and both equations, alcohol and catalase detoxification with fatty liver, the lobule explorer with bile canaliculi and flow, the GFR, K⁺ and fluid effects, dialysis fluid, mobile and fixed antibodies, test and control lines, GC–MS, and the nitrogen check.
+- Science checked: deamination → ammonia → ornithine cycle (2NH₃ + CO₂ → urea + water) → urea, the alcohol pathway and NAD, catalase, the lobule's vessels and the pregnancy test are right.
+- Coverage checked course by course: the shared stops answer the Cambridge urea point; liver structure, histology, detoxification, kidney failure and urine tests are only on the OCR course and sit in its extra.
+- Sum checked: 30 × 28 ÷ 60 = 14 g of nitrogen.
+- No check, quick check or sort copies a pack question; both worked examples match their pack questions and follow their schemes.

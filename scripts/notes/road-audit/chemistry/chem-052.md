@@ -9,3 +9,13 @@
 - **Burette figure**: it reads 24.85 cm³, close to pack titres. Redraw with the note's own start and end readings, and make the worked titre match it.
 - **Worked examples**: OCR's is a "how to improve" question while its pack has a five-mark method question; Cambridge's is a six-mark plan comparing two juices that needs a full design. Move OCR to the method question and Cambridge to a short end-point question.
 - **Road format**: no stops or "Start here", `key-points` used, no quick checks, checks lack marking points, worked examples lack `think` and a bold command sentence, extras headed "Detail this course asks for".
+
+## Check
+
+- Burette figure checked: scale 16 to 20 cm³ with 0.1 cm³ ticks, meniscus at 18.35 cm³; with the 0.60 cm³ start reading the worked titre is 18.35 − 0.60 = 17.75 cm³, which is run 1 in the table. No reading or titre appears in either pack or in chem-037.
+- Concordant set 17.75, 17.80, 17.70 is within 0.10 cm³; quick check (20.60, 20.65), check 3 (18.80 cm³) and the titre practice at both ends of its ranges are right.
+- Removed the mean-titre sum from the table paragraph: the audit said to stop at choosing concordant titres and leave the mean to chem-037.
+- "(Chemistry only)" line said "one course"; two courses make the practical chemistry-only, so it now says "some courses".
+- Universal indicator tip gave away the reason the AQA worked example asks for; it now says only what the schemes refuse and which indicators to name.
+- Every audit line is fixed: rinsing with reasons, funnel and air bubble, meniscus at eye level, dropwise near the end, end point defined, volumetric pipette and filler, rough then concordant, the new figure, OCR and Cambridge worked examples moved.
+- Worked examples match their pack questions and schemes; every tip checked against its scheme. No board, year or paper where a student reads. Signed.

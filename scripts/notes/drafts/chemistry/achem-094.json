@@ -3,74 +3,479 @@
   "concept_id": "achem-094",
   "subject": "chemistry",
   "title": "Combined structure determination",
-  "key_idea": "To deduce a structure, combine the evidence: elemental data for the empirical formula, M⁺ for the molecular formula, IR for the groups and NMR for the arrangement. Check the final structure against all of it.",
+  "key_idea": "No single technique gives a whole structure. Elemental analysis gives the empirical formula, M⁺ the molecular formula, IR the functional groups and NMR how the atoms join. The right structure fits every clue.",
   "sections": [
     {
-      "heading": "What each type of data tells you",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "No single technique gives a full structure. This section covers what each piece of evidence adds."
+          "text": "You have made or found an organic compound and you need its structure. No single technique can tell you everything. Each one gives a clue, and you put the clues together."
         },
         {
-          "type": "table",
-          "columns": ["Evidence", "What it tells you"],
-          "rows": [
-            [
-              "Percentage composition or combustion analysis",
-              "The empirical formula: the simplest ratio of atoms."
-            ],
-            ["Mass spectrum, M⁺ peak", "The relative molecular mass, so the molecular formula."],
-            [
-              "Mass spectrum, fragments",
-              "Pieces of the structure, from the masses lost or formed."
-            ],
-            ["IR spectrum", "The bonds present, so the functional groups."],
-            ["¹³C NMR", "The number of carbon environments, and their types from δ."],
-            [
-              "¹H NMR",
-              "The number of proton environments, how many protons in each, and their neighbours."
-            ]
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Empirical and molecular formulae"
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Percentage composition**: divide each percentage by the element's relative atomic mass, then divide by the smallest answer to give the ratio.",
-            "**Combustion analysis**: burning a known mass of compound gives CO₂ and H₂O. The masses of these give the moles of carbon and hydrogen. Any mass missing is oxygen.",
-            "The **molecular formula** is a whole-number multiple of the empirical formula."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Molecular formula",
-          "formula": "multiple = Mᵣ of the compound ÷ empirical formula mass",
-          "arrows": [
+          "type": "analogy",
+          "text": "A detective has several witnesses. One saw how tall the suspect was, one heard the voice, one saw the coat. None of them can name the suspect alone. Together, only one person fits every statement.",
+          "map": [
             {
-              "point": "Mᵣ",
-              "label": "From the molecular ion peak"
+              "emoji": "🕵️",
+              "lead": "The detective",
+              "text": "is you, working through the data in order."
+            },
+            {
+              "emoji": "🗣️",
+              "lead": "Each witness",
+              "text": "is one technique: **elemental analysis**, **mass spectrometry**, **IR** or **NMR**."
+            },
+            {
+              "emoji": "✅",
+              "lead": "The suspect who fits every statement",
+              "text": "is the **structure**. If it clashes with one clue, it is wrong."
             }
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The order to use the evidence: elemental analysis, then the mass spectrum, then IR, then NMR, then check the structure against everything.",
+            "stops": [
+              {
+                "emoji": "⚖️",
+                "label": "Elemental analysis",
+                "word": "Empirical formula"
+              },
+              {
+                "emoji": "📊",
+                "label": "Mass spectrum",
+                "word": "Molecular formula"
+              },
+              {
+                "emoji": "🌈",
+                "label": "IR",
+                "word": "Functional groups"
+              },
+              {
+                "emoji": "🧲",
+                "label": "NMR",
+                "word": "How atoms join"
+              },
+              {
+                "emoji": "✅",
+                "label": "Check",
+                "word": "Fits every clue"
+              }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
           "items": [
-            "Elemental data give the empirical formula; M⁺ then gives the molecular formula.",
-            "IR gives groups; NMR gives the arrangement."
+            {
+              "term": "Empirical formula",
+              "meaning": "The simplest whole-number ratio of atoms of each element in a compound."
+            },
+            {
+              "term": "Molecular formula",
+              "meaning": "The actual number of atoms of each element in one molecule."
+            },
+            {
+              "term": "Molecular ion, M⁺",
+              "meaning": "The whole molecule with one electron lost. Its peak in a mass spectrum gives the Mᵣ."
+            },
+            {
+              "term": "Functional group",
+              "meaning": "The group of atoms that gives a compound its reactions, such as C=O or O–H."
+            },
+            {
+              "term": "Chemical environment",
+              "meaning": "Atoms in the same environment are joined to the same things, so NMR sees them as one peak."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which piece of evidence turns an empirical formula into a molecular formula?",
+          "options": [
+            "The IR spectrum",
+            "The molecular ion peak",
+            "The number of ¹³C NMR peaks"
+          ],
+          "answer": 1,
+          "right": "Right. M⁺ gives the Mᵣ, and that tells you how many empirical units are in one molecule.",
+          "wrong": "Not quite. You need the mass of the whole molecule."
         }
       ]
     },
     {
-      "heading": "A strategy for deducing a structure",
+      "heading": "Formula from the data",
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Count the atoms"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Work through the data in a set order, and check the final structure against all of it."
+          "text": "This stop turns masses and percentages into a formula. There are two ways the data can come: as percentages by mass, or as the products of burning."
+        },
+        {
+          "type": "subheading",
+          "text": "From percentage composition"
+        },
+        {
+          "type": "paragraph",
+          "text": "Treat each percentage as a mass in grams. Divide by the Aᵣ to get moles, then divide by the smallest number of moles."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A compound is 54.5% C, 9.1% H and 36.4% O by mass.",
+            "C: 54.5 ÷ 12.0 = 4.54   H: 9.1 ÷ 1.0 = 9.1   O: 36.4 ÷ 16.0 = 2.275",
+            "Divide each by the smallest, 2.275: C 4.54 ÷ 2.275 = 2.00, H 9.1 ÷ 2.275 = 4.00, O 1",
+            "Empirical formula: **C₂H₄O**"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "From combustion analysis"
+        },
+        {
+          "type": "paragraph",
+          "text": "Burn a known mass of the compound in excess oxygen. All its carbon ends up in CO₂ and all its hydrogen in H₂O."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Carbon",
+              "text": "Moles of C = moles of CO₂ = mass of CO₂ ÷ 44.0."
+            },
+            {
+              "lead": "Hydrogen",
+              "text": "Moles of H = **2 ×** moles of H₂O, because each H₂O holds two H atoms."
+            },
+            {
+              "lead": "Oxygen",
+              "text": "Mass of O = mass of sample − mass of C − mass of H. Divide by 16.0 for moles.",
+              "why": "The compound's oxygen can't be measured directly, because the products also hold oxygen from the air."
+            },
+            {
+              "lead": "Ratio",
+              "text": "Divide every number of moles by the smallest. If you get a half, such as 2.5, double them all."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out the mass of carbon in a mass of carbon dioxide.",
+            "question": "Burning a compound makes {m} g of CO₂. What mass of carbon was in the sample?",
+            "variables": [
+              {
+                "id": "m",
+                "min": 1.21,
+                "max": 2.31,
+                "step": 0.11
+              }
+            ],
+            "answer": {
+              "formula": "m * 12 / 44",
+              "unit": "g",
+              "decimals": 3
+            },
+            "working": [
+              "Moles of CO₂ = {m} ÷ 44.0",
+              "Each CO₂ holds one C, so mass of C = moles × 12.0",
+              "Mass of C = {m} × 12.0 ÷ 44.0 = {answer} g"
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Then the molecular formula"
+        },
+        {
+          "type": "equation",
+          "label": "How many empirical units",
+          "formula": "multiple = Mᵣ ÷ empirical formula mass",
+          "arrows": [
+            {
+              "point": "Mᵣ",
+              "label": "From the M⁺ peak"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For C₂H₄O the empirical formula mass is 44. If M⁺ is at m/z 88, the multiple is 2, so the molecular formula is **C₄H₈O₂**."
+        },
+        {
+          "type": "quick-check",
+          "q": "A compound has empirical formula CH₂ and M⁺ at m/z 70. What is its molecular formula?",
+          "options": [
+            "C₄H₈",
+            "C₅H₁₀",
+            "C₇H₁₄"
+          ],
+          "answer": 1,
+          "right": "Yes. CH₂ has mass 14, and 70 is five lots of 14.",
+          "wrong": "Not quite. Work out the mass of one CH₂ unit first."
+        }
+      ]
+    },
+    {
+      "heading": "Groups and pieces",
+      "stop": {
+        "emoji": "🌈",
+        "word": "Find the groups"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Once you have the molecular formula, find which functional groups it holds. Three clues help: the hydrogen count, the IR spectrum and the fragments in the mass spectrum."
+        },
+        {
+          "type": "subheading",
+          "text": "Count the double bonds"
+        },
+        {
+          "type": "paragraph",
+          "text": "A molecule with n carbons and no double bond or ring has 2n + 2 hydrogens. Oxygen doesn't change this. Each pair of hydrogens missing means one C=C, one C=O or one ring."
+        },
+        {
+          "type": "subheading",
+          "text": "IR: which bonds are there"
+        },
+        {
+          "type": "paragraph",
+          "text": "Each bond absorbs infrared at its own wavenumber. You are given a data sheet in the exam; these are the ranges you use most."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Bond",
+            "Wavenumber / cm⁻¹",
+            "What it looks like"
+          ],
+          "rows": [
+            [
+              "O–H in an alcohol",
+              "3200–3600",
+              "Broad"
+            ],
+            [
+              "O–H in a carboxylic acid",
+              "2500–3300",
+              "Very broad"
+            ],
+            [
+              "N–H in an amine",
+              "3300–3500",
+              "Medium"
+            ],
+            [
+              "C=O",
+              "1630–1820",
+              "Strong and sharp"
+            ],
+            [
+              "C=C",
+              "1620–1680",
+              "Medium"
+            ],
+            [
+              "C–O",
+              "1000–1300",
+              "Strong"
+            ]
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔍",
+              "lead": "No broad O–H but a C=O,",
+              "text": "so it could be an aldehyde, a ketone or an ester, but not an acid."
+            },
+            {
+              "emoji": "🌊",
+              "lead": "Very broad O–H and a C=O together:",
+              "text": "a carboxylic acid."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Mass spectrum: the pieces"
+        },
+        {
+          "type": "paragraph",
+          "text": "The molecular ion breaks up, and each charged piece gives a peak. The pieces show parts of the structure."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "1️⃣",
+              "lead": "m/z 15:",
+              "text": "CH₃⁺"
+            },
+            {
+              "emoji": "2️⃣",
+              "lead": "m/z 29:",
+              "text": "C₂H₅⁺, or CHO⁺"
+            },
+            {
+              "emoji": "3️⃣",
+              "lead": "m/z 43:",
+              "text": "CH₃CO⁺, or C₃H₇⁺"
+            },
+            {
+              "emoji": "4️⃣",
+              "lead": "A loss of 15 from M⁺:",
+              "text": "the molecule lost a CH₃."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An IR spectrum has a broad peak at 3200–3600 cm⁻¹ and nothing between 1630 and 1820 cm⁻¹. Which group is present?",
+          "options": [
+            "A carboxylic acid",
+            "An alcohol",
+            "A ketone"
+          ],
+          "answer": 1,
+          "right": "Right. A broad O–H with no C=O points to an alcohol.",
+          "wrong": "Not quite. Is there a C=O peak at all?"
+        }
+      ]
+    },
+    {
+      "heading": "NMR: how the atoms join",
+      "stop": {
+        "emoji": "🧲",
+        "word": "Map the skeleton"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "NMR shows how the carbon skeleton is put together. Every peak is one chemical environment."
+        },
+        {
+          "type": "subheading",
+          "text": "¹³C NMR"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔢",
+              "lead": "Number of peaks",
+              "text": "= number of carbon environments. Carbons placed symmetrically give one peak."
+            },
+            {
+              "emoji": "📍",
+              "lead": "Chemical shift, δ,",
+              "text": "shows what each carbon is joined to: C=O comes far downfield, 160–220 ppm."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "¹H NMR: three things to read"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📍",
+              "lead": "Chemical shift, δ:",
+              "text": "what the protons are near. Next to C=O is about 2.0–2.9 ppm; on a carbon joined to O is about 3.3–4.3 ppm."
+            },
+            {
+              "emoji": "📐",
+              "lead": "Integration:",
+              "text": "the area under each peak is in the ratio of the numbers of protons."
+            },
+            {
+              "emoji": "🎵",
+              "lead": "Splitting:",
+              "text": "a peak splits into n + 1 lines, where n is the number of H on the **neighbouring carbons**."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "H on neighbouring carbons",
+            "Peak is a",
+            "Lines"
+          ],
+          "rows": [
+            [
+              "0",
+              "Singlet",
+              "1"
+            ],
+            [
+              "1",
+              "Doublet",
+              "2"
+            ],
+            [
+              "2",
+              "Triplet",
+              "3"
+            ],
+            [
+              "3",
+              "Quartet",
+              "4"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A triplet and a quartet with integration 3 : 2 is the sign of an **ethyl group**, CH₃CH₂–. The CH₃ is split by the two H next door, and the CH₂ by the three."
+        },
+        {
+          "type": "tip",
+          "text": "An O–H proton usually gives a **singlet** and doesn't split its neighbours. Don't count it when you use the n + 1 rule."
+        },
+        {
+          "type": "quick-check",
+          "q": "A ¹H NMR peak is a quartet. How many H are on the neighbouring carbons?",
+          "options": [
+            "4",
+            "3",
+            "2"
+          ],
+          "answer": 1,
+          "right": "Yes. A quartet has 4 lines, and n + 1 = 4 gives n = 3.",
+          "wrong": "Not quite. Lines = n + 1."
+        }
+      ]
+    },
+    {
+      "heading": "Putting the clues together",
+      "stop": {
+        "emoji": "🕵️",
+        "word": "Solve the case"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Here is a full deduction, one clue at a time. Unknown X contains only C, H and O."
         },
         {
           "type": "diagram",
@@ -79,114 +484,408 @@
             "alt": "Put the steps for deducing a structure in order.",
             "prompt": "Put these steps in the order you would work",
             "steps": [
-              "Find the empirical formula from percentage composition or combustion data",
-              "Use the molecular ion peak to find the molecular formula",
-              "Use the IR spectrum to identify the functional groups",
-              "Use NMR to find how the atoms are arranged",
-              "Draw the structure and check it against every piece of data"
+              "Find the empirical formula from percentage or combustion data",
+              "Use the M⁺ peak to find the molecular formula",
+              "Count the missing hydrogens and use IR to find the groups",
+              "Use NMR to find how the atoms are joined",
+              "Draw the structure and check it against every clue"
             ]
           }
         },
         {
+          "type": "subheading",
+          "text": "The data"
+        },
+        {
           "type": "list",
           "items": [
-            "Use the molecular formula to find the number of double bonds or rings. A saturated compound with no ring has 2n + 2 hydrogens for n carbons. Oxygen does not change this. Fewer hydrogens means a C=C, a C=O or a ring.",
-            "Each IR group you find must show up as the right peak or fragment in the other data.",
-            "If a structure does not fit one piece of data, it is wrong, even if it fits the others."
+            "Burning 0.510 g of X gives 1.10 g of CO₂ and 0.450 g of H₂O.",
+            "Mass spectrum: M⁺ at m/z 102, with peaks at m/z 57 and 29.",
+            "IR: a strong peak at 1740 cm⁻¹, one at about 1200 cm⁻¹, and no broad O–H.",
+            "¹³C NMR: five peaks, one of them at 174 ppm."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Take the data in order, from formula to groups to arrangement.",
-            "Check the answer against every piece of data."
+          "type": "table",
+          "columns": [
+            "¹H δ / ppm",
+            "Integration",
+            "Splitting"
+          ],
+          "rows": [
+            [
+              "4.1",
+              "2",
+              "Quartet"
+            ],
+            [
+              "2.3",
+              "2",
+              "Quartet"
+            ],
+            [
+              "1.3",
+              "3",
+              "Triplet"
+            ],
+            [
+              "1.1",
+              "3",
+              "Triplet"
+            ]
           ]
-        }
-      ]
-    },
-    {
-      "heading": "A worked deduction",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A compound contains 48.6% carbon, 8.1% hydrogen and 43.2% oxygen by mass. Its mass spectrum has M⁺ at m/z 74. Its IR spectrum has a strong peak at 1740 cm⁻¹ and no O–H absorption."
         },
         {
-          "type": "steps",
+          "type": "subheading",
+          "text": "Step by step"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Moles of C = 1.10 ÷ 44.0 = 0.0250, so mass of C = 0.0250 × 12.0 = 0.300 g",
+            "Moles of H₂O = 0.450 ÷ 18.0 = 0.0250, so moles of H = 0.0500 and mass of H = 0.0500 g",
+            "Mass of O = 0.510 − 0.300 − 0.0500 = 0.160 g, and moles of O = 0.160 ÷ 16.0 = 0.0100",
+            "Ratio C : H : O = 0.0250 : 0.0500 : 0.0100 = 2.5 : 5 : 1. Double it: **C₅H₁₀O₂**, mass 102",
+            "M⁺ is 102, so the molecular formula is C₅H₁₀O₂",
+            "Saturated would be C₅H₁₂O₂. Two H are missing, so there is one double bond",
+            "IR: C=O at 1740 and C–O at 1200, with no O–H. Two O, one C=O, no acid: an **ester**",
+            "¹³C: five peaks for five carbons, so every carbon is in a different environment. 174 ppm is the ester C=O",
+            "¹H: two triplet and quartet pairs mean **two ethyl groups**. The CH₂ at 4.1 is joined to O; the CH₂ at 2.3 is next to C=O",
+            "MS: 57 is CH₃CH₂CO⁺ and 29 is C₂H₅⁺",
+            "X is **ethyl propanoate**, CH₃CH₂COOCH₂CH₃"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of ethyl propanoate, an ester with an ethyl group on each side of the COO link.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCC(=O)OCC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.22431864335456,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468364,
+                    16.999999999999996
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601273,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    88.33459118601272,
+                    -34
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    58.88972745734182,
+                    16.999999999999996
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.44486372867091,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    16.999999999999996
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Unknown X: ethyl propanoate"
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
             {
-              "lead": "Empirical formula",
-              "text": "C: 48.6 ÷ 12 = 4.05; H: 8.1 ÷ 1 = 8.1; O: 43.2 ÷ 16 = 2.70. Divide by 2.70 to get 1.5 : 3 : 1, then double to get C₃H₆O₂."
+              "wrong": "Mass of O = mass of CO₂ + H₂O − mass of sample",
+              "right": "Mass of O = sample − C − H. The products also hold oxygen from the air"
             },
             {
-              "lead": "Molecular formula",
-              "text": "The empirical formula mass is 74, the same as M⁺, so the molecular formula is C₃H₆O₂."
+              "wrong": "Moles of H = moles of H₂O",
+              "right": "Double it: each H₂O has two H"
             },
             {
-              "lead": "IR",
-              "text": "The 1740 cm⁻¹ peak is C=O. There is no O–H absorption, so it is not an acid. With two oxygens it is an ester."
+              "wrong": "Rounding 2.5 : 5 : 1 to 3 : 5 : 1",
+              "right": "Multiply up until every number is whole"
             },
             {
-              "lead": "¹H NMR",
-              "text": "Two singlets in the ratio 3 : 3, at δ 2.0 (CH₃ next to C=O) and δ 3.7 (CH₃ next to O). No splitting means no neighbouring protons."
-            },
-            {
-              "lead": "Structure",
-              "text": "CH₃COOCH₃, methyl ethanoate. Its ¹³C NMR would have three peaks: CH₃, OCH₃ and C=O."
+              "wrong": "A triplet has 3 neighbouring H",
+              "right": "A triplet has 2: lines = n + 1"
             }
           ]
         },
         {
-          "type": "key-points",
-          "items": ["State the evidence for each step.", "Show the arithmetic for the formulae."]
+          "type": "tip",
+          "text": "Show the moles of every element. A right formula with no working can lose most of the marks."
+        },
+        {
+          "type": "quick-check",
+          "q": "Methyl butanoate, CH₃CH₂CH₂COOCH₃, has the same formula as X. What would its ¹H NMR show that X's doesn't?",
+          "options": [
+            "A 3H singlet near 3.7 ppm",
+            "A broad O–H peak",
+            "A quartet at 4.1 ppm"
+          ],
+          "answer": 0,
+          "right": "Right. Its O–CH₃ has no H on the next atom, so it is a singlet, on a carbon joined to O.",
+          "wrong": "Not quite. Look at the CH₃ joined to O: what is next to it?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A compound contains 54.5% carbon, 9.1% hydrogen and 36.4% oxygen. Calculate its empirical formula.",
-      "a": "C: 54.5 ÷ 12 = 4.54; H: 9.1 ÷ 1 = 9.1; O: 36.4 ÷ 16 = 2.275. Divide by 2.275: 2 : 4 : 1, so C₂H₄O.",
-      "marks": 3
+      "q": "Why do you need the mass spectrum as well as percentage composition to find a molecular formula?",
+      "a": "Percentages only give the simplest ratio of atoms. The M⁺ peak gives the Mᵣ, which shows how many empirical units are in a molecule.",
+      "marks": 2,
+      "points": [
+        "Percentage composition gives only the **empirical formula** (simplest ratio).",
+        "The **M⁺ peak** gives the Mᵣ, so Mᵣ ÷ empirical formula mass gives the multiple."
+      ]
     },
     {
-      "q": "A compound has empirical formula CH₂O and its molecular ion peak is at m/z 60. Find its molecular formula.",
-      "a": "Empirical formula mass = 30. 60 ÷ 30 = 2, so the molecular formula is C₂H₄O₂.",
-      "marks": 2
+      "q": "A compound is 40.0% C, 6.7% H and 53.3% O by mass. Its M⁺ peak is at m/z 90. Find its molecular formula.",
+      "a": "C 3.33, H 6.7, O 3.33, so CH₂O (mass 30). 90 ÷ 30 = 3, so C₃H₆O₃.",
+      "marks": 3,
+      "points": [
+        "40.0 ÷ 12.0 = 3.33; 6.7 ÷ 1.0 = 6.7; 53.3 ÷ 16.0 = 3.33",
+        "Ratio 1 : 2 : 1, so the empirical formula is **CH₂O**",
+        "90 ÷ 30 = 3, so the molecular formula is **C₃H₆O₃**"
+      ]
     },
     {
-      "q": "An IR spectrum shows a very broad absorption at 2500–3300 cm⁻¹ and a peak at 1710 cm⁻¹. What can you deduce?",
-      "a": "A carboxylic acid is present: the very broad O–H and the C=O.",
-      "marks": 2
+      "q": "Burning 0.290 g of a compound of C, H and O gives 0.660 g of CO₂ and 0.270 g of H₂O. Find its empirical formula.",
+      "a": "C 0.0150 mol (0.180 g), H 0.0300 mol (0.0300 g), O 0.080 g = 0.0050 mol. Ratio 3 : 6 : 1, so C₃H₆O.",
+      "marks": 3,
+      "points": [
+        "Moles of C = 0.660 ÷ 44.0 = 0.0150; moles of H = 2 × 0.270 ÷ 18.0 = 0.0300",
+        "Mass of O = 0.290 − 0.180 − 0.0300 = 0.080 g, so 0.0050 mol",
+        "Ratio 3 : 6 : 1, so **C₃H₆O**"
+      ]
+    },
+    {
+      "q": "That compound has a strong IR peak at 1715 cm⁻¹ and its ¹H NMR spectrum has only one peak. Identify it and explain.",
+      "a": "Propanone. The IR peak is C=O. One ¹H peak means all six H are in one environment: two identical CH₃ groups either side of the C=O.",
+      "marks": 2,
+      "points": [
+        "**Propanone**, CH₃COCH₃: the 1715 cm⁻¹ peak is **C=O**.",
+        "One ¹H peak: all H are in the **same environment**, so two identical CH₃ groups (not propanal, which would show three peaks)."
+      ]
+    },
+    {
+      "q": "A ¹H NMR peak at δ 1.2 is a triplet with an integration of 3. What does it tell you?",
+      "a": "It is a CH₃ group joined to a carbon that has two H on it, a CH₂.",
+      "marks": 2,
+      "points": [
+        "Integration 3: a **CH₃** group.",
+        "Triplet: **two H on the neighbouring carbon**, so it is next to a CH₂."
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 4.2.4h", "OCR 6.3.2e"]
+      "spec_codes": [
+        "OCR 4.2.4h",
+        "OCR 6.3.2e"
+      ],
+      "worked_example": {
+        "exemplar_id": "0efc923b-e772-4f08-a67d-b5d670218267",
+        "source": "OCR jun 2018, Paper 2, Q22(c)(i)",
+        "question": "Compound N is a fuel additive containing carbon, hydrogen and oxygen only.\n\nComplete combustion of 1.71 g of compound N produces 2.97 g of CO₂ and 1.62 g of H₂O. The relative molecular mass of compound N is 76.0.\n\n**Calculate the molecular formula of N and suggest a possible structure for the compound.**",
+        "marks": 5,
+        "think": [
+          "All the carbon went into CO₂ and all the hydrogen into H₂O, so start with the moles of each.",
+          "Remember each H₂O has two H. Turn the moles into a C : H ratio.",
+          "Use the Mᵣ of 76.0 to find how much mass is left for oxygen.",
+          "Draw any structure with exactly that many C, H and O atoms."
+        ],
+        "answer_points": [
+          "n(CO₂) = 2.97 ÷ 44 = 0.0675 mol, so 0.0675 mol of C",
+          "n(H₂O) = 1.62 ÷ 18 = 0.0900 mol, so 0.180 mol of H",
+          "C : H = 0.0675 : 0.180 = **3 : 8**",
+          "C₃H₈ has mass 44, leaving 76 − 44 = 32, which is two O: **C₃H₈O₂**",
+          "A correct structure, such as propane-1,2-diol, HOCH₂CH(OH)CH₃"
+        ],
+        "tip": "The structure mark is given on its own, but the structure must have 3 C, 8 H and 2 O. Draw each bond to the O of the OH group. An OH group written the wrong way round, bonded through its H, gets no mark."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 18C.18"],
+      "spec_codes": [
+        "EDEX 18C.18"
+      ],
+      "worked_example": {
+        "exemplar_id": "bff80f2e-003b-4dec-aab0-e5e997198609",
+        "source": "EDEXCEL nov 2021, Paper 2, Q8(a)",
+        "question": "This question is about a dicarboxylic acid Y which is present in some citrus fruits. Y contains only the elements carbon, hydrogen and oxygen.\n\nA sample of Y with a mass of 1.98 g was burned completely in excess oxygen. The reaction formed 2.51 g of carbon dioxide, CO₂, and 0.69 g of water, H₂O.\n\n**Use these data to calculate the empirical formula of Y.**",
+        "marks": 4,
+        "think": [
+          "Find the mass of C in the CO₂ and of H in the H₂O.",
+          "The rest of the sample's mass is oxygen from Y.",
+          "Turn each mass into moles, then divide by the smallest and scale to whole numbers."
+        ],
+        "answer_points": [
+          "Mass of C = 2.51 × 12 ÷ 44 = 0.6845 g; mass of H = 0.69 × 2 ÷ 18 = 0.0767 g",
+          "Mass of O = 1.98 − 0.6845 − 0.0767 = 1.219 g",
+          "Moles: C 0.6845 ÷ 12 = 0.0570; H 0.0767; O 1.219 ÷ 16 = 0.0762",
+          "Ratio 1 : 1.35 : 1.34, and × 3 gives **C₃H₄O₄**"
+        ],
+        "tip": "Finding oxygen as (2.51 + 0.69) − 1.98 gets no mark: that is oxygen taken from the air when Y burned, not oxygen in Y."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Tests as evidence",
+          "stop": {
+            "emoji": "🧪",
+            "word": "Test-tube clues"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "You may also use the characteristic reactions of functional groups as evidence, as well as the spectra."
+              "text": "Your course also lets you use the reactions of functional groups as evidence. A quick test can confirm a group the IR suggests."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🟠",
+                  "lead": "Bromine water decolourises:",
+                  "text": "a **C=C** is present."
+                },
+                {
+                  "emoji": "🫧",
+                  "lead": "Fizzes with NaHCO₃ or Na₂CO₃:",
+                  "text": "a **carboxylic acid**. The gas is CO₂."
+                },
+                {
+                  "emoji": "🟡",
+                  "lead": "Orange precipitate with 2,4-DNPH:",
+                  "text": "a **C=O** in an aldehyde or a ketone."
+                },
+                {
+                  "emoji": "🪞",
+                  "lead": "Silver mirror with Tollens' reagent, or red precipitate with Fehling's:",
+                  "text": "an **aldehyde**, not a ketone."
+                },
+                {
+                  "emoji": "🟢",
+                  "lead": "Acidified dichromate turns from orange to green on warming:",
+                  "text": "a primary or secondary **alcohol**, or an aldehyde."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Combustion in the lab"
             },
             {
               "type": "list",
               "items": [
-                "Bromine water decolourises: C=C is present.",
-                "Fizzing with sodium carbonate: a carboxylic acid is present.",
-                "Orange-yellow precipitate with 2,4-DNP: a carbonyl compound.",
-                "Silver mirror with Tollens' reagent: an aldehyde.",
-                "Orange to green with acidified dichromate on warming: a primary or secondary alcohol, or an aldehyde."
+                "The gases pass a water absorber first, then a CO₂ absorber. Each gains the mass of what it soaks up.",
+                "The oxygen must be dry, or the water absorber also picks up water from the oxygen.",
+                "If the compound contains nitrogen, its mass is found separately. Subtract it along with C and H before you find O."
               ]
             },
             {
-              "type": "paragraph",
-              "text": "Use these results together with the formula and spectra to confirm the structure."
+              "type": "quick-check",
+              "q": "A compound decolourises bromine water but doesn't fizz with NaHCO₃. What do you know?",
+              "options": [
+                "It has a C=C and no COOH",
+                "It has a COOH and no C=C",
+                "It is an aldehyde"
+              ],
+              "answer": 0,
+              "right": "Right. Bromine water shows the C=C, and no fizz rules out an acid.",
+              "wrong": "Not quite. Take each test on its own."
             }
           ]
         }
@@ -195,15 +894,16 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "fece1487-e52c-492a-a421-976fdb9417b0",
       "090b77dc-e70f-486a-bbc4-bbeed5b0a996",
       "381f80e8-1d73-47fb-84d7-bdd72fbc7142"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "0efc923b-e772-4f08-a67d-b5d670218267",
+      "bff80f2e-003b-4dec-aab0-e5e997198609"
+    ]
   }
 }
