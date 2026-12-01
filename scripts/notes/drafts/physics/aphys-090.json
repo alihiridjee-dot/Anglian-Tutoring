@@ -40,11 +40,11 @@
         },
         {
           "type": "quick-check",
-          "q": "Which rotational quantity plays the part of mass?",
-          "options": ["Moment of inertia", "Torque", "Angular momentum"],
+          "q": "In a straight line, power is Fv. What is its partner for rotation?",
+          "options": ["Tω", "Iω", "Tθ"],
           "answer": 0,
-          "right": "Right. Moment of inertia measures how hard it is to change an object's rotation.",
-          "wrong": "Not quite. Mass is what resists a change in motion. What resists a change in rotation?"
+          "right": "Right. Swap force for torque and velocity for angular velocity.",
+          "wrong": "Not quite. Swap each straight-line quantity for its partner in the table."
         }
       ]
     },
@@ -174,7 +174,7 @@
             "question": "A wheel starts from rest with a uniform angular acceleration of {a} rad s⁻². Calculate the angle it turns through in {t} s.",
             "variables": [
               { "id": "a", "min": 1.5, "max": 6, "step": 0.5 },
-              { "id": "t", "min": 2, "max": 12, "step": 1 }
+              { "id": "t", "min": 5, "max": 10, "step": 1 }
             ],
             "answer": { "formula": "0.5 * a * t ^ 2", "unit": "rad", "decimals": 2, "tolerance_percent": 1 },
             "working": ["θ = ω₁t + αt² ÷ 2, with ω₁ = 0", "θ = {a} × {t}² ÷ 2", "θ = {answer} rad"]
@@ -283,7 +283,8 @@
           "type": "rows",
           "items": [
             { "emoji": "🛞", "lead": "Friction always acts", "text": "in bearings and on rotating machinery. It gives a **frictional torque** against the motion." },
-            { "emoji": "➖", "lead": "Resultant torque", "text": "= driving torque − frictional torque. Only that resultant gives α." }
+            { "emoji": "➖", "lead": "Resultant torque", "text": "= driving torque − frictional torque. Only that resultant gives α." },
+            { "emoji": "🟦", "lead": "Area under a torque–angle graph", "text": "is the work done, because W = Tθ." }
           ]
         },
         {
@@ -302,8 +303,8 @@
             "alt": "Find the angular acceleration of a flywheel from the resultant torque and its moment of inertia.",
             "question": "A resultant torque of {T} N m acts on a flywheel of moment of inertia {I} kg m². Calculate its angular acceleration.",
             "variables": [
-              { "id": "T", "min": 1, "max": 8, "step": 0.5 },
-              { "id": "I", "min": 0.2, "max": 2, "step": 0.1 }
+              { "id": "T", "min": 2, "max": 6, "step": 0.5 },
+              { "id": "I", "min": 0.4, "max": 1.6, "step": 0.2 }
             ],
             "answer": { "formula": "T / I", "unit": "rad s⁻²", "decimals": 2, "tolerance_percent": 1 },
             "working": ["α = T ÷ I", "α = {T} ÷ {I}", "α = {answer} rad s⁻²"]
@@ -470,9 +471,9 @@
             "alt": "Find the new angular speed when a spinning object's moment of inertia falls.",
             "question": "An object spins freely at {w} rad s⁻¹ with moment of inertia {I1} kg m². Its moment of inertia changes to {I2} kg m² with no external torque. Calculate its new angular speed.",
             "variables": [
-              { "id": "I1", "min": 2, "max": 5, "step": 0.5 },
-              { "id": "w", "min": 1, "max": 4, "step": 0.5 },
-              { "id": "I2", "min": 1.2, "max": 1.8, "step": 0.2 }
+              { "id": "I1", "min": 0.6, "max": 1.2, "step": 0.1 },
+              { "id": "w", "min": 14, "max": 20, "step": 2 },
+              { "id": "I2", "min": 0.3, "max": 0.5, "step": 0.05 }
             ],
             "answer": { "formula": "I1 * w / I2", "unit": "rad s⁻¹", "decimals": 2, "tolerance_percent": 1 },
             "working": ["I₁ω₁ = I₂ω₂", "ω₂ = {I1} × {w} ÷ {I2}", "ω₂ = {answer} rad s⁻¹"]
@@ -520,22 +521,22 @@
   ],
   "checks": [
     {
-      "q": "A ceiling fan turning at 4.0 rev s⁻¹ is switched off and slows uniformly to rest in 12 s. Calculate how many revolutions it makes while stopping.",
-      "a": "ω₁ = 4.0 × 2π = 25.1 rad s⁻¹. θ = ((25.1 + 0) ÷ 2) × 12 = 151 rad. Turns = 151 ÷ 2π = 24 revolutions.",
-      "marks": 2,
-      "points": ["θ = ((ω₁ + ω₂) ÷ 2)t = 151 rad", "151 ÷ 2π = 24 revolutions"]
-    },
-    {
-      "q": "A flywheel's angular speed is raised by 20%. By what factor does the energy it stores rise?",
-      "a": "Eₖ = ½Iω², so the energy rises by 1.2² = 1.44.",
-      "marks": 1,
-      "points": ["Factor = 1.2² = 1.44"]
-    },
-    {
-      "q": "A skater spins at 1.8 rad s⁻¹ with moment of inertia 4.5 kg m². She pulls her arms in, so her moment of inertia becomes 1.5 kg m². Calculate her new angular speed, and explain why her kinetic energy rises.",
-      "a": "No external torque, so 4.5 × 1.8 = 1.5 × ω, giving ω = 5.4 rad s⁻¹. Eₖ rises from ½ × 4.5 × 1.8² = 7.3 J to ½ × 1.5 × 5.4² = 21.9 J. The extra energy comes from the work her muscles do pulling her arms in.",
+      "q": "A drill bit speeds up uniformly from rest to 90 rad s⁻¹ while turning through 30 rad. Calculate its angular acceleration and the time this takes.",
+      "a": "ω₂² = ω₁² + 2αθ, so 90² = 2 × α × 30 and α = 8100 ÷ 60 = 135 rad s⁻². t = (ω₂ − ω₁) ÷ α = 90 ÷ 135 = 0.67 s.",
       "marks": 3,
-      "points": ["Iω conserved: ω = 4.5 × 1.8 ÷ 1.5 = 5.4 rad s⁻¹", "Eₖ rises from 7.3 J to 21.9 J", "Her muscles do work pulling her arms in"]
+      "points": ["Uses ω₂² = ω₁² + 2αθ with ω₁ = 0", "α = 135 rad s⁻²", "t = 90 ÷ 135 = 0.67 s"]
+    },
+    {
+      "q": "A flywheel stores 18 kJ when it spins at 300 rad s⁻¹. Calculate its moment of inertia.",
+      "a": "Eₖ = ½Iω², so I = 2Eₖ ÷ ω² = 2 × 18 000 ÷ 300² = 0.40 kg m².",
+      "marks": 2,
+      "points": ["I = 2Eₖ ÷ ω²", "I = 36 000 ÷ 90 000 = 0.40 kg m²"]
+    },
+    {
+      "q": "A motor spins a flywheel of moment of inertia 0.50 kg m² up from rest to 40 rad s⁻¹. The resultant torque is a constant 4.0 N m. Calculate the work done on the flywheel and the angle it turns through.",
+      "a": "Work done = gain in Eₖ = ½ × 0.50 × 40² = 400 J. W = Tθ, so θ = 400 ÷ 4.0 = 100 rad.",
+      "marks": 3,
+      "points": ["W = ½Iω² = 400 J", "Uses W = Tθ", "θ = 100 rad"]
     },
     {
       "q": "A wheel of moment of inertia 0.80 kg m² spins at 45 rad s⁻¹. A brake gives a constant torque of 15 N m. Calculate how long the wheel takes to stop.",
@@ -544,10 +545,10 @@
       "points": ["TΔt = Δ(Iω)", "Δt = 36 ÷ 15 = 2.4 s"]
     },
     {
-      "q": "A motor turns a shaft at 30 rev s⁻¹ with an output torque of 4.0 N m. Calculate its output power and the work it does in 5.0 s.",
-      "a": "ω = 30 × 2π = 188.5 rad s⁻¹. P = Tω = 4.0 × 188.5 = 754 W. W = Pt = 754 × 5.0 = 3770 J.",
-      "marks": 3,
-      "points": ["ω = 188.5 rad s⁻¹", "P = Tω = 754 W", "W = 3.77 × 10³ J"]
+      "q": "A motor delivers 600 W to a shaft turning at 20 rev s⁻¹. Calculate the torque on the shaft.",
+      "a": "ω = 20 × 2π = 125.7 rad s⁻¹. T = P ÷ ω = 600 ÷ 125.7 = 4.8 N m.",
+      "marks": 2,
+      "points": ["ω = 20 × 2π = 125.7 rad s⁻¹", "T = P ÷ ω = 4.8 N m"]
     }
   ],
   "boards": {
@@ -584,6 +585,8 @@
       "27ca32b0-fbc0-451c-9d56-920f4382c604",
       "c13c404a-7424-4fc6-b02e-130c1ee505f8"
     ],
-    "exemplar_ids": ["0d70119c-a50d-44c5-8bf7-76205ea91d6f"]
+    "exemplar_ids": ["0d70119c-a50d-44c5-8bf7-76205ea91d6f"],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }

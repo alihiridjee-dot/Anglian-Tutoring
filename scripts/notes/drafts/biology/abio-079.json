@@ -3,155 +3,450 @@
   "concept_id": "abio-079",
   "subject": "biology",
   "title": "Genome sequencing and bioinformatics",
-  "key_idea": "Sequencing reads the order of bases in DNA. Automated methods now read whole genomes quickly and cheaply. Computers store and compare the sequences, and this lets scientists predict proteins, compare species and individuals, and tailor medicine.",
+  "key_idea": "**Sequencing** reads the order of bases in DNA, and it is now fast and automated. Computers store and compare the sequences: **bioinformatics**. From a genome you can predict proteins, compare individuals and species, and track disease.",
   "sections": [
     {
-      "heading": "Reading DNA: sequencing methods",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "DNA sequencing finds the order of bases in a piece of DNA. The methods have improved rapidly since the first ones."
+          "text": "Every cell carries a full set of instructions written in four bases: A, T, C and G. Sequencing reads that code letter by letter. Once it is read, computers can compare it, predict proteins from it and spot the differences that matter."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of a huge cookbook. Each recipe makes one dish. Between the recipes are blank pages and notes saying when to cook what. Reading the book from cover to cover is sequencing.",
+          "map": [
+            {
+              "emoji": "📚",
+              "lead": "The whole book",
+              "text": "is the **genome**."
+            },
+            {
+              "emoji": "📝",
+              "lead": "One recipe",
+              "text": "is a **gene**, coding for one polypeptide."
+            },
+            {
+              "emoji": "🍲",
+              "lead": "Every dish the book can make",
+              "text": "is the **proteome**."
+            },
+            {
+              "emoji": "📄",
+              "lead": "The blank pages and notes",
+              "text": "are **non-coding DNA** and regulatory sequences."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Genome",
-              "meaning": "All the DNA in a cell of an organism, including genes and non-coding DNA."
+              "meaning": "All the DNA in an organism, genes and non-coding DNA together."
             },
             {
               "term": "Proteome",
-              "meaning": "All the proteins an organism can make, coded for by its genome."
+              "meaning": "All the proteins an organism's genome can code for."
+            },
+            {
+              "term": "Sequencing",
+              "meaning": "Finding the order of bases in a length of DNA."
             },
             {
               "term": "Bioinformatics",
-              "meaning": "Using computers to store, search and analyse biological data such as DNA sequences."
+              "meaning": "Using computers to store, search and analyse biological data, such as sequences."
+            },
+            {
+              "term": "Computational biology",
+              "meaning": "Using that data to build models and run calculations that answer biological questions."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "**Sanger sequencing** copies the DNA many times. Each copy stops at a modified base carrying a fluorescent label.",
-            "The fragments are separated by length. The colour of the label at the end of each fragment shows the base at that position.",
-            "**High-throughput sequencing** reads millions of fragments at the same time. It is far faster and cheaper than Sanger sequencing.",
-            "Sequencing methods are continuously updated and have become automated.",
-            "A computer joins the overlapping fragments to assemble the whole sequence."
-          ]
+          "type": "tip",
+          "text": "Define a genome as **all the DNA** of an organism. \"All the genes\" is not the same: it leaves out the non-coding DNA."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Sequencing methods have moved from Sanger sequencing to automated high-throughput sequencing.",
-            "Faster sequencing has made whole-genome projects possible."
-          ]
+          "type": "quick-check",
+          "q": "Which is bigger in a human: the genome, or the part of it that codes for proteins?",
+          "options": [
+            "The genome",
+            "The coding part",
+            "They are the same"
+          ],
+          "answer": 0,
+          "right": "Right. Most human DNA does not code for proteins, so the genome is far bigger.",
+          "wrong": "Not quite. Think of the blank pages in the cookbook."
         }
       ]
     },
     {
-      "heading": "Genome projects and the proteome",
+      "heading": "Reading the bases",
+      "stop": {
+        "emoji": "📖",
+        "word": "Fast and automated"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Sequencing projects have read the genomes of a wide range of organisms, including humans. The sequence of a gene can be used to work out the protein it codes for."
+          "text": "This stop covers how sequencing has changed, and how a whole genome is read."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The genetic code tells us which amino acid each triplet codes for, so the sequence of amino acids in a polypeptide can be predicted from the gene.",
-            "Knowing the proteome of a pathogen can identify potential **antigens**. These can be used to make vaccines.",
-            "Genomes can be compared between individuals, to find variations linked to disease or to characteristics.",
-            "Genomes can be compared between species, to find how closely related they are and how they evolved.",
-            "Comparing genes between organisms helps work out the function of an unknown gene."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A known gene sequence lets scientists predict the amino acid sequence of its protein.",
-            "Comparing genomes shows differences between individuals and evolutionary relationships between species."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Bioinformatics and databases",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Sequencing produces huge amounts of data. Computers are needed to store it and to find patterns in it."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Sequences are held in databases that scientists around the world can search.",
-            "Computers compare a new sequence with stored ones to find similar genes in other organisms.",
-            "Computational biology uses this data to link genotype to phenotype, to track the spread of disease and to search for evolutionary relationships."
+            {
+              "emoji": "🐢",
+              "lead": "The first methods:",
+              "text": "read one short length of DNA at a time, partly by hand. A genome took years."
+            },
+            {
+              "emoji": "🤖",
+              "lead": "Automated:",
+              "text": "machines now add the reagents, read the bases and record the result. Methods are **continuously updated**."
+            },
+            {
+              "emoji": "🚀",
+              "lead": "High-throughput sequencing:",
+              "text": "reads **millions of fragments at the same time**. It is far faster and cheaper, so whole genomes are routine."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
+            "kind": "trail",
+            "alt": "Reading a genome: DNA is extracted from cells, cut into short fragments, millions of fragments are read at once, and a computer joins the overlaps into one sequence.",
+            "stops": [
+              {
+                "emoji": "🧬",
+                "label": "Extract",
+                "word": "DNA from cells"
+              },
+              {
+                "emoji": "✂️",
+                "label": "Fragment",
+                "word": "Short pieces"
+              },
+              {
+                "emoji": "🔬",
+                "label": "Read",
+                "word": "Millions at once"
+              },
+              {
+                "emoji": "💻",
+                "label": "Assemble",
+                "word": "Join the overlaps"
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Each fragment is short, so a computer lines up the ends that match. Overlapping reads are joined until the whole sequence is rebuilt."
+        },
+        {
+          "type": "subheading",
+          "text": "Joining overlaps"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Three reads come off the machine: **ATGCCTA**, **CCTAGGT** and **AGGTTCA**.",
+            "The end of the first read, **CCTA**, matches the start of the second. Join them: ATGCCTAGGT.",
+            "The end of that, **AGGT**, matches the start of the third. Join them: ATGCCTAGGTTCA.",
+            "The rebuilt sequence is **13 bases** long."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A real genome has billions of bases, so this is done only by computer. That is one reason sequencing and bioinformatics grew up together."
+        },
+        {
+          "type": "quick-check",
+          "q": "Two reads are GATTCAC and CACGTA. What is the joined sequence?",
+          "options": [
+            "GATTCACGTA",
+            "GATTCACCACGTA",
+            "CACGTAGATTC"
+          ],
+          "answer": 0,
+          "right": "Right. CAC is shared, so it is written once.",
+          "wrong": "Not quite. Find the bases at the end of one read that start the other, and write them only once."
+        }
+      ]
+    },
+    {
+      "heading": "From genome to proteins",
+      "stop": {
+        "emoji": "🧩",
+        "word": "Triplets to proteins"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how a known base sequence predicts a protein, and why that matters for vaccines."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "3️⃣",
+              "lead": "The genetic code:",
+              "text": "each **triplet** of bases codes for one amino acid."
+            },
+            {
+              "emoji": "➡️",
+              "lead": "So the order of bases",
+              "text": "gives the **order of amino acids** in the polypeptide."
+            },
+            {
+              "emoji": "🛑",
+              "lead": "A stop codon",
+              "text": "ends the polypeptide. It codes for no amino acid."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A bacterial gene's coding sequence is **900 bases**, including the stop codon.",
+            "Number of triplets: 900 ÷ 3 = 300.",
+            "Take off the stop codon: 300 − 1 = 299.",
+            "The polypeptide has **299 amino acids**."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Proteomes and vaccines"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Sequencing projects have read the genomes of many organisms, **humans included**, along with many bacteria and viruses.",
+            "In **simpler organisms**, such as bacteria and viruses, the genome can be turned into the proteome fairly directly.",
+            "The proteome of a pathogen shows its surface proteins. These are possible **antigens**.",
+            "A vaccine can be made from those antigens, so it triggers the right immune response before infection.",
+            "Some pathogens mutate quickly. Sequencing a new strain shows whether its antigens have changed, so the vaccine can be updated."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why must a vaccine be checked against the sequenced genome of a new strain?",
+          "options": [
+            "Mutations may have changed the shape of its antigens",
+            "The new strain has no proteins",
+            "Vaccines contain the pathogen's DNA"
+          ],
+          "answer": 0,
+          "right": "Right. A changed base sequence can change the amino acids, and so the antigen.",
+          "wrong": "Not quite. What does a change in the base sequence do to the protein?"
+        }
+      ]
+    },
+    {
+      "heading": "Comparing genomes",
+      "stop": {
+        "emoji": "🔍",
+        "word": "Spot the difference"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers what comparing sequences tells you, between individuals and between species."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "👥",
+              "lead": "Between individuals:",
+              "text": "people differ at millions of bases. Linking those differences to a trait or a disease risk connects **genotype to phenotype**."
+            },
+            {
+              "emoji": "🐒",
+              "lead": "Between species:",
+              "text": "the **fewer base differences**, the fewer mutations have built up since they split. So they share a **more recent common ancestor**."
+            },
+            {
+              "emoji": "🦠",
+              "lead": "Between samples of a pathogen:",
+              "text": "strains from different patients can be compared. This shows how a disease spreads and where an outbreak began: **epidemiology**."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A gene 1200 bases long is compared in three species of frog, P, Q and R.",
+            "P and Q differ at 18 bases: 18 ÷ 1200 × 100 = 1.5%.",
+            "P and R differ at 96 bases: 96 ÷ 1200 × 100 = 8%.",
+            "P and Q differ less, so they are **more closely related**."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Say what is compared: the **base sequence** of the DNA. Mark schemes reward the idea of comparing, and a link from fewer differences to closer relationship."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "sort",
-            "alt": "Sort the uses of sequence data.",
-            "prompt": "Sort each use of sequence data under the right heading.",
+            "alt": "Sort six uses of sequence data by what is being compared: individuals of one species, or different species.",
+            "prompt": "What is being compared in each case?",
             "groups": [
-              "Comparing sequences",
-              "Using the predicted protein"
+              "Individuals of one species",
+              "Different species"
             ],
             "items": [
               {
-                "text": "Finding how closely two species are related",
+                "text": "Finding an allele linked to a heart condition",
                 "group": 0
               },
               {
-                "text": "Finding variations between individuals",
+                "text": "Choosing a drug that suits one patient",
                 "group": 0
               },
               {
-                "text": "Identifying a gene's function from a similar gene in another species",
+                "text": "Finding which cattle carry a harmful allele",
                 "group": 0
               },
               {
-                "text": "Choosing an antigen to use in a vaccine",
+                "text": "Building an evolutionary tree of bats",
                 "group": 1
               },
               {
-                "text": "Predicting the amino acid sequence of a polypeptide",
+                "text": "Checking whether two beetles are one species",
                 "group": 1
               },
               {
-                "text": "Designing a drug to fit a protein",
+                "text": "Finding a human gene's partner in mice",
                 "group": 1
               }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "Scientists want to find where a flu outbreak began. Whose sequences should they compare?",
+          "options": [
+            "The virus taken from many different patients",
+            "The patients' own genomes",
+            "The vaccine given last winter"
+          ],
+          "answer": 0,
+          "right": "Right. Strains that differ least are most closely linked, so you can trace the spread back.",
+          "wrong": "Not quite. Which organism is spreading from person to person?"
+        }
+      ]
+    },
+    {
+      "heading": "Bioinformatics",
+      "stop": {
+        "emoji": "💾",
+        "word": "Store, search, compare"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why computers are needed to make sense of sequence data."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Databases let scientists share and compare sequence data worldwide.",
-            "Bioinformatics links DNA sequence to protein, phenotype and evolutionary relationship."
+            {
+              "emoji": "🗄️",
+              "lead": "Store:",
+              "text": "databases hold **nucleotide sequences** of genes and genomes, and **amino acid sequences** and structures of proteins."
+            },
+            {
+              "emoji": "🌍",
+              "lead": "Share:",
+              "text": "scientists anywhere can search the same data online, so work is not repeated."
+            },
+            {
+              "emoji": "🧮",
+              "lead": "Compare:",
+              "text": "software **aligns** sequences and counts the differences in seconds, across thousands of sequences at once."
+            },
+            {
+              "emoji": "🔮",
+              "lead": "Predict:",
+              "text": "**computational biology** uses algorithms and models to predict a protein's structure and function from its sequence."
+            }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A new gene with an unknown job can be matched against the database. If it closely resembles a gene whose function is known, it probably does a similar job."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is a computer essential for comparing the genomes of 500 people?",
+          "options": [
+            "There is far too much data to align and compare by hand",
+            "Computers can sequence DNA without any sample",
+            "Genomes can only be stored on paper"
+          ],
+          "answer": 0,
+          "right": "Right. Billions of bases per person can only be stored and compared by software.",
+          "wrong": "Not quite. Think about how many bases there are in each genome."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe how the sequencing of a pathogen's genome can help in making a vaccine.",
-      "a": "The genome sequence is used to predict the sequences of the pathogen's proteins, its proteome. This identifies proteins that could act as antigens, which can be used in a vaccine.",
-      "marks": 3
+      "q": "State what is meant by the proteome.",
+      "a": "The full set of proteins that an organism's genome codes for.",
+      "marks": 1,
+      "points": [
+        "All the **proteins** coded for by the organism's **genome**."
+      ]
     },
     {
-      "q": "Explain why computers are essential in modern genome sequencing.",
-      "a": "High-throughput sequencing reads millions of short fragments at once. A computer assembles the overlapping fragments into a complete sequence and stores the huge amount of data in databases that can be searched and compared.",
-      "marks": 3
+      "q": "Give two ways in which DNA sequencing methods have changed since the first genomes were read.",
+      "a": "They have become automated, and they now read millions of fragments at the same time, so they are much faster and cheaper.",
+      "marks": 2,
+      "points": [
+        "**Automated**, or done by machine and computer.",
+        "**High-throughput**: many fragments read at once, so faster or cheaper."
+      ]
     },
     {
-      "q": "Suggest how comparing the genomes of two species could show how closely they are related.",
-      "a": "The more similar the base sequences are, the more recently the species shared a common ancestor, so the more closely related they are. Fewer differences mean fewer mutations have built up since they diverged.",
-      "marks": 3
+      "q": "A polypeptide has 250 amino acids. Calculate the smallest number of bases in the coding DNA, including the stop codon.",
+      "a": "250 + 1 = 251 codons. 251 × 3 = 753 bases.",
+      "marks": 2,
+      "points": [
+        "Add one codon for the stop: 250 + 1 = **251**.",
+        "251 × 3 = **753** bases."
+      ]
+    },
+    {
+      "q": "A newly sequenced fungal gene has no known function. Suggest how bioinformatics could suggest what it does.",
+      "a": "Search a database for genes with similar base sequences. If a similar gene has a known function, the new gene probably does a similar job.",
+      "marks": 2,
+      "points": [
+        "Compare its base sequence with sequences in a **database**.",
+        "A **similar sequence** with a known function suggests a similar function."
+      ]
+    },
+    {
+      "q": "Explain the difference between bioinformatics and computational biology.",
+      "a": "Bioinformatics stores, organises and searches biological data using computers. Computational biology uses that data in models and calculations to answer biological questions.",
+      "marks": 2,
+      "points": [
+        "Bioinformatics: **storing and searching** data, such as sequences, by computer.",
+        "Computational biology: **models and algorithms** that use the data to answer questions."
+      ]
     }
   ],
   "boards": {
@@ -162,17 +457,65 @@
         "AQA 3.8.3c",
         "AQA 3.8.3d"
       ],
+      "worked_example": {
+        "exemplar_id": "16e9c0d6-50b3-4700-ab57-bf59d26ec000",
+        "source": "AQA jun 2025, Paper 2, Q08.2",
+        "question": "The genome of the bacterium *Escherichia coli* is approximately 4.6 million base pairs in length and contains around 4000 genes.\n\nThe analysis of the genome of *E. coli* allows the proteome to be determined more easily than that of eukaryotes.\n\n**Explain why.**",
+        "marks": 2,
+        "think": [
+          "To get the proteome from a genome you read the genes that code for proteins.",
+          "What does a eukaryote's genome contain that does not code for protein?",
+          "What else in a eukaryote decides which proteins are actually made?"
+        ],
+        "answer_points": [
+          "*E. coli* has no **introns** or non-coding DNA, while eukaryotes do.",
+          "Eukaryotes have more **regulatory genes**."
+        ],
+        "tip": "Two marks, two different reasons: one about non-coding DNA, one about regulatory genes."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Why complex genomes are harder",
+          "stop": {
+            "emoji": "🧱",
+            "word": "Not all code"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop covers why the genome of a more complex organism can't easily be turned into its proteome."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Determining the genome of **simpler organisms** allows the sequences of the proteins they make to be worked out.",
-                "In **more complex organisms**, knowledge of the genome cannot easily be translated into the proteome.",
-                "This is because they have **non-coding DNA** and regulatory genes. Not every part of the genome codes for a protein."
+                {
+                  "emoji": "🦠",
+                  "lead": "Simpler organisms:",
+                  "text": "a bacterium's DNA is mostly genes, with **no introns**. Read a gene and you can predict its protein."
+                },
+                {
+                  "emoji": "🧍",
+                  "lead": "Non-coding DNA:",
+                  "text": "most of a eukaryote's genome codes for no protein. Its genes are split by **introns**, which are removed before translation."
+                },
+                {
+                  "emoji": "🎛️",
+                  "lead": "Regulatory genes:",
+                  "text": "they control **when and whether** other genes are expressed. So the genome alone doesn't show which proteins a cell makes."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why can't you find every human protein just by reading the genome from end to end?",
+              "options": [
+                "Much of it is non-coding, and regulatory genes decide which genes are expressed",
+                "Human genes have no stop codons",
+                "Human DNA uses different bases"
+              ],
+              "answer": 0,
+              "right": "Right. You must find the coding parts and know which are switched on.",
+              "wrong": "Not quite. Think of the blank pages and the notes in the cookbook."
             }
           ]
         }
@@ -182,23 +525,117 @@
       "spec_codes": [
         "EDEX 8.16"
       ],
+      "worked_example": {
+        "exemplar_id": "f566cd91-9dda-4d79-aaa5-60892ed56fff",
+        "source": "EDEXCEL jun 2018, Paper 2, Q10(c)(ii)",
+        "question": "Mucopolysaccharidosis type I (MPS I) is a genetic condition that affects the production of enzyme G. More than 50 different mutations in the gene for enzyme G have been found to result in MPS I. Most of these mutations involve changing a single base in the gene.\n\n**Explain how human genome sequencing can be used to identify the mutations associated with MPS I.**",
+        "marks": 3,
+        "think": [
+          "Whose genomes do you need? People who have the condition.",
+          "What do you compare them with? People who don't.",
+          "What are you looking for when you compare the two groups?"
+        ],
+        "answer_points": [
+          "Sequence the genomes of **people with MPS I**.",
+          "Sequence the genomes of a number of **people without** the condition.",
+          "**Compare the base sequences** to find mutations found only in people with the condition."
+        ],
+        "tip": "Both groups earn a mark each. Say you sequence people with the condition and people without it."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Personalised medicine",
+          "stop": {
+            "emoji": "💊",
+            "word": "Made for you"
+          },
           "blocks": [
             {
+              "type": "paragraph",
+              "text": "This stop covers how genome sequencing is used to fit treatment to a person, and the issues it raises."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🧬",
+                  "lead": "The idea:",
+                  "text": "people's genomes **differ**. Some alleles change how a drug is broken down or how well it works."
+                },
+                {
+                  "emoji": "🎯",
+                  "lead": "In practice:",
+                  "text": "sequence the patient, or their tumour, and choose the **drug and dose** that suit them."
+                },
+                {
+                  "emoji": "✅",
+                  "lead": "The gains:",
+                  "text": "drugs work better, there are fewer side effects, and no time is lost on drugs that won't work."
+                }
+              ]
+            },
+            {
               "type": "subheading",
-              "text": "Personalised medicine"
+              "text": "Social, moral and ethical issues"
             },
             {
               "type": "list",
               "items": [
-                "A person's genome can be sequenced to find alleles that affect their risk of disease or their response to a drug.",
-                "Treatment can then be chosen to suit that person, which is **personalised medicine**.",
-                "Benefits: more effective drugs, fewer side effects and early warning of disease risk.",
-                "Social, moral and ethical issues: who owns and can see genetic data, whether insurers or employers could use it, and whether people want to know their risk of an untreatable disease.",
-                "Results can also reveal information about relatives, who have not agreed to be tested."
+                "**Privacy**: who can see a genome, and could insurers or employers use it against someone?",
+                "**Relatives**: your genome says something about theirs, and they have not agreed to be tested.",
+                "**Knowing too much**: a person may learn of a high risk of a disease that can't be treated.",
+                "**Fairness**: sequencing and tailored drugs cost money, so not everyone can get them."
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "sort",
+                "alt": "Sort six statements about personalised medicine into benefits and issues.",
+                "prompt": "Is each one a benefit or an issue?",
+                "groups": [
+                  "Benefit",
+                  "Issue"
+                ],
+                "items": [
+                  {
+                    "text": "Fewer side effects",
+                    "group": 0
+                  },
+                  {
+                    "text": "The right dose first time",
+                    "group": 0
+                  },
+                  {
+                    "text": "Less money wasted on drugs that fail",
+                    "group": 0
+                  },
+                  {
+                    "text": "An insurer asks to see your genome",
+                    "group": 1
+                  },
+                  {
+                    "text": "Your sister learns her risk without asking",
+                    "group": 1
+                  },
+                  {
+                    "text": "Only wealthier patients can pay for it",
+                    "group": 1
+                  }
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "A woman's sequencing shows an allele that raises her risk of an untreatable disease. Which issue does this raise?",
+              "options": [
+                "Whether she wanted to know, and what it means for her family",
+                "Whether the drug dose is right",
+                "Whether the sequence was assembled correctly"
+              ],
+              "answer": 0,
+              "right": "Right. That's a moral issue, and her relatives may carry the allele too.",
+              "wrong": "Not quite. There is no treatment, so think about the knowledge itself."
             }
           ]
         }
@@ -209,33 +646,130 @@
         "CAIE 19.1.10",
         "CAIE 19.1.11"
       ],
+      "worked_example": {
+        "exemplar_id": "10094e13-4a59-458c-ad46-56fa677e0d01",
+        "source": "CAMBRIDGE jun 2025, Paper 41, Q3(c)",
+        "question": "Porphyria is a group of rare genetic diseases in which molecules called porphyrins accumulate in the body.\n\nMicroarrays can be used to detect various forms of porphyria caused by mutant alleles.\n\n**Describe how microarrays can be used to detect a disease by analysing gene expression.**",
+        "marks": 4,
+        "think": [
+          "Gene expression means transcription, so start from the person's **mRNA**.",
+          "Turn it into DNA that can bind to the probes, and label it.",
+          "Where it binds, the spot glows. What does a glowing spot tell you?"
+        ],
+        "answer_points": [
+          "Use **mRNA** from the person's cells to make **cDNA**.",
+          "Add a **fluorescent label** to the cDNA.",
+          "The cDNA **hybridises** with complementary probes on the microarray.",
+          "Fluorescence shows that the mutant allele is being **expressed**."
+        ],
+        "tip": "Four marks: mRNA to cDNA, the label, binding to the probes, and what the glow means. Miss a step and you miss a mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Microarrays",
+          "stop": {
+            "emoji": "🟩",
+            "word": "Spots that glow"
+          },
           "blocks": [
             {
+              "type": "paragraph",
+              "text": "This stop covers how a microarray tests thousands of sequences at once."
+            },
+            {
+              "type": "definitions",
+              "items": [
+                {
+                  "term": "Microarray",
+                  "meaning": "A small slide holding thousands of spots, each with many copies of one single-stranded DNA probe."
+                },
+                {
+                  "term": "Hybridise",
+                  "meaning": "When a single strand binds to a complementary strand by base pairing."
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Using a microarray: get the sample DNA, cut it and make it single-stranded, add a fluorescent label, let it hybridise with the probes, then scan to see which spots glow.",
+                "stops": [
+                  {
+                    "emoji": "🧪",
+                    "label": "Sample",
+                    "word": "DNA or mRNA"
+                  },
+                  {
+                    "emoji": "✂️",
+                    "label": "Prepare",
+                    "word": "Cut, single strands"
+                  },
+                  {
+                    "emoji": "🏷️",
+                    "label": "Label",
+                    "word": "Fluorescent tag"
+                  },
+                  {
+                    "emoji": "🤝",
+                    "label": "Hybridise",
+                    "word": "Binds to probes"
+                  },
+                  {
+                    "emoji": "🔦",
+                    "label": "Scan",
+                    "word": "Spots glow"
+                  }
+                ]
+              }
+            },
+            {
               "type": "subheading",
-              "text": "Microarrays"
+              "text": "Two uses"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🧬",
+                  "lead": "Analysing a genome:",
+                  "text": "extract DNA, cut it into fragments with **restriction enzymes**, and make it single-stranded. A glowing spot shows that sequence, or allele, is **present**."
+                },
+                {
+                  "emoji": "📈",
+                  "lead": "Gene expression:",
+                  "text": "extract **mRNA** and use **reverse transcriptase** to make cDNA. A glowing spot shows the gene was being transcribed. The **brighter** the spot, the more it was expressed."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Two samples can be labelled in two colours and run on one slide, so you can see which genes are switched on in one tissue but not the other."
+            },
+            {
+              "type": "subheading",
+              "text": "What the databases give you"
             },
             {
               "type": "list",
               "items": [
-                "A **microarray** is a slide with thousands of small spots. Each spot holds a different single-stranded DNA probe.",
-                "To analyse a genome, fluorescently labelled DNA from a sample is added. It binds to complementary probes, and the pattern of fluorescent spots shows which sequences are present.",
-                "To study gene expression, mRNA from cells is converted to labelled complementary DNA (cDNA) and added. Fluorescent spots show which genes were being transcribed."
+                "Huge numbers of **nucleotide** and **amino acid sequences**, and **protein structures**, in one place.",
+                "Fast online access, shared by scientists everywhere.",
+                "Software to **align** sequences and count the differences, for example between species.",
+                "Protein structure from the sequence, to study how a protein works or design drugs to fit it."
               ]
             },
             {
-              "type": "subheading",
-              "text": "Benefits of sequence databases"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Databases hold nucleotide sequences of genes and genomes, and amino acid sequences of proteins and protein structures.",
-                "They let scientists identify a gene or protein quickly by matching it to a stored sequence.",
-                "They let scientists compare sequences between species, predict protein structure and function, and avoid repeating work already done."
-              ]
+              "type": "quick-check",
+              "q": "A spot glows brightly with cDNA from tumour cells but stays dark with cDNA from normal cells. What does this show?",
+              "options": [
+                "That gene is transcribed in the tumour cells but not the normal cells",
+                "The tumour cells have lost that gene",
+                "The normal cells have more copies of the gene"
+              ],
+              "answer": 0,
+              "right": "Right. The cDNA came from mRNA, so a glow means the gene was being expressed.",
+              "wrong": "Not quite. The cDNA was made from mRNA. What does mRNA show about a gene?"
             }
           ]
         }
@@ -246,19 +780,94 @@
         "OCR 6.1.3a",
         "OCR 6.1.3b"
       ],
+      "worked_example": {
+        "exemplar_id": "c31b31bd-a90d-4556-8480-84741a63e513",
+        "source": "OCR jun 2023, Paper 3, Q3(b)",
+        "question": "Humans have been selectively breeding maize as a crop plant for thousands of years, which has resulted in many different varieties of maize.\n\nDifferent varieties of maize have different genomes.\n\n**Describe how bioinformatics and computational biology can be used to compare the genomes of different varieties of maize.**",
+        "marks": 3,
+        "think": [
+          "First you need the data: sequence each variety.",
+          "Where is it kept, and what does the comparing?",
+          "What are you looking for in the comparison?"
+        ],
+        "answer_points": [
+          "**Sequence the genomes** of the different varieties.",
+          "**Store** the sequence data in a database.",
+          "Use **software**, algorithms or statistical models to compare them.",
+          "Identify the **differences and similarities** in the DNA sequences, or alleles."
+        ],
+        "tip": "Three marks from four points. Name the software or algorithms: that is the computational biology."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Sanger sequencing and synthetic biology",
+          "stop": {
+            "emoji": "🧪",
+            "word": "Stop and build"
+          },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This stop covers the principle of Sanger sequencing, and what synthetic biology is."
+            },
+            {
+              "type": "subheading",
+              "text": "Sanger sequencing"
+            },
             {
               "type": "list",
               "items": [
-                "You need the principles of sequencing and the rapid advance from Sanger sequencing to high-throughput sequencing. You do not need the details of high-throughput methods.",
-                "Gene sequencing allows **genome-wide comparisons** between individuals and between species.",
-                "It allows the amino acid sequences of polypeptides to be predicted.",
-                "It has allowed the development of **synthetic biology**: designing and building new biological parts, devices or organisms.",
-                "Bioinformatics and computational biology contribute to research on genotype–phenotype relationships, epidemiology and evolutionary relationships."
+                "DNA polymerase copies a single strand, starting from a **primer**.",
+                "The mix holds normal nucleotides and a few **terminator nucleotides**. Each base's terminator carries its own **fluorescent label**.",
+                "When a terminator is added, copying **stops**. So you get fragments of every length, each ending in a labelled base.",
+                "The fragments are separated by **length** by electrophoresis in a thin capillary.",
+                "A laser reads the colour of each fragment's end, shortest first. The order of colours is the base sequence."
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "sequence",
+                "alt": "Put the six steps of Sanger sequencing in order.",
+                "prompt": "Put the steps of Sanger sequencing in order.",
+                "steps": [
+                  "Separate the DNA into single strands",
+                  "A primer binds to the template strand",
+                  "DNA polymerase adds nucleotides, now and then a labelled terminator",
+                  "Copying stops, giving fragments of every length",
+                  "Electrophoresis separates the fragments by length",
+                  "A laser reads the end colours, shortest first"
+                ]
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "**High-throughput sequencing** keeps the idea of reading bases but runs millions of reactions side by side. You don't need its details, only that it made sequencing far faster and cheaper."
+            },
+            {
+              "type": "subheading",
+              "text": "Synthetic biology"
+            },
+            {
+              "type": "list",
+              "items": [
+                "**Synthetic biology** designs and builds new biological parts, or redesigns organisms, for a useful purpose.",
+                "It depends on sequencing: you need to know the code before you can rewrite it.",
+                "Bioinformatics finds useful genes; computational biology models the protein a new sequence would make.",
+                "Example: yeast has been redesigned with plant genes to make a precursor of the antimalarial drug artemisinin."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In Sanger sequencing, why do the fragments come out at every possible length?",
+              "options": [
+                "A terminator can be added at any position, and copying stops there",
+                "Restriction enzymes cut at every base",
+                "The primer binds at every position"
+              ],
+              "answer": 0,
+              "right": "Right. Each copy stops wherever a terminator happens to be added.",
+              "wrong": "Not quite. What does a terminator nucleotide do to copying?"
             }
           ]
         }
@@ -267,8 +876,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
     "spec_point_ids": [
       "4328aa1c-e069-48c4-91b4-abdc76b94b3c",
       "6669d005-ee39-4d19-b6de-679de7ec1acf",
@@ -280,8 +889,11 @@
       "11aada2a-07c2-442a-99e8-41a09296dc0d",
       "3f3eca57-99f3-4d8a-ac18-ddd01ce9b6fa"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "16e9c0d6-50b3-4700-ab57-bf59d26ec000",
+      "f566cd91-9dda-4d79-aaa5-60892ed56fff",
+      "10094e13-4a59-458c-ad46-56fa677e0d01",
+      "c31b31bd-a90d-4556-8480-84741a63e513"
+    ]
   }
 }

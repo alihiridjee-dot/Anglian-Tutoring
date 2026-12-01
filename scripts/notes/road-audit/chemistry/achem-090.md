@@ -8,3 +8,12 @@
 - **Hard for a beginner**: no structures, and the 15, 29, 43, 57 ladder (each one CH₂ more) is a bare table, not shown as a pattern.
 - **Picture**: the figure tools have no stick-spectrum kind (a bar chart is categorical and would space the peaks wrongly), so the spectrum is taught through rows and a trail instead.
 - **Road format**: no stops, key-points blocks, checks without marking points, no worked examples. OCR's questions are all multiple choice without their options in the pack, so OCR gets no worked example.
+
+## Check
+
+- Every audit line ticked off: new compounds (pentan-3-one, pentan-2-one, butanone, heptane), M−1 option gone, fragmentation equation with the radical, isomers told apart, line-by-line precise-mass sum with the reason, M+1/M+2 in the Cambridge extra with a practice and two-halogen patterns, ladder as a trail.
+- Writer's notes verified: no spectrum figure kind exists in src/lib/figures on this branch; OCR's questions in both packs are multiple choice without their options, so OCR has no worked example.
+- Every m/z worked: M⁺ 86 and 72, fragments 57, 43, 29, 15, 71 match the ions named; 86 − 57 = 29; precise masses 70.0780/70.0530/70.0417, 88.0522/88.0885, 44.0624/43.9898; n = 7.95 → 8; 6.01 → C₆H₁₅O₄P (182).
+- M+2 ratios right: 3 : 1 (Cl), 1 : 1 (Br), 9 : 6 : 1 and 1 : 2 : 1; 1-chlorobutane 92/94.
+- The M+1 practice could draw 10 carbons with M⁺ 50, giving exactly a past question's 50 and 5.5: capped n at 9. Both ends give realistic answers, and the tolerance accepts its own shown answer.
+- Three SMILES re-run and match. Worked examples and tips follow their schemes. No board shown. Signed.

@@ -102,7 +102,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) On one international course, the halogen forms only from a **concentrated** halide solution. A dilute one gives oxygen. That course's extra stop explains it."
+          "text": "(Supplement) A halide gives the halogen only when the solution is **concentrated**. A dilute halide solution gives oxygen instead."
         },
         {
           "type": "diagram",
@@ -165,17 +165,17 @@
                 }
               },
               {
-                "label": "Copper sulfate",
+                "label": "Copper(II) bromide",
                 "results": [
                   "**Copper**",
-                  "**Oxygen**",
-                  "Copper is less reactive than hydrogen, so the metal forms. Sulfate is not a halide, so OH⁻ ions are discharged."
+                  "**Bromine**",
+                  "Copper is less reactive than hydrogen, so the metal forms. Bromide is a halide."
                 ],
                 "scene": {
                   "kind": "electrolysis",
                   "ions": [
                     "Cu²⁺",
-                    "SO₄²⁻"
+                    "Br⁻"
                   ],
                   "negative": {
                     "product": "Copper",
@@ -183,11 +183,12 @@
                     "metal": "copper"
                   },
                   "positive": {
-                    "product": "Oxygen",
-                    "form": "gas"
+                    "product": "Bromine",
+                    "form": "solution",
+                    "colour": "orange"
                   }
                 },
-                "explanation": "The blue colour of the solution fades as copper ions are used up."
+                "explanation": "Compare barium bromide: same anode product, but here the metal is less reactive than hydrogen."
               },
               {
                 "label": "Barium bromide",
@@ -270,15 +271,15 @@
         },
         {
           "type": "quick-check",
-          "q": "Gold is less reactive than hydrogen. A gold salt solution is electrolysed. What forms at the cathode?",
+          "q": "Strontium iodide solution is electrolysed. Strontium is more reactive than hydrogen. What forms at the cathode?",
           "options": [
-            "Gold",
             "Hydrogen",
-            "Oxygen"
+            "Strontium",
+            "Iodine"
           ],
           "answer": 0,
-          "right": "Right. The metal is less reactive than hydrogen, so the metal ions are discharged.",
-          "wrong": "Not quite. Hydrogen forms only if the metal is more reactive than hydrogen."
+          "right": "Right. Hydrogen is less reactive than strontium, so H⁺ ions are discharged and strontium ions stay in solution.",
+          "wrong": "Not quite. The metal forms only if it is less reactive than hydrogen."
         }
       ]
     },
@@ -525,17 +526,17 @@
       "a": "The blue copper ions are discharged at the cathode as copper, so fewer copper ions are left in the solution.",
       "marks": 2,
       "points": [
-        "**Copper ions** (Cu²⁺) are discharged at the cathode as copper",
+        "Blue **copper ions** are discharged at the cathode as copper",
         "So fewer copper ions are left, and the **blue colour** comes from them"
       ]
     },
     {
-      "q": "(Supplement) Lithium chloride solution is electrolysed. Name the product at the anode when the solution is concentrated, and when it is dilute.",
-      "a": "Concentrated: chlorine. Dilute: oxygen.",
+      "q": "Potassium chloride solution is electrolysed with inert electrodes until all the chloride ions are used up. Name the solution that is left, and explain why.",
+      "a": "Potassium hydroxide solution. H⁺ ions are discharged at the cathode and Cl⁻ ions at the anode, so K⁺ and OH⁻ ions are left.",
       "marks": 2,
       "points": [
-        "Concentrated: **chlorine**",
-        "Dilute: **oxygen**"
+        "**Potassium hydroxide** solution is left",
+        "H⁺ and Cl⁻ ions are removed, so **K⁺ and OH⁻** ions stay in solution"
       ]
     }
   ],
@@ -562,7 +563,7 @@
           "which are attracted to the **positive electrode**",
           "where the OH⁻ ions **lose electrons** (are oxidised)"
         ],
-        "tip": "\"Discharged\" earns nothing here. Say the OH⁻ ions lose electrons, or are oxidised. \"No halide is present\" earns nothing either."
+        "tip": "Say the OH⁻ ions **lose electrons** or are **oxidised**: every scheme credits that, but \"discharged\" alone is not always enough. \"No halide is present\" earns nothing."
       }
     },
     "edexcel": {
@@ -669,14 +670,14 @@
             },
             {
               "type": "quick-check",
-              "q": "(Supplement) Very dilute sodium iodide solution is electrolysed. What forms at the anode?",
+              "q": "(Supplement) Concentrated sodium iodide solution is electrolysed. What forms at the anode?",
               "options": [
-                "Oxygen",
                 "Iodine",
+                "Oxygen",
                 "Hydrogen"
               ],
               "answer": 0,
-              "right": "Yes. In a dilute solution the OH⁻ ions are discharged, not the iodide ions.",
+              "right": "Yes. In a concentrated solution there are lots of iodide ions, so they are discharged as iodine.",
               "wrong": "Not quite. Is the solution concentrated or dilute?"
             }
           ]
@@ -706,6 +707,8 @@
   },
   "meta": {
     "status": "draft",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
     "spec_point_ids": [

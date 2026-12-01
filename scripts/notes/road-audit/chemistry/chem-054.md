@@ -9,3 +9,12 @@
 - **Misplaced**: "hydrogen forms only from solutions" is right but needs a line on why: a molten compound holds just two kinds of ion.
 - **Hard for a beginner**: one long section opens with five definitions at once, no picture of the ions moving, no quick checks. Add a short recap of chem-053 (ions move to the opposite charge), a trail, a sort and a quick check per stop.
 - **Road format**: no stops, key-points used, checks lack points, extras headed "Detail this course asks for".
+
+## Check
+
+- Science checked: cations to the cathode and reduced, anions to the anode and oxidised; metal at the cathode and non-metal (halogen, or oxygen from an oxide) at the anode; graphite inert with a high melting point; lead bromide observations agree with chem-053 (grey lead below, brown vapour). Predictor and sort give the right product for every option.
+- Every audit line is fixed: new predictor compounds, new checks, OCR and Cambridge examples switched, observations and inert electrodes in a shared stop, cation/anion rule, molten oxides, why no hydrogen, trail, sort and quick checks, road format.
+- Check 3 reversed a pack question (brown vapour at the positive electrode is bromine); now names the compound from barium and oxygen.
+- Check 4 asked the same as the zinc oxide worked example (oxygen at the anode of a molten oxide); now molten sodium sulfide.
+- Potassium bromide tip said hydrogen or oxygen can never form from a molten salt, which contradicts the note's own molten oxide teaching; now limited to molten potassium bromide.
+- Bromine "brown, not orange" tip confirmed against a pack scheme that rejects orange alone. No tier, Supplement or board marking needed. Worked examples match their pack questions and schemes. Signed.

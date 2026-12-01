@@ -8,3 +8,12 @@
 - **Gap, EDEX 4.7 and IGCSE 2.23C**: the link between reactivity and method needs a picture of where carbon sits in the series and a sort, not one line.
 - **Hard for a beginner**: no picture of the cell, cryolite defined before aluminium oxide's melting point is given, no quick checks.
 - **Road format**: no stops, key-points used, checks lack points, extra headed "Detail this course asks for".
+
+## Check
+
+- Science checked: aluminium above carbon, so electrolysis of molten aluminium oxide dissolved in cryolite (lower melting point, about 950 °C against over 2000 °C, so less energy); Al³⁺ + 3e⁻ → Al at the cathode, 2O²⁻ → O₂ + 4e⁻ at the anode, 2Al₂O₃ → 4Al + 3O₂; carbon anodes burn to CO₂ (C + O₂ → CO₂) and are replaced; energy cost. All balance. Agrees with chem-056 on half equations.
+- Check 2 worked through: 2.0 tonnes = 2000 kg, 2000 × 15 = 30 000 kWh. Sort and explorer correct.
+- Every audit line is fixed: new checks with a calculation, AQA and Cambridge examples switched, Edexcel IGCSE example added, cryolite Supplement detail in that course's extra, bauxite shared, metals that react with carbon and C + O₂ → CO₂, reactivity sort, cell trail and explorer, quick checks, road format.
+- The first quick check asked the same as the aluminium-and-carbon worked example; now asks how potassium is extracted (molten electrolysis, not a solution).
+- The half-equation marking line named "one international course"; now a plain Higher tier and Supplement line saying some courses make them core.
+- Cryolite "not a catalyst" tip confirmed against a pack scheme that refuses it. Worked examples match their pack questions and schemes. No board, year or paper where a student reads. Signed.

@@ -3,196 +3,271 @@
   "concept_id": "phys-043",
   "subject": "physics",
   "title": "Scalars and vectors",
-  "key_idea": "A scalar has size only. A vector has size and direction. Distance and speed are scalars. Displacement and velocity are vectors, and so are force, weight and acceleration. A vector is drawn as an arrow.",
+  "key_idea": "A **scalar** has size only. A **vector** has size and direction. Distance and speed are scalars; displacement, velocity and force are vectors. A vector is drawn as an arrow: its length shows the size and it points in the direction.",
   "sections": [
     {
-      "heading": "Scalar and vector quantities",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Size, then direction" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every physical quantity is either a scalar or a vector. This section covers the difference and the quantities you need to sort."
+          "text": "Some quantities only need a size. Others are no use without a direction too. Physics sorts every quantity into one of these two kinds."
         },
+        {
+          "type": "analogy",
+          "text": "A friend asks the way to the café. \"It's 300 m away\" doesn't help much: 300 m which way? \"It's 300 m north\" gets them there.",
+          "map": [
+            { "emoji": "📏", "lead": "\"300 m away\"", "text": "is a **scalar**: a size only." },
+            { "emoji": "🧭", "lead": "\"300 m north\"", "text": "is a **vector**: a size and a direction." },
+            { "emoji": "➡️", "lead": "An arrow on a map", "text": "shows a vector: how far, and which way." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Magnitude",
-              "meaning": "The size of a quantity."
-            },
-            {
-              "term": "Scalar",
-              "meaning": "A quantity with magnitude only. It has no direction."
-            },
-            {
-              "term": "Vector",
-              "meaning": "A quantity with magnitude and a direction."
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "columns": ["Scalar (size only)", "Vector (size and direction)"],
-          "rows": [
-            ["Distance", "Displacement"],
-            ["Speed", "Velocity"],
-            ["Mass", "Weight"],
-            ["Energy", "Force"]
+            { "term": "Magnitude", "meaning": "The size of a quantity: a number and a unit." },
+            { "term": "Scalar", "meaning": "A quantity with **magnitude only**." },
+            { "term": "Vector", "meaning": "A quantity with **magnitude and direction**." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Acceleration and momentum are also vectors."
+          "text": "(Supplement) If your course splits topics into Core and Supplement, scalars and vectors are Supplement. Courses without that split teach them to everyone."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which instruction describes a vector?",
+          "options": ["Walk 300 m north", "Walk for 300 m", "Walk for 5 minutes"],
+          "answer": 0,
+          "right": "Right. It gives a size and a direction.",
+          "wrong": "Not quite. Which one tells you which way to go?"
+        }
+      ]
+    },
+    {
+      "heading": "Which is which",
+      "stop": { "emoji": "🗂️", "word": "Sort them" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Many quantities come in pairs: a scalar, and a vector that adds a direction to it."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Scalars and the vectors that go with them: distance and displacement, speed and velocity, mass and weight.",
+            "items": ["Scalar", "Vector"],
+            "rows": [
+              { "feature": "How far", "values": ["Distance", "Displacement"] },
+              { "feature": "How fast", "values": ["Speed", "Velocity"] },
+              { "feature": "How heavy", "values": ["Mass (kg)", "Weight (N)"] }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📏", "lead": "Other scalars:", "text": "**energy**, **time** and **temperature**. None of them points anywhere." },
+            { "emoji": "➡️", "lead": "Other vectors:", "text": "**force**, **acceleration** and **momentum**. Each acts or moves in a direction." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Every force is a vector, so weight, friction and air resistance are all vectors. A quick test: if \"which way?\" makes sense, it's a vector."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "Sort ten quantities into scalars and vectors.",
-            "prompt": "Sort each quantity into scalar or vector.",
+            "alt": "Sort twelve quantities into scalars and vectors.",
+            "prompt": "Is each one a scalar or a vector?",
             "groups": ["Scalar", "Vector"],
             "items": [
-              {
-                "text": "Distance",
-                "group": 0
-              },
-              {
-                "text": "Speed",
-                "group": 0
-              },
-              {
-                "text": "Mass",
-                "group": 0
-              },
-              {
-                "text": "Energy",
-                "group": 0
-              },
-              {
-                "text": "Displacement",
-                "group": 1
-              },
-              {
-                "text": "Velocity",
-                "group": 1
-              },
-              {
-                "text": "Force",
-                "group": 1
-              },
-              {
-                "text": "Weight",
-                "group": 1
-              },
-              {
-                "text": "Acceleration",
-                "group": 1
-              },
-              {
-                "text": "Momentum",
-                "group": 1
-              }
+              { "text": "Distance", "group": 0 },
+              { "text": "Speed", "group": 0 },
+              { "text": "Mass", "group": 0 },
+              { "text": "Energy", "group": 0 },
+              { "text": "Time", "group": 0 },
+              { "text": "Temperature", "group": 0 },
+              { "text": "Displacement", "group": 1 },
+              { "text": "Velocity", "group": 1 },
+              { "text": "Weight", "group": 1 },
+              { "text": "Force", "group": 1 },
+              { "text": "Acceleration", "group": 1 },
+              { "text": "Momentum", "group": 1 }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Both scalars and vectors have a size.",
-            "Only a vector also has a direction.",
-            "Force, weight, acceleration and momentum are vectors."
+            { "wrong": "Mass and weight are the same thing", "right": "Mass is a **scalar** in kg; weight is a force, a **vector** in N" },
+            { "wrong": "Energy is a vector because it moves about", "right": "Energy has **no direction**: it is a scalar" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A quantity is measured in newtons. Is it a scalar or a vector?",
+          "options": ["A vector", "A scalar", "It could be either"],
+          "answer": 0,
+          "right": "Yes. Newtons measure force, and every force acts in a direction.",
+          "wrong": "Not quite. What does the newton measure?"
         }
       ]
     },
     {
-      "heading": "Distance, displacement, speed and velocity",
+      "heading": "Distance, displacement, speed, velocity",
+      "stop": { "emoji": "📍", "word": "Path or straight line" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Motion gives two pairs of quantities. In each pair, one is a scalar and one is a vector."
+          "text": "Motion uses two of the pairs. The vector in each pair cares where you end up, not just how much ground you covered."
         },
         {
-          "type": "table",
-          "columns": ["Quantity", "What it is", "Type"],
-          "rows": [
-            ["Distance", "How far an object moves, along its path", "Scalar"],
-            [
-              "Displacement",
-              "The straight-line distance from the start point to the finish point, with its direction",
-              "Vector"
+          "type": "rows",
+          "items": [
+            { "emoji": "🛤️", "lead": "Distance:", "text": "how far you travel along your path. A **scalar**." },
+            { "emoji": "📍", "lead": "Displacement:", "text": "the **straight-line** distance from start to finish, with its **direction**. A vector." },
+            { "emoji": "⏱️", "lead": "Speed:", "text": "how fast you move. A **scalar**." },
+            { "emoji": "🧭", "lead": "Velocity:", "text": "**speed in a stated direction**. A vector." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A dog runs 70 m east, then 30 m back west.",
+            "Distance = 70 + 30 = 100 m",
+            "Displacement = 70 − 30 = 40 m, **east** of where it started",
+            "Give a displacement with both parts: 40 m east."
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "↩️", "lead": "Direction changes, speed doesn't:", "text": "a car takes a bend at a steady 13 m/s. Its speed stays the same, but its **velocity changes**, because its direction changes." },
+            { "emoji": "🔁", "lead": "Opposite ways:", "text": "3 m/s north and 3 m/s south are the same speed but **different velocities**." }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "When you explain why speed and velocity differ, bring in direction: say what makes the direction change, and that this changes the velocity."
+        },
+        {
+          "type": "quick-check",
+          "q": "A swimmer swims 50 m down the pool and 50 m back to where she started. What is her displacement?",
+          "options": ["0 m", "50 m", "100 m"],
+          "answer": 0,
+          "right": "Right. She ends where she started. Her distance, though, is 100 m.",
+          "wrong": "Not quite. Displacement only compares the start and the finish."
+        }
+      ]
+    },
+    {
+      "heading": "Vectors as arrows",
+      "stop": { "emoji": "➡️", "word": "Length and direction" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A vector can be drawn as an arrow. The arrow shows both parts of the vector at once."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📏", "lead": "Length:", "text": "shows the **magnitude**. Twice the force, twice as long." },
+            { "emoji": "🧭", "lead": "Direction:", "text": "the arrow **points** the way the vector acts." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Two forces on a sledge, drawn to scale",
+            "alt": "A sledge with two force arrows drawn to scale: a pull of 60 N to the right, and friction of 20 N to the left, one third as long.",
+            "brief": {
+              "kind": "forces",
+              "object": "sledge",
+              "forces": [
+                { "direction": "right", "name": "pull", "size": 60 },
+                { "direction": "left", "name": "friction", "size": 20 }
+              ],
+              "toScale": true
+            }
+          }
+        },
+        { "type": "subheading", "text": "Adding vectors along a line" },
+        {
+          "type": "paragraph",
+          "text": "Vectors along the same line combine into one **resultant**. Same direction: add them. Opposite directions: take the smaller from the larger, and the resultant points the way of the larger."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "On the sledge: 60 N right and 20 N left.",
+            "They are opposite, so subtract: 60 − 20 = 40",
+            "Resultant = **40 N to the right**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the resultant of two opposite forces along a line, with new numbers each time.",
+            "question": "A trolley is pushed with {a} N to the right. Friction acts {b} N to the left. What is the size of the resultant force?",
+            "variables": [
+              { "id": "a", "min": 20, "max": 60, "step": 5 },
+              { "id": "b", "min": 5, "max": 15, "step": 5 }
             ],
-            ["Speed", "How fast an object moves, with no direction", "Scalar"],
-            ["Velocity", "The speed of an object in a given direction", "Vector"]
-          ]
+            "answer": { "formula": "a - b", "unit": "N", "decimals": 0 },
+            "working": [
+              "Opposite directions, so subtract.",
+              "{a} − {b} = {answer}",
+              "The resultant is {answer} to the right, the way of the larger force."
+            ]
+          }
         },
         {
-          "type": "subheading",
-          "text": "Worked idea: a lap of a track"
-        },
-        {
-          "type": "list",
-          "items": [
-            "A toy car goes once around a circular track and stops where it started.",
-            "Its **distance** is the length of the track.",
-            "Its **displacement** is zero, because the finish is the same as the start.",
-            "Its speed can stay the same, but its velocity changes because its direction keeps changing."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "(Higher tier) Motion in a circle has constant speed but changing velocity. A force towards the centre changes the direction of motion but not the speed."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Distance and speed have no direction. Displacement and velocity do.",
-            "Displacement is measured in a straight line from start to finish.",
-            "Changing direction changes the velocity, even at constant speed."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Drawing vectors as arrows",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A vector can be shown as an arrow. The arrow carries both parts of the vector."
-        },
-        {
-          "type": "list",
-          "items": [
-            "The **length** of the arrow shows the magnitude.",
-            "The **direction** the arrow points shows the direction of the vector.",
-            "A force of 20 N is drawn twice as long as a force of 10 N.",
-            "Weight is drawn as an arrow because it is a vector."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Arrow length shows magnitude.",
-            "Arrow direction shows the direction of the vector."
-          ]
+          "type": "quick-check",
+          "q": "On one diagram, 1 cm stands for 10 N. How long is the arrow for a 35 N force?",
+          "options": ["3.5 cm", "35 cm", "0.35 cm"],
+          "answer": 0,
+          "right": "Yes. 35 ÷ 10 = 3.5 cm.",
+          "wrong": "Not quite. How many lots of 10 N are in 35 N?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe what is meant by a vector quantity and a scalar quantity.",
-      "a": "A vector quantity has magnitude and a direction. A scalar quantity has magnitude only.",
-      "marks": 2
+      "q": "A cyclist rides 2.4 km along a winding lane. She ends 1.5 km due north of where she started. Give her distance travelled and her displacement.",
+      "a": "Distance = 2.4 km. Displacement = 1.5 km north.",
+      "marks": 2,
+      "points": ["Distance **2.4 km**", "Displacement **1.5 km north**: size and direction"]
     },
     {
-      "q": "A runner completes one full lap of a 400 m track. State the distance and the displacement.",
-      "a": "The distance is 400 m. The displacement is 0 m, because the runner finishes at the start point.",
-      "marks": 2
+      "q": "Two students push a box. One pushes with 35 N to the right; the other pushes with 50 N to the left. Find the resultant force on the box.",
+      "a": "The forces are opposite, so 50 − 35 = 15 N. The resultant is 15 N to the left.",
+      "marks": 2,
+      "points": ["50 − 35 = **15 N**", "Direction: **to the left**"]
     },
     {
-      "q": "Which two of these are scalar quantities: displacement, distance, force, speed, velocity?",
-      "a": "Distance and speed.",
-      "marks": 2
+      "q": "Explain why weight is a vector but mass is a scalar.",
+      "a": "Weight is a force, so it has a size and a direction (downwards). Mass is only an amount, with no direction.",
+      "marks": 2,
+      "points": ["Weight has **size and direction** (it acts downwards)", "Mass has **size only**"]
+    },
+    {
+      "q": "A ball is thrown straight up at 8 m/s and caught on its way down, also at 8 m/s. Are its two velocities the same? Explain.",
+      "a": "No. The speeds are the same, but the ball moves up at first and down at the end. Velocity includes direction, so the velocities are different.",
+      "marks": 2,
+      "points": ["**Same speed** but **opposite directions**", "Velocity includes direction, so the velocities are **different**"]
+    },
+    {
+      "q": "On a force diagram an arrow 3 cm long stands for 15 N. How long should the arrow for a 40 N force be?",
+      "a": "15 ÷ 3 = 5 N per cm. 40 ÷ 5 = 8 cm.",
+      "marks": 2,
+      "points": ["Scale: **5 N per cm**", "Arrow length **8 cm**"]
     }
   ],
   "boards": {
@@ -201,26 +276,43 @@
       "worked_example": {
         "exemplar_id": "aee38b70-88e7-4d7f-8325-547e3a632a31",
         "source": "AQA jun 2022, Paper 2 (H), Q03.5",
-        "question": "The speed cameras determine the average speed of cars on the road. The average speed of a car between the cameras and the average velocity of the car between the cameras are different. Explain why.",
+        "question": "The speed cameras determine the average speed of cars on the road.\n\nThe average speed of a car between the cameras and the average velocity of the car between the cameras are different.\n\n**Explain why.**",
         "marks": 3,
+        "think": [
+          "Which one is a vector, and what does that add?",
+          "Is a real road straight all the way?",
+          "So what happens to the car's direction, and to its velocity?"
+        ],
         "answer_points": [
-          "Velocity is a vector and speed is a scalar. Velocity includes direction and speed does not.",
+          "Velocity is a vector and speed is a scalar: velocity includes direction.",
           "The road is not straight.",
           "So the direction changes, which means the velocity changes."
         ],
-        "tip": "One mark for the vector and scalar link, one for the road not being straight, one for direction changing the velocity."
+        "tip": "A driver changing lanes also counts as a change of direction."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Moving in a circle (Higher tier)",
+          "stop": { "emoji": "🎡", "word": "Steady speed, new velocity" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "(Higher tier) Your course asks you to explain, with examples, that motion in a circle at a constant speed has a changing velocity."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Give a displacement as a **magnitude** and a **direction**: the straight-line distance from start to finish and the direction of that line, such as 50 m north.",
-                "A size alone, such as 50 m, does not describe a displacement. The direction is needed too.",
-                "On a path that is not straight, the distance travelled is greater than the magnitude of the displacement. They are equal only for motion in a straight line in one direction."
+                { "emoji": "🎡", "lead": "A big wheel turning steadily:", "text": "each seat's speed is constant, but it keeps changing direction, so its **velocity is always changing**." },
+                { "emoji": "🌍", "lead": "A satellite in a circular orbit:", "text": "the same. Steady speed, changing direction, changing velocity." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A seat on a big wheel moves at a steady 0.5 m/s. What about its velocity?",
+              "options": ["It keeps changing", "It is constant at 0.5 m/s", "It is zero"],
+              "answer": 0,
+              "right": "Right. Its direction changes all the time, so its velocity does too.",
+              "wrong": "Not quite. Velocity includes direction. Does the seat keep going the same way?"
             }
           ]
         }
@@ -231,10 +323,17 @@
       "worked_example": {
         "exemplar_id": "8c8cbcbc-bb0b-47fc-a990-d081a00103cd",
         "source": "EDEXCEL jun 2018, Paper 1 (F), Q1(d)",
-        "question": "Use words from the box to complete the sentences below. Words: direction, energy, mass, size. Vectors have size and ______. Scalars have only ______.",
+        "question": "**Use words from the box to complete the sentences below.**\n\ndirection   energy   mass   size\n\nVectors have size and ______.\n\nScalars have only ______.",
         "marks": 2,
-        "answer_points": ["Vectors have size and direction.", "Scalars have only size."],
-        "tip": "The answers are only accepted in the given order. Size can also be written as magnitude."
+        "think": [
+          "What does a vector have that a scalar doesn't?",
+          "What is the one thing a scalar does have?"
+        ],
+        "answer_points": [
+          "Vectors have size and direction.",
+          "Scalars have only size."
+        ],
+        "tip": "The words only score in this order. Magnitude is accepted for size."
       }
     },
     "ocr": {
@@ -242,14 +341,18 @@
       "worked_example": {
         "exemplar_id": "97285c9f-5a3d-4435-9bc5-c7fc72d22764",
         "source": "OCR nov 2020, Paper 1, Q19(a)",
-        "question": "A toy car travels around a race track. After one lap it is back at the start position. Explain why the velocity of the toy car is different from its speed as it travels around the track.",
+        "question": "A toy car travels around a race track. After one lap it is back at the start position.\n\n**Explain why the velocity of the toy car is different from its speed as it travels around the track.**",
         "marks": 2,
-        "answer_points": [
-          "Speed is a scalar and velocity is a vector.",
-          "Velocity takes direction into account and speed does not.",
-          "Or: speed is calculated using distance, but velocity is calculated using displacement."
+        "think": [
+          "Which is a scalar and which is a vector?",
+          "What does the vector take into account that the scalar ignores?",
+          "Which does the car keep changing as it goes round?"
         ],
-        "tip": "Any two of the marking points score. The answer must be about direction."
+        "answer_points": [
+          "Speed is a scalar; velocity is a vector.",
+          "Velocity takes direction into account and speed does not (or: speed uses distance, velocity uses displacement)."
+        ],
+        "tip": "Any two of the scheme's points score, and the distance and displacement link counts too."
       }
     },
     "cambridge_igcse": {
@@ -257,29 +360,83 @@
       "worked_example": {
         "exemplar_id": "a5442491-7495-4716-ba3a-6b163b619af4",
         "source": "CAMBRIDGE mar 2023, Paper 42, Q1(b)",
-        "question": "Speed is a scalar quantity and velocity is a vector quantity. State the names of one other scalar quantity and one other vector quantity.",
+        "question": "Speed is a scalar quantity and velocity is a vector quantity.\n\n**State the names of one other scalar quantity and one other vector quantity.**",
         "marks": 2,
+        "think": [
+          "Pick a quantity with no direction, other than speed.",
+          "Pick one that acts in a direction, other than velocity."
+        ],
         "answer_points": [
           "A scalar: distance, time, mass, energy or temperature.",
           "A vector: force, weight, acceleration, momentum, electric field strength or gravitational field strength."
         ],
-        "tip": "One mark for each quantity, so name one scalar and one vector."
+        "tip": "One mark each, so name one of each kind and don't repeat speed or velocity."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Two vectors at right angles",
+          "stop": { "emoji": "📐", "word": "Pythagoras or draw it" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) More quantities to sort into scalars and vectors."
+              "text": "(Supplement) Your course adds two field strengths to the vectors: electric field strength and gravitational field strength. It also asks for the resultant of two forces or velocities at right angles."
             },
             {
-              "type": "list",
-              "items": [
-                "Scalars also include time and temperature, as well as distance, speed, mass and energy.",
-                "Vectors also include electric field strength and gravitational field strength, as well as force, weight, velocity, acceleration and momentum.",
-                "Two forces or two velocities at right angles can be combined into one resultant, by calculation or by a scale drawing."
+              "type": "paragraph",
+              "text": "(Supplement) Draw the two vectors nose to tail. The resultant runs from the start of the first to the end of the second, making a right-angled triangle."
+            },
+            {
+              "type": "equation",
+              "label": "Resultant of two vectors at right angles",
+              "formula": "R² = a² + b²",
+              "arrows": [
+                { "point": "R", "label": "Resultant" },
+                { "point": "a", "label": "First vector" },
+                { "point": "b", "label": "Second vector, at right angles" }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A crate is pulled with 5 N east and 12 N north.",
+                "R² = 5² + 12² = 25 + 144 = 169",
+                "R = √169 = **13 N**"
+              ]
+            },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Choose a scale", "text": "For example, 1 cm for 1 N.", "why": "A big drawing measures more accurately." },
+                { "lead": "Draw nose to tail", "text": "5 cm east, then 12 cm north from its tip, with a right angle between them." },
+                { "lead": "Draw the resultant", "text": "From the start to the end, with an arrow. Measure it: 13 cm, so 13 N." },
+                { "lead": "Measure the angle", "text": "Use a protractor to give the direction, such as the angle from north.", "why": "A vector answer needs its direction as well as its size." }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Find the size of the resultant of two forces at right angles, with new numbers each time.",
+                "question": "Two dogs pull a sledge across ice. One pulls with {a} N east, the other with {b} N north. Calculate the size of the resultant force.",
+                "variables": [
+                  { "id": "a", "min": 20, "max": 60, "step": 5 },
+                  { "id": "b", "min": 15, "max": 45, "step": 5 }
+                ],
+                "answer": { "formula": "sqrt(a * a + b * b)", "unit": "N", "decimals": 0 },
+                "working": [
+                  "R² = {a}² + {b}²",
+                  "R = √({a}² + {b}²)",
+                  "R = {answer}"
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "Two forces of 6 N and 8 N act at right angles. What is the size of the resultant?",
+              "options": ["10 N", "14 N", "2 N"],
+              "answer": 0,
+              "right": "Right. 6² + 8² = 36 + 64 = 100, and √100 = 10 N.",
+              "wrong": "Not quite. At right angles you can't just add or subtract. Use Pythagoras."
             }
           ]
         }
@@ -288,34 +445,25 @@
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 1.13", "IGCSE 1.14", "IGCSE 1.5"],
       "worked_example": {
-        "exemplar_id": "0b3b7129-5b1d-4381-9a40-cdad7ec5ff93",
-        "source": "EDEXCEL jan 2022, Paper 1 (PR), Q4(b)",
-        "question": "This question is about scalar quantities and vector quantities. Draw a circle around each physical quantity in the box that is a scalar. The box: acceleration, charge, force, power, temperature, velocity, weight.",
-        "marks": 3,
-        "answer_points": ["Charge is a scalar.", "Power is a scalar.", "Temperature is a scalar."],
-        "tip": "Circle only the scalars. Circling extra quantities loses marks."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "More scalars to know."
-            },
-            {
-              "type": "list",
-              "items": ["Charge and power are scalars.", "Time and temperature are scalars too."]
-            }
-          ]
-        }
-      ]
+        "exemplar_id": "92bbbec3-8268-411c-a985-09df7dddb7ed",
+        "source": "EDEXCEL jan 2022, Paper 1 (PR), Q4(a)",
+        "question": "This question is about scalar quantities and vector quantities.\n\n**Give a similarity and a difference for scalar quantities and vector quantities.**",
+        "marks": 2,
+        "think": [
+          "What do both kinds of quantity have?",
+          "What does only one kind have?"
+        ],
+        "answer_points": [
+          "Similarity: both have magnitude.",
+          "Difference: only vectors have a direction."
+        ]
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
     "spec_point_ids": [
       "ab8d07a6-d0a9-4065-937f-08f668332dbb",
       "c882c9fd-d41e-4082-8163-d314075073bd",
@@ -337,9 +485,7 @@
       "8c8cbcbc-bb0b-47fc-a990-d081a00103cd",
       "97285c9f-5a3d-4435-9bc5-c7fc72d22764",
       "a5442491-7495-4716-ba3a-6b163b619af4",
-      "0b3b7129-5b1d-4381-9a40-cdad7ec5ff93"
-    ],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-27"
+      "92bbbec3-8268-411c-a985-09df7dddb7ed"
+    ]
   }
 }

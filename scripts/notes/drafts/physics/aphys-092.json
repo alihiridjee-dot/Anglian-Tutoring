@@ -186,15 +186,15 @@
         },
         {
           "type": "quick-check",
-          "q": "What ignites the fuel in a diesel engine?",
+          "q": "In the ideal diesel cycle, how is the heat put in?",
           "options": [
-            "Air made hot by strong compression",
-            "A spark from a plug",
-            "The exhaust gas"
+            "At constant pressure",
+            "At constant volume",
+            "At constant temperature"
           ],
           "answer": 0,
-          "right": "Right. The air is compressed so much it is hot enough to ignite the fuel.",
-          "wrong": "Not quite. A diesel engine has no spark plug."
+          "right": "Right. The fuel burns as it is sprayed in, while the piston is already moving out.",
+          "wrong": "Not quite. Look at the heat-in row of the table."
         }
       ]
     },
@@ -322,15 +322,15 @@
         },
         {
           "type": "quick-check",
-          "q": "Why are the corners of a real indicator diagram rounded?",
+          "q": "On the ideal petrol cycle above, which part is the power stroke?",
           "options": [
-            "The valves take time to open and close",
-            "The fuel has a low calorific value",
-            "Friction in the bearings"
+            "The upper curve, as the volume grows",
+            "The left-hand edge",
+            "The lower curve, as the volume shrinks"
           ],
           "answer": 0,
-          "right": "Right. Each change happens over a short time, not in an instant.",
-          "wrong": "Not quite. Think about what happens at the start and end of each stroke."
+          "right": "Right. The hot gas expands and pushes the piston out, so the volume grows at high pressure.",
+          "wrong": "Not quite. In the power stroke, the gas pushes the piston out."
         }
       ]
     },
@@ -457,21 +457,21 @@
             "variables": [
               {
                 "id": "A",
-                "min": 320,
-                "max": 560,
+                "min": 310,
+                "max": 550,
                 "step": 40
               },
               {
                 "id": "n",
-                "min": 23,
+                "min": 31,
                 "max": 59,
                 "step": 4
               },
               {
                 "id": "c",
-                "min": 2,
-                "max": 4,
-                "step": 1
+                "min": 4,
+                "max": 6,
+                "step": 2
               }
             ],
             "answer": {
@@ -506,15 +506,15 @@
         },
         {
           "type": "quick-check",
-          "q": "An engine's thermal efficiency is 0.40 and its mechanical efficiency is 0.75. What is its overall efficiency?",
+          "q": "An engine's indicated power is 30 kW and its brake power is 24 kW. What is its friction power?",
           "options": [
-            "0.30",
-            "1.15",
-            "0.53"
+            "6 kW",
+            "54 kW",
+            "0.8 kW"
           ],
           "answer": 0,
-          "right": "Right. Overall = 0.40 × 0.75 = 0.30.",
-          "wrong": "Not quite. Overall efficiency is the product of the other two."
+          "right": "Right. Friction power = indicated − brake = 30 − 24 = 6 kW.",
+          "wrong": "Not quite. Friction takes away part of the power the gas produces."
         }
       ]
     },
@@ -763,19 +763,19 @@
           "diagram": {
             "kind": "practice",
             "alt": "Find the maximum coefficient of performance of a heat pump from the two temperatures in degrees Celsius.",
-            "question": "A heat pump heats water to {h} °C, taking heat from outside air at {c} °C. Calculate its maximum coefficient of performance.",
+            "question": "A heat pump keeps a swimming pool hall at {h} °C, taking heat from a river at {c} °C. Calculate its maximum coefficient of performance.",
             "variables": [
               {
                 "id": "h",
-                "min": 32,
-                "max": 52,
+                "min": 24,
+                "max": 32,
                 "step": 4
               },
               {
                 "id": "c",
-                "min": -4,
-                "max": 8,
-                "step": 4
+                "min": 2,
+                "max": 10,
+                "step": 2
               }
             ],
             "answer": {
@@ -807,15 +807,15 @@
         },
         {
           "type": "quick-check",
-          "q": "The outside air gets colder while a heat pump keeps a house at the same temperature. What happens to its COP?",
+          "q": "Working between the same two spaces, a refrigerator has a COP of 3.5. What is the COP of the same machine used as a heat pump?",
           "options": [
-            "It falls",
-            "It rises",
-            "It stays the same"
+            "4.5",
+            "2.5",
+            "3.5"
           ],
           "answer": 0,
-          "right": "Right. T_H − T_C grows, so T_H ÷ (T_H − T_C) gets smaller.",
-          "wrong": "Not quite. Look at what happens to T_H − T_C."
+          "right": "Right. Q_H = Q_C + W, so COPₕₚ = COP_ref + 1 = 4.5.",
+          "wrong": "Not quite. Q_H is bigger than Q_C by W."
         }
       ]
     }
@@ -832,12 +832,12 @@
       ]
     },
     {
-      "q": "A power station's steam enters its turbines at 540 °C and leaves to a condenser at 35 °C. Calculate its maximum theoretical efficiency, and give one reason its real efficiency is lower.",
-      "a": "T_H = 813 K, T_C = 308 K. Maximum = (813 − 308) ÷ 813 = 0.62. Real losses: friction in the turbine, or heat lost from pipes and casing.",
+      "q": "The burning gas in an engine cylinder reaches 1300 °C, and the exhaust leaves at 450 °C. Calculate the engine's maximum theoretical efficiency, and give one reason its real efficiency is lower.",
+      "a": "T_H = 1573 K, T_C = 723 K. Maximum = (1573 − 723) ÷ 1573 = 0.54. Real losses: friction, heat lost through the cylinder walls, or burning that is not complete.",
       "marks": 2,
       "points": [
-        "(813 − 308) ÷ 813 = 0.62, temperatures in kelvin",
-        "Any real loss: friction, heat lost to the surroundings"
+        "(1573 − 723) ÷ 1573 = 0.54, temperatures in kelvin",
+        "Any real loss: friction, heat lost through the walls, incomplete burning"
       ]
     },
     {
@@ -850,12 +850,12 @@
       ]
     },
     {
-      "q": "A freezer keeps its inside at −20 °C in a room at 20 °C. Calculate its maximum coefficient of performance.",
-      "a": "T_C = 253 K, T_H = 293 K. COP_ref = 253 ÷ (293 − 253) = 253 ÷ 40 = 6.3.",
+      "q": "A freezer has a coefficient of performance of 2.4. It removes heat from its inside at a rate of 72 W. Calculate the electrical power it uses and the rate at which it gives out heat to the room.",
+      "a": "COP_ref = Q_C ÷ W, so W = 72 ÷ 2.4 = 30 W. Q_H = Q_C + W = 72 + 30 = 102 W.",
       "marks": 2,
       "points": [
-        "Temperatures in kelvin: 253 K and 293 K",
-        "COP_ref = 253 ÷ 40 = 6.3"
+        "W = 72 ÷ 2.4 = 30 W",
+        "Q_H = 72 + 30 = 102 W"
       ]
     },
     {
@@ -905,6 +905,8 @@
     ],
     "exemplar_ids": [
       "5fd1c30b-1aef-4199-9d88-1d5a78bf4433"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }

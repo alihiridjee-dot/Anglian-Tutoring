@@ -9,3 +9,12 @@
 - **Misplaced**: extras are headed "Detail this course asks for"; fingerprinting and impurities stay AQA-only, air pollution and breathalysers OCR-only, but the fingerprint region gets one shared line.
 - **Hard for a beginner**: "wavenumber" and "transmittance" (troughs point down) are never shown; no structures of the compounds being read. The figure tools have no IR-spectrum kind, so a sort and a predictor carry the practice.
 - **Road format**: no stops, key-points blocks, checks without marking points, no worked examples; Cambridge's pack questions need options or context the pack lacks, so it gets none.
+
+## Check
+
+- Shared ranges checked: all come from one data sheet (alcohol O–H 3230–3550, acid O–H 2500–3000 broad, C=O 1680–1750, C=C 1620–1680, C–H 2850–3300, N–H 3300–3500, C–O 1000–1300), with the line that other sheets move the ends. Breathalyser uses C–H; greenhouse trail has the frequency match and collisions; fingerprint region is shared.
+- Audit gap EDEX 7B.2(i) was left open: nothing taught aldehyde or alkene C–H, and the shared sheet can't tell aldehyde C=O from ketone C=O. Added an extra for that course with its booklet's ranges (all taken from the pack's schemes) and a quick check.
+- Check 1 (IR shows an oxidised product has no alcohol left: no O–H at 3230–3550) gave the same answer as a past impurity question: replaced with a tertiary alcohol that dichromate does not oxidise.
+- Greenhouse quick check "why does water vapour absorb IR" restaged a past "why does CO₂ absorb IR" question: replaced with picking out N₂.
+- Writer's note on Cambridge corrected: the 1-phenylethanol preparation question (C=O peak from unreacted ethanal) is usable with its equations as context, so Cambridge now has a worked example and it is in exemplar_ids.
+- Other worked examples match their questions; tips follow the schemes (reverse accepted; C–O also accepted; "reflected" gets nothing). SMILES re-run and matches. No board shown. Signed.

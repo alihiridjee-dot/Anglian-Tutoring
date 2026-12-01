@@ -8,3 +8,12 @@
 - **Hard for a beginner**: "collimator", "fractions" and "dose" are used before they are explained; no picture of how beams from many angles overlap at the tumour.
 - **Road rules**: no stops, key-points blocks, no quick checks, three checks without marking points.
 - **Maths**: none in the old note; the new numbers avoid every pack value.
+
+## Check
+
+- Every audit line ticked off against the note: half-life claim gone, energy tied to attenuation, filters/computer positioning/short exposure taught with reasons, beta vs gamma ionisation and weaker source taught, key words defined, road format in place.
+- Treatment photon energy said "about an MeV", which clashes with the pack's 100 keV and 500 keV treatment beams; now "hundreds of keV up to several MeV" (row and compare table).
+- Implant quick check restaged the pack's beta-versus-gamma brachytherapy question; replaced with one on beta's range in tissue.
+- Worked every figure point (e^(−0.25x), e^(−0.10x) at 0–10 cm), the worked sum (0.22, 0.55) and the absorbed-percentage check (41% through, 59% absorbed): all right. No pack number reused.
+- Worked example matches the pack question and scheme, including the half-value-thickness alternative and the I₀ guidance in the tip.
+- No board, year or paper where a student reads. Signed.

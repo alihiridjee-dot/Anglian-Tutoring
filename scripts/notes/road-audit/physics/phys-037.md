@@ -9,3 +9,13 @@
 - **Misplaced**: the energy line in the second IGCSE course's extra is a non-primary point that belongs with fission and fusion; it goes. Background-left-in data is Supplement for one course only and stays in its extra, rewritten as a road stop.
 - **Hard for a beginner**: no analogy for random decay, no stops, `key-points` used, no quick checks, and the line graph has no real numbers.
 - **Maths**: the sums are right, but the figure, slider and practice need new numbers that cannot land on any pack answer.
+
+## Check
+
+- Every audit line is fixed: no board names, only the ratio is "(Higher tier)" (both courses that teach it mark it higher tier), random decay has the coin analogy and the decaying-nuclei slider, finding a half-life and working backwards have worked sums, the energy line is gone and the background stop is Supplement in its course's extra.
+- Figure checked point by point: 480, 240, 120, 60, 30 every 9 minutes, and each in-between point is the one before divided by √2; the guide lines meet the curve at 240 and 9 minutes.
+- Slider (2000 nuclei, 12 minute half-life, 0 to 60 minutes) gives 2000 down to 63, and practice (11 minute half-life, 1920 to 7680 Bq, 1 to 4 half-lives) gives whole answers from 120 to 3840; neither can land on a pack answer.
+- Worked sums (2400 Bq to 150 Bq; 1200 to 75 in 36 hours is 9 hours; 45 mg back to 360 mg) and the Supplement background table (658, 338, 178 minus 18) are right.
+- Three checks asked the same as the note's own sums: activity after n half-lives (worked sum and practice), half-life from a fall in count rate (second worked sum) and the ratio after n half-lives (the higher-tier quick check). Replaced with the starting mass from 25 mg after 4 half-lives (400 mg), nuclei decayed from 4000 after 2 half-lives (3000), and time from a 1 : 64 ratio (12 days).
+- The five worked examples match their pack questions, and their answer points and tips follow each scheme.
+- Check 6 (two sources with the same number of nuclei, which is the bigger hazard) restaged a past question in the next note's pack; replaced with why a 2-hour source is far less hazardous a day later (12 half-lives).

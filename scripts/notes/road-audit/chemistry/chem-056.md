@@ -9,3 +9,13 @@
 - **Gap, IGCSE 1.59C and EDEX 3.29**: why each half equation is oxidation or reduction needs its own short stop with OIL RIG, agreeing with chem-044.
 - **Hard for a beginner**: an eight-row table of equations, no quick checks, "subtraction on the left" with no example of how schemes mark it.
 - **Road format**: no stops, key-points used, checks lack points.
+
+## Check
+
+- Science checked: positive ions gain electrons at the cathode (reduction), negative ions lose them at the anode (oxidation), OIL RIG; every half equation in the stops, sort, quick checks, checks and worked examples balances in atoms and charge. Agrees with chem-053 (2Cl⁻ → Cl₂ + 2e⁻, the "− 2e⁻" form credited by some schemes).
+- Every audit line is fixed: no Zn²⁺ or Cu²⁺ in the stops, AQA and Cambridge examples switched, new checks, method rebuilt on 4OH⁻, OCR dissolving-anode extra removed, charge-flow Supplement extra, OIL RIG stop, quick checks, road format.
+- Gap: one course's scheme starts the oxygen equation from water and gives the hydroxide form only 1 of 2 marks. Added that course's extra teaching 2H₂O → O₂ + 4H⁺ + 4e⁻, with a quick check.
+- The opening marking line named "one international course"; now a plain Higher tier and Supplement line saying some courses make half equations core.
+- Check 4 (molten potassium fluoride at the anode) asked the same as the molten potassium bromide worked example; now nitride ions to N₂ (2N³⁻ → N₂ + 6e⁻).
+- Zinc tip said Zn²⁺ → Zn − 2e⁻ scores nothing, but another scheme in the pack accepts the subtraction form for hydrogen; now says this scheme gave nothing for it.
+- Worked examples match their pack questions and schemes. No board, year or paper where a student reads. Signed.

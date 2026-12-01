@@ -578,27 +578,27 @@
         },
         {
           "type": "quick-check",
-          "q": "Why does water vapour absorb IR radiation?",
+          "q": "Which gas in the air is not one of the greenhouse gases named here?",
           "options": [
-            "Its O–H bonds vibrate at IR frequencies",
-            "It is a liquid in clouds",
-            "It reflects sunlight"
+            "N₂",
+            "CH₄",
+            "H₂O"
           ],
           "answer": 0,
-          "right": "Right. The O–H bonds absorb IR whose frequency matches their vibration.",
-          "wrong": "Not quite. Think about the bonds in H₂O."
+          "right": "Right. N₂ has none of the C=O, O–H or C–H bonds that absorb the Earth's IR.",
+          "wrong": "Not quite. Which gas has none of the bonds C=O, O–H or C–H?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Butan-1-ol is oxidised to butanal and distilled. How would IR show that the distillate contains no butan-1-ol?",
-      "a": "No broad O–H trough at 3230–3550 cm⁻¹; a strong C=O at 1680–1750 cm⁻¹ shows the aldehyde.",
+      "q": "2-methylpropan-2-ol is warmed with acidified potassium dichromate. The IR spectrum afterwards still shows a broad trough at 3230–3550 cm⁻¹ and none at 1680–1750 cm⁻¹. Explain what this shows.",
+      "a": "The O–H trough means the alcohol is still there. No C=O trough means no aldehyde or ketone formed: a tertiary alcohol is not oxidised.",
       "marks": 2,
       "points": [
-        "**No broad O–H** at 3230–3550 cm⁻¹",
-        "A strong **C=O** at 1680–1750 cm⁻¹ from butanal"
+        "Broad **O–H** still there: the alcohol is unchanged",
+        "**No C=O**, so nothing was oxidised: a **tertiary** alcohol resists oxidation"
       ]
     },
     {
@@ -726,7 +726,93 @@
           "**C=O**: 1725–1700 cm⁻¹"
         ],
         "tip": "Any value inside each range scores. C–O at 1320–1210 cm⁻¹ is also accepted as one of the two."
-      }
+      },
+      "extra": [
+        {
+          "heading": "Finer ranges in your data booklet",
+          "stop": {
+            "emoji": "📖",
+            "word": "Split the ranges"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your data booklet splits some ranges more finely. That lets you tell an aldehyde from a ketone, and an alkene from an alkane."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Bond",
+                "Found in",
+                "Wavenumber / cm⁻¹"
+              ],
+              "rows": [
+                [
+                  "C–H",
+                  "Alkanes",
+                  "2962–2853"
+                ],
+                [
+                  "C–H",
+                  "Alkenes",
+                  "3095–3010"
+                ],
+                [
+                  "C–H",
+                  "Aldehydes (the CHO hydrogen)",
+                  "2900–2820 and 2775–2700"
+                ],
+                [
+                  "C=C",
+                  "Alkenes",
+                  "1669–1645"
+                ],
+                [
+                  "C=O",
+                  "Aldehydes",
+                  "1740–1720"
+                ],
+                [
+                  "C=O",
+                  "Ketones",
+                  "1720–1700"
+                ],
+                [
+                  "C=O",
+                  "Carboxylic acids",
+                  "1725–1700"
+                ],
+                [
+                  "O–H",
+                  "Alcohols",
+                  "3750–3200"
+                ],
+                [
+                  "O–H",
+                  "Carboxylic acids",
+                  "3300–2500"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "An aldehyde's CHO hydrogen gives two extra C–H troughs below 2900 cm⁻¹. A ketone has no H on its C=O carbon, so it shows neither."
+            },
+            {
+              "type": "quick-check",
+              "q": "A compound has a strong C=O trough. Which extra trough shows it is an aldehyde, not a ketone?",
+              "options": [
+                "C–H at 2900–2820 and 2775–2700 cm⁻¹",
+                "C–H at 3095–3010 cm⁻¹",
+                "O–H at 3300–2500 cm⁻¹"
+              ],
+              "answer": 0,
+              "right": "Right. Only an aldehyde has an H on its C=O carbon, and that C–H absorbs there.",
+              "wrong": "Not quite. Which C–H bond does an aldehyde have that a ketone lacks?"
+            }
+          ]
+        }
+      ]
     },
     "aqa_alevel": {
       "spec_codes": [
@@ -797,13 +883,29 @@
     "cambridge_alevel": {
       "spec_codes": [
         "CAIE 22.1.1"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "9fa5a10b-473b-4f59-9a8e-93793b72c1f0",
+        "source": "CAMBRIDGE jun 2025, Paper 51, Q1(i)(ii)",
+        "question": "1-phenylethanol, C₆H₅CH(OH)CH₃, is prepared from bromobenzene and ethanal, CH₃CHO, in ethoxyethane. The reagent C₆H₅MgBr is made first, then it reacts with ethanal, and dilute acid is added:\n\nC₆H₅MgBr + CH₃CHO → C₆H₅CH(CH₃)OMgBr\n\nC₆H₅CH(CH₃)OMgBr + H⁺ → C₆H₅CH(OH)CH₃ + Mg²⁺ + Br⁻\n\n**Suggest why the infrared spectrum of the product detected the presence of a C=O peak.**",
+        "marks": 1,
+        "think": [
+          "1-phenylethanol has an O–H but no C=O.",
+          "So the C=O comes from something else in the sample. Which substance used has a C=O bond?"
+        ],
+        "answer_points": [
+          "The product contains **unreacted ethanal**."
+        ],
+        "tip": "Name the substance: the mark is for unreacted ethanal, the only reactant with a C=O bond."
+      }
     }
   },
   "meta": {
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01",
     "spec_point_ids": [
       "db39f3f9-3920-4fba-8e2d-bc3c6a6fed91",
       "22e7bbf3-bd7e-4cd7-8abc-076bd33e09ca",
@@ -817,7 +919,8 @@
     "exemplar_ids": [
       "a9c331ab-b0d9-4504-9843-66fe17b2b58f",
       "8341441f-676e-4cef-90e0-dc1c73d98560",
-      "4a4a7a2a-d0de-44fb-8454-656657f89a38"
+      "4a4a7a2a-d0de-44fb-8454-656657f89a38",
+      "9fa5a10b-473b-4f59-9a8e-93793b72c1f0"
     ]
   }
 }

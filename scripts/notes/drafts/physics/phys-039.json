@@ -306,7 +306,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Physics only) On a GCSE course, this stop is in separate physics, not combined science."
+          "text": "(Physics only) On some courses, this stop is for separate physics only, not combined science."
         },
         {
           "type": "paragraph",
@@ -333,14 +333,15 @@
         },
         {
           "type": "quick-check",
-          "q": "Two samples hold the same number of nuclei. Which is more hazardous over the next hour?",
+          "q": "A source has a half-life of 6 minutes. How has its hazard changed after an hour?",
           "options": [
-            "The one with a half-life of 10 minutes",
-            "The one with a half-life of 10 000 years"
+            "It has fallen a lot, because 10 half-lives have passed",
+            "It has halved",
+            "It has not changed"
           ],
           "answer": 0,
-          "right": "Yes. Its nuclei decay much faster, so its activity is far higher.",
-          "wrong": "Not quite. Which one has more nuclei decaying every second?"
+          "right": "Yes. 60 ÷ 6 = 10 half-lives, so its activity is about a thousandth of what it was.",
+          "wrong": "Not quite. How many half-lives fit into an hour?"
         }
       ]
     },
@@ -357,7 +358,7 @@
         },
         {
           "type": "paragraph",
-          "text": "(Supplement) On a course with core and Supplement parts, explaining each precaution like this is Supplement. On other courses everyone needs it."
+          "text": "(Supplement) If your course splits topics into Core and Supplement, explaining each precaution like this is Supplement."
         },
         {
           "type": "rows",
@@ -475,12 +476,12 @@
   ],
   "checks": [
     {
-      "q": "A worker gets radioactive dust on their overalls. Is the worker contaminated or irradiated? Explain.",
-      "a": "Contaminated, because radioactive material is on them. The dust keeps giving out radiation, so they are irradiated by it too, until it is removed.",
+      "q": "A patient swallows a radioactive tracer. Explain why the patient is contaminated but the nurse beside the bed is only irradiated.",
+      "a": "The radioactive material is inside the patient, so the patient is contaminated. Only radiation from the patient reaches the nurse; no radioactive material is on or in her, so she is irradiated.",
       "marks": 2,
       "points": [
-        "**Contaminated**: radioactive material is on them",
-        "The dust keeps emitting radiation, so they are **also irradiated** until it is removed"
+        "Patient: radioactive **material is inside** them, so **contaminated**",
+        "Nurse: only **radiation reaches** her from outside, so **irradiated**"
       ]
     },
     {
@@ -502,20 +503,21 @@
       ]
     },
     {
-      "q": "(Physics only) Two sources have the same number of nuclei. One has a half-life of 5 minutes and the other 5000 years. Which is more hazardous today, and which is harder to store safely? Explain.",
-      "a": "The 5-minute source is more hazardous today, because its activity is much higher. The 5000-year source is harder to store, because it stays radioactive for a very long time.",
+      "q": "(Physics only) Two radioactive materials are spilled in a lab. One has a half-life of 3 minutes, the other 300 years. Explain why the precautions for each spill are different.",
+      "a": "The 3-minute material's activity falls quickly, so people can keep away until many half-lives have passed and it is safe. The 300-year material stays radioactive for a very long time, so it must be cleaned up and stored safely.",
       "marks": 2,
       "points": [
-        "5 minutes: **higher activity**, so more hazardous now",
-        "5000 years: **stays radioactive** for a long time, so it needs long-term storage"
+        "3 minutes: activity **falls quickly**, so keep away for a short time",
+        "300 years: **stays radioactive** for a very long time, so clean it up and store it safely"
       ]
     },
     {
-      "q": "A technician carries a sealed source across a lab. Give two precautions and explain how each lowers their dose.",
-      "a": "Hold it with tongs, so it is further away and less radiation reaches them. Carry it in a lead-lined box, which absorbs the radiation. Do it quickly, so they are exposed for less time.",
+      "q": "Hospital staff who work with radiation wear a lead apron and a radiation badge. Explain what each one does.",
+      "a": "The lead apron absorbs radiation, so less reaches the body. The badge records the dose the worker gets, so it can be kept low.",
       "marks": 2,
       "points": [
-        "Any two, each with its reason: **tongs** (more distance, less radiation reaches them); **lead-lined box** (absorbs radiation); **quickly** (less time, less absorbed)"
+        "Lead apron: **absorbs radiation** before it reaches the body",
+        "Badge: **records the dose**, so it can be kept low"
       ]
     }
   ],
@@ -561,17 +563,17 @@
               "type": "steps",
               "items": [
                 {
-                  "lead": "Publish.",
-                  "text": "Scientists write up their methods and results in a scientific journal."
-                },
-                {
-                  "lead": "Share.",
-                  "text": "Other scientists read them and can repeat the study."
+                  "lead": "Write up.",
+                  "text": "Scientists write up their methods and results."
                 },
                 {
                   "lead": "Check.",
-                  "text": "Experts check the methods and results before the work is published. This is **peer review**.",
+                  "text": "Other experts check the methods and results before the work is published. This is **peer review**.",
                   "why": "It catches mistakes and bias, so findings can be trusted."
+                },
+                {
+                  "lead": "Publish and share.",
+                  "text": "The findings appear in a scientific journal, so other scientists can read them and repeat the study."
                 }
               ]
             },
@@ -769,6 +771,8 @@
       "61787676-f16c-4205-8cfd-ea17e3f6cb6e",
       "8dfee8c4-72f0-4f81-b878-e6b311fc37fd",
       "97943716-c9d3-464f-ba5f-315381cf8abb"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }

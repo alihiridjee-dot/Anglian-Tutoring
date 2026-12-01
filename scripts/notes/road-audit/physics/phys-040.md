@@ -8,3 +8,13 @@
 - **Gaps (EDEX 6.28P, CAIE 5.2.4.3S)**: how a smoke alarm works (alpha ionises air, a current flows, smoke cuts it) is squeezed into a table cell; how the count rate controls the rollers in a gauge is missing from the shared text.
 - **Hard for a beginner**: no stops, `key-points` used, no quick checks, and a long table with paragraphs in its cells.
 - **Science**: "alpha" is given as the inside-the-body example only; beta implants are also used and credited. An irradiated object not becoming radioactive is never said, though food and sterilising questions credit it.
+
+## Check
+
+- Every audit line is fixed: no slider or named pack isotope, gauging and the half-life rules are in the shared stops, PET is a road stop in its one course's extra, beta implants and "irradiated things are not radioactive" are taught, and smoke alarms, gauges and several-beam therapy each have their own steps or rows.
+- Marking checked course by course: every GCSE point here is physics only, so the one "(Physics only)" line is right; for the IGCSE course with a Supplement, its only point covers the whole topic, so the Supplement line now says the whole topic (and uses the signed neighbours' wording). Nothing here is higher tier.
+- Uses checked: tracers gamma (or beta) with a half-life of hours, smoke alarms alpha, paper and plastic gauges beta, thick steel gamma, sterilising and food gamma, external therapy gamma from several directions.
+- "Pick a job" interactive: all six choices are right, but the tumour implant said "Days" while one course's worked example picks a 300-year alpha source because it is removed after a few weeks. The implant now reads "Days, if it stays in", and the choosing rows add that a source taken out again can have a longer half-life.
+- Check 2 (count rate drops behind plastic) was the mirror of the gauge quick check; replaced with why beta, not alpha or gamma, gauges paper.
+- Check 3 (gamma, not beta, through sealed packs) restaged a pack question on gamma through a box of fruit; replaced with why gamma-sterilised syringes are not radioactive.
+- The five worked examples match their pack questions; answer points and tips follow each scheme.

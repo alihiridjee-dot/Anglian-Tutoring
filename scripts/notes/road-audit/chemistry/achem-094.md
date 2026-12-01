@@ -9,3 +9,12 @@
 - **Hard for a beginner**: "environment", δ and M⁺ are used before they are explained; the jump from formula to structure has no ordered method.
 - **Maths**: the old sums are right, but the checks carry no marking points and no practice lets a student rehearse the combustion step.
 - **Exam**: no worked examples; both courses have usable combustion questions.
+
+## Check
+
+- Worked every sum: unknown X (0.510 g → C₅H₁₀O₂, Mᵣ 102), the percentage and check sums, the practice at both ends (1.21 g → 0.330 g, 2.31 g → 0.630 g), and both worked examples. All right.
+- Ethyl propanoate: IR (1740, 1200, no O–H), M⁺ 102, m/z 57 and 29, ¹H shifts, integrations and n + 1 splittings, and five ¹³C peaks all match the structure; the skeletal formula is the smiles-figure output for CCC(=O)OCC unchanged.
+- Fixed the Edexcel worked example's ratio to 1 : 1.34 : 1.34, as its scheme writes it.
+- The propanone check gave only an empirical formula, so its answer wasn't certain: added M⁺ at m/z 58.
+- The O–H singlet tip was not from any scheme: made it a plain paragraph.
+- Every audit line is fixed; checks and quick checks copy no pack question; no board name where a student reads.

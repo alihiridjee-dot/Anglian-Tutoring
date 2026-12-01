@@ -10,3 +10,13 @@
 - **Hard for a beginner**: no structures at all, and nitrile naming (the C≡N carbon is carbon 1) is never explained, so the chain-plus-one idea is hard to see.
 - **Road format**: no stops, key-points blocks, three checks without marking points, and no worked examples.
 - **Wording**: the reduction product's chain length is described against the haloalkane, not the nitrile, which muddles where the extra carbon came from.
+
+## Check
+
+- Every audit line ticked off: new compounds throughout, both cyanide mechanisms in arrows from the lone pair on C, CN⁻ regenerated from HCN, alkaline hydrolysis then acidify, Friedel–Crafts and Grignard equations, plain extra headings.
+- Writer's notes verified: Friedel–Crafts is OCR-only (6.2.4d) and Grignard is Edexcel-only (18C.20) in the pack, so both extras are right; the pack has no AQA layer.
+- All ten skeletal formulae re-run through smiles-figure.ts: each matches its SMILES, and each SMILES is the named molecule.
+- Equations balanced; check 1 yield worked without early rounding (0.0614 mol, 6.69 g, 67.3%).
+- Worked examples match their pack questions; answer points and tips follow the schemes.
+- Changed the Grignard quick-check distractor "2-methylpentan-2-ol", which is the answer to a past Grignard question, to 2-methylhexan-2-ol.
+- No board, paper or year shown to students. Signed.

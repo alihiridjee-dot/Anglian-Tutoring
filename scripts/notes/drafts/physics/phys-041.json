@@ -3,229 +3,316 @@
   "concept_id": "phys-041",
   "subject": "physics",
   "title": "Nuclear fission",
-  "key_idea": "(Separate science) In **nuclear fission** a large unstable nucleus absorbs a neutron and splits into two smaller nuclei. Energy and two or three neutrons are released. The neutrons can start a **chain reaction**, which a reactor controls to make electricity.",
+  "key_idea": "In **nuclear fission** a large, unstable nucleus absorbs a neutron and splits into two smaller nuclei. Two or three neutrons, gamma rays and energy come out. The neutrons can split more nuclei: a **chain reaction**, which a reactor keeps under control.",
   "sections": [
     {
-      "heading": "What happens in fission",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Split a big nucleus" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) Fission is the splitting of a large and unstable nucleus, such as uranium-235 or plutonium. It is one nuclear reaction that can be a source of energy. This section covers the process step by step."
+          "text": "Some very large nuclei can be split in two. When one splits, it releases a lot of energy for its size. Nuclear power stations use this to make electricity."
         },
+        {
+          "type": "analogy",
+          "text": "Picture a floor covered in mousetraps, each loaded with two ping-pong balls. Drop one ball. It sets off a trap, which flings two more balls. Each of those sets off another trap, and soon the whole floor is snapping.",
+          "map": [
+            { "emoji": "🏓", "lead": "A ping-pong ball", "text": "is a **neutron**. It sets off the next split." },
+            { "emoji": "🪤", "lead": "A loaded trap", "text": "is a large, unstable **nucleus**, such as uranium-235." },
+            { "emoji": "💥", "lead": "A trap snapping", "text": "is one **fission**. It gives out energy and more neutrons." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Nuclear fission",
-              "meaning": "The splitting of a large, unstable nucleus into two smaller nuclei."
-            },
-            {
-              "term": "Chain reaction",
-              "meaning": "Neutrons from one fission are absorbed by other nuclei, which split and release more neutrons."
-            }
+            { "term": "Nuclear fission", "meaning": "The splitting of a large, unstable nucleus into two smaller nuclei." },
+            { "term": "Daughter nuclei", "meaning": "The two smaller nuclei made when a nucleus splits." },
+            { "term": "Chain reaction", "meaning": "Neutrons from one fission go on to split more nuclei, which release more neutrons." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "(Physics only) On a GCSE course, this whole topic is in separate physics, not combined science."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) If your course splits topics into Core and Supplement, fission is Supplement. Courses without that split teach it to everyone."
+        },
+        {
+          "type": "quick-check",
+          "q": "In the mousetrap picture, what does each ping-pong ball stand for?",
+          "options": ["A neutron", "A nucleus", "The energy released"],
+          "answer": 0,
+          "right": "Right. Each ball sets off the next trap, just as a neutron sets off the next fission.",
+          "wrong": "Not quite. What travels from one trap to the next and sets it off?"
+        }
+      ]
+    },
+    {
+      "heading": "One nucleus splits",
+      "stop": { "emoji": "💥", "word": "Absorb, split, release" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop follows one fission from start to finish. The fuel is a large nucleus such as **uranium-235** or **plutonium-239**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "One fission in four stages: a neutron is absorbed, the nucleus becomes unstable, it splits in two, and neutrons, gamma rays and energy are released.",
+            "stops": [
+              { "emoji": "🎯", "label": "Absorb", "word": "A neutron is absorbed by the nucleus" },
+              { "emoji": "🫨", "label": "Unstable", "word": "The nucleus becomes very unstable" },
+              { "emoji": "✂️", "label": "Split", "word": "It splits into two daughter nuclei" },
+              { "emoji": "🎆", "label": "Release", "word": "2 or 3 neutrons, gamma rays and energy" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⚖️", "lead": "Two daughter nuclei,", "text": "roughly **equal in size**, each about half the original." },
+            { "emoji": "🏓", "lead": "Two or three neutrons,", "text": "which can go on to split more nuclei." },
+            { "emoji": "🌈", "lead": "Gamma rays,", "text": "electromagnetic radiation from the nucleus." },
+            { "emoji": "🏃", "lead": "Energy:", "text": "all the products fly apart, so they have **kinetic energy**." }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "The daughter nuclei are **radioactive**. They decay and give out radiation of their own.",
+            "A nucleus splitting without first absorbing a neutron is called spontaneous fission. It is **rare**."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "An atom absorbs a neutron and splits", "right": "A **nucleus** absorbs the neutron and splits" },
+            { "wrong": "Fission gives out protons or electrons", "right": "It gives out **neutrons**, gamma rays and energy" },
+            { "wrong": "The nucleus breaks into many small pieces", "right": "It splits into **two** daughter nuclei" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Write \"nucleus\", not \"atom\". Some mark schemes give no mark for the first steps if you describe only atoms splitting."
+        },
+        {
+          "type": "quick-check",
+          "q": "How do the sizes of the two daughter nuclei compare?",
+          "options": ["They are roughly equal", "One is tiny and one is nearly the whole nucleus", "Each is a single proton"],
+          "answer": 0,
+          "right": "Yes. The nucleus splits roughly in half.",
+          "wrong": "Not quite. Think of the nucleus splitting into two similar halves."
+        }
+      ]
+    },
+    {
+      "heading": "The chain reaction",
+      "stop": { "emoji": "⛓️", "word": "One leads to more" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each fission gives out more than one neutron. Those neutrons can be absorbed by other U-235 nuclei, which split and give out more neutrons. This is a **chain reaction**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A chain reaction in steps: one neutron splits one nucleus, its neutrons split two more nuclei, theirs split four more, and the number keeps growing.",
+            "stops": [
+              { "emoji": "1️⃣", "label": "Step 1", "word": "One neutron splits one nucleus" },
+              { "emoji": "2️⃣", "label": "Step 2", "word": "Its neutrons split two more" },
+              { "emoji": "3️⃣", "label": "Step 3", "word": "Their neutrons split four more" },
+              { "emoji": "📈", "label": "And on", "word": "The number keeps growing" }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "In this picture every split leads to two more. To draw a chain reaction, show each new neutron going into another large nucleus, which then splits too."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🏭", "lead": "Controlled, in a reactor:", "text": "extra neutrons are removed. On average **one** neutron from each fission goes on to cause another, so energy comes out at a steady rate." },
+            { "emoji": "💣", "lead": "Uncontrolled, in a weapon:", "text": "the number of fissions grows very fast. The energy comes out at once as a **nuclear explosion**." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Every fission's neutrons go on to cause two more fissions. What happens to the number of fissions at each step?",
+          "options": ["It doubles", "It stays the same", "It halves"],
+          "answer": 0,
+          "right": "Right. 1, 2, 4, 8 … That fast growth is an uncontrolled chain reaction.",
+          "wrong": "Not quite. One fission leads to two, and each of those leads to two."
+        }
+      ]
+    },
+    {
+      "heading": "Inside a reactor",
+      "stop": { "emoji": "🏭", "word": "Slow and absorb" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A reactor keeps the chain reaction going at a steady, safe rate. Two parts do this: the moderator and the control rods."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🐢", "lead": "Moderator (often graphite or water):", "text": "**slows down** the neutrons. Fast neutrons rarely cause fission. Slow neutrons are much more likely to be absorbed by U-235, so the chain reaction can keep going." },
+            { "emoji": "🧽", "lead": "Control rods (often boron):", "text": "**absorb** neutrons. Fewer neutrons are left to cause fission." },
+            { "emoji": "💧", "lead": "Coolant:", "text": "carries the thermal energy away from the core." }
           ]
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Absorb.",
-              "text": "The unstable nucleus first absorbs a **neutron**."
-            },
-            {
-              "lead": "Split.",
-              "text": "It splits into two smaller nuclei, roughly equal in size."
-            },
-            {
-              "lead": "Release.",
-              "text": "Two or three neutrons are released, as well as gamma rays, and energy."
-            }
+            { "lead": "Rods lowered in", "text": "They absorb more neutrons.", "why": "Fewer neutrons cause fission, so fewer fissions each second and less energy." },
+            { "lead": "Rods raised out", "text": "They absorb fewer neutrons.", "why": "More neutrons cause fission, so more fissions each second and more energy." }
           ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "All of the fission products have kinetic energy.",
-            "The products of fission are radioactive.",
-            "Fission without a neutron being absorbed (spontaneous fission) is rare."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "The chain reaction"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Each fission releases more than one neutron.",
-            "Each neutron can be absorbed by another nucleus, which then splits.",
-            "In a nuclear reactor the chain reaction is **controlled**.",
-            "In a nuclear weapon the chain reaction is **uncontrolled**, which causes an explosion."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A nucleus absorbs a neutron, splits into two parts and releases two or three neutrons, gamma rays and energy.",
-            "The neutrons can start a chain reaction.",
-            "A controlled chain reaction is used in a reactor. An uncontrolled one causes a nuclear explosion."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Inside a nuclear reactor",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "(Separate science) A reactor keeps the chain reaction going at a steady rate. These parts control it."
-        },
-        {
-          "type": "table",
-          "columns": ["Part", "What it does"],
-          "rows": [
-            ["Fuel (uranium-235)", "Nuclei absorb neutrons and split, releasing energy."],
-            [
-              "Moderator (graphite)",
-              "Slows down the neutrons, so they are more likely to be absorbed and cause fission."
-            ],
-            [
-              "Control rods",
-              "Absorb neutrons. Pushed in, they leave fewer neutrons for the chain reaction, so fewer fissions."
-            ],
-            ["Coolant", "Carries the thermal energy away from the reactor."]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Pull the control rods out and more neutrons are available, so the reaction speeds up.",
-            "Push the control rods in and fewer neutrons are available, so the reaction slows down."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "From nuclear reaction to electricity"
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "flow",
-            "alt": "Energy flows from the fission fragments to the coolant, to steam, to a turbine and then to electricity.",
-            "steps": [
-              "Fission fragments gain kinetic energy",
-              "Thermal energy transferred to the coolant",
-              "Water heated to make steam",
-              "Steam turns a turbine",
-              "Generator produces electricity"
+            "kind": "predictor",
+            "alt": "Pick a change to a reactor and see what happens to the neutrons, the fissions each second and the energy released.",
+            "prompt": "Pick a change to the reactor",
+            "result_labels": ["Neutrons free to cause fission", "Fissions each second", "Energy released each second"],
+            "options": [
+              { "label": "Control rods lowered further in", "results": ["Fewer", "Falls", "Falls"], "explanation": "The rods absorb more neutrons, so fewer are left to split nuclei." },
+              { "label": "Control rods raised a little", "results": ["More", "Rises", "Rises"], "explanation": "The rods absorb fewer neutrons, so more go on to split nuclei." },
+              { "label": "Moderator taken away", "results": ["Stay fast", "Falls", "Falls"], "explanation": "Fast neutrons are much less likely to be absorbed, so far fewer cause fission." },
+              { "label": "Nothing changes", "results": ["Steady", "Steady", "Steady"], "explanation": "On average one neutron from each fission causes another, so the rate stays the same." }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "The moderator slows neutrons. Control rods absorb neutrons.",
-            "Moving the control rods changes the rate of energy release.",
-            "Kinetic energy of the fission products becomes thermal energy, which makes steam to turn a turbine."
+            { "wrong": "The moderator absorbs neutrons", "right": "The moderator **slows** neutrons; the control rods **absorb** them" },
+            { "wrong": "Control rods slow the neutrons down", "right": "Control rods **absorb** neutrons, so fewer are available" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The control rods are raised a little out of the core. What happens to the rate of fission?",
+          "options": ["It goes up", "It goes down", "It stays the same"],
+          "answer": 0,
+          "right": "Yes. Less rod in the core absorbs fewer neutrons, so more fissions happen.",
+          "wrong": "Not quite. What do the rods do to neutrons, and are there now more or fewer of them in the core?"
         }
       ]
     },
     {
-      "heading": "Energy from fission and the arguments for and against",
+      "heading": "Energy, for and against",
+      "stop": { "emoji": "⚡", "word": "Tiny energy, huge numbers" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) Each fission releases a tiny amount of energy. A reactor needs a huge number of fissions each second."
+          "text": "Nuclear reactions, including fission, fusion and radioactive decay, can all be a source of energy. One fission releases only a tiny amount, so a reactor needs a huge number of fissions every second."
         },
         {
           "type": "equation",
-          "label": "Energy released",
-          "formula": "energy released = number of fissions × energy released per fission",
+          "label": "Energy from many fissions",
+          "formula": "E = N × e",
           "arrows": [
-            {
-              "point": "energy released",
-              "in": "energy released =",
-              "label": "Joules (J)"
-            },
-            {
-              "point": "number of fissions",
-              "label": "Fissions in one second"
-            },
-            {
-              "point": "energy released per fission",
-              "label": "Joules (J)"
-            }
+            { "point": "E", "label": "Total energy released (J)" },
+            { "point": "N", "label": "Number of fissions" },
+            { "point": "e", "label": "Energy from one fission (J)" }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A reactor releases 2400 MJ each second. One fission releases 3.0 × 10⁻¹¹ J. How many fissions happen each second?",
+            "2400 MJ = 2.4 × 10⁹ J",
+            "N = E ÷ e = 2.4 × 10⁹ ÷ (3.0 × 10⁻¹¹)",
+            "N = **8.0 × 10¹⁹** fissions each second"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the energy released each second by a reactor.",
-            "question": "In a reactor there are {n} × 10¹⁷ fission reactions each second. Each reaction releases 4.0 × 10⁻¹¹ J. Calculate the energy released in 1 second, in megajoules (MJ).",
-            "variables": [
-              {
-                "id": "n",
-                "min": 1,
-                "max": 5,
-                "step": 0.5
-              }
-            ],
-            "answer": {
-              "formula": "n * 4",
-              "unit": "MJ",
-              "decimals": 1
-            },
+            "alt": "Work out the energy released each second from the number of fissions, with new numbers each time.",
+            "question": "A reactor has {n} × 10¹⁹ fissions each second. Each fission releases 3.0 × 10⁻¹¹ J. Calculate the energy released each second, in MJ.",
+            "variables": [{ "id": "n", "min": 1, "max": 3.5, "step": 0.5 }],
+            "answer": { "formula": "n * 300", "unit": "MJ", "decimals": 0 },
             "working": [
-              "Energy = {n} × 10¹⁷ × 4.0 × 10⁻¹¹ J",
-              "= {n} × 4.0 × 10⁶ J",
-              "Energy = {answer} MJ"
+              "E = N × e",
+              "E = {n} × 10¹⁹ × 3.0 × 10⁻¹¹ J",
+              "E = {n} × 3.0 × 10⁸ J",
+              "1 MJ = 10⁶ J, so E = {answer} MJ"
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Nuclear power: for and against" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort statements about nuclear power into arguments for and arguments against.",
+            "prompt": "Is each one an argument for or against nuclear power?",
+            "groups": ["For", "Against"],
+            "items": [
+              { "text": "No carbon dioxide while it runs", "group": 0 },
+              { "text": "A little fuel gives a lot of energy", "group": 0 },
+              { "text": "Steady output, whatever the weather", "group": 0 },
+              { "text": "Saves fossil fuels", "group": 0 },
+              { "text": "Waste stays radioactive for a very long time", "group": 1 },
+              { "text": "Costly to build and to shut down safely", "group": 1 },
+              { "text": "An accident could spread radioactive material", "group": 1 },
+              { "text": "Many people worry about its safety", "group": 1 }
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Nuclear power: arguments for and against"
+          "type": "tip",
+          "text": "Give a reason with each point: \"no carbon dioxide, so it doesn't add to global warming\". Mark schemes ignore a bare \"it's dangerous\"."
         },
         {
-          "type": "list",
-          "items": [
-            "For: no carbon dioxide is produced, so it does not add to global warming.",
-            "For: a large power output from a small amount of fuel, and it saves fossil fuels.",
-            "For: low running costs once the power station is built.",
-            "Against: **radioactive waste** stays dangerous for a long time and must be stored safely.",
-            "Against: expensive to build and to decommission.",
-            "Against: the risk of an accident, which could expose people to radiation or contaminate an area.",
-            "Against: public worry about safety, waste and terrorism."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Energy released = number of fissions × energy per fission.",
-            "Nuclear power produces no carbon dioxide and has a large output.",
-            "Waste, cost and the risk of an accident are the main arguments against."
-          ]
+          "type": "quick-check",
+          "q": "Which of these is an argument against nuclear power?",
+          "options": ["Its waste stays radioactive for a very long time", "It releases carbon dioxide while it runs", "It needs huge amounts of fuel"],
+          "answer": 0,
+          "right": "Right. The waste has to be stored safely for a very long time.",
+          "wrong": "Not quite. Two of these are untrue. Which one is a real problem?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe the process of nuclear fission.",
-      "a": "A neutron is absorbed by a large nucleus. The nucleus splits into two smaller nuclei. Energy (and gamma rays) are released, and two or three neutrons.",
-      "marks": 4
+      "q": "The moderator is taken out of a working reactor, and nothing else is changed. Explain why the number of fissions each second falls.",
+      "a": "Without a moderator the neutrons stay fast. Fast neutrons are much less likely to be absorbed by U-235 nuclei, so fewer fissions happen.",
+      "marks": 2,
+      "points": ["The neutrons are **no longer slowed down**", "Fast neutrons are **less likely to be absorbed** and cause fission"]
     },
     {
-      "q": "Explain how pushing the control rods further into a reactor slows down the chain reaction.",
-      "a": "The control rods absorb neutrons, so fewer neutrons are available for the chain reaction, so there are fewer fissions.",
-      "marks": 2
+      "q": "Each fission in a reactor gives out two neutrons. Explain why the energy output stays steady only if, on average, one of them goes on to cause another fission.",
+      "a": "If more than one causes a fission, the number of fissions grows at every step and the output rises out of control. If fewer than one does, the chain reaction dies away. Exactly one keeps the number of fissions each second the same.",
+      "marks": 3,
+      "points": ["More than one: the number of fissions **grows**", "Fewer than one: the chain reaction **dies away**", "One each time keeps the **rate of fission constant**"]
     },
     {
-      "q": "Give one advantage and one disadvantage of using nuclear power to generate electricity.",
-      "a": "Advantage: any one from no carbon dioxide produced, small quantities of fuel needed, fuel readily available. Disadvantage: any one from radioactive waste is produced, expensive to build, risk of an accident.",
-      "marks": 2
+      "q": "A reactor releases 1200 MJ each second. Each fission releases 3.0 × 10⁻¹¹ J. Calculate the number of fissions each second.",
+      "a": "1200 MJ = 1.2 × 10⁹ J. N = 1.2 × 10⁹ ÷ (3.0 × 10⁻¹¹) = 4.0 × 10¹⁹ fissions each second.",
+      "marks": 3,
+      "points": ["**1.2 × 10⁹ J**", "N = 1.2 × 10⁹ ÷ (3.0 × 10⁻¹¹)", "**4.0 × 10¹⁹**"]
+    },
+    {
+      "q": "Used fuel rods from a reactor must be stored safely for many years. Explain why, using what fission produces.",
+      "a": "Fission makes daughter nuclei that are radioactive. They keep giving out radiation, which can damage living cells, so the rods must be kept away from people.",
+      "marks": 2,
+      "points": ["The **daughter nuclei** (fission products) are **radioactive**", "Their radiation can **damage cells**, so they must be kept from people"]
+    },
+    {
+      "q": "A student writes: \"In fission, a uranium atom splits into many small pieces and gives out electrons.\" Correct two mistakes.",
+      "a": "It is the nucleus, not the atom, that splits. It splits into two daughter nuclei and gives out neutrons, not electrons. (Any two.)",
+      "marks": 2,
+      "points": ["A **nucleus** splits, not an atom", "Into **two** daughter nuclei, not many pieces", "It gives out **neutrons**, not electrons"]
     }
   ],
   "boards": {
@@ -234,65 +321,72 @@
       "worked_example": {
         "exemplar_id": "72f0aada-69eb-4665-8f2b-dcce84edbf6d",
         "source": "AQA jun 2020, Paper 1 (H), Q05.3",
-        "question": "Nuclear fission releases energy. Describe the process of nuclear fission inside a nuclear reactor.",
+        "question": "Nuclear power stations use the energy released by nuclear fission to generate electricity.\n\nNuclear fission releases energy.\n\n**Describe the process of nuclear fission inside a nuclear reactor.**",
         "marks": 4,
+        "think": [
+          "Four marks: four stages of one fission.",
+          "What starts it, and what does it hit?",
+          "What does the nucleus do, and which two things come out besides energy?"
+        ],
         "answer_points": [
           "A neutron is absorbed by a uranium nucleus.",
           "The nucleus splits into two parts.",
           "Two or three neutrons are released.",
           "Gamma rays are emitted."
         ],
-        "tip": "One mark each. An atom splitting into two parts can score if the first point is not given."
-      },
-      "extra": [
-        {
-          "heading": "(Separate science) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "A **fission diagram** shows a neutron going into a large nucleus. Two smaller nuclei and two or three neutrons come out, with gamma rays and energy.",
-                "A **chain reaction** diagram shows each released neutron going into another large nucleus, which then splits too.",
-                "If each fission releases three neutrons and each one causes a fission, the number of nuclei splitting triples at each step: 1, 3, 9."
-              ]
-            }
-          ]
-        }
-      ]
+        "tip": "Say a neutron is absorbed by a nucleus. Saying an atom splits only scores if you missed the first mark."
+      }
     },
     "edexcel": {
-      "spec_codes": [
-        "EDEX 6.36P",
-        "EDEX 6.37P",
-        "EDEX 6.38P",
-        "EDEX 6.39P",
-        "EDEX 6.40P",
-        "EDEX 6.41P",
-        "EDEX 6.42P"
-      ],
+      "spec_codes": ["EDEX 6.36P", "EDEX 6.37P", "EDEX 6.38P", "EDEX 6.39P", "EDEX 6.40P", "EDEX 6.41P", "EDEX 6.42P"],
       "worked_example": {
         "exemplar_id": "2dcde7fc-faba-4ab0-ad5f-1e6930786b9a",
         "source": "EDEXCEL jun 2023, Paper 1 (H), Q10(c)",
-        "question": "The energy released in a single uranium fission is very small. In a nuclear power station, the fission of uranium in the reactor releases large amounts of energy, enough to generate electricity for thousands of homes. The demand for electricity varies. Explain how large amounts of energy can be released in the reactor, and how the rate of energy release is controlled as the demand for electricity varies.",
+        "question": "The energy released in a single uranium fission is very small.\n\nIn a nuclear power station, the fission of uranium in the reactor releases large amounts of energy. The energy released is enough to generate electricity for thousands of homes.\n\nThe demand for electricity varies.\n\n**Explain**\n• **how large amounts of energy can be released in the reactor**\n• **how the rate of energy release is controlled as the demand for electricity varies.**",
         "marks": 6,
-        "answer_points": [
-          "Chain reaction: neutrons emitted in one fission go on to hit other U-235 nuclei and cause a chain reaction.",
-          "Control rods absorb, capture or stop neutrons.",
-          "This limits the number of fissions, which varies the rate of thermal energy released.",
-          "Moderator: it slows down the neutrons, which makes them more likely to cause fission."
+        "think": [
+          "Large amounts: one fission leads to many. Why?",
+          "Control: which part takes neutrons out, and what does that do to the number of fissions?",
+          "Bring in the moderator too: what does it do to neutrons, and why does that help?"
         ],
-        "tip": "Level-marked. For the top level, give detail on two of chain reaction, control rods and moderator, and mention the third."
+        "answer_points": [
+          "Neutrons released in one fission go on to hit other U-235 nuclei, causing a chain reaction.",
+          "Control rods absorb neutrons.",
+          "Moving them in or out limits the number of fissions, which changes the rate of thermal energy released to match demand.",
+          "The moderator slows the neutrons down, which makes them more likely to cause fission."
+        ],
+        "tip": "This is marked by level. The top level needs detail on two of chain reaction, control rods and moderator, and the third mentioned."
       },
       "extra": [
         {
-          "heading": "(Separate science) Detail this course asks for",
+          "heading": "From reactor to electricity",
+          "stop": { "emoji": "🔌", "word": "Heat to electricity" },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "The two smaller nuclei formed when a uranium-235 nucleus splits are called **daughter nuclei**.",
-                "Fission, fusion and radioactive decay are all **nuclear reactions** that can be a source of energy."
-              ]
+              "type": "paragraph",
+              "text": "The fission products fly apart and collide with the particles around them. Their kinetic energy becomes **thermal energy** in the reactor core."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Energy from fission to electricity: fast fission products, hot coolant, steam, a spinning turbine and a generator.",
+                "stops": [
+                  { "emoji": "⚛️", "label": "Fission", "word": "Products gain kinetic energy" },
+                  { "emoji": "🔥", "label": "Coolant", "word": "Carries thermal energy away" },
+                  { "emoji": "💨", "label": "Steam", "word": "Water boils into steam" },
+                  { "emoji": "🌀", "label": "Turbine", "word": "Steam spins the turbine" },
+                  { "emoji": "⚡", "label": "Generator", "word": "Turns it into electricity" }
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "What does the steam do in a nuclear power station?",
+              "options": ["It spins a turbine", "It slows the neutrons", "It absorbs the gamma rays"],
+              "answer": 0,
+              "right": "Yes. The turbine turns the generator, which makes the electricity.",
+              "wrong": "Not quite. The steam comes after the reactor. What does it push?"
             }
           ]
         }
@@ -303,14 +397,19 @@
       "worked_example": {
         "exemplar_id": "9e56300b-cc07-4f33-8725-a1cb1c949378",
         "source": "OCR jun 2025, Paper 2, Q21(a)",
-        "question": "A nuclear power station uses fission to produce electricity. The total power output of the nuclear power station is 1.0 GW. The average power output of one fission reaction is 3.2 × 10⁻¹¹ W. Calculate the number of fission reactions that occur per second. Use the equation: number of fission reactions per second = total power output ÷ average power output per fission reaction.",
+        "question": "A nuclear power station uses fission to produce electricity.\n\nThe total power output of the nuclear power station is 1.0 GW.\n\nThe average power output of one fission reaction is 3.2 × 10⁻¹¹ W.\n\n**Calculate the number of fission reactions that occur per second.**\n\nUse the equation: number of fission reactions per second = total power output ÷ average power output per fission reaction",
         "marks": 3,
-        "answer_points": [
-          "Convert the unit: 1.0 GW = 1 × 10⁹ W.",
-          "Number = 1.0 × 10⁹ ÷ 3.2 × 10⁻¹¹.",
-          "Number = 3.1 × 10¹⁹ (3.125 × 10¹⁹) reactions per second."
+        "think": [
+          "Change GW into W first: giga means × 10⁹.",
+          "Put both numbers into the equation you are given.",
+          "Divide the numbers, then deal with the powers of ten."
         ],
-        "tip": "Missing the GW to W conversion loses a mark: 3.1 × 10ⁿ with the wrong power of ten scores 2 marks."
+        "answer_points": [
+          "1.0 GW = 1.0 × 10⁹ W",
+          "Number = 1.0 × 10⁹ ÷ (3.2 × 10⁻¹¹)",
+          "Number = 3.1 × 10¹⁹ reactions per second"
+        ],
+        "tip": "Forgetting to change GW into W costs one mark: the right digits with the wrong power of ten score 2."
       }
     },
     "cambridge_igcse": {
@@ -318,80 +417,114 @@
       "worked_example": {
         "exemplar_id": "e0b06a1f-7d7e-40ed-bc91-a24ac965bc43",
         "source": "CAMBRIDGE mar 2023, Paper 42, Q9(a)(i)",
-        "question": "A nuclear power station has a reactor where controlled nuclear fission of uranium-235 takes place.\n\nExplain what is meant by nuclear fission.",
+        "question": "A nuclear power station has a reactor where controlled nuclear fission of uranium-235 takes place.\n\n**Explain what is meant by nuclear fission.**",
         "marks": 3,
+        "think": [
+          "What kind of nucleus, and what hits it?",
+          "What happens to that nucleus?",
+          "What is released that makes it useful?"
+        ],
         "answer_points": [
           "A large, unstable nucleus is hit by a neutron.",
-          "The large nucleus splits into smaller nuclei, and neutrons are released.",
+          "The nucleus splits into smaller nuclei.",
           "A large amount of energy is released."
         ]
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Fission as a nuclide equation",
+          "stop": { "emoji": "🧮", "word": "Balance the split" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Fission can be written as a nuclide equation. The mass numbers balance and the proton numbers balance."
+              "text": "(Supplement) You can write a fission as a nuclide equation. The neutron that is absorbed goes on the left. The top numbers balance, and so do the bottom numbers."
             },
             {
               "type": "equation",
-              "label": "Fission of uranium-235",
-              "formula": "²³⁵₉₂U + ¹₀n → ¹⁴⁰₅₄Xe + ⁹⁴₃₈Sr + 2 ¹₀n",
-              "where": [
-                "Mass numbers: 235 + 1 = 140 + 94 + 2",
-                "Proton numbers: 92 + 0 = 54 + 38 + 0"
+              "label": "Uranium-235 splits into caesium and rubidium",
+              "formula": "²³⁵₉₂U + ¹₀n → ¹⁴⁴₅₅Cs + ⁹⁰₃₇Rb + 2 ¹₀n",
+              "arrows": [
+                { "point": "¹₀n", "in": "²³⁵₉₂U + ¹₀n", "label": "Neutron absorbed" },
+                { "point": "2 ¹₀n", "label": "Two neutrons released" }
               ]
             },
             {
-              "type": "list",
+              "type": "worked",
               "items": [
-                "(Supplement) The total mass of the products is slightly smaller than the total mass before the reaction.",
-                "(Supplement) The mass difference is released as energy, mostly the kinetic energy of the products, which becomes thermal energy."
+                "Top: 235 + 1 = 144 + 90 + 2",
+                "Bottom: 92 + 0 = 55 + 37 + 0",
+                "Both rows balance."
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "⚖️", "lead": "(Supplement) Mass:", "text": "the total mass of the products is **slightly less** than the total mass before." },
+                { "emoji": "⚡", "lead": "(Supplement) Energy:", "text": "the lost mass has been **converted to energy**, mostly the kinetic energy of the products, which becomes thermal energy." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "²³⁵₉₂U + ¹₀n → ¹⁴⁰₅₅Cs + ⁹³₃₇Rb + ? ¹₀n. How many neutrons are released?",
+              "options": ["3", "2", "1"],
+              "answer": 0,
+              "right": "Right. Top: 235 + 1 = 236, and 236 − 140 − 93 = 3.",
+              "wrong": "Not quite. Add the top numbers on the left, then take away the two daughter nuclei."
             }
           ]
         }
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": [
-        "IGCSE 7.17",
-        "IGCSE 7.18",
-        "IGCSE 7.19",
-        "IGCSE 7.20",
-        "IGCSE 7.21",
-        "IGCSE 7.22",
-        "IGCSE 7.16",
-        "IGCSE 7.23"
-      ],
+      "spec_codes": ["IGCSE 7.17", "IGCSE 7.18", "IGCSE 7.19", "IGCSE 7.20", "IGCSE 7.21", "IGCSE 7.22", "IGCSE 7.16", "IGCSE 7.23"],
       "worked_example": {
         "exemplar_id": "0f2d6dc6-e0c5-41d7-b2fd-a0c851438a77",
         "source": "EDEXCEL jun 2023, Paper 2 (P), Q5(a)",
-        "question": "Describe how a chain reaction occurs in a nuclear fission reactor.",
+        "question": "**Describe how a chain reaction occurs in a nuclear fission reactor.**",
         "marks": 3,
+        "think": [
+          "Start with one nucleus: what does it take in?",
+          "What does it do, and what comes out of it?",
+          "Where do those go next?"
+        ],
         "answer_points": [
           "A uranium nucleus absorbs a neutron.",
-          "The nucleus splits (fission), releasing further neutrons.",
-          "These neutrons can be absorbed by other uranium nuclei and cause further fissions."
+          "The nucleus splits, releasing more neutrons.",
+          "These neutrons can be absorbed by other uranium nuclei and cause more fissions."
         ],
-        "tip": "Write nuclei, not atoms, for what absorbs the neutron and splits."
+        "tip": "Write nuclei, not atoms or particles: this scheme rejects them."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Shielding",
+          "stop": { "emoji": "🧱", "word": "Keep radiation in" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The two smaller nuclei made in fission are called daughter nuclei, and they are radioactive. A reactor is surrounded by thick concrete shielding."
+              "text": "A reactor core is full of dangerous radiation. Thick **shielding**, usually concrete with steel, surrounds it."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "☢️", "lead": "What is inside:", "text": "fast neutrons and gamma rays from fission, and beta and gamma from the radioactive daughter nuclei." },
+                { "emoji": "🧱", "lead": "What shielding does:", "text": "**absorbs** this radiation, so little or none escapes from the core." },
+                { "emoji": "🧑‍🔧", "lead": "Why it matters:", "text": "radiation can **damage cells** and cause mutations and cancer, so workers and the public are protected." }
+              ]
             },
             {
               "type": "list",
               "items": [
-                "The daughter nuclei emit beta and gamma radiation as they decay. The fission itself also releases gamma rays and fast neutrons.",
-                "The shielding absorbs this radiation and these neutrons, so little or none reaches the workers or the public.",
-                "Radiation is harmful because it can damage cells and cause cancer."
+                "Long-lived radioactive waste is sealed in strong containers that won't rust or leak.",
+                "It is stored somewhere secure and stable, often deep underground, away from water supplies."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which of these must the shielding round a reactor stop?",
+              "options": ["Neutrons and gamma rays", "Only alpha particles", "Heat from the coolant"],
+              "answer": 0,
+              "right": "Right. Both are very penetrating, so the shielding has to be thick.",
+              "wrong": "Not quite. Which radiation from the core can travel a long way?"
             }
           ]
         }
@@ -400,8 +533,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
     "spec_point_ids": [
       "8cc19cba-eb9d-494c-bd7a-9387697005f3",
       "b141d0d7-b797-4e71-8ed3-1024de55ad10",
@@ -426,8 +559,6 @@
       "9e56300b-cc07-4f33-8725-a1cb1c949378",
       "e0b06a1f-7d7e-40ed-bc91-a24ac965bc43",
       "0f2d6dc6-e0c5-41d7-b2fd-a0c851438a77"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27"
+    ]
   }
 }

@@ -208,11 +208,11 @@
         },
         {
           "type": "quick-check",
-          "q": "In which process does all the heat supplied go into internal energy?",
-          "options": ["Constant volume", "Isothermal", "Adiabatic"],
+          "q": "Air is compressed adiabatically to half its volume. What happens to its pressure?",
+          "options": ["It rises to more than double", "It exactly doubles", "It rises to less than double"],
           "answer": 0,
-          "right": "Right. W = 0 when the volume can't change, so Q = ΔU.",
-          "wrong": "Not quite. Which process does no work at all?"
+          "right": "Right. p rises by 2ᵞ, which is 2.6 times when γ = 1.4. Halving the volume isothermally would only double it, because the gas would not warm up.",
+          "wrong": "Not quite. Use pVᵞ = constant with γ = 1.4, and think about the gas warming."
         }
       ]
     },
@@ -326,10 +326,10 @@
   ],
   "checks": [
     {
-      "q": "A gas in a sealed rigid container takes in 320 J of heat. State the work done by the gas and the change in its internal energy.",
-      "a": "The volume can't change, so W = 0. Then ΔU = Q = +320 J.",
+      "q": "Gas in a sealed rigid container is at 1.0 × 10⁵ Pa and 300 K. It is heated to 390 K. Calculate its new pressure, and state the work done by the gas.",
+      "a": "The volume is fixed, so p ÷ T is constant: p₂ = 1.0 × 10⁵ × 390 ÷ 300 = 1.3 × 10⁵ Pa. The volume does not change, so W = 0.",
       "marks": 2,
-      "points": ["W = 0 (no change in volume)", "ΔU = Q = 320 J"]
+      "points": ["p₂ = 1.0 × 10⁵ × 390 ÷ 300 = 1.3 × 10⁵ Pa", "W = 0, as the volume does not change"]
     },
     {
       "q": "A gas expands at a constant pressure of 2.5 × 10⁵ Pa from 1.2 × 10⁻³ m³ to 1.8 × 10⁻³ m³. Its internal energy rises by 225 J. Calculate the heat supplied.",
@@ -387,6 +387,8 @@
       "c2081878-fdea-40f7-beb6-70531d9e12de",
       "7ae5ac6b-7f0f-43e1-bf73-d295f8590fe4"
     ],
-    "exemplar_ids": ["8a579458-1de4-4268-8c89-9e7c739e0407"]
+    "exemplar_ids": ["8a579458-1de4-4268-8c89-9e7c739e0407"],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }
