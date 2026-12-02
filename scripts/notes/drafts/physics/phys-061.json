@@ -3,179 +3,264 @@
   "concept_id": "phys-061",
   "subject": "physics",
   "title": "Stopping distance and reaction time",
-  "key_idea": "**Stopping distance = thinking distance + braking distance.** Thinking distance is the distance travelled during the driver's reaction time. Braking distance is the distance travelled while the brakes slow the vehicle. Each factor changes one or both distances.",
+  "key_idea": "**Stopping distance = thinking distance + braking distance.** The driver's reaction time sets the thinking distance. The brakes, tyres and road set the braking distance. Speed makes both longer.",
   "sections": [
     {
-      "heading": "Thinking distance, braking distance and stopping distance",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Seeing to stopping" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section explains how a vehicle stops in an emergency and which distances are involved."
+          "text": "A driver sees a hazard and has to stop. The car doesn't stop at once. It keeps going while the driver reacts, then while the brakes slow it down."
         },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "An emergency stop in four stages: the driver sees a hazard, reacts while the car keeps its speed, brakes while the car slows, and the car stops.",
+            "stops": [
+              { "emoji": "👀", "label": "See", "word": "A hazard appears" },
+              { "emoji": "🧠", "label": "React", "word": "Car keeps its speed" },
+              { "emoji": "🛑", "label": "Brake", "word": "Car slows down" },
+              { "emoji": "🏁", "label": "Stop", "word": "Car at rest" }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Reaction time",
-              "meaning": "The time between a driver seeing a hazard and starting to brake."
-            },
-            {
-              "term": "Thinking distance",
-              "meaning": "The distance the vehicle travels during the driver's reaction time."
-            },
-            {
-              "term": "Braking distance",
-              "meaning": "The distance the vehicle travels under the braking force, until it stops."
-            },
-            {
-              "term": "Stopping distance",
-              "meaning": "The total distance the vehicle travels from the hazard being seen to the vehicle stopping."
-            }
+            { "term": "Reaction time", "meaning": "The time between seeing a hazard and starting to brake." },
+            { "term": "Thinking distance", "meaning": "How far the vehicle travels during the driver's reaction time." },
+            { "term": "Braking distance", "meaning": "How far the vehicle travels under the braking force, until it stops." },
+            { "term": "Stopping distance", "meaning": "The total distance from seeing the hazard to stopping." }
           ]
         },
         {
           "type": "equation",
           "label": "Stopping distance",
           "formula": "stopping distance = thinking distance + braking distance",
-          "where": [
-            "stopping distance, thinking distance and braking distance are all in metres, m"
+          "where": ["All three distances are in metres, m."]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A driver's thinking distance is 13 m and the braking distance is 38 m. Find the stopping distance.",
+            "Stopping distance = 13 + 38",
+            "Stopping distance = **51 m**"
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "During the thinking distance the vehicle keeps moving at the same speed.",
-            "During the braking distance the brakes slow the vehicle down.",
-            "For a given braking force, the greater the speed, the greater the stopping distance."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Stopping distance is the sum of thinking distance and braking distance.",
-            "The driver controls the thinking distance. The brakes, tyres and road control the braking distance.",
-            "A greater speed gives a greater stopping distance."
-          ]
+          "type": "quick-check",
+          "q": "A van has a stopping distance of 70 m. Its braking distance is 52 m. What is its thinking distance?",
+          "options": ["18 m", "122 m", "52 m"],
+          "answer": 0,
+          "right": "Right. Thinking distance = 70 − 52 = 18 m.",
+          "wrong": "Not quite. The two parts add up to 70 m. What is left after the braking part?"
         }
       ]
     },
     {
       "heading": "Reaction time and thinking distance",
+      "stop": { "emoji": "⏱️", "word": "React, then brake" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Reaction times vary from person to person. Typical values range from 0.2 s to 0.9 s."
+          "text": "This stop covers reaction time, what makes it longer, and how it sets the thinking distance."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧍", "lead": "It varies from person to person.", "text": "Typical reaction times are **0.2 s to 0.9 s**." },
+            { "emoji": "😴", "lead": "Tiredness", "text": "makes reaction time longer." },
+            { "emoji": "🍺", "lead": "Alcohol and drugs", "text": "make reaction time longer. Some medicines do too." },
+            { "emoji": "📱", "lead": "Distractions", "text": "such as a phone, a satnav or a loud passenger, slow the driver's reaction." }
+          ]
         },
         {
           "type": "paragraph",
-          "text": "A longer reaction time means the vehicle travels further before the driver starts to brake. This increases the thinking distance."
-        },
-        {
-          "type": "subheading",
-          "text": "What changes a driver's reaction time"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Tiredness.",
-            "Drugs.",
-            "Alcohol.",
-            "Distractions, such as using a mobile phone."
-          ]
+          "text": "During the reaction time the car keeps its full speed. So the thinking distance is just speed × time."
         },
         {
           "type": "equation",
           "label": "Thinking distance",
-          "formula": "distance = speed × time",
+          "formula": "thinking distance = speed × reaction time",
           "arrows": [
-            {
-              "point": "distance",
-              "label": "Thinking distance (m)"
-            },
-            {
-              "point": "speed",
-              "label": "Speed of the vehicle (m/s)"
-            },
-            {
-              "point": "time",
-              "label": "Reaction time (s)"
-            }
+            { "point": "thinking distance", "label": "Distance (m)" },
+            { "point": "speed", "label": "Speed (m/s)" },
+            { "point": "reaction time", "label": "Time (s)" }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A car travels at 27 m/s. The driver reacts in 0.4 s. Find the thinking distance.",
+            "thinking distance = 27 × 0.4",
+            "thinking distance = **10.8 m**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate a thinking distance from a speed and a reaction time.",
+            "alt": "Work out a thinking distance from a speed and a reaction time, with new numbers each time.",
             "question": "A car travels at {v} m/s. The driver's reaction time is {t} s. Calculate the thinking distance.",
             "variables": [
-              {
-                "id": "v",
-                "min": 10,
-                "max": 35,
-                "step": 5
-              },
-              {
-                "id": "t",
-                "min": 0.2,
-                "max": 0.9,
-                "step": 0.1
-              }
+              { "id": "v", "min": 11, "max": 29, "step": 6 },
+              { "id": "t", "min": 0.35, "max": 0.85, "step": 0.1 }
             ],
-            "answer": {
-              "formula": "v * t",
-              "unit": "m",
-              "decimals": 1
-            },
-            "working": [
-              "thinking distance = speed × reaction time",
-              "thinking distance = {v} × {t}",
-              "thinking distance = {answer} m"
-            ]
+            "answer": { "formula": "v * t", "unit": "m", "decimals": 2 },
+            "working": ["thinking distance = speed × reaction time", "thinking distance = {v} × {t}", "thinking distance = {answer} m"]
           }
         },
+        { "type": "subheading", "text": "Measuring reaction time" },
         {
-          "type": "subheading",
-          "text": "Measuring reaction times"
-        },
-        {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "A simple method is for one student to drop a ruler and another to catch it. The distance the ruler falls before it is caught shows the reaction time: a longer distance means a longer reaction time.",
-            "Repeat the test several times and take a mean to reduce the effect of chance.",
-            "Compare the results with and without a distraction to see its effect on reaction time."
+            { "lead": "Hold", "text": "A partner holds a ruler upright, with its zero mark level with the top of your open thumb and finger." },
+            { "lead": "Drop", "text": "Without warning, they let go. Wait a different time before each drop.", "why": "So you can't guess when it will fall." },
+            { "lead": "Catch", "text": "Catch it as fast as you can, and read the mark level with the top of your thumb." },
+            { "lead": "Convert", "text": "Use a conversion chart to turn the distance into a time. A longer drop means a **longer reaction time**." },
+            { "lead": "Repeat", "text": "Do it several times from the same starting height, and take the mean.", "why": "One catch can be lucky. A mean is more reliable." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Reaction time is typically 0.2 s to 0.9 s.",
-            "Tiredness, drugs, alcohol and distractions increase reaction time.",
-            "A longer reaction time gives a longer thinking distance, not a longer braking distance."
+            { "emoji": "💻", "lead": "A computer test:", "text": "click as soon as the screen changes. The computer times you, often in milliseconds, so there is no ruler to read." },
+            { "emoji": "📏", "lead": "A rough guide:", "text": "a ruler that falls about 20 cm before you catch it means a reaction time of about 0.2 s." }
           ]
+        },
+        { "type": "subheading", "text": "Using data" },
+        {
+          "type": "worked",
+          "items": [
+            "A computer test gives Ana a mean reaction time of 0.26 s and Ben 0.38 s. Compare their thinking distances at 25 m/s.",
+            "Ana: 25 × 0.26 = 6.5 m",
+            "Ben: 25 × 0.38 = 9.5 m",
+            "Ben travels 9.5 − 6.5 = **3 m** further before he starts to brake."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In a ruler test, Sam catches the ruler after 9 cm. Priya catches it after 16 cm. Who reacts faster?",
+          "options": ["Sam", "Priya", "You can't tell"],
+          "answer": 0,
+          "right": "Yes. The ruler fell less far before Sam caught it, so less time passed.",
+          "wrong": "Not quite. The longer the ruler falls, the more time has passed."
         }
       ]
     },
     {
-      "heading": "Factors that affect braking distance",
+      "heading": "What changes the braking distance",
+      "stop": { "emoji": "🛞", "word": "Grip and brakes" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Braking distance depends on the vehicle, the road and the weather. It does not depend on the driver's reaction time."
+          "text": "This stop covers the vehicle, the road and the weather. None of them changes the driver's reaction time, so none changes the thinking distance."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Wet or icy roads reduce the friction between the tyres and the road.",
-            "Poor tyres, such as worn tyres, reduce the friction between the tyres and the road.",
-            "Poor brakes, such as worn brakes, reduce the braking force.",
-            "A greater mass means more kinetic energy to remove, so the braking distance is greater.",
-            "A greater speed means more kinetic energy to remove, so the braking distance is greater."
+            { "emoji": "🌧️", "lead": "Wet or icy road:", "text": "less **friction** between the tyres and the road, so the car slows more gently and goes further." },
+            { "emoji": "🛞", "lead": "Worn tyres:", "text": "less grip on the road, so less friction and a longer braking distance." },
+            { "emoji": "🔧", "lead": "Worn brakes:", "text": "a smaller **braking force**, so the car slows down less quickly." },
+            { "emoji": "🧳", "lead": "More mass:", "text": "a heavier car has more **kinetic energy** to remove, so it needs further to stop." },
+            { "emoji": "⛰️", "lead": "Going downhill:", "text": "part of the car's weight pulls it on, against the brakes, so it needs further to stop." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each situation by the distance it makes longer: thinking distance or braking distance.",
+            "prompt": "Which distance does each one make longer?",
+            "groups": ["Thinking distance", "Braking distance"],
+            "items": [
+              { "text": "The driver had a late night", "group": 0 },
+              { "text": "The driver took strong cold medicine", "group": 0 },
+              { "text": "The driver is reading a text", "group": 0 },
+              { "text": "Frost on the road", "group": 1 },
+              { "text": "Bald tyres", "group": 1 },
+              { "text": "Worn brake pads", "group": 1 },
+              { "text": "A car full of passengers and luggage", "group": 1 },
+              { "text": "Rain on the road", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "A wet road makes the driver react more slowly", "right": "A wet road only changes the **braking** distance" },
+            { "wrong": "Alcohol makes the braking distance longer", "right": "Alcohol lengthens the **reaction time**, so the **thinking** distance" },
+            { "wrong": "Icy roads mean less grip, so the car stops", "right": "Less **friction**, so the car takes **further** to stop" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "When a question says explain, link each factor to its distance and a reason, such as less friction or a longer reaction time. Some mark schemes give no mark for a factor named on its own."
+        },
+        {
+          "type": "quick-check",
+          "q": "A car's tyres are replaced with new ones that grip the road better. What happens?",
+          "options": ["More friction, shorter braking distance", "Shorter reaction time, shorter thinking distance", "More friction, longer braking distance"],
+          "answer": 0,
+          "right": "Right. More grip means more friction, so the car slows more quickly.",
+          "wrong": "Not quite. Tyres don't change the driver. What does better grip do to the friction?"
+        }
+      ]
+    },
+    {
+      "heading": "How speed changes it",
+      "stop": { "emoji": "🏎️", "word": "Faster, much further" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Speed is the one factor that changes both distances. For a given braking force, the greater the speed, the greater the stopping distance."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📈", "lead": "Thinking distance", "text": "is **proportional** to speed. Double the speed and it doubles, because the reaction time stays the same." },
+            { "emoji": "🚀", "lead": "Braking distance", "text": "grows much faster. Double the speed and it goes up about **four times**, because there is far more kinetic energy to remove." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Thinking and braking distance against speed",
+            "alt": "Thinking and braking distance for one car against speed, for a 0.5 s reaction time. Thinking distance is a straight line: 5 m at 10 m/s, 10 m at 20 m/s and 15 m at 30 m/s. Braking distance curves upwards: 10 m at 10 m/s, 40 m at 20 m/s and 90 m at 30 m/s.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "speed in m/s", "min": 0, "max": 30, "step": 5 },
+              "y": { "title": "distance in m", "min": 0, "max": 100, "step": 10 },
+              "curve": true,
+              "series": [
+                {
+                  "name": "thinking distance",
+                  "points": [[0, 0], [5, 2.5], [10, 5], [15, 7.5], [20, 10], [25, 12.5], [30, 15]]
+                },
+                {
+                  "name": "braking distance",
+                  "points": [[0, 0], [5, 2.5], [10, 10], [15, 22.5], [20, 40], [25, 62.5], [30, 90]]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Use the graph to estimate the stopping distance at 10 m/s and at 30 m/s.",
+            "At 10 m/s: 5 + 10 = 15 m",
+            "At 30 m/s: 15 + 90 = **105 m**",
+            "Three times the speed gives seven times the stopping distance."
           ]
         },
         {
           "type": "paragraph",
-          "text": "Try the slider. Change the speed, the driver and the road, and watch which distance changes."
+          "text": "Try the slider. Change the speed, the driver and the road, and watch which part of the stop grows."
         },
         {
           "type": "diagram",
@@ -183,268 +268,153 @@
             "kind": "slider",
             "alt": "Set the speed, the driver and the road to see the thinking, braking and stopping distances.",
             "inputs": [
-              {
-                "id": "v",
-                "label": "Speed",
-                "unit": "m/s",
-                "min": 10,
-                "max": 35,
-                "step": 1,
-                "value": 20
-              },
+              { "id": "v", "label": "Speed", "unit": "m/s", "min": 10, "max": 35, "step": 1, "value": 22 },
               {
                 "id": "t",
                 "label": "Driver",
                 "choices": [
-                  {
-                    "label": "Alert (0.3 s)",
-                    "value": 0.3
-                  },
-                  {
-                    "label": "Tired (0.6 s)",
-                    "value": 0.6
-                  },
-                  {
-                    "label": "On a phone (0.9 s)",
-                    "value": 0.9
-                  }
+                  { "label": "Alert (0.3 s)", "value": 0.3 },
+                  { "label": "Tired (0.6 s)", "value": 0.6 },
+                  { "label": "On a phone (0.9 s)", "value": 0.9 }
                 ]
               },
               {
                 "id": "a",
                 "label": "Road",
                 "choices": [
-                  {
-                    "label": "Dry",
-                    "value": 6.5
-                  },
-                  {
-                    "label": "Wet",
-                    "value": 3.9
-                  },
-                  {
-                    "label": "Icy",
-                    "value": 1.3
-                  }
+                  { "label": "Dry", "value": 6.5 },
+                  { "label": "Wet", "value": 3.9 },
+                  { "label": "Icy", "value": 1.3 }
                 ]
               }
             ],
             "outputs": [
-              {
-                "label": "Thinking distance",
-                "unit": "m",
-                "formula": "v * t",
-                "decimals": 1,
-                "bar": true
-              },
-              {
-                "label": "Braking distance",
-                "unit": "m",
-                "formula": "v^2 / (2 * a)",
-                "decimals": 1,
-                "bar": true
-              },
-              {
-                "label": "Stopping distance",
-                "unit": "m",
-                "formula": "v * t + v^2 / (2 * a)",
-                "decimals": 1
-              }
+              { "label": "Thinking distance", "unit": "m", "formula": "v * t", "decimals": 1, "bar": true },
+              { "label": "Braking distance", "unit": "m", "formula": "v * v / (2 * a)", "decimals": 1, "bar": true },
+              { "label": "Stopping distance", "unit": "m", "formula": "v * t + v * v / (2 * a)", "decimals": 1 }
             ],
-            "scene": {
-              "kind": "road",
-              "thinking": 0,
-              "braking": 1
-            }
+            "scene": { "kind": "road", "thinking": 0, "braking": 1 }
           }
         },
         {
-          "type": "list",
-          "items": [
-            "The driver changes the thinking distance only.",
-            "The road, tyres and brakes change the braking distance only.",
-            "Speed changes both distances."
-          ]
+          "type": "paragraph",
+          "text": "(Physics only) On some courses that split physics from combined science, estimating stopping distances over a range of speeds is physics only. Other courses teach it to everyone."
         },
+        { "type": "subheading", "text": "Keeping safe" },
         {
           "type": "list",
           "items": [
-            "You may be asked to estimate how the stopping distance of a vehicle changes over a range of typical speeds.",
-            "(Separate science) You may be asked to interpret graphs of speed against stopping distance for a range of vehicles."
-          ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "figure",
-            "title": "Highway Code stopping distances",
-            "alt": "Thinking distance and braking distance against speed, from the Highway Code's typical stopping distances. Thinking distance rises in a straight line, from 6 m at 20 mph to 21 m at 70 mph. Braking distance curves upwards: 6 m at 20 mph, 24 m at 40 mph and 75 m at 70 mph. Stopping distance is the sum: 12 m at 20 mph and 96 m at 70 mph.",
-            "brief": {
-              "kind": "line-graph",
-              "x": {
-                "title": "speed in mph",
-                "min": 0,
-                "max": 70,
-                "step": 10
-              },
-              "y": {
-                "title": "distance in m",
-                "min": 0,
-                "max": 80,
-                "step": 10
-              },
-              "curve": true,
-              "series": [
-                {
-                  "name": "thinking distance",
-                  "points": [
-                    [0, 0],
-                    [20, 6],
-                    [30, 9],
-                    [40, 12],
-                    [50, 15],
-                    [60, 18],
-                    [70, 21]
-                  ]
-                },
-                {
-                  "name": "braking distance",
-                  "points": [
-                    [0, 0],
-                    [20, 6],
-                    [30, 14],
-                    [40, 24],
-                    [50, 38],
-                    [60, 55],
-                    [70, 75]
-                  ]
-                }
-              ]
-            }
-          }
-        },
-        {
-          "type": "subheading",
-          "text": "Implications for safety"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Leave a bigger gap to the vehicle in front on wet or icy roads.",
+            "Drive more slowly in wet or icy weather, and leave a bigger gap to the car in front.",
             "Keep tyres and brakes in good condition.",
-            "Do not drive when tired or after drinking alcohol or taking drugs.",
-            "Do not use a mobile phone while driving."
+            "Never drive tired, after alcohol or drugs, or while using a phone.",
+            "A lower speed limit shortens both distances, so there is less chance of a crash and less harm if there is one."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Friction between tyres and road, brake condition and mass change the braking distance.",
-            "Road, tyre and brake conditions do not change the thinking distance.",
-            "In an answer, link each factor to the distance it changes, with a reason."
-          ]
+          "type": "quick-check",
+          "q": "A car's speed goes up from 12 m/s to 24 m/s. Its thinking distance was 8 m. What is it now?",
+          "options": ["16 m", "32 m", "8 m"],
+          "answer": 0,
+          "right": "Right. The reaction time is the same, so double the speed gives double the thinking distance.",
+          "wrong": "Not quite. Thinking distance is speed × reaction time. Only the speed changed."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the equation for stopping distance.",
-      "a": "Stopping distance = thinking distance + braking distance.",
-      "marks": 1
+      "q": "State what is meant by the thinking distance and the braking distance of a car.",
+      "a": "Thinking distance is how far the car travels during the driver's reaction time. Braking distance is how far it travels under the braking force until it stops.",
+      "marks": 2,
+      "points": ["Thinking distance: distance travelled during the driver's **reaction time**", "Braking distance: distance travelled under the **braking force** until it stops"]
     },
     {
-      "q": "Explain why a person should not drink alcohol and then drive.",
-      "a": "Alcohol increases reaction time, so the thinking distance increases. The driver is more likely to have a collision before stopping.",
-      "marks": 3
+      "q": "A driver travelling at 24 m/s has a reaction time of 0.45 s. The braking distance is 41 m. Calculate the stopping distance.",
+      "a": "Thinking distance = 24 × 0.45 = 10.8 m. Stopping distance = 10.8 + 41 = 51.8 m.",
+      "marks": 3,
+      "points": ["Thinking distance = 24 × 0.45", "= 10.8 m", "Stopping distance = 10.8 + 41 = **51.8 m**"]
     },
     {
-      "q": "A car travels at 20 m/s. The thinking distance is 14 m. Calculate the driver's reaction time.",
-      "a": "Reaction time = thinking distance ÷ speed = 14 ÷ 20 = 0.70 s.",
-      "marks": 2
+      "q": "Explain why a tired driver on a frosty road needs much further to stop than an alert driver on a dry road at the same speed.",
+      "a": "Tiredness increases the reaction time, so the thinking distance is longer. Frost reduces the friction between the tyres and the road, so the braking distance is longer. Both parts add to the stopping distance.",
+      "marks": 3,
+      "points": ["Tiredness increases **reaction time**, so a longer **thinking distance**", "Frost means less **friction** between tyres and road, so a longer **braking distance**", "Stopping distance = thinking + braking, so it is much longer"]
+    },
+    {
+      "q": "A student catches a dropped ruler after 12 cm, 17 cm and 13 cm. Find the mean, and say why the drop should be made without warning.",
+      "a": "Mean = (12 + 17 + 13) ÷ 3 = 14 cm. Without warning, the student can't predict the drop, so the test measures a true reaction.",
+      "marks": 2,
+      "points": ["Mean = (12 + 17 + 13) ÷ 3 = **14 cm**", "So the catcher can't **predict** when it falls"]
+    },
+    {
+      "q": "At 15 m/s a car's thinking distance is 9 m and its braking distance is 17 m. Estimate its stopping distance at 30 m/s.",
+      "a": "Thinking distance doubles to 18 m. Braking distance goes up about four times, to 68 m. Stopping distance ≈ 18 + 68 = 86 m.",
+      "marks": 3,
+      "points": ["Thinking distance doubles: **18 m**", "Braking distance × 4: **68 m**", "Stopping distance ≈ **86 m**"]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.5.6.3", "AQA T 6.5.4.3"],
       "worked_example": {
-        "exemplar_id": "8b75db64-2869-48d6-aa57-017cedbbe0dc",
-        "source": "AQA jun 2022, Paper 2 (F), Q05.2",
-        "question": "The stopping distance of a car is the sum of the thinking distance and the braking distance.\n\nExplain why a person should not drink alcohol and then drive.",
-        "marks": 3,
-        "answer_points": [
-          "Alcohol increases reaction time.",
-          "So the thinking distance increases (the car travels a greater distance).",
-          "So the driver is more likely to have a collision before stopping in an emergency."
+        "exemplar_id": "ae23d552-ebea-4dd6-9934-2d245366c2e5",
+        "source": "AQA jun 2021, Paper 2 (F), Q08.1",
+        "question": "The thinking distance and braking distance for a car vary with the speed of the car.\n\n**Explain the effect of two other factors on the braking distance of a car.**\n\nDo not refer to speed in your answer.",
+        "marks": 4,
+        "think": [
+          "Pick two factors that change braking distance, not thinking distance.",
+          "For each one, say what it does to the braking distance.",
+          "Then give the reason: less friction, or more kinetic energy to remove."
         ],
-        "tip": "One mark for each linked step: reaction time, thinking distance, then the risk of a collision."
+        "answer_points": [
+          "A wet or icy road, or worn tyres, increases the braking distance.",
+          "Because there is less friction between the tyres and the road.",
+          "A greater mass of the car (or passengers) increases the braking distance.",
+          "Because the car has more kinetic energy, so more work must be done to stop it."
+        ],
+        "tip": "A factor with no reason linked to it scores nothing, so give each one its because."
       },
       "extra": [
         {
-          "heading": "Braking and large decelerations",
+          "heading": "Graphs for different vehicles",
+          "stop": { "emoji": "🚚", "word": "Car or lorry" },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "When the brakes are applied, **work done** by the friction force between the brakes and the wheel reduces the kinetic energy of the vehicle. The energy is transferred to thermal energy, so the **temperature of the brakes** increases.",
-                "The greater the speed, the greater the braking force needed to stop the vehicle in a certain distance. More work is done by the brakes, so the risk of the brakes overheating is greater.",
-                "The greater the braking force, the greater the **deceleration**.",
-                "Large decelerations are dangerous. The brakes may overheat and stop working properly, or the wheels may lock and skid, so the driver **loses control**. The large forces can also injure people."
-              ]
+              "type": "paragraph",
+              "text": "(Physics only) You may be given a graph of stopping distance against speed for more than one vehicle. Read each line at the same speed and compare."
             },
             {
-              "type": "subheading",
-              "text": "(Higher tier) Estimating a braking force"
-            },
-            {
-              "type": "equation",
-              "label": "Deceleration from braking distance",
-              "formula": "a = u² ÷ (2 × s)",
-              "arrows": [
-                {
-                  "point": "a",
-                  "label": "Deceleration (m/s²)"
-                },
-                {
-                  "point": "u",
-                  "label": "Speed when brakes applied (m/s)"
-                },
-                {
-                  "point": "s",
-                  "label": "Braking distance (m)"
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Stopping distance for a car and a lorry",
+                "alt": "Stopping distance against speed for a car and a lorry with the same 0.5 s reaction time. Car: 15 m at 10 m/s, 50 m at 20 m/s, 105 m at 30 m/s. Lorry: 17.5 m at 10 m/s, 60 m at 20 m/s, 127.5 m at 30 m/s.",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": { "title": "speed in m/s", "min": 0, "max": 30, "step": 5 },
+                  "y": { "title": "stopping distance in m", "min": 0, "max": 140, "step": 20 },
+                  "curve": true,
+                  "series": [
+                    { "name": "car", "points": [[0, 0], [10, 15], [20, 50], [30, 105]] },
+                    { "name": "lorry", "points": [[0, 0], [10, 17.5], [20, 60], [30, 127.5]] }
+                  ]
                 }
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🚚", "lead": "The lorry's line is higher:", "text": "its greater mass means more kinetic energy, so a longer braking distance." },
+                { "emoji": "↔️", "lead": "The gap widens with speed,", "text": "because braking distance grows faster than speed." }
               ]
             },
             {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Choose typical values",
-                  "text": "Use a typical speed, braking distance and mass for the vehicle."
-                },
-                {
-                  "lead": "Find the deceleration",
-                  "text": "Put the speed and braking distance into the equation above."
-                },
-                {
-                  "lead": "Find the force",
-                  "text": "Use force = mass × deceleration. The answer is an estimate, so round it."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "**Thinking distance** is directly proportional to speed. The reaction time stays the same, so when the speed doubles, the thinking distance doubles.",
-                "**Braking distance** is proportional to speed², for a given braking force. When the speed doubles, the kinetic energy and the braking distance increase four times.",
-                "Reaction time can also be measured with an online or computer test, in milliseconds. The results vary from test to test, so repeat it.",
-                "In the ruler test, drop the ruler from the same height above the hand each time. Testing only a few people may not give results typical of a whole class."
-              ]
+              "type": "quick-check",
+              "q": "From the graph, how much further does the lorry need to stop than the car at 20 m/s?",
+              "options": ["10 m", "60 m", "110 m"],
+              "answer": 0,
+              "right": "Right. 60 − 50 = 10 m.",
+              "wrong": "Not quite. Read both lines at 20 m/s, then find the difference."
             }
           ]
         }
@@ -455,78 +425,59 @@
       "worked_example": {
         "exemplar_id": "571d2dea-fea5-48aa-9577-f04c55a2574f",
         "source": "EDEXCEL jun 2022, Paper 1 (F), Q9(a)(iii)",
-        "question": "The driver's reaction time is the time between the driver seeing an emergency and starting to brake.\n\nA car is travelling at a speed of 31 m/s.\n\nThe car travels 46 m between the driver seeing an emergency and starting to brake.\n\nCalculate the driver's reaction time.\n\nGive your answer to 2 significant figures.",
+        "question": "The driver's reaction time is the time between the driver seeing an emergency and starting to brake.\n\nA car is travelling at a speed of 31 m/s.\n\nThe car travels 46 m between the driver seeing an emergency and starting to brake.\n\n**Calculate the driver's reaction time.**\n\nGive your answer to 2 significant figures.",
         "marks": 3,
+        "think": [
+          "The 46 m is the thinking distance, covered at a steady 31 m/s.",
+          "distance = speed × time, so time = distance ÷ speed.",
+          "Round only at the end, to 2 significant figures."
+        ],
         "answer_points": ["46 = 31 × t", "t = 46 ÷ 31 = 1.48(3) s", "t = 1.5 s"],
-        "tip": "One mark for substitution, one for the evaluation and one for giving 2 significant figures."
-      },
-      "extra": [
-        {
-          "heading": "(Separate science) Stopping distance at different speeds",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "**Thinking distance** is directly proportional to speed. The reaction time stays the same, so when the speed doubles, the thinking distance doubles.",
-                "**Braking distance** is proportional to speed², for a given braking force. When the speed doubles, the kinetic energy and the braking distance increase four times.",
-                "So as the speed increases, the braking distance grows faster than the thinking distance."
-              ]
-            }
-          ]
-        }
-      ]
+        "tip": "Giving 2 significant figures is a mark of its own: 1.50 loses it."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR P8.1d", "OCR P8.1e", "OCR P8.1f"],
       "worked_example": {
         "exemplar_id": "9061ba10-fa10-485b-ab98-e54ee3e9323e",
         "source": "OCR jun 2018, Paper 2, Q20(b)",
-        "question": "The table shows thinking, braking and stopping distances for the same car travelling at different speeds.\n\nSpeed (m/s) | Thinking distance (m) | Braking distance (m) | Stopping distance (m)\n8 | 6 | 6 | 12\n16 | 12 | 24 | 36\n32 | 24 | 96 | 120\n\nCalculate the reaction time of the person driving the car.",
+        "question": "The table shows thinking, braking and stopping distances for the same car travelling at different speeds.\n\nSpeed (m/s) | Thinking distance (m) | Braking distance (m) | Stopping distance (m)\n8 | 6 | 6 | 12\n16 | 12 | 24 | 36\n32 | 24 | 96 | 120\n\n**Calculate the reaction time of the person driving the car.**",
         "marks": 3,
-        "answer_points": [
-          "Reaction time = thinking distance ÷ speed.",
-          "6 ÷ 8 (or 12 ÷ 16, or 24 ÷ 32).",
-          "Reaction time = 0.75 s."
+        "think": [
+          "Reaction time links speed and thinking distance, not braking distance.",
+          "time = thinking distance ÷ speed.",
+          "Any row works, because the reaction time is the same."
         ],
-        "tip": "A correct answer of 0.75 s scores all 3 marks. A correct substitution is ignored if it is not rearranged."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "**Thinking distance** is directly proportional to speed. The reaction time stays the same, so when the speed doubles, the thinking distance doubles.",
-                "**Braking distance** is proportional to speed², for a given braking force. When the speed doubles, the kinetic energy and the braking distance increase four times.",
-                "So as the speed increases, the braking distance grows faster than the thinking distance.",
-                "For an accurate ruler test, drop the ruler from the same height above the hand, and change the wait before each drop so the catcher cannot predict it.",
-                "Keep the catcher's hand still, with the fingers the same distance apart each time."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": ["Reaction time = thinking distance ÷ speed", "6 ÷ 8 (or 12 ÷ 16, or 24 ÷ 32)", "Reaction time = 0.75 s"],
+        "tip": "The right answer alone scores all 3 marks, but a substitution that isn't rearranged scores nothing."
+      }
     },
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 1.19", "IGCSE 1.20"],
       "worked_example": {
         "exemplar_id": "ec0f03cb-4cdf-44c2-9f91-5cda4a6a2cc7",
         "source": "EDEXCEL jun 2019, Paper 1 (P), Q4(b)",
-        "question": "The speed of a car affects the thinking distance and the braking distance.\n\nDiscuss other factors that affect the thinking distance and the braking distance of the car.",
+        "question": "The speed of the car affects the thinking distance and the braking distance.\n\n**Discuss other factors that affect the thinking distance and the braking distance of the car.**",
         "marks": 4,
-        "answer_points": [
-          "Up to two factors that change the thinking distance: tiredness of the driver, age of the driver, alcohol or drugs, or a distraction such as a mobile phone.",
-          "Up to two factors that change the braking distance: mass of the car, condition of the brakes, condition of the road (icy or wet), condition of the tyres, or the slope of the road."
+        "think": [
+          "Split your answer into two parts: thinking distance, then braking distance.",
+          "Thinking distance: what slows the driver down?",
+          "Braking distance: what about the car or the road?"
         ],
-        "tip": "Each factor scores a mark, up to two for thinking distance and two for braking distance."
+        "answer_points": [
+          "Thinking distance: tiredness of the driver.",
+          "Thinking distance: alcohol or drugs, or a distraction such as a mobile phone.",
+          "Braking distance: the mass of the car, or the condition of the brakes or tyres.",
+          "Braking distance: the condition of the road (wet or icy), or the slope of the road."
+        ],
+        "tip": "Only two factors score for each distance, so give two of each. \"The weather\" on its own scores nothing."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "a86fafa2-d33b-4f5b-ad37-86924ea852e2",
       "e34d8784-f53a-4753-bb4f-92c0258f7306",
@@ -542,18 +493,10 @@
       "3641ea89-c68a-4775-801e-c36026bd8f84"
     ],
     "exemplar_ids": [
-      "06b2ae90-133f-4292-832f-4db297f06fe1",
-      "1835d6eb-3ea7-4b66-b1b8-340d875157fa",
-      "571d2dea-fea5-48aa-9577-f04c55a2574f",
-      "65401692-641e-471b-9dee-d3d2289c5a21",
-      "66ce3aa9-0917-49b8-92d3-7727c5e1b1fd",
-      "8b75db64-2869-48d6-aa57-017cedbbe0dc",
-      "9061ba10-fa10-485b-ab98-e54ee3e9323e",
       "ae23d552-ebea-4dd6-9934-2d245366c2e5",
-      "ce75c31d-5c9c-4900-bb4e-3cefa8ed8e43",
+      "571d2dea-fea5-48aa-9577-f04c55a2574f",
+      "9061ba10-fa10-485b-ab98-e54ee3e9323e",
       "ec0f03cb-4cdf-44c2-9f91-5cda4a6a2cc7"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    ]
   }
 }

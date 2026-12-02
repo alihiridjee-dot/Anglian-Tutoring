@@ -10,3 +10,13 @@
 - **Hard for a beginner**: masses in grams are never mentioned, but pack questions give masses in g and the schemes take a mark for converting.
 - **Misplaced**: the AQA extra repeats the shared inertial-mass definition and lists the required practical, which is phys-058's job.
 - **Hard for a beginner**: "inertia" is defined twice with no link to the first law; inertial mass "from rest" sits only in one course's extra though three courses ask for inertial mass.
+
+## Check
+
+- Every audit line ticked off: stops and quick checks in place, resultant-force and a = Δv ÷ t worked sums added, grams taught, ~ and road estimates taught in the AQA extra, required practical left to phys-058.
+- Pack comparison: no worked sum, practice, check or figure reuses a pack number or answer (practice gives 46–186 N, all whole numbers; never 140 N, 90 000 N or 9000 N).
+- All sums re-worked: 28.8 N, 2.75 m/s², 7.75 → 7.8 m/s², 8250 N, 400 kg, 3.75 m/s², 3000 kg, 2.1 m/s²; both graphs' points match F = m × a.
+- Worked examples match their pack questions and schemes; the Cambridge one adds the 4.9 N weight from the question's earlier part.
+- Fixed: OCR tip said the wrong-mass answer earns the rearrangement mark; the scheme gives one mark for 0.75 m/s². Tip now says that.
+- Supplement line names the content as Supplement on one course and core on the rest; no course names shown.
+- Signed.

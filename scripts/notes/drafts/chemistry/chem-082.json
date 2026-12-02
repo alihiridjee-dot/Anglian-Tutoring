@@ -3,212 +3,333 @@
   "concept_id": "chem-082",
   "subject": "chemistry",
   "title": "Addition polymerisation",
-  "key_idea": "(Separate science) In addition polymerisation, many small alkene molecules called monomers join to make one very large molecule, a polymer. The C=C bond opens and no other molecule is made. So the repeating unit has the same atoms as the monomer.",
+  "key_idea": "In **addition polymerisation**, many small alkene molecules called monomers join into one very long chain, a polymer. Each C=C opens up to make the links. Nothing else is made, so the repeat unit has the same atoms as the monomer.",
   "sections": [
     {
-      "heading": "How addition polymers form",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Small to huge" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) Alkenes can be used to make polymers. Each alkene molecule has a C=C double bond, which opens so the molecules can join in a chain."
+          "text": "Plastic bags, bottles and pipes are all made from **polymers**. A polymer is a huge molecule built by joining thousands of small molecules end to end. This note shows how alkenes join up this way."
         },
+        {
+          "type": "paragraph",
+          "text": "(Chemistry only) At GCSE this topic is for separate chemistry, not combined science. On the international courses, everyone learns it."
+        },
+        {
+          "type": "analogy",
+          "text": "A line of people each stand with their arms folded. To make a chain, each person unfolds their arms and holds hands with the people on either side. Nobody leaves the line, so the chain holds everyone who started.",
+          "map": [
+            { "emoji": "🧍", "lead": "Each person", "text": "is a **monomer**." },
+            { "emoji": "🤞", "lead": "Folded arms", "text": "are the **C=C double bond**, ready to open." },
+            { "emoji": "🤝", "lead": "Holding hands", "text": "are the new single bonds that join the monomers." },
+            { "emoji": "⛓️", "lead": "The whole line", "text": "is the **polymer**." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Monomer",
-              "meaning": "A small molecule that can join with many others to make a polymer."
-            },
-            {
-              "term": "Polymer",
-              "meaning": "A substance of high average relative molecular mass, made of small repeating units."
-            },
-            {
-              "term": "Addition polymerisation",
-              "meaning": "Many monomers join together with no other molecule formed."
-            },
-            {
-              "term": "Repeating unit",
-              "meaning": "The part of the polymer chain that repeats, written in brackets with n."
+            { "term": "Monomer", "meaning": "A small molecule that can join with many others to make a polymer." },
+            { "term": "Polymer", "meaning": "A large molecule built from many monomers, with a high average relative molecular mass." },
+            { "term": "Addition polymerisation", "meaning": "Monomers with a C=C join together and no other molecule is made." },
+            { "term": "Repeat unit", "meaning": "The small group of atoms that repeats over and over along the polymer chain." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What are plastics made from?",
+          "options": ["Polymers", "Single small molecules", "Metal atoms"],
+          "answer": 0,
+          "right": "Right. Every plastic is a polymer: very long molecules made from small ones.",
+          "wrong": "Not quite. Think about how big the molecules in a plastic are."
+        }
+      ]
+    },
+    {
+      "heading": "How ethene joins up",
+      "stop": { "emoji": "🔗", "word": "Open and link" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows the simplest addition polymer, poly(ethene), forming from ethene. Ethene is an alkene: it has a **C=C double bond**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Ethene, the monomer",
+            "alt": "The displayed formula of ethene: two carbon atoms joined by a double bond, each carbon also bonded to two hydrogen atoms, one above and one below.",
+            "brief": {
+              "kind": "displayed-formula",
+              "atoms": [
+                { "symbol": "C", "cell": [0, 1] },
+                { "symbol": "C", "cell": [1, 1] },
+                { "symbol": "H", "cell": [0, 0] },
+                { "symbol": "H", "cell": [0, 2] },
+                { "symbol": "H", "cell": [1, 0] },
+                { "symbol": "H", "cell": [1, 2] }
+              ],
+              "bonds": [
+                { "atoms": [0, 1], "order": 2 },
+                { "atoms": [0, 2], "order": 1 },
+                { "atoms": [0, 3], "order": 1 },
+                { "atoms": [1, 4], "order": 1 },
+                { "atoms": [1, 5], "order": 1 }
+              ],
+              "polymer": null
             }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Addition polymerisation in three stages: many ethene monomers, each double bond opens up, and the monomers join in one long chain.",
+            "stops": [
+              { "emoji": "🫧", "label": "Monomers", "word": "Many ethene" },
+              { "emoji": "🔓", "label": "Open up", "word": "C=C breaks" },
+              { "emoji": "⛓️", "label": "Join", "word": "One long chain" }
+            ]
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            "One of the two bonds in each **C=C opens up**.",
+            "Each carbon now has a spare bond, so the monomers **link together**.",
+            "Thousands of them join to make one **long chain**: poly(ethene).",
+            "No other molecule is made. Every atom of every monomer ends up in the chain."
           ]
         },
         {
           "type": "equation",
           "label": "Making poly(ethene)",
-          "formula": "n CH₂=CH₂ → [–CH₂–CH₂–]ₙ",
+          "formula": "n CH₂=CH₂ → –(CH₂–CH₂)ₙ–",
           "arrows": [
-            {
-              "point": "n",
-              "label": "A very large number of molecules"
-            },
-            {
-              "point": "CH₂=CH₂",
-              "label": "Ethene, the monomer"
-            },
-            {
-              "point": "[–CH₂–CH₂–]",
-              "label": "The repeating unit"
-            }
+            { "point": "n", "in": "n CH₂", "label": "A very large number of monomers" },
+            { "point": "=", "label": "The double bond that opens" },
+            { "point": "ₙ", "label": "Repeated n times" }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The double bond in each monomer breaks, or opens up.",
-            "The monomers link together to form a long chain.",
-            "No other molecule is formed, so the repeating unit has the same atoms as the monomer.",
-            "Conditions and mechanisms are not required."
+            { "emoji": "✅", "lead": "Ethene has a C=C,", "text": "so it can be a monomer for an addition polymer." },
+            { "emoji": "🚫", "lead": "Ethane has only single bonds,", "text": "so there is no bond to open and it cannot join up this way." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Addition polymers are made from monomers that contain C=C.",
-            "The double bond opens and the monomers join in a long chain.",
-            "The repeating unit has the same atoms as the monomer."
-          ]
+          "type": "tip",
+          "text": "To describe how monomers form a polymer, mark schemes reward three ideas: the **double bond opens**, the **monomers join**, and they make a **long chain**. A labelled drawing can earn the same marks."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these could be the monomer for an addition polymer?",
+          "options": ["CH₃–CH₃", "CH₂=CHF", "CH₃–CH₂Cl"],
+          "answer": 1,
+          "right": "Yes. It has a C=C, so its double bond can open and it can join up.",
+          "wrong": "Not quite. Look for the one with a double bond."
         }
       ]
     },
     {
-      "heading": "Monomers, polymers and repeating units",
+      "heading": "Other monomers, other polymers",
+      "stop": { "emoji": "🎨", "word": "Swap the atoms" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) Each alkene gives its own polymer. The polymer is named by putting the monomer name in brackets after poly."
+          "text": "This stop shows that any monomer with a C=C can make an addition polymer. Swap one or more hydrogens in ethene for other atoms and you get a new polymer."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🏷️", "lead": "Naming:", "text": "write **poly** and then the monomer's name in brackets. Chloroethene makes poly(chloroethene)." },
+            { "emoji": "🔤", "lead": "Short names:", "text": "poly(chloroethene) is **PVC** and poly(tetrafluoroethene) is **PTFE**." }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Pick a monomer to see the polymer, its repeating unit and a use.",
+            "alt": "Pick a monomer to see the polymer it makes, its repeat unit and the atom or group that hangs off the chain.",
             "prompt": "Pick a monomer",
-            "result_labels": ["Polymer", "Repeating unit", "Example use"],
+            "result_labels": ["Polymer", "Repeat unit", "Hangs off the chain"],
             "options": [
               {
                 "label": "Ethene, CH₂=CH₂",
-                "results": ["Poly(ethene)", "–CH₂–CH₂–", "Plastic bags and bottles"]
+                "results": ["Poly(ethene)", "–(CH₂–CH₂)ₙ–", "Only hydrogen atoms"],
+                "explanation": "The simplest one: every carbon in the chain carries two hydrogens."
               },
               {
                 "label": "Propene, CH₂=CHCH₃",
-                "results": ["Poly(propene)", "–CH₂–CH(CH₃)–", "Crates and ropes"]
+                "results": ["Poly(propene)", "–(CH₂–CH(CH₃))ₙ–", "A CH₃ group on every other carbon"],
+                "explanation": "The CH₃ is not part of the double bond, so it stays as a side group."
               },
               {
                 "label": "Chloroethene, CH₂=CHCl",
-                "results": [
-                  "Poly(chloroethene), PVC",
-                  "–CH₂–CHCl–",
-                  "Window frames, water pipes and insulation for electrical wires"
-                ]
+                "results": ["Poly(chloroethene), PVC", "–(CH₂–CHCl)ₙ–", "A Cl atom on every other carbon"],
+                "explanation": "One hydrogen in ethene is swapped for chlorine, and it stays on the chain."
               },
               {
                 "label": "Tetrafluoroethene, CF₂=CF₂",
-                "results": ["Poly(tetrafluoroethene), PTFE", "–CF₂–CF₂–", "Coating for frying pans"]
+                "results": ["Poly(tetrafluoroethene), PTFE", "–(CF₂–CF₂)ₙ–", "Only fluorine atoms"],
+                "explanation": "All four hydrogens in ethene are swapped for fluorine."
               }
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Drawing a repeating unit"
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Draw the monomer.",
-              "text": "Show the C=C in the middle, with the other atoms above and below it."
-            },
-            {
-              "lead": "Open the double bond.",
-              "text": "Change C=C to a single bond C–C."
-            },
-            {
-              "lead": "Add the links.",
-              "text": "Draw a bond from each carbon out through the brackets."
-            },
-            {
-              "lead": "Add n.",
-              "text": "Write n after the brackets to show many repeating units."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "To find the monomer from a polymer, do it in reverse: take one repeating unit and put the double bond back.",
-            "Keep the side atoms the same, so propene keeps its CH₃ group."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "The repeating unit has the same atoms as its monomer.",
-            "To find a monomer, put the C=C back into one repeating unit."
-          ]
+          "type": "quick-check",
+          "q": "Bromoethene is CH₂=CHBr. What is the polymer it makes called?",
+          "options": ["Poly(bromoethene)", "Poly(ethene)", "Bromoethane"],
+          "answer": 0,
+          "right": "Right. Write poly, then the monomer's name in brackets.",
+          "wrong": "Not quite. The polymer's name is built from the monomer's name."
         }
       ]
     },
     {
-      "heading": "Properties and uses of addition polymers",
+      "heading": "Drawing repeat units",
+      "stop": { "emoji": "✏️", "word": "There and back" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) The use of a polymer depends on its properties. A good answer links a property to the use, then gives the reason."
+          "text": "This stop shows how to draw a repeat unit from a monomer, and how to get back to the monomer from a repeat unit."
         },
         {
-          "type": "table",
-          "columns": ["Polymer", "Use", "Properties that suit it"],
-          "rows": [
-            ["Poly(ethene)", "Plastic bags and bottles", "Flexible, unreactive, waterproof"],
-            ["Poly(propene)", "Crates and ropes", "Flexible, waterproof, unreactive"],
-            [
-              "Poly(chloroethene) (PVC)",
-              "Window frames, water pipes, insulation for electrical wires",
-              "Does not conduct electricity, waterproof, flexible, unreactive"
-            ],
-            [
-              "Poly(tetrafluoroethene) (PTFE)",
-              "Coating for frying pans, stain-proofing clothing",
-              "Slippery (non-stick), high melting point, unreactive"
-            ]
-          ]
+          "type": "paragraph",
+          "text": "(Supplement) On one international course, drawing repeat units is Supplement. Every other course asks for it."
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Propene, the monomer",
+            "alt": "The displayed formula of propene: two carbon atoms joined by a double bond. The left carbon has a hydrogen above and below. The right carbon has a hydrogen above and a CH₃ group below.",
+            "brief": {
+              "kind": "displayed-formula",
+              "atoms": [
+                { "symbol": "C", "cell": [0, 1] },
+                { "symbol": "C", "cell": [1, 1] },
+                { "symbol": "H", "cell": [0, 0] },
+                { "symbol": "H", "cell": [0, 2] },
+                { "symbol": "H", "cell": [1, 0] },
+                { "symbol": "CH₃", "cell": [1, 2] }
+              ],
+              "bonds": [
+                { "atoms": [0, 1], "order": 2 },
+                { "atoms": [0, 2], "order": 1 },
+                { "atoms": [0, 3], "order": 1 },
+                { "atoms": [1, 4], "order": 1 },
+                { "atoms": [1, 5], "order": 1 }
+              ],
+              "polymer": null
+            }
+          }
+        },
+        {
+          "type": "steps",
           "items": [
-            "PVC insulates cables because it does not conduct electricity, so it separates the user from the current.",
-            "PTFE coats pans because it is non-stick, so food will not stick.",
-            "A food wrapping must be non-toxic, so it does not poison the food.",
-            "It could instead be unreactive, so it does not react with the food, or flexible, so it wraps all around the food."
+            { "lead": "Draw the two C=C carbons", "text": "side by side, with the other atoms above and below them. Keep every side atom or group exactly where it was." },
+            { "lead": "Open the double bond", "text": "Change C=C to a single C–C bond." },
+            { "lead": "Add the open bonds", "text": "Draw a bond out from each of the two carbons, one to the left and one to the right.", "why": "These are the bonds that join this unit to the next one along the chain." },
+            { "lead": "Add brackets and n", "text": "Draw a bracket across each open bond and write a small **n** after the brackets.", "why": "n shows the unit repeats a very large number of times." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The repeat unit of poly(propene)",
+            "alt": "The displayed formula of the repeat unit of poly(propene): two carbon atoms joined by a single bond. The left carbon has a hydrogen above and below. The right carbon has a hydrogen above and a CH₃ group below. A bond runs out of each carbon through a bracket, with n after the brackets.",
+            "brief": {
+              "kind": "displayed-formula",
+              "atoms": [
+                { "symbol": "C", "cell": [0, 1] },
+                { "symbol": "C", "cell": [1, 1] },
+                { "symbol": "H", "cell": [0, 0] },
+                { "symbol": "H", "cell": [0, 2] },
+                { "symbol": "H", "cell": [1, 0] },
+                { "symbol": "CH₃", "cell": [1, 2] }
+              ],
+              "bonds": [
+                { "atoms": [0, 1], "order": 1 },
+                { "atoms": [0, 2], "order": 1 },
+                { "atoms": [0, 3], "order": 1 },
+                { "atoms": [1, 4], "order": 1 },
+                { "atoms": [1, 5], "order": 1 }
+              ],
+              "polymer": [0, 1]
+            }
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "Link each use to a property and give a reason.",
-            "PTFE is non-stick, PVC is an insulator, and poly(ethene) is flexible and unreactive."
+            { "emoji": "🟰", "lead": "Same atoms:", "text": "propene is C₃H₆, and so is each repeat unit. Only the bonds have changed." },
+            { "emoji": "🧾", "lead": "Two ways to write it:", "text": "–(CH₂–CH(CH₃))ₙ– and [CH₂–CH(CH₃)]ₙ mean the same. Some courses write the repeat unit in square brackets with n." }
           ]
+        },
+        { "type": "subheading", "text": "Back to the monomer" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Find one repeat unit", "text": "Take the two carbons inside the brackets, with everything attached to them." },
+            { "lead": "Remove the open bonds", "text": "Rub out the bonds through the brackets, the brackets and the n." },
+            { "lead": "Put the C=C back", "text": "Make the C–C between the two carbons a double bond again." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Leaving the C=C inside the brackets", "right": "A repeat unit has only single bonds in its chain" },
+            { "wrong": "Drawing the CH₃ as part of the main chain", "right": "Side groups stay off the chain, above or below" },
+            { "wrong": "Forgetting the bonds through the brackets", "right": "They show the unit links to the next one" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A polymer's repeat unit is –(CF₂–CH₂)ₙ–. What is its monomer?",
+          "options": ["CF₂=CH₂", "CF₂–CH₂", "CF₃–CH₃"],
+          "answer": 0,
+          "right": "Yes. Take the brackets and n away and put the double bond back.",
+          "wrong": "Not quite. A monomer for an addition polymer needs a C=C."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "What type of molecule is the monomer in addition polymerisation, and what happens to its double bond?",
-      "a": "The monomer is an alkene (it contains C=C). The double bond opens so the monomers can join together in a chain.",
-      "marks": 2
+      "q": "Fluoroethene is CH₂=CHF. Name the addition polymer it forms and give its repeat unit.",
+      "a": "Poly(fluoroethene). Its repeat unit is –(CH₂–CHF)ₙ–.",
+      "marks": 2,
+      "points": ["**Poly(fluoroethene)**", "Repeat unit **–(CH₂–CHF)ₙ–**, with single bonds only and n after the brackets"]
     },
     {
-      "q": "Draw or describe the repeating unit of poly(ethene).",
-      "a": "–CH₂–CH₂–, the repeating unit of poly(ethene) in brackets with n after it.",
-      "marks": 1
+      "q": "A polymer has the repeat unit –(CH(CH₃)–CH(CH₃))ₙ–. Give the formula of its monomer.",
+      "a": "CH(CH₃)=CH(CH₃), also written CH₃CH=CHCH₃.",
+      "marks": 1,
+      "points": ["**CH₃CH=CHCH₃**: the same atoms, with the C=C put back"]
     },
     {
-      "q": "State one use of PTFE and the property that makes it suitable.",
-      "a": "Coating frying pans, because it is non-stick (slippery), so food will not stick to the pan.",
-      "marks": 3
+      "q": "Explain why the repeat unit of an addition polymer has the same atoms as its monomer.",
+      "a": "No other molecule is made in the reaction, so every atom of each monomer ends up in the polymer.",
+      "marks": 2,
+      "points": ["**No other product** is formed in addition polymerisation", "So all the atoms of each monomer end up in the chain"]
+    },
+    {
+      "q": "What is a polymer?",
+      "a": "A substance of high average relative molecular mass, made of many small repeating units joined together.",
+      "marks": 2,
+      "points": ["A substance of **high average relative molecular mass**", "Made of many small **repeating units**"]
+    },
+    {
+      "q": "A chain of poly(bromoethene) has 3000 repeat units. How many monomer molecules joined to make it? Explain.",
+      "a": "3000. Each repeat unit comes from one bromoethene molecule.",
+      "marks": 2,
+      "points": ["**3000**", "Each repeat unit comes from **one monomer** molecule"]
     }
   ],
   "boards": {
@@ -217,39 +338,79 @@
       "worked_example": {
         "exemplar_id": "5b943dba-e620-4ab7-a12a-fd43c88ebf65",
         "source": "AQA jun 2018, Paper 2 (F), Q06.3",
-        "question": "Disposable cups are made from coated paper or poly(styrene).\n\nComplete the sentences.\nChoose answers from the box.\n\nceramics   composites   four   many   monomers   polymers   two\n\nPoly(styrene) is produced from small molecules called ______ .\nWhen poly(styrene) is made, ______ styrene molecules join to form large molecules.\nThese large molecules are called ______ .",
+        "question": "Disposable cups are made from coated paper or poly(styrene).\n\n**Complete the sentences.** Choose answers from the box.\n\nceramics   composites   four   many   monomers   polymers   two\n\nPoly(styrene) is produced from small molecules called ______ .\n\nWhen poly(styrene) is made, ______ styrene molecules join to form large molecules.\n\nThese large molecules are called ______ .",
         "marks": 3,
+        "think": [
+          "The small molecules that join up are the **monomers**.",
+          "A polymer chain is made from a very large number of them, so not two or four but **many**.",
+          "The large molecules they make are **polymers**."
+        ],
         "answer_points": ["monomers", "many", "polymers"],
-        "tip": "One mark for each word. The words must be in this order."
+        "tip": "One mark for each gap, and the words must go in this order."
       }
     },
     "edexcel": {
       "spec_codes": ["EDEX 9.17C", "EDEX 9.18C", "EDEX 9.19C", "EDEX 9.20C", "EDEX 9.21C"],
       "worked_example": {
-        "exemplar_id": "42c82a9a-16dd-44e6-be10-cef1c8a505bb",
-        "source": "EDEXCEL jun 2023, Paper 2 (F), Q10(c)(ii)",
-        "question": "Poly(tetrafluoroethene) is also known as Teflon™.\n\nState one use of poly(tetrafluoroethene) and explain how one of its properties makes it suitable for that use.",
-        "marks": 3,
-        "answer_points": [
-          "Use: coating (frying) pans.",
-          "Property: it is slippery or non-stick.",
-          "Reason: food will not stick to the (frying) pan."
+        "exemplar_id": "38e7dde8-79d3-4f9f-b5fc-b9a8eda2abef",
+        "source": "EDEXCEL nov 2020, Paper 2 (H), Q4(a)(i)",
+        "question": "Dichloroethene is a monomer with a C=C double bond.\n\n**Describe how dichloroethene monomers form a polymer.**",
+        "marks": 2,
+        "think": [
+          "Start with the C=C: in addition polymerisation the **double bond opens**.",
+          "Then say what the monomers do: they **join together**.",
+          "Finish with what they make: a **long chain**."
         ],
-        "tip": "One mark each for the use, the property and the reason. The property and reason must depend on the use."
+        "answer_points": [
+          "The **double bond** in each monomer **breaks** (opens up).",
+          "The monomers **join together** to form a **long chain**."
+        ],
+        "tip": "Any two of the three ideas score the marks, and a clear diagram can earn them too. Just naming the type of polymerisation earns nothing."
       },
       "extra": [
         {
-          "heading": "(Separate science) Detail this course asks for",
+          "heading": "Matching a polymer to its use",
+          "stop": { "emoji": "🛠️", "word": "Use, property, reason" },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "PVC suits window frames and water pipes because it is **tough** (hard) and long-lasting.",
-                "Poly(ethene) is also **light**, which suits plastic bags and bottles.",
-                "PTFE on clothing and carpets is non-stick, so stains do not stick and are easy to clean.",
-                "A food wrapping with a high melting point can wrap hot food without melting.",
-                "A food wrapping that is impermeable to air stops the food reacting with the air. One that is impermeable to water stops the food getting damp."
+              "type": "paragraph",
+              "text": "(Chemistry only) Your course also asks why each polymer is used the way it is. A good answer links the use to a property, then says why that property matters."
+            },
+            {
+              "type": "table",
+              "columns": ["Polymer", "A use", "Property that suits it"],
+              "rows": [
+                ["Poly(ethene)", "Bags and bottles", "Flexible, light, unreactive, waterproof"],
+                ["Poly(propene)", "Crates and ropes", "Tough, flexible, waterproof"],
+                ["PVC", "Window frames and water pipes", "Tough, hard-wearing, waterproof"],
+                ["PVC", "Coating on electrical wires", "Does not conduct electricity, flexible"],
+                ["PTFE", "Non-stick coatings", "Slippery, unreactive, high melting point"]
               ]
+            },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Use", "text": "Say what the polymer is used for." },
+                { "lead": "Property", "text": "Name one property that fits that use." },
+                { "lead": "Reason", "text": "Say what that property does for the user." }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Mark schemes give the property and reason marks only if they fit the use you named. Vague words such as **strong** or **cheap** earn nothing on their own."
+            },
+            { "type": "subheading", "text": "And the other way round" },
+            {
+              "type": "paragraph",
+              "text": "Your course can also give a property and ask for a use. A polymer that is waterproof and unreactive suits a container. One that does not conduct electricity suits a cable coating."
+            },
+            {
+              "type": "quick-check",
+              "q": "A garden bucket is made from poly(propene). Which property suits that use?",
+              "options": ["Tough and waterproof", "Conducts electricity", "Dissolves in water"],
+              "answer": 0,
+              "right": "Right. It must hold water and not crack when it is knocked.",
+              "wrong": "Not quite. What does a bucket have to do?"
             }
           ]
         }
@@ -257,84 +418,78 @@
     },
     "ocr": {
       "spec_codes": ["OCR C6.2d", "OCR C6.2g"],
-      "extra": [
-        {
-          "heading": "OCR only: writing a polymer",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "OCR writes a polymer as [repeat unit]ₙ. The n shows many repeating units."
-            },
-            {
-              "type": "list",
-              "items": [
-                "To deduce the polymer from a simple alkene, open the C=C and put the repeating unit in brackets.",
-                "To deduce the monomer, put the C=C back into one repeating unit."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "9448a7d9-1896-4c8c-8a7b-562c86c6c1a3",
+        "source": "OCR nov 2020, Paper 2, Q22(b)(i)",
+        "question": "Many ethene molecules react together to form the polymer poly(ethene). This reaction is called polymerisation.\n\n**Why do ethene molecules undergo polymerisation but ethane molecules do not?**",
+        "marks": 1,
+        "think": [
+          "Addition polymerisation needs a bond that can open up.",
+          "Compare the bonds: ethene has a **C=C**, ethane has only single bonds."
+        ],
+        "answer_points": [
+          "Ethene molecules have a carbon–carbon **double bond**; ethane molecules have only **single bonds**."
+        ],
+        "tip": "Either half earns the mark: ethene has a C=C double bond, or ethane has only single bonds. Name the bond."
+      }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 11.8.1",
-        "CAIE 11.8.2",
-        "CAIE 11.8.3",
-        "CAIE 11.8.6S",
-        "CAIE 11.8.7S",
-        "CAIE 11.8.9S"
-      ],
+      "spec_codes": ["CAIE 11.8.1", "CAIE 11.8.2", "CAIE 11.8.3", "CAIE 11.8.6S", "CAIE 11.8.7S", "CAIE 11.8.9S"],
       "worked_example": {
         "exemplar_id": "57573fb3-9cdb-4b8e-ab1f-165b483bbd6f",
         "source": "CAMBRIDGE nov 2024, Paper 42, Q5(d)(i)",
-        "question": "Propene will undergo polymerisation.\n\nSuggest the name of the polymer formed from propene.",
+        "question": "Propene will undergo polymerisation.\n\n**Suggest the name of the polymer formed from propene.**",
         "marks": 1,
-        "answer_points": ["Poly(propene)."]
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Plastics are made from polymers."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Poly(ethene) is a polymer made from ethene monomers.",
-                "Poly(propene) is a polymer made from propene monomers."
-              ]
-            }
-          ]
-        }
-      ]
+        "think": [
+          "Take the monomer's name: propene.",
+          "Put it in brackets after **poly**."
+        ],
+        "answer_points": ["**Poly(propene)**"]
+      }
     },
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 4.44", "IGCSE 4.45", "IGCSE 4.46", "IGCSE 4.47"],
       "worked_example": {
         "exemplar_id": "5f773e03-2bc9-48a3-906b-530043d12761",
         "source": "EDEXCEL jun 2022, Paper 1 (CR), Q7(d)(ii)",
-        "question": "Explain why the disposal of polymers such as poly(chloroethene) is difficult.",
+        "question": "**Explain why the disposal of polymers such as poly(chloroethene) is difficult.**",
         "marks": 2,
-        "answer_points": [
-          "They are inert (unreactive), so they are non-biodegradable and do not break down in landfill.",
-          "Or: when they are burned, they produce toxic fumes."
+        "think": [
+          "Two marks: one idea, and what follows from it.",
+          "Route 1: they are **inert**, so microbes can't break them down in landfill.",
+          "Route 2: burning them gives off **toxic** gases."
         ],
-        "tip": "Either route scores both marks."
+        "answer_points": [
+          "They are **inert** (unreactive),",
+          "so they are **not biodegradable** and do not break down in landfill.",
+          "Or: when they are **burned**, they give off **toxic fumes**."
+        ],
+        "tip": "Either route scores both marks. \"Takes a long time to break down\" is accepted for the second mark."
       },
       "extra": [
         {
-          "heading": "Disposal of addition polymers",
+          "heading": "Getting rid of addition polymers",
+          "stop": { "emoji": "🗑️", "word": "Hard to dispose" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course asks why used addition polymers are a problem to get rid of. The strong C–C and C–H bonds that make them useful also make them hard to destroy."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Addition polymers are inert, so they do not biodegrade.",
-                "They stay in landfill sites for a long time and use up space.",
-                "Burning them can give toxic gases."
+                { "emoji": "🪨", "lead": "They are inert:", "text": "they hardly react, so microbes cannot break them down. They are **not biodegradable**." },
+                { "emoji": "⏳", "lead": "In landfill:", "text": "they stay for hundreds of years and fill up the sites." },
+                { "emoji": "🔥", "lead": "Burned:", "text": "they can give off **toxic gases**, and carbon dioxide too." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why don't addition polymers rot away in the ground?",
+              "options": ["They are inert, so microbes can't break them down", "They are too heavy to move", "They dissolve in rainwater"],
+              "answer": 0,
+              "right": "Right. Being unreactive is useful in a bottle, but it means the polymer never biodegrades.",
+              "wrong": "Not quite. Think about how reactive these polymers are."
             }
           ]
         }
@@ -343,8 +498,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "62d81e20-9a8f-4c53-abc1-36387fc00afa",
       "3299dbb5-56d7-4fe9-8f6b-2e7754f93c91",
@@ -366,11 +521,10 @@
     ],
     "exemplar_ids": [
       "5b943dba-e620-4ab7-a12a-fd43c88ebf65",
-      "42c82a9a-16dd-44e6-be10-cef1c8a505bb",
+      "38e7dde8-79d3-4f9f-b5fc-b9a8eda2abef",
+      "9448a7d9-1896-4c8c-8a7b-562c86c6c1a3",
       "57573fb3-9cdb-4b8e-ab1f-165b483bbd6f",
       "5f773e03-2bc9-48a3-906b-530043d12761"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27"
+    ]
   }
 }

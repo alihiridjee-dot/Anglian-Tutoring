@@ -3,65 +3,70 @@
   "concept_id": "phys-059",
   "subject": "physics",
   "title": "Newton's third law",
-  "key_idea": "Whenever two objects interact, the forces they exert on each other are equal in size, opposite in direction and the same type. The two forces act on different objects, so they never cancel each other out.",
+  "key_idea": "When two objects interact, they push or pull on **each other** with forces that are equal in size and opposite in direction. The two forces are the same type and act on **two different objects**, so they never cancel out.",
   "sections": [
     {
-      "heading": "Equal and opposite forces",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Forces come in pairs" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Newton's third law is about pairs of forces. Whenever two objects interact, the forces they exert on each other are equal and opposite."
+          "text": "A force is always one object acting on another. Newton's third law says the second object acts back on the first, at the same moment."
         },
         {
-          "type": "list",
-          "items": [
-            "If object A pushes on object B, then B pushes back on A.",
-            "The two forces are the **same size** and act in **opposite directions**.",
-            "They are the same type of force, such as two contact forces.",
-            "They act at the same time."
-          ]
+          "type": "paragraph",
+          "text": "Stand on roller skates and push a wall. You roll backwards. You pushed the wall, but the wall pushed **you** too, and that push moved you."
         },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Interaction pair",
-              "meaning": "The two forces two objects exert on each other."
-            },
-            {
-              "term": "Equilibrium",
-              "meaning": "A situation where the forces on an object are balanced."
-            }
+            { "term": "Interaction", "meaning": "Two objects acting on each other, by touching or at a distance (gravity, magnetism)." },
+            { "term": "Interaction pair", "meaning": "The two forces two objects exert **on each other**. Also called a third-law pair." },
+            { "term": "Equilibrium", "meaning": "The forces on **one** object are balanced, so its motion doesn't change." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "The forces act on different objects"
+          "type": "quick-check",
+          "q": "You push a wall with your hand. What else happens?",
+          "options": ["Nothing else: walls can't push", "The wall pushes back on your hand", "The wall pushes on the floor instead"],
+          "answer": 1,
+          "right": "Right. Whenever two objects interact, each pushes on the other.",
+          "wrong": "Not quite. Your hand is touching the wall. What does the wall do to your hand?"
+        }
+      ]
+    },
+    {
+      "heading": "The rules of a pair",
+      "stop": { "emoji": "🤝", "word": "Same size, opposite way" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop gives the four things that are always true of a third-law pair."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "One force acts on object A. The other acts on object B.",
-            "They never act on the same object, so they cannot cancel each other out.",
-            "Two forces on one object are not an interaction pair, even if they are equal and opposite."
+            { "emoji": "⚖️", "lead": "Same size:", "text": "the two forces are **equal**." },
+            { "emoji": "↔️", "lead": "Opposite directions:", "text": "if one points left, the other points right." },
+            { "emoji": "🧲", "lead": "Same type:", "text": "both contact forces, or both gravitational, or both magnetic." },
+            { "emoji": "👥", "lead": "Two different objects:", "text": "one force acts on A, the other acts on B. They act at the **same time**." }
           ]
         },
         {
+          "type": "paragraph",
+          "text": "To name a pair, say who pushes whom: \"the force of the hand **on** the wall\" and \"the force of the wall **on** the hand\". Swap the two objects and you have the partner."
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Table pushes up on the mug",
-            "alt": "The mug on its own with one force arrow: the table pushes up on the mug with a force of 3 N.",
+            "title": "The hand pushes the wall",
+            "alt": "The wall on its own with one arrow: the hand pushes the wall to the right with 40 N.",
             "brief": {
               "kind": "forces",
-              "object": "mug",
-              "forces": [
-                {
-                  "direction": "up",
-                  "name": "push of table",
-                  "size": 3
-                }
-              ],
+              "object": "wall",
+              "forces": [{ "direction": "right", "name": "push of hand", "size": 40 }],
               "toScale": false
             }
           }
@@ -70,204 +75,238 @@
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Mug pushes down on the table",
-            "alt": "The table on its own with one force arrow: the mug pushes down on the table with a force of 3 N. The two forces are an interaction pair: the same size, opposite in direction, and acting on different objects.",
+            "title": "The wall pushes the hand",
+            "alt": "The hand on its own with one arrow: the wall pushes the hand to the left with 40 N. This is the partner of the push of the hand on the wall: same size, opposite direction, on the other object.",
             "brief": {
               "kind": "forces",
-              "object": "table",
-              "forces": [
-                {
-                  "direction": "down",
-                  "name": "push of mug",
-                  "size": 3
-                }
-              ],
+              "object": "hand",
+              "forces": [{ "direction": "left", "name": "push of wall", "size": 40 }],
               "toScale": false
             }
           }
+        },
+        {
+          "type": "paragraph",
+          "text": "Each force is drawn on a **different object**. That is why the pair never cancels out: to cancel, two forces must act on the same object."
+        },
+        {
+          "type": "quick-check",
+          "q": "The Earth pulls an apple down with a force of 1.2 N. What is the partner force?",
+          "options": ["The tree pulls the apple up with 1.2 N", "The apple pulls the Earth up with 1.2 N", "The apple pulls the Earth down with 1.2 N"],
+          "answer": 1,
+          "right": "Right. Swap the objects and reverse the direction: the apple pulls the Earth upwards, with the same size and the same type of force.",
+          "wrong": "Not quite. Swap the two objects in \"Earth on apple\". Which way must the new force point?"
+        }
+      ]
+    },
+    {
+      "heading": "The common trap",
+      "stop": { "emoji": "⚠️", "word": "Balanced isn't paired" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows the mistake students make most: calling two balanced forces on one object a third-law pair."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A book resting on a table",
+            "alt": "Free body diagram of a book at rest on a table: normal contact force 6 N upwards and weight 6 N downwards, drawn the same length. Both forces act on the book.",
+            "brief": {
+              "kind": "forces",
+              "object": "book",
+              "forces": [
+                { "direction": "up", "name": "normal contact force", "size": 6 },
+                { "direction": "down", "name": "weight", "size": 6 }
+              ],
+              "toScale": true
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "These two forces are equal and opposite, but they are **not** a third-law pair. They balance because the book is in equilibrium. That is Newton's first law."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📕", "lead": "Same object:", "text": "both forces act on the **book**. A third-law pair acts on two objects." },
+            { "emoji": "🔀", "lead": "Different types:", "text": "weight is **gravitational**; the table's push is a **contact** force." }
+          ]
+        },
+        { "type": "subheading", "text": "The real partners" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🌍", "lead": "Weight's partner:", "text": "the Earth pulls the book down, so the book pulls the **Earth** up, by gravity." },
+            { "emoji": "🪑", "lead": "The table's partner:", "text": "the table pushes the book up, so the book pushes the **table** down, by contact." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "\"Weight and the normal contact force are a third-law pair\"", "right": "They act on the same object and are different types" },
+            { "wrong": "\"Third-law pairs cancel, so nothing can move\"", "right": "They act on different objects, so they can't cancel" },
+            { "wrong": "Naming a force without its two objects", "right": "Say \"the force of A on B\"" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A lamp hangs from a cable. Which force is the third-law partner of \"the cable pulls up on the lamp\"?",
+          "options": ["The lamp's weight", "The lamp pulls down on the cable", "The ceiling pulls up on the cable"],
+          "answer": 1,
+          "right": "Right. Same type (contact), same size, opposite direction, and on the other object.",
+          "wrong": "Not quite. Swap the two objects in \"cable on lamp\". The partner must act on the cable."
+        }
+      ]
+    },
+    {
+      "heading": "Pairs in action",
+      "stop": { "emoji": "🏃", "word": "Push back, go forward" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop applies the law when things are still and when they speed up or collide."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🏊", "lead": "Swimming:", "text": "your hands push the water **backwards**, so the water pushes you **forwards**." },
+            { "emoji": "🚗", "lead": "Driving:", "text": "the tyres push the road backwards, so the road pushes the car forwards." },
+            { "emoji": "🧍", "lead": "Leaning on a wall:", "text": "you push the wall and the wall pushes you. Nothing moves, but the pair is still there. The law works in equilibrium too." }
+          ]
+        },
+        { "type": "subheading", "text": "Equal forces, different accelerations" },
+        {
+          "type": "paragraph",
+          "text": "In a collision, both objects feel the same size of force. Their accelerations are only equal if their masses are equal. Use F = m × a on **each object separately**."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Two bumper cars collide. Each pushes the other with **720 N**. Car P with its driver has a mass of **180 kg**; car Q has **240 kg**.",
+            "Car P: a = F ÷ m = 720 ÷ 180 = 4.0 m/s²",
+            "Car Q: a = F ÷ m = 720 ÷ 240 = 3.0 m/s²",
+            "Same force, but the lighter car has the **bigger acceleration**, in the opposite direction."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) On one course, using the third law in collisions is Higher tier content. It is core on the other courses."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
             "alt": "Sort pairs of forces into Newton's third law pairs and pairs that are not.",
-            "prompt": "Is each pair of forces a Newton's third law interaction pair?",
-            "groups": ["Interaction pair", "Not an interaction pair"],
+            "prompt": "Is each pair of forces a third-law pair?",
+            "groups": ["Third-law pair", "Not a pair"],
             "items": [
-              {
-                "text": "Force of the mug on the table, and force of the table on the mug",
-                "group": 0
-              },
-              {
-                "text": "Force of the water on the rocket, and force of the rocket on the water",
-                "group": 0
-              },
-              {
-                "text": "Force of the racket on the ball, and force of the ball on the racket",
-                "group": 0
-              },
-              {
-                "text": "Weight of the mug, and the force of the table on the mug",
-                "group": 1
-              },
-              {
-                "text": "Driving force and air resistance on a car at a steady speed",
-                "group": 1
-              },
-              {
-                "text": "Forward force and resistive force on a swimmer",
-                "group": 1
-              }
+              { "text": "Swimmer's hands on the water; the water on the swimmer's hands", "group": 0 },
+              { "text": "A tyre on the road; the road on the tyre", "group": 0 },
+              { "text": "A magnet on a paperclip; the paperclip on the magnet", "group": 0 },
+              { "text": "The Earth on the Moon; the Moon on the Earth", "group": 0 },
+              { "text": "A lamp's weight; the desk pushing up on the lamp", "group": 1 },
+              { "text": "Driving force on a van; air resistance on the van", "group": 1 },
+              { "text": "A cat's weight; the chair pushing up on the cat", "group": 1 },
+              { "text": "A kick on a football; air resistance on the football", "group": 1 }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Forces in an interaction pair are equal in size and opposite in direction.",
-            "The two forces act on different objects.",
-            "Name both objects: the force of A on B, and the force of B on A."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Newton's third law in action",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "The law applies to objects at rest and to objects that collide or accelerate."
-        },
-        {
-          "type": "list",
-          "items": [
-            "A mug on a table: the mug pushes down on the table, and the table pushes up on the mug.",
-            "A rocket: the rocket pushes water down, and the water pushes the rocket up.",
-            "(Edexcel: Higher tier) A racket and ball: the force on the ball is equal and opposite to the force on the racket.",
-            "Two skaters: if A pushes B with 30 N, B pushes A with 30 N in the opposite direction."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "The forces on the two objects are equal, but the accelerations are not equal if the masses differ. Apply Newton's second law to each object separately."
-        },
-        {
-          "type": "equation",
-          "label": "Newton's second law",
-          "formula": "F = m × a",
-          "arrows": [
-            {
-              "point": "F",
-              "label": "Resultant force (N)"
-            },
-            {
-              "point": "m",
-              "label": "Mass (kg)"
-            },
-            {
-              "point": "a",
-              "label": "Acceleration (m/s²)"
-            }
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Use the law for rockets, engines and collisions: the thing pushed pushes back.",
-            "Equal forces do not mean equal accelerations when the masses differ.",
-            "Check every answer says which object each force acts on."
-          ]
+          "type": "quick-check",
+          "q": "A heavy lorry and a small car collide head-on. Which feels the bigger force?",
+          "options": ["The lorry", "The car", "They feel the same size of force"],
+          "answer": 2,
+          "right": "Right. The forces are a third-law pair, so they are equal. The car just accelerates more, because its mass is smaller.",
+          "wrong": "Not quite. The forces are a third-law pair. What do you know about their sizes?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State Newton's third law.",
-      "a": "When two objects interact, the forces they exert on each other are equal and opposite.",
-      "marks": 1
+      "q": "Explain why the two forces in a third-law pair never cancel each other out.",
+      "a": "The two forces act on different objects. Forces can only cancel when they act on the same object.",
+      "marks": 2,
+      "points": ["The forces act on **different objects**", "Forces only cancel when they act on the **same object**"]
     },
     {
-      "q": "A mug rests on a table. Name the two forces in the interaction pair.",
-      "a": "The force of the mug on the table and the force of the table on the mug.",
-      "marks": 2
+      "q": "A falling stone and the Earth pull on each other with equal forces. Explain why the stone speeds up towards the Earth, but the Earth's movement towards the stone is too small to notice.",
+      "a": "The forces are a third-law pair, so they are the same size. The Earth's mass is enormous, so by a = F ÷ m its acceleration is tiny. The stone's mass is small, so its acceleration is large.",
+      "marks": 2,
+      "points": ["The forces are **equal** (a third-law pair)", "The Earth's **huge mass** gives a tiny acceleration (a = F ÷ m)"]
     },
     {
-      "q": "Skater A pushes skater B with a force of 30 N. What force does A feel from B?",
-      "a": "30 N, in the opposite direction.",
-      "marks": 2
+      "q": "A rower's oars push the water backwards with a force of 240 N. The rower and boat have a total mass of 120 kg. Ignore water resistance. State the force the water exerts on the oars, and calculate the acceleration of the boat.",
+      "a": "The water pushes the oars forwards with 240 N. a = F ÷ m = 240 ÷ 120 = 2.0 m/s², forwards.",
+      "marks": 3,
+      "points": ["**240 N**, forwards", "a = 240 ÷ 120", "a = **2.0 m/s²**"]
+    },
+    {
+      "q": "Explain, using Newton's third law, how your foot pushes you forwards when you walk.",
+      "a": "Your foot pushes the ground backwards. The ground pushes your foot forwards with an equal and opposite force.",
+      "marks": 2,
+      "points": ["Foot pushes the ground **backwards**", "Ground pushes the foot **forwards** with an equal force"]
+    },
+    {
+      "q": "A boy leans on a wall and nothing moves. His friend says Newton's third law doesn't apply, because nothing is moving. Explain why the friend is wrong.",
+      "a": "The boy pushes the wall and the wall pushes the boy back with an equal and opposite force. The third law applies to every interaction, including objects in equilibrium.",
+      "marks": 2,
+      "points": ["Boy pushes the wall; the wall pushes the boy with an **equal and opposite** force", "The law applies to **every interaction**, moving or still"]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.5.6.2", "AQA T 6.5.4.2"],
-      "worked_example": {
-        "exemplar_id": "3af80880-ca8d-475a-87d8-f621419a4314",
-        "source": "AQA jun 2020, Paper 2 (F), Q07.2",
-        "question": "Air is taken into the front of an aircraft engine and pushed out of the back of the engine.\n\nExplain the effect this has on the engine.",
-        "marks": 2,
-        "answer_points": [
-          "The engine pushes the air backwards, so there is an (equal) force from the air on the engine",
-          "This force pushes on the engine and aircraft in the opposite direction, forwards"
-        ],
-        "tip": "The second mark only scores if the first has been scored. If neither is scored, 'pushes the engine forwards' earns 1 mark."
-      }
+      "spec_codes": ["AQA 4.5.6.2", "AQA T 6.5.4.2"]
     },
     "edexcel": {
       "spec_codes": ["EDEX 2.23"],
       "worked_example": {
         "exemplar_id": "665e6043-bdea-46e1-8465-814b567f652f",
         "source": "EDEXCEL jun 2022, Paper 1 (H), Q7(c)(ii)",
-        "question": "A tennis ball is travelling towards a racket at a velocity of 8.2 m/s.\nThe ball is hit back in the opposite direction at a velocity of 15 m/s.\nThe ball has a mass of 0.075 kg.\nThe ball is in contact with the racket for 12 ms.\n\nDescribe how Newton's Third Law of Motion applies to the collision between the racket and the ball.",
+        "question": "A tennis ball is travelling towards a racket at a velocity of 8.2 m/s. The ball is hit back in the opposite direction at a velocity of 15 m/s. The ball has a mass of 0.075 kg. The ball is in contact with the racket for 12 ms.\n\n**Describe how Newton's Third Law of Motion applies to the collision between the racket and the ball.**",
         "marks": 2,
+        "think": [
+          "There are two forces: the racket on the ball, and the ball on the racket.",
+          "Compare their sizes, directions and types, and say which object each acts on.",
+          "The numbers aren't needed for this part."
+        ],
         "answer_points": [
+          "Any two from:",
           "The forces are equal (the same size)",
           "The forces are opposite in direction",
-          "The forces act on different bodies: one acts on the racket, one acts on the ball",
-          "They are the same type of force, both contact forces"
+          "They act on different bodies: one on the racket, one on the ball",
+          "They are the same type of force: both contact forces"
         ],
-        "tip": "Any two points score the 2 marks. No marks for answers in terms of energy."
+        "tip": "Answers about energy get no marks here. Talk only about the two forces."
       },
       "extra": [
         {
-          "heading": "Collisions and momentum (Higher tier)",
+          "heading": "(Higher tier) Collisions and momentum",
+          "stop": { "emoji": "🎱", "word": "Equal and opposite changes" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "In a collision, the force on each object is equal and opposite and lasts for the same time. So the changes in momentum are equal and opposite."
+              "text": "(Higher tier) You need to link the third law to the conservation of momentum in a collision."
             },
             {
-              "type": "equation",
-              "label": "Force and change in momentum",
-              "formula": "F = (m × v − m × u) / t",
-              "arrows": [
-                {
-                  "point": "F",
-                  "label": "Force (N)"
-                },
-                {
-                  "point": "v",
-                  "label": "Final velocity (m/s)"
-                },
-                {
-                  "point": "u",
-                  "label": "Initial velocity (m/s)"
-                },
-                {
-                  "point": "t",
-                  "label": "Time of the collision (s)"
-                }
-              ],
-              "where": ["m is the mass, in kilograms (kg)."]
-            },
-            {
-              "type": "list",
+              "type": "steps",
               "items": [
-                "Force is linked to change in momentum, by Newton's second law (the equation above).",
-                "The time of the collision is the same for both objects.",
-                "So the momentum change is the same size for both, in opposite directions.",
-                "Total momentum before equals total momentum after, if no external forces act."
+                { "lead": "Equal and opposite forces.", "text": "In a collision, A pushes B and B pushes A with forces of the same size, in opposite directions." },
+                { "lead": "Same time.", "text": "The two objects are in contact for the same time." },
+                { "lead": "Equal and opposite momentum changes.", "text": "Force = change in momentum ÷ time, so A's change in momentum equals B's, but in the opposite direction.", "why": "One gains exactly the momentum the other loses." },
+                { "lead": "Momentum is conserved.", "text": "The total momentum after the collision equals the total momentum before." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In a collision, object A's momentum goes up by 3.6 kg m/s to the right. What happens to object B's momentum?",
+              "options": ["It goes up by 3.6 kg m/s to the right", "It changes by 3.6 kg m/s to the left", "It doesn't change"],
+              "answer": 1,
+              "right": "Right. Equal and opposite forces for the same time give equal and opposite changes in momentum.",
+              "wrong": "Not quite. B feels a force opposite to A's, for the same time."
             }
           ]
         }
@@ -276,49 +315,49 @@
     "ocr": {
       "spec_codes": ["OCR P2.2p", "OCR P2.2b"],
       "worked_example": {
-        "exemplar_id": "b99ea03a-a5ea-4e07-9613-0ed840c526ef",
-        "source": "OCR jun 2024, Paper 1, Q19(a)(ii)",
-        "question": "A water rocket lifts off the ground when water is pushed out of the bottom of the rocket.\n\nExplain how Newton's third law applies to the rocket as it lifts off the ground.\n\nUse ideas about the force of the water and the force of the rocket.",
+        "exemplar_id": "d89201ae-365f-4db5-8eaf-52a300599c27",
+        "source": "OCR nov 2021, Paper 3, Q21(b)(i)",
+        "question": "A builder places a mug on a table.\n\n**Describe the two forces in the interaction pair when the mug is placed on the table.**",
         "marks": 2,
-        "answer_points": [
-          "The water pushes on the rocket and the rocket pushes on the water",
-          "The forces act in opposite directions",
-          "The forces are the same size (and type)",
-          "Each force acts on a different object"
+        "think": [
+          "An interaction pair is two forces between the same two objects.",
+          "Name each force as \"the force of A on B\".",
+          "Swap the objects to get the partner."
         ],
-        "tip": "Any two of the four points. 'Forces are equal and opposite' alone earns 2 marks."
+        "answer_points": ["The force of the mug on the table", "The force of the table on the mug"],
+        "tip": "Calling the first force gravity, and the second the normal contact force, is also accepted."
       }
     },
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 1.29P"],
       "worked_example": {
-        "exemplar_id": "1aed4247-b1d8-48dc-8106-cb55c07606e5",
-        "source": "EDEXCEL jun 2024, Paper 2 (PR), Q5(a)",
-        "question": "Two balls, A and B, collide. Ball B is stationary before the collision. When the balls collide, ball B applies a force on ball A, which causes the velocity of ball A to change. Ball A also applies a force on ball B during the collision.\n\nDescribe how the force applied on ball A compares with the force applied on ball B during the collision.",
+        "exemplar_id": "98ee18e4-bd3c-4c57-a3dd-59329945bab5",
+        "source": "EDEXCEL jun 2019, Paper 2 (PR), Q7(b)(ii)",
+        "question": "A game is played on a table with balls of different colours. The white ball collides with a stationary black ball.\n\nDuring the collision, the white ball exerts a force of 80 N on the black ball. The direction of this force is to the right.\n\n**State the magnitude and direction of the force the black ball exerts on the white ball during the collision.**",
         "marks": 2,
-        "answer_points": [
-          "The two forces are the same size.",
-          "The two forces act in opposite directions."
-        ]
+        "think": [
+          "These two forces are a third-law pair.",
+          "So they are the same size, and point opposite ways."
+        ],
+        "answer_points": ["80 N", "To the left"]
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "d5f3bbf8-196e-448b-9ebe-05c2f22328cf",
       "3458b682-a2da-48a3-a3fb-886681ab4ca8",
       "b60dffc6-bfa2-4982-8f02-4b7709ea5e00"
     ],
     "exemplar_ids": [
-      "3af80880-ca8d-475a-87d8-f621419a4314",
       "665e6043-bdea-46e1-8465-814b567f652f",
-      "b99ea03a-a5ea-4e07-9613-0ed840c526ef",
-      "1aed4247-b1d8-48dc-8106-cb55c07606e5"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+      "d89201ae-365f-4db5-8eaf-52a300599c27",
+      "98ee18e4-bd3c-4c57-a3dd-59329945bab5"
+    ]
   }
 }

@@ -10,3 +10,16 @@
 - **Misplaced**: "why carbon forms so many compounds" is OCR only (C2.3b) but sits in the shared stops; first four alkenes, alcohols and acids by name are OCR only too. Move both to the OCR extra.
 - **Hard for a beginner**: "neighbours differ by CH₂" is stated with no picture of the step from one member to the next.
 - **Road format**: no stops, `key-points` used; rebuild as stops with quick checks.
+
+## Check
+
+- Labels checked course by course: no "(Separate science)" or tier label is left. Alkenes, alcohols and carboxylic acids are core for OCR C6.2a and the Cambridge points, so they stay unlabelled in the shared stops. The one "(Supplement)" label is right (CAIE 11.1.9S).
+- AQA has spec codes only and no worked example: every AQA point here is a secondary reference. Confirmed.
+- Ethene and ethanol were dot-and-cross drawings under a paragraph about displayed formulae. Replaced with `displayed-formula` figures, as CAIE 11.2.1 and OCR C6.2b ask.
+- Ethanoic acid: the skeletal drawing matched the tool, but CAIE 11.2.1 asks for its displayed formula. Replaced it with a displayed formula and rewrote the paragraph above it.
+- The OCR extra's propanol was a dot-and-cross. Replaced with its displayed formula (OCR C6.2b).
+- Isomer skeletal formulae (butane, methylpropane) match the tool's output exactly; kept.
+- Supplement quick check replaced: it restaged a past multiple-choice question on molecular versus general formula. It now asks which feature alcohols reacting alike with sodium shows.
+- Tips narrowed to what each scheme says. The Edexcel tip now says "this mark scheme rejects…", because another scheme in the pack allows the same empirical formula. The OCR and Cambridge tips no longer claim refusals their schemes don't state.
+- Checks: none copies a pack question. CH₂ = 12 + 2 = 14 is right. Every audit line is fixed.
+- Signed.

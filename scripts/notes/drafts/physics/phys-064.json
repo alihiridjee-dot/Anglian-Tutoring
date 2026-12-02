@@ -3,301 +3,335 @@
   "concept_id": "phys-064",
   "subject": "physics",
   "title": "Changes in momentum and safety features",
-  "key_idea": "(AQA and Edexcel: Higher tier) Force equals the rate of change of momentum. Safety features such as air bags and crash mats make the stopping time longer. The momentum changes at a lower rate, so the force on a person is smaller.",
+  "key_idea": "A force changes an object's momentum. **Force = change in momentum ÷ time**, so force is the rate of change of momentum. Safety features make a stop take longer. The change in momentum is the same, so the force on you is smaller.",
   "sections": [
     {
-      "heading": "Force and rate of change of momentum",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Force over time" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(AQA and Edexcel: Higher tier) When a force acts on a moving object, its momentum changes. This section links force, acceleration and change in momentum."
+          "text": "Whenever something speeds up, slows down or bounces, its momentum changes. A force does that. How big the force is depends on how quickly the momentum changes."
+        },
+        {
+          "type": "analogy",
+          "text": "Someone throws you a water balloon. Hold your hands stiff and it bursts. Let your hands move back with it as you catch, and it survives. It still stops, but it takes longer to stop.",
+          "map": [
+            { "emoji": "🎈", "lead": "The balloon stopping", "text": "is the **change in momentum**. It is the same either way." },
+            { "emoji": "⏱️", "lead": "Moving your hands back", "text": "makes the **time** to stop longer." },
+            { "emoji": "🤲", "lead": "A gentler squeeze", "text": "is the **smaller force** that comes from the longer time." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) On courses with tiers, this topic is Higher tier. (Physics only) On one of them it is also physics only. (Supplement) On courses with Core and Supplement, it is Supplement. Other courses teach it to everyone."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Change in momentum", "meaning": "Momentum after − momentum before, in kg m/s." },
+            { "term": "Rate of change of momentum", "meaning": "How much the momentum changes each second." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You catch a fast cricket ball. How should you move your hands to feel less force?",
+          "options": ["Pull them back as you catch", "Hold them stiff", "Push them towards the ball"],
+          "answer": 0,
+          "right": "Right. The ball takes longer to stop, so the force is smaller.",
+          "wrong": "Not quite. Which one makes the ball take longer to stop?"
+        }
+      ]
+    },
+    {
+      "heading": "Force and change in momentum",
+      "stop": { "emoji": "🧮", "word": "Change ÷ time" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop builds the equation from two you already know, then uses it."
         },
         {
           "type": "list",
           "items": [
-            "Newton's second law gives force = mass × acceleration, F = m a.",
-            "Acceleration is the change in velocity divided by the time taken, a = (v − u) ÷ t.",
-            "Putting these together gives force = change in momentum ÷ time."
+            "Newton's second law: F = m × a.",
+            "Acceleration: a = (v − u) ÷ t.",
+            "Put the second into the first: F = m × (v − u) ÷ t = (mv − mu) ÷ t.",
+            "mv is the momentum after and mu is the momentum before. So the force is the **change in momentum ÷ time**."
           ]
         },
         {
           "type": "equation",
           "label": "Force and change in momentum",
-          "formula": "F = m Δv ÷ Δt   (also written F = (m v − m u) ÷ t)",
+          "formula": "F = (mv − mu) ÷ t",
           "arrows": [
-            {
-              "point": "F",
-              "in": "F = m Δv",
-              "label": "Force (N)"
-            },
-            {
-              "point": "m",
-              "in": "m Δv",
-              "label": "Mass (kg)"
-            },
-            {
-              "point": "Δv",
-              "label": "Change in velocity (m/s)"
-            },
-            {
-              "point": "Δt",
-              "label": "Time taken (s)"
-            }
+            { "point": "F", "label": "Resultant force (N)" },
+            { "point": "mv", "label": "Momentum after (kg m/s)" },
+            { "point": "mu", "label": "Momentum before (kg m/s)" },
+            { "point": "t", "label": "Time taken (s)" }
           ],
-          "where": ["v is the final velocity and u is the initial velocity."]
+          "where": ["Also written F = Δp ÷ Δt or F = m Δv ÷ Δt."]
         },
+        {
+          "type": "worked",
+          "items": [
+            "A 0.80 kg drone flying at 6.0 m/s hits a safety net and stops in 40 ms. Find the average force.",
+            "40 ms = 40 ÷ 1000 = 0.04 s",
+            "Change in momentum = 0.80 × 6.0 − 0 = 4.8 kg m/s",
+            "F = 4.8 ÷ 0.04 = **120 N**"
+          ]
+        },
+        { "type": "subheading", "text": "When it bounces back" },
         {
           "type": "paragraph",
-          "text": "The term m Δv is the change in momentum. So the force equals the rate of change of momentum."
+          "text": "If an object reverses, its momentum goes down to zero and then up again the other way. So the change is the two sizes added together."
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Convert times to seconds first. For example, 180 ms = 0.18 s.",
-            "If an object reverses direction, add the two velocities to find the change. A ball arriving at 8.2 m/s and leaving at 15 m/s the other way has Δv = 8.2 + 15 = 23.2 m/s."
+            "A 0.42 kg football hits a goalpost at 12 m/s and bounces straight back at 8 m/s. Contact lasts 0.02 s. Find the average force.",
+            "Take the bounce direction as positive: u = −12 m/s, v = +8 m/s",
+            "Change in momentum = 0.42 × 8 − 0.42 × (−12) = 0.42 × 20 = 8.4 kg m/s",
+            "F = 8.4 ÷ 0.02 = **420 N**, in the bounce direction"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the average force on a person who lands and stops.",
-            "question": "A gymnast of mass {m} kg lands on a mat at {v} m/s and comes to rest in {t} s. Calculate the average force on the gymnast.",
+            "alt": "Find the force that stops a sliding box from its mass, speed and stopping time, with new numbers each time.",
+            "question": "A {m} kg box slides at {v} m/s into a buffer and stops in {t} s. Calculate the average force on the box.",
             "variables": [
-              {
-                "id": "m",
-                "min": 40,
-                "max": 60,
-                "step": 10
-              },
-              {
-                "id": "v",
-                "min": 3,
-                "max": 5,
-                "step": 1
-              },
-              {
-                "id": "t",
-                "min": 0.1,
-                "max": 0.3,
-                "step": 0.1
-              }
+              { "id": "m", "min": 2.5, "max": 6.5, "step": 1 },
+              { "id": "v", "min": 1.4, "max": 4.4, "step": 1 },
+              { "id": "t", "min": 0.06, "max": 0.21, "step": 0.05 }
             ],
-            "answer": {
-              "formula": "m * v / t",
-              "unit": "N",
-              "decimals": 0
-            },
+            "answer": { "formula": "m * v / t", "unit": "N", "decimals": 1 },
             "working": [
-              "change in momentum = {m} × {v} kg m/s",
-              "force = change in momentum ÷ time",
-              "force = {m} × {v} ÷ {t}",
-              "force = {answer} N"
+              "Change in momentum = {m} × {v} − 0",
+              "F = change in momentum ÷ time = {m} × {v} ÷ {t}",
+              "F = {answer} N"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Force = change in momentum ÷ time.",
-            "A force is the rate of change of momentum.",
-            "Change milliseconds to seconds before you substitute."
+            { "wrong": "Leaving the time in ms", "right": "Divide by 1000 to get **seconds**" },
+            { "wrong": "Subtracting the speeds when it bounces back", "right": "Opposite directions: the sizes **add**" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An object's momentum changes by 30 kg m/s in 0.5 s. What is the average force?",
+          "options": ["60 N", "15 N", "30.5 N"],
+          "answer": 0,
+          "right": "Right. 30 ÷ 0.5 = 60 N.",
+          "wrong": "Not quite. Force = change in momentum ÷ time."
         }
       ]
     },
     {
-      "heading": "How safety features reduce the force",
+      "heading": "How safety features protect you",
+      "stop": { "emoji": "🛡️", "word": "Longer stop, less force" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(AQA and Edexcel: Higher tier) Safety features do not remove the change in momentum. They spread it over a longer time."
+          "text": "In a crash or a fall, your momentum has to drop to zero. Safety features can't change that. They make it happen over a **longer time**."
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How a safety feature works: the change in momentum is the same, the time to stop is longer, the rate of change of momentum is smaller, the force is smaller, and there is less injury.",
+            "stops": [
+              { "emoji": "🟰", "label": "Same", "word": "Same change in momentum" },
+              { "emoji": "⏳", "label": "Longer", "word": "More time to stop" },
+              { "emoji": "📉", "label": "Slower", "word": "Smaller rate of change" },
+              { "emoji": "🤏", "label": "Smaller", "word": "Less force on you" },
+              { "emoji": "🩹", "label": "Safer", "word": "Less injury" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "Air bags and seat belts in cars.",
-            "Crash mats in a gym.",
-            "Cycle helmets.",
-            "Cushioned surfaces in playgrounds.",
-            "Crumple zones, flexible bumpers and protective pads."
+            { "emoji": "🎈", "lead": "Air bags", "text": "inflate in front of you, so your head and chest slow down over a longer time." },
+            { "emoji": "🪢", "lead": "Seat belts", "text": "stretch a little, so you stop over a longer time than hitting the dashboard." },
+            { "emoji": "🚗", "lead": "Crumple zones", "text": "at the front and back of a car squash in a crash, so the car takes longer to stop." },
+            { "emoji": "🚴", "lead": "Cycle helmets", "text": "have a foam lining that crushes, so your head stops over a longer time." },
+            { "emoji": "🤸", "lead": "Crash mats and soft playground surfaces", "text": "squash as you land, so you stop over a longer time." }
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Same change in momentum.",
-              "text": "The person's momentum still has to fall to zero."
-            },
-            {
-              "lead": "Longer time.",
-              "text": "The safety feature increases the time taken to stop."
-            },
-            {
-              "lead": "Lower rate of change.",
-              "text": "The rate of change of momentum decreases, so the deceleration is less."
-            },
-            {
-              "lead": "Smaller force.",
-              "text": "The force on the person is reduced, so there is less risk of injury."
-            }
+            "A 70 kg passenger stops from 15 m/s. Compare hitting the dashboard in 0.01 s with a stretchy seat belt that takes 0.15 s.",
+            "Change in momentum = 70 × 15 = 1050 kg m/s either way",
+            "Dashboard: F = 1050 ÷ 0.01 = 105000 N",
+            "Seat belt: F = 1050 ÷ 0.15 = **7000 N**, fifteen times smaller"
           ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Try the slider. It shows the average force on a 50 kg person who lands and stops."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Change the landing speed and the stopping time of a 50 kg person to see the change in momentum and the average force.",
+            "alt": "A 5 kg head hits the ground. Change the speed, and choose a helmet or none, to see the change in momentum and the average force on the head.",
             "inputs": [
-              {
-                "id": "v",
-                "label": "Landing speed",
-                "unit": "m/s",
-                "min": 2,
-                "max": 6,
-                "step": 0.5,
-                "value": 4
-              },
+              { "id": "v", "label": "Speed of the head", "unit": "m/s", "min": 2, "max": 8, "step": 0.5, "value": 5 },
               {
                 "id": "t",
-                "label": "Time to stop",
-                "unit": "s",
-                "min": 0.05,
-                "max": 0.5,
-                "step": 0.05,
-                "value": 0.1
+                "label": "Helmet",
+                "choices": [
+                  { "label": "No helmet (stops in 0.003 s)", "value": 0.003 },
+                  { "label": "Helmet (stops in 0.012 s)", "value": 0.012 }
+                ]
               }
             ],
             "outputs": [
-              {
-                "label": "Change in momentum",
-                "unit": "kg m/s",
-                "formula": "50 * v",
-                "decimals": 0
-              },
-              {
-                "label": "Average force",
-                "unit": "N",
-                "formula": "50 * v / t",
-                "decimals": 0,
-                "bar": true
-              }
+              { "label": "Change in momentum", "unit": "kg m/s", "formula": "5 * v", "decimals": 1 },
+              { "label": "Average force on the head", "unit": "N", "formula": "5 * v / t", "decimals": 0, "bar": true }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Doubling the stopping time halves the force.",
-            "A longer stopping time also reduces the deceleration."
+            { "wrong": "The air bag reduces the change in momentum", "right": "The change in momentum is the **same**; the **time** is longer" },
+            { "wrong": "The mat absorbs the force", "right": "The mat makes the stop take **longer**, so the force is **smaller**" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Safety features increase the time taken to stop.",
-            "The change in momentum is the same, so the rate of change decreases and the force is reduced.",
-            "A smaller force means less risk of injury."
-          ]
+          "type": "tip",
+          "text": "Say the time taken to stop increases, so the rate of change of momentum decreases, so the force decreases. Some mark schemes refuse \"slows down time\" or \"reduces the impact\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "A car with a crumple zone crashes. Compared with a car without one, what stays the same?",
+          "options": ["The change in momentum", "The time to stop", "The force on the car"],
+          "answer": 0,
+          "right": "Right. The car still goes from moving to stopped. Only the time, and so the force, changes.",
+          "wrong": "Not quite. The crumple zone changes how long the stop takes. What doesn't it change?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the equation that links force to change in momentum.",
-      "a": "Force = change in momentum ÷ time (F = mΔv ÷ Δt).",
-      "marks": 1
+      "q": "A cycle helmet has a foam lining that crushes in a fall. Explain how this reduces injury to the head.",
+      "a": "The foam crushing makes the head take longer to stop. The change in momentum is the same, so the rate of change of momentum is smaller. So the force on the head is smaller.",
+      "marks": 3,
+      "points": ["Increases the **time** taken for the head to stop", "Same change in momentum, so the **rate of change of momentum** is smaller", "So the **force** on the head is smaller"]
     },
     {
-      "q": "Explain how an air bag reduces the chance of injury to a driver.",
-      "a": "It increases the time taken for the driver to stop. So the rate of change of momentum decreases, which means the force on the driver is reduced.",
-      "marks": 3
+      "q": "A 900 kg car slows from 20 m/s to 8 m/s in 3.0 s. Calculate the resultant force on it.",
+      "a": "Change in momentum = 900 × 20 − 900 × 8 = 18000 − 7200 = 10800 kg m/s. F = 10800 ÷ 3.0 = 3600 N.",
+      "marks": 3,
+      "points": ["Change in momentum = 900 × (20 − 8)", "= 10800 kg m/s", "F = 10800 ÷ 3.0 = **3600 N**"]
     },
     {
-      "q": "A ball of mass 0.50 kg stops in 0.20 s from a velocity of 6.0 m/s. Calculate the average force.",
-      "a": "Force = 0.50 × 6.0 ÷ 0.20 = 15 N.",
-      "marks": 2
+      "q": "A 0.25 kg puck hits the side of an air-hockey table at 9 m/s and rebounds straight back at 6 m/s. Calculate the size of its change in momentum.",
+      "a": "The directions are opposite, so the change = 0.25 × (9 + 6) = 0.25 × 15 = 3.75 kg m/s.",
+      "marks": 2,
+      "points": ["Opposite directions, so speeds add: 9 + 6 = 15 m/s", "0.25 × 15 = **3.75 kg m/s**"]
+    },
+    {
+      "q": "State what force is equal to, in terms of momentum.",
+      "a": "Force is equal to the rate of change of momentum: change in momentum ÷ time.",
+      "marks": 1,
+      "points": ["Force = **rate of change of momentum** (change in momentum ÷ time)"]
+    },
+    {
+      "q": "A crash mat makes a landing take 4 times as long as landing on a hard floor. How does the average force compare?",
+      "a": "The change in momentum is the same, so 4 times the time gives a quarter of the force.",
+      "marks": 1,
+      "points": ["**A quarter** of the force"]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.5.7.3"],
       "worked_example": {
-        "exemplar_id": "0f15e369-42f0-4568-a3c6-fbf0c7b0f680",
-        "source": "AQA jun 2025, Paper 2 (H), Q06.2",
-        "question": "Cars have air bags that inflate to protect the driver if the car stops very suddenly.\n\nExplain how air bags reduce the chance of injury to the driver.",
-        "marks": 3,
-        "answer_points": [
-          "The air bag increases the time taken for the driver to come to a stop.",
-          "So the rate of change of momentum decreases (the deceleration of the driver is less).",
-          "So the force on the driver is reduced."
+        "exemplar_id": "35f000b8-930c-4b56-8d6f-d8842916f01d",
+        "source": "AQA jun 2019, Paper 2 (H), Q06.3",
+        "question": "A child of mass 32 kg jumped from a swing. When the child reached the ground she took 180 milliseconds to slow down and stop. During this time an average force of 800 N was exerted on her by the ground.\n\n**Calculate the velocity of the child when she first touched the ground.**",
+        "marks": 4,
+        "think": [
+          "Change the time to seconds first.",
+          "Use F = m × Δv ÷ t, with the final velocity zero.",
+          "Rearrange for the velocity: v = F × t ÷ m."
         ],
-        "tip": "For the first two marks, the change of momentum is the same but over a greater time is also allowed."
-      },
-      "extra": [
-        {
-          "heading": "Separate science",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "This content is for Separate science only on this course."
-            }
-          ]
-        }
-      ]
+        "answer_points": ["180 ms = 0.18 s", "800 = 32 × v ÷ 0.18", "v = 800 × 0.18 ÷ 32", "v = 4.5 m/s"],
+        "tip": "Forgetting to change ms to s costs only the conversion mark: the method marks still count."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 2.26"],
       "worked_example": {
         "exemplar_id": "f7db3661-6211-4089-a29c-d130a6df98bc",
         "source": "EDEXCEL jun 2024, Paper 1 (H), Q9(b)",
-        "question": "A gymnast lands on a mat and comes to rest.\n\nThe gymnast has a mass of 53 kg.\n\nThe gymnast lands on the mat with a velocity of 4.0 m/s.\n\nThe average force exerted by the mat on the gymnast is 3500 N.\n\nCalculate the time taken for the gymnast to come to rest.\n\nGive your answer to an appropriate number of significant figures.\n\nUse the equation\nforce = change in momentum / time",
+        "question": "A gymnast lands on a mat and comes to rest.\n\nThe gymnast has a mass of 53 kg.\n\nThe gymnast lands on the mat with a velocity of 4.0 m/s.\n\nThe average force exerted by the mat on the gymnast is 3500 N.\n\n**Calculate the time taken for the gymnast to come to rest.**\n\nGive your answer to an appropriate number of significant figures.\n\nUse the equation\nforce = change in momentum ÷ time",
         "marks": 3,
-        "answer_points": [
-          "3500 = 53 × 4 ÷ time (the change in momentum is 53 × 4 = 212 kg m/s)",
-          "time = 212 ÷ 3500 = 0.06057 s",
-          "time = 0.061 s (2 significant figures)"
+        "think": [
+          "Change in momentum = 53 × 4.0, as she ends at rest.",
+          "Rearrange: time = change in momentum ÷ force.",
+          "Round only at the end, to 2 significant figures to match the data."
         ],
-        "tip": "One mark for the substitution or rearrangement, one for the evaluation and one for rounding the calculated value to 2 significant figures."
-      }
+        "answer_points": ["3500 = 53 × 4.0 ÷ time (change in momentum = 212 kg m/s)", "time = 212 ÷ 3500 = 0.06057 s", "time = 0.061 s"],
+        "tip": "Truncating to 0.060 loses the rounding mark: round 0.06057 properly."
+      },
+      "extra": [
+        {
+          "heading": "Why momentum is conserved",
+          "stop": { "emoji": "🤝", "word": "Equal and opposite" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "(Higher tier) Newton's laws explain why the total momentum stays the same in a collision."
+            },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Third law", "text": "When A pushes on B, B pushes on A with an **equal and opposite** force." },
+                { "lead": "Same time", "text": "Both forces act for the same time: the time the objects touch." },
+                { "lead": "Second law", "text": "Force = change in momentum ÷ time, so A and B have equal and opposite changes in momentum." },
+                { "lead": "Total", "text": "The two changes cancel, so the **total momentum** doesn't change." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In a collision, ball A gains 5 kg m/s of momentum to the right. What happens to ball B's momentum?",
+              "options": ["It changes by 5 kg m/s to the left", "It changes by 5 kg m/s to the right", "It doesn't change"],
+              "answer": 0,
+              "right": "Right. Equal and opposite forces for the same time give equal and opposite changes.",
+              "wrong": "Not quite. Think about the force B feels from A, and which way it points."
+            }
+          ]
+        }
+      ]
     },
     "ocr": {
-      "spec_codes": ["OCR P2.2l"],
-      "worked_example": {
-        "exemplar_id": "2e251c3a-c2f3-4007-a70e-892adb18c7c9",
-        "source": "OCR nov 2021, Paper 4, Q22(c)",
-        "question": "A van travels along a road at a constant speed.\n\nIf the van crashes, the time taken to stop is much smaller.\n\nExplain why this is dangerous for the people in the van.",
-        "marks": 2,
-        "answer_points": [
-          "The acceleration will increase, and force = mass × acceleration, so there is a greater force on the occupants.",
-          "This could lead to injury of the people in the van."
-        ],
-        "tip": "Any two points score the 2 marks. Force = rate of change of momentum is also allowed."
-      }
+      "spec_codes": ["OCR P2.2l"]
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 1.6.2S", "CAIE 1.6.4S"],
       "worked_example": {
-        "exemplar_id": "81f6a11c-e8a3-443e-bd13-adde90437ef3",
-        "source": "CAMBRIDGE jun 2024, Paper 43, Q3(b)(ii)",
-        "question": "The concrete floor under a seesaw is replaced with a rubber floor. A child falls from the seesaw and experiences an impulse when they hit the floor.\n\nExplain how the rubber floor reduces injury to the child. Use ideas about impulse, force, momentum and time in your answer.",
+        "exemplar_id": "69e2899d-d2d5-4d9c-8f0f-2bf1a4dae355",
+        "source": "CAMBRIDGE nov 2024, Paper 43, Q1(b)(i)",
+        "question": "A test car crashes into a barrier to test the safety features. The test car has a total mass of 950 kg. It is moving with constant velocity from time t = 0 for 4.0 s. At t = 4.0 s, the car hits the barrier.\n\nDuring the test crash, the resultant force acting on the car is 27 000 N. The car takes 1.5 s to come to rest. The deceleration is uniform.\n\n**Calculate the initial velocity of the car.**",
         "marks": 3,
-        "answer_points": [
-          "The change in momentum (the impulse) is the same on both floors.",
-          "The change in momentum takes place over a longer time on the rubber floor.",
-          "force = change in momentum ÷ time, so the force on the child is smaller and there is less injury."
+        "think": [
+          "The car ends at rest, so its change in momentum is 950 × u.",
+          "F × Δt = Δ(mv), so 27 000 × 1.5 = 950 × u.",
+          "Divide by 950."
         ],
-        "tip": "Any three of these points score the three marks."
+        "answer_points": ["F × Δt = Δ(mv)", "u = 27 000 × 1.5 ÷ 950", "u = 43 m/s"],
+        "tip": "The right answer alone scores all 3 marks."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Impulse",
+          "stop": { "emoji": "👊", "word": "Force times time" },
           "blocks": [
             {
               "type": "paragraph",
@@ -308,30 +342,29 @@
               "label": "Impulse",
               "formula": "impulse = F × Δt = Δ(mv)",
               "arrows": [
-                {
-                  "point": "impulse",
-                  "label": "Newton seconds (N s) or kg m/s"
-                },
-                {
-                  "point": "F",
-                  "label": "Force (N)"
-                },
-                {
-                  "point": "Δt",
-                  "label": "Time the force acts (s)"
-                },
-                {
-                  "point": "Δ(mv)",
-                  "label": "Change in momentum (kg m/s)"
-                }
+                { "point": "impulse", "label": "Impulse (N s)" },
+                { "point": "F", "label": "Force (N)" },
+                { "point": "Δt", "label": "Time the force acts (s)" },
+                { "point": "Δ(mv)", "label": "Change in momentum (kg m/s)" }
+              ],
+              "where": ["1 N s = 1 kg m/s, so either unit is fine."]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A force of 36 N acts on a 2.5 kg cart at rest for 0.5 s. Find the impulse, and the cart's speed after.",
+                "Impulse = 36 × 0.5 = 18 N s",
+                "Change in momentum = 18 kg m/s, so 2.5 × v = 18",
+                "v = 18 ÷ 2.5 = **7.2 m/s**"
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "Safety features give the same impulse over a longer time, so the force is smaller.",
-                "The resultant force is the change in momentum per unit time: F = Δp ÷ Δt."
-              ]
+              "type": "quick-check",
+              "q": "A safety mat doubles the time a fall takes to stop. What happens to the impulse on the person?",
+              "options": ["It stays the same", "It doubles", "It halves"],
+              "answer": 0,
+              "right": "Right. The impulse is the change in momentum, which is the same. The force halves instead.",
+              "wrong": "Not quite. Impulse = change in momentum. Does the mat change that?"
             }
           ]
         }
@@ -342,21 +375,26 @@
       "worked_example": {
         "exemplar_id": "5593b657-e983-4c0d-ad6b-0a8792614234",
         "source": "EDEXCEL jan 2022, Paper 2 (PR), Q2(a)(i)",
-        "question": "A cricket player hits a ball with a bat. Before the ball is hit, it is moving to the left with a momentum of 4.2 kg m/s. The bat is in contact with the ball for 0.012 s. After the ball is hit, it moves to the right with a momentum of 6.7 kg m/s.\n\nCalculate the mean force the bat exerts on the ball and state the direction of the force.",
+        "question": "A cricket player hits a ball with a bat. Before the ball is hit, it is moving to the left with a momentum of 4.2 kg m/s. The bat is in contact with the ball for 0.012 s. After the ball is hit, it moves to the right with a momentum of 6.7 kg m/s.\n\n**Calculate the mean force the bat exerts on the ball and state the direction of the force.**",
         "marks": 3,
+        "think": [
+          "The ball reverses, so take right as positive: before is −4.2, after is +6.7.",
+          "Change in momentum = 6.7 − (−4.2).",
+          "Divide by the contact time. The force points the way the momentum changed."
+        ],
         "answer_points": [
-          "F = change in momentum ÷ time",
-          "The directions are opposite, so the change in momentum = 6.7 + 4.2 = 10.9 kg m/s",
-          "F = 10.9 ÷ 0.012 = 908 N, which is 910 N to 2 significant figures",
-          "The force is to the right."
-        ]
+          "F = (6.7 − (−4.2)) ÷ 0.012",
+          "F = 10.9 ÷ 0.012 = 908.3 N, so about 910 N",
+          "The force is to the right"
+        ],
+        "tip": "The direction is a mark of its own, even if the force is wrong."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "0f07791b-ea02-4ad6-8638-aa6b4ca08e7a",
       "870627e7-eeb1-4dea-b5a9-01cd726eb64c",
@@ -366,21 +404,10 @@
       "bb3b09ee-2588-4ebe-be1c-233e7b9ae4e4"
     ],
     "exemplar_ids": [
-      "0f15e369-42f0-4568-a3c6-fbf0c7b0f680",
-      "19cd6152-4dea-48b6-a44d-3ed8f9ee4293",
-      "2340b55c-fdb6-4b49-b6c4-5b9a69b2e0d0",
-      "2e251c3a-c2f3-4007-a70e-892adb18c7c9",
       "35f000b8-930c-4b56-8d6f-d8842916f01d",
-      "5dbf1e42-8ed7-4585-8472-9e0669192b00",
-      "82cdc89c-5f2f-4bbc-b54b-a84fc243bb49",
-      "a0750893-5175-4e4f-8cc4-1558fd1a8b7a",
-      "aefb9da9-2b84-4ba4-9d86-84f5ad2239e5",
-      "bcbd01bd-c753-4f91-acc2-3cf6cb45a144",
       "f7db3661-6211-4089-a29c-d130a6df98bc",
-      "81f6a11c-e8a3-443e-bd13-adde90437ef3",
+      "69e2899d-d2d5-4d9c-8f0f-2bf1a4dae355",
       "5593b657-e983-4c0d-ad6b-0a8792614234"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-06"
+    ]
   }
 }

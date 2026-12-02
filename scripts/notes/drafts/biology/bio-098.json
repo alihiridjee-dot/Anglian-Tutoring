@@ -3,191 +3,212 @@
   "concept_id": "bio-098",
   "subject": "biology",
   "title": "Sex determination",
-  "key_idea": "Females have two X chromosomes (XX). Males have an X and a Y (XY). Every egg carries an X, and a sperm carries X or Y. So the sperm that fertilises the egg decides the sex, and the chance of a boy or a girl is 50% each time.",
+  "key_idea": "One of your 23 pairs of chromosomes decides your sex. Females are **XX** and males are **XY**. Every egg carries an X, and each sperm carries an X or a Y. So the sperm decides the sex, and each child has a 0.5 chance of being either sex.",
   "sections": [
     {
-      "heading": "The sex chromosomes",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "One pair decides" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "One pair of chromosomes decides whether a person is male or female. This section covers which chromosomes each sex has."
+          "text": "Your body cells hold **23 pairs** of chromosomes. 22 pairs carry genes for your characteristics only. The last pair, the **sex chromosomes**, carries the genes that decide whether you are male or female."
         },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Sex chromosomes",
-              "meaning": "The pair of chromosomes that carries the genes that determine sex. They are called X and Y."
-            },
-            {
-              "term": "Karyogram",
-              "meaning": "A picture of the chromosomes found in the nucleus of a single cell."
-            }
+            { "term": "Sex chromosomes", "meaning": "The one pair of chromosomes that carries the genes that determine sex." },
+            { "term": "X chromosome", "meaning": "The larger sex chromosome. Everyone has at least one." },
+            { "term": "Y chromosome", "meaning": "The smaller sex chromosome. Only males have one." },
+            { "term": "Gamete", "meaning": "A sex cell: an egg or a sperm. It has one chromosome from each pair." }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Ordinary human body cells contain 23 pairs of chromosomes.",
-            "22 pairs control characteristics only.",
-            "One pair carries the genes that determine sex.",
-            "In **females** the sex chromosomes are the same: **XX**.",
-            "In **males** the sex chromosomes are different: **XY**.",
-            "Whether a person has a Y chromosome or not decides their sex."
+            { "emoji": "👩", "lead": "Female:", "text": "two of the same sex chromosome, **XX**." },
+            { "emoji": "👨", "lead": "Male:", "text": "two different sex chromosomes, **XY**." },
+            { "emoji": "🔑", "lead": "The key:", "text": "having a **Y chromosome** is what makes a person male." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Females are XX and males are XY.",
-            "The Y chromosome makes a person male.",
-            "22 pairs of chromosomes control characteristics only."
-          ]
+          "type": "quick-check",
+          "q": "How many pairs of chromosomes in a human body cell carry genes for characteristics only?",
+          "options": ["22", "23", "46"],
+          "answer": 0,
+          "right": "Right. 22 pairs, plus one pair of sex chromosomes, makes 23 pairs.",
+          "wrong": "Not quite. Take the sex chromosomes away from the 23 pairs."
         }
       ]
     },
     {
-      "heading": "Inheriting sex",
+      "heading": "Eggs and sperm",
+      "stop": { "emoji": "🥚", "word": "One each" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Gametes have half the chromosomes, so each gamete has one sex chromosome. Choose the parents below to see the cross."
+          "text": "This stop covers which sex chromosome each gamete carries. Gametes are made by meiosis, so each one gets just one chromosome from each pair."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Four stops: the mother is XX so every egg has an X; the father is XY so half the sperm have an X and half have a Y; at fertilisation an X sperm makes a girl, XX; a Y sperm makes a boy, XY.",
+            "stops": [
+              { "emoji": "👩", "label": "Mother XX", "word": "Every egg: X" },
+              { "emoji": "👨", "label": "Father XY", "word": "Sperm: half X, half Y" },
+              { "emoji": "👧", "label": "X sperm", "word": "Makes XX, a girl" },
+              { "emoji": "👦", "label": "Y sperm", "word": "Makes XY, a boy" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🥚", "lead": "Eggs:", "text": "the mother has only X chromosomes to give, so **every egg** carries an X." },
+            { "emoji": "🏊", "lead": "Sperm:", "text": "the father has one X and one Y, so **half** the sperm carry X and half carry Y." },
+            { "emoji": "🎯", "lead": "At fertilisation:", "text": "the sex is set the moment a sperm joins the egg. The **sperm** decides it." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What fraction of a man's sperm carry a Y chromosome?",
+          "options": ["None", "A quarter", "Half", "All of them"],
+          "answer": 2,
+          "right": "Right. His X and Y are shared equally between his sperm.",
+          "wrong": "Not quite. Each sperm gets one of his two sex chromosomes."
+        }
+      ]
+    },
+    {
+      "heading": "The cross",
+      "stop": { "emoji": "🔲", "word": "Square it up" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows sex inheritance as a Punnett square. It works exactly like a cross for any gene, with X and Y in place of alleles."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Write the parents.", "text": "Mother XX, father XY." },
+            { "lead": "Write the gametes.", "text": "Eggs: X and X. Sperm: X and Y.", "why": "Labelled gametes are a marking point in their own right." },
+            { "lead": "Fill in the square.", "text": "Join each egg with each sperm." },
+            { "lead": "Read the result.", "text": "Say which boxes are female (XX) and which are male (XY)." }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": ["Gametes", "Sperm X", "Sperm Y"],
+          "rows": [
+            ["Egg X", "XX girl", "XY boy"],
+            ["Egg X", "XX girl", "XY boy"]
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "punnett",
-            "alt": "A Punnett square for sex determination. The mother is XX and the father is XY. The offspring are two XX females and two XY males.",
-            "alleles": {
-              "dominant": "Y",
-              "recessive": "X"
-            },
-            "phenotypes": {
-              "dominant": "Male",
-              "recessive": "Female"
-            },
+            "alt": "A Punnett square for sex determination. The mother is XX and the father is XY. Two of the four boxes are XX, female, and two are XY, male.",
+            "alleles": { "dominant": "Y", "recessive": "X" },
+            "phenotypes": { "dominant": "Male", "recessive": "Female" },
             "parent_labels": ["Mother", "Father"],
             "parent_options": [["XX"], ["XY"]]
           }
         },
         {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Write the parents.",
-              "text": "The mother is XX. The father is XY."
-            },
-            {
-              "lead": "Write the gametes.",
-              "text": "Every egg has an X. Half of the sperm have an X and half have a Y."
-            },
-            {
-              "lead": "Fill in the square.",
-              "text": "The offspring are XX, XX, XY and XY."
-            },
-            {
-              "lead": "Give the result.",
-              "text": "Two boxes in four are XY. The probability of a boy is 0.5 (50%, ½, 1 in 2) and so is the probability of a girl."
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "What this means"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The sex is decided at fertilisation by the sperm: an X sperm gives a girl and a Y sperm gives a boy.",
-            "Which sperm fertilises the egg is random, so every pregnancy has a 50% chance of a boy and a 50% chance of a girl.",
-            "So a family can have four children of one sex, or three of one sex and one of the other, instead of two and two.",
-            "If all sperm with an X chromosome were destroyed, every child would be XY, so only males would be born."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Every egg has an X. A sperm has X or Y.",
-            "The probability of a boy or a girl is 0.5 each, not a ratio of 50 : 50.",
-            "Which sperm fertilises the egg is a chance event."
-          ]
+          "type": "quick-check",
+          "q": "In the sex-determination square, how many of the four boxes are XX?",
+          "options": ["1", "2", "3", "4"],
+          "answer": 1,
+          "right": "Right. Two XX and two XY.",
+          "wrong": "Not quite. Each X sperm makes an XX box."
         }
       ]
     },
     {
-      "heading": "Ratios of males to females",
+      "heading": "Chances and ratios",
+      "stop": { "emoji": "🎲", "word": "Half and half" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Exam questions give data on the numbers of males and females. You may need to share a total using a ratio."
+          "text": "This stop turns the square into numbers. Two boxes out of four are male, so each child has a **0.5** chance of being a boy."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "At birth in England and Wales there are 105 males for every 100 females.",
-            "That is 105 ÷ 205 × 100 = 51.2% male.",
-            "Over the whole population there are 98 males for every 100 females.",
-            "More males are born, but fewer males are alive in the whole population. This is because males do not live as long, on average."
+            { "emoji": "🔢", "lead": "Probability:", "text": "0.5, 50%, ½ or 1 in 2. These all mean the same." },
+            { "emoji": "⚖️", "lead": "Ratio:", "text": "the expected ratio of males to females is **1 : 1**. A ratio compares two groups; it is not a probability." },
+            { "emoji": "🎲", "lead": "Each child:", "text": "which sperm reaches the egg is **random**, so the chance starts again at 0.5 for every fertilisation." }
           ]
         },
+        { "type": "subheading", "text": "Expected numbers" },
         {
-          "type": "equation",
-          "label": "Sharing a total in a ratio",
-          "formula": "number of males = total × male part of ratio ÷ (male part + female part)",
-          "arrows": [
-            {
-              "point": "total",
-              "label": "Such as the number of babies"
-            },
-            {
-              "point": "male part of ratio",
-              "label": "Such as 105"
-            },
-            {
-              "point": "female part",
-              "label": "Such as 100"
-            }
-          ]
+          "type": "paragraph",
+          "text": "Use direct proportion. Multiply the number of offspring by 0.5 to get the number of each sex you expect. Real numbers are close to this, rarely exact."
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "410 babies are born in a week.",
-              "text": "The ratio of males to females at birth is 105 : 100. The parts add up to 205."
-            },
-            {
-              "lead": "Share the total.",
-              "text": "410 × 105 ÷ 205 = 210 males."
-            }
+            "A zoo records 38 lion cubs born over several years.",
+            "Expected males: 38 × 0.5 = 19.",
+            "Expected females: 38 − 19 = 19, a 1 : 1 ratio."
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out how many of a number of guinea pig pups you would expect to be male.",
+            "question": "A breeder's guinea pigs give birth to {n} pups in a year. Sex is decided in the same way as in humans. How many would you expect to be male?",
+            "variables": [{ "id": "n", "min": 20, "max": 120, "step": 4 }],
+            "answer": { "formula": "n * 0.5", "decimals": 0 },
+            "working": ["The chance of each pup being male is 0.5.", "{n} × 0.5 = {answer} males."]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Males are born slightly more often than females.",
-            "Over the whole population there are more females, because males do not live as long.",
-            "Share a total by adding the ratio parts and dividing."
+            { "wrong": "Writing the probability as 50 : 50.", "right": "That is a **ratio**. Write the probability as 0.5, 50% or ½." },
+            { "wrong": "The egg decides the sex.", "right": "Every egg is X. The **sperm** decides." },
+            { "wrong": "Males are YY.", "right": "Males are **XY**. No one has two Y chromosomes." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these is written as a probability?",
+          "options": ["1 : 1", "50 : 50", "½"],
+          "answer": 2,
+          "right": "Right. A probability is one number: ½, 0.5 or 50%.",
+          "wrong": "Not quite. A colon compares two groups, so it is a ratio."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Give the sex chromosomes of a human male and of a human female.",
-      "a": "Male: XY. Female: XX.",
-      "marks": 2
+      "q": "Explain why it is the father's gamete, not the mother's, that decides the sex of a child.",
+      "a": "Every egg carries an X chromosome. A sperm carries either an X or a Y, so which one fertilises the egg decides whether the child is XX (female) or XY (male).",
+      "marks": 2,
+      "points": ["Every **egg** carries an **X**.", "A **sperm** carries **X or Y**, so the sperm decides XX (female) or XY (male)."]
     },
     {
-      "q": "Describe how sex is determined in humans.",
-      "a": "Eggs (female gametes) contain an X chromosome. Sperm (male gametes) contain either an X or a Y. XX is female and XY is male, so the sperm that fertilises the egg decides the sex.",
-      "marks": 2
+      "q": "A boy has one X chromosome. Which parent did it come from? Explain.",
+      "a": "His mother. His father gave him a Y; an X from his father would have made him a girl.",
+      "marks": 2,
+      "points": ["From his **mother** (in the egg).", "His father gave him the **Y**, which made him male."]
     },
     {
-      "q": "A couple already have three daughters. What is the probability that their fourth child is a boy? Explain.",
-      "a": "0.5 (50%). Each pregnancy is a separate chance: it depends on whether an X or a Y sperm fertilises the egg.",
-      "marks": 2
+      "q": "A pig farm records 90 piglets born in a season. Sex is decided in the same way as in humans. How many would you expect to be female, and what is the expected ratio of males to females?",
+      "a": "90 × 0.5 = 45 females. The expected ratio of males to females is 1 : 1.",
+      "marks": 2,
+      "points": ["90 × 0.5 = **45** females.", "Expected ratio **1 : 1**."]
+    },
+    {
+      "q": "Explain why each gamete carries only one sex chromosome.",
+      "a": "Gametes are made by meiosis, which halves the chromosome number, so each gets one chromosome from each pair.",
+      "marks": 1,
+      "points": ["Made by **meiosis**: one chromosome from each pair, so one sex chromosome."]
     }
   ],
   "boards": {
@@ -196,13 +217,16 @@
       "worked_example": {
         "exemplar_id": "7df37df4-36b8-40a3-8493-29377ae292e9",
         "source": "AQA jun 2020, Paper 2 (H), Q05.2",
-        "question": "Humans have 23 pairs of chromosomes in each body cell.\n\nOne pair of chromosomes determines sex.\n\nIn some families all children are the same sex.\n\nGive the reason why.",
+        "question": "Humans have 23 pairs of chromosomes in each body cell. One pair of chromosomes determines sex.\n\nIn some families all children are the same sex.\n\n**Give the reason why.**",
         "marks": 1,
-        "answer_points": [
-          "It is a 50% chance whether the sperm cell that fertilised the egg has an X or a Y chromosome.",
-          "Each child (pregnancy) has a 50% chance of being male or female, so all can be the same sex."
+        "think": [
+          "What decides the sex of each child?",
+          "Does one child's sex change the chance for the next?"
         ],
-        "tip": "One mark for the idea that the sex of each child is a separate chance."
+        "answer_points": [
+          "It is chance whether the sperm that fertilises the egg carries an X or a Y, so **each child has a 50% chance** of being male or female."
+        ],
+        "tip": "Mention the sperm carrying X or Y, or the 50% chance for every child. Either earns the mark."
       }
     },
     "edexcel": {
@@ -210,24 +234,34 @@
       "worked_example": {
         "exemplar_id": "126ef9f7-0ecc-4744-b8df-0bdbaae611e9",
         "source": "EDEXCEL jun 2019, Paper 1 (F), Q6(a)(iv)",
-        "question": "A karyogram is a picture of the chromosomes found in the nucleus of a single cell.\n\nState the probability that a child will be male.",
+        "question": "**State the probability that a child will be male.**",
         "marks": 1,
-        "answer_points": ["0.5 (50%, ½, 1 in 2 or 2 in 4)."],
-        "tip": "50 : 50 is a ratio, not a probability, and scores 0."
+        "think": [
+          "Picture the square: how many boxes of four are XY?",
+          "Write that as one number, not as a ratio."
+        ],
+        "answer_points": ["**0.5** (or 50%, ½, 1 in 2, 2 in 4)."],
+        "tip": "This mark scheme gives no mark for 50 : 50, because that is a ratio, not a probability."
       }
     },
     "ocr": {
       "spec_codes": ["OCR 5.1k"],
       "worked_example": {
-        "exemplar_id": "411f6f85-85d3-477c-a211-78537d0ebb16",
-        "source": "OCR jun 2018, Paper 4, Q19(a)",
-        "question": "Describe how sex is determined in humans.\n\nYou may use a genetic diagram in your answer.",
-        "marks": 2,
-        "answer_points": [
-          "Sperm (male gametes) contain either an X or a Y chromosome, and eggs (female gametes) contain an X chromosome.",
-          "XX is female and XY is male."
+        "exemplar_id": "04ee60fc-ea88-4ed4-b143-8dcc17e9f791",
+        "source": "OCR jun 2019, Paper 4, Q23(d)(ii)",
+        "question": "Scientists think that they might be able to reduce rat populations by using genetic engineering. They want to insert a gene into male rats that destroys all sperm that contain an X chromosome.\n\n**Explain how this method of genetic engineering would rapidly reduce the rat population.**\n\nYou may use a diagram in your answer.",
+        "marks": 3,
+        "think": [
+          "If only Y sperm are left, what sex chromosomes will every baby have?",
+          "What happens to the number of females over time?",
+          "Why does a population need females?"
         ],
-        "tip": "A correct Punnett square that shows XY is male and XX is female earns both marks. Without the labels it earns the gamete mark only."
+        "answer_points": [
+          "Males are **XY** (females are XX).",
+          "So only **male** rats will be born.",
+          "Soon there are **not enough females** to mate and reproduce with, so the population falls."
+        ],
+        "tip": "Males are XY, never YY: that slip loses the first mark. A correct genetic diagram can earn two marks."
       }
     },
     "cambridge_igcse": {
@@ -238,21 +272,55 @@
       "worked_example": {
         "exemplar_id": "d155da84-4b7c-4365-89ec-4d733cfc9c53",
         "source": "EDEXCEL nov 2020, Paper 1 (BR), Q9(b)(ii)",
-        "question": "Cleft chin is a phenotype believed to be controlled by a single gene that has two alleles.\nThe dominant allele, N, codes for cleft chin and the recessive, n, allele codes for the absence of the cleft chin.\nA woman with a cleft chin has a child with a man who also has a cleft chin.\nThe child does not have a cleft chin.\n\nThe parents then have a second child. Calculate the probability that this child will be female and not have a cleft chin.",
+        "question": "Cleft chin is a phenotype believed to be controlled by a single gene that has two alleles. The dominant allele, N, codes for cleft chin and the recessive allele, n, codes for the absence of the cleft chin.\n\nA woman with a cleft chin has a child with a man who also has a cleft chin. The child does not have a cleft chin.\n\nThe parents then have a second child. **Calculate the probability that this child will be female and not have a cleft chin.**",
         "marks": 2,
-        "answer_points": [
-          "Both parents are Nn, so the probability of no cleft chin (nn) is 0.25.",
-          "The probability of a female is 0.5.",
-          "Multiply: 0.25 × 0.5 = 0.125 (1/8 or 12.5%)."
+        "think": [
+          "The first child is nn, so what must each parent be?",
+          "Find the chance of nn from that cross.",
+          "Multiply it by the chance of a girl."
         ],
-        "tip": "One mark for 0.25 (or 25%, 1/4) and one for the final answer."
-      }
+        "answer_points": [
+          "Both parents are Nn, so the probability of no cleft chin (nn) is **0.25**.",
+          "The probability of a female is 0.5.",
+          "0.25 × 0.5 = **0.125** (or 1/8, 12.5%)."
+        ],
+        "tip": "One mark for 0.25 on its own, and both marks for 0.125 with or without working."
+      },
+      "extra": [
+        {
+          "heading": "Sex and another gene together",
+          "stop": { "emoji": "🧮", "word": "Multiply the chances" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Some questions ask for the chance of a child being one sex **and** having a feature. The sex chromosomes and the other gene are inherited separately, so multiply the two chances."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A father is Gg and a mother is gg for a gene that is not on a sex chromosome.",
+                "Chance of a Gg child: 2 boxes out of 4, so 0.5.",
+                "Chance of a boy: 0.5.",
+                "Chance of a Gg boy: 0.5 × 0.5 = 0.25."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why can you multiply the chance of a boy by the chance of a genotype for another gene?",
+              "options": ["The two are inherited separately", "Genes for sex are dominant", "Every chance in genetics is 0.5"],
+              "answer": 0,
+              "right": "Right. The sex chromosomes and the other gene are passed on separately, so you multiply.",
+              "wrong": "Not quite. Think about whether one result changes the other."
+            }
+          ]
+        }
+      ]
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "b6e6a435-8272-4a73-a08e-ba11fea8aeef",
       "96271803-3be3-4a8f-bf3d-1fde7a9a342a",
@@ -265,10 +333,10 @@
     "exemplar_ids": [
       "7df37df4-36b8-40a3-8493-29377ae292e9",
       "126ef9f7-0ecc-4744-b8df-0bdbaae611e9",
-      "411f6f85-85d3-477c-a211-78537d0ebb16",
+      "04ee60fc-ea88-4ed4-b143-8dcc17e9f791",
       "d155da84-4b7c-4365-89ec-4d733cfc9c53"
     ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-06"
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02"
   }
 }

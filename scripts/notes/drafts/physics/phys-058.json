@@ -108,7 +108,8 @@
           "items": [
             { "emoji": "🛒", "lead": "Start:", "text": "put all the slotted masses on the trolley." },
             { "emoji": "↪️", "lead": "Each run:", "text": "move one mass from the trolley to the hanger. The force goes up." },
-            { "emoji": "⚖️", "lead": "Why it's fair:", "text": "mass taken off the trolley equals mass added to the hanger, so the **total mass stays the same**." }
+            { "emoji": "⚖️", "lead": "Why it's fair:", "text": "mass taken off the trolley equals mass added to the hanger, so the **total mass stays the same**." },
+            { "emoji": "⛰️", "lead": "Another way:", "text": "tilt the runway more steeply. More of the trolley's weight acts down the slope, so the force goes up." }
           ]
         },
         {
@@ -228,7 +229,7 @@
           "diagram": {
             "kind": "figure",
             "title": "Acceleration against force",
-            "alt": "Scatter graph of acceleration against resultant force for a moving system of fixed mass. Points: 0.24 m/s² at 0.20 N, 0.52 at 0.40 N, 0.74 at 0.60 N, 1.02 at 0.80 N and 1.24 at 1.00 N. A straight best-fit line runs through the origin, rising 1.25 m/s² for every 1.00 N.",
+            "alt": "Scatter graph of acceleration against resultant force for a moving system of fixed mass. Points: 0.24 m/s² at 0.20 N, 0.52 at 0.40 N, 0.74 at 0.60 N, 1.02 at 0.80 N and 1.24 at 1.00 N. A straight best-fit line runs through the origin.",
             "brief": {
               "kind": "scatter",
               "x": { "title": "resultant force in N", "min": 0, "max": 1.2, "step": 0.2 },
@@ -244,7 +245,7 @@
           "type": "rows",
           "items": [
             { "emoji": "📏", "lead": "Straight line through the origin:", "text": "acceleration is **directly proportional** to the resultant force." },
-            { "emoji": "🎯", "lead": "Points close to the line:", "text": "the results are precise. A point far from the line is an **anomaly**: check it and repeat it." }
+            { "emoji": "🎯", "lead": "Points close to the line:", "text": "there is little random error. A point far from the line is an **anomaly**: check it and repeat it." }
           ]
         },
         { "type": "subheading", "text": "Using the gradient" },
@@ -295,10 +296,10 @@
       "points": ["Independent: **mass**", "Dependent: **acceleration**", "Control: the **force** (masses on the hanger)"]
     },
     {
-      "q": "Explain why the masses added to the hanger are taken from the trolley.",
-      "a": "The hanger and its masses accelerate with the trolley, so they are part of the moving system. Moving masses from the trolley keeps the total mass the same, so only the force changes.",
+      "q": "The hanger hits the floor before the card reaches the second light gate. Explain why the measured acceleration will be too small.",
+      "a": "Once the hanger lands, the string goes slack, so there is no accelerating force. The trolley stops speeding up between the gates, so the measured change in velocity is too small.",
       "marks": 2,
-      "points": ["Mass taken off the trolley **equals** mass added to the hanger", "So the **total mass** of the moving system stays constant"]
+      "points": ["The string goes slack: **no accelerating force** once the hanger lands", "The trolley stops speeding up, so the **change in velocity** measured is too small"]
     },
     {
       "q": "A trolley's velocity rises by 0.36 m/s in 0.80 s. Calculate its acceleration.",
@@ -307,10 +308,10 @@
       "points": ["a = 0.36 ÷ 0.80", "a = **0.45 m/s²**"]
     },
     {
-      "q": "Explain how to compensate for friction on the runway.",
-      "a": "Raise one end of the runway until the trolley, without the hanger, rolls at a constant speed when nudged. Part of its weight then balances friction.",
+      "q": "In experiment 2, a moving system of total mass 0.60 kg accelerates at 1.2 m/s². The force stays the same and the total mass rises to 0.90 kg. Calculate the new acceleration.",
+      "a": "Force = 0.60 × 1.2 = 0.72 N. New acceleration = 0.72 ÷ 0.90 = 0.80 m/s².",
       "marks": 2,
-      "points": ["**Raise one end** of the runway", "Until the trolley rolls at a **constant speed** (friction balanced)"]
+      "points": ["Force = 0.60 × 1.2 = **0.72 N**", "a = 0.72 ÷ 0.90 = **0.80 m/s²**"]
     },
     {
       "q": "A student's graph of acceleration against force is a straight line through the origin with a gradient of 2.0. What does the shape show, and what is the mass of the moving system?",
@@ -353,6 +354,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": ["7659b8f0-e9fb-4c2e-9587-3f3ea541d9eb"],
     "exemplar_ids": ["9418d047-5929-4a25-99be-5f4675589262"]
   }

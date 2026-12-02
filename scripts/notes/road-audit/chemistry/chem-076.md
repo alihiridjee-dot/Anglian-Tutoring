@@ -8,3 +8,14 @@
 - **Hard for a beginner**: no picture of the column and nothing to practise the names and uses; add a trail and a predictor.
 - **Science**: the gases fraction does not condense in the column, and the bitumen fraction is drawn off as a liquid at the bottom; the old steps imply every fraction condenses the same way.
 - **Road format**: no stops, `key-points` used; rebuild as stops with quick checks.
+
+## Check
+
+- Column, fractions, order (gases, petrol, kerosene, diesel oil, fuel oil, bitumen; the Cambridge eight in order) and uses all match the spec wording. The trends in chain length, boiling point, viscosity, ignition and volatility have the right direction. Every audit line is fixed.
+- The writer's three replacement checks: the "why is crude oil heated before the column" check restaged a past fill-the-gap question ("before it is passed into the column it is…"). Replaced with a viscosity check: fuel oil against kerosene, molecule size and height in the column.
+- The other two replacements (fraction not pure; covalent bonds don't break) and the fuel oil and ignition checks copy nothing in the pack.
+- Gap, AQA 4.7.1.2: solvents, lubricants, polymers and detergents from feedstock, and carbon forming families of compounds, were missing. Added as two rows in the uses stop.
+- The process tip no longer lists the describe answer's four points, which gave away two worked examples. It now says what schemes reward (linking height to boiling point) and the accepted words for vaporise.
+- Cambridge tip now cites only what its scheme gives.
+- Worked examples match their pack questions and schemes. The OCR "max two, plus one" structure is right.
+- Signed.

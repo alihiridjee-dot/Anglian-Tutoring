@@ -3,233 +3,248 @@
   "concept_id": "chem-085",
   "subject": "chemistry",
   "title": "Pure substances and melting points",
-  "key_idea": "In chemistry, a pure substance is a single element or compound, not mixed with any other substance. A pure substance melts and boils at specific temperatures. A mixture melts over a range of temperatures, so melting point data can tell them apart.",
+  "key_idea": "In chemistry, a **pure substance** is a single element or compound with nothing mixed in. It melts and boils at fixed temperatures. Impurities lower the melting point and spread it over a range.",
   "sections": [
     {
-      "heading": "What pure means in chemistry",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Two meanings" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers the scientific meaning of pure and how it differs from everyday use."
+          "text": "A shop says its juice is pure. A chemist would say it isn't. This note shows what pure means in chemistry, and how a melting point proves whether a sample is pure."
         },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧃", "lead": "Everyday pure:", "text": "nothing has been added. Pure orange juice is natural, but it is a mix of water, sugars, acids and more." },
+            { "emoji": "⚗️", "lead": "Chemistry pure:", "text": "**one single element or compound**, not mixed with any other substance." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Pure substance",
-              "meaning": "A single element or compound, not mixed with any other substance."
-            },
-            {
-              "term": "Mixture",
-              "meaning": "Two or more substances together, not chemically joined."
-            },
-            {
-              "term": "Impurity",
-              "meaning": "A substance mixed in with a pure substance."
-            }
+            { "term": "Pure substance", "meaning": "A single element or compound, not mixed with any other substance." },
+            { "term": "Mixture", "meaning": "Two or more substances mixed together, not chemically joined." },
+            { "term": "Impurity", "meaning": "An unwanted substance mixed into a sample." },
+            { "term": "Sharp melting point", "meaning": "Melting all at one fixed temperature, not over a range." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "In everyday language, **pure** can mean nothing has been added, for example pure milk.",
-            "In chemistry, a pure substance contains only one element or compound.",
-            "Air is a mixture, because it contains several gases.",
-            "Drinking water is not pure water, because it contains dissolved ions such as calcium and sodium."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Chemistry: pure means one element or compound only.",
-            "Everyday: pure often means nothing has been added."
-          ]
+          "type": "quick-check",
+          "q": "Sodium chloride is made of two elements. Can a sample of it be pure?",
+          "options": [
+            "Yes, if it is only sodium chloride",
+            "No, because it has two elements in it"
+          ],
+          "answer": 0,
+          "right": "Right. It is one compound. Its elements are chemically joined, not mixed.",
+          "wrong": "Not quite. A pure substance can be one compound, not just one element."
         }
       ]
     },
     {
-      "heading": "Melting and boiling points",
+      "heading": "Sharp or spread out",
+      "stop": { "emoji": "🌡️", "word": "Fixed temperatures" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers how melting and boiling points show whether a substance is pure."
+          "text": "This stop shows how melting and boiling points tell a pure substance from a mixture."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A pure substance melts and boils at **specific temperatures**.",
-            "Its melting point is sharp: it melts at one temperature.",
-            "A mixture melts over a **range of temperatures**.",
-            "Impurities lower the melting point of a substance.",
-            "Impurities raise the boiling point of a substance.",
-            "Pure water boils at 100 °C and freezes at 0 °C."
+            { "emoji": "📍", "lead": "Pure substance:", "text": "melts and boils at **fixed, specific temperatures**. Its melting point is sharp." },
+            { "emoji": "↔️", "lead": "Mixture:", "text": "melts and boils **over a range** of temperatures." },
+            { "emoji": "⬇️", "lead": "Impurities in a solid:", "text": "**lower** its melting point and spread it out." },
+            { "emoji": "⬆️", "lead": "Impurities in a liquid:", "text": "**raise** its boiling point." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "line-graph",
-            "alt": "Heating curves. A pure substance stays at one temperature while it melts. A mixture keeps warming slowly while it melts over a range.",
-            "x": {
-              "label": "Time",
-              "min": 0,
-              "max": 10,
-              "ticks": [0, 2, 4, 6, 8, 10],
-              "unit": "min"
-            },
-            "y": {
-              "label": "Temperature"
-            },
+            "alt": "Temperature of two solids as they are heated. The pure substance warms, stays flat at its melting point while it melts, then warms again. The impure sample has no flat part: it melts slowly over a range of temperatures that ends below the pure melting point.",
+            "x": { "label": "Time", "min": 0, "max": 10, "ticks": [0, 2, 4, 6, 8, 10], "unit": "min" },
+            "y": { "label": "Temperature" },
             "series": [
-              {
-                "name": "Pure substance",
-                "points": [
-                  [0, 0.15],
-                  [3, 0.5],
-                  [6, 0.5],
-                  [10, 0.9]
-                ]
-              },
-              {
-                "name": "Mixture",
-                "points": [
-                  [0, 0.15],
-                  [2, 0.38],
-                  [6, 0.5],
-                  [10, 0.9]
-                ]
-              }
+              { "name": "Pure substance", "points": [[0, 0.15], [3, 0.5], [6, 0.5], [10, 0.9]] },
+              { "name": "Impure sample", "points": [[0, 0.15], [2, 0.34], [6, 0.44], [10, 0.86]] }
             ],
-            "bands": [
-              {
-                "from": 3,
-                "to": 6,
-                "label": "Melting"
-              }
-            ]
+            "bands": [{ "from": 3, "to": 6, "label": "Pure one melting" }]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Pure: one sharp melting point.",
-            "Mixture: melts over a range, at a lower temperature than the pure substance."
-          ]
+          "type": "tip",
+          "text": "Words such as **sharp**, **fixed** or **specific** melting point all earn the mark for a pure substance. For a mixture, say it melts **over a range** of temperatures."
+        },
+        {
+          "type": "quick-check",
+          "q": "A little sugar is mixed into a pure solid. What happens to its melting point?",
+          "options": ["It goes down and spreads over a range", "It goes up and stays sharp", "It doesn't change"],
+          "answer": 0,
+          "right": "Yes. Impurities lower the melting point and make it melt over a range.",
+          "wrong": "Not quite. Think about what impurities do to a melting point."
         }
       ]
     },
     {
-      "heading": "Using melting point data",
+      "heading": "Reading melting point data",
+      "stop": { "emoji": "📋", "word": "Read the table" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers how to decide from data whether a sample is pure."
+          "text": "This stop shows how to judge purity from a table of results. Pure benzoic acid melts at 122 °C. Three samples were tested."
+        },
+        {
+          "type": "table",
+          "columns": ["Sample", "Melting point in °C"],
+          "rows": [
+            ["1", "116 to 119"],
+            ["2", "122"],
+            ["3", "120 to 121"]
+          ]
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Find the value",
-              "text": "Look at the melting point of each sample in the table."
-            },
-            {
-              "lead": "Check for a range",
-              "text": "A range of values means the sample is impure. A single sharp value means it is pure only if it matches the data book value."
-            },
-            {
-              "lead": "Compare with the data book",
-              "text": "A pure sample melts at the data book value. It cannot melt above it."
-            },
-            {
-              "lead": "Give a reason",
-              "text": "Say the sample has a sharp melting point, or that it melts over a range."
-            }
+            { "lead": "Sharp or a range?", "text": "A single value is sharp. A range means the sample is impure." },
+            { "lead": "Compare", "text": "Check it against the pure value. A pure sample melts **at** that value." },
+            { "lead": "Never above", "text": "Impurities only lower a melting point. A sample melting above the pure value is not that substance in a pure state.", "why": "Exam tables often hide a sample like this to catch you out." },
+            { "lead": "Rank", "text": "The further below the pure value, and the wider the range, the more impure the sample." }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "✅", "lead": "Sample 2:", "text": "sharp, and right at 122 °C. It is **pure**." },
+            { "emoji": "🟡", "lead": "Sample 3:", "text": "a narrow range just below 122 °C. Slightly impure." },
+            { "emoji": "❌", "lead": "Sample 1:", "text": "a wide range well below 122 °C. The **least pure**." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The highest melting point is the purest", "right": "The purest matches the pure value, sharply" },
+            { "wrong": "A sharp value always means pure", "right": "It must also match the pure substance's value" },
+            { "wrong": "Just copying the numbers from the table", "right": "Say what they show: sharp or a range, and why" }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "Sort each statement into pure substance or mixture.",
-            "prompt": "Sort each statement: pure substance or mixture?",
-            "groups": ["Pure substance", "Mixture"],
+            "alt": "Sort results for samples of a compound whose pure melting point is 78 °C into pure or impure.",
+            "prompt": "Pure melting point: 78 °C. Pure or impure?",
+            "groups": ["Pure", "Impure"],
             "items": [
-              {
-                "text": "Melts at one sharp temperature",
-                "group": 0
-              },
-              {
-                "text": "Melts gradually over a range of temperatures",
-                "group": 1
-              },
-              {
-                "text": "Melts sharply at 61 °C, the data book value",
-                "group": 0
-              },
-              {
-                "text": "Melting point 52 to 54 °C",
-                "group": 1
-              },
-              {
-                "text": "Boils at exactly 100 °C (water)",
-                "group": 0
-              },
-              {
-                "text": "Melts at a lower temperature than the data book value",
-                "group": 1
-              },
-              {
-                "text": "Contains only one compound",
-                "group": 0
-              },
-              {
-                "text": "Contains two or more substances mixed together",
-                "group": 1
-              }
+              { "text": "Melts sharply at 78 °C", "group": 0 },
+              { "text": "Melts from 71 to 75 °C", "group": 1 },
+              { "text": "Melts from 76 to 77 °C", "group": 1 },
+              { "text": "Melts slowly over 5 °C", "group": 1 },
+              { "text": "Turns liquid all at once at 78 °C", "group": 0 }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "Pure lauric acid melts at 44 °C. A sample melts between 39 °C and 42 °C. What does this show?",
+          "options": ["The sample is impure", "The sample is pure", "The sample is a different pure compound"],
+          "answer": 0,
+          "right": "Right. It melts over a range, below the pure value.",
+          "wrong": "Not quite. Is it sharp, and does it match 44 °C?"
+        }
+      ]
+    },
+    {
+      "heading": "Is this water pure?",
+      "stop": { "emoji": "💧", "word": "100 and 0" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop gives a physical test for pure water. Pure water has fixed values you can check."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Look for a sharp value or a range.",
-            "A pure sample cannot melt above the pure value; impurities lower it."
+            { "emoji": "♨️", "lead": "Boiling point:", "text": "pure water boils at exactly **100 °C**." },
+            { "emoji": "🧊", "lead": "Melting or freezing point:", "text": "pure water melts and freezes at exactly **0 °C**." },
+            { "emoji": "🧂", "lead": "Water with something dissolved in it:", "text": "boils **above** 100 °C and freezes **below** 0 °C." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Testing water: heat it, read the temperature while it boils, and compare with 100 °C.",
+            "stops": [
+              { "emoji": "🔥", "label": "Heat", "word": "Bring to the boil" },
+              { "emoji": "🌡️", "label": "Read", "word": "Boiling point" },
+              { "emoji": "⚖️", "label": "Compare", "word": "Is it 100 °C?" }
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes want two things: the **test** (measure the boiling point) and the **result** (pure water boils at 100 °C). The freezing point and 0 °C work just as well."
+        },
+        {
+          "type": "quick-check",
+          "q": "A sample of water boils at 101.5 °C. What does that tell you?",
+          "options": ["It has something dissolved in it", "It is pure water", "The thermometer must be broken"],
+          "answer": 0,
+          "right": "Yes. A dissolved impurity raises the boiling point above 100 °C.",
+          "wrong": "Not quite. What does an impurity do to a boiling point?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A solid melts between 78 °C and 82 °C. Is it pure? Explain.",
-      "a": "No. A pure substance has a sharp (specific) melting point. This solid melts over a range of temperatures.",
-      "marks": 2
+      "q": "A carton is labelled \"pure apple juice\". Explain why a chemist would not call it pure.",
+      "a": "To a chemist, pure means a single element or compound. Apple juice is a mixture of water, sugars, acids and other substances.",
+      "marks": 2,
+      "points": ["In chemistry, pure means **a single element or compound**", "The juice is a **mixture** of several substances"]
     },
     {
-      "q": "What does pure mean in chemistry?",
-      "a": "A single element or compound, not mixed with any other substance.",
-      "marks": 1
+      "q": "Pure ethanoic acid boils at 118 °C. A sample boils from 119 °C to 122 °C. Explain what this shows.",
+      "a": "The sample is impure. It boils over a range, and above the pure value, because impurities raise the boiling point.",
+      "marks": 2,
+      "points": ["The sample is **impure**", "It boils **over a range**, above 118 °C: impurities raise the boiling point"]
     },
     {
-      "q": "Describe a test to show that a sample of water is pure.",
-      "a": "Boil it and check that it boils at 100 °C. Or freeze it and check that it freezes at 0 °C.",
-      "marks": 2
+      "q": "A chemist makes a solid and measures its melting point. Explain how this tells her whether it is pure.",
+      "a": "If it melts sharply at the data-book value, it is pure. If it melts over a range, or below that value, it is impure.",
+      "marks": 2,
+      "points": ["**Sharp** and at the data-book value: pure", "**Over a range** or lower: impure"]
+    },
+    {
+      "q": "Explain why a sample of pure sodium chloride is a pure substance even though it contains two elements.",
+      "a": "It is a single compound. Its sodium and chlorine are chemically joined, not mixed with anything else.",
+      "marks": 2,
+      "points": ["It is **one compound** only", "The elements are **chemically joined**, not mixed"]
+    },
+    {
+      "q": "Two samples of the same compound melt at 87 to 90 °C and at 83 to 88 °C. Which is purer? Explain.",
+      "a": "The first. Its range is narrower and closer to the pure value, because impurities lower and widen the melting range.",
+      "marks": 2,
+      "points": ["The **first** sample (87 to 90 °C)", "Its range is **narrower and higher**: more impurity lowers and widens it"]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.8.1.1", "AQA T 5.8.1.1"],
       "worked_example": {
-        "exemplar_id": "14f95502-f33c-41fc-872b-4ec1a2673fa0",
-        "source": "AQA jun 2021, Paper 2 (H), Q03.3",
-        "question": "A 250 g sample of water has a boiling point of 100.60 °C. The boiling point of pure water in a data book is 100.00 °C. Each 1% of impurity increases the boiling point of water by 0.12 °C.\n\nCalculate the mass of the impurity in the sample of water.",
-        "marks": 3,
-        "answer_points": [
-          "Increase in boiling point = 100.60 − 100.00 = 0.60 °C.",
-          "Percentage impurity = 0.60 ÷ 0.12 = 5 (%).",
-          "Mass of impurity = 5 ÷ 100 × 250 = 12.5 g."
+        "exemplar_id": "c400227b-f849-4693-9dd9-04c9525b0f59",
+        "source": "AQA jun 2024, Paper 2 (F), Q02.1",
+        "question": "A student measured the melting points of four substances.\n\nSubstance | Melting point in °C\nA | 52 to 54\nB | 61\nC | –2 to 0\nD | 80 to 82\n\n**Which substance was pure? Give one reason for your answer.**",
+        "marks": 2,
+        "think": [
+          "Look for the one melting point that is a single value, not a range.",
+          "A pure substance melts at one specific temperature."
         ],
-        "tip": "One mark for each step: find the percentage first, then the mass."
+        "answer_points": ["Substance **B**", "B has a **specific** (single) melting point; the others melt over a range"],
+        "tip": "The reason only scores if you picked B."
       }
     },
     "edexcel": {
@@ -237,14 +252,19 @@
       "worked_example": {
         "exemplar_id": "4b05453c-c033-4f6b-9d8b-bb872fd8f261",
         "source": "EDEXCEL jun 2023, Paper 1 (H), Q9(a)(ii)",
-        "question": "The melting points of three samples of S are shown in the table.\n\nSample | Melting point in °C\nA | 160–164\nB | 166\nC | 163–165\n\nState whether each of these samples, A, B and C, is pure or impure and justify your answers using the information in the table.",
+        "question": "The melting points of three samples of S are shown in the table.\n\nSample | Melting point in °C\nA | 160–164\nB | 166\nC | 163–165\n\n**State whether each of these samples, A, B and C, is pure or impure and justify your answers using the information in the table.**",
         "marks": 3,
-        "answer_points": [
-          "B is pure; A and C are impure.",
-          "B has a sharp (single) melting point.",
-          "A and C melt over a range of temperatures, or at lower temperatures than B."
+        "think": [
+          "Which sample has a single value? That one is sharp.",
+          "Which melt over a range? Those are impure.",
+          "Check the ranges sit below the sharp value, as impurities lower it."
         ],
-        "tip": "The marks are independent: you can score the reasons even if the pure or impure decisions are wrong."
+        "answer_points": [
+          "**B is pure**; A and C are impure.",
+          "B has a **sharp** (single) melting point.",
+          "A and C melt **over a range**, lower than B's."
+        ],
+        "tip": "Each point is marked on its own, so the reasons can score even if the first point is wrong. Just repeating the numbers earns nothing."
       }
     },
     "ocr": {
@@ -252,15 +272,19 @@
       "worked_example": {
         "exemplar_id": "9c7705ee-011b-454e-b2ec-900500bcec82",
         "source": "OCR jun 2018, Paper 1, Q18(c)(ii)",
-        "question": "A student separates two solid substances, A and B. She wants to check that they are pure.\n\nThe student measures the melting points of four samples of solid A.\n\nSample | Melting point (°C)\n1 | 115\n2 | 119\n3 | 114–118\n4 | 120–122\n\nShe knows that a pure sample of solid A has a melting point of 120 °C.\n\nShe concludes that sample 4 is the purest sample of solid A.\n\nDo the results support her conclusion?\n\nExplain your answer using evidence from the table.",
+        "question": "A student separates two solid substances, A and B. She wants to check that they are pure. She measures the melting points of four samples of solid A.\n\nSample | Melting point (°C)\n1 | 115\n2 | 119\n3 | 114–118\n4 | 120–122\n\nShe knows that a pure sample of solid A has a melting point of 120 °C. She concludes that sample 4 is the purest sample of solid A.\n\n**Do the results support her conclusion? Explain your answer using evidence from the table.**",
         "marks": 3,
-        "answer_points": [
-          "No: the results do not support her conclusion.",
-          "Pure samples do not have a range of melting points.",
-          "Sample 4 has a range that is higher than 120 °C. A pure sample cannot melt above 120 °C.",
-          "Sample 2 is likely to be the most pure."
+        "think": [
+          "Is sample 4 sharp? No: it melts over a range.",
+          "Where is its range? Partly above 120 °C, and impurities never raise a melting point.",
+          "Which sample is sharp and closest to 120 °C?"
         ],
-        "tip": "The 'No' gets no mark by itself. Two marks are for the idea of a range or an impossible value, and one is for naming the purest sample."
+        "answer_points": [
+          "No. Pure samples **do not melt over a range**.",
+          "Sample 4's range goes **above 120 °C**, and a pure sample cannot melt above its pure value.",
+          "**Sample 2** is likely to be the purest."
+        ],
+        "tip": "\"No\" on its own scores nothing. The marks are for the evidence from the table."
       }
     },
     "cambridge_igcse": {
@@ -268,30 +292,46 @@
       "worked_example": {
         "exemplar_id": "02fca4b6-f81d-4787-9339-0892da526e2d",
         "source": "CAMBRIDGE nov 2023, Paper 63, Q1(e)(ii)",
-        "question": "A teacher collects the water made in an experiment. The water collected is not pure.\n\nDescribe a test the teacher can do to show that the water collected is not pure. State the result of the test if the water is not pure.",
+        "question": "A teacher collects some water made in an experiment. The water collected is not pure.\n\n**Describe a test the teacher can do to show that the water collected is not pure. State the result of the test if the water is not pure.**",
         "marks": 2,
+        "think": [
+          "Pure water has fixed values to compare with.",
+          "Give the test, then the result you'd see for impure water."
+        ],
         "answer_points": [
-          "Test: measure the boiling point (or the freezing point) (M1)",
-          "Result: it is not 100 °C (or not 0 °C) (M2)"
+          "Test: measure the **boiling point** (or the freezing point).",
+          "Result: it is **not 100 °C** (or not 0 °C)."
         ]
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Naming a substance from its melting point",
+          "stop": { "emoji": "🔎", "word": "Match the value" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Heating and cooling curves and chromatograms also show whether a substance is pure."
+              "text": "Your course also uses melting and boiling points to **identify** a substance. Every pure substance has its own values, so you match a sharp reading to a data table."
             },
             {
-              "type": "list",
-              "items": [
-                "On a heating curve, a flat part is a change of state, such as melting or boiling. The temperature stays the same while the energy is used to overcome the forces between the particles.",
-                "On a cooling curve, the flat parts are condensing and freezing. The particles lose energy and the forces between them pull them closer.",
-                "A pure substance gives a flat part at one sharp temperature. A mixture changes state over a range of temperatures.",
-                "A pure substance gives **one spot** on a chromatogram. A mixture gives **two or more spots**.",
-                "A spot that matches a known substance, at the same height, shows that substance is present."
+              "type": "table",
+              "columns": ["Substance", "Melting point in °C"],
+              "rows": [
+                ["Benzoic acid", "122"],
+                ["Urea", "133"],
+                ["Citric acid", "153"]
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "A white solid melts sharply at 133 °C. It matches urea, and it is pure. If it had melted from 127 to 131 °C, it would most likely be impure urea."
+            },
+            {
+              "type": "quick-check",
+              "q": "Using the table, a pure white solid melts sharply at 153 °C. What is it?",
+              "options": ["Benzoic acid", "Urea", "Citric acid"],
+              "answer": 2,
+              "right": "Right. Its sharp melting point matches citric acid's value.",
+              "wrong": "Not quite. Find the substance whose value matches exactly."
             }
           ]
         }
@@ -302,21 +342,26 @@
       "worked_example": {
         "exemplar_id": "38bd16d6-84e2-44a8-ac68-64f31ef00693",
         "source": "EDEXCEL nov 2020, Paper 1 (C), Q2(b)",
-        "question": "A student has two solids, X and Y. One of these solids is a pure substance and the other is a mixture.\n\nDescribe how the student could identify which solid is pure and which is a mixture by measuring a physical property of each solid.",
+        "question": "A student has two solids, X and Y. One of these solids is a pure substance and the other is a mixture.\n\n**Describe how the student could identify which solid is pure and which is a mixture by measuring a physical property of each solid.**",
         "marks": 3,
-        "answer_points": [
-          "Measure the melting point (M1)",
-          "A fixed (sharp) melting point means the solid is pure (M2)",
-          "Melting over a range of temperatures means the solid is a mixture (M3)"
+        "think": [
+          "Which physical property tells pure from mixture? The melting point.",
+          "What does a pure solid do? Melt at one fixed temperature.",
+          "What does a mixture do? Melt over a range."
         ],
-        "tip": "Boiling point can be used instead of melting point."
+        "answer_points": [
+          "Measure the **melting point** of each solid.",
+          "A **fixed (sharp)** melting point means the solid is pure.",
+          "Melting **over a range** of temperatures means it is a mixture."
+        ],
+        "tip": "Boiling point works too. Writing freezing point instead of melting point caps the answer at 2 marks."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "c8c0507c-1f56-4854-be8e-7b6fdfd875db",
       "c0898c20-533c-441d-8d61-d4e42bab4473",
@@ -330,20 +375,11 @@
       "c82fa7ed-c31b-404c-bb0f-d8da0c1f7f56"
     ],
     "exemplar_ids": [
-      "14f95502-f33c-41fc-872b-4ec1a2673fa0",
-      "f3e21247-4e36-4db6-a3dc-0b035dc7fd14",
       "c400227b-f849-4693-9dd9-04c9525b0f59",
       "4b05453c-c033-4f6b-9d8b-bb872fd8f261",
-      "c2cf2594-42bb-40bf-b2ed-e7c33e5dc8dd",
-      "bf908ed9-4d66-4c20-b03a-c7c50b4997b2",
       "9c7705ee-011b-454e-b2ec-900500bcec82",
-      "4f61feb5-1c94-4e3f-beba-dacecb647287",
-      "bc6c7407-38de-424f-b145-05aa0a64a7cb",
-      "348239c4-b3c0-40d4-add4-bc5dbfb64fbf",
       "02fca4b6-f81d-4787-9339-0892da526e2d",
       "38bd16d6-84e2-44a8-ac68-64f31ef00693"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08",
-    "checked_at": "2026-11-09"
+    ]
   }
 }
