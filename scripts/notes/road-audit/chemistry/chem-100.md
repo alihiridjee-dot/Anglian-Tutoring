@@ -9,3 +9,13 @@
 - **Maths**: no energy-saving sum or practice, though energy savings are how recycling is examined; add a worked sum and a practice.
 - **Scope**: life cycle assessment and biological extraction have their own notes; keep each to a pointer line.
 - **Road format**: no stops, `key-points` used, no quick checks, Cambridge extra headed "Detail this course asks for".
+
+## Check
+
+- Worked sum right (24 − 9 = 15 MJ; 15 × 50 = 750 MJ; 15 ÷ 24 × 100 = 62.5%), and the check (36 ÷ 48 × 100 = 75%). Practice worked at both ends: 40 and 30 MJ gives 25.0%, 90 and 6 MJ gives 93.3%; ore energy is always above scrap energy, and 1% tolerance accepts whole-number rounding.
+- No number, metal or context copies a pack question (the pack's copper, aluminium and zinc figures are not used in teaching or checks).
+- Replaced the "deciding whether to recycle" quick check: picking the rare, expensive metal asked the same as the OCR worked example. It now asks about energy used against energy saved, with the right answer second.
+- Tip reworded to "Mark schemes often ignore…", which the AQA and Edexcel schemes bear out (both ignore cost).
+- Cambridge confirmed: its three pack questions are a PET multiple choice with no options in the pack and two flue-gas questions on a non-primary point, so no worked example is right. Its primary points (plastics' disposal, oceans, toxic gases, PET back to monomers) are taught in the shared plastics stop and its extra.
+- Edexcel IGCSE has no primary point here, so spec codes only is right.
+- Life cycle assessment and biological extraction are one pointer line each. Every audit line ticked off. Signed.

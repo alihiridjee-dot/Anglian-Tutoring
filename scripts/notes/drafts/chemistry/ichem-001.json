@@ -3,290 +3,360 @@
   "concept_id": "ichem-001",
   "subject": "chemistry",
   "title": "Diffusion and gas behaviour",
-  "key_idea": "Gas particles move fast and randomly, and they hit the walls of their container to cause pressure. Heating a gas or lowering its pressure makes its volume bigger. **Diffusion** is the spreading of particles from high to low concentration, and gases with a lower relative molecular mass diffuse faster.",
+  "key_idea": "Particles in gases and liquids move all the time, randomly. So they spread from where they are crowded to where they are not: this is **diffusion**. At the same temperature, a gas with a lower **relative molecular mass** diffuses faster.",
   "sections": [
     {
-      "heading": "Temperature, pressure and the volume of a gas",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Always moving" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A gas has no fixed shape or volume, so its volume changes with conditions. This section covers temperature and pressure, then explains them with particles."
+          "text": "Open a bottle of perfume and soon you can smell it across the room. Nobody stirred the air. The perfume particles spread out by themselves, because particles never stop moving."
         },
+        {
+          "type": "paragraph",
+          "text": "The idea that everything is made of tiny particles that are always moving is called the **kinetic particle theory**. It explains diffusion and how gases behave."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧱", "lead": "Solid:", "text": "particles touch and only **vibrate** in fixed places." },
+            { "emoji": "💧", "lead": "Liquid:", "text": "particles touch but slide past each other, moving randomly." },
+            { "emoji": "💨", "lead": "Gas:", "text": "particles are far apart and move **fast** and randomly in all directions." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Gas pressure",
-              "meaning": "The force of the particles hitting the walls of the container, for each unit of area."
-            },
-            {
-              "term": "Kinetic energy",
-              "meaning": "The energy a particle has because it is moving."
-            }
+            { "term": "Diffusion", "meaning": "The net movement of particles from a region of higher concentration to a region of lower concentration, caused by their random movement." },
+            { "term": "Concentration", "meaning": "How crowded the particles of a substance are in one place." },
+            { "term": "Relative molecular mass (Mr)", "meaning": "The relative atomic masses of all the atoms in a molecule, added up." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "What happens to the volume"
+          "type": "quick-check",
+          "q": "In which state do the particles only vibrate on the spot?",
+          "options": ["Gas", "Liquid", "Solid"],
+          "answer": 2,
+          "right": "Yes. A solid's particles are held in fixed places, so they can't wander off.",
+          "wrong": "Not quite. In which state are the particles fixed in place?"
+        }
+      ]
+    },
+    {
+      "heading": "How diffusion works",
+      "stop": { "emoji": "🌬️", "word": "Crowded to spread" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Particles bump into each other and bounce off in every direction. Where there are lots of them, more move away than move in. So overall they spread out."
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Diffusion in three stages: particles start crowded in one place, spread out by moving randomly, and end evenly mixed while still moving.",
+            "stops": [
+              { "emoji": "🫧", "label": "Crowded", "word": "High concentration" },
+              { "emoji": "🔀", "label": "Random moves", "word": "More leave than arrive" },
+              { "emoji": "⚖️", "label": "Even", "word": "Still moving" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "Raise the temperature at constant pressure: the volume **increases**.",
-            "Lower the temperature at constant pressure: the volume **decreases**.",
-            "Raise the pressure at constant temperature: the volume **decreases**.",
-            "Lower the pressure at constant temperature: the volume **increases**."
+            { "emoji": "↘️", "lead": "Net movement:", "text": "particles go both ways, but more go from high to low concentration than back." },
+            { "emoji": "🎲", "lead": "Random movement", "text": "is the cause. Nothing pushes the particles, and no stirring is needed." },
+            { "emoji": "🟰", "lead": "When it's even,", "text": "the particles keep moving, but there is no more net movement." },
+            { "emoji": "🧱", "lead": "Not in solids:", "text": "the particles only vibrate in fixed places, so they can't spread." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "(Supplement) The particle explanation"
+          "type": "paragraph",
+          "text": "A drop of food colouring in a glass of still water slowly spreads until the whole glass is the same colour. Diffusion in a liquid works the same way, just more slowly than in a gas."
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "The particles of a gas are far apart and move randomly at high speed.",
-            "Pressure is caused by the particles colliding with the walls.",
-            "Heating gives the particles more kinetic energy, so they move faster.",
-            "Faster particles hit the walls more often and with more force.",
-            "If the gas can expand, it does, until the collisions are back to the same pressure. The volume increases.",
-            "Squeezing a gas into a smaller volume makes the particles hit the walls more often. The pressure increases.",
-            "Lowering the pressure gives the particles more room, so they are further apart."
+            { "wrong": "The particles want to spread out", "right": "They spread because they move randomly" },
+            { "wrong": "The particles stop when they're evenly spread", "right": "They keep moving: only the net movement stops" },
+            { "wrong": "Particles move from low to high concentration", "right": "The net movement is from high to low" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The colour has spread evenly through the water. What are the dye particles doing now?",
+          "options": ["Still moving randomly", "Standing still"],
+          "answer": 0,
+          "right": "Right. They never stop. There is just no net movement any more.",
+          "wrong": "Not quite. Do particles in a liquid ever stop moving?"
+        }
+      ]
+    },
+    {
+      "heading": "Two gases in a tube",
+      "stop": { "emoji": "🧪", "word": "Where they meet" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This experiment shows two gases diffusing towards each other, and that one is faster than the other."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Set up.", "text": "Take a long glass tube, open at both ends and clamped flat." },
+            { "lead": "Start both ends.", "text": "At the same time, push a cotton wool plug soaked in concentrated ammonia solution into one end, and one soaked in concentrated hydrochloric acid into the other. Then seal both ends.", "why": "Starting together makes it a fair race. Sealing stops the gases escaping." },
+            { "lead": "Wait.", "text": "Ammonia gas and hydrogen chloride gas diffuse along the tube, towards each other." },
+            { "lead": "Look.", "text": "Where they meet, a **white ring** of solid ammonium chloride forms." }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Where the gases meet",
+          "formula": "NH₃(g) + HCl(g) → NH₄Cl(s)",
+          "arrows": [
+            { "point": "NH₄Cl(s)", "label": "The white solid ring" },
+            { "point": "(g)", "in": "NH₃(g)", "label": "Gas" }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📍", "lead": "The ring forms nearer the hydrogen chloride end.", "text": "So ammonia travelled further in the same time." },
+            { "emoji": "🏎️", "lead": "Ammonia diffuses faster.", "text": "The next stop shows why." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why must both plugs go in at the same time?",
+          "options": ["So the ring is white", "So both gases diffuse for the same time", "So the gases don't react"],
+          "answer": 1,
+          "right": "Yes. Then the distance each gas travels shows how fast it diffuses.",
+          "wrong": "Not quite. Think of it as a race: what must be the same for both runners?"
+        }
+      ]
+    },
+    {
+      "heading": "Heavier gases are slower",
+      "stop": { "emoji": "🏋️", "word": "Mass and speed" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Supplement) This stop is Supplement if your course splits into Core and Supplement. If it doesn't, everyone needs it to explain the tube."
+        },
+        {
+          "type": "paragraph",
+          "text": "At the same temperature, lighter molecules move faster than heavier ones. So the lower a gas's **relative molecular mass**, the faster it diffuses."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Ammonia, NH₃: Mr = 14 + (3 × 1) = 17",
+            "Hydrogen chloride, HCl: Mr = 1 + 35.5 = 36.5",
+            "17 is lower than 36.5, so ammonia's molecules move faster",
+            "Ammonia diffuses **faster** and travels further, so the ring forms **nearer the HCl end**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sort",
-            "alt": "A sorting activity. Six changes to a gas are sorted into those that make its volume increase and those that make it decrease.",
-            "prompt": "Sort each change into the effect it has on the volume of the gas.",
-            "groups": [
-              "Volume increases",
-              "Volume decreases"
-            ],
-            "items": [
+            "kind": "predictor",
+            "alt": "Pick a gas to send down the tube towards ammonia, and see where the white ring forms and why.",
+            "prompt": "Pick the gas at the other end from ammonia (Mr 17)",
+            "result_labels": ["Mr of the other gas", "Where the ring forms", "Why"],
+            "options": [
               {
-                "text": "Heat the gas at constant pressure",
-                "group": 0
+                "label": "Hydrogen chloride, HCl",
+                "results": ["36.5", "Nearer the hydrogen chloride end", "Ammonia has the lower Mr, so it diffuses faster"]
               },
               {
-                "text": "Cool the gas at constant pressure",
-                "group": 1
-              },
-              {
-                "text": "Increase the pressure at constant temperature",
-                "group": 1
-              },
-              {
-                "text": "Decrease the pressure at constant temperature",
-                "group": 0
-              },
-              {
-                "text": "Push in the plunger of a sealed syringe of gas",
-                "group": 1
-              },
-              {
-                "text": "Warm a sealed balloon",
-                "group": 0
+                "label": "Hydrogen bromide, HBr",
+                "results": ["81", "Even nearer the hydrogen bromide end", "HBr's Mr is far higher than ammonia's, so it diffuses much more slowly"]
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Higher temperature makes a gas expand. Higher pressure makes it shrink.",
-            "Gas pressure is caused by particles hitting the walls.",
-            "Hotter particles move faster, so they collide harder and more often."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Diffusion",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Diffusion happens in gases and liquids. This section covers what it is and why it happens."
+          "type": "tip",
+          "text": "Mark schemes reward **lower relative molecular mass** as the reason a gas diffuses faster. Work out each Mr from the Ar values you're given and compare them."
         },
         {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Diffusion",
-              "meaning": "The net movement of particles from a region of higher concentration to a region of lower concentration, until they are evenly spread."
-            },
-            {
-              "term": "Relative molecular mass (Mr)",
-              "meaning": "The sum of the relative atomic masses of all the atoms in a molecule."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Particles in gases and liquids move randomly all the time.",
-            "They spread out in all directions, so they move away from where they are crowded.",
-            "More particles move from the high concentration than back to it, so there is a net movement down the concentration gradient.",
-            "Diffusion stops when the particles are evenly spread. They keep moving.",
-            "Diffusion needs no energy from outside and no stirring.",
-            "It cannot happen in solids, because the particles only vibrate in fixed positions."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Experiments that show diffusion"
-        },
-        {
-          "type": "list",
-          "items": [
-            "A coloured crystal in water slowly spreads its colour through the water. The particles spread out, so the colour becomes paler as the solution is diluted.",
-            "The smell of cooking spreads through a room.",
-            "Ammonia and hydrogen chloride gases are released at opposite ends of a long tube. A white ring of ammonium chloride forms nearer the hydrogen chloride end. Ammonia has the lower Mr, so it diffuses faster and travels further."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Diffusion is the net movement of particles from high to low concentration.",
-            "It is caused by the random movement of particles.",
-            "It happens in gases and liquids, not in solids."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "(Supplement) Mass and the rate of diffusion",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "(Supplement) Not all gases diffuse at the same rate. This section covers how the relative molecular mass affects it."
-        },
-        {
-          "type": "list",
-          "items": [
-            "At the same temperature, particles of a gas with a **lower** relative molecular mass move faster.",
-            "So a gas with a lower Mr diffuses **faster**.",
-            "A gas with a higher Mr diffuses more slowly."
-          ]
-        },
-        {
-          "type": "table",
-          "columns": [
-            "Gas",
-            "Formula",
-            "Relative molecular mass",
-            "Rate of diffusion"
-          ],
-          "rows": [
-            [
-              "Hydrogen",
-              "H₂",
-              "2",
-              "Fastest"
-            ],
-            [
-              "Methane",
-              "CH₄",
-              "16",
-              "Fast"
-            ],
-            [
-              "Nitrogen",
-              "N₂",
-              "28",
-              "Medium"
-            ],
-            [
-              "Carbon dioxide",
-              "CO₂",
-              "44",
-              "Slow"
-            ],
-            [
-              "Chlorine",
-              "Cl₂",
-              "71",
-              "Slowest"
-            ]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "To compare two gases, work out the Mr of each from the Ar values you are given.",
-            "The gas with the lower Mr diffuses faster."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Lower Mr means faster diffusion.",
-            "Higher Mr means slower diffusion.",
-            "Compare gases by working out their Mr."
-          ]
+          "type": "quick-check",
+          "q": "At the same temperature, which diffuses faster: oxygen (Mr 32) or hydrogen (Mr 2)?",
+          "options": ["Oxygen", "Hydrogen", "They diffuse at the same rate"],
+          "answer": 1,
+          "right": "Yes. Hydrogen has the lower Mr, so its molecules move faster.",
+          "wrong": "Not quite. Which has the lower relative molecular mass?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State what happens to the volume of a gas when its temperature is increased at constant pressure.",
-      "a": "The volume increases.",
-      "marks": 1
+      "q": "Describe diffusion in terms of particles.",
+      "a": "The particles move randomly, so there is a net movement from a region of higher concentration to a region of lower concentration.",
+      "marks": 2,
+      "points": ["Particles move **randomly**", "**Net movement** from **higher to lower concentration**"]
     },
     {
-      "q": "Describe how diffusion happens in a liquid.",
-      "a": "Particles move randomly. There is a net movement from a region of higher concentration to a region of lower concentration until they are evenly spread.",
-      "marks": 2
+      "q": "Explain why diffusion does not happen in a solid.",
+      "a": "The particles in a solid only vibrate about fixed positions, so they cannot move past each other and spread out.",
+      "marks": 1,
+      "points": ["Particles only **vibrate in fixed positions** (so they can't move from place to place)"]
     },
     {
-      "q": "(Supplement) Ammonia (Mr 17) and hydrogen chloride (Mr 36.5) are released at the same time. Which diffuses faster? Explain.",
-      "a": "Ammonia. It has the lower relative molecular mass, so its particles move faster.",
-      "marks": 2
+      "q": "Fluorine, F₂, and chlorine, Cl₂, are released at the same moment from opposite ends of a long sealed tube. Ar: F = 19, Cl = 35.5. Work out both Mr values and say which gas travels further before they meet.",
+      "a": "F₂ = 2 × 19 = 38. Cl₂ = 2 × 35.5 = 71. Fluorine has the lower Mr, so it diffuses faster and travels further.",
+      "marks": 3,
+      "points": ["Mr of F₂ = **38**", "Mr of Cl₂ = **71**", "**Fluorine** travels further: lower Mr, so it diffuses faster"]
+    },
+    {
+      "q": "In the ammonia and hydrogen chloride tube experiment, name the white solid that forms.",
+      "a": "Ammonium chloride, NH₄Cl.",
+      "marks": 1,
+      "points": ["**Ammonium chloride** (NH₄Cl)"]
+    },
+    {
+      "q": "A drop of ink in still water spreads through the whole beaker over a few hours. Explain why no stirring is needed.",
+      "a": "The particles move randomly on their own, so they spread out by diffusion from high to low concentration.",
+      "marks": 2,
+      "points": ["The particles **move randomly** by themselves", "They spread from **high to low concentration** (diffusion)"]
     }
   ],
   "boards": {
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 1.1.4",
-        "CAIE 1.1.6S",
-        "CAIE 1.2.1",
-        "CAIE 1.2.2S"
-      ],
+      "spec_codes": ["CAIE 1.1.4", "CAIE 1.1.6S", "CAIE 1.2.1", "CAIE 1.2.2S"],
       "worked_example": {
         "exemplar_id": "a4bd00cc-bf65-40d9-8579-4833409749a1",
         "source": "CAMBRIDGE mar 2024, Paper 42, Q5(a)",
-        "question": "Butane and but-1-ene are colourless gases at room temperature and pressure. Suggest why but-1-ene diffuses quicker than butane.",
+        "question": "Butane and but-1-ene are colourless gases at room temperature and pressure.\n\n**Suggest why but-1-ene diffuses quicker than butane.**",
         "marks": 1,
-        "answer_points": [
-          "But-1-ene has a lower relative molecular mass."
+        "think": [
+          "Both are gases at the same temperature, so compare their masses.",
+          "But-1-ene has two fewer hydrogen atoms than butane.",
+          "A lower Mr means faster molecules, so faster diffusion."
         ],
-        "tip": "Say 'lower relative molecular mass'. Do not say 'lighter' alone."
-      }
+        "answer_points": ["But-1-ene has a **lower relative molecular mass**."]
+      },
+      "extra": [
+        {
+          "heading": "Gas volume, temperature and pressure",
+          "stop": { "emoji": "🎈", "word": "Squeeze or heat" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A gas has no fixed volume. Its volume changes when you change its temperature or its pressure."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🔥", "lead": "Heat it, pressure kept the same:", "text": "the volume **increases**." },
+                { "emoji": "🧊", "lead": "Cool it, pressure kept the same:", "text": "the volume **decreases**." },
+                { "emoji": "🗜️", "lead": "Raise the pressure, temperature kept the same:", "text": "the volume **decreases**." },
+                { "emoji": "🎈", "lead": "Lower the pressure, temperature kept the same:", "text": "the volume **increases**." }
+              ]
+            },
+            { "type": "subheading", "text": "(Supplement) Why, in terms of particles" },
+            {
+              "type": "list",
+              "items": [
+                "Gas **pressure** is caused by the particles hitting the walls of their container.",
+                "Heating gives the particles more **kinetic energy**, so they move faster. They hit the walls more often and harder.",
+                "If the container can stretch or a piston can move, the gas expands until the pressure is back where it was. The volume increases and the particles end up further apart.",
+                "If the volume is fixed, the gas can't expand, so the pressure rises instead.",
+                "Raising the pressure pushes the particles closer together, so the volume decreases. Lowering it lets them spread further apart."
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "sort",
+                "alt": "Sort each change to a gas by what it does to the gas's volume.",
+                "prompt": "Does the volume go up or down?",
+                "groups": ["Volume increases", "Volume decreases"],
+                "items": [
+                  { "text": "Warm a syringe of air, plunger free to move", "group": 0 },
+                  { "text": "Let a gas out into a lower pressure", "group": 0 },
+                  { "text": "Put a sealed bag of air in the freezer", "group": 1 },
+                  { "text": "Push in the plunger of a sealed syringe at room temperature", "group": 1 }
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "A gas is cooled while its pressure is kept the same. What happens to its volume?",
+              "options": ["It increases", "It stays the same", "It decreases"],
+              "answer": 2,
+              "right": "Yes. Slower particles hit the walls less hard, so the gas shrinks until the pressure matches again.",
+              "wrong": "Not quite. Cooling slows the particles down. What does that do to the space they take up?"
+            }
+          ]
+        }
+      ]
     },
     "edexcel_igcse": {
-      "spec_codes": [
-        "IGCSE 1.3"
-      ],
+      "spec_codes": ["IGCSE 1.3"],
       "worked_example": {
         "exemplar_id": "4cb54b95-9348-4a63-bce7-0d7f1e0e5fb1",
         "source": "EDEXCEL nov 2021, Paper 2 (C), Q3(b)(ii)",
-        "question": "Sulfur dioxide (SO₂) and hydrogen sulfide (H₂S) are both gases. Deduce a relationship between the relative formula mass (Mr) of a gas and the speed at which a gas diffuses. Use the Ar values to help you. [Ar values: H = 1, S = 32, O = 16]",
+        "question": "Sulfur dioxide (SO₂) and hydrogen sulfide (H₂S) are both gases. The two gases react together to form solid sulfur and water.\n\nIn an experiment, hydrogen sulfide diffuses faster than sulfur dioxide.\n\n**Deduce a relationship between the relative formula mass (Mr) of a gas and the speed at which a gas diffuses.**\n\nUse the Ar values to help you. [Ar values: H = 1, S = 32, O = 16]",
         "marks": 3,
-        "answer_points": [
-          "Mr of H₂S = 1 + 1 + 32 = 34.",
-          "Mr of SO₂ = 32 + 16 + 16 = 64.",
-          "The higher the Mr, the slower the gas diffuses."
+        "think": [
+          "Work out the Mr of each gas from its formula.",
+          "Compare the two Mr values.",
+          "Link the bigger Mr to the slower gas."
         ],
-        "tip": "Work out both values, then state the relationship. The reverse argument is also accepted."
-      }
+        "answer_points": [
+          "Mr of H₂S = 1 + 1 + 32 = **34**",
+          "Mr of SO₂ = 32 + 16 + 16 = **64**",
+          "The **higher the Mr**, the **slower** the gas diffuses."
+        ],
+        "tip": "The relationship written the other way round, the lower the Mr the faster it diffuses, also scores."
+      },
+      "extra": [
+        {
+          "heading": "Diluting a coloured solution",
+          "stop": { "emoji": "🎨", "word": "Fainter, never gone" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This experiment shows that a tiny crystal holds a huge number of very small particles, and that they spread out through water."
+            },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Dissolve.", "text": "Dissolve a small crystal of copper(II) sulfate in 10 cm³ of water. The solution turns blue." },
+                { "lead": "Dilute.", "text": "Put 1 cm³ of it into 9 cm³ of fresh water and mix." },
+                { "lead": "Repeat.", "text": "Do it again with the new solution, several more times." }
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🔵", "lead": "What you see:", "text": "each solution is paler than the last, but the colour stays visible for several dilutions." },
+                { "emoji": "🔬", "lead": "What it shows:", "text": "the crystal is made of a **very large number** of very small particles." },
+                { "emoji": "🌊", "lead": "Why the colour is even:", "text": "the particles spread through all the water by **diffusion**, so every part is the same shade." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "After four dilutions you can still see a faint blue. What does that tell you?",
+              "options": ["The particles have stopped moving", "There are still very many particles, even after diluting", "The particles have got bigger"],
+              "answer": 1,
+              "right": "Right. The crystal held so many tiny particles that even a small share of them still colours the water.",
+              "wrong": "Not quite. If you can still see colour, what must still be there?"
+            }
+          ]
+        }
+      ]
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-06",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "30b3a9ce-d4d1-4910-8593-008d821132b7",
       "4a8c247c-59cb-41ed-9d79-f8271533962b",
@@ -294,11 +364,8 @@
       "332707f2-c89a-4172-8ac8-9cad864338c5",
       "d02ef296-0d75-47b3-b778-334822dbc934"
     ],
-    "exemplar_ids": [
-      "a4bd00cc-bf65-40d9-8579-4833409749a1",
-      "4cb54b95-9348-4a63-bce7-0d7f1e0e5fb1"
-    ],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-06"
+    "exemplar_ids": ["a4bd00cc-bf65-40d9-8579-4833409749a1", "4cb54b95-9348-4a63-bce7-0d7f1e0e5fb1"],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02"
   }
 }

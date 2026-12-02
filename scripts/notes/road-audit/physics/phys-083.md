@@ -9,3 +9,14 @@
 - **Gaps**: no worked sum rearranges for B or I with a unit change of mT or mm, though the AQA, Edexcel and OCR schemes give marks for both; the wire parallel to the field (no force) is never mentioned.
 - **Hard for a beginner**: "fields interact" is stated with no picture of why; the rule's three fingers are never tied to a worked direction example.
 - **Format**: not a road. No stops, key-points in every section, extras headed "Detail this course asks for", checks without points, worked examples without `think`, and old checker sign-off in meta.
+
+## Check
+
+- Labels: the left-hand-rule stop, its quick check, the beams stop and its quick check opened with "(Higher tier)" or "(Supplement)", hiding content that is core for the International course (6.11P, 6.13); the tag is gone and each stop's own sentence says which courses tier it. Start-here line no longer opens with a redundant tag. The F = BIl stop keeps "(Higher tier)": only the tiered courses use it, all Higher tier.
+- Quick check on the equal and opposite force on the magnet restaged a past "compare these two forces" question and asked what check 5 asks; now reversing current and field together.
+- Check on what the second finger stands for was a piece of the past "describe how the left-hand rule is used" scheme; now a worked direction (current right, field down the page: force into the page).
+- The hanging-rod step echoed the Cambridge worked example's wording (cell connections reversed); now just says reverse the current.
+- Exam tip softened to "often still give the later marks": one scheme in the pack gives only one mark after a power-of-ten slip.
+- Every shared and extra quick check had the right answer first; reordered.
+- Directions worked: field right, current in, force down; current up, field in, force left; electrons right, field in, force down. Sums 0.21 N, 0.55 T, 3.0 A, 0.312 N, 2.4 A right. Force practice (0.056 to 3.168 N) can't land on any pack answer or pack number set. Worked examples give 4.0 A, 2.1 A, 0.12 T as their schemes do.
+- Audit lines ticked off; the "fields interact" picture is still words plus the predictor, as no figure kind draws two combined fields. Validator passes. Signed.

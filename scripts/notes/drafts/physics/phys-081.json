@@ -130,11 +130,11 @@
           "type": "quick-check",
           "q": "Look at the figure. Is the field stronger at P or at Q?",
           "options": [
-            "At P",
             "At Q",
+            "At P",
             "The same at both"
           ],
-          "answer": 0,
+          "answer": 1,
           "right": "Yes. P is by a pole, where the lines are packed close together.",
           "wrong": "Not quite. Compare how close together the lines are at each letter."
         },
@@ -266,15 +266,17 @@
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sequence",
-            "alt": "Put the stages of tracing one field line with a plotting compass in order.",
-            "prompt": "Put these stages in order.",
-            "steps": [
-              "Trace round the magnet on paper",
-              "Compass by the N pole; dot at the needle's tip",
-              "Slide the compass so its tail is on the dot",
-              "Dot the new tip; carry on to the S pole",
-              "Draw a smooth curve through the dots, arrow N to S"
+            "kind": "sort",
+            "alt": "Sort facts about mapping a field into those true of a plotting compass and those true of iron filings.",
+            "prompt": "Compass or iron filings?",
+            "groups": ["Plotting compass", "Iron filings"],
+            "items": [
+              { "text": "Shows which way the field points", "group": 0 },
+              { "text": "Builds up one line, dot by dot", "group": 0 },
+              { "text": "Has a marked north end", "group": 0 },
+              { "text": "Shows the whole pattern at once", "group": 1 },
+              { "text": "Needs the card tapped", "group": 1 },
+              { "text": "Shows the shape but not the direction", "group": 1 }
             ]
           }
         },
@@ -298,7 +300,7 @@
             {
               "emoji": "👆",
               "lead": "Tap the card",
-              "text": "gently. The filings line up along the field lines and show the shape."
+              "text": "gently. Each filing becomes a tiny magnet, so it turns to line up along the field lines."
             }
           ]
         },
@@ -330,21 +332,21 @@
             {
               "emoji": "🧭",
               "lead": "A compass",
-              "text": "placed sideways to the field swings less and less as you move it away."
+              "text": "that points north on its own is turned aside less and less as you move it away."
             }
           ]
         },
         {
           "type": "quick-check",
-          "q": "Why can't iron filings alone show the direction of a field?",
+          "q": "Why do you tap the card when you use iron filings?",
           "options": [
-            "The filings don't have a north end you can see",
-            "Filings only work near a south pole",
-            "Filings point the opposite way to the field"
+            "To magnetise the card",
+            "To let the filings turn and line up with the field",
+            "To push the filings towards the north pole"
           ],
-          "answer": 0,
-          "right": "Right. Filings show the shape of the lines. A compass needle has a marked north end, so it shows direction.",
-          "wrong": "Not quite. Think about what a compass has that a filing doesn't."
+          "answer": 1,
+          "right": "Right. A tap frees the filings so each tiny magnet can swing round into line.",
+          "wrong": "Not quite. The card isn't magnetic. What do the filings need to be free to do?"
         }
       ]
     },
@@ -402,15 +404,15 @@
         },
         {
           "type": "quick-check",
-          "q": "A compass is taken far from any magnet or iron. What does its needle do?",
+          "q": "Which clue tells us the Earth's core must be magnetic?",
           "options": [
-            "Spins round and round",
-            "Settles pointing north–south",
-            "Settles pointing any way at random"
+            "Iron rocks are found near the surface",
+            "Compasses work better in cold places",
+            "The Earth's field has the same shape as a bar magnet's"
           ],
-          "answer": 1,
-          "right": "Yes. The Earth's field is everywhere, so the needle always lines up with it.",
-          "wrong": "Not quite. Is there any magnetic field there at all?"
+          "answer": 2,
+          "right": "Yes. A field shaped like a bar magnet's points to a magnet deep inside the Earth.",
+          "wrong": "Not quite. Look at the trail above: what is the Earth's field shaped like?"
         }
       ]
     }
@@ -435,11 +437,12 @@
       ]
     },
     {
-      "q": "Give one advantage of using a plotting compass rather than iron filings to map a field.",
-      "a": "The compass shows the direction of the field as well as its shape.",
-      "marks": 1,
+      "q": "Iron filings are sprinkled on card over a bar magnet and the card is tapped. Explain why the filings form a pattern of lines.",
+      "a": "Each filing is magnetised by the field and becomes a tiny magnet. It turns to line up along the field, so the filings trace out the field lines.",
+      "marks": 2,
       "points": [
-        "It shows the **direction** of the field"
+        "Each filing becomes a **tiny magnet** in the field",
+        "It **lines up along the field** lines"
       ]
     },
     {
@@ -735,6 +738,8 @@
       "8618d49f-9231-4df9-bac7-928325387dd7",
       "b4be6ab9-5581-4ccf-811f-4ce80075ac31",
       "f359e8aa-1c66-4a41-8a83-27457d72b487"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02"
   }
 }

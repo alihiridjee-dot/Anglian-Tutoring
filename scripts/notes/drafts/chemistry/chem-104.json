@@ -47,15 +47,15 @@
         },
         {
           "type": "quick-check",
-          "q": "When a metal corrodes, what happens to it?",
+          "q": "Which of these is rusting?",
           "options": [
-            "It is reduced",
-            "It melts",
-            "It is oxidised"
+            "A copper roof turning green",
+            "Silver cutlery going dark",
+            "A steel gate turning orange-brown"
           ],
           "answer": 2,
-          "right": "Right. It gains oxygen, so it is oxidised.",
-          "wrong": "Not quite. Does the metal gain or lose oxygen?"
+          "right": "Right. All three are corrosion, but only iron and steel rust.",
+          "wrong": "Not quite. All three are corrosion. Which metal's corrosion is called rusting?"
         }
       ]
     },
@@ -88,15 +88,15 @@
         {
           "type": "equation",
           "label": "Iron is oxidised",
-          "formula": "4Fe(s) + 3O₂(g) → 2Fe₂O₃(s)",
+          "formula": "iron + oxygen → iron(III) oxide",
           "arrows": [
             {
-              "point": "3O₂",
+              "point": "oxygen",
               "label": "Iron gains oxygen"
             },
             {
-              "point": "Fe₂O₃",
-              "label": "Iron(III) oxide"
+              "point": "iron(III) oxide",
+              "label": "Fe₂O₃"
             }
           ]
         },
@@ -175,15 +175,15 @@
         },
         {
           "type": "quick-check",
-          "q": "Only the nail in Tube 1 rusts. What does that show?",
+          "q": "Why is the water in Tube 3 boiled first?",
           "options": [
-            "Iron needs water only",
-            "Iron needs both air and water",
-            "Iron needs air only"
+            "To remove dissolved air",
+            "To kill bacteria in the water",
+            "To make the nail rust faster"
           ],
-          "answer": 1,
-          "right": "Yes. Without water (Tube 2) or without air (Tube 3), there was no rust.",
-          "wrong": "Not quite. Tube 2 had air but no rust. Tube 3 had water but no rust."
+          "answer": 0,
+          "right": "Yes. Tube 3 must have water but no air, so the dissolved air is driven out.",
+          "wrong": "Not quite. Tube 3 is the tube with no air. What is hiding in tap water?"
         }
       ]
     },
@@ -242,7 +242,7 @@
         },
         {
           "type": "quick-check",
-          "q": "Why is a bicycle's hub greased rather than painted?",
+          "q": "Why are the gears inside a machine greased rather than painted?",
           "options": [
             "Grease is a sacrificial metal",
             "Paint would rub off a moving part",
@@ -379,27 +379,27 @@
         },
         {
           "type": "quick-check",
-          "q": "Which metal could give sacrificial protection to iron?",
+          "q": "Zinc blocks on the steel legs of a pier corrode away and are not replaced. What happens next?",
           "options": [
-            "Copper",
-            "Silver",
-            "Magnesium",
-            "Gold"
+            "The legs stay protected",
+            "The steel legs start to rust",
+            "The steel turns into zinc"
           ],
-          "answer": 2,
-          "right": "Yes. Magnesium is more reactive than iron, so it corrodes first.",
-          "wrong": "Not quite. The metal must be higher than iron in the reactivity series."
+          "answer": 1,
+          "right": "Yes. With no more reactive metal left to corrode instead, the iron in the steel rusts.",
+          "wrong": "Not quite. What was the zinc doing for the steel while it was there?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Rusting is described as an oxidation reaction. Explain why.",
-      "a": "The iron gains oxygen when it forms iron(III) oxide.",
-      "marks": 1,
+      "q": "A steel nail is weighed, left in damp air for a week, then weighed again. Its mass has gone up. Explain why.",
+      "a": "The iron has reacted with oxygen and water from the air to form rust, so atoms from the air are now part of the nail.",
+      "marks": 2,
       "points": [
-        "Iron **gains oxygen**, forming iron(III) oxide"
+        "Iron **reacts with oxygen and water** from the air to form rust",
+        "Atoms from the air are **added** to the nail, so its mass increases"
       ]
     },
     {
@@ -473,15 +473,14 @@
             },
             {
               "type": "quick-check",
-              "q": "What kind of protection does aluminium's oxide layer give?",
+              "q": "Aluminium is more reactive than iron. Which one corrodes faster in damp air?",
               "options": [
-                "Sacrificial protection",
-                "A barrier",
-                "Galvanising"
+                "Aluminium",
+                "Iron"
               ],
               "answer": 1,
-              "right": "Right. It blocks air and water. Nothing is sacrificed.",
-              "wrong": "Not quite. Does it react instead of the metal, or keep things out?"
+              "right": "Right. Iron rusts, while aluminium's oxide layer shields the metal below.",
+              "wrong": "Not quite. Think about what covers the surface of aluminium."
             }
           ]
         }
@@ -536,19 +535,19 @@
                 {
                   "emoji": "🧪",
                   "lead": "Electrolyte:",
-                  "text": "a solution containing ions of the plating metal, such as nickel sulfate for nickel plating."
+                  "text": "a solution containing ions of the plating metal, such as copper sulfate solution for copper plating."
                 }
               ]
             },
             {
               "type": "quick-check",
-              "q": "To silver-plate a copper ring, which electrode is the ring?",
+              "q": "To copper-plate a steel key, which electrode is the key?",
               "options": [
                 "The positive electrode",
                 "The negative electrode"
               ],
               "answer": 1,
-              "right": "Yes. Positive silver ions move to the negative electrode and coat the ring.",
+              "right": "Yes. Positive copper ions move to the negative electrode and coat the key.",
               "wrong": "Not quite. Metal ions are positive. Which electrode attracts them?"
             }
           ]
@@ -734,6 +733,8 @@
       "38138fc7-1970-42b3-a37f-aa7ea90902ae",
       "9ca68a97-47ad-4970-be15-544d0e891bcf",
       "fcabf30f-ed83-4827-a817-a4b99113f500"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02"
   }
 }

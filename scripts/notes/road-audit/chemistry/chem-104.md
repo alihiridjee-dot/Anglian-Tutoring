@@ -10,3 +10,13 @@
 - **Hard for a beginner**: why sacrificial protection still works when the zinc is scratched is one sentence. Add a trail of what happens at the scratch, and a mistake line on "zinc rusts".
 - **Worked examples**: three of five courses use the same scratched-zinc question type. Vary them (three-tube plan, scratched zinc, painting a bridge, magnesium and electrons, sacrificial protection).
 - **Road format**: no stops, `key-points` used, no quick checks or `think` lines, extras headed "Detail this course asks for", `checked_by` still set.
+
+## Check
+
+- Every audit line ticked off against the note; all fixed except as below.
+- The balanced 4Fe + 3O₂ → 2Fe₂O₃ printed the 4 and 3 that answer two pack rust-balancing questions, and is the stem of a pack multiple-choice question. It is now the word equation iron + oxygen → iron(III) oxide, still showing iron gaining oxygen. No equation in the note is now a pack answer.
+- Five restaged pack questions replaced: start quick check (what happens to a corroding metal), Tube quick check (which conditions iron needs), bicycle grease quick check, "which metal is sacrificial" quick check, and check 1 (oxidation means gain of oxygen).
+- AQA extra quick check asked how the oxide layer protects aluminium, which is a pack question; now asks which of aluminium and iron corrodes faster.
+- Edexcel extra named nickel sulfate for nickel plating, the answer to a pack question; now copper sulfate for copper plating, with a copper-plated key in its quick check (silver plating restaged another pack question).
+- Rusting needs water and oxygen, the three tubes, barriers, sacrificial protection when scratched and galvanising all checked against the schemes; Chemistry-only and Supplement lines hide nothing that is core elsewhere.
+- Signed.

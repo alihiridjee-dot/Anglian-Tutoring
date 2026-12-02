@@ -9,3 +9,15 @@
 - **Marking**: CAIE 4.5.3.4S and 4.5.3.5S (how strength varies, and the effect of changing the current's size and direction) are Supplement for Cambridge but core for the GCSE courses; the note never says so.
 - **Pack**: the OCR worked example cites an exemplar id that is not in the road pack; the road pack holds the same question under another id, which should be used.
 - **Format**: not a road. No stops, key-points in every section, extras headed "Detail this course asks for", checks without points, worked examples without `think`, and old checker sign-off in meta.
+
+## Check
+
+- First quick check (compass by a wire when the current goes off) restaged the past "compasses all point the same way with no current" question; now which of three things is an electromagnet.
+- Check on the shape of the field round a wire was a past question's answer (circular); now the field inside and outside a solenoid.
+- Check on why a solenoid's field is stronger asked the same as the solenoid quick check; now which pole an end with anticlockwise current is (north, by the grip rule).
+- Cambridge extra quick check (which job needs an electromagnet) restaged the past "can be switched off" and crane-release questions; now which device uses a permanent magnet.
+- International worked-example tip said steel gains nothing, but another scheme in the pack accepts steel; now says soft iron is accepted by every scheme.
+- Flat-coil extra said the field is strongest through the middle, which overclaims (it is strongest close to the wire); now says the lines there add up and are almost straight, with the quick check to match.
+- Three shared quick checks had the right answer first; reordered.
+- Wire figure: current out of the page, field anticlockwise, as the dot row and the grip rule say; X near the wire is stronger. Grip-rule check (current up the wall, seen from above) worked: anticlockwise. The figure kit has no solenoid field, so the solenoid stays as rows.
+- Every other audit line ticked off; Physics-only and Supplement labels checked course by course; worked examples match their questions and schemes. Validator passes. Signed.

@@ -9,3 +9,14 @@
 - **Misplaced**: the Cambridge extra repeats "carbon monoxide is toxic" and particulates harming health from the shared text; the cancer risk is useful to every course and belongs in the shared stop.
 - **Hard for a beginner**: no picture of how carbon monoxide stops oxygen reaching cells, and "haemoglobin" is used without saying what it does.
 - **Road format**: no stops, `key-points` used, no quick checks, extras headed "Detail this course asks for"; rebuild as a road.
+
+## Check
+
+- Equations balanced atom by atom: propane complete, propane to CO, propane to soot, and the worked balancing; all right.
+- AQA worked example confirmed as a real AQA question in the full pack, on producing CO (4.9.3.1); answer points and tip follow its scheme.
+- Replaced the check on why a stove makes CO: it asked the same as the AQA worked example and restaged an Edexcel pack question. Now asks why incomplete burning gives less heat.
+- Replaced the "all carbon to CO" equation check: it restaged an Edexcel pack question's wording. Now a butane-to-soot equation (2C₄H₁₀ + 5O₂ → 8C + 10H₂O).
+- Replaced the drowsiness check: it asked the same as the Edexcel and OCR worked examples and the CO stop's quick check. Now asks why hydrogen fuel makes no CO or soot.
+- Soot stop quick check: right answer moved from second to first so answers don't sit in the same place every time.
+- Sort prompt reworded: the groups are about where the carbon, sulfur or nitrogen comes from, not every atom.
+- Every audit line ticked off against the note. Signed.

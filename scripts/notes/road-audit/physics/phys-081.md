@@ -9,3 +9,13 @@
 - **Marking**: CAIE 4.1.10S and 4.1.11S are Supplement for Cambridge but core for every GCSE course; the note never says which shared ideas are Supplement for Cambridge.
 - **Hard for a beginner**: the bar magnet figure has no letters, so nothing asks the student to read strength or direction off it, and iron filings are one buried line with no "tap the card" step.
 - **Format**: not a road. No stops, key-points in every section, extras headed "Detail this course asks for", checks without marking points, worked examples without `think`, and old checker sign-off in meta.
+
+## Check
+
+- The compass-plotting sequence was still the five-step put-in-order past question, step for step; replaced with a compass-or-filings sort.
+- Check asking why a compass beats iron filings copied a past question's answer (it shows direction); now why filings form lines (each becomes a tiny magnet). The filings row now teaches that.
+- Quick check on why filings can't show direction asked the same thing; now why you tap the card.
+- Quick check on a compass far from any magnet restaged past questions (compass or hung magnet settles north–south); now which clue shows the core is magnetic.
+- Quick check on P and Q had the right answer first; reordered. Compass row for strength and distance reworded so the method is clear.
+- Bar magnet figure: N left, S right, arrows N to S; P by a pole is stronger, as the text says. Two-magnet lines agree with phys-080 (straight across for N–S, bending away for N–N). The figure kit has no two-magnet field, so that pattern stays as rows.
+- Every audit line ticked off; tier and Supplement labels checked; worked examples match questions and schemes. Validator passes. Signed.

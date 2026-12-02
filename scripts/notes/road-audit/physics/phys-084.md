@@ -9,3 +9,15 @@
 - **Pack**: the Edexcel course has no question in the pack, so it gets no worked example; its old extra only restated a label.
 - **Hard for a beginner**: no picture of the coil's half turn, so it is hard to see why the forces on the two sides turn it the same way, or why the current must flip at the vertical.
 - **Format**: not a road. No stops, key-points in every section, extras headed "Detail this course asks for", checks without points, worked examples without `think`, and old checker sign-off in meta.
+
+## Check
+
+- Labels: the start, commutator and loudspeaker stops opened with "(Higher tier)", "(Supplement)" or "(Physics only)", which hid content core for the International course (6.12) and Cambridge core (4.5.5.1); the tags are gone and each stop's sentence says how each kind of course treats it.
+- First quick check (which effect moves the coil) restaged two past "name the effect" questions; now which part carries the current into the spinning coil.
+- Commutator quick check (reverses every half turn) asked part of the Cambridge worked example; now what happens to the turning effect as the coil nears upright.
+- Loudspeaker quick check (current changing direction moves the cone) asked what check 1 asks; now how headphones work, which also covers the headphones point.
+- "Forces point straight along the coil" at the upright position was unclear; now the forces point straight out from the axle, so the turning effect is zero.
+- Every shared quick check had the right answer first; reordered.
+- The AQA worked example is now the motor question, so the loudspeaker trail no longer hands over its answer. The trail does follow the loudspeaker mechanism the International worked example asks for; that mechanism is the spec point itself (6.12, AQA 4.7.2.4), so it stays taught, and no self-test lists its marking points.
+- The Edexcel GCSE course has no question in the road or full pack, so no worked example; 12.14P is taught in "Why the coil turns".
+- Every audit line ticked off; worked examples match their questions and schemes. Validator passes. Signed.

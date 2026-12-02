@@ -81,15 +81,15 @@
         },
         {
           "type": "quick-check",
-          "q": "Why is filtered water still sterilised?",
+          "q": "A filter bed takes fine sand out of river water, but not dissolved salt. Why?",
           "options": [
-            "To remove dissolved salts",
-            "To kill microbes the filter didn't catch",
-            "To settle out mud"
+            "Salt is heavier than sand",
+            "Dissolved salt is split into particles small enough to pass through",
+            "The filter bed is made of salt"
           ],
           "answer": 1,
-          "right": "Yes. Filters remove solids, but bacteria can still get through.",
-          "wrong": "Not quite. What can make you ill even in clear water?"
+          "right": "Yes. Once salt dissolves, its particles are as small as water's, so they slip through.",
+          "wrong": "Not quite. Think about what happens to salt when it dissolves."
         }
       ]
     },
@@ -250,10 +250,10 @@
   ],
   "checks": [
     {
-      "q": "A student says that water from a tap is pure water. Explain why the student is wrong.",
-      "a": "Tap water is potable: it is safe to drink, but it contains dissolved substances such as salts, so it is not pure.",
+      "q": "Give two results that would show a sample of tap water is not pure water.",
+      "a": "It leaves a solid behind when it is evaporated, and it does not boil at exactly 100 °C.",
       "marks": 2,
-      "points": ["Tap water is **potable** (safe to drink)", "It contains **dissolved substances**, so it is not pure"]
+      "points": ["It leaves a **solid residue** when evaporated", "It does not boil at exactly **100 °C**"]
     },
     {
       "q": "A town on a dry coast has no rivers. Suggest how it could get drinking water, and give one disadvantage of the method.",
@@ -262,16 +262,16 @@
       "points": ["**Distillation** or **reverse osmosis** of sea water", "It needs **a lot of energy** (expensive)"]
     },
     {
-      "q": "Which needs more treatment stages to become potable: water from a sewage works or water from a deep well? Give a reason.",
-      "a": "Water from the sewage works. It contains organic matter and harmful microbes, so it needs screening, sedimentation and biological treatment before filtering and sterilising.",
+      "q": "Describe how reverse osmosis makes sea water potable.",
+      "a": "Sea water is pushed at high pressure through a membrane. Water molecules pass through, but the dissolved salts are held back.",
       "marks": 2,
-      "points": ["Water from the **sewage works**", "It has **organic matter and microbes** to remove, so it needs extra stages"]
+      "points": ["Sea water is pushed at **high pressure** through a **membrane**", "Water passes through; the **salts are held back**"]
     },
     {
-      "q": "Evaporating 25 cm³ of spring water leaves 0.10 g of solid. Calculate the concentration of dissolved solids in g/dm³.",
-      "a": "25 cm³ = 0.025 dm³. 0.10 ÷ 0.025 = 4.0 g/dm³",
+      "q": "Name two ways of sterilising drinking water.",
+      "a": "Any two of: adding chlorine, adding ozone, shining ultraviolet light through it.",
       "marks": 2,
-      "points": ["25 cm³ = **0.025 dm³**", "0.10 ÷ 0.025 = **4.0 g/dm³**"]
+      "points": ["Any two from: **chlorine**", "**ozone**", "**ultraviolet light**"]
     },
     {
       "q": "Why is distilled water, not tap water, used to make up solutions for a chemical analysis?",
@@ -317,7 +317,7 @@
                 { "lead": "Weigh", "text": "Weigh an empty evaporating basin. Add a measured volume of the water sample." },
                 { "lead": "Evaporate", "text": "Heat until all the water has gone, then weigh the basin and solid.", "why": "The increase in mass is the mass of dissolved solids." },
                 { "lead": "Heat to constant mass", "text": "Heat again and reweigh until the mass stops changing.", "why": "This shows every last drop of water has gone." },
-                { "lead": "Distil", "text": "Distil a sample. Pure water left over from this has pH 7, boils at 100 °C and leaves no solid." }
+                { "lead": "Distil and test", "text": "Distil a sample, then test the distilled water. **Pure water** has pH 7, boils at exactly **100 °C** and leaves no solid when evaporated." }
               ]
             },
             { "type": "subheading", "text": "Working out the concentration" },
@@ -342,10 +342,10 @@
                 "alt": "Work out the concentration of dissolved solids in a water sample from the mass of solid left and the sample's volume.",
                 "question": "Evaporating {v} cm³ of a water sample leaves {m} g of dissolved solid. Calculate the concentration of dissolved solids in g/dm³.",
                 "variables": [
-                  { "id": "v", "min": 20, "max": 80, "step": 20 },
-                  { "id": "m", "min": 0.13, "max": 0.97, "step": 0.06 }
+                  { "id": "v", "min": 50, "max": 250, "step": 50 },
+                  { "id": "m", "min": 0.12, "max": 0.96, "step": 0.06 }
                 ],
-                "answer": { "formula": "m / (v / 1000)", "unit": "g/dm³", "decimals": 2, "tolerance_percent": 1 },
+                "answer": { "formula": "m / (v / 1000)", "unit": "g/dm³", "decimals": 2, "tolerance_percent": 3 },
                 "working": [
                   "Volume = {v} ÷ 1000 dm³",
                   "Concentration = mass ÷ volume",
@@ -402,7 +402,7 @@
           "What does chlorine do to them? It **kills** them."
         ],
         "answer_points": ["Chlorine **kills bacteria** (microorganisms)."],
-        "tip": "\"Kills germs\", \"cleans the water\" and \"gets rid of bacteria\" are all ignored. Write kills bacteria or microorganisms."
+        "tip": "This mark scheme ignores \"kills germs\", \"cleans the water\" and \"gets rid of bacteria\". Write kills bacteria or microorganisms."
       }
     },
     "cambridge_igcse": {
@@ -465,6 +465,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "47341575-eaa9-46a0-9e37-255a5c5ec5d9",
       "b439969f-0e73-49de-8908-3de5dc8e5482",

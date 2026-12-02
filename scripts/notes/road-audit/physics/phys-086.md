@@ -10,3 +10,11 @@
 - **Gap, EDEX 13.4P / OCR P4.2j**: the loudspeaker gets one sentence, with no force on the coil and no link between the sound's frequency and the current's. The "dynamic microphone" name sits only in one extra.
 - **Misplaced**: one extra teaches how loud the sound is from the current's amplitude, which no spec point here asks for.
 - **Hard for a beginner**: a bicycle "dynamo" in a worked example spins a magnet and gives a.c., which clashes with "a dynamo gives d.c." without a word of explanation.
+
+## Check
+
+- Check 3 (half speed: peaks and period) asked the same thing as the IGCSE generator worked example (faster: peak and frequency). Replaced with two other ways to make the peaks taller, and what happens to the frequency.
+- Output graphs checked: 25 turns/s gives a 40 ms period and 3 V peak, 50 turns/s gives 20 ms and 6 V, on the same axes; titles and alt text match the plotted values, and the worked f = 1 ÷ 0.02 = 50 Hz is right. The a.c./d.c. line-graph points are a true sine.
+- The swapped IGCSE worked example is the generator question (peak e.m.f. and frequency when turned faster), and it sits under that course's a.c. generator graph point. It is the only generator question that course has in the pack, so it stays even though the "turning faster" teaching covers its answer.
+- Alternator (slip rings, a.c., reverses every half turn), dynamo (split-ring commutator, d.c.), rotating magnet in a fixed coil, microphone and loudspeaker all checked against the schemes. Tier, Physics-only and Supplement lines match the spec points.
+- Every audit line is fixed. Quick-check answers vary in position. Signed.

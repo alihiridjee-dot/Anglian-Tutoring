@@ -232,8 +232,8 @@
         {
           "type": "quick-check",
           "q": "Smoke from a bonfire hangs over a town. Which effect on sunlight do its particulates have?",
-          "options": ["More sunlight reaches the ground", "Less sunlight reaches the ground", "No effect on sunlight"],
-          "answer": 1,
+          "options": ["Less sunlight reaches the ground", "More sunlight reaches the ground", "No effect on sunlight"],
+          "answer": 0,
           "right": "Yes. That's global dimming: particulates block some of the sunlight.",
           "wrong": "Not quite. Think about what a cloud of dark specks does to light."
         }
@@ -268,7 +268,7 @@
           "diagram": {
             "kind": "sort",
             "alt": "Sort pollutants by where their atoms came from: the carbon in the fuel, the sulfur in the fuel, or the air.",
-            "prompt": "Where did each pollutant's atoms come from?",
+            "prompt": "Where does the carbon, sulfur or nitrogen in each pollutant come from?",
             "groups": ["Carbon in the fuel", "Sulfur in the fuel", "Nitrogen in the air"],
             "items": [
               { "text": "Carbon monoxide", "group": 0 },
@@ -293,16 +293,16 @@
   ],
   "checks": [
     {
-      "q": "A wood stove is burning in a room with the windows shut. Explain why it may give off carbon monoxide.",
-      "a": "The oxygen supply is limited, so there is not enough oxygen to oxidise all the carbon to carbon dioxide. Incomplete combustion makes carbon monoxide.",
+      "q": "The same mass of fuel gives out less heat when it burns incompletely. Explain why.",
+      "a": "Some of the carbon is not fully oxidised to carbon dioxide. It stays as carbon monoxide or soot, so less energy is released.",
       "marks": 2,
-      "points": ["**Limited** (not enough) oxygen, so **incomplete combustion**", "Not enough oxygen to oxidise all the carbon to **carbon dioxide**"]
+      "points": ["Some carbon is **not fully oxidised** to carbon dioxide (it ends up as CO or soot)", "So **less energy** is released"]
     },
     {
-      "q": "Write a balanced equation for the incomplete combustion of ethane, C₂H₆, where all the carbon forms carbon monoxide.",
-      "a": "2C₂H₆ + 5O₂ → 4CO + 6H₂O",
+      "q": "Butane, C₄H₁₀, burns in very little oxygen and gives only soot and water. Write the balanced equation.",
+      "a": "2C₄H₁₀ + 5O₂ → 8C + 10H₂O",
       "marks": 2,
-      "points": ["Correct formulae: C₂H₆ + O₂ → CO + H₂O", "Balanced: **2C₂H₆ + 5O₂ → 4CO + 6H₂O**"]
+      "points": ["Correct formulae: C₄H₁₀ + O₂ → C + H₂O", "Balanced: **2C₄H₁₀ + 5O₂ → 8C + 10H₂O**"]
     },
     {
       "q": "Give two reasons why carbon monoxide can poison people who do not know it is there.",
@@ -311,10 +311,10 @@
       "points": ["It is **colourless**", "It is **odourless**"]
     },
     {
-      "q": "A faulty gas fire fills a room with carbon monoxide. Explain why the people in the room become drowsy.",
-      "a": "Carbon monoxide binds to haemoglobin in red blood cells. The blood carries less oxygen, so less oxygen reaches the brain.",
+      "q": "Hydrogen gas can be burned as a fuel. Explain why it never gives off carbon monoxide or soot, however little oxygen there is.",
+      "a": "Hydrogen contains no carbon. Its only combustion product is water.",
       "marks": 2,
-      "points": ["Carbon monoxide binds to **haemoglobin** in red blood cells", "So the blood carries **less oxygen** to the brain"]
+      "points": ["The fuel contains **no carbon**", "So the only product is **water**"]
     },
     {
       "q": "Give two problems caused by particulates from burning fuels.",
@@ -486,6 +486,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "daa47949-258a-465a-846b-f17871cc9ca9",
       "30c1d0d5-2002-4171-b07e-999ee691e6b0",

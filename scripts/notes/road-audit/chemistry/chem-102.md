@@ -9,3 +9,13 @@
 - **Hard for a beginner**: what bacteria actually do to the ore and what a leachate is are never explained in order. Add a bioleaching stop with the ore turning into a solution.
 - **Marking**: the whole topic is Higher tier for every GCSE course; say so once in a plain line at the start.
 - **Road format**: no stops, `key-points` used, no quick checks, worked examples lack `think` and a bold command, extras headed "Detail this course asks for", `checked_by` still set.
+
+## Check
+
+- Every audit line ticked off against the note; all fixed.
+- Equations balance in atoms and charge (Fe + CuSO₄, Cu²⁺ + 2e⁻, check Fe + CuCl₂).
+- Worked sum (0.25% ore, 400 kg for 1 kg copper) and practice ends (100 kg to 5000 kg) worked by hand; no pack numbers or answers reused.
+- Start-here quick check asked students to name the plant method, which restages a pack multiple-choice question; replaced with which kind of ore both methods use.
+- One mark scheme ignores "absorb copper compounds", so the definition and key idea now say plants absorb metal ions, and that worked example's tip names compounds too.
+- Worked examples match their pack questions and schemes; checks are not pack questions; quick-check answers vary in position.
+- Signed.
