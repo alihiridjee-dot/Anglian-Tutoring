@@ -11,7 +11,13 @@ import { useOwnCourse } from "@/hooks/useOwnCourse";
 import { SUBJECT_LABEL } from "@/lib/curriculum/subjectTheme";
 import { isDemoStudent } from "@/lib/demo/studentDemo";
 import { curriculumTarget } from "@/lib/search/globalSearch";
-import { NOTE_BOARDS, noteLayerFor, pickNoteLayer, subjectOfNoteId } from "@/lib/notes/noteFormat";
+import {
+  NOTE_BOARDS,
+  layerProvesCourse,
+  noteLayerFor,
+  pickNoteLayer,
+  subjectOfNoteId,
+} from "@/lib/notes/noteFormat";
 
 export function NotePage() {
   // `strict: false` because this component is mounted twice — under the signed-in
@@ -41,8 +47,13 @@ export function NotePage() {
 
   // A note without the student's own layer was written for another course,
   // and is turned away, unless a spec point on their own course links to it.
+  // For combined science the AQA layer isn't enough: the links always decide.
   const course = useOwnCourse();
-  const checkLinks = course.guarded && !!note && !!enrolled && !(own && layers.includes(own));
+  const checkLinks =
+    course.guarded &&
+    !!note &&
+    !!enrolled &&
+    !(own && layers.includes(own) && layerProvesCourse(level));
   const links = useNoteSpecPoints(conceptId);
   const offCourse =
     checkLinks && !!links.data && !links.data.some((p) => p.course && course.onCourse(p.course));
