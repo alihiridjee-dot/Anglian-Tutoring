@@ -3,424 +3,399 @@
   "concept_id": "phys-066",
   "subject": "physics",
   "title": "Wave properties and the wave equation",
-  "key_idea": "A wave is described by its **amplitude**, **wavelength**, **frequency** and **period**. Wave speed is found from **v = f × λ**, or from distance ÷ time. The period is 1 ÷ the frequency.",
+  "key_idea": "A wave is described by its **amplitude**, **wavelength**, **frequency** and **period**. The period is 1 ÷ the frequency. Every wave obeys the wave equation: **wave speed = frequency × wavelength**.",
   "sections": [
     {
-      "heading": "Describing a wave",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Measuring a wave" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "These words describe any wave. Learn each meaning exactly."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Amplitude",
-              "meaning": "The maximum displacement of a point on a wave away from its undisturbed position."
-            },
-            {
-              "term": "Wavelength",
-              "meaning": "The distance from a point on one wave to the equivalent point on the adjacent wave."
-            },
-            {
-              "term": "Frequency",
-              "meaning": "The number of waves passing a point each second. It is measured in hertz, Hz."
-            },
-            {
-              "term": "Period",
-              "meaning": "The time taken for one complete wave to pass a point."
-            },
-            {
-              "term": "Wave speed",
-              "meaning": "The speed at which energy is transferred, or the wave moves, through the medium."
-            },
-            {
-              "term": "Wavefront",
-              "meaning": "A line joining points on a wave that are at the same stage, such as all the peaks."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Amplitude is measured from the undisturbed position to a peak, not from a trough to a peak.",
-            "Wavelength can be measured from peak to peak, or trough to trough.",
-            "1 Hz is one wave per second."
-          ]
+          "text": "Every wave, from a ripple to a radio signal, can be described with the same few measurements. This note names them, then links them in one equation."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Amplitude A, wavelength W",
-            "alt": "A transverse wave drawn across its undisturbed position. Arrow A, the amplitude, runs from the undisturbed position up to a crest, not from a trough to a crest. Arrow W, the wavelength, runs from one crest to the next.",
+            "title": "Amplitude and wavelength",
+            "alt": "A transverse wave drawn across its rest position. Arrow A, the amplitude, runs from the rest position up to a crest. Arrow W, the wavelength, runs from one crest to the next crest.",
             "brief": {
               "kind": "wave",
               "arrows": [
-                {
-                  "shows": "amplitude",
-                  "letter": "A"
-                },
-                {
-                  "shows": "wavelength",
-                  "letter": "W"
-                }
+                { "shows": "amplitude", "letter": "A" },
+                { "shows": "wavelength", "letter": "W" }
               ]
             }
           }
         },
+        { "type": "subheading", "text": "Key words" },
         {
-          "type": "key-points",
+          "type": "definitions",
           "items": [
-            "Amplitude is the maximum displacement from the undisturbed position.",
-            "Wavelength is the distance between equivalent points on adjacent waves.",
-            "Frequency is the number of waves passing a point each second."
+            { "term": "Amplitude", "meaning": "The **maximum displacement** of a point on a wave from its undisturbed (rest) position." },
+            { "term": "Wavelength (λ)", "meaning": "The distance from a point on one wave to the **same point on the next wave**, such as crest to crest." },
+            { "term": "Frequency (f)", "meaning": "The number of waves passing a point **each second**. Measured in hertz (Hz)." },
+            { "term": "Period (T)", "meaning": "The time for **one whole wave** to pass a point. Measured in seconds (s)." },
+            { "term": "Wave speed (v)", "meaning": "How fast the energy is transferred, or the wave moves, through the medium." },
+            { "term": "Crest and trough", "meaning": "The highest and lowest points of a transverse wave." },
+            { "term": "Wavefront", "meaning": "A line joining points on a wave that are at the same stage, such as along one crest." }
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Amplitude measured from trough to crest", "right": "Measure from the rest position to a crest: half of that" },
+            { "wrong": "Wavelength measured crest to trough", "right": "Crest to trough is half a wavelength; go crest to crest" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "On a wave diagram, a crest is 8 cm above the trough next to it. What is the amplitude?",
+          "options": ["8 cm", "4 cm", "16 cm"],
+          "answer": 1,
+          "right": "Right. Amplitude is from the rest position to the crest, which is half of 8 cm.",
+          "wrong": "Not quite. Where is amplitude measured from?"
         }
       ]
     },
     {
       "heading": "Frequency and period",
+      "stop": { "emoji": "⏱️", "word": "How often" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Frequency and period are linked. A high frequency means a short period."
+          "text": "Frequency says how many waves pass each second. Period says how long one wave takes. They are two views of the same thing, so one is 1 divided by the other."
         },
         {
           "type": "equation",
           "label": "Period",
-          "formula": "period = 1 ÷ frequency   (T = 1 ÷ f)",
+          "formula": "T = 1 ÷ f",
           "arrows": [
-            {
-              "point": "T",
-              "label": "Period (s)"
-            },
-            {
-              "point": "f",
-              "in": "÷ f)",
-              "label": "Frequency (Hz)"
-            }
+            { "point": "T", "label": "Period (s)" },
+            { "point": "f", "label": "Frequency (Hz)" }
+          ]
+        },
+        { "type": "equation", "label": "Frequency", "formula": "f = 1 ÷ T" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "1️⃣", "lead": "1 Hz", "text": "means one wave every second." },
+            { "emoji": "🔄", "lead": "High frequency,", "text": "short period: the waves come close together in time." },
+            { "emoji": "📏", "lead": "Units first:", "text": "1 kHz = 1000 Hz, 1 MHz = 1 000 000 Hz, 1 GHz = 1 000 000 000 Hz. 1 ms = 0.001 s." }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "A wave of frequency 5000 Hz has a period of 1 ÷ 5000 = 0.0002 s.",
-            "Change kilohertz to hertz first. 8.0 kHz = 8000 Hz.",
-            "Change gigahertz to hertz first. 1 GHz = 1 000 000 000 Hz."
+            "A whistle makes a sound of frequency **2.0 kHz**. Calculate its period.",
+            "f = 2.0 kHz = 2000 Hz",
+            "T = 1 ÷ f",
+            "T = 1 ÷ 2000",
+            "T = **0.0005 s**"
           ]
+        },
+        { "type": "subheading", "text": "Reading a period from a trace" },
+        {
+          "type": "paragraph",
+          "text": "A microphone and an oscilloscope can show how one point on a sound wave moves over time. On this kind of graph, one whole wave along the time axis is the period."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Period of a 5000 Hz wave",
-            "alt": "Displacement against time for one point on a wave of frequency 5000 Hz: the point completes one oscillation every 0.2 ms, so the period is 0.2 ms, or 0.0002 s, and 5 waves fit into 1 ms. The amplitude is 1.5 mm.",
+            "title": "A sound wave over time",
+            "alt": "Displacement–time graph of a sound wave. Time runs from 0 to 10 ms and displacement from −4 to 4 units. The wave has an amplitude of 3 units and repeats every 2.5 ms, so four whole waves fit across the graph.",
             "brief": {
               "kind": "wave",
-              "x": {
-                "title": "time in ms",
-                "min": 0,
-                "max": 1,
-                "step": 0.1
-              },
-              "y": {
-                "title": "displacement in mm",
-                "min": -2,
-                "max": 2,
-                "step": 0.5
-              },
-              "amplitude": 1.5,
-              "wavelength": 0.2
+              "x": { "title": "time in ms", "min": 0, "max": 10, "step": 1 },
+              "y": { "title": "displacement", "min": -4, "max": 4, "step": 1 },
+              "amplitude": 3,
+              "wavelength": 2.5
             }
           }
         },
         {
-          "type": "key-points",
-          "items": ["Period = 1 ÷ frequency.", "Convert kHz and GHz to Hz before you calculate."]
-        }
-      ]
-    },
-    {
-      "heading": "The wave equation",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "All waves obey the wave equation. It links wave speed, frequency and wavelength."
-        },
-        {
-          "type": "equation",
-          "label": "Wave equation",
-          "formula": "wave speed = frequency × wavelength   (v = f λ)",
-          "arrows": [
-            {
-              "point": "v",
-              "in": "(v =",
-              "label": "Wave speed (m/s)"
-            },
-            {
-              "point": "f",
-              "in": "f λ",
-              "label": "Frequency (Hz)"
-            },
-            {
-              "point": "λ",
-              "label": "Wavelength (m)"
-            }
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Wave speed from distance and time",
-          "formula": "wave speed = distance ÷ time   (v = x ÷ t)",
-          "arrows": [
-            {
-              "point": "x",
-              "label": "Distance (m)"
-            },
-            {
-              "point": "t",
-              "in": "÷ t)",
-              "label": "Time (s)"
-            }
-          ]
-        },
-        {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Convert.",
-              "text": "Put every quantity in m/s, Hz and m. For example, 4.5 km/s = 4500 m/s."
-            },
-            {
-              "lead": "Substitute.",
-              "text": "Write the equation with the numbers in it."
-            },
-            {
-              "lead": "Rearrange.",
-              "text": "To find the wavelength, divide the wave speed by the frequency."
-            },
-            {
-              "lead": "Give the unit.",
-              "text": "State m, Hz or m/s with the answer."
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Worked example"
-        },
-        {
-          "type": "paragraph",
-          "text": "A sound wave has a frequency of 220 Hz. The speed of sound in air is 330 m/s. Calculate the wavelength."
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Rearrange.",
-              "text": "λ = v ÷ f"
-            },
-            {
-              "lead": "Substitute.",
-              "text": "λ = 330 ÷ 220"
-            },
-            {
-              "lead": "Answer.",
-              "text": "λ = 1.5 m"
-            }
+            "Count the waves: 4 whole waves in 10 ms.",
+            "T = 10 ÷ 4 = 2.5 ms = 0.0025 s",
+            "f = 1 ÷ T",
+            "f = 1 ÷ 0.0025",
+            "f = **400 Hz**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate a wave speed from a frequency and a wavelength.",
-            "question": "A water wave in a ripple tank has a frequency of {f} Hz and a wavelength of {l} m. Calculate the wave speed.",
+            "alt": "Calculate a period from a frequency.",
+            "question": "A wave has a frequency of {f} Hz. Calculate its period.",
+            "variables": [{ "id": "f", "min": 30, "max": 90, "step": 30 }],
+            "answer": { "formula": "1 / f", "unit": "s", "decimals": 4 },
+            "working": ["T = 1 ÷ f", "T = 1 ÷ {f}", "T = {answer} s"]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Wave P has a period of 0.1 s. Wave Q has a period of 0.01 s. Which has the higher frequency?",
+          "options": ["P", "Q", "They are the same"],
+          "answer": 1,
+          "right": "Yes. A shorter period means more waves fit into each second.",
+          "wrong": "Not quite. f = 1 ÷ T. What happens when T gets smaller?"
+        }
+      ]
+    },
+    {
+      "heading": "The wave equation",
+      "stop": { "emoji": "🧮", "word": "Speed, f and λ" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each second, f waves leave the source, and each is one wavelength long. So the wave moves f × λ metres every second. That is its speed."
+        },
+        {
+          "type": "equation",
+          "label": "Wave equation",
+          "formula": "v = f × λ",
+          "arrows": [
+            { "point": "v", "label": "Wave speed (m/s)" },
+            { "point": "f", "label": "Frequency (Hz)" },
+            { "point": "λ", "label": "Wavelength (m)" }
+          ]
+        },
+        { "type": "equation", "label": "Wavelength", "formula": "λ = v ÷ f" },
+        { "type": "equation", "label": "Frequency", "formula": "f = v ÷ λ" },
+        {
+          "type": "worked",
+          "items": [
+            "Sea waves reach a harbour wall with a frequency of **0.5 Hz** and a wavelength of **14 m**. Calculate their speed.",
+            "v = f × λ",
+            "v = 0.5 × 14",
+            "v = **7 m/s**"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A flute note has a frequency of **1700 Hz**. Sound travels at **340 m/s** in the air. Calculate the wavelength.",
+            "λ = v ÷ f",
+            "λ = 340 ÷ 1700",
+            "λ = **0.2 m**"
+          ]
+        },
+        { "type": "subheading", "text": "Big and small numbers" },
+        {
+          "type": "paragraph",
+          "text": "All electromagnetic waves travel at 3.0 × 10⁸ m/s in a vacuum. Their frequencies are often in kHz, MHz or GHz, so change them to Hz first."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A radio station broadcasts at **375 kHz**. Calculate the wavelength.",
+            "f = 375 kHz = 375 000 Hz = 3.75 × 10⁵ Hz",
+            "λ = v ÷ f",
+            "λ = 3.0 × 10⁸ ÷ 3.75 × 10⁵",
+            "λ = **800 m**"
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Write any unit change on its own line, such as 4.0 cm = 0.040 m. Mark schemes often give it a mark of its own, and the later marks can still be earned if it goes wrong."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the speed of a wave on a rope from its frequency and wavelength.",
+            "question": "A wave on a rope has a frequency of {f} Hz and a wavelength of {l} m. Calculate its speed.",
             "variables": [
-              {
-                "id": "f",
-                "min": 2,
-                "max": 6,
-                "step": 1
-              },
-              {
-                "id": "l",
-                "min": 0.02,
-                "max": 0.06,
-                "step": 0.01
-              }
+              { "id": "f", "min": 9, "max": 15, "step": 2 },
+              { "id": "l", "min": 0.45, "max": 0.65, "step": 0.1 }
             ],
-            "answer": {
-              "formula": "f * l",
-              "unit": "m/s",
-              "decimals": 2
-            },
-            "working": [
-              "wave speed = frequency × wavelength",
-              "wave speed = {f} × {l}",
-              "wave speed = {answer} m/s"
-            ]
+            "answer": { "formula": "f * l", "unit": "m/s", "decimals": 2 },
+            "working": ["v = f × λ", "v = {f} × {l}", "v = {answer} m/s"]
           }
         },
         {
           "type": "paragraph",
-          "text": "Try the slider. It shows water ripples with a wave speed of 0.25 m/s. Change the frequency and the amplitude."
+          "text": "Try the slider. These ripples always travel at 0.18 m/s. Watch what happens to the wavelength as you change the frequency."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Change the frequency and amplitude of water ripples travelling at 0.25 m/s to see the wavelength and period.",
+            "alt": "Change the frequency and amplitude of ripples travelling at 0.18 m/s and see the wavelength and period change.",
             "inputs": [
-              {
-                "id": "f",
-                "label": "Frequency",
-                "unit": "Hz",
-                "min": 5,
-                "max": 10,
-                "step": 1,
-                "value": 5
-              },
-              {
-                "id": "A",
-                "label": "Amplitude",
-                "unit": "cm",
-                "min": 1,
-                "max": 5,
-                "step": 0.5,
-                "value": 2
-              }
+              { "id": "f", "label": "Frequency", "unit": "Hz", "min": 2, "max": 12, "step": 1, "value": 6 },
+              { "id": "A", "label": "Amplitude", "unit": "cm", "min": 1, "max": 4, "step": 0.5, "value": 2 }
             ],
             "outputs": [
-              {
-                "label": "Wavelength",
-                "unit": "cm",
-                "formula": "0.25 / f * 100",
-                "decimals": 1
-              },
-              {
-                "label": "Period",
-                "unit": "s",
-                "formula": "1 / f",
-                "decimals": 3
-              }
+              { "label": "Wavelength", "unit": "cm", "formula": "18 / f", "decimals": 1 },
+              { "label": "Period", "unit": "s", "formula": "1 / f", "decimals": 2 }
             ],
-            "scene": {
-              "kind": "wave",
-              "amplitude": "A",
-              "frequency": "f"
-            }
+            "scene": { "kind": "wave", "amplitude": "A", "frequency": "f" }
           }
         },
         {
           "type": "list",
           "items": [
-            "Wave speed stays the same, so a higher frequency gives a shorter wavelength.",
-            "The amplitude does not change the wavelength, the frequency or the period."
+            "In one medium the speed stays the same, so a **higher frequency** gives a **shorter wavelength**.",
+            "Changing the amplitude doesn't change the wavelength, the frequency or the speed."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "v = f × λ, with the speed in m/s, the frequency in Hz and the wavelength in m.",
-            "Rearrange before you substitute, or substitute and then rearrange. Show both steps.",
-            "Convert km/s, kHz, GHz and nm to m/s, Hz and m first."
-          ]
+          "type": "quick-check",
+          "q": "Two sounds travel through the same air. Sound X has twice the frequency of sound Y. How do their wavelengths compare?",
+          "options": ["X's wavelength is twice Y's", "X's wavelength is half Y's", "They are the same"],
+          "answer": 1,
+          "right": "Right. The speed is the same, so doubling f halves λ.",
+          "wrong": "Not quite. v = f × λ, and v doesn't change. What must λ do if f doubles?"
         }
       ]
     },
     {
-      "heading": "Measuring wave speeds",
+      "heading": "Speed from distance and time",
+      "stop": { "emoji": "🏔️", "word": "There and back" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The speed of a wave is found by measuring its frequency and wavelength, or by timing it over a distance."
+          "text": "A wave's speed can also be found from how far it goes in a time. This is useful for echoes."
         },
         {
-          "type": "subheading",
-          "text": "Ripples in a ripple tank"
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Wavelength.",
-              "text": "Place a metre rule at the side of the screen, perpendicular to the wavefronts. Measure the length of several waves and divide by the number of waves."
-            },
-            {
-              "lead": "Frequency.",
-              "text": "Count the number of waves that pass a given point. Time them with a stop clock and divide the number of waves by the time."
-            },
-            {
-              "lead": "Speed.",
-              "text": "Calculate the wave speed using v = f × λ."
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "The speed of sound in air"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Make a sound, such as a hammer hitting a metal plate.",
-            "Two microphones connected to an electronic timer measure the time for the sound to travel between them.",
-            "Repeat the measurement several times and take a mean time.",
-            "Calculate speed = distance between the microphones ÷ mean time."
+          "type": "equation",
+          "label": "Wave speed",
+          "formula": "v = x ÷ t",
+          "arrows": [
+            { "point": "x", "label": "Distance (m)" },
+            { "point": "t", "label": "Time (s)" }
           ]
         },
         {
           "type": "paragraph",
-          "text": "(Separate science) When a sound wave passes into another medium, its frequency stays the same. Its speed and wavelength change together, because v = f λ. If the speed increases, the wavelength increases."
+          "text": "An echo goes to the object and back. So the distance the sound travels is twice the distance to the object."
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Measure the wavelength and the frequency of ripples, then use v = f λ.",
-            "Time a sound over a known distance, repeat and take a mean."
+            "A walker shouts towards a cliff and hears the echo **1.5 s** later. Sound travels at **340 m/s**. How far away is the cliff?",
+            "x = v × t",
+            "x = 340 × 1.5 = 510 m (there and back)",
+            "Distance to the cliff = 510 ÷ 2 = **255 m**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The wave speed practical note shows how to measure the speed of ripples and of sound in the lab."
+        },
+        {
+          "type": "quick-check",
+          "q": "A pulse reflects off a wall 30 m away. What distance does the pulse travel before it is heard again?",
+          "options": ["15 m", "30 m", "60 m"],
+          "answer": 2,
+          "right": "Yes. It goes 30 m to the wall and 30 m back.",
+          "wrong": "Not quite. An echo makes a return trip."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe what is meant by the wavelength of a wave.",
-      "a": "The distance from a point on one wave to the equivalent point on the adjacent wave.",
-      "marks": 1
+      "q": "Define the amplitude of a wave.",
+      "a": "The maximum displacement of a point on the wave from its undisturbed position.",
+      "marks": 1,
+      "points": ["**Maximum displacement** from the **undisturbed (rest) position**"]
     },
     {
-      "q": "A wave has a frequency of 2.5 Hz. Calculate its period.",
-      "a": "period = 1 ÷ 2.5 = 0.40 s.",
-      "marks": 2
+      "q": "A bee beats its wings 200 times each second. Calculate the period of one wingbeat.",
+      "a": "f = 200 Hz. T = 1 ÷ f = 1 ÷ 200 = 0.005 s.",
+      "marks": 2,
+      "points": ["T = 1 ÷ 200", "**0.005 s**"]
     },
     {
-      "q": "A water wave has a speed of 0.125 m/s and a frequency of 2.5 Hz. Calculate the wavelength.",
-      "a": "wavelength = 0.125 ÷ 2.5 = 0.050 m.",
-      "marks": 3
+      "q": "Swell waves cross the open sea at 12 m/s. A new crest passes a buoy every 8.0 s. Calculate the wavelength of the swell.",
+      "a": "f = 1 ÷ 8.0 = 0.125 Hz. λ = v ÷ f = 12 ÷ 0.125 = 96 m.",
+      "marks": 3,
+      "points": ["f = 1 ÷ T = 0.125 Hz, or λ = v × T", "λ = 12 ÷ 0.125, or 12 × 8.0", "**96 m**"]
+    },
+    {
+      "q": "Microwaves in an oven have a wavelength of 3.0 cm and travel at 3.0 × 10⁸ m/s. Calculate their frequency.",
+      "a": "3.0 cm = 0.030 m. f = v ÷ λ = 3.0 × 10⁸ ÷ 0.030 = 1.0 × 10¹⁰ Hz.",
+      "marks": 3,
+      "points": ["3.0 cm = 0.030 m", "f = 3.0 × 10⁸ ÷ 0.030", "**1.0 × 10¹⁰ Hz**"]
+    },
+    {
+      "q": "A student makes a wave on a slinky, then shakes it with a bigger amplitude at the same frequency. State what happens to the wavelength, and explain why.",
+      "a": "The wavelength stays the same. The speed and frequency are unchanged, and λ = v ÷ f, so amplitude has no effect on it.",
+      "marks": 2,
+      "points": ["Wavelength **stays the same**", "v and f are unchanged, so λ = v ÷ f is unchanged"]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.6.1.2", "AQA T 6.6.1.2"],
       "worked_example": {
-        "exemplar_id": "bcbed736-f54e-422d-9a80-9c6a0a7ae907",
-        "source": "AQA jun 2024, Paper 2 (H), Q04.5",
-        "question": "An S-wave has a frequency of 3.6 Hz. The S-wave has a speed of 4.5 km/s.\n\nCalculate the wavelength of this S-wave.\n\nUse the Physics Equations Sheet.",
-        "marks": 3,
-        "answer_points": ["4500 = 3.6 × λ", "λ = 4500 ÷ 3.6", "λ = 1250 m"],
-        "tip": "A correct substitution or rearrangement with an unconverted speed can still score marks. An answer of 1300 m is also allowed."
+        "exemplar_id": "da193020-182b-46a2-9f12-783e134d294c",
+        "source": "AQA jun 2020, Paper 2 (H), Q06.1",
+        "question": "The remote control of a toy car transmits radio waves to the car aerial.\n\nThe transmitted radio waves have a frequency of 320 MHz.\n\nspeed of radio waves = 3.0 × 10⁸ m/s\n\n**Calculate the wavelength of the radio waves.**\n\nGive the unit.",
+        "marks": 5,
+        "think": [
+          "Change MHz to Hz first.",
+          "Put the numbers into v = f × λ, then make λ the subject.",
+          "Divide, and finish with the unit."
+        ],
+        "answer_points": [
+          "320 MHz = 3.2 × 10⁸ Hz",
+          "3.0 × 10⁸ = 3.2 × 10⁸ × λ",
+          "λ = 3.0 × 10⁸ ÷ 3.2 × 10⁸",
+          "λ = 0.9375",
+          "Unit: metres (m)"
+        ],
+        "tip": "If the frequency isn't converted, the substitution and rearrangement marks can still be earned. An answer that rounds to 0.94 m is accepted."
       },
       "extra": [
         {
-          "heading": "Required practical",
+          "heading": "Measuring speed and changing medium",
+          "stop": { "emoji": "🔬", "word": "Ripples and sound" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Make observations to identify the suitability of apparatus to measure the frequency, wavelength and speed of waves in a ripple tank and waves in a solid, and take appropriate measurements."
+              "text": "Your course asks you to describe a method to measure the speed of ripples and of sound in air."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🌊", "lead": "Ripples:", "text": "measure across several waves on the shadow below a ripple tank and divide to get λ. Count the waves passing a point in 10 s to get f. Then v = f × λ." },
+                { "emoji": "🔊", "lead": "Sound:", "text": "time a sound over a long measured distance, such as from a clap to its echo off a far wall, then v = distance ÷ time." }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The wave speed practical note goes through both methods, and the apparatus for each, step by step."
+            },
+            { "type": "subheading", "text": "Sound in a new medium (Physics only)" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🎵", "lead": "(Physics only) The frequency stays the same.", "text": "It is set by the source, so it doesn't change when the sound crosses into a new material." },
+                { "emoji": "🚀", "lead": "The speed changes.", "text": "Sound is faster in a liquid than in air, and faster still in a solid." },
+                { "emoji": "📏", "lead": "So the wavelength changes too.", "text": "λ = v ÷ f, so a faster speed at the same frequency gives a longer wavelength." }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "(Physics only) An 850 Hz sound passes from air (340 m/s) into steel (5100 m/s).",
+                "In air: λ = 340 ÷ 850 = 0.4 m",
+                "In steel: λ = 5100 ÷ 850 = **6 m**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "(Physics only) A sound passes from air into water and speeds up. What happens to its frequency?",
+              "options": ["It goes up", "It stays the same", "It goes down"],
+              "answer": 1,
+              "right": "Right. The source sets the frequency. The wavelength gets longer instead.",
+              "wrong": "Not quite. What sets the frequency of a sound?"
             }
           ]
         }
@@ -429,141 +404,89 @@
     "edexcel": {
       "spec_codes": ["EDEX 4.3", "EDEX 4.4", "EDEX 4.6"],
       "worked_example": {
-        "exemplar_id": "bb9b7714-f7c0-42f7-92c7-e3a932609245",
-        "source": "EDEXCEL jun 2023, Paper 1 (F), Q5(c)",
-        "question": "In a swimming pool, a wave is produced with a wavelength of 4.0 m and a velocity of 0.8 m / s.\n\nCalculate the frequency of the wave.\n\nState the unit of frequency.\n\nUse the equation\n\nv = f × λ",
+        "exemplar_id": "06d76a7b-1f6f-4a52-9cb6-927c4718df11",
+        "source": "EDEXCEL nov 2020, Paper 1 (H), Q5(a)",
+        "question": "A radio station transmits on 97.4 MHz.\n\nTo receive the waves an aerial needs a length equal to half the wavelength of the radio waves being transmitted.\n\n**Calculate the length of the aerial needed.**\n\nThe speed of the radio waves is 3.00 × 10⁸ m/s.",
         "marks": 3,
-        "answer_points": [
-          "0.8 = f × 4.0",
-          "f = 0.8 ÷ 4.0 = 0.2",
-          "unit: Hz (or s⁻¹, or per second)"
+        "think": [
+          "Find the wavelength first: λ = v ÷ f, with f in Hz.",
+          "97.4 MHz = 97.4 × 10⁶ Hz.",
+          "The aerial is half of that wavelength."
         ],
-        "tip": "The unit is an independent mark, so it can be scored even if the calculation is wrong."
-      },
-      "extra": [
-        {
-          "heading": "Echoes and the distance to an object",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "A pulse that reflects from an object travels there and back.",
-                "Use distance = speed × time for the whole journey, then divide by 2."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "λ = v ÷ f = 3.00 × 10⁸ ÷ 97.4 × 10⁶",
+          "λ = 3.08 m",
+          "Length of aerial = 3.08 ÷ 2 = 1.54 m"
+        ],
+        "tip": "The halving mark is separate, so it is still earned when halving a wrong wavelength. Halving the speed instead of the wavelength scores only that one mark."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR P5.1a", "OCR P5.1b", "OCR P5.1c", "OCR P5.1d"],
       "worked_example": {
-        "exemplar_id": "d969ef8f-a29a-414e-9206-ef6ac6cf6518",
-        "source": "OCR nov 2021, Paper 2, Q18(a)",
-        "question": "A musician plays a guitar.\n\nThis makes a sound wave in the air.\n\nThe frequency of the sound wave is 440 Hz.\n\nThe speed of sound is 330 m / s.\n\nCalculate the wavelength of the sound wave.\n\nUse the equation: wave speed = frequency × wavelength",
-        "marks": 3,
-        "answer_points": [
-          "Rearrangement: wavelength = wave speed ÷ frequency",
-          "λ = 330 ÷ 440",
-          "λ = 0.75 m"
+        "exemplar_id": "26317596-2e16-4509-888c-13288f7a53ec",
+        "source": "OCR jun 2024, Paper 4, Q18(d)",
+        "question": "A green laser emits light with a wavelength of 5.32 × 10⁻⁷ m.\n\nThe speed of the green light is 3.0 × 10⁸ m/s.\n\n**Calculate the frequency of the laser light.**\n\nGive your answer to 2 significant figures.",
+        "marks": 4,
+        "think": [
+          "Rearrange v = f × λ to make f the subject.",
+          "Divide, keeping the powers of ten straight.",
+          "Round only at the end, to 2 significant figures."
         ],
-        "tip": "A correct answer of 0.75 m scores 3 marks. A correct substitution into the given equation scores 1 mark."
+        "answer_points": [
+          "f = v ÷ λ",
+          "f = 3.0 × 10⁸ ÷ 5.32 × 10⁻⁷",
+          "f = 5.639… × 10¹⁴",
+          "f = 5.6 × 10¹⁴ Hz (2 significant figures)"
+        ],
+        "tip": "The last mark is for rounding to 2 significant figures. A wrong value rounded correctly can still earn it, but only when the unrounded value is shown first."
       }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 3.1.3", "CAIE 3.1.4", "CAIE 3.4.7"],
       "worked_example": {
-        "exemplar_id": "0edd2185-2387-4e50-8656-b18a6b913657",
-        "source": "CAMBRIDGE jun 2024, Paper 42, Q6(b)",
-        "question": "A sound of frequency 13 kHz is transmitted through water.\nThe speed of sound in water is 1500 m / s.\nCalculate the wavelength of this sound in water.",
+        "exemplar_id": "859cc85c-2327-43d8-9238-cfd4cd287aa7",
+        "source": "CAMBRIDGE jun 2023, Paper 42, Q6(b)",
+        "question": "Two types of seismic waves are P-waves and S-waves.\n\nThe velocity of a P-wave in the Earth's solid crust is 7.2 km/s and its frequency is 4.5 Hz.\n\n**Calculate the wavelength of this P-wave.**",
         "marks": 3,
-        "answer_points": [
-          "Write the equation: v = f × λ, so λ = v ÷ f.",
-          "Change the frequency to hertz: 13 kHz = 13 000 Hz.",
-          "Substitute: λ = 1500 ÷ 13 000.",
-          "λ = 0.115 m, which is 0.12 m to 2 significant figures."
+        "think": [
+          "Change km/s to m/s.",
+          "Use λ = v ÷ f.",
+          "Give the answer with its unit."
         ],
-        "tip": "One mark for the equation, one for the substitution and one for the answer."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Two more words describe the shape of a wave, and a sound wave has two properties you hear."
-            },
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Crest (peak)",
-                  "meaning": "The highest point of a wave."
-                },
-                {
-                  "term": "Trough",
-                  "meaning": "The lowest point of a wave."
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "A larger amplitude makes a louder sound.",
-                "A higher frequency makes a higher pitch."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "v = fλ, so λ = v ÷ f",
+          "λ = 7.2 × 1000 ÷ 4.5",
+          "λ = 1600 m (1.6 km)"
+        ],
+        "tip": "An answer of 1.6 km is also accepted, so long as the unit matches the number."
+      }
     },
     "edexcel_igcse": {
-      "spec_codes": [
-        "IGCSE 3.3",
-        "IGCSE 3.5",
-        "IGCSE 3.6",
-        "IGCSE 3.7",
-        "IGCSE 3.25P",
-        "IGCSE 3.27P",
-        "IGCSE 3.28P"
-      ],
+      "spec_codes": ["IGCSE 3.3", "IGCSE 3.5", "IGCSE 3.6", "IGCSE 3.7", "IGCSE 3.25P", "IGCSE 3.27P", "IGCSE 3.28P"],
       "worked_example": {
-        "exemplar_id": "dd0e47ee-5e8b-4133-a7ff-83d03acbfb70",
-        "source": "EDEXCEL jun 2023, Paper 1 (P), Q4(a)(ii)",
-        "question": "Ground-penetrating radar (GPR) uses radio waves to detect changes in material underground.\n\nGPR radio waves have a frequency of 170 MHz.\n\nThe speed of radio waves is 3.0 × 10⁸ m/s.\n\nCalculate the wavelength of the waves.",
+        "exemplar_id": "288c321f-7912-4d86-9d79-a8db782de99f",
+        "source": "EDEXCEL nov 2020, Paper 1 (P), Q9(b)(ii)",
+        "question": "A radio receives a radio wave of frequency 93 MHz.\n\n**Calculate the wavelength of the radio wave.**\n\n[speed of radio waves = 3.0 × 10⁸ m/s]",
         "marks": 3,
-        "answer_points": [
-          "Change the frequency to hertz: 170 MHz = 170 000 000 Hz.",
-          "Write the equation: λ = v ÷ f.",
-          "Substitute: λ = 3.0 × 10⁸ ÷ 170 000 000.",
-          "λ = 1.8 m."
+        "think": [
+          "Change MHz into Hz: × 10⁶.",
+          "Substitute into v = f × λ.",
+          "Rearrange for λ and work it out."
         ],
-        "tip": "One mark is lost if the frequency is not converted to hertz."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "The pitch of a sound depends on the frequency of the vibrating source."
-            },
-            {
-              "type": "list",
-              "items": [
-                "A source vibrating at a higher frequency makes a higher pitch.",
-                "A source vibrating at a lower frequency makes a lower pitch."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "3.0 × 10⁸ = 93 × 10⁶ × λ",
+          "λ = 3.0 × 10⁸ ÷ 93 × 10⁶",
+          "λ = 3.2 m"
+        ],
+        "tip": "A power-of-ten slip from not converting MHz still scores 2 of the 3 marks."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "4d1bfc69-2378-4fc1-9976-243664fd704d",
       "bed3b232-a39e-4fd1-baa1-9ce4b6a4caf9",
@@ -582,24 +505,11 @@
       "8187f610-deb8-424e-a36e-775db0b2a558"
     ],
     "exemplar_ids": [
-      "0b95d22e-38b9-452d-b580-87c6cc908d7b",
-      "15a8564f-c576-4b90-865e-4def68741a8f",
-      "171026e7-8bc7-4a92-bae0-954f39fa1654",
-      "1902e0b9-8f71-4f83-a383-90b2d567bf40",
-      "1fb69c66-75c8-4291-af9e-857ecba9c5d6",
-      "4024f215-6bbb-43c0-9f71-58f9d9709b55",
-      "5a2ee4b1-7e84-429a-b72d-f25b8dfe567e",
-      "ace78d15-fd7d-4735-aa9e-1f387673fd94",
-      "b6bea790-b7b5-4173-8272-966c680ffec9",
-      "bb9b7714-f7c0-42f7-92c7-e3a932609245",
-      "bcbed736-f54e-422d-9a80-9c6a0a7ae907",
-      "c65749e7-9afa-47da-80d1-f841abd12cfd",
-      "c6f5cd70-1a51-496d-ac46-52bb1cbdc5eb",
-      "d969ef8f-a29a-414e-9206-ef6ac6cf6518",
-      "0edd2185-2387-4e50-8656-b18a6b913657",
-      "dd0e47ee-5e8b-4133-a7ff-83d03acbfb70"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+      "da193020-182b-46a2-9f12-783e134d294c",
+      "06d76a7b-1f6f-4a52-9cb6-927c4718df11",
+      "26317596-2e16-4509-888c-13288f7a53ec",
+      "859cc85c-2327-43d8-9238-cfd4cd287aa7",
+      "288c321f-7912-4d86-9d79-a8db782de99f"
+    ]
   }
 }

@@ -3,67 +3,87 @@
   "concept_id": "phys-069",
   "subject": "physics",
   "title": "Refraction",
-  "key_idea": "Refraction is the change in direction of a wave as it crosses a boundary. (Higher tier) It is caused by a change in speed: slowing down bends it towards the normal, speeding up bends it away. (Higher tier) Different wavelengths change speed by different amounts, so they refract differently.",
+  "key_idea": "**Refraction** is a wave changing direction as it crosses a boundary into a new material. Going into glass or water, light bends **towards the normal**. Coming out, it bends **away**. The cause is a change in speed.",
   "sections": [
     {
-      "heading": "Why waves refract",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Waves cross a boundary" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Refraction is a change of direction when a wave crosses a boundary. (Higher tier) It happens because the wave changes speed in the new material."
+          "text": "Shine a ray of light into a glass block at an angle and it changes direction at the surface. This is **refraction**. It happens to every kind of wave: light, sound and water waves."
         },
+        {
+          "type": "paragraph",
+          "text": "Refraction is why a straw looks bent in a glass of water, and why lenses and prisms work."
+        },
+        {
+          "type": "analogy",
+          "text": "Push a shopping trolley at an angle from a smooth floor onto thick carpet. One front wheel reaches the carpet first and slows down. The other wheel is still on the smooth floor and keeps going. So the trolley swings round and changes direction.",
+          "map": [
+            { "emoji": "🛒", "lead": "The trolley", "text": "is the **wave**, moving along." },
+            { "emoji": "🧶", "lead": "The carpet", "text": "is the **new material**, where the wave travels more slowly." },
+            { "emoji": "🛞", "lead": "The wheel that slows first", "text": "is the part of the wave that crosses the **boundary** first." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Refraction",
-              "meaning": "The change in direction of a wave as it crosses a boundary between two materials. (Higher tier) It is caused by a change in speed."
-            },
-            {
-              "term": "Normal",
-              "meaning": "A line at 90° to the boundary."
-            },
-            {
-              "term": "Optically dense",
-              "meaning": "(Higher tier) A material in which light travels more slowly. Glass is more optically dense than air."
-            }
+            { "term": "Refraction", "meaning": "A wave changing direction as it passes from one material into another." },
+            { "term": "Boundary", "meaning": "The surface where two materials meet, such as air and glass." },
+            { "term": "Normal", "meaning": "A line drawn at **90°** to the boundary, where the ray meets it." },
+            { "term": "Angle of incidence", "meaning": "The angle between the ray going in and the **normal**." },
+            { "term": "Angle of refraction", "meaning": "The angle between the refracted ray and the **normal**." }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "What is the normal?",
+          "options": ["The boundary between the two materials", "A line at 90° to the boundary", "The ray after it has bent"],
+          "answer": 1,
+          "right": "Right. Every angle in refraction is measured from this line.",
+          "wrong": "Not quite. The normal is a line you draw yourself. What angle does it make with the surface?"
+        }
+      ]
+    },
+    {
+      "heading": "Which way it bends",
+      "stop": { "emoji": "↩️", "word": "Towards or away" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows which way light bends at each boundary."
+        },
+        {
+          "type": "rows",
           "items": [
-            "(Higher tier) Light travels more slowly in glass than in air, so it slows down when it enters glass.",
-            "(Higher tier) Entering a slower material, the wave bends towards the normal.",
-            "(Higher tier) Entering a faster material, the wave bends away from the normal.",
-            "A wave hitting the boundary along the normal (at 90°) does not change direction. (Higher tier) It still changes speed.",
-            "(Higher tier) The frequency stays the same, so a wave that slows down has a shorter wavelength."
+            { "emoji": "⬇️", "lead": "Air into glass or water:", "text": "the ray bends **towards the normal**. The angle of refraction is smaller than the angle of incidence." },
+            { "emoji": "⬆️", "lead": "Glass or water into air:", "text": "the ray bends **away from the normal**. The angle of refraction is bigger." },
+            { "emoji": "🎯", "lead": "Along the normal:", "text": "a ray that meets the boundary at 90° goes **straight on**. It does not change direction." },
+            { "emoji": "➡️", "lead": "Inside the glass:", "text": "the ray travels in a **straight line**. It only bends at a boundary." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A rectangular glass block has two boundaries. The ray bends towards the normal going in, and away from it coming out. It leaves **parallel** to the ray that went in, shifted sideways."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
             "title": "A ray through a glass block",
-            "alt": "A ray of light passing through a rectangular glass block, with a dashed normal at each face. It enters at an angle of incidence of 40° and bends towards the normal, to 25° inside the glass. It bends away from the normal as it leaves, at 40°, parallel to the ray that went in.",
+            "alt": "A ray of light passes through a rectangular glass block, with a dashed normal at each face. It meets the top face at 45° to the normal and bends towards the normal, to 28° inside the glass. At the bottom face it bends away from the normal and leaves at 45°, parallel to the ray that went in.",
             "brief": {
               "kind": "ray-diagram",
               "setup": "glass-block",
-              "incidence": 40,
-              "refraction": 25,
+              "incidence": 45,
+              "refraction": 28,
               "index": null,
               "angles": [
-                {
-                  "at": "incidence",
-                  "label": "40°"
-                },
-                {
-                  "at": "refraction",
-                  "label": "25°"
-                },
-                {
-                  "at": "emergence",
-                  "label": "40°"
-                }
+                { "at": "incidence", "label": "45°" },
+                { "at": "refraction", "label": "28°" },
+                { "at": "emergence", "label": "45°" }
               ],
               "names": true
             }
@@ -77,174 +97,243 @@
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Choose a boundary a wave crosses and see the change in speed, direction and wavelength.",
+            "alt": "Choose a boundary a wave crosses and see the change in its direction, speed and wavelength.",
             "prompt": "Pick a boundary the wave crosses",
-            "result_labels": ["Speed (Higher tier)", "Direction", "Wavelength (Higher tier)"],
+            "result_labels": ["Direction", "Speed (Higher tier)", "Wavelength (Higher tier)"],
             "options": [
-              {
-                "label": "Light: air into glass",
-                "results": ["Decreases", "Bends towards the normal", "Decreases"]
-              },
-              {
-                "label": "Light: glass into air",
-                "results": ["Increases", "Bends away from the normal", "Increases"]
-              },
-              {
-                "label": "Light: air into glass, along the normal",
-                "results": ["Decreases", "No change in direction", "Decreases"]
-              },
-              {
-                "label": "Water wave: deep water into shallow water",
-                "results": ["Decreases", "Bends towards the normal", "Decreases"]
-              },
-              {
-                "label": "Water wave: shallow water into deep water",
-                "results": ["Increases", "Bends away from the normal", "Increases"]
-              }
+              { "label": "Light: air into glass, at an angle", "results": ["Bends towards the normal", "Decreases", "Decreases"] },
+              { "label": "Light: glass into air, at an angle", "results": ["Bends away from the normal", "Increases", "Increases"] },
+              { "label": "Light: air into glass, along the normal", "results": ["No change of direction", "Decreases", "Decreases"] },
+              { "label": "Light: water into air, at an angle", "results": ["Bends away from the normal", "Increases", "Increases"] },
+              { "label": "Water wave: deep into shallow water, at an angle", "results": ["Bends towards the normal", "Decreases", "Decreases"] }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "(Higher tier) Refraction is caused by a change in wave speed at a boundary.",
-            "Into glass: bends towards the normal. Out of glass: bends away.",
-            "Along the normal there is no change of direction."
-          ]
+          "type": "quick-check",
+          "q": "A ray of light passes from air into a pond at an angle. Which way does it bend?",
+          "options": ["Towards the normal", "Away from the normal", "It does not bend"],
+          "answer": 0,
+          "right": "Yes. Into water, like into glass, light bends towards the normal.",
+          "wrong": "Not quite. Is the light going into the water or coming out of it?"
         }
       ]
     },
     {
-      "heading": "Explaining refraction with wavefronts (Higher tier)",
+      "heading": "Drawing a ray diagram",
+      "stop": { "emoji": "✏️", "word": "Normal first" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A wavefront is a line joining the crests of a wave. Wavefront diagrams show why a change of speed turns the wave."
+          "text": "You may be asked to draw how a ray refracts at a boundary. Use a sharp pencil and a ruler."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Approach.",
-              "text": "The wavefronts reach the boundary at an angle, so one end of each wavefront arrives first."
-            },
-            {
-              "lead": "Slow down.",
-              "text": "The end that enters the glass first slows down."
-            },
-            {
-              "lead": "Keep going.",
-              "text": "The other end is still in the air and carries on at the higher speed."
-            },
-            {
-              "lead": "Turn.",
-              "text": "The wavefront changes direction. The wave has been refracted."
-            }
+            { "lead": "Draw the boundary.", "text": "A straight line between the two materials. Label each side, such as air and glass." },
+            { "lead": "Draw the normal.", "text": "A dashed line at 90° to the boundary, where the ray meets it." },
+            { "lead": "Draw the incident ray.", "text": "A straight line to the boundary, with an arrow pointing towards it." },
+            { "lead": "Draw the refracted ray.", "text": "Into glass or water, closer to the normal. Out into air, further from it.", "why": "The mark is for bending the right way." },
+            { "lead": "Mark the angles.", "text": "Label the angle of incidence and the angle of refraction, both between a ray and the normal." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "No change of direction"
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Measuring the angle from the surface", "right": "Measure every angle from the normal" },
+            { "wrong": "Bending the ray on the wrong side of the normal", "right": "The refracted ray crosses to the other side of the normal" },
+            { "wrong": "Forgetting the arrows", "right": "Put an arrow on each ray to show its direction" }
+          ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "A ray meets a glass surface with an angle of incidence of 60°. Which could be its angle of refraction?",
+          "options": ["0°", "35°", "60°", "75°"],
+          "answer": 1,
+          "right": "Right. Into glass the ray bends towards the normal, so the angle gets smaller, but it does not drop to zero.",
+          "wrong": "Not quite. Into glass, does the angle to the normal get bigger or smaller? Only a ray along the normal has 0°."
+        }
+      ]
+    },
+    {
+      "heading": "Why it bends: speed (Higher tier)",
+      "stop": { "emoji": "🐢", "word": "Slow down, turn" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) This stop explains refraction with speed. If your course has no tiers, learn this stop too."
+        },
+        {
+          "type": "rows",
           "items": [
-            "If the wavefronts are parallel to the boundary, every point enters the new material at the same time.",
-            "Every point slows down at the same time, so the wave does not turn.",
-            "It still travels more slowly and has a shorter wavelength."
+            { "emoji": "🐌", "lead": "Slower in glass:", "text": "light travels more slowly in glass and water than in air. Glass is **optically denser** than air." },
+            { "emoji": "⬇️", "lead": "Slowing down:", "text": "a wave that slows down bends **towards** the normal." },
+            { "emoji": "⬆️", "lead": "Speeding up:", "text": "a wave that speeds up bends **away from** the normal." },
+            { "emoji": "🌊", "lead": "Water waves:", "text": "they travel more slowly in shallow water than in deep water, so they refract at a change in depth." }
+          ]
+        },
+        { "type": "subheading", "text": "Wavefronts" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Wavefront", "meaning": "A line joining matching points on a wave, such as every crest. Wavefronts are one wavelength apart." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Put the steps of the explanation in order."
+          "text": "A wavefront diagram shows why a change of speed turns a wave. Follow one wavefront as it meets glass at an angle."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A wavefront meets glass at an angle: one end arrives first, that end slows down, the other end keeps its speed in air, so the wavefront turns.",
+            "stops": [
+              { "emoji": "📐", "label": "Arrive", "word": "At an angle" },
+              { "emoji": "🐌", "label": "One end", "word": "Slows first" },
+              { "emoji": "🏃", "label": "Other end", "word": "Still fast" },
+              { "emoji": "↪️", "label": "Turn", "word": "New direction" }
+            ]
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "One end arrives first.", "text": "The wavefront meets the boundary at an angle, so one end reaches the glass before the other." },
+            { "lead": "That end slows down.", "text": "It is now in the glass, where the speed is lower." },
+            { "lead": "The other end does not.", "text": "It is still in the air, so it carries on at the higher speed." },
+            { "lead": "The wavefront turns.", "text": "One end covers less distance than the other in the same time, so the wave changes direction." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Along the normal, the wavefronts are parallel to the boundary. Every point on a wavefront reaches the glass at the same moment and slows down together, so the wave goes straight on."
+        },
+        { "type": "subheading", "text": "Frequency and wavelength" },
+        {
+          "type": "list",
+          "items": [
+            "The **frequency** does not change at a boundary.",
+            "Wave speed = frequency × wavelength, so a wave that slows down gets a **shorter wavelength**.",
+            "On a wavefront diagram, the wavefronts are closer together in the slower material."
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A water wave of frequency **2.0 Hz** slows from **0.30 m/s** to **0.20 m/s** as it moves into shallow water.",
+            "wavelength = speed ÷ frequency",
+            "Deep water: 0.30 ÷ 2.0 = 0.15 m",
+            "Shallow water: 0.20 ÷ 2.0 = **0.10 m**"
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "Put the steps that explain refraction at a boundary in order.",
-            "prompt": "Put these steps in the order that explains why light refracts when it enters glass.",
+            "alt": "Put the steps that explain why light refracts as it enters glass in order.",
+            "prompt": "Put these in order to explain why light bends as it enters glass.",
             "steps": [
-              "The wavefront reaches the glass at an angle.",
-              "One end of the wavefront enters the glass first.",
-              "That end slows down.",
-              "The other end is still in the air and travels faster.",
+              "Light travels more slowly in glass than in air.",
+              "A wavefront meets the glass at an angle.",
+              "One end of the wavefront enters the glass first and slows down.",
+              "The other end is still in air and keeps its higher speed.",
               "The wavefront turns, so the wave changes direction."
-            ]
+            ],
+            "free": [[0, 1]]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "One end of the wavefront slows before the other, so the wavefront turns.",
-            "Wavefronts parallel to the boundary are not refracted.",
-            "Always say that the speed changes, not just that the wave bends."
-          ]
+          "type": "tip",
+          "text": "Mark schemes want the speed change with its direction: the light is slower in glass. Writing only that the speed changes can lose the mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "(Higher tier) Light passes from glass into air at an angle. Why does it bend away from the normal?",
+          "options": ["It speeds up in air", "It slows down in air", "Its frequency increases"],
+          "answer": 0,
+          "right": "Yes. Light is faster in air, and a wave that speeds up bends away from the normal.",
+          "wrong": "Not quite. Is light faster in glass or in air? And does frequency ever change at a boundary?"
         }
       ]
     },
     {
-      "heading": "Refraction and wavelength (Higher tier)",
+      "heading": "Wavelength matters (Higher tier)",
+      "stop": { "emoji": "🌈", "word": "Colours split" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Materials do not treat every wavelength the same. A material may absorb, transmit, reflect or refract waves differently depending on their wavelength."
+          "text": "(Higher tier) Materials treat waves differently depending on their wavelength. If your course has no tiers, the prism part of this stop is for you too."
         },
         {
-          "type": "table",
-          "columns": ["Waves", "What can happen"],
-          "rows": [
-            ["Visible light", "Transmitted by glass, which also refracts it."],
-            [
-              "Ultraviolet",
-              "Absorbed by some sunglasses lenses, while some visible light passes through."
-            ],
-            [
-              "Infrared",
-              "Absorbed or blocked by objects such as an armchair. It needs a clear line of sight."
-            ],
-            ["Radio waves", "Pass through objects such as an armchair."]
+          "type": "paragraph",
+          "text": "When a wave meets a new material, it can be **absorbed**, **transmitted** (passed through), **reflected** or **refracted**. Which happens depends on the material and the wavelength."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🪟", "lead": "Window glass:", "text": "transmits visible light but absorbs much of the ultraviolet." },
+            { "emoji": "🧱", "lead": "A brick wall:", "text": "absorbs or reflects visible light, but radio waves pass through." },
+            { "emoji": "🦴", "lead": "The body:", "text": "X-rays pass through soft tissue but are absorbed by bone." }
           ]
         },
+        { "type": "subheading", "text": "White light through a prism" },
         {
-          "type": "subheading",
-          "text": "White light splitting into colours"
+          "type": "definitions",
+          "items": [
+            { "term": "Dispersion", "meaning": "White light splitting into a **spectrum** of colours when it is refracted." }
+          ]
         },
         {
           "type": "list",
           "items": [
-            "Each colour has a different wavelength.",
-            "Different colours travel at different speeds in glass.",
-            "Red slows down the least, so it refracts the least. Colours that slow down more refract more.",
-            "So white light spreads into a spectrum of colours."
+            "White light is a mix of colours, each with a different wavelength.",
+            "In glass, each colour travels at a **different speed**, so each refracts by a different amount.",
+            "Red slows the least and refracts the least. Violet slows the most and refracts the most.",
+            "A triangular prism bends the light twice, so the colours spread out into a spectrum: red, orange, yellow, green, blue, indigo, violet."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Absorption, transmission and refraction depend on wavelength.",
-            "Different colours travel at different speeds in glass, so they refract by different amounts.",
-            "Red light refracts the least."
-          ]
+          "type": "quick-check",
+          "q": "In glass, orange light travels slightly faster than green light. Which colour refracts more?",
+          "options": ["Orange", "Green", "Both refract the same"],
+          "answer": 1,
+          "right": "Right. Green slows down more, so it changes direction more.",
+          "wrong": "Not quite. The colour that slows down more bends more. Which one is slower?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "(Higher tier) Explain why light bends towards the normal when it enters glass from air.",
-      "a": "The light travels more slowly in glass. The edge of the wavefront entering the glass slows down first, while the part in the air continues at the higher speed, so the wavefront changes direction.",
-      "marks": 3
+      "q": "Define the angle of refraction.",
+      "a": "The angle between the refracted ray and the normal.",
+      "marks": 1,
+      "points": ["Angle between the **refracted ray** and the **normal**"]
     },
     {
-      "q": "(Higher tier) A ray of light travels along the normal into a glass block. What happens to its speed and direction?",
-      "a": "The speed decreases. The direction does not change, because every point on the wavefront slows down at the same time.",
-      "marks": 2
+      "q": "A ray of light enters a glass block from air with an angle of incidence of 50°. Is the angle of refraction more or less than 50°? Give a reason.",
+      "a": "Less than 50°, because light bends towards the normal as it goes into glass.",
+      "marks": 2,
+      "points": ["**Less** than 50°", "Light bends **towards the normal** entering glass"]
     },
     {
-      "q": "(Higher tier) Explain why white light splits into colours when it passes into glass.",
-      "a": "Different colours have different wavelengths, so they travel at different speeds in glass and are refracted by different amounts.",
-      "marks": 3
+      "q": "(Higher tier) Light passes at an angle from water into air. Describe and explain how its direction changes.",
+      "a": "It bends away from the normal, because light travels faster in air than in water, so it speeds up at the boundary.",
+      "marks": 2,
+      "points": ["Bends **away from the normal**", "It **speeds up** in air"]
+    },
+    {
+      "q": "(Higher tier) A water wave of frequency 5.0 Hz moves into shallow water, where its speed is 0.35 m/s. Calculate its wavelength in the shallow water.",
+      "a": "wavelength = speed ÷ frequency = 0.35 ÷ 5.0 = 0.07 m.",
+      "marks": 2,
+      "points": ["0.35 ÷ 5.0", "**0.07 m**"]
+    },
+    {
+      "q": "(Higher tier) Name two things, other than refraction, that can happen to a wave when it reaches a new material.",
+      "a": "Any two of: it is absorbed, it is transmitted, it is reflected.",
+      "marks": 2,
+      "points": ["Any two of: **absorbed**, **transmitted**, **reflected**"]
     }
   ],
   "boards": {
@@ -253,301 +342,87 @@
       "worked_example": {
         "exemplar_id": "fe15ffe9-4d6d-4cb4-85fd-07a62dd392bb",
         "source": "AQA jun 2019, Paper 2 (H), Q07.1",
-        "question": "Wave front diagrams are used to explain why light refracts when it passes from air into glass.\n\nExplain why the light refracts as it passes from air into glass.",
+        "question": "Wave front diagrams are used to explain why light refracts when it passes from air into glass.\n\n**Explain why the light refracts as it passes from air into glass.**",
         "marks": 3,
-        "answer_points": [
-          "The speed (velocity) in the glass is lower.",
-          "The edge of the wavefront entering the glass slows down.",
-          "The part of the wavefront in the air continues at the higher speed, causing a change in direction."
+        "think": [
+          "Is light faster or slower in glass?",
+          "A wavefront meets the glass at an angle. Which part slows first?",
+          "What is the rest of the wavefront doing meanwhile?"
         ],
-        "tip": "One mark for each step. Saying only that the speed changes is not enough."
-      },
-      "extra": [
-        {
-          "heading": "Course level",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Explaining refraction with wavefront diagrams, and how absorption, transmission and refraction vary with wavelength, are Higher tier content in this course."
-            }
-          ]
-        },
-        {
-          "heading": "Drawing a refraction ray diagram",
-          "blocks": [
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Boundary.",
-                  "text": "Draw the boundary between the two materials with a ruler."
-                },
-                {
-                  "lead": "Normal.",
-                  "text": "Draw the normal at 90° to the boundary, where the ray meets it."
-                },
-                {
-                  "lead": "Incident ray.",
-                  "text": "Draw the ray arriving at the boundary, with an arrow to show its direction."
-                },
-                {
-                  "lead": "Refracted ray.",
-                  "text": "Into a slower material such as glass, bend it towards the normal, so the angle of refraction is less than the angle of incidence. Into a faster material, bend it away from the normal."
-                },
-                {
-                  "lead": "Label.",
-                  "text": "Mark the angle of incidence and the angle of refraction, both measured from the normal."
-                }
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "The speed of light is lower in glass",
+          "So the edge of the wavefront that enters the glass first slows down",
+          "The part still in the air carries on at the higher speed, so the wave changes direction"
+        ],
+        "tip": "\"The speed changes\" is not enough for the first mark. Say the light is slower in the glass."
+      }
     },
     "edexcel": {
-      "spec_codes": ["EDEX 4.10", "EDEX 4.11", "EDEX 5.13", "EDEX 5.14"],
+      "spec_codes": ["EDEX 4.10", "EDEX 4.11", "EDEX 5.13", "EDEX 5.14", "EDEX 5.1P", "EDEX 5.9"],
       "worked_example": {
         "exemplar_id": "12a6430c-cf01-40b7-830f-90e55bcb5699",
         "source": "EDEXCEL jun 2018, Paper 1 (H), Q5(c)",
-        "question": "When white light crosses the boundary between air and glass, it can split up into the colours of the spectrum.\n\nExplain, in terms of speed, why the light behaves like this.",
+        "question": "When white light crosses the boundary between air and glass, it can split up into the colours of the spectrum.\n\n**Explain, in terms of speed, why the light behaves like this.**",
         "marks": 3,
-        "answer_points": [
-          "The colours have different wavelengths.",
-          "Different wavelengths (colours) travel at different speeds.",
-          "So they refract by different amounts."
+        "think": [
+          "What is different about each colour of light?",
+          "How does that affect its speed in glass?",
+          "What does a different speed do to how much it bends?"
         ],
-        "tip": "Frequencies is allowed for wavelengths, and bend or change direction is allowed for refract."
-      },
-      "extra": [
-        {
-          "heading": "Refraction in a rectangular glass block",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "A ray passes through a glass block with parallel sides. It is refracted where it enters and again where it leaves."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Entering the glass, the ray bends towards the normal. (Higher tier) This is because it slows down.",
-                "Leaving the glass, the ray bends away from the normal. (Higher tier) This is because it speeds up.",
-                "The ray that leaves is parallel to the ray that entered, but shifted sideways.",
-                "Measure every angle from the normal, not from the surface of the block."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "The colours have different wavelengths",
+          "Different wavelengths (colours) travel at different speeds in glass",
+          "So they refract by different amounts"
+        ],
+        "tip": "Frequencies is accepted in place of wavelengths, and bend or change direction in place of refract."
+      }
     },
     "ocr": {
-      "spec_codes": ["OCR P5.3a", "OCR P5.3b"],
+      "spec_codes": ["OCR P5.3a", "OCR P5.3b", "OCR P5.3d"],
       "worked_example": {
         "exemplar_id": "1d8efa40-bf6a-48ed-a9ba-11b2d1b4a130",
         "source": "OCR jun 2024, Paper 4, Q22(b)",
-        "question": "A ray of red light from a laser enters a rectangular glass block from the air. The light refracts.\n\nExplain why red light refracts as it enters the glass block.",
+        "question": "A ray of red light from a laser enters a rectangular glass block from the air. When the red light enters the glass block from the air it will refract.\n\n**Explain why red light refracts as it enters the glass block.**",
         "marks": 2,
-        "answer_points": [
-          "Glass is more (optically) dense than air.",
-          "The speed of light is lower in glass."
+        "think": [
+          "Compare glass with air: which is optically denser?",
+          "What does that mean for the speed of light in the glass?"
         ],
-        "tip": "Saying that the light slows down is also allowed. Ideas about wavelength and frequency are ignored."
-      },
-      "extra": [
-        {
-          "heading": "Drawing a refraction ray diagram",
-          "blocks": [
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Boundary.",
-                  "text": "Draw the boundary between the two materials with a ruler."
-                },
-                {
-                  "lead": "Normal.",
-                  "text": "Draw the normal at 90° to the boundary, where the ray hits."
-                },
-                {
-                  "lead": "Incident ray.",
-                  "text": "Draw the ray arriving at the boundary, with an arrow."
-                },
-                {
-                  "lead": "Refracted ray.",
-                  "text": "Going into glass, bend it towards the normal. Going out of glass, bend it away from the normal."
-                }
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Glass is more (optically) dense than air",
+          "The speed of light is lower in glass (the light slows down)"
+        ],
+        "tip": "Ideas about wavelength and frequency are ignored here. Saying glass is less dense, or that light is faster in glass, loses the mark."
+      }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 3.2.2.1",
-        "CAIE 3.2.2.3",
-        "CAIE 3.2.4.1",
-        "CAIE 3.1.7",
-        "CAIE 3.2.2.5",
-        "CAIE 3.2.2.6S"
-      ],
+      "spec_codes": ["CAIE 3.2.2.1", "CAIE 3.2.2.3", "CAIE 3.2.4.1", "CAIE 3.1.7", "CAIE 3.2.2.5", "CAIE 3.2.2.6S"],
       "worked_example": {
         "exemplar_id": "ec77e21a-d541-404c-8d57-6e556b29c4d7",
         "source": "CAMBRIDGE nov 2024, Paper 43, Q4(a)(i)",
-        "question": "A ray of light passes from air into a plastic block.\n\nState how the speed, wavelength and frequency of the wave in the plastic compare with their values in the air.",
+        "question": "A ray of light passes from air into the side of a plastic block.\n\n**State how the speed, wavelength and frequency of the wave in the plastic block compare with their values in the air.**\n\nspeed:\n\nwavelength:\n\nfrequency:",
         "marks": 2,
-        "answer_points": [
-          "Speed: decreases (slower).",
-          "Wavelength: decreases (shorter).",
-          "Frequency: unchanged (stays the same)."
+        "think": [
+          "Light slows down in a denser material such as plastic.",
+          "Frequency never changes at a boundary.",
+          "Wave speed = frequency × wavelength, so a lower speed with the same frequency means what for the wavelength?"
         ],
-        "tip": "Any two correct earns one mark. All three correct earn two marks."
-      },
-      "extra": [
-        {
-          "heading": "Light passing through a transparent material",
-          "blocks": [
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Angle of incidence",
-                  "meaning": "The angle between the incoming ray and the normal."
-                },
-                {
-                  "term": "Angle of refraction",
-                  "meaning": "The angle between the refracted ray and the normal."
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Going into glass (or water), light slows down and bends towards the normal.",
-                "Going out of glass into air, light speeds up and bends away from the normal.",
-                "Its frequency does not change. Its speed and wavelength both decrease in the glass.",
-                "Only the boundary changes the ray. Inside the glass, the light travels in a straight line."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Refractive index",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "(Supplement) Refractive index compares the speed of light in two materials."
-            },
-            {
-              "type": "equation",
-              "label": "Refractive index",
-              "formula": "n = speed of light in air ÷ speed of light in the material",
-              "arrows": [
-                {
-                  "point": "n",
-                  "in": "n =",
-                  "label": "Refractive index (no unit)"
-                }
-              ],
-              "where": ["Both speeds are in m/s."]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Refractive index is a ratio of two speeds, so it has no unit.",
-                "A bigger refractive index means the light slows down more and bends more."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Dispersion",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "A glass prism splits white light into a spectrum."
-            },
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Dispersion",
-                  "meaning": "The splitting of white light into its colours as it is refracted."
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Each colour is refracted by a different amount.",
-                "Violet is refracted the most and red the least."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Speed: decreases",
+          "Wavelength: decreases",
+          "Frequency: stays the same"
+        ],
+        "tip": "Two right answers score one mark. All three are needed for both marks."
+      }
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 3.9", "IGCSE 3.14", "IGCSE 3.16", "IGCSE 3.18", "IGCSE 3.23"],
-      "extra": [
-        {
-          "heading": "Refractive index",
-          "blocks": [
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Angle of incidence",
-                  "meaning": "The angle between the incoming ray and the normal."
-                },
-                {
-                  "term": "Angle of refraction",
-                  "meaning": "The angle between the refracted ray and the normal."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "The refractive index links the angle of incidence to the angle of refraction."
-            },
-            {
-              "type": "equation",
-              "label": "Refractive index",
-              "formula": "n = sin i ÷ sin r",
-              "arrows": [
-                {
-                  "point": "n",
-                  "in": "n =",
-                  "label": "Refractive index (no unit)"
-                },
-                {
-                  "point": "i",
-                  "in": "i ÷",
-                  "label": "Angle of incidence (°)"
-                },
-                {
-                  "point": "r",
-                  "label": "Angle of refraction (°)"
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Light going from air into a material has n greater than 1.",
-                "A bigger refractive index means the ray bends more towards the normal.",
-                "In a ray diagram, draw the normal, the incident ray and the refracted ray, and mark i and r. The ray bends towards the normal in the denser material.",
-                "Sound waves are refracted too, because their speed changes when they pass from one material into another."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["IGCSE 3.9", "IGCSE 3.14", "IGCSE 3.16", "IGCSE 3.18", "IGCSE 3.23"]
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "a9782248-363f-4ad0-a421-705352fa9921",
       "6fd2f45b-4d6f-4c6d-bd21-a396968852fc",
@@ -566,8 +441,6 @@
       "12a6430c-cf01-40b7-830f-90e55bcb5699",
       "1d8efa40-bf6a-48ed-a9ba-11b2d1b4a130",
       "ec77e21a-d541-404c-8d57-6e556b29c4d7"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    ]
   }
 }

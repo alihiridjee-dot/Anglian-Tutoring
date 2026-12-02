@@ -10,3 +10,13 @@
 - **Worked example (IGCSE)**: the tennis-ball question is about change in momentum, a non-primary point here. A conservation question fits this note's points.
 - **Hard for a beginner**: direction and signs are used before they are explained, and there is no picture of before and after.
 - **Maths**: the force-and-momentum list in one extra has no numbers at all; the slider's default reproduces the worked example's answer.
+
+## Check
+
+- Every audit line is fixed: road stops, no skaters outside the pack's own worked example, plain tier and Supplement labels, opposite-direction and push-apart sums with signs, a conservation question for the IGCSE layer, before-and-after trail.
+- Every sum worked by hand: 0.51, −2500, 7.5, 1.05, −1.0 m/s; checks 9 kg m/s, 1.5 m/s, 2.0 m/s east.
+- Practice tested at both ends (4.35 m/s and 15.30 m/s); no value matches a pack answer.
+- Slider: the astronaut's speed showed 0.00 m/s at the low end (0.5 kg at 1 m/s); now 3 decimals, so it reads 0.004 to 0.417 m/s.
+- IGCSE answer points: the last line now shows the unrounded 2.237… the scheme allows before giving 2.2 m/s.
+- The three extras moved to the momentum-change note were all non-primary points here; nothing a primary point asks for was lost.
+- Worked examples match their pack questions; answer points and tips follow the schemes.

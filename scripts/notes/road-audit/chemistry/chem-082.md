@@ -10,3 +10,14 @@
 - **Misplaced**: "Conditions and mechanisms are not required" is a note to teachers, not a fact for students.
 - **Hard for a beginner**: no picture of a monomer; "repeating unit" is defined before a student has seen one.
 - **Road format**: no stops, `key-points` used, no quick checks; rebuild as stops.
+
+## Check
+
+- Labels checked course by course: the topic is separate chemistry on every GCSE course and core on both international courses; only the repeat-unit stop is Supplement on one of them. All right as written.
+- Drawings checked: ethene, propene and the poly(propene) repeat unit have C 4 and H 1, the repeat unit has no C=C, both end bonds cross the brackets, and the CH₃ sits on alternate carbons in the chain.
+- One course's worked example gave a box of answer words that is not in the pack; removed the invented box and its reference in the thinking.
+- Another course's worked example asked for the name of the polymer from propene, which the predictor shows outright; swapped for a pack question on the type of polymerisation of but-1-ene.
+- The alkene/alkane rows used the same ethene and ethane pair as a worked example; made them general (an alkene vs an alkane).
+- The uses table restaged a pack question's figure of uses; changed the poly(ethene) and PVC uses and dropped the wire-coating row.
+- The disposal quick check asked the same thing as its course's worked example; replaced it with a vocabulary check on "biodegradable".
+- Every other audit line ticked off against the note; checks and quick checks worked through and correct.

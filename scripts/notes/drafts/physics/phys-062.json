@@ -77,7 +77,7 @@
           "type": "mistakes",
           "items": [
             { "wrong": "The brakes use up the kinetic energy", "right": "The energy is **transferred** to the thermal store of the brakes" },
-            { "wrong": "Friction makes the brakes hot", "right": "Friction does **work**, which transfers energy to the brakes" }
+            { "wrong": "A bigger braking force makes the braking distance longer", "right": "A bigger braking force gives a bigger **deceleration**, so a **shorter** braking distance" }
           ]
         },
         {
@@ -166,7 +166,7 @@
             "alt": "Change the speed and the braking force of a 1250 kg car to see its deceleration, the kinetic energy the brakes must remove, and its braking distance.",
             "inputs": [
               { "id": "v", "label": "Speed", "unit": "m/s", "min": 5, "max": 30, "step": 1, "value": 17 },
-              { "id": "F", "label": "Braking force", "unit": "N", "min": 3000, "max": 9000, "step": 1500, "value": 6000 }
+              { "id": "F", "label": "Braking force", "unit": "N", "min": 3500, "max": 8000, "step": 1500, "value": 6500 }
             ],
             "outputs": [
               { "label": "Deceleration", "unit": "m/s²", "formula": "F / 1250", "decimals": 1 },
@@ -239,12 +239,12 @@
       ]
     },
     {
-      "heading": "Estimating the forces (Higher tier)",
+      "heading": "Estimating the forces",
       "stop": { "emoji": "🧮", "word": "Sensible numbers" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) This stop shows how to estimate the force in a real road situation. Some courses teach estimating forces in large decelerations to everyone."
+          "text": "This stop shows how to estimate the speed, deceleration and force in a real road situation. (Higher tier) On most courses, estimating the force is Higher tier. Some courses ask every student to estimate all three."
         },
         {
           "type": "rows",
@@ -337,7 +337,7 @@
       "points": ["Tyres lose **grip**, so the car **skids**", "The driver **loses control** (can't steer)"]
     },
     {
-      "q": "(Higher tier) In a crash, a 60 kg passenger stops from 12 m/s in 0.06 s. Calculate the force on the passenger.",
+      "q": "In a crash, a 60 kg passenger stops from 12 m/s in 0.06 s. Calculate the force on the passenger.",
       "a": "a = 12 ÷ 0.06 = 200 m/s². F = 60 × 200 = 12000 N.",
       "marks": 3,
       "points": ["a = 12 ÷ 0.06", "= 200 m/s²", "F = 60 × 200 = **12000 N**"]
@@ -378,6 +378,8 @@
       "4dedfab0-012d-4ab2-94af-5805a9952b40",
       "ead44384-f3cb-4fca-bd83-639a9b31b077"
     ],
-    "exemplar_ids": ["4ed13838-9ee5-4d8d-b482-179b3b42b1c0"]
+    "exemplar_ids": ["4ed13838-9ee5-4d8d-b482-179b3b42b1c0"],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02"
   }
 }

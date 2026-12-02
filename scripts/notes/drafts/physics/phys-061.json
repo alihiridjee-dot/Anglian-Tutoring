@@ -193,7 +193,7 @@
           "items": [
             { "wrong": "A wet road makes the driver react more slowly", "right": "A wet road only changes the **braking** distance" },
             { "wrong": "Alcohol makes the braking distance longer", "right": "Alcohol lengthens the **reaction time**, so the **thinking** distance" },
-            { "wrong": "Icy roads mean less grip, so the car stops", "right": "Less **friction**, so the car takes **further** to stop" }
+            { "wrong": "A heavier car has a longer thinking distance", "right": "Mass only changes the **braking** distance: more **kinetic energy** to remove" }
           ]
         },
         {
@@ -329,10 +329,10 @@
       "points": ["Thinking distance: distance travelled during the driver's **reaction time**", "Braking distance: distance travelled under the **braking force** until it stops"]
     },
     {
-      "q": "A driver travelling at 24 m/s has a reaction time of 0.45 s. The braking distance is 41 m. Calculate the stopping distance.",
-      "a": "Thinking distance = 24 × 0.45 = 10.8 m. Stopping distance = 10.8 + 41 = 51.8 m.",
+      "q": "A driver travelling at 22 m/s has a reaction time of 0.45 s. The braking distance is 41 m. Calculate the stopping distance.",
+      "a": "Thinking distance = 22 × 0.45 = 9.9 m. Stopping distance = 9.9 + 41 = 50.9 m.",
       "marks": 3,
-      "points": ["Thinking distance = 24 × 0.45", "= 10.8 m", "Stopping distance = 10.8 + 41 = **51.8 m**"]
+      "points": ["Thinking distance = 22 × 0.45", "= 9.9 m", "Stopping distance = 9.9 + 41 = **50.9 m**"]
     },
     {
       "q": "Explain why a tired driver on a frosty road needs much further to stop than an alert driver on a dry road at the same speed.",
@@ -376,9 +376,10 @@
       },
       "extra": [
         {
-          "heading": "Graphs for different vehicles",
-          "stop": { "emoji": "🚚", "word": "Car or lorry" },
+          "heading": "Lorries, brakes and heat",
+          "stop": { "emoji": "🚚", "word": "Lorries and brakes" },
           "blocks": [
+            { "type": "subheading", "text": "Graphs for different vehicles" },
             {
               "type": "paragraph",
               "text": "(Physics only) You may be given a graph of stopping distance against speed for more than one vehicle. Read each line at the same speed and compare."
@@ -415,6 +416,37 @@
               "answer": 0,
               "right": "Right. 60 − 50 = 10 m.",
               "wrong": "Not quite. Read both lines at 20 m/s, then find the difference."
+            },
+            { "type": "subheading", "text": "What the brakes do" },
+            {
+              "type": "list",
+              "items": [
+                "Pressing the brakes makes **friction** between the brakes and the wheel. The work done by this friction takes away the car's **kinetic energy**, and the brakes get **hotter**.",
+                "The faster the car, the bigger the **braking force** needed to stop it in a set distance.",
+                "A bigger braking force gives a bigger **deceleration**.",
+                "A very large deceleration can make the brakes **overheat**, or make the driver **lose control** as the car skids."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "(Higher tier) You may be asked to estimate a braking force. Use force = mass × deceleration, with a sensible mass: a family car is about 1000 kg."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "Estimate the braking force on a family car that slows at 5 m/s².",
+                "force = mass × deceleration",
+                "force ≈ 1000 × 5",
+                "force ≈ **5000 N**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A driver brakes very hard on a dry road. Which is a danger of the large deceleration?",
+              "options": ["The brakes overheat", "The thinking distance gets longer", "The car gains kinetic energy"],
+              "answer": 0,
+              "right": "Right. The brakes turn a lot of kinetic energy into heat very quickly. The driver could also lose control.",
+              "wrong": "Not quite. Where does the car's kinetic energy go when it brakes?"
             }
           ]
         }
@@ -497,6 +529,8 @@
       "571d2dea-fea5-48aa-9577-f04c55a2574f",
       "9061ba10-fa10-485b-ab98-e54ee3e9323e",
       "ec0f03cb-4cdf-44c2-9f91-5cda4a6a2cc7"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02"
   }
 }

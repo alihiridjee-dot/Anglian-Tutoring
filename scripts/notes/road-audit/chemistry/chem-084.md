@@ -9,3 +9,12 @@
 - **Misplaced**: nucleotide names (OCR only) belong in the OCR extra, but the shared stops should say there are exactly four kinds.
 - **Hard for a beginner**: the glycine figures come before "functional group" is explained, and the DNA section has no picture or order to it.
 - **Road format**: no stops, `key-points` used, no quick checks; rebuild as stops.
+
+## Check
+
+- Labels checked course by course: the whole topic is separate chemistry at GCSE; the amino-acid condensation stop is Higher tier on one GCSE course and Supplement on the international course, and the other two courses only need proteins from amino acids. No label names a course. Right as written.
+- Science checked: amino acids join by condensation with water lost at each link; DNA from four nucleotides as two chains in a double helix; starch and cellulose from sugars; proteins as natural polyamides with H₂N–CHR–COOH and the block drawing.
+- Drawings checked: glycine (N 3, C 4, O 2, H 1) and its repeat unit –NH–CH₂–CO–, whose two end bonds cross the brackets and match –(HNCH₂CO)ₙ–.
+- A check used alanine, a near namesake of the beta-alanine in a pack question; changed it to valine.
+- All four worked examples match their pack questions and schemes; the new one for the second GCSE course is from the pack.
+- Every other audit line ticked off against the note; sort, quick checks and checks worked through and correct.

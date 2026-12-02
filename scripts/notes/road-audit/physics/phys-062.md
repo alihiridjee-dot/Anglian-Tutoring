@@ -11,3 +11,14 @@
 - **Science**: wheels locking and skidding, the usual way loss of control is explained, is missing.
 - **Hard for a beginner**: no picture of the energy chain from moving car to hot brakes, and deceleration is used before it is defined.
 - **Worked example**: the only question for one course is a momentum investigation that needs the next note's equation, so that course gets none.
+
+## Check
+
+- Every audit line is fixed: road stops, energy trail, deceleration defined first, the speed-squared sums, skidding, plain labels, AQA spec codes only.
+- Worked sums checked by hand (122500 J, 24.5 m; 490000 J, 98 m; 5000 N and 250000 N); figure points follow v²/8 for 4 m/s² and match the alt text.
+- Practices tested at both ends: 10.7 m to 128.0 m, and 7500 N to 14482 N. No combination gives 9000 N, 32 m or 35 m.
+- Slider force range moved to 3500–8000 N so it can no longer show the past paper's 9000 N; default now reads 5.2 m/s², 181 kJ, 27.8 m.
+- The force-estimate stop's heading no longer says "(Higher tier)": one course asks everyone to estimate decelerations and forces. The label now sits on the sentence about the force, and the matching check lost its label.
+- Replaced a "mistake" that marked a correct statement wrong (friction heats the brakes) with a real slip about braking force and distance.
+- `primary` flags: only two courses have primary points. Both are taught everything they ask for. One has a worked example; the other's only pack question is a crumple-zone momentum investigation, so it rightly has none. AQA (non-primary) has spec codes only, and its braking content is taught in its primary stopping-distance note.
+- The passenger tip is backed by a scheme in the full pack that ignores effects on passengers.
