@@ -113,3 +113,50 @@ export async function prepareAvatar(file: File): Promise<PreparedAvatar> {
     bitmap.close();
   }
 }
+
+/**
+ * Rasterise an in-app SVG avatar (the Bitmoji builder) to the same 512px JPEG
+ * the `avatars` bucket accepts, so every surface across the site renders it
+ * through the existing signed-URL pipeline without a schema change.
+ */
+export async function renderSvgToAvatarFile(svg: string): Promise<PreparedAvatar> {
+  const blob = new Blob([svg], { type: "image/svg+xml;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  try {
+    const img = await new Promise<HTMLImageElement>((resolve, reject) => {
+      const el = new Image();
+      el.onload = () => resolve(el);
+      el.onerror = () => reject(new Error("Could not render avatar image"));
+      el.src = url;
+    });
+
+    const canvas = document.createElement("canvas");
+    canvas.width = AVATAR_EDGE;
+    canvas.height = AVATAR_EDGE;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return { ok: false, reason: "Could not render your avatar in this browser." };
+
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(0, 0, AVATAR_EDGE, AVATAR_EDGE);
+    ctx.drawImage(img, 0, 0, AVATAR_EDGE, AVATAR_EDGE);
+
+    for (const quality of [0.92, ...QUALITY_STEPS]) {
+      const outBlob = await canvasToBlob(canvas, quality);
+      if (outBlob && outBlob.size <= AVATAR_MAX_BYTES) {
+        return {
+          ok: true,
+          file: new File([outBlob], "avatar.jpg", {
+            type: "image/jpeg",
+            lastModified: Date.now(),
+          }),
+        };
+      }
+    }
+
+    return { ok: false, reason: "Could not encode your avatar. Try again." };
+  } catch {
+    return { ok: false, reason: "Could not render your avatar. Try again." };
+  } finally {
+    URL.revokeObjectURL(url);
+  }
+}
