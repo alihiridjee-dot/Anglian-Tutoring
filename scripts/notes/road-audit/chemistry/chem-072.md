@@ -10,3 +10,11 @@
 - **Hard for a beginner**: "dynamic" is defined before the student has seen a picture of two reactions running at once; there is no picture of what you see when copper sulfate is heated.
 - **Science**: right throughout, but nothing warns that "the concentrations are equal" loses the mark; several schemes reject it.
 - **Maths/figures**: the rate graph has no time unit and levels off at a different point from the concentration graph beside it; both now level off at 5 minutes. The hydrated-salt sum in the IGCSE extra is right (x = 5).
+
+## Check
+
+- The quick check "how can you tell a reaction is reversible" asked exactly what two pack questions ask (answer: the ⇌ sign); replaced with one on which substances the reverse reaction makes.
+- New AQA energy sum recomputed: 6.00 × 10.0 ÷ 40.0 = 1.50 kJ taken in, 1.50 kJ given out back; no pack question uses these numbers or this salt. Practice gives 0.50 to 5.00 kJ at its ends (2 g and 20 g), right.
+- Hydrated-salt sum in the IGCSE extra right (0.900 g water, 0.0100 and 0.0500 mol, x = 5) and unlike the pack's CuSO₄·xH₂O numbers.
+- Rate graph and concentration figure both level at 5 min; A falls 0.4 as C rises 0.4 at every point. Reversible arrow, equal-and-opposite energy, copper sulfate (blue/white) and ammonium chloride (shared), cobalt chloride (Cambridge extra) all correct.
+- Every audit line is fixed. Five worked examples match their pack questions and schemes; the "concentrations equal" tip matches the schemes that reject it.

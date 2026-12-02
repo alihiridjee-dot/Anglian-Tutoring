@@ -3,175 +3,315 @@
   "concept_id": "chem-078",
   "subject": "chemistry",
   "title": "Cracking",
-  "key_idea": "Cracking breaks large, less useful hydrocarbon molecules into smaller, more useful ones. It uses high temperature with a catalyst or steam. The products are smaller alkanes and alkenes, which are in high demand as fuels and for making polymers.",
+  "key_idea": "**Cracking** breaks long-chain alkanes into shorter alkanes and **alkenes**. It needs a high temperature with a catalyst or with steam. It is needed because crude oil gives too many long chains and too few short ones.",
   "sections": [
     {
-      "heading": "What cracking does",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Big into small" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Cracking turns large hydrocarbons from the fractions of crude oil into smaller ones."
+          "text": "Crude oil gives plenty of big hydrocarbon molecules but not enough small ones. Cracking breaks big alkane molecules into smaller, more useful ones. It makes fuels like petrol, and the alkenes used to make plastics."
         },
+        {
+          "type": "analogy",
+          "text": "A bakery bakes far more giant loaves than anyone buys, and runs out of rolls every morning. So the baker cuts the spare giant loaves into rolls. Now the shelves match what customers want.",
+          "map": [
+            { "emoji": "🍞", "lead": "The giant loaves", "text": "are the **long-chain alkanes**: too many, and not much wanted." },
+            { "emoji": "🥯", "lead": "The rolls", "text": "are the **short-chain molecules**: wanted by everyone, and in short supply." },
+            { "emoji": "🔪", "lead": "Cutting them up", "text": "is **cracking**." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Cracking",
-              "meaning": "Breaking down large hydrocarbon molecules into smaller, more useful molecules."
-            },
-            {
-              "term": "Alkene",
-              "meaning": "A hydrocarbon with a C=C double bond. It is unsaturated."
-            }
+            { "term": "Cracking", "meaning": "Breaking long-chain hydrocarbons into shorter, more useful molecules." },
+            { "term": "Saturated", "meaning": "Has only single bonds between carbon atoms. Alkanes are saturated." },
+            { "term": "Unsaturated", "meaning": "Has a C=C double bond. Alkenes are unsaturated." },
+            { "term": "Alkene", "meaning": "A hydrocarbon with one C=C double bond, such as ethene, C₂H₄." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The large molecules are saturated alkanes.",
-            "The products include smaller alkanes and alkenes.",
-            "The total number of each type of atom stays the same, so the equation must balance."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "An example of cracking",
-          "formula": "C₁₀H₂₂ → C₈H₁₈ + C₂H₄",
-          "arrows": [
-            {
-              "point": "C₁₀H₂₂",
-              "label": "Decane, a large alkane"
-            },
-            {
-              "point": "C₈H₁₈",
-              "label": "Octane, a smaller alkane"
-            },
-            {
-              "point": "C₂H₄",
-              "label": "Ethene, an alkene"
-            }
-          ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "flow",
-            "alt": "A large alkane is heated with a catalyst or steam and becomes a smaller alkane and an alkene.",
-            "steps": [
-              "Large alkane molecule",
-              "High temperature with a catalyst or steam",
-              "Smaller alkane and an alkene"
-            ]
-          }
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "practice",
-            "alt": "Practise working out the hydrogen atoms in the alkane made when decane is cracked.",
-            "question": "Decane, C₁₀H₂₂, is cracked into one alkene molecule with **{k}** carbon atoms and one alkane molecule. Alkenes have the formula CₙH₂ₙ. How many hydrogen atoms are in the alkane molecule?",
-            "variables": [
-              {
-                "id": "k",
-                "min": 2,
-                "max": 6,
-                "step": 1
-              }
-            ],
-            "answer": {
-              "formula": "22 - 2 * k",
-              "decimals": 0
-            },
-            "working": [
-              "The alkene has {k} carbon atoms, so it has 2 × {k} hydrogen atoms.",
-              "Hydrogen atoms in the alkane = 22 − 2 × {k} = **{answer}**."
-            ]
-          }
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Cracking breaks large alkanes into smaller alkanes and alkenes.",
-            "Equations for cracking must have the same atoms on both sides."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "How cracking is done",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Cracking needs a high temperature. There are two main methods."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Catalytic cracking:** uses a catalyst at a high temperature.",
-            "**Steam cracking:** uses steam at a high temperature."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Cracking uses a high temperature with a catalyst or steam.",
-            "The two methods are catalytic cracking and steam cracking."
-          ]
+          "type": "quick-check",
+          "q": "What does cracking do to an alkane molecule?",
+          "options": ["Breaks it into smaller molecules", "Joins it to other molecules to make a bigger one", "Separates it from other molecules by boiling point"],
+          "answer": 0,
+          "right": "Yes. Cracking is a chemical reaction that breaks long chains into shorter ones.",
+          "wrong": "Not quite. Think about the bakery: big loaves become rolls."
         }
       ]
     },
     {
       "heading": "Why cracking is needed",
+      "stop": { "emoji": "⚖️", "word": "Supply and demand" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Crude oil does not contain the fractions in the amounts that people need."
+          "text": "This stop explains why oil companies crack their oil. Fractional distillation gives each fraction in set amounts, and those amounts don't match what people buy."
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Supply and demand for four fractions",
+            "alt": "A bar chart of the percentage of crude oil each fraction makes up, beside the percentage customers want. Gases: 3 supplied, 7 wanted. Petrol: 9 supplied, 26 wanted. Diesel: 19 supplied, 25 wanted. Bitumen: 30 supplied, 6 wanted.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": { "title": "fraction", "categories": ["Gases", "Petrol", "Diesel", "Bitumen"] },
+              "y": { "title": "percentage", "min": 0, "max": 30, "step": 5 },
+              "series": [
+                { "name": "supplied", "values": [3, 9, 19, 30] },
+                { "name": "wanted", "values": [7, 26, 25, 6] }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "There is a high demand for fuels with small molecules, such as petrol.",
-            "Crude oil does not supply enough small molecules, and there is a surplus of large molecules.",
-            "Small molecules are more flammable, so they are better fuels.",
-            "Alkenes are more reactive than alkanes. They are used to make polymers and as starting materials for many other chemicals."
+            { "emoji": "📉", "lead": "Too much:", "text": "crude oil gives a **surplus** of long-chain fractions, like bitumen. Demand for them is low." },
+            { "emoji": "📈", "lead": "Too little:", "text": "there is **high demand** for short-chain fractions, like petrol, but crude oil doesn't supply enough." },
+            { "emoji": "🔨", "lead": "The fix:", "text": "cracking turns spare long chains into short ones, so supply matches demand." },
+            { "emoji": "🧱", "lead": "A bonus:", "text": "cracking also makes **alkenes**, which are needed to make polymers." }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Product of cracking", "Why it is useful"],
-          "rows": [
-            [
-              "Smaller alkanes",
-              "In high demand as fuels, because small molecules are more flammable"
-            ],
-            ["Alkenes", "Used to produce polymers and as starting materials for other chemicals"]
-          ]
+          "type": "paragraph",
+          "text": "Short chains make better fuels. They have **lower boiling points** and are **more flammable**, so they catch fire easily."
         },
         {
-          "type": "key-points",
+          "type": "tip",
+          "text": "Mark schemes reward supply and demand: a surplus of long chains and not enough short ones to meet demand. Saying the molecules are just \"too long\" can earn nothing."
+        },
+        {
+          "type": "quick-check",
+          "q": "In the bar chart, which fraction does crude oil supply more of than customers want?",
+          "options": ["Petrol", "Bitumen", "Gases"],
+          "answer": 1,
+          "right": "Right. 30% of the crude oil is bitumen, but only 6% is wanted. That surplus is what gets cracked.",
+          "wrong": "Not quite. Look for the fraction whose supply bar is taller than its demand bar."
+        }
+      ]
+    },
+    {
+      "heading": "How cracking is done",
+      "stop": { "emoji": "🔥", "word": "Heat, catalyst, steam" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the two ways to crack. Both start by heating the long-chain alkanes until they turn into a vapour."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Cracking in four stages: long-chain alkanes are heated, the vapour meets a hot catalyst or steam, the chains break, and shorter alkanes and alkenes come out.",
+            "stops": [
+              { "emoji": "🛢️", "label": "Long chains", "word": "Heated" },
+              { "emoji": "💨", "label": "Vapour", "word": "Catalyst or steam" },
+              { "emoji": "💥", "label": "Bonds break", "word": "Chains split" },
+              { "emoji": "⛽", "label": "Products", "word": "Alkane + alkene" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "Cracking makes more of the small molecules that are in high demand.",
-            "Smaller alkanes are used as fuels. Alkenes are used to make polymers and other chemicals."
+            { "emoji": "🧪", "lead": "Catalytic cracking:", "text": "the hot vapour is passed over a **hot catalyst**. The catalyst speeds up the breaking of the chains." },
+            { "emoji": "♨️", "lead": "Steam cracking:", "text": "the vapour is mixed with **steam** and heated to a very **high temperature**." },
+            { "emoji": "🌡️", "lead": "Both methods:", "text": "need a **high temperature**, several hundred °C." }
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Cracking needs oxygen", "right": "No oxygen: the chains break, they don't burn" },
+            { "wrong": "Cracking is a physical change, like distillation", "right": "It is a chemical reaction: bonds in the molecules break" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A refinery has run out of catalyst. Which way of cracking can it still use?",
+          "options": ["Steam cracking", "Fractional distillation", "Cooling the vapour"],
+          "answer": 0,
+          "right": "Yes. Steam cracking uses steam and a very high temperature, with no catalyst.",
+          "wrong": "Not quite. Only one of these breaks molecules, and it doesn't need a catalyst."
+        }
+      ]
+    },
+    {
+      "heading": "Balancing cracking equations",
+      "stop": { "emoji": "🧮", "word": "Count the atoms" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how to balance a cracking equation. No atoms are made or lost, so every C and every H on the left must turn up on the right."
+        },
+        {
+          "type": "equation",
+          "label": "A cracking equation",
+          "formula": "C₉H₂₀ → C₇H₁₆ + C₂H₄",
+          "arrows": [
+            { "point": "C₉H₂₀", "label": "Long-chain alkane: saturated" },
+            { "point": "C₇H₁₆", "label": "Shorter alkane" },
+            { "point": "C₂H₄", "label": "Ethene, an alkene: unsaturated" }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔗", "lead": "Alkanes are CₙH₂ₙ₊₂:", "text": "C₇H₁₆ has 2 × 7 + 2 = 16 hydrogen atoms." },
+            { "emoji": "➰", "lead": "Alkenes are CₙH₂ₙ:", "text": "C₂H₄ has 2 × 2 = 4 hydrogen atoms." },
+            { "emoji": "✅", "lead": "Check:", "text": "carbon 7 + 2 = 9 and hydrogen 16 + 4 = 20, the same as the left." }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Count", "text": "Count the carbon and hydrogen atoms on the left." },
+            { "lead": "Subtract", "text": "Take away the atoms in the products you are given. What is left makes the missing product." },
+            { "lead": "Check the formula", "text": "See if what is left fits CₙH₂ₙ (an alkene) or CₙH₂ₙ₊₂ (an alkane), or is H₂." },
+            { "lead": "Big numbers", "text": "If you get several of one molecule, write a big number in front of it.", "why": "You never change the small numbers inside a formula." }
+          ]
+        },
+        { "type": "subheading", "text": "Example: more than one alkene" },
+        {
+          "type": "worked",
+          "items": [
+            "Undecane, C₁₁H₂₄, cracks into pentane, C₅H₁₂, and ethene, C₂H₄, only. Balance the equation.",
+            "Carbon left for ethene: 11 − 5 = 6",
+            "Each ethene has 2 carbon atoms: 6 ÷ 2 = 3 ethene molecules",
+            "Check hydrogen: 12 + 3 × 4 = 24, the same as undecane",
+            "**C₁₁H₂₄ → C₅H₁₂ + 3C₂H₄**"
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Big number or small number",
+          "formula": "C₁₁H₂₄ → C₅H₁₂ + 3C₂H₄",
+          "arrows": [
+            { "point": "3", "in": "3C₂H₄", "label": "Balancing number: 3 molecules" },
+            { "point": "₄", "in": "3C₂H₄", "label": "Part of the formula: never change it" }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Writing C₆H₁₂ to use up the 6 carbons", "right": "Read the question: if it says ethene only, write 3C₂H₄" },
+            { "wrong": "Balancing carbon and stopping", "right": "Always check the hydrogen too" }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out the hydrogen atoms in the alkane made when a long alkane cracks into propene and one other alkane.",
+            "question": "An alkane with {n} carbon atoms is cracked into one molecule of propene, C₃H₆, and one other alkane. How many hydrogen atoms does the other alkane have?",
+            "variables": [{ "id": "n", "min": 17, "max": 23, "step": 2 }],
+            "answer": { "formula": "2 * n + 2 - 6", "decimals": 0 },
+            "working": [
+              "The starting alkane has 2 × {n} + 2 hydrogen atoms (CₙH₂ₙ₊₂).",
+              "Propene takes 6 of them.",
+              "Hydrogen atoms in the other alkane = 2 × {n} + 2 − 6 = **{answer}**"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "C₁₇H₃₆ → C₉H₂₀ + ? Which formula balances the equation?",
+          "options": ["C₈H₁₆", "C₈H₁₈", "C₈H₁₄"],
+          "answer": 0,
+          "right": "Right. 17 − 9 = 8 carbons and 36 − 20 = 16 hydrogens. C₈H₁₆ fits CₙH₂ₙ, so it is an alkene.",
+          "wrong": "Not quite. Subtract the carbons, then subtract the hydrogens."
+        }
+      ]
+    },
+    {
+      "heading": "What the products are for",
+      "stop": { "emoji": "🏭", "word": "Fuels and plastics" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why both products of cracking are worth making."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⛽", "lead": "Shorter alkanes:", "text": "used as **fuels**, such as petrol. Demand for them is high." },
+            { "emoji": "🧱", "lead": "Alkenes:", "text": "used to make **polymers** (plastics), such as poly(ethene)." },
+            { "emoji": "⚗️", "lead": "Alkenes again:", "text": "**starting materials** for many other chemicals, such as ethanol." },
+            { "emoji": "⚡", "lead": "Why alkenes react:", "text": "the C=C double bond makes them **more reactive** than alkanes. They turn bromine water from orange to colourless." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Modern life depends on these products. Fuels run cars, lorries and planes, and polymers make packaging, clothes and pipes."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort cracking products by formula into alkanes, used as fuels, and alkenes, used to make polymers.",
+            "prompt": "Sort each product: alkane or alkene?",
+            "groups": ["Alkane: a fuel", "Alkene: for polymers"],
+            "items": [
+              { "text": "C₅H₁₂", "group": 0 },
+              { "text": "C₇H₁₆", "group": 0 },
+              { "text": "C₉H₂₀", "group": 0 },
+              { "text": "C₂H₄", "group": 1 },
+              { "text": "C₅H₁₀", "group": 1 },
+              { "text": "C₈H₁₆", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why are alkenes useful starting materials for making other chemicals?",
+          "options": ["Their C=C double bond makes them reactive", "They are saturated", "They are the most flammable fuels"],
+          "answer": 0,
+          "right": "Yes. The double bond can open up and join to other atoms.",
+          "wrong": "Not quite. What does an alkene have that an alkane doesn't?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Give two conditions used for cracking.",
-      "a": "Any two from: high temperature; catalyst; steam.",
-      "marks": 2
+      "q": "Cracking an alkane gives two kinds of hydrocarbon. Name both kinds, and say which one is unsaturated.",
+      "a": "Smaller alkanes and alkenes. The alkenes are unsaturated: they have a C=C double bond.",
+      "marks": 2,
+      "points": ["Smaller **alkanes** and **alkenes**", "The **alkenes** are unsaturated (C=C double bond)"]
     },
     {
-      "q": "Explain why large hydrocarbon molecules in the diesel oil fraction are cracked.",
-      "a": "There is a greater demand for smaller molecules. Smaller molecules are more useful, for example better fuels, or are used to make alkenes or polymers.",
-      "marks": 2
+      "q": "Complete the equation: C₁₈H₃₈ → C₁₁H₂₄ + ____",
+      "a": "C₇H₁₄. Carbon: 18 − 11 = 7. Hydrogen: 38 − 24 = 14.",
+      "marks": 2,
+      "points": ["Carbon 18 − 11 = 7 and hydrogen 38 − 24 = 14", "**C₇H₁₄**"]
     },
     {
-      "q": "C₁₀H₂₂ → C₆H₁₄ + ____. Complete the equation.",
-      "a": "C₄H₈. The atoms on the right must add up to C₁₀H₂₂.",
-      "marks": 1
+      "q": "Icosane, C₂₀H₄₂, cracks into one molecule of C₁₁H₂₄ and some molecules of propene, C₃H₆, only. Write the balanced equation.",
+      "a": "C₂₀H₄₂ → C₁₁H₂₄ + 3C₃H₆. Carbon left: 20 − 11 = 9, and 9 ÷ 3 = 3 propene. Hydrogen: 24 + 3 × 6 = 42.",
+      "marks": 2,
+      "points": ["9 carbons left, so **3** propene molecules", "**C₂₀H₄₂ → C₁₁H₂₄ + 3C₃H₆**"]
+    },
+    {
+      "q": "A refinery's crude oil is 28% heavy fuel oil, but only 5% of its orders are for heavy fuel oil. Petrol is 8% of the crude oil but 31% of the orders. Explain how cracking helps the refinery.",
+      "a": "There is a surplus of heavy fuel oil and a shortage of petrol. Cracking breaks the long-chain molecules in heavy fuel oil into shorter ones like petrol, so supply matches demand. It also makes alkenes for polymers.",
+      "marks": 3,
+      "points": ["A **surplus** of heavy fuel oil (supply greater than demand)", "**Not enough** petrol to meet demand", "Cracking turns the **long chains** into **shorter** ones, such as petrol"]
+    },
+    {
+      "q": "Give two reasons why short-chain alkanes are better fuels than long-chain alkanes.",
+      "a": "They have lower boiling points, and they are more flammable, so they ignite easily.",
+      "marks": 2,
+      "points": ["**Lower boiling point**", "**More flammable**: they ignite easily"]
+    },
+    {
+      "q": "Give one difference between catalytic cracking and steam cracking.",
+      "a": "Catalytic cracking passes the vapour over a hot catalyst. Steam cracking mixes it with steam at a very high temperature, with no catalyst.",
+      "marks": 1,
+      "points": ["Catalytic uses a **hot catalyst**; steam cracking uses **steam** (and no catalyst)"]
     }
   ],
   "boards": {
@@ -180,44 +320,40 @@
       "worked_example": {
         "exemplar_id": "cec234ee-5d5d-46a3-8cef-5861fa858664",
         "source": "AQA jun 2022, Paper 2 (H), Q04.6",
-        "question": "The heavy fuel oil fraction can be processed to produce smaller hydrocarbon molecules.\n\nName the process which produces smaller hydrocarbon molecules from heavy fuel oil.\n\nGive the conditions used in this process.",
+        "question": "The heavy fuel oil fraction can be processed to produce smaller hydrocarbon molecules.\n\n**Name the process which produces smaller hydrocarbon molecules from heavy fuel oil.**\n\n**Give the conditions used in this process.**",
         "marks": 3,
-        "answer_points": [
-          "Cracking.",
-          "High temperature (a stated temperature in the range 300 to 900 °C is allowed).",
-          "Steam or a catalyst."
+        "think": [
+          "Long molecules into smaller ones: that is cracking.",
+          "Both methods need a high temperature.",
+          "Then add what the vapour meets: a catalyst, or steam."
         ],
-        "tip": "One mark each for the name, the temperature and the steam or catalyst."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Alkenes react with **bromine water**, which is the test for an alkene.",
-                "Add bromine water to the hydrocarbon and shake. An alkene changes it from orange to **colourless**. An alkane leaves it orange."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "**Cracking**",
+          "A **high temperature**",
+          "**Steam** or a **catalyst**"
+        ],
+        "tip": "A stated temperature between 300 and 900 °C is allowed in place of \"high temperature\"."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 8.16", "EDEX 8.17"],
       "worked_example": {
         "exemplar_id": "3b26ec81-fd4d-4d9d-be63-bf78ccf8a4e9",
         "source": "EDEXCEL jun 2023, Paper 2 (H), Q9(b)",
-        "question": "Crude oil is a mixture of hydrocarbons.\nCrude oil can be separated into useful fractions by the process of fractional distillation in a fractionating column.\n\nHydrocarbon X was cracked to form one molecule of hexane, C₆H₁₄, and one molecule of alkene Y.\nX → C₆H₁₄ + Y\nThe relative formula mass of Y is 56.\nThe empirical formula of Y is CH₂.\nDeduce the molecular formula of hydrocarbon X.\nShow your working.\n(relative atomic masses: H = 1.0, C = 12)",
+        "question": "Crude oil is a mixture of hydrocarbons.\n\nHydrocarbon X was cracked to form one molecule of hexane, C₆H₁₄, and one molecule of alkene Y.\n\nX → C₆H₁₄ + Y\n\nThe relative formula mass of Y is 56. The empirical formula of Y is CH₂.\n\n**Deduce the molecular formula of hydrocarbon X.**\n\nShow your working. (relative atomic masses: H = 1.0, C = 12)",
         "marks": 4,
-        "answer_points": [
-          "Mr of CH₂ = 12 + (2 × 1) = 14.",
-          "56 ÷ 14 = 4.",
-          "Formula of Y = 4 × CH₂ = C₄H₈.",
-          "Formula of X = C₆H₁₄ + C₄H₈ = C₁₀H₂₂."
+        "think": [
+          "Find the mass of one CH₂ unit.",
+          "How many CH₂ units make 56? That gives Y's formula.",
+          "X holds every atom of both products, so add the two formulae."
         ],
-        "tip": "One mark for each step. Marks can follow through from an earlier error if the working is shown."
+        "answer_points": [
+          "Mᵣ of CH₂ = 12 + (2 × 1) = 14",
+          "56 ÷ 14 = 4",
+          "Y = 4 × CH₂ = C₄H₈",
+          "X = C₆H₁₄ + C₄H₈ = **C₁₀H₂₂**"
+        ],
+        "tip": "The last mark needs X written as a formula. Marks can follow on from an earlier slip if your working is shown."
       }
     },
     "ocr": {
@@ -225,12 +361,20 @@
       "worked_example": {
         "exemplar_id": "0a803438-44c3-4f13-9ecd-d54a2761a3f0",
         "source": "OCR nov 2021, Paper 4, Q20(b)(i)",
-        "question": "After crude oil is separated into fractions, some fractions are then cracked.\n\nExplain why some fractions are cracked.",
+        "question": "The fractional distillation of crude oil makes many useful fractions. After crude oil is separated into fractions, some fractions are then cracked.\n\n**Explain why some fractions are cracked.**",
         "marks": 3,
-        "answer_points": [
-          "Any three from: high demand for smaller molecules; smaller molecules are used for fuels and alkenes are used for polymers; not enough supply of smaller molecules; a surplus of larger molecules; cracking changes larger molecules into smaller molecules or alkenes."
+        "think": [
+          "Think supply and demand: what is there too much of, and too little of?",
+          "Say what cracking does to the molecules.",
+          "Say what the products are used for."
         ],
-        "tip": "Named examples are allowed, such as bitumen as the larger molecule and LPG or petrol as the smaller."
+        "answer_points": [
+          "There is a **high demand** for smaller molecules, and **not enough** of them in crude oil",
+          "There is a **surplus** of larger molecules",
+          "Cracking changes larger molecules into **smaller** ones and **alkenes**",
+          "Smaller molecules are used as **fuels**; alkenes are used to make **polymers**"
+        ],
+        "tip": "Any three of these points score. Named examples are allowed, such as bitumen for a larger molecule and petrol or LPG for a smaller one."
       }
     },
     "cambridge_igcse": {
@@ -238,38 +382,44 @@
       "worked_example": {
         "exemplar_id": "69d9c54c-9754-49f8-bd59-3720c8a480a7",
         "source": "CAMBRIDGE nov 2024, Paper 42, Q5(c)(i)",
-        "question": "When one molecule of dodecane, C₁₂H₂₆, is cracked, three molecules of but-1-ene, C₄H₈, and one other product are formed.\n\nUse molecular formulae to complete the symbol equation for this reaction.\n\nC₁₂H₂₆ → ______ + ______",
+        "question": "Alkenes are manufactured by cracking larger alkane molecules.\n\nWhen one molecule of dodecane, C₁₂H₂₆, is cracked, three molecules of but-1-ene, C₄H₈, and one other product are formed.\n\n**Use molecular formulae to complete the symbol equation for this reaction.**\n\nC₁₂H₂₆ → ______ + ______",
         "marks": 2,
-        "answer_points": ["C₁₂H₂₆ → 3C₄H₈ + H₂", "The other product is hydrogen, H₂."],
-        "tip": "Count the carbon and hydrogen atoms on each side to find the missing product."
+        "think": [
+          "Three but-1-ene molecules hold 3 × 4 = 12 carbon atoms, so no carbon is left.",
+          "They hold 3 × 8 = 24 hydrogen atoms, and dodecane has 26.",
+          "Two hydrogen atoms are left over. What molecule is that?"
+        ],
+        "answer_points": [
+          "**3C₄H₈**",
+          "C₁₂H₂₆ → 3C₄H₈ + **H₂**"
+        ],
+        "tip": "One mark is for the but-1-ene formula, C₄H₈. The other is for the whole equation balanced."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Cracking that makes hydrogen",
+          "stop": { "emoji": "🎈", "word": "Hydrogen too" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Cracking uses a high temperature and a catalyst. It makes alkenes and also hydrogen."
+              "text": "Cracking with a high temperature and a catalyst can make **hydrogen** as well as alkenes. Then the only products may be alkenes and H₂."
             },
             {
-              "type": "equation",
-              "label": "Cracking that makes hydrogen",
-              "formula": "C₁₂H₂₆ → 3C₄H₈ + H₂",
-              "arrows": [
-                {
-                  "point": "C₁₂H₂₆",
-                  "label": "Dodecane, a large alkane"
-                },
-                {
-                  "point": "C₄H₈",
-                  "label": "But-1-ene, an alkene"
-                },
-                {
-                  "point": "H₂",
-                  "in": "+ H₂",
-                  "label": "Hydrogen"
-                }
+              "type": "worked",
+              "items": [
+                "Hexane, C₆H₁₄, cracks into two propene molecules and one other product.",
+                "Carbon in 2C₃H₆: 2 × 3 = 6, so no carbon is left",
+                "Hydrogen in 2C₃H₆: 2 × 6 = 12, and 14 − 12 = 2 left",
+                "**C₆H₁₄ → 2C₃H₆ + H₂**"
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "C₁₀H₂₂ → 2C₅H₁₀ + ? What is the other product?",
+              "options": ["H₂", "CH₄", "C₂H₄"],
+              "answer": 0,
+              "right": "Right. 2C₅H₁₀ holds all 10 carbons and 20 hydrogens, leaving 2 hydrogens: H₂.",
+              "wrong": "Not quite. Count the carbons in 2C₅H₁₀ first. Is any carbon left?"
             }
           ]
         }
@@ -280,28 +430,37 @@
       "worked_example": {
         "exemplar_id": "cca39f99-6192-4f3f-b3f1-54bc09ac62fa",
         "source": "EDEXCEL jun 2024, Paper 1 (CR), Q8(b)",
-        "question": "Some of the products of fractional distillation are then cracked.\n\nThis equation represents a reaction that occurs during cracking.\n\nC₁₅H₃₂ → C₈H₁₈ + C₃H₆ + 2C₂H₄\n\nExplain why cracking is an important process in the oil industry.",
+        "question": "Some of the products of fractional distillation are then cracked.\n\nThis equation represents a reaction that occurs during cracking.\n\nC₁₅H₃₂ → C₈H₁₈ + C₃H₆ + 2C₂H₄\n\n**Explain why cracking is an important process in the oil industry.**",
         "marks": 4,
-        "answer_points": [
-          "Fractional distillation of crude oil produces more long-chain hydrocarbons than can be used directly (there is less demand for them).",
-          "Cracking produces shorter-chain alkanes.",
-          "These are more flammable and more useful as fuels, such as petrol.",
-          "Cracking produces alkenes.",
-          "Alkenes are used to make polymers (plastics)."
+        "think": [
+          "Start with supply and demand for long-chain hydrocarbons.",
+          "Name each product type cracking makes.",
+          "Give the use of each, straight after naming it."
         ],
-        "tip": "Any four of these points score the four marks."
+        "answer_points": [
+          "Fractional distillation gives **more long-chain hydrocarbons** than can be used",
+          "Cracking makes **shorter-chain alkanes**",
+          "which are **more flammable** and more useful as **fuels**, such as petrol",
+          "Cracking makes **alkenes**",
+          "which are used to make **polymers** (plastics)"
+        ],
+        "tip": "Any four points score. A use only earns its mark after you have named its product: shorter alkanes before fuels, alkenes before polymers."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Conditions for catalytic cracking",
+          "stop": { "emoji": "🌡️", "word": "Silica, 600–700 °C" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Catalytic cracking has set conditions."
+              "text": "Catalytic cracking has set conditions you need to learn."
             },
             {
-              "type": "list",
-              "items": ["The catalyst is silica or alumina.", "The temperature is 600 to 700 °C."]
+              "type": "rows",
+              "items": [
+                { "emoji": "🪨", "lead": "Catalyst:", "text": "**silica** (silicon dioxide, SiO₂) or **alumina** (aluminium oxide, Al₂O₃)." },
+                { "emoji": "🔥", "lead": "Temperature:", "text": "**600–700 °C**." }
+              ]
             }
           ]
         }
@@ -310,8 +469,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "5b293b36-7e41-4ea1-9b1c-bca44d39d578",
       "2665b448-2a57-4167-b40b-12e71191a704",
@@ -329,8 +488,6 @@
       "0a803438-44c3-4f13-9ecd-d54a2761a3f0",
       "69d9c54c-9754-49f8-bd59-3720c8a480a7",
       "cca39f99-6192-4f3f-b3f1-54bc09ac62fa"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27"
+    ]
   }
 }

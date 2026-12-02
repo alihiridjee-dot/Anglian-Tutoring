@@ -3,198 +3,224 @@
   "concept_id": "phys-058",
   "subject": "physics",
   "title": "Required practical: force, mass and acceleration",
-  "key_idea": "Investigate how acceleration depends on force and on mass using a trolley. Keep the total mass constant when changing the force. Compensate for friction. Measure acceleration with light gates, or from distance and time.",
+  "key_idea": "A falling hanger pulls a trolley along a runway, and light gates measure its acceleration. Change the force by moving masses from the trolley to the hanger, so the total mass stays the same. Then keep the force fixed and change the mass.",
   "sections": [
     {
-      "heading": "Aim and variables",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Two experiments" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This practical shows how the acceleration of an object depends on the resultant force on it and on its mass. There are two investigations."
+          "text": "Newton's second law says acceleration depends on the resultant force and on the mass. This practical tests both parts, one at a time."
         },
         {
-          "type": "table",
-          "columns": ["Variable", "Force varied", "Mass varied"],
-          "rows": [
-            ["Independent variable", "Resultant force (N)", "Mass of the moving system (kg)"],
-            ["Dependent variable", "Acceleration (m/s²)", "Acceleration (m/s²)"],
-            ["Control variable", "Mass of the system", "Resultant force"]
+          "type": "rows",
+          "items": [
+            { "emoji": "1️⃣", "lead": "Experiment 1:", "text": "change the **force**, keep the **mass** the same, and measure the acceleration." },
+            { "emoji": "2️⃣", "lead": "Experiment 2:", "text": "change the **mass**, keep the **force** the same, and measure the acceleration." }
           ]
         },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Moving system",
-              "meaning": "The trolley plus the weight hanger and masses attached to it."
-            },
-            {
-              "term": "Compensating for friction",
-              "meaning": "Tilting the runway so friction is balanced and the trolley rolls at a constant speed."
-            }
+            { "term": "Independent variable", "meaning": "The one **you change** on purpose." },
+            { "term": "Dependent variable", "meaning": "The one **you measure**. Here it is always the acceleration." },
+            { "term": "Control variable", "meaning": "One you **keep the same**, so the test is fair." },
+            { "term": "Moving system", "meaning": "Everything that accelerates together: the trolley, the hanger and all the masses on both." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Investigation 1 varies force and keeps mass constant.",
-            "Investigation 2 varies mass and keeps force constant."
-          ]
+          "type": "quick-check",
+          "q": "In experiment 1, which is the independent variable?",
+          "options": ["The acceleration", "The resultant force", "The mass of the moving system"],
+          "answer": 1,
+          "right": "Right. You change the force on purpose and see what happens to the acceleration.",
+          "wrong": "Not quite. Which one do you choose and change yourself?"
         }
       ]
     },
     {
-      "heading": "The method",
+      "heading": "Setting it up",
+      "stop": { "emoji": "🛤️", "word": "Trolley, string, pulley" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A trolley is pulled along a runway by a weight hanger. The weights on the hanger provide the force."
+          "text": "This stop shows the apparatus and how to stop friction spoiling the results."
+        },
+        {
+          "type": "paragraph",
+          "text": "A trolley sits on a runway on the bench. A string runs from the trolley over a pulley at the edge, down to a hanger holding slotted masses. When you let go, the hanger falls and pulls the trolley along."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "explorer",
+            "alt": "The apparatus for the force, mass and acceleration practical. Tap each part to learn its job.",
+            "prompt": "Tap a part to see its job.",
+            "parts": [
+              { "name": "Trolley", "detail": "The object you accelerate. It carries the slotted masses you aren't using on the hanger." },
+              { "name": "Runway", "detail": "A smooth, straight track. One end is raised a little to cancel out friction." },
+              { "name": "Pulley", "detail": "Clamped to the bench edge. It turns the string downwards and stops it rubbing on the bench." },
+              { "name": "Hanger and slotted masses", "detail": "Their weight pulls the trolley. This weight is the accelerating force, found with W = m × g." },
+              { "name": "Card on the trolley", "detail": "Blocks the light gate as it passes. The time it blocks the beam gives the trolley's speed." },
+              { "name": "Light gates and data logger", "detail": "Two gates time the card. The data logger works out the velocity at each gate and the acceleration." }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "No light gates? A **ticker-tape timer** or a motion sensor and data logger also measure velocity and time. Or time the trolley over a measured distance with a stopclock and metre rule."
+        },
+        { "type": "subheading", "text": "Cancel out friction" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Unhook the hanger.", "text": "Leave the trolley free on the runway." },
+            { "lead": "Raise one end.", "text": "Put a block under the far end of the runway.", "why": "Part of the trolley's weight now acts down the slope and balances friction." },
+            { "lead": "Give it a nudge.", "text": "Adjust the slope until the trolley rolls at a **constant speed**.", "why": "Constant speed means the forces are balanced, so friction is cancelled." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What does the card on the trolley do?",
+          "options": ["It cancels out friction", "It blocks the light gate's beam so the trolley can be timed", "It adds to the accelerating force"],
+          "answer": 1,
+          "right": "Right. The time the card blocks each beam gives the trolley's speed at that gate.",
+          "wrong": "Not quite. Think about what a light gate needs in order to time something."
+        }
+      ]
+    },
+    {
+      "heading": "Changing the force",
+      "stop": { "emoji": "🔄", "word": "Move masses across" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers experiment 1, and why masses go onto the trolley rather than off the bench."
+        },
+        {
+          "type": "paragraph",
+          "text": "The hanger and its masses fall, so they accelerate too. They are part of the **moving system**. If you just added new masses to the hanger, you would change the force **and** the mass at the same time."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🛒", "lead": "Start:", "text": "put all the slotted masses on the trolley." },
+            { "emoji": "↪️", "lead": "Each run:", "text": "move one mass from the trolley to the hanger. The force goes up." },
+            { "emoji": "⚖️", "lead": "Why it's fair:", "text": "mass taken off the trolley equals mass added to the hanger, so the **total mass stays the same**." }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "Put the steps for investigating force and acceleration in order.",
-            "prompt": "Put the steps of the force and acceleration investigation in order.",
+            "alt": "Put the steps for investigating how force affects acceleration in order.",
+            "prompt": "Put the steps of experiment 1 in order.",
             "steps": [
-              "Set up a trolley on a runway, joined by a string over a pulley to a weight hanger.",
-              "Raise one end of the runway until the trolley rolls at a constant speed, to compensate for friction.",
-              "Put all the slotted masses on the trolley, so the total mass is fixed.",
-              "Release the trolley and use light gates to measure its acceleration.",
-              "Move one mass from the trolley to the hanger to increase the force, then repeat.",
+              "Set up the trolley on the runway, joined by a string over a pulley to a hanger.",
+              "Raise one end of the runway until the trolley rolls at a constant speed.",
+              "Put all the slotted masses on the trolley.",
+              "Release the trolley and use the light gates to measure its acceleration.",
+              "Move one mass from the trolley to the hanger, then repeat.",
               "Plot a graph of acceleration against force."
             ],
             "free": [[1, 2]]
           }
         },
         {
-          "type": "subheading",
-          "text": "Keeping the mass constant"
-        },
-        {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Transfer mass between the trolley and the hanger.",
-            "Mass removed from the trolley equals mass added to the hanger, so the total mass does not change.",
-            "The force comes from the weight of the masses on the hanger."
+            { "wrong": "Adding new masses to the hanger from the bench", "right": "Move them from the trolley, so the total mass stays fixed" },
+            { "wrong": "Letting the hanger hit the floor before the card passes the second gate", "right": "Move the second gate closer, or shorten the string. Once the hanger lands, the force and the acceleration drop to zero." },
+            { "wrong": "Doing each run once", "right": "Repeat each run and take a mean, to cut the effect of random errors" }
           ]
         },
         {
-          "type": "equation",
-          "label": "Weight",
-          "formula": "W = m × g",
-          "arrows": [
-            {
-              "point": "W",
-              "label": "Weight (N)"
-            },
-            {
-              "point": "m",
-              "label": "Mass (kg)"
-            },
-            {
-              "point": "g",
-              "label": "Gravitational field strength (N/kg)"
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Varying the mass"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Keep the same mass on the hanger, so the force is constant.",
-            "Add masses to the trolley, one at a time.",
-            "Measure the acceleration each time."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Compensate for friction by tilting the runway until the trolley rolls at a constant speed.",
-            "Move masses between trolley and hanger to keep the total mass constant.",
-            "Use light gates, or timing and a ruler, to find the acceleration."
-          ]
+          "type": "quick-check",
+          "q": "What provides the force that accelerates the trolley?",
+          "options": ["The weight of the hanger and its masses", "The tension in the runway", "The trolley's own weight"],
+          "answer": 0,
+          "right": "Right. The hanger's weight pulls the string, and the string pulls the trolley.",
+          "wrong": "Not quite. What falls and pulls the string?"
         }
       ]
     },
     {
-      "heading": "Measuring and interpreting the acceleration",
+      "heading": "Changing the mass",
+      "stop": { "emoji": "🧱", "word": "Same pull, more load" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Light gates and a computer can give the acceleration directly. Without them, use distance and time."
+          "text": "This stop covers experiment 2: the force stays the same and the mass changes."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Fix the force.", "text": "Leave the same masses on the hanger every run.", "why": "The force is the control variable here." },
+            { "lead": "Change the mass.", "text": "Add masses to the trolley, one at a time. Weigh the trolley each time to know the total mass." },
+            { "lead": "Measure.", "text": "Release the trolley and record the acceleration each time." }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📉", "lead": "What you find:", "text": "as the mass goes up, the acceleration goes **down**." },
+            { "emoji": "➗", "lead": "The pattern:", "text": "acceleration is **inversely proportional** to mass. Double the total mass and the acceleration halves." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The force stays the same and the total mass of the moving system is doubled. What happens to the acceleration?",
+          "options": ["It doubles", "It halves", "It stays the same"],
+          "answer": 1,
+          "right": "Right. With a fixed force, acceleration is inversely proportional to mass.",
+          "wrong": "Not quite. A heavier load gets the same pull. Does it speed up faster or slower?"
+        }
+      ]
+    },
+    {
+      "heading": "Results and the graph",
+      "stop": { "emoji": "📈", "word": "Plot, then gradient" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop works out every point from experiment 1, plots them, and reads the graph."
         },
         {
           "type": "equation",
-          "label": "Average acceleration",
-          "formula": "a = Δv / t",
+          "label": "Acceleration",
+          "formula": "a = Δv ÷ t",
           "arrows": [
-            {
-              "point": "a",
-              "label": "Acceleration (m/s²)"
-            },
-            {
-              "point": "Δv",
-              "label": "Change in velocity (m/s)"
-            },
-            {
-              "point": "t",
-              "label": "Time taken (s)"
-            }
+            { "point": "a", "label": "Acceleration (m/s²)" },
+            { "point": "Δv", "label": "Change in velocity (m/s)" },
+            { "point": "t", "label": "Time taken (s)" }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "For a trolley released from rest with constant acceleration, divide distance by time to get the mean speed.",
-            "Double the mean speed to get the final speed.",
-            "Divide the final speed by the time to get the acceleration."
+          "type": "paragraph",
+          "text": "Here, each slotted mass on the hanger adds a force of 0.20 N. The data logger records how much the velocity rises in 0.50 s."
+        },
+        {
+          "type": "table",
+          "columns": ["Force (N)", "Δv in 0.50 s (m/s)", "Acceleration (m/s²)"],
+          "rows": [
+            ["0.20", "0.12", "0.24"],
+            ["0.40", "0.26", "0.52"],
+            ["0.60", "0.37", "0.74"],
+            ["0.80", "0.51", "1.02"],
+            ["1.00", "0.62", "1.24"]
           ]
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "practice",
-            "alt": "Calculate the acceleration of a trolley from the distance and time of its run.",
-            "question": "A trolley is released from rest. It moves {s} m in {t} s with constant acceleration. Calculate its acceleration.",
-            "variables": [
-              {
-                "id": "s",
-                "min": 0.6,
-                "max": 1.6,
-                "step": 0.2
-              },
-              {
-                "id": "t",
-                "min": 1,
-                "max": 2,
-                "step": 0.5
-              }
-            ],
-            "answer": {
-              "formula": "2 * s / (t * t)",
-              "unit": "m/s²",
-              "decimals": 2
-            },
-            "working": [
-              "Mean speed = {s} ÷ {t}",
-              "Final speed = 2 × mean speed",
-              "a = final speed ÷ {t} = {answer} m/s²"
-            ]
-          }
-        },
-        {
-          "type": "subheading",
-          "text": "What the results show"
-        },
-        {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "With constant mass, acceleration is proportional to resultant force: the graph is a straight line through the origin.",
-            "With constant force, acceleration decreases as mass increases."
+            "Each acceleration is Δv ÷ 0.50:",
+            "0.12 ÷ 0.50 = 0.24 m/s²",
+            "0.26 ÷ 0.50 = 0.52 m/s²",
+            "0.37 ÷ 0.50 = 0.74 m/s²",
+            "0.51 ÷ 0.50 = 1.02 m/s²",
+            "0.62 ÷ 0.50 = 1.24 m/s²"
           ]
         },
         {
@@ -202,143 +228,132 @@
           "diagram": {
             "kind": "figure",
             "title": "Acceleration against force",
-            "alt": "Example results for a trolley and hanger of total mass 1.0 kg, with resultant forces from 0.2 N to 1.0 N: the points lie close to a straight line through the origin, so acceleration is proportional to resultant force.",
+            "alt": "Scatter graph of acceleration against resultant force for a moving system of fixed mass. Points: 0.24 m/s² at 0.20 N, 0.52 at 0.40 N, 0.74 at 0.60 N, 1.02 at 0.80 N and 1.24 at 1.00 N. A straight best-fit line runs through the origin, rising 1.25 m/s² for every 1.00 N.",
             "brief": {
               "kind": "scatter",
-              "x": {
-                "title": "resultant force in N",
-                "min": 0,
-                "max": 1,
-                "step": 0.2
-              },
-              "y": {
-                "title": "acceleration in m/s²",
-                "min": 0,
-                "max": 1,
-                "step": 0.2
-              },
+              "x": { "title": "resultant force in N", "min": 0, "max": 1.2, "step": 0.2 },
+              "y": { "title": "acceleration in m/s²", "min": 0, "max": 1.4, "step": 0.2 },
               "series": [
-                {
-                  "name": "trolley",
-                  "points": [
-                    [0.2, 0.19],
-                    [0.4, 0.42],
-                    [0.6, 0.58],
-                    [0.8, 0.81],
-                    [1.0, 0.98]
-                  ]
-                }
+                { "name": "trolley", "points": [[0.2, 0.24], [0.4, 0.52], [0.6, 0.74], [0.8, 1.02], [1.0, 1.24]] }
               ],
-              "lines": [
-                {
-                  "from": [0, 0],
-                  "to": [1, 1]
-                }
-              ]
+              "lines": [{ "from": [0, 0], "to": [1.12, 1.4] }]
             }
           }
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "The acceleration comes from the change in velocity divided by the time taken.",
-            "Acceleration is proportional to force when mass is constant.",
-            "Acceleration decreases as mass increases when force is constant."
+            { "emoji": "📏", "lead": "Straight line through the origin:", "text": "acceleration is **directly proportional** to the resultant force." },
+            { "emoji": "🎯", "lead": "Points close to the line:", "text": "the results are precise. A point far from the line is an **anomaly**: check it and repeat it." }
           ]
+        },
+        { "type": "subheading", "text": "Using the gradient" },
+        {
+          "type": "worked",
+          "items": [
+            "Pick two points on the best-fit line, far apart: (0, 0) and (1.00 N, 1.25 m/s²).",
+            "Gradient = change in a ÷ change in F = 1.25 ÷ 1.00 = 1.25",
+            "Since a = F ÷ m, the gradient is 1 ÷ m.",
+            "m = 1 ÷ 1.25 = 0.80 kg: the mass of the whole moving system"
+          ]
+        },
+        { "type": "subheading", "text": "No light gates?" },
+        {
+          "type": "paragraph",
+          "text": "Release the trolley from rest and time it over a measured distance. Distance ÷ time gives the mean speed. Double it to get the final speed. Then a = final speed ÷ time."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the trolley's acceleration from its change in velocity and the time taken.",
+            "question": "A trolley's velocity rises by {dv} m/s in {t} s. Calculate its acceleration.",
+            "variables": [
+              { "id": "dv", "min": 0.17, "max": 0.47, "step": 0.06 },
+              { "id": "t", "min": 0.5, "max": 1.1, "step": 0.3 }
+            ],
+            "answer": { "formula": "dv / t", "unit": "m/s²", "decimals": 3, "tolerance_percent": 2 },
+            "working": ["a = Δv ÷ t", "a = {dv} ÷ {t}", "a = {answer} m/s²"]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "One point on your graph sits well below the best-fit line. What should you do?",
+          "options": ["Move the line to go through it", "Treat it as an anomaly and repeat that run", "Delete all the results"],
+          "answer": 1,
+          "right": "Right. Check and repeat it, and leave it out of the best-fit line.",
+          "wrong": "Not quite. One odd point shouldn't change the line. What would you check?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the independent variable and the control variable when investigating how force affects acceleration.",
-      "a": "The independent variable is the resultant force. The control variable is the mass of the moving system.",
-      "marks": 2
+      "q": "In experiment 2, name the independent variable, the dependent variable and one control variable.",
+      "a": "Independent: the mass of the moving system. Dependent: the acceleration. Control: the force (the masses on the hanger).",
+      "marks": 3,
+      "points": ["Independent: **mass**", "Dependent: **acceleration**", "Control: the **force** (masses on the hanger)"]
     },
     {
-      "q": "How can the student keep the total mass constant while the force changes?",
-      "a": "Transfer masses between the trolley and the weight hanger.",
-      "marks": 1
+      "q": "Explain why the masses added to the hanger are taken from the trolley.",
+      "a": "The hanger and its masses accelerate with the trolley, so they are part of the moving system. Moving masses from the trolley keeps the total mass the same, so only the force changes.",
+      "marks": 2,
+      "points": ["Mass taken off the trolley **equals** mass added to the hanger", "So the **total mass** of the moving system stays constant"]
     },
     {
-      "q": "Explain how the student can compensate for friction on the runway.",
-      "a": "Raise one end of the runway until the trolley, not attached to the hanger, rolls at a constant speed.",
-      "marks": 2
+      "q": "A trolley's velocity rises by 0.36 m/s in 0.80 s. Calculate its acceleration.",
+      "a": "a = Δv ÷ t = 0.36 ÷ 0.80 = 0.45 m/s².",
+      "marks": 2,
+      "points": ["a = 0.36 ÷ 0.80", "a = **0.45 m/s²**"]
+    },
+    {
+      "q": "Explain how to compensate for friction on the runway.",
+      "a": "Raise one end of the runway until the trolley, without the hanger, rolls at a constant speed when nudged. Part of its weight then balances friction.",
+      "marks": 2,
+      "points": ["**Raise one end** of the runway", "Until the trolley rolls at a **constant speed** (friction balanced)"]
+    },
+    {
+      "q": "A student's graph of acceleration against force is a straight line through the origin with a gradient of 2.0. What does the shape show, and what is the mass of the moving system?",
+      "a": "Acceleration is directly proportional to force. The gradient is 1 ÷ m, so m = 1 ÷ 2.0 = 0.50 kg.",
+      "marks": 3,
+      "points": ["Acceleration is **directly proportional** to force", "Gradient = 1 ÷ m", "m = **0.50 kg**"]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.5.6.2", "AQA T 6.5.4.2"],
-      "worked_example": {
-        "exemplar_id": "c0efcac0-9ebf-45ac-a9f7-f05d87063de8",
-        "source": "AQA jun 2024, Paper 2 (H), Q05.3",
-        "question": "The student held the trolley stationary and then released it. The trolley moved along the runway with a constant acceleration.\nThe student recorded the time taken for the trolley to travel a measured distance along the runway.\nFor one set of results, the force acting through the string was 2.0 N.\n\nDescribe how the acceleration of the trolley can be calculated using the time taken and distance travelled by the trolley.",
-        "marks": 3,
-        "answer_points": [
-          "Divide the distance travelled by the time taken to give the average (mean) velocity",
-          "Double the mean velocity to give the maximum velocity",
-          "Divide the change in velocity by the time taken to give the acceleration"
-        ],
-        "tip": "Speed can be used instead of velocity throughout. Using v² = u² + 2as is also allowed."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The mass hanger must not hit the floor before the trolley passes the second light gate, or the resultant force and the acceleration drop to zero. Move the second gate closer to the first or shorten the string.",
-                "Raising the end of the runway further makes a component of the trolley's weight act along the runway. The resultant force increases, so the acceleration increases.",
-                "Repeat each run and calculate the mean to reduce the effect of **random errors**."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["AQA 4.5.6.2", "AQA T 6.5.4.2"]
     },
     "edexcel": {
       "spec_codes": ["EDEX 2.19"],
       "worked_example": {
-        "exemplar_id": "76c374e3-778b-4a08-8939-d358de72609b",
-        "source": "EDEXCEL jun 2018, Paper 1 (H), Q9(a)(iii)",
-        "question": "A student investigates the relationship between force and acceleration for a trolley on a runway. A weight hanger on a string pulls the trolley.\n\nExplain how the student could improve the procedure to compensate for the effects of frictional forces acting on the trolley.",
-        "marks": 2,
-        "answer_points": [
-          "Raise one end of the runway",
-          "So that the trolley (not attached to the weight hanger) rolls at a constant speed, or just starts to move",
-          "The force of gravity on the trolley balances the forces of friction"
+        "exemplar_id": "9418d047-5929-4a25-99be-5f4675589262",
+        "source": "EDEXCEL jun 2023, Paper 1 (H), Q9(c)",
+        "question": "Newton's second law can be stated as\n\nforce = mass × acceleration\n\nA student is given a trolley and a runway on a bench, and access to other equipment.\n\n**Describe a procedure the student could use to investigate how the acceleration of the trolley depends on the force applied to the trolley.**",
+        "marks": 6,
+        "think": [
+          "How will you make a force, and change it?",
+          "What stays the same, and how do you keep it the same?",
+          "What do you measure, with what, and how do you get the acceleration from it?",
+          "What do you do with the results at the end?"
         ],
-        "tip": "One mark for raising one end of the runway and one for the reason. Methods that reduce friction directly, such as oiling the wheels, are also credited."
-      },
-      "extra": [
-        {
-          "heading": "Core practical: other ways to measure the acceleration",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Fix an **interrupter card** to the trolley. A data logger uses the time the card blocks each light gate to find the trolley's velocity at each gate.",
-                "A ticker-tape timer, or an ultrasonic sensor connected to a data logger, can also measure the velocity and time.",
-                "Use a = (v − u) ÷ t, or a = (v² − u²) ÷ 2s with s as the distance between the two gates.",
-                "Increasing the slope of the runway makes more of the trolley's weight act along it, so the accelerating force increases."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Hang a weight hanger on a string over a pulley at the end of the bench, so its weight provides the force",
+          "Change the force by changing the weights on the hanger",
+          "Keep the mass constant by moving weights between the hanger and the trolley",
+          "Slope the runway so the trolley rolls at a constant speed with no force, to cancel friction",
+          "Use light gates with a card on the trolley and a data logger (or a ticker timer) to measure velocity and time",
+          "Work out the acceleration with a = (v − u) ÷ t",
+          "Plot a graph of force against acceleration"
+        ],
+        "tip": "This is marked by level. The top level needs a full, logical method: making and changing the force, keeping the mass fixed, measuring, and working out the acceleration."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": ["7659b8f0-e9fb-4c2e-9587-3f3ea541d9eb"],
-    "exemplar_ids": [
-      "c0efcac0-9ebf-45ac-a9f7-f05d87063de8",
-      "76c374e3-778b-4a08-8939-d358de72609b"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    "exemplar_ids": ["9418d047-5929-4a25-99be-5f4675589262"]
   }
 }

@@ -9,3 +9,12 @@
 - **Gaps (OCR P1.3f)**: the simple model's assumption of uniform density is a list line with no explanation of why pressure still falls.
 - **Hard for a beginner**: no picture of air molecules hitting a surface or of the air piled above; no analogy; no quick checks.
 - **Format**: no stops, `key-points` used, checks have no marking points.
+
+## Check
+
+- Every audit line is fixed: no mountain-climb or balloon check, no skydiver or balloon in the stops, both reasons taught in the shared stops, a molecules trail and a pillow analogy, the uniform-density model explained, percentage change and temperature in that course's extra.
+- The two reasons against every scheme: "less air above, less weight" is credited by every scheme on why pressure falls with height; "thinner air, fewer collisions" is credited by two courses' schemes but ignored by the third's. The stop said "both earn marks"; it now says the first is the safe one.
+- The tip said "every scheme" and "one ignores density"; two schemes ignore density, and "every scheme" covered questions that are not about height. Reworded to "Mark schemes for why pressure falls with height…" and "some ignore density".
+- The collisions-on-a-wall check asked again what the stop's quick check asks: now the air pushing up on a table's underside.
+- The percentage-change check needed maths taught only in one course's extra and repeated that extra's quick check: now a thin-layer and gravity check, which every course can answer.
+- Worked the extra's sums (−39 ÷ 101 × 100 = −38.6%; −25%) and the sketch graph's shape. Worked examples match their pack questions and schemes. Signed.

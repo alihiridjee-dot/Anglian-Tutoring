@@ -171,9 +171,9 @@
           "diagram": {
             "kind": "practice",
             "alt": "Calculate a final velocity from rest using v² = u² + 2as.",
-            "question": "A model rocket starts from rest and accelerates at {a} m/s² over a distance of {s} m. Calculate its final velocity.",
+            "question": "A roller coaster car is launched from rest and accelerates at {a} m/s² along {s} m of track. Calculate its final velocity.",
             "variables": [
-              { "id": "a", "min": 11, "max": 17, "step": 2 },
+              { "id": "a", "min": 10, "max": 16, "step": 2 },
               { "id": "s", "min": 64, "max": 100, "step": 12 }
             ],
             "answer": { "formula": "sqrt(2 * a * s)", "unit": "m/s", "decimals": 1, "tolerance_percent": 1 },
@@ -250,7 +250,7 @@
         { "type": "subheading", "text": "Area: the distance" },
         {
           "type": "paragraph",
-          "text": "(Higher tier) On some courses, finding the distance from the area is Higher tier only. Split the area into **rectangles and triangles**, find each one, then add."
+          "text": "Some courses ask for this at Higher tier only, and others ask everyone. Split the area into **rectangles and triangles**, find each one, then add."
         },
         {
           "type": "worked",
@@ -303,16 +303,16 @@
       "points": ["a = (17.0 − 2.0) ÷ 2.5", "**6.0 m/s²**"]
     },
     {
-      "q": "A sledge starts from rest and accelerates uniformly at 1.4 m/s² down a slope 120 m long. Calculate its speed at the bottom.",
-      "a": "v² = 0 + 2 × 1.4 × 120 = 336, so v = √336 = 18.3 m/s.",
+      "q": "A sledge moving at 4.0 m/s accelerates uniformly at 0.6 m/s² down a slope 140 m long. Calculate its speed at the bottom.",
+      "a": "v² = 4.0² + 2 × 0.6 × 140 = 16 + 168 = 184, so v = √184 = 13.6 m/s.",
       "marks": 3,
-      "points": ["v² = 0² + 2 × 1.4 × 120", "v² = 336", "**v = 18.3 m/s**"]
+      "points": ["v² = 4.0² + 2 × 0.6 × 140", "v² = 184", "**v = 13.6 m/s**"]
     },
     {
-      "q": "A velocity–time graph rises in a straight line from 0 to 8 m/s in 4 s. Calculate the distance travelled in this time.",
-      "a": "The area is a triangle: ½ × 4 × 8 = 16 m.",
+      "q": "A velocity–time graph rises in a straight line from 2 m/s to 8 m/s in 4 s. Calculate the distance travelled in this time.",
+      "a": "Split the area into a rectangle, 4 × 2 = 8 m, and a triangle, ½ × 4 × 6 = 12 m. Distance = 8 + 12 = 20 m.",
       "marks": 2,
-      "points": ["Area of a triangle: ½ × 4 × 8", "**16 m**"]
+      "points": ["Area: 4 × 2 + ½ × 4 × 6", "**20 m**"]
     },
     {
       "q": "State what the gradient of a velocity–time graph shows, and what a steeper gradient means.",
@@ -496,6 +496,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "1b57deb5-df55-40e9-a040-9c78cd282448",
       "7456b522-8057-4373-a88b-8a2df550f080",

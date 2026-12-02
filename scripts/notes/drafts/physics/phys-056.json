@@ -69,15 +69,15 @@
           "diagram": {
             "kind": "figure",
             "title": "A car at a steady speed",
-            "alt": "Free body diagram of a car at a steady speed on a straight, flat road: driving force 1800 N forwards, resistive forces 1800 N backwards, normal contact force 12 000 N up and weight 12 000 N down. The resultant force is zero.",
+            "alt": "Free body diagram of a car at a steady speed on a straight, flat road: driving force 1900 N forwards, resistive forces 1900 N backwards, normal contact force 12 000 N up and weight 12 000 N down. The resultant force is zero.",
             "brief": {
               "kind": "forces",
               "object": "car",
               "forces": [
                 { "direction": "up", "name": "normal contact force", "size": 12000 },
                 { "direction": "down", "name": "weight", "size": 12000 },
-                { "direction": "right", "name": "driving force", "size": 1800 },
-                { "direction": "left", "name": "resistive forces", "size": 1800 }
+                { "direction": "right", "name": "driving force", "size": 1900 },
+                { "direction": "left", "name": "resistive forces", "size": 1900 }
               ],
               "toScale": false
             }
@@ -121,15 +121,15 @@
           "diagram": {
             "kind": "figure",
             "title": "The same car slowing down",
-            "alt": "Free body diagram of the car slowing down: driving force 600 N forwards, resistive forces 1800 N backwards, normal contact force 12 000 N up and weight 12 000 N down. The resultant is 1200 N backwards.",
+            "alt": "Free body diagram of the car slowing down: driving force 700 N forwards, resistive forces 1900 N backwards, normal contact force 12 000 N up and weight 12 000 N down. The resultant is 1200 N backwards.",
             "brief": {
               "kind": "forces",
               "object": "car",
               "forces": [
                 { "direction": "up", "name": "normal contact force", "size": 12000 },
                 { "direction": "down", "name": "weight", "size": 12000 },
-                { "direction": "right", "name": "driving force", "size": 600 },
-                { "direction": "left", "name": "resistive forces", "size": 1800 }
+                { "direction": "right", "name": "driving force", "size": 700 },
+                { "direction": "left", "name": "resistive forces", "size": 1900 }
               ],
               "toScale": false
             }
@@ -137,12 +137,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Here 1800 − 600 = 1200, so the resultant is 1200 N backwards, against the motion. The car slows down."
+          "text": "Here 1900 − 700 = 1200, so the resultant is 1200 N backwards, against the motion. The car slows down."
         },
-        { "type": "subheading", "text": "Moving in a circle" },
         {
           "type": "paragraph",
-          "text": "An object moving in a circle changes direction all the time, even at a steady speed. So its velocity is always changing, and a resultant force must act on it. A string pulls a whirling ball inwards; gravity pulls the Moon towards the Earth."
+          "text": "Even at a steady speed, an object moving in a circle keeps changing direction, so a resultant force must act on it all the time."
         },
         {
           "type": "diagram",
@@ -155,18 +154,17 @@
               { "label": "A train at a steady speed on a straight track", "results": ["Zero", "Same velocity"], "explanation": "The driving force balances the resistive forces." },
               { "label": "A bike left standing in a rack", "results": ["Zero", "Stays at rest"], "explanation": "Its weight is balanced by the push of the ground." },
               { "label": "A rocket just after lift-off", "results": ["Upwards", "Speeds up"], "explanation": "The thrust is bigger than the weight and air resistance together." },
-              { "label": "A rolling bowling ball that hits soft sand", "results": ["Backwards", "Slows down"], "explanation": "Friction from the sand is the only horizontal force, and it acts against the motion." },
-              { "label": "A ball on a string whirled in a circle at a steady speed", "results": ["Inwards, along the string", "Changes direction"], "explanation": "The speed stays the same, but the direction keeps changing, so the velocity changes." }
+              { "label": "A skateboard rolling off a path onto long grass", "results": ["Backwards", "Slows down"], "explanation": "Friction from the grass acts against the motion, and nothing pushes it forwards." }
             ]
           }
         },
         {
           "type": "quick-check",
-          "q": "A car goes round a bend at a steady speed. Is there a resultant force on it?",
-          "options": ["No, because its speed is steady", "Yes, because its direction is changing"],
-          "answer": 1,
-          "right": "Right. Its velocity changes because its direction changes, so there must be a resultant force.",
-          "wrong": "Not quite. Velocity includes direction. Is the direction changing?"
+          "q": "A football rolls straight along a pitch. A player taps it from the side. What does the tap change?",
+          "options": ["Its direction of motion", "Nothing, because it was already moving"],
+          "answer": 0,
+          "right": "Right. A force at an angle to the motion changes the direction, so the velocity changes.",
+          "wrong": "Not quite. A resultant force always changes the velocity. Which part of it?"
         }
       ]
     },
@@ -225,16 +223,16 @@
       "points": ["**4200 N**", "Steady speed, so the forces are **balanced**"]
     },
     {
-      "q": "A ball on a string is whirled in a circle at a steady speed. Explain why there must be a resultant force on the ball.",
-      "a": "Its direction keeps changing, so its velocity keeps changing. A change in velocity needs a resultant force.",
+      "q": "A ship's engines push it forwards with a force of 60 kN. The drag from the water is 45 kN. Describe and explain what happens to the ship's speed.",
+      "a": "The resultant force is 60 − 45 = 15 kN forwards, in the direction of motion. So the ship speeds up.",
       "marks": 2,
-      "points": ["Direction changes, so **velocity changes**", "A change in velocity needs a **resultant force**"]
+      "points": ["Resultant force = **15 kN forwards**", "So the ship **speeds up**"]
     },
     {
-      "q": "A curling stone slides across ice and slowly comes to a stop. Explain why it slows down.",
-      "a": "Friction from the ice acts against its motion. This is a resultant force backwards, so the stone decelerates.",
+      "q": "A resultant force acts on a moving object. State two ways the object's motion could change.",
+      "a": "Its speed could change (it speeds up or slows down), and its direction of motion could change.",
       "marks": 2,
-      "points": ["**Friction** acts against the motion", "So there is a **resultant force backwards**, and it slows"]
+      "points": ["Its **speed** changes", "Its **direction** changes"]
     }
   ],
   "boards": {
@@ -344,6 +342,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "1a367b8a-416e-42e9-8999-193a27293341",
       "ba92461c-c575-4b46-870c-fadcbbf15366",

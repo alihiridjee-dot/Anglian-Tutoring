@@ -59,6 +59,10 @@
             {
               "term": "Natural selection",
               "meaning": "Individuals best suited to the conditions survive and breed, passing on their alleles."
+            },
+            {
+              "term": "Gene pool",
+              "meaning": "All the different alleles in a population."
             }
           ]
         },
@@ -261,7 +265,7 @@
             },
             "working": [
               "Each division doubles the number, so multiply by 2 a total of {n} times.",
-              "{a} × 2^{n} = **{answer}** bacteria"
+              "{a} doubled {n} times = **{answer}** bacteria"
             ]
           }
         },
@@ -271,14 +275,14 @@
         },
         {
           "type": "quick-check",
-          "q": "A pond fills with identical cloned water plants. A fungus that kills one of them arrives. What is most likely?",
+          "q": "A farm grows a field of cloned sugar cane, all suited to a mild climate. The summers become much hotter. What is most likely?",
           "options": [
-            "It kills all of them",
-            "It kills about half of them",
-            "None are harmed"
+            "None of the plants cope well with the heat",
+            "About half the plants cope well",
+            "The plants make new variation to cope"
           ],
           "answer": 0,
-          "right": "Right. They have the same alleles, so none can resist it.",
+          "right": "Right. They have the same alleles, so if one can't cope, none can.",
           "wrong": "Not quite. The plants are clones. Can any of them be different?"
         }
       ]
@@ -425,15 +429,15 @@
         },
         {
           "type": "quick-check",
-          "q": "An island's climate has stayed the same for thousands of years. Which type of reproduction suits a well-adapted plant there?",
+          "q": "Water fleas reproduce asexually while their pond is warm and full of food. When it turns cold, they switch to sexual reproduction. Why switch?",
           "options": [
-            "Asexual",
-            "Sexual",
-            "Neither"
+            "Varied young give some a chance in the new conditions",
+            "Sexual reproduction is faster",
+            "Asexual reproduction needs a mate"
           ],
           "answer": 0,
-          "right": "Right. Copies of a well-suited parent do well while nothing changes.",
-          "wrong": "Not quite. When nothing changes, is variation needed?"
+          "right": "Right. While things are good, fast copies win. When things change, variation helps.",
+          "wrong": "Not quite. What does sexual reproduction give the young that copies don't have?"
         }
       ]
     }
@@ -468,11 +472,12 @@
       ]
     },
     {
-      "q": "A tiger lives alone in a large forest with few other tigers. Give one disadvantage of sexual reproduction for it.",
-      "a": "It needs to find a mate, which takes time and energy when there are few other tigers.",
-      "marks": 1,
+      "q": "A yeast cell divides in two every 2 hours. Starting with one cell, how many cells are there after 8 hours?",
+      "a": "8 ÷ 2 = 4 divisions. 2 × 2 × 2 × 2 = 16 cells.",
+      "marks": 2,
       "points": [
-        "It must find a **mate**, which takes time and energy."
+        "8 ÷ 2 = **4** divisions.",
+        "2 × 2 × 2 × 2 = **16** cells."
       ]
     }
   ],
@@ -696,7 +701,7 @@
               "type": "rows",
               "items": [
                 {
-                  "emoji": "🐝",
+                  "emoji": "🌸",
                   "lead": "(Supplement) Self-pollination:",
                   "text": "little variation, so the population copes less well with change, but it doesn't rely on pollinators."
                 },
@@ -709,15 +714,15 @@
             },
             {
               "type": "quick-check",
-              "q": "(Supplement) A plant grows where there are no insects at all. Which kind of pollination still works?",
+              "q": "(Supplement) Which kind of pollination gives a population more variation?",
               "options": [
+                "Cross-pollination",
                 "Self-pollination",
-                "Cross-pollination by insects",
-                "Neither"
+                "Both give the same"
               ],
               "answer": 0,
-              "right": "Right. It needs no pollinator to carry pollen to another plant.",
-              "wrong": "Not quite. Which kind doesn't need anything to carry the pollen?"
+              "right": "Right. Pollen from a different plant mixes alleles from two parents.",
+              "wrong": "Not quite. Which kind brings in alleles from another plant?"
             }
           ]
         }
@@ -728,6 +733,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "fed78ab4-3d06-4d86-96c4-b3613d3e57fc",
       "78337f75-8a34-406c-9300-46f87d66c75e",
