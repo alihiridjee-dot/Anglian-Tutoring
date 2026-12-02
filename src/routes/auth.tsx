@@ -21,6 +21,8 @@ export const Route = createFileRoute("/auth")({
     redirect: typeof search.redirect === "string" ? search.redirect : undefined,
     trial: typeof search.trial === "string" ? search.trial : undefined,
     invite: typeof search.invite === "string" ? search.invite : undefined,
+    // From the button in a student's emailed invite (`invited=1`).
+    invited: [1, "1", true].includes(search.invited as never) || undefined,
   }),
   component: AuthPage,
 });

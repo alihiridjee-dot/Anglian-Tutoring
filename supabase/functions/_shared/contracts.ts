@@ -147,6 +147,13 @@ export interface MarkHomeworkPayload {
   submissionId: string;
 }
 
+// ── invite-parent ───────────────────────────────────────────────────────────
+
+export interface InviteParentPayload {
+  /** The parent's email address: the invite is addressed to it, and emailed there. */
+  email: string;
+}
+
 // ── trial-code ──────────────────────────────────────────────────────────────
 
 export interface TrialCodePayload {

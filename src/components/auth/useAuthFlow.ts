@@ -36,6 +36,12 @@ export type SearchParams = {
   trial?: string;
   /** A student's invite code, from the QR on their Linked Parents page. */
   invite?: string;
+  /**
+   * Opened from a student's emailed invite (invite-parent). The account is a
+   * parent's and no code is asked for: the invite is addressed to their
+   * email, and they accept it on /parents once that address is verified.
+   */
+  invited?: boolean;
 };
 
 type Role = "student" | "parent";
@@ -54,8 +60,12 @@ export function useAuthFlow(
   { parentJoin = false }: { parentJoin?: boolean } = {},
 ) {
   const [mode, setMode] = useState<"signin" | "signup">(search.mode ?? "signin");
-  // A scanned invite QR opens sign-up as a parent with the code filled in.
-  const [role, setRole] = useState<Role>(parentJoin || search.invite ? "parent" : "student");
+  // A scanned invite QR opens sign-up as a parent with the code filled in, and
+  // an emailed invite as a parent with no code at all.
+  const emailInvite = !!search.invited;
+  const [role, setRole] = useState<Role>(
+    parentJoin || search.invite || emailInvite ? "parent" : "student",
+  );
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [name, setName] = useState("");
@@ -237,8 +247,12 @@ export function useAuthFlow(
       }
       toast.success("Email verified");
       // verifyOtp returns a session, so the onboarding guard will let them in.
-      // A parent from a "My parent is paying" link goes back to it, to pay.
-      navigate({ to: (parentJoin ? dest : "/onboarding/board") as never, replace: true });
+      // A parent from a "My parent is paying" link goes back to it, to pay,
+      // and one from an emailed invite goes to accept it.
+      navigate({
+        to: (parentJoin || emailInvite ? dest : "/onboarding/board") as never,
+        replace: true,
+      });
     } catch (err) {
       toast.error(err instanceof Error ? err.message : "That code didn't work");
       setOtp("");
@@ -267,7 +281,13 @@ export function useAuthFlow(
   // with the visitor (see `@/lib/auth/ssoIntent`); on log in nothing does, and
   // an unknown account is made as a student, as an email sign-up defaults to.
   const handleOAuth = async (provider: SsoProvider) => {
-    if (mode === "signup" && role === "parent" && !inviteCode.trim() && !parentJoin) {
+    if (
+      mode === "signup" &&
+      role === "parent" &&
+      !inviteCode.trim() &&
+      !parentJoin &&
+      !emailInvite
+    ) {
       return toast.error("Enter your child's invite code first");
     }
     if (mode === "signup") {
@@ -310,6 +330,7 @@ export function useAuthFlow(
   return {
     mode,
     setMode,
+    emailInvite,
     role,
     setRole,
     email,

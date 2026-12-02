@@ -10,8 +10,9 @@
  *
  * `group/sidebar` is declared on the `<aside>` in `AppLayout`.
  *
- * Below `md`, and on a phone turned sideways, the rail is a slide-in drawer
- * rather than a hover target — there is no hover on a phone — so the labels are
+ * Below `md`, on a phone turned sideways, and on a tablet, the rail is a
+ * slide-in drawer rather than a hover target — there is no hover on a touch
+ * screen — so the labels are
  * simply always shown there (`drawer:` in styles.css).
  */
 export const SIDEBAR_LABEL_CLASS =

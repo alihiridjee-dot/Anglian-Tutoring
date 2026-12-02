@@ -1,6 +1,7 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
 import { isDemoMode } from "@/lib/auth/session";
+import type { InviteParentPayload } from "../../../supabase/functions/_shared/contracts";
 
 /**
  * The parent <-> student link lifecycle.
@@ -43,17 +44,42 @@ export interface PendingInvite {
 
 /** The outcomes `invite_parent_by_email` reports without raising. */
 export type InviteOutcome =
-  "invited" | "no_account" | "not_a_parent" | "already_linked" | "not_a_student" | "rate_limited";
+  "invited" | "not_a_parent" | "already_linked" | "not_a_student" | "rate_limited";
 
-/** How each non-raising outcome of invite_parent_by_email reads to the student. */
-export const INVITE_MESSAGE: Record<InviteOutcome, string> = {
-  invited: "Invitation sent.",
-  no_account: "No account uses that email yet — share your invite code with them instead.",
-  not_a_parent: "That account isn't a parent/guardian account.",
-  already_linked: "That parent is already linked to you.",
-  not_a_student: "Only a student account can invite a parent.",
-  rate_limited: "Too many invites in the last hour. Please try again later.",
-};
+/**
+ * What the invite-parent function did. On an invite, whether the address
+ * already has a parent account, and what happened to the email: sent now,
+ * already sent within the hour, or failed (the invite is still saved).
+ */
+export interface InviteResult {
+  status: InviteOutcome;
+  hasAccount?: boolean;
+  email?: "sent" | "recent" | "failed";
+}
+
+/** How each outcome of an invite reads to the student. */
+export function inviteMessage(result: InviteResult, email: string): string {
+  switch (result.status) {
+    case "invited":
+      if (result.email === "recent") {
+        return `We emailed ${email} in the last hour. Ask them to look in their junk folder.`;
+      }
+      if (result.email === "failed") {
+        return result.hasAccount
+          ? `The email didn't send, but the invite is waiting in their account.`
+          : `The email didn't send. Try again in a minute, or give them your parent pass.`;
+      }
+      return `Invite emailed to ${email}.`;
+    case "not_a_parent":
+      return "That email belongs to a student or tutor account, not a parent's.";
+    case "already_linked":
+      return "That parent is already linked to you.";
+    case "not_a_student":
+      return "Only a student account can invite a parent.";
+    case "rate_limited":
+      return "Too many invites in the last hour. Please try again later.";
+  }
+}
 
 /** The outcomes `link_child_by_code` reports without raising. */
 export type LinkChildOutcome =
@@ -159,13 +185,33 @@ function useInvalidateLinks() {
   };
 }
 
+/**
+ * Invites a parent by email, and emails them. Goes through the invite-parent
+ * function, which calls invite_parent_by_email as the student and then sends
+ * the email; every rule is still that database function's.
+ */
 export function useInviteParent() {
   const invalidate = useInvalidateLinks();
   return useMutation({
-    mutationFn: async (email: string): Promise<InviteOutcome> => {
-      const { data, error } = await supabase.rpc("invite_parent_by_email", { _email: email });
-      if (error) throw new Error(error.message);
-      return (data as { status: InviteOutcome }).status;
+    mutationFn: async (email: string): Promise<InviteResult> => {
+      const payload: InviteParentPayload = { email };
+      const { data, error } = await supabase.functions.invoke("invite-parent", { body: payload });
+      if (error) {
+        // The function's own refusal ("You cannot invite yourself") is in the
+        // body of the error response; the SDK's message is a generic one.
+        const ctx = (error as { context?: Response }).context;
+        if (ctx && typeof ctx.json === "function") {
+          const parsed = await ctx.json().catch(() => null);
+          if (parsed?.error) throw new Error(parsed.error);
+        }
+        throw new Error(error.message);
+      }
+      const answer = data as {
+        status: InviteOutcome;
+        has_account?: boolean;
+        email?: InviteResult["email"];
+      };
+      return { status: answer.status, hasAccount: answer.has_account, email: answer.email };
     },
     onSuccess: invalidate,
   });

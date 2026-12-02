@@ -18,7 +18,7 @@ import {
   useRevokeInvite,
   useRotateInviteCode,
   useUnlinkParent,
-  INVITE_MESSAGE,
+  inviteMessage,
   type LinkChildOutcome,
 } from "@/hooks/data/useParentLinks";
 import { validateEmail } from "@/lib/auth/validation";
@@ -156,13 +156,15 @@ function StudentView() {
     if (problem) return;
 
     try {
-      const outcome = await invite.mutateAsync(email.trim().toLowerCase());
-      if (outcome === "invited") {
-        toast.success(INVITE_MESSAGE.invited);
+      const address = email.trim().toLowerCase();
+      const result = await invite.mutateAsync(address);
+      if (result.status === "invited" && result.email === "sent") {
+        toast.success(inviteMessage(result, address));
         setEmail("");
       } else {
-        // Not a failure — a "we can't link this yet" the student can act on.
-        toast.info(INVITE_MESSAGE[outcome]);
+        // Not a failure: no email went this time, or a "we can't link this"
+        // the student can act on. The address stays in the box to try again.
+        toast.info(inviteMessage(result, address));
       }
     } catch (err) {
       toast.error(err instanceof Error ? err.message : "Could not send the invitation");

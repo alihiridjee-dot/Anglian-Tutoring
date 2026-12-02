@@ -19,7 +19,7 @@ export const Route = createFileRoute("/privacy")({
   component: PrivacyPage,
 });
 
-const UPDATED = "9 November 2026";
+const UPDATED = "2 December 2026";
 const CONTACT = "angliaeducate@gmail.com";
 
 /**
@@ -49,7 +49,7 @@ const PROCESSORS = [
   },
   {
     name: "Resend",
-    what: "Sends free-trial codes and account-deletion notices, and tells our tutors when a new student finishes setting up.",
+    what: "Sends free-trial codes, account-deletion notices and the invites students send their parents, and tells our tutors when a new student finishes setting up.",
     where: "USA",
   },
   {

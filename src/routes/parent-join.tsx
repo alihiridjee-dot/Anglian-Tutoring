@@ -1,22 +1,24 @@
 import { createFileRoute, useNavigate, useRouter } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { Check, CreditCard, Link2, Loader2, Lock, LogOut } from "lucide-react";
+import { Check, CreditCard, Gift, Link2, Loader2, Lock, LogOut } from "lucide-react";
 import { toast } from "sonner";
 import { AuthShell } from "@/components/auth/AuthShell";
 import { CredentialsForm, VerifyCodeScreen } from "@/components/auth/AuthForms";
 import { useAuthFlow } from "@/components/auth/useAuthFlow";
+import { TrialCodeField } from "@/components/billing/TrialCodeField";
 import { EmptyState, ErrorNote, Spinner } from "@/components/Shared";
 import { RoutePending } from "@/components/RouteFallbacks";
 import { CadencePicker, PlanSummary, PlanTotal } from "@/components/onboarding/PlanStepParts";
 import { CADENCES } from "@/components/onboarding/usePlanStep";
-import { usePackages } from "@/hooks/data/useBilling";
+import { usePackages, useTrialTerms } from "@/hooks/data/useBilling";
 import { usePageRestore } from "@/hooks/usePageRestore";
 import { supabase } from "@/integrations/supabase/client";
 import { getAuthSession } from "@/lib/auth/session";
 import { whenHydrated } from "@/lib/auth/hydration";
 import { invalidateGuardState, loadGuardState } from "@/lib/auth/guardState";
-import { startCheckout } from "@/lib/billing/billing";
+import { formatPence, startCheckout } from "@/lib/billing/billing";
+import { readTrialCode, trialLength } from "@/lib/billing/trialCode";
 import type { Cadence } from "@/lib/billing/entitlements";
 import type { Enrolment } from "@/lib/profile/enrolment";
 import {
@@ -235,6 +237,14 @@ function PayCard({ studentId, plan }: { studentId: string; plan: ParentJoinPlan 
   const { data: packages = [] } = usePackages(plan.level);
   const count = Math.min(Math.max(plan.subjects.length, 1), 3);
   const pkg = packages.find((p) => p.tier === `${cadence}_${count}`);
+  const unit = CADENCES.find((c) => c.key === cadence)?.unit ?? "";
+  // A code from the emailed link, if it was opened on this phone, read after
+  // mount as the plan page does. Whether the child can still have a trial is
+  // the server's call at Checkout: one who has had a plan is refused there.
+  const [trialCode, setTrialCode] = useState("");
+  useEffect(() => setTrialCode(readTrialCode()), []);
+  const withTrial = !!trialCode.trim();
+  const trialDays = useTrialTerms(withTrial ? trialCode : "").data?.days;
 
   const pay = async () => {
     if (!pkg) return;
@@ -242,7 +252,7 @@ function PayCard({ studentId, plan }: { studentId: string; plan: ParentJoinPlan 
     try {
       // Back from Stripe lands on Billing, where a parent's children and their
       // plans are. The child's own screen opens by itself.
-      await startCheckout({ tier: pkg.tier, studentId, returnTo: "billing" });
+      await startCheckout({ tier: pkg.tier, studentId, returnTo: "billing", trialCode });
     } catch (err) {
       toast.error(err instanceof Error ? err.message : "Couldn't open checkout. Try again.");
       setRedirecting(false);
@@ -271,16 +281,31 @@ function PayCard({ studentId, plan }: { studentId: string; plan: ParentJoinPlan 
           <>
             <Loader2 className="size-5 animate-spin" /> Taking you to Stripe…
           </>
+        ) : withTrial ? (
+          <>
+            <Gift className="size-5" /> Start{" "}
+            {trialDays ? `${trialLength(trialDays, true)} free trial` : "free trial"}
+          </>
         ) : (
           <>
             <CreditCard className="size-5" /> Continue to payment
           </>
         )}
       </button>
-      <p className="mt-5 flex items-center justify-center gap-1.5 text-sm font-medium">
-        <Lock className="size-4 text-[color:var(--tint)]" aria-hidden /> Card details go to Stripe,
-        never to us
-      </p>
+      {/* The same row as the child's plan page: the trial code on the left,
+          opened to the whole row, and the Stripe line beside it. */}
+      <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+        <TrialCodeField
+          className="has-[input]:basis-full"
+          value={trialCode}
+          onChange={setTrialCode}
+          thenPrice={pkg ? `${formatPence(pkg.price_pence)} ${unit}` : undefined}
+        />
+        <p className="inline-flex items-center gap-1.5 text-sm font-medium">
+          <Lock className="size-4 text-[color:var(--tint)]" aria-hidden /> Card details go to
+          Stripe, never to us
+        </p>
+      </div>
     </div>
   );
 }
