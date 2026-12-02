@@ -3,215 +3,238 @@
   "concept_id": "phys-056",
   "subject": "physics",
   "title": "Newton's first law",
-  "key_idea": "If the resultant force on an object is zero, a stationary object stays at rest and a moving object keeps the same velocity. The velocity only changes when a resultant force acts. That changes the speed, the direction, or both.",
+  "key_idea": "If the **resultant force** on an object is zero, it stays at rest or keeps moving at the same velocity. Its velocity changes only when a resultant force acts, which can change its speed, its direction, or both.",
   "sections": [
     {
-      "heading": "When the resultant force is zero",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Forces change motion" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Newton's first law says what happens to an object when the forces on it are balanced. This section covers objects at rest and objects moving steadily."
+          "text": "Newton's first law links forces and motion. It says when an object's motion stays the same, and when it changes."
         },
         {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Resultant force",
-              "meaning": "The single force that has the same effect as all the forces on an object added together."
-            },
-            {
-              "term": "Velocity",
-              "meaning": "Speed in a given direction."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "If the resultant force on a stationary object is zero, it **stays stationary**.",
-            "If the resultant force on a moving object is zero, it keeps moving at the **same speed and in the same direction**.",
-            "So a moving object with no resultant force keeps the same velocity."
+          "type": "analogy",
+          "text": "A space probe drifts through deep space with its engines off. There is no air and almost no gravity out there. It keeps going in a straight line at the same speed for years.",
+          "map": [
+            { "emoji": "🛰️", "lead": "The probe", "text": "is any object." },
+            { "emoji": "🚫", "lead": "No forces to slow it", "text": "means a **resultant force of zero**." },
+            { "emoji": "➡️", "lead": "Same speed, same direction", "text": "means a **constant velocity**." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "This means no resultant force is needed to keep an object moving at a steady velocity. When a vehicle travels at a steady speed, the resistive forces balance the driving force."
+          "text": "On Earth, moving things usually slow down. That isn't because they \"run out\" of force. Friction and air resistance act against them."
         },
+        { "type": "subheading", "text": "Key words" },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "figure",
-            "title": "Steady speed: the forces balance",
-            "alt": "A free body diagram, drawn to scale, of a car at a steady speed: driving force 2500 N forwards and resistive forces 2500 N backwards, normal contact force 10 000 N up and weight 10 000 N down. The resultant force is zero.",
-            "brief": {
-              "kind": "forces",
-              "object": "car",
-              "forces": [
-                {
-                  "direction": "up",
-                  "name": "normal contact force",
-                  "size": 10000
-                },
-                {
-                  "direction": "down",
-                  "name": "weight",
-                  "size": 10000
-                },
-                {
-                  "direction": "right",
-                  "name": "driving force",
-                  "size": 2500
-                },
-                {
-                  "direction": "left",
-                  "name": "resistive forces",
-                  "size": 2500
-                }
-              ],
-              "toScale": true
-            }
-          }
-        },
-        {
-          "type": "key-points",
+          "type": "definitions",
           "items": [
-            "Zero resultant force means no change in velocity.",
-            "A stationary object stays at rest. A moving object keeps the same speed and direction.",
-            "At a steady speed, driving force equals resistive force."
+            { "term": "Resultant force", "meaning": "The single force with the same effect as all the forces on an object together." },
+            { "term": "Balanced forces", "meaning": "Forces that cancel, so the resultant force is **zero**." },
+            { "term": "Velocity", "meaning": "Speed in a given **direction**." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A probe in deep space has no forces on it and is moving. What does it do?",
+          "options": ["Slows down and stops", "Keeps the same speed and direction", "Speeds up"],
+          "answer": 1,
+          "right": "Right. With no resultant force, the velocity doesn't change.",
+          "wrong": "Not quite. What would make it slow down out there?"
         }
       ]
     },
     {
-      "heading": "When the resultant force is not zero",
+      "heading": "Zero resultant force",
+      "stop": { "emoji": "⚖️", "word": "Balanced: no change" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Newton's first law also tells you when motion changes. The velocity of an object only changes if a resultant force acts on it."
+          "text": "This stop covers what happens when the forces on an object are balanced."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A resultant force can change the **speed**, the **direction**, or both.",
-            "A resultant force in the direction of motion speeds the object up.",
-            "A resultant force against the direction of motion slows it down.",
-            "A resultant force at an angle to the motion changes its direction."
+            { "emoji": "🪑", "lead": "At rest:", "text": "it **stays at rest**." },
+            { "emoji": "➡️", "lead": "Moving:", "text": "it keeps moving at the **same speed** in the **same direction**, in a straight line. Its velocity is constant." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "So a vehicle at a steady speed on a straight road has balanced forces. Its **driving force** equals the **resistive forces**: friction and air resistance."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A car at a steady speed",
+            "alt": "Free body diagram of a car at a steady speed on a straight, flat road: driving force 1800 N forwards, resistive forces 1800 N backwards, normal contact force 12 000 N up and weight 12 000 N down. The resultant force is zero.",
+            "brief": {
+              "kind": "forces",
+              "object": "car",
+              "forces": [
+                { "direction": "up", "name": "normal contact force", "size": 12000 },
+                { "direction": "down", "name": "weight", "size": 12000 },
+                { "direction": "right", "name": "driving force", "size": 1800 },
+                { "direction": "left", "name": "resistive forces", "size": 1800 }
+              ],
+              "toScale": false
+            }
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "A moving object needs a resultant force to keep going", "right": "Steady motion needs zero resultant force" },
+            { "wrong": "Balanced forces mean the object is still", "right": "It may be still, or moving at a constant velocity" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A drone hovers still in the air. What is the resultant force on it?",
+          "options": ["Zero", "Upwards", "Downwards"],
+          "answer": 0,
+          "right": "Yes. It stays at rest, so the lift balances its weight.",
+          "wrong": "Not quite. Is its velocity changing?"
+        }
+      ]
+    },
+    {
+      "heading": "A resultant force",
+      "stop": { "emoji": "🔀", "word": "Unbalanced: change" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An object's velocity changes only if a resultant force acts on it. The change can be in speed, in direction, or both."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⏩", "lead": "Resultant in the direction of motion:", "text": "the object **speeds up**." },
+            { "emoji": "⏪", "lead": "Resultant against the motion:", "text": "the object **slows down**." },
+            { "emoji": "↪️", "lead": "Resultant at an angle to the motion:", "text": "the object **changes direction**." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Slowing down: resultant force backwards",
-            "alt": "A free body diagram, drawn to scale, of a car slowing down: driving force 2500 N forwards and resistive forces 5000 N backwards, so the resultant force is 2500 N against the motion. The weight and normal contact force are 10 000 N each.",
+            "title": "The same car slowing down",
+            "alt": "Free body diagram of the car slowing down: driving force 600 N forwards, resistive forces 1800 N backwards, normal contact force 12 000 N up and weight 12 000 N down. The resultant is 1200 N backwards.",
             "brief": {
               "kind": "forces",
               "object": "car",
               "forces": [
-                {
-                  "direction": "up",
-                  "name": "normal contact force",
-                  "size": 10000
-                },
-                {
-                  "direction": "down",
-                  "name": "weight",
-                  "size": 10000
-                },
-                {
-                  "direction": "right",
-                  "name": "driving force",
-                  "size": 2500
-                },
-                {
-                  "direction": "left",
-                  "name": "resistive forces",
-                  "size": 5000
-                }
+                { "direction": "up", "name": "normal contact force", "size": 12000 },
+                { "direction": "down", "name": "weight", "size": 12000 },
+                { "direction": "right", "name": "driving force", "size": 600 },
+                { "direction": "left", "name": "resistive forces", "size": 1800 }
               ],
-              "toScale": true
+              "toScale": false
             }
           }
+        },
+        {
+          "type": "paragraph",
+          "text": "Here 1800 − 600 = 1200, so the resultant is 1200 N backwards, against the motion. The car slows down."
+        },
+        { "type": "subheading", "text": "Moving in a circle" },
+        {
+          "type": "paragraph",
+          "text": "An object moving in a circle changes direction all the time, even at a steady speed. So its velocity is always changing, and a resultant force must act on it. A string pulls a whirling ball inwards; gravity pulls the Moon towards the Earth."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Pick a situation to see the resultant force and what happens to the motion.",
+            "alt": "Pick a situation to see the resultant force on the object and what happens to its motion.",
             "prompt": "Pick a situation",
-            "result_labels": ["Resultant force", "Motion"],
+            "result_labels": ["Resultant force", "What happens"],
             "options": [
-              {
-                "label": "Car at a steady speed on a straight road",
-                "results": [
-                  "Zero: the driving force equals the resistive forces",
-                  "Continues at the same velocity"
-                ],
-                "explanation": "The forces are balanced, so the velocity does not change."
-              },
-              {
-                "label": "Parked car",
-                "results": ["Zero: the forces are balanced", "Stays at rest"],
-                "explanation": "A stationary object stays stationary when the resultant force is zero."
-              },
-              {
-                "label": "Cyclist pedals harder: driving force bigger than resistive force",
-                "results": [
-                  "Forwards, in the direction of travel",
-                  "Accelerates: the speed increases"
-                ],
-                "explanation": "The forces are unbalanced, so the speed changes."
-              },
-              {
-                "label": "Bowling ball rolling along a lane",
-                "results": [
-                  "Backwards: the resistive force acts opposite to the velocity",
-                  "Decelerates: the speed decreases"
-                ],
-                "explanation": "Friction and air resistance are the only horizontal forces on the ball."
-              },
-              {
-                "label": "Glider on a frictionless air-track after the push ends",
-                "results": ["Zero: no horizontal forces act", "Continues at a constant velocity"],
-                "explanation": "With no resultant force, the glider keeps its velocity."
-              },
-              {
-                "label": "Car going round a bend at a steady speed",
-                "results": [
-                  "Not zero: it acts sideways, at an angle to the motion",
-                  "The direction changes, so the velocity changes"
-                ],
-                "explanation": "A resultant force can change direction as well as speed."
-              }
+              { "label": "A train at a steady speed on a straight track", "results": ["Zero", "Same velocity"], "explanation": "The driving force balances the resistive forces." },
+              { "label": "A bike left standing in a rack", "results": ["Zero", "Stays at rest"], "explanation": "Its weight is balanced by the push of the ground." },
+              { "label": "A rocket just after lift-off", "results": ["Upwards", "Speeds up"], "explanation": "The thrust is bigger than the weight and air resistance together." },
+              { "label": "A rolling bowling ball that hits soft sand", "results": ["Backwards", "Slows down"], "explanation": "Friction from the sand is the only horizontal force, and it acts against the motion." },
+              { "label": "A ball on a string whirled in a circle at a steady speed", "results": ["Inwards, along the string", "Changes direction"], "explanation": "The speed stays the same, but the direction keeps changing, so the velocity changes." }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "A car goes round a bend at a steady speed. Is there a resultant force on it?",
+          "options": ["No, because its speed is steady", "Yes, because its direction is changing"],
+          "answer": 1,
+          "right": "Right. Its velocity changes because its direction changes, so there must be a resultant force.",
+          "wrong": "Not quite. Velocity includes direction. Is the direction changing?"
+        }
+      ]
+    },
+    {
+      "heading": "Explaining motion",
+      "stop": { "emoji": "🗣️", "word": "Forces, then motion" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Exam questions ask you to explain why something moves as it does. Build the answer in the same order every time."
+        },
+        {
+          "type": "steps",
           "items": [
-            "A resultant force changes the velocity: the speed, the direction, or both.",
-            "Slowing down needs a resultant force too. Friction or air resistance does this.",
-            "Explain by comparing the forces: balanced means constant velocity, unbalanced means a change."
+            { "lead": "Name the forces.", "text": "Say which forces act and which way each one points." },
+            { "lead": "Compare them.", "text": "Are they equal, or is one bigger?" },
+            { "lead": "Give the resultant.", "text": "Zero, or a resultant force in a stated direction." },
+            { "lead": "Link to the motion.", "text": "Zero: constant velocity or at rest. Not zero: the speed or direction changes.", "why": "The link between the forces and the motion is where most of the marks are." }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A hot-air balloon rises at a steady speed. Explain why.",
+            "Forces: the upward force from the air, the balloon's weight down, and air resistance down.",
+            "The upward force equals the weight plus the air resistance.",
+            "So the resultant force is **zero**, and the balloon keeps a **constant velocity**."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes reward saying the forces are balanced, or that there is no resultant force, and then linking that to the motion."
+        },
+        {
+          "type": "quick-check",
+          "q": "A kayaker gliding along stops paddling. The water's drag still acts. What happens to the kayak?",
+          "options": ["It keeps the same speed", "It speeds up", "It slows down"],
+          "answer": 2,
+          "right": "Yes. Drag is now a resultant force backwards, against the motion, so the kayak slows.",
+          "wrong": "Not quite. With no forward force, which way does the resultant point?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A car moves at a constant 20 m/s on a straight road. What is the resultant force, and how do the driving force and resistive force compare?",
-      "a": "The resultant force is zero. The driving force equals the resistive force.",
-      "marks": 2
+      "q": "State Newton's first law.",
+      "a": "If the resultant force on an object is zero, a stationary object stays at rest and a moving object keeps moving at the same speed in the same direction.",
+      "marks": 2,
+      "points": ["**Zero resultant force**", "Stays at rest, or keeps the **same velocity** (speed and direction)"]
     },
     {
-      "q": "A glider is pushed along a horizontal air-track with no friction and then let go. Describe its motion.",
-      "a": "It moves at a constant velocity, because there is no resultant force on it.",
-      "marks": 2
+      "q": "A lorry moves at a steady speed along a straight, flat road. Its driving force is 4200 N. What is the total of the resistive forces? Explain your answer.",
+      "a": "4200 N. The speed is steady, so the resultant force is zero and the resistive forces balance the driving force.",
+      "marks": 2,
+      "points": ["**4200 N**", "Steady speed, so the forces are **balanced**"]
     },
     {
-      "q": "A swimmer has a forward force of 50 N and a resistive force of 50 N. The forward force increases. What happens?",
-      "a": "The swimmer accelerates because the forces are unbalanced (forward force greater than resistive force).",
-      "marks": 2
+      "q": "A ball on a string is whirled in a circle at a steady speed. Explain why there must be a resultant force on the ball.",
+      "a": "Its direction keeps changing, so its velocity keeps changing. A change in velocity needs a resultant force.",
+      "marks": 2,
+      "points": ["Direction changes, so **velocity changes**", "A change in velocity needs a **resultant force**"]
+    },
+    {
+      "q": "A curling stone slides across ice and slowly comes to a stop. Explain why it slows down.",
+      "a": "Friction from the ice acts against its motion. This is a resultant force backwards, so the stone decelerates.",
+      "marks": 2,
+      "points": ["**Friction** acts against the motion", "So there is a **resultant force backwards**, and it slows"]
     }
   ],
   "boards": {
@@ -220,28 +243,44 @@
       "worked_example": {
         "exemplar_id": "4e07ce7f-9689-43e8-8635-a2bd10102719",
         "source": "AQA jun 2020, Paper 2 (H), Q06.7",
-        "question": "A student is playing with a remote-controlled car.\n\nExplain why the car has a maximum speed.",
+        "question": "A student is playing with a remote-controlled car.\n\n**Explain why the car has a maximum speed.**",
         "marks": 4,
-        "answer_points": [
-          "There is a maximum forward force, provided by the motor.",
-          "As the speed of the car increases, the air resistance increases.",
-          "Until the air resistance is equal in size to the forward force, so the resultant force is zero.",
-          "So the car can no longer accelerate."
+        "think": [
+          "What provides the forward force, and can it keep growing?",
+          "What happens to air resistance as the car speeds up?",
+          "What happens when the two forces become equal?"
         ],
-        "tip": "Four marks, one for each step of the explanation. Driving force is accepted for forward force, and friction or drag for air resistance."
+        "answer_points": [
+          "There is a maximum forward force, provided by the motor",
+          "As the speed of the car increases, air resistance increases",
+          "Until air resistance is equal in size to the forward force",
+          "So the resultant force is zero and the car can no longer accelerate"
+        ],
+        "tip": "Driving force is accepted for forward force, and drag or friction for air resistance."
       },
       "extra": [
         {
-          "heading": "(Higher tier) Inertia",
+          "heading": "Inertia (Higher tier)",
+          "stop": { "emoji": "🧱", "word": "Keep doing that" },
           "blocks": [
             {
-              "type": "definitions",
+              "type": "paragraph",
+              "text": "(Higher tier) **Inertia** is the tendency of an object to stay at rest, or to keep moving at a constant velocity. Newton's first law describes it."
+            },
+            {
+              "type": "rows",
               "items": [
-                {
-                  "term": "Inertia",
-                  "meaning": "The tendency of objects to continue in their state of rest or of uniform motion."
-                }
+                { "emoji": "🚌", "lead": "A bus brakes suddenly:", "text": "standing passengers lurch forwards, because their bodies tend to keep moving." },
+                { "emoji": "🍽️", "lead": "A cloth pulled quickly from a table:", "text": "the plates tend to stay at rest, so they barely move." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "(Higher tier) A car stops sharply and a loose bag on the back seat slides forwards. Why?",
+              "options": ["A force pushes the bag forwards", "The bag tends to keep moving at the same velocity", "The bag gets lighter"],
+              "answer": 1,
+              "right": "Right. That's inertia: the car stops, but the bag carries on until friction or the seat stops it.",
+              "wrong": "Not quite. Was the bag moving before the car stopped?"
             }
           ]
         }
@@ -252,10 +291,14 @@
       "worked_example": {
         "exemplar_id": "66373386-6554-4fb7-9f8a-cf1bd45f909c",
         "source": "EDEXCEL jun 2023, Paper 1 (H), Q2(b)(iv)",
-        "question": "A cupcake case is falling at a constant velocity.\n\nState the value of the acceleration of the cupcake case when it is falling at a constant velocity.",
+        "question": "A cupcake case is falling at a constant velocity.\n\n**State the value of the acceleration of the cupcake case when it is falling at a constant velocity.**",
         "marks": 1,
-        "answer_points": ["Zero (0), it has no acceleration"],
-        "tip": "Ignore the word 'constant' and ignore units."
+        "think": [
+          "Acceleration is the change in velocity each second.",
+          "At a constant velocity, does the velocity change?"
+        ],
+        "answer_points": ["Zero: it has no acceleration"],
+        "tip": "Just \"zero\" or \"0\" scores the mark. No unit is needed."
       }
     },
     "ocr": {
@@ -263,15 +306,20 @@
       "worked_example": {
         "exemplar_id": "8ab45c3e-daaa-4783-9b1a-ca0ba665f333",
         "source": "OCR jun 2018, Paper 1, Q20(c)",
-        "question": "A teacher uses an air-track for motion experiments. Using the air-track means that there is no friction between the glider and the air-track.\n\nThe teacher places the glider on the horizontal air-track and gives it a small push to start it moving.\n\nExplain the motion of the glider.",
+        "question": "A teacher uses an air-track for motion experiments. Using the air-track means that there is no friction between the glider and the air-track.\n\nThe teacher places the glider on the horizontal air-track and gives it a small push to start it moving.\n\n**Explain the motion of the glider.**",
         "marks": 2,
+        "think": [
+          "What happens while the hand is pushing?",
+          "After the push, which horizontal forces are left?",
+          "No resultant force means what for the velocity?"
+        ],
         "answer_points": [
           "The glider accelerates during the push",
-          "Then it moves at a constant (steady, uniform) speed or velocity",
-          "Because there are no other horizontal (unbalanced) forces acting on it",
-          "Or: there is a slight deceleration due to air resistance"
+          "Then it moves at a constant velocity",
+          "Because there are no other horizontal (unbalanced) forces on it",
+          "There may be a slight deceleration due to air resistance"
         ],
-        "tip": "Any two of the four points score the 2 marks."
+        "tip": "Any two of the four points score."
       }
     },
     "cambridge_igcse": {
@@ -279,19 +327,23 @@
       "worked_example": {
         "exemplar_id": "1e108ebd-b25e-440c-9004-24c7111a4390",
         "source": "CAMBRIDGE jun 2023, Paper 41, Q1(b)",
-        "question": "A swimmer is crossing a river. His actions produce a constant forward force on his body.\n\nExplain why he moves at a constant speed.",
+        "question": "A swimmer is crossing a river. His actions produce a constant forward force on his body.\n\n**Explain why he moves at a constant speed.**",
         "marks": 2,
+        "think": [
+          "Which force acts backwards on the swimmer?",
+          "How does it compare with the forward force?"
+        ],
         "answer_points": [
-          "The water exerts a friction (resistance) force backwards on the swimmer.",
-          "This force balances the forward force, so there is no resultant force."
+          "Friction or resistance from the water acts backwards on the swimmer",
+          "It balances the forward force, so there is no resultant force"
         ]
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "1a367b8a-416e-42e9-8999-193a27293341",
       "ba92461c-c575-4b46-870c-fadcbbf15366",
@@ -303,8 +355,6 @@
       "66373386-6554-4fb7-9f8a-cf1bd45f909c",
       "8ab45c3e-daaa-4783-9b1a-ca0ba665f333",
       "1e108ebd-b25e-440c-9004-24c7111a4390"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08",
-    "checked_at": "2026-11-09"
+    ]
   }
 }

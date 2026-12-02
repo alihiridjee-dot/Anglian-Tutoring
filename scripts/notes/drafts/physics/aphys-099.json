@@ -63,48 +63,74 @@
           ]
         },
         {
-          "type": "equation",
-          "label": "Resonant frequency",
-          "formula": "f₀ = 1 ÷ (2π√(LC))",
-          "arrows": [
-            {
-              "point": "f₀",
-              "label": "Resonant frequency (Hz)"
-            },
-            {
-              "point": "L",
-              "in": "(LC)",
-              "label": "Inductance (H)"
-            },
-            {
-              "point": "C",
-              "in": "(LC)",
-              "label": "Capacitance (F)"
-            }
-          ],
-          "where": [
-            "You use this equation; you don't derive it."
-          ]
+          "type": "subheading",
+          "text": "The chain"
         },
         {
-          "type": "rows",
-          "items": [
-            {
-              "emoji": "🏋️",
-              "lead": "Inductance is like mass:",
-              "text": "it resists changes in current, as a mass resists changes in speed."
-            },
-            {
-              "emoji": "🌀",
-              "lead": "Capacitance is like the spring:",
-              "text": "it stores energy as charge builds up, as a spring stores energy as it stretches."
-            },
-            {
-              "emoji": "🔁",
-              "lead": "Energy swaps:",
-              "text": "between the capacitor's electric field and the inductor's magnetic field, as a mass on a spring swaps kinetic and elastic energy."
-            }
-          ]
+          "type": "paragraph",
+          "text": "Every real-time system follows the same chain. At the sending end, the information is turned into a signal, put onto the carrier and sent out."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Sending end: an input transducer such as a microphone turns the information into an electrical signal, the modulator puts it onto the carrier, an amplifier boosts its power, and the transmitter aerial sends it out.",
+            "stops": [
+              {
+                "emoji": "🎤",
+                "label": "Input transducer",
+                "word": "Into a signal"
+              },
+              {
+                "emoji": "〰️",
+                "label": "Modulator",
+                "word": "Onto the carrier"
+              },
+              {
+                "emoji": "📢",
+                "label": "Amplifier",
+                "word": "More power"
+              },
+              {
+                "emoji": "📡",
+                "label": "Transmitter",
+                "word": "Sends it out"
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The **transmission path** (wire, fibre or radio waves) carries it. The receiving end then undoes each step in reverse."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Receiving end: the receiver aerial picks up the weak signal, an amplifier boosts it, the demodulator takes the information off the carrier, and an output transducer such as a loudspeaker turns it back into sound.",
+            "stops": [
+              {
+                "emoji": "📡",
+                "label": "Receiver",
+                "word": "Picks it up"
+              },
+              {
+                "emoji": "📢",
+                "label": "Amplifier",
+                "word": "Boosts it"
+              },
+              {
+                "emoji": "📦",
+                "label": "Demodulator",
+                "word": "Off the carrier"
+              },
+              {
+                "emoji": "🔈",
+                "label": "Output transducer",
+                "word": "Back to sound"
+              }
+            ]
+          }
         },
         {
           "type": "quick-check",
@@ -526,14 +552,14 @@
         },
         {
           "type": "quick-check",
-          "q": "Which path does a 12 GHz satellite TV signal take?",
+          "q": "Which path does a 15 GHz link between two hilltop masts use?",
           "options": [
             "Straight through the ionosphere, as a space wave",
             "Reflected by the ionosphere, as a sky wave",
             "Along the ground, as a ground wave"
           ],
           "answer": 0,
-          "right": "Right. Microwaves pass through the ionosphere, so they reach a satellite in line of sight.",
+          "right": "Right. Microwaves pass straight through the ionosphere, so the masts must be in line of sight.",
           "wrong": "Not quite. What does the ionosphere do to microwaves?"
         }
       ]
@@ -555,12 +581,12 @@
             {
               "emoji": "📏",
               "lead": "Amplitude modulation (AM):",
-              "text": "the carrier's **amplitude** follows the information signal. Its frequency stays fixed."
+              "text": "the carrier's **amplitude** follows the information signal. Its frequency stays fixed. On a voltage–time graph the peaks are evenly spaced, but their height rises and falls with the information signal."
             },
             {
               "emoji": "🎵",
               "lead": "Frequency modulation (FM):",
-              "text": "the carrier's **frequency** follows the information signal. Its amplitude stays fixed. The largest shift in frequency is the **deviation**, Δf."
+              "text": "the carrier's **frequency** follows the information signal. Its amplitude stays fixed. On a voltage–time graph the peaks all have the same height, but bunch together and spread apart with the information signal. The largest shift in frequency is the **deviation**, Δf."
             }
           ]
         },
@@ -606,7 +632,7 @@
         {
           "type": "worked",
           "items": [
-            "On a graph of signal voltage against time, an AM signal is a fast wave whose height rises and falls slowly. The slow outline is the **envelope**.",
+            "On a voltage–time graph of an AM signal, the slow outline traced by the peaks is the **envelope**.",
             "Say the envelope repeats every 1.0 ms: the information frequency is 1 ÷ 0.0010 = **1000 Hz**.",
             "Say 10 fast cycles fit in that 1.0 ms: the carrier frequency is 10 ÷ 0.0010 = **1.0 × 10⁴ Hz**. That is the spectrum in the bar chart."
           ]
@@ -859,13 +885,15 @@
           "Each station needs an AM bandwidth of 2 × 20 = **40 kHz**",
           "20 + 35 = 55 stations, needing 55 × 40 = **2200 kHz**: about twice the 1060 kHz available",
           "So the stations would overlap, giving **interference** (cross-talk): they can't all broadcast full hi-fi"
-        ]
-      },
-      "tip": "Equivalent arguments and calculations are accepted, but the conclusion must follow from a sum you have shown."
+        ],
+        "tip": "Equivalent arguments and calculations are accepted, but the conclusion must follow from a sum you have shown."
+      }
     }
   },
   "meta": {
     "status": "draft",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
     "spec_point_ids": [

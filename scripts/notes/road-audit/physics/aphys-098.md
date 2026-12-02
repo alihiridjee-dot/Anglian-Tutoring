@@ -8,3 +8,12 @@
 - **Gap, 3.13.5.3**: duty cycle and mark-to-space ratio are defined but never worked; no picture of a square wave.
 - **Hard for a beginner**: no picture of sampling and quantising; jargon (PCM, quantisation) listed before the process is shown.
 - **Format**: no stops, `key-points` used, checks have no marking points, no worked example from the pack.
+
+## Check
+
+- All audit lines confirmed fixed; every truth table checked row by row, the sampling figure's steps checked against the wave, and both practices worked at both ends.
+- Bit-rate practice working said "× 10³" but gave the answer in kbit/s; now "{fs} kHz × {n} bits".
+- Johnson counter: said why five outputs give the ten states a decade counter needs (the jump was missing).
+- Replaced the regenerator check, which asked the same thing as the noise stop's quick check, with a data-storage sum (90 000 bytes).
+- NOT stays out of the predictor: it has one input, and its row is in the gate table.
+- Signed.

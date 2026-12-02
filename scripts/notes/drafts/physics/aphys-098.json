@@ -137,7 +137,7 @@
               { "id": "n", "min": 8, "max": 24, "step": 4 }
             ],
             "answer": { "formula": "fs * n", "unit": "kbit/s", "decimals": 0, "tolerance_percent": 1 },
-            "working": ["bit rate = sampling rate × bits per sample", "bit rate = {fs} × 10³ × {n}", "bit rate = {answer} kbit/s"]
+            "working": ["bit rate = sampling rate × bits per sample", "bit rate = {fs} kHz × {n} bits", "bit rate = {answer} kbit/s"]
           }
         },
         {
@@ -320,7 +320,7 @@
         },
         {
           "type": "paragraph",
-          "text": "A Johnson counter with n outputs has 2n states. Add decoding logic and it becomes a **decade counter**: a single 1 steps along ten outputs, one per pulse."
+          "text": "A Johnson counter with n outputs has 2n states, so one with five outputs has ten. Add decoding logic and it becomes a **decade counter**: a single 1 steps along ten outputs, one per pulse."
         },
         {
           "type": "rows",
@@ -479,10 +479,10 @@
       "points": ["T = 1 ÷ 200 = 0.0050 s = 5.0 ms", "Mark = 1.5 ms", "Mark-to-space = 3 : 7"]
     },
     {
-      "q": "Explain how a regenerator removes noise from a digital signal.",
-      "a": "It compares each received pulse with a threshold between the high and low levels to decide whether it is a 1 or a 0. It then sends on a new, clean pulse at the correct level.",
+      "q": "A data logger samples a thermocouple at 500 Hz with 12 bits per sample for 2.0 minutes. Calculate how many bytes of data it stores.",
+      "a": "Bit rate = 500 × 12 = 6000 bits per second. In 120 s: 6000 × 120 = 720 000 bits. 720 000 ÷ 8 = 90 000 bytes.",
       "marks": 2,
-      "points": ["Decides whether each pulse is high or low (threshold)", "Rebuilds and sends a clean pulse at that level"]
+      "points": ["6000 × 120 = 720 000 bits", "90 000 bytes"]
     }
   ],
   "boards": {
@@ -508,6 +508,8 @@
   },
   "meta": {
     "status": "draft",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
     "spec_point_ids": [

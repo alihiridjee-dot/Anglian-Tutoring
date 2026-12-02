@@ -148,7 +148,7 @@
         {
           "type": "steps",
           "items": [
-            { "lead": "V₋ is 0 V", "text": "V₊ is at 0 V. The gain is huge, so V₋ must be almost equal to V₊.", "why": "This is the virtual earth." },
+            { "lead": "V₋ is 0 V", "text": "V₊ is at 0 V. The output is not saturated and the gain is huge, so V₊ − V₋ is tiny: V₋ is almost exactly 0 V.", "why": "This is the virtual earth." },
             { "lead": "Current in", "text": "The voltage across Rᵢₙ is Vᵢₙ − 0, so I = Vᵢₙ ÷ Rᵢₙ." },
             { "lead": "Same current", "text": "No current enters the op-amp, so the same I flows on through R_f.", "why": "Infinite input resistance." },
             { "lead": "Voltage out", "text": "The voltage across R_f is 0 − Vₒᵤₜ, so −Vₒᵤₜ = IR_f." },
@@ -171,7 +171,7 @@
             "Rᵢₙ = **2.2 kΩ** and R_f = **33 kΩ**. Vᵢₙ = 0.40 V.",
             "Gain = −33 ÷ 2.2 = **−15**",
             "Vₒᵤₜ = −15 × 0.40 = **−6.0 V**",
-            "Check with the current: I = 0.40 ÷ 2200 = 1.8 × 10⁻⁴ A, and 1.8 × 10⁻⁴ × 33 000 = 6.0 V across R_f."
+            "Check with the current: in kΩ and mA, I = 0.40 ÷ 2.2 = 0.182 mA flows through both resistors, and 0.182 × 33 = 6.0 V across R_f."
           ]
         },
         {
@@ -221,11 +221,11 @@
         },
         {
           "type": "quick-check",
-          "q": "Why is V₋ called a virtual earth in an inverting amplifier?",
-          "options": ["It sits at 0 V but has no wire to 0 V", "It is wired straight to 0 V", "No voltage can ever reach it"],
+          "q": "An inverting amplifier has Rᵢₙ = 15 kΩ and an input of 0.30 V. What current flows through R_f?",
+          "options": ["20 μA", "0 A", "4.5 mA"],
           "answer": 0,
-          "right": "Right. Feedback holds it at almost exactly the 0 V of V₊.",
-          "wrong": "Not quite. What does \"virtual\" mean here?"
+          "right": "Right. V₋ is a virtual earth, so all 0.30 V is across Rᵢₙ: 0.30 ÷ 15 000 = 20 μA. None enters the op-amp, so it all flows on through R_f.",
+          "wrong": "Not quite. What voltage sits at V₋, and where else could the current go?"
         }
       ]
     },
@@ -271,7 +271,7 @@
             "variables": [
               { "id": "Rf", "min": 10, "max": 50, "step": 5 },
               { "id": "R1", "min": 1, "max": 5, "step": 1 },
-              { "id": "Vin", "min": 0.05, "max": 0.2, "step": 0.05 }
+              { "id": "Vin", "min": 0.1, "max": 0.2, "step": 0.05 }
             ],
             "answer": { "formula": "(1 + Rf / R1) * Vin", "unit": "V", "decimals": 2, "tolerance_percent": 2 },
             "working": ["Vₒᵤₜ = (1 + R_f ÷ R₁) × Vᵢₙ", "Vₒᵤₜ = (1 + {Rf} ÷ {R1}) × {Vin}", "Vₒᵤₜ = {answer} V"]
@@ -321,7 +321,7 @@
           "type": "rows",
           "items": [
             { "emoji": "🔢", "lead": "Finite open-loop gain:", "text": "about 10⁵ at low frequency, and it **falls as frequency rises**." },
-            { "emoji": "🧱", "lead": "Saturation inside the rails:", "text": "the output stops a little short of each supply voltage. On a 0 V and +9 V supply, a \"low\" output may sit well above 0 V." },
+            { "emoji": "🧱", "lead": "Saturation inside the rails:", "text": "the output stops a little short of each supply voltage. On a 0 V and +9 V supply, a \"low\" output may sit a volt or so above 0 V, not at 0 V." },
             { "emoji": "💧", "lead": "Finite input resistance:", "text": "very high, but a tiny current does flow into the inputs." }
           ]
         },
@@ -461,6 +461,8 @@
   },
   "meta": {
     "status": "draft",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
     "spec_point_ids": [

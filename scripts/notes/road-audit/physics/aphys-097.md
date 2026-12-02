@@ -9,3 +9,13 @@
 - **Hard for a beginner**: no analogy or first picture of what the op-amp does; "system building block" and A_OL used before they are explained.
 - **Maths**: the inverting practice has no tolerance and no supply stated, and its outputs reach 12.5 V; one check reuses a gain–bandwidth figure from a past question.
 - **Format**: no stops, `key-points` used, checks have no marking points, no worked example from the pack.
+
+## Check
+
+- All audit lines confirmed fixed in the note; every worked sum, check, figure point and practice worked through.
+- Replaced the virtual-earth quick check: it asked the same thing as a past question. It now asks for the current through R_f.
+- Inverting worked check: no longer rounds the current to 2 s.f. partway (it gave 5.94 V, not 6.0 V).
+- Non-inverting practice: input now starts at 0.10 V, so 2-decimal rounding can't fall outside the 2% tolerance (0.175 V case).
+- Saturation row: "well above 0 V" softened to "a volt or so above 0 V", in line with the scheme's "saturate at a value > 0 V".
+- Virtual-earth step now says why V₋ ≈ V₊ (output not saturated, huge gain).
+- Signed.

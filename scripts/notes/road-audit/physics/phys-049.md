@@ -11,3 +11,12 @@
 - **Hard for a beginner**: "perpendicular distance" and "line of action" are used before they are explained; no picture of a force turning anything; no quick checks.
 - **Maths**: the sums were right, but the balance sum rounded 3.05 m mid-answer; the slider is right and stays.
 - **Format**: no stops, `key-points` used, checks have no marking points, extras headed "Detail this course asks for", one with "(Separate science)" in its heading.
+
+## Check
+
+- Every audit line is fixed: new numbers in every sum, no restaged checks, pivots and directions in the shared stops, equilibrium defined, a two-support worked sum, quick checks in every stop.
+- Worked every sum and both ends of both practices (spanner 9.03 to 24.79 N m; see-saw 242 to 448 N) and the slider: none lands on a pack answer.
+- The balanced-beam figure printed 1.2 m, the answer to the worked sum under it: that distance is now labelled d.
+- The stop tip said a scheme refuses "make the lever longer"; other schemes accept a longer wrench or handle. It now says only some refuse it.
+- The last check asked again what the gear quick check asks; replaced with a 12-to-42-tooth moment sum (2.1 N m) plus the reason.
+- Worked examples match their pack questions and schemes. Signed.

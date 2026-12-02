@@ -10,3 +10,12 @@
 - **Hard for a beginner**: "normal" used before it is explained; no picture of a column of liquid; no quick checks.
 - **Maths**: sums right, but the worked hρg example uses g = 10 with no word that 9.8 is also accepted.
 - **Format**: no stops, `key-points` used, checks have no marking points, extras headed "Detail this course asks for" and "Higher tier content".
+
+## Check
+
+- Every audit line is fixed: new crate, diver and tank numbers, no drawing pin, bed or window, stops with quick checks, plain tier lines with no board names, marking points on every check.
+- The change-in-depth worked sum (3.0 m to 8.0 m in fresh water) was a full-pack multiple-choice question's own depths: now 2.0 m to 6.5 m, 44 100 Pa.
+- The three-holes check restaged a pack bottle with holes down its side: now a rain barrel's tap.
+- The denser-liquid check asked again what the salt-water quick check and the paragraph above it teach: now a total-pressure sum (58 800 + 101 000 = 159 800 Pa), which also tests the atmosphere point.
+- The "why it grows with depth" reason sat under a Higher tier label only, although an untiered course asks for it: a plain line now says so.
+- Worked all sums and both ends of both practices (581 to 5346 Pa; 11 721 to 36 966 Pa), the figure's points and the slider: none lands on a pack answer. Worked examples match their pack questions and schemes. Signed.
