@@ -2,13 +2,13 @@ import { createFileRoute } from "@tanstack/react-router";
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { toast } from "sonner";
-import { Camera, Loader2, Trash2, X } from "lucide-react";
+import { Calendar, KeyRound, Loader2, Mail, Sparkles, Target, type LucideIcon } from "lucide-react";
 import { AppLayout } from "@/components/AppLayout";
-import { AbovePage, ErrorNote, Ring, Spinner } from "@/components/Shared";
-import { Squiggle } from "@/components/chat/EmptyInbox";
+import { ErrorNote, Ring, Spinner } from "@/components/Shared";
 import { TINT_TEXT } from "@/components/planner/workbench/figures";
 import { ChoiceTile } from "@/components/onboarding/StepCard";
 import { QuestionLoadPicker } from "@/components/practice/QuestionLoadPicker";
+import { BitmojiBuilder } from "@/components/profile/BitmojiBuilder";
 import { useEnrolments } from "@/hooks/data/useEnrolments";
 import { questionLoadKey, useQuestionLoad } from "@/hooks/data/useQuestionLoad";
 import { useRoles } from "@/hooks/useRole";
@@ -24,6 +24,7 @@ import { currentWeekKey } from "@/lib/planner/week";
 import { dbError } from "@/lib/platform/errors";
 import {
   HEAVIEST_LIVE_LOAD,
+  QUESTION_CAPS,
   TOPICS_PER_WEEK_PER_SUBJECT,
   liveLoad,
   minutesPerDay,
@@ -32,12 +33,15 @@ import {
 import { cn } from "@/lib/utils";
 import { supabase } from "@/integrations/supabase/client";
 import { useAvatarUrl } from "@/hooks/data/useAvatar";
+import { AVATAR_BUCKET, avatarObjectPath, renderSvgToAvatarFile } from "@/lib/profile/avatar";
 import {
-  AVATAR_ACCEPT,
-  AVATAR_BUCKET,
-  avatarObjectPath,
-  prepareAvatar,
-} from "@/lib/profile/avatar";
+  bitmojiDataUrl,
+  loadSavedBitmoji,
+  renderBitmojiSvg,
+  saveLocalBitmoji,
+  seedBitmoji,
+  type BitmojiConfig,
+} from "@/lib/profile/bitmoji";
 import { resolveInitials } from "@/lib/profile/displayName";
 import { firstError, validateEmail, validatePassword, validatePhone } from "@/lib/auth/validation";
 import { DISPLAY_NAME_MAX, PHONE_MAX } from "@/lib/platform/textLimits";
@@ -47,49 +51,7 @@ export const Route = createFileRoute("/_authenticated/profile")({
   component: ProfilePage,
 });
 
-type SettingKey = "name" | "exams" | "questions" | "email" | "password";
-
-/** Each tile: its emoji, its name, its colour, and what its button says. */
-const SETTINGS: Record<
-  SettingKey,
-  { label: string; emoji: string; tint: string; title: string; action: string }
-> = {
-  name: {
-    label: "You",
-    emoji: "🙂",
-    tint: "tint-primary",
-    title: "Your name and number",
-    action: "Change details",
-  },
-  exams: {
-    label: "Exams",
-    emoji: "🗓️",
-    tint: "tint-amber",
-    title: "Your exam year",
-    action: "Change year",
-  },
-  questions: {
-    label: "Questions",
-    emoji: "🎯",
-    tint: "tint-accent",
-    title: "How many questions",
-    action: "Change amount",
-  },
-  email: {
-    label: "Email",
-    emoji: "✉️",
-    tint: "tint-emerald",
-    title: "Your email",
-    action: "Change email",
-  },
-  password: {
-    label: "Password",
-    emoji: "🔑",
-    tint: "tint-rose",
-    title: "Your password",
-    action: "Change password",
-  },
-};
+type PanelKey = "avatar" | "name" | "exams" | "questions" | "email" | "password";
 
 const LOAD_WORD: Record<QuestionLoad, { emoji: string; name: string }> = {
   reduced: { emoji: "🪶", name: "Reduced" },
@@ -97,7 +59,7 @@ const LOAD_WORD: Record<QuestionLoad, { emoji: string; name: string }> = {
   enhanced: { emoji: "🚀", name: "Enhanced" },
 };
 
-/** Called by a form once it has saved, so the dialog it sits in can close. */
+/** Called by a form once it has saved, so its inline panel closes cleanly. */
 const DoneContext = createContext<() => void>(() => {});
 
 /** The points in this week's plan, across every subject: what the minutes are worked from. */
@@ -128,130 +90,6 @@ function useWeekPoints() {
   };
 }
 
-/**
- * One tile, as on the planner's summary: its emoji and name, what it is now,
- * and one button at its foot whose emoji hops when pointed at.
- */
-function Tile({
-  k,
-  wide,
-  onOpen,
-  children,
-}: {
-  k: SettingKey;
-  wide?: boolean;
-  onOpen: () => void;
-  children: React.ReactNode;
-}) {
-  const s = SETTINGS[k];
-  return (
-    <section
-      className={cn(
-        "premium-card summary-card flex flex-col gap-4 rounded-2xl p-5 sm:p-6",
-        s.tint,
-        wide && "md:col-span-2",
-      )}
-    >
-      <h2 className="flex items-center gap-2 text-lg font-extrabold">
-        <span aria-hidden>{s.emoji}</span> {s.label}
-      </h2>
-      {children}
-      <button
-        type="button"
-        onClick={onOpen}
-        className="btn-solid summary-go mt-auto inline-flex h-11 w-full items-center justify-center gap-2 rounded-xl px-4 text-base"
-      >
-        <span aria-hidden className="summary-emoji">
-          ✏️
-        </span>
-        {s.action}
-      </button>
-    </section>
-  );
-}
-
-/** The tile's figure, in its dot or ring, and the plain words beside it. */
-function Figure({ children }: { children: React.ReactNode }) {
-  return <div className="flex items-center gap-3 text-lg leading-tight font-bold">{children}</div>;
-}
-
-/**
- * The form behind a tile, in the Ask your tutor dialog's look: a solid round
- * dot, the title with the highlighter stroke, and the form under it. It closes
- * once the form has saved.
- */
-function EditDialog({
-  k,
-  email,
-  onClose,
-}: {
-  k: SettingKey;
-  email: string | null;
-  onClose: () => void;
-}) {
-  const s = SETTINGS[k];
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [onClose]);
-  return (
-    <AbovePage>
-      <div
-        className="fixed inset-0 z-50 flex items-center justify-center bg-primary-deep/50 p-4"
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="profile-edit-title"
-        onClick={(e) => {
-          if (e.target === e.currentTarget) onClose();
-        }}
-      >
-        <div
-          className={cn(
-            "ask-sheet premium-card flex max-h-[calc(100dvh-2rem)] w-full flex-col overflow-hidden rounded-3xl shadow-xl",
-            k === "questions" ? "max-w-2xl" : "max-w-lg",
-            s.tint,
-          )}
-        >
-          <div className="flex shrink-0 items-start justify-between gap-3 px-5 pt-5 sm:px-7 sm:pt-7">
-            <div className="flex min-w-0 items-center gap-4">
-              <span className="paywall-dot ask-dot text-2xl" aria-hidden>
-                {s.emoji}
-              </span>
-              <div className="min-w-0">
-                <h2
-                  id="profile-edit-title"
-                  className="text-2xl leading-tight font-extrabold sm:text-3xl"
-                >
-                  {s.title}
-                </h2>
-                <Squiggle className="w-28" />
-              </div>
-            </div>
-            <button
-              type="button"
-              onClick={onClose}
-              aria-label="Close"
-              className="btn-ghost flex size-11 shrink-0 items-center justify-center rounded-full"
-            >
-              <X className="size-5" />
-            </button>
-          </div>
-          <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 py-6 sm:px-7 sm:pb-7">
-            <DoneContext.Provider value={onClose}>
-              {k === "name" && <DetailsCard />}
-              {k === "exams" && <ExamYearCard />}
-              {k === "questions" && <QuestionLoadCard />}
-              {k === "email" && <EmailCard currentEmail={email} />}
-              {k === "password" && <PasswordCard currentEmail={email} />}
-            </DoneContext.Provider>
-          </div>
-        </div>
-      </div>
-    </AbovePage>
-  );
-}
-
 const popInput = "pop-input mt-2 h-12 w-full px-4 text-base";
 
 /** A field: its name as plain bold words over the box, any problem in red under it. */
@@ -276,8 +114,8 @@ function PopField({
 }
 
 /**
- * The one big button, drawn only once there is something to save: an empty
- * form shows no greyed-out button.
+ * The primary action button for an inline form, shown once there is something
+ * to save so an untouched form never displays a greyed-out button.
  */
 function SaveButton({
   show,
@@ -296,9 +134,9 @@ function SaveButton({
       type={onClick ? "button" : "submit"}
       onClick={onClick}
       disabled={busy}
-      className="btn-solid paywall-btn pop-in w-full sm:w-auto"
+      className="btn-solid pop-in inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm sm:pointer-fine:min-h-0"
     >
-      {busy && <Loader2 className="size-5 animate-spin" aria-hidden />}
+      {busy && <Loader2 className="size-4 animate-spin" aria-hidden />}
       {children}
     </button>
   );
@@ -312,12 +150,11 @@ function useIsStudent() {
 }
 
 /**
- * The profile row, read once for every card on this page.
+ * The profile row, read once for every section on this page.
  *
- * Both the photo and the name/phone form live on the same row, so they share a
+ * Both the avatar and the name/phone form live on the same row, so they share a
  * query key and React Query serves the second caller from the cache. Saving
- * from either card invalidates this key, which is what keeps the photo preview
- * and the header avatar in step.
+ * from either invalidates this key, which keeps the pass and header avatar in step.
  */
 function useProfileDetails() {
   return useQuery({
@@ -342,52 +179,37 @@ function useProfileDetails() {
 }
 
 /**
- * The profile photo.
- *
- * One object per account at a fixed path, overwritten in place, so there is
- * never a second file to garbage-collect when someone changes their mind.
+ * The custom Bitmoji avatar, stored at the same single private JPEG path per
+ * account (`${userId}/avatar`) so every existing avatar surface renders it via
+ * signed URLs with no database schema changes.
  */
-function usePhoto(currentEmail: string | null) {
+function useBitmojiAvatar(currentEmail: string | null) {
   const qc = useQueryClient();
-  // Who this is, as the guard resolved it: asking the auth API again on each
-  // tap said "session expired" whenever that call dropped.
   const userId = useViewerId();
   const { data, isLoading } = useProfileDetails();
-  const [busy, setBusy] = useState<"upload" | "remove" | null>(null);
-  const picker = useRef<HTMLInputElement>(null);
+  const [busy, setBusy] = useState<"save" | "remove" | null>(null);
 
-  // Two different questions, deliberately answered by two different values.
-  // The path says whether a photo EXISTS, so "Remove" appears the moment the
-  // row loads; the signed URL says whether it can be DRAWN yet, and arrives a
-  // beat later. Driving both off the URL would flicker the buttons on every
-  // re-sign.
   const avatarPath = data?.avatar_path ?? null;
   const avatarUrl = useAvatarUrl(avatarPath);
 
-  /**
-   * Every writer refreshes the same three readers: this card, the header, and
-   * the signed URL — which must be re-minted after a replacement, or the token
-   * already in hand would go on serving the previous photo.
-   */
   const refresh = () => {
     qc.invalidateQueries({ queryKey: ["profile-details"] });
     qc.invalidateQueries({ queryKey: ["user-enrolments-and-profile"] });
     qc.invalidateQueries({ queryKey: ["avatar-signed-url"] });
   };
 
-  const onPicked = async (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    // Clear the input before anything can fail: without this, choosing the same
-    // file again after an error fires no change event and the picker looks dead.
-    e.target.value = "";
-    if (!file) return;
+  const initialDraft = useCallback(
+    (): BitmojiConfig => loadSavedBitmoji(userId) ?? seedBitmoji(userId ?? currentEmail ?? "user"),
+    [userId, currentEmail],
+  );
 
-    setBusy("upload");
+  const save = async (config: BitmojiConfig): Promise<boolean> => {
+    setBusy("save");
     try {
-      const prepared = await prepareAvatar(file);
+      const prepared = await renderSvgToAvatarFile(renderBitmojiSvg(config));
       if (!prepared.ok) {
         toast.error(prepared.reason);
-        return;
+        return false;
       }
 
       if (!userId) throw new Error("Your session has expired. Sign in again.");
@@ -407,16 +229,19 @@ function usePhoto(currentEmail: string | null) {
         .eq("id", userId);
       if (saveError) throw new Error(saveError.message);
 
+      saveLocalBitmoji(userId, config);
       refresh();
-      toast.success("Photo updated");
+      toast.success("Avatar updated");
+      return true;
     } catch (err) {
-      toast.error(err instanceof Error ? err.message : "Could not upload your photo");
+      toast.error(err instanceof Error ? err.message : "Could not save your avatar");
+      return false;
     } finally {
       setBusy(null);
     }
   };
 
-  const remove = async () => {
+  const remove = async (): Promise<boolean> => {
     setBusy("remove");
     try {
       if (!userId) throw new Error("Your session has expired. Sign in again.");
@@ -432,9 +257,11 @@ function usePhoto(currentEmail: string | null) {
       await supabase.storage.from(AVATAR_BUCKET).remove([avatarObjectPath(userId)]);
 
       refresh();
-      toast.success("Photo removed");
+      toast.success("Avatar removed");
+      return true;
     } catch (err) {
-      toast.error(err instanceof Error ? err.message : "Could not remove your photo");
+      toast.error(err instanceof Error ? err.message : "Could not remove your avatar");
+      return false;
     } finally {
       setBusy(null);
     }
@@ -446,70 +273,14 @@ function usePhoto(currentEmail: string | null) {
     busy,
     ready: !isLoading,
     initials: resolveInitials(data?.display_name, currentEmail),
-    pick: () => picker.current?.click(),
+    initialDraft,
+    save,
     remove,
-    input: (
-      <input
-        ref={picker}
-        type="file"
-        accept={AVATAR_ACCEPT}
-        onChange={onPicked}
-        className="hidden"
-      />
-    ),
   };
 }
 
-type Photo = ReturnType<typeof usePhoto>;
-
-/**
- * The photo as a big round dot you press to change. A yellow camera sits on
- * its edge and hops when the dot is pointed at; Remove is a bare link beside.
- */
-function Avatar({ photo }: { photo: Photo }) {
-  return (
-    <>
-      <button
-        type="button"
-        onClick={photo.pick}
-        disabled={!photo.ready || photo.busy !== null}
-        data-busy={photo.busy !== null}
-        aria-label={photo.avatarPath ? "Change your photo" : "Add a photo"}
-        className="profile-avatar tint-primary"
-      >
-        {photo.avatarUrl ? (
-          <img src={photo.avatarUrl} alt="" width={112} height={112} />
-        ) : (
-          // Also what shows for the moment between the row loading and its
-          // URL being signed, which is why it isn't a spinner.
-          <span aria-hidden>{photo.initials}</span>
-        )}
-        <span className="profile-avatar-badge" aria-hidden>
-          {photo.busy ? <Loader2 className="animate-spin" /> : <Camera />}
-        </span>
-      </button>
-      {photo.input}
-    </>
-  );
-}
-
-function RemovePhoto({ photo }: { photo: Photo }) {
-  if (!photo.avatarPath) return null;
-  return (
-    <button
-      type="button"
-      onClick={photo.remove}
-      disabled={photo.busy !== null}
-      className="paywall-link -ml-3.5"
-    >
-      <Trash2 className="size-4" aria-hidden />
-      Remove photo
-    </button>
-  );
-}
-
 /** Account details held on the profile row, as opposed to the auth user. */
-function DetailsCard() {
+function DetailsForm() {
   const done = useContext(DoneContext);
   const qc = useQueryClient();
   const [displayName, setDisplayName] = useState("");
@@ -574,13 +345,13 @@ function DetailsCard() {
     (displayName.trim() !== (data.display_name ?? "") || phone.trim() !== (data.phone ?? ""));
 
   return (
-    <>
+    <div className="point-panel">
       {readError && data === undefined && (
         <div className="mb-4 max-w-md">
           <ErrorNote error={readError} onRetry={() => void refetch()} />
         </div>
       )}
-      <form onSubmit={submit} className="max-w-md space-y-5">
+      <form onSubmit={submit} className="max-w-md space-y-4">
         <PopField label="Your name">
           <input
             value={displayName}
@@ -609,11 +380,21 @@ function DetailsCard() {
         </PopField>
         {/* Held until the row is read: unread, the form is empty, and saving
             it would wipe the name and number. */}
-        <SaveButton show={changed} busy={saving}>
-          {saving ? "Saving…" : "Save"}
-        </SaveButton>
+        <div className="flex flex-wrap items-center gap-2 pt-1">
+          <SaveButton show={changed} busy={saving}>
+            {saving ? "Saving…" : "Save details"}
+          </SaveButton>
+          <button
+            type="button"
+            onClick={done}
+            disabled={saving}
+            className="btn-ghost min-h-11 rounded-xl px-4 py-2 text-sm sm:pointer-fine:min-h-0"
+          >
+            Cancel
+          </button>
+        </div>
       </form>
-    </>
+    </div>
   );
 }
 
@@ -659,13 +440,9 @@ function currentExamYear(
 /**
  * The summer a student sits their exams. Asked at sign-up; this is where it
  * changes after. Picking a year moves every subject to that June at once
- * (`ProgramDAL.setExamYear`). The planner's date box moves one subject at a
- * time, and left this answer wrong, which a subject added later is planned to.
- *
- * Students only. The level stays with the tutor: a new level is a different
- * qualification, and can be a different price.
+ * (`ProgramDAL.setExamYear`).
  */
-function ExamYearCard() {
+function ExamYearForm() {
   const qc = useQueryClient();
   const done = useContext(DoneContext);
   const { isTutor } = useRoles();
@@ -726,13 +503,13 @@ function ExamYearCard() {
   };
 
   return (
-    <>
+    <div className="point-panel">
       {error ? (
         <ErrorNote error={error} onRetry={() => void refetch()} />
       ) : isLoading ? (
         <Spinner className="py-6" />
       ) : (
-        <div className="space-y-6">
+        <div className="space-y-4">
           <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
             {options.map((o) => (
               <ChoiceTile
@@ -747,12 +524,12 @@ function ExamYearCard() {
             ))}
           </div>
           {confirming ? (
-            <div className="point-panel">
-              <p className="text-lg font-medium">
+            <div className="surface-loud space-y-3 p-4">
+              <p className="text-sm leading-relaxed font-medium">
                 Move every subject’s exams to <span className="font-bold">summer {selected}</span>?
                 Your weeks get fuller to fit the course in.
               </p>
-              <div className="mt-4 flex flex-wrap items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2">
                 <SaveButton show busy={saving} onClick={() => void save()}>
                   Move my exams
                 </SaveButton>
@@ -760,40 +537,37 @@ function ExamYearCard() {
                   type="button"
                   disabled={saving}
                   onClick={() => setConfirming(false)}
-                  className="paywall-link"
+                  className="btn-ghost min-h-11 rounded-xl px-4 py-2 text-sm sm:pointer-fine:min-h-0"
                 >
                   Cancel
                 </button>
               </div>
             </div>
           ) : (
-            <SaveButton
-              show={changes}
-              busy={saving}
-              onClick={() => (earlier ? setConfirming(true) : void save())}
-            >
-              {saving ? "Saving…" : "Save"}
-            </SaveButton>
+            <div className="flex flex-wrap items-center gap-2">
+              <SaveButton
+                show={changes}
+                busy={saving}
+                onClick={() => (earlier ? setConfirming(true) : void save())}
+              >
+                {saving ? "Saving…" : "Save year"}
+              </SaveButton>
+              <p className="text-muted-foreground text-xs">
+                Moves every enrolled subject to that June.
+              </p>
+            </div>
           )}
         </div>
       )}
-    </>
+    </div>
   );
 }
 
 /**
  * How many of each topic's questions a student is set: Reduced, Normal or
- * Enhanced. Asked at sign-up; this is where it changes after. It takes effect
- * from the next quiz started and the next task handed in. Work already filed
- * keeps the count it was filed with (`shown_count`).
- *
- * The minutes a day are for this week's points on the plan, across every
- * subject. With no plan this week (a new student, a break) they are worked as
- * at sign-up, from one topic a day for each subject.
- *
- * Students only: nobody else is set quizzes or tasks.
+ * Enhanced. Takes effect from the next quiz started and the next task handed in.
  */
-function QuestionLoadCard() {
+function QuestionLoadForm() {
   const qc = useQueryClient();
   const done = useContext(DoneContext);
   const { isTutor } = useRoles();
@@ -832,7 +606,7 @@ function QuestionLoadCard() {
   };
 
   return (
-    <>
+    <div className="point-panel">
       {error ? (
         <ErrorNote
           error={error}
@@ -844,22 +618,27 @@ function QuestionLoadCard() {
       ) : !saved.ready || week.isLoading ? (
         <Spinner className="py-6" />
       ) : (
-        <div className="space-y-6">
+        <div className="space-y-5">
           <QuestionLoadPicker
             value={selected}
             onChange={setPicked}
             topicsPerWeek={week.topicsPerWeek}
           />
-          <SaveButton show={selected !== saved.load} busy={saving} onClick={() => void save()}>
-            {saving ? "Saving…" : "Save"}
-          </SaveButton>
+          <div className="flex flex-wrap items-center gap-2">
+            <SaveButton show={selected !== saved.load} busy={saving} onClick={() => void save()}>
+              {saving ? "Saving…" : "Save amount"}
+            </SaveButton>
+            <p className="text-muted-foreground text-xs">
+              Starts with your next quiz and written task.
+            </p>
+          </div>
         </div>
       )}
-    </>
+    </div>
   );
 }
 
-function EmailCard({ currentEmail }: { currentEmail: string | null }) {
+function EmailForm({ currentEmail }: { currentEmail: string | null }) {
   const done = useContext(DoneContext);
   const [email, setEmail] = useState("");
   const [error, setError] = useState<string | null>(null);
@@ -897,31 +676,43 @@ function EmailCard({ currentEmail }: { currentEmail: string | null }) {
   };
 
   return (
-    <>
-      <form onSubmit={submit} className="max-w-md space-y-5">
-        <PopField label="New email" error={error}>
-          <input
-            type="email"
-            autoComplete="email"
-            value={email}
-            onChange={(e) => {
-              setEmail(e.target.value);
-              if (error) setError(null);
-            }}
-            onBlur={() => email && setError(validateEmail(email))}
-            aria-invalid={!!error}
-            className={popInput}
-          />
-        </PopField>
+    <form onSubmit={submit} className="point-panel max-w-md space-y-4">
+      <PopField label="New email" error={error}>
+        <input
+          type="email"
+          autoComplete="email"
+          value={email}
+          onChange={(e) => {
+            setEmail(e.target.value);
+            if (error) setError(null);
+          }}
+          onBlur={() => email && setError(validateEmail(email))}
+          placeholder="you@example.com"
+          aria-invalid={!!error}
+          className={popInput}
+        />
+      </PopField>
+      <p className="text-muted-foreground text-xs">
+        We’ll send a confirmation link before switching your sign-in address.
+      </p>
+      <div className="flex flex-wrap items-center gap-2">
         <SaveButton show={email.trim() !== ""} busy={saving}>
           {saving ? "Sending…" : "Send confirmation"}
         </SaveButton>
-      </form>
-    </>
+        <button
+          type="button"
+          onClick={done}
+          disabled={saving}
+          className="btn-ghost min-h-11 rounded-xl px-4 py-2 text-sm sm:pointer-fine:min-h-0"
+        >
+          Cancel
+        </button>
+      </div>
+    </form>
   );
 }
 
-function PasswordCard({ currentEmail }: { currentEmail: string | null }) {
+function PasswordForm({ currentEmail }: { currentEmail: string | null }) {
   const done = useContext(DoneContext);
   const [current, setCurrent] = useState("");
   const [next, setNext] = useState("");
@@ -978,47 +769,117 @@ function PasswordCard({ currentEmail }: { currentEmail: string | null }) {
   };
 
   return (
-    <>
-      <form onSubmit={submit} className="max-w-md space-y-5">
-        <PopField label="Current password">
-          <input
-            type="password"
-            autoComplete="current-password"
-            value={current}
-            onChange={(e) => setCurrent(e.target.value)}
-            className={popInput}
-          />
-        </PopField>
-        <PopField label="New password">
-          <input
-            type="password"
-            autoComplete="new-password"
-            value={next}
-            onChange={(e) => {
-              setNext(e.target.value);
-              if (error) setError(null);
-            }}
-            className={popInput}
-          />
-        </PopField>
-        <PopField label="New password again" error={error}>
-          <input
-            type="password"
-            autoComplete="new-password"
-            value={confirm}
-            onChange={(e) => {
-              setConfirm(e.target.value);
-              if (error) setError(null);
-            }}
-            aria-invalid={!!error}
-            className={popInput}
-          />
-        </PopField>
+    <form onSubmit={submit} className="point-panel max-w-md space-y-4">
+      <PopField label="Current password">
+        <input
+          type="password"
+          autoComplete="current-password"
+          value={current}
+          onChange={(e) => setCurrent(e.target.value)}
+          className={popInput}
+        />
+      </PopField>
+      <PopField label="New password">
+        <input
+          type="password"
+          autoComplete="new-password"
+          value={next}
+          onChange={(e) => {
+            setNext(e.target.value);
+            if (error) setError(null);
+          }}
+          className={popInput}
+        />
+      </PopField>
+      <PopField label="New password again" error={error}>
+        <input
+          type="password"
+          autoComplete="new-password"
+          value={confirm}
+          onChange={(e) => {
+            setConfirm(e.target.value);
+            if (error) setError(null);
+          }}
+          aria-invalid={!!error}
+          className={popInput}
+        />
+      </PopField>
+      <div className="flex flex-wrap items-center gap-2 pt-1">
         <SaveButton show={current !== "" || next !== "" || confirm !== ""} busy={saving}>
           {saving ? "Updating…" : "Update password"}
         </SaveButton>
-      </form>
-    </>
+        <button
+          type="button"
+          onClick={done}
+          disabled={saving}
+          className="btn-ghost min-h-11 rounded-xl px-4 py-2 text-sm sm:pointer-fine:min-h-0"
+        >
+          Cancel
+        </button>
+      </div>
+    </form>
+  );
+}
+
+/** One quiet ledger row whose editor unfolds inline underneath it. */
+function LedgerRow({
+  id,
+  icon: Icon,
+  tint,
+  label,
+  value,
+  sub,
+  open,
+  onToggle,
+  children,
+}: {
+  id: string;
+  icon: LucideIcon;
+  tint: string;
+  label: string;
+  value: React.ReactNode;
+  sub?: React.ReactNode;
+  open: boolean;
+  onToggle: () => void;
+  children: React.ReactNode;
+}) {
+  return (
+    <div id={`profile-row-${id}`}>
+      <button
+        type="button"
+        onClick={onToggle}
+        aria-expanded={open}
+        aria-controls={`profile-panel-${id}`}
+        className="profile-ledger-row flex min-h-16 w-full cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left sm:px-6"
+      >
+        <div className="flex min-w-0 items-center gap-3.5">
+          <span className={cn("icon-tile size-10 shrink-0", tint)}>
+            <Icon className="size-4.5" aria-hidden />
+          </span>
+          <div className="min-w-0">
+            <p className="text-muted-foreground text-xs font-bold">{label}</p>
+            <div className="font-display mt-0.5 text-base leading-snug font-extrabold break-words">
+              {value}
+            </div>
+            {sub ? (
+              <p className="text-muted-foreground mt-0.5 text-xs font-semibold">{sub}</p>
+            ) : null}
+          </div>
+        </div>
+        <span className="btn-soft tint-primary inline-flex min-h-9 shrink-0 items-center rounded-xl px-3.5 py-1.5 text-xs">
+          {open ? "Close" : "Change"}
+        </span>
+      </button>
+
+      {open && (
+        <div
+          id={`profile-panel-${id}`}
+          className={cn("profile-ledger-body px-5 py-5 sm:px-6", tint)}
+        >
+          {children}
+        </div>
+      )}
+    </div>
   );
 }
 
@@ -1043,29 +904,66 @@ function ProfilePage() {
     <AppLayout title="Profile">
       {/* Keyed by account, as the guard resolved it: if someone else signs in
           on this tab, the forms start again empty rather than keep (and save)
-          the last person's details. Not by the auth API's answer, which came
-          back as nobody whenever a refetch failed, and remounted every card
-          empty over whatever the student was typing. */}
-      <ProfileTiles key={viewerId ?? "nobody"} email={email} />
+          the last person's details. */}
+      <ProfilePass key={viewerId ?? "nobody"} email={email} />
     </AppLayout>
   );
 }
 
 /**
- * The page as tiles, like the planner's summary: what each thing is now, and
- * one button on each that opens its form in a dialog.
+ * Student Pass + Quiet Ledger (Option B): one signature identity card at the
+ * top (custom Bitmoji builder, name, phone, plus compact clickable study chips
+ * for students), and one calm flat settings sheet underneath whose rows expand
+ * inline — no rainbow button fatigue and no modal popups.
  */
-function ProfileTiles({ email }: { email: string | null }) {
-  const photo = usePhoto(email);
-  const { data } = useProfileDetails();
+function ProfilePass({ email }: { email: string | null }) {
+  const avatar = useBitmojiAvatar(email);
+  const { data, error: detailsError, refetch: refetchDetails } = useProfileDetails();
   const isStudent = useIsStudent();
   const { level } = useEnrolments();
   const studentId = useViewerId();
   const exam = useExamYear();
   const load = useQuestionLoad(isStudent ? studentId : null);
   const week = useWeekPoints();
-  const [open, setOpen] = useState<SettingKey | null>(null);
-  const close = useCallback(() => setOpen(null), []);
+
+  const [open, setOpen] = useState<PanelKey | null>(null);
+  const [draft, setDraft] = useState<BitmojiConfig | null>(null);
+  // Holds the newly-saved Bitmoji inline until the freshly signed Storage URL
+  // arrives, so the pass avatar never flashes back to the previous image.
+  const [pendingAvatar, setPendingAvatar] = useState<{
+    src: string;
+    previousUrl: string | null;
+  } | null>(null);
+
+  const close = useCallback(() => {
+    setOpen(null);
+    setDraft(null);
+  }, []);
+
+  const toggle = useCallback(
+    (panel: PanelKey, scrollToRow = false) => {
+      setOpen((prev) => {
+        if (prev === panel) {
+          if (panel === "avatar") setDraft(null);
+          return null;
+        }
+        if (panel === "avatar") {
+          setDraft(avatar.initialDraft());
+        } else {
+          setDraft(null);
+        }
+        if (scrollToRow) {
+          requestAnimationFrame(() => {
+            document
+              .getElementById(`profile-row-${panel}`)
+              ?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          });
+        }
+        return panel;
+      });
+    },
+    [avatar],
+  );
 
   const name = data?.display_name?.trim();
   const phone = data?.phone?.trim();
@@ -1075,79 +973,262 @@ function ProfileTiles({ email }: { email: string | null }) {
       ? Math.max(0, Math.ceil((examMondayIn(year).getTime() - Date.now()) / (7 * 864e5)))
       : null;
   const picked = liveLoad(load.load);
+  const caps = QUESTION_CAPS[picked];
   const minutes = minutesPerDay(picked, week.topicsPerWeek);
   const share = (minutes / minutesPerDay(HEAVIEST_LIVE_LOAD, week.topicsPerWeek)) * 100;
 
+  const activePendingSrc =
+    pendingAvatar && avatar.avatarUrl === pendingAvatar.previousUrl ? pendingAvatar.src : null;
+  const liveAvatarSrc =
+    open === "avatar" && draft ? bitmojiDataUrl(draft) : (activePendingSrc ?? avatar.avatarUrl);
+
+  const onSaveAvatar = async () => {
+    if (!draft) return;
+    const savedSrc = bitmojiDataUrl(draft);
+    const previousUrl = avatar.avatarUrl;
+    const ok = await avatar.save(draft);
+    if (ok) {
+      setPendingAvatar({ src: savedSrc, previousUrl });
+      close();
+    }
+  };
+
+  const onRemoveAvatar = async () => {
+    const ok = await avatar.remove();
+    if (ok) {
+      setPendingAvatar(null);
+      close();
+    }
+  };
+
   return (
-    <>
-      <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-        <Tile k="name" wide={isStudent} onOpen={() => setOpen("name")}>
-          <div className="flex items-center gap-5">
-            <Avatar photo={photo} />
-            <div className="min-w-0">
-              <p className="font-display text-3xl leading-tight font-extrabold break-words">
-                {name || "Add your name"}
-              </p>
-              <p className="mt-1 text-lg font-semibold">{phone || "No phone number yet"}</p>
-              <RemovePhoto photo={photo} />
-            </div>
-          </div>
-        </Tile>
+    <DoneContext.Provider value={close}>
+      <div className="max-w-2xl space-y-5">
+        {/* 1. Signature Identity Pass */}
+        <section className="premium-card tint-primary p-5 sm:p-6">
+          <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+            <div className="flex min-w-0 items-center gap-4">
+              <button
+                type="button"
+                onClick={() => toggle("avatar")}
+                disabled={!avatar.ready || avatar.busy !== null}
+                data-busy={avatar.busy !== null}
+                aria-expanded={open === "avatar"}
+                aria-label={avatar.avatarPath ? "Edit your avatar" : "Build your avatar"}
+                className="profile-avatar tint-primary"
+              >
+                {liveAvatarSrc ? (
+                  <img src={liveAvatarSrc} alt="" width={92} height={92} />
+                ) : (
+                  <span aria-hidden>{avatar.initials}</span>
+                )}
+                <span className="profile-avatar-badge" aria-hidden>
+                  {avatar.busy ? <Loader2 className="animate-spin" /> : <Sparkles />}
+                </span>
+              </button>
 
-        {isStudent && (
-          <Tile k="exams" onOpen={() => setOpen("exams")}>
-            {year != null ? (
-              <>
-                <Figure>
-                  <span className="summary-dot numeral pop-in">{weeksToGo}</span>
-                  {weeksToGo === 1 ? "week to go" : "weeks to go"}
-                </Figure>
-                <p className="text-lg font-bold">Exams in summer {year}</p>
-              </>
-            ) : exam.isLoading ? (
-              <Spinner className="py-4" />
-            ) : (
-              <p className="text-lg font-bold">Pick the summer you sit your exams</p>
-            )}
-          </Tile>
-        )}
-
-        {isStudent && (
-          <Tile k="questions" onOpen={() => setOpen("questions")}>
-            {load.ready && !week.isLoading ? (
-              <>
-                <Figure>
-                  <Ring key={picked} value={share} size={72} stroke={8} className="shrink-0">
-                    <span className={cn("numeral text-[1.75rem]", TINT_TEXT)}>{minutes}</span>
-                  </Ring>
-                  minutes a day
-                </Figure>
-                <p className="text-lg font-bold">
-                  <span aria-hidden>{LOAD_WORD[picked].emoji}</span> {LOAD_WORD[picked].name}
+              <div className="min-w-0">
+                <h2 className="text-2xl leading-tight font-extrabold break-words sm:text-3xl">
+                  {name || "Add your name"}
+                </h2>
+                <p className="text-muted-foreground mt-0.5 text-sm font-semibold">
+                  {phone || "No phone number yet"}
                 </p>
-              </>
-            ) : (
-              <Spinner className="py-4" />
+                <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1">
+                  <button
+                    type="button"
+                    onClick={() => toggle("avatar")}
+                    className={cn(
+                      "inline-flex min-h-11 cursor-pointer items-center text-xs font-bold hover:underline sm:pointer-fine:min-h-0",
+                      TINT_TEXT,
+                    )}
+                  >
+                    {open === "avatar"
+                      ? "Close builder"
+                      : avatar.avatarPath
+                        ? "Edit avatar"
+                        : "Build avatar"}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => toggle("name")}
+                    className={cn(
+                      "inline-flex min-h-11 cursor-pointer items-center text-xs font-bold hover:underline sm:pointer-fine:min-h-0",
+                      TINT_TEXT,
+                    )}
+                  >
+                    {open === "name" ? "Close details" : "Edit name & phone"}
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            {isStudent && (
+              <div className="flex w-full items-stretch gap-2.5 border-t border-border pt-4 sm:w-auto sm:shrink-0 sm:border-0 sm:pt-0">
+                <button
+                  type="button"
+                  onClick={() => toggle("exams", true)}
+                  aria-expanded={open === "exams"}
+                  className="profile-stat-pill surface-soft tint-amber flex min-h-11 flex-1 cursor-pointer items-center gap-2.5 px-3 py-2.5 text-left sm:flex-initial"
+                >
+                  <span className="profile-stat-dot numeral">{year != null ? weeksToGo : "?"}</span>
+                  <span className="min-w-0">
+                    <span className="font-display block text-xs leading-tight font-extrabold whitespace-nowrap">
+                      {year != null ? `Summer ${year}` : "Exam year"}
+                    </span>
+                    <span className="text-muted-foreground block text-[11px] font-semibold whitespace-nowrap">
+                      {year != null
+                        ? weeksToGo === 1
+                          ? "week to go"
+                          : "weeks to go"
+                        : "Pick summer"}
+                    </span>
+                  </span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => toggle("questions", true)}
+                  aria-expanded={open === "questions"}
+                  className="profile-stat-pill surface-soft tint-accent flex min-h-11 flex-1 cursor-pointer items-center gap-2.5 px-3 py-2.5 text-left sm:flex-initial"
+                >
+                  <Ring
+                    key={picked}
+                    value={load.ready && !week.isLoading ? share : 0}
+                    size={40}
+                    stroke={5}
+                    className="shrink-0"
+                  >
+                    <span className={cn("numeral text-xs", TINT_TEXT)}>
+                      {load.ready && !week.isLoading ? minutes : "…"}
+                    </span>
+                  </Ring>
+                  <span className="min-w-0">
+                    <span className="font-display block text-xs leading-tight font-extrabold">
+                      {LOAD_WORD[picked].name}
+                    </span>
+                    <span className="text-muted-foreground block text-[11px] font-semibold">
+                      min / day
+                    </span>
+                  </span>
+                </button>
+              </div>
             )}
-          </Tile>
-        )}
+          </div>
 
-        <Tile k="email" onOpen={() => setOpen("email")}>
-          <p className="font-display text-xl leading-snug font-extrabold break-all">
-            {email ?? "…"}
-          </p>
-        </Tile>
+          {detailsError && data === undefined && open !== "name" && (
+            <div className="mt-4">
+              <ErrorNote error={detailsError} onRetry={() => void refetchDetails()} />
+            </div>
+          )}
 
-        <Tile k="password" onOpen={() => setOpen("password")}>
-          <Figure>
-            <span className="summary-dot pop-in" aria-hidden>
-              🔒
-            </span>
-            Kept private
-          </Figure>
-        </Tile>
+          {open === "avatar" && draft && (
+            <div className="mt-5 border-t border-border pt-5">
+              <BitmojiBuilder
+                value={draft}
+                onChange={setDraft}
+                onSave={() => void onSaveAvatar()}
+                onCancel={close}
+                onRemove={() => void onRemoveAvatar()}
+                hasSavedAvatar={!!avatar.avatarPath}
+                busy={avatar.busy}
+              />
+            </div>
+          )}
+
+          {open === "name" && (
+            <div className="mt-5 border-t border-border pt-5">
+              <DetailsForm />
+            </div>
+          )}
+        </section>
+
+        {/* 2. Quiet Single Settings Ledger */}
+        <section className="pop-card pop-card-flat tint-slate divide-y divide-border overflow-hidden">
+          {isStudent && (
+            <LedgerRow
+              id="exams"
+              icon={Calendar}
+              tint="tint-amber"
+              label="Exam summer"
+              value={
+                year != null ? (
+                  `Summer ${year}`
+                ) : exam.isLoading ? (
+                  <Spinner className="items-start py-1" />
+                ) : (
+                  "Pick the summer you sit your exams"
+                )
+              }
+              sub={
+                year != null
+                  ? weeksToGo === 1
+                    ? "1 week to go"
+                    : `${weeksToGo} weeks to go`
+                  : undefined
+              }
+              open={open === "exams"}
+              onToggle={() => toggle("exams")}
+            >
+              <ExamYearForm />
+            </LedgerRow>
+          )}
+
+          {isStudent && (
+            <LedgerRow
+              id="questions"
+              icon={Target}
+              tint="tint-accent"
+              label="Daily practice"
+              value={
+                load.ready && !week.isLoading ? (
+                  <>
+                    {minutes} minutes a day ·{" "}
+                    <span className="whitespace-nowrap">
+                      {LOAD_WORD[picked].emoji} {LOAD_WORD[picked].name}
+                    </span>
+                  </>
+                ) : (
+                  <Spinner className="items-start py-1" />
+                )
+              }
+              sub={
+                load.ready && !week.isLoading
+                  ? `${caps.quiz} MCQs · ${caps.task} written questions per topic`
+                  : undefined
+              }
+              open={open === "questions"}
+              onToggle={() => toggle("questions")}
+            >
+              <QuestionLoadForm />
+            </LedgerRow>
+          )}
+
+          <LedgerRow
+            id="email"
+            icon={Mail}
+            tint="tint-primary"
+            label="Sign-in email"
+            value={<span className="break-all">{email ?? "…"}</span>}
+            open={open === "email"}
+            onToggle={() => toggle("email")}
+          >
+            <EmailForm currentEmail={email} />
+          </LedgerRow>
+
+          <LedgerRow
+            id="password"
+            icon={KeyRound}
+            tint="tint-slate"
+            label="Password"
+            value={<span aria-label="Password set">••••••••••••</span>}
+            open={open === "password"}
+            onToggle={() => toggle("password")}
+          >
+            <PasswordForm currentEmail={email} />
+          </LedgerRow>
+        </section>
       </div>
-      {open && <EditDialog k={open} email={email} onClose={close} />}
-    </>
+    </DoneContext.Provider>
   );
 }
