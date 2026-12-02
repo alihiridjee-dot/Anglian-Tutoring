@@ -12,6 +12,8 @@
  *   slot it was stored in. Every other option is mixed into the other slots.
  * - When every mixed option starts with Yes/No (or True/False), the Yes/True
  *   ones go first, the way the pair is always said.
+ * - When every mixed option is a plain number with the same unit ("2", "3",
+ *   "5"), they go in rising order, the way an exam paper lists them.
  * - A question whose feedback points at an option by place ("the last option",
  *   "option B") is shown as stored, so the feedback stays true.
  *
@@ -32,6 +34,9 @@ const ANCHOR =
 /** Feedback that names an option by its place in the list. */
 const PLACE_IN_FEEDBACK =
   /\b(?:first|second|third|fourth|last|top|bottom) (?:option|choice|answer)\b|\bthe (?:first|second|third|fourth|last) one is\b|\b(?:option|answer|choice) [A-D1-4]\b/i;
+
+/** A plain number and whatever follows it: "3", "0.25 mol", "−4 °C". */
+const NUMBER = /^([−-]?\d+(?:\.\d+)?)\s*(.*)$/;
 
 const YES = /^(?:yes|true)\b/i;
 const NO = /^(?:no|false)\b/i;
@@ -60,6 +65,12 @@ export function quickCheckOrder(qc: QuickCheckLike): number[] {
   while (pool.length) {
     mixed.push(pool.splice(pick % pool.length, 1)[0]);
     pick = Math.floor(pick / (pool.length + 1));
+  }
+  // Plain numbers with the same unit read in rising order, as on an exam paper.
+  const numbers = mixed.map((i) => NUMBER.exec(qc.options[i].trim()));
+  if (mixed.length > 1 && numbers.every((m) => m && m[2] === numbers[0]?.[2])) {
+    const value = new Map(mixed.map((i, n) => [i, Number(numbers[n]![1].replace("−", "-"))]));
+    mixed.sort((a, b) => value.get(a)! - value.get(b)!);
   }
   const isYes = (i: number) => YES.test(qc.options[i].trim());
   const isNo = (i: number) => NO.test(qc.options[i].trim());

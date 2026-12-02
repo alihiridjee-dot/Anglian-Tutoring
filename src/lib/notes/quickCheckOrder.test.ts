@@ -86,6 +86,24 @@ describe("quickCheckOrder", () => {
     }
   });
 
+  test("plain numbers with the same unit go in rising order", () => {
+    for (let n = 0; n < 20; n++) {
+      expect(quickCheckOrder(qc(`How many environments, case ${n}?`, ["5", "2", "3"]))).toEqual([
+        1, 2, 0,
+      ]);
+      expect(quickCheckOrder(qc(`What mass, case ${n}?`, ["0.50 g", "−4 g", "0.25 g"]))).toEqual([
+        1, 2, 0,
+      ]);
+    }
+    // Different units are not a number line, so they are mixed like any others.
+    const mixedUnits = new Set(
+      Array.from({ length: 30 }, (_, n) =>
+        quickCheckOrder(qc(`Which is largest, case ${n}?`, ["5 cm", "2 m", "3 mm"])).join(),
+      ),
+    );
+    expect(mixedUnits.size).toBeGreaterThan(1);
+  });
+
   test("feedback that names an option by place keeps the stored order", () => {
     const c = qc(
       "Where is Ea measured from?",
