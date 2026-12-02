@@ -164,11 +164,11 @@
         },
         {
           "type": "quick-check",
-          "q": "(Higher tier) In an acid fuel cell, which half equation happens at the negative electrode?",
-          "options": ["H₂ → 2H⁺ + 2e⁻", "O₂ + 4H⁺ + 4e⁻ → 2H₂O", "2H⁺ + 2e⁻ → H₂"],
+          "q": "(Higher tier) In an alkaline fuel cell, which ions does the positive electrode make?",
+          "options": ["Hydroxide ions, OH⁻", "Hydrogen ions, H⁺", "Oxide ions, O²⁻"],
           "answer": 0,
-          "right": "Yes. Hydrogen loses electrons there, so the electrons are on the right.",
-          "wrong": "Not quite. Which gas is oxidised, and which side do lost electrons go on?"
+          "right": "Yes. O₂ + 2H₂O + 4e⁻ → 4OH⁻. The OH⁻ ions then carry the charge back to the negative electrode.",
+          "wrong": "Not quite. Look at the right-hand side of the alkaline equation for oxygen."
         }
       ]
     },
@@ -237,10 +237,10 @@
         },
         {
           "type": "quick-check",
-          "q": "A delivery drone takes 3 minutes to refuel with hydrogen, or 50 minutes to recharge with a battery. Which is the best evaluation point?",
-          "options": ["The fuel cell refuels 47 minutes faster", "The battery takes 50 minutes", "The fuel cell takes 3 minutes"],
+          "q": "A warehouse robot's fuel cell lasts 20 000 hours before it must be replaced. Its battery lasts 8 000 hours. Which is the best evaluation point?",
+          "options": ["The fuel cell lasts 12 000 hours longer", "The battery lasts 8 000 hours", "The fuel cell lasts 20 000 hours"],
           "answer": 0,
-          "right": "Right. It compares the two, and 50 − 3 = 47 minutes.",
+          "right": "Right. It compares the two, and 20 000 − 8 000 = 12 000 hours.",
           "wrong": "Not quite. That only repeats one number. Which option compares them?"
         }
       ]
@@ -260,10 +260,10 @@
       "points": ["**6 mol**: one H₂ for each H₂O"]
     },
     {
-      "q": "Explain why a fuel cell's voltage stays steady, but a rechargeable battery's voltage falls as it is used.",
-      "a": "The fuel cell is fed fresh hydrogen and oxygen all the time. The battery's reactants are sealed inside and get used up.",
+      "q": "Hydrogen enters a fuel cell at one electrode. Name that electrode, and explain why electrons flow from it into the wire.",
+      "a": "The negative electrode. Hydrogen loses electrons there, and they flow through the wire to the positive electrode, where oxygen gains them.",
       "marks": 2,
-      "points": ["The fuel cell keeps being **supplied** with hydrogen and oxygen", "The battery's **reactants are used up** as it runs"]
+      "points": ["The **negative** electrode", "Hydrogen **loses electrons** there; they flow to the positive electrode, where oxygen gains them"]
     },
     {
       "q": "A bus company says its hydrogen buses make no carbon dioxide at all. Explain why this may not be fully true.",
@@ -272,10 +272,10 @@
       "points": ["The fuel cell itself makes **only water**", "Making the hydrogen from **fossil fuels** gives off carbon dioxide"]
     },
     {
-      "q": "What must be fed into a hydrogen fuel cell, and what happens when the supply stops?",
-      "a": "Hydrogen and oxygen (or air). When the supply stops, it stops producing a potential difference.",
+      "q": "Hydrogen burning and a hydrogen fuel cell have the same overall reaction. Explain how the fuel cell gives electricity instead of a flame.",
+      "a": "In the cell, hydrogen and oxygen react at separate electrodes. The electrons hydrogen loses travel through the outside wire as a current, so the energy comes out as electricity.",
       "marks": 2,
-      "points": ["**Hydrogen** and **oxygen** (or air)", "It **stops** producing a potential difference"]
+      "points": ["Hydrogen and oxygen react at **separate electrodes**, not mixed in a flame", "The electrons lost by hydrogen flow through the wire as a **current**"]
     }
   ],
   "boards": {
@@ -375,11 +375,11 @@
             },
             {
               "type": "quick-check",
-              "q": "(Supplement) Which is a disadvantage of a fuel cell car compared with a petrol car?",
-              "options": ["Its hydrogen needs heavy high-pressure tanks", "It gives off carbon dioxide", "It is less efficient"],
+              "q": "(Supplement) Why does a fuel cell car's exhaust contain no carbon dioxide, when a petrol car's does?",
+              "options": ["Hydrogen contains no carbon", "The fuel cell traps the carbon dioxide", "The tank is kept at high pressure"],
               "answer": 0,
-              "right": "Yes. Hydrogen is a gas, so it must be squeezed into strong, heavy tanks.",
-              "wrong": "Not quite. That one is true of the petrol car. What is awkward about hydrogen?"
+              "right": "Yes. Petrol is made of hydrocarbons, so burning it makes CO₂. Hydrogen has no carbon, so it can only make water.",
+              "wrong": "Not quite. Compare what the two fuels are made of."
             }
           ]
         }
@@ -390,6 +390,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01",
     "spec_point_ids": [
       "1486a17c-869e-4c3f-81bb-eab95945b0fd",
       "ee52c863-a428-47dd-9314-954af15d6a97",

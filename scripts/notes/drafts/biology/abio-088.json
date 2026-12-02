@@ -3,294 +3,340 @@
   "concept_id": "abio-088",
   "subject": "biology",
   "title": "Core practicals: biochemistry and enzymes",
-  "key_idea": "An enzyme reaction is followed by measuring a product forming or a substrate disappearing over time. The initial rate is the fairest comparison. Temperature, pH and concentrations must be controlled. Colorimeters give numerical readings of colour change.",
+  "key_idea": "To measure how fast an enzyme works, follow a product appearing or a substrate disappearing over time. Compare initial rates, found from a tangent at time zero. Change one factor and keep the rest the same.",
   "sections": [
     {
-      "heading": "Measuring the progress of an enzyme-catalysed reaction",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
+        { "type": "paragraph", "text": "An enzyme practical asks one question: how does a factor such as temperature, pH or concentration change the rate of a reaction? To answer it you need a way to measure the rate, and a fair test." },
         {
-          "type": "paragraph",
-          "text": "To investigate an enzyme, you follow how fast its substrate is used up or how fast its product forms. The rate is what you compare."
+          "type": "fraction",
+          "lhs": "rate =",
+          "top": "amount of product made, or substrate used",
+          "bottom": "time taken"
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Initial rate", "meaning": "The rate right at the start of the reaction, at time zero." },
+            { "term": "Tangent", "meaning": "A straight line that just touches a curve at one point, with the same slope as the curve there." },
+            { "term": "Equilibrate", "meaning": "Leave a solution in the water bath until it reaches the bath's temperature." },
+            { "term": "Buffer", "meaning": "A solution that keeps the pH constant." },
+            { "term": "Denatured", "meaning": "The active site has changed shape, so the substrate no longer fits." }
+          ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "Which of these is a rate?",
+          "options": ["24 cm³ of oxygen in 60 s", "24 cm³ of oxygen", "60 s"],
+          "answer": 0,
+          "right": "Right. A rate is an amount per unit time: 24 ÷ 60 = 0.4 cm³ s⁻¹.",
+          "wrong": "Not quite. A rate needs both an amount and a time."
+        }
+      ]
+    },
+    {
+      "heading": "Two ways to follow a reaction",
+      "stop": { "emoji": "🔍", "word": "Product or substrate" },
+      "blocks": [
+        { "type": "paragraph", "text": "This stop covers measuring a product as it forms, using catalase, and a substrate as it disappears, using amylase." },
+        { "type": "subheading", "text": "Catalase: count the product" },
+        { "type": "paragraph", "text": "Catalase breaks hydrogen peroxide down into water and oxygen. Tissue such as potato, liver or yeast is a source of it." },
+        {
+          "type": "steps",
           "items": [
-            "Measure the **rate of formation of a product**, for example the volume of oxygen collected from catalase breaking down hydrogen peroxide.",
-            "Measure the **rate of disappearance of a substrate**, for example the time for amylase to break down all the starch.",
-            "Measure at regular time intervals, so that you can draw a graph of amount against time.",
-            "Any other measure that changes as the reaction proceeds also works, such as a colour change or a pH change."
+            { "lead": "Set up", "text": "Put hydrogen peroxide in a flask in a water bath, joined to a **gas syringe** or an upturned measuring cylinder of water.", "why": "The oxygen made is collected, so its volume can be read." },
+            { "lead": "Start", "text": "Add the catalase, put the bung in at once and start the timer.", "why": "Oxygen escaping before the bung is in would not be counted." },
+            { "lead": "Record", "text": "Read the volume of oxygen every 15 s or so.", "why": "So you can plot volume against time and find the initial rate." }
+          ]
+        },
+        { "type": "paragraph", "text": "A quicker version: soak a small filter paper disc in the catalase and drop it into hydrogen peroxide. Oxygen bubbles lift it. The faster it rises, the more active the catalase." },
+        { "type": "subheading", "text": "Amylase: watch the substrate go" },
+        { "type": "paragraph", "text": "Amylase breaks starch down into maltose. Iodine is blue-black with starch and stays orange-brown without it." },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Following amylase: mix starch and amylase, put a drop on iodine on a spotting tile at regular times, the drop turns blue-black while starch remains, and stays orange-brown once the starch has gone.",
+            "stops": [
+              { "emoji": "🥣", "label": "Mix", "word": "Starch and amylase" },
+              { "emoji": "💧", "label": "Every 10 s", "word": "Drop onto iodine" },
+              { "emoji": "⚫", "label": "Blue-black", "word": "Starch left" },
+              { "emoji": "🟠", "label": "Orange-brown", "word": "Starch gone" }
+            ]
+          }
+        },
+        { "type": "paragraph", "text": "Record the time until a drop stays orange-brown. A shorter time means a faster rate, so use rate = 1 ÷ time. If the starch has gone after 80 s, the rate is 1 ÷ 80 = 0.0125 s⁻¹." },
+        {
+          "type": "quick-check",
+          "q": "Starch disappears after 40 s at one temperature and after 160 s at another. How do the rates compare?",
+          "options": ["The first is four times as fast", "The first is four times as slow", "They are the same"],
+          "answer": 0,
+          "right": "Right. 1 ÷ 40 = 0.025 s⁻¹ and 1 ÷ 160 = 0.00625 s⁻¹: four times bigger.",
+          "wrong": "Not quite. A shorter time means a faster reaction."
+        }
+      ]
+    },
+    {
+      "heading": "The initial rate",
+      "stop": { "emoji": "📐", "word": "Tangent at zero" },
+      "blocks": [
+        { "type": "paragraph", "text": "This stop covers why you compare initial rates, and how to find one from a graph." },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🚀", "lead": "At the start:", "text": "the substrate concentration is at its highest and is the same in every run, so the comparison is fair." },
+            { "emoji": "🐢", "lead": "Later on:", "text": "substrate is used up, so there are fewer enzyme-substrate collisions and the curve flattens. That slowing has nothing to do with the factor you are testing." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "Product formed against time: steepest at the start, then levelling off.",
-            "x": {
-              "label": "Time",
-              "min": 0,
-              "max": 100,
-              "ticks": [0, 20, 40, 60, 80, 100],
-              "unit": "s"
-            },
-            "y": {
-              "label": "Amount of product"
-            },
-            "series": [
-              {
-                "name": "Product formed",
-                "points": [
-                  [0, 0],
-                  [10, 0.38],
-                  [20, 0.62],
-                  [40, 0.84],
-                  [60, 0.93],
-                  [100, 0.97]
-                ]
-              }
+            "kind": "figure",
+            "title": "Oxygen from catalase",
+            "alt": "A graph of volume of oxygen in cm³ against time in s. The points are 0 at 0, 9.0 at 15, 15.5 at 30, 20.0 at 45, 23.0 at 60, 26.0 at 90 and 27.0 at 120. A straight tangent starts at the origin and passes through 26 cm³ at 40 s.",
+            "brief": {
+              "kind": "scatter",
+              "x": { "title": "time in s", "min": 0, "max": 120, "step": 20 },
+              "y": { "title": "volume of O₂ in cm³", "min": 0, "max": 30, "step": 5 },
+              "series": [{ "name": "oxygen", "points": [[0, 0], [15, 9.0], [30, 15.5], [45, 20.0], [60, 23.0], [90, 26.0], [120, 27.0]] }],
+              "lines": [{ "from": [0, 0], "to": [40, 26] }]
+            }
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Draw the curve", "text": "Draw a smooth curve of best fit through the points.", "why": "The tangent touches the curve, not one point." },
+            { "lead": "Draw the tangent", "text": "Lay a ruler so it touches the curve at time zero and follows its slope there. Make the line long.", "why": "A long line makes the gradient easier to read accurately." },
+            { "lead": "Read two points", "text": "Pick two points far apart on the tangent, not on the curve.", "why": "Read the rise and the run between them." },
+            { "lead": "Divide", "text": "Gradient = change in volume ÷ change in time, with units.", "why": "The gradient is the rate." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The tangent passes through (0 s, 0 cm³) and (40 s, 26 cm³).",
+            "Change in volume: 26 − 0 = 26 cm³",
+            "Change in time: 40 − 0 = 40 s",
+            "Initial rate: 26 ÷ 40 = **0.65 cm³ s⁻¹**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Dividing the final volume by the total time", "right": "That is a mean rate. The initial rate is the tangent at zero" },
+            { "wrong": "Reading the gradient from two points on the curve", "right": "Read both points off the tangent line" },
+            { "wrong": "A rate with no unit", "right": "Give it: cm³ s⁻¹" }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find an initial rate from two points on a tangent drawn at time zero.",
+            "question": "A tangent drawn at time zero passes through (0 s, 0 cm³) and ({t} s, {v} cm³). Calculate the initial rate of oxygen production.",
+            "variables": [
+              { "id": "t", "min": 20, "max": 60, "step": 10 },
+              { "id": "v", "min": 12, "max": 36, "step": 3 }
             ],
-            "markers": [
-              {
-                "x": 10,
-                "label": "Initial rate"
-              }
+            "answer": { "formula": "v / t", "unit": "cm³ s⁻¹", "decimals": 2, "tolerance_percent": 2 },
+            "working": [
+              "Initial rate = change in volume ÷ change in time",
+              "= {v} ÷ {t} = {answer} cm³ s⁻¹"
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Initial rate"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The **initial rate** is the rate at the very start, when the substrate concentration is highest and little product has built up.",
-            "Find it as the gradient of a tangent drawn to the curve at time zero.",
-            "Using initial rates gives a fair comparison, because the substrate has not yet run low and product is not slowing the reaction."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Rate of reaction",
-          "formula": "rate = amount of product formed (or substrate used) ÷ time",
-          "arrows": [
-            {
-              "point": "amount",
-              "label": "Volume, mass or concentration, with unit"
-            },
-            {
-              "point": "time",
-              "label": "Time taken (s)"
-            }
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Rate is the change in product or substrate per unit time.",
-            "The initial rate is the gradient of the curve at the start."
-          ]
+          "type": "quick-check",
+          "q": "Why does the oxygen curve flatten over time?",
+          "options": ["The substrate is being used up", "The enzyme is used up", "The gas syringe gets full"],
+          "answer": 0,
+          "right": "Right. Less hydrogen peroxide means fewer enzyme-substrate complexes form each second.",
+          "wrong": "Not quite. An enzyme is not used up. What is?"
         }
       ]
     },
     {
-      "heading": "Setting up a fair test with enzymes",
+      "heading": "A fair test",
+      "stop": { "emoji": "⚖️", "word": "Change one thing" },
       "blocks": [
+        { "type": "paragraph", "text": "This stop covers changing temperature, pH or concentration while keeping everything else the same." },
         {
-          "type": "paragraph",
-          "text": "Enzymes are sensitive to conditions, so everything except the independent variable must be controlled."
+          "type": "rows",
+          "items": [
+            { "emoji": "🌡️", "lead": "Temperature:", "text": "a thermostatic water bath. **Equilibrate** the enzyme and substrate separately, then mix, so the reaction runs at that temperature from the start." },
+            { "emoji": "🧪", "lead": "pH:", "text": "add the same volume of a **buffer** to each tube." },
+            { "emoji": "📏", "lead": "Volumes and concentrations:", "text": "keep those of the enzyme and the substrate the same, apart from the one you are testing." },
+            { "emoji": "🎛️", "lead": "Making a range:", "text": "dilute a stock of the enzyme or substrate to at least five concentrations. The techniques note shows how." },
+            { "emoji": "🚫", "lead": "Control:", "text": "a tube with **boiled enzyme**. No change shows the change in the others is caused by active enzyme." },
+            { "emoji": "🔁", "lead": "Repeats:", "text": "at least three at each value, and work out a mean." }
+          ]
         },
+        { "type": "subheading", "text": "What you should find" },
         {
           "type": "list",
           "items": [
-            "Keep temperature steady with a water bath, and let the solutions reach that temperature before mixing.",
-            "Use a buffer to hold pH constant.",
-            "Keep the volume and concentration of the enzyme and substrate the same, except for the variable being tested.",
-            "Start timing the instant the enzyme and substrate are mixed.",
-            "Repeat and calculate a mean for each condition."
+            "**Enzyme concentration**, with the substrate in excess: the initial rate rises in proportion. More active sites, more complexes each second.",
+            "**Substrate concentration**, with the enzyme kept the same: the rate rises, then levels off once every active site is busy.",
+            "**Temperature**: the rate rises to an optimum, then falls quickly as the enzyme denatures.",
+            "**pH**: the rate is highest at the optimum pH and falls either side."
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "To test enzyme concentration, make dilutions of the enzyme and keep the substrate the same.",
-            "To test substrate concentration, make dilutions of the substrate and keep the enzyme the same.",
-            "Plot rate against concentration. The rate rises, then levels off when another factor is limiting."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort the variables in a catalase and temperature experiment.",
+            "prompt": "Catalase from potato is tested at five temperatures. The volume of oxygen in the first minute is measured. Sort each variable.",
+            "groups": ["Independent", "Dependent", "Controlled"],
+            "items": [
+              { "text": "Temperature of the water bath", "group": 0 },
+              { "text": "Volume of oxygen in the first minute", "group": 1 },
+              { "text": "pH of the buffer", "group": 2 },
+              { "text": "Volume of hydrogen peroxide", "group": 2 },
+              { "text": "Concentration of hydrogen peroxide", "group": 2 },
+              { "text": "Mass of potato used", "group": 2 }
+            ]
+          }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Control temperature, pH and the other concentrations.",
-            "Mix, then time straight away."
-          ]
+          "type": "quick-check",
+          "q": "You test five concentrations of amylase. What should the starch be?",
+          "options": ["In excess, the same in every tube", "Diluted along with the amylase", "Left out of one tube"],
+          "answer": 0,
+          "right": "Right. Then only the amount of enzyme limits the rate.",
+          "wrong": "Not quite. You want the enzyme to be the only thing that changes."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe how you could find the initial rate of an enzyme-catalysed reaction from a graph of product against time.",
-      "a": "Draw a tangent to the curve at time zero (the start); calculate its gradient (change in product ÷ change in time).",
-      "marks": 2
+      "q": "Explain why initial rates are used to compare an enzyme's activity at different temperatures.",
+      "a": "At the start the substrate concentration is highest and the same in every run. Later it falls by different amounts, which would slow the rate for a reason other than temperature.",
+      "marks": 2,
+      "points": ["At the start the substrate concentration is **the same in every run**.", "Later it is **used up** by different amounts, which changes the rate."]
     },
     {
-      "q": "Give two reasons why the initial rate is used to compare enzyme activity under different conditions.",
-      "a": "Substrate concentration is at its highest and has not yet fallen; little product has built up; the enzyme has not begun to denature or be affected by conditions changing during the reaction.",
-      "marks": 2
+      "q": "In an amylase experiment, a drop stops turning iodine blue-black after 125 s. Calculate the rate.",
+      "a": "Rate = 1 ÷ 125 = 0.008 s⁻¹",
+      "marks": 1,
+      "points": ["1 ÷ 125 = **0.008 s⁻¹**"]
     },
     {
-      "q": "A student measures the rate of an enzyme at several temperatures. State three variables to control.",
-      "a": "Any three from: pH (buffer); enzyme concentration; substrate concentration; volume of enzyme and substrate; time before measurement starts.",
-      "marks": 3
+      "q": "A tangent drawn at time zero passes through (0 s, 0 cm³) and (50 s, 35 cm³). Calculate the initial rate.",
+      "a": "35 ÷ 50 = 0.7 cm³ s⁻¹",
+      "marks": 1,
+      "points": ["35 ÷ 50 = **0.7 cm³ s⁻¹**"]
+    },
+    {
+      "q": "Explain why the enzyme and the substrate are put in the water bath separately for a few minutes before they are mixed.",
+      "a": "So both reach the bath's temperature first. Then the reaction runs at the chosen temperature from the moment of mixing.",
+      "marks": 2,
+      "points": ["Both **reach the temperature** of the water bath first.", "So the reaction runs at that temperature **from the start**."]
+    },
+    {
+      "q": "Why does a catalase experiment include a tube with boiled catalase?",
+      "a": "As a control: boiling denatures the enzyme, so no oxygen there shows the oxygen in the other tubes was made by active catalase.",
+      "marks": 1,
+      "points": ["A **control**: it shows the change is caused by **active enzyme**."]
     }
   ],
   "boards": {
     "edexcel_alevel": {
       "spec_codes": ["EDEX 1.CP2", "EDEX 2.CP4", "EDEX 5.CP12"],
+      "worked_example": {
+        "exemplar_id": "d703dbba-b3d3-42e2-bae3-b2c6b59d5487",
+        "source": "EDEXCEL jun 2019, Paper 1, Q9(a)(iii)",
+        "question": "An experiment was carried out to find the effect of temperature on the activity of the enzyme catalase in yeast cells. The substrate was hydrogen peroxide. A suspension of yeast cells was added to hydrogen peroxide, and the volume of oxygen produced during the first two minutes was recorded. This was repeated at a range of temperatures.\n\nMean volume of oxygen: 80 mm³ at 20 °C, 240 mm³ at 30 °C, 540 mm³ at 40 °C, 320 mm³ at 50 °C and 120 mm³ at 60 °C.\n\n**Explain what happens to the Q₁₀ value between 40 °C and 50 °C.**",
+        "marks": 2,
+        "think": [
+          "Work out Q₁₀ for these two temperatures: the rate at 50 °C ÷ the rate at 40 °C.",
+          "Is the answer bigger or smaller than 1? What does that say about the rate?",
+          "What happens to an enzyme above its optimum, and to its active site?"
+        ],
+        "answer_points": [
+          "Q₁₀ is **less than 1**: 320 ÷ 540 = 0.59.",
+          "Because the enzyme is **denatured**.",
+          "So the substrate no longer fits the active site, and **fewer enzyme-substrate complexes** form."
+        ],
+        "tip": "Two marks from these three points. Saying only that the rate falls gets nothing: say Q₁₀ is below 1 and explain why."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Q₁₀ and vitamin C",
+          "stop": { "emoji": "🍊", "word": "Ratios and DCPIP" },
           "blocks": [
+            { "type": "paragraph", "text": "This stop covers the temperature coefficient, Q₁₀, and measuring vitamin C with DCPIP." },
             {
-              "type": "subheading",
-              "text": "Core practical: vitamin C content of food and drink"
-            },
-            {
-              "type": "paragraph",
-              "text": "Vitamin C reduces the blue dye DCPIP to colourless. The more vitamin C a sample has, the less of it is needed to decolourise the dye."
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Calibrate",
-                  "text": "Add solutions of known vitamin C concentration, drop by drop, to a fixed volume of DCPIP and record the volume needed to decolourise it."
-                },
-                {
-                  "lead": "Plot",
-                  "text": "Plot a calibration graph of volume used against vitamin C concentration."
-                },
-                {
-                  "lead": "Test",
-                  "text": "Repeat with the food or drink, and read the concentration from the graph."
-                },
-                {
-                  "lead": "Repeat",
-                  "text": "Repeat each test and calculate a mean."
-                }
-              ]
+              "type": "fraction",
+              "lhs": "Q₁₀ =",
+              "top": "rate at (T + 10) °C",
+              "bottom": "rate at T °C"
             },
             {
               "type": "list",
               "items": [
-                "Control the volume and concentration of DCPIP, and the temperature.",
-                "Add the juice slowly with a pipette or burette and swirl, so the end point is clear.",
-                "A coloured juice makes the end point hard to see. Dilute it or compare against a colour standard."
+                "Q₁₀ is the **ratio of the rates** at two temperatures 10 °C apart.",
+                "Measure the initial rate in two water baths 10 °C apart, such as 25 °C and 35 °C, with the substrate in excess and the same enzyme concentration.",
+                "Below the optimum, Q₁₀ for most enzymes is about 2: the rate roughly doubles for each 10 °C rise."
               ]
             },
             {
-              "type": "subheading",
-              "text": "Core practical: enzyme and substrate concentrations"
-            },
-            {
-              "type": "list",
+              "type": "worked",
               "items": [
-                "Vary the concentration of the enzyme with the substrate in excess, or vary the substrate with the enzyme held constant.",
-                "Measure the initial rate of reaction at each concentration, and plot it against concentration.",
-                "At low concentration the rate is proportional to concentration. At higher concentration it levels off, as another factor limits the rate."
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Core practical: temperature and Q₁₀"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Run the reaction at a range of temperatures in water baths. Measure the initial rate at each.",
-                "The rate rises to an optimum, then falls sharply as the enzyme denatures.",
-                "The **temperature coefficient, Q₁₀**, shows how much the rate changes for a 10 °C rise."
-              ]
-            },
-            {
-              "type": "equation",
-              "label": "Temperature coefficient",
-              "formula": "Q₁₀ = rate at (T + 10) °C ÷ rate at T °C",
-              "arrows": [
-                {
-                  "point": "T",
-                  "in": "at T °C",
-                  "label": "The lower temperature (°C)"
-                }
-              ],
-              "where": ["both rates in the same unit"]
-            },
-            {
-              "type": "paragraph",
-              "text": "A Q₁₀ of 2 means the rate doubles for each 10 °C rise. For two temperatures not 10 °C apart, use the equation below."
-            },
-            {
-              "type": "equation",
-              "label": "Q₁₀ for any two temperatures",
-              "formula": "Q₁₀ = (R₂ ÷ R₁)^(10 ÷ (T₂ − T₁))",
-              "arrows": [
-                {
-                  "point": "R₂",
-                  "label": "Rate at T₂"
-                },
-                {
-                  "point": "R₁",
-                  "label": "Rate at T₁"
-                },
-                {
-                  "point": "T₂",
-                  "label": "Higher temperature (°C)"
-                },
-                {
-                  "point": "T₁",
-                  "label": "Lower temperature (°C)"
-                }
+                "The initial rate is 0.40 cm³ s⁻¹ at 20 °C and 0.86 cm³ s⁻¹ at 30 °C.",
+                "Q₁₀ = rate at 30 °C ÷ rate at 20 °C",
+                "Q₁₀ = 0.86 ÷ 0.40 = **2.15**, with no unit"
               ]
             },
             {
               "type": "diagram",
               "diagram": {
                 "kind": "practice",
-                "alt": "A Q10 calculation with new numbers each time.",
-                "question": "An enzyme reaction has a rate of {r1} units at 20 °C and {r2} units at 30 °C. Calculate Q₁₀.",
+                "alt": "Calculate Q₁₀ from the rates at two temperatures 10 °C apart.",
+                "question": "An enzyme's initial rate is {r1} units at 25 °C and {r2} units at 35 °C. Calculate Q₁₀.",
                 "variables": [
-                  {
-                    "id": "r1",
-                    "min": 10,
-                    "max": 20,
-                    "step": 1
-                  },
-                  {
-                    "id": "r2",
-                    "min": 20,
-                    "max": 36,
-                    "step": 2
-                  }
+                  { "id": "r1", "min": 16, "max": 24, "step": 4 },
+                  { "id": "r2", "min": 30, "max": 44, "step": 2 }
                 ],
-                "answer": {
-                  "formula": "r2 / r1",
-                  "decimals": 2,
-                  "tolerance_percent": 2
-                },
+                "answer": { "formula": "r2 / r1", "decimals": 2, "tolerance_percent": 2 },
                 "working": [
-                  "The temperatures are 10 °C apart, so Q₁₀ = rate at 30 °C ÷ rate at 20 °C.",
-                  "Q₁₀ = {r2} ÷ {r1}.",
-                  "Q₁₀ = {answer}"
+                  "Q₁₀ = rate at 35 °C ÷ rate at 25 °C",
+                  "Q₁₀ = {r2} ÷ {r1} = {answer}"
                 ]
               }
             },
+            { "type": "subheading", "text": "Vitamin C with DCPIP" },
+            { "type": "paragraph", "text": "DCPIP is a blue dye. Vitamin C turns it colourless. The more vitamin C a juice holds, the less juice it takes to decolourise a set volume of DCPIP." },
             {
-              "type": "key-points",
+              "type": "steps",
               "items": [
-                "DCPIP decolourises as vitamin C is added.",
-                "Q₁₀ = rate at (T + 10) ÷ rate at T; use it only below the optimum."
+                { "lead": "Measure the DCPIP", "text": "Put 1 cm³ of DCPIP in a tube.", "why": "The same volume and concentration of DCPIP every time." },
+                { "lead": "Add the standard", "text": "From a burette or graduated pipette, add a vitamin C solution of known concentration drop by drop, swirling, until the blue just disappears. Note the volume.", "why": "This tells you how much vitamin C decolourises that DCPIP." },
+                { "lead": "Add the sample", "text": "Repeat with the juice or food extract. For foods, make the extract from the same mass each time.", "why": "Then samples can be compared fairly." },
+                { "lead": "Repeat", "text": "Do each three times and work out a mean volume.", "why": "The end point is judged by eye, so repeats cut the error." }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "2.0 cm³ of a 1.0 mg cm⁻³ standard decolourises 1 cm³ of DCPIP.",
+                "Vitamin C needed: 1.0 × 2.0 = 2.0 mg",
+                "8.0 cm³ of juice decolourises 1 cm³ of DCPIP, so 8.0 cm³ holds 2.0 mg.",
+                "Juice concentration: 2.0 ÷ 8.0 = **0.25 mg cm⁻³**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Juice A needs 4 cm³ to decolourise the DCPIP and juice B needs 12 cm³. Which holds more vitamin C per cm³?",
+              "options": ["A", "B"],
+              "answer": 0,
+              "right": "Right. Less juice was needed, so each cm³ holds more vitamin C: three times as much.",
+              "wrong": "Not quite. Which juice did the job with the smaller volume?"
             }
           ]
         }
@@ -298,55 +344,53 @@
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 3.1.3", "CAIE 3.1.4"],
+      "worked_example": {
+        "exemplar_id": "4a2fd5ee-2974-4498-8bc4-825a1e0c4b02",
+        "source": "CAMBRIDGE jun 2025, Paper 21, Q3(a)(ii)",
+        "question": "Scientists investigated the progress of reactions catalysed by two enzymes: dopa oxidase and neutrase. The reactions catalysed by these enzymes cause changes in the appearance of the reaction mixtures. These changes make it possible to follow the reactions using a colorimeter.\n\n**Suggest two advantages of using a colorimeter to investigate the progress of reactions such as these.**",
+        "marks": 2,
+        "think": [
+          "What does a colorimeter give you that your eyes can't?",
+          "What can you then do with those readings?",
+          "Do you have to stop the reaction to take a reading?"
+        ],
+        "answer_points": [
+          "It gives **quantitative**, numerical readings.",
+          "The readings can be **plotted** as a graph, and a rate worked out.",
+          "Readings can be taken **continuously**, without taking samples.",
+          "The results are **not subjective**: no judging colours by eye."
+        ],
+        "tip": "Any two of these. \"More precise\" on its own earns nothing; say it gives numbers, or that it avoids judging by eye."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Following a reaction with a colorimeter",
+          "stop": { "emoji": "🌈", "word": "Colour to numbers" },
           "blocks": [
+            { "type": "paragraph", "text": "This stop covers how a colorimeter follows an enzyme reaction whose colour or cloudiness changes." },
             {
-              "type": "subheading",
-              "text": "Catalase: rate of formation of a product"
-            },
-            {
-              "type": "list",
+              "type": "steps",
               "items": [
-                "Catalase breaks down hydrogen peroxide to water and oxygen.",
-                "Collect the oxygen over water or in a gas syringe, and record the volume at regular time intervals.",
-                "Plot volume against time. The initial rate is the gradient at the start.",
-                "Tissue such as liver or potato is a source of catalase. Use equal masses of the same size pieces."
+                { "lead": "Filter", "text": "Choose a filter of the colour the mixture absorbs.", "why": "That light changes most as the reaction goes on." },
+                { "lead": "Zero", "text": "Set absorbance to zero with a blank: a cuvette of everything except the coloured substance.", "why": "So readings show only the change from the reaction." },
+                { "lead": "Mix and read", "text": "Mix the equilibrated enzyme and substrate, put the cuvette straight in, and read the absorbance at set times, such as every 15 s.", "why": "You follow the reaction as it happens." },
+                { "lead": "Plot", "text": "Plot absorbance against time and find the initial rate from a tangent at time zero.", "why": "The gradient is the rate of change of absorbance." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Amylase: rate of disappearance of a substrate"
-            },
-            {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Amylase breaks down starch to maltose.",
-                "Add samples of the mixture at regular intervals to iodine solution on a spotting tile.",
-                "The iodine stays blue-black while starch remains and stays orange-brown when all the starch has gone.",
-                "The time taken for the blue-black colour to disappear shows the rate: the shorter the time, the faster the rate."
+                { "emoji": "📈", "lead": "Colour appearing:", "text": "absorbance rises as product forms." },
+                { "emoji": "📉", "lead": "Colour or cloudiness going:", "text": "absorbance falls as substrate is used, such as starch with iodine, or cloudy egg white being digested." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Using a colorimeter"
-            },
-            {
-              "type": "list",
-              "items": [
-                "A colorimeter measures how much light passes through a coloured solution, in absorbance or transmission.",
-                "It follows a reaction with a colour change, such as starch with iodine as it is broken down.",
-                "Zero it with a blank, choose a filter of a complementary colour and take readings at set times.",
-                "It gives numerical data and avoids judging a colour by eye, so it is more objective."
-              ]
-            },
-            {
-              "type": "key-points",
-              "items": [
-                "Catalase: measure product; amylase: measure substrate.",
-                "A colorimeter replaces judging a colour by eye with a numerical reading."
-              ]
+              "type": "quick-check",
+              "q": "Starch and iodine are blue-black. Amylase is added. What happens to the absorbance over time?",
+              "options": ["It falls", "It rises", "It stays the same"],
+              "answer": 0,
+              "right": "Right. As starch is broken down the blue-black colour fades, so less light is absorbed.",
+              "wrong": "Not quite. Is the colour getting stronger or weaker?"
             }
           ]
         }
@@ -355,17 +399,9 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
-    "spec_point_ids": [
-      "10250da8-7a94-4268-9f9c-68708419e908",
-      "9858c9a3-32c8-41af-b6da-266de770053f",
-      "b9f7bd57-057a-4300-988f-52b2ea7b82dd",
-      "28935153-21e7-4532-9b0c-16fb7be5bdff",
-      "9e46402c-0650-4bd4-9e3c-699fc02181ee"
-    ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
+    "spec_point_ids": ["10250da8-7a94-4268-9f9c-68708419e908", "9858c9a3-32c8-41af-b6da-266de770053f", "b9f7bd57-057a-4300-988f-52b2ea7b82dd", "28935153-21e7-4532-9b0c-16fb7be5bdff", "9e46402c-0650-4bd4-9e3c-699fc02181ee"],
+    "exemplar_ids": ["d703dbba-b3d3-42e2-bae3-b2c6b59d5487", "4a2fd5ee-2974-4498-8bc4-825a1e0c4b02"]
   }
 }

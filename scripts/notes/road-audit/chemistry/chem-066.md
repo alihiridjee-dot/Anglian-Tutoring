@@ -8,3 +8,13 @@
 - **Misplaced**: the AQA extra on shrinking the hydrogen volume is not in that course's spec and is a past answer; storage belongs to the hydrogen-for-cars note. Remove it.
 - **Misplaced**: the Cambridge Supplement comparison with petrol engines is that course's own, so it stays in its extra, as a road stop with a quick check.
 - **Road format**: no stops, `key-points` used, a table where a compare picture fits, no quick checks, checks have no marking points.
+
+## Check
+
+- Science checked: anode is the negative electrode; acid and alkaline half equations balance in atoms and charge and add to 2H₂ + O₂ → 2H₂O. No board, course name, year or paper left where students read. Fuel-cell detail is here; chem-064 only points to this note.
+- Half-equation quick check asked which equation happens at the anode, as three past multiple-choice questions do; replaced with one on the ions the alkaline positive electrode makes.
+- Evaluating quick check compared refuelling times the way a past scheme words it; replaced with a lifetime comparison (20 000 − 8 000 = 12 000 hours).
+- Supplement quick check asked for the high-pressure storage disadvantage against petrol, a past answer; replaced with why the exhaust has no CO₂.
+- Check on steady voltage gave a past one-mark answer; replaced with the electron path from the negative electrode.
+- Check on what is fed in and what happens when it stops restaged two past questions; replaced with how a fuel cell gives electricity instead of a flame.
+- Audit lines ticked: labels, anode explained with a trail, both half-equation forms with the adding step, evaluation steps, old checks gone, storage extra removed, Supplement extra as a stop.

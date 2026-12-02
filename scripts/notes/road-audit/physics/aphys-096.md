@@ -9,3 +9,12 @@
 - **Gap (AQA 3.13.1.4)**: the tachometer has no worked rotation rate.
 - **Copied question**: check 3 (photodiode with a scintillator) asked the same thing as a past question; replaced.
 - **Road rules**: no stops, key-points blocks, no quick checks, checks without marking points, no worked example.
+
+## Check
+
+- Scope verified: the pack's only spec points are the MOSFET, Zener diode, photodiode and Hall sensor, so leaving diodes, LEDs, thermistors, LDRs and potential dividers to the circuits notes is right.
+- Every audit line is fixed: I_DSS is the off-state leakage current as the pack uses it; the p-type body, n-type source and drain and silicon dioxide layer are taught; there is an I_D against V_GS graph, the minimum operating current, a worked series resistor, a near-vertical Zener breakdown, a spectral response curve, dark current, why photo-conductive mode is used, and a worked tachometer rate.
+- Checked the MOSFET curve: every point fits I_D = 0.4(V_GS − 2)² with Vₜₕ = 2 V. The silicon spectral response peaks at 0.9 μm and cuts off near 1.1 μm.
+- Reworked every sum (387 Ω, 3000 rpm, 15 mA, 4800 rpm, 85 A, 1.12 × 10⁴ C, 132 s): all right. The resistor practice (8–14 V, 10–30 mA) cannot land on a pack answer.
+- The worked example matches its pack question with the figure data written in, and the answer points and tip follow its scheme. The dark-current and logic-gate tips match their schemes. Checks are not copied.
+- Changed "This stop meets four of them" to "This note" in Start here.

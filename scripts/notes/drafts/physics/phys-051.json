@@ -3,240 +3,278 @@
   "concept_id": "phys-051",
   "subject": "physics",
   "title": "Upthrust and floating",
-  "key_idea": "(Higher tier, Separate science) A fluid pushes up on an object in it because pressure increases with depth. This upward force is the upthrust, and it equals the weight of fluid displaced. An object floats when its upthrust equals its weight.",
+  "key_idea": "A fluid pushes up on anything in it: the **upthrust**. It comes from the pressure on the bottom being bigger than on the top, and equals the weight of fluid pushed aside. An object floats when upthrust equals its weight, and only if it is less dense than the fluid.",
   "sections": [
     {
-      "heading": "Why there is an upthrust",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Pushed up by water" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) This section covers where the upward force on an object in a fluid comes from."
+          "text": "Hold a beach ball under water and it pushes back up at you. Let go and it shoots up. This stop starts the story of that upward push, and why some things float while others sink."
         },
+        {
+          "type": "analogy",
+          "text": "Stand in a crowded pool and the water level rises a little. You've pushed some water out of the way. The water pushes back on you, trying to get its space back. That push is upthrust.",
+          "map": [
+            { "emoji": "🏊", "lead": "You in the pool", "text": "are the **object** in the fluid." },
+            { "emoji": "🫗", "lead": "The water you push aside", "text": "is the **displaced fluid**." },
+            { "emoji": "⬆️", "lead": "The water pushing back up", "text": "is the **upthrust**." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Upthrust",
-              "meaning": "The resultant upward force on an object in a fluid."
-            },
-            {
-              "term": "Displaced fluid",
-              "meaning": "The fluid an object pushes out of the way when it is in the fluid."
-            },
-            {
-              "term": "Immersed",
-              "meaning": "Fully immersed means completely under the fluid. Partially immersed means only part of the object is under the liquid."
-            }
+            { "term": "Upthrust", "meaning": "The resultant upward force a fluid puts on an object in it." },
+            { "term": "Displaced fluid", "meaning": "The fluid an object pushes out of the way." },
+            { "term": "Fully immersed", "meaning": "Completely under the fluid." },
+            { "term": "Partially immersed", "meaning": "Only partly under a liquid, like a floating boat." },
+            { "term": "Density", "meaning": "Mass per unit volume: how tightly packed the mass is." }
           ]
         },
         {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Pressure increases with depth.",
-              "text": "The bottom of an object is deeper than its top."
-            },
-            {
-              "lead": "The pressure is bigger at the bottom.",
-              "text": "The pressure on the bottom surface is greater than the pressure on the top surface."
-            },
-            {
-              "lead": "The forces are different.",
-              "text": "The upward force on the bottom is greater than the downward force on the top."
-            },
-            {
-              "lead": "The resultant is the upthrust.",
-              "text": "The difference between these two forces acts upwards."
-            }
-          ]
+          "type": "paragraph",
+          "text": "(Physics only) If your course splits physics from combined science, this whole topic is physics only."
         },
         {
-          "type": "list",
-          "items": [
-            "Upthrust acts on objects fully immersed in a liquid or a gas, and on objects partially immersed in a liquid.",
-            "The upthrust is equal to the weight of fluid displaced.",
-            "A floating object displaces a weight of fluid equal to its own weight."
-          ]
+          "type": "paragraph",
+          "text": "(Higher tier) If your course has tiers, this whole topic is Higher tier. Courses without tiers teach floating from density to everyone."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Upthrust comes from the pressure on the bottom of an object being greater than the pressure on the top.",
-            "The upthrust is equal to the weight of fluid displaced."
-          ]
+          "type": "quick-check",
+          "q": "Which way does upthrust act on an object in water?",
+          "options": ["Upwards", "Downwards", "Sideways"],
+          "answer": 0,
+          "right": "Right. It is the push that makes a beach ball shoot up.",
+          "wrong": "Not quite. Think about what a ball held under water does when you let go."
         }
       ]
     },
     {
-      "heading": "Floating and sinking",
+      "heading": "Where upthrust comes from",
+      "stop": { "emoji": "⬆️", "word": "Bigger push below" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) This section covers how upthrust, weight and density decide whether an object floats or sinks."
-        },
-        {
-          "type": "list",
-          "items": [
-            "An object floats when the upthrust is equal to its weight. The resultant force is zero.",
-            "An object sinks when its weight is greater than the upthrust.",
-            "An object floats when its density is less than the density of the fluid.",
-            "An object sinks when its density is more than the density of the fluid."
-          ]
+          "text": "This stop explains upthrust using pressure. Pressure in a liquid increases with depth, and that is the whole trick."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "figure",
-            "title": "Floating: upthrust equals weight",
-            "alt": "A free body diagram, drawn to scale, of a floating apple: upthrust 1 N up and weight 1 N down. The forces balance.",
-            "brief": {
-              "kind": "forces",
-              "object": "apple",
-              "forces": [
-                {
-                  "direction": "up",
-                  "name": "upthrust",
-                  "size": 1
-                },
-                {
-                  "direction": "down",
-                  "name": "weight",
-                  "size": 1
-                }
-              ],
-              "toScale": true
-            }
-          }
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "figure",
-            "title": "Sinking: weight is greater",
-            "alt": "A free body diagram, drawn to scale, of a sinking stone: upthrust 2 N up and weight 6 N down, so the resultant force is 4 N downwards.",
-            "brief": {
-              "kind": "forces",
-              "object": "stone",
-              "forces": [
-                {
-                  "direction": "up",
-                  "name": "upthrust",
-                  "size": 2
-                },
-                {
-                  "direction": "down",
-                  "name": "weight",
-                  "size": 6
-                }
-              ],
-              "toScale": true
-            }
-          }
-        },
-        {
-          "type": "subheading",
-          "text": "Boats, loads and different fluids"
-        },
-        {
-          "type": "list",
-          "items": [
-            "A boat made of dense material floats because its overall density includes the air inside it.",
-            "The overall density of the boat and air is less than the density of water.",
-            "When a load is added, the weight increases. More upthrust is needed, so the boat floats lower and displaces more water.",
-            "In a denser fluid, a smaller volume must be displaced to get the same weight of fluid, so less of a floating object is below the surface."
-          ]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "predictor",
-            "alt": "Pick an object and a liquid and see whether it floats or sinks.",
-            "prompt": "Pick an object in a liquid",
-            "result_labels": [
-              "Density of the object compared with the liquid",
-              "Upthrust compared with weight",
-              "Result"
-            ],
-            "options": [
-              {
-                "label": "Wood in water",
-                "results": [
-                  "Less dense (0.82 g/cm³ compared with 1.00 g/cm³)",
-                  "Upthrust equals weight",
-                  "Floats, partly under the surface"
-                ],
-                "explanation": "The wood displaces less water than its own volume, and the weight of that water equals the weight of the wood."
-              },
-              {
-                "label": "Iron in water",
-                "results": [
-                  "More dense (7.9 g/cm³ compared with 1.00 g/cm³)",
-                  "Weight is greater than upthrust",
-                  "Sinks"
-                ],
-                "explanation": "Even fully under the water, the weight of the water displaced is less than the weight of the iron."
-              },
-              {
-                "label": "Lump of concrete in water",
-                "results": ["More dense than water", "Weight is greater than upthrust", "Sinks"],
-                "explanation": "The weight of water displaced by the lump is less than the weight of the lump."
-              },
-              {
-                "label": "Concrete boat in water",
-                "results": [
-                  "Overall density, including the air, is less than water",
-                  "Upthrust equals weight",
-                  "Floats"
-                ],
-                "explanation": "The boat displaces much more water than the lump, so the upthrust is bigger and equals the weight of the boat."
-              },
-              {
-                "label": "Ball in fresh water",
-                "results": [
-                  "Less dense than the fresh water",
-                  "Upthrust equals weight",
-                  "Floats, more of the ball under the surface"
-                ],
-                "explanation": "Weight of ball equals weight of water displaced. Fresh water is less dense, so a larger volume must be displaced."
-              },
-              {
-                "label": "Same ball in sea water",
-                "results": [
-                  "Less dense than the sea water",
-                  "Upthrust equals weight",
-                  "Floats, less of the ball under the surface"
-                ],
-                "explanation": "Sea water is more dense, so a smaller volume is displaced to give the same weight of water."
-              }
+            "kind": "trail",
+            "alt": "Why there is an upthrust: the bottom of the object is deeper than its top, so the pressure there is bigger, so the upward force on the bottom beats the downward force on the top, and the resultant is upwards.",
+            "stops": [
+              { "emoji": "📏", "label": "Deeper", "word": "Bottom is deeper than top" },
+              { "emoji": "📈", "label": "Pressure", "word": "Bigger pressure on the bottom" },
+              { "emoji": "⚖️", "label": "Forces", "word": "Upward force beats downward force" },
+              { "emoji": "⬆️", "label": "Upthrust", "word": "Resultant force is upwards" }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "list",
           "items": [
-            "Floating: upthrust equals weight. Sinking: weight is greater than upthrust.",
-            "An object floats if its overall density is less than the density of the fluid.",
-            "A denser fluid gives the same upthrust from a smaller volume displaced."
+            "Water pushes on every face of the object, at right angles to it.",
+            "The pushes on the sides cancel out.",
+            "The push up on the bottom is bigger than the push down on the top.",
+            "The **resultant** of these two forces is the upthrust."
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A cube with 0.20 m sides is held under water (1000 kg/m³, g = 9.8 N/kg). Its top is 0.30 m deep and its bottom 0.50 m deep. Find the upthrust.",
+            "Area of one face = 0.20 × 0.20 = 0.04 m²",
+            "Pressure on top = 0.30 × 1000 × 9.8 = 2940 Pa, so force down = 2940 × 0.04 = 117.6 N",
+            "Pressure on bottom = 0.50 × 1000 × 9.8 = 4900 Pa, so force up = 4900 × 0.04 = 196 N",
+            "Upthrust = 196 − 117.6 = **78.4 N** upwards"
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Finish the chain: say the upward force on the bottom is bigger than the downward force on the top, and that the resultant of the two is the upthrust. One scheme gives a mark for each link."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is the force of the water on the bottom of a submerged object bigger than on its top?",
+          "options": ["The bottom is deeper, where the pressure is bigger", "The bottom has a bigger area", "Water is denser lower down"],
+          "answer": 0,
+          "right": "Yes. Pressure increases with depth, and the bottom is deeper.",
+          "wrong": "Not quite. The top and bottom are the same size. What changes with depth?"
+        }
+      ]
+    },
+    {
+      "heading": "Weight of fluid displaced",
+      "stop": { "emoji": "🫗", "word": "Push water aside" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "There is a quicker way to find the upthrust. It always equals the **weight of the fluid displaced**."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Take the same cube. It pushes aside its own volume of water.",
+            "Volume = 0.20 × 0.20 × 0.20 = 0.008 m³",
+            "Mass of water displaced = 0.008 × 1000 = 8 kg",
+            "Weight of water displaced = 8 × 9.8 = **78.4 N**, the same upthrust as before"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🤿", "lead": "Fully immersed:", "text": "the object displaces its whole volume." },
+            { "emoji": "🚣", "lead": "Partially immersed:", "text": "only the part under the surface displaces liquid." },
+            { "emoji": "🎈", "lead": "Gases too:", "text": "a balloon displaces air. A helium balloon rises because the air it displaces weighs more than the balloon." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An object displaces water that weighs 6.5 N. What is the upthrust on it?",
+          "options": ["6.5 N", "More than 6.5 N", "Less than 6.5 N"],
+          "answer": 0,
+          "right": "Right. Upthrust equals the weight of fluid displaced.",
+          "wrong": "Not quite. What is the upthrust always equal to?"
+        }
+      ]
+    },
+    {
+      "heading": "Float or sink",
+      "stop": { "emoji": "🛟", "word": "Upthrust against weight" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop compares the upthrust with the weight, then shows a shortcut using density."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🛟", "lead": "Floating:", "text": "upthrust **equals** weight. The resultant force is zero." },
+            { "emoji": "⬇️", "lead": "Sinking:", "text": "weight is **bigger** than the biggest upthrust the fluid can give." },
+            { "emoji": "⬆️", "lead": "Rising:", "text": "upthrust is bigger than weight, until it floats at the surface." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A floating ball",
+            "alt": "A free body diagram, drawn to scale, of a floating ball: upthrust 3 N up and weight 3 N down. The forces balance.",
+            "brief": {
+              "kind": "forces",
+              "object": "ball",
+              "forces": [
+                { "direction": "up", "name": "upthrust", "size": 3 },
+                { "direction": "down", "name": "weight", "size": 3 }
+              ],
+              "toScale": true
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A sinking rock",
+            "alt": "A free body diagram, drawn to scale, of a sinking rock: upthrust 2 N up and weight 7 N down, so the resultant force is 5 N downwards.",
+            "brief": {
+              "kind": "forces",
+              "object": "rock",
+              "forces": [
+                { "direction": "up", "name": "upthrust", "size": 2 },
+                { "direction": "down", "name": "weight", "size": 7 }
+              ],
+              "toScale": true
+            }
+          }
+        },
+        { "type": "subheading", "text": "The density shortcut" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🪶", "lead": "Less dense than the fluid:", "text": "it **floats**." },
+            { "emoji": "🪨", "lead": "Denser than the fluid:", "text": "it **sinks**." },
+            { "emoji": "🚢", "lead": "Hollow objects:", "text": "use the **overall density**, air spaces included. A metal ship floats because its average density is less than water's." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort solids into those that float and those that sink in water of density 1000 kg/m³.",
+            "prompt": "Water's density is 1000 kg/m³. Does each solid float or sink?",
+            "groups": ["Floats", "Sinks"],
+            "items": [
+              { "text": "Cork, 240 kg/m³", "group": 0 },
+              { "text": "Candle wax, 900 kg/m³", "group": 0 },
+              { "text": "Ice, 920 kg/m³", "group": 0 },
+              { "text": "Polystyrene foam, 50 kg/m³", "group": 0 },
+              { "text": "PVC, 1400 kg/m³", "group": 1 },
+              { "text": "Glass, 2500 kg/m³", "group": 1 },
+              { "text": "Aluminium, 2700 kg/m³", "group": 1 },
+              { "text": "Copper, 8960 kg/m³", "group": 1 }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Changing the load or the fluid" },
+        {
+          "type": "list",
+          "items": [
+            "Add a load to a floating object and its weight goes up. It sinks lower, displacing more liquid, until the upthrust matches the new weight.",
+            "In a **denser** liquid, a smaller volume gives the same weight of liquid displaced. So the same object floats **higher**."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Heavy things sink, light things float", "right": "Compare **density**, not weight" },
+            { "wrong": "A floating object has no forces on it", "right": "Weight and upthrust act, and they are **equal**" },
+            { "wrong": "It floats because it is hollow", "right": "Say its **overall density** is less than the liquid's" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A floating log has a weight of 450 N. What is the upthrust on it?",
+          "options": ["450 N", "More than 450 N", "Less than 450 N"],
+          "answer": 0,
+          "right": "Yes. Floating means the forces balance, so the upthrust is 450 N.",
+          "wrong": "Not quite. It isn't rising or sinking. What does that say about the forces?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why there is an upthrust on a block in water.",
-      "a": "The pressure at the bottom of the block is greater than the pressure at the top. The force on the bottom is greater than the force on the top, so there is a resultant upward force.",
-      "marks": 2
+      "q": "A cork is held under water and then let go. Explain, in terms of forces, why it rises.",
+      "a": "The upthrust on the cork is bigger than its weight, so there is a resultant force upwards.",
+      "marks": 2,
+      "points": ["**Upthrust is bigger than weight**", "So the **resultant force is upwards**"]
     },
     {
-      "q": "State what is equal to the upthrust on a floating object.",
-      "a": "The weight of the object, which is also equal to the weight of the fluid displaced.",
-      "marks": 1
+      "q": "A box is held under water. The water pushes down on its top with 340 N and up on its bottom with 410 N. What is the upthrust on the box?",
+      "a": "410 − 340 = 70 N, upwards.",
+      "marks": 2,
+      "points": ["410 − 340 = **70 N**", "Acting **upwards**"]
     },
     {
-      "q": "Explain why a concrete boat floats but a lump of concrete sinks.",
-      "a": "The overall density of the boat, including the air, is less than the density of water. The boat displaces more water, so the upthrust equals its weight. The lump has less upthrust than its weight.",
-      "marks": 3
+      "q": "A stone of volume 0.0015 m³ is fully under water of density 1000 kg/m³. g = 9.8 N/kg. Calculate the upthrust on the stone.",
+      "a": "Mass of water displaced = 0.0015 × 1000 = 1.5 kg. Upthrust = weight of water displaced = 1.5 × 9.8 = 14.7 N.",
+      "marks": 3,
+      "points": ["Mass displaced = 0.0015 × 1000 = **1.5 kg**", "Upthrust = weight of water displaced", "1.5 × 9.8 = **14.7 N**"]
+    },
+    {
+      "q": "A solid plastic toy has a density of 1150 kg/m³. Does it float in fresh water (1000 kg/m³)? Does it float in a salt solution of density 1200 kg/m³? Explain.",
+      "a": "It sinks in fresh water, because it is denser than the water. It floats in the salt solution, because it is less dense than the solution.",
+      "marks": 2,
+      "points": ["**Sinks** in fresh water: its density is more than 1000 kg/m³", "**Floats** in the salt solution: its density is less than 1200 kg/m³"]
+    },
+    {
+      "q": "A helium balloon is let go and rises. Name the upward force on it, and compare that force with the balloon's weight.",
+      "a": "Upthrust from the air. It is bigger than the balloon's weight, because the air the balloon displaces weighs more than the balloon.",
+      "marks": 2,
+      "points": ["**Upthrust** (from the air)", "It is **bigger than the weight** of the balloon"]
     }
   ],
   "boards": {
@@ -245,54 +283,40 @@
       "worked_example": {
         "exemplar_id": "b99bf34c-e3d7-4d99-af99-2cf1341c3a2f",
         "source": "AQA jun 2025, Paper 2 (H), Q08.3",
-        "question": "A jar contains oil, vinegar and a piece of garlic. The garlic is floating at the boundary between the two liquids, with oil above and vinegar below. Explain why there is an upthrust on the garlic.",
+        "question": "A jar contains oil, vinegar and a piece of garlic. The garlic is floating at the boundary between the two liquids, with oil above it and vinegar below it.\n\n**Explain why there is an upthrust on the garlic.**",
         "marks": 4,
+        "think": [
+          "Start with how pressure changes with depth.",
+          "Compare the pressure on the bottom of the garlic with the pressure on its top.",
+          "Turn the pressures into forces, then say what their resultant is."
+        ],
         "answer_points": [
           "Pressure increases with depth.",
-          "The pressure on the bottom of the garlic (from the vinegar) is greater than the pressure on the top of the garlic (from the oil).",
-          "The upwards force on the bottom is greater than the downwards force on the top.",
+          "So the pressure on the bottom of the garlic (from the vinegar) is greater than the pressure on its top (from the oil).",
+          "So the upward force on the bottom is greater than the downward force on the top.",
           "The resultant of these two forces is the upthrust."
         ],
-        "tip": "One mark for each step. The final mark depends on the pressure or force difference being explained."
-      },
-      "extra": [
-        {
-          "heading": "Higher tier content",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "(Higher tier) In this specification, explaining upthrust, floating and sinking is Higher tier only. A partially or totally submerged object has a greater pressure on its bottom surface than on its top surface."
-            }
-          ]
-        },
-        {
-          "heading": "(Higher tier, Separate science) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "An object that has sunk and rests on the bottom has three forces on it: its weight down, the upthrust up and the **normal contact force** up from the bottom.",
-                "When it is stationary, weight = upthrust + normal contact force, so the resultant force is zero."
-              ]
-            }
-          ]
-        }
-      ]
+        "tip": "The last mark counts only if you have compared the pressures or the forces. You may also say the vinegar is denser than the oil."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 15.15P", "EDEX 15.16P", "EDEX 15.17P"],
       "worked_example": {
         "exemplar_id": "a44bd684-7baa-4e3e-9ad2-81b33dc07bca",
         "source": "EDEXCEL jun 2023, Paper 2 (H), Q6(c)(ii)",
-        "question": "A ball floats in seawater and the same ball floats in fresh water. There is less of the ball below the surface of the seawater than below the surface of the fresh water. Explain why.",
+        "question": "A ball floats in seawater. The same ball also floats in fresh water.\n\n**Explain why there is less of the ball below the surface of the seawater than below the surface of the fresh water.**",
         "marks": 3,
+        "think": [
+          "Floating: what does the weight of the ball equal?",
+          "Which water is denser?",
+          "So what volume of each must the ball push aside to get the same weight?"
+        ],
         "answer_points": [
           "The weight of the ball equals the weight of water displaced.",
-          "Seawater is more dense than fresh water.",
-          "A smaller volume of seawater needs to be displaced.",
-          "This produces the same weight of water displaced, and so the same upthrust."
+          "Seawater is denser than fresh water.",
+          "So a smaller volume of seawater needs to be displaced to give the same weight of water displaced (the same upthrust)."
         ],
-        "tip": "Any three of the four points score. The reverse argument for fresh water is also accepted."
+        "tip": "Any three linked points score. The reverse argument, about fresh water, also earns the marks."
       }
     },
     "ocr": {
@@ -300,60 +324,65 @@
       "worked_example": {
         "exemplar_id": "34cacf70-3d0f-47c4-96b9-7845029fa1fd",
         "source": "OCR nov 2020, Paper 3, Q20(d)",
-        "question": "A boat can be made out of concrete. Explain why a concrete boat floats but a lump of concrete sinks.",
+        "question": "A boat can be made out of concrete.\n\n**Explain why a concrete boat floats but a lump of concrete sinks.**",
         "marks": 3,
-        "answer_points": [
-          "The overall density of the boat includes the air.",
-          "The overall density of the boat (and air) is less than the density of the water.",
-          "The upthrust on the boat is equal to the weight of the boat.",
-          "The weight of water displaced by the boat is equal to the weight of the boat."
+        "think": [
+          "What does the boat's shape hold that the lump doesn't?",
+          "Compare the overall density of each with the water's.",
+          "Then compare upthrust and weight for each."
         ],
-        "tip": "Any three points score. Saying only that the boat is hollow or contains air scores a maximum of 1 mark."
-      },
-      "extra": [
-        {
-          "heading": "(Higher tier) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The pressure at a point in a liquid is caused by the weight of the liquid above it.",
-                "A deeper point has a taller column of liquid above it, so the pressure is greater.",
-                "A denser liquid has more weight in the same column, so the pressure at the same depth is greater."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "The overall density of the boat includes the air inside it.",
+          "The overall density of the boat and air is less than the density of the water.",
+          "The upthrust on the boat equals its weight (the weight of water it displaces equals its weight), but the upthrust on the lump is less than its weight."
+        ],
+        "tip": "Just saying the boat is hollow or holds air scores at most 1 mark. Go on to its overall density."
+      }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 1.4.3", "CAIE 1.4.4S"],
       "worked_example": {
-        "exemplar_id": "11dffc53-54fe-4009-ae42-243d2fc71161",
-        "source": "CAMBRIDGE nov 2023, Paper 43, Q1(a)",
-        "question": "Oil of density 0.80 g/cm³ is poured gently onto the surface of water of density 1.0 g/cm³. The oil and the water do not mix. Describe and explain the final position of the oil relative to the water.",
+        "exemplar_id": "bc98337a-743f-42d3-9d89-e154ddcb6f01",
+        "source": "CAMBRIDGE mar 2023, Paper 42, Q2(a)",
+        "question": "A ship is made of steel.\n\nThe density of steel is 7800 kg/m³ and the density of water is 1000 kg/m³.\n\n**Explain why the ship floats in the water.**",
         "marks": 2,
-        "answer_points": [
-          "Description: the oil stays on the surface, floating on the water.",
-          "Explanation: the oil has a lower density than the water. A liquid of lower density floats on a liquid of higher density."
+        "think": [
+          "Steel on its own is far denser than water. So what else is inside the ship?",
+          "Compare the ship's average density with the water's."
         ],
-        "tip": "One mark for where the oil is, and one for the density reason."
+        "answer_points": [
+          "The ship is not solid steel: it has air spaces inside.",
+          "So the average density of the ship is less than the density of the water."
+        ]
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "One liquid on another",
+          "stop": { "emoji": "🍯", "word": "Layers by density" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Liquids that do not mix can float on each other."
+              "text": "(Supplement) Pour liquids that don't mix into one container and they settle in layers. The densest sinks to the bottom and the least dense floats on top."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "A liquid floats on another liquid it does not mix with if it is less dense.",
-                "A denser liquid sinks below a less dense one.",
-                "Use the density data to put the liquids in order, with the least dense on top."
+                { "emoji": "🫒", "lead": "Top:", "text": "vegetable oil, 920 kg/m³, the least dense." },
+                { "emoji": "💧", "lead": "Middle:", "text": "water, 1000 kg/m³." },
+                { "emoji": "🍯", "lead": "Bottom:", "text": "honey, 1420 kg/m³, the densest." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "(Supplement) If you're given mass and volume instead, work out each density first with density = mass ÷ volume, then put them in order."
+            },
+            {
+              "type": "quick-check",
+              "q": "A liquid has a mass of 45 g and a volume of 50 cm³. It doesn't mix with water (1.0 g/cm³). Where does it settle?",
+              "options": ["On top of the water", "Under the water"],
+              "answer": 0,
+              "right": "Right. 45 ÷ 50 = 0.9 g/cm³, less than water's 1.0 g/cm³, so it floats on top.",
+              "wrong": "Not quite. Work out its density first: mass ÷ volume."
             }
           ]
         }
@@ -362,10 +391,8 @@
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08",
-    "checked_at": "2026-11-09",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
     "spec_point_ids": [
       "085054ef-ce52-4737-8fc5-daa264f2350e",
       "a003684d-a39e-46cc-b753-4ccc26c5c1cf",
@@ -377,12 +404,9 @@
     ],
     "exemplar_ids": [
       "b99bf34c-e3d7-4d99-af99-2cf1341c3a2f",
-      "976bd948-9eef-494e-ac14-5c1d4af2f279",
       "a44bd684-7baa-4e3e-9ad2-81b33dc07bca",
-      "c1550ce8-0b66-48df-9b00-4bc5458a095e",
       "34cacf70-3d0f-47c4-96b9-7845029fa1fd",
-      "a8c2663e-a3ae-4172-aaf0-39b93e843830",
-      "11dffc53-54fe-4009-ae42-243d2fc71161"
+      "bc98337a-743f-42d3-9d89-e154ddcb6f01"
     ]
   }
 }

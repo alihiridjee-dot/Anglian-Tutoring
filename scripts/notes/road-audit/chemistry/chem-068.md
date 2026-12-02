@@ -8,3 +8,13 @@
 - **Gap, errors**: random and systematic errors, resolution of apparatus and gas lost before the bung goes in are scattered or missing. One stop on errors.
 - **Misplaced**: three course extras repeat the shared gas method nearly word for word. Teach it once in the shared stops; drop the repeats.
 - **Road format**: no stops, `key-points` used, a four-column table that won't fit a phone, no quick checks.
+
+## Check
+
+- Past magnesium and hydrogen masses are gone, and the Supplement extra no longer gives the sealed-tube fix. Methods, variables, cross and gas-syringe steps checked; thiosulfate equation balances. Slider checked at both ends (0.92 to 3.70 cm³/s at the start, 40 cm³ in the end) and at its default (24 cm³, 0.73 cm³/s).
+- The cross method's "why" and check 1 both taught the depth of liquid, the answer to two past beaker questions the audit had flagged; the why now says only concentration changes, and check 1 is now about a sticking syringe plunger.
+- "Start here" quick check asked the best method for a reaction that makes a cloudy solid, a past multiple-choice question; replaced with which methods suit a clear reaction that gives off a gas.
+- Variables quick check asked for a control in a thiosulfate temperature test, a past question; replaced with the dependent variable in a zinc surface-area test.
+- Syringe check reused a past question's 250 cm³ and 100 cm³; now 180 cm³.
+- Supplement quick check asked why mass loss suits hydrogen badly, a past question; replaced with a gas syringe's weakness.
+- Audit lines ticked: copied teaching and checks gone, gas syringe and cross taught as steps with reasons, variables stop with sort, errors stop, no repeated extras, road format.

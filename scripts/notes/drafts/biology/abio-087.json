@@ -14,7 +14,7 @@
         {
           "type": "definitions",
           "items": [
-            { "term": "Resolution", "meaning": "The smallest change an instrument can show. A balance reading to 0.01 g has a resolution of 0.01 g." },
+            { "term": "Resolution", "meaning": "The smallest change an instrument can show. A balance reading to 0.1 g has a resolution of 0.1 g." },
             { "term": "Precise", "meaning": "Repeat readings are close to each other." },
             { "term": "Accurate", "meaning": "A reading is close to the true value." },
             { "term": "Calibrate", "meaning": "Check or set an instrument against something of known value." },
@@ -129,10 +129,10 @@
         {
           "type": "worked",
           "items": [
-            "You need 20 cm³ of 0.25 mol dm⁻³ from a 1.0 mol dm⁻³ stock.",
-            "The fraction that must be stock: 0.25 ÷ 1.0 = 0.25",
-            "Volume of stock: 0.25 × 20 = 5 cm³",
-            "Volume of water: 20 − 5 = 15 cm³"
+            "You need 25 cm³ of 0.4 mol dm⁻³ from a 2.0 mol dm⁻³ stock.",
+            "The fraction that must be stock: 0.4 ÷ 2.0 = 0.2",
+            "Volume of stock: 0.2 × 25 = 5 cm³",
+            "Volume of water: 25 − 5 = 20 cm³"
           ]
         },
         { "type": "subheading", "text": "Counting microorganisms" },
@@ -161,21 +161,21 @@
             "alt": "Estimate the number of cells per cm³ in a culture from a colony count on a plate.",
             "question": "You spread 0.1 cm³ of a 1-in-1000 dilution of a culture on agar. {k} colonies grow. Estimate the number of cells per cm³ in the original culture.",
             "variables": [{ "id": "k", "min": 31, "max": 49, "step": 2 }],
-            "answer": { "formula": "k * 10 * 1000", "decimals": 0 },
+            "answer": { "formula": "k * 10 * 1000", "unit": "cells per cm³", "decimals": 0 },
             "working": [
               "Per cm³ of the diluted tube: {k} ÷ 0.1",
               "Undo the 1-in-1000 dilution: multiply by 1000",
-              "Cells per cm³ = {answer}"
+              "In the original culture: {answer}"
             ]
           }
         },
         {
           "type": "quick-check",
-          "q": "You make three 1-in-10 dilutions in a row. How many times weaker is the last tube than the stock?",
-          "options": ["30", "300", "1000"],
-          "answer": 2,
-          "right": "Right. 10 × 10 × 10 = 1000.",
-          "wrong": "Not quite. Each step divides by 10 again."
+          "q": "You make a 1-in-10 dilution, then a 1-in-100 dilution of that. How many times weaker is the last tube than the stock?",
+          "options": ["110", "1000", "100"],
+          "answer": 1,
+          "right": "Right. The factors multiply: 10 × 100 = 1000.",
+          "wrong": "Not quite. The second dilution acts on a tube that is already weaker."
         }
       ]
     },
@@ -402,7 +402,7 @@
             { "emoji": "📝", "lead": "Record:", "text": "count individuals or estimate percentage cover in each quadrat, and measure abiotic factors such as light, soil moisture and pH." }
           ]
         },
-        { "type": "paragraph", "text": "Mark-release-recapture for moving animals is in the ecology practicals note. Testing whether results differ is in the statistics note." },
+        { "type": "paragraph", "text": "To test whether the results from two areas really differ, use a statistical test: the statistics note shows which." },
         {
           "type": "quick-check",
           "q": "A student wants to see how plants change from the edge of a pond up a bank. Which method?",
@@ -422,10 +422,10 @@
       "points": ["The graticule is in the eyepiece, so its divisions **don't change** with the objective.", "At higher magnification each division covers a **smaller real length**."]
     },
     {
-      "q": "A stock solution is 0.6 mol dm⁻³. You make four serial 1-in-10 dilutions. Calculate the concentration of the last one.",
-      "a": "0.6 ÷ 10000 = 0.00006 mol dm⁻³ (6 × 10⁻⁵ mol dm⁻³)",
+      "q": "A stock solution is 0.6 mol dm⁻³. You make three serial 1-in-5 dilutions. Calculate the concentration of the last one.",
+      "a": "Three 1-in-5 steps divide by 5 × 5 × 5 = 125. 0.6 ÷ 125 = 0.0048 mol dm⁻³ (4.8 × 10⁻³ mol dm⁻³)",
       "marks": 2,
-      "points": ["Four 1-in-10 steps divide by 10000.", "0.6 ÷ 10000 = **6 × 10⁻⁵ mol dm⁻³**"]
+      "points": ["Three 1-in-5 steps divide by 125.", "0.6 ÷ 125 = **0.0048 mol dm⁻³** (4.8 × 10⁻³)"]
     },
     {
       "q": "100 eyepiece divisions line up with 0.15 mm on a stage micrometer. A nucleus spans 9 eyepiece divisions. Calculate its length in μm.",
@@ -479,6 +479,8 @@
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-01",
     "spec_point_ids": ["c28b846d-43e7-4ea5-a1b6-9a104e6c13c7", "e7293f14-84b5-4ef0-a594-40a70cd19782", "003445c9-301c-4e94-9aca-824c89c30b92", "527358dc-8afb-42ad-9c8c-b4f57ebc8481", "0d0062e0-2e54-4a51-a771-401a86f35970", "1a1b04c1-0eb5-4aa5-be79-6d810d132940", "51c6d0bc-6edd-4e24-9943-173f4d0e9a6e", "ebc3e317-1c94-4c52-a6e5-028ef4f725c6", "d779801e-8b7e-4cd2-8a01-d260815f776e", "3ca62e44-9910-449e-b9ce-ccd104a195ad", "8a0cd25f-86f4-4a65-9d20-22923769dfda", "f930d58a-75db-483e-982d-2af1b3d3fa61"],
-    "exemplar_ids": ["7eb61168-c79e-4991-a878-cc36f6cbe88c"]
+    "exemplar_ids": ["7eb61168-c79e-4991-a878-cc36f6cbe88c"],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }
