@@ -30,6 +30,7 @@ import {
   tlcGeometry,
   tlcReading,
 } from "@/lib/notes/noteMaths";
+import { quickCheckOrder } from "@/lib/notes/quickCheckOrder";
 
 /**
  * A note drawn as a road (README, "A page of work is a trail"): each section
@@ -129,16 +130,16 @@ function QuickCheck({ b }: { b: Extract<NoteBlock, { type: "quick-check" }> }) {
         <Inline text={b.q} />
       </p>
       <div className="flex flex-wrap gap-2">
-        {b.options.map((o, i) => (
+        {quickCheckOrder(b).map((i) => (
           <button
-            key={o}
+            key={b.options[i]}
             type="button"
             className="btn-soft nr-btn"
             data-state={picked.includes(i) ? (i === b.answer ? "right" : "wrong") : undefined}
             disabled={solved}
             onClick={() => setPicked((p) => [...p, i])}
           >
-            <Inline text={o} />
+            <Inline text={b.options[i]} />
           </button>
         ))}
       </div>
