@@ -210,8 +210,8 @@
         {
           "type": "quick-check",
           "q": "Why can a field of selectively bred wheat be wiped out by one new disease?",
-          "options": ["The plants are genetically similar, so few or none can resist it", "Selective breeding spreads the disease", "The plants grow too fast"],
-          "answer": 0,
+          "options": ["Selective breeding spreads the disease", "The plants grow too fast", "The plants are genetically similar, so few or none can resist it"],
+          "answer": 2,
           "right": "Right. With little variation, there may be no plants with alleles that resist it.",
           "wrong": "Not quite. Think about how alike the plants are."
         }
@@ -221,10 +221,10 @@
   "checks": [
     {
       "q": "A breeder keeps crossing the same two original parent plants. Explain why this will not make the feature stronger over time.",
-      "a": "Their offspring just get the same mix of the parents' genes each time. The breeder must choose the best offspring and breed those, generation after generation.",
+      "a": "No offspring are ever chosen, so the alleles for the feature never build up. The breeder must choose the best offspring and breed those, generation after generation.",
       "marks": 2,
       "points": [
-        "The same parents only ever give the **same mix** of alleles.",
+        "No offspring are selected, so alleles for the feature **never build up**.",
         "The best **offspring** must be selected and bred, over many generations."
       ]
     },
@@ -359,7 +359,7 @@
                   { "feature": "Which survive to breed", "values": ["The best adapted", "Those with the features humans want"] },
                   { "feature": "Features favoured", "values": ["Help survival in that environment", "Useful or attractive to humans"] },
                   { "feature": "Speed", "values": ["Slower", "Faster"] },
-                  { "feature": "Variation", "values": ["Kept in the population", "Reduced"] }
+                  { "feature": "Variation", "values": ["More is kept", "Reduced"] }
                 ]
               }
             },
@@ -401,6 +401,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "3868e1ad-67e9-488c-897b-7d04b5b0990b",
       "aec8f10a-c479-498a-bfe5-040e61d3200f",

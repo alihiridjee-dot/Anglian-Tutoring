@@ -8,3 +8,11 @@
 - **Copied past papers**: the predictor's compounds and two checks restage pack questions (a yellow flame with a sulfate result; a white silver nitrate result called aluminium chloride; why a test must be unique).
 - **Wrong marking**: "(Separate science)" is not the schemes' label; use "(Chemistry only)". Meta lists unused exemplar ids.
 - **Road format**: no stops, `key-points` used, no quick checks; rebuild as stops.
+
+## Check
+
+- Every audit line is fixed: AQA and Cambridge have spec codes only (no primary point, confirmed in the pack); plan, record and conclude replace the reteaching table; a fingerprint analogy and a sort show results that do and don't single out one ion; results table, formula step and "not yet justified" are taught; distilled water, portions and safety explained.
+- "Why a test must be unique" was only implied; one sentence now says it outright (if two ions gave the same result you couldn't tell which was there).
+- The formula worked sum used aluminium sulfate, a salt in a pack question; it now builds iron(III) sulfate, and the matching check moved to ammonium sulfate, (NH₄)₂SO₄.
+- One check restaged a pack row (a white solid giving a colourless solution, so no transition metal); replaced with a check on why reusing a halide-test tube gives a false sulfate result.
+- Edexcel and OCR worked examples match their pack questions and schemes; the order of tests (look, dissolve, split, cation, anion) makes sense; the sort's seven items are all in the right group; no board, year or paper shown.

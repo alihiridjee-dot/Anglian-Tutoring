@@ -35,8 +35,8 @@
         {
           "type": "quick-check",
           "q": "A bacterium is given a gene from a human. What is the bacterium now called?",
-          "options": ["Genetically modified", "Selectively bred", "A clone of the human"],
-          "answer": 0,
+          "options": ["Selectively bred", "A clone of the human", "Genetically modified"],
+          "answer": 2,
           "right": "Right. Its genome now holds a gene it did not have before.",
           "wrong": "Not quite. Its genes were changed directly, not by choosing parents."
         }
@@ -80,7 +80,7 @@
         },
         {
           "type": "tip",
-          "text": "Mark schemes credit a chain: weeds killed but not the crop, so less competition for light, water or minerals, so more photosynthesis."
+          "text": "Name what the weeds take: light, water or minerals score in every mark scheme, but some give no mark for \"nutrients\" or \"space\"."
         },
         {
           "type": "quick-check",
@@ -122,6 +122,7 @@
             { "lead": "Open the vector", "text": "Cut a bacterial plasmid with the **same** restriction enzyme.", "why": "The same enzyme leaves matching, complementary sticky ends, so the gene and plasmid fit together." },
             { "lead": "Join", "text": "Mix them. The sticky ends pair up, and **ligase** joins the gene into the plasmid. This makes a **recombinant plasmid**." },
             { "lead": "Insert", "text": "The vector carries the gene into the new cell: here, the plasmid is taken up by a bacterium." },
+            { "lead": "Or use a virus", "text": "A **virus** can be the vector instead. The gene is joined into the virus's DNA, and the virus puts it into the cell it infects." },
             { "lead": "Multiply", "text": "The bacterium divides again and again. Every new cell has a copy of the plasmid." },
             { "lead": "Make the protein", "text": "The bacteria **express** the gene: they read it and make the human protein." }
           ]
@@ -153,8 +154,8 @@
         {
           "type": "quick-check",
           "q": "Why can a bacterium make a human protein from a human gene?",
-          "options": ["All organisms use the same genetic code", "Bacteria are made of human cells", "Ligase turns the gene into protein"],
-          "answer": 0,
+          "options": ["Bacteria are made of human cells", "All organisms use the same genetic code", "Ligase turns the gene into protein"],
+          "answer": 1,
           "right": "Right. The bacterium reads the human gene the same way a human cell would.",
           "wrong": "Not quite. Think about how every living thing reads its DNA."
         }
@@ -190,12 +191,12 @@
       ]
     },
     {
-      "q": "Explain why a human gene put into a bacterium makes the same protein it makes in a human cell.",
-      "a": "The genetic code is the same in all organisms, so the bacterium reads the gene's bases the same way and joins the same amino acids.",
+      "q": "Scientists remove one gene from a potato plant, so its cut potatoes no longer turn brown. Is this genetic modification? Explain your answer.",
+      "a": "Yes. Genetic modification changes an organism's genetic material, and that includes removing a gene, to give a desired characteristic.",
       "marks": 2,
       "points": [
-        "The **genetic code** is the same in all organisms.",
-        "So the bacterium reads the gene the same way and makes the **same protein**."
+        "**Yes**: its genetic material (genome) has been changed.",
+        "Genetic modification includes **removing** a gene, not only inserting one, to give a desired characteristic."
       ]
     }
   ],
@@ -238,8 +239,8 @@
             {
               "type": "quick-check",
               "q": "Why is a gene put into a crop when it is a single cell, not a full-grown plant?",
-              "options": ["So every cell of the plant that grows from it has the gene", "Because grown plants have no DNA", "So the plant grows faster"],
-              "answer": 0,
+              "options": ["Because grown plants have no DNA", "So the plant grows faster", "So every cell of the plant that grows from it has the gene"],
+              "answer": 2,
               "right": "Right. Each cell division copies the new gene into the next cells.",
               "wrong": "Not quite. Think about how many cells would get the gene in each case."
             }
@@ -420,8 +421,8 @@
             {
               "type": "quick-check",
               "q": "What happens to the insulin once the bacteria have grown?",
-              "options": ["It is separated and purified", "It is left inside the bacteria", "It is mixed with fresh bacteria"],
-              "answer": 0,
+              "options": ["It is left inside the bacteria", "It is separated and purified", "It is mixed with fresh bacteria"],
+              "answer": 1,
               "right": "Right. It must be pure before anyone can inject it.",
               "wrong": "Not quite. A patient needs the insulin, not the bacteria."
             }
@@ -434,6 +435,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "e47e1787-ae3f-4ea4-bd60-864917265b60",
       "bd6ac9e8-038e-488d-b404-d6627d252bd9",

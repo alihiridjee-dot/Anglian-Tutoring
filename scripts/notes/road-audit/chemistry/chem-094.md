@@ -10,3 +10,14 @@
 - **Gap, nitrogen**: schemes credit both volcanoes and bacteria for the rise in nitrogen; the note gives only volcanoes and never says why nitrogen stayed.
 - **Edexcel IGCSE worked example**: three of its four rows are other topics (carbon monoxide, noble gases, crude oil). Use a question on the most abundant gas.
 - **Road format**: no stops, `key-points` used, no quick checks, checks have no marking points, `checked_by` still set.
+
+## Check
+
+- Every audit line is fixed: new chart and checks, 78/21 and the symbol equation shared, chlorophyll stop, carbon-store extra, evidence stop, nitrogen from volcanoes and bacteria, nitrogen worked example.
+- The "order the story" sequence still followed a past question's five steps in the same order, reworded. Replaced with a new sequence of timeline milestones (Earth forms, volcanoes, algae, plants, animals, today's air).
+- The nitrogen paragraph echoed past tables' "few percent" early nitrogen figure. Now says it slowly built up to 78%.
+- Removed the Cambridge extra's repeat of the 78/21 composition, already taught in the first stop.
+- Every quick check had the right answer first. Reordered all seven so answers sit in different places.
+- Bar chart checked: 78, 21, 0.9 and 0.04 match the rows, and the scale (0 to 80) fits. They are the canonical composition the specs teach, not a past table's early/today pairing.
+- Timeline and line graph agree (algae at 2.7 billion years ago = 1.9 billion years after formation). Check sum 78 ÷ 21 = 3.7 is right. Worked examples match their pack questions and schemes.
+- Signed.

@@ -9,3 +9,12 @@
 - **Gaps**: AQA 4.6.2.3 (Higher tier) also covers radio waves made by, and inducing, oscillations in circuits; the AQA layer needs at least a short recap.
 - **Hard for a beginner**: "ionising" and "mutation" are defined, but the link from higher frequency to more energy to more damage is never shown step by step.
 - **Format**: not a road. No stops, key-points in every section, a predictor with a vague "Danger" row, three checks without points, and old checker sign-off in meta.
+
+## Check
+
+- Ionising vs non-ionising, the harms of each wave and "danger rises with frequency" all match the schemes. The ultraviolet row said "at the edge of ionising" while the sort files it as ionising; it now says ultraviolet is ionising but less so, and is absorbed near the surface.
+- AQA dose extra: 8.0 ÷ 0.02 = 400 and 3 ÷ 0.03 = 100 are right; 1000 mSv = 1 Sv, and the sievert is given rather than recalled, as the spec says. Practice runs 130 to 970 mSv (0.13 to 0.97 Sv, exact to 2 d.p.) and lands on no pack dose.
+- Replaced the microwave-oven-mesh check: it asked the same as the radar-dish quick check. New check: why ultraviolet harms only surface cells but X-rays reach organs.
+- Replaced the IGCSE extra's quick check (shirt / sunbathing / sunbed): it was a pack multiple-choice question turned round. It now asks how a technician lowers their dose from a gamma source.
+- The two copied AQA checks are gone, the atmosphere is not taught beside the UVC worked example, and the cancer-from-microwaves tip matches the scheme that rejects it. Cambridge has a primary point but no pack question, so spec codes only is right.
+- Every audit line is fixed. Signed.

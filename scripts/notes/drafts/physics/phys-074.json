@@ -149,11 +149,11 @@
         },
         {
           "type": "quick-check",
-          "q": "(Higher tier) A receiving aerial picks up radio waves of frequency 90 MHz. What is the frequency of the current they induce?",
-          "options": ["90 MHz", "Less than 90 MHz", "Zero: the current is direct"],
+          "q": "(Higher tier) An alternating current of frequency 90 MHz flows in a transmitting aerial. What is the frequency of the radio waves it gives out?",
+          "options": ["90 MHz", "Less than 90 MHz", "More than 90 MHz"],
           "answer": 0,
-          "right": "Right. The induced alternating current has the same frequency as the waves.",
-          "wrong": "Not quite. The waves make electrons oscillate in step with them."
+          "right": "Right. The waves have the same frequency as the current that made them.",
+          "wrong": "Not quite. The electrons oscillate at the frequency of the current. What do the waves copy?"
         }
       ]
     }
@@ -172,22 +172,22 @@
       "points": ["Gamma rays **kill bacteria** (sterilise)", "They **penetrate** the packaging"]
     },
     {
-      "q": "(Higher tier) An alternating current of frequency 100 MHz flows in a transmitting aerial. State the frequency of the radio waves it gives out, and what these waves do to a receiving aerial.",
-      "a": "100 MHz. When absorbed, they make the electrons in the receiving aerial oscillate, inducing an alternating current of the same frequency.",
+      "q": "(Higher tier) Radio waves of frequency 100 MHz are absorbed by a receiving aerial. Describe the current they produce in the aerial.",
+      "a": "They make the electrons in the aerial oscillate, so they induce an alternating current. Its frequency is the same as the waves: 100 MHz.",
       "marks": 2,
-      "points": ["**100 MHz**", "They induce an **alternating current** (oscillations) in the receiving aerial"]
+      "points": ["An **alternating current** (the electrons oscillate)", "Of frequency **100 MHz**, the same as the waves"]
     },
     {
-      "q": "A walker is lost on a cold hillside at night. Explain how a camera on a rescue helicopter could find them.",
-      "a": "A thermal imaging camera detects infrared. The walker is warmer than the ground, so gives out more infrared, and shows up as a different colour.",
+      "q": "Explain why radio waves are used to broadcast radio programmes to homes across a whole region.",
+      "a": "Radio waves travel long distances through the air, and they pass through walls and buildings to reach the aerials in people's homes.",
       "marks": 2,
-      "points": ["The walker is warmer and gives out **more infrared**", "The camera shows this as a **different colour** (brighter)"]
+      "points": ["They travel **long distances** through the air", "They **pass through** walls and buildings to reach aerials"]
     },
     {
-      "q": "Give one use of ultraviolet and say why ultraviolet suits it.",
-      "a": "For example: disinfecting water, because ultraviolet kills microorganisms. Or fluorescent lamps, because a coating absorbs ultraviolet and gives out visible light.",
+      "q": "A water company shines ultraviolet through drinking water before it reaches homes. Explain why.",
+      "a": "Ultraviolet kills microorganisms such as bacteria in the water, so the water is disinfected and safe to drink.",
       "marks": 2,
-      "points": ["A use of ultraviolet", "A matching reason"]
+      "points": ["Ultraviolet **kills microorganisms** (bacteria)", "So the water is **disinfected** (safe to drink)"]
     }
   ],
   "boards": {
@@ -213,9 +213,13 @@
       },
       "extra": [
         {
-          "heading": "Giving reasons (Higher tier)",
+          "heading": "Sun tanning, and saying why",
           "stop": { "emoji": "🏅", "word": "Say why" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ultraviolet has one more use to learn: **sun tanning**, under the lamps of a sunbed."
+            },
             {
               "type": "paragraph",
               "text": "(Higher tier) Giving a brief reason why each wave suits its use, as in the \"Why each wave suits its job\" stop, is asked on the Higher tier only. Everyone needs the uses."
@@ -223,7 +227,7 @@
             {
               "type": "rows",
               "items": [
-                { "emoji": "🧴", "lead": "Sun tanning:", "text": "skin absorbs ultraviolet from a sunbed lamp and makes more dark pigment, so it tans." }
+                { "emoji": "🧴", "lead": "(Higher tier) Why skin tans:", "text": "skin absorbs ultraviolet from a sunbed lamp and makes more dark pigment, so it tans." }
               ]
             },
             {
@@ -382,6 +386,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "e2dd1fd5-b83c-4e80-8992-6121cdcc68bc",
       "96461c29-d3f0-4363-9927-44786efe67e8",

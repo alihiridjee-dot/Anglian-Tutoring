@@ -10,3 +10,12 @@
 - **Maths**: the two ray figures are drawn to their distances, but no image position or height is worked out beside them, and a diverging-lens diagram is missing although every GCSE course asks for one.
 - **Hard for a beginner**: no picture of a parallel beam meeting at the focus, and "virtual" is defined before any diagram shows rays traced backwards.
 - **Format**: not a road. No stops, key-points everywhere, extras headed "Detail this course asks for", three checks without points, and old checker sign-off in meta.
+
+## Check
+
+- All three ray figures agree with the lens equation, which the figure code also uses: f 10, u 30 gives v 15 and 2.0 cm; f 10, u 6 gives a virtual image 15 cm away, 5.0 cm tall; the diverging lens f 10, u 15 gives a virtual image 6 cm away, 1.2 cm tall. Alt text and worked lines match.
+- Lens-power slider (6 to 48 cm in steps of 6) runs from 16.7 D down to 2.1 D, with a default of 3.3 D. It never lands on 40, 25, 20, 17 or 14 cm, the pack's answers. The 8.0 D → 12.5 cm worked sum is right. Projector practice answers are exact at 1 d.p. across the grid (10 to 60).
+- Replaced the "object 12 cm, f 8 cm" check: it asked the same as the between-F-and-2F quick check. It now puts the object at 2F (real, inverted, same size).
+- Replaced the "diverging image never on a screen" check: the diverging-lens quick check gives the same answer. It now asks how a screen tells real from virtual.
+- Reworded the candle check so the 4.5 cm is clearly the flame (the object).
+- The coin and two-word checks are gone. The physics-only line hides nothing core for IGCSE, and Supplement parts are named only in the Cambridge extra. Every audit line is fixed. Signed.

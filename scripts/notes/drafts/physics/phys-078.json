@@ -3,35 +3,107 @@
   "concept_id": "phys-078",
   "subject": "physics",
   "title": "Black body radiation",
-  "key_idea": "(Separate science) All bodies emit and absorb infrared radiation, and a hotter body emits more. A perfect black body absorbs all radiation and is the best emitter. A body's temperature is set by the balance between radiation absorbed and radiation emitted.",
+  "key_idea": "Every object emits and absorbs infrared radiation. A hotter object emits more radiation, with more at shorter wavelengths. A perfect black body absorbs all the radiation that hits it, and is the best possible emitter.",
   "sections": [
     {
-      "heading": "Emitting and absorbing infrared",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🔥",
+        "word": "Everything glows"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) This section covers how every object emits and absorbs infrared radiation."
+          "text": "Everything around you is giving out infrared radiation, even ice. It is also taking in infrared from everything else. This note is about how much an object gives out, and what that does to its temperature."
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "(Physics only) If your course splits physics from combined science, this whole topic is physics only."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
           "items": [
-            "All bodies, whatever their temperature, emit and absorb infrared radiation.",
-            "The hotter a body is, the more infrared radiation it radiates in a given time.",
-            "The intensity and the wavelengths of the radiation both depend on the temperature of the body.",
-            "A hot object emits a continuous range of electromagnetic radiation.",
-            "The Sun is much hotter than the Earth, so it emits infrared at a greater rate."
+            {
+              "term": "Emit",
+              "meaning": "Give out radiation."
+            },
+            {
+              "term": "Absorb",
+              "meaning": "Take in radiation that hits you."
+            },
+            {
+              "term": "Thermal radiation",
+              "meaning": "**Infrared** radiation given out by an object because of its temperature."
+            },
+            {
+              "term": "Intensity",
+              "meaning": "How much radiation energy arrives or leaves each second, for each square metre."
+            }
           ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧊",
+              "lead": "All objects:",
+              "text": "whatever their temperature, **emit and absorb** infrared radiation."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "Hotter objects:",
+              "text": "emit **more** infrared radiation in a given time."
+            },
+            {
+              "emoji": "🌌",
+              "lead": "No medium needed:",
+              "text": "radiation is a wave, so it needs no particles. It crosses the **vacuum** of space."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An ice cube sits in a freezer. Does it emit infrared radiation?",
+          "options": [
+            "Yes, all objects do",
+            "No, it is too cold",
+            "Only if it melts"
+          ],
+          "answer": 0,
+          "right": "Right. Every object emits infrared, whatever its temperature. A colder one just emits less.",
+          "wrong": "Not quite. Which objects emit infrared: some, or all?"
+        }
+      ]
+    },
+    {
+      "heading": "Hotter means more and shorter",
+      "stop": {
+        "emoji": "📈",
+        "word": "Read the curves"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how temperature changes the radiation an object gives out."
+        },
+        {
+          "type": "paragraph",
+          "text": "A hot object doesn't give out one wavelength. It gives out a **continuous range** of energies, so a continuous range of frequencies and wavelengths. The graph shows how much it gives out at each wavelength."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Radiation at two temperatures",
-            "alt": "Relative intensity of the radiation emitted against wavelength for bodies at 5000 K and 4000 K. Both curves are continuous. The 5000 K curve is higher at every wavelength and peaks at a shorter wavelength, about 0.58 µm, than the 4000 K curve, about 0.72 µm. Visible light runs from about 0.4 µm to 0.7 µm.",
+            "title": "Hotter: more, and shorter",
+            "alt": "Relative intensity of the radiation emitted against wavelength for bodies at 5000 K and 4000 K. Both curves are smooth and continuous. The 5000 K curve is higher at every wavelength and peaks at a shorter wavelength, about 0.58 μm, than the 4000 K curve, about 0.72 μm.",
             "brief": {
               "kind": "line-graph",
               "x": {
-                "title": "wavelength in µm",
+                "title": "wavelength in μm",
                 "min": 0,
                 "max": 3,
                 "step": 0.5
@@ -47,39 +119,123 @@
                 {
                   "name": "5000 K",
                   "points": [
-                    [0.2, 1.6],
-                    [0.3, 26.1],
-                    [0.4, 68.3],
-                    [0.5, 94.6],
-                    [0.58, 100.0],
-                    [0.7, 92.3],
-                    [0.8, 80.0],
-                    [1.0, 55.5],
-                    [1.2, 37.4],
-                    [1.4, 25.4],
-                    [1.6, 17.6],
-                    [2.0, 9.0],
-                    [2.5, 4.4],
-                    [3.0, 2.4]
+                    [
+                      0.2,
+                      1.6
+                    ],
+                    [
+                      0.3,
+                      26.1
+                    ],
+                    [
+                      0.4,
+                      68.3
+                    ],
+                    [
+                      0.5,
+                      94.6
+                    ],
+                    [
+                      0.58,
+                      100.0
+                    ],
+                    [
+                      0.7,
+                      92.3
+                    ],
+                    [
+                      0.8,
+                      80.0
+                    ],
+                    [
+                      1.0,
+                      55.5
+                    ],
+                    [
+                      1.2,
+                      37.4
+                    ],
+                    [
+                      1.4,
+                      25.4
+                    ],
+                    [
+                      1.6,
+                      17.6
+                    ],
+                    [
+                      2.0,
+                      9.0
+                    ],
+                    [
+                      2.5,
+                      4.4
+                    ],
+                    [
+                      3.0,
+                      2.4
+                    ]
                   ]
                 },
                 {
                   "name": "4000 K",
                   "points": [
-                    [0.2, 0.0],
-                    [0.3, 2.4],
-                    [0.4, 11.3],
-                    [0.5, 22.4],
-                    [0.6, 29.9],
-                    [0.72, 32.8],
-                    [0.8, 32.0],
-                    [1.0, 26.2],
-                    [1.2, 19.6],
-                    [1.4, 14.4],
-                    [1.6, 10.5],
-                    [2.0, 5.8],
-                    [2.5, 3.0],
-                    [3.0, 1.7]
+                    [
+                      0.2,
+                      0.0
+                    ],
+                    [
+                      0.3,
+                      2.4
+                    ],
+                    [
+                      0.4,
+                      11.3
+                    ],
+                    [
+                      0.5,
+                      22.4
+                    ],
+                    [
+                      0.6,
+                      29.9
+                    ],
+                    [
+                      0.72,
+                      32.8
+                    ],
+                    [
+                      0.8,
+                      32.0
+                    ],
+                    [
+                      1.0,
+                      26.2
+                    ],
+                    [
+                      1.2,
+                      19.6
+                    ],
+                    [
+                      1.4,
+                      14.4
+                    ],
+                    [
+                      1.6,
+                      10.5
+                    ],
+                    [
+                      2.0,
+                      5.8
+                    ],
+                    [
+                      2.5,
+                      3.0
+                    ],
+                    [
+                      3.0,
+                      1.7
+                    ]
                   ]
                 }
               ]
@@ -87,295 +243,464 @@
           }
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "(Separate science) All bodies emit and absorb infrared radiation.",
-            "A hotter body emits more infrared radiation each second.",
-            "The temperature of a body affects the intensity and wavelengths it emits."
+            {
+              "emoji": "⬆️",
+              "lead": "Intensity:",
+              "text": "the hotter body's curve is higher everywhere. It emits more radiation at every wavelength."
+            },
+            {
+              "emoji": "⬅️",
+              "lead": "Peak wavelength:",
+              "text": "the hotter body's peak is at a **shorter wavelength**. More of its radiation is at short wavelengths."
+            },
+            {
+              "emoji": "🎨",
+              "lead": "What you see:",
+              "text": "heat a metal bar and it glows dull red, then orange, then white. More of its radiation is moving into the visible part."
+            }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "So the **intensity** and the **spread of wavelengths** both depend on the temperature. Shorter wavelength means higher frequency and more energy."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "A hotter object emits a longer wavelength",
+              "right": "Its peak moves to a shorter wavelength"
+            },
+            {
+              "wrong": "A cool object emits no radiation",
+              "right": "It emits less, mostly long-wavelength infrared"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "One star looks red. Another looks blue-white. Which star is hotter?",
+          "options": [
+            "The red star",
+            "The blue-white star",
+            "You can't tell from colour"
+          ],
+          "answer": 1,
+          "right": "Yes. A hotter body emits more, with its peak at a shorter wavelength.",
+          "wrong": "Not quite. Which way does the peak move as a body heats up?"
         }
       ]
     },
     {
       "heading": "Perfect black bodies",
+      "stop": {
+        "emoji": "⚫",
+        "word": "Takes it all"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) This section covers the best possible absorber and emitter."
+          "text": "This stop is about the best absorber there could be."
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Perfect black body",
-              "meaning": "An object that absorbs all of the radiation that hits it. It does not reflect or transmit any radiation."
+              "meaning": "An object that **absorbs all** the radiation that hits it. It **reflects none** and **transmits none**."
             }
           ]
         },
         {
           "type": "list",
           "items": [
-            "A good absorber of radiation is also a good emitter.",
-            "A perfect black body is the best possible emitter.",
-            "Black surfaces are good absorbers and good emitters of infrared.",
-            "White and shiny surfaces are poor absorbers and poor emitters.",
-            "Matt surfaces absorb more infrared than shiny surfaces of the same colour."
+            "A good absorber is also a **good emitter**.",
+            "So a perfect black body would be the **best possible emitter**.",
+            "No real object is perfect, but a dull black surface comes close."
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "(Separate science) A perfect black body absorbs all radiation and reflects or transmits none.",
-            "Good absorbers are good emitters.",
-            "Black matt surfaces absorb and emit best."
+            {
+              "emoji": "🖤",
+              "lead": "Dull (matt) black surface:",
+              "text": "a good absorber and a good emitter of infrared."
+            },
+            {
+              "emoji": "🪩",
+              "lead": "Shiny white or silver surface:",
+              "text": "a poor absorber and a poor emitter. It **reflects** most of the infrared."
+            }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The practical note shows how to test surfaces like these."
+        },
+        {
+          "type": "quick-check",
+          "q": "A dark matt tile absorbs nearly all the infrared that hits it. What else is true about it?",
+          "options": [
+            "It is a poor emitter",
+            "It is a good emitter",
+            "It reflects most infrared"
+          ],
+          "answer": 1,
+          "right": "Right. A good absorber is also a good emitter.",
+          "wrong": "Not quite. Good absorbers and good emitters go together."
         }
       ]
     },
     {
-      "heading": "Absorbed and emitted radiation (Higher tier)",
+      "heading": "Balancing in and out",
+      "stop": {
+        "emoji": "⚖️",
+        "word": "In equals out"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) This section covers how the balance between absorbing and emitting sets a body's temperature."
+          "text": "(Higher tier) (Supplement) On a tiered course this stop is Higher tier. On a course with Core and Supplement, it is Supplement."
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "An object absorbs radiation from its surroundings and emits its own. Its temperature depends on which rate is bigger."
+        },
+        {
+          "type": "rows",
           "items": [
-            "A body at constant temperature absorbs radiation at the same rate as it emits radiation.",
-            "The temperature rises if the body absorbs radiation faster than it emits it.",
-            "The temperature falls if it emits radiation faster than it absorbs it.",
-            "A hotter body emits at a greater rate, so a warming body eventually reaches a constant temperature."
+            {
+              "emoji": "🔺",
+              "lead": "Absorbs faster than it emits:",
+              "text": "its temperature **rises**."
+            },
+            {
+              "emoji": "🔻",
+              "lead": "Emits faster than it absorbs:",
+              "text": "its temperature **falls**."
+            },
+            {
+              "emoji": "🟰",
+              "lead": "Constant temperature:",
+              "text": "it absorbs and emits at the **same rate** (the same average power)."
+            }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why does a warming object stop warming? As it gets hotter, it emits faster. Its emission rises until it matches what it absorbs. Then its temperature stays steady."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Pick a situation to see how the balance of absorbed and emitted radiation changes the temperature.",
+            "alt": "Pick an everyday object to see how its rates of absorbing and emitting radiation compare, and what happens to its temperature.",
             "prompt": "Pick a situation",
-            "result_labels": ["Absorbed and emitted radiation", "Temperature of the body"],
+            "result_labels": [
+              "Absorbing vs emitting",
+              "Temperature"
+            ],
             "options": [
               {
-                "label": "A cold cube is placed in front of an infrared heater",
+                "label": "A rock in the morning sun",
                 "results": [
-                  "The cube absorbs radiation faster than it emits it.",
-                  "The temperature rises."
+                  "Absorbs faster than it emits",
+                  "Rises"
                 ]
               },
               {
-                "label": "The cube has warmed up and reached a steady temperature",
+                "label": "The same rock at midday, no longer warming",
                 "results": [
-                  "The cube emits radiation at the same rate that it absorbs it.",
-                  "The temperature stays constant."
+                  "Absorbs and emits at the same rate",
+                  "Steady"
                 ]
               },
               {
-                "label": "The heater is switched off",
+                "label": "The rock after sunset",
                 "results": [
-                  "The cube emits radiation faster than it absorbs it.",
-                  "The temperature falls."
+                  "Emits faster than it absorbs",
+                  "Falls"
                 ]
               },
               {
-                "label": "A black cube and a white cube are heated by the same heater",
+                "label": "A cup of tea left until it reaches room temperature",
                 "results": [
-                  "The black cube is the better absorber, so it absorbs radiation faster at first.",
-                  "The black cube warms up faster."
-                ]
-              },
-              {
-                "label": "More greenhouse gases build up around the Earth",
-                "results": [
-                  "The Earth emits less radiation to space than it absorbs.",
-                  "The temperature of the Earth rises."
+                  "Absorbs and emits at the same rate",
+                  "Steady"
                 ]
               }
             ]
           }
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "line-graph",
-            "alt": "Temperature against time for a black cube and a white cube heated by an infrared heater. Both rise quickly at first and then level off. The black cube rises faster.",
-            "x": {
-              "label": "Time",
-              "min": 0,
-              "max": 12,
-              "ticks": [0, 2, 4, 6, 8, 10, 12],
-              "unit": "min"
-            },
-            "y": {
-              "label": "Temperature"
-            },
-            "series": [
-              {
-                "name": "Black cube",
-                "points": [
-                  [0, 0.1],
-                  [2, 0.55],
-                  [4, 0.75],
-                  [6, 0.85],
-                  [8, 0.88],
-                  [10, 0.88],
-                  [12, 0.88]
-                ]
-              },
-              {
-                "name": "White cube",
-                "points": [
-                  [0, 0.1],
-                  [2, 0.4],
-                  [4, 0.58],
-                  [6, 0.68],
-                  [8, 0.72],
-                  [10, 0.72],
-                  [12, 0.72]
-                ]
-              }
-            ],
-            "markers": [
-              {
-                "x": 8,
-                "label": "Absorbed = emitted"
-              }
-            ]
-          }
+          "type": "tip",
+          "text": "Write about **rates**: the rate of absorbing and the rate of emitting. Mark schemes credit the emission rate rising with temperature, then the two rates becoming equal."
         },
         {
-          "type": "key-points",
-          "items": [
-            "(Separate science) Constant temperature means rate absorbed equals rate emitted.",
-            "Absorbing faster than emitting makes the temperature rise.",
-            "Emission increases as temperature rises, so the temperature levels off."
-          ]
+          "type": "quick-check",
+          "q": "(Higher tier) (Supplement) A pie is taken out of a hot oven and starts to cool. Which is true while it cools?",
+          "options": [
+            "It emits faster than it absorbs",
+            "It absorbs faster than it emits",
+            "It has stopped emitting"
+          ],
+          "answer": 0,
+          "right": "Right. More energy leaves than arrives, so its temperature falls.",
+          "wrong": "Not quite. If the temperature is falling, which rate must be bigger?"
         }
       ]
     },
     {
-      "heading": "The temperature of the Earth (Higher tier)",
+      "heading": "The temperature of the Earth",
+      "stop": {
+        "emoji": "🌍",
+        "word": "Earth's balance"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) This section covers what controls the Earth's temperature."
+          "text": "(Higher tier) (Supplement) This stop uses the same balance for the whole Earth."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Radiation from the Sun reaches the Earth. Some is reflected straight back to space. The rest is absorbed and warms the surface. The warm Earth emits infrared, and greenhouse gases absorb some of it and send some back down.",
+            "stops": [
+              {
+                "emoji": "☀️",
+                "label": "Sun",
+                "word": "Radiation arrives"
+              },
+              {
+                "emoji": "🪞",
+                "label": "Reflected",
+                "word": "Some goes back"
+              },
+              {
+                "emoji": "🌍",
+                "label": "Absorbed",
+                "word": "Warms the surface"
+              },
+              {
+                "emoji": "🔴",
+                "label": "Emitted",
+                "word": "Infrared out"
+              },
+              {
+                "emoji": "☁️",
+                "label": "Greenhouse gases",
+                "word": "Send some back"
+              }
+            ]
+          }
         },
         {
           "type": "list",
           "items": [
-            "The Earth absorbs radiation from the Sun and emits infrared radiation into space.",
-            "Some radiation from the Sun is reflected back into space.",
-            "If the radiation absorbed equals the radiation emitted, the Earth's temperature stays constant.",
-            "If more is absorbed than emitted, the temperature rises.",
-            "Greenhouse gases in the atmosphere absorb some of the infrared the Earth emits and send some back towards the surface.",
-            "More greenhouse gases mean less radiation escapes, so the Earth warms up."
+            "The Earth's temperature depends on the rate it **absorbs** radiation and the rate it **emits** radiation.",
+            "Clouds, ice and snow **reflect** some of the Sun's radiation straight back into space.",
+            "**Greenhouse gases**, such as carbon dioxide, methane and water vapour, absorb some of the infrared the Earth emits, then re-emit some back towards the surface.",
+            "When absorbing and emitting balance, the average temperature stays steady."
           ]
         },
         {
-          "type": "paragraph",
-          "text": "A planet further from the Sun receives less energy, so it is usually cooler."
-        },
-        {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "(Separate science) The Earth's temperature depends on absorption, emission and reflection into space.",
-            "Greenhouse gases return some emitted infrared towards the surface.",
-            "More greenhouse gases raise the Earth's temperature."
+            {
+              "emoji": "🏭",
+              "lead": "More greenhouse gases:",
+              "text": "less infrared escapes to space. The Earth absorbs faster than it emits, so it warms until a new balance is reached."
+            },
+            {
+              "emoji": "🧊",
+              "lead": "Less ice and snow:",
+              "text": "less radiation is reflected, so more is absorbed, and the Earth warms."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "(Higher tier) (Supplement) Clouds spread over a region at night. Why does the ground cool more slowly?",
+          "options": [
+            "Clouds stop the ground emitting",
+            "Clouds absorb infrared from the ground and send some back",
+            "Clouds give out sunlight"
+          ],
+          "answer": 1,
+          "right": "Yes. Less of the ground's infrared escapes, so its temperature falls more slowly.",
+          "wrong": "Not quite. The ground still emits. What happens to that infrared on its way up?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "(Higher tier) Describe what happens to the temperature of a body that absorbs radiation faster than it emits radiation.",
-      "a": "The temperature of the body increases.",
-      "marks": 1
-    },
-    {
-      "q": "(Higher tier) Explain why the temperature of a cube in front of an infrared heater stops rising after a few minutes.",
-      "a": "The cube absorbs infrared from the heater faster than it emits it, so its temperature rises. The hotter the cube, the greater the rate at which it emits infrared. Eventually it emits at the same rate as it absorbs, so its temperature stays constant.",
-      "marks": 3
-    },
-    {
-      "q": "What is a perfect black body?",
+      "q": "Define a perfect black body.",
       "a": "An object that absorbs all the radiation that hits it. It does not reflect or transmit any radiation.",
-      "marks": 2
+      "marks": 2,
+      "points": [
+        "**Absorbs all** the radiation that hits it",
+        "Reflects and transmits **none**"
+      ]
+    },
+    {
+      "q": "An electric hob ring glows dull red, then turns orange as it heats up. Explain the change of colour.",
+      "a": "As its temperature rises it emits more radiation, and its radiation shifts to shorter wavelengths. So more of what it emits is visible light towards the orange end.",
+      "marks": 2,
+      "points": [
+        "Hotter: emits **more** radiation (greater intensity)",
+        "Peak moves to **shorter wavelengths**"
+      ]
+    },
+    {
+      "q": "A vacuum flask has a vacuum between its two walls. Which kind of thermal energy transfer can still cross the vacuum? Explain why.",
+      "a": "Radiation (infrared), because it is a wave and needs no medium or particles to travel through.",
+      "marks": 2,
+      "points": [
+        "**Radiation** (infrared)",
+        "It needs **no medium** (no particles)"
+      ]
+    },
+    {
+      "q": "(Higher tier) (Supplement) A parked car in sunshine absorbs radiation at 1200 W and emits radiation at 900 W. What happens to its temperature? What must happen before its temperature stops changing?",
+      "a": "Its temperature rises, because it absorbs radiation faster than it emits it. As it gets hotter it emits faster. Its temperature stops changing when it emits at 1200 W, the same rate as it absorbs.",
+      "marks": 3,
+      "points": [
+        "Temperature **rises**: absorbs faster than it emits",
+        "Its **rate of emission** rises as it gets hotter",
+        "Steady when it emits at **1200 W**, the rate it absorbs"
+      ]
+    },
+    {
+      "q": "(Higher tier) (Supplement) A large area of white ice melts, uncovering dark ground. Suggest how this affects the Earth's temperature. Explain your answer.",
+      "a": "The Earth's temperature rises. Dark ground reflects less of the Sun's radiation and absorbs more. The Earth then absorbs radiation faster than it emits it, until a new balance is reached.",
+      "marks": 3,
+      "points": [
+        "Less radiation **reflected**, more **absorbed**",
+        "Absorbs faster than it emits",
+        "Temperature **rises**"
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.6.3.1", "AQA 4.6.3.2"],
+      "spec_codes": [
+        "AQA 4.6.3.1",
+        "AQA 4.6.3.2"
+      ],
       "worked_example": {
         "exemplar_id": "38d5909b-6c24-4c45-aba6-c814bc66f358",
         "source": "AQA jun 2025, Paper 2 (H), Q05.5",
-        "question": "A student investigated how the colour of an object affects the rate of change of temperature of the object. The student made two observations:\n\n1. The rate of change of temperature was initially greater for a black cube than for a white cube.\n2. After a few minutes, both cubes stopped changing temperature.\n\nExplain the student's observations. You should refer to the absorption and emission of radiation from the surfaces of the cubes.",
+        "question": "A student investigated how the colour of an object affects the rate of change of temperature of the object. A black cube and a white cube were placed near a heater. The student made two observations:\n\n1. The rate of change of temperature was initially greater for the black cube than for the white cube.\n\n2. After a few minutes, both cubes stopped changing temperature.\n\n**Explain the student's observations.** You should refer to the absorption and emission of radiation from the surfaces of the cubes.",
         "marks": 4,
-        "answer_points": [
-          "Black surfaces are good absorbers (and emitters) of infrared.",
-          "White surfaces are poor absorbers (and emitters) of infrared.",
-          "As the temperature of the cubes increases, they emit infrared at a greater rate.",
-          "At the constant temperature, each cube emits infrared at the same rate that it absorbs infrared."
+        "think": [
+          "Which colour absorbs better? That explains observation 1.",
+          "What happens to the rate of emission as a cube warms?",
+          "When does the temperature stop changing?"
         ],
-        "tip": "References to heat are ignored, so write about infrared or radiation."
-      },
-      "extra": [
-        {
-          "heading": "Higher tier content",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "(Higher tier) The balance between absorbed and emitted radiation, and the factors that decide the temperature of the Earth, are Higher tier only."
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Black surfaces are good absorbers (and emitters) of infrared",
+          "White surfaces are poor absorbers (and emitters) of infrared",
+          "As the cubes get hotter, they emit infrared at a greater rate",
+          "At the constant temperature, each cube emits infrared at the same rate as it absorbs it"
+        ],
+        "tip": "References to heat get no credit here. Write about infrared or radiation."
+      }
     },
     "edexcel": {
-      "spec_codes": ["EDEX 5.15P", "EDEX 5.16P", "EDEX 5.17P", "EDEX 5.18P"],
+      "spec_codes": [
+        "EDEX 5.15P",
+        "EDEX 5.16P",
+        "EDEX 5.17P",
+        "EDEX 5.18P"
+      ],
       "worked_example": {
         "exemplar_id": "85fdaacf-8027-4aae-9232-0b761e763467",
         "source": "EDEXCEL jun 2023, Paper 1 (H), Q8(b)(ii)",
-        "question": "Two iron spheres, P and Q, are near to a radiant heater. P is painted black and Q is painted white. Each sphere is the same distance away from the heater. The spheres have the same radius.\n\nThe heater is switched on and the spheres heat up.\n\nThe heater remains switched on. The temperature of sphere P rises and then reaches a constant value.\n\nExplain why the temperature of P reaches a constant value, even though the heater remains switched on.",
+        "question": "Two iron spheres, P and Q, are near to a radiant heater. P is painted black and Q is painted white. Each sphere is the same distance away from the heater. The spheres have the same radius.\n\nThe heater is switched on and the spheres heat up. The heater remains switched on. The temperature of sphere P rises and then reaches a constant value.\n\n**Explain why the temperature of P reaches a constant value, even though the heater remains switched on.**",
         "marks": 4,
-        "answer_points": [
-          "P is absorbing radiation (thermal energy).",
-          "P is also emitting radiation.",
-          "The rate of emission increases with temperature.",
-          "The temperature is constant when the rate of emission equals the rate of absorption."
+        "think": [
+          "P takes in radiation from the heater. Does it also give some out?",
+          "How does the rate it gives out change as it warms?",
+          "What must be true of the two rates when the temperature is steady?"
         ],
-        "tip": "Four marks from these points, with an extra mark available for mentioning rate in either of the last two."
+        "answer_points": [
+          "P is absorbing radiation",
+          "P is also emitting radiation",
+          "The rate of emission increases with temperature",
+          "The temperature is constant when the rate of emission equals the rate of absorption"
+        ],
+        "tip": "Say rate. A full statement that the temperature is constant when the rate of emission equals the rate of absorption scores 4 marks on its own."
       }
     },
     "ocr": {
-      "spec_codes": ["OCR P8.3d", "OCR P8.3h"],
+      "spec_codes": [
+        "OCR P8.3d",
+        "OCR P8.3h"
+      ],
       "worked_example": {
-        "exemplar_id": "ef07ffa2-bca9-4a48-b262-d41c6db0c7de",
-        "source": "OCR jun 2024, Paper 4, Q21(c)",
-        "question": "Explain why the average temperature of the Earth is increasing.\n\nIn your answer, write about:\n• the radiation absorbed and emitted by the Earth\n• the effect of the Earth's atmosphere.",
-        "marks": 6,
-        "answer_points": [
-          "The Earth absorbs radiation from the Sun and emits infrared radiation back into space.",
-          "If the energy absorbed is greater than the energy emitted, the temperature of the Earth increases.",
-          "Greenhouse gases (such as CO₂) in the atmosphere absorb some of the infrared radiation emitted by the Earth.",
-          "Some of this infrared is radiated back towards the Earth's surface.",
-          "The amount of greenhouse gases is increasing, so the greenhouse effect is increasing."
+        "exemplar_id": "2595e586-7cb0-4576-978e-462b9b5ac2d6",
+        "source": "OCR nov 2021, Paper 4, Q19(b)",
+        "question": "The distance from the Sun to Earth is 1.50 × 10¹¹ m. The distance from the Sun to Mars is 2.28 × 10¹¹ m.\n\nThe average surface temperature on Earth is 15 °C.\n\n**Suggest whether the average temperature on Mars is higher or lower than 15 °C. Use the data to explain your answer.**",
+        "marks": 2,
+        "think": [
+          "Which planet is further from the Sun?",
+          "Does it receive more or less radiation from the Sun?",
+          "Less absorbed means a lower balance temperature."
         ],
-        "tip": "This is a levels question. Cover both the radiation balance and the atmosphere: with only one of these the maximum is 3 marks."
+        "answer_points": [
+          "Mars is further from the Sun, so it receives less energy from the Sun",
+          "So the temperature on Mars is lower"
+        ],
+        "tip": "The scheme also accepts other sensible reasons, such as Mars having a thin atmosphere and so little greenhouse effect."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The atmosphere filters sunlight (Higher tier)",
+          "stop": {
+            "emoji": "🛰️",
+            "word": "Through the air"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "(Higher tier) The Earth's atmosphere affects the Sun's radiation on its way down, not just the infrared going up."
+            },
+            {
+              "type": "rows",
               "items": [
-                "A hot object emits radiation at a continuous range of **energy** values, and so at a range of frequencies and wavelengths. Higher energy means higher frequency and shorter wavelength.",
-                "As the temperature of a body rises, the intensity of its radiation increases and the **peak wavelength** gets shorter.",
-                "(Higher tier) The Earth absorbs shorter-wavelength radiation from the Sun, such as visible light and ultraviolet, and emits longer-wavelength infrared.",
-                "(Higher tier) The atmosphere absorbs some wavelengths of the Sun's radiation, so not all of it reaches the Earth's surface.",
-                "(Higher tier) Without greenhouse gases in the atmosphere, the Earth would be very cold."
+                {
+                  "emoji": "☀️",
+                  "lead": "Coming in:",
+                  "text": "mostly shorter wavelengths, such as visible light, from the very hot Sun."
+                },
+                {
+                  "emoji": "🌫️",
+                  "lead": "Some absorbed on the way:",
+                  "text": "gases in the atmosphere absorb some wavelengths, such as much of the ultraviolet, so not all of it reaches the ground."
+                },
+                {
+                  "emoji": "🌍",
+                  "lead": "Going out:",
+                  "text": "the much cooler Earth emits longer-wavelength infrared, which greenhouse gases absorb more strongly."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "(Higher tier) Why does the Earth emit longer wavelengths than the Sun?",
+              "options": [
+                "The Earth is smaller",
+                "The Earth is much cooler",
+                "The Earth reflects light"
+              ],
+              "answer": 1,
+              "right": "Right. A cooler body's radiation peaks at a longer wavelength.",
+              "wrong": "Not quite. What sets where a body's radiation peaks?"
             }
           ]
         }
@@ -392,82 +717,101 @@
         "CAIE 2.3.3.3"
       ],
       "worked_example": {
-        "exemplar_id": "91e3320c-add9-486a-995d-60aeaff00f46",
-        "source": "CAMBRIDGE nov 2023, Paper 41, Q2(b)",
-        "question": "A copper cooking pan contains water on a hotplate. The outside surface of the pan is kept clean by regular polishing.\n\nExplain one other advantage of keeping the surface of the pan shiny.",
+        "exemplar_id": "0060a01c-a0cc-431f-aacc-3979fe8ff24c",
+        "source": "CAMBRIDGE nov 2024, Paper 42, Q5(d)",
+        "question": "On a sunny day, the temperatures of a black tarmac road and the air above the road increase.\n\n**Explain why the surface temperature of the tarmac is higher than the surrounding air temperature.**",
         "marks": 2,
-        "answer_points": [
-          "Shiny surfaces are poor emitters of radiation.",
-          "This reduces the energy lost from the pan, so less energy is transferred to the surroundings."
+        "think": [
+          "Which absorbs the Sun's radiation better: black tarmac or clear air?",
+          "How fast does the tarmac lose energy by emitting at this temperature?",
+          "Compare a thin layer of road with the huge amount of air above it."
         ],
-        "tip": "Name the type of surface and say what it does to the energy loss."
+        "answer_points": [
+          "Black tarmac is a better absorber of radiation than air",
+          "The tarmac is a poor emitter at this temperature",
+          "There is a thin layer of tarmac but a very large volume of air above the road"
+        ],
+        "tip": "Any two of these points score the 2 marks."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Temperature and surface area (Supplement)",
+          "stop": {
+            "emoji": "📐",
+            "word": "Bigger, faster"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "(Supplement) The rate at which an object emits radiation depends on two things about its surface."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Thermal radiation needs no medium, so it can cross a vacuum. This is how the Sun's energy reaches the Earth.",
-                "(Supplement) The rate of emission also increases with the surface area of an object, as well as with its surface temperature."
+                {
+                  "emoji": "🌡️",
+                  "lead": "Surface temperature:",
+                  "text": "a **hotter** surface emits at a **greater rate**."
+                },
+                {
+                  "emoji": "📏",
+                  "lead": "Surface area:",
+                  "text": "a **larger** surface area emits at a **greater rate**."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "This is why many radiators and engine coolers have thin fins. The fins give a large surface area, so they emit faster."
+            },
+            {
+              "type": "quick-check",
+              "q": "(Supplement) A flat panel and a finned panel are made of the same metal and are at the same temperature. Which emits radiation at the greater rate?",
+              "options": [
+                "The flat panel",
+                "The finned panel",
+                "They are the same"
+              ],
+              "answer": 1,
+              "right": "Right. The fins give a larger surface area.",
+              "wrong": "Not quite. The temperatures match. What else sets the rate?"
             }
           ]
         }
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 4.8", "IGCSE 4.6", "IGCSE 8.8"],
+      "spec_codes": [
+        "IGCSE 4.8",
+        "IGCSE 4.6",
+        "IGCSE 8.8"
+      ],
       "worked_example": {
         "exemplar_id": "140dc9b3-c83a-471a-ae48-90c529ab30b5",
         "source": "EDEXCEL jan 2022, Paper 1 (P), Q8(d)",
-        "question": "A satellite spins and is heated by the Sun. The surface of one metal bar on the satellite is dull and black. The surface of the other metal bar is shiny and white. Temperature probes measure the temperature of each metal bar.\n\nUse ideas about thermal energy transfer to explain how the temperature of each metal bar changes as the satellite spins.",
+        "question": "A small satellite spins and is heated by the Sun.\n\nThe surface of one metal bar on the satellite is dull and black. The surface of the other metal bar is shiny and white. Temperature probes measure the temperature of each metal bar.\n\n**Use ideas about thermal energy transfer to explain how the temperature of each metal bar changes as the satellite spins.**",
         "marks": 4,
-        "answer_points": [
-          "Each bar warms when it faces the Sun and cools when it faces away from the Sun.",
-          "Facing the Sun, the black bar warms faster than the white bar, because black is a better absorber of radiation.",
-          "Facing away, the black bar cools faster than the white bar, because black is a better emitter of radiation.",
-          "Conduction and convection play no part outside the spacecraft, because there are no particles."
+        "think": [
+          "What happens to each bar as it turns towards the Sun, then away?",
+          "Which bar absorbs better when facing the Sun?",
+          "Which bar emits better when facing away?"
         ],
-        "tip": "Any four points score. Name absorption when the bar warms and emission when it cools."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Thermal energy can be transferred in three ways. Radiation is the only one that needs no particles."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Conduction: particles vibrate and pass energy to their neighbours, mainly in solids.",
-                "Convection: warm liquid or gas rises and carries energy with it.",
-                "Radiation: infrared waves carry energy, and can cross a vacuum."
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "A star emits radiation at all temperatures. Its colour depends on its surface temperature."
-            },
-            {
-              "type": "list",
-              "items": [
-                "A cooler star looks red.",
-                "A hotter star looks white or blue, because it emits more of the shorter wavelengths."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Each bar warms when facing the Sun and cools when facing away",
+          "Facing the Sun, the black bar warms faster, because black is a better absorber of radiation",
+          "Facing away, the black bar cools faster, because black is a better emitter of radiation",
+          "Conduction and convection play no part outside the satellite, because there are no particles"
+        ],
+        "tip": "Any four points score. The scheme also credits the black bar reaching a higher temperature."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "d72b3417-85bd-4f0b-9c0d-37ab73a89e0c",
       "8b8e65af-726e-4050-9883-01a9e757fa69",
@@ -488,11 +832,9 @@
     "exemplar_ids": [
       "38d5909b-6c24-4c45-aba6-c814bc66f358",
       "85fdaacf-8027-4aae-9232-0b761e763467",
-      "ef07ffa2-bca9-4a48-b262-d41c6db0c7de",
-      "91e3320c-add9-486a-995d-60aeaff00f46",
+      "2595e586-7cb0-4576-978e-462b9b5ac2d6",
+      "0060a01c-a0cc-431f-aacc-3979fe8ff24c",
       "140dc9b3-c83a-471a-ae48-90c529ab30b5"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08",
-    "checked_at": "2026-11-09"
+    ]
   }
 }

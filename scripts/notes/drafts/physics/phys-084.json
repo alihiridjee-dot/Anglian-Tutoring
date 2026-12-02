@@ -3,39 +3,122 @@
   "concept_id": "phys-084",
   "subject": "physics",
   "title": "Electric motors and loudspeakers",
-  "key_idea": "(Higher tier) A coil carrying a current in a magnetic field has forces on its two sides in opposite directions, so it rotates. This is the basis of an electric motor. (Separate science) A loudspeaker uses the motor effect to turn a changing current into a vibrating cone.",
+  "key_idea": "In a motor, a current-carrying coil sits in a magnetic field. The forces on its two sides point opposite ways, so the coil **turns**. A **split-ring commutator** keeps it turning one way. A loudspeaker uses the same **motor effect** to make a cone vibrate.",
   "sections": [
     {
-      "heading": "How an electric motor works",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Push into turn"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) A coil of wire carrying a current in a magnetic field tends to rotate. This is the basis of an electric motor. It uses the motor effect."
+          "text": "A wire with a current in a magnetic field feels a force: the motor effect. Bend the wire into a loop and the forces make it turn. That is an electric motor. Make the force flip back and forth instead, and you get a loudspeaker."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) On a GCSE course, motors are Higher tier, and on some they are Physics only too. On other courses, what makes a coil turn is core for everyone."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Coil",
+              "meaning": "A loop of wire, often many turns, free to spin on an **axle**."
+            },
+            {
+              "term": "Turning effect",
+              "meaning": "How strongly the forces turn the coil round its axle."
+            },
+            {
+              "term": "Split-ring commutator",
+              "meaning": "A ring cut into two halves, fixed to the axle. It **reverses the current** in the coil every half turn."
+            },
+            {
+              "term": "Brushes",
+              "meaning": "Carbon contacts that press on the commutator and carry the current in while it spins."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What effect makes the coil of an electric motor move?",
+          "options": [
+            "The motor effect",
+            "Static electricity",
+            "The heating effect of a current"
+          ],
+          "answer": 0,
+          "right": "Right. A current in a magnetic field feels a force.",
+          "wrong": "Not quite. The coil is a current-carrying wire in a magnet's field."
+        }
+      ]
+    },
+    {
+      "heading": "Why the coil turns",
+      "stop": {
+        "emoji": "🔄",
+        "word": "Opposite forces turn"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A flat coil sits between the poles of a magnet, with a current in it."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Fields.",
-              "text": "There is a magnetic field between the poles of the magnets. The current in the coil produces a magnetic field around the wire."
+              "lead": "Two fields.",
+              "text": "The magnets make a field across the gap. The current makes a field round the wire."
             },
             {
-              "lead": "Interaction.",
-              "text": "The two fields interact, so a force acts on each side of the coil."
+              "lead": "A force on each side.",
+              "text": "The fields interact, so each side of the coil feels a force."
             },
             {
-              "lead": "Opposite forces.",
-              "text": "The current is in opposite directions in the two sides of the coil. So the forces on the two sides are in opposite directions: one up, one down."
+              "lead": "Opposite currents.",
+              "text": "The current goes one way along one side and back the other way along the other side.",
+              "why": "So the force on one side is up and the force on the other side is down."
             },
             {
-              "lead": "Rotation.",
-              "text": "The two forces work together to turn the coil around its axle."
+              "lead": "A turn.",
+              "text": "Up on one side of the axle and down on the other: both forces turn the coil the same way round."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "A bigger turning effect"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔁",
+              "lead": "More turns",
+              "text": "on the coil."
+            },
+            {
+              "emoji": "⚡",
+              "lead": "A bigger current",
+              "text": "in the coil."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "A stronger magnetic field.",
+              "text": "A bigger magnet is not the same thing: it must be stronger."
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Each force is given by F = B × I × l, so increasing B, I or the length of wire in the field increases the force. Pick a change to the motor."
+          "text": "Pick a change to the motor and see what it does."
         },
         {
           "type": "diagram",
@@ -43,272 +126,383 @@
             "kind": "predictor",
             "alt": "Pick a change to an electric motor and see the effect on the force on the coil and how it rotates.",
             "prompt": "Change the motor",
-            "result_labels": ["Force on the coil", "Rate of rotation", "Direction of rotation"],
+            "result_labels": [
+              "Force on each side",
+              "Rate of rotation",
+              "Direction of rotation"
+            ],
             "options": [
               {
                 "label": "Increase the current",
-                "results": ["Increases", "Faster", "Unchanged"],
-                "explanation": "A bigger current gives a bigger force on the coil."
+                "results": [
+                  "Bigger",
+                  "Faster",
+                  "Unchanged"
+                ],
+                "explanation": "A bigger current gives a bigger force on each side."
               },
               {
                 "label": "Reduce the current",
-                "results": ["Decreases", "Slower", "Unchanged"],
-                "explanation": "A smaller current gives a smaller force on the coil."
+                "results": [
+                  "Smaller",
+                  "Slower",
+                  "Unchanged"
+                ],
+                "explanation": "A smaller current gives a smaller force."
               },
               {
                 "label": "Use a stronger magnet",
-                "results": ["Increases", "Faster", "Unchanged"],
+                "results": [
+                  "Bigger",
+                  "Faster",
+                  "Unchanged"
+                ],
                 "explanation": "A stronger field gives a bigger force."
               },
               {
                 "label": "Add more turns to the coil",
-                "results": ["Increases", "Faster", "Unchanged"],
+                "results": [
+                  "Bigger",
+                  "Faster",
+                  "Unchanged"
+                ],
                 "explanation": "More wire in the field means a bigger force."
               },
               {
                 "label": "Reverse the current",
-                "results": ["Same size, reversed", "Unchanged", "Reversed"],
-                "explanation": "Reversing the current reverses the force."
+                "results": [
+                  "Same size, reversed",
+                  "Unchanged",
+                  "Reversed"
+                ],
+                "explanation": "Reversing the current reverses both forces."
               },
               {
                 "label": "Swap the poles of the magnet",
-                "results": ["Same size, reversed", "Unchanged", "Reversed"],
-                "explanation": "Reversing the field reverses the force."
+                "results": [
+                  "Same size, reversed",
+                  "Unchanged",
+                  "Reversed"
+                ],
+                "explanation": "Reversing the field reverses both forces."
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Forces on the two sides of the coil are in opposite directions, so the coil rotates.",
-            "A bigger current, a stronger magnet or more turns makes it rotate faster."
-          ]
+          "type": "quick-check",
+          "q": "The forces on the two sides of a motor coil are equal in size. Why don't they cancel out?",
+          "options": [
+            "They act on opposite sides of the axle, so both turn it the same way",
+            "One force is always bigger",
+            "They act in the same direction"
+          ],
+          "answer": 0,
+          "right": "Yes. They would cancel for pushing the coil along, but not for turning it.",
+          "wrong": "Not quite. Think about where each force acts compared with the axle."
         }
       ]
     },
     {
-      "heading": "Loudspeakers and headphones (Separate science)",
+      "heading": "Keeping it turning",
+      "stop": {
+        "emoji": "🔀",
+        "word": "Flip every half turn"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) Loudspeakers and headphones use the motor effect. They turn variations in current into pressure variations in sound waves."
+          "text": "(Supplement) On a course with Supplement, the commutator and brushes are Supplement. On a GCSE course they are Higher tier."
+        },
+        {
+          "type": "subheading",
+          "text": "Why it stops upright"
+        },
+        {
+          "type": "paragraph",
+          "text": "Without help, the coil turns until it is upright, then stops. Upright, the forces point straight along the coil, so the turning effect is zero."
+        },
+        {
+          "type": "paragraph",
+          "text": "Just past upright, each side has swapped places. If the current stayed the same, the forces would turn the coil back. So the current must reverse every half turn."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⭕",
+              "lead": "The split-ring commutator",
+              "text": "turns with the coil. Each half turn, its two halves swap from one brush to the other, which **reverses the current** in the coil."
+            },
+            {
+              "emoji": "🪥",
+              "lead": "The brushes",
+              "text": "stay still and rub on the commutator. They keep the current flowing into the spinning coil without the wires tangling."
+            },
+            {
+              "emoji": "♻️",
+              "lead": "The result:",
+              "text": "the force on the side nearest each pole always points the same way, so the coil keeps turning in one direction."
+            }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "Put the steps for how a moving-coil loudspeaker produces a sound wave in order.",
-            "prompt": "Put the steps in order.",
+            "alt": "Put the stages of half a turn of a d.c. motor coil in order.",
+            "prompt": "Put half a turn of the coil in order.",
             "steps": [
-              "A current in the coil creates a magnetic field around the coil.",
-              "The field interacts with the field of the permanent magnet.",
-              "A resultant force acts on the coil, which moves the cone.",
-              "When the direction of the current reverses, the direction of the force reverses.",
-              "The cone vibrates and produces a sound wave."
+              "Coil lies flat: up force on one side, down force on the other",
+              "Coil turns; the turning effect gets smaller",
+              "Coil is upright: the commutator halves swap brushes",
+              "The coil's own motion carries it past upright",
+              "The current is reversed, so the forces turn it on the same way"
+            ],
+            "free": [
+              [
+                2,
+                3
+              ]
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "When does the split-ring commutator reverse the current in the coil?",
+          "options": [
+            "Every half turn, as the coil passes upright",
+            "Once every full turn",
+            "Only when the motor is switched on"
+          ],
+          "answer": 0,
+          "right": "Right. Each half turn the coil's sides swap places, so the current must swap too.",
+          "wrong": "Not quite. How often do the two sides of the coil swap places?"
+        }
+      ]
+    },
+    {
+      "heading": "Loudspeakers and headphones",
+      "stop": {
+        "emoji": "🔊",
+        "word": "Current into sound"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Physics only) On a GCSE course, loudspeakers are Physics only and Higher tier. On other courses every student needs them."
+        },
+        {
+          "type": "paragraph",
+          "text": "A coil of wire is fixed to a paper cone and sits in the field of a permanent magnet. The signal from the music player is an alternating current in the coil."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How a loudspeaker makes sound: an alternating current in the coil makes a field, the field interacts with the magnet's to give a force that keeps reversing, the cone vibrates, and the air vibrates as a sound wave.",
+            "stops": [
+              {
+                "emoji": "🎵",
+                "label": "Signal",
+                "word": "Alternating current"
+              },
+              {
+                "emoji": "🧲",
+                "label": "Coil's field",
+                "word": "Meets the magnet's"
+              },
+              {
+                "emoji": "↔️",
+                "label": "Force",
+                "word": "Keeps reversing"
+              },
+              {
+                "emoji": "📢",
+                "label": "Cone",
+                "word": "Vibrates"
+              },
+              {
+                "emoji": "🌬️",
+                "label": "Air",
+                "word": "Sound wave"
+              }
+            ]
+          }
+        },
+        {
+          "type": "list",
           "items": [
-            "A changing current makes the coil and cone move back and forth.",
-            "This produces pressure variations in the air: a sound wave."
+            "Each time the current reverses, the force on the coil reverses, so the cone moves in and out.",
+            "The cone pushes on the air, making **pressure variations**: compressions and rarefactions. That is the sound wave.",
+            "The sound has the **same frequency** as the current.",
+            "A bigger current gives a bigger force, so the cone moves further and the sound is louder.",
+            "**Headphones** are tiny loudspeakers that work the same way."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A generator does the reverse of a motor: motion makes a current. That is in the electromagnetic induction note."
+        },
+        {
+          "type": "quick-check",
+          "q": "What makes the loudspeaker cone move back and forth, not just one way?",
+          "options": [
+            "The current keeps changing direction",
+            "The magnet keeps flipping over",
+            "The cone is springy"
+          ],
+          "answer": 0,
+          "right": "Yes. Each reversal of the current reverses the force on the coil.",
+          "wrong": "Not quite. The permanent magnet stays the same. What about the current?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why the coil in a simple electric motor rotates when there is a current in it.",
-      "a": "The current produces a magnetic field that interacts with the field of the magnets. The current is in opposite directions in the two sides of the coil, so the forces on them are in opposite directions. These forces turn the coil.",
-      "marks": 3
+      "q": "Explain why a loudspeaker must be given an alternating current, not a steady direct current.",
+      "a": "A steady current gives a steady force, so the cone moves once and stays put. An alternating current reverses the force again and again, so the cone vibrates and makes a sound wave.",
+      "marks": 2,
+      "points": [
+        "A steady current gives a **steady force**: the cone moves once and stays",
+        "Alternating current **reverses the force**, so the cone **vibrates**"
+      ]
     },
     {
-      "q": "Give two changes that would make the coil of an electric motor rotate faster.",
-      "a": "Any two from: increase the current, use a stronger magnet, add more turns of wire to the coil.",
-      "marks": 2
+      "q": "The current in a loudspeaker coil changes direction back and forth 440 times each second. State the frequency of the sound.",
+      "a": "440 Hz",
+      "marks": 1,
+      "points": [
+        "**440 Hz**: the same frequency as the current"
+      ]
     },
     {
-      "q": "Explain what happens to the force on the cone of a loudspeaker when the direction of the current reverses.",
-      "a": "The direction of the force reverses, so the cone moves the other way.",
-      "marks": 2
+      "q": "Explain why turning up the current in a loudspeaker makes the sound louder.",
+      "a": "A bigger current gives a bigger force on the coil, so the cone moves further. The pressure variations in the air are bigger, so the sound wave has a bigger amplitude.",
+      "marks": 2,
+      "points": [
+        "**Bigger force**, so the cone moves further",
+        "Bigger pressure variations: **bigger amplitude**"
+      ]
+    },
+    {
+      "q": "Give one difference between the current in the coil of a d.c. motor and the current in the coil of a loudspeaker.",
+      "a": "In the motor, the supply is direct current and the commutator reverses it in the coil every half turn. In the loudspeaker, the current is an alternating current that follows the sound signal.",
+      "marks": 2,
+      "points": [
+        "Motor: d.c. supply, reversed in the coil **every half turn** by the commutator",
+        "Loudspeaker: **alternating current** matching the signal"
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.7.2.3", "AQA T 6.7.2.3", "AQA 4.7.2.4"],
-      "extra": [
-        {
-          "heading": "The split-ring commutator",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "A split-ring commutator keeps the coil turning in the same direction."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Each half turn, the two halves of the commutator swap from one brush to the other.",
-                "This reverses the current in the coil every half turn.",
-                "So the current in the left side and in the right side of the coil is always in the same direction relative to the magnet, and the forces keep the coil rotating."
-              ]
-            }
-          ]
-        }
+      "spec_codes": [
+        "AQA 4.7.2.3",
+        "AQA T 6.7.2.3",
+        "AQA 4.7.2.4"
       ],
       "worked_example": {
-        "exemplar_id": "f6c8a93d-ac3b-4769-a361-3df1c0d28aa8",
-        "source": "AQA jun 2021, Paper 2 (H), Q08.2",
-        "question": "A student made a moving-coil loudspeaker.\n\nExplain how a moving-coil loudspeaker produces a sound wave.",
+        "exemplar_id": "bc1f8032-a96b-4d90-a65f-4fc47927dbac",
+        "source": "AQA jun 2018, Paper 2 (H), Q10.3",
+        "question": "A simple electric motor has a coil between the poles of a permanent magnet. The coil is connected to a d.c. supply through a split-ring commutator and two carbon brushes.\n\nWhen there is a current in the coil, the coil rotates continuously.\n\n**Explain why.**",
         "marks": 4,
-        "answer_points": [
-          "A current creates a magnetic field around the coil.",
-          "This interacts with the permanent magnet field.",
-          "This produces a (resultant) force causing the coil or cone to move.",
-          "When the direction of the current reverses, the direction of the force reverses, producing a sound wave."
+        "think": [
+          "Start with the forces on the two sides of the coil.",
+          "Say how those forces turn the coil.",
+          "Then explain what the commutator does every half turn, and why."
         ],
-        "tip": "One mark for each point. This question is Separate science."
+        "answer_points": [
+          "The sides of the coil experience forces in opposite directions.",
+          "These forces cause moments in the same direction, so the coil rotates.",
+          "Each half turn, the two halves of the commutator swap from one brush to the other.",
+          "So each half turn the commutator reverses the current in the coil."
+        ],
+        "tip": "Naming Fleming's left-hand rule earns nothing on its own here. The marks are for the forces, the turning, and the commutator reversing the current."
       }
     },
     "edexcel": {
-      "spec_codes": ["EDEX 12.14P"],
-      "extra": [
-        {
-          "heading": "Physics only",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Explaining how the force on a conductor makes a coil rotate in an electric motor is Physics only (Separate science) on this specification."
-            }
-          ]
-        }
+      "spec_codes": [
+        "EDEX 12.14P"
       ]
     },
     "ocr": {
-      "spec_codes": ["OCR P4.2d"],
+      "spec_codes": [
+        "OCR P4.2d"
+      ],
       "worked_example": {
         "exemplar_id": "50888809-d832-4c56-ba4d-526040a88578",
         "source": "OCR jun 2024, Paper 3, Q22(a)",
-        "question": "A simple electric motor has a coil of wire between the poles of two magnets.\n\nExplain why the coil rotates when a current passes through it.",
+        "question": "A simple electric motor has a coil of wire between the poles of two magnets.\n\n**Explain why the coil rotates when a current passes through it.**",
         "marks": 2,
+        "think": [
+          "What does the current in the coil make?",
+          "What happens when that meets the magnets' field?",
+          "Why do the forces turn the coil rather than move it along?"
+        ],
         "answer_points": [
           "The current in the coil causes a magnetic field.",
-          "The magnetic field of the current-carrying wire interacts with the magnetic field of the magnets and causes a force to act on the wire.",
-          "The forces on either side of the coil are opposite: up on one side and down on the other. These two forces work together to cause rotation around the axle."
+          "This field interacts with the field of the magnets, causing a force on the wire.",
+          "The forces on the two sides of the coil are opposite (one up, one down), so together they turn it round the axle."
         ],
-        "tip": "Any two of the points score. Fleming's left-hand rule is ignored."
-      },
-      "extra": [
-        {
-          "heading": "Energy transfer in a motor",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "In a motor, energy is transferred from the electrical energy store to the kinetic energy store.",
-                "In a motor, the current and magnetic field cause motion."
-              ]
-            }
-          ]
-        }
-      ]
+        "tip": "Any two of these score. Stating Fleming's left-hand rule gains nothing by itself."
+      }
     },
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 4.5.5.1", "CAIE 4.5.5.2S", "CAIE 4.5.3.3"],
+      "spec_codes": [
+        "CAIE 4.5.5.1",
+        "CAIE 4.5.5.2S",
+        "CAIE 4.5.3.3"
+      ],
       "worked_example": {
         "exemplar_id": "87474b5c-3e08-4270-84f9-d3e16f2aa77a",
         "source": "CAMBRIDGE mar 2023, Paper 42, Q8(d)",
-        "question": "A horizontal, flat coil in a magnetic field is connected to a cell. The coil rotates.\nTo operate as a motor, a split-ring commutator and brushes are added to the parts shown.\nExplain the effects of the split-ring commutator and the brushes on the action of the motor.",
+        "question": "A horizontal, flat coil is in a magnetic field. The coil is connected to a cell, and the coil rotates.\n\nTo operate as a motor, a split-ring commutator and brushes are added.\n\n**Explain the effects of the split-ring commutator and the brushes on the action of the motor.**",
         "marks": 3,
+        "think": [
+          "What does the commutator do to the current?",
+          "When does it do it?",
+          "What does that mean for the coil, and what do the brushes add?"
+        ],
         "answer_points": [
-          "The split-ring commutator reverses the current in the coil.",
-          "It does this every half turn (180°), so the coil rotates continuously in the same direction.",
-          "The brushes keep the current flowing to the coil as it turns, without the wires getting tangled."
-        ]
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "(Supplement) A simple d.c. motor needs two extra parts to keep the coil turning in one direction."
-            },
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Split-ring commutator",
-                  "meaning": "Two halves of a ring on the axle. It reverses the current in the coil every half turn."
-                },
-                {
-                  "term": "Brushes",
-                  "meaning": "Carbon contacts that press on the commutator. They pass the current to the coil while it spins."
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Without a commutator, the coil turns to the vertical position and stops. The turning effect is zero there.",
-                "The commutator reverses the current just as the coil passes the vertical, so the forces keep turning it the same way.",
-                "The turning effect is bigger with more turns on the coil, a bigger current or a stronger magnetic field."
-              ]
-            }
-          ]
-        }
-      ]
+          "The commutator reverses the current in the coil.",
+          "It does this every half turn, when the coil is vertical.",
+          "So the coil rotates continuously in the same direction.",
+          "The brushes keep the current flowing to the coil without the wires getting tangled."
+        ],
+        "tip": "The first mark is for the current reversing. The other two can come from any two of: every half turn, keeps turning the same way, current kept flowing, no tangled wires."
+      }
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 6.12"],
+      "spec_codes": [
+        "IGCSE 6.12"
+      ],
       "worked_example": {
-        "exemplar_id": "ec5f45f3-d2f7-40b3-959d-9d5870a0ac35",
-        "source": "EDEXCEL jan 2022, Paper 2 (PR), Q4(b)(ii)",
-        "question": "A racing car uses an engine and an electric motor to power its wheels.\nExplain the purpose of the brushes and the commutator in the d.c. motor.",
-        "marks": 3,
-        "answer_points": [
-          "They provide a connection, and so a current, to the coil.",
-          "The commutator reverses the current in the coil every half turn.",
-          "This reverses the force, so that the force is always in the same direction and the motor keeps turning the same way."
+        "exemplar_id": "92fe8c98-1103-4b11-bd26-5acce3e1c712",
+        "source": "EDEXCEL jun 2022, Paper 1 (PR), Q6(a)",
+        "question": "A simple loudspeaker has a coil fixed to a cone, next to a permanent magnet.\n\nThe coil is connected to an alternating current (a.c.) supply.\n\n**Describe how the loudspeaker produces sound.**",
+        "marks": 4,
+        "think": [
+          "What does the current in the coil make?",
+          "How does that lead to a force on the cone?",
+          "What does the a.c. do to the force, the cone and the air?"
         ],
-        "tip": "Say when the current reverses (every half turn) and why (to keep the coil turning one way)."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Split-ring commutator",
-                  "meaning": "Two halves of a ring on the axle. It reverses the current in the coil every half turn."
-                },
-                {
-                  "term": "Brushes",
-                  "meaning": "Carbon contacts that press on the commutator. They pass the current to the coil while it spins."
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "The commutator reverses the current just as the coil passes the vertical position.",
-                "This reverses the force on each side of the coil, so the forces always turn it in the same direction.",
-                "The motor then keeps turning continuously."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "There is a magnetic field round the coil when a current flows.",
+          "This field interacts with the field of the magnet.",
+          "So there is a force on the coil and cone.",
+          "The force alternates in direction, so the cone vibrates.",
+          "The cone makes the air vibrate, forming a longitudinal wave."
+        ],
+        "tip": "Any four of these score. Ideas about induction gain nothing here: this is the motor effect."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "aefdf8ba-7877-4dde-8047-94d4bd222ff9",
       "3c86eeb9-b95a-42aa-a236-36005d8305aa",
@@ -317,12 +511,10 @@
       "0f9687e0-4b63-4d03-9a75-bde9e941184b"
     ],
     "exemplar_ids": [
-      "f6c8a93d-ac3b-4769-a361-3df1c0d28aa8",
+      "bc1f8032-a96b-4d90-a65f-4fc47927dbac",
       "50888809-d832-4c56-ba4d-526040a88578",
       "87474b5c-3e08-4270-84f9-d3e16f2aa77a",
-      "ec5f45f3-d2f7-40b3-959d-9d5870a0ac35"
-    ],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-06"
+      "92fe8c98-1103-4b11-bd26-5acce3e1c712"
+    ]
   }
 }

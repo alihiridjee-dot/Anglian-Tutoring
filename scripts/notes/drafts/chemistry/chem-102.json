@@ -1,277 +1,602 @@
 {
+  "format": 1,
   "concept_id": "chem-102",
+  "subject": "chemistry",
   "title": "Biological methods of metal extraction",
-  "key_idea": "(Higher tier) Copper ores are becoming scarce, so low-grade ores are worked using living things. Phytomining uses plants to absorb metal compounds, and bioleaching uses bacteria to make solutions of metal compounds. The metal is then obtained from the compounds.",
+  "key_idea": "(Higher tier) Rich copper ores are running out, so we use living things to work low-grade ores. In **phytomining**, plants absorb metal compounds and are burned to ash. In **bioleaching**, bacteria make a leachate solution. Scrap iron or electrolysis then gives the metal.",
   "sections": [
     {
-      "heading": "Why biological methods are used",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Metal from poor rock"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) The Earth's metal ores are limited. This section covers why new extraction methods are needed."
+          "text": "Most metals come from **ores**: rocks with enough metal compound to be worth extracting. The best copper ores are nearly used up. This note shows how plants and bacteria get copper out of poorer rock."
         },
         {
-          "type": "list",
-          "items": [
-            "High-grade copper ores are becoming scarce.",
-            "Low-grade ores contain only a little metal compound.",
-            "Traditional mining means digging, moving and disposing of large amounts of rock.",
-            "Phytomining and bioleaching avoid traditional mining."
-          ]
+          "type": "paragraph",
+          "text": "(Higher tier) This whole topic is for the Higher tier only."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
+              "term": "Ore",
+              "meaning": "A rock that contains enough of a metal compound to extract the metal."
+            },
+            {
               "term": "Low-grade ore",
-              "meaning": "An ore that contains only a small amount of the metal compound."
+              "meaning": "An ore with only a small amount of metal compound in it."
             },
             {
               "term": "Phytomining",
-              "meaning": "Using plants to absorb metal compounds from the ground."
+              "meaning": "Using plants to absorb metal compounds. Also called phytoextraction."
             },
             {
               "term": "Bioleaching",
-              "meaning": "Using bacteria to produce leachate solutions that contain metal compounds."
+              "meaning": "Using bacteria to make solutions of metal compounds. Also called bacterial extraction."
             },
             {
               "term": "Leachate",
-              "meaning": "The solution that drains from the ore and contains the metal compounds."
+              "meaning": "The solution of metal compounds that drains out of the ore."
             }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which method uses living plants?",
+          "options": [
+            "Bioleaching",
+            "Phytomining",
+            "Electrolysis"
+          ],
+          "answer": 1,
+          "right": "Right. \"Phyto\" means plant: plants soak up the metal compounds.",
+          "wrong": "Not quite. Which method grows a crop on the ore?"
+        }
+      ]
+    },
+    {
+      "heading": "Why we need new methods",
+      "stop": {
+        "emoji": "⛏️",
+        "word": "Copper running out"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows why low-grade ore is a problem for ordinary mining."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🌍",
+              "lead": "Ores are limited.",
+              "text": "The Earth holds only so much metal ore, and **high-grade copper ores** are becoming scarce."
+            },
+            {
+              "emoji": "🪨",
+              "lead": "Low-grade ore is mostly waste.",
+              "text": "To mine it, you must **dig, move and dump** huge amounts of rock for a little copper."
+            },
+            {
+              "emoji": "🌱",
+              "lead": "Living things avoid that.",
+              "text": "Phytomining and bioleaching take the metal compounds out without traditional mining."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "How much rock for 1 kg of copper?"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "An ore is **0.25%** copper by mass. So 100 kg of ore holds 0.25 kg of copper.",
+            "Mass of ore for 1 kg of copper: 1 × 100 ÷ 0.25 = 400 kg",
+            "Waste rock: 400 − 1 = 399 kg",
+            "So for every **1 kg** of copper, almost **400 kg** of rock must be dug up and moved."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out the mass of ore that holds a given mass of copper, from the percentage of copper in the ore.",
+            "question": "An ore contains {p}% copper by mass. What mass of ore, in kg, contains {m} kg of copper?",
+            "variables": [
+              {
+                "id": "p",
+                "min": 0.2,
+                "max": 1.0,
+                "step": 0.1
+              },
+              {
+                "id": "m",
+                "min": 1,
+                "max": 10,
+                "step": 1
+              }
+            ],
+            "answer": {
+              "formula": "m * 100 / p",
+              "unit": "kg",
+              "decimals": 0,
+              "tolerance_percent": 1
+            },
+            "working": [
+              "Mass of ore = mass of copper × 100 ÷ percentage of copper",
+              "Mass of ore = {m} × 100 ÷ {p} = {answer} kg"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Ore A is 2% copper. Ore B is 0.5% copper. Which is the low-grade ore?",
+          "options": [
+            "Ore A",
+            "Ore B"
+          ],
+          "answer": 1,
+          "right": "Yes. Ore B has less copper in each kilogram of rock.",
+          "wrong": "Not quite. Low grade means less metal in the rock."
         }
       ]
     },
     {
       "heading": "Phytomining",
+      "stop": {
+        "emoji": "🌱",
+        "word": "Plants pull metal"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Phytomining uses plants to take metal compounds out of low-grade ore. The metal is then recovered from the plants."
+          "text": "Phytomining grows a crop on the low-grade ore. The plants do the collecting for you."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sequence",
-            "alt": "Put the stages of phytomining in order.",
-            "prompt": "Put the stages of phytomining in order.",
-            "steps": [
-              "Grow plants on land containing low-grade ore",
-              "The plants absorb metal compounds",
-              "Harvest and burn the plants to make ash",
-              "Dissolve the ash in acid to make a solution of a metal compound",
-              "Obtain the metal by displacement or electrolysis"
+            "kind": "trail",
+            "alt": "Phytomining in four stages: grow plants on low-grade ore, the roots absorb metal compounds, harvest and burn the plants to ash, then dissolve the ash in acid to get a solution of the metal compound.",
+            "stops": [
+              {
+                "emoji": "🌱",
+                "label": "Grow",
+                "word": "On low-grade ore"
+              },
+              {
+                "emoji": "🫚",
+                "label": "Absorb",
+                "word": "Roots take in ions"
+              },
+              {
+                "emoji": "🔥",
+                "label": "Harvest, burn",
+                "word": "Leaves an ash"
+              },
+              {
+                "emoji": "🧪",
+                "label": "Dissolve",
+                "word": "Ash in acid"
+              }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "The ash contains the metal compounds.",
-            "Copper can be obtained from the solution by displacement using scrap iron.",
-            "Copper can also be obtained from the solution by electrolysis.",
-            "Phytomining can also decontaminate land that contains metal compounds."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Displacement of copper by scrap iron",
-          "formula": "Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s)",
-          "arrows": [
             {
-              "point": "Fe(s)",
-              "label": "Scrap iron: more reactive than copper"
+              "lead": "Grow",
+              "text": "Plant a crop on soil or waste that holds low-grade ore."
             },
             {
-              "point": "CuSO₄(aq)",
-              "label": "Copper compound in solution"
+              "lead": "Absorb",
+              "text": "The roots take in dissolved **metal ions**, and the plants concentrate them in their cells."
             },
             {
-              "point": "Cu(s)",
-              "label": "Copper displaced as a solid"
+              "lead": "Harvest and burn",
+              "text": "Harvest the plants, dry them and **burn** them. The **ash** is left.",
+              "why": "Burning removes the plant material, so the ash is rich in metal compounds."
+            },
+            {
+              "lead": "Dissolve",
+              "text": "Dissolve the ash in acid. This gives a **solution of a copper compound**, ready to give up its copper."
             }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Plants absorb the metal compounds. The plants are harvested and burned to make ash.",
-            "The ash is dissolved in acid, and the metal is obtained by displacement or electrolysis."
+            {
+              "wrong": "The plants absorb copper metal",
+              "right": "They absorb copper ions dissolved in the soil"
+            },
+            {
+              "wrong": "The plants are heated",
+              "right": "The plants are burned to an ash"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In phytomining, what is left after the plants are burned?",
+          "options": [
+            "Pure copper metal",
+            "Copper sulfide ore",
+            "An ash containing metal compounds"
+          ],
+          "answer": 2,
+          "right": "Right. The ash is rich in metal compounds, which then go into solution.",
+          "wrong": "Not quite. Burning doesn't make the metal itself. What solid is left after a fire?"
         }
       ]
     },
     {
-      "heading": "Bioleaching and evaluating the methods",
+      "heading": "Bioleaching",
+      "stop": {
+        "emoji": "🦠",
+        "word": "Bacteria make leachate"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Bioleaching uses bacteria. The bacteria produce a leachate solution that contains metal compounds, and the metal is obtained from this solution in the same way as for phytomining."
+          "text": "Bioleaching uses **bacteria** that live on the ore. They feed on it and slowly turn the insoluble metal compound into a soluble one."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🪨",
+              "lead": "Start:",
+              "text": "low-grade ore, such as copper sulfide, piled up or left as mine waste."
+            },
+            {
+              "emoji": "🦠",
+              "lead": "Bacteria work:",
+              "text": "they turn the copper sulfide into **soluble copper compounds**, such as copper sulfate."
+            },
+            {
+              "emoji": "💧",
+              "lead": "Leachate:",
+              "text": "water trickling through carries these away as a **leachate**: a solution of metal compounds."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The bacteria also make **sulfuric acid**. If it escapes into soil or water supplies, it can make them acidic and harm living things."
+        },
+        {
+          "type": "quick-check",
+          "q": "What do the bacteria make in bioleaching?",
+          "options": [
+            "An ash of metal compounds",
+            "A solution of metal compounds",
+            "Pure copper"
+          ],
+          "answer": 1,
+          "right": "Yes. The solution is the leachate. Its copper still has to be extracted.",
+          "wrong": "Not quite. Ash comes from burning plants. What drains out of the ore?"
+        }
+      ]
+    },
+    {
+      "heading": "Getting the metal out",
+      "stop": {
+        "emoji": "⚡",
+        "word": "Iron or electricity"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Both methods end with a solution of a copper compound. There are two ways to get copper metal from it."
+        },
+        {
+          "type": "subheading",
+          "text": "Displacement with scrap iron"
+        },
+        {
+          "type": "paragraph",
+          "text": "Iron is **more reactive** than copper, so it pushes copper out of its compound. Scrap iron is cheap and would otherwise be waste."
+        },
+        {
+          "type": "equation",
+          "label": "Iron displaces copper",
+          "formula": "Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s)",
+          "arrows": [
+            {
+              "point": "Fe(s)",
+              "label": "Scrap iron: more reactive"
+            },
+            {
+              "point": "Cu(s)",
+              "label": "Copper comes out as a solid"
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Electrolysis"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pass a current through the solution. Positive copper ions move to the **negative electrode**, gain electrons and coat it with copper."
+        },
+        {
+          "type": "equation",
+          "label": "At the negative electrode",
+          "formula": "Cu²⁺(aq) + 2e⁻ → Cu(s)",
+          "arrows": [
+            {
+              "point": "Cu²⁺",
+              "label": "Copper ion: two + charges"
+            },
+            {
+              "point": "2e⁻",
+              "label": "Two electrons gained"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why can iron get copper out of copper sulfate solution?",
+          "options": [
+            "Iron is less reactive than copper",
+            "Iron is more reactive than copper",
+            "Iron is a better conductor"
+          ],
+          "answer": 1,
+          "right": "Right. A more reactive metal displaces a less reactive one from its compound.",
+          "wrong": "Not quite. Think about the reactivity series."
+        }
+      ]
+    },
+    {
+      "heading": "Weighing them up",
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Good and bad"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Exam questions give you facts and ask you to judge a method. Here are the points to use."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "compare",
-            "alt": "Phytomining compared with bioleaching.",
-            "items": ["Phytomining", "Bioleaching"],
+            "alt": "Phytomining and bioleaching side by side: what does the work, their advantages and their drawbacks.",
+            "items": [
+              "Phytomining",
+              "Bioleaching"
+            ],
             "rows": [
               {
                 "feature": "What does the work",
                 "values": [
-                  "Plants absorb metal compounds",
-                  "Bacteria make a leachate containing metal compounds"
+                  "Plants absorb metal ions",
+                  "Bacteria make a leachate"
                 ]
               },
               {
-                "feature": "Advantages",
+                "feature": "Good points",
                 "values": [
-                  "Uses low-grade ore and avoids traditional mining",
-                  "Uses low-grade ore, uses less energy and does not need mining"
+                  "Uses low-grade ore; no rock to dig and dump; can clean up polluted land; roughly carbon neutral",
+                  "Uses low-grade ore; less energy than mining and smelting; bacteria occur naturally; no sulfur dioxide made"
                 ]
               },
               {
-                "feature": "Disadvantages",
+                "feature": "Drawbacks",
                 "values": [
-                  "Slow, needs a large area of land and the yield may be too low",
-                  "Very slow, low yield, and the leachate needs further processing"
+                  "Slow; needs a lot of land; low yield; only reaches metal near the surface; burning can give off harmful gases",
+                  "Very slow; low yield; sulfuric acid can escape; the leachate needs more processing"
                 ]
               }
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Why phytomining is not widely used"
-        },
-        {
           "type": "list",
           "items": [
-            "High-grade ores are still available.",
-            "Land may not be available for growing plants.",
-            "Phytomining takes a long time.",
-            "The technology is new.",
-            "Bioleaching may produce sulfuric acid, which can escape into water supplies or soil."
+            "**Carbon neutral**: the carbon dioxide given off when the plants burn was taken in as they grew.",
+            "**No sulfur dioxide**: heating sulfide ores in a furnace makes this polluting gas. Bacteria don't.",
+            "**Why phytomining is rare**: high-grade ores are still available, land is needed, it is slow, and the technology is new."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Biological methods let us extract metal from low-grade ores.",
-            "Phytomining is slow and may give a low yield, so it is not widely used.",
-            "The metal is obtained from the solution by displacement or electrolysis."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each fact into phytomining, bioleaching, or both.",
+            "prompt": "Which method does each fact describe?",
+            "groups": [
+              "Phytomining",
+              "Bioleaching",
+              "Both"
+            ],
+            "items": [
+              {
+                "text": "Uses plants",
+                "group": 0
+              },
+              {
+                "text": "Uses bacteria",
+                "group": 1
+              },
+              {
+                "text": "Burning leaves an ash",
+                "group": 0
+              },
+              {
+                "text": "Makes a leachate",
+                "group": 1
+              },
+              {
+                "text": "Can release sulfuric acid",
+                "group": 1
+              },
+              {
+                "text": "Needs a large area of land",
+                "group": 0
+              },
+              {
+                "text": "Works on low-grade ore",
+                "group": 2
+              },
+              {
+                "text": "Very slow",
+                "group": 2
+              },
+              {
+                "text": "Copper got by displacement or electrolysis",
+                "group": 2
+              }
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "Name the actual effect: \"no sulfur dioxide\" or \"less rock dug up\". A vague \"better for the environment\" on its own can earn nothing."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe how copper is extracted from low-grade ores by phytomining.",
-      "a": "Plants are grown on the ore and burned to make ash. The ash is dissolved in acid to make a solution of a copper compound. Copper is obtained by electrolysis or by displacement with scrap iron.",
-      "marks": 4
+      "q": "Explain why copper is now often extracted from low-grade ores.",
+      "a": "High-grade copper ores are becoming scarce, because the Earth's ores are limited. So poorer ores must be used.",
+      "marks": 2,
+      "points": [
+        "The Earth's **copper ores are limited**",
+        "**High-grade** ores are becoming **scarce**, so low-grade ores are used"
+      ]
     },
     {
-      "q": "Describe what is meant by bioleaching.",
-      "a": "The use of bacteria to produce leachate solutions that contain metal or copper compounds.",
-      "marks": 2
+      "q": "Write a balanced equation for iron reacting with copper(II) chloride solution.",
+      "a": "Fe + CuCl₂ → FeCl₂ + Cu",
+      "marks": 2,
+      "points": [
+        "Correct formulae: **Fe**, **CuCl₂**, **FeCl₂**, **Cu**",
+        "Balanced as written"
+      ]
     },
     {
-      "q": "Give two methods that can be used to extract copper from a leachate solution.",
-      "a": "Displacement using scrap iron, and electrolysis.",
-      "marks": 2
+      "q": "Write the half equation for copper forming at the negative electrode when a copper compound solution is electrolysed.",
+      "a": "Cu²⁺ + 2e⁻ → Cu",
+      "marks": 1,
+      "points": [
+        "**Cu²⁺ + 2e⁻ → Cu**"
+      ]
     },
     {
-      "q": "Give two disadvantages of phytomining compared with traditional mining.",
-      "a": "Any two from: it is slower, it needs a large area of land, the yield is insufficient to meet demand.",
-      "marks": 2
+      "q": "In phytomining, why are the harvested plants burned before the copper is extracted?",
+      "a": "Burning removes the plant material, leaving an ash rich in metal compounds that can be dissolved in acid.",
+      "marks": 2,
+      "points": [
+        "Burning removes the plant material and **concentrates** the metal compounds in the **ash**",
+        "The ash can then be **dissolved in acid** to make a solution"
+      ]
+    },
+    {
+      "q": "Explain why burning the plants in phytomining can be called carbon neutral.",
+      "a": "The carbon dioxide released when the plants burn was taken in from the air by photosynthesis as they grew, so there is no overall gain of carbon dioxide.",
+      "marks": 2,
+      "points": [
+        "The plants **took in carbon dioxide** as they grew",
+        "Burning releases about the **same amount**, so there is no overall increase"
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.10.1.4", "AQA T 5.10.1.4"],
+      "spec_codes": [
+        "AQA 4.10.1.4",
+        "AQA T 5.10.1.4"
+      ],
       "worked_example": {
         "exemplar_id": "30a43362-9c70-4f89-bf7e-9255cba3271e",
         "source": "AQA jun 2021, Paper 2 (H), Q08.4",
-        "question": "Copper is extracted from low-grade ores by phytomining.\n\nDescribe how copper is extracted from low-grade ores by phytomining.",
+        "question": "Copper is extracted from low-grade ores by phytomining.\n\n**Describe how copper is extracted from low-grade ores by phytomining.**",
         "marks": 4,
-        "answer_points": [
-          "Grow plants on land containing copper ores.",
-          "The plants are burnt to produce ash.",
-          "The ash is dissolved in acid to produce a solution of a copper compound.",
-          "Copper is obtained by electrolysis of the solution, or by displacement using scrap iron."
+        "think": [
+          "Four marks: give four stages, in order.",
+          "Start with the plants, then what happens to them.",
+          "End with how copper metal comes out of the solution."
         ],
-        "tip": "One mark for each stage, in order. A named plant is allowed."
+        "answer_points": [
+          "**Grow plants** on land containing copper ores.",
+          "The plants are **burned** to produce ash.",
+          "The ash is **dissolved in acid** to give a solution of a copper compound.",
+          "Copper is obtained by **electrolysis** of the solution, or by **displacement** using scrap iron."
+        ],
+        "tip": "A named plant is accepted, and \"adding scrap iron\" earns the last mark."
       }
     },
     "edexcel": {
-      "spec_codes": ["EDEX 4.8"],
+      "spec_codes": [
+        "EDEX 4.8"
+      ],
       "worked_example": {
         "exemplar_id": "4579e9ab-098d-4eb3-9b90-bab036703309",
         "source": "EDEXCEL jun 2018, Paper 1 (H), Q3(d)",
-        "question": "In recent years, researchers have been investigating alternative methods of extracting metals from soils.\n\nResearchers have found that growing certain plants in appropriate areas can result in the phytoextraction of copper.\n\nDescribe how growing plants can result in the phytoextraction of copper.",
+        "question": "In recent years, researchers have been investigating alternative methods of extracting metals from soils.\n\nResearchers have found that growing certain plants in appropriate areas can result in the phytoextraction of copper.\n\n**Describe how growing plants can result in the phytoextraction of copper.**",
         "marks": 2,
-        "answer_points": [
-          "Plants absorb copper or metal ions from the soil or ores, and concentrate the copper ions.",
-          "The plants are harvested and burned, leaving copper or metal compounds."
+        "think": [
+          "What do the roots take in from the soil?",
+          "What happens to the plants afterwards?"
         ],
-        "tip": "The two marks are awarded independently."
-      },
-      "extra": [
-        {
-          "heading": "(Higher tier) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "**Phytoextraction** is the name this course uses for phytomining. Plants absorb metal ions through their roots and concentrate them. The plants are harvested, dried and burned to leave an ash that contains metal compounds.",
-                "Disadvantages: it only reaches metal near the ground surface, the ash needs further processing to obtain the metal, and burning the plants may release harmful gases.",
-                "Advantage: the carbon dioxide released when the plants are burned was taken in as they grew, so the method can be described as **carbon neutral**."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "The plants **absorb copper ions** from the soil and concentrate them.",
+          "The plants are harvested and **burned**, leaving copper compounds in the ash."
+        ],
+        "tip": "Write \"copper ions\". This scheme gives no mark for plants absorbing copper metal or atoms, or for plants just being heated."
+      }
     },
     "ocr": {
-      "spec_codes": ["OCR C6.1c"],
+      "spec_codes": [
+        "OCR C6.1c"
+      ],
       "worked_example": {
         "exemplar_id": "5047f0a6-d23e-4f76-8a18-81254b079392",
         "source": "OCR nov 2020, Paper 4, Q22(d)(i)",
-        "question": "Bioleaching is one method used to extract copper from ores.\n\nReactions involving bacteria slowly convert copper sulfide to a mixture of copper sulfate solution and sulfuric acid.\n\nDescribe two advantages of extracting copper using bioleaching instead of traditional mining.",
+        "question": "Bioleaching is one method used to extract copper from ores.\n\nReactions involving bacteria slowly convert copper sulfide to a mixture of copper sulfate solution and sulfuric acid.\n\n**Describe two advantages of extracting copper using bioleaching instead of traditional mining.**",
         "marks": 2,
-        "answer_points": [
-          "Any two from: cheaper or uses less energy than traditional mining.",
-          "It allows copper to be extracted from low-grade ores.",
-          "The bacteria occur naturally and need no special treatment.",
-          "It does not release harmful sulfur dioxide into the atmosphere.",
-          "It does not destroy the landscape as mining does."
+        "think": [
+          "Compare with mining: digging, moving rock, and heating ore in a furnace.",
+          "Pick two clear, specific advantages."
         ],
-        "tip": "One mark for each advantage, up to two."
-      },
-      "extra": [
-        {
-          "heading": "(Higher tier) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "**Phytoextraction** is the name this course uses for phytomining. Plants absorb metal ions through their roots and concentrate them. The plants are harvested, dried and burned to leave an ash that contains metal compounds.",
-                "Bioleaching: the bacteria occur naturally and need no special treatment.",
-                "Bioleaching does not release sulfur dioxide into the atmosphere."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Any two from:",
+          "It is **cheaper** or uses **less energy**.",
+          "It extracts copper from **low-grade ores**.",
+          "The bacteria **occur naturally** and need no special treatment.",
+          "It does not release **sulfur dioxide**.",
+          "It does not **destroy the landscape** as mining does."
+        ],
+        "tip": "\"Less harmful to the environment\" gets no mark here unless you say how."
+      }
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 2.24C"]
+      "spec_codes": [
+        "IGCSE 2.24C"
+      ]
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "66759f9a-3e1e-4887-abf7-6417c2f80f05",
       "8b60922b-1b5f-40d7-b245-3eb5bfc7f243",
@@ -282,10 +607,6 @@
       "30a43362-9c70-4f89-bf7e-9255cba3271e",
       "4579e9ab-098d-4eb3-9b90-bab036703309",
       "5047f0a6-d23e-4f76-8a18-81254b079392"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27"
-  },
-  "format": 1,
-  "subject": "chemistry"
+    ]
+  }
 }

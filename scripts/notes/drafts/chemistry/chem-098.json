@@ -1,261 +1,399 @@
 {
+  "format": 1,
   "concept_id": "chem-098",
+  "subject": "chemistry",
   "title": "Carbon monoxide and particulates from incomplete combustion",
-  "key_idea": "When a fuel burns without enough oxygen, **incomplete combustion** produces toxic carbon monoxide and solid carbon particles called soot. Carbon monoxide is colourless and odourless, so it is hard to detect, and it stops the blood carrying oxygen.",
+  "key_idea": "A fuel needs plenty of oxygen to burn completely to carbon dioxide and water. With too little oxygen, **incomplete combustion** also makes toxic carbon monoxide and soot. Carbon monoxide stops your blood carrying oxygen, and soot harms lungs and dims sunlight.",
   "sections": [
     {
-      "heading": "Complete and incomplete combustion",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Fuel meets oxygen" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Burning a fuel is a reaction with oxygen. What forms depends on how much oxygen is available."
+          "text": "Petrol, diesel, natural gas and coal are fuels. Most contain carbon and hydrogen. Burning them releases energy, but it also puts substances into the air, and some of those are harmful."
         },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Complete combustion",
-              "meaning": "Burning with plenty of oxygen. A hydrocarbon forms carbon dioxide and water."
-            },
-            {
-              "term": "Incomplete combustion",
-              "meaning": "Burning with not enough oxygen. A hydrocarbon forms carbon monoxide and/or carbon, plus water."
-            },
-            {
-              "term": "Soot",
-              "meaning": "Solid particles of carbon released when a fuel burns incompletely."
-            },
-            {
-              "term": "Particulates",
-              "meaning": "Tiny solid particles in the air, such as soot and unburned hydrocarbons."
-            }
+            { "term": "Hydrocarbon", "meaning": "A compound made of hydrogen and carbon atoms only." },
+            { "term": "Combustion", "meaning": "Burning: a fuel reacting with oxygen and releasing energy." },
+            { "term": "Complete combustion", "meaning": "Burning in plenty of oxygen. The carbon ends up as carbon dioxide." },
+            { "term": "Incomplete combustion", "meaning": "Burning in a limited supply of oxygen. Some carbon ends up as carbon monoxide or soot." },
+            { "term": "Pollutant", "meaning": "A substance released into the environment that causes harm." }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A hydrocarbon fuel burns. With plenty of oxygen its carbon becomes carbon dioxide. With limited oxygen it becomes carbon monoxide or soot. Its hydrogen becomes water either way.",
+            "stops": [
+              { "emoji": "⛽", "label": "Fuel", "word": "Carbon and hydrogen" },
+              { "emoji": "💨", "label": "Oxygen", "word": "Plenty or limited?" },
+              { "emoji": "🔥", "label": "Burns", "word": "Energy released" },
+              { "emoji": "🏭", "label": "Products", "word": "Into the air" }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Which elements are in a hydrocarbon?",
+          "options": ["Carbon and oxygen", "Hydrogen and carbon only", "Hydrogen, carbon and oxygen"],
+          "answer": 1,
+          "right": "Right. The name says it: hydro- for hydrogen, -carbon for carbon.",
+          "wrong": "Not quite. Split the word into its two parts."
+        }
+      ]
+    },
+    {
+      "heading": "Complete and incomplete combustion",
+      "stop": { "emoji": "🔥", "word": "Enough oxygen?" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "What a fuel makes depends on how much oxygen reaches it. The hydrogen always ends up as water. The carbon is the part that changes."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Most fuels, including coal, contain carbon and/or hydrogen.",
-            "With limited oxygen, some of the carbon forms carbon monoxide instead of carbon dioxide.",
-            "Some carbon may not react at all. It is released as soot."
+            { "emoji": "🔵", "lead": "Plenty of oxygen:", "text": "every carbon atom is oxidised to **carbon dioxide**. A clean blue flame." },
+            { "emoji": "🟡", "lead": "Limited oxygen:", "text": "there isn't enough to oxidise all the carbon to carbon dioxide. Some forms **carbon monoxide**, CO." },
+            { "emoji": "⚫", "lead": "Even less oxygen:", "text": "some carbon isn't oxidised at all. It comes off as **soot**, tiny particles of carbon. A smoky yellow flame." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Choose how a hydrocarbon fuel burns and see the products.",
-            "prompt": "How does the fuel burn?",
-            "result_labels": ["Type of combustion", "Products", "Pollutant released"],
+            "alt": "Pick how much oxygen reaches a burning hydrocarbon to see the flame, the products and the type of combustion.",
+            "prompt": "How much oxygen reaches the fuel?",
+            "result_labels": ["Type of combustion", "Carbon ends up as", "Also made"],
             "options": [
               {
                 "label": "Plenty of oxygen",
-                "results": [
-                  "Complete combustion",
-                  "Carbon dioxide and water",
-                  "No carbon monoxide or soot"
-                ]
+                "results": ["Complete", "Carbon dioxide, CO₂", "Water"],
+                "scene": { "kind": "flame", "colour": "blue" }
               },
               {
-                "label": "Not enough oxygen",
-                "results": [
-                  "Incomplete combustion",
-                  "Carbon monoxide and water",
-                  "Carbon monoxide, a toxic gas"
-                ]
+                "label": "Limited oxygen",
+                "results": ["Incomplete", "Carbon monoxide, CO, and some CO₂", "Water"],
+                "scene": { "kind": "flame", "colour": "yellow" }
               },
               {
-                "label": "Not enough oxygen, carbon left unburned",
-                "results": [
-                  "Incomplete combustion",
-                  "Carbon (soot) and water",
-                  "Soot, solid carbon particles"
-                ]
+                "label": "Very little oxygen",
+                "results": ["Incomplete", "Carbon monoxide and soot, C", "Water"],
+                "scene": { "kind": "flame", "colour": "orange" }
               }
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Equations"
+          "type": "paragraph",
+          "text": "Incomplete combustion also releases **less energy** from the same amount of fuel, because the carbon isn't fully oxidised."
         },
+        { "type": "subheading", "text": "The equations, for propane" },
         {
           "type": "equation",
-          "label": "Incomplete combustion of methane forming carbon monoxide",
-          "formula": "2CH₄ + 3O₂ → 2CO + 4H₂O",
+          "label": "Complete combustion",
+          "formula": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O",
           "arrows": [
-            {
-              "point": "CH₄",
-              "label": "Methane"
-            },
-            {
-              "point": "CO",
-              "in": "2CO +",
-              "label": "Carbon monoxide"
-            },
-            {
-              "point": "H₂O",
-              "label": "Water"
-            }
+            { "point": "C₃H₈", "label": "Propane, a hydrocarbon" },
+            { "point": "3CO₂", "label": "All carbon to carbon dioxide" }
           ]
         },
         {
           "type": "equation",
-          "label": "Incomplete combustion of methane forming soot",
-          "formula": "CH₄ + O₂ → C + 2H₂O",
-          "arrows": [
-            {
-              "point": "C",
-              "in": "→ C +",
-              "label": "Carbon, released as soot"
-            }
-          ]
+          "label": "Incomplete combustion, making carbon monoxide",
+          "formula": "2C₃H₈ + 7O₂ → 6CO + 8H₂O",
+          "arrows": [{ "point": "6CO", "label": "Carbon monoxide: toxic gas" }]
         },
         {
-          "type": "key-points",
+          "type": "equation",
+          "label": "Incomplete combustion, making soot",
+          "formula": "C₃H₈ + 2O₂ → 3C + 4H₂O",
+          "arrows": [{ "point": "3C", "label": "Carbon: soot" }]
+        },
+        { "type": "subheading", "text": "Balancing an incomplete combustion" },
+        {
+          "type": "worked",
           "items": [
-            "Complete combustion needs plenty of oxygen and makes carbon dioxide and water.",
-            "Incomplete combustion needs limited oxygen and makes carbon monoxide and/or soot, plus water.",
-            "Say not enough oxygen, never no oxygen."
+            "Write the formulae: C₃H₈ + O₂ → CO + H₂O",
+            "Carbon first: 3 C on the left, so **3CO** on the right.",
+            "Hydrogen next: 8 H on the left, so **4H₂O** on the right.",
+            "Count oxygen atoms on the right: 3 + 4 = 7. That needs 3½ O₂.",
+            "Double everything to clear the half: **2C₃H₈ + 7O₂ → 6CO + 8H₂O**"
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Incomplete combustion happens when there is no oxygen", "right": "Limited oxygen: with none, the fuel wouldn't burn at all" },
+            { "wrong": "Changing CO₂ to CO₃ to balance oxygen", "right": "Only change the big numbers in front" },
+            { "wrong": "Incomplete combustion makes no water", "right": "The hydrogen still forms water" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A gas heater in a stuffy room burns with a yellow flame. What does that tell you?",
+          "options": [
+            "Combustion is complete",
+            "Not enough oxygen is reaching it, so combustion is incomplete",
+            "The fuel contains sulfur"
+          ],
+          "answer": 1,
+          "right": "Yes. A yellow, smoky flame means limited oxygen, so carbon monoxide and soot can form.",
+          "wrong": "Not quite. Which flame colour comes with plenty of oxygen?"
         }
       ]
     },
     {
-      "heading": "Why carbon monoxide is harmful",
+      "heading": "Why carbon monoxide is dangerous",
+      "stop": { "emoji": "☠️", "word": "The silent poison" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Carbon monoxide is a toxic gas. This section covers why it is dangerous and how people are protected."
+          "text": "Carbon monoxide is **toxic**. It is also **colourless** and **odourless**, so you can't see it or smell it. People can breathe it in without knowing."
+        },
+        {
+          "type": "paragraph",
+          "text": "Your red blood cells contain **haemoglobin**. Haemoglobin picks up oxygen in your lungs and carries it round your body."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Carbon monoxide is breathed in, binds to haemoglobin in red blood cells in place of oxygen, so the blood carries less oxygen, and the brain and other organs are starved of it.",
+            "stops": [
+              { "emoji": "😮‍💨", "label": "Breathed in", "word": "Can't see or smell it" },
+              { "emoji": "🩸", "label": "Binds", "word": "To haemoglobin" },
+              { "emoji": "📉", "label": "Less oxygen", "word": "Carried by the blood" },
+              { "emoji": "🧠", "label": "Starved", "word": "Brain and organs" }
+            ]
+          }
         },
         {
           "type": "list",
           "items": [
-            "It is colourless and odourless, so people cannot see or smell it.",
-            "This means it is not easily detected before it does harm.",
-            "It is toxic.",
-            "Carbon monoxide detectors are placed near boilers and other appliances that burn fuel."
+            "Carbon monoxide binds to haemoglobin in place of oxygen, and it holds on tightly.",
+            "This **reduces the capacity of the blood to carry oxygen**.",
+            "Less oxygen reaches the brain and other organs. That causes headaches, drowsiness, difficulty breathing, and then unconsciousness and death."
           ]
         },
         {
-          "type": "subheading",
-          "text": "How it behaves as a poison"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Carbon monoxide attaches to haemoglobin in red blood cells.",
-            "This reduces the amount of oxygen the blood can carry.",
-            "So less oxygen reaches the brain and other organs.",
-            "Effects include difficulty breathing, drowsiness and death."
+            { "emoji": "🚨", "lead": "Carbon monoxide detectors", "text": "go near boilers, fires and cookers that burn fuel. They sound an alarm because your senses can't warn you." },
+            { "emoji": "🚗", "lead": "Catalytic converters", "text": "in car exhausts turn carbon monoxide into carbon dioxide. The acid rain note shows how." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Carbon monoxide is colourless, odourless and toxic.",
-            "It attaches to haemoglobin, so the blood carries less oxygen.",
-            "Detectors are needed because people cannot sense it."
-          ]
+          "type": "tip",
+          "text": "Mark schemes often ignore \"harmful\" or \"dangerous\". Write **toxic** or **poisonous**, then say what it does to the blood."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does a person breathing carbon monoxide feel drowsy?",
+          "options": [
+            "Carbon monoxide fills the lungs so no air gets in",
+            "Their blood carries less oxygen, so the brain gets less",
+            "Carbon monoxide is an acid that burns the lungs"
+          ],
+          "answer": 1,
+          "right": "Right. Carbon monoxide takes oxygen's place on haemoglobin, so the brain is short of oxygen.",
+          "wrong": "Not quite. Think about what haemoglobin normally carries."
         }
       ]
     },
     {
       "heading": "Soot and particulates",
+      "stop": { "emoji": "🌫️", "word": "Tiny solid specks" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Soot is the solid pollutant from incomplete combustion. Other solid particles and unburned hydrocarbons also form particulates."
+          "text": "Soot is solid carbon from incomplete combustion. Together with unburned hydrocarbons, these tiny specks are called **particulates**. Diesel engines and coal fires give off a lot."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Particulates cause global dimming, which means less sunlight reaches the Earth's surface.",
-            "Particulates cause health problems for humans.",
-            "In appliances such as boilers, incomplete combustion releases both soot and carbon monoxide."
+            { "emoji": "🌥️", "lead": "Global dimming.", "text": "Particulates in the air reflect and absorb sunlight, so **less sunlight reaches the Earth's surface**." },
+            { "emoji": "🫁", "lead": "Lung damage.", "text": "Breathed in, they lodge in the lungs. They cause **respiratory problems** such as asthma and bronchitis, and raise the risk of **cancer**." },
+            { "emoji": "🏛️", "lead": "Dirty buildings.", "text": "Soot settles on buildings and statues and blackens them." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Soot is solid carbon from incomplete combustion.",
-            "Particulates cause global dimming and health problems."
+            { "wrong": "Particulates cause global warming", "right": "They cause global dimming: less sunlight gets through" },
+            { "wrong": "Soot is a gas", "right": "Soot is solid carbon particles" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Smoke from a bonfire hangs over a town. Which effect on sunlight do its particulates have?",
+          "options": ["More sunlight reaches the ground", "Less sunlight reaches the ground", "No effect on sunlight"],
+          "answer": 1,
+          "right": "Yes. That's global dimming: particulates block some of the sunlight.",
+          "wrong": "Not quite. Think about what a cloud of dark specks does to light."
+        }
+      ]
+    },
+    {
+      "heading": "Everything a fuel gives off",
+      "stop": { "emoji": "🚗", "word": "Predict the products" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "You can predict what a fuel gives off from two things: the **elements in it**, and the **conditions** it burns in. Each element ends up as its oxide."
+        },
+        {
+          "type": "table",
+          "columns": ["Product", "Where it comes from", "The problem"],
+          "rows": [
+            ["Carbon dioxide, CO₂", "Carbon in the fuel, plenty of oxygen", "A greenhouse gas: the climate change notes cover it"],
+            ["Water vapour, H₂O", "Hydrogen in the fuel", "None in this topic"],
+            ["Carbon monoxide, CO", "Carbon in the fuel, limited oxygen", "Toxic"],
+            ["Soot and unburned hydrocarbons", "Carbon in the fuel, very limited oxygen", "Global dimming, lung damage"],
+            ["Sulfur dioxide, SO₂", "Sulfur impurities in the fuel", "Acid rain, breathing problems"],
+            ["Oxides of nitrogen, NOₓ", "Nitrogen from the air, at the high temperature of an engine", "Acid rain, breathing problems"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sulfur dioxide and oxides of nitrogen are taught fully in the acid rain note. A fuel with more sulfur in it gives off more sulfur dioxide."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort pollutants by where their atoms came from: the carbon in the fuel, the sulfur in the fuel, or the air.",
+            "prompt": "Where did each pollutant's atoms come from?",
+            "groups": ["Carbon in the fuel", "Sulfur in the fuel", "Nitrogen in the air"],
+            "items": [
+              { "text": "Carbon monoxide", "group": 0 },
+              { "text": "Soot", "group": 0 },
+              { "text": "Carbon dioxide", "group": 0 },
+              { "text": "Sulfur dioxide", "group": 1 },
+              { "text": "Nitrogen monoxide", "group": 2 },
+              { "text": "Nitrogen dioxide", "group": 2 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A fuel contains only carbon and hydrogen. It burns in limited oxygen. Which product can't form?",
+          "options": ["Carbon monoxide", "Water", "Sulfur dioxide"],
+          "answer": 2,
+          "right": "Right. No sulfur in the fuel means no sulfur dioxide.",
+          "wrong": "Not quite. Each product needs its element to be in the fuel or the air."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain how carbon monoxide is produced when methane is burned.",
-      "a": "There is not enough oxygen, so the methane undergoes incomplete combustion.",
-      "marks": 2
+      "q": "A wood stove is burning in a room with the windows shut. Explain why it may give off carbon monoxide.",
+      "a": "The oxygen supply is limited, so there is not enough oxygen to oxidise all the carbon to carbon dioxide. Incomplete combustion makes carbon monoxide.",
+      "marks": 2,
+      "points": ["**Limited** (not enough) oxygen, so **incomplete combustion**", "Not enough oxygen to oxidise all the carbon to **carbon dioxide**"]
     },
     {
-      "q": "Name the solid pollutant and the gaseous pollutant formed when a hydrocarbon burns incompletely.",
-      "a": "The solid is soot (carbon) and the gas is carbon monoxide.",
-      "marks": 2
+      "q": "Write a balanced equation for the incomplete combustion of ethane, C₂H₆, where all the carbon forms carbon monoxide.",
+      "a": "2C₂H₆ + 5O₂ → 4CO + 6H₂O",
+      "marks": 2,
+      "points": ["Correct formulae: C₂H₆ + O₂ → CO + H₂O", "Balanced: **2C₂H₆ + 5O₂ → 4CO + 6H₂O**"]
     },
     {
-      "q": "Explain how carbon monoxide behaves as a toxic gas.",
-      "a": "It reacts with haemoglobin in red blood cells. This stops oxygen being carried by the blood, so less oxygen reaches the brain.",
-      "marks": 2
+      "q": "Give two reasons why carbon monoxide can poison people who do not know it is there.",
+      "a": "It is colourless and odourless, so it can't be seen or smelled.",
+      "marks": 2,
+      "points": ["It is **colourless**", "It is **odourless**"]
     },
     {
-      "q": "Why are carbon monoxide detectors needed?",
-      "a": "Carbon monoxide is colourless and odourless, so it cannot be detected by sight or smell, and it is toxic.",
-      "marks": 3
+      "q": "A faulty gas fire fills a room with carbon monoxide. Explain why the people in the room become drowsy.",
+      "a": "Carbon monoxide binds to haemoglobin in red blood cells. The blood carries less oxygen, so less oxygen reaches the brain.",
+      "marks": 2,
+      "points": ["Carbon monoxide binds to **haemoglobin** in red blood cells", "So the blood carries **less oxygen** to the brain"]
+    },
+    {
+      "q": "Give two problems caused by particulates from burning fuels.",
+      "a": "Global dimming, and respiratory problems such as asthma.",
+      "marks": 2,
+      "points": ["**Global dimming**: less sunlight reaches the surface", "**Respiratory problems** (or lung damage, cancer)"]
+    },
+    {
+      "q": "A sample of coal contains carbon, hydrogen and some sulfur compounds. Name three products when it burns completely in plenty of air.",
+      "a": "Carbon dioxide, water and sulfur dioxide.",
+      "marks": 2,
+      "points": ["**Carbon dioxide** and **water**", "**Sulfur dioxide**"]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.9.3.1", "AQA T 5.9.3.1"],
       "worked_example": {
-        "exemplar_id": "c09a49c4-a73a-4786-9966-7a73e3406534",
-        "source": "AQA jun 2019, Paper 2 (F), Q02.1",
-        "question": "Some central heating boilers use methane as a fuel. Carbon monoxide detectors are placed near central heating boilers.\n\nWhich three properties of carbon monoxide make it necessary to use carbon monoxide detectors?\n\nChoose answers from the box: acidic, alkaline, colourless, corrosive, insoluble, odourless, toxic",
-        "marks": 3,
-        "answer_points": ["Colourless.", "Odourless.", "Toxic."],
-        "tip": "One mark for each correct property, in any order."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Water is released as **water vapour**, not liquid water, because the fuel burns at a temperature above the boiling point of water, 100 °C.",
-                "Compare fuels by what they contain. The fuel with the higher percentage of carbon makes more carbon dioxide per kilogram. The fuel with the higher percentage of sulfur makes more sulfur dioxide."
-              ]
-            }
-          ]
-        }
-      ]
+        "exemplar_id": "d86cfe00-637a-460c-81f3-f0b8d651f846",
+        "source": "AQA jun 2019, Paper 2 (H), Q05.2",
+        "question": "Natural gas is mainly methane. When methane burns it can produce both carbon monoxide and carbon dioxide.\n\n**Explain the process by which carbon monoxide can be produced when methane is burned.**",
+        "marks": 2,
+        "think": [
+          "Carbon dioxide forms when there is plenty of oxygen. So what is different when carbon monoxide forms?",
+          "There isn't enough oxygen. Name the process that happens then: **incomplete combustion**."
+        ],
+        "answer_points": ["There is **not enough oxygen**.", "So **incomplete combustion** happens."],
+        "tip": "\"Not enough air\" also scores, but \"no oxygen\" gets no mark."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 8.8", "EDEX 8.9", "EDEX 8.10"],
       "worked_example": {
         "exemplar_id": "64468262-3adf-47d3-becd-8691fb28c6c1",
         "source": "EDEXCEL nov 2021, Paper 2 (H), Q9(a)(ii)",
-        "question": "Pentadecane, C₁₅H₃₂, is a hydrocarbon and is used as a fuel.\nThe incomplete combustion of pentadecane produces carbon monoxide.\nCarbon monoxide is a toxic gas.\n\nExplain how carbon monoxide behaves as a toxic gas.",
+        "question": "Pentadecane, C₁₅H₃₂, is a hydrocarbon and is used as a fuel. The incomplete combustion of pentadecane produces carbon monoxide. Carbon monoxide is a toxic gas.\n\n**Explain how carbon monoxide behaves as a toxic gas.**",
         "marks": 2,
-        "answer_points": [
-          "Carbon monoxide reacts with haemoglobin in the blood, or with red blood cells.",
-          "This stops oxygen being carried by the haemoglobin or blood, so less oxygen reaches the brain."
+        "think": [
+          "Where in the body does carbon monoxide act? In the **blood**, on haemoglobin.",
+          "What does that stop? The blood carrying **oxygen**, so organs such as the brain go short."
         ],
-        "tip": "The two marks need an explanation linking both points."
+        "answer_points": [
+          "Carbon monoxide reacts with **haemoglobin** in the blood (red blood cells).",
+          "This stops the blood **carrying oxygen**, so less oxygen reaches the brain."
+        ],
+        "tip": "Link the two points: what carbon monoxide does to haemoglobin, then what that does to oxygen transport."
       },
       "extra": [
         {
           "heading": "Problems in appliances",
+          "stop": { "emoji": "🏠", "word": "Boilers and fires" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Gas boilers, gas fires and cookers burn carbon compounds indoors. If air can't reach the flame, combustion is incomplete, and that causes three problems."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Closing the **air-hole** of a Bunsen burner lets in less oxygen, so combustion is incomplete and carbon monoxide and soot can form.",
-                "Opening the air-hole lets in more oxygen, so combustion is complete and makes carbon dioxide and water.",
-                "Soot makes buildings dirty and can aggravate asthma and other respiratory problems."
+                { "emoji": "☠️", "lead": "Carbon monoxide", "text": "builds up in the room and can poison the people in it." },
+                { "emoji": "⚫", "lead": "Soot", "text": "coats the appliance and blocks its flue, the pipe that takes waste gases outside. A blocked flue makes even more carbon monoxide stay indoors." },
+                { "emoji": "📉", "lead": "Less heat", "text": "comes from the same fuel, because the carbon isn't fully burned." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "That's why appliances are serviced every year, rooms need air vents, and homes have carbon monoxide detectors."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is a blocked flue on a gas boiler dangerous?",
+              "options": [
+                "Waste gases, including carbon monoxide, stay inside the house",
+                "The boiler gets too much oxygen",
+                "It makes the gas burn completely"
+              ],
+              "answer": 0,
+              "right": "Right. The flue carries waste gases outside. Blocked, they come back into the room.",
+              "wrong": "Not quite. What is the flue for?"
             }
           ]
         }
@@ -264,38 +402,60 @@
     "ocr": {
       "spec_codes": ["OCR C6.3f"],
       "worked_example": {
-        "exemplar_id": "90cc8b0a-dc82-4d89-a268-ceb01b17e7ad",
-        "source": "OCR jun 2022, Paper 2, Q20(a)",
-        "question": "Atmospheric pollution can be caused by\n• carbon monoxide\n• oxides of nitrogen\n• sulfur dioxide.\n\nExplain why carbon monoxide in the atmosphere is a problem.",
+        "exemplar_id": "3ce7d7d8-6510-425b-806a-ef7228f18cbb",
+        "source": "OCR nov 2021, Paper 2, Q17(f)",
+        "question": "Incomplete combustion of nonane makes carbon monoxide instead of carbon dioxide.\n\n**Describe and explain one problem caused by carbon monoxide.**",
         "marks": 2,
-        "answer_points": [
-          "Carbon monoxide is poisonous or toxic.",
-          "And one from: it can cause difficulty breathing or suffocation; it attaches to the haemoglobin in red blood cells; it reduces the amount of oxygen the blood can carry; it can cause drowsiness."
+        "think": [
+          "Name the problem first: carbon monoxide is **toxic**.",
+          "Then explain it: it **attaches to haemoglobin**, so the blood carries less oxygen."
         ],
-        "tip": "One mark for toxic and one mark for a specific effect."
+        "answer_points": [
+          "Carbon monoxide is **poisonous** (toxic).",
+          "It attaches to **haemoglobin** in red blood cells, so it **reduces the oxygen the blood can carry**."
+        ],
+        "tip": "\"Harmful\" or \"dangerous\" gets no mark. Say toxic, then give one effect."
       }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 10.3.2", "CAIE 10.3.3"],
       "worked_example": {
-        "exemplar_id": "77cdeb16-3dec-455e-bf4e-112783145d23",
-        "source": "CAMBRIDGE nov 2023, Paper 43, Q1(e)",
-        "question": "Give the name of the substance that is a product of incomplete combustion of fossil fuels.",
-        "marks": 1,
-        "answer_points": ["Carbon monoxide."],
-        "tip": "Soot (carbon particulates) is also a product, but carbon monoxide is the substance this question wants."
+        "exemplar_id": "3b73afe0-51f3-47ee-83dc-89f2da180955",
+        "source": "CAMBRIDGE jun 2023, Paper 43, Q5(d)(i)",
+        "question": "Hydrogen–oxygen fuel cells can be used to produce electricity to power cars. Petrol produces carbon dioxide and carbon monoxide when it powers cars.\n\n**State one adverse effect of carbon dioxide and of carbon monoxide.**",
+        "marks": 2,
+        "think": [
+          "Carbon dioxide is a greenhouse gas, so more of it means more **global warming**.",
+          "Carbon monoxide's effect is on people: it is **toxic**."
+        ],
+        "answer_points": ["Carbon dioxide: increased **global warming**.", "Carbon monoxide: **toxic**."]
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Where each air pollutant comes from",
+          "stop": { "emoji": "🗺️", "word": "Name the source" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "You need to state the source of six air pollutants. Four come from burning fuels."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Particulates from incomplete combustion increase the risk of **respiratory problems** and **cancer**.",
-                "Carbon monoxide is a toxic gas.",
-                "Other pollutants have other sources: methane comes from decomposing vegetation and waste gases from animal digestion, oxides of nitrogen from car engines, and sulfur dioxide from burning fossil fuels that contain sulfur compounds."
+                { "emoji": "🔥", "lead": "Carbon dioxide:", "text": "the **complete combustion** of fuels that contain carbon." },
+                { "emoji": "🟡", "lead": "Carbon monoxide and particulates:", "text": "the **incomplete combustion** of fuels that contain carbon." },
+                { "emoji": "🐄", "lead": "Methane:", "text": "decomposing vegetation, and waste gases from digestion in animals." },
+                { "emoji": "🚗", "lead": "Oxides of nitrogen:", "text": "car engines." },
+                { "emoji": "🏭", "lead": "Sulfur dioxide:", "text": "burning fossil fuels that contain sulfur compounds." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which pollutant comes from cattle and rotting plants?",
+              "options": ["Carbon monoxide", "Methane", "Sulfur dioxide"],
+              "answer": 1,
+              "right": "Right. Methane comes from decomposition and from animals' digestion.",
+              "wrong": "Not quite. This one doesn't come from burning anything."
             }
           ]
         }
@@ -304,23 +464,28 @@
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 4.12", "IGCSE 4.13"],
       "worked_example": {
-        "exemplar_id": "d6348a1e-ef04-4dfe-8979-02edf7586189",
-        "source": "EDEXCEL jun 2022, Paper 2 (CR), Q3(d)",
-        "question": "This question is about alkanes.\n\nWhen an alkane burns in a limited supply of air, incomplete combustion occurs.\n\nExplain why incomplete combustion of an alkane could be harmful to humans.",
+        "exemplar_id": "0e038ee8-29ec-4771-8c7e-32e5f8b95a0c",
+        "source": "EDEXCEL jun 2024, Paper 1 (C), Q8(e)(i)",
+        "question": "In a petrol engine, incomplete combustion occurs because there is a limited supply of oxygen. Petrol contains octane, C₈H₁₈.\n\n**Complete the equation for this reaction, including state symbols.**\n\nC₈H₁₈(l) + ___O₂(___) → ___CO(___) + 3C(___) + ___H₂O(___)",
         "marks": 2,
-        "answer_points": [
-          "Carbon monoxide is produced, and it is toxic (it reduces the capacity of the blood to carry oxygen).",
-          "Or: carbon (soot) is produced, and it causes asthma, bronchitis or respiratory problems.",
-          "One pair of linked points scores the two marks."
+        "think": [
+          "Carbon: 8 on the left. 3 are already in soot, so 5 go into CO.",
+          "Hydrogen: 18 on the left, so 9H₂O.",
+          "Oxygen on the right: 5 + 9 = 14 atoms, so 7O₂.",
+          "States: oxygen and carbon monoxide are gases, soot is a solid, water is a liquid."
         ],
-        "tip": "Name the product first, then say what it does. The second mark depends on the first."
+        "answer_points": [
+          "C₈H₁₈(l) + **7**O₂ → **5**CO + 3C + **9**H₂O",
+          "State symbols: O₂**(g)**, CO**(g)**, C**(s)**, H₂O**(l)**"
+        ],
+        "tip": "(g) for the water is accepted too."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "daa47949-258a-465a-846b-f17871cc9ca9",
       "30c1d0d5-2002-4171-b07e-999ee691e6b0",
@@ -333,15 +498,11 @@
       "63a02840-0441-4fab-88de-a19ef82cad2d"
     ],
     "exemplar_ids": [
-      "c09a49c4-a73a-4786-9966-7a73e3406534",
+      "d86cfe00-637a-460c-81f3-f0b8d651f846",
       "64468262-3adf-47d3-becd-8691fb28c6c1",
-      "90cc8b0a-dc82-4d89-a268-ceb01b17e7ad",
-      "77cdeb16-3dec-455e-bf4e-112783145d23",
-      "d6348a1e-ef04-4dfe-8979-02edf7586189"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27"
-  },
-  "format": 1,
-  "subject": "chemistry"
+      "3ce7d7d8-6510-425b-806a-ef7228f18cbb",
+      "3b73afe0-51f3-47ee-83dc-89f2da180955",
+      "0e038ee8-29ec-4771-8c7e-32e5f8b95a0c"
+    ]
+  }
 }

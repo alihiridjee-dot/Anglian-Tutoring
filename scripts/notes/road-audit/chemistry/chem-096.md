@@ -10,3 +10,13 @@
 - **Gap, OCR C6.3d**: the OCR extra lists fertilisers and cement but never says why they count; teach it as a stop.
 - **Marking**: none of these spec points is Higher tier on any course, so no tier label is needed. Cambridge has only a non-primary point here: spec code only.
 - **Road format**: no stops, `key-points` used, no quick checks or `think` lines, extras headed "Detail this course asks for", `checked_by` still set.
+
+## Check
+
+- Every audit line is fixed: new practice ranges, new checks, the named-station chart replaced by a shape-only graph, methane cuts moved to a pointer, correlation and uncertainties taught, peer review/models/media in the AQA extra, fertiliser and cement as an OCR stop, Cambridge spec code only (its point is not primary).
+- ppm practice worked at both ends: 380.7 − 330.25 = 50.45 → 50 ppm, 390.7 − 320.25 = 70.45 → 70 ppm. It can never give a pack answer (45 or 3) or use a pack value (371.17, 416.56, 407.96, 410.83). Worked line 352.98 − 338.62 = 14.36 → 14 ppm is right and not a pack number.
+- The OCR quick check's wrong options (planting trees, wind turbines) restaged a past tick-box question. Replaced with "why does making cement add carbon dioxide?".
+- Fertiliser row was vague ("releases greenhouse gases from the soil"). Now says making fertiliser uses fossil-fuel energy, and fertilised soil gives off greenhouse gases.
+- Every quick check had the right answer first. Reordered all six.
+- Worked examples match their pack questions and schemes; the OCR tip matches the scheme's "ignore" guidance.
+- Signed.

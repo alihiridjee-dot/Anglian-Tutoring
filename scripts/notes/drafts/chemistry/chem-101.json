@@ -1,143 +1,161 @@
 {
+  "format": 1,
   "concept_id": "chem-101",
+  "subject": "chemistry",
   "title": "Potable water and waste water treatment",
-  "key_idea": "Potable water is safe to drink but is not pure. Fresh water is filtered and sterilised, while salty water needs distillation or reverse osmosis. Waste water such as sewage is treated to remove organic matter and harmful microbes before it is released.",
+  "key_idea": "**Potable water** is safe to drink, but it is not pure: it still has some dissolved substances. Fresh water is settled, filtered and sterilised. Sea water needs desalination, which takes a lot of energy. Sewage is treated to remove organic matter and harmful microbes.",
   "sections": [
     {
-      "heading": "Making potable water",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Safe, not pure" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Water of the right quality is essential for life. This section covers how drinking water is produced from different supplies."
+          "text": "You need water to live, but not any water will do. Drinking water must have **low levels of dissolved salts** and **microbes**. How it is made depends on what water a place has."
         },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Potable water",
-              "meaning": "Water that is safe to drink. It has low levels of dissolved salts and microbes."
-            },
-            {
-              "term": "Pure water",
-              "meaning": "Water containing nothing but water molecules. Potable water is not pure, because it contains dissolved substances."
-            },
-            {
-              "term": "Fresh water",
-              "meaning": "Rain water that collects in the ground, lakes and rivers, with low levels of dissolved substances."
-            },
-            {
-              "term": "Sterilising",
-              "meaning": "Killing microbes, using chlorine, ozone or ultraviolet light."
-            }
+            { "term": "Potable water", "meaning": "Water that is safe to drink." },
+            { "term": "Pure water", "meaning": "Water with nothing else in it at all: only water molecules." },
+            { "term": "Fresh water", "meaning": "Rain water that collects in lakes, rivers and underground, with low levels of dissolved substances." },
+            { "term": "Ground water", "meaning": "Fresh water held in rocks underground." },
+            { "term": "Sterilise", "meaning": "Kill the microbes, such as bacteria, in something." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Treating fresh water in the UK"
-        },
-        {
-          "type": "steps",
+          "type": "rows",
           "items": [
-            {
-              "lead": "Choose a source.",
-              "text": "Pick an appropriate source of fresh water, such as a river, lake or ground water."
-            },
-            {
-              "lead": "Filter.",
-              "text": "Pass the water through filter beds to remove solid particles."
-            },
-            {
-              "lead": "Sterilise.",
-              "text": "Add chlorine or ozone, or use ultraviolet light, to kill bacteria and other microbes."
-            }
+            { "emoji": "🚰", "lead": "Potable is not pure.", "text": "Tap water contains small amounts of dissolved salts and other substances. They are **harmless** at these levels, so it is safe to drink." },
+            { "emoji": "🧪", "lead": "Pure water", "text": "is a single substance. It boils at exactly 100 °C and leaves nothing behind when it evaporates." }
           ]
         },
+        {
+          "type": "quick-check",
+          "q": "A bottle of spring water lists the minerals dissolved in it. Is it pure water?",
+          "options": ["Yes, it is safe to drink", "No, it contains dissolved substances"],
+          "answer": 1,
+          "right": "Right. It is potable, but the dissolved minerals mean it isn't pure in the chemical sense.",
+          "wrong": "Not quite. Safe to drink isn't the same as pure."
+        }
+      ]
+    },
+    {
+      "heading": "From fresh water to your tap",
+      "stop": { "emoji": "🚰", "word": "Settle, filter, sterilise" },
+      "blocks": [
         {
           "type": "paragraph",
-          "text": "Dissolved solids are very small, so they pass through the filter. This is why potable water still contains dissolved substances."
-        },
-        {
-          "type": "subheading",
-          "text": "When fresh water is limited"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Salty water or sea water can be desalinated.",
-            "Distillation: heat the salty water so the water evaporates, then cool the vapour so it condenses into liquid water.",
-            "Reverse osmosis passes the water through a membrane that holds back the salts.",
-            "Both processes need large amounts of energy."
-          ]
+          "text": "In the UK most drinking water comes from rivers, lakes and ground water. It goes through a few simple steps."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "compare",
-            "alt": "Treatment of fresh or ground water compared with salty water.",
-            "items": [
-              "Fresh or ground water",
-              "Salty or sea water"
-            ],
-            "rows": [
-              {
-                "feature": "Treatment",
-                "values": [
-                  "Filter, then sterilise",
-                  "Distillation or reverse osmosis"
-                ]
-              },
-              {
-                "feature": "Energy needed",
-                "values": [
-                  "Little",
-                  "Large amounts"
-                ]
-              },
-              {
-                "feature": "Relative cost",
-                "values": [
-                  "Cheaper",
-                  "More expensive"
-                ]
-              }
+            "kind": "trail",
+            "alt": "Fresh water treatment: choose a clean source, let solids settle, pass the water through filter beds, then sterilise it to kill microbes.",
+            "stops": [
+              { "emoji": "🏞️", "label": "Source", "word": "Choose fresh water" },
+              { "emoji": "⏬", "label": "Sedimentation", "word": "Solids settle" },
+              { "emoji": "🪨", "label": "Filtration", "word": "Filter beds" },
+              { "emoji": "🦠", "label": "Sterilise", "word": "Kill microbes" }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "steps",
           "items": [
-            "Potable water is safe to drink but is not pure, because it contains dissolved substances.",
-            "Fresh water: filter to remove solids, then sterilise to kill microbes.",
-            "Salty water: distillation or reverse osmosis, which need a lot of energy."
+            { "lead": "Choose a source", "text": "Pick fresh water with low levels of dissolved salts.", "why": "The fewer impurities to start with, the less treatment it needs." },
+            { "lead": "Sedimentation", "text": "Leave the water to stand in a large tank. Heavier particles of mud and grit **settle to the bottom**.", "why": "This removes most of the solids before filtering." },
+            { "lead": "Filtration", "text": "Pass the water through **filter beds** of sand and gravel.", "why": "This removes the smaller insoluble particles that are left." },
+            { "lead": "Sterilise", "text": "Add **chlorine** or **ozone**, or shine **ultraviolet light** through the water.", "why": "This kills bacteria and other microbes that could cause disease." }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Filtering can't remove **dissolved** substances. Dissolved salts are split into particles as small as the water's own, so they pass straight through the filter."
+        },
+        {
+          "type": "tip",
+          "text": "Say chlorine **kills bacteria** or microbes. Mark schemes often ignore \"cleans\", \"purifies\" or \"makes it safe\"."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is filtered water still sterilised?",
+          "options": [
+            "To remove dissolved salts",
+            "To kill microbes the filter didn't catch",
+            "To settle out mud"
+          ],
+          "answer": 1,
+          "right": "Yes. Filters remove solids, but bacteria can still get through.",
+          "wrong": "Not quite. What can make you ill even in clear water?"
+        }
+      ]
+    },
+    {
+      "heading": "Drinking water from the sea",
+      "stop": { "emoji": "🌊", "word": "Take out the salt" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Where fresh water is scarce, salty water or sea water can be made potable. Removing the salt is called **desalination**. There are two ways."
+        },
+        { "type": "subheading", "text": "Distillation" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Heat", "text": "Boil the salty water. The **water evaporates** and the salt stays behind." },
+            { "lead": "Cool", "text": "Pass the water vapour through a cold condenser." },
+            { "lead": "Collect", "text": "The vapour **condenses** back into liquid water, with the salt left behind." }
+          ]
+        },
+        { "type": "subheading", "text": "Reverse osmosis" },
+        {
+          "type": "paragraph",
+          "text": "Salty water is pushed at high pressure through a **membrane**. Water molecules get through, but the salts are held back."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⚡", "lead": "Both need a lot of energy.", "text": "Boiling water, or pumping it at high pressure, uses huge amounts of energy, so desalination is expensive. Most of the energy comes from fossil fuels." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The sea water evaporates", "right": "The water evaporates; the salt stays behind" },
+            { "wrong": "Filter the salt out", "right": "Dissolved salt passes through filters: distil it or use reverse osmosis" }
+          ]
+        },
+        { "type": "subheading", "text": "Water for the lab" },
+        {
+          "type": "paragraph",
+          "text": "Water used in chemical analysis must have **no dissolved salts**. Tap water contains ions that could react or give false results, so labs use **distilled water**, which has far fewer impurities."
+        },
+        {
+          "type": "quick-check",
+          "q": "In distillation, what happens to the salt?",
+          "options": ["It evaporates with the water", "It stays behind when the water boils off", "It condenses in the condenser"],
+          "answer": 1,
+          "right": "Right. Salt has a very high boiling point, so only the water turns to vapour.",
+          "wrong": "Not quite. Which part of salty water boils at 100 °C?"
         }
       ]
     },
     {
       "heading": "Treating waste water",
+      "stop": { "emoji": "🚽", "word": "Cleaning sewage" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Towns and industry produce large amounts of waste water. It must be treated before it goes back into the environment."
+          "text": "Homes, farms and factories make huge amounts of waste water. It must be treated before it goes back into rivers or the sea."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Sewage and agricultural waste water need organic matter and harmful microbes removed.",
-            "Industrial waste water may need organic matter and harmful chemicals removed."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Sewage treatment"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Screening and grit removal take out large solids and grit.",
-            "Sedimentation lets solids settle to make sewage sludge, leaving liquid effluent.",
-            "Anaerobic digestion treats the sludge, without oxygen.",
-            "Aerobic biological treatment treats the effluent, with oxygen."
+            { "emoji": "🏠", "lead": "Sewage and farm waste water", "text": "need **organic matter** and **harmful microbes** removed." },
+            { "emoji": "🏭", "lead": "Industrial waste water", "text": "may also need **harmful chemicals** removed." }
           ]
         },
         {
@@ -145,7 +163,7 @@
           "diagram": {
             "kind": "figure",
             "title": "Sewage treatment",
-            "alt": "A flow diagram of sewage treatment: screening and grit removal, then sedimentation, which splits the sewage into sludge, treated by anaerobic digestion, and effluent, treated by aerobic biological treatment.",
+            "alt": "A flow diagram of sewage treatment: screening and grit removal, then sedimentation, which splits the sewage into sludge, treated by anaerobic digestion, and effluent, treated by aerobic treatment.",
             "brief": {
               "kind": "flow-diagram",
               "rows": [
@@ -156,250 +174,287 @@
                 ["anaerobic digestion", "aerobic treatment"]
               ],
               "arrows": [
-                {
-                  "from": "sewage",
-                  "to": "screening and grit removal",
-                  "letter": ""
-                },
-                {
-                  "from": "screening and grit removal",
-                  "to": "sedimentation",
-                  "letter": ""
-                },
-                {
-                  "from": "sedimentation",
-                  "to": "sewage sludge",
-                  "letter": ""
-                },
-                {
-                  "from": "sedimentation",
-                  "to": "effluent",
-                  "letter": ""
-                },
-                {
-                  "from": "sewage sludge",
-                  "to": "anaerobic digestion",
-                  "letter": ""
-                },
-                {
-                  "from": "effluent",
-                  "to": "aerobic treatment",
-                  "letter": ""
-                }
+                { "from": "sewage", "to": "screening and grit removal", "letter": "" },
+                { "from": "screening and grit removal", "to": "sedimentation", "letter": "" },
+                { "from": "sedimentation", "to": "sewage sludge", "letter": "" },
+                { "from": "sedimentation", "to": "effluent", "letter": "" },
+                { "from": "sewage sludge", "to": "anaerobic digestion", "letter": "" },
+                { "from": "effluent", "to": "aerobic treatment", "letter": "" }
               ]
             }
           }
         },
         {
+          "type": "list",
+          "items": [
+            "**Screening and grit removal**: a screen catches large objects such as rags and twigs, and grit settles out.",
+            "**Sedimentation**: in big tanks, solids sink to form **sewage sludge**. The liquid on top is the **effluent**.",
+            "**Anaerobic digestion** of the sludge: bacteria break down its organic matter **without oxygen**.",
+            "**Aerobic biological treatment** of the effluent: air is bubbled through so bacteria break down the organic matter **with oxygen**, and harmful microbes are killed."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The treated effluent can then go safely into a river. To make it potable, it must still be filtered and sterilised, such as with chlorine."
+        },
+        {
+          "type": "quick-check",
+          "q": "What does \"anaerobic\" mean in anaerobic digestion?",
+          "options": ["With oxygen", "Without oxygen", "With chlorine"],
+          "answer": 1,
+          "right": "Right. The sludge is broken down by bacteria that don't use oxygen.",
+          "wrong": "Not quite. \"An-\" at the start of a word means \"without\"."
+        }
+      ]
+    },
+    {
+      "heading": "Which water is easiest to treat?",
+      "stop": { "emoji": "⚖️", "word": "Easy or hard?" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Potable water can be made from ground water, waste water or salt water. They differ in how many steps they need and how much energy they use."
+        },
+        {
           "type": "diagram",
           "diagram": {
-            "kind": "sequence",
-            "alt": "Put the stages of sewage treatment in order.",
-            "prompt": "Put the sewage treatment stages in order.",
-            "steps": [
-              "Screening and grit removal",
-              "Sedimentation to give sludge and effluent",
-              "Anaerobic digestion of the sludge",
-              "Aerobic biological treatment of the effluent"
-            ],
-            "free": [[2, 3]]
+            "kind": "compare",
+            "alt": "Ground water, waste water and salt water compared by the treatment each needs and how easy and costly it is.",
+            "items": ["Ground water", "Waste water", "Salt water"],
+            "rows": [
+              { "feature": "Treatment", "values": ["Filter, then sterilise", "Screening, sedimentation, digestion, aerobic treatment, then filter and sterilise", "Distillation or reverse osmosis"] },
+              { "feature": "Number of steps", "values": ["Fewest", "Most", "Few"] },
+              { "feature": "Energy needed", "values": ["Low", "Moderate", "Very high"] },
+              { "feature": "Ease overall", "values": ["Easiest", "Harder and slower", "Hardest and most expensive"] }
+            ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Sewage treatment removes organic matter and harmful microbes.",
-            "The stages are screening and grit removal, sedimentation, anaerobic digestion of sludge and aerobic treatment of effluent.",
-            "Waste, ground and salt water can all be made potable. Salt water takes the most energy."
-          ]
+          "type": "paragraph",
+          "text": "So places with plenty of rain use ground and surface water. Dry places with a coastline, and enough money for energy, turn to the sea."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is desalination rare in the UK?",
+          "options": [
+            "The UK has plenty of fresh water, which is far cheaper to treat",
+            "Sea water can't be made potable",
+            "Distillation doesn't remove salt"
+          ],
+          "answer": 0,
+          "right": "Right. Rain gives the UK enough fresh water, and desalination needs a lot of energy.",
+          "wrong": "Not quite. Think about cost and what the UK has plenty of."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain the difference between potable water and pure water.",
-      "a": "Potable water is safe to drink but contains dissolved substances. Pure water contains only water molecules.",
-      "marks": 2
+      "q": "A student says that water from a tap is pure water. Explain why the student is wrong.",
+      "a": "Tap water is potable: it is safe to drink, but it contains dissolved substances such as salts, so it is not pure.",
+      "marks": 2,
+      "points": ["Tap water is **potable** (safe to drink)", "It contains **dissolved substances**, so it is not pure"]
     },
     {
-      "q": "Give one reason why fresh water is filtered and one reason why it is sterilised.",
-      "a": "Filtering removes solid particles. Sterilising kills bacteria or microbes.",
-      "marks": 2
+      "q": "A town on a dry coast has no rivers. Suggest how it could get drinking water, and give one disadvantage of the method.",
+      "a": "Desalination of sea water by distillation or reverse osmosis. It needs a lot of energy, so it is expensive.",
+      "marks": 2,
+      "points": ["**Distillation** or **reverse osmosis** of sea water", "It needs **a lot of energy** (expensive)"]
     },
     {
-      "q": "Explain how distillation is used to obtain potable water from salty water.",
-      "a": "The salty water is heated so the water evaporates. The vapour is cooled and condenses to form liquid potable water.",
-      "marks": 4
+      "q": "Which needs more treatment stages to become potable: water from a sewage works or water from a deep well? Give a reason.",
+      "a": "Water from the sewage works. It contains organic matter and harmful microbes, so it needs screening, sedimentation and biological treatment before filtering and sterilising.",
+      "marks": 2,
+      "points": ["Water from the **sewage works**", "It has **organic matter and microbes** to remove, so it needs extra stages"]
     },
     {
-      "q": "Explain why obtaining potable water from salty water is more expensive than from ground water.",
-      "a": "Distillation needs a lot of energy to boil the salty water. Ground water only needs filtering and sterilising.",
-      "marks": 2
+      "q": "Evaporating 25 cm³ of spring water leaves 0.10 g of solid. Calculate the concentration of dissolved solids in g/dm³.",
+      "a": "25 cm³ = 0.025 dm³. 0.10 ÷ 0.025 = 4.0 g/dm³",
+      "marks": 2,
+      "points": ["25 cm³ = **0.025 dm³**", "0.10 ÷ 0.025 = **4.0 g/dm³**"]
+    },
+    {
+      "q": "Why is distilled water, not tap water, used to make up solutions for a chemical analysis?",
+      "a": "Tap water contains dissolved salts (ions) that could react or affect the results. Distilled water has far fewer impurities.",
+      "marks": 1,
+      "points": ["Tap water has **dissolved salts** that could affect the results; distilled water has far fewer impurities"]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": [
-        "AQA 4.10.1.2",
-        "AQA T 5.10.1.2",
-        "AQA 4.10.1.3",
-        "AQA T 5.10.1.3"
-      ],
+      "spec_codes": ["AQA 4.10.1.2", "AQA T 5.10.1.2", "AQA 4.10.1.3", "AQA T 5.10.1.3"],
       "worked_example": {
         "exemplar_id": "8c8666eb-4c61-42bd-bbab-20d5bcbe5fed",
         "source": "AQA jun 2022, Paper 2 (H), Q05.1",
-        "question": "This question is about water.\n\nSewage is waste water.\n\nSewage contains organic matter.\n\nDescribe how sewage is treated to remove organic matter.",
+        "question": "This question is about water.\n\nSewage is waste water. Sewage contains organic matter.\n\n**Describe how sewage is treated to remove organic matter.**",
         "marks": 4,
-        "answer_points": [
-          "Screening or grit removal, which can include filtering to remove large solids.",
-          "Sedimentation, to produce sewage sludge and effluent.",
-          "Anaerobic digestion of the solid sewage sludge.",
-          "Aerobic biological treatment of the liquid effluent."
+        "think": [
+          "Four marks, four stages. Start with the big solids: **screening and grit removal**.",
+          "Then **sedimentation** splits the sewage into sludge and effluent.",
+          "Each part is treated separately: the sludge **without oxygen**, the effluent **with oxygen**."
         ],
-        "tip": "One mark for each stage. A description of what each process does is allowed."
+        "answer_points": [
+          "**Screening** and grit removal.",
+          "**Sedimentation**, to produce sewage sludge and effluent.",
+          "**Anaerobic digestion** of the sewage sludge.",
+          "**Aerobic** biological treatment of the effluent."
+        ],
+        "tip": "Match each treatment to the right part: anaerobic for the sludge, aerobic for the effluent."
       },
       "extra": [
         {
-          "heading": "Required practical: dissolved solids and pH of water",
+          "heading": "Analysing water samples",
+          "stop": { "emoji": "🔬", "word": "Test the water" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "In this required practical you test water from different sources, then purify a sample by distillation."
+            },
             {
               "type": "steps",
               "items": [
-                {
-                  "lead": "Weigh",
-                  "text": "Weigh a clean, empty evaporating basin."
-                },
-                {
-                  "lead": "Measure",
-                  "text": "Add a known volume of the water sample. A burette is more accurate than a measuring cylinder."
-                },
-                {
-                  "lead": "Evaporate",
-                  "text": "Heat until all the water seems to have evaporated. Wear safety glasses."
-                },
-                {
-                  "lead": "Constant mass",
-                  "text": "Reheat and reweigh until the mass stops changing. Make sure the bottom of the basin is dry."
-                },
-                {
-                  "lead": "Calculate",
-                  "text": "Mass of dissolved solids = mass of basin and solid minus mass of empty basin. Repeat and take a mean."
-                }
+                { "lead": "pH", "text": "Test a sample with universal indicator paper, or a **pH meter** for a more precise reading." },
+                { "lead": "Weigh", "text": "Weigh an empty evaporating basin. Add a measured volume of the water sample." },
+                { "lead": "Evaporate", "text": "Heat until all the water has gone, then weigh the basin and solid.", "why": "The increase in mass is the mass of dissolved solids." },
+                { "lead": "Heat to constant mass", "text": "Heat again and reweigh until the mass stops changing.", "why": "This shows every last drop of water has gone." },
+                { "lead": "Distil", "text": "Distil a sample. Pure water left over from this has pH 7, boils at 100 °C and leaves no solid." }
+              ]
+            },
+            { "type": "subheading", "text": "Working out the concentration" },
+            {
+              "type": "fraction",
+              "lhs": "Concentration (g/dm³) =",
+              "top": "mass of dissolved solid (g)",
+              "bottom": "volume of sample (dm³)"
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A 40 cm³ sample of well water leaves **0.18 g** of solid.",
+                "Change the volume to dm³: 40 ÷ 1000 = **0.040 dm³**",
+                "Divide mass by volume: 0.18 ÷ 0.040 = **4.5 g/dm³**"
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "Distilled water leaves no solid, so its mass of dissolved solids is zero. Sea water leaves solid.",
-                "A larger sample gives a more accurate result but takes longer and more energy to evaporate.",
-                "Measure pH with universal indicator or a pH probe. Pure water has **pH 7** (green with universal indicator) and boils at 100 °C.",
-                "Distilling the sample leaves the dissolved solids behind. The water collected is pure."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Ease of obtaining potable water",
-          "blocks": [
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Work out the concentration of dissolved solids in a water sample from the mass of solid left and the sample's volume.",
+                "question": "Evaporating {v} cm³ of a water sample leaves {m} g of dissolved solid. Calculate the concentration of dissolved solids in g/dm³.",
+                "variables": [
+                  { "id": "v", "min": 20, "max": 80, "step": 20 },
+                  { "id": "m", "min": 0.13, "max": 0.97, "step": 0.06 }
+                ],
+                "answer": { "formula": "m / (v / 1000)", "unit": "g/dm³", "decimals": 2, "tolerance_percent": 1 },
+                "working": [
+                  "Volume = {v} ÷ 1000 dm³",
+                  "Concentration = mass ÷ volume",
+                  "= {m} ÷ ({v} ÷ 1000) = {answer} g/dm³"
+                ]
+              }
+            },
             {
-              "type": "list",
+              "type": "mistakes",
               "items": [
-                "**Ground water** is the easiest to treat. Filter beds and sterilising are enough.",
-                "**Waste water** needs more stages and takes longer: sewage treatment first, then sterilising with chlorine, ozone or ultraviolet light."
+                { "wrong": "Dividing by the volume in cm³", "right": "Change cm³ to dm³ first: divide by 1000" },
+                { "wrong": "Weighing once after heating", "right": "Heat and reweigh until the mass is constant" }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "After heating, a basin's mass falls a little each time you reweigh it. What should you do?",
+              "options": ["Record the first mass", "Keep heating and reweighing until the mass stops changing", "Add more water"],
+              "answer": 1,
+              "right": "Right. A falling mass means water is still evaporating.",
+              "wrong": "Not quite. What does the mass still falling tell you?"
             }
           ]
         }
       ]
     },
     "edexcel": {
-      "spec_codes": [
-        "EDEX 2.12"
-      ],
+      "spec_codes": ["EDEX 2.12"],
       "worked_example": {
         "exemplar_id": "29f01815-d702-4f5e-b235-a6337e7b2ac8",
         "source": "EDEXCEL jun 2022, Paper 1 (F), Q3(a)(iii)",
-        "question": "Potable water is water that is suitable for drinking.\nRiver water can be treated to make it potable.\nChlorination, filtration and sedimentation are three of the processes involved in making the river water potable.\n\nDescribe how sedimentation is carried out.",
+        "question": "Potable water is water that is suitable for drinking. River water can be treated to make it potable.\n\nChlorination, filtration and sedimentation are three of the processes involved in making the river water potable.\n\n**Describe how sedimentation is carried out.**",
         "marks": 2,
-        "answer_points": [
-          "The water is put in a tank or container and left to stand or settle.",
-          "Particles, dirt or other solids fall to the bottom."
+        "think": [
+          "Sedimentation means letting things settle. Where does the water go? Into a **tank**, left to stand.",
+          "What happens? The solid particles **sink to the bottom**."
         ],
-        "tip": "Adding a substance that makes the particles clump together, such as aluminium sulfate, is allowed for the first mark."
+        "answer_points": [
+          "The water is put in a **tank** and **left to stand** (settle).",
+          "Solid **particles fall to the bottom**."
+        ],
+        "tip": "Say the small particles settle. Large pieces such as stones or branches are removed by screening or filtering, not sedimentation."
+      }
+    },
+    "ocr": {
+      "spec_codes": ["OCR C6.3g"],
+      "worked_example": {
+        "exemplar_id": "aedcdbf8-2ae5-4cea-aaae-384dd719de3f",
+        "source": "OCR jun 2024, Paper 2, Q18(c)(ii)",
+        "question": "Clean water is essential for life.\n\n**Explain why chlorine is added to water to make it safe to drink.**",
+        "marks": 1,
+        "think": [
+          "What in water can make you ill even after filtering? **Microbes**, such as bacteria.",
+          "What does chlorine do to them? It **kills** them."
+        ],
+        "answer_points": ["Chlorine **kills bacteria** (microorganisms)."],
+        "tip": "\"Kills germs\", \"cleans the water\" and \"gets rid of bacteria\" are all ignored. Write kills bacteria or microorganisms."
+      }
+    },
+    "cambridge_igcse": {
+      "spec_codes": ["CAIE 10.1.7", "CAIE 10.1.3"],
+      "worked_example": {
+        "exemplar_id": "7bed756b-d0f5-4807-933e-de5221de4580",
+        "source": "CAMBRIDGE jun 2023, Paper 43, Q2(a)(iii)",
+        "question": "The symbols of the elements in Period 3 of the Periodic Table are shown.\n\nNa  Mg  Al  Si  P  S  Cl  Ar\n\nEach symbol may be used once, more than once, or not at all.\n\n**Give the symbol of the element that is used to kill microbes in water treatment.**",
+        "marks": 1,
+        "think": [
+          "The step that kills microbes is **chlorination**.",
+          "So the element is chlorine. Give its symbol, not its name."
+        ],
+        "answer_points": ["**Cl**"]
       },
       "extra": [
         {
-          "heading": "Sea water and water for analysis",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Sedimentation comes first when treating waste and ground water, then filtration, then chlorination.",
-                "Sea water can be made potable by distillation.",
-                "Water used in analysis must not contain any dissolved salts."
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "ocr": {
-      "spec_codes": [
-        "OCR C6.3g"
-      ],
-      "extra": [
-        {
-          "heading": "Ease of treatment",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "**Ground water** is the easiest to treat. Filter beds and sterilising are enough.",
-                "**Waste water** needs more stages and takes longer: sewage treatment first, then sterilising with chlorine, ozone or ultraviolet light."
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 10.1.7",
-        "CAIE 10.1.3"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
+          "heading": "Carbon, and the order of the steps",
+          "stop": { "emoji": "⚫", "word": "Taste and smell" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Domestic water is treated in four stages, in this order."
+              "text": "Your course adds one more step: **carbon**. It removes substances that give water an unpleasant **taste or smell**."
             },
             {
-              "type": "steps",
+              "type": "diagram",
+              "diagram": {
+                "kind": "sequence",
+                "alt": "Put the stages of treating the domestic water supply in order.",
+                "prompt": "Put the treatment of domestic water in order.",
+                "steps": [
+                  "Sedimentation: solids settle out",
+                  "Filtration: remaining insoluble solids are removed",
+                  "Carbon: tastes and odours are removed",
+                  "Chlorination: microbes are killed"
+                ]
+              }
+            },
+            {
+              "type": "mistakes",
               "items": [
-                {
-                  "lead": "Sedimentation.",
-                  "text": "Solids settle to the bottom of the water."
-                },
-                {
-                  "lead": "Filtration.",
-                  "text": "Filter beds remove the insoluble solids that are left."
-                },
-                {
-                  "lead": "Carbon.",
-                  "text": "Carbon removes tastes and odours."
-                },
-                {
-                  "lead": "Chlorination.",
-                  "text": "Chlorine kills microbes."
-                }
+                { "wrong": "Sedimentation removes dissolved substances", "right": "It removes insoluble solids only" },
+                { "wrong": "Carbon kills microbes", "right": "Chlorine kills microbes; carbon removes tastes and smells" }
               ]
             },
             {
-              "type": "paragraph",
-              "text": "Distilled water is used in practical chemistry instead of tap water. It has fewer chemical impurities, so they do not affect the results."
+              "type": "quick-check",
+              "q": "Water from a treatment works tastes earthy. Which step deals with that?",
+              "options": ["Sedimentation", "Carbon", "Chlorination"],
+              "answer": 1,
+              "right": "Right. Carbon removes the substances that cause tastes and smells.",
+              "wrong": "Not quite. Which step is about taste and odour?"
             }
           ]
         }
@@ -408,8 +463,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "47341575-eaa9-46a0-9e37-255a5c5ec5d9",
       "b439969f-0e73-49de-8908-3de5dc8e5482",
@@ -421,11 +476,9 @@
     ],
     "exemplar_ids": [
       "8c8666eb-4c61-42bd-bbab-20d5bcbe5fed",
-      "29f01815-d702-4f5e-b235-a6337e7b2ac8"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08",
-    "checked_at": "2026-11-09"
-  },
-  "format": 1,
-  "subject": "chemistry"
+      "29f01815-d702-4f5e-b235-a6337e7b2ac8",
+      "aedcdbf8-2ae5-4cea-aaae-384dd719de3f",
+      "7bed756b-d0f5-4807-933e-de5221de4580"
+    ]
+  }
 }

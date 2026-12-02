@@ -3,73 +3,108 @@
   "concept_id": "phys-081",
   "subject": "physics",
   "title": "Magnetic fields",
-  "key_idea": "A magnetic field is the region around a magnet where another magnet or magnetic material feels a force. Field lines run from north to south and are closest where the field is strongest. A compass lines up with the field, which shows the Earth's core is magnetic.",
+  "key_idea": "A **magnetic field** is the region round a magnet where a magnetic pole feels a force. Field lines run from **north to south**, and they are closest together where the field is strongest. A compass lines up with the Earth's field, so the Earth's core must be magnetic.",
   "sections": [
     {
-      "heading": "Magnetic fields and field lines",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Fields round magnets"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A magnetic field is the region around a magnet where a force acts on another magnet or on a magnetic material. Field lines show its direction and strength."
+          "text": "A magnet pushes or pulls on other magnets without touching them. The space where it can do this is its magnetic field. You can't see a field, but you can map it with a compass."
+        },
+        {
+          "type": "paragraph",
+          "text": "Poles, and which materials are magnetic, are in the magnets and magnetic materials note. This note is about the field itself."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Magnetic field",
-              "meaning": "The region around a magnet where a force acts on another magnet or a magnetic material."
+              "meaning": "The **region** round a magnet where a **magnetic pole**, or a magnetic material, **experiences a force**."
+            },
+            {
+              "term": "Magnetic materials",
+              "meaning": "Iron, steel, cobalt and nickel. A magnet always attracts them."
             },
             {
               "term": "Field line",
-              "meaning": "A line showing the direction of the field. It runs from the north pole to the south pole."
+              "meaning": "A line showing which way the field points. It runs from a north pole to a south pole."
+            },
+            {
+              "term": "Plotting compass",
+              "meaning": "A small compass. Its needle is a tiny bar magnet that lines up with the field."
             },
             {
               "term": "Uniform field",
-              "meaning": "A field with the same strength and direction everywhere."
+              "meaning": "A field with the **same strength and direction everywhere**."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The direction of the field at a point is the direction of the force on a north pole placed there.",
-            "The field is strongest at the poles, and weaker as the distance from the magnet increases.",
-            "Where the lines are closer together, the field is stronger.",
-            "The force between a magnet and a magnetic material is always attraction."
-          ]
+          "type": "quick-check",
+          "q": "A plotting compass is put down near a magnet. What does its needle show?",
+          "options": [
+            "Which way the field points there",
+            "How heavy the magnet is",
+            "Where the middle of the magnet is"
+          ],
+          "answer": 0,
+          "right": "Right. The needle lines up with the field at that spot.",
+          "wrong": "Not quite. The needle is a tiny magnet. What does the field do to it?"
+        }
+      ]
+    },
+    {
+      "heading": "Reading field lines",
+      "stop": {
+        "emoji": "🧲",
+        "word": "Lines and arrows"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Field lines show two things at once: which way the field points, and how strong it is."
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "compare",
-            "alt": "The field around a bar magnet compared with a uniform field.",
-            "items": ["Bar magnet", "Uniform field"],
-            "rows": [
-              {
-                "feature": "Shape of lines",
-                "values": ["Curved", "Straight"]
-              },
-              {
-                "feature": "Spacing of lines",
-                "values": ["Closest together at the poles", "Equally spaced, parallel"]
-              },
-              {
-                "feature": "Direction",
-                "values": ["Changes from point to point", "The same everywhere"]
-              },
-              {
-                "feature": "Strength",
-                "values": ["Strongest at the poles, weaker further away", "The same everywhere"]
-              }
-            ]
-          }
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "➡️",
+              "lead": "Direction:",
+              "text": "the way the force would push a **north pole** put at that point. So lines leave a north pole and go into a south pole."
+            },
+            {
+              "emoji": "📏",
+              "lead": "Strength:",
+              "text": "the **closer together** the lines, the **stronger** the field. Lines spread out as you move away."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "Strongest at the poles:",
+              "text": "the lines crowd together at each end of the magnet."
+            },
+            {
+              "emoji": "🚫",
+              "lead": "Never crossing:",
+              "text": "the field has only one direction at each point, so two lines can never cross."
+            }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
             "title": "Field of a bar magnet",
-            "alt": "Magnetic field lines around a bar magnet with its north pole on the left and its south pole on the right. The lines leave the north pole and curve round to the south pole. They are closest together near the poles, where the field is strongest.",
+            "alt": "A bar magnet with N at its left end and S at its right end. Field lines loop round it from N to S, with arrows pointing away from N and towards S. Point P is beside the magnet's left end, where the lines are close together. Point Q is far above the magnet, where the lines are spread out.",
             "brief": {
               "kind": "field-pattern",
               "field": "bar-magnet",
@@ -78,158 +113,471 @@
                 "right": "S"
               },
               "labelled": true,
-              "points": []
+              "points": [
+                {
+                  "letter": "P",
+                  "spot": "beside the left end"
+                },
+                {
+                  "letter": "Q",
+                  "spot": "far above"
+                }
+              ]
             }
           }
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "Look at the figure. Is the field stronger at P or at Q?",
+          "options": [
+            "At P",
+            "At Q",
+            "The same at both"
+          ],
+          "answer": 0,
+          "right": "Yes. P is by a pole, where the lines are packed close together.",
+          "wrong": "Not quite. Compare how close together the lines are at each letter."
+        },
+        {
+          "type": "subheading",
+          "text": "A uniform field"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "The field round a bar magnet compared with a uniform field.",
+            "items": [
+              "Bar magnet",
+              "Uniform field"
+            ],
+            "rows": [
+              {
+                "feature": "Shape of lines",
+                "values": [
+                  "Curved",
+                  "Straight and parallel"
+                ]
+              },
+              {
+                "feature": "Spacing",
+                "values": [
+                  "Closest at the poles",
+                  "Equal everywhere"
+                ]
+              },
+              {
+                "feature": "Direction",
+                "values": [
+                  "Changes from point to point",
+                  "The same everywhere"
+                ]
+              },
+              {
+                "feature": "Strength",
+                "values": [
+                  "Weaker further away",
+                  "The same everywhere"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Two magnets together"
+        },
+        {
+          "type": "paragraph",
+          "text": "Put two bar magnets end to end and their fields combine into one pattern. What you see depends on which poles face each other."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Field lines run from north to south.",
-            "Lines close together mean a strong field.",
-            "A uniform field has straight, parallel, equally spaced lines."
+            {
+              "emoji": "🤝",
+              "lead": "N facing S:",
+              "text": "lines run straight across the gap from one magnet to the other. The magnets attract."
+            },
+            {
+              "emoji": "↔️",
+              "lead": "N facing N:",
+              "text": "lines from each magnet bend away sideways. No line crosses the gap, and the magnets repel."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Arrows drawn from S to N",
+              "right": "Outside the magnet, arrows always go from N to S"
+            },
+            {
+              "wrong": "Field lines that cross or touch",
+              "right": "Draw lines that never meet, closer together near the poles"
+            }
           ]
         }
       ]
     },
     {
-      "heading": "Plotting a magnetic field",
+      "heading": "Mapping a field",
+      "stop": {
+        "emoji": "📍",
+        "word": "Plot it"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A plotting compass contains a small bar magnet. It points along the field at its position, so it can map the field around a magnet."
+          "text": "A plotting compass points along the field wherever you put it. Move it step by step and it traces out a field line."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Set up.",
+              "text": "Lay the magnet on a sheet of paper and draw round it."
+            },
+            {
+              "lead": "Start at a pole.",
+              "text": "Put the compass beside the north pole. Mark a dot at the tip of the needle.",
+              "why": "The needle shows the field's direction at that spot."
+            },
+            {
+              "lead": "Step on.",
+              "text": "Move the compass until the tail of the needle sits on that dot. Mark a new dot at the tip.",
+              "why": "Each step carries on the same line from where the last one ended."
+            },
+            {
+              "lead": "Keep going.",
+              "text": "Repeat until you reach the south pole or the edge of the paper."
+            },
+            {
+              "lead": "Join up.",
+              "text": "Join the dots with a smooth curve and add an arrow from N to S. Start again from new points to draw more lines."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Say where the compass goes next. Mark schemes give a mark for moving it so one end of the needle sits on the dot you just made."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "Put the steps for plotting a magnetic field line with a plotting compass in the correct order.",
-            "prompt": "Put the steps in order.",
+            "alt": "Put the stages of tracing one field line with a plotting compass in order.",
+            "prompt": "Put these stages in order.",
             "steps": [
-              "Place the magnet on a sheet of paper and draw around it.",
-              "Place the compass near one end of the magnet and mark a dot where the needle points.",
-              "Move the compass so the opposite end of the needle is on the dot.",
-              "Mark a new dot at the other end of the needle and repeat.",
-              "Join the dots to show a field line."
+              "Trace round the magnet on paper",
+              "Compass by the N pole; dot at the needle's tip",
+              "Slide the compass so its tail is on the dot",
+              "Dot the new tip; carry on to the S pole",
+              "Draw a smooth curve through the dots, arrow N to S"
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Iron filings"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📄",
+              "lead": "Cover the magnet",
+              "text": "with a sheet of card or paper."
+            },
+            {
+              "emoji": "🧂",
+              "lead": "Sprinkle iron filings",
+              "text": "thinly over the card."
+            },
+            {
+              "emoji": "👆",
+              "lead": "Tap the card",
+              "text": "gently. The filings line up along the field lines and show the shape."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Filings show the whole shape quickly, but not the direction. Only a compass shows which way the field points."
+        },
+        {
+          "type": "subheading",
+          "text": "Strength and distance"
+        },
+        {
+          "type": "paragraph",
+          "text": "To find how the field gets weaker further away, measure the field at different distances from a pole with a ruler."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📱",
+              "lead": "A magnetometer",
+              "text": "(a field sensor, such as the one in a phone) gives a reading at each distance."
+            },
+            {
+              "emoji": "📎",
+              "lead": "Paper clips:",
+              "text": "a stronger field picks up more clips, or attracts one from further away."
+            },
+            {
+              "emoji": "🧭",
+              "lead": "A compass",
+              "text": "placed sideways to the field swings less and less as you move it away."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why can't iron filings alone show the direction of a field?",
+          "options": [
+            "The filings don't have a north end you can see",
+            "Filings only work near a south pole",
+            "Filings point the opposite way to the field"
+          ],
+          "answer": 0,
+          "right": "Right. Filings show the shape of the lines. A compass needle has a marked north end, so it shows direction.",
+          "wrong": "Not quite. Think about what a compass has that a filing doesn't."
+        }
+      ]
+    },
+    {
+      "heading": "The Earth's field",
+      "stop": {
+        "emoji": "🌍",
+        "word": "Earth's magnet"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A compass needle is a small bar magnet that is free to turn. Away from any magnet, it still lines up. So something must be making a field all around us."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "From a compass to the Earth's core: the needle points north everywhere, so the Earth has a field everywhere, shaped like a bar magnet's, so its core must be magnetic.",
+            "stops": [
+              {
+                "emoji": "🧭",
+                "label": "Compass",
+                "word": "Points north"
+              },
+              {
+                "emoji": "🗺️",
+                "label": "Anywhere",
+                "word": "Same way"
+              },
+              {
+                "emoji": "🧲",
+                "label": "Field shape",
+                "word": "Like a bar magnet"
+              },
+              {
+                "emoji": "🌍",
+                "label": "Core",
+                "word": "Magnetic"
+              }
             ]
           }
         },
         {
           "type": "list",
           "items": [
-            "Repeat from different starting points to build up the whole pattern.",
-            "Iron filings can show the pattern too. Place a clear cover over the magnet and sprinkle iron filings on it.",
-            "To compare the strength of two magnets, see how many paper clips each picks up, or how far away it attracts them."
+            "The needle lines up with the **Earth's magnetic field**, so it points north wherever you are.",
+            "The Earth's field has the same shape as a bar magnet's. So the **core of the Earth must be magnetic**.",
+            "You can show the Earth's field with a compass, or a bar magnet hung from a thread: it turns to point north–south."
           ]
         },
-        {
-          "type": "key-points",
-          "items": [
-            "A compass shows the direction of the field at a point.",
-            "Join the marks to draw the field lines."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "The Earth's magnetic field",
-      "blocks": [
         {
           "type": "paragraph",
-          "text": "A compass needle points north because the Earth has a magnetic field. The compass aligns itself with that field."
+          "text": "The needle's north pole is pulled towards the Arctic. Unlike poles attract, so the magnetic pole up there is really a **south pole**."
         },
         {
-          "type": "list",
-          "items": [
-            "A magnetic compass always points in the same direction wherever you are.",
-            "This is explained if the Earth behaves like a giant bar magnet. So the core of the Earth must be magnetic.",
-            "A dipping compass shows the angle of the field. The needle is horizontal at the equator and vertical at the poles.",
-            "To show the Earth has a field, use a compass. It points north."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A compass lines up with the Earth's field.",
-            "This is evidence that the Earth's core is magnetic."
-          ]
+          "type": "quick-check",
+          "q": "A compass is taken far from any magnet or iron. What does its needle do?",
+          "options": [
+            "Spins round and round",
+            "Settles pointing north–south",
+            "Settles pointing any way at random"
+          ],
+          "answer": 1,
+          "right": "Yes. The Earth's field is everywhere, so the needle always lines up with it.",
+          "wrong": "Not quite. Is there any magnetic field there at all?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the direction of a magnetic field line.",
-      "a": "From the north (seeking) pole to the south (seeking) pole of the magnet.",
-      "marks": 1
+      "q": "A bar magnet lies with its N pole on the right. A plotting compass sits just beyond that N pole, in line with the magnet. Which way does the north end of the needle point? Explain.",
+      "a": "To the right, away from the magnet. The field points away from a north pole, and the needle lines up with the field.",
+      "marks": 2,
+      "points": [
+        "Points **away from the magnet** (to the right)",
+        "Field lines leave a **north pole**, and the needle lines up with them"
+      ]
     },
     {
-      "q": "Explain how a magnetic compass provides evidence that the Earth has a magnetic field.",
-      "a": "The compass needle always points in the same direction (north), because it aligns itself with the Earth's magnetic field.",
-      "marks": 2
+      "q": "Explain why two magnetic field lines can never cross.",
+      "a": "The field has only one direction at each point. Where two lines crossed, a compass would have to point two ways at once.",
+      "marks": 2,
+      "points": [
+        "The field has **one direction** at each point",
+        "A compass there would have to point two ways at once"
+      ]
     },
     {
-      "q": "Describe how a student could find out which of two permanent magnets is stronger, using paper clips.",
-      "a": "Put each magnet near the paper clips. The stronger magnet picks up more paper clips, or the longest chain, or attracts them from a greater distance.",
-      "marks": 2
+      "q": "Give one advantage of using a plotting compass rather than iron filings to map a field.",
+      "a": "The compass shows the direction of the field as well as its shape.",
+      "marks": 1,
+      "points": [
+        "It shows the **direction** of the field"
+      ]
+    },
+    {
+      "q": "Two bar magnets lie in a line with their north poles facing, a few centimetres apart. Describe the field lines in the gap between them.",
+      "a": "The lines from each north pole bend away sideways. None runs across the gap from one magnet to the other.",
+      "marks": 2,
+      "points": [
+        "Lines from each N pole **bend away** from each other",
+        "**No line crosses** the gap between the magnets"
+      ]
+    },
+    {
+      "q": "The north end of a compass needle is pulled towards the Earth's far north. What kind of magnetic pole is in the far north? Explain.",
+      "a": "A magnetic south pole, because unlike poles attract and it attracts the needle's north pole.",
+      "marks": 2,
+      "points": [
+        "A **south** magnetic pole",
+        "**Unlike poles attract**"
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.7.1.2", "AQA T 6.7.1.2"],
+      "spec_codes": [
+        "AQA 4.7.1.2",
+        "AQA T 6.7.1.2"
+      ],
       "worked_example": {
         "exemplar_id": "1b2ead58-a2da-438f-b0f3-7a4e07eaf7d5",
         "source": "AQA jun 2023, Paper 2 (H), Q04.5",
-        "question": "A magnetic compass is used by walkers.\n\nExplain how a magnetic compass provides evidence that the Earth has a magnetic field.",
+        "question": "A magnetic compass is used by walkers.\n\n**Explain how a magnetic compass provides evidence that the Earth has a magnetic field.**",
         "marks": 2,
-        "answer_points": [
-          "The compass (needle always) points in the same direction (it points north).",
-          "Because it aligns itself with the Earth's magnetic field."
+        "think": [
+          "What does the needle do, wherever the walkers go?",
+          "Why would it do that? Link it to a field."
         ],
-        "tip": "The second mark depends on the first."
+        "answer_points": [
+          "The compass needle always points in the same direction (north).",
+          "Because it lines up with the Earth's magnetic field."
+        ],
+        "tip": "The second mark is only given once the first is earned, so say what the needle does before you say why."
       }
     },
     "edexcel": {
-      "spec_codes": ["EDEX 12.4", "EDEX 12.5", "EDEX 12.6"],
+      "spec_codes": [
+        "EDEX 12.4",
+        "EDEX 12.5",
+        "EDEX 12.6"
+      ],
       "worked_example": {
         "exemplar_id": "0635492f-3924-445b-bf47-40d301512db0",
         "source": "EDEXCEL nov 2021, Paper 2 (H), Q5(a)(ii)",
-        "question": "A student uses plotting compasses to investigate the magnetic field between the poles of two bar magnets. The magnets are on a piece of paper with a pole of one magnet a few centimetres away from a pole of the other magnet. The student places 20 plotting compasses on the paper near the magnets and each one points in the direction of the field at its position.\n\nThe student wants to determine the shape of the magnetic field for a larger area around the magnets.\n\nDescribe how the student should continue the investigation using just one plotting compass.",
+        "question": "A student uses plotting compasses to investigate the magnetic field between the poles of two bar magnets.\n\nThe student places the two magnets on a piece of paper with a pole of one magnet a few centimetres away from a pole of the other magnet. The student places 20 plotting compasses on the paper near the magnets, and each one points along the field where it sits.\n\nThe student wants to determine the shape of the magnetic field for a larger area around the magnets.\n\n**Describe how the student should continue the investigation using just one plotting compass.**",
         "marks": 3,
-        "answer_points": [
-          "Place a plotting compass on the paper near the magnets and mark the direction of the field at that point, for example a dot at each end of the needle.",
-          "Determine how the field continues: move the compass so one end of the needle is over the mark just made.",
-          "Connect the field lines: join up the dots to reveal the overall shape."
+        "think": [
+          "Start by recording the field's direction at one spot.",
+          "Then say how you follow the line on from that spot.",
+          "Finish by turning the marks into field lines."
         ],
-        "tip": "One mark for each stage: mark a point, find how the field continues, join the marks."
+        "answer_points": [
+          "Place the plotting compass on the paper near the magnets and mark the direction of the field there, for example with a dot at each end of the needle.",
+          "Find how the field continues: move the compass so that one end of the needle is over the mark just made.",
+          "Join up the dots to show the field lines and the overall shape."
+        ],
+        "tip": "Each stage earns its own mark: marking one point, following the field on from it, and joining the marks."
       }
     },
     "ocr": {
-      "spec_codes": ["OCR P4.1c", "OCR P4.1d"],
+      "spec_codes": [
+        "OCR P4.1c",
+        "OCR P4.1d"
+      ],
       "worked_example": {
         "exemplar_id": "8618d49f-9231-4df9-bac7-928325387dd7",
-        "source": "OCR sample None, Paper 1, Q17(a)(i)",
-        "question": "Two students, A and B, use different methods to see magnetic field patterns.\n\nDescribe how student A can use a compass to plot a magnetic field pattern.\nYou may draw a diagram to help you answer this question.",
+        "source": "OCR sample null, Paper 1, Q17(a)(i)",
+        "question": "Two students, A and B, use different methods to see magnetic field patterns.\n\n**Describe how student A can use a compass to plot a magnetic field pattern.**\n\nYou may draw a diagram to help you answer this question.",
         "marks": 3,
-        "answer_points": [
-          "Place the magnet on a sheet of (plain) paper.",
-          "Place the compass near the end of the magnet.",
-          "Mark the position that the compass needle points to.",
-          "Move the compass so the opposite end is at this position and mark the new position where the compass tip settles.",
-          "Repeat above and below the magnet and connect the marks together to construct a field line."
+        "think": [
+          "Set the magnet up on paper.",
+          "Use the needle to mark a point, then move the compass on from it.",
+          "Say how the marks become a field line."
         ],
-        "tip": "Any three of the points score. A fully annotated diagram can score full marks."
+        "answer_points": [
+          "Place the magnet on a sheet of plain paper.",
+          "Place the compass near one end of the magnet.",
+          "Mark where the compass needle points.",
+          "Move the compass so its other end is at this mark, then mark where the tip now points.",
+          "Repeat above and below the magnet, then join the marks to make field lines."
+        ],
+        "tip": "Any three of these points score. A fully labelled diagram of the method can earn all three marks."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The dipping compass",
+          "stop": {
+            "emoji": "📐",
+            "word": "Angle of dip"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "A dipping compass has a needle that turns up and down, not side to side. It shows how steeply the Earth's field points into the ground."
+            },
+            {
+              "type": "rows",
               "items": [
-                "A plotting compass shows the **direction** of the field and gives a drawn record. Iron filings show only the shape of the pattern.",
-                "The way a dipping compass's **angle of dip** changes between the equator and the poles matches the field around a bar magnet. This is evidence that the Earth's core is magnetic."
+                {
+                  "emoji": "↔️",
+                  "lead": "At the equator,",
+                  "text": "the needle lies flat (horizontal)."
+                },
+                {
+                  "emoji": "↘️",
+                  "lead": "In between,",
+                  "text": "it tilts down at an angle, steeper the further you go from the equator."
+                },
+                {
+                  "emoji": "⬇️",
+                  "lead": "At the magnetic poles,",
+                  "text": "it points straight down (vertical)."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "That is just how a compass behaves round a bar magnet: flat beside the middle, steep near the ends. So the dip is evidence that the Earth's core is magnetic."
+            },
+            {
+              "type": "quick-check",
+              "q": "A dipping compass is carried from a pole towards the equator. What happens to its needle?",
+              "options": [
+                "It gets steeper",
+                "It gets flatter",
+                "It stays the same"
+              ],
+              "answer": 1,
+              "right": "Right. It goes from vertical at the pole to horizontal at the equator.",
+              "wrong": "Not quite. What does the needle do at the equator?"
             }
           ]
         }
@@ -247,63 +595,121 @@
       "worked_example": {
         "exemplar_id": "b4be6ab9-5581-4ccf-811f-4ce80075ac31",
         "source": "CAMBRIDGE jun 2023, Paper 42, Q8(a)(i)",
-        "question": "State what is meant by a magnetic field.",
+        "question": "**State what is meant by a magnetic field.**",
         "marks": 1,
-        "answer_points": ["A region in which a (magnetic) pole experiences a force."],
-        "tip": "A follow-up asks for the direction of the field: it is the direction of the force on a north pole."
+        "think": [
+          "Name it as a region.",
+          "Say what happens to a magnetic pole inside it."
+        ],
+        "answer_points": [
+          "A region in which a (magnetic) pole experiences a force."
+        ],
+        "tip": "The mark needs both ideas: a region, and a force on a magnetic pole."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Fields push on fields",
+          "stop": {
+            "emoji": "🤜",
+            "word": "Fields interact"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) A magnetic force is caused by two magnetic fields interacting."
+              "text": "(Supplement) Two ideas in the shared stops are Supplement for your course: line spacing showing strength, and the forces between two magnets explained below."
             },
             {
               "type": "list",
               "items": [
-                "Each magnet has its own field. Where the two fields overlap, they combine to give one pattern.",
-                "The force on each magnet is due to the field of the other magnet.",
-                "Field-line diagrams show this: lines run from the north pole of one magnet towards the south pole of the other when unlike poles face each other."
+                "(Supplement) A magnetic force comes from **two magnetic fields interacting**.",
+                "Each magnet sits in the other magnet's field, so each feels a force.",
+                "The relative strength of a field is shown by the **spacing of its field lines**: closer means stronger."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "(Supplement) Why do two magnets push or pull on each other without touching?",
+              "options": [
+                "Their magnetic fields interact",
+                "Air carries the force between them",
+                "Charges jump across the gap"
+              ],
+              "answer": 0,
+              "right": "Yes. Each magnet is in the other's field, and the fields interact.",
+              "wrong": "Not quite. What does each magnet have round it?"
             }
           ]
         }
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 6.4", "IGCSE 6.6", "IGCSE 6.7", "IGCSE 6.10P"],
+      "spec_codes": [
+        "IGCSE 6.4",
+        "IGCSE 6.6",
+        "IGCSE 6.7",
+        "IGCSE 6.10P"
+      ],
       "worked_example": {
         "exemplar_id": "f359e8aa-1c66-4a41-8a83-27457d72b487",
         "source": "EDEXCEL jan 2022, Paper 1 (P), Q1(d)",
-        "question": "The region of space around a magnet is known as a magnetic field.\nDescribe an investigation that could be used to determine the shape of the magnetic field around a bar magnet.",
+        "question": "The region of space around a magnet is known as a magnetic field.\n\n**Describe an investigation that could be used to determine the shape of the magnetic field around a bar magnet.**",
         "marks": 3,
+        "think": [
+          "Pick one method: plotting compass or iron filings.",
+          "Say what you use and how you spread it round the magnet.",
+          "Say how the pattern appears."
+        ],
         "answer_points": [
-          "Either use a plotting compass.",
-          "Use multiple compasses, or repeat with a single compass at new positions.",
-          "Join up the marks to form a continuous line.",
-          "Or use iron filings, sprinkled on a card over the magnet.",
+          "Either: use a plotting compass.",
+          "Use several compasses, or move one compass to new positions.",
+          "Join up the dots to make continuous lines.",
+          "Or: use iron filings, sprinkled on card over the magnet.",
           "Tap the card to reveal the pattern."
         ],
-        "tip": "Follow one route fully: compass (three points) or iron filings (three points)."
+        "tip": "Follow one method all the way through. Each method has its own three marks, and a labelled diagram can earn them."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Making a uniform field",
+          "stop": {
+            "emoji": "🟰",
+            "word": "Straight and even"
+          },
           "blocks": [
             {
               "type": "paragraph",
               "text": "Two permanent magnets can make a uniform field in the gap between them."
             },
             {
-              "type": "list",
+              "type": "steps",
               "items": [
-                "Face the opposite poles of the two magnets towards each other.",
-                "Hold the magnets very close together, but not touching.",
-                "The field lines in the gap are then straight, parallel and equally spaced.",
-                "To plot the pattern between two bar magnets, use a compass or iron filings as for one magnet. Unlike poles facing give lines running straight across the gap. Like poles facing give lines that bend away from each other."
+                {
+                  "lead": "Opposite poles facing.",
+                  "text": "Point the N pole of one magnet at the S pole of the other.",
+                  "why": "Lines then run straight across the gap."
+                },
+                {
+                  "lead": "Close together.",
+                  "text": "Bring them very close, but not touching.",
+                  "why": "In a narrow gap the lines stay parallel and evenly spaced."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Plot the field between two magnets just as for one: with a compass or with iron filings."
+            },
+            {
+              "type": "quick-check",
+              "q": "In a uniform field between two magnets, what do the field lines look like?",
+              "options": [
+                "Curved and bunched at the ends",
+                "Straight, parallel and evenly spaced",
+                "Circles round each magnet"
+              ],
+              "answer": 1,
+              "right": "Right. Same direction and same strength everywhere in the gap.",
+              "wrong": "Not quite. Uniform means the same everywhere."
             }
           ]
         }
@@ -312,8 +718,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "f3ee0ea9-74e3-42e4-b3e8-29aac581ebcd",
       "47340042-7913-4b71-8c90-fa571382fe38",
@@ -329,8 +735,6 @@
       "8618d49f-9231-4df9-bac7-928325387dd7",
       "b4be6ab9-5581-4ccf-811f-4ce80075ac31",
       "f359e8aa-1c66-4a41-8a83-27457d72b487"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08",
-    "checked_at": "2026-11-09"
+    ]
   }
 }

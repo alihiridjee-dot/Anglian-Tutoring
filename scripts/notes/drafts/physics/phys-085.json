@@ -3,88 +3,147 @@
   "concept_id": "phys-085",
   "subject": "physics",
   "title": "Electromagnetic induction",
-  "key_idea": "(Higher tier, AQA: separate science only) A potential difference is induced across a conductor when it moves relative to a magnetic field, or when the field around it changes. If the conductor is in a complete circuit, a current flows. This is the **generator effect**.",
+  "key_idea": "When a wire cuts magnetic field lines, or the field through a coil changes, a **potential difference is induced** across it. In a complete circuit this drives a **current**. The induced current's own field always **opposes the change** that made it.",
   "sections": [
     {
-      "heading": "Inducing a potential difference",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Magnets make voltage" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) This section explains how a potential difference and a current can be produced using a magnetic field."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Generator effect",
-              "meaning": "A potential difference is induced across a conductor that moves relative to a magnetic field, or when the magnetic field around it changes."
-            },
-            {
-              "term": "Induced potential difference",
-              "meaning": "The p.d. across the ends of the conductor produced by the generator effect."
-            },
-            {
-              "term": "Induced current",
-              "meaning": "The current produced when the conductor is part of a complete circuit."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Move a wire through a magnetic field so that it **cuts the field lines**.",
-            "Move a magnet into or out of a coil of wire.",
-            "Change the magnetic field around a conductor, for example by moving a magnet past a coil.",
-            "A p.d. is only induced while there is relative movement or a changing field."
-          ]
+          "text": "You already know a current makes a magnetic field. This topic runs it the other way: a magnet and a wire can make a voltage. Almost all the electricity you use is made like this."
         },
         {
           "type": "paragraph",
-          "text": "A p.d. is induced whether or not there is a circuit. A current is only induced if the conductor is part of a **complete circuit**."
+          "text": "(Higher tier) On a course with tiers, this whole topic is Higher tier, and on some it is Physics only. Courses without tiers teach it to everyone."
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Magnetic field lines", "meaning": "Lines that show the shape of a field. They run from N to S, and are closest where the field is strongest." },
+            { "term": "Induced potential difference", "meaning": "A p.d. made across a conductor by a magnetic field. Also called an induced **voltage** or induced **e.m.f.**" },
+            { "term": "Induced current", "meaning": "The current the induced p.d. drives, if the conductor is part of a **complete circuit**." },
+            { "term": "Electromagnetic induction", "meaning": "Making a p.d. this way. Some courses call it the **generator effect**." }
+          ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Relative movement of a conductor and a magnetic field induces a p.d.",
-            "A changing magnetic field around a conductor does the same.",
-            "A complete circuit is needed for an induced current."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Field lines round a magnet",
+            "alt": "The magnetic field of a bar magnet, N on the left and S on the right. Field lines leave the N pole, curve round the outside and go into the S pole. They are packed closest together near the poles.",
+            "brief": {
+              "kind": "field-pattern",
+              "field": "bar-magnet",
+              "poles": { "left": "N", "right": "S" },
+              "labelled": true,
+              "points": []
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Picture these lines as threads. A wire that moves across them, or a coil the lines move through, **cuts** them. Cutting field lines is what induces a p.d."
+        },
+        {
+          "type": "quick-check",
+          "q": "A wire cuts magnetic field lines, but its ends aren't connected to anything. What is induced?",
+          "options": ["A current only", "A p.d. only", "Nothing at all"],
+          "answer": 1,
+          "right": "Right. A p.d. is induced across the ends. A current needs a complete circuit.",
+          "wrong": "Not quite. What does a current need that this wire doesn't have?"
         }
       ]
     },
     {
-      "heading": "What changes the size and direction (Higher tier)",
+      "heading": "Two ways to induce a voltage",
+      "stop": { "emoji": "✂️", "word": "Cut or change" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The size and direction of the induced p.d. depend on how the conductor and magnet move."
+          "text": "This stop shows the two ways to induce a p.d., and when a current flows."
         },
         {
-          "type": "subheading",
-          "text": "To increase the induced p.d."
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Move the magnet or wire faster.",
-            "Use a stronger magnet.",
-            "Use more turns on the coil."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "To reverse the direction"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Move the magnet in the opposite direction, for example pull it out instead of pushing it in.",
-            "Reverse the poles of the magnet."
+            { "emoji": "↔️", "lead": "Move a wire across a field.", "text": "The wire cuts the field lines, so a p.d. is induced across its ends." },
+            { "emoji": "🧲", "lead": "Change the field through a coil.", "text": "Push a magnet into a coil or pull it out. The field through the coil changes, so a p.d. is induced." },
+            { "emoji": "🔌", "lead": "Change a current next door.", "text": "An **alternating current** in one coil makes a field that keeps changing. A second coil in that field has a p.d. induced in it, with nothing moving at all." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Try the predictor. Pick a change and see what it does to the induced p.d."
+          "text": "It is **relative** movement that counts: moving the coil past a still magnet works just as well as moving the magnet. The transformers note uses the third way."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "From movement to current: the wire moves, it cuts field lines, a p.d. is induced, and with a complete circuit a current flows.",
+            "stops": [
+              { "emoji": "🏃", "label": "Move", "word": "Wire or magnet moves" },
+              { "emoji": "✂️", "label": "Cut", "word": "Field lines cut" },
+              { "emoji": "⚡", "label": "Induce", "word": "p.d. across the ends" },
+              { "emoji": "🔁", "label": "Circuit", "word": "Current flows" }
+            ]
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            "A p.d. is induced **only while** the field lines are being cut or the field is changing.",
+            "A magnet held still inside a coil induces nothing, however strong it is.",
+            "A steady (direct) current in a nearby coil makes a steady field, so it induces nothing either."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "A magnet sitting in a coil makes a current", "right": "Only a changing field or movement induces a p.d." },
+            { "wrong": "The wire must touch the magnet", "right": "It only has to move through the field" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A coil sits beside a second coil that carries a steady direct current. Is a p.d. induced in the first coil?",
+          "options": ["Yes, a large one", "Yes, a small one", "No"],
+          "answer": 2,
+          "right": "Right. A steady current makes a steady field. Nothing changes, so nothing is induced.",
+          "wrong": "Not quite. Is the field through the first coil changing?"
+        }
+      ]
+    },
+    {
+      "heading": "Bigger, smaller, reversed",
+      "stop": { "emoji": "🎚️", "word": "Size and direction" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers what makes the induced p.d. bigger, and what flips its direction."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🏎️", "lead": "Move faster.", "text": "More field lines are cut each second." },
+            { "emoji": "💪", "lead": "Use a stronger magnet.", "text": "There are more field lines to cut." },
+            { "emoji": "🌀", "lead": "Use more turns on the coil.", "text": "A p.d. is induced in every turn, and they add up. Bending a single wire into a coil works for the same reason." }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔄", "lead": "Move the other way.", "text": "Pulling the magnet out gives a p.d. the opposite way to pushing it in." },
+            { "emoji": "🔃", "lead": "Swap the poles.", "text": "Turning the magnet round reverses the p.d. too." }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes give no mark for a \"bigger magnet\" or a \"bigger coil\". Write a **stronger** magnet and **more turns** on the coil."
+        },
+        {
+          "type": "paragraph",
+          "text": "Try the predictor. Each change starts from pushing a magnet slowly into a coil, and the first direction is called positive."
         },
         {
           "type": "diagram",
@@ -95,126 +154,184 @@
             "result_labels": ["Size of induced p.d.", "Direction of induced p.d."],
             "options": [
               {
-                "label": "Push a magnet slowly into a coil",
-                "results": ["Small", "One direction (call it positive)"],
-                "explanation": "The coil cuts the magnet's field lines slowly, so the induced p.d. is small."
+                "label": "Push the N pole slowly into the coil",
+                "results": ["Small", "Positive"],
+                "explanation": "The coil's turns cut the field lines slowly, so a small p.d. is induced."
               },
               {
-                "label": "Push the magnet into the coil faster",
-                "results": ["Larger", "Same direction as before"],
-                "explanation": "Faster movement cuts the field lines more quickly, so the p.d. is larger."
+                "label": "Push the N pole in faster",
+                "results": ["Larger", "Positive"],
+                "explanation": "More field lines are cut each second, so the p.d. is larger."
               },
               {
                 "label": "Use a stronger magnet at the same speed",
-                "results": ["Larger", "Same direction as before"],
-                "explanation": "A stronger field means more field is cut each second."
+                "results": ["Larger", "Positive"],
+                "explanation": "A stronger field has more lines to cut each second."
               },
               {
                 "label": "Use a coil with more turns",
-                "results": ["Larger", "Same direction as before"],
-                "explanation": "Each turn has a p.d. induced in it, so more turns give a larger total p.d."
+                "results": ["Larger", "Positive"],
+                "explanation": "A p.d. is induced in every turn, and they add together."
               },
               {
-                "label": "Pull the magnet out of the coil at the same speed",
-                "results": ["Same size as pushing it in", "Reversed"],
-                "explanation": "The direction of movement has reversed, so the direction of the p.d. reverses."
+                "label": "Pull the N pole out at the same speed",
+                "results": ["Same size", "Negative"],
+                "explanation": "The movement is reversed, so the p.d. is reversed."
               },
               {
-                "label": "Push in the other pole of the magnet first",
-                "results": ["Same size", "Reversed"],
-                "explanation": "Reversing the poles reverses the direction of the induced p.d."
+                "label": "Push the S pole in at the same speed",
+                "results": ["Same size", "Negative"],
+                "explanation": "The field points the other way, so the p.d. is reversed."
               },
               {
                 "label": "Hold the magnet still inside the coil",
-                "results": ["Zero", "No p.d. induced"],
-                "explanation": "There is no relative movement and no change in the field, so nothing is induced."
+                "results": ["Zero", "None"],
+                "explanation": "Nothing is moving and the field isn't changing, so nothing is induced."
               }
             ]
           }
         },
+        { "type": "subheading", "text": "Showing it in the lab" },
         {
-          "type": "key-points",
+          "type": "steps",
           "items": [
-            "A larger p.d. needs faster movement, a stronger magnet or more turns.",
-            "Reversing the movement or the poles reverses the direction of the p.d.",
-            "No relative movement means no induced p.d."
+            { "lead": "Set up", "text": "Connect a coil of wire to a **sensitive centre-zero meter** (a galvanometer or a sensitive voltmeter).", "why": "The induced current is tiny, and a centre-zero meter shows which way it goes." },
+            { "lead": "Push in", "text": "Push a bar magnet into the coil. The needle flicks **one way**, then returns to zero." },
+            { "lead": "Hold", "text": "Hold the magnet still in the coil. The needle reads **zero**.", "why": "No movement, no change in the field, so nothing is induced." },
+            { "lead": "Pull out", "text": "Pull the magnet out. The needle flicks the **other way**." },
+            { "lead": "Vary", "text": "Repeat faster, then with a stronger magnet or more turns. The flick gets bigger." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "line-graph",
+            "alt": "The induced p.d. against time. While the magnet is pushed in, from 0 to 1 s, the p.d. rises above zero and falls back. While it is held still, from 1 to 3 s, the p.d. is zero. While it is pulled out, from 3 to 4 s, the p.d. dips below zero and returns.",
+            "x": { "label": "Time", "min": 0, "max": 4, "ticks": [0, 1, 2, 3, 4], "unit": "s" },
+            "y": { "label": "Induced p.d.", "zero": 0.5 },
+            "series": [
+              { "name": "Induced p.d.", "points": [[0, 0.5], [0.5, 0.85], [1, 0.5], [3, 0.5], [3.5, 0.15], [4, 0.5]] }
+            ],
+            "bands": [
+              { "from": 0, "to": 1, "label": "Push in" },
+              { "from": 1, "to": 3, "label": "Hold still" },
+              { "from": 3, "to": 4, "label": "Pull out" }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Push the magnet in and out again and again, and the needle swings from side to side of zero. The current keeps changing direction: it is an **alternating current**."
+        },
+        {
+          "type": "quick-check",
+          "q": "A coil gives a reading of +0.2 V when a magnet is pushed in. Which change would give a reading of about −0.2 V?",
+          "options": ["Push the same pole in at the same speed", "Pull the magnet out at the same speed", "Push it in twice as fast"],
+          "answer": 1,
+          "right": "Yes. Reversing the movement reverses the p.d. but keeps its size.",
+          "wrong": "Not quite. Which change reverses the direction without changing the speed?"
         }
       ]
     },
     {
-      "heading": "The induced field opposes the change (Higher tier)",
+      "heading": "The induced field pushes back",
+      "stop": { "emoji": "🛑", "word": "It opposes change" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An induced current has its own magnetic field. This field acts against the change that caused it."
+          "text": "This stop explains which way the induced current flows. (Supplement) On a course with Core and Supplement, this stop is Supplement."
+        },
+        {
+          "type": "paragraph",
+          "text": "An induced current makes its own magnetic field. That field always **opposes the change** that induced it. Some courses call this **Lenz's law**."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⬅️", "lead": "Push a N pole in:", "text": "the near end of the coil becomes a **N pole**. It repels the magnet, so you have to push." },
+            { "emoji": "➡️", "lead": "Pull the N pole out:", "text": "the near end becomes a **S pole**. It attracts the magnet, so you have to pull." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Either way, the coil fights the movement. You must **do work** against that force, and the work you do becomes the **electrical energy** in the circuit. Nothing comes for free."
         },
         {
           "type": "list",
           "items": [
-            "The coil's field opposes the movement of the magnet or the wire.",
-            "So work must be done to keep the movement going. This work is transferred to electrical energy.",
-            "If the circuit is broken there is no induced current, so no opposing field, and the movement becomes easier.",
-            "A magnet falling through a copper tube is slowed because currents induced in the copper produce a field that opposes its fall."
+            "The opposing field needs an induced current, so it only acts while there is a complete circuit.",
+            "A bigger induced current means a stronger opposing field, so the movement is harder."
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Large-scale generation uses the same effect. A magnet and a coil move relative to each other, so a p.d. is induced."
-        },
-        {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "An induced current produces a magnetic field that opposes the original change.",
-            "Disconnect the circuit and the opposing field disappears.",
-            "The generator effect transfers kinetic energy into electrical energy."
+            { "wrong": "The coil's field helps the magnet move in", "right": "It always opposes the change" },
+            { "wrong": "The energy comes from the magnet", "right": "It comes from the work done moving it" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A S pole is pushed into a coil in a complete circuit. Which pole forms at the end of the coil nearest the magnet?",
+          "options": ["N pole", "S pole"],
+          "answer": 1,
+          "right": "Right. A S pole there repels the incoming S pole, opposing the movement.",
+          "wrong": "Not quite. The coil's field must push back against the magnet coming in."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "(Higher tier) State two ways of increasing the potential difference induced when a magnet moves into a coil.",
-      "a": "Any two from: move the magnet faster; use a stronger magnet; use more turns on the coil.",
-      "marks": 2
+      "q": "A wire is moved across a magnetic field. Its ends are not connected to anything. Explain why there is a p.d. across its ends but no current.",
+      "a": "The wire cuts the field lines, so a p.d. is induced across its ends. There is no complete circuit, so no current flows.",
+      "marks": 2,
+      "points": ["Wire **cuts field lines**, so a p.d. is induced", "**No complete circuit**, so no current"]
     },
     {
-      "q": "(Higher tier) Explain why a current is detected when a wire is moved upwards through the field between two magnets.",
-      "a": "The wire cuts the magnetic field, so a potential difference is induced across it. The wire is part of a complete circuit, so a current is induced.",
-      "marks": 3
+      "q": "A wire is moved down between the poles of a horseshoe magnet, and the meter connected to it flicks to the right. Give two different ways to make the meter flick to the left.",
+      "a": "Move the wire up instead of down. Turn the magnet round so its poles swap sides.",
+      "marks": 2,
+      "points": ["Move the wire the **opposite way** (up)", "**Reverse the poles** of the magnet"]
     },
     {
-      "q": "(Higher tier) Explain why a dynamo is much easier to turn when the lamp is disconnected.",
-      "a": "With the lamp disconnected there is no induced current, so no magnetic field is produced by the coil to oppose its movement.",
-      "marks": 3
+      "q": "Two identical coils sit side by side. Coil A carries an alternating current. Explain why a voltage is induced in coil B.",
+      "a": "The alternating current in A makes a magnetic field that keeps changing. Coil B is in this changing field, so a voltage is induced in it.",
+      "marks": 2,
+      "points": ["Current in A makes a **changing magnetic field**", "B is in that changing field, so a **voltage is induced** in B"]
+    },
+    {
+      "q": "(Higher tier) A N pole is pushed into a coil that is part of a complete circuit. State which pole forms at the near end of the coil, and explain why work must be done to push the magnet in.",
+      "a": "A N pole forms. It repels the magnet, opposing its movement, so a force is needed to keep it moving and work is done against it. That work is transferred to electrical energy.",
+      "marks": 3,
+      "points": ["**N pole** at the near end", "It **repels** the magnet, opposing the movement", "Work done against it becomes **electrical energy**"]
+    },
+    {
+      "q": "A student says a strong magnet left inside a coil will keep a lamp lit. Explain why the student is wrong.",
+      "a": "A p.d. is only induced while the field through the coil is changing or field lines are being cut. A still magnet gives a steady field, so nothing is induced and the lamp stays off.",
+      "marks": 2,
+      "points": ["Needs **movement or a changing field**", "Still magnet: steady field, **no p.d.** induced"]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.7.3.1"],
-      "extra": [
-        {
-          "heading": "Tier",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "This content is Higher tier only and Physics only (Separate science) in this course."
-            }
-          ]
-        }
-      ],
       "worked_example": {
         "exemplar_id": "46ddca11-eb06-40a7-a7b3-4fb0ceda87d4",
         "source": "AQA jun 2023, Paper 2 (H), Q09.3",
         "marks": 3,
-        "question": "A dynamo is connected to a lamp.\n\nThe lamp is disconnected from the dynamo.\n\nExplain why the dynamo becomes much easier to turn.",
+        "question": "A dynamo is connected to a lamp. A coil in the dynamo turns in a magnetic field.\n\nThe lamp is disconnected from the dynamo.\n\n**Explain why the dynamo becomes much easier to turn.**",
+        "think": [
+          "What is there no longer, now the circuit is broken?",
+          "What did that thing make round the coil?",
+          "What did that make do to the coil's movement?"
+        ],
         "answer_points": [
           "After disconnection there is no induced current.",
           "So no magnetic field is produced around the coil.",
           "So nothing opposes the movement of the coil."
         ],
-        "tip": "One mark each for no current, no magnetic field and the opposition to the movement."
+        "tip": "Each step of the chain is one mark. \"No force opposes the movement\" is accepted for the last one."
       }
     },
     "edexcel": {
@@ -223,38 +340,39 @@
         "exemplar_id": "2f141646-1fed-4ecd-a8b6-69c6f8abcd5d",
         "source": "EDEXCEL jun 2019, Paper 2 (H), Q6(a)(ii)",
         "marks": 4,
-        "question": "A teacher is demonstrating electromagnetic induction.\nThe teacher has a bar magnet, a coil of wire and a sensitive voltmeter.\n\nExplain how the teacher could use this apparatus to demonstrate the factors affecting the size and direction of the induced potential difference.",
-        "answer_points": [
-          "Move the magnet towards the coil and then away from the coil.",
-          "Note that the direction of the meter reading changes (or change the poles of the magnet).",
-          "Move the magnet quickly and then slowly (change the speed of movement).",
-          "Note the larger or smaller meter reading (or change the number of turns on the coil)."
+        "question": "A teacher is demonstrating electromagnetic induction.\n\nThe teacher has a bar magnet, a coil of wire and a sensitive voltmeter.\n\n**Explain how the teacher could use this apparatus to demonstrate the factors affecting the size and direction of the induced potential difference.**",
+        "think": [
+          "Split it in two: direction, then size.",
+          "Direction: what could the teacher reverse, and what would the meter do?",
+          "Size: what could the teacher change, and what would the meter show?"
         ],
-        "tip": "Two marks for direction and two for size. In this question, changing the size or strength of the magnet is not credited."
+        "answer_points": [
+          "Move the magnet towards the coil and then away from it (or turn the magnet round to change the pole).",
+          "The direction of the meter reading changes.",
+          "Move the magnet quickly and then slowly (or change the number of turns on the coil).",
+          "The meter reading is larger or smaller."
+        ],
+        "tip": "Each change needs the meter reading that goes with it. Changing the size or strength of the magnet earns nothing in this question."
       },
       "extra": [
         {
-          "heading": "Physics only",
+          "heading": "Generating on a large scale (Higher tier)",
+          "stop": { "emoji": "🏭", "word": "Power station scale" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Explaining how to produce a current by moving a magnet and a conductor, in the laboratory and in large-scale generation, is Physics only (Separate science) on this specification."
-            }
-          ]
-        },
-        {
-          "heading": "(Higher tier, Separate science) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "A current can be produced by relative movement on a small scale and on a large scale."
+              "text": "(Physics only) (Higher tier) Your course asks how the same effect makes electricity on a large scale, not just in the lab."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "In the laboratory, push a magnet into a coil connected to a sensitive centre-zero meter, then pull it out. Doing this repeatedly makes the needle swing either side of zero, showing an **alternating current**.",
-                "In large-scale generation, a turbine keeps a magnet and coils of wire rotating relative to each other. The field lines are cut all the time, so a current is induced continuously."
+                { "emoji": "🧪", "lead": "In the lab:", "text": "you push a magnet into a coil by hand. A p.d. is induced only while it moves, so the needle flicks and stops." },
+                { "emoji": "🌬️", "lead": "In a power station:", "text": "a turbine keeps a magnet and coils **rotating** past each other. Field lines are cut all the time, so a current is induced all the time." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The generators note shows how that rotation gives alternating current."
             }
           ]
         }
@@ -266,76 +384,66 @@
         "exemplar_id": "4a21be75-ed75-4980-a525-a7377141317a",
         "source": "OCR jun 2022, Paper 3, Q23(c)",
         "marks": 3,
-        "question": "A student drops a piece of metal and a small magnet through a vertical copper tube.\nThey record the time taken for each object to pass through the tube.\n\nExplain why the magnet took longer to fall than the piece of metal.\nInclude ideas about electromagnetic induction in your answer.",
-        "answer_points": [
-          "The falling magnet produces a changing magnetic field.",
-          "The magnetic field induces a potential difference or current in the copper tube.",
-          "A magnetic field due to the current in the copper is produced.",
-          "This field opposes the original magnetic field of the magnet."
+        "question": "A student drops a piece of metal and a small magnet through a vertical copper tube.\n\nThey record the time taken for each object to pass through the tube.\n\n**Explain why the magnet took longer to fall than the piece of metal.**\n\nInclude ideas about electromagnetic induction in your answer.",
+        "think": [
+          "As the magnet falls, what happens to the field in each part of the tube?",
+          "Copper is a conductor. What does that changing field induce in it?",
+          "That current makes a field. Which way does it act?"
         ],
-        "tip": "Any three of the four points score."
+        "answer_points": [
+          "The falling magnet produces a changing magnetic field in the copper.",
+          "This induces a potential difference, and so a current, in the copper tube.",
+          "The current in the copper produces its own magnetic field.",
+          "This field opposes the magnet's field (and its fall)."
+        ],
+        "tip": "Any three of the four points score. \"The copper becomes a magnet\" earns nothing."
       }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 4.5.1.1",
-        "CAIE 4.5.1.2",
-        "CAIE 4.5.1.3",
-        "CAIE 4.5.1.4S",
-        "CAIE 4.5.1.5S"
-      ],
+      "spec_codes": ["CAIE 4.5.1.1", "CAIE 4.5.1.2", "CAIE 4.5.1.3", "CAIE 4.5.1.4S", "CAIE 4.5.1.5S"],
       "worked_example": {
         "exemplar_id": "3021dd19-d0b2-4f2b-a26d-8ee65c95fc06",
         "source": "CAMBRIDGE jun 2024, Paper 43, Q9(a)",
-        "question": "A mobile phone is being charged on a wireless charging plate.\nWhen the charging plate is switched on, there is an alternating current (a.c.) in the primary coil.\nA secondary coil is in the mobile phone.\nExplain how a current is produced in the secondary coil.",
         "marks": 3,
+        "question": "A mobile phone is being charged on a wireless charging plate.\n\nWhen the charging plate is switched on, there is an alternating current (a.c.) in the primary coil. A secondary coil is in the mobile phone.\n\n**Explain how a current is produced in the secondary coil.**",
+        "think": [
+          "What does an alternating current in the primary coil make?",
+          "Where is the secondary coil compared with that?",
+          "What does that do in the secondary coil?"
+        ],
         "answer_points": [
           "The alternating current in the primary coil produces a changing magnetic field.",
-          "The secondary coil cuts this magnetic field, or is in this changing magnetic field.",
-          "The changing magnetic field causes an induced current in the secondary coil."
-        ]
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "An induced potential difference is also called an induced **e.m.f.**",
-                "To show induction, connect a coil to a sensitive voltmeter or galvanometer and move a magnet into and out of the coil. The meter deflects only while the magnet moves.",
-                "The e.m.f. is larger with a faster movement, a stronger magnet or more turns on the coil.",
-                "(Supplement) The direction of the induced e.m.f. opposes the change that causes it."
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "(Supplement) For a wire moving across a field, the right-hand rule gives the direction of the induced current: thumb for the motion, first finger for the field, second finger for the current."
-            }
-          ]
-        }
-      ]
+          "The secondary coil is in this changing magnetic field (it cuts the field).",
+          "The changing magnetic field induces a current in the secondary coil."
+        ],
+        "tip": "For the middle mark, either \"the coil cuts the field\" or \"the coil is in a changing field\" is accepted."
+      }
     },
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 6.15", "IGCSE 6.16"],
       "worked_example": {
         "exemplar_id": "fd879616-98c2-4ab8-8709-ac6a1f7842e8",
         "source": "EDEXCEL nov 2021, Paper 1 (P), Q3(a)",
-        "question": "A torch has a battery that is recharged by shaking the torch up and down.\nShaking the torch causes a magnet to move up and down inside a coil of wire.\nExplain why the movement of the magnet causes a current in the coil.",
         "marks": 3,
+        "question": "A torch has a battery that is recharged by shaking the torch up and down.\n\nShaking the torch causes a magnet to move up and down inside a coil of wire.\n\n**Explain why the movement of the magnet causes a current in the coil.**",
+        "think": [
+          "Where does the magnet go as the torch is shaken?",
+          "What happens to its field lines and the coil?",
+          "What is induced across the coil?"
+        ],
         "answer_points": [
-          "The magnet moves through or near the coil of wire.",
-          "The field lines of the magnet are cut by the coil.",
+          "The magnet moves through the coil of wire.",
+          "The coil cuts the magnet's field lines.",
           "A voltage is induced across the coil."
         ],
-        "tip": "Name the cutting of field lines, then the induced voltage."
+        "tip": "The last mark is for an induced voltage. Saying only that a current is made doesn't earn it."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "1dcca174-c574-463a-905c-9643aac9fd71",
       "38fbada1-a8b4-426f-9bdf-0c7b8d3c6b9b",
@@ -348,8 +456,6 @@
       "4a21be75-ed75-4980-a525-a7377141317a",
       "3021dd19-d0b2-4f2b-a26d-8ee65c95fc06",
       "fd879616-98c2-4ab8-8709-ac6a1f7842e8"
-    ],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-27"
+    ]
   }
 }
