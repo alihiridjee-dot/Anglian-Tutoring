@@ -3,367 +3,393 @@
   "concept_id": "phys-072",
   "subject": "physics",
   "title": "Ultrasound, infrasound and seismic waves",
-  "key_idea": "(Higher tier) Ultrasound is above 20 kHz and infrasound below 20 Hz. Echoes from ultrasound give the distance to a boundary, using the time for the echo and half the distance travelled. Seismic P-waves and S-waves show the structure of the Earth.",
+  "key_idea": "**Ultrasound** is sound above 20 kHz. Its echoes from hidden boundaries give their distance: distance = speed × time ÷ 2. Earthquakes send **P-waves** and **S-waves** through the Earth, and S-waves can't cross the liquid outer core.",
   "sections": [
     {
-      "heading": "Ultrasound and echoes",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Seeing the hidden" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) Ultrasound is sound with a frequency too high for humans to hear. It is used to find the distance to a hidden boundary by timing its echo."
+          "text": "You can't see inside a body, under the sea or deep inside the Earth. But waves can travel there and come back. Timing them and seeing which ones get through tells you what is hidden."
         },
+        {
+          "type": "paragraph",
+          "text": "(Physics only) If your course splits science into separate sciences, this topic is in physics only."
+        },
+        {
+          "type": "analogy",
+          "text": "Shout towards a cliff and you hear your echo a moment later. The longer you wait for it, the further away the cliff is. Ultrasound scanners and sonar do the same thing, with sound too high for you to hear.",
+          "map": [
+            { "emoji": "🗣️", "lead": "Your shout", "text": "is the **pulse** of ultrasound sent out." },
+            { "emoji": "⛰️", "lead": "The cliff", "text": "is a **boundary** the sound reflects from." },
+            { "emoji": "⏱️", "lead": "The wait", "text": "is the **echo time**, which gives the distance." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Ultrasound",
-              "meaning": "Sound with a frequency above 20 000 Hz (20 kHz)."
-            },
-            {
-              "term": "Infrasound",
-              "meaning": "Sound with a frequency below 20 Hz."
-            },
-            {
-              "term": "Echo",
-              "meaning": "A reflected wave returning to its source."
-            }
+            { "term": "Ultrasound", "meaning": "Sound with a frequency **above 20 kHz**, too high for humans to hear." },
+            { "term": "Infrasound", "meaning": "(Higher tier) Sound with a frequency **below 20 Hz**, too low for humans to hear." },
+            { "term": "Echo", "meaning": "A sound reflected back from a boundary." },
+            { "term": "Boundary", "meaning": "Where two different materials meet, such as water and rock." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these frequencies is ultrasound?",
+          "options": ["15 Hz", "15 kHz", "50 kHz"],
+          "answer": 2,
+          "right": "Right. 50 kHz is above 20 kHz.",
+          "wrong": "Not quite. Ultrasound is above the top of human hearing, 20 kHz."
+        }
+      ]
+    },
+    {
+      "heading": "Distance from an echo",
+      "stop": { "emoji": "🔁", "word": "There and back" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) (Supplement) This stop shows how an echo time gives the distance to a boundary."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Echo sounding in four stages: a pulse is sent, it reflects at a boundary, the echo is detected, and the time gives the distance.",
+            "stops": [
+              { "emoji": "📤", "label": "Send", "word": "A short pulse" },
+              { "emoji": "🪨", "label": "Reflect", "word": "At a boundary" },
+              { "emoji": "📥", "label": "Detect", "word": "The echo" },
+              { "emoji": "⏱️", "label": "Time", "word": "Gives distance" }
+            ]
+          }
         },
         {
           "type": "list",
           "items": [
-            "Ultrasound is partially reflected whenever it meets a boundary between two different materials.",
-            "A detector measures the time for the reflection to arrive back.",
-            "Some of the pulse carries on through the boundary, so there can be more than one echo."
+            "Ultrasound is **partly reflected** at a boundary between two different materials. The rest carries on.",
+            "A detector times how long the echo takes to come back.",
+            "In that time the pulse went **to the boundary and back**, so it covered twice the distance."
           ]
         },
         {
           "type": "equation",
-          "label": "Distance from an echo",
-          "formula": "distance to boundary = speed × time ÷ 2",
+          "label": "Distance to a boundary",
+          "formula": "d = v × t ÷ 2",
           "arrows": [
-            {
-              "point": "distance to boundary",
-              "label": "Metres (m)"
-            },
-            {
-              "point": "speed",
-              "label": "Speed in the material (m/s)"
-            },
-            {
-              "point": "time",
-              "label": "Time from pulse to echo (s)"
-            }
+            { "point": "d", "label": "Distance to boundary (m)" },
+            { "point": "v", "label": "Speed in the material (m/s)" },
+            { "point": "t", "label": "Echo time (s)" }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "The pulse travels to the boundary and back, so halve the time, or halve the distance, before the last step."
-        },
-        {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Pulse time.",
-              "text": "An echo returns after 0.040 s. The pulse travelled there and back."
-            },
-            {
-              "lead": "Halve.",
-              "text": "Time to the boundary = 0.040 ÷ 2 = 0.020 s."
-            },
-            {
-              "lead": "Calculate.",
-              "text": "Sound travels at 1500 m/s in sea water. Depth = 1500 × 0.020 = 30 m."
-            }
+            "A ship's echo sounder gets an echo from the sea bed after **0.36 s**. Sound travels at **1500 m/s** in sea water.",
+            "Distance there and back = 1500 × 0.36 = 540 m",
+            "Depth = 540 ÷ 2 = **270 m**"
           ]
         },
         {
           "type": "paragraph",
-          "text": "Change the echo time and see the depth, and the distance the pulse travels."
+          "text": "Change the echo time and watch the depth change."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Set the time for an echo to return and see the distance the pulse travelled and the depth of the boundary.",
+            "alt": "Set the time for an echo to return through sea water and see the distance the pulse travelled and the depth of the sea bed.",
             "inputs": [
-              {
-                "id": "t",
-                "label": "Time for the echo to return",
-                "unit": "s",
-                "min": 0.02,
-                "max": 0.8,
-                "step": 0.02,
-                "value": 0.2
-              }
+              { "id": "t", "label": "Echo time", "unit": "s", "min": 0.1, "max": 2, "step": 0.1, "value": 0.7 }
             ],
             "outputs": [
-              {
-                "label": "Distance travelled by the pulse (there and back)",
-                "unit": "m",
-                "formula": "1500 * t",
-                "decimals": 0
-              },
-              {
-                "label": "Depth of the boundary",
-                "unit": "m",
-                "formula": "1500 * t / 2",
-                "decimals": 0
-              }
+              { "label": "Distance there and back", "unit": "m", "formula": "1500 * t", "decimals": 0 },
+              { "label": "Depth of the sea bed", "unit": "m", "formula": "1500 * t / 2", "decimals": 0 }
             ]
           }
-        },
-        {
-          "type": "paragraph",
-          "text": "Now try a calculation with new numbers each time."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the depth of the sea from an echo time using sonar.",
-            "question": "A ship sends an ultrasound pulse to the sea floor. The echo returns after {t} s. Ultrasound travels at 1500 m/s in sea water. Calculate the depth of the sea.",
-            "variables": [
-              {
-                "id": "t",
-                "min": 0.02,
-                "max": 0.8,
-                "step": 0.02
-              }
-            ],
-            "answer": {
-              "formula": "1500 * t / 2",
-              "unit": "m",
-              "decimals": 0
-            },
+            "alt": "Calculate the depth of the sea from an echo time.",
+            "question": "A boat's echo sounder receives an echo from the sea bed {t} s after sending a pulse. Sound travels at 1500 m/s in sea water. Calculate the depth of the sea.",
+            "variables": [{ "id": "t", "min": 0.13, "max": 0.97, "step": 0.06 }],
+            "answer": { "formula": "1500 * t / 2", "unit": "m", "decimals": 1 },
             "working": [
-              "The pulse travels to the sea floor and back, so use half the time.",
-              "time to the sea floor = {t} ÷ 2",
-              "depth = 1500 × ({t} ÷ 2) = {answer} m"
+              "Distance there and back = 1500 × {t}",
+              "Depth = 1500 × {t} ÷ 2",
+              "Depth = {answer} m"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Ultrasound has a frequency above 20 kHz. Infrasound is below 20 Hz.",
-            "An echo is a reflection at a boundary between two materials.",
-            "Use half the echo time (or double distance) to find the distance to the boundary."
+            { "wrong": "Forgetting to halve", "right": "The echo time is for there and back" },
+            { "wrong": "Leaving milliseconds as they are", "right": "Divide by 1000 to get seconds" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An echo returns through water after 0.20 s. Which sum gives the depth?",
+          "options": ["1500 × 0.20", "1500 × 0.20 ÷ 2", "1500 ÷ 0.20"],
+          "answer": 1,
+          "right": "Yes. That gives 150 m. The halving is because the pulse went down and back.",
+          "wrong": "Not quite. Distance is speed × time, and the pulse made a round trip."
         }
       ]
     },
     {
       "heading": "Uses of ultrasound",
+      "stop": { "emoji": "🩺", "word": "Scans and sonar" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Different materials reflect ultrasound at their boundaries. This lets us look at things we cannot see directly."
+          "text": "(Higher tier) (Supplement) Every use relies on the same idea: an echo from each boundary, and its time giving the depth."
         },
         {
-          "type": "table",
-          "columns": ["Use", "How it works"],
-          "rows": [
-            [
-              "Medical imaging, such as a foetal scan",
-              "Pulses reflect from boundaries between layers of tissue. Each layer returns an echo at a different time. A computer uses the times to build an image."
-            ],
-            [
-              "Sonar and echo sounding",
-              "A ship sends pulses to the sea bed. The time for the echo gives the depth. Objects in deep water also reflect pulses."
-            ],
-            [
-              "Industrial imaging",
-              "Echoes show the position of boundaries inside a solid that cannot be seen from outside."
-            ]
-          ]
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Three layers of tissue give three echoes from each pulse.",
-            "The longer the time between echoes, the thicker the layer.",
-            "The speed of ultrasound in the tissue must be known, so the depth can be calculated from speed × time."
+            { "emoji": "🤰", "lead": "Medical scans:", "text": "pulses reflect from boundaries between soft tissues, such as around an unborn baby. A computer turns the echo times into an image. Ultrasound is not ionising, so it is safe for a foetus." },
+            { "emoji": "🚢", "lead": "Sonar and echo sounding:", "text": "a ship sends pulses down. Echoes give the depth of the water, or show objects such as a shoal of fish or a wreck." },
+            { "emoji": "🏭", "lead": "Industrial imaging:", "text": "pulses sent into a metal part reflect from any crack inside. The part is tested without being damaged, called **non-destructive testing**." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "Each boundary sends back its own echo. A deeper boundary sends its echo back later, so the gaps between echoes show how thick each layer is."
+        },
+        {
+          "type": "worked",
           "items": [
-            "Ultrasound reflects from boundaries between tissues, so it can be used for imaging.",
-            "The time for each echo gives the depth of that boundary.",
-            "Sonar works in the same way to find the depth of water or detect objects."
+            "A scanner sends ultrasound into a leg. An echo from a bone returns after **6.5 × 10⁻⁵ s**. Ultrasound travels at **1540 m/s** in soft tissue.",
+            "Distance there and back = 1540 × 6.5 × 10⁻⁵ = 0.1001 m",
+            "Depth = 0.1001 ÷ 2 = 0.05005 m, so about **5.0 cm**"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does one ultrasound pulse sent into the body give several echoes?",
+          "options": ["It is partly reflected at each boundary and the rest carries on", "The pulse splits into different frequencies", "The scanner sends a new pulse for each layer"],
+          "answer": 0,
+          "right": "Right. Some is reflected at each boundary, and the rest goes on to the next one.",
+          "wrong": "Not quite. What happens to the part of the pulse that is not reflected?"
         }
       ]
     },
     {
-      "heading": "Seismic waves and the Earth",
+      "heading": "Seismic waves and the Earth (Higher tier)",
+      "stop": { "emoji": "🌍", "word": "P and S" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Earthquakes produce seismic waves. They travel through the Earth and give evidence about parts of the Earth we cannot see."
+          "text": "(Higher tier) Earthquakes make **seismic waves** that travel through the Earth. Instruments called seismometers detect them all over the world."
         },
         {
-          "type": "table",
-          "columns": ["Feature", "P-waves", "S-waves"],
-          "rows": [
-            ["Type of wave", "Longitudinal", "Transverse"],
-            ["Speed", "Faster", "Slower than P-waves"],
-            ["Through solids", "Yes", "Yes"],
-            ["Through liquids", "Yes, at a different speed", "No"]
+          "type": "rows",
+          "items": [
+            { "emoji": "🅿️", "lead": "P-waves:", "text": "**longitudinal**. Faster, so they arrive first. They travel through solids and liquids, at different speeds." },
+            { "emoji": "🐍", "lead": "S-waves:", "text": "**transverse**. Slower. They travel through solids but **cannot travel through liquids**." }
           ]
         },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort facts about seismic waves into P-waves only, S-waves only, or both.",
+            "prompt": "Which wave does each fact describe?",
+            "groups": ["P-waves only", "S-waves only", "Both"],
+            "items": [
+              { "text": "Longitudinal", "group": 0 },
+              { "text": "Can cross a liquid", "group": 0 },
+              { "text": "Arrive first", "group": 0 },
+              { "text": "Transverse", "group": 1 },
+              { "text": "Stopped by a liquid", "group": 1 },
+              { "text": "Made by earthquakes", "group": 2 },
+              { "text": "Travel through solid rock", "group": 2 }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "What they reveal" },
         {
           "type": "list",
           "items": [
-            "A seismometer detects the waves from an earthquake.",
-            "The P-wave arrives first, then the S-wave. The time between them is directly proportional to the distance from the earthquake.",
-            "S-waves do not travel through the outer core.",
-            "So the outer core must be a liquid.",
-            "The region where S-waves are not detected shows the size of the liquid outer core.",
-            "Waves change speed and direction at boundaries between layers, which shows that the Earth has layers.",
-            "The speeds of P-waves and S-waves generally increase with depth, as the material gets denser."
+            "S-waves are not detected on a large part of the Earth facing away from the earthquake. They are stopped by the **outer core**, so it must be **liquid**.",
+            "The size of this S-wave shadow shows how big the core is.",
+            "P-waves change speed and direction (refract) at the boundary with the core. This leaves places where few P-waves arrive, which also shows the core's size.",
+            "Inside each layer the waves change speed with depth, so their paths curve.",
+            "P-waves pull further ahead of S-waves the further they travel, so the gap between their arrivals grows with distance from the earthquake."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "P-waves are longitudinal. S-waves are transverse and cannot travel through a liquid.",
-            "S-waves do not reach the other side of the Earth, so the outer core is liquid.",
-            "Seismic waves gave new evidence about parts of the Earth that cannot be seen."
-          ]
+          "type": "paragraph",
+          "text": "No one can drill to the core. Seismic waves gave new evidence that led to discoveries about the parts of the Earth we can't observe directly."
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes want S-waves named. Saying only that seismic waves can't pass through liquid earns less."
+        },
+        {
+          "type": "quick-check",
+          "q": "(Higher tier) Which layer of the Earth stops S-waves?",
+          "options": ["The crust", "The mantle", "The outer core"],
+          "answer": 2,
+          "right": "Yes. The outer core is liquid, and S-waves can't travel through liquids.",
+          "wrong": "Not quite. S-waves can't cross a liquid. Which layer is liquid?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe the difference between infrasound and ultrasound.",
-      "a": "Infrasound has a frequency below 20 Hz. Ultrasound has a frequency above 20 000 Hz.",
-      "marks": 2
+      "q": "A sound has a frequency of 0.03 MHz. Is it ultrasound? Explain your answer.",
+      "a": "Yes. 0.03 MHz = 30 000 Hz (30 kHz), which is above 20 kHz.",
+      "marks": 2,
+      "points": ["0.03 MHz = **30 kHz**", "Above **20 kHz**, so it is ultrasound"]
     },
     {
-      "q": "An ultrasound pulse takes 0.60 s to go to the sea bed and back. The speed of ultrasound in sea water is 1500 m/s. Calculate the depth of the sea.",
-      "a": "Time to the sea bed = 0.60 ÷ 2 = 0.30 s. Depth = 1500 × 0.30 = 450 m.",
-      "marks": 3
+      "q": "(Higher tier) An ultrasound pulse is sent into a steel beam, where it travels at 5900 m/s. An echo from a crack returns after 2.0 × 10⁻⁵ s. Calculate how deep the crack is.",
+      "a": "Distance there and back = 5900 × 2.0 × 10⁻⁵ = 0.118 m. Depth = 0.118 ÷ 2 = 0.059 m (5.9 cm).",
+      "marks": 3,
+      "points": ["5900 × 2.0 × 10⁻⁵ = 0.118 m", "Halve it", "**0.059 m**"]
     },
     {
-      "q": "Explain why seismic waves are evidence that the Earth's outer core is a liquid.",
-      "a": "S-waves cannot travel through a liquid. S-waves do not travel through the outer core, so the outer core must be a liquid.",
-      "marks": 2
+      "q": "(Higher tier) A scanner picks up one echo from the front of an organ and a later echo from its back. Explain how the scanner can find how thick the organ is.",
+      "a": "It measures the time between the two echoes. The thickness is the speed of ultrasound in the tissue × that time ÷ 2, because the pulse crossed the organ and came back.",
+      "marks": 2,
+      "points": ["Use the **time between** the two echoes", "Thickness = speed × time ÷ 2 (there and back)"]
+    },
+    {
+      "q": "(Higher tier) Why do P-waves from an earthquake reach a seismometer before S-waves?",
+      "a": "P-waves travel faster than S-waves.",
+      "marks": 1,
+      "points": ["P-waves are **faster**"]
+    },
+    {
+      "q": "(Higher tier) The paths of seismic waves through the mantle are curved. What does this show?",
+      "a": "The waves change speed as they go deeper, so they keep changing direction (refracting). The properties of the mantle change with depth.",
+      "marks": 2,
+      "points": ["The **speed changes** with depth", "So the waves **refract** gradually"]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.6.1.5"],
-      "extra": [
-        {
-          "heading": "Course level",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "(Higher tier) This topic is Higher tier content in this course."
-            }
-          ]
-        }
-      ],
       "worked_example": {
         "exemplar_id": "a379ad40-2f74-4dba-9c6f-04a9af64cfaa",
         "source": "AQA jun 2018, Paper 2 (H), Q03.5",
-        "question": "P-waves and S-waves are two types of seismic wave caused by earthquakes.\n\nExplain why the study of seismic waves provides evidence for the structure of the Earth's core.",
+        "question": "P-waves and S-waves are two types of seismic wave caused by earthquakes.\n\n**Explain why the study of seismic waves provides evidence for the structure of the Earth's core.**",
         "marks": 2,
-        "answer_points": [
-          "S-waves cannot travel through a liquid.",
-          "S-waves do not travel through the (outer) core."
+        "think": [
+          "Which kind of seismic wave can't cross a liquid?",
+          "Where on the Earth is that wave not detected, and what does it fail to pass through?"
         ],
-        "tip": "Each point is one mark. Say S-waves, not just seismic waves."
+        "answer_points": [
+          "S-waves cannot travel through a liquid",
+          "S-waves do not travel through the (outer) core"
+        ],
+        "tip": "Writing \"some seismic waves\" instead of S-waves scores only one of the two marks."
       }
     },
     "edexcel": {
       "spec_codes": ["EDEX 4.8P", "EDEX 4.13P", "EDEX 4.14P", "EDEX 4.15P"],
-      "extra": [
-        {
-          "heading": "Infrasound and exploring the Earth",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Uses of ultrasound and infrasound include sonar, foetal scanning and the exploration of the Earth's core. The seismic wave evidence is in the section above."
-            }
-          ]
-        },
-        {
-          "heading": "(Higher tier, Separate science) Uses of infrasound",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Earthquakes produce seismic waves that are **infrasound**. Detecting them at different places on the Earth is how the Earth's core is explored.",
-                "Infrasound detectors can also pick up meteors and seismic activity.",
-                "Some animals, such as elephants and whales, communicate using infrasound."
-              ]
-            }
-          ]
-        }
-      ],
       "worked_example": {
         "exemplar_id": "8c405010-0536-4d6a-940e-2c49d77a5003",
         "source": "EDEXCEL nov 2020, Paper 1 (H), Q10(c)",
-        "question": "A transducer on the bottom of a ship can transmit and detect ultrasonic waves.\n\nThe waves reflect off the sea floor and are received back at the transducer.\n\nThe waves travel at 1500 m/s.\n\nThe time between transmission and reception is 48 milliseconds.\n\nCalculate the depth of the water, D.",
+        "question": "A transducer on the bottom of a ship transmits and detects ultrasonic waves. The waves reflect off the sea floor and are received back at the transducer.\n\nThe waves travel at 1500 m/s.\n\nThe time between transmission and reception is 48 milliseconds.\n\n**Calculate the depth of water, D.**",
         "marks": 2,
-        "answer_points": ["D = ½ × v × t = ½ × 1500 × 0.048", "D = 36 m"],
-        "tip": "Change 48 ms to 0.048 s first. The answer 72 m, from ignoring the half, scores 1 mark."
-      }
+        "think": [
+          "Change 48 milliseconds into seconds.",
+          "The time is for the trip down and back up.",
+          "Use D = ½ × speed × time."
+        ],
+        "answer_points": [
+          "D = ½ × 1500 × 0.048",
+          "D = 36 m"
+        ],
+        "tip": "Forgetting the half gives 72 m, which scores only one mark."
+      },
+      "extra": [
+        {
+          "heading": "Uses of infrasound",
+          "stop": { "emoji": "🐘", "word": "Too low to hear" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "(Higher tier) Infrasound is below 20 Hz. It travels a long way, so it is useful for listening across great distances."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🌍", "lead": "Exploring the Earth's core:", "text": "earthquakes produce low-frequency seismic waves. Detecting them at many places shows the Earth's inner structure." },
+                { "emoji": "☄️", "lead": "Detecting events:", "text": "detectors pick up infrasound from volcanoes, earthquakes and meteors entering the atmosphere." },
+                { "emoji": "🐋", "lead": "Animal calls:", "text": "elephants and whales communicate with infrasound over long distances." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "(Higher tier) A sound has a frequency of 8 Hz. What is it called?",
+              "options": ["Ultrasound", "Infrasound", "Audible sound"],
+              "answer": 1,
+              "right": "Right. It is below 20 Hz.",
+              "wrong": "Not quite. Compare 8 Hz with the bottom of human hearing, 20 Hz."
+            }
+          ]
+        }
+      ]
     },
     "ocr": {
       "spec_codes": ["OCR P5.2i", "OCR P8.3i"],
       "worked_example": {
         "exemplar_id": "f73dc743-65f2-4bf7-9592-cf62e30b4e00",
         "source": "OCR sample null, Paper 4, Q16(c)",
-        "question": "Ultrasound scans are used to produce images of tissues inside the body.\n\nUltrasound waves are emitted.\n\nThey reflect from layers of tissue inside the body.\n\nExplain how the reflections are used to produce an image of the tissues.",
+        "question": "Ultrasound scans are used to produce images of tissues inside the body. Ultrasound waves are emitted. They reflect from layers of tissue inside the body.\n\n**Explain how the reflections are used to produce an image of the tissues.**",
         "marks": 3,
-        "answer_points": [
-          "The reflections from different layers return at different times, and the speed of ultrasound in the body is known.",
-          "The times show the depth of each tissue boundary.",
-          "The depth is calculated from speed × time, using half the time because the wave travels to the boundary and back."
+        "think": [
+          "Do echoes from deeper layers come back sooner or later?",
+          "What does each echo time tell you?",
+          "Which known quantity turns a time into a depth?"
         ],
-        "tip": "One mark for the reflections returning at different times (or the speed being known), one for the times giving the depth, and one for calculating the depth from speed × time."
+        "answer_points": [
+          "Reflections return at different times (or the speed of ultrasound in tissue is known)",
+          "The times show the depth of each tissue boundary",
+          "Depth is calculated from speed × time"
+        ],
+        "tip": "Each of the three ideas is a separate mark, so give all three."
       },
       "extra": [
         {
-          "heading": "(Higher tier) Imaging inside the body",
+          "heading": "Other waves in medical imaging",
+          "stop": { "emoji": "🏥", "word": "Which wave shows what" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Different waves show structures inside the body in different ways."
+              "text": "(Higher tier) Different waves show different things inside the body, because each is absorbed, reflected or transmitted differently."
             },
             {
-              "type": "table",
-              "columns": ["Wave", "How it shows what is inside the body"],
-              "rows": [
-                [
-                  "Ultrasound",
-                  "Partly reflected at each boundary between tissues. The echo times give the depth of each boundary."
-                ],
-                [
-                  "X-rays",
-                  "Absorbed by bone but pass through soft tissue, so bones show on the image."
-                ],
-                [
-                  "Gamma rays",
-                  "Emitted by a tracer put into the body. A gamma camera detects them, showing where the tracer has gone."
-                ],
-                [
-                  "Infrared",
-                  "Emitted by the body. Warmer areas emit more, so a scan shows differences in temperature."
-                ]
-              ]
-            },
-            {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "X-rays and gamma rays are **ionising**, so they can damage cells.",
-                "Ultrasound is not ionising, so it is a safer alternative, for example for scanning a foetus."
+                { "emoji": "🦴", "lead": "X-rays:", "text": "pass through soft tissue but are absorbed by bone, so bones show up." },
+                { "emoji": "☢️", "lead": "Gamma rays:", "text": "given out by a tracer put into the body. A camera outside detects them and shows where the tracer went." },
+                { "emoji": "🌡️", "lead": "Infrared:", "text": "given out by the body. Warmer areas give out more, so a scan shows temperature differences." },
+                { "emoji": "🔊", "lead": "Ultrasound:", "text": "partly reflected at boundaries between soft tissues." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "X-rays and gamma rays are **ionising** and can damage cells. Ultrasound is not, so it is the safer choice for soft tissue, such as an unborn baby."
+            },
+            {
+              "type": "quick-check",
+              "q": "(Higher tier) Why are X-rays good for showing a broken bone?",
+              "options": ["Bone absorbs them but soft tissue lets them through", "Bone reflects them back to the source", "Bone gives them out"],
+              "answer": 0,
+              "right": "Yes. The bone casts a shadow on the detector.",
+              "wrong": "Not quite. Think about which part of the body stops X-rays."
             }
           ]
         }
@@ -374,69 +400,26 @@
       "worked_example": {
         "exemplar_id": "866af461-72cc-4f73-97c6-a5735be8907c",
         "source": "CAMBRIDGE nov 2024, Paper 42, Q8(b)",
-        "question": "A fisherman uses high frequency sound waves to locate fish in the sea.\n\nSound waves travel from the boat through the sea water. The speed of sound in water is 1500 m/s. The seabed is 22 m below the boat.\n\nCalculate the time taken for the boat to receive the reflected wave from the seabed after the sound is emitted.",
+        "question": "A fisherman uses high frequency sound waves to locate fish in the sea. The sound waves travel from the boat through the sea water.\n\nThe speed of sound in water is 1500 m/s. The seabed is 22 m below the boat.\n\n**Calculate the time taken for the boat to receive the reflected wave from the seabed after the sound is emitted.**",
         "marks": 3,
-        "answer_points": [
-          "The pulse travels down and back: distance = 22 × 2 = 44 m.",
-          "Use speed = distance ÷ time, so time = 44 ÷ 1500.",
-          "Time = 0.029 s."
+        "think": [
+          "The sound goes down to the seabed and back up.",
+          "Find the total distance first.",
+          "Rearrange speed = distance ÷ time to find the time."
         ],
-        "tip": "The pulse travels to the seabed and back, so the distance is doubled."
-      },
-      "extra": [
-        {
-          "heading": "Non-destructive testing",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "(Supplement) Ultrasound can test a material without damaging it."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Pulses are sent into a metal or other solid.",
-                "A crack or flaw inside reflects the pulse back earlier than the far side does.",
-                "The echo time shows where the flaw is, so the part does not need to be cut open."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Analogue and digital signals",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "(Supplement) A sound can be sent as an analogue signal or as a digital signal."
-            },
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Analogue signal",
-                  "meaning": "A signal whose value varies continuously, so it can take any value within a range."
-                },
-                {
-                  "term": "Digital signal",
-                  "meaning": "A signal that has only two values, on and off, which are written as 1 and 0."
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "Interference adds noise to both kinds of signal.",
-                "A digital signal can be cleaned and regenerated, so the sound arrives with better quality."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Distance travelled = 22 × 2 = 44 m",
+          "t = s ÷ v = 44 ÷ 1500",
+          "t = 0.029 s"
+        ],
+        "tip": "Doubling the distance to 44 m earns a mark on its own, so show it."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "7182bc4a-a3cf-4c0e-8c68-9c3899ff1989",
       "c197fcfd-d0b0-49af-977c-0ab4305c73f3",
@@ -454,7 +437,7 @@
       "f73dc743-65f2-4bf7-9592-cf62e30b4e00",
       "866af461-72cc-4f73-97c6-a5735be8907c"
     ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27"
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02"
   }
 }

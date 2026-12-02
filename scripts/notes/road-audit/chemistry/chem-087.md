@@ -9,3 +9,13 @@
 - **Gap, OCR C2.1k**: gas chromatography as a test of purity (one peak per substance) has no picture; add a drawn chromatogram.
 - **Maths**: rearranging Rf (distance = Rf × solvent distance, solvent = distance ÷ Rf) is shown as two bare boxes with one sum; add worked sums and significant-figure rounding, which the schemes mark.
 - **Road format**: no stops, `key-points` used, no quick checks or `think` lines; the Edexcel extra has two sections and the Edexcel tip overstates the scheme. `exemplar_ids` lists questions the note never uses.
+
+## Check
+
+- Plate redrawn again: its 7.5 cm solvent front is the answer to a past "how far did the solvent move" question. Now front 9.0 cm, spots 6.3 cm (J) and 2.7 cm (L), K at 4.2 cm: Rf 6.3 ÷ 9.0 = 0.70, 2.7 ÷ 9.0 = 0.30, K 0.47. No distance or Rf matches a pack number or answer. Both tlc lanes, alt texts, the worked lines and the L paragraph updated to match.
+- Second rearranging example changed from Rf 0.30 (now the figure's L) to 3.9 ÷ 0.65 = 6.0 cm.
+- The Rf quick check ("higher Rf moved further") asked what a past multiple-choice statement asks; replaced with a new one (10 cm solvent, Rf 0.8 and 0.3 → 5 cm apart).
+- Practice worked at every grid point: 3.2 ÷ 13 = 0.25 to 4.2 ÷ 11 = 0.38; none rounds to 0.24, 0.39 or 0.40 (pack answers), and 2% tolerance accepts every 2 d.p. shown answer.
+- Method (pencil line above the solvent, lid, mark the front, dry), phases, why spots separate and pure vs impure all match the schemes.
+- Shared locating agents (OCR C2.1g, CAIE 12.3.3S), solvent choice (OCR, Edexcel, CAIE questions) and fewer spots than substances (OCR, CAIE questions) are each asked by two or more courses, so shared is right. Distillation stays Edexcel-only, TLC and GC stay OCR-only, one stop each.
+- Every audit line confirmed fixed. Worked examples match their pack questions and schemes (7.4 cm; 0.39; 0.85; Rf equation; method). The Edexcel tip matches its scheme (0.4 alone scores 0). Checks are new, with correct answers. Signed.

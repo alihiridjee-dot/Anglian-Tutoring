@@ -42,6 +42,10 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Look down on ripples from above and each crest is a line: a **wavefront**. The gap between two neighbouring wavefronts is one wavelength."
+        },
+        {
           "type": "mistakes",
           "items": [
             { "wrong": "Amplitude measured from trough to crest", "right": "Measure from the rest position to a crest: half of that" },
@@ -168,10 +172,10 @@
         {
           "type": "worked",
           "items": [
-            "Sea waves reach a harbour wall with a frequency of **0.5 Hz** and a wavelength of **14 m**. Calculate their speed.",
+            "Sea waves reach a harbour wall with a frequency of **0.4 Hz** and a wavelength of **16 m**. Calculate their speed.",
             "v = f × λ",
-            "v = 0.5 × 14",
-            "v = **7 m/s**"
+            "v = 0.4 × 16",
+            "v = **6.4 m/s**"
           ]
         },
         {
@@ -226,7 +230,7 @@
             "kind": "slider",
             "alt": "Change the frequency and amplitude of ripples travelling at 0.18 m/s and see the wavelength and period change.",
             "inputs": [
-              { "id": "f", "label": "Frequency", "unit": "Hz", "min": 2, "max": 12, "step": 1, "value": 6 },
+              { "id": "f", "label": "Frequency", "unit": "Hz", "min": 3, "max": 10, "step": 1, "value": 6 },
               { "id": "A", "label": "Amplitude", "unit": "cm", "min": 1, "max": 4, "step": 0.5, "value": 2 }
             ],
             "outputs": [
@@ -318,10 +322,10 @@
       "points": ["f = 1 ÷ T = 0.125 Hz, or λ = v × T", "λ = 12 ÷ 0.125, or 12 × 8.0", "**96 m**"]
     },
     {
-      "q": "Microwaves in an oven have a wavelength of 3.0 cm and travel at 3.0 × 10⁸ m/s. Calculate their frequency.",
-      "a": "3.0 cm = 0.030 m. f = v ÷ λ = 3.0 × 10⁸ ÷ 0.030 = 1.0 × 10¹⁰ Hz.",
+      "q": "A walkie-talkie sends radio waves with a wavelength of 60 cm. They travel at 3.0 × 10⁸ m/s. Calculate their frequency.",
+      "a": "60 cm = 0.60 m. f = v ÷ λ = 3.0 × 10⁸ ÷ 0.60 = 5.0 × 10⁸ Hz.",
       "marks": 3,
-      "points": ["3.0 cm = 0.030 m", "f = 3.0 × 10⁸ ÷ 0.030", "**1.0 × 10¹⁰ Hz**"]
+      "points": ["60 cm = 0.60 m", "f = 3.0 × 10⁸ ÷ 0.60", "**5.0 × 10⁸ Hz**"]
     },
     {
       "q": "A student makes a wave on a slinky, then shakes it with a bigger amplitude at the same frequency. State what happens to the wavelength, and explain why.",
@@ -365,12 +369,13 @@
               "type": "rows",
               "items": [
                 { "emoji": "🌊", "lead": "Ripples:", "text": "measure across several waves on the shadow below a ripple tank and divide to get λ. Count the waves passing a point in 10 s to get f. Then v = f × λ." },
-                { "emoji": "🔊", "lead": "Sound:", "text": "time a sound over a long measured distance, such as from a clap to its echo off a far wall, then v = distance ÷ time." }
+                { "emoji": "🔊", "lead": "Sound:", "text": "stand at least 50 m from a large wall and time a clap to its echo. The sound goes there and back, so v = 2 × distance to the wall ÷ time." },
+                { "emoji": "🎸", "lead": "Waves in a solid:", "text": "on a stretched string driven by a vibration generator, read f from the signal generator and measure λ with a metre rule. Then v = f × λ." }
               ]
             },
             {
               "type": "paragraph",
-              "text": "The wave speed practical note goes through both methods, and the apparatus for each, step by step."
+              "text": "The wave speed practical note goes through each method, and the apparatus that suits it, step by step."
             },
             { "type": "subheading", "text": "Sound in a new medium (Physics only)" },
             {
@@ -487,6 +492,8 @@
     "status": "draft",
     "written_by": "claude-opus-5-5-road-2026-11-28",
     "written_at": "2026-12-02",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "4d1bfc69-2378-4fc1-9976-243664fd704d",
       "bed3b232-a39e-4fd1-baa1-9ce4b6a4caf9",

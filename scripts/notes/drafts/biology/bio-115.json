@@ -3,132 +3,33 @@
   "concept_id": "bio-115",
   "subject": "biology",
   "title": "Abiotic and biotic factors",
-  "key_idea": "**Abiotic** factors are the non-living conditions in an environment, such as light and temperature. **Biotic** factors are the living things that affect a community, such as predators and pathogens. A change in either can change the size of populations.",
+  "key_idea": "**Abiotic** factors are non-living conditions, such as light and temperature. **Biotic** factors are living things, such as food, predators and pathogens. A change in either can change how many organisms live in a place and where they are found.",
   "sections": [
     {
-      "heading": "Abiotic factors",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Living or not" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Abiotic factors are the non-living parts of the environment. This section covers the ones in the specification and how each affects a community."
+          "text": "Every organism is affected by its surroundings. Some of those surroundings are not alive, and some are. Together they decide **how many** of an organism live in a place, and **where** they are found."
         },
+        {
+          "type": "analogy",
+          "text": "Think of a pot plant on a windowsill.",
+          "map": [
+            { "emoji": "☀️", "lead": "Sun, water, warmth:", "text": "**abiotic** factors: non-living conditions." },
+            { "emoji": "🐛", "lead": "Greenfly on its leaves:", "text": "a **biotic** factor: a living thing." },
+            { "emoji": "🥀", "lead": "Too dark or too many greenfly:", "text": "the plant grows badly. A change in either kind of factor matters." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Abiotic factor",
-              "meaning": "A non-living factor that can affect a community."
-            },
-            {
-              "term": "Biotic factor",
-              "meaning": "A living factor that can affect a community."
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "columns": [
-            "Abiotic factor",
-            "How it can affect organisms"
-          ],
-          "rows": [
-            [
-              "Light intensity",
-              "Plants need light for photosynthesis, so less light means less growth and fewer plants."
-            ],
-            [
-              "Temperature",
-              "Affects how fast organisms grow and reproduce, and which species can live in an area."
-            ],
-            [
-              "Moisture levels",
-              "Organisms need water. Dry conditions reduce the number of plants and animals that can live there."
-            ],
-            [
-              "Soil pH and mineral content",
-              "Plants take in mineral ions from the soil to grow. The pH of the soil affects which plants can grow."
-            ],
-            [
-              "Wind intensity and direction",
-              "Affects water loss from plants and the spread of seeds and pollen."
-            ],
-            [
-              "Carbon dioxide level (for plants)",
-              "Plants need carbon dioxide for photosynthesis."
-            ],
-            [
-              "Oxygen level (for aquatic animals)",
-              "Aquatic animals need dissolved oxygen to respire."
-            ]
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "To show that an abiotic factor has an effect, compare how many organisms live where the factor is high and where it is low."
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "figure",
-            "title": "Plants and light intensity",
-            "alt": "A scatter graph of the number of plants in each quadrat against light intensity: the more light, the more plants.",
-            "brief": {
-              "kind": "scatter",
-              "x": {
-                "title": "light in % of full daylight",
-                "min": 0,
-                "max": 100,
-                "step": 10
-              },
-              "y": {
-                "title": "plants per quadrat",
-                "min": 0,
-                "max": 20,
-                "step": 2
-              },
-              "series": [
-                {
-                  "name": "quadrats",
-                  "points": [
-                    [10, 1],
-                    [20, 4],
-                    [30, 5],
-                    [40, 8],
-                    [50, 7],
-                    [60, 10],
-                    [70, 13],
-                    [80, 12],
-                    [90, 15],
-                    [100, 16]
-                  ]
-                }
-              ]
-            }
-          }
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Abiotic factors are non-living: light, temperature, moisture, soil pH and minerals, wind, carbon dioxide and oxygen.",
-            "Say how the factor changes the survival, growth or numbers of the organism."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Biotic factors",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Biotic factors are the living things in an environment. This section covers the four biotic factors in the specification."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Availability of food:** less food means fewer animals survive and breed.",
-            "**New predators arriving:** more prey are eaten, so the prey population falls.",
-            "**New pathogens:** disease can kill many organisms in a population.",
-            "**One species outcompeting another:** the numbers of the weaker species may no longer be enough to breed."
+            { "term": "Abiotic factor", "meaning": "A **non-living** factor that affects a community, such as temperature." },
+            { "term": "Biotic factor", "meaning": "A **living** factor that affects a community, such as a predator." },
+            { "term": "Population size", "meaning": "How many organisms of one species live in an area." },
+            { "term": "Distribution", "meaning": "**Where** organisms of a species are found." }
           ]
         },
         {
@@ -136,269 +37,321 @@
           "diagram": {
             "kind": "sort",
             "alt": "Sort each factor into abiotic or biotic.",
-            "prompt": "Is each factor abiotic or biotic?",
-            "groups": [
-              "Abiotic",
-              "Biotic"
-            ],
+            "prompt": "Abiotic or biotic?",
+            "groups": ["Abiotic", "Biotic"],
             "items": [
-              {
-                "text": "Light intensity",
-                "group": 0
-              },
-              {
-                "text": "Temperature",
-                "group": 0
-              },
-              {
-                "text": "Soil pH",
-                "group": 0
-              },
-              {
-                "text": "Moisture levels",
-                "group": 0
-              },
-              {
-                "text": "Wind direction",
-                "group": 0
-              },
-              {
-                "text": "Availability of food",
-                "group": 1
-              },
-              {
-                "text": "New predators arriving",
-                "group": 1
-              },
-              {
-                "text": "New pathogens",
-                "group": 1
-              },
-              {
-                "text": "Rabbits eating the plants",
-                "group": 1
-              },
-              {
-                "text": "One species outcompeting another",
-                "group": 1
-              }
+              { "text": "Light intensity", "group": 0 },
+              { "text": "Soil pH", "group": 0 },
+              { "text": "Wind", "group": 0 },
+              { "text": "Oxygen in a lake", "group": 0 },
+              { "text": "Food supply", "group": 1 },
+              { "text": "A new predator", "group": 1 },
+              { "text": "A new pathogen", "group": 1 },
+              { "text": "A competing species", "group": 1 }
             ]
           }
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Biotic factors are living: food, predators, pathogens and competition.",
-            "A new predator, pathogen or competitor can reduce a population."
-          ]
         }
       ]
     },
     {
-      "heading": "How a change affects a community",
+      "heading": "Abiotic factors",
+      "stop": { "emoji": "🌡️", "word": "Non-living conditions" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A change in one factor often leads to a chain of effects. Link each step in your answer."
+          "text": "This stop covers the non-living factors and how each one changes a population. Each one works through something the organism needs."
         },
         {
-          "type": "subheading",
-          "text": "Example: a plant shaded by taller plants"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Taller plants absorb most of the light, so there is less light for the plants below.",
-            "Less light means less photosynthesis, so less glucose for growth.",
-            "Where there are fewer trees, more light and more water or minerals reach the soil, so there is less competition and more plant species can grow."
+            { "emoji": "☀️", "lead": "Light intensity:", "text": "plants need light for **photosynthesis**. Less light, less growth." },
+            { "emoji": "🌡️", "lead": "Temperature:", "text": "affects enzymes, so it changes how fast organisms grow and reproduce." },
+            { "emoji": "💧", "lead": "Moisture level:", "text": "all organisms need water. In dry places fewer plants and animals survive." },
+            { "emoji": "🧪", "lead": "Soil pH and mineral content:", "text": "plants need **mineral ions** from the soil, and each plant grows best in a certain pH." },
+            { "emoji": "🌬️", "lead": "Wind intensity and direction:", "text": "strong wind increases water loss from plants and spreads seeds and pollen." },
+            { "emoji": "🫧", "lead": "Carbon dioxide (for plants):", "text": "needed for photosynthesis." },
+            { "emoji": "🐟", "lead": "Oxygen (for aquatic animals):", "text": "animals in water need dissolved oxygen for **respiration**." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Example: a new species arrives"
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Freshwater shrimps and oxygen",
+            "alt": "A scatter graph of the number of freshwater shrimps in each net sample against the oxygen dissolved in a stream: the more oxygen, the more shrimps.",
+            "brief": {
+              "kind": "scatter",
+              "x": { "title": "dissolved oxygen in mg/dm³", "min": 0, "max": 12, "step": 2 },
+              "y": { "title": "shrimps per net sample", "min": 0, "max": 30, "step": 5 },
+              "series": [
+                {
+                  "name": "net samples",
+                  "points": [[2, 1], [3, 3], [4, 6], [5, 8], [6, 12], [7, 15], [8, 17], [9, 21], [10, 24]]
+                }
+              ]
+            }
+          }
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "Look at the graph. What happens to the number of shrimps as dissolved oxygen goes up?",
+          "options": ["It increases", "It decreases", "It stays the same"],
+          "answer": 0,
+          "right": "Right. Shrimps need oxygen for respiration, so more survive where there is more.",
+          "wrong": "Not quite. Follow the points from left to right."
+        }
+      ]
+    },
+    {
+      "heading": "Biotic factors",
+      "stop": { "emoji": "🦊", "word": "Living pressures" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the living factors. Each one changes how many organisms survive and breed."
+        },
+        {
+          "type": "rows",
           "items": [
-            "A moth that feeds on oak leaves competes with aphids for the same food.",
-            "Aphids have less food, so the number of aphids decreases.",
-            "Species further along the food chain, such as ladybirds, may then also decrease."
+            { "emoji": "🍽️", "lead": "Availability of food:", "text": "less food means fewer animals survive and breed; more food, more survive." },
+            { "emoji": "🦉", "lead": "New predators arriving:", "text": "more prey are eaten, so the prey population falls." },
+            { "emoji": "🦠", "lead": "New pathogens:", "text": "a disease the population has never met can kill many of them." },
+            { "emoji": "⚔️", "lead": "Competition:", "text": "one species may be better at getting a shared resource and **outcompete** another." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Four stops: a fast-growing plant spreads, it takes most of the light, fewer of a smaller plant survive, and soon there are too few left to breed.",
+            "stops": [
+              { "emoji": "🌿", "label": "Fast grower", "word": "Spreads" },
+              { "emoji": "☀️", "label": "Light", "word": "Taken" },
+              { "emoji": "⬇️", "label": "Small plant", "word": "Fewer survive" },
+              { "emoji": "🚫", "label": "Too few", "word": "Can't breed" }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Outcompeting is more than having fewer. Once the numbers are too low, individuals rarely meet a mate, so the population can die out in that area."
+        },
+        {
+          "type": "paragraph",
+          "text": "How predator and prey numbers rise and fall together has its own note."
+        },
+        {
+          "type": "quick-check",
+          "q": "A new disease reaches a population of hares. What is it?",
+          "options": ["A biotic factor", "An abiotic factor", "Neither"],
+          "answer": 0,
+          "right": "Right. A pathogen is a living thing.",
+          "wrong": "Not quite. Is a pathogen alive?"
+        }
+      ]
+    },
+    {
+      "heading": "Explaining a change",
+      "stop": { "emoji": "🔗", "word": "Link the chain" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how to explain a change in a population. Exam answers score by linking each step, not by naming the factor alone."
+        },
+        {
+          "type": "steps",
           "items": [
-            "Link the factor, the effect on the organism, and the change in numbers.",
-            "Use competition, food, predation or disease to explain a change in a population."
+            { "lead": "Name the factor", "text": "and which way it changed: \"less moisture\", \"a new predator\"." },
+            { "lead": "Say what it does", "text": "to the organism: less photosynthesis, less food, more are eaten.", "why": "This is the link most answers miss." },
+            { "lead": "Say the result", "text": "fewer survive or reproduce, so the **population falls** (or the reverse)." }
           ]
+        },
+        { "type": "subheading", "text": "One chain, worked through" },
+        {
+          "type": "worked",
+          "items": [
+            "Factor: a long dry summer, so the soil has less water.",
+            "Effect: grasses wilt, so they photosynthesise less and grow less.",
+            "Knock-on: grasshoppers that eat the grass have less food.",
+            "Result: fewer grasshoppers survive and breed, so their population falls."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Light affects the plants.", "right": "Say how: less light, so **less photosynthesis**, so less growth." },
+            { "wrong": "Calling a predator or a disease abiotic.", "right": "Anything **alive** is biotic, including pathogens." },
+            { "wrong": "Saying a population \"changes\".", "right": "Say which way: **increases** or **decreases**." }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes reward linked steps: the factor, what it does, then the change in numbers."
+        },
+        {
+          "type": "quick-check",
+          "q": "Cold weather lasts all spring. Why might fewer lizards breed on a heath?",
+          "options": ["Low temperature slows their growth and enzymes, so fewer are ready to breed", "Cold water is a biotic factor", "Frogs need carbon dioxide to breed"],
+          "answer": 0,
+          "right": "Right. Factor, effect, then the result.",
+          "wrong": "Not quite. Think about what temperature does inside the frog."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Give two abiotic factors that could affect the size of an earthworm population.",
-      "a": "Any two from: water / moisture, oxygen / air in the soil, pH of the soil, minerals / ions, temperature, type of soil.",
-      "marks": 2
+      "q": "Give one abiotic factor that matters for plants but not animals, and one that matters most for animals living in water.",
+      "a": "Carbon dioxide for plants; dissolved oxygen for aquatic animals.",
+      "marks": 2,
+      "points": ["Plants: **carbon dioxide** (or light).", "Aquatic animals: **dissolved oxygen**."]
     },
     {
-      "q": "Give two biotic factors that could affect the size of an earthworm population.",
-      "a": "Any two from: food, predators, disease / pathogens.",
-      "marks": 2
+      "q": "A new pathogen kills many voles in a field. Kestrels eat voles. Explain how the kestrel population could change.",
+      "a": "It could fall. The kestrels have less food, so fewer survive and breed.",
+      "marks": 2,
+      "points": ["The kestrel population **decreases**.", "Less **food**, so fewer kestrels survive or reproduce."]
     },
     {
-      "q": "Explain why there are more plant species growing in an area with no trees.",
-      "a": "More light (and water / minerals) reaches the soil, so there is less competition. More photosynthesis makes more glucose for growth.",
-      "marks": 3
+      "q": "Explain how a long period of very dry weather could reduce the number of plants in a field.",
+      "a": "There is less water in the soil. Plants wilt and photosynthesise less, so fewer survive and grow.",
+      "marks": 2,
+      "points": ["Less **water** (moisture) in the soil.", "So less **photosynthesis** or more wilting, and fewer plants survive."]
+    },
+    {
+      "q": "What does it mean when one species outcompetes another?",
+      "a": "It is better at getting a shared resource, so the other species' numbers fall until they may be too low to breed.",
+      "marks": 2,
+      "points": ["It is **better at getting** a shared resource.", "The other species' numbers fall, maybe until they are **too few to breed**."]
+    },
+    {
+      "q": "Give one way wind can affect plants.",
+      "a": "It increases water loss, or spreads seeds and pollen.",
+      "marks": 1,
+      "points": ["More **water loss**, or it spreads **seeds** or **pollen**."]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": [
-        "AQA 7.2",
-        "AQA T 4.7.1.2",
-        "AQA T 4.7.1.3"
-      ],
+      "spec_codes": ["AQA 7.2", "AQA T 4.7.1.2", "AQA T 4.7.1.3"],
       "worked_example": {
         "exemplar_id": "b12d78cd-edfe-4a25-a926-163d2439871c",
         "source": "AQA jun 2022, Paper 2 (H), Q02.1",
-        "question": "Earthworms live in soil, feed on dead and decaying plant matter, have soft, moist skin, and exchange gases through their skin.\n\nGive two abiotic factors and two biotic factors that could affect the size of an earthworm population.",
+        "question": "Earthworms:\n- live in soil\n- feed on dead and decaying plant matter\n- have soft, moist skin\n- exchange gases through their skin.\n\n**Give two abiotic factors and two biotic factors that could affect the size of an earthworm population.**",
         "marks": 4,
-        "answer_points": [
-          "Abiotic (any two): water / moisture, oxygen / air in the soil, pH of the soil, minerals / ions, temperature, size of soil particles or type of soil.",
-          "Biotic (any two): food (or the amount of dead and decaying matter in the soil), predators, disease / pathogens / microorganisms."
+        "think": [
+          "Abiotic: what non-living things in soil matter to a soft, moist animal that breathes through its skin?",
+          "Biotic: what living things could feed it, eat it or make it ill?"
         ],
-        "tip": "Two marks for abiotic and two for biotic. Four correct factors in the wrong categories still score 2 marks."
+        "answer_points": [
+          "Abiotic, any two: **water** (moisture), **oxygen** in the soil, soil **pH**, mineral ions, **temperature**, type of soil.",
+          "Biotic, any two: **food** (dead plant matter), **predators**, **disease** or pathogens."
+        ],
+        "tip": "Two marks for each kind. Carbon dioxide and \"nutrients\" score nothing here."
       }
     },
     "edexcel": {
-      "spec_codes": [
-        "EDEX 9.2"
-      ],
+      "spec_codes": ["EDEX 9.2"],
       "worked_example": {
-        "exemplar_id": "795ae571-56ba-4bf7-b2d8-d6696ec6a1f1",
-        "source": "EDEXCEL jun 2024, Paper 2 (H), Q5(a)(ii)",
-        "question": "A scientist decided to study the variety of living organisms in a garden. The scientist also measured abiotic factors in the garden. The pH of the soil was measured using a pH meter.\n\nDescribe how three other abiotic factors could be measured in the garden.",
-        "marks": 3,
-        "answer_points": [
-          "Temperature with a thermometer.",
-          "Light levels using a light meter (lux meter).",
-          "Water in the soil using a water meter or sensor, or from the wet and dry mass of a soil sample.",
-          "Rainfall using a measuring cylinder or beaker.",
-          "Humidity using a humidity meter or sensor.",
-          "Depth of the soil using a ruler.",
-          "Wind direction or strength using a wind sock or wind meter."
+        "exemplar_id": "b97a29e7-836f-4e62-a977-2bb14438862b",
+        "source": "EDEXCEL nov 2021, Paper 2 (H), Q1(a)(ii)",
+        "question": "The population of native white-clawed crayfish in English rivers is decreasing due to an increasing population of American imported signal crayfish.\n\nAmerican imported signal crayfish may eat white-clawed crayfish.\n\n**Explain one other reason why the increasing population of American imported signal crayfish may have caused the decrease in white-clawed crayfish.**",
+        "marks": 2,
+        "think": [
+          "Predation is already given, so pick another biotic factor.",
+          "Either: what might the two species both need? Or: what might the new species bring with it?"
         ],
-        "tip": "Any three scores one mark each. Name the factor and the instrument."
+        "answer_points": [
+          "**Competition** between the two species…",
+          "…for resources such as food or habitat.",
+          "Or: the signal crayfish may carry **microorganisms or parasites**…",
+          "…which cause **disease** in the native crayfish."
+        ],
+        "tip": "Give one reason with its explanation: the factor, then what it does."
       },
       "extra": [
         {
-          "heading": "Measuring abiotic factors",
-          "blocks": [
-            {
-              "type": "table",
-              "columns": [
-                "Abiotic factor",
-                "How to measure it"
-              ],
-              "rows": [
-                [
-                  "Temperature",
-                  "Thermometer"
-                ],
-                [
-                  "Light",
-                  "Light meter (lux meter)"
-                ],
-                [
-                  "Soil water",
-                  "Water meter or sensor"
-                ],
-                [
-                  "Rainfall",
-                  "Measuring cylinder or beaker"
-                ],
-                [
-                  "Humidity",
-                  "Humidity meter or sensor"
-                ],
-                [
-                  "Soil pH",
-                  "pH meter"
-                ],
-                [
-                  "Wind",
-                  "Wind sock or wind meter"
-                ]
-              ]
-            }
-          ]
-        },
-        {
           "heading": "Pollutants",
+          "stop": { "emoji": "🏭", "word": "Harmful chemicals" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Pollutants are abiotic factors that can harm organisms."
+              "text": "Your course also asks about **pollutants**: harmful substances people add to the environment. They are abiotic factors."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Pollutants include chemicals that make rain or water acidic.",
-                "They can kill organisms or reduce how many survive and reproduce.",
-                "This can reduce the number of species in a community."
+                { "emoji": "🌧️", "lead": "Acid rain:", "text": "lowers the pH of lakes and soil, so fewer species can survive there." },
+                { "emoji": "🧴", "lead": "Toxic chemicals:", "text": "can poison organisms directly and kill them." },
+                { "emoji": "🐟", "lead": "Sewage or fertiliser in rivers:", "text": "can lower dissolved oxygen, so fish and other animals die." }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Polluted places usually hold fewer species, and only those that can tolerate the pollutant."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why can sewage in a river kill fish?",
+              "options": ["It lowers the dissolved oxygen", "It raises the temperature to boiling", "It adds a new predator"],
+              "answer": 0,
+              "right": "Right. Fish need dissolved oxygen for respiration.",
+              "wrong": "Not quite. What do fish need from the water to respire?"
             }
           ]
         }
       ]
     },
     "ocr": {
-      "spec_codes": [
-        "OCR 4.1f"
-      ],
+      "spec_codes": ["OCR 4.1f"],
       "worked_example": {
         "exemplar_id": "0a5c2031-6679-4239-9129-1d73d8f6feec",
         "source": "OCR jun 2018, Paper 4, Q21(d)",
-        "question": "A student investigates the effect of acid rain on seed growth. She dips some cotton wool in 20 cm³ of water, puts 20 mustard seeds onto the cotton wool and places it inside a flask. She puts the remaining water into the flask. She repeats this four more times, each time using different solutions of water and dilute sulfuric acid. After 8 days she counts how many of the seeds have germinated.\n\nVolume of water in flask (cm³) | Volume of dilute sulfuric acid in flask (cm³) | Number of seeds that germinated\n20 | 0 | 18\n16 | 4 | 15\n8 | 12 | 13\n4 | 16 | 6\n0 | 20 | 2\n\nExplain what this experiment shows about the effect of acid rain on seed germination.",
+        "question": "A student investigates the effect of acid rain on seed growth. She dips some cotton wool in 20 cm³ of water, puts 20 mustard seeds onto the cotton wool and places it inside a flask. She puts the remaining water into the flask. She repeats this four more times, each time using different mixtures of water and dilute sulfuric acid. After 8 days she counts how many of the seeds have germinated.\n\nVolume of water in flask (cm³) | Volume of dilute sulfuric acid in flask (cm³) | Number of seeds that germinated\n20 | 0 | 18\n16 | 4 | 15\n8 | 12 | 13\n4 | 16 | 6\n0 | 20 | 2\n\n**Explain what this experiment shows about the effect of acid rain on seed germination.**",
         "marks": 2,
-        "answer_points": [
-          "Acid rain reduces the number of seeds that germinate.",
-          "Small volumes of acid have little effect, with a rapid drop in germination between the third and fourth flask.",
-          "Some germination is still possible at the highest volume of acid, so the acid would have to be more concentrated to stop germination."
+        "think": [
+          "What happens to the number germinating as the acid goes up?",
+          "Where in the table does the number fall fastest?",
+          "Do any seeds still germinate in the most acidic flask?"
         ],
-        "tip": "Any two points score. Use the data from the table to support the answer."
+        "answer_points": [
+          "Acid rain **reduces** the number of seeds that germinate.",
+          "Small volumes of acid have little effect; the number drops sharply between the third and fourth flasks.",
+          "Some seeds still germinate in the most acid, so a higher concentration would be needed to stop germination."
+        ],
+        "tip": "Any two points. Use the numbers from the table to back up the trend."
       }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 19.4.7S"
-      ]
+      "spec_codes": ["CAIE 19.4.7S"]
     },
     "edexcel_igcse": {
-      "spec_codes": [
-        "IGCSE 4.5"
-      ],
+      "spec_codes": ["IGCSE 4.5"],
       "worked_example": {
         "exemplar_id": "a234713e-02c4-4a3b-8a67-1aab6a74c6b5",
         "source": "EDEXCEL nov 2020, Paper 1 (BR), Q4(c)(ii)",
-        "question": "The plants in a woodland are eaten by mice and caterpillars. The mice also eat the caterpillars. The mice are eaten by birds called owls.\n\nA scientist counted the mice and owls on the same summer day each year for five years. The number of mice per km² was 2 × 10³ in year 1, 2 × 10³ in year 2, 3 × 10³ in year 3, 5 × 10³ in year 4 and 1 × 10³ in year 5.\n\nSuggest why there were more mice in year 4 than in the other years.",
+        "question": "The plants in a woodland are eaten by mice and caterpillars. The mice also eat the caterpillars. The mice are eaten by birds called owls.\n\nA scientist counted the mice and owls on the same summer day each year for five years. The number of mice per km² was 2 × 10³ in year 1, 2 × 10³ in year 2, 3 × 10³ in year 3, 5 × 10³ in year 4 and 1 × 10³ in year 5.\n\n**Suggest why there were more mice in year 4 than in the other years.**",
         "marks": 3,
-        "answer_points": [
-          "More food available (plants, caterpillars or other food).",
-          "Warmer weather.",
-          "Fewer other predators.",
-          "Less disease or infection.",
-          "Higher birth rate than death rate."
+        "think": [
+          "Which biotic factors let more mice survive: food, predators, disease?",
+          "Which abiotic factor might help too?",
+          "What must be true of births and deaths for numbers to rise?"
         ],
-        "tip": "Any three of these score one mark each. Fewer owls is not credited."
+        "answer_points": [
+          "More **food** available (plants, caterpillars or other food).",
+          "**Warmer** weather.",
+          "Fewer other **predators**.",
+          "Less **disease** or infection.",
+          "A higher **birth rate** than death rate."
+        ],
+        "tip": "Any three score, one mark each. \"Fewer owls\" scores nothing here."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "802d4d7e-cf2b-4402-9ab6-f6089bcd0ffa",
       "91dd4ed9-0b8d-4b2b-ab06-772c4eac7f43",
@@ -409,14 +362,9 @@
     ],
     "exemplar_ids": [
       "b12d78cd-edfe-4a25-a926-163d2439871c",
-      "795ae571-56ba-4bf7-b2d8-d6696ec6a1f1",
+      "b97a29e7-836f-4e62-a977-2bb14438862b",
       "0a5c2031-6679-4239-9129-1d73d8f6feec",
-      "66bf96a7-75ec-49f9-a34e-ca2f96d8f256",
-      "654afbfd-d4f9-41b1-bd72-c7c4ad342998",
-      "bf1533e2-6eab-4224-a42f-d4470c2676ac",
       "a234713e-02c4-4a3b-8a67-1aab6a74c6b5"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08",
-    "checked_at": "2026-11-09"
+    ]
   }
 }

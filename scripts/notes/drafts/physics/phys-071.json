@@ -3,131 +3,113 @@
   "concept_id": "phys-071",
   "subject": "physics",
   "title": "Sound waves and hearing",
-  "key_idea": "(Higher tier) Sound travels through solids by particles vibrating and passing the vibration on. (Higher tier) The ear changes sound waves into vibrations and then nerve impulses, but only over about 20 Hz to 20 kHz. Entering a new material, frequency stays the same while speed and wavelength change.",
+  "key_idea": "Sound is vibrations passed from particle to particle. Your ear turns those vibrations into nerve impulses, but only from about **20 Hz to 20 kHz**. When sound enters a new material, its **frequency stays the same** while its speed and wavelength change.",
   "sections": [
     {
-      "heading": "Sound in solids and across boundaries",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Vibrations you hear" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) Sound is a longitudinal wave. (Higher tier) It needs particles to carry it, and it can travel through solids as well as gases and liquids."
+          "text": "Every sound starts with something vibrating. The vibration is passed through air, water or a solid until it reaches your ear. Your ear turns it into a signal your brain hears as sound."
         },
         {
-          "type": "list",
-          "items": [
-            "(Higher tier) Something vibrating, such as a hammer hitting a metal rod, makes the particles at that end vibrate.",
-            "(Higher tier) Those particles make their neighbours vibrate, and so on along the rod.",
-            "(Higher tier) The particles vibrate about fixed positions. They are not carried along the rod.",
-            "(Higher tier) The vibrations pass on as compressions and rarefactions."
+          "type": "paragraph",
+          "text": "(Physics only) If your course splits science into separate sciences, this topic is in physics only."
+        },
+        {
+          "type": "analogy",
+          "text": "People stand in a tight queue. Give the first person a push, and they bump the next, who bumps the next. The push travels to the end of the queue, but nobody walks anywhere. Each person just rocks and returns to their place.",
+          "map": [
+            { "emoji": "🧍", "lead": "The people", "text": "are the **particles** of the material." },
+            { "emoji": "👋", "lead": "The push", "text": "is the **vibration** that starts the sound." },
+            { "emoji": "➡️", "lead": "The push moving down the queue", "text": "is the **sound wave**, carrying energy along." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "When sound crosses into a new material, its speed and wavelength change but its frequency does not."
+          "text": "With no queue, the push goes nowhere. In the same way, sound needs a **medium**. In a vacuum there are no particles to pass it on, so sound cannot travel through it."
         },
+        { "type": "subheading", "text": "Key words" },
         {
-          "type": "equation",
-          "label": "Wave equation",
-          "formula": "wave speed = frequency × wavelength",
-          "arrows": [
-            {
-              "point": "wave speed",
-              "label": "Metres per second (m/s)"
-            },
-            {
-              "point": "frequency",
-              "label": "Hertz (Hz)"
-            },
-            {
-              "point": "wavelength",
-              "label": "Metres (m)"
-            }
-          ]
-        },
-        {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "The frequency is set by the source, so it stays the same.",
-            "The speed depends on the material, so it changes.",
-            "With the frequency fixed, a higher speed gives a longer wavelength."
+            { "term": "Vibration", "meaning": "A quick movement back and forth about a fixed position." },
+            { "term": "Medium", "meaning": "The material a wave travels through: a solid, a liquid or a gas." },
+            { "term": "Frequency", "meaning": "The number of vibrations each second, in **hertz (Hz)**. 1 kHz = 1000 Hz." },
+            { "term": "Compression", "meaning": "A place where the particles are squashed close together." },
+            { "term": "Rarefaction", "meaning": "A place where the particles are spread further apart." }
           ]
         },
+        {
+          "type": "quick-check",
+          "q": "A bell rings across a room. What carries the sound to your ear?",
+          "options": ["Air particles vibrating and passing it on", "Air flowing from the bell to you", "Light from the bell"],
+          "answer": 0,
+          "right": "Right. The particles only vibrate, but the vibration travels.",
+          "wrong": "Not quite. Think of the queue: does anyone actually walk to the end?"
+        }
+      ]
+    },
+    {
+      "heading": "Sound through solids (Higher tier)",
+      "stop": { "emoji": "🪵", "word": "Particle to particle" },
+      "blocks": [
         {
           "type": "paragraph",
-          "text": "Choose a material and a frequency. The speeds are typical values."
+          "text": "(Higher tier) Sound can travel through solids, and it can make solids vibrate. This stop shows how."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Something vibrates.", "text": "A tap on one end of a table makes the particles there vibrate." },
+            { "lead": "Neighbours join in.", "text": "Those particles push on their neighbours, which start to vibrate too." },
+            { "lead": "The vibration travels.", "text": "It is passed on from particle to particle, as compressions and rarefactions.", "why": "This is a longitudinal wave: the particles vibrate along the direction the sound travels." },
+            { "lead": "The particles stay put.", "text": "Each particle vibrates about a fixed position. Only the energy moves along." }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "slider",
-            "alt": "Choose the frequency of a sound and the material it travels in to see its speed and wavelength.",
-            "inputs": [
-              {
-                "id": "f",
-                "label": "Frequency",
-                "unit": "Hz",
-                "min": 250,
-                "max": 2000,
-                "step": 250,
-                "value": 500
-              },
-              {
-                "id": "v",
-                "label": "Material",
-                "choices": [
-                  {
-                    "label": "Air (340 m/s)",
-                    "value": 340
-                  },
-                  {
-                    "label": "Water (1500 m/s)",
-                    "value": 1500
-                  },
-                  {
-                    "label": "Steel (5000 m/s)",
-                    "value": 5000
-                  }
-                ]
-              }
-            ],
-            "outputs": [
-              {
-                "label": "Frequency",
-                "unit": "Hz",
-                "formula": "f",
-                "decimals": 0
-              },
-              {
-                "label": "Speed",
-                "unit": "m/s",
-                "formula": "v",
-                "decimals": 0
-              },
-              {
-                "label": "Wavelength",
-                "unit": "m",
-                "formula": "v / f",
-                "decimals": 2
-              }
-            ]
+            "kind": "figure",
+            "title": "Compressions and rarefactions",
+            "alt": "A row of lines like the layers of particles in a material, bunched together at compressions and spread apart at rarefactions. Arrow C marks a compression and arrow R marks a rarefaction.",
+            "brief": {
+              "kind": "longitudinal-wave",
+              "arrows": [
+                { "shows": "compression", "letter": "C" },
+                { "shows": "rarefaction", "letter": "R" }
+              ]
+            }
           }
         },
+        { "type": "subheading", "text": "Changing sound into vibrations, and back" },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "(Higher tier) Sound travels through solids as vibrations passed from particle to particle.",
-            "Crossing into a new material, frequency stays the same.",
-            "Speed and wavelength change together: higher speed, longer wavelength."
+            { "emoji": "👂", "lead": "Ear drum:", "text": "sound waves in air make this thin solid sheet vibrate." },
+            { "emoji": "🎙️", "lead": "Microphone:", "text": "sound waves make a thin plate (diaphragm) vibrate, and the microphone turns that into an electrical signal." },
+            { "emoji": "🔊", "lead": "Loudspeaker:", "text": "a vibrating cone pushes on the air and makes sound waves." },
+            { "emoji": "🪟", "lead": "Window:", "text": "a loud sound outside makes the glass vibrate, which makes sound waves inside." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "(Higher tier) Sound travels along a wooden fence. What do the particles of the wood do?",
+          "options": ["Vibrate about fixed positions", "Move along the fence with the sound", "Stay completely still"],
+          "answer": 0,
+          "right": "Yes. They pass the vibration on but stay where they are.",
+          "wrong": "Not quite. Remember the queue: everyone rocks, but nobody leaves their place."
         }
       ]
     },
     {
       "heading": "How the ear works (Higher tier)",
+      "stop": { "emoji": "👂", "word": "Air to nerve" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The ear changes sound waves in air into vibrations of solid parts, then into nerve impulses. Tap each part to learn its job."
+          "text": "(Higher tier) Your ear changes sound waves in air into vibrations of solid parts, and then into nerve impulses. Tap each part to learn its job."
         },
         {
           "type": "diagram",
@@ -136,255 +118,271 @@
             "alt": "Tap the parts of the ear to see what each does.",
             "prompt": "Tap a part of the ear to see how it passes on the sound.",
             "parts": [
-              {
-                "name": "Outer ear (pinna)",
-                "detail": "Collects sound waves and passes them along the ear canal."
-              },
-              {
-                "name": "Auditory canal",
-                "detail": "Carries the sound to the ear drum."
-              },
-              {
-                "name": "Ear drum",
-                "detail": "A thin membrane that vibrates when sound waves hit it."
-              },
-              {
-                "name": "Ossicles",
-                "detail": "Three small bones that pass on the vibrations and amplify them."
-              },
-              {
-                "name": "Cochlea",
-                "detail": "Liquid in the cochlea moves and makes small hairs vibrate. This starts nerve impulses."
-              },
-              {
-                "name": "Auditory nerve",
-                "detail": "Carries nerve impulses from the cochlea to the brain."
-              }
+              { "name": "Outer ear (pinna)", "detail": "Collects sound waves and directs them into the ear canal." },
+              { "name": "Ear canal", "detail": "Carries the sound waves to the ear drum." },
+              { "name": "Ear drum", "detail": "A thin membrane that vibrates when sound waves reach it." },
+              { "name": "Ossicles", "detail": "Three tiny bones that pass the vibrations on and make them bigger (amplify them)." },
+              { "name": "Cochlea", "detail": "A coiled tube of liquid. The liquid moves and makes tiny hairs vibrate, which starts nerve impulses." },
+              { "name": "Auditory nerve", "detail": "Carries the nerve impulses from the cochlea to the brain." }
             ]
           }
         },
         {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Sound waves.",
-              "text": "Sound waves in air reach the ear drum."
-            },
-            {
-              "lead": "Ear drum.",
-              "text": "It vibrates."
-            },
-            {
-              "lead": "Ossicles.",
-              "text": "They vibrate and amplify the vibration."
-            },
-            {
-              "lead": "Cochlea.",
-              "text": "Liquid in the cochlea carries the movement to small hairs, which vibrate."
-            },
-            {
-              "lead": "Brain.",
-              "text": "Nerve impulses travel along the auditory nerve to the brain, which gives the sensation of sound."
-            }
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The path of a sound through the ear: sound waves reach the ear drum, the ossicles amplify the vibration, hairs in the cochlea vibrate, and the nerve carries impulses to the brain.",
+            "stops": [
+              { "emoji": "🌬️", "label": "Ear drum", "word": "Vibrates" },
+              { "emoji": "🦴", "label": "Ossicles", "word": "Amplify" },
+              { "emoji": "🐚", "label": "Cochlea", "word": "Hairs vibrate" },
+              { "emoji": "🧠", "label": "Nerve", "word": "To the brain" }
+            ]
+          }
         },
         {
-          "type": "key-points",
-          "items": [
-            "The ear converts sound waves to vibrations of the ear drum and ossicles.",
-            "The cochlea turns the vibrations into nerve impulses.",
-            "Always mention vibrations when describing the route."
-          ]
+          "type": "tip",
+          "text": "Mark schemes for the path through the ear reward saying that each part vibrates. Naming the parts in order without the word vibrate can cap the answer at one mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "(Higher tier) Which part of the ear turns vibrations into nerve impulses?",
+          "options": ["The ear drum", "The ossicles", "The cochlea"],
+          "answer": 2,
+          "right": "Right. The hairs in the cochlea vibrate and start the nerve impulses.",
+          "wrong": "Not quite. Which part has the tiny hairs in liquid?"
         }
       ]
     },
     {
-      "heading": "The limits of human hearing (Higher tier)",
+      "heading": "The limits of hearing",
+      "stop": { "emoji": "🎚️", "word": "Too low, too high" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The conversion of sound waves to vibrations only works over a limited range of frequencies. This limits what humans can hear."
+          "text": "Humans can hear only part of the range of sound frequencies."
         },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
-            {
-              "term": "Normal range of human hearing",
-              "meaning": "From 20 Hz to 20 000 Hz (20 kHz)."
-            },
-            {
-              "term": "Infrasound",
-              "meaning": "Sound with a frequency below 20 Hz."
-            },
-            {
-              "term": "Ultrasound",
-              "meaning": "Sound with a frequency above 20 000 Hz."
-            }
+            { "emoji": "👂", "lead": "Normal human hearing:", "text": "from about **20 Hz to 20 000 Hz** (20 kHz)." },
+            { "emoji": "🐘", "lead": "Below 20 Hz:", "text": "**infrasound**. Too low for us to hear." },
+            { "emoji": "🦇", "lead": "Above 20 kHz:", "text": "**ultrasound**. Too high for us to hear." }
           ]
         },
+        { "type": "subheading", "text": "Why there is a limit (Higher tier)" },
         {
           "type": "list",
           "items": [
-            "The parts of the ear are the right size and stiffness to vibrate only over a limited range of frequencies.",
-            "Different parts of the ear vibrate at different frequencies.",
-            "At very low or very high frequencies the ear drum may not respond well, or the brain cannot interpret the signal.",
-            "The range of frequencies a person can hear changes as they get older."
+            "(Higher tier) Changing sound into vibrations of a solid only works over a **limited range of frequencies**.",
+            "(Higher tier) The ear drum, ossicles and cochlea have a certain size and stiffness, so they only vibrate well over a certain range.",
+            "(Higher tier) Different parts of the cochlea respond to different frequencies.",
+            "(Higher tier) Outside the range, the parts don't vibrate enough, so no signal reaches the brain."
           ]
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "(Higher tier) As people get older, the highest frequency they can hear gets **lower**. The tiny hairs in the cochlea that detect high frequencies get damaged."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these sounds could a person with normal hearing hear?",
+          "options": ["12 Hz", "8 kHz", "35 kHz"],
+          "answer": 1,
+          "right": "Yes. 8 kHz is 8000 Hz, inside the range of 20 Hz to 20 000 Hz.",
+          "wrong": "Not quite. Change each one into hertz and compare it with 20 Hz to 20 000 Hz."
+        }
+      ]
+    },
+    {
+      "heading": "Sound entering a new material",
+      "stop": { "emoji": "🚪", "word": "Same frequency" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When sound passes from one material into another, three things could change. Only two of them do."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Human hearing ranges from 20 Hz to 20 kHz.",
-            "Below 20 Hz is infrasound and above 20 kHz is ultrasound.",
-            "The ear only works over a limited range because its parts only vibrate over a limited range."
+            { "emoji": "🔒", "lead": "Frequency stays the same:", "text": "it is set by the source, the thing vibrating." },
+            { "emoji": "🏎️", "lead": "Speed changes:", "text": "sound travels at different speeds in different materials. It is about 340 m/s in air, much faster in water and faster still in most solids." },
+            { "emoji": "📏", "lead": "Wavelength changes with it:", "text": "faster means a **longer** wavelength; slower means a **shorter** one." }
           ]
+        },
+        {
+          "type": "equation",
+          "label": "Wave speed",
+          "formula": "v = f × λ",
+          "arrows": [
+            { "point": "v", "label": "Wave speed (m/s)" },
+            { "point": "f", "label": "Frequency (Hz)" },
+            { "point": "λ", "label": "Wavelength (m)" }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "With the frequency fixed, the wavelength is **directly proportional** to the speed. If the speed doubles, the wavelength doubles."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A note of **250 Hz** passes from air (**340 m/s**) into a wooden door, where sound travels at **4000 m/s**.",
+            "λ = v ÷ f",
+            "In air: λ = 340 ÷ 250 = 1.36 m",
+            "In wood: λ = 4000 ÷ 250 = **16 m**",
+            "The frequency is still 250 Hz, but the wavelength is much longer."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Choose a frequency and a material. The speeds are typical values."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "slider",
+            "alt": "Choose the frequency of a sound and the material it travels in to see its speed and wavelength.",
+            "inputs": [
+              { "id": "f", "label": "Frequency", "unit": "Hz", "min": 250, "max": 2000, "step": 250, "value": 500 },
+              {
+                "id": "v",
+                "label": "Material",
+                "choices": [
+                  { "label": "Air (340 m/s)", "value": 340 },
+                  { "label": "Water (1500 m/s)", "value": 1500 },
+                  { "label": "Steel (5000 m/s)", "value": 5000 }
+                ]
+              }
+            ],
+            "outputs": [
+              { "label": "Frequency", "unit": "Hz", "formula": "f", "decimals": 0 },
+              { "label": "Speed", "unit": "m/s", "formula": "v", "decimals": 0 },
+              { "label": "Wavelength", "unit": "m", "formula": "v / f", "decimals": 2 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does the frequency of a sound not change when it passes into a new material?",
+          "options": ["The frequency is set by the source", "The speed stays the same", "The wavelength stays the same"],
+          "answer": 0,
+          "right": "Right. The source keeps vibrating at the same rate, whatever the sound travels through.",
+          "wrong": "Not quite. The speed and wavelength both change. What decides how many vibrations happen each second?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "(Higher tier) State the range of frequencies that humans can normally hear.",
-      "a": "From 20 Hz to 20 000 Hz (20 kHz).",
-      "marks": 1
+      "q": "A bat's call has a frequency of 45 kHz. Explain why people cannot hear it.",
+      "a": "45 kHz is above 20 kHz, the upper limit of human hearing, so it is ultrasound.",
+      "marks": 2,
+      "points": ["Human hearing goes up to **20 kHz**", "45 kHz is above it (**ultrasound**)"]
     },
     {
-      "q": "(Higher tier) Describe how sound travels through the ear.",
-      "a": "The outer ear and ear canal carry the sound to the ear drum. The ear drum vibrates. The vibrations pass to the ossicles, which vibrate and amplify them. Liquid in the cochlea carries the movement to small hairs, which vibrate and send nerve impulses to the brain.",
-      "marks": 3
+      "q": "(Higher tier) Explain why older people often cannot hear very high-pitched sounds.",
+      "a": "As people age, the tiny hairs in the cochlea that respond to high frequencies get damaged, so the highest frequency they can hear gets lower.",
+      "marks": 2,
+      "points": ["Hairs in the **cochlea** are damaged with age", "So the **upper limit** of hearing falls"]
     },
     {
-      "q": "A sound wave of frequency 500 Hz travels from air into water. State what happens to its frequency, speed and wavelength.",
-      "a": "The frequency stays the same. The speed increases. The wavelength increases.",
-      "marks": 2
+      "q": "Under water, a sound of frequency 400 Hz has a wavelength of 3.7 m. Calculate the speed of sound in the water.",
+      "a": "v = f × λ = 400 × 3.7 = 1480 m/s.",
+      "marks": 2,
+      "points": ["v = 400 × 3.7", "**1480 m/s**"]
+    },
+    {
+      "q": "(Higher tier) Give one example of sound waves making a solid vibrate, and one example of a vibrating solid making sound waves.",
+      "a": "Sound waves make the ear drum (or a microphone's diaphragm) vibrate. A loudspeaker cone vibrates and makes sound waves.",
+      "marks": 2,
+      "points": ["Sound to solid: **ear drum** or microphone", "Solid to sound: **loudspeaker** cone or similar"]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.6.1.4"],
-      "extra": [
-        {
-          "heading": "Course level",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "(Higher tier) This topic is Higher tier content in this course."
-            }
-          ]
-        }
-      ],
-      "worked_example": {
-        "exemplar_id": "6eb1422b-32e8-44a9-aaf9-d4802a3ca7aa",
-        "source": "AQA jun 2019, Paper 2 (H), Q09.1",
-        "question": "The table gives the frequencies in the hearing ranges of five different animals.\n\nCat: 55 Hz to 77 kHz\nChicken: 125 Hz to 2 kHz\nDog: 20 Hz to 30 kHz\nGerbil: 56 Hz to 60 kHz\nHorse: 55 Hz to 33 kHz\n\nWhich one of the animals would not be able to hear ultrasound?",
-        "marks": 1,
-        "answer_points": ["Chicken."],
-        "tip": "Ultrasound is above 20 kHz. Only the chicken's range stops below this, at 2 kHz."
-      }
+      "spec_codes": ["AQA 4.6.1.4"]
     },
     "edexcel": {
       "spec_codes": ["EDEX 4.12P", "EDEX 4.16P"],
       "worked_example": {
         "exemplar_id": "242b340d-af10-46fd-80f2-4dffb41ed044",
         "source": "EDEXCEL jun 2019, Paper 1 (H), Q6(b)",
-        "question": "A long metal rod is hit at one end by a hammer.\n\nThis causes a sound wave to travel along the inside of the rod.\n\nDescribe how hitting the rod causes a sound wave to travel along the inside of the rod.",
+        "question": "A long metal rod is hit at one end by a hammer. This causes a sound wave to travel along the inside of the metal rod.\n\n**Describe how hitting the rod causes a sound wave to travel along the inside of the rod.**",
         "marks": 2,
-        "answer_points": [
-          "Particles at the end of the rod vibrate (about fixed positions).",
-          "They cause neighbouring particles to vibrate, and the vibrations are passed along the rod."
+        "think": [
+          "What do the particles at the hit end start to do?",
+          "How does that affect the particles next to them?"
         ],
-        "tip": "Atoms, ions or molecules are accepted for particles. Longitudinal waves, or compressions and rarefactions, are also credited."
-      },
-      "extra": [
-        {
-          "heading": "(Separate science) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The frequency does not change, so wavelength is **directly proportional** to speed.",
-                "For example, a sound of wavelength 80 cm in air enters water, where its speed increases by a factor of 4. Its wavelength in water is 80 × 4 = 320 cm."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "The particles at the end of the rod vibrate (about fixed positions)",
+          "They make neighbouring particles vibrate, so the vibrations are passed along the rod"
+        ],
+        "tip": "Atoms, ions or molecules are accepted for particles. Compressions and rarefactions, or a longitudinal wave, are also credited."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR P5.1f", "OCR P5.1h", "OCR P5.1i"],
       "worked_example": {
         "exemplar_id": "589d6f0b-1b96-4aac-8183-8752cc701516",
         "source": "OCR jun 2018, Paper 4, Q17(c)",
-        "question": "Sound wave disturbances, outside the ear, transfer energy to the small hairs (cilia) inside the cochlea.\n\nThe cochlea then sends nerve impulses along the auditory nerve to the brain.\n\nExplain how sound wave disturbances in the air outside the ear transfer to the small hairs (cilia) inside the cochlea.",
+        "question": "Sound wave disturbances, outside the ear, transfer energy to the small hairs (cilia) inside the cochlea. The cochlea then sends nerve impulses along the auditory nerve to the brain.\n\n**Explain how sound wave disturbances in the air outside the ear transfer to the small hairs (cilia) inside the cochlea.**",
         "marks": 3,
-        "answer_points": [
-          "Any three from: the outer ear (pinna) or auditory canal transfers the sound to the ear drum.",
-          "The ear drum vibrates.",
-          "The ossicles (small bones, anvil, hammer or stirrup) vibrate.",
-          "The ossicles amplify the vibration.",
-          "Liquid in the cochlea transmits the movement to the small hairs.",
-          "The small hairs (cilia) vibrate."
+        "think": [
+          "Start at the outside: what collects the sound and where does it go?",
+          "Which parts vibrate in turn, and which part makes the vibration bigger?",
+          "How does the movement reach the hairs?"
         ],
-        "tip": "The ear drum moving in and out is accepted for vibrates."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The frequency does not change, so wavelength is **directly proportional** to speed.",
-                "For example, a sound of wavelength 80 cm in air enters water, where its speed increases by a factor of 4. Its wavelength in water is 80 × 4 = 320 cm.",
-                "(Higher tier) As a person gets older, the highest frequency they can hear **decreases**.",
-                "(Higher tier) This is because the small hairs (cilia) in the cochlea become damaged, so high frequencies no longer start nerve impulses."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "The outer ear and ear canal pass the sound to the ear drum",
+          "The ear drum vibrates",
+          "The ossicles vibrate and amplify the vibration",
+          "Liquid in the cochlea passes the movement on, and the small hairs vibrate"
+        ],
+        "tip": "Any three of these points score. The ear drum moving in and out is accepted for vibrates."
+      }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 3.4.3", "CAIE 3.4.11S"],
-      "extra": [
-        {
-          "heading": "Speed of sound in different materials",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "(Supplement) The speed of sound depends on the state of the material."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Sound travels faster in solids than in liquids.",
-                "Sound travels faster in liquids than in gases."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "265e5a71-2d66-43e3-a556-ef976b39d239",
+        "source": "CAMBRIDGE jun 2025, Paper 22, Q25",
+        "question": "A dolphin has a range of audible frequencies of 150 Hz to 150 kHz.\n\n**Which range of frequencies can be heard both by humans with good hearing and by dolphins?**",
+        "marks": 1,
+        "think": [
+          "Write the human range: 20 Hz to 20 000 Hz.",
+          "Change the dolphin's range into hertz: 150 Hz to 150 000 Hz.",
+          "Both can hear only where the two ranges overlap."
+        ],
+        "answer_points": [
+          "150 Hz to 20 000 Hz (20 kHz)"
+        ],
+        "tip": "The overlap starts at the higher of the two lower limits and ends at the lower of the two upper limits."
+      }
     },
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 3.24P", "IGCSE 3.7", "IGCSE 3.26P"],
       "worked_example": {
         "exemplar_id": "6371da5a-57fa-4a50-b7ef-e4b85001f84e",
         "source": "EDEXCEL jun 2023, Paper 2 (PR), Q7(a)",
-        "question": "The table gives the frequencies of some different sound waves.\n\nA: 10 Hz\nB: 30 Hz\nC: 500 Hz\nD: 2000 Hz\nE: 10 000 Hz\nF: 25 000 Hz\n\nState which of these sound waves can be heard by humans.",
+        "question": "The table gives the frequencies of some different sound waves.\n\nA: 10 Hz\nB: 30 Hz\nC: 500 Hz\nD: 2000 Hz\nE: 10 000 Hz\nF: 25 000 Hz\n\n**Place ticks in the table to show which sound waves can be heard by humans.**",
         "marks": 2,
-        "answer_points": [
-          "Humans can hear frequencies from 20 Hz to 20 000 Hz.",
-          "B, C, D and E can be heard.",
-          "A is too low (below 20 Hz) and F is too high (above 20 000 Hz), so neither can be heard."
+        "think": [
+          "Humans hear from 20 Hz to 20 000 Hz.",
+          "Check each frequency against both limits."
         ],
-        "tip": "Two marks if B, C, D and E are chosen and A and F are not. Choosing A or F scores nothing."
+        "answer_points": [
+          "Tick B, C, D and E",
+          "Do not tick A (below 20 Hz) or F (above 20 000 Hz)"
+        ],
+        "tip": "Ticking A or F scores no marks at all."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "479d7adf-8b90-4cfe-ad68-274affcb55cc",
       "3af700a9-6634-4441-8925-62c3172ee4dd",
@@ -396,13 +394,12 @@
       "4cad58a9-61de-4dc5-b1cc-7ea5759416c6"
     ],
     "exemplar_ids": [
-      "6eb1422b-32e8-44a9-aaf9-d4802a3ca7aa",
-      "408a80b6-1a71-4235-bf85-b812f53cd4dc",
       "242b340d-af10-46fd-80f2-4dffb41ed044",
       "589d6f0b-1b96-4aac-8183-8752cc701516",
+      "265e5a71-2d66-43e3-a556-ef976b39d239",
       "6371da5a-57fa-4a50-b7ef-e4b85001f84e"
     ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27"
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02"
   }
 }

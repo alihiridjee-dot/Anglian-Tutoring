@@ -3,239 +3,329 @@
   "concept_id": "phys-076",
   "subject": "physics",
   "title": "Lenses",
-  "key_idea": "(Separate science) A lens forms an image by refracting light. A convex lens brings parallel rays to a principal focus and can make real or virtual images. A concave lens always makes a virtual image. Magnification = image height ÷ object height.",
+  "key_idea": "A lens forms an image by **refracting** light. A converging lens brings parallel rays to a focus and can make real or virtual images. A diverging lens spreads rays out and always makes a virtual image. Magnification = image height ÷ object height.",
   "sections": [
     {
-      "heading": "Convex and concave lenses",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Bend light, make images" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) This section covers how lenses bend light and the key words for ray diagrams."
+          "text": "Glasses, cameras, projectors and your own eyes all use lenses. A lens bends light as it passes through, so the rays make an image."
         },
+        {
+          "type": "paragraph",
+          "text": "(Physics only) On a GCSE course, lenses are in separate physics, not combined science."
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Lens",
-              "meaning": "A piece of transparent material that forms an image by refracting light."
-            },
-            {
-              "term": "Principal focus",
-              "meaning": "The point where parallel rays of light are brought together by a convex lens."
-            },
-            {
-              "term": "Focal length",
-              "meaning": "The distance from the lens to the principal focus."
-            }
+            { "term": "Lens", "meaning": "A curved piece of glass or plastic that forms an image by **refracting** light." },
+            { "term": "Converging (convex) lens", "meaning": "Thicker in the middle. It brings parallel rays together." },
+            { "term": "Diverging (concave) lens", "meaning": "Thinner in the middle. It spreads parallel rays apart." },
+            { "term": "Principal axis", "meaning": "The line through the centre of the lens, at right angles to it." },
+            { "term": "Principal focus (focal point), F", "meaning": "The point on the principal axis where rays parallel to the axis meet after a converging lens." },
+            { "term": "Focal length", "meaning": "The distance from the centre of the lens to the principal focus." }
           ]
         },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔆", "lead": "Converging lens:", "text": "a parallel beam is refracted **inwards** and meets at the principal focus." },
+            { "emoji": "🎆", "lead": "Diverging lens:", "text": "a parallel beam is refracted **outwards**. The rays seem to spread from a principal focus on the side the light came from." },
+            { "emoji": "↕️", "lead": "In diagrams:", "text": "a converging lens is a line with **arrowheads pointing out**; a diverging lens has **arrowheads pointing in**." },
+            { "emoji": "💪", "lead": "Fatter, more curved lens:", "text": "bends light more, so its focal length is **shorter**." }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "To define the principal focus, mark schemes want two things: rays **parallel to the principal axis**, and the point where they **meet after the lens**."
+        },
+        {
+          "type": "quick-check",
+          "q": "A parallel beam of light passes through a lens that is thinner in the middle. What happens to the beam?",
+          "options": ["It spreads out", "It meets at a point", "It goes straight on"],
+          "answer": 0,
+          "right": "Right. A lens thinner in the middle is diverging, so it spreads the rays apart.",
+          "wrong": "Not quite. Thinner in the middle means a diverging lens."
+        }
+      ]
+    },
+    {
+      "heading": "Ray diagrams for a converging lens",
+      "stop": { "emoji": "📐", "word": "Draw the rays" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A ray diagram finds where the image is. Draw two rays from the top of the object. Where they cross after the lens is the top of the image."
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Parallel ray.", "text": "From the top of the object, draw a ray parallel to the principal axis. After the lens it passes through **F on the far side**." },
+            { "lead": "Centre ray.", "text": "Draw a ray from the top of the object through the **centre of the lens**. It goes straight on." },
+            { "lead": "Find the image.", "text": "Where the two rays cross is the top of the image. Draw the image from the axis up (or down) to that point." },
+            { "lead": "Check with a third ray.", "text": "A ray through F on the object's side leaves the lens parallel to the axis.", "why": "Two rays are enough, but a third shows you drew them right." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A real image",
+            "alt": "Ray diagram of a converging lens of focal length 10 cm, with F and 2F marked on both sides. A 4 cm tall object stands 30 cm from the lens, beyond 2F. The ray parallel to the axis bends through F on the far side; the ray through the centre goes straight on. They cross 15 cm behind the lens, where an inverted image 2 cm tall forms, between F and 2F.",
+            "brief": { "kind": "ray-diagram", "setup": "converging-lens", "focalLength": 10, "objectDistance": 30, "objectHeight": 4, "twoF": true, "names": true }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Lens focal length **10 cm**. Object **4.0 cm** tall, **30 cm** from the lens, so beyond 2F (20 cm).",
+            "Drawn to scale, the two rays cross **15 cm** behind the lens, between F and 2F.",
+            "The image there is **2.0 cm** tall and upside down.",
+            "Magnification = 2.0 ÷ 4.0 = 0.5, so the image is **real, inverted and diminished**."
+          ]
+        },
+        { "type": "subheading", "text": "Where the object is decides the image" },
         {
           "type": "table",
-          "columns": ["Feature", "Convex (converging) lens", "Concave (diverging) lens"],
+          "columns": ["Object", "Image position", "Size", "Way up", "Real or virtual"],
           "rows": [
-            ["Shape", "Thicker in the middle", "Thinner in the middle"],
-            ["Parallel rays", "Brought together at the principal focus", "Spread out"],
-            ["Image", "Real or virtual", "Always virtual"]
+            ["Beyond 2F", "Between F and 2F", "Diminished", "Inverted", "Real"],
+            ["At 2F", "At 2F", "Same size", "Inverted", "Real"],
+            ["Between F and 2F", "Beyond 2F", "Enlarged", "Inverted", "Real"],
+            ["At F", "No image: the rays leave parallel", "–", "–", "–"],
+            ["Closer than F", "Same side as the object", "Enlarged", "Upright", "Virtual"]
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "A convex lens is drawn as a line with outward arrowheads.",
-            "A concave lens is drawn as a line with inward arrowheads.",
-            "Ray diagrams show the rays from an object, refracted by the lens, forming an image.",
-            "A ray parallel to the axis of a convex lens is refracted through the principal focus.",
-            "A ray through the centre of a lens carries straight on.",
-            "A ray parallel to the axis of a concave lens is refracted so it seems to come from the principal focus."
-          ]
+          "type": "paragraph",
+          "text": "Describe any image with three words: **enlarged**, **same size** or **diminished**; **upright** or **inverted**; **real** or **virtual**."
         },
         {
-          "type": "key-points",
-          "items": [
-            "(Separate science) A convex lens brings parallel rays to a focus at the principal focus.",
-            "The focal length is the distance from the lens to the principal focus.",
-            "A concave lens spreads parallel rays out."
-          ]
+          "type": "quick-check",
+          "q": "An object sits between F and 2F in front of a converging lens. What is the image like?",
+          "options": ["Real, inverted, enlarged", "Real, inverted, diminished", "Virtual, upright, enlarged"],
+          "answer": 0,
+          "right": "Yes. The image forms beyond 2F on the far side, bigger and upside down.",
+          "wrong": "Not quite. Check the table: the object is between F and 2F."
         }
       ]
     },
     {
       "heading": "Real and virtual images",
+      "stop": { "emoji": "👻", "word": "Real or virtual" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) This section covers the two kinds of image a lens can make."
+          "text": "Some images can be caught on a screen. Others you can only see by looking through the lens."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Real image",
-              "meaning": "Formed where light rays actually meet. It can be caught on a screen."
-            },
-            {
-              "term": "Virtual image",
-              "meaning": "Formed where light rays only appear to come from. It cannot be caught on a screen."
-            }
+            { "term": "Real image", "meaning": "Formed where rays **really meet**. It can be shown on a screen." },
+            { "term": "Virtual image", "meaning": "Formed where rays only **seem to come from** when you extend them backwards. It can't be shown on a screen." }
           ]
         },
+        { "type": "subheading", "text": "A converging lens as a magnifying glass" },
         {
-          "type": "list",
-          "items": [
-            "A convex lens can form a real image or a virtual image.",
-            "A convex lens used as a magnifying glass forms a magnified, upright, virtual image.",
-            "A concave lens always forms a virtual image.",
-            "A convex lens forms a real image when the object is further from the lens than the principal focus.",
-            "A convex lens forms a virtual image when the object is closer to the lens than the principal focus.",
-            "The image from a concave lens is upright and virtual.",
-            "To correct long sight, a convex lens refracts light inwards so that it focuses on the retina."
-          ]
+          "type": "paragraph",
+          "text": "Put the object **closer than F**. The rays spread out after the lens and never meet. Extend them backwards as dashed lines: where they meet is the image."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Convex lens: a real image",
-            "alt": "A ray diagram of a convex lens of focal length 10 cm, with a 4 cm object 25 cm from the lens, beyond 2F. One ray from the top of the object runs parallel to the axis and is refracted through F; another passes straight through the centre of the lens. They cross on the far side, forming a real, inverted, smaller image between F and 2F.",
-            "brief": {
-              "kind": "ray-diagram",
-              "setup": "converging-lens",
-              "focalLength": 10,
-              "objectDistance": 25,
-              "objectHeight": 4,
-              "twoF": true,
-              "names": true
-            }
+            "title": "A magnifying glass",
+            "alt": "Ray diagram of a converging lens of focal length 10 cm. A 2 cm tall object stands 6 cm from the lens, inside F. After the lens the rays spread apart. Traced back as dashed lines, they meet 15 cm from the lens on the object's side, at the top of an upright image 5 cm tall.",
+            "brief": { "kind": "ray-diagram", "setup": "converging-lens", "focalLength": 10, "objectDistance": 6, "objectHeight": 2, "twoF": false, "names": true }
           }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Lens focal length **10 cm**. Object **2.0 cm** tall, **6 cm** from the lens, inside F.",
+            "Traced back, the rays meet **15 cm** from the lens, on the same side as the object.",
+            "The image there is **5.0 cm** tall and the right way up.",
+            "Magnification = 5.0 ÷ 2.0 = 2.5: **virtual, upright and enlarged**."
+          ]
+        },
+        { "type": "subheading", "text": "A diverging lens" },
+        {
+          "type": "paragraph",
+          "text": "The parallel ray bends outwards, as if it came from F on the object's side. The centre ray goes straight on. Extend the bent ray back to where it meets the centre ray."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Convex lens as a magnifying glass",
-            "alt": "A ray diagram of a convex lens of focal length 10 cm, with a 2 cm object 6 cm from the lens, closer than F. The rays spread out after the lens. Traced back as dashed lines, they meet on the same side as the object, forming a virtual, upright, magnified image.",
-            "brief": {
-              "kind": "ray-diagram",
-              "setup": "converging-lens",
-              "focalLength": 10,
-              "objectDistance": 6,
-              "objectHeight": 2,
-              "twoF": false,
-              "names": true
-            }
+            "title": "A diverging lens",
+            "alt": "Ray diagram of a diverging lens of focal length 10 cm. A 3 cm tall object stands 15 cm from the lens. The parallel ray bends outwards and is traced back as a dashed line to F on the object's side; the centre ray goes straight on. They meet 6 cm from the lens on the object's side, at the top of an upright image 1.2 cm tall.",
+            "brief": { "kind": "ray-diagram", "setup": "diverging-lens", "focalLength": 10, "objectDistance": 15, "objectHeight": 3, "twoF": false, "names": true }
           }
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "(Separate science) A convex lens can make real or virtual images.",
-            "A concave lens always makes an upright, virtual image.",
-            "A magnifying glass is a convex lens making a virtual image."
+            "Lens focal length **10 cm**. Object **3.0 cm** tall, **15 cm** away.",
+            "The rays seem to come from a point **6 cm** from the lens, on the object's side.",
+            "The image is **1.2 cm** tall and the right way up.",
+            "Magnification = 1.2 ÷ 3.0 = 0.4: **virtual, upright and diminished**."
           ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔆", "lead": "Converging lens:", "text": "a **real** image if the object is beyond F; a **virtual** one if it is closer than F." },
+            { "emoji": "🎆", "lead": "Diverging lens:", "text": "**always virtual**, upright and diminished, wherever the object is." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort images into real and virtual.",
+            "prompt": "Could you catch it on a screen?",
+            "groups": ["Real", "Virtual"],
+            "items": [
+              { "text": "A film on a cinema screen", "group": 0 },
+              { "text": "The picture a camera lens forms on its sensor", "group": 0 },
+              { "text": "An image where rays really cross", "group": 0 },
+              { "text": "Print seen through a magnifying glass", "group": 1 },
+              { "text": "Any image from a diverging lens", "group": 1 },
+              { "text": "An image found by tracing rays backwards", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A diverging lens is moved closer to a toy. What kind of image does it make now?",
+          "options": ["Still virtual", "Real", "It depends on whether the toy is inside F"],
+          "answer": 0,
+          "right": "Right. A diverging lens spreads rays apart, so they never really meet: always virtual.",
+          "wrong": "Not quite. Can the rays leaving a diverging lens ever meet?"
         }
       ]
     },
     {
       "heading": "Magnification",
+      "stop": { "emoji": "🔍", "word": "How many times bigger" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) This section covers how to calculate the magnification of a lens."
+          "text": "Magnification says how many times bigger (or smaller) the image is than the object."
         },
         {
           "type": "equation",
           "label": "Magnification",
           "formula": "magnification = image height ÷ object height",
           "arrows": [
-            {
-              "point": "magnification",
-              "label": "No unit: it is a ratio"
-            }
+            { "point": "magnification", "label": "No unit: it is a ratio" },
+            { "point": "image height", "label": "mm or cm" },
+            { "point": "object height", "label": "The same unit as the image" }
+          ]
+        },
+        { "type": "equation", "label": "Image height", "formula": "image height = magnification × object height" },
+        {
+          "type": "worked",
+          "items": [
+            "A seed **4.0 mm** long looks **10 mm** long through a lens. Calculate the magnification.",
+            "magnification = image height ÷ object height",
+            "magnification = 10 ÷ 4.0",
+            "magnification = **2.5** (no unit)"
           ]
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Use the same unit for both heights, either mm or cm.",
-            "Rearrange to find a height: image height = magnification × object height, and object height = image height ÷ magnification."
-          ]
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Write the equation.",
-              "text": "magnification = image height ÷ object height"
-            },
-            {
-              "lead": "Rearrange.",
-              "text": "object height = image height ÷ magnification"
-            },
-            {
-              "lead": "Substitute and evaluate.",
-              "text": "An image 12 mm high with magnification 4: object height = 12 ÷ 4 = 3 mm"
-            }
+            { "wrong": "Dividing object height by image height", "right": "Image on top: image ÷ object" },
+            { "wrong": "Mixing mm and cm", "right": "Use the same unit for both heights" },
+            { "wrong": "Writing \"2.5 mm\" for a magnification", "right": "Magnification has no unit" }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the image height from the object height and the magnification.",
-            "question": "A lens has a magnification of {M}. The object is {h} mm high. Calculate the height of the image in mm.",
+            "alt": "Calculate the magnification of a projector lens from the image height and the object height.",
+            "question": "A projector lens makes an image {i} cm tall of a picture {o} cm tall. Calculate the magnification.",
             "variables": [
-              {
-                "id": "M",
-                "min": 2,
-                "max": 8,
-                "step": 1
-              },
-              {
-                "id": "h",
-                "min": 1,
-                "max": 4,
-                "step": 0.5
-              }
+              { "id": "i", "min": 30, "max": 90, "step": 15 },
+              { "id": "o", "min": 1.5, "max": 3, "step": 0.5 }
             ],
-            "answer": {
-              "formula": "M * h",
-              "unit": "mm",
-              "decimals": 1
-            },
-            "working": [
-              "magnification = image height ÷ object height",
-              "image height = magnification × object height",
-              "image height = {M} × {h}",
-              "image height = {answer} mm"
-            ]
+            "answer": { "formula": "i / o", "decimals": 1 },
+            "working": ["magnification = image height ÷ object height", "magnification = {i} ÷ {o}", "magnification = {answer}"]
           }
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "A lens makes an image half the height of the object. What is the magnification?",
+          "options": ["0.5", "2", "0.5 cm"],
+          "answer": 0,
+          "right": "Yes. Image ÷ object is a half, and magnification has no unit.",
+          "wrong": "Not quite. Put the image on top, and remember there is no unit."
+        }
+      ]
+    },
+    {
+      "heading": "Lenses that correct sight",
+      "stop": { "emoji": "👓", "word": "Focus on the retina" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "To see clearly, the eye must focus light exactly on the **retina** at the back of the eye. Glasses fix it when it doesn't."
+        },
+        {
+          "type": "rows",
           "items": [
-            "magnification = image height ÷ object height.",
-            "Magnification has no unit.",
-            "Use the same unit for the image height and the object height."
+            { "emoji": "📖", "lead": "Long sight:", "text": "near objects look blurred. The eye focuses their light **behind the retina**." },
+            { "emoji": "🔆", "lead": "Fix with a converging lens:", "text": "it bends the rays **inwards** before they enter the eye, so they focus **on the retina**." },
+            { "emoji": "🏔️", "lead": "Short sight:", "text": "distant objects look blurred. The eye focuses their light **in front of the retina**." },
+            { "emoji": "🎆", "lead": "Fix with a diverging lens:", "text": "it spreads the rays **outwards** first, so they focus further back, **on the retina**." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A person can read a sign across the road, but the words in a book are blurred. Which lens helps?",
+          "options": ["A converging lens", "A diverging lens"],
+          "answer": 0,
+          "right": "Yes. Near objects are blurred, so this is long sight, fixed by a converging lens.",
+          "wrong": "Not quite. Which objects are blurred, near or far?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Which two words describe the image formed by a concave lens?",
-      "a": "Upright and virtual.",
-      "marks": 2
+      "q": "A lens is thicker in the middle than at its edges. Name this type of lens and describe what it does to rays parallel to its principal axis.",
+      "a": "A converging (convex) lens. It refracts the rays so that they meet at the principal focus.",
+      "marks": 2,
+      "points": ["**Converging** (convex) lens", "Parallel rays are brought together at the **principal focus**"]
     },
     {
-      "q": "The image of a coin letter is 9.0 mm high and the magnification is 6.0. Calculate the height of the letter.",
-      "a": "object height = 9.0 ÷ 6.0 = 1.5 mm.",
-      "marks": 3
+      "q": "An object is 12 cm from a converging lens of focal length 8 cm. Describe the image formed.",
+      "a": "The object is between F and 2F, so the image is real, inverted and enlarged.",
+      "marks": 3,
+      "points": ["**Real**", "**Inverted**", "**Enlarged**"]
     },
     {
-      "q": "State what happens to rays of light parallel to the axis when they pass through a convex lens.",
-      "a": "They are refracted and brought together at the principal focus.",
-      "marks": 1
+      "q": "Explain why the image made by a diverging lens can never be shown on a screen.",
+      "a": "The rays spread out after the lens and never really meet. They only seem to come from a point behind the lens, so the image is virtual.",
+      "marks": 2,
+      "points": ["The rays **never really meet** (they spread out)", "The image is **virtual**: rays only seem to come from it"]
+    },
+    {
+      "q": "A converging lens makes an image of a candle flame 4.5 cm tall. The magnification is 0.40. Calculate the height of the image.",
+      "a": "image height = magnification × object height = 0.40 × 4.5 = 1.8 cm.",
+      "marks": 2,
+      "points": ["0.40 × 4.5", "**1.8 cm**"]
+    },
+    {
+      "q": "Name the type of lens used to correct short sight, and explain how it helps.",
+      "a": "A diverging (concave) lens. It spreads the rays out before they enter the eye, so they focus on the retina instead of in front of it.",
+      "marks": 2,
+      "points": ["**Diverging** (concave) lens", "Spreads rays out so they focus **on the retina**, not in front of it"]
     }
   ],
   "boards": {
@@ -244,112 +334,72 @@
       "worked_example": {
         "exemplar_id": "7345f879-15d1-462f-a8f8-2882c4d2f895",
         "source": "AQA jun 2019, Paper 2 (H), Q01.4",
-        "question": "A person uses a lens to read the letters on the back of a coin.\n\nThe image height of the letters on the coin is 9.0 mm.\n\nThe magnification produced by the lens is 6.0.\n\nCalculate the height of the letters on the coin.",
+        "question": "A person uses a lens to read the letters on the back of a coin.\n\nThe image height of the letters on the coin is 9.0 mm.\n\nThe magnification produced by the lens is 6.0.\n\n**Calculate the height of the letters on the coin.**",
         "marks": 3,
+        "think": [
+          "The letters on the coin are the object; you want the object height.",
+          "Write magnification = image height ÷ object height and put in the numbers.",
+          "Rearrange: object height = image height ÷ magnification."
+        ],
         "answer_points": [
           "6.0 = 9.0 ÷ object height",
           "object height = 9.0 ÷ 6.0",
           "object height = 1.5 mm"
         ],
-        "tip": "An answer of 1.5 mm scores all 3 marks. The equation is on the equation sheet, so you do not need to remember it, but you do need to rearrange it."
-      },
-      "extra": [
-        {
-          "heading": "(Separate science) Drawing a lens ray diagram",
-          "blocks": [
-            {
-              "type": "subheading",
-              "text": "Convex (converging) lens"
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Ray 1.",
-                  "text": "From the top of the object, draw a ray parallel to the principal axis. After the lens it passes through the principal focus on the far side."
-                },
-                {
-                  "lead": "Ray 2.",
-                  "text": "Draw a ray from the top of the object through the centre of the lens. It does not change direction."
-                },
-                {
-                  "lead": "Real image.",
-                  "text": "Where the two rays cross is the top of the image. A real image is on the far side of the lens and inverted."
-                },
-                {
-                  "lead": "Virtual image.",
-                  "text": "If the object is closer than the principal focus, the rays spread out after the lens. Extend them backwards as dashed lines. Where they meet is the top of an upright, virtual image on the same side as the object."
-                }
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Concave (diverging) lens"
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Ray 1.",
-                  "text": "A ray parallel to the principal axis spreads out after the lens. Extend it backwards as a dashed line to the principal focus on the same side as the object."
-                },
-                {
-                  "lead": "Ray 2.",
-                  "text": "A ray from the top of the object through the centre of the lens does not change direction."
-                },
-                {
-                  "lead": "Virtual image.",
-                  "text": "Where the dashed line meets ray 2 is the top of the image. It is upright, virtual and on the same side as the object. It gets smaller as the object moves further from the lens."
-                }
-              ]
-            }
-          ]
-        }
-      ]
+        "tip": "The right answer scores all 3 marks. Keep the heights in mm: changing 9.0 mm to cm or m first costs a mark."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 5.4P", "EDEX 5.5P", "EDEX 5.6P"],
       "worked_example": {
         "exemplar_id": "64235ff2-04bf-4f7c-8de3-a40e67d41981",
         "source": "EDEXCEL jun 2022, Paper 1 (F), Q3(b)",
-        "question": "A converging lens has a focal length of 40 cm.\n\nCalculate the power of this lens in dioptres.\n\nUse the equation\n\npower in dioptres = 1 / focal length in metres",
+        "question": "A converging lens has a focal length of 40 cm.\n\n**Calculate the power of this lens in dioptres.**\n\nUse the equation\n\npower in dioptres = 1 ÷ focal length in metres",
         "marks": 3,
-        "answer_points": [
-          "focal length = 40 cm = 0.40 m",
-          "power = 1 ÷ 0.40",
-          "power = 2.5 dioptres"
+        "think": [
+          "The equation needs the focal length in metres.",
+          "Change 40 cm into metres.",
+          "Divide 1 by the focal length in metres."
         ],
-        "tip": "One mark for the substitution, one for the evaluation and one for including the unit change. A correct answer with no working scores full marks."
+        "answer_points": [
+          "power = 1 ÷ 0.40",
+          "Evaluation, even without the unit change (2.5 to any power of ten)",
+          "power = 2.5 dioptres, with the unit change done"
+        ],
+        "tip": "A right answer with no working scores all 3 marks. Forgetting to change cm to m still earns 2."
       },
       "extra": [
         {
-          "heading": "Power of a lens",
+          "heading": "The power of a lens",
+          "stop": { "emoji": "💪", "word": "Strong lenses" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Separate science) The power of a lens tells you how strongly it bends light."
-            },
-            {
-              "type": "list",
-              "items": [
-                "A lens with a shorter focal length has a higher power.",
-                "A fatter, thicker, more curved lens has a shorter focal length and a higher power.",
-                "Converging lenses are convex and diverging lenses are concave."
-              ]
+              "text": "(Physics only) Your course also asks about the **power** of a lens: how strongly it bends light."
             },
             {
               "type": "equation",
               "label": "Power of a lens",
               "formula": "power = 1 ÷ focal length",
               "arrows": [
-                {
-                  "point": "power",
-                  "label": "Dioptres (D)"
-                },
-                {
-                  "point": "focal length",
-                  "label": "Metres (m)"
-                }
+                { "point": "power", "label": "Dioptres (D)" },
+                { "point": "focal length", "label": "Metres (m)" }
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "📏", "lead": "Shorter focal length:", "text": "**higher power**." },
+                { "emoji": "🔵", "lead": "Fatter, more curved lens:", "text": "bends light more, so it has a shorter focal length and a higher power." }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A reading lens has a power of **8.0 D**. Find its focal length in cm.",
+                "focal length = 1 ÷ power",
+                "focal length = 1 ÷ 8.0 = 0.125 m",
+                "focal length = **12.5 cm**"
               ]
             },
             {
@@ -357,104 +407,20 @@
               "diagram": {
                 "kind": "slider",
                 "alt": "Change the focal length of a lens and see its power.",
-                "inputs": [
-                  {
-                    "id": "f",
-                    "label": "Focal length",
-                    "unit": "cm",
-                    "min": 5,
-                    "max": 50,
-                    "step": 5,
-                    "value": 25
-                  }
-                ],
+                "inputs": [{ "id": "f", "label": "Focal length", "unit": "cm", "min": 6, "max": 48, "step": 6, "value": 30 }],
                 "outputs": [
-                  {
-                    "label": "Focal length in metres",
-                    "unit": "m",
-                    "formula": "f / 100",
-                    "decimals": 2
-                  },
-                  {
-                    "label": "Power of the lens",
-                    "unit": "dioptres",
-                    "formula": "1 / (f / 100)",
-                    "decimals": 1,
-                    "bar": true
-                  }
+                  { "label": "Focal length in metres", "unit": "m", "formula": "f / 100", "decimals": 2 },
+                  { "label": "Power of the lens", "unit": "dioptres", "formula": "100 / f", "decimals": 1, "bar": true }
                 ]
               }
             },
             {
-              "type": "key-points",
-              "items": [
-                "(Separate science) power = 1 ÷ focal length, with the focal length in metres.",
-                "A shorter focal length gives a higher power."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Making and magnifying an image",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "To make an image of a window on paper, place the paper behind the lens, with the window light on the other side.",
-                "Move the lens or the paper until the image is clear.",
-                "To increase magnification, use a lens of higher power, or change the distance between the object and the lens."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "(Separate science) Drawing a lens ray diagram",
-          "blocks": [
-            {
-              "type": "subheading",
-              "text": "Convex (converging) lens"
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Ray 1.",
-                  "text": "From the top of the object, draw a ray parallel to the principal axis. After the lens it passes through the principal focus on the far side."
-                },
-                {
-                  "lead": "Ray 2.",
-                  "text": "Draw a ray from the top of the object through the centre of the lens. It does not change direction."
-                },
-                {
-                  "lead": "Real image.",
-                  "text": "Where the two rays cross is the top of the image. A real image is on the far side of the lens and inverted."
-                },
-                {
-                  "lead": "Virtual image.",
-                  "text": "If the object is closer than the principal focus, the rays spread out after the lens. Extend them backwards as dashed lines. Where they meet is the top of an upright, virtual image on the same side as the object."
-                }
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Concave (diverging) lens"
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Ray 1.",
-                  "text": "A ray parallel to the principal axis spreads out after the lens. Extend it backwards as a dashed line to the principal focus on the same side as the object."
-                },
-                {
-                  "lead": "Ray 2.",
-                  "text": "A ray from the top of the object through the centre of the lens does not change direction."
-                },
-                {
-                  "lead": "Virtual image.",
-                  "text": "Where the dashed line meets ray 2 is the top of the image. It is upright, virtual and on the same side as the object."
-                }
-              ]
+              "type": "quick-check",
+              "q": "Lens A has a focal length of 0.10 m. Lens B has a focal length of 0.30 m. Which is more powerful?",
+              "options": ["Lens A", "Lens B"],
+              "answer": 0,
+              "right": "Yes. A shorter focal length means a higher power: 10 D against about 3.3 D.",
+              "wrong": "Not quite. Power = 1 ÷ focal length, so which gives the bigger number?"
             }
           ]
         }
@@ -465,171 +431,59 @@
       "worked_example": {
         "exemplar_id": "20fdcfe3-e7d4-4506-a967-12850df0eb51",
         "source": "OCR jun 2019, Paper 2, Q18(a)(ii)",
-        "question": "Lenses can be used to help people see clearly.\n\nExplain how a convex lens can correct long-sighted vision.",
+        "question": "Lenses can be used to help people see clearly.\n\n**Explain how a convex lens can correct long-sighted vision.**",
         "marks": 2,
-        "answer_points": [
-          "In long sight the rays are focused behind the retina (eyeball).",
-          "A convex lens refracts the light inwards, so it focuses on the retina."
+        "think": [
+          "Where does a long-sighted eye focus light from a near object?",
+          "What does a convex lens do to rays passing through it?",
+          "Where do the rays focus now?"
         ],
-        "tip": "A near object focused behind the retina, or an eyeball that is too short, is also accepted for the first mark."
-      },
-      "extra": [
-        {
-          "heading": "Drawing a lens ray diagram",
-          "blocks": [
-            {
-              "type": "subheading",
-              "text": "Convex (converging) lens"
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Ray 1.",
-                  "text": "From the top of the object, draw a ray parallel to the principal axis. After the lens it passes through the principal focus on the far side."
-                },
-                {
-                  "lead": "Ray 2.",
-                  "text": "Draw a ray from the top of the object through the centre of the lens. It does not change direction."
-                },
-                {
-                  "lead": "Real image.",
-                  "text": "Where the two rays cross is the top of the image. A real image is on the far side of the lens and inverted."
-                },
-                {
-                  "lead": "Virtual image.",
-                  "text": "If the object is closer than the principal focus, the rays spread out after the lens. Extend them backwards as dashed lines. Where they meet is the top of an upright, virtual image on the same side as the object."
-                }
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Concave (diverging) lens"
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Ray 1.",
-                  "text": "A ray parallel to the principal axis spreads out after the lens. Extend it backwards as a dashed line to the principal focus on the same side as the object."
-                },
-                {
-                  "lead": "Ray 2.",
-                  "text": "A ray from the top of the object through the centre of the lens does not change direction."
-                },
-                {
-                  "lead": "Virtual image.",
-                  "text": "Where the dashed line meets ray 2 is the top of the image. It is upright, virtual and on the same side as the object."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Correcting short sight",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "In short sight, rays from a distant object are focused in front of the retina.",
-                "A **concave lens** spreads the rays out before they enter the eye, so they focus on the retina."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "In long sight, the rays are focused behind the retina",
+          "A convex lens refracts the light inwards, so it focuses on the retina"
+        ],
+        "tip": "For the first mark, the scheme also accepts an eyeball that is too short."
+      }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 3.2.3.1",
-        "CAIE 3.2.3.2",
-        "CAIE 3.2.3.3",
-        "CAIE 3.2.3.4",
-        "CAIE 3.2.3.5",
-        "CAIE 3.2.3.6S",
-        "CAIE 3.2.3.7S",
-        "CAIE 3.2.3.8S"
-      ],
+      "spec_codes": ["CAIE 3.2.3.1", "CAIE 3.2.3.2", "CAIE 3.2.3.3", "CAIE 3.2.3.4", "CAIE 3.2.3.5", "CAIE 3.2.3.6S", "CAIE 3.2.3.7S", "CAIE 3.2.3.8S"],
       "worked_example": {
         "exemplar_id": "fbd1967e-e836-4cc4-9156-ef1a2a4a6975",
         "source": "CAMBRIDGE jun 2024, Paper 41, Q4(c)",
-        "question": "The lens in a magnifying glass is a converging lens.\n\nConverging lenses are used in spectacles (glasses) to correct one problem with vision.\n\nState the name of the problem and explain how a converging lens is used to correct it.",
+        "question": "The lens in a magnifying glass is a converging lens.\n\nConverging lenses are used in spectacles (glasses) to correct one problem with vision.\n\n**State the name of the problem and explain how a converging lens is used to correct it.**",
         "marks": 3,
-        "answer_points": [
-          "The problem is long-sightedness.",
-          "The converging lens moves the image towards the lens and the retina (it shortens the focal length of the combined lens).",
-          "It focuses the image on the retina (back of the eye)."
+        "think": [
+          "Which sight problem needs rays bent inwards more?",
+          "Where does that eye focus light on its own?",
+          "Where does the extra lens move the image to?"
         ],
-        "tip": "One mark for the name and two marks for the explanation."
+        "answer_points": [
+          "Long-sightedness",
+          "The lens moves the image towards the lens, onto the retina (it shortens the focal length of the lens and eye together)",
+          "It focuses the image on the retina (back of the eye)"
+        ],
+        "tip": "One mark for naming long-sightedness; the other two need where the image moves to: the retina."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "definitions",
-              "items": [
-                {
-                  "term": "Principal axis",
-                  "meaning": "The line through the centre of the lens, at right angles to it. Parallel rays travel along it or parallel to it."
-                },
-                {
-                  "term": "Virtual image",
-                  "meaning": "Formed where diverging rays seem to come from when they are extended backwards. It cannot be shown on a screen."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "F is the principal focus. 2F is twice the focal length from the lens. The image from a convex lens depends on where the object is."
-            },
-            {
-              "type": "table",
-              "columns": ["Object position", "Size", "Upright or inverted", "Real or virtual"],
-              "rows": [
-                ["Beyond 2F", "Diminished", "Inverted", "Real"],
-                ["At 2F", "Same size", "Inverted", "Real"],
-                ["Between F and 2F", "Enlarged", "Inverted", "Real"],
-                ["(Supplement) Closer than F", "Enlarged", "Upright", "Virtual"]
-              ]
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Ray 1.",
-                  "text": "From the top of the object, draw a ray parallel to the principal axis. The lens refracts it through the principal focus."
-                },
-                {
-                  "lead": "Ray 2.",
-                  "text": "From the top of the object, draw a ray through the centre of the lens. It carries straight on."
-                },
-                {
-                  "lead": "Real image.",
-                  "text": "Where the two refracted rays cross is the top of the image. Draw the image from the principal axis up to that point."
-                },
-                {
-                  "lead": "(Supplement) Virtual image.",
-                  "text": "If the object is closer than F, the rays spread out after the lens. Extend them backwards with dotted lines. They meet at the top of the virtual image."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "(Supplement) Correcting short sight",
+          "heading": "Which parts are Supplement",
+          "stop": { "emoji": "📘", "word": "Core and Supplement" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A short-sighted eye focuses distant objects in front of the retina."
+              "text": "(Supplement) In your course these parts of the note are Supplement: the ray diagram for a virtual image from a converging lens, using a single lens as a magnifying glass, and correcting long and short sight."
             },
             {
-              "type": "list",
-              "items": [
-                "A concave (diverging) lens spreads the rays out slightly before they enter the eye.",
-                "The image then forms on the retina.",
-                "Long sight is corrected with a convex lens and short sight with a concave lens."
-              ]
+              "type": "paragraph",
+              "text": "Everyone learns what lenses do to a parallel beam, the key words, ray diagrams for a real image, describing images, and what a virtual image is."
+            },
+            {
+              "type": "quick-check",
+              "q": "(Supplement) Where must the object be for a converging lens to work as a magnifying glass?",
+              "options": ["Closer to the lens than F", "Between F and 2F", "Beyond 2F"],
+              "answer": 0,
+              "right": "Yes. Inside F the image is virtual, upright and enlarged.",
+              "wrong": "Not quite. A magnifying glass makes an upright, virtual image."
             }
           ]
         }
@@ -638,8 +492,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "bbf164fb-cf14-4f6d-be44-49792ff2ef5f",
       "1da0ba28-db03-48c6-94ba-28f533897178",
@@ -660,8 +514,6 @@
       "64235ff2-04bf-4f7c-8de3-a40e67d41981",
       "20fdcfe3-e7d4-4506-a967-12850df0eb51",
       "fbd1967e-e836-4cc4-9156-ef1a2a4a6975"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    ]
   }
 }

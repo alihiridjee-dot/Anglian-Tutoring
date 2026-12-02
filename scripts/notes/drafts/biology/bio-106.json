@@ -52,7 +52,7 @@
         {
           "type": "rows",
           "items": [
-            { "emoji": "🧊", "lead": "Not decayed:", "text": "parts of an organism do not decay because a condition for decay is **missing**, such as oxygen, warmth or moisture. Examples: an insect in amber, a mammoth in ice." },
+            { "emoji": "🧊", "lead": "Not decayed:", "text": "parts of an organism do not decay because a condition for decay is **missing**, such as oxygen, warmth or moisture. Examples: an insect in amber, a body in ice." },
             { "emoji": "🪨", "lead": "Replaced by minerals:", "text": "as parts of the organism decay, they are slowly **replaced by minerals**, which form rock in the same shape." },
             { "emoji": "👣", "lead": "Traces:", "text": "preserved **traces** of organisms, such as footprints, burrows and rootlet traces." }
           ]
@@ -82,11 +82,11 @@
         },
         {
           "type": "quick-check",
-          "q": "A whole spider is found trapped in amber. How did this fossil form?",
-          "options": ["It did not decay, because a condition for decay was missing", "Minerals replaced its body", "It left a trace, like a footprint"],
+          "q": "A mammoth is found frozen in ice, with its skin and hair still there. Why did it not decay?",
+          "options": ["It was too cold for microorganisms to decay it", "Minerals replaced its body", "It was buried too deep to be found"],
           "answer": 0,
-          "right": "Right. Sealed in amber, it had no oxygen, so microorganisms could not decay it.",
-          "wrong": "Not quite. The spider itself is still there, not a copy."
+          "right": "Right. Decay needs warmth. With that condition missing, the body did not decay.",
+          "wrong": "Not quite. Its skin and hair are still there, so nothing has replaced them."
         }
       ]
     },
@@ -177,6 +177,38 @@
           "answer": 0,
           "right": "Right. The first life left almost nothing behind.",
           "wrong": "Not quite. Think about the very oldest part of the record."
+        }
+      ]
+    },
+    {
+      "heading": "Extinction",
+      "stop": { "emoji": "🦤", "word": "Gone for good" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers **extinction**: when there are **no individuals** of a species still alive. The fossil record shows that many species have become extinct."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🌡️", "lead": "Changes to the environment:", "text": "a change in climate, such as an ice age or drought, that happens faster than the species can adapt." },
+            { "emoji": "☄️", "lead": "Catastrophic events:", "text": "a huge volcanic eruption or an asteroid collision." },
+            { "emoji": "🐺", "lead": "New predators:", "text": "a new predator that the species cannot escape." },
+            { "emoji": "🎣", "lead": "Hunting and overharvesting:", "text": "people kill or collect too many, faster than the species can breed." },
+            { "emoji": "🚢", "lead": "Introduced species:", "text": "people bring in a new species that eats it or outcompetes it." },
+            { "emoji": "🦠", "lead": "New diseases:", "text": "a new pathogen that kills most of the population." },
+            { "emoji": "🥊", "lead": "Competition:", "text": "a more successful species that outcompetes it for food or habitat." },
+            { "emoji": "🏭", "lead": "Pollution:", "text": "harmful substances poison the species or its food." },
+            { "emoji": "🪓", "lead": "Habitat loss:", "text": "its habitat is destroyed." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "People bring foxes to an island. The foxes hunt a bird that nests on the ground. Which cause of extinction is this?",
+          "options": ["A new predator", "A catastrophic event", "A change in climate"],
+          "answer": 0,
+          "right": "Right. People brought the foxes in, so they are a new predator the birds never had to escape.",
+          "wrong": "Not quite. The foxes are hunting the birds."
         }
       ]
     },
@@ -274,38 +306,7 @@
           "It is often unclear when one species evolved into another, because not enough fossils have been found."
         ],
         "tip": "Any three of these score, one mark each."
-      },
-      "extra": [
-        {
-          "heading": "Extinction",
-          "stop": { "emoji": "🦤", "word": "Gone for good" },
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Your course also asks about **extinction**: when there are **no individuals** of a species still alive. The fossil record shows that many species have become extinct."
-            },
-            {
-              "type": "rows",
-              "items": [
-                { "emoji": "🌡️", "lead": "Changes to the environment:", "text": "a change in climate, such as an ice age or drought, that happens faster than the species can adapt." },
-                { "emoji": "☄️", "lead": "Catastrophic events:", "text": "a huge volcanic eruption or an asteroid collision." },
-                { "emoji": "🐺", "lead": "New predators:", "text": "a new predator, including human hunters, that the species cannot escape." },
-                { "emoji": "🦠", "lead": "New diseases:", "text": "a new pathogen that kills most of the population." },
-                { "emoji": "🥊", "lead": "Competition:", "text": "a more successful species that outcompetes it for food or habitat." },
-                { "emoji": "🪓", "lead": "Habitat loss:", "text": "its habitat is destroyed." }
-              ]
-            },
-            {
-              "type": "quick-check",
-              "q": "People bring foxes to an island. The foxes hunt a bird that nests on the ground. Which cause of extinction is this?",
-              "options": ["A new predator", "A catastrophic event", "A change in climate"],
-              "answer": 0,
-              "right": "Right. The birds never had to escape foxes before.",
-              "wrong": "Not quite. The foxes are hunting the birds."
-            }
-          ]
-        }
-      ]
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 4.6B"],
@@ -394,6 +395,8 @@
       "61ffb56d-1591-4c22-b60b-7529e8a66207",
       "52fc20f8-a698-4ae7-8eed-768f727c1da2",
       "db242e6b-62f6-4609-af70-df9a6dc1cc60"
-    ]
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02"
   }
 }

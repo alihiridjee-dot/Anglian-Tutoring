@@ -3,245 +3,283 @@
   "concept_id": "chem-090",
   "subject": "chemistry",
   "title": "Metal hydroxide precipitate tests",
-  "key_idea": "(Separate science) Sodium hydroxide solution forms insoluble metal hydroxides, seen as precipitates. Aluminium, calcium and magnesium ions give white precipitates, but only aluminium hydroxide dissolves in excess. Copper(II) is blue, iron(II) green and iron(III) brown.",
+  "key_idea": "Add sodium hydroxide solution to a solution of a metal ion and an insoluble **metal hydroxide** forms as a precipitate. Its colour, and whether it dissolves in excess, tells you the ion. Warming with sodium hydroxide also finds ammonium ions.",
   "sections": [
     {
-      "heading": "Precipitates with sodium hydroxide",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Which metal ion?" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) This section covers the colour of the precipitate each metal ion forms."
+          "text": "A salt is made of a positive ion and a negative ion. This note finds the positive one. You add sodium hydroxide solution and watch for a solid to appear."
         },
+        {
+          "type": "paragraph",
+          "text": "(Chemistry only) At GCSE this topic is for separate chemistry, not combined science. On the international courses, everyone learns it."
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Cation",
-              "meaning": "A positive ion, such as a metal ion."
-            },
-            {
-              "term": "Precipitate",
-              "meaning": "An insoluble solid that forms when two solutions are mixed."
-            },
-            {
-              "term": "Excess",
-              "meaning": "More than enough, so that all of the other reactant has reacted."
-            }
+            { "term": "Cation", "meaning": "A positive ion, such as a metal ion or the ammonium ion." },
+            { "term": "Precipitate", "meaning": "An insoluble solid that forms when two solutions are mixed." },
+            { "term": "Dropwise", "meaning": "A few drops at a time, so you see the first change." },
+            { "term": "In excess", "meaning": "Far more than is needed, so you keep adding after the first change." }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The test in three steps: dissolve the sample in water, add a few drops of sodium hydroxide solution and look, then add it in excess and look again.",
+            "stops": [
+              { "emoji": "💧", "label": "Dissolve", "word": "Sample in water" },
+              { "emoji": "🧪", "label": "A few drops", "word": "Look for a precipitate" },
+              { "emoji": "🫗", "label": "Excess", "word": "Does it dissolve?" }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "What is a precipitate?",
+          "options": ["A gas given off", "An insoluble solid that forms in a solution", "A change in colour of the solution"],
+          "answer": 1,
+          "right": "Right. It is a solid that can't dissolve, so it appears as a cloud in the liquid.",
+          "wrong": "Not quite. Think about something you could filter off."
+        }
+      ]
+    },
+    {
+      "heading": "Coloured precipitates",
+      "stop": { "emoji": "🎨", "word": "Blue, green, brown" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Three metal ions give a coloured precipitate. The colour alone names the ion, and none of them dissolves in excess sodium hydroxide."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Add a few drops of sodium hydroxide solution to a solution of the metal ion.",
-            "The metal ion and hydroxide ions react to form an insoluble **metal hydroxide**.",
-            "The metal hydroxide appears as a precipitate.",
-            "The colour of the precipitate identifies some metal ions."
-          ]
-        },
-        {
-          "type": "table",
-          "columns": ["Metal ion", "A few drops of NaOH", "Excess NaOH"],
-          "rows": [
-            ["Aluminium, Al³⁺", "White precipitate", "Precipitate dissolves"],
-            ["Calcium, Ca²⁺", "White precipitate", "Precipitate stays"],
-            ["Magnesium, Mg²⁺", "White precipitate", "Precipitate stays"],
-            ["Copper(II), Cu²⁺", "Blue precipitate", "Precipitate stays"],
-            ["Iron(II), Fe²⁺", "Green precipitate", "Precipitate stays"],
-            ["Iron(III), Fe³⁺", "Brown (red-brown) precipitate", "Precipitate stays"]
+            { "emoji": "🔵", "lead": "Copper(II), Cu²⁺:", "text": "a **blue** precipitate." },
+            { "emoji": "🟢", "lead": "Iron(II), Fe²⁺:", "text": "a **green** precipitate." },
+            { "emoji": "🟤", "lead": "Iron(III), Fe³⁺:", "text": "an **orange-brown** precipitate, also called red-brown or brown." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Pick a metal ion to see what happens when sodium hydroxide solution is added.",
+            "alt": "Pick a metal ion to see the precipitate it gives with a few drops of sodium hydroxide solution, and what happens in excess.",
             "prompt": "Pick a metal ion",
-            "result_labels": ["A few drops of NaOH", "Excess NaOH"],
+            "result_labels": ["A few drops", "In excess"],
             "options": [
               {
-                "label": "Aluminium, Al³⁺",
-                "results": [
-                  "**White** precipitate",
-                  "The precipitate **dissolves**, leaving a colourless solution"
-                ],
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "A few drops",
-                      "colour": "colourless",
-                      "precipitate": "white"
-                    },
-                    {
-                      "label": "Excess NaOH",
-                      "colour": "colourless"
-                    }
-                  ]
-                }
-              },
-              {
-                "label": "Calcium, Ca²⁺",
-                "results": ["**White** precipitate", "The precipitate does not dissolve"],
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "A few drops",
-                      "colour": "colourless",
-                      "precipitate": "white"
-                    },
-                    {
-                      "label": "Excess NaOH",
-                      "colour": "colourless",
-                      "precipitate": "white"
-                    }
-                  ]
-                }
-              },
-              {
-                "label": "Magnesium, Mg²⁺",
-                "results": ["**White** precipitate", "The precipitate does not dissolve"],
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "A few drops",
-                      "colour": "colourless",
-                      "precipitate": "white"
-                    },
-                    {
-                      "label": "Excess NaOH",
-                      "colour": "colourless",
-                      "precipitate": "white"
-                    }
-                  ]
-                }
-              },
-              {
                 "label": "Copper(II), Cu²⁺",
-                "results": ["**Blue** precipitate", "The precipitate does not dissolve"],
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "A few drops",
-                      "colour": "colourless",
-                      "precipitate": "blue"
-                    },
-                    {
-                      "label": "Excess NaOH",
-                      "colour": "colourless",
-                      "precipitate": "blue"
-                    }
-                  ]
-                }
+                "results": ["**Blue** precipitate", "Stays: it does not dissolve"],
+                "scene": { "kind": "tubes", "tubes": [ { "label": "A few drops", "colour": "colourless", "precipitate": "blue" }, { "label": "Excess", "colour": "colourless", "precipitate": "blue" } ] }
               },
               {
                 "label": "Iron(II), Fe²⁺",
-                "results": ["**Green** precipitate", "The precipitate does not dissolve"],
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "A few drops",
-                      "colour": "colourless",
-                      "precipitate": "green"
-                    },
-                    {
-                      "label": "Excess NaOH",
-                      "colour": "colourless",
-                      "precipitate": "green"
-                    }
-                  ]
-                }
+                "results": ["**Green** precipitate", "Stays: it does not dissolve"],
+                "scene": { "kind": "tubes", "tubes": [ { "label": "A few drops", "colour": "colourless", "precipitate": "green" }, { "label": "Excess", "colour": "colourless", "precipitate": "green" } ] }
               },
               {
                 "label": "Iron(III), Fe³⁺",
-                "results": [
-                  "**Brown** (red-brown) precipitate",
-                  "The precipitate does not dissolve"
-                ],
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "A few drops",
-                      "colour": "colourless",
-                      "precipitate": "brown"
-                    },
-                    {
-                      "label": "Excess NaOH",
-                      "colour": "colourless",
-                      "precipitate": "brown"
-                    }
-                  ]
-                }
+                "results": ["**Orange-brown** precipitate", "Stays: it does not dissolve"],
+                "scene": { "kind": "tubes", "tubes": [ { "label": "A few drops", "colour": "colourless", "precipitate": "brown" }, { "label": "Excess", "colour": "colourless", "precipitate": "brown" } ] }
+              },
+              {
+                "label": "Calcium, Ca²⁺",
+                "results": ["**White** precipitate", "Stays: it does not dissolve"],
+                "scene": { "kind": "tubes", "tubes": [ { "label": "A few drops", "colour": "colourless", "precipitate": "white" }, { "label": "Excess", "colour": "colourless", "precipitate": "white" } ] }
+              },
+              {
+                "label": "Aluminium, Al³⁺",
+                "results": ["**White** precipitate", "**Dissolves**, leaving a colourless solution"],
+                "scene": { "kind": "tubes", "tubes": [ { "label": "A few drops", "colour": "colourless", "precipitate": "white" }, { "label": "Excess", "colour": "colourless" } ] }
+              },
+              {
+                "label": "Zinc, Zn²⁺",
+                "results": ["**White** precipitate", "**Dissolves**, leaving a colourless solution"],
+                "scene": { "kind": "tubes", "tubes": [ { "label": "A few drops", "colour": "colourless", "precipitate": "white" }, { "label": "Excess", "colour": "colourless" } ] }
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Coloured precipitates: blue copper(II), green iron(II), brown iron(III).",
-            "Three ions give a white precipitate."
-          ]
+          "type": "tip",
+          "text": "Give the reagent and the result together. Mark schemes often give the result mark only when the reagent named is right."
+        },
+        {
+          "type": "quick-check",
+          "q": "A few drops of sodium hydroxide solution give a green precipitate. Which ion is in the solution?",
+          "options": ["Copper(II), Cu²⁺", "Iron(II), Fe²⁺", "Iron(III), Fe³⁺"],
+          "answer": 1,
+          "right": "Yes. Iron(II) hydroxide is green.",
+          "wrong": "Not quite. Copper(II) is blue. Which iron ion matches green?"
         }
       ]
     },
     {
-      "heading": "Telling the white precipitates apart",
+      "heading": "Telling the white ones apart",
+      "stop": { "emoji": "⚪", "word": "Then add excess" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers how to identify aluminium when a white precipitate forms."
+          "text": "Several ions give a **white** precipitate, so white on its own is not enough. Keep adding sodium hydroxide until it is in excess, then look again."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🫧", "lead": "Aluminium, Al³⁺, and zinc, Zn²⁺:", "text": "the white precipitate **dissolves** in excess to give a colourless solution." },
+            { "emoji": "🧱", "lead": "Calcium, Ca²⁺:", "text": "the white precipitate **stays** in excess." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "That is why you add the sodium hydroxide a few drops at a time first. Pour in a lot at once and an aluminium or zinc precipitate could dissolve before you ever see it."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "White precipitate, so it's aluminium", "right": "Add excess first: it must dissolve for aluminium" },
+            { "wrong": "Adding all the sodium hydroxide at once", "right": "Add it dropwise, then in excess" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which pair of ions both give a white precipitate that dissolves in excess sodium hydroxide?",
+          "options": ["Al³⁺ and Zn²⁺", "Al³⁺ and Ca²⁺", "Ca²⁺ and Zn²⁺"],
+          "answer": 0,
+          "right": "Right. Aluminium and zinc hydroxides both dissolve. Calcium hydroxide stays.",
+          "wrong": "Not quite. Which white precipitate stays put in excess?"
+        }
+      ]
+    },
+    {
+      "heading": "Testing for ammonium ions",
+      "stop": { "emoji": "🌫️", "word": "Warm, then sniff" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The ammonium ion, NH₄⁺, gives no precipitate. Instead, sodium hydroxide turns it into **ammonia gas**, which you test for."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Add a few drops",
-              "text": "Add a few drops of sodium hydroxide solution to the solution and look at the precipitate."
-            },
-            {
-              "lead": "A white precipitate",
-              "text": "This could be aluminium, calcium or magnesium ions. The result alone does not identify the ion."
-            },
-            {
-              "lead": "Add excess",
-              "text": "Keep adding sodium hydroxide solution until it is in excess."
-            },
-            {
-              "lead": "Look again",
-              "text": "If the precipitate dissolves to a colourless solution, the ion is aluminium. If it stays, the ion is calcium or magnesium."
-            }
+            { "lead": "Add", "text": "Add sodium hydroxide solution to the sample." },
+            { "lead": "Warm", "text": "Warm the mixture gently.", "why": "Warming drives the ammonia gas out of the solution." },
+            { "lead": "Test the gas", "text": "Hold **damp red litmus paper** at the mouth of the tube. It turns **blue**.", "why": "Ammonia is alkaline. The paper must be damp so the gas can dissolve on it." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "Damp universal indicator paper works too: it turns blue or purple. Ammonia also has a sharp, pungent smell."
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "A white precipitate on its own does not identify the ion.",
-            "Of aluminium, calcium and magnesium, only aluminium hydroxide dissolves in excess sodium hydroxide."
+            { "wrong": "Dipping the litmus paper into the mixture", "right": "Hold it above: the sodium hydroxide would turn it blue anyway" },
+            { "wrong": "Using dry litmus paper", "right": "Dampen it so the ammonia can dissolve on it" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Ammonia gas reaches damp red litmus paper. What do you see?",
+          "options": ["It turns blue", "It stays red", "It is bleached white"],
+          "answer": 0,
+          "right": "Yes. Ammonia is alkaline, so red litmus turns blue.",
+          "wrong": "Not quite. Is ammonia acidic or alkaline?"
+        }
+      ]
+    },
+    {
+      "heading": "Writing the equations",
+      "stop": { "emoji": "✍️", "word": "Ions to solid" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each precipitate is the metal hydroxide. Its formula holds one hydroxide ion for each + charge on the metal ion, so Cu²⁺ needs two and Fe³⁺ needs three."
+        },
+        {
+          "type": "equation",
+          "label": "Copper(II) sulfate with sodium hydroxide",
+          "formula": "CuSO₄(aq) + 2NaOH(aq) → Cu(OH)₂(s) + Na₂SO₄(aq)",
+          "arrows": [
+            { "point": "2NaOH", "label": "Two hydroxides for a 2+ ion" },
+            { "point": "Cu(OH)₂", "label": "Copper(II) hydroxide: blue" },
+            { "point": "(s)", "label": "Solid: the precipitate" }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Full equations like this one are for everyone. You don't need an equation for aluminium hydroxide dissolving in excess."
+        },
+        { "type": "subheading", "text": "(Higher tier) Ionic equations" },
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) Leave out the ions that don't change, here Na⁺ and SO₄²⁻. Only the metal ion and the hydroxide ions are left. (Supplement) Ionic equations are Supplement content too."
+        },
+        {
+          "type": "equation",
+          "label": "Ionic equation",
+          "formula": "Fe²⁺(aq) + 2OH⁻(aq) → Fe(OH)₂(s)",
+          "arrows": [
+            { "point": "²⁺", "label": "Charge on the metal ion" },
+            { "point": "2OH⁻", "label": "So two hydroxide ions" }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": ["Ion", "Ionic equation"],
+          "rows": [
+            ["Copper(II)", "Cu²⁺(aq) + 2OH⁻(aq) → Cu(OH)₂(s)"],
+            ["Calcium", "Ca²⁺(aq) + 2OH⁻(aq) → Ca(OH)₂(s)"],
+            ["Aluminium", "Al³⁺(aq) + 3OH⁻(aq) → Al(OH)₃(s)"],
+            ["Ammonium", "NH₄⁺(aq) + OH⁻(aq) → NH₃(g) + H₂O(l)"]
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "How many hydroxide ions are in the formula of iron(III) hydroxide?",
+          "options": ["One", "Two", "Three"],
+          "answer": 2,
+          "right": "Right. Fe³⁺ has a 3+ charge, so it needs three OH⁻: Fe(OH)₃.",
+          "wrong": "Not quite. Match the number of OH⁻ to the charge on the iron ion."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe a test to show that a solution contains copper(II) ions. Give the result.",
-      "a": "Add sodium hydroxide solution. A blue precipitate forms.",
-      "marks": 2
+      "q": "A solution contains either copper(II) ions or iron(II) ions. Describe how you would find out which, giving the result for each.",
+      "a": "Add sodium hydroxide solution. A blue precipitate means copper(II); a green precipitate means iron(II).",
+      "marks": 2,
+      "points": ["Add **sodium hydroxide solution**", "**Blue** precipitate: copper(II). **Green** precipitate: iron(II)"]
     },
     {
-      "q": "A white precipitate forms with a few drops of sodium hydroxide solution and dissolves in excess. Name the metal ion.",
-      "a": "Aluminium ions (Al³⁺).",
-      "marks": 2
+      "q": "Write a balanced equation, with state symbols, for iron(II) chloride solution reacting with sodium hydroxide solution.",
+      "a": "FeCl₂(aq) + 2NaOH(aq) → Fe(OH)₂(s) + 2NaCl(aq)",
+      "marks": 2,
+      "points": ["Correct formulae: FeCl₂ + 2NaOH → Fe(OH)₂ + 2NaCl", "Balanced, with Fe(OH)₂ as **(s)** and the rest **(aq)**"]
     },
     {
-      "q": "Give the colour of the precipitate formed with sodium hydroxide solution by iron(II) ions and by iron(III) ions.",
-      "a": "Iron(II): green. Iron(III): brown.",
-      "marks": 2
+      "q": "(Higher tier, Supplement) Write the ionic equation, with state symbols, for the formation of iron(III) hydroxide.",
+      "a": "Fe³⁺(aq) + 3OH⁻(aq) → Fe(OH)₃(s)",
+      "marks": 2,
+      "points": ["Fe³⁺ + 3OH⁻ → Fe(OH)₃", "State symbols: **(aq)**, **(aq)**, **(s)**"]
+    },
+    {
+      "q": "In the test for ammonium ions, why is the litmus paper held above the mixture and not dipped into it?",
+      "a": "The mixture contains sodium hydroxide, which is alkaline, so it would turn the litmus blue anyway. Only the gas shows that ammonia was made.",
+      "marks": 2,
+      "points": ["The mixture has **sodium hydroxide** in it, which is alkaline and turns litmus blue anyway", "Testing the **gas** shows ammonia was given off"]
+    },
+    {
+      "q": "Why is sodium hydroxide added a few drops at a time before adding it in excess?",
+      "a": "So you see any precipitate form. Some precipitates, such as aluminium or zinc hydroxide, dissolve in excess and would be missed.",
+      "marks": 1,
+      "points": ["So a precipitate that **dissolves in excess** (aluminium or zinc hydroxide) is seen before it dissolves"]
     }
   ],
   "boards": {
@@ -250,56 +288,41 @@
       "worked_example": {
         "exemplar_id": "9a19f7cf-cc0e-42f2-a239-bbce17978927",
         "source": "AQA jun 2019, Paper 2 (H), Q07.1",
-        "question": "A large amount of aluminium sulfate was accidentally added to the drinking water supply at a water treatment works.\n\nDescribe a test to show that the drinking water contained aluminium ions.\n\nGive the result of the test.",
+        "question": "A large amount of aluminium sulfate was accidentally added to the drinking water supply at a water treatment works.\n\n**Describe a test to show that the drinking water contained aluminium ions.**\n\n**Give the result of the test.**",
         "marks": 3,
-        "answer_points": [
-          "Test: add sodium hydroxide solution to a sample of the water.",
-          "A white precipitate forms.",
-          "The precipitate is soluble in excess sodium hydroxide solution."
+        "think": [
+          "Aluminium is a metal ion, so the reagent is **sodium hydroxide solution**.",
+          "A few drops give a white precipitate, but other ions do that too.",
+          "Only adding **excess** tells aluminium apart: its precipitate dissolves."
         ],
-        "tip": "The result marks depend on the correct test. The white precipitate alone does not prove aluminium; the dissolving in excess does."
+        "answer_points": [
+          "Add **sodium hydroxide solution** to a sample of the water.",
+          "A **white precipitate** forms.",
+          "The precipitate **dissolves in excess** sodium hydroxide."
+        ],
+        "tip": "The two result marks depend on naming sodium hydroxide as the test."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Magnesium ions",
+          "stop": { "emoji": "🥛", "word": "One more white" },
           "blocks": [
             {
-              "type": "equation",
-              "label": "Copper(II) sulfate with sodium hydroxide",
-              "formula": "CuSO₄(aq) + 2NaOH(aq) → Cu(OH)₂(s) + Na₂SO₄(aq)",
-              "arrows": [
-                {
-                  "point": "(aq)",
-                  "in": "CuSO₄(aq)",
-                  "label": "In solution"
-                },
-                {
-                  "point": "Cu(OH)₂",
-                  "label": "Copper(II) hydroxide: blue precipitate"
-                },
-                {
-                  "point": "(s)",
-                  "label": "Solid precipitate"
-                }
-              ]
-            },
-            {
               "type": "paragraph",
-              "text": "No equation is needed for aluminium hydroxide dissolving in excess sodium hydroxide solution."
-            },
-            {
-              "type": "subheading",
-              "text": "(Higher tier) Ionic equations"
-            },
-            {
-              "type": "paragraph",
-              "text": "Only the metal ion and hydroxide ions appear. The number of hydroxide ions equals the charge on the metal ion, so the charges balance."
+              "text": "Magnesium ions, Mg²⁺, also give a **white** precipitate with sodium hydroxide solution. Like calcium hydroxide, it **stays** in excess. So only aluminium's white precipitate dissolves out of aluminium, calcium and magnesium."
             },
             {
               "type": "equation",
-              "label": "Insoluble metal hydroxides",
-              "formula": "Al³⁺(aq) + 3OH⁻(aq) → Al(OH)₃(s)\nCa²⁺(aq) + 2OH⁻(aq) → Ca(OH)₂(s)\nMg²⁺(aq) + 2OH⁻(aq) → Mg(OH)₂(s)\nCu²⁺(aq) + 2OH⁻(aq) → Cu(OH)₂(s)\nFe²⁺(aq) + 2OH⁻(aq) → Fe(OH)₂(s)\nFe³⁺(aq) + 3OH⁻(aq) → Fe(OH)₃(s)",
-              "where": ["OH⁻: hydroxide ion, from the sodium hydroxide solution"]
+              "label": "Magnesium hydroxide",
+              "formula": "MgCl₂(aq) + 2NaOH(aq) → Mg(OH)₂(s) + 2NaCl(aq)"
+            },
+            {
+              "type": "quick-check",
+              "q": "A white precipitate stays when excess sodium hydroxide is added. Which ions could it be?",
+              "options": ["Calcium or magnesium", "Aluminium only", "Copper(II) or iron(II)"],
+              "answer": 0,
+              "right": "Right. Both calcium and magnesium hydroxides are white and stay in excess.",
+              "wrong": "Not quite. Aluminium's would dissolve, and copper and iron aren't white."
             }
           ]
         }
@@ -310,148 +333,93 @@
       "worked_example": {
         "exemplar_id": "a3921c0f-bcc7-44ba-a635-e96da511274d",
         "source": "EDEXCEL jun 2022, Paper 2 (H), Q8(a)(ii)",
-        "question": "You are given two solutions, one containing Ca²⁺ ions and the other containing Al³⁺ ions.\n\nDevise a plan to identify which solution is which.",
+        "question": "You are given two solutions, one containing Ca²⁺ ions and the other containing Al³⁺ ions.\n\n**Devise a plan to identify which solution is which.**",
         "marks": 4,
-        "answer_points": [
-          "Add sodium hydroxide solution to each solution.",
-          "A white precipitate forms in both.",
-          "Add excess sodium hydroxide: if the white precipitate dissolves, the solution contains Al³⁺.",
-          "If the white precipitate does not dissolve in excess, the solution contains Ca²⁺."
+        "think": [
+          "Both are metal ions, so use **sodium hydroxide solution**.",
+          "Both give a white precipitate at first, so that step alone can't tell them apart.",
+          "Add **excess**: one precipitate dissolves and one stays."
         ],
-        "tip": "The four marks are independent. A flame test (orange-red for Ca²⁺) is an allowed alternative for up to 2 marks."
-      },
-      "extra": [
-        {
-          "heading": "Ammonium ions",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Sodium hydroxide solution is also used to test for ammonium ions, NH₄⁺."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Add sodium hydroxide solution to the sample and warm.",
-                "A pungent gas, ammonia, is released.",
-                "The gas turns damp litmus paper blue, because it is alkaline."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "(Higher tier, Separate science) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Write each test as a balanced ionic equation with state symbols. The number of hydroxide ions in a precipitate equals the charge on the metal ion."
-            },
-            {
-              "type": "equation",
-              "label": "Ionic equations for the sodium hydroxide tests",
-              "formula": "Al³⁺(aq) + 3OH⁻(aq) → Al(OH)₃(s)\nCa²⁺(aq) + 2OH⁻(aq) → Ca(OH)₂(s)\nCu²⁺(aq) + 2OH⁻(aq) → Cu(OH)₂(s)\nFe²⁺(aq) + 2OH⁻(aq) → Fe(OH)₂(s)\nFe³⁺(aq) + 3OH⁻(aq) → Fe(OH)₃(s)\nNH₄⁺(aq) + OH⁻(aq) → NH₃(g) + H₂O(l)",
-              "where": [
-                "OH⁻: hydroxide ion, from the sodium hydroxide solution",
-                "(s): solid precipitate; (aq): in solution; (g): gas; (l): liquid"
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Add **sodium hydroxide solution** to each.",
+          "A **white precipitate** forms in both.",
+          "The precipitate that **dissolves in excess** shows Al³⁺.",
+          "The precipitate that **does not dissolve** in excess shows Ca²⁺."
+        ],
+        "tip": "Each of the four points is marked on its own, so write every step, including the white precipitate in both."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR C4.2b", "OCR C4.2d"],
       "worked_example": {
-        "exemplar_id": "06319414-cac8-42dd-92e6-fdc7b4f1658e",
-        "source": "OCR sample null, Paper 4, Q18",
-        "question": "Chemical tests are used to identify gases, anions and cations.\n\nLeila has an unknown solution.\n\nShe thinks that the solution contains copper(II) ions and bromide ions.\n\nDescribe the chemical tests she does to confirm the presence of these two ions in the solution.",
-        "marks": 4,
-        "answer_points": [
-          "Copper(II) ions: add aqueous sodium hydroxide.",
-          "This gives a blue precipitate.",
-          "Bromide ions: add aqueous silver nitrate followed by dilute nitric acid.",
-          "This gives a cream precipitate."
+        "exemplar_id": "454cd28f-3e14-4bf8-90d8-36a11c743ed8",
+        "source": "OCR nov 2021, Paper 4, Q23(b)(i)",
+        "question": "An ionic compound, Z, contains two ions.\n\nA student adds a few drops of sodium hydroxide solution to a solution of compound Z. A white precipitate forms.\n\n**Explain why this result does not identify the cation in compound Z.**",
+        "marks": 1,
+        "think": [
+          "List the ions that give a white precipitate with sodium hydroxide.",
+          "There is more than one, so white alone can't name the ion."
         ],
-        "tip": "Two marks for each ion: the reagent, then the result. The bromide test is covered in the tests for negative ions."
-      },
-      "extra": [
-        {
-          "heading": "Zinc ions",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Zinc ions also form a white precipitate with sodium hydroxide solution. Like aluminium hydroxide, zinc hydroxide dissolves in excess sodium hydroxide to give a colourless solution. Calcium hydroxide does not dissolve, so excess sodium hydroxide tells zinc from calcium."
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "**More than one cation** gives a white precipitate, such as Ca²⁺, Al³⁺ or Zn²⁺."
+        ],
+        "tip": "Naming the ions that give white is fine, but a wrong ion in the list loses the mark."
+      }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 12.5.2"],
       "worked_example": {
-        "exemplar_id": "07cc4925-f123-473b-b2fa-adecf30e9ac5",
-        "source": "CAMBRIDGE jun 2025, Paper 62, Q3(a)",
-        "question": "A student tests solid J, which is iron(II) iodide. The student dissolves solid J in water to form solution J.\n\nTo a portion of solution J, the student adds aqueous sodium hydroxide dropwise and then in excess.\n\nDescribe the observations when added dropwise and when added in excess.",
-        "marks": 2,
+        "exemplar_id": "b1f56841-5084-414c-b057-74e30e70fa1b",
+        "source": "CAMBRIDGE jun 2024, Paper 63, Q3(b)",
+        "question": "A student tests solid K, which is copper(II) carbonate. The student makes a solution from solid K, called solution M, and divides it into two portions.\n\nTo the first portion of solution M, the student adds aqueous ammonia dropwise until it is in excess.\n\n**Complete the expected observations.**",
+        "marks": 3,
+        "think": [
+          "Solution M contains copper(II) ions, Cu²⁺.",
+          "Dropwise ammonia gives the hydroxide precipitate first.",
+          "In excess, copper is the ion whose precipitate dissolves in ammonia, and the solution changes colour."
+        ],
         "answer_points": [
-          "Dropwise: a green precipitate (M1)",
-          "In excess: no further change, the green precipitate remains (M2)"
+          "A **blue precipitate** forms.",
+          "The precipitate **dissolves** in excess.",
+          "It gives a **dark blue solution**."
         ]
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Aqueous ammonia, and chromium(III)",
+          "stop": { "emoji": "🧴", "word": "A second reagent" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This course also uses aqueous ammonia, and asks for more ions. Add a few drops of the reagent, then add it in excess."
+              "text": "You can also test with **aqueous ammonia**. Add it dropwise, then in excess, just as with sodium hydroxide. The two reagents together tell apart ions that one alone cannot."
             },
             {
               "type": "table",
-              "columns": ["Metal ion", "Aqueous sodium hydroxide", "Aqueous ammonia"],
+              "columns": ["Ion", "Aqueous sodium hydroxide", "Aqueous ammonia"],
               "rows": [
-                [
-                  "Aluminium, Al³⁺",
-                  "White precipitate, dissolves in excess to give a colourless solution",
-                  "White precipitate, insoluble in excess"
-                ],
-                [
-                  "Calcium, Ca²⁺",
-                  "White precipitate, insoluble in excess",
-                  "No precipitate, or a very slight white precipitate"
-                ],
-                [
-                  "Chromium(III), Cr³⁺",
-                  "Green precipitate, dissolves in excess",
-                  "Green precipitate, insoluble in excess"
-                ],
-                [
-                  "Copper(II), Cu²⁺",
-                  "Light blue precipitate, insoluble in excess",
-                  "Light blue precipitate, dissolves in excess to give a dark blue solution"
-                ],
-                [
-                  "Iron(II), Fe²⁺",
-                  "Green precipitate, insoluble in excess",
-                  "Green precipitate, insoluble in excess"
-                ],
-                [
-                  "Iron(III), Fe³⁺",
-                  "Red-brown precipitate, insoluble in excess",
-                  "Red-brown precipitate, insoluble in excess"
-                ],
-                [
-                  "Zinc, Zn²⁺",
-                  "White precipitate, dissolves in excess to give a colourless solution",
-                  "White precipitate, dissolves in excess to give a colourless solution"
-                ]
+                ["Aluminium, Al³⁺", "White precipitate, dissolves in excess: colourless solution", "White precipitate, stays in excess"],
+                ["Calcium, Ca²⁺", "White precipitate, stays in excess", "No precipitate, or a very slight white one"],
+                ["Chromium(III), Cr³⁺", "Green precipitate, dissolves in excess: green solution", "Green precipitate, stays in excess"],
+                ["Copper(II), Cu²⁺", "Light blue precipitate, stays in excess", "Light blue precipitate, dissolves in excess: dark blue solution"],
+                ["Iron(II), Fe²⁺", "Green precipitate, stays in excess", "Green precipitate, stays in excess"],
+                ["Iron(III), Fe³⁺", "Red-brown precipitate, stays in excess", "Red-brown precipitate, stays in excess"],
+                ["Zinc, Zn²⁺", "White precipitate, dissolves in excess: colourless solution", "White precipitate, dissolves in excess: colourless solution"]
               ]
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "**Ammonium ions, NH₄⁺**: add aqueous sodium hydroxide and warm. Ammonia gas is given off.",
-                "Ammonia turns damp red litmus paper blue."
+                { "emoji": "⚪", "lead": "Aluminium or zinc?", "text": "Both dissolve in excess sodium hydroxide. Only zinc's precipitate also dissolves in excess ammonia." },
+                { "emoji": "🟢", "lead": "Chromium(III) or iron(II)?", "text": "Both are green. Only chromium(III)'s precipitate dissolves in excess sodium hydroxide." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A white precipitate dissolves in excess of both sodium hydroxide and aqueous ammonia. Which ion is it?",
+              "options": ["Zinc, Zn²⁺", "Aluminium, Al³⁺", "Calcium, Ca²⁺"],
+              "answer": 0,
+              "right": "Yes. Zinc is the only white precipitate that dissolves in excess of both.",
+              "wrong": "Not quite. Check the ammonia column: which white precipitate dissolves there?"
             }
           ]
         }
@@ -462,39 +430,28 @@
       "worked_example": {
         "exemplar_id": "5a786efa-1eaf-4f92-8af2-e128ed067d90",
         "source": "EDEXCEL jun 2022, Paper 1 (C), Q10(b)(iii)",
-        "question": "Describe a test for ammonium ions.",
+        "question": "**Describe a test for ammonium ions.**",
         "marks": 3,
+        "think": [
+          "Ammonium ions give ammonia gas with an alkali, so start with **sodium hydroxide**.",
+          "Then test the **gas**, not the solution.",
+          "Ammonia is alkaline, so give the colour change."
+        ],
         "answer_points": [
-          "Add sodium hydroxide solution (M1)",
-          "Test the gas given off with damp red litmus paper (or damp universal indicator paper) (M2)",
-          "The red litmus paper turns blue (or the universal indicator paper turns blue or purple) (M3)"
-        ]
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Sodium hydroxide solution is also used to test for ammonium ions, NH₄⁺."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Add sodium hydroxide solution to the sample and warm.",
-                "A pungent gas, ammonia, is released.",
-                "The gas turns damp red litmus paper blue, because it is alkaline."
-              ]
-            }
-          ]
-        }
-      ]
+          "Add **sodium hydroxide solution** (and warm).",
+          "Test the gas with **damp red litmus paper**.",
+          "The litmus paper turns **blue**."
+        ],
+        "tip": "Putting the litmus paper into the solution loses the last two marks."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "a7fca424-ef70-49ad-adc8-39b0088a7285",
       "748f9662-e6e7-42fb-b9ee-ff36a381c33a",
@@ -504,22 +461,10 @@
     ],
     "exemplar_ids": [
       "9a19f7cf-cc0e-42f2-a239-bbce17978927",
-      "7d9fb3a1-cf5c-405b-a1ca-da58db291425",
-      "aa695177-54f2-4c46-80af-8e6e2634b4ec",
-      "0be3aaa1-5c57-43de-b0b4-a5ad581a04fd",
-      "67f98641-8691-474f-bd21-e59a6069acbe",
-      "8869491b-8bba-4a04-9bbf-765dfe479e2f",
-      "a998c734-beba-4e42-95bc-6e028dc4dedf",
       "a3921c0f-bcc7-44ba-a635-e96da511274d",
-      "42a30676-f689-414d-9244-7aafffd24797",
-      "05305210-726d-4d76-a00f-40ee00ebd0f5",
-      "3a96e1de-5934-4d5e-a362-7d5b6dc2f8b4",
-      "06319414-cac8-42dd-92e6-fdc7b4f1658e",
       "454cd28f-3e14-4bf8-90d8-36a11c743ed8",
-      "07cc4925-f123-473b-b2fa-adecf30e9ac5",
+      "b1f56841-5084-414c-b057-74e30e70fa1b",
       "5a786efa-1eaf-4f92-8af2-e128ed067d90"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    ]
   }
 }

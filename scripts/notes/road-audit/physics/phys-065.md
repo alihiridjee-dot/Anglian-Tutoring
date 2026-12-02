@@ -9,3 +9,11 @@
 - **Misplaced**: compressions and rarefactions are core for several courses but Supplement for one, and the note never marks that course's pressure wording at all.
 - **Hard for a beginner**: "perpendicular", "parallel" and "medium" are used before they are explained, and there is no everyday picture of a wave moving while the material stays put.
 - **Checks** have no marking points, and the Cambridge worked example has no `think` lines.
+
+## Check
+
+- Every audit line is fixed in the note: road stops, quick checks, the sound-vs-light comparison, particle-to-particle passing, the slinky, the OCR pointer, the Supplement pressure wording, and marking points on every check.
+- Check 2 (a whale's call: type and particle motion) gave the same answer as past "how sound travels through air" questions; replaced with a new apply question (vibrations east-west, wave going east: longitudinal, compressions).
+- Check 5 (Sun's light but no noise) asked the same thing as the Moon quick check; replaced with a light-faster-than-sound check using rough speeds.
+- The stop tip said each kind of wave earns one mark and each mark needs the direction; some schemes give a mark for mentioning vibrations, so reworded to what all schemes reward.
+- Science, labels and worked examples checked against the pack: compressions and rarefactions stay unlabelled in the shared stops (core for most courses); only the pressure wording is Supplement.
