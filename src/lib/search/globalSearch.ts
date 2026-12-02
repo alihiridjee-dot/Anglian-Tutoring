@@ -41,7 +41,7 @@ import {
   MIN_QUERY_LENGTH,
 } from "./match";
 import { searchTerms } from "./help";
-import { noteLayerFor, type NoteBoard } from "@/lib/notes/noteFormat";
+import { layerProvesCourse, noteLayerFor, type NoteBoard } from "@/lib/notes/noteFormat";
 import {
   GROUP_LABEL,
   SEARCH_GROUPS,
@@ -150,18 +150,26 @@ function noteLayersFor(ctx: SearchContext): Partial<Record<string, NoteBoard>> {
  *
  * A student whose board isn't known is not filtered, as {@link isVisible}
  * doesn't filter them either.
+ *
+ * For combined science the layer proves nothing (separate-only AQA notes have
+ * it too), so, as on the note page, the note is on course only when a spec
+ * point on their own course links to it. `links` holds those points' courses.
  */
 export function noteOnCourse(
   ctx: SearchContext,
   subject: string,
   codes: Record<string, unknown>,
+  links: readonly (CourseOf | null)[] = [],
 ): boolean {
   if (ctx.isTutor) return true;
   const sat = ctx.boardBySubject[subject];
   if (!sat) return true;
+  if (!layerProvesCourse(ctx.level)) return links.some((c) => !!c && onOwnCourse(ctx, c));
   const layer = noteLayerFor(sat, ctx.level);
   return !!layer && codes[layer] != null;
 }
+
+type CourseOf = { subject: string; board: string; level: string };
 
 /**
  * Is this quiz on the student's course? A quiz belongs to the course of the
@@ -335,7 +343,14 @@ type QuizRow = {
 /** A note hit, with the spec codes of each layer asked for, keyed by layer. */
 type NoteRow = {
   concept_id: string;
-  note_concepts: { title: string; chapter: string | null; subject: string; level: string } | null;
+  note_concepts: {
+    title: string;
+    chapter: string | null;
+    subject: string;
+    level: string;
+    /** Only fetched for combined science: the course of each linked spec point. */
+    note_concept_spec_points?: { spec_points: { topics: CourseOf | null } | null }[];
+  } | null;
 } & Record<string, unknown>;
 
 /** Runs the live (authenticated) half of the search. */
@@ -421,10 +436,18 @@ async function searchLive(ctx: SearchContext, terms: string[]): Promise<SearchHi
   // the codes, a few bytes: a note with none isn't written for their course.
   const layers = [...new Set(Object.values(noteLayersFor(ctx)))];
   const layerCodes = layers.map((l) => `${l}:body->boards->${l}->spec_codes, `).join("");
+  // Combined science also carries the course of each spec point linked to the
+  // note, in the same request: those links decide (see noteOnCourse).
+  const linkCourses =
+    !ctx.isTutor && !layerProvesCourse(ctx.level)
+      ? ", note_concept_spec_points(spec_points(topics(subject, board, level)))"
+      : "";
   const notesQ = () => {
     let q = supabase
       .from("notes")
-      .select(`concept_id, ${layerCodes}note_concepts!inner(title, chapter, subject, level)`)
+      .select(
+        `concept_id, ${layerCodes}note_concepts!inner(title, chapter, subject, level${linkCourses})`,
+      )
       .eq("status", "approved")
       .ilike("note_concepts.title", pattern)
       .limit(FETCH_LIMIT);
@@ -565,7 +588,10 @@ async function searchLive(ctx: SearchContext, terms: string[]): Promise<SearchHi
   for (const row of (notes?.data ?? []) as unknown as NoteRow[]) {
     const concept = row.note_concepts;
     if (!concept || !isVisible(ctx, { subject: concept.subject })) continue;
-    if (!noteOnCourse(ctx, concept.subject, row)) continue;
+    const links = (concept.note_concept_spec_points ?? []).map(
+      (l) => l.spec_points?.topics ?? null,
+    );
+    if (!noteOnCourse(ctx, concept.subject, row, links)) continue;
     const score = scoreRecord(
       [
         { text: concept.title, weight: 1 },

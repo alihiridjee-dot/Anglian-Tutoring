@@ -62,6 +62,15 @@ export function noteLayerFor(board: string | undefined, level: string | null | u
 }
 
 /**
+ * Does a note having the student's own layer put it on their course? Not for
+ * combined science (trilogy): separate-science-only AQA notes have the AQA
+ * layer too, so only a spec point on their own course linking to it does.
+ */
+export function layerProvesCourse(level: string | null | undefined) {
+  return level !== "gcse_trilogy";
+}
+
+/**
  * The subject a note's id names, or null for an id that isn't a note's. Every
  * id is "bio-", "chem-" or "phys-" and a number, with "a" in front for A-level
  * and "i" for IGCSE. Read from the id because a note in a subject the student
