@@ -33,6 +33,7 @@ declare
   _keep text[];
   _cap int;
   _running boolean;
+  _live boolean;
 begin
   if _uid is null then
     raise exception 'not signed in';
@@ -64,25 +65,32 @@ begin
     select 1 from subscriptions
     where student_id = _uid
       and status in ('active', 'trialing', 'paused', 'past_due', 'unpaid'));
+  -- The billing page changes subjects only on an active or trialing plan, so a
+  -- plan on hold (paused, past_due, unpaid) is told to wait, not sent there.
+  _live := exists (
+    select 1 from subscriptions
+    where student_id = _uid
+      and status in ('active', 'trialing'));
   if _running and exists (
     select 1 from student_enrolments
     where student_id = _uid
       and subject::text <> all (_keep)) then
-    raise exception 'Your plan is running, so your subjects are changed from the billing page.'
+    if _live then
+      raise exception 'Your plan is running, so your subjects are changed from the billing page.'
+        using errcode = 'check_violation';
+    end if;
+    raise exception 'Your plan is on hold, so your subjects can''t change until it is running again.'
       using errcode = 'check_violation';
   end if;
   if _running
-    and not exists (
-      select 1 from subscriptions
-      where student_id = _uid
-        and status in ('active', 'trialing'))
+    and not _live
     and exists (
       select 1 from unnest(_keep) k
       where not exists (
         select 1 from student_enrolments
         where student_id = _uid
           and subject::text = k)) then
-    raise exception 'Your plan is running, so your subjects are changed from the billing page.'
+    raise exception 'Your plan is on hold, so your subjects can''t change until it is running again.'
       using errcode = 'check_violation';
   end if;
 

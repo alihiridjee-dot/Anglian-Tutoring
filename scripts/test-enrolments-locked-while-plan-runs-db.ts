@@ -138,6 +138,8 @@ const state = async (id: string) => {
   return { rows, courses: [...courses].sort() };
 };
 const LOCKED = /Your plan is running, so your subjects are changed from the billing page\./;
+// A plan on hold can't change subjects on the billing page either, so it is told to wait.
+const ON_HOLD = /Your plan is on hold, so your subjects can't change until it is running again\./;
 const refused = async (id: string, picks: string[], what: string, message = LOCKED) => {
   const before = await state(id);
   let error: unknown = null;
@@ -225,9 +227,9 @@ const checks = async (when: string) => {
   // Paused, past_due and unpaid: no cap, so nothing in or out.
   for (const status of ["paused", "past_due", "unpaid"]) {
     const s = await student(["biology", "chemistry"], status);
-    await refused(s, ["biology", "chemistry", "physics"], `${when}: ${status}, add`);
-    await refused(s, ["biology"], `${when}: ${status}, drop`);
-    await refused(s, ["biology", "physics"], `${when}: ${status}, swap`);
+    await refused(s, ["biology", "chemistry", "physics"], `${when}: ${status}, add`, ON_HOLD);
+    await refused(s, ["biology"], `${when}: ${status}, drop`, ON_HOLD);
+    await refused(s, ["biology", "physics"], `${when}: ${status}, swap`, ON_HOLD);
     await allowed(
       s,
       ["biology", "chemistry"],
