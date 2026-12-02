@@ -2300,7 +2300,9 @@ input::-webkit-caps-lock-indicator {
    the height that layout assumes. `short:` is that case: a pinned bar, a box
    sized to the screen or a dialog that has to fit. No tablet or laptop is this
    short. The shell keys its sidebar off the other two: the hover rail needs a
-   screen that is wide and tall, and every other screen gets the phone drawer. */
+   screen that is wide and tall and a pointer that can hover, and every other
+   screen gets the phone drawer. A tablet is wide and tall but has only a
+   finger, so on the rail it would never see a label. */
 @custom-variant short (@media (height <= 31.25rem));
 /* A phone held upright, and only that. Narrower than any tablet (Android draws
    the line at 600px) AND driven by a finger: width alone would hand a desktop
@@ -2310,7 +2312,7 @@ input::-webkit-caps-lock-indicator {
    one variant — `hidden phone:flex` on one, `phone:hidden` on the other — so
    they are exact opposites, and no screen ever gets both or neither. */
 @custom-variant phone (@media (width < 37.5rem) and (pointer: coarse));
-@custom-variant rail (@media (width >= 48rem) and (height > 31.25rem));
+@custom-variant rail (@media (width >= 48rem) and (height > 31.25rem) and (hover: hover));
 /* The hero's side-by-side layout: a wide screen, or a phone on its side (wide
    enough for two columns, too short to stack a photo over the copy). Keep in
    step with SPLIT in landing/Hero.tsx. Two blocks, like `drawer`: a comma in
@@ -2328,6 +2330,9 @@ input::-webkit-caps-lock-indicator {
     @slot;
   }
   @media (height <= 31.25rem) {
+    @slot;
+  }
+  @media (hover: none) {
     @slot;
   }
 }

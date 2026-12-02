@@ -106,8 +106,9 @@ export function AppLayout({ title, children }: { title: string; children: ReactN
   const router = useRouter();
   const signOut = useSignOut();
   const [searchOpen, setSearchOpen] = useState(false);
-  // The phone drawer. Below `md`, and on a phone turned sideways (see `rail:`
-  // and `drawer:` in styles.css), the sidebar has no hover to expand on, so it
+  // The phone drawer. Below `md`, on a phone turned sideways, and on any touch
+  // screen such as a tablet (see `rail:` and `drawer:` in styles.css), the
+  // sidebar has no hover to expand on, so it
   // slides in from the left instead and is dismissed by the backdrop, Escape,
   // its own close button, or simply arriving somewhere.
   const [navOpen, setNavOpen] = useState(false);
@@ -231,8 +232,8 @@ export function AppLayout({ title, children }: { title: string; children: ReactN
        * The sidebar rests as an icon rail and expands on hover to reveal the
        * labels. Only this placeholder occupies layout width — the rail itself is
        * absolutely positioned and *overlays* the page as it widens, so hovering
-       * never reflows the content beside it. Tailwind's `hover:` variant is
-       * gated on `@media (hover: hover)`, so touch devices simply keep the rail.
+       * never reflows the content beside it. A touch screen can't hover, so it
+       * never gets the rail: a tablet has the phone's drawer instead.
        * The placeholder is pinned to the screen and the rail scrolls inside it,
        * so the links stay in reach however far down the page you are, and a
        * short page can't cut the bottom of the rail off. Being sticky makes it

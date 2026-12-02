@@ -72,7 +72,9 @@ export function VerifyCodeScreen({ flow }: { flow: AuthFlow }) {
  * Log in or sign up. `tier` is the plan picked on the pricing page, if any.
  * `joining` is the child's first name on a parent's "My parent is paying" link:
  * the account is a parent's and the link says which child, so there is no
- * role to pick and no invite code to type.
+ * role to pick and no invite code to type. A student's emailed invite
+ * (`flow.emailInvite`) is the same: a parent's account, and the invite waits
+ * for the email address, not a code.
  */
 export function CredentialsForm({
   flow,
@@ -86,6 +88,7 @@ export function CredentialsForm({
   const {
     mode,
     setMode,
+    emailInvite,
     role,
     setRole,
     name,
@@ -100,15 +103,23 @@ export function CredentialsForm({
     handleSubmit,
     handleForgotPassword,
   } = flow;
+  // A parent account with nothing to pick: a "My parent is paying" link, or a
+  // student's emailed invite. No role switch, no invite code.
+  const parentOnly = !!joining || emailInvite;
   // One plain line under the heading, only when it says something: which
-  // child a parent is paying for, or the plan picked on the pricing page.
+  // child a parent is paying for, the email an invite went to, or the plan
+  // picked on the pricing page.
   const subline = joining
     ? mode === "signin"
       ? `Log in, then pay for ${joining}'s plan.`
       : `Then you'll pay for ${joining}'s plan.`
-    : mode === "signup" && tier
-      ? `Great pick — you're signing up for the ${tier.replaceAll("_", " ")} plan.`
-      : null;
+    : emailInvite
+      ? mode === "signin"
+        ? "Log in, then accept your invite."
+        : "Use the email your invite came to. Then you'll accept it."
+      : mode === "signup" && tier
+        ? `Great pick — you're signing up for the ${tier.replaceAll("_", " ")} plan.`
+        : null;
   return (
     <>
       {/* One soft pill slides between the two, as in the sidebar. No track,
@@ -136,7 +147,7 @@ export function CredentialsForm({
               👋
             </span>
           </>
-        ) : joining ? (
+        ) : parentOnly ? (
           <>
             Create your parent account{" "}
             <span key="spark" className="tutor-wave" data-go aria-hidden>
@@ -154,7 +165,7 @@ export function CredentialsForm({
       </h1>
       {subline && <p className="-mt-3 mb-6 text-base leading-relaxed">{subline}</p>}
 
-      {mode === "signup" && !joining && (
+      {mode === "signup" && !parentOnly && (
         <div className="auth-switch tint-accent mb-5" data-right={role === "parent" || undefined}>
           <span className="auth-switch-pill" aria-hidden />
           {(["student", "parent"] as const).map((r) => (
@@ -188,7 +199,7 @@ export function CredentialsForm({
             />
           </Field>
         )}
-        {mode === "signup" && role === "parent" && !joining && (
+        {mode === "signup" && role === "parent" && !parentOnly && (
           <Field label="Student invite code" htmlFor="auth-invite-code">
             <input
               id="auth-invite-code"
@@ -256,7 +267,7 @@ export function CredentialsForm({
 
       <SsoButtons flow={flow} />
 
-      {mode === "signup" && !joining && (
+      {mode === "signup" && !parentOnly && (
         <p className="mt-5 text-center text-base font-semibold">
           Next you'll set up your profile and choose a plan.
         </p>

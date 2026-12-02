@@ -255,30 +255,47 @@ export function AskParentCard({
         — your account unlocks the moment they do.
       </p>
 
-      {/* Nothing here sends an email. An existing parent gets a request in their
-          account; anyone else needs the student's code, so say which happened. */}
-      {inviteOutcome === "invited" ? (
+      {/* The invite is emailed. A parent with an account also finds it waiting
+          in their account. One without signs up with that email, or faster,
+          with the student's code, so the code is offered here too. */}
+      {inviteOutcome?.status === "invited" && inviteOutcome.hasAccount ? (
         <div className="premium-card pop-card-flat flex gap-3 rounded-2xl p-4">
           <span className="icon-tile size-9 shrink-0">
             <Clock className="size-4" aria-hidden />
           </span>
           <div className="text-[0.9375rem] leading-relaxed">
-            <p className="font-bold mb-1">Request sent to {parentEmail}</p>
+            <p className="font-bold mb-1">
+              {inviteOutcome.email === "failed"
+                ? `Request sent to ${parentEmail}`
+                : `Invite emailed to ${parentEmail}`}
+            </p>
             <p>
-              It&apos;s waiting in their account — they&apos;ll see it next time they sign in, and
-              can pay for you once they accept. You can close this — sign back in any time and
-              you&apos;ll come straight back here. We&apos;ll let you in as soon as payment lands.
+              It&apos;s waiting in their account too, and they can pay for you once they accept. You
+              can close this — sign back in any time and you&apos;ll come straight back here.
+              We&apos;ll let you in as soon as payment lands.
             </p>
           </div>
         </div>
-      ) : inviteOutcome === "no_account" ? (
+      ) : inviteOutcome?.status === "invited" ? (
         <div className="premium-card pop-card-flat rounded-2xl p-4 space-y-3">
           <div className="text-[0.9375rem] leading-relaxed">
-            <p className="font-bold mb-1">No account uses {parentEmail} yet</p>
-            <p>
-              Send them your invite code. They sign up as a parent, enter the code, and are linked
-              to you straight away — then they can pay.
-            </p>
+            {inviteOutcome.email === "failed" ? (
+              <>
+                <p className="font-bold mb-1">The email to {parentEmail} didn&apos;t send</p>
+                <p>
+                  Send them your invite code instead. They sign up as a parent, enter the code, and
+                  are linked to you straight away — then they can pay.
+                </p>
+              </>
+            ) : (
+              <>
+                <p className="font-bold mb-1">Invite emailed to {parentEmail}</p>
+                <p>
+                  They make a parent account with that email, accept, and can then pay for you.
+                  Quicker still: they sign up with your invite code and are linked straight away.
+                </p>
+              </>
+            )}
           </div>
           <div className="flex flex-wrap items-center gap-2">
             <code className="premium-input flex-1 min-w-40 h-11 px-3.5 flex items-center font-mono text-base font-bold tracking-widest">

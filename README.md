@@ -170,7 +170,8 @@ stored question, mark scheme, exemplar and note without losing a character.
 - **`short:`** styles a phone on its side: 340–440px tall and as wide as a
   tablet, so every width breakpoint hands it a desktop layout it has no height
   for. Anything pinned, sized to the screen, or meant to fit on one screen needs
-  a look at `short:`. The sidebar follows `rail:` and `drawer:`, and an open
+  a look at `short:`. The sidebar follows `rail:` and `drawer:` (a touch
+  screen, tablets included, always gets the drawer: it can't hover), and an open
   conversation goes full screen with `.thread-sideways`. See
   `docs/LANDSCAPE_UX_AUDIT_2026-10-03.md`.
 - **`phone:`** is a phone held upright and nothing else: under 600px wide _and_

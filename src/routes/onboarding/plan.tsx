@@ -42,8 +42,9 @@ import {
  *   • my parent is paying — a one-time link as a QR code. The parent opens it
  *     on their own phone, signs up already linked, and pays; this page waits
  *     and lets the student in when the payment lands.
- *   • ask a parent — a request in their account if they have one, otherwise
- *     the student's invite code to pass on. The parent links, then pays.
+ *   • ask a parent — an emailed invite (also waiting in their account if they
+ *     have one), or the student's invite code to pass on. The parent links,
+ *     then pays.
  */
 export const Route = createFileRoute("/onboarding/plan")({
   head: () => ({ meta: [{ title: "Choose a plan | Anglia Educate" }] }),

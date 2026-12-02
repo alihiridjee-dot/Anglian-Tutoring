@@ -8,7 +8,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { invalidateGuardState } from "@/lib/auth/guardState";
 import { usePackages, useOwnPlanState } from "@/hooks/data/useBilling";
 import { useEnrolments } from "@/hooks/data/useEnrolments";
-import { INVITE_MESSAGE, useInviteParent, type InviteOutcome } from "@/hooks/data/useParentLinks";
+import { inviteMessage, useInviteParent, type InviteResult } from "@/hooks/data/useParentLinks";
 import { startCheckout } from "@/lib/billing/billing";
 import { forgetTrialCode, readTrialCode } from "@/lib/billing/trialCode";
 import { readWelcomeTourSeen, readWelcomeVideoWatched } from "@/lib/profile/welcomeTour";
@@ -106,9 +106,9 @@ export function usePlanStep({
   const [confirmRound, setConfirmRound] = useState(0);
   const [parentEmail, setParentEmail] = useState("");
   const [inviting, setInviting] = useState(false);
-  // What invite_parent_by_email actually did. It sends no email: an existing
-  // parent gets a request in their account, and anyone else needs the code.
-  const [inviteOutcome, setInviteOutcome] = useState<InviteOutcome | null>(null);
+  // What the invite did: emailed (or not this time) to a parent with an
+  // account or without one, or refused.
+  const [inviteOutcome, setInviteOutcome] = useState<InviteResult | null>(null);
   const invite = useInviteParent();
   // A code from the emailed link, read after mount so the server render and
   // the first client render agree.
@@ -200,10 +200,12 @@ export function usePlanStep({
     if (!parentEmail.trim()) return toast.error("Enter your parent's email first.");
     setInviting(true);
     try {
-      const outcome = await invite.mutateAsync(parentEmail.trim().toLowerCase());
-      setInviteOutcome(outcome);
-      if (outcome === "invited") toast.success(INVITE_MESSAGE.invited);
-      else toast.info(INVITE_MESSAGE[outcome]);
+      const address = parentEmail.trim().toLowerCase();
+      const result = await invite.mutateAsync(address);
+      setInviteOutcome(result);
+      if (result.status === "invited" && result.email === "sent") {
+        toast.success(inviteMessage(result, address));
+      } else toast.info(inviteMessage(result, address));
     } catch (err) {
       toast.error(err instanceof Error ? err.message : "Couldn't send that invite.");
     } finally {
