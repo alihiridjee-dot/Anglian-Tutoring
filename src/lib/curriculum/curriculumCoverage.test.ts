@@ -108,6 +108,36 @@ describe("Coverage", () => {
     expect(withCambridge.boardsFor("gcse")).toEqual(["edexcel", "aqa", "ocr"]);
   });
 
+  test("OxfordAQA is never offered, even with its spec loaded", () => {
+    // Its spec is in the database but it has no notes, papers, videos or
+    // practice, so a family who picked it would land on an empty course.
+    const withOxford = new Coverage([
+      ...LIVE,
+      row("igcse", "cambridge", "biology", 120),
+      row("igcse", "cambridge", "chemistry", 130),
+      row("igcse", "cambridge", "physics", 140),
+      row("igcse", "oxford_aqa", "biology", 180),
+      row("igcse", "oxford_aqa", "chemistry", 190),
+      row("igcse", "oxford_aqa", "physics", 195),
+    ]);
+    expect(withOxford.has("igcse", "oxford_aqa", "biology")).toBe(false);
+    expect(withOxford.offersBoard("igcse", "oxford_aqa")).toBe(false);
+    expect(withOxford.boardsFor("igcse")).toEqual(["edexcel", "cambridge"]);
+    expect(withOxford.boardsForSubject("igcse", "physics")).toEqual(["cambridge"]);
+    expect(withOxford.boardsOffered("igcse", "biology")).not.toContain("oxford_aqa");
+    expect(withOxford.subjectsFor("igcse", "oxford_aqa")).toEqual([]);
+    // Hiding it never empties the level: Cambridge and Edexcel still teach it.
+    expect(withOxford.offersBoard("igcse", "cambridge")).toBe(true);
+    expect(withOxford.offersBoard("igcse", "edexcel")).toBe(true);
+    expect(withOxford.offersLevel("igcse")).toBe(true);
+  });
+
+  test("a level held only by OxfordAQA is not offered", () => {
+    const onlyOxford = new Coverage([row("igcse", "oxford_aqa", "physics", 195)]);
+    expect(onlyOxford.levels()).toEqual([]);
+    expect(onlyOxford.offersLevel("igcse")).toBe(false);
+  });
+
   test("results follow taxonomy order, not row order", () => {
     const shuffled = new Coverage([
       row("gcse", "ocr", "physics"),

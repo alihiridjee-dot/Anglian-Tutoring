@@ -186,10 +186,11 @@ function BoardStep() {
         <p className="mt-1 text-xs text-muted-foreground">
           Not sure? It's on the front of your exam papers. You can change this later.
         </p>
-        {/* Only boards with curriculum at this level are offered, so Cambridge
-            and OxfordAQA appear once their specs are loaded and never at a level
-            they don't run. If coverage fails, every board shows rather than
-            none — the same "don't gate on an error" rule as the levels above. */}
+        {/* Only boards with curriculum at this level are offered, so a board
+            appears once its spec is loaded and never at a level it doesn't run
+            (OxfordAQA stays hidden until it has a course: BOARDS_WITHOUT_COURSE).
+            If coverage fails, every other board shows rather than none — the
+            same "don't gate on an error" rule as the levels above. */}
         {coverageLoading ? (
           <Spinner className="py-6" />
         ) : (
