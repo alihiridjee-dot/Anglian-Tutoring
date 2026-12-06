@@ -219,7 +219,7 @@ export const transformer: FigureKind<TransformerBrief> = {
     {
       subject: "physics",
       question:
-        "Explain how the transformer shown changes the voltage, and state whether it is a step-up or a step-down transformer.",
+        "The transformer shown is 100% efficient. The current in the secondary coil is 0.5 A. Calculate the current in the primary coil.",
       brief: { kind: "transformer", vp: 12, vs: 48, np: 200, ns: 800, letters: {} },
     },
   ],
