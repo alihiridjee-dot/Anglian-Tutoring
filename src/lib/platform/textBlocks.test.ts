@@ -300,6 +300,44 @@ describe("equations lifted out of a question", () => {
     ]);
   });
 
+  test("an energy change on the end of the line goes with the equation", () => {
+    expect(textBlocks("N₂(g) + 3H₂(g) ⇌ 2NH₃(g)   ΔH = −92 kJ/mol")).toEqual([
+      {
+        kind: "reaction",
+        stops: ["N₂(g) + 3H₂(g)", "2NH₃(g)"],
+        arrows: [arrow([], [], true)],
+        energy: "ΔH = −92 kJ/mol",
+      },
+    ]);
+    for (const [q, energy] of [
+      ["N₂(g) + 3H₂(g) ⇌ 2NH₃(g)   ΔH = −92 kJ / mol", "ΔH = −92 kJ / mol"],
+      ["CaCO₃(s) → CaO(s) + CO₂(g)  ΔH = +178 kJ mol⁻¹", "ΔH = +178 kJ mol⁻¹"],
+      ["N₂H₄(g) → N₂(g) + 2H₂(g) ∆H = −95 kJ mol⁻¹", "∆H = −95 kJ mol⁻¹"],
+      [
+        "2H₂O₂(aq) → 2H₂O(l) + O₂(g)   ΔH = −196 kJ mol⁻¹ (for the equation as written)",
+        "ΔH = −196 kJ mol⁻¹ (for the equation as written)",
+      ],
+      ["MgCO₃(s) → MgO(s) + CO₂(g)  ∆H = ?", "∆H = ?"],
+      ["MgO(s) + 2HCl(aq) → MgCl₂(aq) + H₂O(l)  ∆H₁", "∆H₁"],
+    ]) {
+      const [block] = textBlocks(q);
+      expect(block.kind === "reaction" && block.energy).toBe(energy);
+    }
+    expect(
+      textBlocks(
+        "Reaction 2: NaHCO₃(s) + HCl(aq) → NaCl(aq) + H₂O(l) + CO₂(g)   ΔH₂ = +27 kJ mol⁻¹",
+      ),
+    ).toEqual([
+      { kind: "text", text: "Reaction 2:" },
+      {
+        kind: "reaction",
+        stops: ["NaHCO₃(s) + HCl(aq)", "NaCl(aq) + H₂O(l) + CO₂(g)"],
+        arrows: [arrow()],
+        energy: "ΔH₂ = +27 kJ mol⁻¹",
+      },
+    ]);
+  });
+
   test("a route's step lines go on its arrows, reagents over and conditions under", () => {
     const q = lines(
       "Propene is converted into propanone in three steps.",

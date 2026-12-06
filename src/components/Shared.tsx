@@ -910,6 +910,12 @@ function ReactionStrip({
           )}
         </Fragment>
       ))}
+      {reaction.energy && (
+        <span className="reaction-energy">
+          <span className="sr-only"> </span>
+          {cell(reaction.energy)}
+        </span>
+      )}
     </div>
   );
 }

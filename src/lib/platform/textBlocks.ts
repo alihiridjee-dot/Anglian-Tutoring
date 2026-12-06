@@ -14,8 +14,11 @@
 export type ReactionLabel = { text: string; catalyst: boolean };
 /** One arrow of an equation: which way it points and what is written over and under it. */
 export type ReactionArrow = { reversible: boolean; above: ReactionLabel[]; below: ReactionLabel[] };
-/** An equation or a route: its stops in the order written, and the arrow after each but the last. */
-export type Reaction = { stops: string[]; arrows: ReactionArrow[] };
+/**
+ * An equation or a route: its stops in the order written, the arrow after
+ * each but the last, and the energy change written after it, if any.
+ */
+export type Reaction = { stops: string[]; arrows: ReactionArrow[]; energy?: string };
 
 export type TextBlock =
   | { kind: "text"; text: string }
@@ -37,21 +40,31 @@ function isSide(side: string): boolean {
 }
 
 /**
+ * The energy change written after an equation: "ΔH = −92 kJ/mol",
+ * "ΔH₁ = +27 kJ mol⁻¹", "ΔH = ?" or a bare "ΔH₂", with a short bracket
+ * after it if there is one.
+ */
+const ENERGY =
+  /[\s,;]+([Δ∆][a-z]?H[^\s=]{0,4}(?:\s*=\s*(?:\?|[+\-−–]?\s*\d[\d.,]*(?:\s*k?J(?:\s*\/\s*mol|\s*mol(?:⁻¹|\^?-1))?)?))?(?:\s*\([^()]{1,40}\))?)\s*$/;
+
+/**
  * A line that is an equation and nothing else: "Cl₂ + 2KBr → 2KCl + Br₂",
  * a word equation, or a route of several steps, "propene → Y → propanone".
- * The arrows are the ones written, in the places written. Null for a
+ * The arrows are the ones written, in the places written, and an energy
+ * change on the end of the line goes with the equation. Null for a
  * sentence that only mentions an equation, which stays a sentence.
  */
 function equationOf(line: string): Reaction | null {
   const t = line.trim();
   if (!/[→⇌]/.test(t) || t.length > 160) return null;
-  const pieces = t.split(/\s*([→⇌])\s*/);
+  const energy = ENERGY.exec(t);
+  const pieces = (energy ? t.slice(0, energy.index) : t).split(/\s*([→⇌])\s*/);
   const stops = pieces.filter((_, i) => i % 2 === 0);
   if (!stops.every(isSide)) return null;
   const arrows = pieces
     .filter((_, i) => i % 2 === 1)
     .map((a) => ({ reversible: a === "⇌", above: [], below: [] }));
-  return { stops, arrows };
+  return energy ? { stops, arrows, energy: energy[1] } : { stops, arrows };
 }
 
 /** "Step 2: NaOH(aq); heat under reflux", or "Conditions: …" under a one-step equation. */
