@@ -16,7 +16,7 @@ const problem = (value: unknown) => {
 const drawn = (brief: unknown) => {
   const read = readBrief(brief);
   if ("problem" in read) throw new Error(read.problem);
-  return { brief: read.brief as StoichiometryBarBrief, ...drawWithCode(read.brief)! };
+  return { brief: read.brief as unknown as StoichiometryBarBrief, ...drawWithCode(read.brief)! };
 };
 const brief = (
   reactants: [string, number, number][],
@@ -108,9 +108,9 @@ describe("the equation must balance", () => {
         ],
       ),
     );
-    expect("brief" in read && (read.brief as StoichiometryBarBrief).reactants[0].formula).toBe(
-      "Ca(OH)₂",
-    );
+    expect(
+      "brief" in read && (read.brief as unknown as StoichiometryBarBrief).reactants[0].formula,
+    ).toBe("Ca(OH)₂");
   });
   test("coefficients in lowest terms, formulas known and different", () => {
     expect(

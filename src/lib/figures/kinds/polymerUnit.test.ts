@@ -49,7 +49,9 @@ describe("a polymer brief can no longer carry a name or caption", () => {
     );
     // Digits typed plainly are read as subscripts.
     const read = readBrief({ ...both, groups: ["H", "H", "H", "CH3"] });
-    expect("brief" in read && (read.brief as { groups: string[] }).groups[3]).toBe("CH₃");
+    expect("brief" in read && (read.brief as unknown as { groups: string[] }).groups[3]).toBe(
+      "CH₃",
+    );
   });
 
   test("the constant valency check is gone", () => {

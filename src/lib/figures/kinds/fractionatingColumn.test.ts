@@ -68,12 +68,9 @@ describe("fractions come from the table, in its order", () => {
       "has petrol twice",
     );
     const read = readBrief({ ...column, fractions: ["LPG", "gasoline", "diesel", "bitumen"] });
-    expect("brief" in read && (read.brief as { fractions: string[] }).fractions).toEqual([
-      "refinery-gases",
-      "petrol",
-      "diesel-oil",
-      "bitumen",
-    ]);
+    expect("brief" in read && (read.brief as unknown as { fractions: string[] }).fractions).toEqual(
+      ["refinery-gases", "petrol", "diesel-oil", "bitumen"],
+    );
   });
 
   test("the temperatures written are the table's", () => {
