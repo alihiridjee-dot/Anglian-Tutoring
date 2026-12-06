@@ -1,248 +1,218 @@
 /**
- * Homeostasis negative-feedback control loop diagram.
- * Strictly enforces negative-feedback polarity: outcome MUST oppose stimulus
- * direction (rise -> fall, or fall -> rise) so set-point restoration is verified.
+ * A homeostasis negative-feedback loop as a ring of four small round stops,
+ * clockwise from the top: the change, what detects it, the response, and the
+ * result, which undoes the change. Every word comes from the table of loops
+ * taught below: the brief picks a loop and which stops to hide as letters, so
+ * a loop cannot be written with the wrong gland, hormone or direction. The
+ * checker reads the words beside the stops back in ring order.
  */
-import { ARROW_DEFS } from "../figure";
-import { svgOf } from "../figureSvg";
+import { TEXT_SIZE, textWidth } from "../figure";
+import type { Pt } from "../figureCheck";
+import { and } from "../figureSvg";
+import { arc, besideStop, clockwise, fromBox, onRing, textBox } from "./batchBioE";
+import { isAskedLetter } from "./checked";
 import type { FigureKind } from "./kind";
-import { heldToLayout, markSvg, wordSvg, type Mark, type Word } from "./marks";
+import { drawParts, partProblems, type Part } from "./parts";
 
-export type FeedbackDir = "rise" | "fall";
+export const STAGES = ["stimulus", "detector", "response", "outcome"] as const;
+type Stage = (typeof STAGES)[number];
+
+/** The loops taught, each stop's words as its one or two lines. */
+export const LOOPS = {
+  "glucose high": {
+    stimulus: ["blood glucose", "too high"],
+    detector: ["pancreas", "β cells"],
+    response: ["insulin; liver stores", "glucose as glycogen"],
+    outcome: ["glucose", "falls"],
+  },
+  "glucose low": {
+    stimulus: ["blood glucose", "too low"],
+    detector: ["pancreas", "α cells"],
+    response: ["glucagon; liver breaks", "down glycogen"],
+    outcome: ["glucose", "rises"],
+  },
+  "temperature high": {
+    stimulus: ["body temperature", "too high"],
+    detector: ["hypothalamus"],
+    response: ["sweating and", "vasodilation"],
+    outcome: ["temperature", "falls"],
+  },
+  "temperature low": {
+    stimulus: ["body temperature", "too low"],
+    detector: ["hypothalamus"],
+    response: ["shivering and", "vasoconstriction"],
+    outcome: ["temperature", "rises"],
+  },
+  "water low": {
+    stimulus: ["blood water", "potential too low"],
+    detector: ["hypothalamus", "and pituitary"],
+    response: ["more ADH; kidneys", "reabsorb more water"],
+    outcome: ["water potential", "rises"],
+  },
+  "water high": {
+    stimulus: ["blood water", "potential too high"],
+    detector: ["hypothalamus", "and pituitary"],
+    response: ["less ADH; kidneys", "reabsorb less water"],
+    outcome: ["water potential", "falls"],
+  },
+} as const satisfies Record<string, Record<Stage, readonly string[]>>;
+export type Loop = keyof typeof LOOPS;
+const LOOP_NAMES = Object.keys(LOOPS) as Loop[];
 
 export type FeedbackLoopBrief = {
   kind: "feedback-loop";
-  setPoint: string;
-  stimulus: string;
-  direction: FeedbackDir;
-  receptor: string;
-  effector: string;
-  response: string;
-  outcome: FeedbackDir;
+  loop: Loop;
+  /** Stops whose words are shown as a letter. */
+  hide: Partial<Record<Stage, string>>;
 };
 
-/** Verifies negative feedback: corrective outcome strictly opposes initial disturbance. */
-export function verifyNegativeFeedback(direction: FeedbackDir, outcome: FeedbackDir): boolean {
-  return direction !== outcome;
+const H = 200;
+const R = 46;
+const STOP_R = 6;
+const GAP = 6;
+const TEXT = TEXT_SIZE["qf-text"]!;
+
+const linesOf = (b: FeedbackLoopBrief, s: Stage): string[] =>
+  b.hide[s] ? [b.hide[s]!] : [...LOOPS[b.loop][s]];
+const clsOf = (b: FeedbackLoopBrief, s: Stage) => (b.hide[s] ? "qf-strong" : "qf-text");
+const widest = (lines: string[]) => Math.max(...lines.map((l) => textWidth(l, TEXT)));
+
+/** The ring's centre: the side words' room shared out, so the loop and its words sit in the middle. */
+function centreOf(b: FeedbackLoopBrief): Pt {
+  const left = widest(linesOf(b, "outcome")) + R + STOP_R + GAP;
+  const right = widest(linesOf(b, "detector")) + R + STOP_R + GAP;
+  return [180 + (left - right) / 2, 100];
 }
 
-const H = 240;
-
-function boxPoly(x0: number, y0: number, x1: number, y1: number): [number, number][] {
-  return [
-    [x0, y0],
-    [x1, y0],
-    [x1, y1],
-    [x0, y1],
-  ];
-}
-
-function layout(b: FeedbackLoopBrief): { marks: Mark[]; words: Word[] } {
-  const marks: Mark[] = [];
-  const words: Word[] = [];
-
-  // Four balanced perimeter boxes (top, right, bottom, left)
-  marks.push({
-    name: "stimulus box",
-    tag: "polygon",
-    cls: "qf-box",
-    pts: boxPoly(92, 16, 268, 54),
+function layout(b: FeedbackLoopBrief): Part[] {
+  const c = centreOf(b);
+  const angle = (i: number) => (Math.PI / 2) * i;
+  const trim = (STOP_R + 5) / R;
+  const parts: Part[] = [];
+  STAGES.forEach((s, i) => {
+    const at = onRing(c, R, angle(i));
+    const lines = linesOf(b, s);
+    const cls = clsOf(b, s);
+    const p = besideStop(at, angle(i), STOP_R, GAP, lines, cls);
+    parts.push(
+      { what: `${s} stop`, el: "circle", cls: "qf-dot", pts: [at], r: STOP_R },
+      { what: `${s} words`, el: "text", cls, pts: [[p.x, p.y]], anchor: p.anchor, lines },
+      {
+        what: `arrow from the ${s} to the ${STAGES[(i + 1) % 4]}`,
+        el: "polyline",
+        cls: "qf-line",
+        pts: arc(c, R, angle(i) + trim, angle(i + 1) - trim),
+        heads: "end",
+      },
+    );
   });
-  marks.push({
-    name: "receptor box",
-    tag: "polygon",
-    cls: "qf-box",
-    pts: boxPoly(222, 96, 352, 138),
-  });
-  marks.push({
-    name: "effector box",
-    tag: "polygon",
-    cls: "qf-box",
-    pts: boxPoly(92, 180, 268, 218),
-  });
-  marks.push({
-    name: "response box",
-    tag: "polygon",
-    cls: "qf-box",
-    pts: boxPoly(8, 96, 138, 138),
-  });
-
-  // Clean L-shaped perimeter arrows connecting stages clockwise (zero crossing of boxes or centre)
-  marks.push({
-    name: "stimulus to receptor arrow",
-    tag: "polyline",
-    cls: "qf-data",
-    pts: [
-      [268, 35],
-      [288, 35],
-      [288, 94],
-    ],
-    head: "end",
-  });
-  marks.push({
-    name: "receptor to effector arrow",
-    tag: "polyline",
-    cls: "qf-data",
-    pts: [
-      [288, 138],
-      [288, 199],
-      [270, 199],
-    ],
-    head: "end",
-  });
-  marks.push({
-    name: "effector to response arrow",
-    tag: "polyline",
-    cls: "qf-data",
-    pts: [
-      [92, 199],
-      [72, 199],
-      [72, 140],
-    ],
-    head: "end",
-  });
-  marks.push({
-    name: "response to set-point arrow",
-    tag: "polyline",
-    cls: "qf-data2",
-    pts: [
-      [72, 96],
-      [72, 35],
-      [90, 35],
-    ],
-    head: "end",
-  });
-
-  // Box labels
-  words.push({ text: b.stimulus, cls: "qf-strong", x: 180, y: 40, anchor: "middle" });
-  words.push({ text: b.receptor, cls: "qf-small", x: 287, y: 121, anchor: "middle" });
-  words.push({ text: b.effector, cls: "qf-small", x: 180, y: 204, anchor: "middle" });
-  words.push({ text: b.response, cls: "qf-strong", x: 73, y: 121, anchor: "middle" });
-
-  // Centre set-point readout (strictly inside x=142..218, y=96..138)
-  words.push({ text: "Set point", cls: "qf-small", x: 180, y: 108, anchor: "middle" });
-  words.push({ text: b.setPoint, cls: "qf-strong", x: 180, y: 128, anchor: "middle" });
-
-  return { marks, words };
+  return parts;
 }
 
 export const feedbackLoop: FigureKind<FeedbackLoopBrief> = {
   kind: "feedback-loop",
   name: "a negative-feedback homeostasis loop",
-  guide: `  feedback-loop:
-    {"kind":"feedback-loop","setPoint":"5 mmol/L","stimulus":"Blood glucose rises","direction":"rise","receptor":"Pancreas β-cells","effector":"Insulin → liver glycogen","response":"Glucose falls","outcome":"fall"}
-    4-stage homeostasis loop enforcing negative feedback (outcome must strictly oppose stimulus direction).`,
-  read(raw) {
-    const b = raw as Partial<FeedbackLoopBrief>;
-    if (b.direction !== "rise" && b.direction !== "fall")
-      return { problem: "direction must be rise or fall" };
-    if (b.outcome !== "rise" && b.outcome !== "fall")
-      return { problem: "outcome must be rise or fall" };
-    if (!verifyNegativeFeedback(b.direction, b.outcome))
-      return { problem: "negative feedback requires outcome opposite to stimulus direction" };
-    const checks: [string, unknown, number][] = [
-      ["setPoint", b.setPoint, 11],
-      ["stimulus", b.stimulus, 22],
-      ["receptor", b.receptor, 17],
-      ["effector", b.effector, 24],
-      ["response", b.response, 17],
-    ];
-    for (const [k, v, max] of checks) {
-      if (typeof v !== "string" || !v.trim() || v.trim().length > max)
-        return { problem: `${k} must be 1–${max} chars` };
+  guide: `loop: one of ${LOOP_NAMES.map((l) => `"${l}"`).join(", ")} (blood glucose, body temperature or blood water potential too high or too low). The website draws the loop taught for it as a ring of four stops, clockwise from the top: the change, what detects it, the response and the result (for "glucose high": blood glucose too high, pancreas β cells, insulin and the liver storing glycogen, glucose falls). hide: {} or a letter for each stop the question asks for, by stage: "stimulus", "detector", "response" or "outcome" ({"detector": "X"}); letters differ.`,
+  read(raw, fits) {
+    const loop = raw.loop as Loop;
+    if (!LOOP_NAMES.includes(loop))
+      return { problem: `needs loop as one of ${LOOP_NAMES.map((l) => `"${l}"`).join(", ")}` };
+    const hide = (raw.hide ?? {}) as Record<string, unknown>;
+    if (!hide || typeof hide !== "object" || Array.isArray(hide))
+      return { problem: "needs hide as {} or {stage: letter}" };
+    const brief: FeedbackLoopBrief = { kind: "feedback-loop", loop, hide: {} };
+    for (const [stage, letter] of Object.entries(hide)) {
+      if (!STAGES.includes(stage as Stage))
+        return { problem: `has hide.${stage}; the stages are ${and(STAGES.map((s) => `"${s}"`))}` };
+      if (!isAskedLetter(letter)) return { problem: "needs one letter for each stop hidden" };
+      if (Object.values(brief.hide).includes(letter))
+        return { problem: "uses the same letter twice" };
+      brief.hide[stage as Stage] = letter;
     }
-    return {
-      brief: {
-        kind: "feedback-loop",
-        setPoint: b.setPoint!.trim(),
-        stimulus: b.stimulus!.trim(),
-        direction: b.direction,
-        receptor: b.receptor!.trim(),
-        effector: b.effector!.trim(),
-        response: b.response!.trim(),
-        outcome: b.outcome,
-      },
-    };
+    if (Object.keys(brief.hide).length > 2)
+      return { problem: "hides more than two stops: the loop would say nothing" };
+    const problems = fits(brief);
+    return problems.length ? { problem: problems[0] } : { brief };
   },
   draw(b) {
-    const { marks, words } = layout(b);
+    const said = STAGES.map((s) => linesOf(b, s).join(" "));
     return {
-      svg: svgOf(H, [ARROW_DEFS, ...marks.map(markSvg), ...words.map(wordSvg)]),
-      alt: `Negative feedback loop around set point ${b.setPoint}: ${b.stimulus} detected by ${b.receptor}, activating ${b.effector}, so ${b.response} back toward the set point.`,
+      svg: drawParts(H, layout(b)),
+      alt: `A loop of four small round stops joined by arrows going clockwise, each with words beside it: ${said.join(", then ")}, then back to the first.`,
     };
   },
   check(b, d, t) {
-    const { marks, words } = layout(b);
-    const errs = heldToLayout(marks, words, d, t, "negative-feedback loop");
-    if (!verifyNegativeFeedback(b.direction, b.outcome))
-      errs.push("Negative feedback requires outcome strictly opposite to stimulus direction");
-    return errs;
+    const out = partProblems(layout(b), d, t);
+    const stops = d.shapes.filter((s) => s.name === "circle" && s.cls === "qf-dot");
+    if (stops.length !== 4) {
+      out.push(`The loop has ${stops.length} stops drawn, not 4`);
+      return out;
+    }
+    const ring = clockwise(stops.map((s) => s.at)).map((i) => stops[i].at);
+    // Each text whole, with the box round all its lines.
+    const owners = [...new Set(d.labels.map((l) => l.owner))].map((o) => {
+      const lines = d.labels.filter((l) => l.owner === o);
+      return {
+        text: lines.map((l) => l.text).join(" "),
+        box: textBox(
+          lines.map((l) => l.text),
+          lines[0].cls,
+          lines[0].x,
+          lines[0].y,
+          lines[0].anchor as "start",
+        ),
+      };
+    });
+    ring.forEach((at, i) => {
+      const stage = STAGES[i];
+      const want = linesOf(b, stage).join(" ");
+      const beside = owners
+        .map((w) => ({ w, gap: fromBox(at, w.box) }))
+        .sort((p, q) => p.gap - q.gap)[0];
+      if (!beside || beside.gap > STOP_R + GAP + 4 || beside.w.text !== want)
+        out.push(
+          `Stop ${i + 1} clockwise from the top should have "${want}" beside it${beside ? `; the nearest words are "${beside.w.text}"` : ""}`,
+        );
+    });
+    const nearStop = (p: Pt) =>
+      ring.findIndex((s) => Math.hypot(p[0] - s[0], p[1] - s[1]) < STOP_R + 10);
+    for (let i = 0; i < 4; i++)
+      if (!d.arrows.some((a) => nearStop(a.from) === i && nearStop(a.to) === (i + 1) % 4))
+        out.push(
+          `No arrow runs from the ${STAGES[i]} to the ${STAGES[(i + 1) % 4]}, the next stop clockwise`,
+        );
+    if (d.arrows.length !== 4) out.push(`The loop has ${d.arrows.length} arrows, not 4`);
+    return out;
   },
   samples: [
     {
       subject: "biology",
       question:
-        "Use the negative feedback loop to explain how insulin lowers blood glucose concentration after a carbohydrate-rich meal.",
-      brief: {
-        kind: "feedback-loop",
-        setPoint: "5 mmol/L",
-        stimulus: "Blood glucose rises",
-        direction: "rise",
-        receptor: "Pancreas β-cells",
-        effector: "Insulin → glycogenesis",
-        response: "Glucose falls",
-        outcome: "fall",
-      },
+        "The diagram shows how blood glucose concentration is controlled after a meal. Name the hormone that is part of stage X and describe how it brings blood glucose back to normal.",
+      brief: { kind: "feedback-loop", loop: "glucose high", hide: { response: "X" } },
     },
     {
       subject: "biology",
       question:
-        "Explain how the hypothalamus coordinates vasodilation and sweating to restore core body temperature during exercise.",
-      brief: {
-        kind: "feedback-loop",
-        setPoint: "37 °C",
-        stimulus: "Core temp rises",
-        direction: "rise",
-        receptor: "Hypothalamus",
-        effector: "Vasodilation & sweat",
-        response: "Core temp falls",
-        outcome: "fall",
-      },
+        "The diagram shows how body temperature is controlled on a hot day. Name the part of the brain labelled Y.",
+      brief: { kind: "feedback-loop", loop: "temperature high", hide: { detector: "Y" } },
+    },
+    {
+      subject: "biology",
+      question:
+        "The diagram shows the control of blood water potential after heavy sweating. Describe what happens at stage Z and explain how this returns the water potential to normal.",
+      brief: { kind: "feedback-loop", loop: "water low", hide: { response: "Z" } },
     },
   ],
-  random(rng) {
-    const presets: FeedbackLoopBrief[] = [
-      {
-        kind: "feedback-loop",
-        setPoint: "5 mmol/L",
-        stimulus: "Blood glucose rises",
-        direction: "rise",
-        receptor: "Pancreas β-cells",
-        effector: "Insulin → glycogenesis",
-        response: "Glucose falls",
-        outcome: "fall",
-      },
-      {
-        kind: "feedback-loop",
-        setPoint: "37 °C",
-        stimulus: "Core temp rises",
-        direction: "rise",
-        receptor: "Hypothalamus",
-        effector: "Vasodilation & sweat",
-        response: "Core temp falls",
-        outcome: "fall",
-      },
-      {
-        kind: "feedback-loop",
-        setPoint: "Normal Ψ",
-        stimulus: "Blood Ψ falls",
-        direction: "fall",
-        receptor: "Osmoreceptors",
-        effector: "More ADH → kidney",
-        response: "Blood Ψ rises",
-        outcome: "rise",
-      },
-    ];
-    return presets[Math.floor(rng() * presets.length)];
+  random(r) {
+    const pick = <T>(xs: readonly T[]) => xs[Math.floor(r() * xs.length)];
+    const hide: Record<string, string> = {};
+    const letters = ["X", "Y", "Z", "A"];
+    for (const s of STAGES) if (r() < 0.3) hide[s] = letters.shift()!;
+    // Now and then a loop not in the table, a stage that isn't one, or a word for a letter.
+    const loop = r() < 0.08 ? "glucose" : pick(LOOP_NAMES);
+    if (r() < 0.05) hide.receptor = "Q";
+    if (r() < 0.05) hide.outcome = "falls";
+    return { kind: "feedback-loop", loop, hide };
   },
 };
