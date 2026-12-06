@@ -19,7 +19,7 @@ export type MomentsBrief = {
   unit: "m" | "cm";
   /** The pivot's distance from the beam's left end. */
   pivot: number;
-  /** When true and all force sizes are known, strictly enforces sum(CW moments) === sum(ACW moments). */
+  /** The question says the beam balances: its moments about the pivot must then cancel. */
   equilibrium?: boolean;
   forces: {
     /** Its distance from the beam's left end. */
@@ -211,7 +211,7 @@ function layout(b: MomentsBrief): { H: number; parts: Part[] } {
 const isNum = (v: unknown): v is number => typeof v === "number" && Number.isFinite(v);
 const LETTER = /^[A-Za-z]$/;
 
-/** Exact clockwise vs anticlockwise moment balance about the pivot. */
+/** The clockwise and anticlockwise moments about the pivot of every force whose size is given. */
 export function momentsBalance(b: Pick<MomentsBrief, "pivot" | "forces">) {
   let clockwise = 0;
   let anticlockwise = 0;
@@ -235,7 +235,7 @@ export const moments: FigureKind<MomentsBrief> = {
   kind: "moments",
   name: "a beam balanced on a pivot",
   guide:
-    'a beam on a pivot, drawn to scale. length: the beam\'s length; unit: "m" or "cm"; pivot: the pivot\'s distance from the beam\'s left end; forces: 1 to 4 {at: its distance from the beam\'s left end; direction: "up" or "down"; name: what it is, at most 12 characters ("weight", "effort"), or "" to write its size alone; size: in newtons, or null for the force the question asks for, whose name (a letter such as "W") is then written in bold; distance: null, "value" to mark its distance from the pivot under the beam (the website writes it, e.g. "1.5 m"), or one letter ("d") for a distance the question asks for}. Every distance from the left end is from 0 to length, with at most 2 decimal places. A force at the pivot has no distance. Forces sit far enough apart that their labels, written above their arrows, don\'t meet (two "400 N" labels about a fifth of the beam apart), and a marked distance is long enough to write its value under it. Arrows are all one length: they show where each force acts and which way, not its size.',
+    'a beam on a pivot, drawn to scale. length: the beam\'s length; unit: "m" or "cm"; pivot: the pivot\'s distance from the beam\'s left end; forces: 1 to 4 {at: its distance from the beam\'s left end; direction: "up" or "down"; name: what it is, at most 12 characters ("weight", "effort"), or "" to write its size alone; size: in newtons, or null for the force the question asks for, whose name (a letter such as "W") is then written in bold; distance: null, "value" to mark its distance from the pivot under the beam (the website writes it, e.g. "1.5 m"), or one letter ("d") for a distance the question asks for}. Every distance from the left end is from 0 to length, with at most 2 decimal places. A force at the pivot has no distance. Forces sit far enough apart that their labels, written above their arrows, don\'t meet (two "400 N" labels about a fifth of the beam apart), and a marked distance is long enough to write its value under it. Arrows are all one length: they show where each force acts and which way, not its size. equilibrium: true when the question says the beam balances or is at rest; the website then refuses forces whose moments about the pivot don\'t cancel, or, with one size asked for, a beam that no size of that force could balance.',
   read(b) {
     const length = b.length;
     if (!isNum(length) || length <= 0) return { problem: "needs a length above 0" };
@@ -311,10 +311,18 @@ export const moments: FigureKind<MomentsBrief> = {
     }
     if (read.equilibrium) {
       const bal = momentsBalance(read);
-      if (bal.allKnown && !bal.balanced)
+      const [f, second] = read.forces.filter((g) => g.size === null);
+      if (second) return { problem: "equilibrium needs at most one force whose size is asked for" };
+      if (!f && !bal.balanced)
         return {
           problem: `equilibrium is true, but clockwise (${label(bal.clockwise)}) and anticlockwise (${label(bal.anticlockwise)}) moments do not balance`,
         };
+      // The force asked for must turn the beam against the rest, from somewhere off the pivot.
+      const needed = f
+        ? -bal.netClockwise / ((f.at - read.pivot) * (f.direction === "down" ? 1 : -1))
+        : 1;
+      if (!(needed > 0 && Number.isFinite(needed)))
+        return { problem: `equilibrium is true, but no size of ${f.name} could balance the beam` };
     }
     return { brief: read };
   },
@@ -352,10 +360,37 @@ export const moments: FigureKind<MomentsBrief> = {
     }
     if (d.H !== h.H) out.push(`The canvas is ${d.H} high; the beam's layout needs ${h.H}`);
     if (b.equilibrium) {
-      const bal = momentsBalance(b);
-      if (bal.allKnown && !bal.balanced)
+      // Balance is read off the drawing: where each arrow stands along the beam as drawn, which way it points and the size written above it.
+      const flat = d.segments
+        .filter((s) => s.cls === "qf-line" && s.seg[0][1] === s.seg[1][1])
+        .map((s) => [Math.min(s.seg[0][0], s.seg[1][0]), Math.max(s.seg[0][0], s.seg[1][0])]);
+      const [left, right] = flat.sort((p, q) => q[1] - q[0] - (p[1] - p[0]))[0] ?? [0, 1];
+      const px = d.shapes.find((s) => s.name === "polygon")?.at[0] ?? NaN;
+      let [net, most, asked, askedArm] = [0, 1, 0, 0];
+      for (const a of d.arrows) {
+        if (!a.end || a.start || !t.near(a.from[0], a.to[0], 1)) continue;
+        const arm = ((a.from[0] - px) / (right - left)) * b.length * (a.to[1] > a.from[1] ? 1 : -1);
+        const written = t
+          .pieces()
+          .find(
+            (p) =>
+              p.anchor === "middle" &&
+              t.near(p.x, a.from[0], 1) &&
+              p.y < Math.min(a.from[1], a.to[1]),
+          );
+        const size = /(\d[\d ]*(?:\.\d+)?) N$/.exec(written?.text ?? "");
+        if (!size) [asked, askedArm] = [asked + 1, arm];
+        else {
+          const moment = arm * Number(size[1].replace(/ /g, ""));
+          [net, most] = [net + moment, Math.max(most, Math.abs(moment))];
+        }
+      }
+      const needed = -net / askedArm;
+      if (
+        asked ? asked > 1 || !(needed > 0 && Number.isFinite(needed)) : Math.abs(net) > 1e-3 * most
+      )
         out.push(
-          "The brief asserts equilibrium, but total clockwise and anticlockwise moments differ",
+          "The beam as drawn does not balance: its clockwise and anticlockwise moments differ",
         );
     }
     out.push(...partProblems(layout(b).parts, d, t));
@@ -450,6 +485,7 @@ export const moments: FigureKind<MomentsBrief> = {
       length,
       unit,
       pivot: at(pivot),
+      ...(r() < 0.15 ? { equilibrium: true } : {}),
       forces: spots.map((i, k) => {
         const size = k > 0 && r() < 0.3 ? null : pick([2, 5, 20, 150, 400, 1200]);
         return {
