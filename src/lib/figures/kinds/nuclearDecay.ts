@@ -1,380 +1,593 @@
 /**
- * An N–Z nuclear decay chain chart drawn to scale: plots parent and daughter
- * nuclides strictly from their proton number Z (x-axis) and neutron number N
- * (y-axis), enforcing exact conservation for alpha (ΔZ = -2, ΔN = -2),
- * beta-minus (ΔZ = +1, ΔN = -1) and beta-plus (ΔZ = -1, ΔN = +1) emissions.
+ * A short decay chain on an N–Z chart: neutron number N up, proton number Z
+ * across, one dot per nuclide on whole-number grid points and an arrow for
+ * each decay. The brief names a real radioactive nuclide and how many steps
+ * to follow; the code follows its real chain from a table, so no nuclide can
+ * decay in a way it doesn't. Any nuclide's name, and any decay's symbol, may
+ * be hidden as a letter the question asks about.
  */
-import { ARROW_DEFS, TEXT_SIZE, textWidth } from "../figure";
-import type { Pt } from "../figureCheck";
-import { svgOf } from "../figureSvg";
+import type { Box, Pt } from "../figureCheck";
 import type { FigureKind } from "./kind";
-import { dashes, heldToLayout, markSvg, wordSvg, type Mark, type Word } from "./marks";
+import { isAskedLetter } from "./checked";
+import { placeLabels, type Placed } from "./batchPhysicsB";
+import { toBox, type Seg } from "./linework";
+import { drawParts, partProblems, type Part } from "./parts";
 
-export type DecayStep = "alpha" | "beta-minus" | "beta-plus";
+export type DecayMode = "alpha" | "beta-minus" | "beta-plus";
 
 export type NuclearDecayBrief = {
   kind: "nuclear-decay";
-  startZ: number;
-  startN: number;
-  steps: DecayStep[];
+  /** A radioactive nuclide from the table, as "U-238". */
+  start: string;
+  /** How many decays to follow down its real chain: 1 to 3. */
+  steps: number;
+  /** Nuclides written as a letter, by place in the chain: "0" the start, "1" after the first decay. */
+  letters: Record<string, string>;
+  /** Decays whose symbol is written as a letter, by step: "1" the first decay. */
+  decayLetters: Record<string, string>;
 };
 
-export type NuclidePoint = {
-  z: number;
-  n: number;
-  a: number;
-  symbol: string;
+type Nuclide = { name: string; z: number; a: number; mode: DecayMode | null };
+
+/**
+ * Real nuclides and how each decays (its main mode); null marks the end of a
+ * chain here: stable, or a branch the chart doesn't follow (Bi-212, Th-229, Ac-227).
+ */
+export const NUCLIDES: Nuclide[] = [
+  ["H-3", 1, 3, "beta-minus"],
+  ["He-3", 2, 3, null],
+  ["C-14", 6, 14, "beta-minus"],
+  ["N-14", 7, 14, null],
+  ["C-11", 6, 11, "beta-plus"],
+  ["B-11", 5, 11, null],
+  ["N-13", 7, 13, "beta-plus"],
+  ["C-13", 6, 13, null],
+  ["O-15", 8, 15, "beta-plus"],
+  ["N-15", 7, 15, null],
+  ["F-18", 9, 18, "beta-plus"],
+  ["O-18", 8, 18, null],
+  ["Na-22", 11, 22, "beta-plus"],
+  ["Ne-22", 10, 22, null],
+  ["K-40", 19, 40, "beta-minus"],
+  ["Ca-40", 20, 40, null],
+  ["Co-60", 27, 60, "beta-minus"],
+  ["Ni-60", 28, 60, null],
+  ["Sr-90", 38, 90, "beta-minus"],
+  ["Y-90", 39, 90, "beta-minus"],
+  ["Zr-90", 40, 90, null],
+  ["Tc-99", 43, 99, "beta-minus"],
+  ["Ru-99", 44, 99, null],
+  ["I-131", 53, 131, "beta-minus"],
+  ["Xe-131", 54, 131, null],
+  ["Cs-137", 55, 137, "beta-minus"],
+  ["Ba-137", 56, 137, null],
+  // The uranium-238 series, down to stable lead-206.
+  ["U-238", 92, 238, "alpha"],
+  ["Th-234", 90, 234, "beta-minus"],
+  ["Pa-234", 91, 234, "beta-minus"],
+  ["U-234", 92, 234, "alpha"],
+  ["Th-230", 90, 230, "alpha"],
+  ["Ra-226", 88, 226, "alpha"],
+  ["Rn-222", 86, 222, "alpha"],
+  ["Po-218", 84, 218, "alpha"],
+  ["Pb-214", 82, 214, "beta-minus"],
+  ["Bi-214", 83, 214, "beta-minus"],
+  ["Po-214", 84, 214, "alpha"],
+  ["Pb-210", 82, 210, "beta-minus"],
+  ["Bi-210", 83, 210, "beta-minus"],
+  ["Po-210", 84, 210, "alpha"],
+  ["Pb-206", 82, 206, null],
+  // The thorium-232 series' first steps.
+  ["Th-232", 90, 232, "alpha"],
+  ["Ra-228", 88, 228, "beta-minus"],
+  ["Ac-228", 89, 228, "beta-minus"],
+  ["Th-228", 90, 228, "alpha"],
+  ["Ra-224", 88, 224, "alpha"],
+  ["Rn-220", 86, 220, "alpha"],
+  ["Po-216", 84, 216, "alpha"],
+  ["Pb-212", 82, 212, "beta-minus"],
+  ["Bi-212", 83, 212, null],
+  ["Am-241", 95, 241, "alpha"],
+  ["Np-237", 93, 237, "alpha"],
+  ["Pa-233", 91, 233, "beta-minus"],
+  ["U-233", 92, 233, "alpha"],
+  ["Th-229", 90, 229, null],
+  ["Pu-239", 94, 239, "alpha"],
+  ["U-235", 92, 235, "alpha"],
+  ["Th-231", 90, 231, "beta-minus"],
+  ["Pa-231", 91, 231, "alpha"],
+  ["Ac-227", 89, 227, null],
+].map(([name, z, a, mode]) => ({
+  name: name as string,
+  z: z as number,
+  a: a as number,
+  mode: mode as DecayMode | null,
+}));
+
+/** What each decay does to Z and N, and its symbol. */
+export const DECAY: Record<DecayMode, { dz: number; dn: number; symbol: string }> = {
+  alpha: { dz: -2, dn: -2, symbol: "α" },
+  "beta-minus": { dz: 1, dn: -1, symbol: "β⁻" },
+  "beta-plus": { dz: -1, dn: 1, symbol: "β⁺" },
 };
 
-const ELEMENTS = [
-  "",
-  "H",
-  "He",
-  "Li",
-  "Be",
-  "B",
-  "C",
-  "N",
-  "O",
-  "F",
-  "Ne",
-  "Na",
-  "Mg",
-  "Al",
-  "Si",
-  "P",
-  "S",
-  "Cl",
-  "Ar",
-  "K",
-  "Ca",
-  "Sc",
-  "Ti",
-  "V",
-  "Cr",
-  "Mn",
-  "Fe",
-  "Co",
-  "Ni",
-  "Cu",
-  "Zn",
-  "Ga",
-  "Ge",
-  "As",
-  "Se",
-  "Br",
-  "Kr",
-  "Rb",
-  "Sr",
-  "Y",
-  "Zr",
-  "Nb",
-  "Mo",
-  "Tc",
-  "Ru",
-  "Rh",
-  "Pd",
-  "Ag",
-  "Cd",
-  "In",
-  "Sn",
-  "Sb",
-  "Te",
-  "I",
-  "Xe",
-  "Cs",
-  "Ba",
-  "La",
-  "Ce",
-  "Pr",
-  "Nd",
-  "Pm",
-  "Sm",
-  "Eu",
-  "Gd",
-  "Tb",
-  "Dy",
-  "Ho",
-  "Er",
-  "Tm",
-  "Yb",
-  "Lu",
-  "Hf",
-  "Ta",
-  "W",
-  "Re",
-  "Os",
-  "Ir",
-  "Pt",
-  "Au",
-  "Hg",
-  "Tl",
-  "Pb",
-  "Bi",
-  "Po",
-  "At",
-  "Rn",
-  "Fr",
-  "Ra",
-  "Ac",
-  "Th",
-  "Pa",
-  "U",
-  "Np",
-  "Pu",
-  "Am",
-  "Cm",
-];
+const byName = new Map(NUCLIDES.map((n) => [n.name, n]));
+const byZA = (z: number, a: number) => NUCLIDES.find((n) => n.z === z && n.a === a);
 
-const DELTA: Record<DecayStep, { dz: number; dn: number; tag: string }> = {
-  alpha: { dz: -2, dn: -2, tag: "α" },
-  "beta-minus": { dz: 1, dn: -1, tag: "β⁻" },
-  "beta-plus": { dz: -1, dn: 1, tag: "β⁺" },
-};
-
-/** Exact sequence of nuclides computed strictly from conservation of A and Z. */
-export function decayChain(startZ: number, startN: number, steps: DecayStep[]): NuclidePoint[] {
-  const out: NuclidePoint[] = [
-    { z: startZ, n: startN, a: startZ + startN, symbol: ELEMENTS[startZ] ?? `Z${startZ}` },
-  ];
-  let z = startZ;
-  let n = startN;
-  for (const s of steps) {
-    z += DELTA[s].dz;
-    n += DELTA[s].dn;
-    out.push({ z, n, a: z + n, symbol: ELEMENTS[z] ?? `Z${z}` });
+/** The real chain from a nuclide, `steps` decays long, or null when it ends sooner. */
+export function decayChain(start: string, steps: number): Nuclide[] | null {
+  const first = byName.get(start);
+  if (!first) return null;
+  const out = [first];
+  for (let i = 0; i < steps; i++) {
+    const n = out[out.length - 1];
+    if (!n.mode) return null;
+    const next = byZA(n.z + DECAY[n.mode].dz, n.a + DECAY[n.mode].dz + DECAY[n.mode].dn);
+    if (!next) return null;
+    out.push(next);
   }
   return out;
 }
 
-const H = 260;
-const X0 = 68;
-const X1 = 332;
-const Y_TOP = 40;
-const Y_BOT = 202;
-const SMALL = TEXT_SIZE["qf-small"]!;
+/** How many decays the table follows from a nuclide, up to 3. */
+const stepsFrom = (start: string) => [3, 2, 1, 0].find((s) => decayChain(start, s) !== null) ?? 0;
 
-function layout(b: NuclearDecayBrief): { marks: Mark[]; words: Word[] } {
-  const chain = decayChain(b.startZ, b.startN, b.steps);
+const H = 220;
+const AXIS = { x: 44, top: 22, y: 184, right: 326 } as const;
+/** Where the outermost grid values sit: one whole unit inside each end. */
+const PLOT = { right: 316, top: 30 } as const;
+const TICK = 5;
+
+/** The chart's scales: whole units of Z across and N up, one unit of room round the chain. */
+function scales(chain: Nuclide[]) {
   const zs = chain.map((c) => c.z);
-  const ns = chain.map((c) => c.n);
-  const zMin = Math.min(...zs) - 1;
-  const zMax = Math.max(...zs) + 1;
-  const nMin = Math.min(...ns) - 1;
-  const nMax = Math.max(...ns) + 1;
+  const ns = chain.map((c) => c.a - c.z);
+  const [z0, z1] = [Math.min(...zs) - 1.6, Math.max(...zs) + 1];
+  const [n0, n1] = [Math.min(...ns) - 1.6, Math.max(...ns) + 1];
+  return {
+    zs,
+    ns,
+    z0,
+    z1,
+    n0,
+    n1,
+    x: (z: number) => AXIS.x + ((z - z0) / (z1 - z0)) * (PLOT.right - AXIS.x),
+    y: (n: number) => AXIS.y - ((n - n0) / (n1 - n0)) * (AXIS.y - PLOT.top),
+  };
+}
 
-  const gx = (z: number) => X0 + ((z - zMin) / (zMax - zMin)) * (X1 - X0);
-  const gy = (n: number) => Y_BOT - ((n - nMin) / (nMax - nMin)) * (Y_BOT - Y_TOP);
+/** How near a line comes to a box. */
+const gapTo = ([a, c]: Seg, box: Box) =>
+  Math.min(
+    ...Array.from({ length: 11 }, (_, k) =>
+      toBox([a[0] + ((c[0] - a[0]) * k) / 10, a[1] + ((c[1] - a[1]) * k) / 10], box),
+    ),
+  );
 
-  const marks: Mark[] = [];
-  const words: Word[] = [];
+const nameOf = (b: NuclearDecayBrief, chain: Nuclide[], i: number) =>
+  b.letters[String(i)] ?? chain[i].name;
+const symbolOf = (b: NuclearDecayBrief, chain: Nuclide[], step: number) =>
+  b.decayLetters[String(step)] ?? DECAY[chain[step - 1].mode!].symbol;
 
-  // Axes
-  marks.push({
-    name: "N axis",
-    tag: "line",
-    cls: "qf-line",
-    pts: [
-      [X0, Y_TOP],
-      [X0, Y_BOT],
-    ],
-  });
-  marks.push({
-    name: "Z axis",
-    tag: "line",
-    cls: "qf-line",
-    pts: [
-      [X0, Y_BOT],
-      [X1, Y_BOT],
-    ],
-  });
-
-  // Grid & ticks (keep ticks well spaced)
-  const zSpan = zMax - zMin;
-  const zStep = zSpan > 8 ? 2 : 1;
-  for (let z = zMin; z <= zMax; z += zStep) {
-    const x = gx(z);
-    if (z > zMin) {
-      marks.push({
-        name: `grid Z=${z}`,
-        tag: "path",
-        cls: "qf-thin",
-        pts: dashes([x, Y_TOP], [x, Y_BOT], 4, 6),
-      });
-    }
-    words.push({ text: String(z), cls: "qf-small", x, y: Y_BOT + 22, anchor: "middle" });
-  }
-
-  const nSpan = nMax - nMin;
-  const nStep = nSpan > 6 ? 2 : 1;
-  for (let n = nMin; n <= nMax; n += nStep) {
-    const y = gy(n);
-    if (n > nMin) {
-      marks.push({
-        name: `grid N=${n}`,
-        tag: "path",
-        cls: "qf-thin",
-        pts: dashes([X0, y], [X1, y], 4, 6),
-      });
-    }
-    words.push({ text: String(n), cls: "qf-small", x: X0 - 12, y: y + 4.5, anchor: "end" });
-  }
-
-  // Axis titles
-  words.push({
-    text: "Proton number, Z",
-    cls: "qf-text",
-    x: (X0 + X1) / 2,
-    y: 248,
-    anchor: "middle",
-  });
-  words.push({ text: "Neutron number, N", cls: "qf-small", x: 10, y: 15, anchor: "start" });
-
-  // Decay arrows & midpoint labels
-  for (let i = 0; i < b.steps.length; i++) {
-    const from = chain[i];
-    const to = chain[i + 1];
-    const p1: Pt = [gx(from.z), gy(from.n)];
-    const p2: Pt = [gx(to.z), gy(to.n)];
-    const dx = p2[0] - p1[0];
-    const dy = p2[1] - p1[1];
-    const len = Math.hypot(dx, dy);
-    const ux = dx / len;
-    const uy = dy / len;
-    const start: Pt = [p1[0] + ux * 8, p1[1] + uy * 8];
-    const end: Pt = [p2[0] - ux * 10, p2[1] - uy * 10];
-    marks.push({
-      name: `step ${i + 1} (${b.steps[i]})`,
-      tag: "line",
-      cls: b.steps[i] === "alpha" ? "qf-data" : "qf-data2",
-      pts: [start, end],
-      head: "end",
-    });
-
-    // Place step tag perpendicular to midpoint
-    const mx = (p1[0] + p2[0]) / 2;
-    const my = (p1[1] + p2[1]) / 2;
-    const nx = -uy;
-    const ny = ux;
-    // Pick the normal side pointing up/left so it stays clear of the grid edge
-    const sign = ny < 0 ? 1 : -1;
-    words.push({
-      text: DELTA[b.steps[i]].tag,
-      cls: "qf-strong",
-      x: Math.max(X0 + 18, Math.min(X1 - 18, mx + sign * nx * 16)),
-      y: Math.max(Y_TOP + 16, Math.min(Y_BOT - 12, my + sign * ny * 16 + 5)),
+function layout(b: NuclearDecayBrief): Part[] {
+  const chain = decayChain(b.start, b.steps)!;
+  const s = scales(chain);
+  const parts: Part[] = [
+    {
+      what: "N axis",
+      el: "line",
+      cls: "qf-line",
+      pts: [
+        [AXIS.x, AXIS.top],
+        [AXIS.x, AXIS.y],
+      ],
+    },
+    {
+      what: "Z axis",
+      el: "line",
+      cls: "qf-line",
+      pts: [
+        [AXIS.x, AXIS.y],
+        [AXIS.right, AXIS.y],
+      ],
+    },
+    {
+      what: "N axis title",
+      el: "text",
+      cls: "qf-text",
+      pts: [[AXIS.x, 16]],
       anchor: "middle",
-      name: `decay ${i + 1} label`,
+      lines: ["N"],
+    },
+    {
+      what: "Z axis title",
+      el: "text",
+      cls: "qf-text",
+      pts: [[AXIS.right + 8, AXIS.y + 5]],
+      anchor: "start",
+      lines: ["Z"],
+    },
+  ];
+  const strokes: Seg[] = [
+    [
+      [AXIS.x, AXIS.top],
+      [AXIS.x, AXIS.y],
+    ],
+    [
+      [AXIS.x, AXIS.y],
+      [AXIS.right, AXIS.y],
+    ],
+  ];
+  // A tick at every whole unit; numbers only at the lowest and highest values plotted.
+  for (let z = Math.ceil(s.z0); z <= s.z1; z++) {
+    const x = s.x(z);
+    parts.push({
+      what: `tick at Z = ${z}`,
+      el: "line",
+      cls: "qf-line",
+      pts: [
+        [x, AXIS.y],
+        [x, AXIS.y + TICK],
+      ],
     });
-  }
-
-  // Nuclide dots + start/end nuclide tags projected cleanly away from adjacent arrows
-  chain.forEach((pt, i) => {
-    const cx = gx(pt.z);
-    const cy = gy(pt.n);
-    marks.push({
-      name: `nuclide ${pt.symbol}-${pt.a}`,
-      tag: "circle",
-      cls: "qf-dot",
-      pts: [[cx, cy]],
-      r: 4.5,
-    });
-    if (i === 0 || i === chain.length - 1) {
-      const other = i === 0 ? chain[1] : chain[i - 1];
-      const awayX = cx - gx(other.z);
-      const awayY = cy - gy(other.n);
-      const txt = `${pt.symbol}-${pt.a}`;
-      const w = textWidth(txt, SMALL);
-      let anchor: "start" | "end" = awayX >= 0 ? "start" : "end";
-      if (anchor === "start" && cx + 10 + w > 352) anchor = "end";
-      if (anchor === "end" && cx - 10 - w < X0 + 4) anchor = "start";
-      const lx = anchor === "start" ? cx + 10 : cx - 10;
-      const ly = awayY >= 0 ? cy + 16 : cy - 8;
-      words.push({
-        text: txt,
+    if (z === Math.min(...s.zs) || z === Math.max(...s.zs))
+      parts.push({
+        what: `Z tick number ${z}`,
+        el: "text",
         cls: "qf-small",
-        x: lx,
-        y: Math.max(Y_TOP + 10, Math.min(Y_BOT - 8, ly)),
-        anchor,
-        name: i === 0 ? "parent nuclide" : "final daughter nuclide",
+        pts: [[x, AXIS.y + 20]],
+        anchor: "middle",
+        lines: [String(z)],
       });
-    }
-  });
+  }
+  for (let n = Math.ceil(s.n0); n <= s.n1; n++) {
+    const y = s.y(n);
+    parts.push({
+      what: `tick at N = ${n}`,
+      el: "line",
+      cls: "qf-line",
+      pts: [
+        [AXIS.x - TICK, y],
+        [AXIS.x, y],
+      ],
+    });
+    if (n === Math.min(...s.ns) || n === Math.max(...s.ns))
+      parts.push({
+        what: `N tick number ${n}`,
+        el: "text",
+        cls: "qf-small",
+        pts: [[AXIS.x - 9, y + 5]],
+        anchor: "end",
+        lines: [String(n)],
+      });
+  }
+  // Grid lines only through the values a nuclide sits on.
+  for (const z of new Set(s.zs))
+    parts.push({
+      what: `grid line at Z = ${z}`,
+      el: "line",
+      cls: "qf-thin",
+      pts: [
+        [s.x(z), PLOT.top - 4],
+        [s.x(z), AXIS.y],
+      ],
+    });
+  for (const n of new Set(s.ns))
+    parts.push({
+      what: `grid line at N = ${n}`,
+      el: "line",
+      cls: "qf-thin",
+      pts: [
+        [AXIS.x, s.y(n)],
+        [PLOT.right + 4, s.y(n)],
+      ],
+    });
 
-  return { marks, words };
+  const dots: Pt[] = chain.map((c) => [s.x(c.z), s.y(c.a - c.z)]);
+  const mids: Pt[] = [];
+  const arrows: Seg[] = [];
+  for (let i = 1; i < chain.length; i++) {
+    const [p, q] = [dots[i - 1], dots[i]];
+    const len = Math.hypot(q[0] - p[0], q[1] - p[1]);
+    const [ux, uy] = [(q[0] - p[0]) / len, (q[1] - p[1]) / len];
+    const from: Pt = [p[0] + ux * 8, p[1] + uy * 8];
+    const to: Pt = [q[0] - ux * 8, q[1] - uy * 8];
+    parts.push({
+      what: `decay ${i} arrow (${chain[i - 1].mode})`,
+      el: "line",
+      cls: "qf-line",
+      pts: [from, to],
+      heads: "end",
+    });
+    strokes.push([from, to]);
+    arrows.push([from, to]);
+    mids.push([(p[0] + q[0]) / 2, (p[1] + q[1]) / 2]);
+  }
+  chain.forEach((c, i) =>
+    parts.push({
+      what: `dot for ${nameOf(b, chain, i)}`,
+      el: "circle",
+      cls: "qf-dot",
+      pts: [dots[i]],
+      r: 5,
+    }),
+  );
+  const fixed: Placed[] = parts
+    .filter((p) => p.el === "text")
+    .map(
+      (p) =>
+        ({
+          text: p.lines.join(" "),
+          cls: p.cls,
+          x: p.pts[0][0],
+          y: p.pts[0][1],
+          anchor: p.anchor,
+        }) as Placed,
+    );
+  const labels = placeLabels(
+    [
+      ...mids.map((m, i) => ({
+        text: symbolOf(b, chain, i + 1),
+        cls: (b.decayLetters[String(i + 1)] ? "qf-strong" : "qf-text") as Placed["cls"],
+        at: m,
+        // Nearer its own arrow than any other, so it can't be read as another decay's.
+        ok: (box: Box) =>
+          arrows.every((a, j) => j === i || gapTo(arrows[i], box) + 3 < gapTo(a, box)),
+      })),
+      ...chain.map((c, i) => ({
+        text: nameOf(b, chain, i),
+        cls: (b.letters[String(i)] ? "qf-strong" : "qf-text") as Placed["cls"],
+        at: dots[i],
+      })),
+    ],
+    strokes,
+    dots,
+    { x0: AXIS.x + 2, y0: 4, x1: 356, y1: AXIS.y - 2 },
+    fixed,
+  );
+  labels.forEach((l, i) =>
+    parts.push({
+      what: i < mids.length ? `label for decay ${i + 1}` : `label for nuclide ${i - mids.length}`,
+      el: "text",
+      cls: l.cls,
+      pts: [[l.x, l.y]],
+      anchor: l.anchor,
+      lines: [l.text],
+    }),
+  );
+  return parts;
+}
+
+/** Superscript and plain digits read as a number. */
+const numberOf = (s: string) => (/^\d+$/.test(s) ? Number(s) : null);
+const centre = (b: { x0: number; y0: number; x1: number; y1: number }): Pt => [
+  (b.x0 + b.x1) / 2,
+  (b.y0 + b.y1) / 2,
+];
+
+/**
+ * The chain read back off the drawing: Z and N of each dot from the numbered
+ * ticks, and each arrow's change in Z and N against what its decay must do.
+ */
+function measured(
+  b: NuclearDecayBrief,
+  d: Parameters<FigureKind["check"]>[1],
+  t: Parameters<FigureKind["check"]>[2],
+) {
+  const out: string[] = [];
+  const chain = decayChain(b.start, b.steps)!;
+  const numbers = t.pieces().filter((p) => p.cls === "qf-small" && numberOf(p.text) !== null);
+  const zTicks = numbers.filter((p) => p.anchor === "middle").map((p) => [p.x, numberOf(p.text)!]);
+  const nTicks = numbers
+    .filter((p) => p.anchor === "end")
+    .map((p) => [centre(p.box)[1], numberOf(p.text)!]);
+  if (zTicks.length < 2 || nTicks.length < 2)
+    return ["The chart needs two numbered ticks on each axis"];
+  const scale =
+    ([[p1, v1], [p2, v2]]: number[][]) =>
+    (p: number) =>
+      v1 + ((p - p1) * (v2 - v1)) / (p2 - p1);
+  const zOf = scale(zTicks);
+  const nOf = scale(nTicks);
+  const dots = d.shapes
+    .filter((s) => s.name === "circle" && s.cls === "qf-dot")
+    .map((s) => ({ at: s.at, z: zOf(s.at[0]), n: nOf(s.at[1]) }));
+  for (const dot of dots)
+    if (Math.abs(dot.z - Math.round(dot.z)) > 0.05 || Math.abs(dot.n - Math.round(dot.n)) > 0.05)
+      out.push(
+        `A nuclide at ${t.at(dot.at)} reads as Z = ${t.fmt(dot.z)}, N = ${t.fmt(dot.n)}: not on whole numbers`,
+      );
+  const found = chain.map((c) =>
+    dots.find((dot) => Math.abs(dot.z - c.z) <= 0.05 && Math.abs(dot.n - (c.a - c.z)) <= 0.05),
+  );
+  chain.forEach((c, i) => {
+    if (!found[i]) out.push(`No dot reads as ${c.name} (Z = ${c.z}, N = ${c.a - c.z})`);
+  });
+  if (dots.length !== chain.length)
+    out.push(`The chart has ${dots.length} nuclides; the chain has ${chain.length}`);
+  const texts = t
+    .pieces()
+    .filter((p) => numberOf(p.text) === null && p.text !== "N" && p.text !== "Z");
+  const names = new Set(chain.map((_, i) => nameOf(b, chain, i)));
+  const symbols = new Set([
+    ...Object.values(DECAY).map((m) => m.symbol),
+    ...Object.values(b.decayLetters),
+  ]);
+  // A name is the one nearest its dot among the names; a symbol, nearest its arrow among the symbols.
+  const nearestText = (along: Pt[], among: Set<string>) =>
+    texts
+      .filter((l) => among.has(l.text))
+      .map((l) => ({ l, gap: Math.min(...along.map((p) => toBox(p, l.box))) }))
+      .sort((a, b) => a.gap - b.gap)[0]?.l;
+  const drawn: { step: number; sym: string; from: Pt; to: Pt }[] = [];
+  chain.forEach((c, i) => {
+    const dot = found[i];
+    if (!dot) return;
+    const want = nameOf(b, chain, i);
+    if (nearestText([dot.at], names)?.text !== want)
+      out.push(`The label nearest ${want}'s dot is not "${want}"`);
+    if (i === 0) return;
+    const prev = found[i - 1];
+    if (!prev) return;
+    const arrow = d.arrows.find(
+      (a) =>
+        Math.hypot(a.from[0] - prev.at[0], a.from[1] - prev.at[1]) < 12 &&
+        Math.hypot(a.to[0] - dot.at[0], a.to[1] - dot.at[1]) < 12,
+    );
+    if (!arrow) {
+      out.push(`No arrow runs from ${nameOf(b, chain, i - 1)} to ${want}`);
+      return;
+    }
+    const mode = chain[i - 1].mode!;
+    const [dz, dn] = [Math.round(dot.z - prev.z), Math.round(dot.n - prev.n)];
+    if (dz !== DECAY[mode].dz || dn !== DECAY[mode].dn)
+      out.push(
+        `Decay ${i} changes Z by ${dz} and N by ${dn}; ${mode} changes them by ${DECAY[mode].dz} and ${DECAY[mode].dn}`,
+      );
+    drawn.push({ step: i, sym: symbolOf(b, chain, i), from: arrow.from, to: arrow.to });
+  });
+  // Each symbol belongs to the arrow it sits nearest: it must be that decay's, and every arrow has one.
+  const toArrow = (box: Box, a: (typeof drawn)[number]) => gapTo([a.from, a.to], box);
+  const labelled = new Set<number>();
+  for (const l of texts.filter((l) => symbols.has(l.text))) {
+    const near = [...drawn].sort((a, c) => toArrow(l.box, a) - toArrow(l.box, c))[0];
+    if (!near) continue;
+    if (near.sym !== l.text)
+      out.push(`"${l.text}" sits by decay ${near.step}'s arrow, which is ${near.sym}`);
+    else labelled.add(near.step);
+  }
+  for (const a of drawn)
+    if (!labelled.has(a.step)) out.push(`Decay ${a.step}'s arrow has no "${a.sym}" beside it`);
+  return out;
 }
 
 export const nuclearDecay: FigureKind<NuclearDecayBrief> = {
   kind: "nuclear-decay",
   name: "an N–Z nuclear decay chart",
-  guide: `  nuclear-decay:
-    {"kind":"nuclear-decay","startZ":92,"startN":146,"steps":["alpha","beta-minus"]}
-    N–Z nuclear decay chart: startZ (4–94), startN (4–150), 1–3 steps of "alpha" (-2,-2), "beta-minus" (+1,-1) or "beta-plus" (-1,+1). Code checks exact nucleon and proton conservation.`,
+  guide:
+    'a chart of neutron number N against proton number Z with a short decay chain. start: a radioactive nuclide, one of H-3, C-14, C-11, N-13, O-15, F-18, Na-22, K-40, Co-60, Sr-90, Y-90, Tc-99, I-131, Cs-137, Am-241, Np-237, Pu-239, U-235, U-238 or any nuclide of its series down to Po-210, Th-232 or its series down to Pb-212; steps: 1 to 3 decays to follow. The website follows the real chain (U-238 decays by alpha to Th-234, then beta-minus) and plots each nuclide on whole numbers; a chain ending sooner is refused (Co-60 decays once, to stable Ni-60). letters: {} or a letter for each nuclide the question asks about, by place ("0" the start, "1" after one decay: {"1": "X"}); decayLetters: {} or a letter for each decay whose type is asked ({"2": "P"}). Not N or Z.',
   read(raw, fits) {
-    const b = raw as Partial<NuclearDecayBrief>;
-    if (!Number.isInteger(b.startZ) || b.startZ! < 4 || b.startZ! > 94)
-      return { problem: "startZ must be a whole number 4–94" };
-    if (!Number.isInteger(b.startN) || b.startN! < 4 || b.startN! > 150)
-      return { problem: "startN must be a whole number 4–150" };
-    if (
-      !Array.isArray(b.steps) ||
-      b.steps.length < 1 ||
-      b.steps.length > 3 ||
-      !b.steps.every((s) => s === "alpha" || s === "beta-minus" || s === "beta-plus")
-    )
-      return { problem: "steps must be 1–3 entries of alpha, beta-minus or beta-plus" };
-    const chain = decayChain(b.startZ!, b.startN!, b.steps);
-    if (chain.some((p) => p.z < 1 || p.z >= ELEMENTS.length || p.n < 0))
-      return { problem: "decay chain leaves valid Z/N bounds" };
-    // Reject backtracking onto an identical (Z, N) point
-    const seen = new Set(chain.map((p) => `${p.z},${p.n}`));
-    if (seen.size !== chain.length) return { problem: "decay chain revisits an existing nuclide" };
+    if (typeof raw.start !== "string" || !byName.get(raw.start.trim())?.mode)
+      return { problem: 'needs start: a radioactive nuclide from the list, as "U-238"' };
+    const start = raw.start.trim();
+    const steps = raw.steps;
+    if (!Number.isInteger(steps) || (steps as number) < 1 || (steps as number) > 3)
+      return { problem: "needs steps: 1 to 3" };
+    if ((steps as number) > stepsFrom(start))
+      return {
+        problem: `${start}'s chain ends after ${stepsFrom(start)} decay${stepsFrom(start) === 1 ? "" : "s"}`,
+      };
+    const used = new Set<string>();
+    const lettersOf = (v: unknown, keys: string[], what: string) => {
+      if (v === undefined) return {};
+      if (!v || typeof v !== "object" || Array.isArray(v))
+        return `needs ${what}: {} or letters by place`;
+      const out: Record<string, string> = {};
+      for (const [k, l] of Object.entries(v)) {
+        if (!keys.includes(k)) return `${what} has a place "${k}" the chain doesn't have`;
+        const letter = typeof l === "string" ? l.trim() : l;
+        if (
+          !isAskedLetter(letter) ||
+          !/^[A-Z]$/.test(letter) ||
+          letter === "N" ||
+          letter === "Z" ||
+          used.has(letter)
+        )
+          return `${what} needs a different capital letter for each (not N or Z)`;
+        used.add(letter);
+        out[k] = letter;
+      }
+      return out;
+    };
+    const n = steps as number;
+    const letters = lettersOf(
+      raw.letters,
+      Array.from({ length: n + 1 }, (_, i) => String(i)),
+      "letters",
+    );
+    if (typeof letters === "string") return { problem: letters };
+    const decayLetters = lettersOf(
+      raw.decayLetters,
+      Array.from({ length: n }, (_, i) => String(i + 1)),
+      "decayLetters",
+    );
+    if (typeof decayLetters === "string") return { problem: decayLetters };
     const brief: NuclearDecayBrief = {
       kind: "nuclear-decay",
-      startZ: b.startZ!,
-      startN: b.startN!,
-      steps: b.steps,
+      start,
+      steps: n,
+      letters,
+      decayLetters,
     };
-    const probs = fits(brief);
-    if (probs.length) return { problem: probs[0] };
+    const problems = fits(brief);
+    if (problems.length) return { problem: problems[0] };
     return { brief };
   },
   draw(b) {
-    const { marks, words } = layout(b);
-    const chain = decayChain(b.startZ, b.startN, b.steps);
-    const first = chain[0];
-    const last = chain[chain.length - 1];
+    const chain = decayChain(b.start, b.steps)!;
+    const names = chain.map((_, i) => nameOf(b, chain, i));
+    const decays = chain.slice(1).map((_, i) => symbolOf(b, chain, i + 1));
     return {
-      svg: svgOf(H, [ARROW_DEFS, ...marks.map(markSvg), ...words.map(wordSvg)]),
-      alt: `An N against Z nuclear decay chart starting at ${first.symbol}-${first.a} (Z=${first.z}, N=${first.n}) and ending at ${last.symbol}-${last.a} (Z=${last.z}, N=${last.n}) via ${b.steps.join(" then ")}.`,
+      svg: drawParts(H, layout(b)),
+      alt: `A graph of neutron number N against proton number Z. ${chain.length} nuclides are plotted, joined by decay arrows in turn: ${names.join(", then ")}. The arrows are labelled ${decays.join(", ")}.`,
     };
   },
   check(b, d, t) {
-    const { marks, words } = layout(b);
-    return heldToLayout(marks, words, d, t, "nuclear decay chart");
+    const out: string[] = [];
+    if (d.H !== H) out.push(`The canvas is ${d.H} high; the chart is ${H}`);
+    out.push(...measured(b, d, t));
+    out.push(...partProblems(layout(b), d, t));
+    return out;
   },
   samples: [
     {
       subject: "physics",
       question:
-        "The N–Z graph shows two radioactive decays starting from uranium-238 (Z = 92, N = 146). State the proton number and mass number of the final daughter nucleus.",
-      brief: { kind: "nuclear-decay", startZ: 92, startN: 146, steps: ["alpha", "beta-minus"] },
+        "The graph shows the first two decays in the uranium-238 decay series. Identify nuclide X and name the type of decay labelled P.",
+      brief: {
+        kind: "nuclear-decay",
+        start: "U-238",
+        steps: 2,
+        letters: { "2": "X" },
+        decayLetters: { "2": "P" },
+      },
     },
     {
       subject: "physics",
       question:
-        "Carbon-11 (Z = 6, N = 5) decays by positron emission (β⁺). Use the N–Z diagram to identify the daughter nucleus.",
-      brief: { kind: "nuclear-decay", startZ: 6, startN: 5, steps: ["beta-plus"] },
+        "Fluorine-18 is used in PET scans. The graph shows how its nucleus changes when it decays. Write the nuclear equation for this decay and identify the particle emitted.",
+      options: ["an alpha particle", "an electron", "a positron", "a gamma ray"],
+      brief: {
+        kind: "nuclear-decay",
+        start: "F-18",
+        steps: 1,
+        letters: {},
+        decayLetters: { "1": "P" },
+      },
+    },
+    {
+      subject: "physics",
+      question:
+        "Radon-222 decays in three steps to nuclide Y. Use the graph to find the proton number and nucleon number of Y.",
+      brief: {
+        kind: "nuclear-decay",
+        start: "Rn-222",
+        steps: 3,
+        letters: { "3": "Y" },
+        decayLetters: {},
+      },
     },
   ],
-  random(rng) {
-    const pools: NuclearDecayBrief[] = [
-      { kind: "nuclear-decay", startZ: 92, startN: 146, steps: ["alpha", "beta-minus"] },
-      { kind: "nuclear-decay", startZ: 88, startN: 138, steps: ["alpha", "alpha"] },
-      { kind: "nuclear-decay", startZ: 6, startN: 8, steps: ["beta-minus"] },
-      { kind: "nuclear-decay", startZ: 11, startN: 11, steps: ["beta-plus"] },
-      { kind: "nuclear-decay", startZ: 90, startN: 144, steps: ["beta-minus", "beta-minus"] },
-    ];
-    return pools[Math.floor(rng() * pools.length)];
+  random(r) {
+    const starts = NUCLIDES.filter((n) => n.mode);
+    const start = starts[Math.floor(r() * starts.length)].name;
+    const steps = 1 + Math.floor(r() * Math.max(1, stepsFrom(start)));
+    const letters: Record<string, string> = {};
+    const decayLetters: Record<string, string> = {};
+    const pool = ["W", "X", "Y", "V"];
+    for (let i = 0; i <= steps; i++) if (r() < 0.3) letters[String(i)] = pool[i];
+    for (let i = 1; i <= steps; i++)
+      if (r() < 0.3) decayLetters[String(i)] = ["P", "Q", "R"][i - 1];
+    return { kind: "nuclear-decay", start, steps: r() < 0.05 ? 4 : steps, letters, decayLetters };
   },
 };
