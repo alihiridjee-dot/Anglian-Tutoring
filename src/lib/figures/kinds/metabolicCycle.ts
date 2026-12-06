@@ -1,208 +1,386 @@
 /**
- * A carbon- and coenzyme-balanced metabolic pathway wheel for the Calvin cycle
- * (photosynthesis) or Krebs cycle (aerobic respiration). Code enforces exact
- * carbon-atom conservation around every step so carbon counts and CO₂/ATP/NADH
- * yields can never disagree.
+ * The Calvin cycle or the Krebs cycle as a ring of round stops, clockwise
+ * from the top: the carbon number of each compound inside its stop ("5C"),
+ * its name beside it, arrows round the ring, and the molecules that join or
+ * leave the cycle on short arrows in and out. The compounds and their carbon
+ * numbers come from the table below; the brief picks the cycle and which
+ * names or numbers to hide as letters. The checker reads every number back
+ * off the drawing and works each step's carbon sum from what is written.
  */
-import { ARROW_DEFS, TEXT_SIZE, textWidth } from "../figure";
+import { isAskedLetter } from "./checked";
+import { arc, besideStop, clockwise, fromBox, onRing, textBox } from "./batchBioE";
 import type { Pt } from "../figureCheck";
-import { svgOf } from "../figureSvg";
+import { and } from "../figureSvg";
 import type { FigureKind } from "./kind";
-import { heldToLayout, markSvg, wordSvg, type Mark, type Word } from "./marks";
+import { drawParts, partProblems, type Part } from "./parts";
 
 export type MetabolicPathway = "calvin" | "krebs";
 
 export type MetabolicCycleBrief = {
   kind: "metabolic-cycle";
   pathway: MetabolicPathway;
-  /** Hide carbon-atom counts (e.g. "(5C)") for recall questions. */
-  hideCounts?: boolean;
+  /** Stop names and carbon numbers shown as a letter, by the stop's key. */
+  hide: { names: Record<string, string>; carbons: Record<string, string> };
 };
 
-/** Exact carbon-atom conservation check around every step of the cycle. */
-export function verifyCarbonBalance(pathway: MetabolicPathway): boolean {
-  if (pathway === "calvin") {
-    // 1 turn of fixation: RuBP (5C) + CO2 (1C) -> 2 × GP (3C) -> 2 × TP (3C)
-    // Over 3 turns: 3×5C + 3×1C = 18C -> 6×3C -> 1×3C exits + 5×3C (= 3×5C RuBP)
-    const inC = 3 * 5 + 3 * 1;
-    const gpC = 6 * 3;
-    const outPlusRegen = 1 * 3 + 3 * 5;
-    return inC === gpC && gpC === outPlusRegen;
-  }
-  // Krebs cycle (per acetyl CoA): 4C + 2C = 6C -> 5C + 1C(CO2) -> 4C + 1C(CO2)
-  const citrate = 4 + 2;
-  const afterFirstDecarb = citrate - 1;
-  const afterSecondDecarb = afterFirstDecarb - 1;
-  return citrate === 6 && afterFirstDecarb === 5 && afterSecondDecarb === 4;
-}
+type Stop = { key: string; name: string | null; carbons: number };
+/** A molecule joining (in) or leaving (out) the cycle at a step: the step from stop `step` to the next. */
+type Side = { step: number; dir: "in" | "out"; name: string; carbons: number | null };
+/** One step's carbon count, per three turns of the cycle: [what, how many] on each side. */
+type Sum = { from: [string, number][]; to: [string, number][] };
 
-const H = 280;
-const SMALL = TEXT_SIZE["qf-small"]!;
-const BOX_H = 28;
-
-function box(
-  name: string,
-  cx: number,
-  cy: number,
-  text: string,
-): { mark: Mark; word: Word; w: number } {
-  const w = Math.max(74, textWidth(text, SMALL) + 20);
-  return {
-    w,
-    mark: {
-      name,
-      tag: "polygon",
-      cls: "qf-box",
-      pts: [
-        [cx - w / 2, cy - BOX_H / 2],
-        [cx + w / 2, cy - BOX_H / 2],
-        [cx + w / 2, cy + BOX_H / 2],
-        [cx - w / 2, cy + BOX_H / 2],
-      ],
-    },
-    word: { text, cls: "qf-small", x: cx, y: cy + 5, anchor: "middle", name },
-  };
-}
-
-function layout(b: MetabolicCycleBrief): { marks: Mark[]; words: Word[] } {
-  const marks: Mark[] = [];
-  const words: Word[] = [];
-  const c = (s: string) => (b.hideCounts ? "" : ` (${s})`);
-
-  // Three nodes in a crisp balanced triangle
-  const top: Pt = [180, 62];
-  const br: Pt = [272, 206];
-  const bl: Pt = [88, 206];
-
-  const bTop = box(
-    "top intermediate",
-    top[0],
-    top[1],
-    b.pathway === "calvin" ? `RuBP${c("5C")}` : `Citrate${c("6C")}`,
-  );
-  const bBr = box(
-    "right intermediate",
-    br[0],
-    br[1],
-    b.pathway === "calvin" ? `GP${c("3C")}` : `5C acid${c("5C")}`,
-  );
-  const bBl = box(
-    "left intermediate",
-    bl[0],
-    bl[1],
-    b.pathway === "calvin" ? `TP${c("3C")}` : `4C acid${c("4C")}`,
-  );
-
-  marks.push(bTop.mark, bBr.mark, bBl.mark);
-  words.push(bTop.word, bBr.word, bBl.word);
-
-  // Cycle arrows strictly outside boxes
-  marks.push({
-    name: "step 1 arrow",
-    tag: "line",
-    cls: "qf-data",
-    pts: [
-      [top[0] + bTop.w / 2 - 4, top[1] + BOX_H / 2 + 4],
-      [br[0] - 8, br[1] - BOX_H / 2 - 6],
+export const CYCLES: Record<
+  MetabolicPathway,
+  { stops: Stop[]; sides: Side[]; sums: Sum[]; centre: Pt; R: number }
+> = {
+  calvin: {
+    stops: [
+      { key: "RuBP", name: "RuBP", carbons: 5 },
+      { key: "GP", name: "GP", carbons: 3 },
+      { key: "TP", name: "TP", carbons: 3 },
     ],
-    head: "end",
-  });
-  marks.push({
-    name: "step 2 arrow",
-    tag: "line",
-    cls: "qf-data",
-    pts: [
-      [br[0] - bBr.w / 2 - 6, br[1]],
-      [bl[0] + bBl.w / 2 + 8, bl[1]],
+    sides: [
+      { step: 0, dir: "in", name: "CO₂", carbons: 1 },
+      { step: 2, dir: "out", name: "glucose", carbons: null },
     ],
-    head: "end",
-  });
-  marks.push({
-    name: "step 3 arrow",
-    tag: "line",
-    cls: "qf-data",
-    pts: [
-      [bl[0] + 8, bl[1] - BOX_H / 2 - 4],
-      [top[0] - bTop.w / 2 + 4, top[1] + BOX_H / 2 + 6],
+    // Three RuBP fix three CO₂ into six GP; six TP give back three RuBP, and one TP leaves.
+    sums: [
+      {
+        from: [
+          ["RuBP", 3],
+          ["CO₂", 3],
+        ],
+        to: [["GP", 6]],
+      },
+      { from: [["GP", 6]], to: [["TP", 6]] },
+      {
+        from: [["TP", 6]],
+        to: [
+          ["RuBP", 3],
+          ["TP", 1],
+        ],
+      },
     ],
-    head: "end",
-  });
+    centre: [180, 112],
+    R: 62,
+  },
+  krebs: {
+    stops: [
+      { key: "oxaloacetate", name: "oxaloacetate", carbons: 4 },
+      { key: "citrate", name: "citrate", carbons: 6 },
+      { key: "5C compound", name: null, carbons: 5 },
+      { key: "4C compound", name: null, carbons: 4 },
+    ],
+    sides: [
+      { step: 0, dir: "in", name: "acetyl CoA", carbons: 2 },
+      { step: 1, dir: "out", name: "CO₂", carbons: 1 },
+      { step: 2, dir: "out", name: "CO₂", carbons: 1 },
+    ],
+    sums: [
+      {
+        from: [
+          ["oxaloacetate", 1],
+          ["acetyl CoA", 1],
+        ],
+        to: [["citrate", 1]],
+      },
+      {
+        from: [["citrate", 1]],
+        to: [
+          ["5C compound", 1],
+          ["CO₂", 1],
+        ],
+      },
+      {
+        from: [["5C compound", 1]],
+        to: [
+          ["4C compound", 1],
+          ["CO₂", 1],
+        ],
+      },
+      { from: [["4C compound", 1]], to: [["oxaloacetate", 1]] },
+    ],
+    centre: [140, 100],
+    R: 56,
+  },
+};
 
-  if (b.pathway === "calvin") {
-    words.push({ text: "Calvin cycle", cls: "qf-strong", x: 180, y: 24, anchor: "middle" });
-    words.push({ text: "+ CO₂ (1C)", cls: "qf-small", x: 266, y: 110, anchor: "start" });
-    words.push({ text: "RuBisCO", cls: "qf-small", x: 266, y: 130, anchor: "start" });
-    words.push({ text: "ATP, NADPH", cls: "qf-small", x: 180, y: 234, anchor: "middle" });
-    words.push({ text: "1/6 TP → glucose", cls: "qf-small", x: 180, y: 256, anchor: "middle" });
-    words.push({ text: "ATP", cls: "qf-small", x: 96, y: 120, anchor: "end" });
-    words.push({ text: "regen.", cls: "qf-small", x: 96, y: 138, anchor: "end" });
-  } else {
-    words.push({ text: "Krebs cycle", cls: "qf-strong", x: 180, y: 24, anchor: "middle" });
-    words.push({ text: "− CO₂", cls: "qf-small", x: 268, y: 112, anchor: "start" });
-    words.push({ text: "+ NADH", cls: "qf-small", x: 268, y: 132, anchor: "start" });
-    words.push({ text: "− CO₂, + ATP", cls: "qf-small", x: 180, y: 234, anchor: "middle" });
-    words.push({ text: "+ 2 NADH, + FADH₂", cls: "qf-small", x: 180, y: 256, anchor: "middle" });
-    words.push({ text: "+ Acetyl CoA", cls: "qf-small", x: 96, y: 116, anchor: "end" });
-    words.push({
-      text: b.hideCounts ? "input" : "(2C)",
-      cls: "qf-small",
-      x: 96,
-      y: 136,
-      anchor: "end",
+const H = 200;
+/** A stop's radius, and how far its name sits outside it. */
+const STOP_R = 16;
+const NAME_GAP = 6;
+/** An arrow in or out runs radially between these distances from the ring's centre, past R. */
+const SIDE_NEAR = 6;
+const SIDE_FAR = 36;
+
+const sideText = (s: Side) => (s.carbons === null ? s.name : `${s.name} (${s.carbons}C)`);
+
+function layout(b: MetabolicCycleBrief): Part[] {
+  const { stops, sides, centre, R } = CYCLES[b.pathway];
+  const n = stops.length;
+  const angle = (i: number) => (2 * Math.PI * i) / n;
+  const trim = (STOP_R + 5) / R;
+  const parts: Part[] = [];
+  stops.forEach((s, i) => {
+    const at = onRing(centre, R, angle(i));
+    const carbons = b.hide.carbons[s.key];
+    parts.push(
+      { what: `stop for ${s.key}`, el: "circle", cls: "qf-box", pts: [at], r: STOP_R },
+      {
+        what: `carbon number of ${s.key}`,
+        el: "text",
+        cls: "qf-strong",
+        pts: [[at[0], at[1] + 5.5]],
+        anchor: "middle",
+        lines: [carbons ?? `${s.carbons}C`],
+      },
+    );
+    const name = b.hide.names[s.key] ?? s.name;
+    if (name) {
+      const cls = b.hide.names[s.key] ? "qf-strong" : "qf-text";
+      const p = besideStop(at, angle(i), STOP_R, NAME_GAP, [name], cls);
+      parts.push({
+        what: `name of ${s.key}`,
+        el: "text",
+        cls,
+        pts: [[p.x, p.y]],
+        anchor: p.anchor,
+        lines: [name],
+      });
+    }
+    parts.push({
+      what: `arrow from ${s.key} to ${stops[(i + 1) % n].key}`,
+      el: "polyline",
+      cls: "qf-line",
+      pts: arc(centre, R, angle(i) + trim, angle(i + 1) - trim),
+      heads: "end",
+    });
+  });
+  for (const s of sides) {
+    const a = angle(s.step + 0.5);
+    const [near, far] = [onRing(centre, R + SIDE_NEAR, a), onRing(centre, R + SIDE_FAR, a)];
+    parts.push({
+      what: `arrow for ${s.name} ${s.dir === "in" ? "joining" : "leaving"} the cycle`,
+      el: "line",
+      cls: "qf-line",
+      pts: s.dir === "in" ? [far, near] : [near, far],
+      heads: "end",
+    });
+    const up = Math.cos(a) > 0;
+    const right = Math.sin(a) > 0;
+    parts.push({
+      what: `label for ${s.name}`,
+      el: "text",
+      cls: "qf-text",
+      pts: [[far[0] + (right ? 3 : -3), far[1] + (up ? -2 : 13)]],
+      anchor: right ? "start" : "end",
+      lines: [sideText(s)],
     });
   }
-
-  return { marks, words };
+  return parts;
 }
+
+/** A stop's carbon number as written, or null for anything else. */
+const carbonsOf = (s: string) => (/^(\d+)C$/.test(s) ? Number(s.slice(0, -1)) : null);
+
+const PATHWAYS: MetabolicPathway[] = ["calvin", "krebs"];
 
 export const metabolicCycle: FigureKind<MetabolicCycleBrief> = {
   kind: "metabolic-cycle",
-  name: "a metabolic cycle diagram",
-  guide: `  metabolic-cycle:
-    {"kind":"metabolic-cycle","pathway":"calvin","hideCounts":false}
-    Carbon- and coenzyme-balanced pathway wheel: pathway "calvin" (5C + 1C → 2×3C) or "krebs" (4C + 2C → 6C → 5C → 4C).`,
-  read(raw) {
-    const b = raw as Partial<MetabolicCycleBrief>;
-    if (b.pathway !== "calvin" && b.pathway !== "krebs")
-      return { problem: "pathway must be calvin or krebs" };
-    if (!verifyCarbonBalance(b.pathway)) return { problem: "carbon balance failed" };
-    return { brief: { kind: "metabolic-cycle", pathway: b.pathway, hideCounts: !!b.hideCounts } };
+  name: "a metabolic cycle",
+  guide:
+    'pathway: "calvin" (stops RuBP, GP, TP; CO₂ in, glucose out) or "krebs" (stops oxaloacetate, citrate, "5C compound", "4C compound"; acetyl CoA in, CO₂ out twice). The website draws the cycle as a ring of round stops, clockwise from the top, each compound\'s carbon number inside its stop ("5C") and its name beside it (the 5C and 4C compounds have no name). hide: {names: {}, carbons: {}}: a letter for each stop name or carbon number the question asks for, by stop ({"names": {"GP": "X"}} or {"carbons": {"citrate": "Y"}}); letters differ and are not C.',
+  read(raw, fits) {
+    const pathway = raw.pathway as MetabolicPathway;
+    if (!PATHWAYS.includes(pathway)) return { problem: 'needs pathway "calvin" or "krebs"' };
+    const { stops } = CYCLES[pathway];
+    const hide = (raw.hide ?? { names: {}, carbons: {} }) as Record<string, unknown>;
+    if (!hide || typeof hide !== "object" || Array.isArray(hide))
+      return { problem: "needs hide as {names: {}, carbons: {}}" };
+    const extra = Object.keys(hide).find((k) => k !== "names" && k !== "carbons");
+    if (extra) return { problem: `has hide.${extra}; hide holds only names and carbons` };
+    const brief: MetabolicCycleBrief = {
+      kind: "metabolic-cycle",
+      pathway,
+      hide: { names: {}, carbons: {} },
+    };
+    const used = new Set<string>();
+    for (const part of ["names", "carbons"] as const) {
+      const map = (hide[part] ?? {}) as Record<string, unknown>;
+      if (!map || typeof map !== "object" || Array.isArray(map))
+        return { problem: `needs hide.${part} as {stop: letter}` };
+      for (const [key, letter] of Object.entries(map)) {
+        const stop = stops.find((s) => s.key === key);
+        if (!stop)
+          return {
+            problem: `has hide.${part}.${key}, which is not a stop of the ${pathway} cycle (${and(stops.map((s) => s.key))})`,
+          };
+        if (part === "names" && !stop.name)
+          return { problem: `hides the name of the ${key}, which has no name drawn` };
+        if (!isAskedLetter(letter) || letter === "C")
+          return { problem: "needs one letter (not C) for each name or number hidden" };
+        if (used.has(letter)) return { problem: "uses the same letter twice" };
+        used.add(letter);
+        brief.hide[part][key] = letter;
+      }
+    }
+    const problems = fits(brief);
+    return problems.length ? { problem: problems[0] } : { brief };
   },
   draw(b) {
-    const { marks, words } = layout(b);
+    const { stops, sides } = CYCLES[b.pathway];
+    const stopText = (s: Stop) => {
+      const name = b.hide.names[s.key] ?? s.name;
+      const carbons = b.hide.carbons[s.key] ?? `${s.carbons}C`;
+      return name ? `${name} (${carbons})` : carbons;
+    };
     return {
-      svg: svgOf(H, [ARROW_DEFS, ...marks.map(markSvg), ...words.map(wordSvg)]),
-      alt:
-        b.pathway === "calvin"
-          ? "The Calvin cycle showing RuBP (5C) combining with CO₂ (1C) via RuBisCO to form GP (3C), reduced to TP (3C) using ATP and NADPH, with most TP regenerating RuBP."
-          : "The Krebs cycle showing 4C oxaloacetate combining with 2C acetyl CoA to form 6C citrate, losing two CO₂ molecules via a 5C intermediate while producing ATP, reduced NAD and reduced FAD.",
+      svg: drawParts(H, layout(b)),
+      alt: `A cycle of ${stops.length} round stops joined by arrows going clockwise, each stop marked with a carbon number: ${stops.map(stopText).join(", then ")}, then back to the first. ${and(sides.map((s) => `${sideText(s)} ${s.dir === "in" ? "joins" : "leaves"} between ${stopText(stops[s.step])} and ${stopText(stops[(s.step + 1) % stops.length])}`))}.`,
     };
   },
   check(b, d, t) {
-    const { marks, words } = layout(b);
-    const errs = heldToLayout(marks, words, d, t, "metabolic cycle");
-    if (!verifyCarbonBalance(b.pathway)) errs.push("Carbon balance failed");
-    return errs;
+    const out = partProblems(layout(b), d, t);
+    const { stops, sides, sums } = CYCLES[b.pathway];
+    const n = stops.length;
+    // The stops as drawn, in ring order.
+    const circles = d.shapes.filter((s) => s.name === "circle" && s.cls === "qf-box");
+    if (circles.length !== n) {
+      out.push(`The cycle has ${circles.length} stops drawn; the ${b.pathway} cycle has ${n}`);
+      return out;
+    }
+    const ring = clockwise(circles.map((c) => c.at)).map((i) => circles[i]);
+    const texts = t.pieces();
+    const read = new Map<string, number>();
+    ring.forEach((c, i) => {
+      const s = stops[i];
+      const inside = texts.filter(
+        (p) => Math.hypot(p.x - c.at[0], p.y - 5.5 - c.at[1]) < c.r && p.anchor === "middle",
+      );
+      const want = b.hide.carbons[s.key] ?? `${s.carbons}C`;
+      if (inside.length !== 1 || inside[0].text !== want) {
+        out.push(
+          `Stop ${i + 1} round the cycle (the ${s.key}) should hold "${want}"; it holds ${inside.map((p) => `"${p.text}"`).join(" ") || "nothing"}`,
+        );
+        return;
+      }
+      const v = carbonsOf(inside[0].text);
+      if (v !== null) read.set(s.key, v);
+    });
+    // Each ring arrow from one stop to the next, clockwise.
+    const nearStop = (p: Pt) =>
+      ring.findIndex((c) => Math.hypot(p[0] - c.at[0], p[1] - c.at[1]) < c.r + 10);
+    const steps = d.arrows.filter((a) => nearStop(a.from) >= 0 && nearStop(a.to) >= 0);
+    for (let i = 0; i < n; i++)
+      if (!steps.some((a) => nearStop(a.from) === i && nearStop(a.to) === (i + 1) % n))
+        out.push(
+          `No arrow runs from the ${stops[i].key} to the ${stops[(i + 1) % n].key}, the next stop clockwise`,
+        );
+    if (steps.length !== n) out.push(`The ring has ${steps.length} arrows between stops, not ${n}`);
+    // The arrows in and out: which step each meets, which way, and the number written at its outer end.
+    const c: Pt = [
+      ring.reduce((s, q) => s + q.at[0], 0) / n,
+      ring.reduce((s, q) => s + q.at[1], 0) / n,
+    ];
+    const R = Math.hypot(ring[0].at[0] - c[0], ring[0].at[1] - c[1]);
+    const sideArrows = d.arrows.filter((a) => !steps.includes(a));
+    const sideRead: { step: number; dir: "in" | "out"; name: string; carbons: number | null }[] =
+      [];
+    for (const a of sideArrows) {
+      const dist = (p: Pt) => Math.hypot(p[0] - c[0], p[1] - c[1]);
+      const dir = dist(a.to) < dist(a.from) ? "in" : "out";
+      const outer = dir === "in" ? a.from : a.to;
+      const inner = dir === "in" ? a.to : a.from;
+      if (Math.abs(dist(inner) - R) > 10) continue;
+      // Which step: the stop its inner end comes after, going clockwise.
+      const order = clockwise([...ring.map((q) => q.at), inner]);
+      const at = order.indexOf(n);
+      const step = order[(at + n) % (n + 1)];
+      const label = texts
+        .map((p) => ({
+          p,
+          gap: fromBox(outer, textBox([p.text], p.cls, p.x, p.y, p.anchor as "start")),
+        }))
+        .sort((x, y) => x.gap - y.gap)[0];
+      if (!label || label.gap > 8) {
+        out.push(`The ${dir} arrow at ${t.at(outer)} has no label at its outer end`);
+        continue;
+      }
+      const m = /^(.*?)(?: \((\d+)C\))?$/.exec(label.p.text)!;
+      sideRead.push({ step, dir, name: m[1], carbons: m[2] ? Number(m[2]) : null });
+    }
+    for (const s of sides)
+      if (
+        !sideRead.some(
+          (r) =>
+            r.step === s.step && r.dir === s.dir && r.name === s.name && r.carbons === s.carbons,
+        )
+      )
+        out.push(
+          `No arrow ${s.dir === "in" ? "into" : "out of"} the step from the ${stops[s.step].key} to the ${stops[(s.step + 1) % n].key} is labelled "${sideText(s)}"`,
+        );
+    if (sideRead.length !== sides.length)
+      out.push(`The cycle has ${sideRead.length} arrows in or out; it needs ${sides.length}`);
+    // Every step's carbon, from the numbers written: what goes in equals what comes out.
+    for (const s of sideRead) if (s.carbons !== null) read.set(s.name, s.carbons);
+    sums.forEach((sum, i) => {
+      const total = (side: [string, number][]) =>
+        side.reduce(
+          (acc, [k, m]) => (acc === null || !read.has(k) ? null : acc + m * read.get(k)!),
+          0 as number | null,
+        );
+      const [a, z] = [total(sum.from), total(sum.to)];
+      if (a !== null && z !== null && a !== z)
+        out.push(
+          `The carbon written does not add up at the step from the ${stops[i].key}: ${a} carbons in, ${z} out`,
+        );
+    });
+    return out;
   },
   samples: [
     {
       subject: "biology",
       question:
-        "Explain how carbon atoms are conserved during one turn of the Calvin cycle, and why only 1 out of 6 TP molecules leaves to make hexose sugars.",
-      brief: { kind: "metabolic-cycle", pathway: "calvin", hideCounts: false },
+        "The diagram shows the Calvin cycle. Name the compound labelled X and explain why it is needed for the cycle to continue.",
+      brief: {
+        kind: "metabolic-cycle",
+        pathway: "calvin",
+        hide: { names: { RuBP: "X" }, carbons: {} },
+      },
     },
     {
       subject: "biology",
       question:
-        "State how many molecules of CO₂ and reduced NAD are produced per turn of the Krebs cycle shown.",
-      brief: { kind: "metabolic-cycle", pathway: "krebs", hideCounts: false },
+        "The diagram shows the Krebs cycle. How many carbon atoms are in one molecule of compound Y? Explain your answer using the diagram.",
+      brief: {
+        kind: "metabolic-cycle",
+        pathway: "krebs",
+        hide: { names: {}, carbons: { citrate: "Y" } },
+      },
+    },
+    {
+      subject: "biology",
+      question:
+        "The diagram shows the Calvin cycle. Name compound A and state the two products of the light-dependent reaction needed to make it from GP.",
+      brief: {
+        kind: "metabolic-cycle",
+        pathway: "calvin",
+        hide: { names: { TP: "A" }, carbons: {} },
+      },
     },
   ],
-  random(rng) {
-    return {
-      kind: "metabolic-cycle",
-      pathway: rng() < 0.5 ? "calvin" : "krebs",
-      hideCounts: rng() < 0.35,
-    };
+  random(r) {
+    const pathway: MetabolicPathway = r() < 0.5 ? "calvin" : "krebs";
+    const { stops } = CYCLES[pathway];
+    const letters = ["A", "B", "X", "Y", "Z"];
+    const hide = { names: {} as Record<string, string>, carbons: {} as Record<string, string> };
+    for (const s of stops) {
+      if (s.name && r() < 0.3) hide.names[s.key] = letters.shift()!;
+      if (r() < 0.25) hide.carbons[s.key] = letters.shift()!;
+    }
+    // Now and then a stop the cycle does not have, or C as a letter, which read refuses.
+    if (r() < 0.1) hide.names.glucose = "Q";
+    if (r() < 0.1) hide.carbons[stops[0].key] = "C";
+    return { kind: "metabolic-cycle", pathway, hide };
   },
 };
