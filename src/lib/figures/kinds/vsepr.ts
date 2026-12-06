@@ -1,405 +1,600 @@
 /**
- * A VSEPR 3D molecular shape diagram: from the number of bonding pairs and lone
- * pairs around a central atom, code looks up the exact electron-pair geometry,
- * bond angle, wedge/dash 3D projections, and lone-pair lobes. An impossible
- * combination or wrong bond angle can never be drawn.
+ * The shape of a molecule or ion, as an exam draws it: the atoms as bold
+ * letters, each bond a line (a double bond two lines) in the plane of the
+ * page, a solid wedge coming out of it or a hashed wedge going into it, and
+ * each lone pair two dots. The brief picks a species from a table the code
+ * holds, so the atoms, pairs, bond orders, charge and bond angle always agree;
+ * the angle arc spans two bonds that lie in the plane of the page, drawn at
+ * that angle, so the number written on it is the angle the picture shows.
  */
 import type { Pt } from "../figureCheck";
-import { num, svgOf, text } from "../figureSvg";
+import { svgOf } from "../figureSvg";
+import { isAskedLetter } from "./checked";
 import type { FigureKind } from "./kind";
-import { dashes, heldToLayout, markSvg, wordSvg, type Mark, type Word } from "./marks";
+import { canvasHeight } from "./linework";
+import { boxOf, centred, heldToLayout, markSvg, wordSvg, type Mark, type Word } from "./marks";
 
-export type VseprSpec = {
-  shape: string;
-  angle: string;
-  /** Outer bond vectors [dx, dy, style] from centre (in SVG units). */
-  bonds: [number, number, "plane" | "wedge" | "dash"][];
-  /** Lone pair directions [dx, dy] from centre (unit-ish directions). */
-  lones: [number, number][];
-  /** Pair of bond indexes for drawing the bond-angle arc + label. */
-  anglePair: [number, number];
+/** One species: its atoms, its pairs round the central atom, and the angle an exam gives. */
+export type Species = {
+  central: string;
+  outer: string;
+  bondingPairs: number;
+  lonePairs: number;
+  /** Every bond's order: 1, or 2 for CO₂ and SO₂'s double bonds. */
+  order: 1 | 2;
+  /** The ion's charge: 0, or +1 for NH₄⁺ and H₃O⁺. */
+  charge: 0 | 1;
+  /** The bond angle an exam gives, in degrees: the one marked on the picture. */
+  angle: number;
 };
 
-/** Exact UK A-level VSEPR geometry table keyed by "bondingPairs:lonePairs". */
-export const VSEPR_TABLE: Record<string, VseprSpec> = {
-  "2:0": {
-    shape: "Linear",
-    angle: "180°",
-    bonds: [
-      [-82, 0, "plane"],
-      [82, 0, "plane"],
-    ],
-    lones: [],
-    anglePair: [0, 1],
+/** The species the website draws, by formula. */
+export const SPECIES: Record<string, Species> = {
+  "BeCl₂": {
+    central: "Be",
+    outer: "Cl",
+    bondingPairs: 2,
+    lonePairs: 0,
+    order: 1,
+    charge: 0,
+    angle: 180,
   },
-  "3:0": {
-    shape: "Trigonal planar",
-    angle: "120°",
-    bonds: [
-      [0, -74, "plane"],
-      [-64, 38, "plane"],
-      [64, 38, "plane"],
-    ],
-    lones: [],
-    anglePair: [0, 2],
+  "CO₂": {
+    central: "C",
+    outer: "O",
+    bondingPairs: 2,
+    lonePairs: 0,
+    order: 2,
+    charge: 0,
+    angle: 180,
   },
-  "2:1": {
-    shape: "Bent (non-linear)",
-    angle: "118°",
-    bonds: [
-      [-64, 38, "plane"],
-      [64, 38, "plane"],
-    ],
-    lones: [[0, -1]],
-    anglePair: [0, 1],
+  "BF₃": {
+    central: "B",
+    outer: "F",
+    bondingPairs: 3,
+    lonePairs: 0,
+    order: 1,
+    charge: 0,
+    angle: 120,
   },
-  "4:0": {
-    shape: "Tetrahedral",
-    angle: "109.5°",
-    bonds: [
-      [0, -76, "plane"],
-      [-68, 34, "plane"],
-      [58, 48, "wedge"],
-      [66, -12, "dash"],
-    ],
-    lones: [],
-    anglePair: [0, 1],
+  "BCl₃": {
+    central: "B",
+    outer: "Cl",
+    bondingPairs: 3,
+    lonePairs: 0,
+    order: 1,
+    charge: 0,
+    angle: 120,
   },
-  "3:1": {
-    shape: "Trigonal pyramidal",
-    angle: "107°",
-    bonds: [
-      [-66, 36, "plane"],
-      [56, 48, "wedge"],
-      [64, 6, "dash"],
-    ],
-    lones: [[0, -1]],
-    anglePair: [0, 1],
+  "SO₂": {
+    central: "S",
+    outer: "O",
+    bondingPairs: 2,
+    lonePairs: 1,
+    order: 2,
+    charge: 0,
+    angle: 119,
   },
-  "2:2": {
-    shape: "Bent (non-linear)",
-    angle: "104.5°",
-    bonds: [
-      [-58, 48, "plane"],
-      [58, 48, "plane"],
-    ],
-    lones: [
-      [-0.72, -0.7],
-      [0.72, -0.7],
-    ],
-    anglePair: [0, 1],
+  "CH₄": {
+    central: "C",
+    outer: "H",
+    bondingPairs: 4,
+    lonePairs: 0,
+    order: 1,
+    charge: 0,
+    angle: 109.5,
   },
-  "5:0": {
-    shape: "Trigonal bipyramidal",
-    angle: "90° / 120°",
-    bonds: [
-      [0, -78, "plane"],
-      [0, 78, "plane"],
-      [-74, 0, "plane"],
-      [58, 28, "wedge"],
-      [58, -28, "dash"],
-    ],
-    lones: [],
-    anglePair: [0, 2],
+  "SiH₄": {
+    central: "Si",
+    outer: "H",
+    bondingPairs: 4,
+    lonePairs: 0,
+    order: 1,
+    charge: 0,
+    angle: 109.5,
   },
-  "6:0": {
-    shape: "Octahedral",
-    angle: "90°",
-    bonds: [
-      [0, -78, "plane"],
-      [0, 78, "plane"],
-      [-64, 26, "wedge"],
-      [64, 26, "wedge"],
-      [-58, -26, "dash"],
-      [58, -26, "dash"],
-    ],
-    lones: [],
-    anglePair: [0, 3],
+  "CCl₄": {
+    central: "C",
+    outer: "Cl",
+    bondingPairs: 4,
+    lonePairs: 0,
+    order: 1,
+    charge: 0,
+    angle: 109.5,
+  },
+  "NH₄⁺": {
+    central: "N",
+    outer: "H",
+    bondingPairs: 4,
+    lonePairs: 0,
+    order: 1,
+    charge: 1,
+    angle: 109.5,
+  },
+  "NH₃": {
+    central: "N",
+    outer: "H",
+    bondingPairs: 3,
+    lonePairs: 1,
+    order: 1,
+    charge: 0,
+    angle: 107,
+  },
+  "H₃O⁺": {
+    central: "O",
+    outer: "H",
+    bondingPairs: 3,
+    lonePairs: 1,
+    order: 1,
+    charge: 1,
+    angle: 107,
+  },
+  "H₂O": {
+    central: "O",
+    outer: "H",
+    bondingPairs: 2,
+    lonePairs: 2,
+    order: 1,
+    charge: 0,
+    angle: 104.5,
+  },
+  "PCl₅": {
+    central: "P",
+    outer: "Cl",
+    bondingPairs: 5,
+    lonePairs: 0,
+    order: 1,
+    charge: 0,
+    angle: 90,
+  },
+  "PF₅": {
+    central: "P",
+    outer: "F",
+    bondingPairs: 5,
+    lonePairs: 0,
+    order: 1,
+    charge: 0,
+    angle: 90,
+  },
+  "SF₆": {
+    central: "S",
+    outer: "F",
+    bondingPairs: 6,
+    lonePairs: 0,
+    order: 1,
+    charge: 0,
+    angle: 90,
   },
 };
 
 export type VseprBrief = {
   kind: "vsepr";
-  central: string;
-  outer: string;
-  bondingPairs: number;
-  lonePairs: number;
-  showAngle: boolean;
-  showShape: boolean;
-  charge?: string;
+  /** A formula from SPECIES. */
+  species: string;
+  /** The bond angle: null for no arc, "value" for its number on the arc, or a letter the question asks for. */
+  angle: null | "value" | string;
 };
 
-const H = 260;
-const CX = 180;
-const CY = 128;
-const ATOM_GAP = 16;
-
-function layout(b: VseprBrief): { marks: Mark[]; words: Word[]; spec: VseprSpec } {
-  const spec = VSEPR_TABLE[`${b.bondingPairs}:${b.lonePairs}`]!;
-  const marks: Mark[] = [];
-  const words: Word[] = [];
-
-  // Central atom symbol
-  words.push({ text: b.central, cls: "qf-strong", x: CX, y: CY + 5.5, anchor: "middle" });
-
-  // Outer atoms + bonds (plane, solid 3D wedge, or dashed hash)
-  spec.bonds.forEach(([dx, dy, style], i) => {
-    const len = Math.hypot(dx, dy);
-    const ux = dx / len;
-    const uy = dy / len;
-    const start: Pt = [CX + ux * ATOM_GAP, CY + uy * ATOM_GAP];
-    const end: Pt = [CX + ux * (len - ATOM_GAP), CY + uy * (len - ATOM_GAP)];
-    if (style === "plane") {
-      marks.push({ name: `bond ${i + 1}`, tag: "line", cls: "qf-line", pts: [start, end] });
-    } else if (style === "wedge") {
-      const px = -uy * 5.5;
-      const py = ux * 5.5;
-      marks.push({
-        name: `wedge bond ${i + 1}`,
-        tag: "polygon",
-        cls: "qf-ink",
-        pts: [start, [end[0] + px, end[1] + py], [end[0] - px, end[1] - py]],
-      });
-    } else {
-      // Hash bond: 5 parallel ticks widening toward outer atom
-      const px = -uy;
-      const py = ux;
-      const segs: Pt[] = [];
-      for (let k = 1; k <= 5; k++) {
-        const f = k / 6;
-        const w = 2 + f * 4.5;
-        const mx = start[0] + (end[0] - start[0]) * f;
-        const my = start[1] + (end[1] - start[1]) * f;
-        segs.push([mx + px * w, my + py * w], [mx - px * w, my - py * w]);
-      }
-      marks.push({ name: `dashed bond ${i + 1}`, tag: "path", cls: "qf-line", pts: segs });
-    }
-    words.push({
-      text: b.outer,
-      cls: "qf-strong",
-      x: CX + dx,
-      y: CY + dy + 5.5,
-      anchor: "middle",
-    });
-  });
-
-  // Lone pairs: two filled dots positioned cleanly at 32 units from central atom
-  spec.lones.forEach(([ux, uy], i) => {
-    const px = -uy * 5.5;
-    const py = ux * 5.5;
-    const bx = CX + ux * 30;
-    const by = CY + uy * 30;
-    marks.push({
-      name: `lone pair ${i + 1} electron 1`,
-      tag: "circle",
-      cls: "qf-dot",
-      pts: [[bx + px, by + py]],
-      r: 2.6,
-    });
-    marks.push({
-      name: `lone pair ${i + 1} electron 2`,
-      tag: "circle",
-      cls: "qf-dot",
-      pts: [[bx - px, by - py]],
-      r: 2.6,
-    });
-  });
-
-  // Bond angle callout cleanly placed in bottom-right / bottom-left corner clear of all bonds
-  if (b.showAngle) {
-    const [ia, ib] = spec.anglePair;
-    const [ax, ay] = spec.bonds[ia];
-    const [bx, by] = spec.bonds[ib];
-    const a1 = Math.atan2(ay, ax);
-    const a2 = Math.atan2(by, bx);
-    let diff = a2 - a1;
-    while (diff > Math.PI) diff -= 2 * Math.PI;
-    while (diff < -Math.PI) diff += 2 * Math.PI;
-    const arcR = 26;
-    const arcPts: Pt[] = Array.from({ length: 11 }, (_, k) => {
-      const ang = a1 + (diff * k) / 10;
-      return [CX + arcR * Math.cos(ang), CY + arcR * Math.sin(ang)];
-    });
-    marks.push({ name: "bond angle arc", tag: "polyline", cls: "qf-data", pts: arcPts });
-    words.push({
-      text: spec.angle,
-      cls: "qf-strong",
-      x: 344,
-      y: 28,
-      anchor: "end",
-      name: "bond angle",
-    });
+type Style = "plane" | "wedge" | "hash";
+/**
+ * Where each pair points, in degrees on the page (0 is right, 90 down): the
+ * bonds, then the lone pairs, and the arc as [first bond, second bond, the
+ * direction its middle faces]. Two plane bonds are always drawn exactly the
+ * species' angle apart, so the arc between them is the angle it is marked.
+ */
+function geometry(s: Species): {
+  bonds: [number, Style][];
+  lones: number[];
+  arc: [number, number, number];
+} {
+  const half = s.angle / 2;
+  switch (`${s.bondingPairs}:${s.lonePairs}`) {
+    case "2:0":
+      return {
+        bonds: [
+          [180, "plane"],
+          [0, "plane"],
+        ],
+        lones: [],
+        arc: [0, 1, -90],
+      };
+    case "3:0":
+      return {
+        bonds: [
+          [-90, "plane"],
+          [90 + half, "plane"],
+          [90 - half, "plane"],
+        ],
+        lones: [],
+        arc: [2, 1, 90],
+      };
+    case "2:1":
+      return {
+        bonds: [
+          [90 + half, "plane"],
+          [90 - half, "plane"],
+        ],
+        lones: [-90],
+        arc: [1, 0, 90],
+      };
+    case "4:0":
+      return {
+        bonds: [
+          [90 + half, "plane"],
+          [90 - half, "plane"],
+          [-35, "wedge"],
+          [-145, "hash"],
+        ],
+        lones: [],
+        arc: [1, 0, 90],
+      };
+    case "3:1":
+      return {
+        bonds: [
+          [90 + half, "plane"],
+          [90 - half, "plane"],
+          [-25, "wedge"],
+        ],
+        lones: [-115],
+        arc: [1, 0, 90],
+      };
+    case "2:2":
+      return {
+        bonds: [
+          [90 + half, "plane"],
+          [90 - half, "plane"],
+        ],
+        lones: [-125, -55],
+        arc: [1, 0, 90],
+      };
+    case "5:0":
+      return {
+        bonds: [
+          [-90, "plane"],
+          [90, "plane"],
+          [180, "plane"],
+          [30, "wedge"],
+          [-30, "hash"],
+        ],
+        lones: [],
+        arc: [0, 2, -135],
+      };
+    default:
+      return {
+        bonds: [
+          [-90, "plane"],
+          [90, "plane"],
+          [180, "plane"],
+          [0, "plane"],
+          [135, "wedge"],
+          [-45, "hash"],
+        ],
+        lones: [],
+        arc: [0, 2, -135],
+      };
   }
-
-  // Optional ion charge brackets
-  if (b.charge) {
-    marks.push({
-      name: "left ion bracket",
-      tag: "polyline",
-      cls: "qf-line",
-      pts: [
-        [68, 36],
-        [56, 36],
-        [56, 212],
-        [68, 212],
-      ],
-    });
-    marks.push({
-      name: "right ion bracket",
-      tag: "polyline",
-      cls: "qf-line",
-      pts: [
-        [292, 36],
-        [304, 36],
-        [304, 212],
-        [292, 212],
-      ],
-    });
-    words.push({ text: b.charge, cls: "qf-strong", x: 312, y: 46, anchor: "start" });
-  }
-
-  if (b.showShape) {
-    words.push({
-      text: spec.shape,
-      cls: "qf-text",
-      x: CX,
-      y: H - 14,
-      anchor: "middle",
-      name: "shape name",
-    });
-  }
-
-  // Dashed guide line under linear shape only if needed? No — keep crisp and pure.
-  void dashes;
-  return { marks, words, spec };
 }
 
-const isAtom = (v: unknown): v is string => typeof v === "string" && /^[A-Z][a-z]?$/.test(v.trim());
+/** Centre to outer atom. */
+const BOND = 112;
+/** A bond line stops this far from an atom's centre, clear of its letters. */
+const GAP = 15;
+const ARC = 32;
+/** A double bond's two lines, each this far either side of the bond. */
+const DOUBLE = 3.5;
+const rad = (deg: number) => (deg * Math.PI) / 180;
+const dir = (deg: number): Pt => [Math.cos(rad(deg)), Math.sin(rad(deg))];
+const LETTER_TEXT = (s: Species, b: VseprBrief) =>
+  b.angle === "value" ? `${s.angle}°` : (b.angle ?? "");
+
+/** The arc's sweep: from its first bond's direction, by this many degrees, through its middle. */
+function sweep(from: number, to: number, mid: number): number {
+  const d = (((to - from) % 360) + 360) % 360;
+  const hits = (by: number) => {
+    const m = from + by / 2;
+    return Math.abs(((((m - mid) % 360) + 540) % 360) - 180) < 1;
+  };
+  return hits(d) ? d : d - 360;
+}
+
+/** The figure about the origin, then moved so it fills a canvas of its own height. */
+function layout(b: VseprBrief): { H: number; marks: Mark[]; words: Word[] } {
+  const s = SPECIES[b.species];
+  const g = geometry(s);
+  const marks: Mark[] = [];
+  const words: Word[] = [];
+  const atom = (text: string, [x, y]: Pt, name: string) => {
+    const c = centred(text, "qf-strong");
+    words.push({ text, cls: "qf-strong", x, y: y + c.drop, anchor: "middle", name });
+  };
+  atom(s.central, [0, 0], "central atom");
+  g.bonds.forEach(([deg, style], i) => {
+    const [ux, uy] = dir(deg);
+    const [px, py] = [-uy, ux];
+    const a: Pt = [ux * GAP, uy * GAP];
+    const e: Pt = [ux * (BOND - GAP), uy * (BOND - GAP)];
+    const n = i + 1;
+    if (style === "plane") {
+      const offsets = s.order === 2 ? [-DOUBLE, DOUBLE] : [0];
+      offsets.forEach((o, k) =>
+        marks.push({
+          name: s.order === 2 ? `bond ${n}, line ${k + 1}` : `bond ${n}`,
+          tag: "line",
+          cls: "qf-line",
+          pts: [
+            [a[0] + px * o, a[1] + py * o],
+            [e[0] + px * o, e[1] + py * o],
+          ],
+        }),
+      );
+    } else if (style === "wedge")
+      marks.push({
+        name: `wedge bond ${n}`,
+        tag: "polygon",
+        cls: "qf-ink",
+        pts: [a, [e[0] + px * 6, e[1] + py * 6], [e[0] - px * 6, e[1] - py * 6]],
+      });
+    else {
+      const ticks: Pt[] = [];
+      for (let k = 1; k <= 6; k++) {
+        const f = k / 7;
+        const w = 1.5 + f * 5;
+        const [mx, my] = [a[0] + (e[0] - a[0]) * f, a[1] + (e[1] - a[1]) * f];
+        ticks.push([mx + px * w, my + py * w], [mx - px * w, my - py * w]);
+      }
+      marks.push({ name: `hashed bond ${n}`, tag: "path", cls: "qf-line", pts: ticks });
+    }
+    atom(s.outer, [ux * BOND, uy * BOND], `${s.outer} atom on bond ${n}`);
+  });
+  g.lones.forEach((deg, i) => {
+    const [ux, uy] = dir(deg);
+    const [px, py] = [-uy, ux];
+    for (const [k, side] of [-1, 1].entries())
+      marks.push({
+        name: `lone pair ${i + 1}, electron ${k + 1}`,
+        tag: "circle",
+        cls: "qf-ink",
+        pts: [[ux * 34 + px * 5 * side, uy * 34 + py * 5 * side]],
+        r: 2.6,
+      });
+  });
+  if (b.angle !== null) {
+    const [i, j, mid] = g.arc;
+    const from = g.bonds[i][0];
+    const by = sweep(from, g.bonds[j][0], mid);
+    const pts = Array.from({ length: 17 }, (_, k) => {
+      const [x, y] = dir(from + (by * k) / 16);
+      return [x * ARC, y * ARC] as Pt;
+    });
+    marks.push({ name: "bond angle arc", tag: "polyline", cls: "qf-data", pts });
+    const text = LETTER_TEXT(s, b);
+    const cls = b.angle === "value" ? "qf-text" : "qf-strong";
+    const c = centred(text, cls);
+    const [mx, my] = dir(mid);
+    const r = ARC + 6 + Math.abs(c.halfW * mx) + Math.abs(c.halfH * my);
+    words.push({ text, cls, x: mx * r, y: my * r + c.drop, anchor: "middle", name: "bond angle" });
+  }
+  // The extent of everything but the brackets, which go round it.
+  const boxes = words.map(boxOf);
+  const ptsAll = marks.flatMap((m) =>
+    m.pts.map(([x, y]) => ({ x0: x - 3, x1: x + 3, y0: y - 3, y1: y + 3 })),
+  );
+  const all = [...boxes, ...ptsAll];
+  let [x0, x1, y0, y1] = [
+    Math.min(...all.map((q) => q.x0)),
+    Math.max(...all.map((q) => q.x1)),
+    Math.min(...all.map((q) => q.y0)),
+    Math.max(...all.map((q) => q.y1)),
+  ];
+  if (s.charge) {
+    const [l, r, t, u] = [x0 - 10, x1 + 10, y0 - 8, y1 + 8];
+    marks.push(
+      {
+        name: "left bracket",
+        tag: "polyline",
+        cls: "qf-line",
+        pts: [
+          [l + 8, t],
+          [l, t],
+          [l, u],
+          [l + 8, u],
+        ],
+      },
+      {
+        name: "right bracket",
+        tag: "polyline",
+        cls: "qf-line",
+        pts: [
+          [r - 8, t],
+          [r, t],
+          [r, u],
+          [r - 8, u],
+        ],
+      },
+    );
+    words.push({
+      text: "+",
+      cls: "qf-strong",
+      x: r + 4,
+      y: t + 8,
+      anchor: "start",
+      name: "charge",
+    });
+    [x0, x1, y0, y1] = [l, r + 18, t - 6, u];
+  }
+  const H = canvasHeight(y1 - y0 + 24);
+  const [dx, dy] = [180 - (x0 + x1) / 2, H / 2 - (y0 + y1) / 2];
+  const move = ([x, y]: Pt): Pt => [x + dx, y + dy];
+  return {
+    H,
+    marks: marks.map((m) => ({ ...m, pts: m.pts.map(move) })),
+    words: words.map((w) => ({ ...w, x: w.x + dx, y: w.y + dy })),
+  };
+}
+
+/** A formula as the table writes it: digits as subscripts, a + as a superscript. */
+const formula = (v: string) =>
+  v
+    .trim()
+    .replace(/[0-9]/g, (c) => "₀₁₂₃₄₅₆₇₈₉"[Number(c)])
+    .replace(/\+$/, "⁺");
+const NUMBER_WORD = ["no", "one", "two", "three", "four", "five", "six"];
+
+/** The angle between two directions, in degrees, 0 to 180. */
+const between = (a: Pt, b: Pt) =>
+  (Math.acos(
+    Math.max(-1, Math.min(1, (a[0] * b[0] + a[1] * b[1]) / (Math.hypot(...a) * Math.hypot(...b)))),
+  ) *
+    180) /
+  Math.PI;
 
 export const vsepr: FigureKind<VseprBrief> = {
   kind: "vsepr",
-  name: "a VSEPR 3D molecular shape",
-  guide:
-    'central and outer element symbols (e.g. "N", "H"), bondingPairs (2–6) and lonePairs (0–2) matching a valid VSEPR shape (2:0, 3:0, 2:1, 4:0, 3:1, 2:2, 5:0, 6:0), showAngle: boolean, showShape: boolean, optional charge ("+" or "−"). Code derives the exact 3D wedges/dashes and bond angle.',
+  name: "the shape of a molecule or ion",
+  guide: `species: one of ${Object.keys(SPECIES).join(", ")}; angle: null for none, "value" for the bond angle marked on an arc between two bonds in the plane of the page (the website knows each species' bonds, lone pairs and angle), or one letter for the angle the question asks for. The shape is never named on the picture.`,
   read(b, fits) {
-    if (!isAtom(b.central) || !isAtom(b.outer))
-      return { problem: "central and outer must be valid element symbols" };
-    const bp = b.bondingPairs;
-    const lp = b.lonePairs;
-    if (
-      typeof bp !== "number" ||
-      typeof lp !== "number" ||
-      !Number.isInteger(bp) ||
-      !Number.isInteger(lp) ||
-      !VSEPR_TABLE[`${bp}:${lp}`]
-    )
-      return { problem: `unsupported VSEPR pair count ${String(bp)}:${String(lp)}` };
-    if (typeof b.showAngle !== "boolean" || typeof b.showShape !== "boolean")
-      return { problem: "showAngle and showShape must be booleans" };
-    let charge: string | undefined;
-    if (b.charge !== undefined) {
-      if (typeof b.charge !== "string" || !/^[1-3]?[+−-]$/.test(b.charge.trim()))
-        return { problem: 'charge must look like "+", "−", "2+" or "2−"' };
-      charge = b.charge.trim().replace("-", "−");
-    }
-    const brief: VseprBrief = {
-      kind: "vsepr",
-      central: b.central.trim(),
-      outer: b.outer.trim(),
-      bondingPairs: bp,
-      lonePairs: lp,
-      showAngle: b.showAngle,
-      showShape: b.showShape,
-      ...(charge ? { charge } : {}),
-    };
+    const key = typeof b.species === "string" ? formula(b.species) : "";
+    if (!SPECIES[key])
+      return { problem: `needs species, one of ${Object.keys(SPECIES).join(", ")}` };
+    const angle = typeof b.angle === "string" ? b.angle.trim() : b.angle;
+    if (angle !== null && angle !== "value" && !isAskedLetter(angle))
+      return { problem: 'needs angle null, "value" or one letter' };
+    const brief: VseprBrief = { kind: "vsepr", species: key, angle: angle as VseprBrief["angle"] };
     const problems = fits(brief);
     if (problems.length) return { problem: problems[0] };
     return { brief };
   },
   draw(b) {
-    const { marks, words, spec } = layout(b);
-    const body = [...marks.map(markSvg), ...words.map(wordSvg)];
-    const loneNote = b.lonePairs
-      ? ` and ${b.lonePairs} lone ${b.lonePairs === 1 ? "pair" : "pairs"}`
+    const { H, marks, words } = layout(b);
+    const s = SPECIES[b.species];
+    const g = geometry(s);
+    const count = (st: Style) => g.bonds.filter(([, x]) => x === st).length;
+    const plane = count("plane");
+    const parts = [
+      `${NUMBER_WORD[plane]} in the plane of the page`,
+      ...(count("wedge") ? ["one a solid wedge coming towards you"] : []),
+      ...(count("hash") ? ["one a hashed wedge going away from you"] : []),
+    ];
+    const bonds = `${NUMBER_WORD[s.bondingPairs]} ${s.order === 2 ? "double " : ""}bonds to ${s.outer} atoms (${parts.join(", ")})`;
+    const lones = s.lonePairs
+      ? ` and ${NUMBER_WORD[s.lonePairs]} lone ${s.lonePairs === 1 ? "pair" : "pairs"}`
       : "";
-    const angleNote = b.showAngle ? ` with bond angle ${spec.angle}` : "";
-    const shapeNote = b.showShape ? ` (${spec.shape})` : "";
+    const ion = s.charge ? ", in square brackets with a + charge" : "";
+    const angle =
+      b.angle === null
+        ? ""
+        : ` The angle between two bonds in the plane of the page is marked ${b.angle === "value" ? `${s.angle}°` : b.angle}.`;
     return {
-      svg: svgOf(H, body),
-      alt: `A 3D VSEPR diagram with central ${b.central} bonded to ${b.bondingPairs} ${b.outer} atoms${loneNote}${angleNote}${shapeNote}.`,
+      svg: svgOf(H, [...marks.map(markSvg), ...words.map(wordSvg)]),
+      alt: `A diagram of ${b.species}: the central ${s.central} atom with ${bonds}${lones}${ion}.${angle}`,
     };
   },
   check(b, d, t) {
-    const { marks, words } = layout(b);
-    return heldToLayout(marks, words, d, t, "VSEPR diagram");
+    const { H, marks, words } = layout(b);
+    const s = SPECIES[b.species];
+    const out = heldToLayout(marks, words, d, t, "molecule");
+    if (d.H !== H) out.push(`The canvas is ${d.H} high; the molecule needs ${H}`);
+    // Counted off the drawing: the central atom, the bonds round it, the lone-pair dots, the angle.
+    const centre = t.pieces().find((p) => p.cls === "qf-strong" && p.text === s.central);
+    if (!centre) return [...out, `The central ${s.central} atom is not written`];
+    const c: Pt = [centre.x, centre.y - centred(s.central, "qf-strong").drop];
+    const lines = d.segments.filter(
+      (q) =>
+        q.cls === "qf-line" &&
+        d.shapes.some(
+          (sh) =>
+            sh.name === "line" &&
+            sh.cls === "qf-line" &&
+            t.near(sh.at[0], q.seg[0][0]) &&
+            t.near(sh.at[1], q.seg[0][1]),
+        ),
+    );
+    // A bond's lines run out from the centre; two lines side by side are one double bond.
+    const away = lines.map(({ seg: [p, q] }) => {
+      const [n, f] =
+        Math.hypot(p[0] - c[0], p[1] - c[1]) < Math.hypot(q[0] - c[0], q[1] - c[1])
+          ? [p, q]
+          : [q, p];
+      return [f[0] - n[0], f[1] - n[1]] as Pt;
+    });
+    const groups: Pt[][] = [];
+    for (const v of away) {
+      const g = groups.find((gr) => between(gr[0], v) < 1);
+      if (g) g.push(v);
+      else groups.push([v]);
+    }
+    const wedges = d.shapes.filter((sh) => sh.name === "polygon" && sh.cls === "qf-ink").length;
+    const hashes = d.shapes.filter((sh) => sh.name === "path" && sh.cls === "qf-line").length;
+    const bonds = groups.length + wedges + hashes;
+    if (bonds !== s.bondingPairs)
+      out.push(`The drawing has ${bonds} bonds; ${b.species} has ${s.bondingPairs} bonding pairs`);
+    if (groups.some((g) => g.length !== s.order))
+      out.push(
+        `A bond in the plane of the page is not drawn as a ${s.order === 2 ? "double" : "single"} bond`,
+      );
+    const outer = t.pieces().filter((p) => p.cls === "qf-strong" && p.text === s.outer).length;
+    if (outer !== s.bondingPairs)
+      out.push(`The drawing has ${outer} ${s.outer} atoms; ${b.species} has ${s.bondingPairs}`);
+    const dots = d.shapes.filter((sh) => sh.name === "circle" && sh.cls === "qf-ink").length;
+    if (dots !== 2 * s.lonePairs)
+      out.push(
+        `The drawing has ${dots} lone-pair dots; ${b.species} has ${s.lonePairs} lone pairs`,
+      );
+    const charge = t.pieces().filter((p) => p.text === "+").length;
+    if (charge !== s.charge) out.push(`The charge drawn does not match ${b.species}`);
+    const arcs = d.dataLines.filter((l) => l.cls === "qf-data");
+    if ((b.angle !== null) !== (arcs.length === 1)) out.push("The angle arc is missing or doubled");
+    if (b.angle !== null && arcs.length === 1) {
+      const pts = arcs[0].pts;
+      const ends = [pts[0], pts[pts.length - 1]].map(([x, y]) => [x - c[0], y - c[1]] as Pt);
+      // The arc runs between two single plane bonds, and spans the angle it is marked.
+      const onBond = (e: Pt) => groups.some((g) => between(g[0], e) < 1);
+      if (!ends.every(onBond))
+        out.push("The angle arc does not run between two bonds in the plane of the page");
+      const mid = pts[Math.floor(pts.length / 2)];
+      const span =
+        between(ends[0], [mid[0] - c[0], mid[1] - c[1]]) +
+        between([mid[0] - c[0], mid[1] - c[1]], ends[1]);
+      if (Math.abs(span - s.angle) > 0.5)
+        out.push(`The angle arc spans ${t.fmt(span)}°; ${b.species}'s bond angle is ${s.angle}°`);
+      const written = t.pieces().filter((p) => p.text === LETTER_TEXT(s, b));
+      if (written.length !== 1) out.push(`The angle is not written as "${LETTER_TEXT(s, b)}"`);
+    }
+    if (t.pieces().some((p) => /°/.test(p.text) && b.angle !== "value"))
+      out.push("An angle is written that the brief does not show");
+    return out;
   },
   samples: [
     {
       subject: "chemistry",
-      question: "Explain why ammonia (NH₃) has a bond angle of 107° rather than methane's 109.5°.",
-      brief: {
-        kind: "vsepr",
-        central: "N",
-        outer: "H",
-        bondingPairs: 3,
-        lonePairs: 1,
-        showAngle: true,
-        showShape: true,
-      },
+      question:
+        "The diagram shows the shape of an ammonia molecule. Explain why the bond angle in ammonia is smaller than the bond angle in methane.",
+      brief: { kind: "vsepr", species: "NH₃", angle: "value" },
     },
     {
       subject: "chemistry",
-      question: "Name the shape and state the bond angle of the ammonium ion (NH₄⁺).",
-      brief: {
-        kind: "vsepr",
-        central: "N",
-        outer: "H",
-        bondingPairs: 4,
-        lonePairs: 0,
-        showAngle: false,
-        showShape: false,
-        charge: "+",
-      },
+      question:
+        "The diagram shows the shape of a water molecule. State the size of the bond angle θ and explain why it has this value.",
+      brief: { kind: "vsepr", species: "H₂O", angle: "θ" },
     },
     {
       subject: "chemistry",
-      question: "State the shape and bond angle of sulfur hexafluoride (SF₆).",
-      brief: {
-        kind: "vsepr",
-        central: "S",
-        outer: "F",
-        bondingPairs: 6,
-        lonePairs: 0,
-        showAngle: true,
-        showShape: true,
-      },
+      question: "Name the shape of the sulfur hexafluoride molecule shown in the diagram.",
+      brief: { kind: "vsepr", species: "SF₆", angle: null },
     },
   ],
   random(r) {
-    const cases: [string, string, number, number, string?][] = [
-      ["Be", "Cl", 2, 0],
-      ["B", "F", 3, 0],
-      ["S", "O", 2, 1],
-      ["C", "H", 4, 0],
-      ["N", "H", 3, 1],
-      ["O", "H", 2, 2],
-      ["P", "Cl", 5, 0],
-      ["S", "F", 6, 0],
-      ["N", "H", 4, 0, "+"],
-    ];
-    const [central, outer, bondingPairs, lonePairs, charge] = cases[Math.floor(r() * cases.length)];
+    const keys = Object.keys(SPECIES);
+    const pick = <T>(xs: readonly T[]) => xs[Math.floor(r() * xs.length)];
+    // ASCII formulae too, as a writer may type them.
+    const key = pick(keys);
     return {
       kind: "vsepr",
-      central,
-      outer,
-      bondingPairs,
-      lonePairs,
-      showAngle: r() < 0.7,
-      showShape: r() < 0.7,
-      ...(charge ? { charge } : {}),
+      species:
+        r() < 0.3
+          ? key.replace(/[₀-₉]/g, (c) => String("₀₁₂₃₄₅₆₇₈₉".indexOf(c))).replace("⁺", "+")
+          : key,
+      angle: pick([null, "value", "value", "θ", "x"]),
     };
   },
 };
-
-void num;
-void text;
