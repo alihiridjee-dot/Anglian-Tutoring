@@ -51,8 +51,10 @@ const ENERGY =
  * A line that is an equation and nothing else: "Cl₂ + 2KBr → 2KCl + Br₂",
  * a word equation, or a route of several steps, "propene → Y → propanone".
  * The arrows are the ones written, in the places written, and an energy
- * change on the end of the line goes with the equation. Null for a
- * sentence that only mentions an equation, which stays a sentence.
+ * change on the end of the line goes with the equation. A side left for
+ * the student to write, "sodium hydroxide + nitric acid →", is a gap, but
+ * one side must be written. Null for a sentence that only mentions an
+ * equation, which stays a sentence.
  */
 function equationOf(line: string): Reaction | null {
   const t = line.trim();
@@ -60,7 +62,7 @@ function equationOf(line: string): Reaction | null {
   const energy = ENERGY.exec(t);
   const pieces = (energy ? t.slice(0, energy.index) : t).split(/\s*([→⇌])\s*/);
   const stops = pieces.filter((_, i) => i % 2 === 0);
-  if (!stops.every(isSide)) return null;
+  if (!stops.every((s) => isSide(s) || isGap(s)) || stops.every(isGap)) return null;
   const arrows = pieces
     .filter((_, i) => i % 2 === 1)
     .map((a) => ({ reversible: a === "⇌", above: [], below: [] }));

@@ -300,6 +300,26 @@ describe("equations lifted out of a question", () => {
     ]);
   });
 
+  test("a side left for the student to write is a gap in the equation", () => {
+    expect(
+      textBlocks(
+        lines(
+          "Sodium hydroxide solution reacts with dilute nitric acid.",
+          "",
+          "sodium hydroxide + nitric acid →",
+          "",
+          "Complete the word equation.",
+        ),
+      ),
+    ).toEqual([
+      { kind: "text", text: "Sodium hydroxide solution reacts with dilute nitric acid." },
+      { kind: "reaction", stops: ["sodium hydroxide + nitric acid", ""], arrows: [arrow()] },
+      { kind: "text", text: "Complete the word equation." },
+    ]);
+    expect(textBlocks("→")).toEqual([{ kind: "text", text: "→" }]);
+    expect(textBlocks("______ → ______")).toEqual([{ kind: "text", text: "______ → ______" }]);
+  });
+
   test("an energy change on the end of the line goes with the equation", () => {
     expect(textBlocks("N₂(g) + 3H₂(g) ⇌ 2NH₃(g)   ΔH = −92 kJ/mol")).toEqual([
       {
