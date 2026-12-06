@@ -29,7 +29,7 @@ describe("the metal decides the charge; nothing else is written", () => {
         charge: 1,
         label: "Mg: 12 Mg²⁺ ions, 24 e⁻",
         metal: "Mg",
-      }).brief,
+      }).brief as unknown,
     ).toEqual({
       kind: "metal-lattice",
       mode: "pure",
@@ -41,7 +41,7 @@ describe("the metal decides the charge; nothing else is written", () => {
     for (const metal of ["Fe", "Cu", "Xx", ""])
       expect(problem({ kind: "metal-lattice", mode: "pure", metal })).toStartWith("needs metal");
     const alloy = drawn({ kind: "metal-lattice", mode: "alloy", label: "Pure iron: layers slide" });
-    expect(alloy.brief).toEqual({ kind: "metal-lattice", mode: "alloy" });
+    expect(alloy.brief as unknown).toEqual({ kind: "metal-lattice", mode: "alloy" });
     expect(texts(alloy.svg)).toEqual([]);
   });
 

@@ -14,7 +14,7 @@ const problem = (value: unknown) => {
   return "problem" in read ? read.problem : null;
 };
 const hydrogen = (over: Record<string, unknown>) => ({ ...brief, ...over });
-const levels = (brief as { levels: Record<string, unknown>[] }).levels;
+const levels = (brief as unknown as { levels: Record<string, unknown>[] }).levels;
 /** The y of each level line, in drawing order. */
 const lineYs = (s: string) =>
   [...s.matchAll(/<line class="qf-line" x1="76" y1="([\d.]+)"/g)].map((m) => Number(m[1]));

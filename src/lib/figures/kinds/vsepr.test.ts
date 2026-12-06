@@ -65,7 +65,11 @@ describe("the audit's wrong molecules cannot be briefed", () => {
   });
 
   test("a writer may type the formula in plain digits", () => {
-    expect(drawn("NH4+", null).brief).toEqual({ kind: "vsepr", species: "NH₄⁺", angle: null });
+    expect(drawn("NH4+", null).brief as unknown).toEqual({
+      kind: "vsepr",
+      species: "NH₄⁺",
+      angle: null,
+    });
   });
 
   test("CO₂ and SO₂ draw their double bonds as two lines each", () => {

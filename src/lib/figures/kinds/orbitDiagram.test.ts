@@ -55,7 +55,8 @@ describe("orbits come from the table, in their real order", () => {
 
   test("Mars given first is still drawn outside the Earth", () => {
     const f = drawn("sun", [body("Mars"), body("Earth")]);
-    expect(f.brief.bodies.map((b) => b.name)).toEqual(["Earth", "Mars"]);
+    const { bodies } = f.brief as unknown as { bodies: { name: string }[] };
+    expect(bodies.map((b) => b.name)).toEqual(["Earth", "Mars"]);
     expect(f.alt).toContain(
       "Earth (orbit radius 149.6 million km, period 365 days) on the inner orbit",
     );
