@@ -904,12 +904,25 @@ function ReactionStrip({
               <Fragment key={k}>
                 {k > 0 && <span aria-hidden>+</span>}
                 {k > 0 && <span className="sr-only"> + </span>}
-                <span>{cell(term)}</span>
+                {/* A substance the student writes is an empty slot, like an unknown in a route. */}
+                {isGap(term) ? (
+                  <span className="reaction-box reaction-unknown reaction-gap">
+                    <span className="sr-only">blank</span>
+                  </span>
+                ) : (
+                  <span>{cell(term)}</span>
+                )}
               </Fragment>
             ))
           )}
         </Fragment>
       ))}
+      {reaction.energy && (
+        <span className="reaction-energy">
+          <span className="sr-only"> </span>
+          {cell(reaction.energy)}
+        </span>
+      )}
     </div>
   );
 }
