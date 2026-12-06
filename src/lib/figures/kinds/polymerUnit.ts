@@ -314,7 +314,7 @@ export const polymerUnit: FigureKind<PolymerUnitBrief> = {
     {
       subject: "chemistry",
       question:
-        "The diagram shows the repeat unit of an addition polymer. Name the monomer used to make this polymer.",
+        "The diagram shows the repeat unit of a polymer made by addition polymerisation. Name the monomer it is made from.",
       brief: { kind: "polymer-unit", groups: ["H", "H", "H", "CH₃"], show: "repeat-unit" },
     },
     {
