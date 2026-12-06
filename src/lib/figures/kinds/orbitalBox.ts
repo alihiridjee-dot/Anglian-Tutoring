@@ -2,21 +2,55 @@
  * An electron-in-box (spin orbital) diagram built strictly by the Aufbau
  * principle, Hund's rule and Pauli exclusion — including the real chromium
  * (4s¹ 3d⁵) and copper (4s¹ 3d¹⁰) ground-state exceptions and 4s-before-3d
- * ionisation for transition-metal cations (e.g. Fe²⁺, Cu²⁺).
+ * ionisation for transition-metal cations (e.g. Fe²⁺, Cu²⁺). Only ions that
+ * exist at this level are drawn, the subshells only up to the neutral atom's
+ * highest, and the written configuration only when the brief asks for it.
  */
 import { ARROW_DEFS } from "../figure";
+import type { Pt } from "../figureCheck";
 import { svgOf } from "../figureSvg";
+import { isAskedLetter } from "./checked";
 import type { FigureKind } from "./kind";
+import { canvasHeight } from "./linework";
 import { heldToLayout, markSvg, wordSvg, type Mark, type Word } from "./marks";
 
 export type OrbitalBoxBrief = {
   kind: "orbital-box";
   /** Atomic number Z (1–30: H to Zn). */
   z: number;
-  /** Ion charge (e.g. 0 for neutral atom, +2 for Fe²⁺, -1 for Cl⁻). */
-  charge?: number;
-  /** Show the written s/p/d configuration string at the bottom. */
-  showConfig?: boolean;
+  /** Ion charge: 0 for the atom, or one in ION_CHARGES for its element (+2 for Fe²⁺, −1 for Cl⁻). */
+  charge: number;
+  /** Write the s/p/d configuration under the boxes. */
+  showConfig: boolean;
+  /** A letter written in place of the species, when the question asks which it is. */
+  letter: string | null;
+};
+
+/** The ions each element forms at GCSE and A level, by atomic number. */
+export const ION_CHARGES: Record<number, number[]> = {
+  3: [1],
+  4: [2],
+  7: [-3],
+  8: [-2],
+  9: [-1],
+  11: [1],
+  12: [2],
+  13: [3],
+  15: [-3],
+  16: [-2],
+  17: [-1],
+  19: [1],
+  20: [2],
+  21: [3],
+  22: [2, 3, 4],
+  23: [2, 3],
+  24: [2, 3],
+  25: [2],
+  26: [2, 3],
+  27: [2, 3],
+  28: [2],
+  29: [1, 2],
+  30: [2],
 };
 
 export type SubshellFill = {
@@ -149,158 +183,229 @@ function speciesLabel(z: number, charge = 0): string {
   return `${sym}${mag}${charge > 0 ? "⁺" : "⁻"}`;
 }
 
-const BOX = 24;
+/** The subshells drawn: up to the highest the neutral atom fills, so Fe²⁺ still shows its empty 4s. */
+const drawnSubshells = (z: number) => {
+  const atom = fillOrbitals(z).subshells;
+  const last = Math.max(...atom.map((s, i) => (s.electrons ? i : 0)));
+  return last;
+};
 
-function layout(b: OrbitalBoxBrief): { height: number; marks: Mark[]; words: Word[] } {
-  const charge = b.charge ?? 0;
-  const { subshells, config } = fillOrbitals(b.z, charge);
-  const electrons = b.z - charge;
-  const showSecondRow = b.z > 18 || electrons > 18;
-  const height = showSecondRow ? 260 : 200;
+const GAP = 16;
+const TOP = 46;
+const ROW = 34;
 
+/** The boxes in rows (1s to 3p, then 4s and 3d), as big as the widest row allows, and the written lines. */
+function layout(b: OrbitalBoxBrief): { H: number; marks: Mark[]; words: Word[] } {
+  const { subshells, config } = fillOrbitals(b.z, b.charge);
+  const shown = subshells.slice(0, drawnSubshells(b.z) + 1);
+  const rows = [shown.slice(0, 5), shown.slice(5)].filter((r) => r.length);
+  const span = (r: SubshellFill[]) => r.reduce((s, it) => s + it.orbitals, 0);
+  const box = Math.min(40, Math.floor((344 - GAP * 4) / Math.max(...rows.map(span))));
   const marks: Mark[] = [];
   const words: Word[] = [];
-
   words.push({
-    text: `${speciesLabel(b.z, charge)} (${electrons} e⁻)`,
+    text: b.letter ?? speciesLabel(b.z, b.charge),
     cls: "qf-strong",
     x: 180,
     y: 26,
     anchor: "middle",
-    name: "species heading",
+    name: "species",
   });
-
-  const drawRow = (items: SubshellFill[], yTop: number) => {
-    const gap = 16;
-    const totalW = items.reduce((s, it) => s + it.orbitals * BOX, 0) + (items.length - 1) * gap;
-    let x = (360 - totalW) / 2;
-    for (const sub of items) {
-      const startX = x;
+  let y = TOP;
+  for (const row of rows) {
+    const width = span(row) * box + (row.length - 1) * GAP;
+    let x = (360 - width) / 2;
+    for (const sub of row) {
       sub.boxes.forEach((occ, k) => {
-        const bx = x + k * BOX;
+        const bx = x + k * box;
         marks.push({
           name: `${sub.name} box ${k + 1}`,
           tag: "polygon",
           cls: "qf-box",
           pts: [
-            [bx, yTop],
-            [bx + BOX, yTop],
-            [bx + BOX, yTop + BOX],
-            [bx, yTop + BOX],
+            [bx, y],
+            [bx + box, y],
+            [bx + box, y + box],
+            [bx, y + box],
           ],
         });
-        if (occ >= 1) {
-          marks.push({
-            name: `${sub.name} box ${k + 1} spin up`,
-            tag: "line",
-            cls: "qf-data",
-            pts: [
-              [bx + 8, yTop + BOX - 4],
-              [bx + 8, yTop + 4],
-            ],
-            head: "end",
-          });
-        }
-        if (occ === 2) {
-          marks.push({
-            name: `${sub.name} box ${k + 1} spin down`,
-            tag: "line",
-            cls: "qf-data2",
-            pts: [
-              [bx + BOX - 8, yTop + 4],
-              [bx + BOX - 8, yTop + BOX - 4],
-            ],
-            head: "end",
-          });
-        }
+        const arrow = (name: string, at: number, from: number, to: number): Mark => ({
+          name: `${sub.name} box ${k + 1} ${name}`,
+          tag: "line",
+          cls: "qf-data",
+          pts: [
+            [bx + at, from],
+            [bx + at, to],
+          ],
+          head: "end",
+        });
+        const [hi, lo] = [y + 5, y + box - 5];
+        if (occ === 1) marks.push(arrow("spin up", box / 2, lo, hi));
+        if (occ === 2)
+          marks.push(arrow("spin up", box / 3, lo, hi), arrow("spin down", (2 * box) / 3, hi, lo));
       });
-      const subW = sub.orbitals * BOX;
       words.push({
         text: sub.name,
-        cls: "qf-small",
-        x: startX + subW / 2,
-        y: yTop + BOX + 18,
+        cls: "qf-text",
+        x: x + (sub.orbitals * box) / 2,
+        y: y + box + 20,
         anchor: "middle",
         name: `${sub.name} label`,
       });
-      x += subW + gap;
+      x += sub.orbitals * box + GAP;
     }
-  };
-
-  drawRow(subshells.slice(0, 5), 58);
-  if (showSecondRow) drawRow(subshells.slice(5), 140);
-
-  if (b.showConfig) {
+    y += box + ROW;
+  }
+  if (b.showConfig)
     words.push({
       text: config,
-      cls: "qf-small",
+      cls: "qf-text",
       x: 180,
-      y: height - 16,
+      y: y + 10,
       anchor: "middle",
       name: "electron configuration",
     });
-  }
-
-  return { height, marks, words };
+  const bottom = b.showConfig ? y + 16 : y - ROW + 26;
+  const H = canvasHeight(bottom + 12);
+  // Centred top to bottom: the drawing runs from the species' top, 13 down, to `bottom`.
+  const dy = Math.floor((H - bottom - 13) / 2);
+  return {
+    H,
+    marks: marks.map((m) => ({ ...m, pts: m.pts.map(([px, py]) => [px, py + dy] as Pt) })),
+    words: words.map((w) => ({ ...w, y: w.y + dy })),
+  };
 }
 
 export const orbitalBox: FigureKind<OrbitalBoxBrief> = {
   kind: "orbital-box",
   name: "an electron-in-box orbital diagram",
-  guide: `  orbital-box:
-    {"kind":"orbital-box","z":26,"charge":2,"showConfig":true}
-    Aufbau + Hund + Pauli electron-in-box diagram for Z = 1–30 (H to Zn) and optional ion charge. Automatically applies Cr/Cu exceptions and 4s-before-3d transition-metal ionisation.`,
-  read(raw) {
-    const b = raw as Partial<OrbitalBoxBrief>;
-    if (!Number.isInteger(b.z) || b.z! < 1 || b.z! > 30)
-      return { problem: "z must be an atomic number 1–30" };
+  guide:
+    "z: atomic number 1 to 30 (H to Zn); charge: 0 for the atom, or an ion the element forms (Li, Na, K +1; Be, Mg, Ca +2; Al, Sc +3; N, P −3; O, S −2; F, Cl −1; Ti +2, +3 or +4; V, Cr, Fe, Co +2 or +3; Mn, Ni, Zn +2; Cu +1 or +2); showConfig: true to write the configuration under the boxes, false when the question asks for it; letter: null, or one letter written in place of the species when the question asks which it is. The website fills the boxes (Aufbau, Hund, Pauli, Cr and Cu, 4s lost first) up to the neutral atom's highest subshell.",
+  read(b, fits) {
+    const z = b.z;
+    if (typeof z !== "number" || !Number.isInteger(z) || z < 1 || z > 30)
+      return { problem: "needs z, an atomic number 1 to 30" };
     const charge = b.charge ?? 0;
-    if (!Number.isInteger(charge) || charge < -3 || charge > 4)
-      return { problem: "charge must be an integer between -3 and +4" };
-    const e = b.z! - charge;
-    if (e < 1 || e > 30) return { problem: "resulting electron count must be 1–30" };
-    return { brief: { kind: "orbital-box", z: b.z!, charge, showConfig: b.showConfig ?? true } };
+    if (typeof charge !== "number" || (charge !== 0 && !(ION_CHARGES[z] ?? []).includes(charge)))
+      return {
+        problem: `needs charge 0${ION_CHARGES[z] ? ` or ${ION_CHARGES[z].join(" or ")}` : ""} for ${SYMBOLS[z]}`,
+      };
+    if (typeof b.showConfig !== "boolean") return { problem: "needs showConfig true or false" };
+    const letter = typeof b.letter === "string" ? b.letter.trim() : (b.letter ?? null);
+    if (letter !== null && !isAskedLetter(letter))
+      return { problem: "needs letter null or one letter" };
+    const brief: OrbitalBoxBrief = {
+      kind: "orbital-box",
+      z,
+      charge,
+      showConfig: b.showConfig,
+      letter: letter as string | null,
+    };
+    const problems = fits(brief);
+    if (problems.length) return { problem: problems[0] };
+    return { brief };
   },
   draw(b) {
-    const { height, marks, words } = layout(b);
-    const { config } = fillOrbitals(b.z, b.charge ?? 0);
+    const { H, marks, words } = layout(b);
+    const { config, subshells } = fillOrbitals(b.z, b.charge);
+    const names = subshells.slice(0, drawnSubshells(b.z) + 1).map((s) => s.name);
+    const list = `${names.slice(0, -1).join(", ")}${names.length > 1 ? " and " : ""}${names[names.length - 1]}`;
     return {
-      svg: svgOf(height, [ARROW_DEFS, ...marks.map(markSvg), ...words.map(wordSvg)]),
-      alt: `An electron-in-box orbital diagram for ${speciesLabel(b.z, b.charge ?? 0)} showing configuration ${config}.`,
+      svg: svgOf(H, [ARROW_DEFS, ...marks.map(markSvg), ...words.map(wordSvg)]),
+      alt: `Electrons in boxes for ${b.letter ?? speciesLabel(b.z, b.charge)}: up and down arrows in boxes for the ${list} subshells${b.showConfig ? `, with the configuration ${config} written underneath` : ""}.`,
     };
   },
   check(b, d, t) {
-    const { marks, words } = layout(b);
-    const errs = heldToLayout(marks, words, d, t, "orbital box diagram");
-    const { subshells } = fillOrbitals(b.z, b.charge ?? 0);
-    const totalE = subshells.reduce((s, sub) => s + sub.electrons, 0);
-    if (totalE !== b.z - (b.charge ?? 0))
-      errs.push("Total spin arrows do not equal electron count");
-    return errs;
+    const { H, marks, words } = layout(b);
+    const out = heldToLayout(marks, words, d, t, "orbital box diagram");
+    if (d.H !== H) out.push(`The canvas is ${d.H} high; the boxes need ${H}`);
+    // Counted off the drawing: each box's arrows, up and down.
+    const boxes = d.shapes
+      .filter((s) => s.name === "polygon" && s.cls === "qf-box")
+      .map((s) => {
+        const top = d.segments.find(
+          (q) =>
+            q.cls === "qf-box" &&
+            t.near(q.seg[0][0], s.at[0]) &&
+            t.near(q.seg[0][1], s.at[1]) &&
+            t.near(q.seg[1][1], s.at[1]) &&
+            q.seg[1][0] > s.at[0] + 1,
+        );
+        const w = top ? top.seg[1][0] - top.seg[0][0] : 0;
+        return { at: s.at, w, up: 0, down: 0 };
+      })
+      .sort((p, q) => p.at[1] - q.at[1] || p.at[0] - q.at[0]);
+    const inside = ([x, y]: Pt, bx: (typeof boxes)[number]) =>
+      x > bx.at[0] && x < bx.at[0] + bx.w && y > bx.at[1] && y < bx.at[1] + bx.w;
+    let loose = 0;
+    for (const a of d.arrows) {
+      const home = boxes.find((bx) => inside(a.from, bx) && inside(a.to, bx));
+      if (!home) loose++;
+      else if (a.to[1] < a.from[1]) home.up++;
+      else home.down++;
+    }
+    if (loose) out.push(`${loose} arrows are not inside a box`);
+    if (boxes.some((bx) => bx.up > 1 || bx.down > 1))
+      out.push("A box holds two electrons with the same spin (Pauli)");
+    // A subshell is a run of boxes side by side.
+    const subshells: (typeof boxes)[] = [];
+    for (const bx of boxes) {
+      const run = subshells[subshells.length - 1];
+      const prev = run?.[run.length - 1];
+      if (prev && t.near(prev.at[1], bx.at[1]) && t.near(prev.at[0] + prev.w, bx.at[0], 1))
+        run.push(bx);
+      else subshells.push([bx]);
+    }
+    for (const run of subshells) {
+      const n = run.map((bx) => bx.up + bx.down);
+      if (n.includes(2) && n.includes(0))
+        out.push("A subshell pairs electrons while one of its boxes is empty (Hund)");
+      if (run.some((bx) => bx.down && !bx.up))
+        out.push("A single electron is drawn spin down: unpaired electrons are parallel, spin up");
+    }
+    const total = boxes.reduce((s, bx) => s + bx.up + bx.down, 0);
+    if (total !== b.z - b.charge)
+      out.push(
+        `The boxes hold ${total} electrons; ${speciesLabel(b.z, b.charge)} has ${b.z - b.charge}`,
+      );
+    return out;
   },
   samples: [
     {
       subject: "chemistry",
       question:
-        "Explain why the Fe²⁺ ion has no electrons in the 4s subshell, using the electron-in-box diagram.",
-      brief: { kind: "orbital-box", z: 26, charge: 2, showConfig: true },
+        "The diagram shows the electrons in an Fe²⁺ ion. Write the full electron configuration of Fe²⁺ and explain why the 4s subshell is empty.",
+      brief: { kind: "orbital-box", z: 26, charge: 2, showConfig: false, letter: null },
     },
     {
       subject: "chemistry",
       question:
-        "Use Hund's rule to explain why the three 2p electrons in nitrogen occupy separate orbitals with parallel spins.",
-      brief: { kind: "orbital-box", z: 7, charge: 0, showConfig: true },
+        "Use the diagram to explain why the three 2p electrons in a nitrogen atom occupy separate orbitals with parallel spins.",
+      brief: { kind: "orbital-box", z: 7, charge: 0, showConfig: true, letter: null },
+    },
+    {
+      subject: "chemistry",
+      question:
+        "The diagram shows the electrons in an atom of element X. Identify X and state the block of the periodic table it is in.",
+      brief: { kind: "orbital-box", z: 24, charge: 0, showConfig: false, letter: "X" },
     },
   ],
-  random(rng) {
-    const presets: OrbitalBoxBrief[] = [
-      { kind: "orbital-box", z: 7, charge: 0, showConfig: true },
-      { kind: "orbital-box", z: 8, charge: 0, showConfig: true },
-      { kind: "orbital-box", z: 17, charge: -1, showConfig: true },
-      { kind: "orbital-box", z: 24, charge: 0, showConfig: true },
-      { kind: "orbital-box", z: 26, charge: 2, showConfig: true },
-      { kind: "orbital-box", z: 29, charge: 0, showConfig: false },
-    ];
-    return presets[Math.floor(rng() * presets.length)];
+  random(r) {
+    const z = 1 + Math.floor(r() * 30);
+    const ions = ION_CHARGES[z] ?? [];
+    // Mostly real species, some impossible ions the read must refuse.
+    const charge =
+      r() < 0.5 || !ions.length
+        ? r() < 0.1
+          ? -3 + Math.floor(r() * 7)
+          : 0
+        : ions[Math.floor(r() * ions.length)];
+    return {
+      kind: "orbital-box",
+      z,
+      charge,
+      showConfig: r() < 0.5,
+      letter: r() < 0.2 ? "X" : null,
+    };
   },
 };
