@@ -2,7 +2,7 @@ import { describe, expect, test } from "bun:test";
 import { readBrief } from "../figureBrief";
 import { checkFigure } from "../figureCheck";
 import { drawWithCode } from "../figureDraw";
-import { moments } from "./moments";
+import { moments, momentsBalance } from "./moments";
 
 // The seesaw: 400 N at 0.5 m and W at 4 m on a 4 m plank pivoted at 2 m.
 const brief = moments.samples[0].brief;
@@ -143,5 +143,28 @@ describe("a moments brief must fit and make sense", () => {
     expect("brief" in read && drawWithCode(read.brief)!.alt).toContain(
       "1.5 m to 400 N; 2.0 m to W",
     );
+  });
+
+  test("equilibrium: true enforces clockwise === anticlockwise moments when all sizes are given", () => {
+    const balanced = {
+      ...beam,
+      equilibrium: true,
+      forces: [
+        force({ at: 0.5, size: 400, distance: "value" }),
+        force({ at: 4, size: 300, distance: "value" }),
+      ],
+    };
+    expect(problem(balanced)).toBeNull();
+    expect(momentsBalance(balanced as Parameters<typeof momentsBalance>[0]).balanced).toBe(true);
+
+    const unbalanced = {
+      ...beam,
+      equilibrium: true,
+      forces: [
+        force({ at: 0.5, size: 400, distance: "value" }),
+        force({ at: 4, size: 250, distance: "value" }),
+      ],
+    };
+    expect(problem(unbalanced)).toContain("equilibrium is true");
   });
 });

@@ -19,6 +19,8 @@ export type MomentsBrief = {
   unit: "m" | "cm";
   /** The pivot's distance from the beam's left end. */
   pivot: number;
+  /** When true and all force sizes are known, strictly enforces sum(CW moments) === sum(ACW moments). */
+  equilibrium?: boolean;
   forces: {
     /** Its distance from the beam's left end. */
     at: number;
@@ -209,6 +211,26 @@ function layout(b: MomentsBrief): { H: number; parts: Part[] } {
 const isNum = (v: unknown): v is number => typeof v === "number" && Number.isFinite(v);
 const LETTER = /^[A-Za-z]$/;
 
+/** Exact clockwise vs anticlockwise moment balance about the pivot. */
+export function momentsBalance(b: Pick<MomentsBrief, "pivot" | "forces">) {
+  let clockwise = 0;
+  let anticlockwise = 0;
+  let allKnown = true;
+  for (const f of b.forces) {
+    if (f.size === null) {
+      allKnown = false;
+      continue;
+    }
+    const signed = (f.at - b.pivot) * (f.direction === "down" ? 1 : -1) * f.size;
+    if (signed >= 0) clockwise += signed;
+    else anticlockwise += -signed;
+  }
+  const netClockwise = clockwise - anticlockwise;
+  const scale = Math.max(1, clockwise, anticlockwise);
+  const balanced = allKnown && Math.abs(netClockwise) <= 1e-6 * scale;
+  return { clockwise, anticlockwise, netClockwise, allKnown, balanced };
+}
+
 export const moments: FigureKind<MomentsBrief> = {
   kind: "moments",
   name: "a beam balanced on a pivot",
@@ -225,11 +247,14 @@ export const moments: FigureKind<MomentsBrief> = {
     const forces = b.forces as Record<string, unknown>[];
     if (!Array.isArray(forces) || forces.length < 1 || forces.length > 4)
       return { problem: "needs 1 to 4 forces" };
+    if (b.equilibrium !== undefined && typeof b.equilibrium !== "boolean")
+      return { problem: "equilibrium must be a boolean when provided" };
     const read: MomentsBrief = {
       kind: "moments",
       length,
       unit: b.unit,
       pivot: b.pivot,
+      ...(b.equilibrium ? { equilibrium: true } : {}),
       forces: [],
     };
     for (const f of forces) {
@@ -284,6 +309,13 @@ export const moments: FigureKind<MomentsBrief> = {
       if (span < Math.max(30, textWidth(distanceText(read, f), TEXT) + 8))
         return { problem: "marks a distance too short to write its value under it" };
     }
+    if (read.equilibrium) {
+      const bal = momentsBalance(read);
+      if (bal.allKnown && !bal.balanced)
+        return {
+          problem: `equilibrium is true, but clockwise (${label(bal.clockwise)}) and anticlockwise (${label(bal.anticlockwise)}) moments do not balance`,
+        };
+    }
     return { brief: read };
   },
   draw(b) {
@@ -319,6 +351,13 @@ export const moments: FigureKind<MomentsBrief> = {
         }
     }
     if (d.H !== h.H) out.push(`The canvas is ${d.H} high; the beam's layout needs ${h.H}`);
+    if (b.equilibrium) {
+      const bal = momentsBalance(b);
+      if (bal.allKnown && !bal.balanced)
+        out.push(
+          "The brief asserts equilibrium, but total clockwise and anticlockwise moments differ",
+        );
+    }
     out.push(...partProblems(layout(b).parts, d, t));
     return out;
   },
@@ -367,6 +406,22 @@ export const moments: FigureKind<MomentsBrief> = {
         forces: [
           { at: 20, direction: "down", name: "", size: 3, distance: "value" },
           { at: 95, direction: "down", name: "", size: 2, distance: "d" },
+        ],
+      },
+    },
+    {
+      subject: "physics",
+      question:
+        "Show that the beam in the diagram is in rotational equilibrium by calculating the total clockwise and anticlockwise moments about the pivot.",
+      brief: {
+        kind: "moments",
+        length: 4,
+        unit: "m",
+        pivot: 2,
+        equilibrium: true,
+        forces: [
+          { at: 0.5, direction: "down", name: "", size: 400, distance: "value" },
+          { at: 4, direction: "down", name: "", size: 300, distance: "value" },
         ],
       },
     },
