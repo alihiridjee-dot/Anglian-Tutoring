@@ -2,7 +2,7 @@ import { describe, expect, test } from "bun:test";
 import { readBrief } from "../figureBrief";
 import { checkFigure } from "../figureCheck";
 import { drawWithCode } from "../figureDraw";
-import { moments } from "./moments";
+import { moments, momentsBalance } from "./moments";
 
 // The seesaw: 400 N at 0.5 m and W at 4 m on a 4 m plank pivoted at 2 m.
 const brief = moments.samples[0].brief;
@@ -142,6 +142,76 @@ describe("a moments brief must fit and make sense", () => {
     const read = readBrief(brief);
     expect("brief" in read && drawWithCode(read.brief)!.alt).toContain(
       "1.5 m to 400 N; 2.0 m to W",
+    );
+  });
+
+  test("equilibrium: true enforces clockwise === anticlockwise moments when all sizes are given", () => {
+    const balanced = {
+      ...beam,
+      equilibrium: true,
+      forces: [
+        force({ at: 0.5, size: 400, distance: "value" }),
+        force({ at: 4, size: 300, distance: "value" }),
+      ],
+    };
+    expect(problem(balanced)).toBeNull();
+    expect(momentsBalance(balanced as Parameters<typeof momentsBalance>[0]).balanced).toBe(true);
+
+    const unbalanced = {
+      ...beam,
+      equilibrium: true,
+      forces: [
+        force({ at: 0.5, size: 400, distance: "value" }),
+        force({ at: 4, size: 250, distance: "value" }),
+      ],
+    };
+    expect(problem(unbalanced)).toContain("equilibrium is true");
+  });
+
+  test("equilibrium: true with a force asked for needs a beam that force can balance", () => {
+    const asked = (f: Record<string, unknown>) => ({
+      ...beam,
+      equilibrium: true,
+      forces: [
+        force({ at: 0.5, size: 400, distance: "value" }),
+        force({ name: "W", size: null, distance: "value", ...f }),
+      ],
+    });
+    // 400 N turns the beam anticlockwise from 1.5 m left of the pivot: W must push down on the right.
+    expect(problem(asked({ at: 4 }))).toBeNull();
+    expect(problem(asked({ at: 4, direction: "up" }))).toBe(
+      "equilibrium is true, but no size of W could balance the beam",
+    );
+    expect(problem(asked({ at: 1.5, distance: null }))).toBe(
+      "equilibrium is true, but no size of W could balance the beam",
+    );
+    expect(problem(asked({ at: 2, distance: null }))).toBe(
+      "equilibrium is true, but no size of W could balance the beam",
+    );
+    const two = asked({ at: 4 });
+    two.forces.push(force({ at: 3, name: "F", size: null }));
+    expect(problem(two)).toBe("equilibrium needs at most one force whose size is asked for");
+    // The answer is never written: 400 N at 1.5 m needs 300 N at 2 m.
+    const drawn = drawWithCode((readBrief(asked({ at: 4 })) as { brief: never }).brief)!;
+    expect(drawn.svg + drawn.alt).not.toContain("300");
+  });
+
+  test("a balanced beam is held to balance as it is drawn", () => {
+    const balanced = {
+      ...beam,
+      equilibrium: true,
+      forces: [
+        force({ at: 0.5, size: 400, distance: "value" }),
+        force({ at: 4, size: 300, distance: "value" }),
+      ],
+    };
+    const read = readBrief(balanced) as { brief: Parameters<typeof checkFigure>[1] };
+    const drawn = drawWithCode(read.brief!)!.svg;
+    expect(checkFigure(drawn, read.brief).problems).toEqual([]);
+    // 300 N rewritten as 250 N: the picture no longer balances, whatever the brief says.
+    expect(drawn).toContain(">300 N<");
+    expect(checkFigure(drawn.replace(">300 N<", ">250 N<"), read.brief).problems).toContain(
+      "The beam as drawn does not balance: its clockwise and anticlockwise moments differ",
     );
   });
 });
