@@ -100,8 +100,10 @@ function OnboardingLayout() {
                   // row and the others shrink to their dot until `sm`. From
                   // there each is as wide as its words and they spread along
                   // the bar: six equal slices cut "School & grades" short.
+                  // Seven don't quite fit at `sm` itself, so there the
+                  // steps not being worked on give way and trim their words.
                   className={`flex items-center gap-1.5 min-w-0 ${
-                    active ? "flex-1 sm:flex-none" : "flex-none"
+                    active ? "flex-1 sm:flex-none" : "flex-none sm:flex-initial"
                   }`}
                 >
                   {done ? (

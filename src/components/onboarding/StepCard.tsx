@@ -10,6 +10,7 @@ export function StepCard({
   children,
   onBack,
   onSkip,
+  skipLabel = "Skip for now",
   onContinue,
   continueLabel = "Continue",
   continueDisabled,
@@ -20,6 +21,7 @@ export function StepCard({
   children: React.ReactNode;
   onBack?: () => void;
   onSkip?: () => void;
+  skipLabel?: string;
   onContinue: () => void;
   continueLabel?: string;
   continueDisabled?: boolean;
@@ -50,7 +52,7 @@ export function StepCard({
         <div className="flex-1" />
         {onSkip && (
           <button type="button" onClick={onSkip} className="btn-ghost h-11 rounded-xl px-4 text-sm">
-            Skip for now
+            {skipLabel}
           </button>
         )}
         <button

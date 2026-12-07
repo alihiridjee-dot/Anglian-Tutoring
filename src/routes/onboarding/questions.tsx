@@ -66,7 +66,7 @@ function QuestionsStep() {
         .update({ question_load: load })
         .eq("id", user.id);
       if (error) throw dbError(error);
-      navigate({ to: "/onboarding/school" });
+      navigate({ to: "/onboarding/phone" });
     } catch (err) {
       toast.error(err instanceof Error ? err.message : "Couldn't save your choice. Try again.");
     } finally {
