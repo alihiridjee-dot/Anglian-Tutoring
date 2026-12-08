@@ -880,6 +880,40 @@
               ]
             },
             {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "E.m.f. of the coil spinning at 20 revolutions per second",
+                "alt": "A graph of ε / V against t / ms with one curve.",
+                "brief": {
+                  "kind": "math-curve",
+                  "x": {
+                    "title": "t / ms",
+                    "min": 0,
+                    "max": 100,
+                    "step": 10
+                  },
+                  "y": {
+                    "title": "ε / V",
+                    "min": -2,
+                    "max": 2,
+                    "step": 1
+                  },
+                  "curves": [
+                    {
+                      "name": "",
+                      "model": {
+                        "fn": "shm",
+                        "a": 2,
+                        "period": 50,
+                        "start": "centre-up"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
               "type": "quick-check",
               "q": "A generator coil is spun twice as fast. What happens to its peak e.m.f.?",
               "options": [
