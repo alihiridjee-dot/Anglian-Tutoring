@@ -11,7 +11,8 @@
  * Prints what each note gained, and under it any number a new figure shows
  * that the note's own words never state, for the checker to work out.
  * --signed also refuses a note whose check date has not moved: the one to run
- * before anything is loaded. Exits 1 on a violation.
+ * before anything is loaded, and when it is clean it prints the loader's
+ * commands for exactly these notes. Exits 1 on a violation.
  */
 import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
@@ -115,6 +116,7 @@ let notes = 0;
 let figures = 0;
 let swaps = 0;
 let bad = 0;
+const toLoad = new Map<string, string[]>();
 
 for (const f of changed) {
   const id = f.split("/").pop()!.slice(0, -5);
@@ -197,6 +199,8 @@ for (const f of changed) {
   for (const l of lines) console.log(l);
   for (const p of problems) console.log(`    ✗ ${p}`);
   if (problems.length) bad++;
+  const subject = f.split("/").at(-2)!;
+  toLoad.set(subject, [...(toLoad.get(subject) ?? []), id]);
 }
 
 for (const id of only ?? []) console.log(`· ${id}  as it was before the pass`);
@@ -204,3 +208,9 @@ console.log(
   `\n${notes} notes, ${figures} figures (${swaps} in place of a stand-in). ${bad ? `${bad} with a violation.` : "Nothing else changed."}`,
 );
 if (bad) process.exit(1);
+// Always by id: a whole-subject load would also publish over notes this pass never touched.
+if (SIGNED && notes) {
+  console.log("\nTo load them (a preview first, then the same line with --write):");
+  for (const [subject, ids] of toLoad)
+    console.log(`  bun run scripts/notes/load-notes.ts ${subject} --ids ${ids.join(",")}`);
+}
