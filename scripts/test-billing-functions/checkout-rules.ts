@@ -184,6 +184,32 @@ STRIPE.subs.delete("sub_1");
 await call(CHILD, { action: "remove_subjects", student_id: CHILD, subjects: ["biology"] });
 assert.equal(leaseHeld, false, "A failed change kept the lease");
 
+// ── S-6: a subject named twice counts once ────────────────────────────────
+// A hand-made request naming chemistry twice priced the plan at three subjects
+// and charged for it, then failed to enrol anything. It counts one, on the
+// first board named.
+world({ payer: CHILD });
+DB.rpcs.curriculum_coverage = () => ({
+  data: [
+    { level: "gcse", board: "aqa", subject: "chemistry" },
+    { level: "gcse", board: "edexcel", subject: "chemistry" },
+  ],
+  error: null,
+});
+r = await call(CHILD, {
+  action: "add_subjects",
+  student_id: CHILD,
+  subjects: [
+    { subject: "chemistry", board: "edexcel" },
+    { subject: "chemistry", board: "aqa" },
+  ],
+});
+assert.equal(r.status, 200, JSON.stringify(r.body));
+assert.equal(r.body.plan, "monthly_2", "A repeated subject was charged twice");
+assert.deepEqual(r.body.added, ["chemistry"]);
+assert.equal(table("subscriptions")[0].plan, "monthly_2");
+assert.deepEqual(rpcCalls, ["take", "enrol +chemistry/edexcel -", "release"]);
+
 // ── S-10: only our own messages reach families ────────────────────────────
 world({ payer: CHILD });
 STRIPE.subs.delete("sub_1"); // Stripe will say "No such subscription: 'sub_1'"
