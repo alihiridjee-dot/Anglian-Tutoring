@@ -55,7 +55,9 @@ rewrite or reformat a file: the tool changes the figure's lines and nothing else
   is in the note's own words, or follows from them by a sum a student can see
   (1800 J in and 1170 J useful leaves 630 J wasted). Use the numbers of the
   worked example or the sentence the figure sits under, so the picture and the
-  working agree. A figure never teaches something the note does not. Never
+  working agree. A name may be the singular of the note's plural (a web's
+  "beetle" for the note's "beetles"). A figure never teaches something the
+  note does not. Never
   change or round a number so that a brief draws: if the kind refuses the
   note's numbers (a trace 3.2 divisions high, a half-life the curve can't
   hit), there is no figure.
@@ -90,7 +92,9 @@ rewrite or reformat a file: the tool changes the figure's lines and nothing else
   blender's energy goes", "The Krebs cycle". Sentence case, no full stop, at
   most 60 characters, and no board, paper or year. Leave the alt text out: the
   code writes it from what it drew.
-- **At most two figures added to a note.** One is usual.
+- **At most two figures added to a note.** One is usual. (The guide's "at most
+  two" was for a first draft; the road rebuild gave some notes more, and they
+  keep them.)
 - Molecules are not part of this pass: `ROAD_BRIEF.md` draws those from SMILES.
   Circuits and the older `food-web` are drawn by a model, so a note can't use
   them (a food web in a note is a `trophic-web`).

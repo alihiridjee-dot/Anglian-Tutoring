@@ -87,24 +87,15 @@
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "A trace on the screen",
-            "alt": "A sine wave of voltage against time. Time runs from 0 to 20 ms in steps of 2 ms, one step per division. Voltage runs from −4 V to 4 V, one volt per division. The peaks are at 3 V and one cycle lasts 8 ms.",
+            "title": "A trace on the oscilloscope screen",
+            "alt": "An oscilloscope screen, 10 divisions across and 8 up, showing a sine wave centred on the middle line. Settings: 1 V/div and 2 ms/div.",
             "brief": {
-              "kind": "wave",
-              "x": {
-                "title": "time in ms",
-                "min": 0,
-                "max": 20,
-                "step": 2
-              },
-              "y": {
-                "title": "voltage in V",
-                "min": -4,
-                "max": 4,
-                "step": 1
-              },
-              "amplitude": 3,
-              "wavelength": 8
+              "kind": "oscilloscope",
+              "mode": "ac",
+              "amplitudeV": 3,
+              "frequencyHz": 125,
+              "voltsPerDiv": 1,
+              "msPerDiv": 2
             }
           }
         },

@@ -439,6 +439,39 @@
           ]
         },
         {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "How g falls with distance from the Earth's centre",
+            "alt": "A graph of g / N kg⁻¹ against r / Earth radii with one curve.",
+            "brief": {
+              "kind": "math-curve",
+              "x": {
+                "title": "r / Earth radii",
+                "min": 1,
+                "max": 4,
+                "step": 1
+              },
+              "y": {
+                "title": "g / N kg⁻¹",
+                "min": 0,
+                "max": 10,
+                "step": 2
+              },
+              "curves": [
+                {
+                  "name": "",
+                  "model": {
+                    "fn": "inverse",
+                    "k": 9.81,
+                    "power": 2
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
           "type": "rows",
           "items": [
             {
