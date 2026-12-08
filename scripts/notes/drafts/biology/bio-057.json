@@ -145,6 +145,38 @@
         {
           "type": "diagram",
           "diagram": {
+            "kind": "figure",
+            "title": "Light intensity against distance from the lamp",
+            "alt": "A graph of Light intensity against Distance from lamp in cm with one curve.",
+            "brief": {
+              "kind": "math-curve",
+              "x": {
+                "title": "Distance from lamp in cm",
+                "min": 0,
+                "max": 24,
+                "step": 4
+              },
+              "y": {
+                "title": "Light intensity",
+                "min": 0,
+                "max": 0.02,
+                "step": 0.01
+              },
+              "curves": [
+                {
+                  "model": {
+                    "fn": "inverse",
+                    "k": 1,
+                    "power": 2
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "slider",
             "alt": "Change the distance from the lamp. The light intensity, worked out as 1 divided by the distance squared, falls quickly as the lamp moves away.",
             "inputs": [
