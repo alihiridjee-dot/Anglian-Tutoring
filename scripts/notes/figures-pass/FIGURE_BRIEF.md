@@ -70,6 +70,8 @@ rewrite or reformat a file: the tool changes the figure's lines and nothing else
 - **It sits where it is taught.** In the stop that teaches it, straight after
   the last block that gives what it shows: the sentence that introduces it, the
   rows that list its values, or the worked example whose numbers it draws.
+  If its names are taught in a later stop than the thing itself (a column in
+  one stop, its fractions in a table two stops on), it goes in the later one.
   Never after a stop's quick check.
 - **One picture of one idea.** Don't add a figure beside a picture, trail or
   interactive that already shows the same thing. That is a swap, or nothing.
@@ -106,8 +108,9 @@ note gained. For each new figure, read the whole note, then:
 
 1. **Right picture.** It is what an exam would print for this idea at this
    level, and "What makes a figure right" holds, line by line.
-2. **Right values.** Run `figure-block.ts draw '<the brief>'` and read what it
-   draws against the note. Every number, name and label matches the note's
+2. **Right values.** Run `figure-block.ts brief <id> <address>`, which prints
+   the figure's brief and what the code draws from it, and read that against
+   the note. Every number, name and label matches the note's
    words. The gate lists numbers the note never states: work each one out from
    the note and be sure it follows.
 3. **Right science.** Read `figure-block.ts guide <kind>` so you know what the

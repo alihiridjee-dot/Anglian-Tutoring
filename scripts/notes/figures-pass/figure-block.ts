@@ -6,6 +6,7 @@
  *   bun scripts/notes/figures-pass/figure-block.ts guide <kind>
  *   bun scripts/notes/figures-pass/figure-block.ts outline <note id>
  *   bun scripts/notes/figures-pass/figure-block.ts draw '<brief json>'
+ *   bun scripts/notes/figures-pass/figure-block.ts brief <note id> <address>
  *   bun scripts/notes/figures-pass/figure-block.ts after <note id> <address> '<brief json>' "<title>" ["<alt>"]
  *   bun scripts/notes/figures-pass/figure-block.ts replace <note id> <address> '<brief json>' "<title>" ["<alt>"]
  *   bun scripts/notes/figures-pass/figure-block.ts remove <note id> <address>
@@ -247,6 +248,16 @@ if (import.meta.main) {
     const drawn = drawNoteFigure(brief);
     if ("problem" in drawn) fail(`not drawn: ${drawn.problem}`);
     console.log(`ok. It draws: ${(drawn as { alt: string }).alt}`);
+  } else if (command === "brief") {
+    const note: Note = JSON.parse(readFileSync(join(ROOT, fileOf(args[0])), "utf8"));
+    const a = addressOf(args[1] ?? "");
+    const b = (get(note, a.blocks) as NoteBlock[] | undefined)?.[a.index];
+    if (b?.type !== "diagram" || b.diagram.kind !== "figure")
+      fail(`${args[0]} has no figure at ${args[1]}: run outline`);
+    const d = (b as { diagram: { title?: string; brief: unknown } }).diagram;
+    const drawn = drawNoteFigure(d.brief);
+    console.log(`"${d.title ?? ""}"\n${JSON.stringify(d.brief)}`);
+    console.log("problem" in drawn ? `not drawn: ${drawn.problem}` : `It draws: ${drawn.alt}`);
   } else if (command === "after" || command === "replace" || command === "remove") {
     const [id, where, briefText, title, alt] = args;
     const file = fileOf(id);
@@ -305,6 +316,6 @@ if (import.meta.main) {
     console.log(`${args[0]}: checked_at ${today}`);
   } else
     fail(
-      "Usage: figure-block.ts kinds | guide <kind> | outline <id> | draw '<brief>' | after|replace <id> <address> '<brief>' \"<title>\" | remove <id> <address> | restore <id> | sign <id>",
+      "Usage: figure-block.ts kinds | guide <kind> | outline <id> | draw '<brief>' | brief <id> <address> | after|replace <id> <address> '<brief>' \"<title>\" | remove <id> <address> | restore <id> | sign <id>",
     );
 }
