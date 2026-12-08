@@ -139,6 +139,7 @@ for (const f of changed) {
   const before = blockLists(was);
   const lists = [...blockLists(now)].map(([at, blocks]) => ({
     at,
+    blocks,
     ...changes(before.get(at) ?? [], blocks),
   }));
   // The note's own words: everything in it but the figures this pass put in.
@@ -150,7 +151,7 @@ for (const f of changed) {
     .join(" ")
     .replace(/(?<=\d)[\s,\u2009\u202f](?=\d{3}(\D|$))/g, "");
   let added = 0;
-  for (const { at, removed, added: gained } of lists) {
+  for (const { at, blocks, removed, added: gained } of lists) {
     for (const b of gained)
       if (!isFigure(b)) problems.push(`${at}: a ${kindOf(b)} was added or edited`);
     for (const b of removed)
@@ -170,7 +171,9 @@ for (const f of changed) {
       const stoodIn = old
         ? `${kindOf(old)}${isFigure(old) ? `: ${(old as typeof b & { diagram: typeof d }).diagram.brief.kind}` : ""} → `
         : "";
-      lines.push(`    ${old ? "~" : "+"} ${at}  ${stoodIn}${d.brief?.kind}  "${d.title ?? ""}"`);
+      lines.push(
+        `    ${old ? "~" : "+"} ${at}.b${blocks.indexOf(b)}  ${stoodIn}${d.brief?.kind}  "${d.title ?? ""}"`,
+      );
       if (!d.title?.trim()) problems.push(`${at}: the figure has no title`);
       if (!d.alt?.trim()) problems.push(`${at}: the figure has no alt text`);
       if (NAMES.test(`${d.title} ${d.alt}`))

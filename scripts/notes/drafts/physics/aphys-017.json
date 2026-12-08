@@ -237,6 +237,33 @@
           ]
         },
         {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Where the motor's input power goes",
+            "alt": "A Sankey diagram drawn to scale: input power (1500 W) in from the left, splitting into useful power (900 W) straight on as the useful output, and dissipated (600 W) wasted, turning down.",
+            "brief": {
+              "kind": "sankey",
+              "unit": "W",
+              "input": {
+                "name": "input power",
+                "value": 1500
+              },
+              "useful": {
+                "name": "useful power",
+                "value": 900
+              },
+              "wasted": [
+                {
+                  "name": "dissipated",
+                  "value": 600
+                }
+              ],
+              "showValues": true
+            }
+          }
+        },
+        {
           "type": "tip",
           "text": "If a question asks for a **percentage** efficiency, give it as a percentage. One scheme gives only one of its two marks for 0.74 instead of 74%."
         },
