@@ -243,6 +243,33 @@
           ]
         },
         {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Where the kettle's energy goes",
+            "alt": "A Sankey diagram drawn to scale: electrical (2000 J) in from the left, splitting into water thermal (1800 J) straight on as the useful output, and thermal (200 J) wasted, turning down.",
+            "brief": {
+              "kind": "sankey",
+              "unit": "J",
+              "input": {
+                "name": "electrical",
+                "value": 2000
+              },
+              "useful": {
+                "name": "water thermal",
+                "value": 1800
+              },
+              "wasted": [
+                {
+                  "name": "thermal",
+                  "value": 200
+                }
+              ],
+              "showValues": true
+            }
+          }
+        },
+        {
           "type": "quick-check",
           "q": "A motor is supplied with 500 J. Its kinetic store gains 350 J. What happened to the rest?",
           "options": ["150 J was dissipated, mostly by heating", "150 J was destroyed", "It stayed in the motor as kinetic energy"],
