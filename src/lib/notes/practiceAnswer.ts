@@ -35,3 +35,19 @@ export function flipSign(text: string): string {
   const s = text.trimStart();
   return /^[-\u2212\u2012\u2013\u2014\uFE63\uFF0D]/.test(s) ? s.slice(1) : `-${s}`;
 }
+
+/**
+ * An answer rounded the way a student rounds it: a half goes away from zero.
+ * 7 ÷ 40 is 0.175 and rounds to 0.18, though the number a computer holds for
+ * it sits a hair under and `toFixed` would print 0.17.
+ */
+export function roundAnswer(n: number, decimals: number): number {
+  // Past a thousand million million a number has no decimal places left to round.
+  if (!Number.isFinite(n) || Math.abs(n) >= 1e15) return n;
+  // Twelve significant figures is past any note's working and short of the stray last digits.
+  const clean = Math.abs(Number(n.toPrecision(12)));
+  const text = String(clean);
+  const shifted = text.includes("e") ? clean * 10 ** decimals : Number(`${text}e${decimals}`);
+  const rounded = Number(`${Math.round(shifted)}e-${decimals}`);
+  return n < 0 && rounded !== 0 ? -rounded : rounded;
+}

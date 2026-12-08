@@ -1,7 +1,7 @@
 import { useMemo, useState, type ReactNode } from "react";
 import { ArrowDown, ArrowUp, Check, RotateCcw, X } from "lucide-react";
 import { evaluate, parseFormula } from "@/lib/notes/formula";
-import { answerReadings, flipSign } from "@/lib/notes/practiceAnswer";
+import { answerReadings, flipSign, roundAnswer } from "@/lib/notes/practiceAnswer";
 import { SciText } from "@/components/Shared";
 import {
   fillTemplate,
@@ -382,7 +382,7 @@ export function Practice({ d }: { d: PracticeDiagram }) {
   const [working, setWorking] = useState(false);
 
   const answer = evaluate(tree, vars);
-  const rounded = +answer.toFixed(d.answer.decimals);
+  const rounded = roundAnswer(answer, d.answer.decimals);
   const values = {
     ...Object.fromEntries(Object.entries(vars).map(([k, v]) => [k, show(v)])),
     answer: `${show(rounded, d.answer.decimals)}${d.answer.unit ? ` ${d.answer.unit}` : ""}`,
