@@ -151,10 +151,15 @@ for (const id of ids) {
     problems.push(
       `pictures: ${picsWas} before, ${picsNow} now (a picture may go only with a "- [removed]" line in the audit)`,
     );
-  for (const type of ["quick-check", "worked", "equation", "definitions"]) {
+  for (const type of ["quick-check", "worked", "equation"]) {
     const [a, b] = [was, now].map((n) => count(n, (x) => x.type === type));
     if (b < a) problems.push(`${type}: ${a} before, ${b} now`);
   }
+  // Two key-word panels may become one, so it is the key words that are counted.
+  const [termsWas, termsNow] = [was, now].map((n) =>
+    blocksOf(n).reduce((sum, x) => sum + (x.type === "definitions" ? x.items.length : 0), 0),
+  );
+  if (termsNow < termsWas) problems.push(`key words: ${termsWas} before, ${termsNow} now`);
   if ((now.checks ?? []).length < (was.checks ?? []).length)
     problems.push("a check question was removed");
 

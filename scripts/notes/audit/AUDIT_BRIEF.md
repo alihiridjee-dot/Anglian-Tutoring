@@ -22,11 +22,16 @@ examples.
   every spec point the note covers, with the board's full wording, and up to six
   past-paper questions with their mark schemes. `"cited_by_note": true` marks a
   question one of the note's worked examples quotes. `.sources/<id>.json` has
-  every question, if you need more.
+  every question: open it whenever a tip, an order of steps or a worked example
+  can't be confirmed from the six. A multiple-choice question may be held
+  without its options, with a letter for a mark scheme; check a worked example
+  built on one by its science.
 - Its pictures, as code draws them:
   `bun scripts/notes/figures-pass/figure-block.ts outline <id>` lists every block
   with its address, and `… figure-block.ts brief <id> <address>` prints a figure's
-  brief and the sentence saying what is drawn from it.
+  brief and the sentence saying what is drawn from it. Addresses count from 0:
+  `s0.b3` is the fourth block of the first stop, `aqa.e0.b1` the second block of
+  the AQA layer's extra stop.
 
 The pack is exam-board material and stays out of the repository. Never quote a
 question or a mark scheme in an audit file, and never copy one into a note.
@@ -152,6 +157,9 @@ leave the line alone: it was signed, and it stands.
   writes its alt text; a molecule comes from `smiles-figure.ts`, as the road
   brief says. If a picture is wrong and cannot be made right, take it out and
   say so in a `[removed]` line.
+- A block in the wrong place (a quick check or a self-test on something taught
+  in a later stop, a picture ahead of the words that introduce it) may be moved,
+  whole and unchanged, to where it belongs.
 - Never touch `concept_id`, `title`, `subject`, `meta`, a layer's `spec_codes`,
   a worked example's `exemplar_id` or `source`, or the number of stops.
 - If a note needs more than this pass allows (a stop rebuilt, a new picture, an
@@ -188,10 +196,15 @@ when nothing changed:
 - [left] s3 would be clearer with a graph of rate against temperature.
 ```
 
-One line for each thing found: a tag, where it is (the address `outline`
-prints), what was wrong, and what was done. Your own words, plain and short.
-Tags: `accuracy`, `precision`, `coverage`, `readability`, `page`, `query`,
-`left`, `removed`. A note with nothing to change gets one line:
+One line for each thing found: a tag, where it is, what was wrong, and what
+was done. Your own words, plain and short. "Where" is the address `outline`
+prints for a block (a layer's key in it, as in `aqa.e0.b6`, is fine); for
+anything `outline` does not list, name it plainly ("checks, question 2",
+"the `ocr` worked example, tip").
+Tags: `accuracy`, `precision`, `coverage`, `readability`, `page` for what you
+changed; `query` for a line that may be wrong, which the checker must settle;
+`left` for anything you saw and rightly left alone or could not do in this
+pass; `removed` for a picture taken out. A note with nothing to change gets one line:
 `- Nothing to change: <what you worked through, in a clause>.`
 
 ## The check (a different agent)
@@ -232,5 +245,5 @@ Finish with `validate.ts <subject> --ids <ids>` and
   `scripts/notes/audit/<subject>/`, or any note listed in `HOLD`.
 - Run git beyond reading (`git diff`, `git show`), load anything into the
   database, use the network, run prettier, or run a script that calls an AI model.
-- Name a board, a paper, a year or an AI model anywhere a student reads, or in
-  an audit file.
+- Name a board, a paper, a year or an AI model anywhere a student reads. An
+  audit file may give a layer's key, never a paper, a year or a question.
