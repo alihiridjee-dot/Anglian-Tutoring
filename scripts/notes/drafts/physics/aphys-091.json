@@ -2,250 +2,393 @@
   "format": 1,
   "concept_id": "aphys-091",
   "subject": "physics",
-  "title": "Non-flow processes and p-V diagrams",
-  "key_idea": "A fixed amount of gas in a closed cylinder can change in four ways: isothermal, adiabatic, constant pressure and constant volume. The first law links each to heat, internal energy and work. The work done is the area under the curve on a p–V diagram.",
+  "title": "Non-flow processes and p–V diagrams",
+  "key_idea": "A fixed mass of gas in a closed cylinder can change in four ways: isothermal, adiabatic, constant pressure or constant volume. The first law, Q = ΔU + W, says where the energy goes in each. On a p–V diagram, the area under the line is the work done.",
   "sections": [
     {
-      "heading": "The gas and the first law",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A non-flow process keeps the same gas in a closed cylinder. This section covers the equation of state and the first law used on every process."
+          "text": "Engines, pumps and compressors all squeeze and stretch a gas. In a **non-flow process** the same gas stays shut in a cylinder with a piston. You follow its pressure, volume and temperature, and the energy it gains or loses."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of the gas's energy as a bank balance. Money paid in raises it, money spent lowers it. What's left over is the change in the balance.",
+          "map": [
+            { "emoji": "💷", "lead": "Paying in", "text": "is **heat** transferred to the gas, Q." },
+            { "emoji": "🛒", "lead": "Spending", "text": "is **work** done by the gas as it pushes the piston out, W." },
+            { "emoji": "🏦", "lead": "The change in balance", "text": "is the change in **internal energy**, ΔU." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Internal energy, U", "meaning": "The total kinetic and potential energy of the molecules. For an ideal gas it is all kinetic, so it depends only on temperature." },
+            { "term": "Non-flow process", "meaning": "A change to a fixed mass of gas that stays in a closed cylinder." },
+            { "term": "Work done by the gas, W", "meaning": "Energy the gas transfers by pushing the piston out as it expands." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A gas takes in 100 J of heat and does 30 J of work. What is the change in its internal energy?",
+          "options": ["+70 J", "+130 J", "−70 J"],
+          "answer": 0,
+          "right": "Right. 100 J paid in, 30 J spent, so the balance rises by 70 J.",
+          "wrong": "Not quite. Think of the bank: paid in minus spent."
+        }
+      ]
+    },
+    {
+      "heading": "The first law",
+      "stop": { "emoji": "🔥", "word": "Heat in, work out" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Two equations do all the work here: the ideal gas equation and the first law of thermodynamics."
         },
         {
           "type": "equation",
-          "label": "Equation of state of an ideal gas",
+          "label": "Ideal gas equation",
           "formula": "pV = nRT",
           "arrows": [
-            {
-              "point": "p",
-              "label": "Pressure (Pa)"
-            },
-            {
-              "point": "V",
-              "label": "Volume (m³)"
-            },
-            {
-              "point": "n",
-              "label": "Amount of gas (mol)"
-            },
-            {
-              "point": "T",
-              "label": "Temperature (K)"
-            }
+            { "point": "p", "label": "Pressure (Pa)" },
+            { "point": "V", "label": "Volume (m³)" },
+            { "point": "n", "label": "Amount of gas (mol)" },
+            { "point": "T", "label": "Temperature (K)" }
           ],
-          "where": ["R is the molar gas constant, 8.31 J mol⁻¹ K⁻¹"]
+          "where": ["R = 8.31 J mol⁻¹ K⁻¹. For a fixed mass, pV ÷ T stays constant."]
         },
         {
           "type": "equation",
           "label": "First law of thermodynamics",
           "formula": "Q = ΔU + W",
           "arrows": [
-            {
-              "point": "Q",
-              "label": "Heat transferred to the gas (J)"
-            },
-            {
-              "point": "ΔU",
-              "label": "Increase in the gas's internal energy (J)"
-            },
-            {
-              "point": "W",
-              "label": "Work done by the gas (J)"
-            }
+            { "point": "Q", "label": "Heat transferred to the gas (J)" },
+            { "point": "ΔU", "label": "Increase in internal energy (J)" },
+            { "point": "W", "label": "Work done by the gas (J)" }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Heat **into** the gas makes Q positive. Heat out makes Q negative.",
-            "When the gas expands it does work, so W is positive. When it is compressed, W is negative.",
-            "The internal energy of an ideal gas is the kinetic energy of its molecules, so it depends only on temperature.",
-            "If the temperature is constant, ΔU = 0. If the temperature rises, ΔU is positive."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "pV = nRT for a fixed amount of ideal gas.",
-            "Q = ΔU + W, with W the work done by the gas.",
-            "ΔU depends on the change in temperature only."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "The four processes",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Each process fixes one thing. That fixed quantity decides what the first law reduces to."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Isothermal",
-              "meaning": "A change at constant temperature. Heat flows in or out to keep T the same."
-            },
-            {
-              "term": "Adiabatic",
-              "meaning": "A change with no heat transfer to or from the surroundings, Q = 0. Usually it is fast, or the cylinder is insulated."
-            },
-            {
-              "term": "Constant pressure",
-              "meaning": "A change in which the pressure stays the same while volume and temperature change."
-            },
-            {
-              "term": "Constant volume",
-              "meaning": "A change in which the gas cannot expand, so no work is done."
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "columns": ["Process", "Rule", "First law gives"],
-          "rows": [
-            ["Isothermal", "pV = constant", "ΔU = 0, so Q = W"],
-            ["Adiabatic", "pVᵞ = constant", "Q = 0, so W = −ΔU"],
-            ["Constant pressure", "W = pΔV", "Q = ΔU + pΔV"],
-            ["Constant volume", "W = 0", "Q = ΔU"]
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "In pVᵞ = constant, γ is a constant for the gas. It is about 1.4 for air."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Isothermal expansion:** the gas does work and takes in the same amount of heat. Temperature stays the same.",
-            "**Adiabatic expansion:** the gas does work using its own internal energy, so it **cools**.",
-            "**Adiabatic compression:** work done on the gas raises its internal energy, so it **warms**.",
-            "**Constant volume:** heat in only raises the temperature and pressure."
+            { "emoji": "➕", "lead": "Q is positive", "text": "when heat goes **into** the gas, and negative when heat leaves it." },
+            { "emoji": "💨", "lead": "W is positive", "text": "when the gas **expands** and does work. When it is compressed, work is done on it and W is negative." },
+            { "emoji": "🌡️", "lead": "ΔU is positive", "text": "when the temperature rises, negative when it falls, and zero when it stays the same." }
           ]
         },
         {
           "type": "equation",
-          "label": "Work done at constant pressure",
+          "label": "Work at constant pressure",
           "formula": "W = pΔV",
-          "arrows": [
-            {
-              "point": "ΔV",
-              "label": "Change in volume (m³)"
-            }
+          "arrows": [{ "point": "ΔV", "label": "Change in volume (m³)" }]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A gas at a steady **1.5 × 10⁵ Pa** expands from 2.0 × 10⁻³ m³ to 3.2 × 10⁻³ m³ while **450 J** of heat is supplied.",
+            "W = pΔV = 1.5 × 10⁵ × 1.2 × 10⁻³ = **180 J**",
+            "ΔU = Q − W = 450 − 180 = **270 J**, so the gas gets hotter."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice question. Work out the work done by a gas expanding at constant pressure, with new numbers each time.",
-            "question": "A gas expands by {dV} dm³ at a constant pressure of {p} kPa. Calculate the work it does, in joules.",
+            "alt": "Find the work done by a gas that expands at constant pressure.",
+            "question": "A gas expands by {dV} × 10⁻³ m³ at a constant pressure of {p} kPa. Calculate the work it does.",
             "variables": [
-              {
-                "id": "p",
-                "min": 100,
-                "max": 400,
-                "step": 50
-              },
-              {
-                "id": "dV",
-                "min": 1,
-                "max": 6,
-                "step": 1
-              }
+              { "id": "p", "min": 120, "max": 300, "step": 20 },
+              { "id": "dV", "min": 1.5, "max": 6, "step": 0.5 }
             ],
-            "answer": {
-              "formula": "p * dV",
-              "unit": "J",
-              "decimals": 0
-            },
-            "working": ["Using kPa × dm³ gives joules.", "W = pΔV = {p} × {dV} = {answer} J"]
+            "answer": { "formula": "p * dV", "unit": "J", "decimals": 0, "tolerance_percent": 1 },
+            "working": ["W = pΔV", "W = {p} × 10³ × {dV} × 10⁻³", "W = {answer} J"]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Isothermal: pV constant and ΔU = 0.",
-            "Adiabatic: pVᵞ constant and Q = 0.",
-            "Constant pressure: W = pΔV. Constant volume: W = 0."
+            { "wrong": "Making W positive when the gas is compressed", "right": "W is work done by the gas: negative in a compression" },
+            { "wrong": "Using °C in pV = nRT", "right": "Always use kelvin" },
+            { "wrong": "Using dm³ or cm³ with Pa", "right": "Convert the volume to m³ first" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A gas is compressed. What sign does W have in Q = ΔU + W?",
+          "options": ["Negative", "Positive", "It is always zero"],
+          "answer": 0,
+          "right": "Right. W is the work done by the gas, and in a compression work is done on it.",
+          "wrong": "Not quite. Who is doing the work when the piston pushes in?"
+        }
+      ]
+    },
+    {
+      "heading": "The four processes",
+      "stop": { "emoji": "🧪", "word": "One thing fixed" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each process keeps one thing fixed. That decides which term in the first law drops out."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Isothermal", "meaning": "At constant temperature, so ΔU = 0." },
+            { "term": "Adiabatic", "meaning": "With no heat transfer to or from the gas, so Q = 0." },
+            { "term": "Constant pressure", "meaning": "p stays the same, so W = pΔV." },
+            { "term": "Constant volume", "meaning": "The piston can't move, so W = 0." }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": ["Process", "Gas law", "First law"],
+          "rows": [
+            ["Isothermal", "pV = constant", "Q = W"],
+            ["Adiabatic", "pVᵞ = constant", "ΔU = −W"],
+            ["Constant pressure", "V ÷ T = constant", "Q = ΔU + pΔV"],
+            ["Constant volume", "p ÷ T = constant", "Q = ΔU"]
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Adiabatic change",
+          "formula": "pVᵞ = constant",
+          "arrows": [{ "point": "ᵞ", "label": "Adiabatic index γ: 1.4 for air" }]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🐢", "lead": "Slow change, close to isothermal:", "text": "there is time for heat to flow in or out, so the temperature and U stay the same." },
+            { "emoji": "⚡", "lead": "Fast change, close to adiabatic:", "text": "there is **no time for heat transfer**, so Q = 0. An insulated cylinder helps too." },
+            { "emoji": "❄️", "lead": "Adiabatic expansion:", "text": "the gas does work from its own internal energy, so it cools." },
+            { "emoji": "🔥", "lead": "Adiabatic compression:", "text": "work done on the gas raises its internal energy, so it warms." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick a process and see the sign of Q, ΔU and W, and what happens to the temperature.",
+            "prompt": "Pick a process to see where the energy goes.",
+            "result_labels": ["Heat in, Q", "Change in U, ΔU", "Work by gas, W", "Temperature"],
+            "options": [
+              { "label": "Isothermal expansion", "results": ["Positive", "Zero", "Positive, equal to Q", "Stays the same"], "explanation": "ΔU = 0, so all the heat taken in comes out as work." },
+              { "label": "Adiabatic expansion", "results": ["Zero", "Negative", "Positive", "Falls"], "explanation": "Q = 0, so the work comes from the internal energy: ΔU = −W." },
+              { "label": "Adiabatic compression", "results": ["Zero", "Positive", "Negative", "Rises"], "explanation": "Q = 0, so the work done on the gas all goes into internal energy." },
+              { "label": "Constant-pressure expansion", "results": ["Positive", "Positive", "Positive, pΔV", "Rises"], "explanation": "The heat supplied raises U and also does work pΔV." },
+              { "label": "Constant-volume heating", "results": ["Positive", "Positive, equal to Q", "Zero", "Rises"], "explanation": "No volume change means no work, so all the heat goes into U." }
+            ]
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Air at **3.0 × 10⁵ Pa** and **400 K** fills 2.0 × 10⁻⁴ m³. It expands adiabatically to 5.0 × 10⁻⁴ m³. γ = 1.4.",
+            "p₂ = p₁(V₁ ÷ V₂)ᵞ = 3.0 × 10⁵ × (2.0 ÷ 5.0)ᵞ = **8.3 × 10⁴ Pa**",
+            "T₂ = T₁ × p₂V₂ ÷ (p₁V₁) = 400 × (8.32 × 10⁴ × 5.0 × 10⁻⁴) ÷ (3.0 × 10⁵ × 2.0 × 10⁻⁴)",
+            "T₂ = 400 × 41.6 ÷ 60 = **277 K**: the gas has cooled."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the pressure of air after an adiabatic compression.",
+            "question": "Air at {p} × 10⁵ Pa is compressed adiabatically to 1/{r} of its volume. γ = 1.4. Calculate its new pressure, in units of 10⁵ Pa.",
+            "variables": [
+              { "id": "p", "min": 1, "max": 2, "step": 0.2 },
+              { "id": "r", "min": 2, "max": 5, "step": 1 }
+            ],
+            "answer": { "formula": "p * r ^ 1.4", "unit": "× 10⁵ Pa", "decimals": 2, "tolerance_percent": 1 },
+            "working": ["p₁V₁ᵞ = p₂V₂ᵞ, so p₂ = p₁(V₁ ÷ V₂)ᵞ", "p₂ = {p} × {r}^1.4", "p₂ = {answer} × 10⁵ Pa"]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Air is compressed adiabatically to half its volume. What happens to its pressure?",
+          "options": ["It rises to more than double", "It exactly doubles", "It rises to less than double"],
+          "answer": 0,
+          "right": "Right. p rises by 2ᵞ, which is 2.6 times when γ = 1.4. Halving the volume isothermally would only double it, because the gas would not warm up.",
+          "wrong": "Not quite. Use pVᵞ = constant with γ = 1.4, and think about the gas warming."
         }
       ]
     },
     {
       "heading": "The p–V diagram",
+      "stop": { "emoji": "📈", "word": "Area means work" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A p–V diagram plots pressure against volume. The shape of each line shows the process, and the area gives the work."
+          "text": "A p–V diagram plots pressure against volume. The shape of a line tells you the process, and the area under it gives the work."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Constant pressure is a **horizontal** line.",
-            "Constant volume is a **vertical** line, with no area under it, so W = 0.",
-            "An isothermal change is a curve of pV = constant.",
-            "An adiabatic change is a curve that falls more steeply than the isothermal through the same point."
+            { "emoji": "➖", "lead": "Constant pressure:", "text": "a **horizontal** line." },
+            { "emoji": "⬆️", "lead": "Constant volume:", "text": "a **vertical** line, with no area under it, so W = 0." },
+            { "emoji": "〰️", "lead": "Isothermal:", "text": "a curve on which pV stays the same." },
+            { "emoji": "⛷️", "lead": "Adiabatic:", "text": "a curve **steeper** than the isothermal through the same point." }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Two expansions from the same start",
+            "alt": "Pressure in 10⁵ Pa against volume in dm³. Both curves start at 1 dm³ and 4.0 × 10⁵ Pa. The isothermal curve falls to 2.0 at 2 dm³, 1.33 at 3 dm³ and 1.0 at 4 dm³. The adiabatic curve is steeper: 1.52 at 2 dm³, 0.86 at 3 dm³ and 0.57 at 4 dm³.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "volume in dm³", "min": 0, "max": 5, "step": 1 },
+              "y": { "title": "pressure in 10⁵ Pa", "min": 0, "max": 5, "step": 1 },
+              "curve": true,
+              "series": [
+                { "name": "isothermal", "points": [[1, 4], [1.5, 2.67], [2, 2], [2.5, 1.6], [3, 1.33], [3.5, 1.14], [4, 1]] },
+                { "name": "adiabatic", "points": [[1, 4], [1.5, 2.27], [2, 1.52], [2.5, 1.11], [3, 0.86], [3.5, 0.69], [4, 0.57]] }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "The **area under the graph** is the work done by the gas.",
-            "When the gas expands the work done is positive. In a compression it is negative.",
-            "Estimate the area by counting squares or splitting it into shapes.",
-            "For a cycle that returns to its start, the work done per cycle is the **area of the loop**."
+            { "emoji": "🧊", "lead": "Why steeper:", "text": "in an adiabatic expansion the gas also cools, so its pressure falls by more for the same rise in volume." },
+            { "emoji": "🟦", "lead": "Area under the line", "text": "is the **work done**. Estimate it by counting squares or splitting it into shapes." },
+            { "emoji": "📏", "lead": "Scale:", "text": "on these axes, one square of 1 dm³ by 1 × 10⁵ Pa is 10⁻³ × 10⁵ = 100 J." },
+            { "emoji": "⚖️", "lead": "Between the same two volumes,", "text": "the steeper adiabatic curve has more area in a compression, so more work is needed than for an isothermal one." }
           ]
         },
+        {
+          "type": "tip",
+          "text": "You only need a formula for work at constant pressure, W = pΔV. For any curve, the marks come from the area under it."
+        },
+        {
+          "type": "quick-check",
+          "q": "A gas follows a vertical line on a p–V diagram. How much work does it do?",
+          "options": ["None: there is no area under it", "V × the change in pressure", "It depends on the temperature"],
+          "answer": 0,
+          "right": "Right. A vertical line means the volume doesn't change, so the gas does no work: W = 0.",
+          "wrong": "Not quite. What does a vertical line tell you about the volume?"
+        }
+      ]
+    },
+    {
+      "heading": "Cycles",
+      "stop": { "emoji": "🔁", "word": "Round the loop" },
+      "blocks": [
         {
           "type": "paragraph",
-          "text": "A loop traced clockwise is a net output of work. Expressions for work are only needed for the constant-pressure case, W = pΔV."
+          "text": "An engine takes its gas round a cycle, back to where it started. On a p–V diagram, a cycle is a closed loop."
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A four-step cycle",
+            "alt": "Pressure in 10⁵ Pa against volume in dm³: a rectangular loop. The gas expands at 4.0 × 10⁵ Pa from 1 dm³ to 3 dm³, cools at constant volume to 1.5 × 10⁵ Pa, is compressed at 1.5 × 10⁵ Pa back to 1 dm³, then is heated at constant volume back to 4.0 × 10⁵ Pa.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "volume in dm³", "min": 0, "max": 5, "step": 1 },
+              "y": { "title": "pressure in 10⁵ Pa", "min": 0, "max": 5, "step": 1 },
+              "series": [{ "name": "cycle", "points": [[1, 4], [3, 4], [3, 1.5], [1, 1.5], [1, 4]] }]
+            }
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "Work done is the area below the line on a p–V diagram.",
-            "Net work per cycle is the area enclosed by the loop.",
-            "Horizontal is constant pressure, vertical is constant volume."
+            { "emoji": "🔃", "lead": "Clockwise loop:", "text": "more work is done by the gas on the way out than on it on the way back. The net work **out** is the **area of the loop**." },
+            { "emoji": "🔄", "lead": "Anticlockwise loop:", "text": "net work is done **on** the gas, as in a heat pump." },
+            { "emoji": "🎯", "lead": "Back to the start:", "text": "T is the same again, so ΔU = 0 for the whole cycle. Net heat in = net work out." }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Expansion at 4.0 × 10⁵ Pa: W = 4.0 × 10⁵ × 2.0 × 10⁻³ = 800 J",
+            "Compression at 1.5 × 10⁵ Pa: W = −1.5 × 10⁵ × 2.0 × 10⁻³ = −300 J",
+            "The constant-volume steps do no work.",
+            "Net work per cycle = 800 − 300 = **500 J**, the area of the loop."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Over one complete cycle, what is the change in the gas's internal energy?",
+          "options": ["Zero", "Equal to the net work", "Equal to the heat taken in"],
+          "answer": 0,
+          "right": "Right. The gas ends at the same p, V and T, so U is the same as at the start.",
+          "wrong": "Not quite. Where does the gas finish, compared with where it started?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A gas at a constant pressure of 2.0 × 10⁵ Pa expands from 3.0 × 10⁻³ m³ to 5.0 × 10⁻³ m³. Calculate the work done by the gas.",
-      "a": "W = pΔV = 2.0 × 10⁵ × (5.0 × 10⁻³ − 3.0 × 10⁻³) = 4.0 × 10² J (400 J).",
-      "marks": 2
+      "q": "Gas in a sealed rigid container is at 1.0 × 10⁵ Pa and 300 K. It is heated to 390 K. Calculate its new pressure, and state the work done by the gas.",
+      "a": "The volume is fixed, so p ÷ T is constant: p₂ = 1.0 × 10⁵ × 390 ÷ 300 = 1.3 × 10⁵ Pa. The volume does not change, so W = 0.",
+      "marks": 2,
+      "points": ["p₂ = 1.0 × 10⁵ × 390 ÷ 300 = 1.3 × 10⁵ Pa", "W = 0, as the volume does not change"]
     },
     {
-      "q": "An ideal gas expands isothermally and takes in 250 J of heat. State the work done by the gas and explain your answer.",
-      "a": "250 J. The temperature is constant, so ΔU = 0, and the first law Q = ΔU + W gives W = Q = 250 J.",
-      "marks": 2
+      "q": "A gas expands at a constant pressure of 2.5 × 10⁵ Pa from 1.2 × 10⁻³ m³ to 1.8 × 10⁻³ m³. Its internal energy rises by 225 J. Calculate the heat supplied.",
+      "a": "W = pΔV = 2.5 × 10⁵ × 0.6 × 10⁻³ = 150 J. Q = ΔU + W = 225 + 150 = 375 J.",
+      "marks": 2,
+      "points": ["W = pΔV = 150 J", "Q = 225 + 150 = 375 J"]
     },
     {
-      "q": "Explain why the temperature of a gas rises when it is compressed adiabatically.",
-      "a": "No heat is transferred, so Q = 0 and ΔU = −W. Work is done on the gas, so W is negative and ΔU is positive. The internal energy rises, so the temperature rises.",
-      "marks": 3
+      "q": "Gas at 1.6 × 10⁵ Pa occupies 3.0 × 10⁻³ m³. It is compressed isothermally to 1.2 × 10⁻³ m³. Calculate its new pressure.",
+      "a": "pV = constant, so p₂ = 1.6 × 10⁵ × 3.0 × 10⁻³ ÷ (1.2 × 10⁻³) = 4.0 × 10⁵ Pa.",
+      "marks": 2,
+      "points": ["p₁V₁ = p₂V₂", "p₂ = 4.0 × 10⁵ Pa"]
+    },
+    {
+      "q": "An isothermal curve and an adiabatic curve start from the same point on a p–V diagram, both for an expansion. Explain which is steeper.",
+      "a": "The adiabatic curve is steeper. In an adiabatic expansion Q = 0, so the work done comes from internal energy and the gas cools. The lower temperature makes the pressure fall more for the same increase in volume.",
+      "marks": 2,
+      "points": ["Adiabatic is steeper", "Gas cools in adiabatic expansion, so pressure falls more for the same volume change"]
+    },
+    {
+      "q": "A gas is taken round a cycle that appears as an anticlockwise loop on a p–V diagram. The loop's area is 350 J. State the net work done and the net heat transfer over one cycle.",
+      "a": "Anticlockwise, so 350 J of work is done on the gas: W = −350 J. ΔU = 0 over a cycle, so Q = W = −350 J: 350 J of heat leaves the gas.",
+      "marks": 3,
+      "points": ["Net work done on the gas = 350 J (W = −350 J)", "ΔU = 0 over a cycle", "Net heat out of the gas = 350 J"]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.11.2.2", "AQA 3.11.2.3"]
+      "spec_codes": ["AQA 3.11.2.2", "AQA 3.11.2.3"],
+      "worked_example": {
+        "exemplar_id": "8a579458-1de4-4268-8c89-9e7c739e0407",
+        "source": "AQA jun 2017, Paper 3 (BC), Q03.1",
+        "question": "A gas strut supports the lid of a trailer. A fixed mass of nitrogen gas is sealed into the cylinder of the strut.\n\nThe gas is initially at a pressure of 1.2 × 10⁶ Pa, a volume of 9.0 × 10⁻⁵ m³ and a temperature of 290 K. When the lid is closed quickly the gas is compressed rapidly to a final volume of 6.8 × 10⁻⁵ m³.\n\nAdiabatic index γ for nitrogen = 1.4\n\n**Calculate the pressure and temperature of the gas at the end of the compression assuming the compression to be an adiabatic process.**",
+        "marks": 4,
+        "think": [
+          "Adiabatic, so p₁V₁ᵞ = p₂V₂ᵞ gives the new pressure.",
+          "The mass of gas is fixed, so pV ÷ T is constant: use it for T₂.",
+          "Compressed adiabatically, so expect the gas to get hotter."
+        ],
+        "answer_points": [
+          "p₂ = p₁(V₁ ÷ V₂)ᵞ = 1.2 × 10⁶ × (9.0 ÷ 6.8)ᵞ, with γ = 1.4",
+          "p₂ = **1.8 × 10⁶ Pa**",
+          "T₂ = p₂V₂T₁ ÷ (p₁V₁) = 1.8 × 10⁶ × 6.8 × 10⁻⁵ × 290 ÷ (1.2 × 10⁶ × 9.0 × 10⁻⁵)",
+          "T₂ = **328 K**"
+        ],
+        "tip": "Your T₂ is marked on from your own p₂, and answers from 320 K to 330 K are accepted because of rounding."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "c2081878-fdea-40f7-beb6-70531d9e12de",
       "7ae5ac6b-7f0f-43e1-bf73-d295f8590fe4"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": ["8a579458-1de4-4268-8c89-9e7c739e0407"],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }

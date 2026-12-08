@@ -3,268 +3,286 @@
   "concept_id": "chem-111",
   "subject": "chemistry",
   "title": "Uncertainty in measurements",
-  "key_idea": "Every measurement has some uncertainty. Repeat the readings, leave out anomalous results and find the mean. The range of the readings about the mean is a measure of uncertainty, written as mean ± uncertainty.",
+  "key_idea": "No measurement is exact. Repeat it, leave out any **anomalous** result and find the **mean**. Half the range of the repeats is the **uncertainty**, so you write the result as mean ± uncertainty.",
   "sections": [
     {
-      "heading": "Repeats, means and anomalous results",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Nothing is exact" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every measurement has some uncertainty. Taking repeat readings and finding the mean gives a more reliable value."
+          "text": "Measure the same thing three times and you rarely get the same number three times. Every measurement has some **uncertainty**. This note shows you how to find it and how to write it down."
+        },
+        { "type": "subheading", "text": "How fine can you read?" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Resolution", "meaning": "The smallest change an instrument can show." },
+            { "term": "Repeat readings", "meaning": "Doing the same measurement again, the same way, to see how much it varies." }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⚖️", "lead": "A balance showing 12.37 g", "text": "has a resolution of **0.01 g**." },
+            { "emoji": "🌡️", "lead": "A thermometer marked every 1 °C", "text": "has a resolution of **1 °C**, or 0.5 °C if you can read halfway between marks." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "An instrument with a finer resolution lets you see smaller differences between readings."
+        },
+        {
+          "type": "quick-check",
+          "q": "A measuring cylinder is marked every 0.5 cm³. Which reading could it give?",
+          "options": ["23.25 cm³", "23 cm³ only", "23.5 cm³"],
+          "answer": 2,
+          "right": "Yes. Its marks go up in 0.5 cm³ steps, so 23.5 cm³ fits.",
+          "wrong": "Not quite. What is the smallest step between its marks?"
+        }
+      ]
+    },
+    {
+      "heading": "The mean, without the odd one out",
+      "stop": { "emoji": "🎯", "word": "Average the repeats" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A student collects hydrogen in a gas syringe for 30 seconds and repeats it five times. A bar chart shows the spread of the results at a glance."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Five repeats of one measurement",
+            "alt": "A bar chart of the volume of gas collected in five trials: 41, 49, 31, 46 and 44 cm³. Trial 3 is much lower than the rest.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": { "title": "trial", "categories": ["1", "2", "3", "4", "5"] },
+              "y": { "title": "volume of gas in cm³", "min": 0, "max": 50, "step": 10 },
+              "series": [{ "name": "volume", "values": [41, 49, 31, 46, 44] }]
+            }
+          }
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Uncertainty",
-              "meaning": "The range of the readings about the mean: the greatest amount any reading is above or below the mean. It is shown as a ± value."
-            },
-            {
-              "term": "Range",
-              "meaning": "The largest reading minus the smallest reading. It can be written as from the smallest reading to the largest."
-            },
-            {
-              "term": "Anomalous result",
-              "meaning": "A result that does not fit the pattern. It is left out of the mean."
-            }
+            { "term": "Anomalous result", "meaning": "A result that doesn't fit the pattern of the others. Leave it out of the mean." },
+            { "term": "Mean", "meaning": "Add up the readings and divide by how many there are." }
           ]
         },
         {
-          "type": "equation",
-          "label": "Mean",
-          "formula": "mean = total of the readings ÷ number of readings",
-          "where": [
-            "readings in the same unit, such as °C or g"
-          ]
+          "type": "paragraph",
+          "text": "Trial 3 sits far below the others, so it is anomalous. Maybe the syringe leaked. Leave it out and use the other four."
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Leave out any anomalous result before calculating the mean.",
-            "Example: 0.84 g, 0.79 g, 0.86 g and 0.47 g. The 0.47 g is anomalous.",
-            "Mean = (0.84 + 0.79 + 0.86) ÷ 3 = 0.83 g."
+            "Leave out the anomalous 31 cm³",
+            "Add the other four: 41 + 49 + 46 + 44 = 180",
+            "Divide by how many you added: 180 ÷ 4 = 45",
+            "Mean = **45 cm³**"
+          ]
+        },
+        { "type": "subheading", "text": "Rounding to significant figures" },
+        {
+          "type": "paragraph",
+          "text": "A question may ask for a mean to a number of **significant figures**. Count from the first digit that isn't zero. Round only at the very end."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Three masses: 2.36 g, 2.41 g and 2.47 g",
+            "Add them: 2.36 + 2.41 + 2.47 = 7.24",
+            "Divide by 3: 7.24 ÷ 3 = 2.41333",
+            "To 3 significant figures: **2.41 g**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Repeat readings, then find the mean.",
-            "Do not include an anomalous result in the mean."
+            { "wrong": "Putting the anomalous result into the mean", "right": "Leave it out, then divide by the readings you kept" },
+            { "wrong": "Dividing by 5 after leaving one reading out", "right": "Divide by the number of readings you actually added" },
+            { "wrong": "Rounding each reading before you add them", "right": "Round once, at the end" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Four times are 12 s, 13 s, 21 s and 12 s. Which is anomalous?",
+          "options": ["12 s", "13 s", "21 s"],
+          "answer": 2,
+          "right": "Right. 21 s is far from the others, so leave it out of the mean.",
+          "wrong": "Not quite. Which one doesn't fit with the rest?"
         }
       ]
     },
     {
       "heading": "Uncertainty from the range",
+      "stop": { "emoji": "↔️", "word": "Half the range" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The range of the repeat readings about the mean is used as a measure of uncertainty. The uncertainty is shown after the mean as ± a value."
+          "text": "The spread of your repeats tells you how sure you can be of the mean. The **range** is the gap from the smallest reading to the largest. Half of it is the **uncertainty**."
+        },
+        { "type": "fraction", "lhs": "uncertainty =", "top": "largest reading − smallest reading", "bottom": "2" },
+        {
+          "type": "paragraph",
+          "text": "Leave anomalous results out of the range too. Then write the result as **mean ± uncertainty**, with the unit."
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Find the mean of the readings.",
-            "Find how far each reading is above or below the mean.",
-            "The largest of these differences is the uncertainty.",
-            "If the readings are spread evenly either side of the mean, this is half the range."
+            "The four results kept: 41, 49, 46 and 44 cm³",
+            "Range: 49 − 41 = 8",
+            "Half the range: 8 ÷ 2 = 4",
+            "Result: **45 ± 4 cm³**"
           ]
         },
         {
-          "type": "equation",
-          "label": "Uncertainty",
-          "formula": "uncertainty = largest difference between a reading and the mean",
-          "where": [
-            "readings and mean in the same unit"
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Worked example"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Highest temperature reached in four trials: 37.6 °C, 37.2 °C, 37.8 °C and 37.4 °C.",
-            "Mean = (37.6 + 37.2 + 37.8 + 37.4) ÷ 4 = 37.5 °C.",
-            "Differences from the mean: 0.1, 0.3, 0.3 and 0.1 °C. The largest is 0.3 °C.",
-            "Result: 37.5 ± 0.3 °C. The readings lie between 37.2 °C and 37.8 °C.",
-            "Another set: 6, 9, 10 and 11 cm³ has a mean of 9 cm³. The differences are 3, 0, 1 and 2, so the result is 9 ± 3 cm³."
+            { "emoji": "📏", "lead": "What ± 4 cm³ means:", "text": "the readings lie up to 4 cm³ either side of the mean, from 41 cm³ to 49 cm³." },
+            { "emoji": "🤏", "lead": "A smaller uncertainty", "text": "means the repeats are closer together, so the results are more **precise**." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the uncertainty from four repeat readings.",
-            "question": "Four repeat readings of the highest temperature were {a} °C, {b} °C, {c} °C and {d} °C. Calculate the uncertainty: the largest difference between a reading and the mean. Give your answer to 2 decimal places.",
+            "alt": "Find the uncertainty as half the range of a set of repeat readings.",
+            "question": "The repeat readings of a volume of gas ranged from {a} cm³ to {b} cm³, with no anomalous results. Calculate the uncertainty.",
             "variables": [
-              {
-                "id": "a",
-                "min": 36,
-                "max": 38,
-                "step": 0.2
-              },
-              {
-                "id": "b",
-                "min": 36,
-                "max": 38,
-                "step": 0.2
-              },
-              {
-                "id": "c",
-                "min": 36,
-                "max": 38,
-                "step": 0.2
-              },
-              {
-                "id": "d",
-                "min": 36,
-                "max": 38,
-                "step": 0.2
-              }
+              { "id": "a", "min": 40, "max": 43, "step": 1 },
+              { "id": "b", "min": 51, "max": 56, "step": 1 }
             ],
-            "answer": {
-              "formula": "max(max(max(a, b), max(c, d)) - (a + b + c + d) / 4, (a + b + c + d) / 4 - min(min(a, b), min(c, d)))",
-              "unit": "°C",
-              "decimals": 2
-            },
+            "answer": { "formula": "(b - a) / 2", "unit": "cm³", "decimals": 1 },
             "working": [
-              "Mean = ({a} + {b} + {c} + {d}) ÷ 4",
-              "Uncertainty = largest difference between a reading and the mean = {answer} °C"
+              "Range = largest − smallest = {b} − {a}",
+              "Uncertainty = range ÷ 2",
+              "Uncertainty = ± {answer} cm³"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "The uncertainty is the range about the mean.",
-            "Uncertainty = the largest difference between a reading and the mean.",
-            "Write the result as mean ± uncertainty, with the unit."
-          ]
+          "type": "quick-check",
+          "q": "A result is 62 ± 4 cm³. Which reading falls outside it?",
+          "options": ["59 cm³", "67 cm³", "65 cm³"],
+          "answer": 1,
+          "right": "Yes. 62 ± 4 runs from 58 to 66 cm³, so 67 cm³ is outside.",
+          "wrong": "Not quite. Work out 62 − 4 and 62 + 4 first."
         }
       ]
     },
     {
-      "heading": "Reporting and explaining uncertainty",
+      "heading": "Random and systematic errors",
+      "stop": { "emoji": "🎲", "word": "Two kinds of error" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Questions ask you to calculate mean ± uncertainty, or to explain what the ± value shows."
+          "text": "Errors make readings differ from the true value. They come in two kinds, and you deal with each one differently."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🎲", "lead": "Random error:", "text": "readings scatter **unpredictably**, some too high and some too low. Repeating and taking a mean makes it smaller." },
+            { "emoji": "📐", "lead": "Systematic error:", "text": "every reading is out by the **same amount in the same direction**. Repeating doesn't help: change the apparatus or the method." }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sequence",
-            "alt": "Put the steps for finding mean plus or minus uncertainty in order.",
-            "prompt": "Put the steps in order.",
-            "steps": [
-              "Leave out any anomalous result",
-              "Add the remaining readings and divide by how many there are to find the mean",
-              "Find how far each reading is from the mean",
-              "Take the largest difference as the uncertainty",
-              "Write the result as mean ± uncertainty, with the unit"
+            "kind": "sort",
+            "alt": "Sort each cause of error into random error or systematic error.",
+            "prompt": "Random or systematic?",
+            "groups": ["Random error", "Systematic error"],
+            "items": [
+              { "text": "Stopping a stopwatch a little early or late each time", "group": 0 },
+              { "text": "Judging the exact moment a colour changes", "group": 0 },
+              { "text": "A balance that reads 0.2 g with nothing on it", "group": 1 },
+              { "text": "Always reading a meniscus from above", "group": 1 },
+              { "text": "A thermometer that reads 1 °C too high", "group": 1 },
+              { "text": "Small changes in room draughts during each run", "group": 0 }
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Explaining the ± value"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The ± value is the uncertainty.",
-            "It is the range about the mean value.",
-            "The readings are a maximum of that value either side of the mean.",
-            "Example: 16.5 ± 0.3 °C means readings from 16.2 °C to 16.8 °C."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "State that the ± value is the uncertainty.",
-            "Explain that it is the range about the mean, with readings that much either side."
-          ]
+          "type": "quick-check",
+          "q": "Every mass reads 0.5 g too high because the balance wasn't zeroed. What kind of error is this?",
+          "options": ["Random error", "Systematic error"],
+          "answer": 1,
+          "right": "Right. Every reading is out by the same amount, in the same direction.",
+          "wrong": "Not quite. Is it the same every time, or different every time?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Four readings are 37.6, 37.2, 37.8 and 37.4 °C. Calculate the mean and give the uncertainty.",
-      "a": "Mean = 150 ÷ 4 = 37.5 °C. The largest difference from the mean is 37.8 − 37.5 = 0.3 °C. Result: 37.5 ± 0.3 °C.",
-      "marks": 3
+      "q": "What is an anomalous result, and what should you do with it when finding a mean?",
+      "a": "A result that doesn't fit the pattern of the others. Leave it out when calculating the mean.",
+      "marks": 2,
+      "points": ["A result that **doesn't fit the pattern** of the others", "**Leave it out** of the mean"]
     },
     {
-      "q": "A mean temperature is recorded as 16.5 ± 0.3 °C. Explain what ± 0.3 °C shows.",
-      "a": "It is the uncertainty. It is the range about the mean value, so readings are a maximum of 0.3 °C either side of the mean.",
-      "marks": 2
+      "q": "Five repeat times are 48 s, 52 s, 66 s, 55 s and 49 s. Leave out the anomalous result, then give the mean with its uncertainty.",
+      "a": "66 s is anomalous. Mean = (48 + 52 + 55 + 49) ÷ 4 = 204 ÷ 4 = 51 s. Range = 55 − 48 = 7 s, so the uncertainty is 7 ÷ 2 = 3.5 s. Result: 51 ± 3.5 s.",
+      "marks": 3,
+      "points": ["Leave out **66 s**; mean = 204 ÷ 4 = **51 s**", "Range = 55 − 48 = 7 s, so uncertainty = **3.5 s**", "**51 ± 3.5 s**"]
     },
     {
-      "q": "Results are 0.84 g, 0.79 g, 0.86 g and 0.47 g, and 0.47 g is anomalous. Calculate the mean.",
-      "a": "(0.84 + 0.79 + 0.86) ÷ 3 = 0.83 g.",
-      "marks": 2
+      "q": "Explain why repeating a measurement does not reduce a systematic error.",
+      "a": "A systematic error shifts every reading by the same amount in the same direction, so the mean is shifted too.",
+      "marks": 2,
+      "points": ["Every reading is out by the **same amount in the same direction**", "So the **mean** is out by that amount too"]
+    },
+    {
+      "q": "Round 0.004682 g to 2 significant figures.",
+      "a": "0.0047 g",
+      "marks": 1,
+      "points": ["**0.0047 g**"]
+    },
+    {
+      "q": "A top-pan balance gives readings such as 5.3 g. A second balance gives 5.27 g. Which has the finer resolution, and what is it?",
+      "a": "The second balance: it reads to 0.01 g.",
+      "marks": 2,
+      "points": ["The **second** balance", "Resolution **0.01 g**"]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": [
-        "AQA 4.3.1.4",
-        "AQA T 5.3.1.4"
-      ],
+      "spec_codes": ["AQA 4.3.1.4", "AQA T 5.3.1.4"],
       "worked_example": {
         "exemplar_id": "b9bbf9f7-5620-48d2-96ad-96a967285202",
         "source": "AQA jun 2024, Paper 1 (H), Q04.5",
-        "question": "A student repeated an experiment four times using 0.50 g of zinc powder.\n\nThe table shows the results.\n\n| | Trial 1 | Trial 2 | Trial 3 | Trial 4 |\n| Highest temperature reached in °C | 37.6 | 37.2 | 37.8 | 37.4 |\n\nCalculate the mean highest temperature reached.\n\nInclude the uncertainty in your answer.\n\nMean highest temperature reached = _____ ± _____ °C",
+        "question": "A student repeated an experiment four times using 0.50 g of zinc powder. The highest temperatures reached were:\n\nTrial 1: 37.6 °C\nTrial 2: 37.2 °C\nTrial 3: 37.8 °C\nTrial 4: 37.4 °C\n\n**Calculate the mean highest temperature reached. Include the uncertainty in your answer.**",
         "marks": 3,
-        "answer_points": [
-          "Mean = (37.6 + 37.2 + 37.8 + 37.4) ÷ 4, or 150 ÷ 4.",
-          "= 37.5 °C.",
-          "Uncertainty: 37.5 ± 0.3 °C."
+        "think": [
+          "None of the four is anomalous, so use them all.",
+          "Add them and divide by 4 for the mean.",
+          "Find the range, then halve it for the uncertainty."
         ],
-        "tip": "One mark for the method, one for the mean and one for the uncertainty."
+        "answer_points": [
+          "Mean = (37.6 + 37.2 + 37.8 + 37.4) ÷ 4",
+          "Mean = **37.5 °C**",
+          "Range = 37.8 − 37.2 = 0.6, so the result is **37.5 ± 0.3 °C**"
+        ],
+        "tip": "Writing 150 ÷ 4 for the mean earns the first mark too."
       }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 12.1.2"
-      ],
-      "extra": [
-        {
-          "heading": "Judging methods and apparatus",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Uncertainty depends on the apparatus and method. Compare them by their advantages and disadvantages."
-            },
-            {
-              "type": "list",
-              "items": [
-                "A burette or pipette measures a volume more precisely than a measuring cylinder, so the uncertainty is smaller. A burette is slower to use.",
-                "A gas syringe measures a gas volume directly and precisely. It can stick, and gas can leak.",
-                "Collecting a gas over water in a measuring cylinder is simple, but a gas that dissolves in water is lost.",
-                "A balance that reads to more decimal places gives a smaller uncertainty in the mass.",
-                "Repeating the experiment and taking a mean gives more reliable results, but it takes more time and materials."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": ["CAIE 12.1.2"]
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
     "spec_point_ids": [
       "81eacb10-a1f3-42d1-888f-ab9eec83e404",
       "9b619373-4a93-4ade-a84b-55c549b3259a"
     ],
-    "exemplar_ids": [
-      "b9bbf9f7-5620-48d2-96ad-96a967285202"
-    ],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-06"
+    "exemplar_ids": ["b9bbf9f7-5620-48d2-96ad-96a967285202"],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02"
   }
 }

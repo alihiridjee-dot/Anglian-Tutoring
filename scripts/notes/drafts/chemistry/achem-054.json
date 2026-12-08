@@ -3,187 +3,382 @@
   "concept_id": "achem-054",
   "subject": "chemistry",
   "title": "The halogens",
-  "key_idea": "The halogens are diatomic molecules whose boiling points rise down the group as London forces strengthen. Their oxidising power falls down the group, so a more reactive halogen displaces a less reactive halide. The hydrogen halides become less stable from HF to HI.",
+  "key_idea": "The halogens are diatomic molecules. Down the group London forces get stronger, so melting and boiling points rise. Oxidising power falls down the group, so a halogen displaces any halide below it from solution.",
   "sections": [
     {
-      "heading": "Properties of the halogens",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The halogens are the Group 17 elements. This section covers their structure, state, volatility, electronegativity and bond strength."
+          "text": "The halogens are Group 17 (Group 7): fluorine, chlorine, bromine and iodine. Chlorine cleans swimming pools and bromine is pulled from sea water, both because halogens are strong **oxidising agents**."
         },
         {
-          "type": "list",
-          "items": [
-            "Each halogen exists as a **diatomic molecule**, X₂, held by one covalent bond.",
-            "The outer shell is s²p⁵. Halogen atoms gain one electron in many redox reactions to form 1− ions."
-          ]
+          "type": "paragraph",
+          "text": "Each atom has seven outer electrons, **s²p⁵**. Two atoms share a pair to make a **diatomic** molecule, X₂. In redox reactions each atom gains one electron to make a 1− ion."
         },
         {
-          "type": "table",
-          "columns": [
-            "Halogen",
-            "Colour and state at room temperature",
-            "Boiling point (°C)",
-            "Electronegativity"
-          ],
-          "rows": [
-            [
-              "F₂",
-              "Pale yellow gas",
-              "−188",
-              "4.0"
-            ],
-            [
-              "Cl₂",
-              "Pale green gas",
-              "−34",
-              "3.0"
-            ],
-            [
-              "Br₂",
-              "Red-brown liquid, orange vapour",
-              "59",
-              "2.8"
-            ],
-            [
-              "I₂",
-              "Grey-black solid, purple vapour",
-              "184",
-              "2.5"
-            ]
+          "type": "equation",
+          "label": "A halogen gaining electrons",
+          "formula": "Cl₂ + 2e⁻ → 2Cl⁻",
+          "arrows": [
+            {
+              "point": "2e⁻",
+              "label": "One electron for each atom"
+            },
+            {
+              "point": "2Cl⁻",
+              "label": "Chloride ions, charge 1−"
+            }
           ]
         },
         {
           "type": "subheading",
-          "text": "Boiling point and volatility"
+          "text": "Key words"
         },
         {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "The molecules are simple molecular. Boiling overcomes **instantaneous dipole–induced dipole forces** (London forces) between molecules, not the covalent bonds.",
-            "Down the group the molecules have more electrons, so the London forces are stronger.",
-            "More energy is needed to separate the molecules. Boiling points rise and volatility falls.",
-            "Melting points rise in the same way, which is why the state changes from gas (F₂, Cl₂) to liquid (Br₂) to solid (I₂)."
+            {
+              "term": "Halide",
+              "meaning": "The 1− ion of a halogen: chloride Cl⁻, bromide Br⁻, iodide I⁻."
+            },
+            {
+              "term": "London forces",
+              "meaning": "Weak attractions between molecules caused by instantaneous dipoles inducing dipoles in neighbours."
+            },
+            {
+              "term": "Volatility",
+              "meaning": "How easily a substance turns into a gas. Low boiling point means high volatility."
+            },
+            {
+              "term": "Oxidising agent",
+              "meaning": "A substance that takes electrons from another. It is reduced itself."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What is the charge on an iodide ion?",
+          "options": [
+            "1−",
+            "1+",
+            "7−"
+          ],
+          "answer": 0,
+          "right": "Right. Iodine has seven outer electrons and gains one: I⁻.",
+          "wrong": "Not quite. How many electrons does a halogen atom need to fill its outer shell?"
+        }
+      ]
+    },
+    {
+      "heading": "Colours and boiling points",
+      "stop": {
+        "emoji": "🌡️",
+        "word": "Gas, liquid, solid"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Going down the group the halogens get darker and turn from gases to a liquid to a solid. This stop explains why."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "💛",
+              "lead": "Fluorine:",
+              "text": "pale yellow gas."
+            },
+            {
+              "emoji": "💚",
+              "lead": "Chlorine:",
+              "text": "pale green gas."
+            },
+            {
+              "emoji": "🟠",
+              "lead": "Bromine:",
+              "text": "red-brown liquid that gives off an orange vapour."
+            },
+            {
+              "emoji": "🖤",
+              "lead": "Iodine:",
+              "text": "shiny grey-black solid that gives a purple vapour when warmed."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Melting points of the halogens",
+            "alt": "A bar chart of melting point in kelvin: fluorine 53, chlorine 172, bromine 266 and iodine 387. Room temperature, about 298 K, is above bromine's melting point and below iodine's.",
+            "brief": {
+              "kind": "bar-chart",
+              "x": {
+                "title": "halogen",
+                "categories": [
+                  "F₂",
+                  "Cl₂",
+                  "Br₂",
+                  "I₂"
+                ]
+              },
+              "y": {
+                "title": "melting point in K",
+                "min": 0,
+                "max": 400,
+                "step": 100
+              },
+              "series": [
+                {
+                  "name": "Melting point",
+                  "values": [
+                    53,
+                    172,
+                    266,
+                    387
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Why they rise"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Simple molecules",
+              "text": "Melting or boiling separates whole X₂ molecules. The **covalent bond inside each molecule does not break**."
+            },
+            {
+              "lead": "More electrons",
+              "text": "Down the group each molecule has **more electrons**: F₂ has the fewest and I₂ the most."
+            },
+            {
+              "lead": "Stronger forces",
+              "text": "More electrons give bigger instantaneous dipoles, so the **London forces are stronger**."
+            },
+            {
+              "lead": "More energy",
+              "text": "So **more energy** is needed to separate the molecules. Melting and boiling points rise, and volatility falls.",
+              "why": "Electrons, forces, energy: each link can carry a mark."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Name the forces: **London forces**, or instantaneous dipole–induced dipole forces. Never say covalent bonds break: one mark scheme scores the whole answer zero for that."
         },
         {
           "type": "subheading",
           "text": "Electronegativity"
         },
         {
-          "type": "list",
-          "items": [
-            "Electronegativity **decreases** down the group.",
-            "Each atom has an extra shell and more shielding, so the bonding pair is further from the nucleus and attracted less."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Bond strength"
+          "type": "paragraph",
+          "text": "Electronegativity is how strongly an atom attracts the bonding pair in a covalent bond. Fluorine is the most electronegative element of all. Electronegativity **decreases** down the group."
         },
         {
           "type": "list",
           "items": [
-            "The X–X bond gets weaker from Cl₂ to I₂: Cl–Cl 242, Br–Br 193 and I–I 151 kJ/mol.",
-            "The atoms get larger, so the shared pair is further from both nuclei and the overlap is poorer.",
-            "F–F (158 kJ/mol) is weaker than Cl–Cl. The F atoms are so small that the lone pairs on the two atoms repel."
+            "Each atom down the group has **one more shell**, so its radius is bigger.",
+            "The bonding pair is **further from the nucleus** and **more shielded** by inner shells.",
+            "So the nucleus attracts the bonding pair **less**. The rise in nuclear charge is outweighed."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Boiling point rises down the group because London forces get stronger.",
-            "Electronegativity falls down the group.",
-            "Bond strength falls from Cl₂ to I₂. F₂ is weaker than Cl₂."
-          ]
+          "type": "quick-check",
+          "q": "Which has the weaker London forces between its molecules, F₂ or Cl₂?",
+          "options": [
+            "F₂",
+            "Cl₂"
+          ],
+          "answer": 0,
+          "right": "Yes. F₂ has fewer electrons, so its instantaneous dipoles are smaller, its forces weaker and its boiling point lower.",
+          "wrong": "Not quite. More electrons make the forces stronger."
         }
       ]
     },
     {
-      "heading": "Oxidising power and displacement reactions",
+      "heading": "Oxidising power",
+      "stop": {
+        "emoji": "🧲",
+        "word": "Who grabs electrons"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The halogens are oxidising agents. This section covers how oxidising power changes and how displacement shows it."
+          "text": "A halogen oxidises other substances by taking electrons from them. How strongly it pulls in an electron decides how strong an oxidising agent it is."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Oxidising power **decreases** down the group.",
-            "A halogen atom takes in an electron to its outer shell. A smaller atom has less shielding and the electron is nearer the nucleus, so it is attracted more strongly.",
-            "Chlorine forms Cl⁻ more easily than bromine forms Br⁻ or iodine forms I⁻."
+            {
+              "emoji": "💪",
+              "lead": "Strongest:",
+              "text": "fluorine, then chlorine."
+            },
+            {
+              "emoji": "📉",
+              "lead": "Oxidising power decreases down the group:",
+              "text": "F₂ > Cl₂ > Br₂ > I₂."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Down the group the atom is bigger and more shielded, so the nucleus attracts an incoming electron less. The atom gains an electron less easily, so it is a weaker oxidising agent.",
+            "stops": [
+              {
+                "emoji": "🎈",
+                "label": "Bigger atom",
+                "word": "More shells"
+              },
+              {
+                "emoji": "🛡️",
+                "label": "More shielding",
+                "word": "Inner shells block"
+              },
+              {
+                "emoji": "🧲",
+                "label": "Less attraction",
+                "word": "For a new electron"
+              },
+              {
+                "emoji": "📉",
+                "label": "Weaker oxidiser",
+                "word": "Gains e⁻ less easily"
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The incoming electron goes into the outer shell. Down the group that shell is further from the nucleus and more shielded, so the nucleus attracts the electron less. The 1− ion forms less easily."
+        },
+        {
+          "type": "tip",
+          "text": "This is about **gaining** an electron. Explaining it with ionisation energy or losing electrons gets no mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which is the stronger oxidising agent, bromine or iodine?",
+          "options": [
+            "Bromine",
+            "Iodine"
+          ],
+          "answer": 0,
+          "right": "Right. Bromine's outer shell is nearer the nucleus, so it pulls in an electron more strongly.",
+          "wrong": "Not quite. Oxidising power falls as you go down the group."
+        }
+      ]
+    },
+    {
+      "heading": "Displacement reactions",
+      "stop": {
+        "emoji": "🔄",
+        "word": "Swap places"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Displacement shows the trend in oxidising power on a test-tube scale. A halogen oxidises the halide ions of any halogen **below** it, and pushes that halogen out of solution."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "✅",
+              "lead": "Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂",
+              "text": "Chlorine oxidises bromide."
+            },
+            {
+              "emoji": "✅",
+              "lead": "Cl₂ + 2I⁻ → 2Cl⁻ + I₂",
+              "text": "Chlorine oxidises iodide."
+            },
+            {
+              "emoji": "✅",
+              "lead": "Br₂ + 2I⁻ → 2Br⁻ + I₂",
+              "text": "Bromine oxidises iodide."
+            },
+            {
+              "emoji": "❌",
+              "lead": "No reaction",
+              "text": "when bromine meets chloride, or iodine meets chloride or bromide."
+            }
           ]
         },
         {
           "type": "paragraph",
-          "text": "A more reactive halogen displaces a less reactive one from a solution of its halide."
+          "text": "The full equation puts back the spectator ions. With potassium bromide: Cl₂ + 2KBr → 2KCl + Br₂."
         },
         {
-          "type": "table",
-          "columns": [
-            "Reaction",
-            "Ionic equation"
-          ],
-          "rows": [
-            [
-              "Chlorine and bromide",
-              "Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂"
-            ],
-            [
-              "Chlorine and iodide",
-              "Cl₂ + 2I⁻ → 2Cl⁻ + I₂"
-            ],
-            [
-              "Bromine and iodide",
-              "Br₂ + 2I⁻ → 2Br⁻ + I₂"
-            ]
+          "type": "subheading",
+          "text": "Electrons and oxidation numbers"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Take Cl₂ + 2I⁻ → 2Cl⁻ + I₂",
+            "Cl goes from 0 to −1: it gains electrons, so chlorine is **reduced**",
+            "I goes from −1 to 0: it loses electrons, so iodide is **oxidised**",
+            "Half-equations: Cl₂ + 2e⁻ → 2Cl⁻ and 2I⁻ → I₂ + 2e⁻",
+            "Chlorine is the **oxidising agent**"
           ]
         },
         {
-          "type": "table",
-          "columns": [
-            "Halogen",
-            "In water",
-            "In cyclohexane"
-          ],
-          "rows": [
-            [
-              "Cl₂",
-              "Pale green or colourless",
-              "Pale green"
-            ],
-            [
-              "Br₂",
-              "Orange or yellow",
-              "Orange"
-            ],
-            [
-              "I₂",
-              "Brown",
-              "Purple"
-            ]
-          ]
+          "type": "subheading",
+          "text": "Seeing which halogen is there"
         },
         {
           "type": "paragraph",
-          "text": "Adding cyclohexane and shaking makes the colour clearer. The halogen is more soluble in the organic layer."
+          "text": "The colours in water are pale and easy to confuse. Add an organic solvent such as cyclohexane and shake. The halogen moves into the organic layer, which floats on top, and shows a clearer colour."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "💚",
+              "lead": "Chlorine:",
+              "text": "pale green in water, pale green in cyclohexane."
+            },
+            {
+              "emoji": "🟠",
+              "lead": "Bromine:",
+              "text": "orange (or yellow) in water, orange in cyclohexane."
+            },
+            {
+              "emoji": "🟣",
+              "lead": "Iodine:",
+              "text": "**brown** in water, **purple** in cyclohexane."
+            }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "A predictor. Pick a halogen added to a halide solution to see whether it reacts and the colours seen.",
-            "prompt": "Pick a halogen and a halide solution.",
+            "alt": "Pick a halogen and a halide solution to see whether they react, the colours after adding cyclohexane, and the ionic equation.",
+            "prompt": "Pick a halogen and a halide solution",
             "result_labels": [
               "Does it react?",
-              "Colour in water",
-              "Colour with cyclohexane",
+              "Water layer",
+              "Cyclohexane layer",
               "Ionic equation"
             ],
             "options": [
               {
-                "label": "Cl₂ added to Br⁻",
+                "label": "Cl₂ + Br⁻",
                 "results": [
                   "Yes",
                   "Orange",
@@ -205,7 +400,7 @@
                 }
               },
               {
-                "label": "Cl₂ added to I⁻",
+                "label": "Cl₂ + I⁻",
                 "results": [
                   "Yes",
                   "Brown",
@@ -227,7 +422,7 @@
                 }
               },
               {
-                "label": "Br₂ added to I⁻",
+                "label": "Br₂ + I⁻",
                 "results": [
                   "Yes",
                   "Brown",
@@ -249,7 +444,7 @@
                 }
               },
               {
-                "label": "Br₂ added to Cl⁻",
+                "label": "Br₂ + Cl⁻",
                 "results": [
                   "No",
                   "Orange",
@@ -271,7 +466,7 @@
                 }
               },
               {
-                "label": "I₂ added to Br⁻",
+                "label": "I₂ + Cl⁻",
                 "results": [
                   "No",
                   "Brown",
@@ -293,7 +488,7 @@
                 }
               },
               {
-                "label": "I₂ added to Cl⁻",
+                "label": "I₂ + Br⁻",
                 "results": [
                   "No",
                   "Brown",
@@ -318,87 +513,86 @@
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Oxidising power falls down the group: Cl₂ > Br₂ > I₂.",
-            "A more reactive halogen displaces a less reactive halide.",
-            "Solvent colours: bromine orange, iodine purple."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Hydrogen halides",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Halogens react with hydrogen to form hydrogen halides. This section covers how readily they form and how stable they are."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Fluorine reacts explosively with hydrogen, even in the dark and at low temperature.",
-            "Chlorine reacts explosively in sunlight, and bromine reacts only on heating.",
-            "Iodine reacts slowly and reversibly on heating.",
-            "The reactivity with hydrogen **decreases** down the group, in line with oxidising power.",
-            "The H–X bond formed is weaker down the group, so the reaction is less exothermic and less vigorous."
+            {
+              "wrong": "Iodine in water is purple",
+              "right": "Iodine is brown in water and purple in cyclohexane"
+            },
+            {
+              "wrong": "Chloride oxidises bromide",
+              "right": "Chlorine (the element) oxidises bromide (the ion) to bromine"
+            },
+            {
+              "wrong": "Bromine and chloride don't react because bromine can't displace chlorine",
+              "right": "Bromine is a weaker oxidising agent than chlorine, so it can't oxidise Cl⁻"
+            }
           ]
         },
         {
-          "type": "table",
-          "columns": [
-            "Hydrogen halide",
-            "HF",
-            "HCl",
-            "HBr",
-            "HI"
+          "type": "tip",
+          "text": "Explain a reaction, or no reaction, with **oxidising power**. Just saying one halogen can or can't displace the other gets no mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "Chlorine water is added to sodium iodide solution, then cyclohexane, and the tube is shaken. What colour is the top layer?",
+          "options": [
+            "Pale green",
+            "Orange",
+            "Purple"
           ],
-          "rows": [
-            [
-              "H–X bond enthalpy (kJ/mol)",
-              "568",
-              "431",
-              "366",
-              "299"
-            ],
-            [
-              "Thermal stability",
-              "Highest",
-              "Falls",
-              "Falls",
-              "Lowest"
-            ]
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Thermal stability falls down the group because the H–X bond gets longer and weaker. HI breaks down on heating into H₂ and purple iodine vapour."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Reaction with hydrogen gets less vigorous down the group.",
-            "The H–X bond weakens from HF to HI, so thermal stability falls."
-          ]
+          "answer": 2,
+          "right": "Right. Chlorine oxidises iodide to iodine, which is purple in cyclohexane.",
+          "wrong": "Not quite. Which halogen ends up in the tube, and what colour is it in cyclohexane?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why the boiling points of the halogens increase from chlorine to iodine.",
-      "a": "The halogens are simple molecules, so London (instantaneous dipole–induced dipole) forces are overcome. Larger molecules have more electrons, so the forces are stronger and more energy is needed.",
-      "marks": 3
+      "q": "Write the full equation and the ionic equation for chlorine reacting with sodium iodide solution.",
+      "a": "Cl₂ + 2NaI → 2NaCl + I₂. Ionic: Cl₂ + 2I⁻ → 2Cl⁻ + I₂.",
+      "marks": 2,
+      "points": [
+        "Full: **Cl₂ + 2NaI → 2NaCl + I₂**",
+        "Ionic: **Cl₂ + 2I⁻ → 2Cl⁻ + I₂**"
+      ]
     },
     {
-      "q": "Chlorine water is added to potassium iodide solution, followed by cyclohexane. Describe what is seen and write the ionic equation.",
-      "a": "The aqueous layer turns brown. The cyclohexane layer turns purple. Cl₂ + 2I⁻ → 2Cl⁻ + I₂",
-      "marks": 3
+      "q": "After mixing a halogen with a halide solution, a student adds cyclohexane and shakes the tube. Why?",
+      "a": "The halogens' colours in water are pale and similar. The halogen dissolves better in cyclohexane, where its colour is clearer: bromine orange, iodine purple.",
+      "marks": 2,
+      "points": [
+        "In water the colours are **pale and easy to confuse** (bromine and iodine both look orange-brown).",
+        "The halogen **dissolves better in cyclohexane**, giving a clearer colour: bromine **orange**, iodine **purple**."
+      ]
     },
     {
-      "q": "Explain why bromine is a weaker oxidising agent than chlorine.",
-      "a": "The bromine atom is larger and has more shielding. The incoming electron is further from the nucleus and attracted less, so Br₂ gains electrons less readily.",
-      "marks": 3
+      "q": "Explain why electronegativity decreases from fluorine to iodine.",
+      "a": "The atoms get bigger with more shells, so the bonding pair is further from the nucleus and more shielded. It is attracted less.",
+      "marks": 2,
+      "points": [
+        "Atomic radius increases: the bonding pair is **further from the nucleus** and **more shielded**.",
+        "So the nucleus **attracts the bonding pair less**."
+      ]
+    },
+    {
+      "q": "In Br₂ + 2I⁻ → 2Br⁻ + I₂, give the change in oxidation number of bromine and of iodine, and name the reducing agent.",
+      "a": "Br: 0 to −1. I: −1 to 0. Iodide ions are the reducing agent.",
+      "marks": 2,
+      "points": [
+        "Br **0 → −1** and I **−1 → 0**",
+        "The reducing agent is the **iodide ion**, I⁻."
+      ]
+    },
+    {
+      "q": "Chlorine is bubbled through a solution containing 0.0250 mol of potassium bromide until no more reaction happens. Calculate the mass of bromine formed.",
+      "a": "Cl₂ + 2KBr → 2KCl + Br₂. n(Br₂) = 0.0250 ÷ 2 = 0.0125 mol. Mᵣ Br₂ = 159.8. Mass = 0.0125 × 159.8 = 2.00 g.",
+      "marks": 2,
+      "points": [
+        "n(Br₂) = 0.0250 ÷ 2 = **0.0125 mol**",
+        "Mass = 0.0125 × 159.8 = **2.00 g**"
+      ]
     }
   ],
   "boards": {
@@ -409,30 +603,26 @@
         "OCR 3.1.3c",
         "OCR 3.1.3d"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "This part covers the halogen reactions as electron transfer, with oxidation numbers."
-            },
-            {
-              "type": "list",
-              "items": [
-                "In each displacement, the halogen is **reduced**: its oxidation number falls from 0 to −1.",
-                "The halide is **oxidised**: its oxidation number rises from −1 to 0.",
-                "Cl₂ + 2e⁻ → 2Cl⁻ and 2Br⁻ → Br₂ + 2e⁻ are the two half-equations of the first displacement.",
-                "A full equation includes the spectator ion: Cl₂ + 2KBr → 2KCl + Br₂."
-              ]
-            },
-            {
-              "type": "paragraph",
-              "text": "The trend in reactivity follows how easily 1− ions form. This depends on attraction, atomic radius and shielding, as in the explanation above."
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "bd07030f-f46c-4b93-b57f-486411514a3a",
+        "source": "OCR nov 2020, Paper 1, Q21(a)",
+        "question": "A student adds a solution of bromine in an organic solvent to two test tubes.\n\nThe student adds aqueous sodium chloride to one test tube, and aqueous sodium iodide to the other test tube.\n\nThe student shakes the mixtures, allows them to settle, and records the colour of the organic layer in each mixture.\n\nSodium chloride: organic layer orange\nSodium iodide: organic layer violet\n\n**Explain how the student's results provide evidence for the trend in reactivity of the halogens down Group 17 and write an ionic equation for any reaction that takes place.**\n\n**Use your chemical knowledge to explain the trend in reactivity.**",
+        "marks": 5,
+        "think": [
+          "Read the colours: orange is still bromine, so nothing reacted with chloride. Violet is iodine, so bromine oxidised iodide.",
+          "Write the one reaction that happened as an ionic equation.",
+          "State the trend: reactivity, or oxidising power, decreases down the group.",
+          "Explain it with size and shielding, then attraction for an incoming electron."
+        ],
+        "answer_points": [
+          "Orange: bromine is still there, so **no reaction** with chloride. Violet: **iodine** has formed.",
+          "**Br₂ + 2I⁻ → 2Br⁻ + I₂**",
+          "Reactivity **decreases** down the group: the halogens **gain electrons less easily** (oxidising power decreases).",
+          "Down the group the **atomic radius increases** (more shells, more shielding).",
+          "So there is **less nuclear attraction** for the incoming electron."
+        ],
+        "tip": "Explanations based on losing electrons or ionisation energy get no mark. The colours can be explained anywhere in the answer."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": [
@@ -441,24 +631,77 @@
         "EDEX 4B.11",
         "EDEX 4B.14"
       ],
+      "worked_example": {
+        "exemplar_id": "23f3d980-a1b0-4b07-979f-4e7f0fd9e7f8",
+        "source": "EDEXCEL jun 2018, Paper 3, Q1(b)",
+        "question": "A student carries out experiments to determine the order of reactivity of three halogens: bromine, chlorine and iodine.\n\nThe student is provided with aqueous solutions of the following five substances: bromine, iodine, potassium chloride, potassium bromide and potassium iodide.\n\nThe student has no access to chlorine gas or chlorine water. The student uses cyclohexane, an organic solvent, to identify the halogen present at the end of each experiment. The student carries out the smallest number of experiments required to determine the order of reactivity of the halogens.\n\n**Describe the experiments and the expected observations. Include in your answer ionic equations for any reactions that occur.** State symbols are not required.",
+        "marks": 5,
+        "think": [
+          "There is no chlorine, so compare chlorine with bromine using bromine and chloride ions.",
+          "Then compare bromine with iodine: bromine with iodide (or iodine with bromide).",
+          "Two experiments are enough. Give the colour in cyclohexane for each, and the one ionic equation."
+        ],
+        "answer_points": [
+          "Mix **bromine water with potassium chloride**: no reaction.",
+          "Mix **bromine water with potassium iodide** (or iodine with potassium bromide).",
+          "In cyclohexane: experiment 1 stays **orange** (bromine); experiment 2 gives **purple** (iodine).",
+          "**Br₂ + 2I⁻ → 2Br⁻ + I₂**",
+          "Use **only these two** experiments."
+        ],
+        "tip": "Give the colours after adding cyclohexane. Brown or red for the iodine layer gets no mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Predicting fluorine and astatine",
+          "stop": {
+            "emoji": "🔮",
+            "word": "Both ends"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This part covers using the trend to predict fluorine, astatine and their compounds."
+              "text": "Your course asks you to predict the halogens at each end of the group from the trends."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Fluorine is the strongest oxidising agent in the group and the most electronegative element. It displaces chlorine, bromine and iodine from their halides.",
-                "Fluorine is a pale yellow gas that reacts with water, and with almost everything.",
-                "Astatine is predicted to be a black solid at room temperature, with a boiling point above that of iodine.",
-                "Astatine would be the weakest oxidising agent of the group. It would not displace iodine from iodide.",
-                "HAt would be the least stable hydrogen halide and the strongest reducing agent among the hydrogen halides.",
-                "Silver astatide would be expected to be a precipitate that is even less soluble than AgI."
+                {
+                  "emoji": "💛",
+                  "lead": "Fluorine, at the top:",
+                  "text": "a pale yellow gas with the lowest melting and boiling points. It is the **strongest oxidising agent** and would oxidise chloride, bromide and iodide."
+                },
+                {
+                  "emoji": "💧",
+                  "lead": "Fluorine in practice:",
+                  "text": "it also reacts with water, so its displacement reactions can't be run in aqueous solution."
+                },
+                {
+                  "emoji": "🖤",
+                  "lead": "Astatine, at the bottom:",
+                  "text": "predicted to be a dark solid with a higher melting point than iodine. It would be the **weakest oxidising agent**."
+                },
+                {
+                  "emoji": "❌",
+                  "lead": "Astatine and iodide:",
+                  "text": "no reaction. Iodine, however, would oxidise astatide ions, At⁻, to astatine."
+                },
+                {
+                  "emoji": "🧊",
+                  "lead": "Hydrogen astatide, HAt:",
+                  "text": "the least thermally stable hydrogen halide, with the weakest H–X bond."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Would bromine water react with a solution of astatide ions?",
+              "options": [
+                "Yes: bromine oxidises At⁻",
+                "No: astatine is a stronger oxidising agent"
+              ],
+              "answer": 0,
+              "right": "Right. Bromine is higher in the group, so it is the stronger oxidising agent.",
+              "wrong": "Not quite. Which halogen is higher in the group?"
             }
           ]
         }
@@ -467,7 +710,23 @@
     "aqa_alevel": {
       "spec_codes": [
         "AQA 3.2.3.1"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "0f7facd7-ff04-4cde-89bf-8904b359fa6f",
+        "source": "AQA jun 2025, Paper 1, Q05.1",
+        "question": "This question is about the halogens and some of their compounds.\n\n**Explain why chlorine has a lower boiling point than bromine.**",
+        "marks": 2,
+        "think": [
+          "Boiling separates molecules, so think about the forces between molecules.",
+          "Chlorine molecules are smaller, with fewer electrons.",
+          "Fewer electrons mean weaker van der Waals forces, so less energy separates the molecules."
+        ],
+        "answer_points": [
+          "Chlorine molecules are **smaller** and have **fewer electrons**.",
+          "So the **van der Waals forces between chlorine molecules are weaker**, and less energy is needed to separate them."
+        ],
+        "tip": "You can answer the other way round, about bromine having more electrons and stronger forces. Both earn the marks."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
@@ -477,13 +736,161 @@
         "CAIE 11.2.1",
         "CAIE 11.2.2",
         "CAIE 11.2.3"
+      ],
+      "worked_example": {
+        "exemplar_id": "5a43dee0-87d9-4f65-9898-4ff81d10da28",
+        "source": "CAMBRIDGE jun 2025, Paper 24, Q3(d)(ii)",
+        "question": "**Describe and explain the relative thermal stabilities of the hydrogen halides HCl and HI.**",
+        "marks": 2,
+        "think": [
+          "Thermal stability depends on how strong the H–X bond is.",
+          "Cl is a smaller atom than I, so the H–Cl bond is shorter.",
+          "The shared pair is nearer the Cl nucleus and less shielded, so it is held more strongly."
+        ],
+        "answer_points": [
+          "**HCl is more stable**, because the Cl atom is smaller, so the **H–Cl bond is shorter**.",
+          "In HCl there is **stronger attraction between the nucleus and the shared pair** (less shielding, better orbital overlap)."
+        ],
+        "tip": "The first mark needs both parts: which is more stable, and the size or bond length reason."
+      },
+      "extra": [
+        {
+          "heading": "Bonds and the hydrogen halides",
+          "stop": {
+            "emoji": "🔗",
+            "word": "Bonds and hydrogen"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course adds the strength of the X–X bond, the reactions with hydrogen, and the stability of the hydrogen halides."
+            },
+            {
+              "type": "subheading",
+              "text": "The X–X bond"
+            },
+            {
+              "type": "list",
+              "items": [
+                "From chlorine to iodine the **X–X bond gets weaker**.",
+                "The atoms are bigger, so the shared pair is **further from each nucleus** and the orbitals overlap less. The attraction is weaker.",
+                "Fluorine breaks the pattern: F–F is weaker than Cl–Cl. The atoms are so small that the lone pairs on the two atoms repel."
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "With hydrogen"
+            },
+            {
+              "type": "equation",
+              "label": "Halogen with hydrogen",
+              "formula": "H₂ + X₂ → 2HX",
+              "arrows": [
+                {
+                  "point": "2HX",
+                  "label": "A hydrogen halide"
+                }
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "💥",
+                  "lead": "Fluorine:",
+                  "text": "explodes with hydrogen, even cold and in the dark."
+                },
+                {
+                  "emoji": "☀️",
+                  "lead": "Chlorine:",
+                  "text": "explodes in sunlight, but reacts slowly in the dark."
+                },
+                {
+                  "emoji": "🔥",
+                  "lead": "Bromine:",
+                  "text": "reacts only when heated."
+                },
+                {
+                  "emoji": "🐢",
+                  "lead": "Iodine:",
+                  "text": "reacts slowly and only partly when heated: the reaction is **reversible**."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Reactivity falls down the group. The H–X bond made gets weaker, so less energy is released and the reaction is less exothermic. The halogen is also a weaker oxidising agent."
+            },
+            {
+              "type": "subheading",
+              "text": "How stable each hydrogen halide is"
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "H–X bond energies",
+                "alt": "A bar chart of H–X bond energy in kJ mol⁻¹: HF 562, HCl 431, HBr 366 and HI 299. The bars get shorter from HF to HI.",
+                "brief": {
+                  "kind": "bar-chart",
+                  "x": {
+                    "title": "hydrogen halide",
+                    "categories": [
+                      "HF",
+                      "HCl",
+                      "HBr",
+                      "HI"
+                    ]
+                  },
+                  "y": {
+                    "title": "bond energy in kJ mol⁻¹",
+                    "min": 0,
+                    "max": 600,
+                    "step": 100
+                  },
+                  "series": [
+                    {
+                      "name": "H–X bond energy",
+                      "values": [
+                        562,
+                        431,
+                        366,
+                        299
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "list",
+              "items": [
+                "Thermal stability **decreases** from HF to HI, because the **H–X bond gets weaker**.",
+                "The halogen atom gets bigger, so the bond is longer and the shared pair is held less strongly.",
+                "A hot glass rod pushed into HI gas splits it: **purple** iodine vapour appears. HF and HCl don't split like this."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which halogen reacts with hydrogen only slowly and reversibly, even when heated?",
+              "options": [
+                "Chlorine",
+                "Bromine",
+                "Iodine"
+              ],
+              "answer": 2,
+              "right": "Right. The H–I bond is the weakest, so HI splits up again easily.",
+              "wrong": "Not quite. Reactivity with hydrogen falls down the group."
+            }
+          ]
+        }
       ]
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "4f5449d9-5443-4f5e-b16f-4be6d07ea012",
       "e6c3137d-ce1d-4e05-8b02-5d9e6c6b5097",
@@ -501,8 +908,13 @@
       "c717eaad-d7db-4073-828e-c4753359f4ec",
       "d3a23174-29d2-47b7-9169-a1ebc39da7d7"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "bd07030f-f46c-4b93-b57f-486411514a3a",
+      "23f3d980-a1b0-4b07-979f-4e7f0fd9e7f8",
+      "0f7facd7-ff04-4cde-89bf-8904b359fa6f",
+      "5a43dee0-87d9-4f65-9898-4ff81d10da28"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

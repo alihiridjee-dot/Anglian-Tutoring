@@ -3,329 +3,402 @@
   "concept_id": "aphys-012",
   "subject": "physics",
   "title": "Drag, viscosity and terminal velocity",
-  "key_idea": "Drag is the resistive force on an object moving through a fluid, and it grows with speed. A falling object speeds up until drag plus upthrust equals its weight. The resultant force is then zero, so it falls at a constant terminal velocity.",
+  "key_idea": "Drag is the frictional force on an object moving through a fluid, and it grows with speed. A falling object speeds up until drag plus upthrust equals its weight. The resultant force is then zero, so it moves at a constant terminal velocity.",
   "sections": [
     {
-      "heading": "Friction and drag",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Resistive forces oppose motion. This section covers friction between solids and drag in fluids."
+          "text": "Anything moving through air or water feels a force holding it back. That force grows as the object speeds up."
         },
+        {
+          "type": "paragraph",
+          "text": "So a falling raindrop, a skydiver or a car can't speed up for ever. Each one reaches a top speed, its **terminal velocity**, and this note explains why."
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Friction",
-              "meaning": "The force between two solid surfaces in contact that opposes their relative motion."
-            },
-            {
-              "term": "Fluid",
-              "meaning": "A liquid or a gas, which can flow."
-            },
-            {
-              "term": "Drag",
-              "meaning": "The frictional (viscous) force on an object moving through a fluid. It acts opposite to the velocity."
-            }
+            { "term": "Fluid", "meaning": "A liquid or a gas: anything that can flow." },
+            { "term": "Friction", "meaning": "The force between solid surfaces that opposes sliding over each other." },
+            { "term": "Drag", "meaning": "The frictional force on an object moving through a fluid, opposite to its velocity." },
+            { "term": "Viscosity", "meaning": "How thick and slow-flowing a fluid is. Honey is more viscous than water." },
+            { "term": "Terminal velocity", "meaning": "The constant velocity reached when the resultant force on a moving object is zero." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Friction between solids does not depend much on the speed.",
-            "Drag depends on the speed. A simple model is that drag increases as speed increases.",
-            "Drag in air is called air resistance.",
-            "Drag is greater for a larger cross-sectional area facing the motion.",
-            "Drag is less for a streamlined shape, which lets the fluid flow smoothly past.",
-            "Drag is greater in a denser or more viscous fluid, such as water compared with air."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Drag is the frictional force on an object moving through a fluid.",
-            "Drag increases with speed, cross-sectional area and the density of the fluid, and decreases with streamlining."
-          ]
+          "type": "quick-check",
+          "q": "Which way does drag act on a ball moving upwards through the air?",
+          "options": ["Upwards", "Downwards", "Sideways"],
+          "answer": 1,
+          "right": "Right. Drag always opposes the velocity, so it acts downwards while the ball rises.",
+          "wrong": "Not quite. Drag acts opposite to the way the object is moving."
         }
       ]
     },
     {
-      "heading": "Falling with drag and terminal velocity",
+      "heading": "What affects drag",
+      "stop": { "emoji": "🌬️", "word": "Speed, size, shape" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In a fluid a falling object does not accelerate for ever. This section covers why it reaches a constant velocity."
+          "text": "This stop lists what makes the drag on an object bigger or smaller."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🏎️", "lead": "Speed:", "text": "drag **increases as speed increases**. Friction between solids barely depends on speed." },
+            { "emoji": "🪂", "lead": "Cross-sectional area:", "text": "a bigger area facing the motion means more drag." },
+            { "emoji": "🐟", "lead": "Shape:", "text": "a **streamlined** shape lets the fluid flow smoothly past, so less drag." },
+            { "emoji": "🍯", "lead": "The fluid:", "text": "a denser or more viscous fluid gives more drag. Water drags far more than air." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each change into one that increases the drag on a cyclist and one that decreases it.",
+            "prompt": "Does each change increase or decrease the drag on a cyclist?",
+            "groups": ["More drag", "Less drag"],
+            "items": [
+              { "text": "Riding faster", "group": 0 },
+              { "text": "Sitting upright", "group": 0 },
+              { "text": "Wearing a loose, flapping jacket", "group": 0 },
+              { "text": "Crouching low over the handlebars", "group": 1 },
+              { "text": "Wearing a smooth, pointed helmet", "group": 1 },
+              { "text": "Slowing down", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A skydiver opens her parachute. Which factor has changed most?",
+          "options": ["Her mass", "Her cross-sectional area", "The density of the air"],
+          "answer": 1,
+          "right": "Right. The canopy hugely increases the area facing the air, so the drag jumps.",
+          "wrong": "Not quite. What does a parachute do to how much of her faces the air?"
+        }
+      ]
+    },
+    {
+      "heading": "Falling through a fluid",
+      "stop": { "emoji": "🌧️", "word": "Speed up, level off" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop follows an object dropped into a fluid, from release to terminal velocity."
+        },
+        {
+          "type": "equation",
+          "label": "Upthrust",
+          "formula": "U = ρVg",
+          "arrows": [
+            { "point": "U", "label": "Upthrust (N)" },
+            { "point": "ρ", "label": "Density of the fluid (kg m⁻³)" },
+            { "point": "V", "label": "Volume of fluid displaced (m³)" }
+          ],
+          "where": ["Upthrust equals the weight of fluid the object pushes aside. In air it is usually tiny."]
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Start",
-              "text": "At the instant of release the speed is zero, so drag is zero. In air the acceleration is g. In a liquid it is slightly less, because upthrust already acts."
-            },
-            {
-              "lead": "Speeding up",
-              "text": "As speed rises, drag rises. The resultant force, weight minus drag, falls."
-            },
-            {
-              "lead": "Acceleration falls",
-              "text": "A smaller resultant force gives a smaller acceleration, so the speed rises more slowly."
-            },
-            {
-              "lead": "Terminal velocity",
-              "text": "When drag (plus any upthrust) equals the weight, the resultant force is zero. The acceleration is zero and the velocity stays constant."
-            }
+            { "lead": "Release", "text": "Speed is zero, so drag is zero. Only weight and upthrust act, so the acceleration is at its biggest: g in air." },
+            { "lead": "Speed rises", "text": "so the drag rises." },
+            { "lead": "Resultant falls", "text": "Weight and upthrust stay the same, so ΣF = W − U − D gets smaller." },
+            { "lead": "Acceleration falls", "text": "a = ΣF ÷ m, so the speed rises more and more slowly.", "why": "Mark schemes want drag up, resultant down, acceleration down, in that order." },
+            { "lead": "Terminal", "text": "When **W = D + U**, ΣF = 0, so a = 0. The velocity stays constant." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "line-graph",
-            "alt": "A velocity-time graph. Without drag the velocity rises in a straight line. With drag it rises more slowly and levels off at the terminal velocity.",
-            "x": {
-              "label": "Time",
-              "min": 0,
-              "max": 10,
-              "ticks": [0, 2, 4, 6, 8, 10],
-              "unit": "s"
-            },
-            "y": {
-              "label": "Velocity"
-            },
+            "alt": "A velocity–time graph. Without drag the velocity rises in a straight line. With drag it rises more and more slowly, then levels off at the terminal velocity.",
+            "x": { "label": "Time", "min": 0, "max": 10, "ticks": [0, 2, 4, 6, 8, 10], "unit": "s" },
+            "y": { "label": "Velocity" },
             "series": [
-              {
-                "name": "No drag",
-                "points": [
-                  [0, 0],
-                  [2, 0.2],
-                  [4, 0.4],
-                  [6, 0.6],
-                  [8, 0.8],
-                  [10, 1]
-                ]
-              },
-              {
-                "name": "With drag",
-                "points": [
-                  [0, 0],
-                  [1, 0.2],
-                  [2, 0.36],
-                  [3, 0.48],
-                  [4, 0.57],
-                  [6, 0.68],
-                  [8, 0.71],
-                  [10, 0.72]
-                ]
-              }
+              { "name": "No drag", "points": [[0, 0], [1, 0.2], [2, 0.4], [3, 0.6], [4, 0.8]] },
+              { "name": "With drag", "points": [[0, 0], [1, 0.19], [2, 0.34], [3, 0.46], [4, 0.55], [6, 0.66], [8, 0.71], [10, 0.72]] }
             ],
-            "markers": [
-              {
-                "x": 8,
-                "label": "Terminal velocity reached"
-              }
-            ]
+            "markers": [{ "x": 8, "label": "Terminal velocity" }]
           }
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "The gradient of a velocity–time graph is the acceleration. It starts at g and falls to zero as the line levels off."
+        },
+        {
+          "type": "worked",
           "items": [
-            "The gradient of the velocity-time graph is the acceleration. It falls to zero at terminal velocity.",
-            "Terminal velocity is reached when the drag force equals the driving force (weight).",
-            "A skydiver opening a parachute increases the area, so drag exceeds weight. The skydiver decelerates until a new, smaller terminal velocity is reached.",
-            "Upthrust also acts for an object in a liquid, so there weight = drag + upthrust at terminal velocity.",
-            "Without air resistance, objects of different mass fall with the same acceleration g."
+            "A ball of weight **0.30 N** and volume **5.0 cm³** falls at terminal velocity through oil of density **900 kg m⁻³**. Find the drag.",
+            "V = 5.0 cm³ = 5.0 × 10⁻⁶ m³",
+            "U = ρVg = 900 × 5.0 × 10⁻⁶ × 9.81 = 0.044 N",
+            "At terminal velocity W = D + U, so D = 0.30 − 0.044 = **0.26 N**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Drag rises with speed until it balances the weight. Then there is no resultant force.",
-            "At terminal velocity the acceleration is zero and the velocity is constant.",
-            "A bigger area gives more drag and a lower terminal velocity."
+            { "emoji": "🏋️", "lead": "Heavier, same size:", "text": "more weight needs more drag to balance it, so a **higher terminal velocity**." },
+            { "emoji": "🪂", "lead": "Parachute opens:", "text": "drag is now bigger than weight, so she decelerates. Drag falls as she slows, until a new, **lower** terminal velocity." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A hollow ball is filled with sand. It is the same size. How does its terminal velocity change?",
+          "options": ["It is higher", "It is lower", "It stays the same"],
+          "answer": 0,
+          "right": "Right. Its weight is greater, so it needs more drag to balance, and drag only grows with speed.",
+          "wrong": "Not quite. At terminal velocity, weight = drag. What must drag do if weight goes up?"
         }
       ]
     },
     {
-      "heading": "Investigating terminal velocity",
+      "heading": "Top speed on the move",
+      "stop": { "emoji": "🚗", "word": "Driving against drag" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Terminal velocity is measured by timing an object over a distance after it has stopped accelerating."
+          "text": "Terminal velocity isn't only for falling. Anything pushed against a resistive force that grows with speed reaches a top speed."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🛣️", "lead": "A car on the flat:", "text": "top speed when the resistive force equals the **driving force**." },
+            { "emoji": "⛰️", "lead": "Rolling down a slope:", "text": "top speed when the resistive force equals **mg sin θ**, the weight's part along the slope." },
+            { "emoji": "🎾", "lead": "Real falls:", "text": "air resistance makes the resultant less than the weight. So the acceleration is less than g, and suvat gives too high a landing speed." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A car's resistive force is F = kv², with **k = 0.80 kg m⁻¹**. Its driving force is **2000 N**. Find its top speed.",
+            "At top speed: kv² = 2000, so v² = 2000 ÷ 0.80 = 2500",
+            "v = √2500 = **50 m s⁻¹**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "slider",
+            "alt": "Change a car's driving force and its drag constant k, and watch its top speed change. Top speed is the square root of driving force divided by k.",
+            "inputs": [
+              { "id": "F", "label": "Driving force", "unit": "N", "min": 500, "max": 3000, "step": 100, "value": 2000 },
+              { "id": "k", "label": "Drag constant k", "unit": "kg m⁻¹", "min": 0.4, "max": 1.5, "step": 0.1, "value": 0.8 }
+            ],
+            "outputs": [
+              { "label": "Top speed, v = √(F ÷ k)", "unit": "m s⁻¹", "formula": "sqrt(F / k)", "decimals": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A car's driving force is four times bigger. Its drag is kv². What happens to its top speed?",
+          "options": ["It doubles", "It is four times bigger", "It stays the same"],
+          "answer": 0,
+          "right": "Right. v = √(F ÷ k), and √4 = 2.",
+          "wrong": "Not quite. Drag depends on v². How much must v grow for v² to be four times bigger?"
+        }
+      ]
+    },
+    {
+      "heading": "Measuring terminal velocity",
+      "stop": { "emoji": "🔬", "word": "Bands, time, repeat" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In the lab you time a ball bearing falling through a viscous liquid, or a paper cone falling through air."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Set up",
-              "text": "Fill a tall measuring cylinder with a viscous liquid, such as glycerol or washing-up liquid."
-            },
+            { "lead": "Fill", "text": "Fill a tall tube with a viscous liquid, such as glycerol, oil or honey." },
             {
               "lead": "Mark",
-              "text": "Mark two lines near the bottom, well below the top so the ball is already at constant velocity."
+              "text": "Put several rubber bands round the tube at equal spacings, the first well below the surface.",
+              "why": "The ball needs room to reach terminal velocity before you start timing."
             },
-            {
-              "lead": "Drop",
-              "text": "Release a ball bearing at the surface of the liquid."
-            },
+            { "lead": "Drop", "text": "Release the ball bearing just at the surface, in the middle of the tube." },
             {
               "lead": "Time",
-              "text": "Time it between the two marks with a stopwatch. Terminal velocity = distance between marks ÷ time."
+              "text": "Time the ball between each pair of bands, with a stopwatch or a video.",
+              "why": "Equal times between equal gaps show it really is at terminal velocity."
             },
-            {
-              "lead": "Repeat",
-              "text": "Repeat and take a mean. Change one variable at a time, such as the ball radius or the temperature."
-            }
+            { "lead": "Work out", "text": "Terminal velocity = distance between bands ÷ time. Repeat and take a mean." },
+            { "lead": "Vary", "text": "Change one factor at a time: ball radius, liquid, temperature, or the mass of a cone." }
           ]
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "For cones or paper cases in air, drop from a measured height and time the fall. Light gates or video analysis improve accuracy.",
-            "Cones of different radius, or a different number of cases, show how area and mass change the terminal velocity.",
-            "Parallax and the stopwatch reaction time cause error. Use a long distance to reduce the percentage uncertainty."
+            { "wrong": "Putting the first band near the surface", "right": "Start timing lower down, once the speed is constant" },
+            { "wrong": "Letting the liquid warm up during the run", "right": "Keep the temperature constant: viscosity changes with temperature" },
+            { "wrong": "Reading the bands from an angle", "right": "Look at eye level to avoid parallax" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Time over a distance only after the object reaches constant velocity.",
-            "Vary one factor at a time, such as radius, mass, area or temperature."
-          ]
+          "type": "quick-check",
+          "q": "A ball takes 2.1 s, 1.6 s, then 1.6 s to pass three equal gaps between bands. When was it at terminal velocity?",
+          "options": ["In all three gaps", "Only in the second and third gaps", "In none of them"],
+          "answer": 1,
+          "right": "Right. The time is only constant from the second gap on. In the first it was still speeding up.",
+          "wrong": "Not quite. At terminal velocity, equal gaps take equal times. Where do the times match?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe and explain the motion of a ball bearing dropped into a deep tank of oil.",
-      "a": "It starts with its greatest acceleration, just under g, because drag is zero and only a small upthrust acts. As its speed increases, drag increases, so the resultant force and acceleration decrease. Eventually drag plus upthrust equals weight, the resultant force is zero and it moves at constant terminal velocity.",
-      "marks": 4
+      "q": "State three factors that affect the drag on a car moving through air.",
+      "a": "Any three of: its speed, its cross-sectional area, its shape (how streamlined it is), the density of the air.",
+      "marks": 3,
+      "points": ["**Speed**", "**Cross-sectional area**", "**Shape**, or how streamlined it is"]
     },
     {
-      "q": "A skydiver at terminal velocity opens a parachute. Explain what happens to her velocity.",
-      "a": "The larger area increases the drag so it is greater than her weight. The resultant force is upwards, so she decelerates. As she slows, the drag decreases until it equals her weight again, and she falls at a lower constant terminal velocity.",
-      "marks": 4
+      "q": "Describe and explain the motion of an object falling at its terminal velocity.",
+      "a": "It has zero acceleration and moves at constant velocity. Its weight equals the drag plus upthrust, so the resultant force is zero.",
+      "marks": 3,
+      "points": ["**Zero acceleration**, constant velocity.", "Weight = drag + upthrust.", "So the **resultant force is zero**."]
     },
     {
-      "q": "State two factors that affect the drag on a car.",
-      "a": "Any two of: its speed, its cross-sectional area, its shape (streamlining), the density of the air.",
-      "marks": 2
+      "q": "A sphere of weight 0.50 N falls through a liquid at terminal velocity. The upthrust on it is 0.08 N. Find the drag on it.",
+      "a": "At terminal velocity W = D + U, so D = 0.50 − 0.08 = 0.42 N.",
+      "marks": 2,
+      "points": ["W = D + U", "D = 0.50 − 0.08 = **0.42 N**"]
+    },
+    {
+      "q": "A car's resistive force is 0.50v², in newtons. Its driving force is 1800 N. Find its top speed.",
+      "a": "At top speed 0.50v² = 1800, so v² = 3600 and v = 60 m s⁻¹.",
+      "marks": 2,
+      "points": ["Resistive force = driving force: 0.50v² = 1800", "v = √3600 = **60 m s⁻¹**"]
+    },
+    {
+      "q": "Explain why two balls of the same size, one heavier, reach different terminal velocities.",
+      "a": "At terminal velocity weight = drag. The heavier ball needs more drag, and drag increases with speed, so it must fall faster.",
+      "marks": 2,
+      "points": ["At terminal velocity **weight = drag** (+ upthrust), and the heavier ball has more weight.", "Drag **increases with speed**, so the heavier ball's terminal velocity is greater."]
     }
   ],
   "boards": {
     "cambridge_alevel": {
       "spec_codes": ["CAIE 3.2.1", "CAIE 3.2.2", "CAIE 3.2.3"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "A qualitative understanding of friction and drag is enough. No coefficients of friction or viscosity are required.",
-                "A simple model of drag increasing as speed increases is sufficient.",
-                "Describe and explain qualitatively the motion of objects in a uniform gravitational field with air resistance, including the shape of the velocity-time graph."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "560023b2-ea13-495f-aebb-43a0f78fa386",
+        "source": "CAMBRIDGE nov 2023, Paper 21, Q2(b)",
+        "question": "A hot-air balloon is stationary at a height of 500 m above the ground. A tennis ball is released from rest and falls vertically from the balloon.\n\nA passenger in the balloon uses the equation v² = u² + 2as to calculate that the ball will be travelling at a speed of approximately 100 m s⁻¹ when it hits the ground.\n\n**Explain why the actual speed of the ball will be much lower than 100 m s⁻¹ when it hits the ground.**",
+        "marks": 3,
+        "think": [
+          "The suvat answer assumes a = 9.81 m s⁻² all the way down. What has been left out?",
+          "Air resistance grows as the ball speeds up. What does that do to the resultant force?",
+          "Link the smaller resultant to a smaller acceleration, then to a smaller final speed."
+        ],
+        "answer_points": [
+          "There is **air resistance**, which increases with speed.",
+          "So the resultant force is **less than the weight**.",
+          "So the acceleration is **less than g**, and the final speed is less than 100 m s⁻¹."
+        ],
+        "tip": "Each mark is one link in the chain: air resistance, then resultant force, then acceleration. Jumping straight to the answer loses the middle marks."
+      }
     },
     "ocr_alevel": {
       "spec_codes": ["OCR 3.2.2a", "OCR 3.2.2b", "OCR 3.2.2c", "OCR 3.2.2d"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Factors for an object travelling through air are its speed, its cross-sectional area and its shape.",
-                "Techniques for terminal velocity include a ball bearing in a viscous liquid and cones in air.",
-                "Investigate the factors that affect terminal velocity, as in the practical above."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "d6eb1c8a-67c6-4cd5-b13c-8cd60d9b7911",
+        "source": "OCR jun 2024, Paper 1, Q16(a)(iii)",
+        "question": "A car of weight 9300 N is moving at speed v. The total resistive force, F, acting against the motion of the car is given by the formula F = kv², where k is a constant.\n\nThe car is allowed to roll from rest down a slope of 5° to the horizontal. The engine of the car is not switched on. The car reaches a maximum speed of 30 m s⁻¹.\n\n**Show that the value of k in the equation F = kv² is about 1.**",
+        "marks": 3,
+        "think": [
+          "With no engine, the force pushing the car down the slope is the weight's part along the slope: W sin 5°.",
+          "At maximum speed the resultant is zero, so the resistive force equals W sin 5°.",
+          "Then rearrange F = kv² for k, with v = 30 m s⁻¹."
+        ],
+        "answer_points": [
+          "Component of weight down the slope = 9300 × sin 5° = 810 N",
+          "At maximum speed F = 810 N, and k = F ÷ v²",
+          "k = 810 ÷ 30² = **0.90**, which is about 1"
+        ],
+        "tip": "Setting the resistive force equal to the whole weight, 9300 N, is wrong: only the part along the slope drives the car."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 4.51"],
+      "worked_example": {
+        "exemplar_id": "ab88b4ab-63ab-4348-a5bd-7952a6253f18",
+        "source": "EDEXCEL nov 2021, Paper 2, Q14(a)",
+        "question": "A student investigated the terminal velocity of steel spheres falling through oil. The student obtained the following results.\n\nradius of steel sphere = 1.50 mm\nvolume of steel sphere = 1.41 × 10⁻⁸ m³\nmass of steel sphere = 1.10 × 10⁻⁴ kg\nmaximum speed of sphere = 0.849 m s⁻¹\n\nAll three oils the student might have used have a density of 918 kg m⁻³ at 26 °C. Their viscosities at 26 °C are: corn 0.0447 Pa s, hazelnut 0.0504 Pa s, sunflower 0.0414 Pa s.\n\n**Identify which type of oil the student used.**",
+        "marks": 4,
+        "think": [
+          "At maximum (terminal) speed, weight = upthrust + drag.",
+          "Upthrust is the weight of oil displaced: density × volume × g.",
+          "Put the drag that is left into F = 6πηrv and solve for η. Then match it to the table."
+        ],
+        "answer_points": [
+          "Upthrust = 918 × 1.41 × 10⁻⁸ × 9.81 = 1.27 × 10⁻⁴ N",
+          "Weight = 1.10 × 10⁻⁴ × 9.81 = 1.079 × 10⁻³ N, so drag = 1.079 × 10⁻³ − 1.27 × 10⁻⁴ = 9.52 × 10⁻⁴ N",
+          "Uses F = 6πηrv: η = 9.52 × 10⁻⁴ ÷ (6π × 1.50 × 10⁻³ × 0.849)",
+          "η = 3.97 × 10⁻² Pa s, so it is **sunflower oil**"
+        ],
+        "tip": "Leave out the upthrust and η comes out at about 0.045 Pa s, which points to corn oil: the wrong answer. The mark scheme gives a mark for using upthrust = weight of liquid displaced."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Stokes' law",
+          "stop": { "emoji": "🍯", "word": "Small, slow, smooth" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Viscous drag and Stokes' law"
+              "type": "paragraph",
+              "text": "For a small sphere moving slowly through a fluid, you can calculate the drag exactly. It is called **viscous drag**."
             },
             {
               "type": "equation",
               "label": "Stokes' law",
               "formula": "F = 6πηrv",
               "arrows": [
-                {
-                  "point": "F",
-                  "label": "Viscous drag force (N)"
-                },
-                {
-                  "point": "η",
-                  "label": "Viscosity of the fluid (Pa s)"
-                },
-                {
-                  "point": "r",
-                  "label": "Radius of the sphere (m)"
-                },
-                {
-                  "point": "v",
-                  "label": "Velocity of the sphere (m/s)"
-                }
+                { "point": "F", "label": "Viscous drag (N)" },
+                { "point": "η", "label": "Viscosity of the fluid (Pa s)" },
+                { "point": "r", "label": "Radius of the sphere (m)" },
+                { "point": "v", "label": "Velocity of the sphere (m s⁻¹)" }
               ]
             },
             {
-              "type": "list",
+              "type": "definitions",
               "items": [
-                "The law applies only to small spherical objects moving at low speeds.",
-                "The flow must be **laminar**: smooth layers of fluid slide past each other with no turbulence.",
-                "At higher speeds the flow becomes turbulent and the law fails.",
-                "Viscosity depends on temperature. The viscosity of a liquid falls as it is heated, so the terminal velocity of a sphere in it rises.",
-                "At terminal velocity, weight = viscous drag + upthrust. This gives a way to find η."
+                { "term": "Laminar flow", "meaning": "Fluid moving in smooth layers that slide past each other, with no mixing." },
+                { "term": "Turbulent flow", "meaning": "Fluid swirling in eddies, with layers mixing." }
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "⚪", "lead": "Only for", "text": "**small spheres** at **low speeds** with **laminar flow**. Raindrops are too big and fast." },
+                { "emoji": "🌡️", "lead": "Viscosity depends on temperature.", "text": "A liquid gets less viscous as it warms, so a ball falls through it faster." },
+                { "emoji": "⚖️", "lead": "At terminal velocity,", "text": "W = 6πηrv + U. Measure v and you can find η." }
               ]
             },
             {
               "type": "diagram",
               "diagram": {
                 "kind": "practice",
-                "alt": "A practice calculation. Find the viscous drag on a sphere from Stokes' law.",
-                "question": "A steel sphere of radius {r} mm moves at {v} m/s through a liquid of viscosity {n} Pa s. Calculate the viscous drag force in millinewtons.",
+                "alt": "Find the viscous drag on a sphere from Stokes' law.",
+                "question": "A steel sphere of radius {r} mm moves at {v} m s⁻¹ through a liquid of viscosity {n} Pa s. Calculate the viscous drag force in millinewtons.",
                 "variables": [
-                  {
-                    "id": "r",
-                    "min": 1,
-                    "max": 5,
-                    "step": 1
-                  },
-                  {
-                    "id": "v",
-                    "min": 0.02,
-                    "max": 0.2,
-                    "step": 0.02
-                  },
-                  {
-                    "id": "n",
-                    "min": 0.2,
-                    "max": 1.4,
-                    "step": 0.2
-                  }
+                  { "id": "r", "min": 1, "max": 5, "step": 1 },
+                  { "id": "v", "min": 0.02, "max": 0.2, "step": 0.02 },
+                  { "id": "n", "min": 0.2, "max": 1.4, "step": 0.2 }
                 ],
-                "answer": {
-                  "formula": "6 * 3.14159 * n * r * 0.001 * v * 1000",
-                  "unit": "mN",
-                  "decimals": 2
-                },
-                "working": ["F = 6πηrv", "r = {r} mm = {r} × 10⁻³ m", "F = {answer} mN"]
+                "answer": { "formula": "6 * 3.14159 * n * r * 0.001 * v * 1000", "unit": "mN", "decimals": 3 },
+                "working": ["F = 6πηrv", "r = {r} mm = {r} × 10⁻³ m", "F = 6π × {n} × {r} × 10⁻³ × {v} N = {answer} mN"]
               }
+            },
+            {
+              "type": "quick-check",
+              "q": "The oil in a falling-ball experiment is colder than planned. What happens to the ball's terminal velocity?",
+              "options": ["It is lower", "It is higher", "It doesn't change"],
+              "answer": 0,
+              "right": "Right. Colder oil is more viscous, so the drag is bigger at each speed and the ball balances at a lower speed.",
+              "wrong": "Not quite. How does a liquid's viscosity change as it cools?"
             }
           ]
         }
@@ -334,8 +407,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "11af4435-8aa7-47de-a77d-78d2bad35e05",
       "f8ac7172-98ce-46fb-a9d9-94bde1f5c20d",
@@ -346,8 +421,10 @@
       "6c073c49-bb32-4330-b985-54b653b07dbe",
       "9e2c0b81-d502-4151-a24a-8bd9548af1a6"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "560023b2-ea13-495f-aebb-43a0f78fa386",
+      "d6eb1c8a-67c6-4cd5-b13c-8cd60d9b7911",
+      "ab88b4ab-63ab-4348-a5bd-7952a6253f18"
+    ]
   }
 }

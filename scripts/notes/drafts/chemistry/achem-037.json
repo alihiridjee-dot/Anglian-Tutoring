@@ -3,255 +3,454 @@
   "concept_id": "achem-037",
   "subject": "chemistry",
   "title": "Brønsted-Lowry acids and bases",
-  "key_idea": "A Brønsted-Lowry acid is a proton donor and a base is a proton acceptor. Acid-base reactions are proton transfers, and each acid has a conjugate base that differs by one H⁺.",
+  "key_idea": "A **Brønsted–Lowry acid** donates a proton (H⁺) and a **base** accepts one. Every acid–base reaction is a proton moving from an acid to a base. Each acid and the base it becomes differ by one H⁺: a **conjugate pair**.",
   "sections": [
     {
-      "heading": "Acids, bases and proton transfer",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section defines acids and bases by what happens to protons. A proton here is an H⁺ ion."
+          "text": "At GCSE an acid made H⁺ ions in water. The Brønsted–Lowry idea is wider. It looks at one thing: where the proton goes. It works in water, out of water, and even between two acids."
         },
+        {
+          "type": "analogy",
+          "text": "Two players pass a ball. One throws, one catches. After the pass, the catcher could throw it back.",
+          "map": [
+            { "emoji": "🏐", "lead": "The ball", "text": "is the **proton**, H⁺." },
+            { "emoji": "🙌", "lead": "The thrower", "text": "is the **acid**: it donates the proton." },
+            { "emoji": "🧤", "lead": "The catcher", "text": "is the **base**: it accepts the proton." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Brønsted-Lowry acid",
-              "meaning": "A species that donates a proton (H⁺)."
+              "term": "Proton",
+              "meaning": "An H⁺ ion: a hydrogen atom that has lost its only electron."
             },
+            { "term": "Brønsted–Lowry acid", "meaning": "A **proton donor**." },
+            { "term": "Brønsted–Lowry base", "meaning": "A **proton acceptor**." },
             {
-              "term": "Brønsted-Lowry base",
-              "meaning": "A species that accepts a proton (H⁺)."
-            },
-            {
-              "term": "Acid-base reaction",
-              "meaning": "A reaction in which a proton is transferred from an acid to a base."
+              "term": "Acid–base reaction",
+              "meaning": "A reaction in which a proton is **transferred** from an acid to a base."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "A base needs a lone pair of electrons to bond to the proton it accepts.",
-            "In water, an acid HA donates H⁺ to H₂O and forms H₃O⁺ ions. This is usually written as H⁺(aq).",
-            "Water can act as an acid or as a base, depending on what it reacts with.",
-            "Acid-base reactions in solution are usually **equilibria**, because the proton transfer can go in both directions."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "An acid in water",
-          "formula": "HA(aq) + H₂O(l) ⇌ H₃O⁺(aq) + A⁻(aq)",
-          "arrows": [
-            {
-              "point": "HA",
-              "label": "Acid: donates H⁺"
-            },
-            {
-              "point": "H₂O",
-              "label": "Base: accepts H⁺"
-            }
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "A base in water",
-          "formula": "NH₃(aq) + H₂O(l) ⇌ NH₄⁺(aq) + OH⁻(aq)",
-          "arrows": [
-            {
-              "point": "NH₃",
-              "label": "Base: accepts H⁺"
-            },
-            {
-              "point": "H₂O",
-              "label": "Acid: donates H⁺"
-            }
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "An acid donates a proton. A base accepts a proton.",
-            "Every acid-base reaction is a transfer of H⁺.",
-            "In water, H₂O acts as a base with acids and as an acid with bases."
-          ]
+          "type": "quick-check",
+          "q": "What does a Brønsted–Lowry base do?",
+          "options": ["Donates a proton", "Accepts a proton", "Donates OH⁻"],
+          "answer": 1,
+          "right": "Right. A base is a proton acceptor.",
+          "wrong": "Not quite. Think of the catcher."
         }
       ]
     },
     {
-      "heading": "Conjugate acid-base pairs",
+      "heading": "Proton transfer",
+      "stop": { "emoji": "🏐", "word": "Follow the proton" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every acid-base equilibrium contains two conjugate pairs. This section shows how to find them."
+          "text": "To find the acid and the base, follow the H⁺. The species that loses it is the acid. The species that gains it is the base."
         },
         {
-          "type": "definitions",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A proton transfer: the acid loses H⁺, the H⁺ moves across, and the base gains it.",
+            "stops": [
+              { "emoji": "🙌", "label": "Acid", "word": "Loses H⁺" },
+              { "emoji": "🏐", "label": "Proton", "word": "Moves across" },
+              { "emoji": "🧤", "label": "Base", "word": "Gains H⁺" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
             {
-              "term": "Conjugate base",
-              "meaning": "What is left when an acid has donated a proton."
+              "emoji": "💧",
+              "lead": "An acid in water:",
+              "text": "HCN + H₂O ⇌ CN⁻ + H₃O⁺. HCN donates H⁺, so it is the acid. Water accepts it, so here water is the base."
             },
             {
-              "term": "Conjugate acid",
-              "meaning": "What is formed when a base has accepted a proton."
+              "emoji": "🐟",
+              "lead": "A base in water:",
+              "text": "CH₃NH₂ + H₂O ⇌ CH₃NH₃⁺ + OH⁻. Methylamine accepts H⁺. Water donates it, so here water is the acid."
             },
             {
-              "term": "Conjugate acid-base pair",
-              "meaning": "Two species that differ by one H⁺."
+              "emoji": "🧂",
+              "lead": "No water needed:",
+              "text": "HCl(g) + NH₃(g) → NH₄Cl(s). Hydrogen chloride donates H⁺ to the ammonia molecule."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Why a base needs a lone pair" },
+        {
+          "type": "paragraph",
+          "text": "H⁺ has no electrons at all. To hold on to it, the base must give it a **lone pair** of electrons, forming a new dative covalent bond. That is why N in amines and O in water and OH⁻ can act as bases."
+        },
+        { "type": "subheading", "text": "Which arrow to use" },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "➡️",
+              "lead": "Transfer goes to completion:",
+              "text": "use →. A strong acid such as HCl gives up its proton to water completely."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Transfer goes both ways:",
+              "text": "use ⇌. With a weak acid the products can pass the proton back, so you get an **equilibrium**."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Find the species that loses H⁺: that is the acid. Its partner on the other side is its conjugate base.",
-            "Find the species that gains H⁺: that is the base. Its partner on the other side is its conjugate acid.",
-            "The acid in each pair has one more H⁺ than its base, so its charge is one unit more positive."
-          ]
-        },
-        {
-          "type": "table",
-          "columns": ["Acid", "Conjugate base"],
-          "rows": [
-            ["HCl", "Cl⁻"],
-            ["CH₃COOH", "CH₃COO⁻"],
-            ["H₂CO₃", "HCO₃⁻"],
-            ["NH₄⁺", "NH₃"],
-            ["H₃O⁺", "H₂O"],
-            ["H₂O", "OH⁻"]
-          ]
-        },
+          "type": "quick-check",
+          "q": "In H₂O + O²⁻ → 2OH⁻, which species is the acid?",
+          "options": ["H₂O", "O²⁻", "OH⁻"],
+          "answer": 0,
+          "right": "Yes. Water loses an H⁺, which the oxide ion picks up.",
+          "wrong": "Not quite. Which species loses an H⁺?"
+        }
+      ]
+    },
+    {
+      "heading": "Conjugate acid–base pairs",
+      "stop": { "emoji": "👯", "word": "Pairs differ by H⁺" },
+      "blocks": [
         {
           "type": "paragraph",
-          "text": "In CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺, the pairs are CH₃COOH / CH₃COO⁻ and H₃O⁺ / H₂O."
+          "text": "Once an acid has given away its proton, what is left could take a proton back. So it is a base. The two are a **conjugate pair**."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Conjugate base", "meaning": "What is left when an acid has **donated** a proton." },
+            { "term": "Conjugate acid", "meaning": "What forms when a base has **accepted** a proton." },
+            { "term": "Conjugate acid–base pair", "meaning": "Two species that differ by **one H⁺**." }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Find the acid on the left.",
+              "text": "It is the one that loses H⁺. Label it A1."
+            },
+            {
+              "lead": "Find what it becomes on the right.",
+              "text": "That is its conjugate base, B1. It has one H fewer and a charge one lower."
+            },
+            {
+              "lead": "Find the base on the left.",
+              "text": "It gains H⁺. Label it B2."
+            },
+            {
+              "lead": "Find what it becomes on the right.",
+              "text": "That is its conjugate acid, A2. Every acid–base equilibrium has **two pairs**.",
+              "why": "Schemes mark the labels: each A must sit with the B it turns into."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "HCN + H₂O ⇌ CN⁻ + H₃O⁺",
+            "HCN loses H⁺ to become CN⁻: **HCN is A1, CN⁻ is B1**",
+            "H₂O gains H⁺ to become H₃O⁺: **H₂O is B2, H₃O⁺ is A2**",
+            "The pairs are HCN / CN⁻ and H₃O⁺ / H₂O"
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "A sorting activity. Sort the species in the ethanoic acid equilibrium into acids and bases.",
-            "prompt": "In CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺, sort each species by its role in the direction given.",
+            "alt": "Sort the four species in the equilibrium CH₃NH₂ + H₂O ⇌ CH₃NH₃⁺ + OH⁻ into acids and bases.",
+            "prompt": "CH₃NH₂ + H₂O ⇌ CH₃NH₃⁺ + OH⁻. Acid or base?",
             "groups": ["Acid (donates H⁺)", "Base (accepts H⁺)"],
             "items": [
-              {
-                "text": "CH₃COOH (forward reaction)",
-                "group": 0
-              },
-              {
-                "text": "H₂O (forward reaction)",
-                "group": 1
-              },
-              {
-                "text": "H₃O⁺ (reverse reaction)",
-                "group": 0
-              },
-              {
-                "text": "CH₃COO⁻ (reverse reaction)",
-                "group": 1
-              }
+              { "text": "H₂O", "group": 0 },
+              { "text": "CH₃NH₃⁺", "group": 0 },
+              { "text": "CH₃NH₂", "group": 1 },
+              { "text": "OH⁻", "group": 1 }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Conjugate pairs differ by one H⁺.",
-            "An acid-base equilibrium has two conjugate pairs.",
-            "A species can be an acid in one pair and a base in another, as water is."
+            { "wrong": "Pairing the acid with the other base on the left", "right": "Pair it with what it becomes on the right" },
+            { "wrong": "Forgetting the charges on the ions", "right": "Remove H⁺ and the charge drops by one" },
+            { "wrong": "Calling H₂O the conjugate base of HCN", "right": "HCN's conjugate base is CN⁻" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What is the conjugate base of HSO₃⁻?",
+          "options": ["H₂SO₃", "SO₃²⁻", "SO₃⁻"],
+          "answer": 1,
+          "right": "Right. Take off one H⁺ and the charge goes down by one, from −1 to −2.",
+          "wrong": "Not quite. Remove one H⁺. What happens to the charge?"
+        }
+      ]
+    },
+    {
+      "heading": "Acid or base, depending on the partner",
+      "stop": { "emoji": "🎭", "word": "Two roles" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Whether a species acts as an acid or a base depends on what it meets. It gives a proton to a stronger base, and takes one from a stronger acid."
+        },
+        { "type": "subheading", "text": "Water does both" },
+        {
+          "type": "paragraph",
+          "text": "Water accepts H⁺ from HCN, so there it is a base. It donates H⁺ to methylamine, so there it is an acid."
+        },
+        { "type": "subheading", "text": "So can some ions" },
+        {
+          "type": "paragraph",
+          "text": "An ion that still has an H⁺ to give, and a lone pair to take one, can do both. The hydrogensulfite ion, HSO₃⁻, is one."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🙌",
+              "lead": "Meeting a base:",
+              "text": "HSO₃⁻ + OH⁻ → SO₃²⁻ + H₂O. HSO₃⁻ donates H⁺, so here it is an **acid**."
+            },
+            {
+              "emoji": "🧤",
+              "lead": "Meeting an acid:",
+              "text": "HSO₃⁻ + H₃O⁺ → H₂SO₃ + H₂O. HSO₃⁻ accepts H⁺, so here it is a **base**."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Two acids mixed" },
+        {
+          "type": "paragraph",
+          "text": "When two acids are mixed, the **stronger acid** donates a proton. The weaker acid is forced to accept it, so it acts as a **base**."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Sulfuric acid is a stronger acid than nitric acid.",
+            "H₂SO₄ donates H⁺ to HNO₃: H₂SO₄ + HNO₃ ⇌ HSO₄⁻ + H₂NO₃⁺",
+            "H₂SO₄ (A1) becomes HSO₄⁻ (B1)",
+            "HNO₃ (B2) becomes H₂NO₃⁺ (A2)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This is the first step in making the nitronium ion for nitrating benzene."
+        },
+        {
+          "type": "tip",
+          "text": "Always show both charges on the products, a + on one and a − on the other. One mark scheme gives no pair mark if either charge is missing."
+        },
+        {
+          "type": "quick-check",
+          "q": "Trichloroethanoic acid is a much stronger acid than propanoic acid. When they are mixed, which acts as the base?",
+          "options": ["Trichloroethanoic acid", "Propanoic acid", "Neither"],
+          "answer": 1,
+          "right": "Yes. The weaker acid accepts the proton from the stronger one.",
+          "wrong": "Not quite. The stronger acid donates. What must the other one do?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Define a Brønsted-Lowry acid and a Brønsted-Lowry base.",
-      "a": "An acid is a proton (H⁺) donor; a base is a proton acceptor.",
-      "marks": 2
+      "q": "The CH₃NH₃⁺ ion can act as a Brønsted–Lowry acid but not as a base. Explain why.",
+      "a": "It has an H⁺ on the nitrogen that it can donate. The nitrogen's lone pair is already used in the bond to that H⁺, so it has none left to accept another proton.",
+      "marks": 2,
+      "points": ["It can **donate an H⁺**, so it is an acid.", "N has **no lone pair** left, so it cannot accept a proton."]
     },
     {
-      "q": "For the equilibrium NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, identify the two conjugate acid-base pairs.",
-      "a": "NH₄⁺ (acid) / NH₃ (base) and H₂O (acid) / OH⁻ (base).",
-      "marks": 2
+      "q": "Explain why a Brønsted–Lowry base must have a lone pair of electrons.",
+      "a": "H⁺ has no electrons, so the base must supply a lone pair to form a dative covalent bond to it.",
+      "marks": 1,
+      "points": ["It donates a **lone pair** to form a **dative bond** to the H⁺, which has no electrons."]
     },
     {
-      "q": "Write an ionic equation for the reaction of magnesium carbonate with dilute hydrochloric acid.",
-      "a": "MgCO₃(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂O(l) + CO₂(g)",
-      "marks": 2
+      "q": "HF + NH₃ ⇌ F⁻ + NH₄⁺. Identify the two conjugate acid–base pairs.",
+      "a": "HF (acid) and F⁻ (its conjugate base); NH₄⁺ (acid) and NH₃ (its conjugate base).",
+      "marks": 2,
+      "points": ["**HF / F⁻**", "**NH₄⁺ / NH₃**"]
+    },
+    {
+      "q": "Give the conjugate base of H₂S and the conjugate acid of CO₃²⁻.",
+      "a": "HS⁻ and HCO₃⁻.",
+      "marks": 2,
+      "points": ["Conjugate base of H₂S: **HS⁻**", "Conjugate acid of CO₃²⁻: **HCO₃⁻**"]
+    },
+    {
+      "q": "CH₃O⁻ + H₂O → CH₃OH + OH⁻. Explain why this is an acid–base reaction.",
+      "a": "Water donates a proton, so it acts as an acid. The methoxide ion accepts the proton, so it acts as a base.",
+      "marks": 2,
+      "points": ["H₂O **donates a proton**: it is the acid.", "CH₃O⁻ **accepts the proton**: it is the base."]
     }
   ],
   "boards": {
     "ocr_alevel": {
       "spec_codes": ["OCR 5.1.3a", "OCR 5.1.3b"],
+      "worked_example": {
+        "exemplar_id": "2c3a79b4-e177-4711-9912-c1b4277887cc",
+        "source": "OCR nov 2021, Paper 3, Q5(b)(ii)",
+        "question": "Hydrazoic acid, HN₃, is a weak acid (Ka = 2.51 × 10⁻⁵ mol dm⁻³). When added to water, hydrazoic acid forms an equilibrium mixture containing conjugate acid–base pairs.\n\n**Complete the equation for this equilibrium and label the conjugate acid–base pairs as A1, B1 and A2, B2.**\n\nHN₃ + ….. ⇌ ….. + …..",
+        "marks": 2,
+        "think": [
+          "HN₃ is the acid, so it donates H⁺ to water.",
+          "HN₃ becomes N₃⁻, and water becomes H₃O⁺.",
+          "Label HN₃ and N₃⁻ as one pair, H₂O and H₃O⁺ as the other."
+        ],
+        "answer_points": [
+          "**HN₃ + H₂O ⇌ N₃⁻ + H₃O⁺**",
+          "Labels: HN₃ **A1**, H₂O **B2**, N₃⁻ **B1**, H₃O⁺ **A2**"
+        ],
+        "tip": "The labels can go the other way round (A2 B1 B2 A1). One correct pair with its labels still earns a mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "How H⁺ reacts",
+          "stop": { "emoji": "⚗️", "word": "H⁺ does the work" },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "The role of H⁺ in the reactions of acids"
+              "type": "paragraph",
+              "text": "All acids react the same way because they all give H⁺(aq). Ionic equations show just the H⁺ and what it reacts with, leaving out spectator ions."
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🔩",
+                  "lead": "With a metal:",
+                  "text": "Zn(s) + 2H⁺(aq) → Zn²⁺(aq) + H₂(g). This is redox: H⁺ is **reduced** to H₂."
+                },
+                {
+                  "emoji": "🟫",
+                  "lead": "With a metal oxide:",
+                  "text": "CuO(s) + 2H⁺(aq) → Cu²⁺(aq) + H₂O(l). The oxide ion accepts the protons."
+                },
+                {
+                  "emoji": "🧴",
+                  "lead": "With an alkali:",
+                  "text": "H⁺(aq) + OH⁻(aq) → H₂O(l). OH⁻ accepts the proton."
+                },
+                {
+                  "emoji": "🫧",
+                  "lead": "With a carbonate:",
+                  "text": "CO₃²⁻(aq) + 2H⁺(aq) → H₂O(l) + CO₂(g). The carbonate ion accepts the protons."
+                }
+              ]
+            },
+            { "type": "subheading", "text": "Mono-, di- and tribasic acids" },
+            {
+              "type": "paragraph",
+              "text": "The basicity of an acid is how many protons each molecule can donate."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "sort",
+                "alt": "Sort acids by how many protons each molecule can donate.",
+                "prompt": "How many protons can each molecule donate?",
+                "groups": ["Monobasic (1)", "Dibasic (2)", "Tribasic (3)"],
+                "items": [
+                  { "text": "HCl", "group": 0 },
+                  { "text": "HNO₃", "group": 0 },
+                  { "text": "CH₃COOH", "group": 0 },
+                  { "text": "H₂SO₄", "group": 1 },
+                  { "text": "Ethanedioic acid, (COOH)₂", "group": 1 },
+                  { "text": "H₃PO₄", "group": 2 }
+                ]
+              }
             },
             {
               "type": "paragraph",
-              "text": "Acids show their reactions through H⁺(aq). Ionic equations leave out the spectator ions."
+              "text": "Only the H on the O–H group of a carboxylic acid is donated, so CH₃COOH is monobasic even though it has four H atoms."
             },
             {
-              "type": "table",
-              "columns": ["Acid reacts with", "Ionic equation", "Products"],
-              "rows": [
-                [
-                  "A metal, e.g. magnesium",
-                  "Mg(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂(g)",
-                  "Salt and hydrogen"
-                ],
-                ["A metal oxide", "CuO(s) + 2H⁺(aq) → Cu²⁺(aq) + H₂O(l)", "Salt and water"],
-                ["An alkali", "H⁺(aq) + OH⁻(aq) → H₂O(l)", "Salt and water"],
-                [
-                  "A carbonate, e.g. calcium carbonate",
-                  "CaCO₃(s) + 2H⁺(aq) → Ca²⁺(aq) + H₂O(l) + CO₂(g)",
-                  "Salt, water and carbon dioxide"
-                ]
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "With a metal, H⁺ is **reduced** to H₂ and the metal is oxidised.",
-                "With an oxide, alkali or carbonate, H⁺ is the proton donor and the oxide, hydroxide or carbonate ion is the proton acceptor."
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Mono-, di- and tribasic acids"
-            },
-            {
-              "type": "table",
-              "columns": ["Type", "Example", "Protons donated per molecule"],
-              "rows": [
-                ["Monobasic", "HCl, CH₃COOH, HNO₃", "1"],
-                ["Dibasic", "H₂SO₄", "2"],
-                ["Tribasic", "H₃PO₄", "3"]
-              ]
+              "type": "quick-check",
+              "q": "In Zn + 2H⁺ → Zn²⁺ + H₂, what happens to the H⁺?",
+              "options": ["It is oxidised", "It is reduced", "It is accepted by a base"],
+              "answer": 1,
+              "right": "Right. Each H⁺ gains an electron to make H₂.",
+              "wrong": "Not quite. H⁺ becomes H₂. Has it gained or lost electrons?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 12.1", "EDEX 12.2", "EDEX 12.3"]
+      "spec_codes": ["EDEX 12.1", "EDEX 12.2", "EDEX 12.3"],
+      "worked_example": {
+        "exemplar_id": "bf90681e-02ef-4a9b-a729-0d891fa4060c",
+        "source": "EDEXCEL jun 2019, Paper 3, Q1(b)",
+        "question": "This question is about acids and bases.\n\n**Identify the acid-base conjugate pairs in this reaction.**\n\nCH₃COOH + HCOOH → CH₃COOH₂⁺ + HCOO⁻",
+        "marks": 1,
+        "think": [
+          "HCOOH loses H⁺ to become HCOO⁻, so it is the acid.",
+          "CH₃COOH gains H⁺ to become CH₃COOH₂⁺, so here it is the base.",
+          "Link each species with what it turns into."
+        ],
+        "answer_points": [
+          "HCOOH (acid) with HCOO⁻ (conjugate base), and CH₃COOH (base) with CH₃COOH₂⁺ (conjugate acid), each pair linked."
+        ],
+        "tip": "Any clear labelling gets the mark, such as A1, B1 or acid, conjugate base, as long as each pair is linked correctly."
+      }
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.1.12.1"]
+      "spec_codes": ["AQA 3.1.12.1"],
+      "worked_example": {
+        "exemplar_id": "922516b4-4f8a-4e02-8d90-1caeb453cc28",
+        "source": "AQA jun 2019, Paper 3, Q02.2",
+        "question": "This question is about sulfuric acid and its salts.\n\nIn aqueous solution, sulfuric acid acts as a strong acid. The H₂SO₄ dissociates to form HSO₄⁻ ions and H⁺ ions. The HSO₄⁻ ions act as a weak acid and dissociate to form SO₄²⁻ ions and H⁺ ions.\n\n**Give an equation to show each stage in the dissociation of sulfuric acid in aqueous solution. Include appropriate arrows in your equations.**",
+        "marks": 2,
+        "think": [
+          "Stage 1 is a strong acid: the transfer goes to completion, so use →.",
+          "Stage 2 is a weak acid: it is an equilibrium, so use ⇌.",
+          "Each stage removes one H⁺, so the charge drops by one each time."
+        ],
+        "answer_points": [
+          "Stage 1: **H₂SO₄ → HSO₄⁻ + H⁺** (or with H₂O forming H₃O⁺)",
+          "Stage 2: **HSO₄⁻ ⇌ SO₄²⁻ + H⁺** (or with H₂O forming H₃O⁺)"
+        ],
+        "tip": "The arrows carry the marks: stage 1 is not allowed with ⇌, and stage 2 is not allowed with →."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 7.2.3", "CAIE 25.1.1", "CAIE 25.1.2"]
+      "spec_codes": ["CAIE 7.2.3", "CAIE 25.1.1", "CAIE 25.1.2"],
+      "worked_example": {
+        "exemplar_id": "12692e8d-fdcf-4beb-8b02-2f4b67222919",
+        "source": "CAMBRIDGE nov 2024, Paper 23, Q3(b)(iii)",
+        "question": "Carbon is found in inorganic compounds such as carbonates.\n\nAmmonium carbonate undergoes an acid–base reaction with NaOH(aq).\n\n**Explain this statement.**",
+        "marks": 2,
+        "think": [
+          "Look for the proton. NH₄⁺ has an H⁺ to give.",
+          "OH⁻ from the NaOH has lone pairs, so it can accept H⁺.",
+          "Name the donor and the acceptor."
+        ],
+        "answer_points": [
+          "The **NH₄⁺** ion is a **proton donor**.",
+          "The **OH⁻** ion is a **proton acceptor**."
+        ],
+        "tip": "Name the ions, not just the compounds. Saying OH⁻ is a stronger base than NH₃ is also accepted for the second mark."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "968d290d-cb3c-4dad-9617-a2154199aa0c",
       "d74c35ec-f92a-42b2-8eb2-69804305867d",
@@ -263,8 +462,11 @@
       "8b732d62-a3fa-4927-a0c5-aa9ab17ff82d",
       "cd14d913-834d-474d-870c-0c47b4cc5b65"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "2c3a79b4-e177-4711-9912-c1b4277887cc",
+      "bf90681e-02ef-4a9b-a729-0d891fa4060c",
+      "922516b4-4f8a-4e02-8d90-1caeb453cc28",
+      "12692e8d-fdcf-4beb-8b02-2f4b67222919"
+    ]
   }
 }

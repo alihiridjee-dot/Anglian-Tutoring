@@ -3,14 +3,41 @@
   "concept_id": "phys-087",
   "subject": "physics",
   "title": "Transformers",
-  "key_idea": "(Higher tier) A transformer changes the size of an alternating p.d. An a.c. in the primary coil makes a changing field in the iron core, inducing a p.d. in the secondary. The turns ratio gives the p.d.s. (AQA and OCR: Higher tier) For 100% efficiency, power out equals power in.",
+  "key_idea": "A transformer changes the size of an **alternating** p.d. An a.c. in the primary coil makes a changing field in the iron core, inducing a p.d. in the secondary. **Vₚ ÷ Vₛ = Nₚ ÷ Nₛ**, and at 100% efficiency **Vₚ × Iₚ = Vₛ × Iₛ**.",
   "sections": [
     {
-      "heading": "How a transformer works (Higher tier)",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Changing the voltage"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A transformer changes the size of an alternating potential difference. It has no moving parts."
+          "text": "Power stations send electricity across the country at hundreds of thousands of volts. Your phone charger needs only a few volts. A **transformer** changes one to the other, with no moving parts."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) On a course with tiers, most of this topic is Higher tier, and on some it is Physics only. On an IGCSE course most of it is core, for everyone."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧵",
+              "lead": "Two coils",
+              "text": "of **insulated** wire: the **primary** (input) and the **secondary** (output). They are not joined to each other by any wire."
+            },
+            {
+              "emoji": "🔩",
+              "lead": "One iron core",
+              "text": "that both coils are wound round. It is usually **soft iron**."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
@@ -21,226 +48,404 @@
             },
             {
               "term": "Secondary coil",
-              "meaning": "The output coil, where the new p.d. appears."
-            },
-            {
-              "term": "Iron core",
-              "meaning": "The core the two coils are wound on. Iron is used because it is easily magnetised."
+              "meaning": "The output coil, where the new p.d. is induced."
             },
             {
               "term": "Step-up transformer",
-              "meaning": "Increases the p.d., so Vₛ > Vₚ."
+              "meaning": "Makes the p.d. **bigger**: more turns on the secondary than the primary."
             },
             {
               "term": "Step-down transformer",
-              "meaning": "Decreases the p.d., so Vₛ < Vₚ."
+              "meaning": "Makes the p.d. **smaller**: fewer turns on the secondary than the primary."
             }
           ]
         },
         {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "1",
-              "text": "An alternating current in the primary coil produces a changing magnetic field."
-            },
-            {
-              "lead": "2",
-              "text": "The iron core carries this field, which changes direction, through the secondary coil."
-            },
-            {
-              "lead": "3",
-              "text": "The secondary coil cuts through the changing field, so an alternating p.d. is induced across its ends."
-            },
-            {
-              "lead": "4",
-              "text": "If the secondary is part of a circuit, an alternating current flows in it."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A transformer does not work with direct current. The current is steady, so the magnetic field does not change and no p.d. is induced."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "An alternating current in the primary coil induces an alternating p.d. in the secondary coil.",
-            "The link between the coils is a changing magnetic field in the iron core.",
-            "A transformer only works with a.c."
-          ]
+          "type": "quick-check",
+          "q": "A transformer has 50 turns on its primary coil and 750 on its secondary coil. What kind is it?",
+          "options": [
+            "Step-down",
+            "Step-up"
+          ],
+          "answer": 1,
+          "right": "Right. More turns on the secondary means a bigger output p.d.",
+          "wrong": "Not quite. Which coil has more turns?"
         }
       ]
     },
     {
-      "heading": "The turns ratio equation (Higher tier)",
+      "heading": "How a transformer works",
+      "stop": {
+        "emoji": "🧲",
+        "word": "A changing field"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The p.d.s across the coils depend on the number of turns on each coil."
+          "text": "This stop explains how a current in one coil makes a p.d. in another coil it doesn't touch. (Supplement) On a course with Core and Supplement, this explanation is Supplement."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How a transformer works: an alternating current in the primary coil makes a changing magnetic field, the iron core carries it to the secondary coil, a p.d. is induced in the secondary, and an alternating current flows if it is in a circuit.",
+            "stops": [
+              {
+                "emoji": "〰️",
+                "label": "Primary",
+                "word": "Alternating current"
+              },
+              {
+                "emoji": "🧲",
+                "label": "Field",
+                "word": "Keeps changing direction"
+              },
+              {
+                "emoji": "🔩",
+                "label": "Core",
+                "word": "Carries it across"
+              },
+              {
+                "emoji": "⚡",
+                "label": "Secondary",
+                "word": "p.d. induced"
+              },
+              {
+                "emoji": "💡",
+                "label": "Circuit",
+                "word": "Alternating current"
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔩",
+              "lead": "Why iron?",
+              "text": "Iron is **easily magnetised and demagnetised**, so it can follow a field that reverses many times a second. It concentrates the field and carries it through the secondary coil."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Why a.c.?",
+              "text": "Only a **changing** field induces a p.d. A steady direct current makes a steady field, so nothing is induced in the secondary."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The secondary is in a field that keeps reversing, so the induced p.d. keeps reversing too. A transformer's output is always **alternating**."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Current flows through the core to the secondary",
+              "right": "Only the changing magnetic field links the coils"
+            },
+            {
+              "wrong": "Iron is used because it conducts electricity",
+              "right": "Iron is used because it is easily magnetised"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A transformer is connected to a battery, which gives a steady d.c. What does the secondary coil give?",
+          "options": [
+            "A steady p.d.",
+            "An alternating p.d.",
+            "No p.d., once the current is steady"
+          ],
+          "answer": 2,
+          "right": "Yes. A steady current makes a steady field, and a steady field induces nothing.",
+          "wrong": "Not quite. What has to happen to the field for a p.d. to be induced?"
+        }
+      ]
+    },
+    {
+      "heading": "The turns ratio",
+      "stop": {
+        "emoji": "🌀",
+        "word": "Count the turns"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The ratio of the p.d.s across the coils is the same as the ratio of their turns. Twice the turns on the secondary gives twice the p.d."
         },
         {
           "type": "equation",
-          "label": "Transformer turns ratio",
+          "label": "Turns ratio",
           "formula": "Vₚ ÷ Vₛ = Nₚ ÷ Nₛ",
           "arrows": [
             {
               "point": "Vₚ",
-              "label": "P.d. across the primary coil (V)"
+              "label": "p.d. across primary (V)"
             },
             {
               "point": "Vₛ",
-              "label": "P.d. across the secondary coil (V)"
+              "label": "p.d. across secondary (V)"
             },
             {
               "point": "Nₚ",
-              "label": "Turns on the primary coil"
+              "label": "Turns on primary"
             },
             {
               "point": "Nₛ",
-              "label": "Turns on the secondary coil"
+              "label": "Turns on secondary"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "equation",
+          "label": "Secondary p.d.",
+          "formula": "Vₛ = Vₚ × Nₛ ÷ Nₚ"
+        },
+        {
+          "type": "worked",
           "items": [
-            "More turns on the secondary coil than the primary gives a step-up transformer.",
-            "Fewer turns on the secondary coil gives a step-down transformer."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Worked example"
-        },
-        {
-          "type": "paragraph",
-          "text": "A primary coil of 1000 turns is connected to 230 V. The secondary coil has 50 turns. Find the secondary p.d."
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Rearrange",
-              "text": "Vₛ = Vₚ × Nₛ ÷ Nₚ"
-            },
-            {
-              "lead": "Substitute",
-              "text": "Vₛ = 230 × 50 ÷ 1000"
-            },
-            {
-              "lead": "Answer",
-              "text": "Vₛ = 11.5 V"
-            }
+            "A power station's generator gives **16 000 V**. Its step-up transformer has **250** turns on the primary and **5000** on the secondary. Calculate the secondary p.d.",
+            "Vₛ = Vₚ × Nₛ ÷ Nₚ",
+            "Vₛ = 16 000 × 5000 ÷ 250",
+            "Vₛ = **320 000 V**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
+            "kind": "figure",
+            "title": "The power station's step-up transformer",
+            "alt": "A transformer: an iron core with a coil on each side. The primary coil, on the left, is marked 16 000 V and 250 turns; the secondary coil, on the right, 320 000 V and 5000 turns.",
+            "brief": {
+              "kind": "transformer",
+              "vp": 16000,
+              "vs": 320000,
+              "np": 250,
+              "ns": 5000,
+              "letters": {}
+            }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A lab transformer runs a **6.0 V** lamp from a **24 V** a.c. supply. The primary has **400** turns. How many turns does the secondary need?",
+            "Nₛ = Nₚ × Vₛ ÷ Vₚ",
+            "Nₛ = 400 × 6.0 ÷ 24",
+            "Nₛ = **100 turns**"
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Write the equation with the numbers in it before you rearrange. Mark schemes give a mark for that substitution, even if a later step goes wrong."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "practice",
-            "alt": "Calculate the secondary potential difference of a transformer from its turns and the primary potential difference.",
-            "question": "A transformer has {Np} turns on its primary coil and {Ns} turns on its secondary coil. The potential difference across the primary coil is {Vp} V. Calculate the potential difference across the secondary coil.",
+            "alt": "Calculate a transformer's secondary p.d. from the primary p.d. and the turns on each coil.",
+            "question": "A transformer has {Np} turns on its primary coil and {Ns} turns on its secondary coil. The p.d. across the primary is {Vp} V. Calculate the p.d. across the secondary.",
             "variables": [
               {
                 "id": "Vp",
-                "min": 20,
-                "max": 240,
-                "step": 20
+                "min": 70,
+                "max": 140,
+                "step": 35
               },
               {
                 "id": "Np",
-                "min": 100,
-                "max": 500,
-                "step": 100
+                "min": 700,
+                "max": 1400,
+                "step": 700
               },
               {
                 "id": "Ns",
-                "min": 100,
-                "max": 1000,
-                "step": 100
+                "min": 20,
+                "max": 60,
+                "step": 20
               }
             ],
             "answer": {
               "formula": "Vp * Ns / Np",
               "unit": "V",
-              "decimals": 1
+              "decimals": 1,
+              "tolerance_percent": 1
             },
             "working": [
-              "Vp ÷ Vs = Np ÷ Ns",
-              "Vs = Vp × Ns ÷ Np",
-              "Vs = {Vp} × {Ns} ÷ {Np}",
-              "Vs = {answer} V"
+              "Vₛ = Vₚ × Nₛ ÷ Nₚ",
+              "Vₛ = {Vp} × {Ns} ÷ {Np}",
+              "Vₛ = {answer} V"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Vₚ ÷ Vₛ = Nₚ ÷ Nₛ links the p.d.s to the turns.",
-            "More secondary turns means a higher secondary p.d.",
-            "Rearrange before substituting, and check the answer is higher or lower as expected."
+            {
+              "wrong": "Vₛ = Vₚ × Nₚ ÷ Nₛ (turns upside down)",
+              "right": "Check: a step-down transformer must give a smaller p.d."
+            },
+            {
+              "wrong": "Mixing kV and V in one sum",
+              "right": "Change kV to V first (× 1000)"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A transformer has three times as many turns on its primary as on its secondary. The primary p.d. is 36 V. What is the secondary p.d.?",
+          "options": [
+            "108 V",
+            "36 V",
+            "12 V"
+          ],
+          "answer": 2,
+          "right": "Right. Fewer turns on the secondary: it steps down, to a third.",
+          "wrong": "Not quite. Which coil has more turns, so is the p.d. going up or down?"
         }
       ]
     },
     {
-      "heading": "Power, current and the National Grid (AQA and OCR: Higher tier)",
+      "heading": "Power in, power out",
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Power stays same"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A transformer does not create energy. If it is 100% efficient, the power output equals the power input."
+          "text": "A transformer can't make energy. If it is 100% efficient, the power into the primary equals the power out of the secondary."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) (Supplement) This equation is Higher tier on some tiered courses and Supplement on a course with Core and Supplement. Other courses teach it to everyone."
         },
         {
           "type": "equation",
-          "label": "Transformer power",
-          "formula": "Vₛ × Iₛ = Vₚ × Iₚ",
+          "label": "Power in = power out",
+          "formula": "Vₚ × Iₚ = Vₛ × Iₛ",
           "arrows": [
             {
-              "point": "Vₛ × Iₛ",
-              "label": "Power out of the secondary coil (W)"
+              "point": "Iₚ",
+              "label": "Current in primary (A)"
             },
             {
-              "point": "Vₚ × Iₚ",
-              "label": "Power into the primary coil (W)"
+              "point": "Iₛ",
+              "label": "Current in secondary (A)"
             }
           ],
-          "where": ["Iₛ and Iₚ are the currents in the secondary and primary coils, in amperes, A"]
+          "where": [
+            "Each side is a power, p.d. × current, in watts."
+          ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A step-up transformer raises the p.d., so the current in the secondary coil is lower.",
-            "A step-down transformer lowers the p.d., so the current in the secondary coil is higher."
+            {
+              "emoji": "⬆️",
+              "lead": "Step-up:",
+              "text": "the p.d. goes up, so the current goes **down** by the same factor."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Step-down:",
+              "text": "the p.d. goes down, so the current goes **up**."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The lab transformer above takes **0.40 A** from the 24 V supply and gives 6.0 V. Calculate the current in the lamp.",
+            "Vₚ × Iₚ = Vₛ × Iₛ",
+            "24 × 0.40 = 6.0 × Iₛ",
+            "Iₛ = 24 × 0.40 ÷ 6.0",
+            "Iₛ = **1.6 A**"
           ]
         },
         {
           "type": "subheading",
-          "text": "Worked example"
+          "text": "Two steps: round only at the end"
         },
         {
-          "type": "paragraph",
-          "text": "A 100% efficient transformer has 230 V and 0.50 A in the primary coil. The secondary p.d. is 12 V."
-        },
-        {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Rearrange",
-              "text": "Iₛ = Vₚ × Iₚ ÷ Vₛ"
-            },
-            {
-              "lead": "Substitute",
-              "text": "Iₛ = 230 × 0.50 ÷ 12"
-            },
-            {
-              "lead": "Answer",
-              "text": "Iₛ = 9.6 A (to 2 significant figures)"
-            }
+            "A transformer has **1500** turns on the primary and **64** on the secondary. The primary is on **400 V** and takes **0.30 A**. Calculate the secondary current.",
+            "Vₛ = 400 × 64 ÷ 1500 = 17.0666… V (keep every figure)",
+            "Iₛ = Vₚ × Iₚ ÷ Vₛ = 400 × 0.30 ÷ 17.0666…",
+            "Iₛ = 120 ÷ 17.0666… = 7.03125 A",
+            "Iₛ = **7.0 A** (2 significant figures)"
           ]
         },
         {
           "type": "paragraph",
-          "text": "Power is transmitted at high p.d. so that the current in the cables is small. A smaller current wastes less energy as heat. Transformers raise the p.d. at the power station and lower it again before it reaches homes."
+          "text": "Round Vₛ to 17 V too early and you get 120 ÷ 17 = 7.06 A, which rounds to 7.1 A: the wrong answer."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the secondary current of a 100% efficient transformer from the primary p.d., the primary current and the secondary p.d.",
+            "question": "A 100% efficient transformer has {Vp} V across its primary and a primary current of {Ip} A. The secondary p.d. is {Vs} V. Calculate the secondary current.",
+            "variables": [
+              {
+                "id": "Vp",
+                "min": 300,
+                "max": 420,
+                "step": 60
+              },
+              {
+                "id": "Ip",
+                "min": 0.2,
+                "max": 0.3,
+                "step": 0.05
+              },
+              {
+                "id": "Vs",
+                "min": 16,
+                "max": 20,
+                "step": 4
+              }
+            ],
+            "answer": {
+              "formula": "Vp * Ip / Vs",
+              "unit": "A",
+              "decimals": 1,
+              "tolerance_percent": 2
+            },
+            "working": [
+              "Vₚ × Iₚ = Vₛ × Iₛ",
+              "Iₛ = {Vp} × {Ip} ÷ {Vs}",
+              "Iₛ = {answer} A"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A 100% efficient step-up transformer raises the p.d. 20 times. What happens to the current?",
+          "options": [
+            "It is 20 times bigger",
+            "It stays the same",
+            "It is 20 times smaller"
+          ],
+          "answer": 2,
+          "right": "Right. Power in equals power out, so if V goes up 20 times, I goes down 20 times.",
+          "wrong": "Not quite. V × I is the same on both sides."
+        }
+      ]
+    },
+    {
+      "heading": "Transformers in the National Grid",
+      "stop": {
+        "emoji": "🗼",
+        "word": "High voltage cables"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop explains why electricity crosses the country at a very high p.d., and why it is stepped down again."
         },
         {
           "type": "diagram",
@@ -251,9 +456,17 @@
             "brief": {
               "kind": "flow-diagram",
               "rows": [
-                ["power station", "step-up transformer"],
-                ["cables at high p.d."],
-                ["step-down transformer", "homes"]
+                [
+                  "power station",
+                  "step-up transformer"
+                ],
+                [
+                  "cables at high p.d."
+                ],
+                [
+                  "step-down transformer",
+                  "homes"
+                ]
               ],
               "arrows": [
                 {
@@ -281,176 +494,251 @@
           }
         },
         {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Step up",
+              "text": "A **step-up** transformer at the power station raises the p.d.",
+              "why": "For the same power, a higher p.d. means a **smaller current** in the cables."
+            },
+            {
+              "lead": "Transmit",
+              "text": "The small current flows through long cables.",
+              "why": "A current heats the cables. A smaller current means **less heating**, so less energy is wasted and the grid is more efficient."
+            },
+            {
+              "lead": "Step down",
+              "text": "**Step-down** transformers lower the p.d. before it reaches homes.",
+              "why": "A very high p.d. would be dangerous, and appliances are made to work at a much lower one."
+            }
+          ]
+        },
+        {
           "type": "paragraph",
-          "text": "Use the slider to see the p.d., current and power change."
+          "text": "Try it. The same 10 MW is sent down cables with a resistance of 2 Ω. Pick the p.d. and watch the current and the heating loss."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Change the turns on the coils and the primary current to see the secondary potential difference, the secondary current and the power of a transformer on 230 V mains.",
+            "alt": "Send 10 MW through cables of resistance 2 ohms at 10 kV, 50 kV or 250 kV, and see the current in the cables and the power wasted heating them.",
             "inputs": [
               {
-                "id": "Np",
-                "label": "Turns on primary coil",
-                "min": 200,
-                "max": 1000,
-                "step": 100,
-                "value": 1000
-              },
-              {
-                "id": "Ns",
-                "label": "Turns on secondary coil",
-                "min": 100,
-                "max": 1000,
-                "step": 100,
-                "value": 100
-              },
-              {
-                "id": "Ip",
-                "label": "Primary current",
-                "unit": "A",
-                "min": 0.5,
-                "max": 3,
-                "step": 0.5,
-                "value": 1
+                "id": "V",
+                "label": "Cable p.d.",
+                "choices": [
+                  {
+                    "label": "10 kV",
+                    "value": 10000
+                  },
+                  {
+                    "label": "50 kV",
+                    "value": 50000
+                  },
+                  {
+                    "label": "250 kV",
+                    "value": 250000
+                  }
+                ]
               }
             ],
             "outputs": [
               {
-                "label": "Secondary p.d. (primary is 230 V)",
-                "unit": "V",
-                "formula": "230 * Ns / Np",
-                "decimals": 1
-              },
-              {
-                "label": "Secondary current",
+                "label": "Current in the cables",
                 "unit": "A",
-                "formula": "Ip * Np / Ns",
-                "decimals": 2
+                "formula": "10000000 / V",
+                "decimals": 0
               },
               {
-                "label": "Power in = power out",
-                "unit": "W",
-                "formula": "230 * Ip",
-                "decimals": 0
+                "label": "Power wasted heating the cables",
+                "unit": "kW",
+                "formula": "(10000000 / V) ^ 2 * 2 / 1000",
+                "decimals": 1
               }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "list",
           "items": [
-            "Power out equals power in for a transformer that is 100% efficient.",
-            "Raising the p.d. lowers the current by the same factor.",
-            "High p.d. transmission means a small current and less wasted energy."
+            "At 10 kV the current is 1000 A and 2000 kW, a fifth of the power, heats the cables.",
+            "At 250 kV the current is only 40 A, and just 3.2 kW is wasted."
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does sending electricity at a higher p.d. waste less energy?",
+          "options": [
+            "The cables have less resistance",
+            "The current is smaller, so the cables heat up less",
+            "Less power is sent"
+          ],
+          "answer": 1,
+          "right": "Yes. Same power, higher p.d., smaller current, less heating.",
+          "wrong": "Not quite. What does a higher p.d. do to the current, for the same power?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "(Higher tier) Explain why a transformer does not work with a direct current.",
-      "a": "The direct current is steady, so the magnetic field in the core does not change. No potential difference is induced in the secondary coil.",
-      "marks": 2
+      "q": "A step-down transformer has 2400 turns on its primary coil and 150 turns on its secondary coil. The p.d. across the secondary is 14 V. Calculate the p.d. across the primary.",
+      "a": "Vₚ = Vₛ × Nₚ ÷ Nₛ = 14 × 2400 ÷ 150 = 224 V.",
+      "marks": 3,
+      "points": [
+        "Vₚ ÷ 14 = 2400 ÷ 150",
+        "Vₚ = 14 × 2400 ÷ 150",
+        "**224 V**"
+      ]
     },
     {
-      "q": "(Higher tier) A transformer has 200 turns on the primary coil and 50 turns on the secondary coil. The primary p.d. is 120 V. Calculate the secondary p.d.",
-      "a": "Vₛ = Vₚ × Nₛ ÷ Nₚ = 120 × 50 ÷ 200 = 30 V.",
-      "marks": 2
+      "q": "A 100% efficient transformer takes 0.35 A from a 200 V supply. The current in its secondary coil is 7.0 A. Calculate the p.d. across the secondary.",
+      "a": "Vₚ × Iₚ = Vₛ × Iₛ, so Vₛ = 200 × 0.35 ÷ 7.0 = 10 V.",
+      "marks": 2,
+      "points": [
+        "Vₛ = 200 × 0.35 ÷ 7.0",
+        "**10 V**"
+      ]
     },
     {
-      "q": "(AQA and OCR: Higher tier) A transformer that is 100% efficient has 230 V and 0.50 A in the primary coil. The secondary p.d. is 11.5 V. Calculate the secondary current.",
-      "a": "Iₛ = Vₚ × Iₚ ÷ Vₛ = 230 × 0.50 ÷ 11.5 = 10 A.",
-      "marks": 2
+      "q": "A transformer has 300 turns on its primary and 60 on its secondary. State whether it is step-up or step-down, and what it does to the current if it is 100% efficient.",
+      "a": "Step-down, because the secondary has fewer turns. The p.d. falls, so the current rises by the same factor (5 times).",
+      "marks": 2,
+      "points": [
+        "**Step-down**: fewer turns on the secondary",
+        "Current **increases** (5 times), as V × I stays the same"
+      ]
+    },
+    {
+      "q": "A student says a transformer can raise both the p.d. and the current at the same time. Explain why the student is wrong.",
+      "a": "A transformer can't make energy, so the power out can be no more than the power in. At 100% efficiency Vₚ × Iₚ = Vₛ × Iₛ, so if the p.d. goes up the current must go down.",
+      "marks": 2,
+      "points": [
+        "A transformer **can't make energy**: power out is at most power in",
+        "V × I stays the same, so a **higher p.d. means a smaller current**"
+      ]
+    },
+    {
+      "q": "A 100% efficient transformer has 1600 turns on its primary and 80 on its secondary. The primary is connected to 260 V, and the secondary current is 5.0 A. Calculate the primary current.",
+      "a": "Vₛ = 260 × 80 ÷ 1600 = 13 V. Iₚ = Vₛ × Iₛ ÷ Vₚ = 13 × 5.0 ÷ 260 = 0.25 A.",
+      "marks": 3,
+      "points": [
+        "Vₛ = 260 × 80 ÷ 1600 = 13 V",
+        "Iₚ = 13 × 5.0 ÷ 260",
+        "**0.25 A**"
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.7.3.4"],
-      "extra": [
-        {
-          "heading": "Tier and scope",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "This content is Higher tier only and Physics only (Separate science) in this course. You do not need to know about laminations or eddy currents in the core."
-            }
-          ]
-        }
+      "spec_codes": [
+        "AQA 4.7.3.4"
       ],
       "worked_example": {
         "exemplar_id": "53c4569f-2ab9-44c9-b5ea-eb315e48e701",
         "source": "AQA jun 2025, Paper 2 (H), Q09.2",
         "marks": 4,
-        "question": "A transformer has 345 turns on the primary coil and 6000 turns on the secondary coil.\nThe potential difference across the secondary coil is 400 kV.\n\nCalculate the potential difference across the primary coil.\nGive your answer in volts.",
-        "answer_points": [
-          "Vₛ = 400 000 V.",
-          "Vₚ ÷ 400 000 = 345 ÷ 6000.",
-          "Vₚ = 0.0575 × 400 000.",
-          "Vₚ = 23 000 V."
+        "question": "Transformers are used to change alternating potential differences.\n\nA transformer has 345 turns on the primary coil and 6000 turns on the secondary coil.\n\nThe potential difference across the secondary coil is 400 kV.\n\n**Calculate the potential difference across the primary coil.**\n\nGive your answer in volts.",
+        "think": [
+          "Change 400 kV to volts first.",
+          "Put the numbers into Vₚ ÷ Vₛ = Nₚ ÷ Nₛ.",
+          "Rearrange for Vₚ and work it out. Fewer primary turns, so expect a smaller p.d."
         ],
-        "tip": "One mark for converting to volts, one for the substitution, one for the rearrangement and one for the answer."
+        "answer_points": [
+          "Vₛ = 400 000 V",
+          "Vₚ ÷ 400 000 = 345 ÷ 6000",
+          "Vₚ = 0.0575 × 400 000",
+          "Vₚ = 23 000 V"
+        ],
+        "tip": "One mark each for the conversion, the substitution, the rearrangement and the answer. The later marks can still be earned if the kV isn't converted."
       }
     },
     "edexcel": {
-      "spec_codes": ["EDEX 13.5", "EDEX 13.6", "EDEX 13.10", "EDEX 13.7P"],
+      "spec_codes": [
+        "EDEX 13.5",
+        "EDEX 13.6",
+        "EDEX 13.10",
+        "EDEX 13.7P"
+      ],
       "worked_example": {
         "exemplar_id": "4b14a50e-3e5d-4f41-87c5-d4013bea080f",
         "source": "EDEXCEL jun 2023, Paper 2 (H), Q10(b)",
         "marks": 3,
-        "question": "A transformer has these values.\nThe number of turns on the primary coil, Nₚ = 800\nThe potential difference across the primary coil, Vₚ = 230 V\nThe number of turns on the secondary coil, Nₛ = 18\n\nCalculate the potential difference across the secondary coil.",
-        "answer_points": [
-          "Substitute: 230 ÷ Vₛ = 800 ÷ 18.",
+        "question": "A transformer has these values.\n\nThe number of turns on the primary coil, Nₚ = 800\nThe potential difference across the primary coil, Vₚ = 230 V\nThe number of turns on the secondary coil, Nₛ = 18\n\n**Calculate the potential difference across the secondary coil.**",
+        "think": [
+          "Write Vₚ ÷ Vₛ = Nₚ ÷ Nₛ with the numbers in.",
           "Rearrange: Vₛ = Vₚ × Nₛ ÷ Nₚ.",
-          "Substitute and evaluate: Vₛ = 18 × 230 ÷ 800 = 5.2 V."
+          "Far fewer secondary turns, so expect a few volts."
         ],
-        "tip": "Using the turns ratio upside down (230 × 800 ÷ 18 ≈ 10 000 V) scores only one mark. A correct answer without working scores full marks."
+        "answer_points": [
+          "Substitute: 230 ÷ Vₛ = 800 ÷ 18",
+          "Rearrange: Vₛ = Vₚ × Nₛ ÷ Nₚ",
+          "Vₛ = 18 × 230 ÷ 800 = 5.175 = 5.2 V"
+        ],
+        "tip": "Using the turns ratio upside down (about 10 000 V) scores only one mark. A correct answer without working scores full marks."
       }
     },
     "ocr": {
-      "spec_codes": ["OCR P4.2g", "OCR P4.2h", "OCR P4.2i", "OCR P8.2f"],
+      "spec_codes": [
+        "OCR P4.2g",
+        "OCR P4.2h",
+        "OCR P4.2i",
+        "OCR P8.2f"
+      ],
       "worked_example": {
         "exemplar_id": "9e495e6b-795b-4aad-97be-854e6bf38985",
         "source": "OCR jun 2025, Paper 2, Q20(c)(ii)",
         "marks": 3,
-        "question": "A games console has a transformer built into its power cord.\nThe transformer decreases the potential difference of the mains supply from 230 V to 12.1 V.\nThe current in the primary coil of the transformer is 0.51 A.\n\nCalculate the current in the secondary coil of the transformer.\nAssume the transformer is 100% efficient.",
-        "answer_points": [
-          "Select and substitute: 230 × 0.51 = 12.1 × current.",
-          "Rearrange: current = (230 × 0.51) ÷ 12.1.",
-          "Evaluate: 9.7 A."
+        "question": "A games console has a transformer built into its power cord.\n\nThe transformer needs to decrease the potential difference of the mains supply from 230 V to 12.1 V.\n\nThe current in the primary coil of the transformer is 0.51 A.\n\n**Calculate the current in the secondary coil of the transformer.**\n\nAssume the transformer is 100% efficient.",
+        "think": [
+          "100% efficient: power in = power out, so Vₚ × Iₚ = Vₛ × Iₛ.",
+          "Put in the numbers and rearrange for the secondary current.",
+          "It steps down, so expect a bigger current than 0.51 A."
         ],
-        "tip": "Substitution and rearrangement can be in any order. Check the answer line first: 9.7 A gains all three marks."
+        "answer_points": [
+          "230 × 0.51 = 12.1 × current",
+          "Current = (230 × 0.51) ÷ 12.1",
+          "Current = 9.7 A"
+        ],
+        "tip": "Substitution and rearrangement can be in either order. The right answer on the answer line gains all three marks."
       },
       "extra": [
         {
-          "heading": "(Higher tier) Practical: secondary p.d. and number of turns",
+          "heading": "Building a model transformer",
+          "stop": {
+            "emoji": "🔬",
+            "word": "Test the ratio"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "You can test how the secondary p.d. depends on the number of turns on the secondary coil."
+              "text": "(Higher tier) Your course asks how to build a simple transformer in the lab and check the turns ratio with it."
             },
             {
               "type": "steps",
               "items": [
                 {
                   "lead": "Build",
-                  "text": "Wind a primary coil and a secondary coil of insulated wire around a soft iron rod."
+                  "text": "Wind two coils of insulated wire round an iron core. Choose the turns for the ratio you want."
                 },
                 {
                   "lead": "Connect",
-                  "text": "Connect the primary coil to an a.c. supply. Connect a voltmeter across the secondary coil."
+                  "text": "Connect the primary to a low-voltage **a.c.** supply and a voltmeter across the secondary.",
+                  "why": "A d.c. supply would induce nothing."
                 },
                 {
                   "lead": "Measure",
-                  "text": "Change the number of turns on the secondary coil. Record the secondary p.d. each time."
+                  "text": "Change the turns on the secondary and record the secondary p.d. each time. Keep the supply and the primary turns the same."
                 },
                 {
-                  "lead": "Control",
-                  "text": "Keep the p.d. of the supply and the number of turns on the primary coil the same."
+                  "lead": "Compare",
+                  "text": "Work out Vₛ ÷ Vₚ and Nₛ ÷ Nₚ for each result. If they match, the data supports the equation."
                 }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Real transformers waste a little energy, so measured outputs are often a bit below what the equation predicts."
             }
           ]
         }
@@ -468,66 +756,54 @@
       "worked_example": {
         "exemplar_id": "d6c76ae4-d99f-4eb2-aeab-092e62fdef9c",
         "source": "CAMBRIDGE jun 2024, Paper 42, Q7(b)(i)",
-        "question": "A step-down transformer is supplied with a mains voltage of 240 V. The output power of the transformer is 45 W. The transformer is 100% efficient.\nCalculate the input current to the transformer.",
         "marks": 3,
-        "answer_points": [
-          "Power in the primary coil equals power in the secondary coil, so Vₚ × Iₚ = 45 W.",
-          "Iₚ = 45 ÷ 240.",
-          "Iₚ = 0.19 A."
+        "question": "A step-down transformer is supplied with a mains voltage of 240 V. The output power of the transformer is 45 W. The transformer is 100% efficient.\n\n**Calculate the input current to the transformer.**",
+        "think": [
+          "100% efficient, so the input power is 45 W too.",
+          "Input power = Vₚ × Iₚ.",
+          "Rearrange for Iₚ and divide."
         ],
-        "tip": "For a 100% efficient transformer, input power equals output power."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "A simple transformer has two coils of insulated wire wound on the same **soft-iron core**. The coils are not connected to each other.",
-                "The soft-iron core is used because it magnetises and demagnetises easily. It carries the changing magnetic field from the primary coil to the secondary coil.",
-                "The p.d. induced in the secondary coil is an induced **e.m.f.**",
-                "In the National Grid, step-up transformers raise the voltage for transmission, which lowers the current in the cables. Step-down transformers lower it again near homes."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Power in = power out, so Vₚ × Iₚ = 45 W",
+          "Iₚ = 45 ÷ 240",
+          "Iₚ = 0.1875 = 0.19 A"
+        ],
+        "tip": "Saying power in equals power out, or writing Iₚ × Vₚ = 45, earns the first mark on its own."
+      }
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 6.17P", "IGCSE 6.19P", "IGCSE 6.20P", "IGCSE 6.18P"],
+      "spec_codes": [
+        "IGCSE 6.17P",
+        "IGCSE 6.19P",
+        "IGCSE 6.20P",
+        "IGCSE 6.18P"
+      ],
       "worked_example": {
-        "exemplar_id": "4caa31c1-df83-4f15-9322-bd7170fa5361",
-        "source": "EDEXCEL jan 2021, Paper 2 (P), Q5(a)(iii)",
-        "question": "A step-down transformer has an input voltage of 275 kV and an output voltage of 230 V. The transformer has an output current of 95 A.\nCalculate the input current to the transformer.\nAssume the transformer is 100% efficient.",
-        "marks": 3,
-        "answer_points": [
-          "Substitute into Vₚ × Iₚ = Vₛ × Iₛ: 275 000 × Iₚ = 230 × 95.",
-          "Rearrange: Iₚ = (230 × 95) ÷ 275 000.",
-          "Iₚ = 0.079 A."
+        "exemplar_id": "483f7c95-c3ac-4a24-a2f6-ceb3b717e15f",
+        "source": "EDEXCEL jun 2022, Paper 2 (PR), Q5(a)",
+        "marks": 4,
+        "question": "Electricity is carried from a power station to a distant town by a transmission line.\n\nThere is a step-up transformer at the power station end of the transmission line and a step-down transformer at the town.\n\n**Explain why step-up transformers and step-down transformers are used in this way.**",
+        "think": [
+          "What does the step-up transformer do to the voltage, and so to the current?",
+          "Why does a smaller current in the line help?",
+          "Why must the voltage come down again before the town?"
         ],
-        "tip": "Change kV to V before substituting. Forgetting a power of ten loses a mark."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Step-up transformers at the power station raise the voltage, so the current in the transmission cables is lower and less energy is wasted as heat.",
-                "Step-down transformers near homes lower the voltage to a level that is safe to use."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "The step-up transformer increases the voltage (or the step-down transformer decreases it).",
+          "The step-up transformer reduces the current.",
+          "A lower current means lower heating, so less energy is lost.",
+          "The town needs a low voltage for safety, and so appliances work correctly."
+        ],
+        "tip": "Each of the four ideas is a separate mark; the safety reason for stepping down is one of them."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-08",
     "spec_point_ids": [
       "a68da0a9-2bb1-4b04-a0b8-ca93fffa780e",
       "1921039c-2987-4eda-98e3-9d84b3fb8222",
@@ -544,9 +820,7 @@
       "4b14a50e-3e5d-4f41-87c5-d4013bea080f",
       "9e495e6b-795b-4aad-97be-854e6bf38985",
       "d6c76ae4-d99f-4eb2-aeab-092e62fdef9c",
-      "4caa31c1-df83-4f15-9322-bd7170fa5361"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+      "483f7c95-c3ac-4a24-a2f6-ceb3b717e15f"
+    ]
   }
 }

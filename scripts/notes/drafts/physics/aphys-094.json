@@ -3,68 +3,207 @@
   "concept_id": "aphys-094",
   "subject": "physics",
   "title": "The nature of light and matter waves",
-  "key_idea": "Light was first seen as particles, then as waves, then as both. Young's fringes and Maxwell's equations favoured waves. Black-body radiation and the photoelectric effect needed quanta. De Broglie then gave matter a wavelength, which electron microscopes use.",
+  "key_idea": "Light was first thought to be particles, then shown to be an electromagnetic wave. Photoelectricity showed it also arrives as photons. De Broglie turned this round: particles such as electrons have a wavelength λ = h ÷ p, which electron microscopes use.",
   "sections": [
     {
-      "heading": "Newton, Huygens and Young",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Two rival theories of light competed for over a century. This section compares them and explains why one was preferred."
+          "text": "Is light a stream of particles or a wave? Physicists argued about it for 300 years. The answer turned out to be both, and the same is true of electrons."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The story in five steps: Newton's particles against Huygens' waves, Young's fringes, Maxwell's electromagnetic waves, Planck and Einstein's quanta, and de Broglie's matter waves.",
+            "stops": [
+              {
+                "emoji": "🎱",
+                "label": "Newton v Huygens",
+                "word": "Particles or waves"
+              },
+              {
+                "emoji": "🌈",
+                "label": "Young",
+                "word": "Fringes"
+              },
+              {
+                "emoji": "📡",
+                "label": "Maxwell and Hertz",
+                "word": "EM waves"
+              },
+              {
+                "emoji": "💡",
+                "label": "Planck and Einstein",
+                "word": "Quanta"
+              },
+              {
+                "emoji": "🌊",
+                "label": "de Broglie",
+                "word": "Matter waves"
+              }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Corpuscle",
+              "meaning": "Newton's name for a tiny particle of light."
+            },
+            {
+              "term": "Wavefront",
+              "meaning": "A line joining points on a wave that are in step."
+            },
+            {
+              "term": "Quantum",
+              "meaning": "A fixed amount of energy, E = hf, in which radiation is emitted."
+            },
+            {
+              "term": "Photon",
+              "meaning": "Einstein's packet of light energy, hf, that acts like a particle."
+            },
+            {
+              "term": "De Broglie wavelength",
+              "meaning": "The wavelength of a moving particle: λ = h ÷ p."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Whose idea was the photon?",
+          "options": [
+            "Einstein's",
+            "Newton's",
+            "Huygens'"
+          ],
+          "answer": 0,
+          "right": "Right. Einstein used photons to explain photoelectricity, long after Newton and Huygens.",
+          "wrong": "Not quite. Look at the trail: who comes near the end?"
+        }
+      ]
+    },
+    {
+      "heading": "Particles or waves",
+      "stop": {
+        "emoji": "🎱",
+        "word": "Two old models"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In the late 1600s, Newton and Huygens gave two different models of light. Both could explain reflection and refraction, but they disagreed about the speed of light in glass."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🎱",
+              "lead": "Newton's corpuscular theory:",
+              "text": "light is a stream of tiny particles called **corpuscles**."
+            },
+            {
+              "emoji": "🌊",
+              "lead": "Huygens' wave theory:",
+              "text": "light is a wave. Every point on a wavefront sends out **secondary wavelets**, and the new wavefront is the line touching them all."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "How each explains refraction"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Newton: arrive",
+              "text": "A corpuscle reaches the boundary between air and glass."
+            },
+            {
+              "lead": "Newton: pulled in",
+              "text": "A **short-range force of attraction** from the glass pulls it towards the surface. Its velocity component **at right angles** to the surface increases. The component **along** the surface doesn't change."
+            },
+            {
+              "lead": "Newton: result",
+              "text": "It bends **towards the normal** and travels **faster** in glass."
+            },
+            {
+              "lead": "Huygens",
+              "text": "The wavelets slow down in glass, so the wavefront swings round and bends towards the normal. Light travels **slower** in glass."
+            }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "A sorting activity. Sort each statement into Newton's corpuscular theory or Huygens' wave theory.",
+            "alt": "Sort each statement into Newton's corpuscular theory or Huygens' wave theory.",
             "prompt": "Which theory does each statement belong to?",
-            "groups": ["Newton's corpuscular theory", "Huygens' wave theory"],
+            "groups": [
+              "Newton's corpuscles",
+              "Huygens' waves"
+            ],
             "items": [
               {
                 "text": "Light is a stream of tiny particles",
                 "group": 0
               },
               {
-                "text": "Light is a wave spreading out from a source",
-                "group": 1
-              },
-              {
                 "text": "Light speeds up when it enters glass",
                 "group": 0
+              },
+              {
+                "text": "An attraction to the surface bends the light",
+                "group": 0
+              },
+              {
+                "text": "Every point on a wavefront sends out wavelets",
+                "group": 1
               },
               {
                 "text": "Light slows down when it enters glass",
                 "group": 1
               },
               {
-                "text": "Straight-line travel and sharp shadows were explained easily",
-                "group": 0
-              },
-              {
-                "text": "Every point on a wavefront is a source of secondary wavelets",
+                "text": "Light should spread round the edges of obstacles",
                 "group": 1
               }
             ]
           }
         },
         {
-          "type": "list",
-          "items": [
-            "**Newton's theory:** light is a stream of tiny particles, called corpuscles. It explained reflection, and the straight-line travel that gives sharp shadows.",
-            "**Huygens' theory:** light is a wave. Each point on a wavefront sends out secondary wavelets, and the new wavefront is their envelope. It explained reflection and refraction.",
-            "The two theories disagree on refraction: Newton's needed light to speed up in a denser medium, and Huygens' needed it to slow down."
-          ]
-        },
-        {
           "type": "subheading",
-          "text": "Why Newton's theory was preferred"
+          "text": "Why Newton won at first"
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "It explained sharp shadows and straight-line travel simply. Waves were expected to bend round obstacles, and the effect is hard to see because the wavelength of light is so small.",
-            "Newton's reputation carried great weight.",
-            "At the time the speed of light could not be measured in a dense medium, so the disagreement over refraction could not be tested."
+            {
+              "emoji": "👑",
+              "lead": "Reputation:",
+              "text": "Newton was the most famous scientist of his day."
+            },
+            {
+              "emoji": "🔦",
+              "lead": "Sharp shadows:",
+              "text": "particles travel in straight lines. Waves should bend round obstacles, but light's wavelength is so tiny the bending was hard to see."
+            },
+            {
+              "emoji": "❓",
+              "lead": "No test:",
+              "text": "nobody could yet measure the speed of light in water or glass, so the disagreement couldn't be settled."
+            }
           ]
         },
         {
@@ -72,147 +211,419 @@
           "text": "Young's double slits"
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "Around 1800, Young shone light through two narrow slits close together. On a screen he saw a pattern of bright and dark **fringes**."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Light passing through two close slits gives a pattern of bright and dark **fringes**.",
-            "Light from the two slits overlaps and superposes. Where the waves arrive in step they reinforce and the fringe is bright. Where they arrive out of step they cancel and the fringe is dark.",
-            "Particles cannot easily give dark places where light from two slits meets. So the fringes are strong evidence for waves.",
-            "Huygens' theory was accepted only slowly. Newton's authority was great, and the fringes are hard to see because the slits must be very close together."
+            {
+              "emoji": "☀️",
+              "lead": "Bright fringe:",
+              "text": "waves from the two slits arrive **in phase** and reinforce."
+            },
+            {
+              "emoji": "🌑",
+              "lead": "Dark fringe:",
+              "text": "they arrive **in antiphase** and cancel."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "What it means:",
+              "text": "adding light to light to get darkness is **interference**. Only waves do that, so the fringes are evidence for Huygens."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "list",
           "items": [
-            "Newton: particles. Huygens: waves.",
-            "Newton's theory was preferred for its simple account of shadows, and for his reputation.",
-            "Young's fringes can only be explained by interfering waves."
+            "The wave theory was still accepted only slowly. Newton's authority was huge, and the fringes are faint and hard to see.",
+            "In 1850 **Foucault** measured light travelling **slower in water** than in air. That is what Huygens predicted and the opposite of Newton, so the corpuscular theory was dropped."
           ]
+        },
+        {
+          "type": "tip",
+          "text": "For Newton's refraction, the force is a **short-range attraction** towards the surface. Mark schemes don't accept gravity as that force."
+        },
+        {
+          "type": "quick-check",
+          "q": "At a dark fringe, how do the waves from the two slits arrive?",
+          "options": [
+            "In antiphase, so they cancel",
+            "In phase, so they add",
+            "They never reach that point"
+          ],
+          "answer": 0,
+          "right": "Right. Half a cycle out of step, they cancel and leave darkness.",
+          "wrong": "Not quite. Dark means the waves undo each other. How must they line up?"
         }
       ]
     },
     {
       "heading": "Electromagnetic waves",
+      "stop": {
+        "emoji": "📡",
+        "word": "Maxwell, Hertz, Fizeau"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Maxwell showed that light is one kind of electromagnetic wave. This section covers his result and the experiments that tested it."
+          "text": "In the 1860s Maxwell showed that light is an **electromagnetic wave**. Hertz and Fizeau then supplied the evidence."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "An electromagnetic wave is a **transverse** wave of oscillating electric and magnetic fields.",
-            "The two fields are at right angles to each other and to the direction the wave travels.",
-            "It needs no medium and travels through a vacuum."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Maxwell's speed of electromagnetic waves in a vacuum",
-          "formula": "c = 1 ÷ √(μ₀ε₀)",
-          "arrows": [
             {
-              "point": "c",
-              "label": "Speed in a vacuum (m/s)"
+              "emoji": "↕️",
+              "lead": "Transverse:",
+              "text": "an oscillating **electric field** and an oscillating **magnetic field**."
             },
             {
-              "point": "μ₀",
-              "label": "Permeability of free space (H/m)"
+              "emoji": "📐",
+              "lead": "At right angles:",
+              "text": "the two fields are perpendicular to each other and to the direction the wave travels."
             },
             {
-              "point": "ε₀",
-              "label": "Permittivity of free space (F/m)"
+              "emoji": "🤝",
+              "lead": "In phase:",
+              "text": "the two fields reach their peaks together."
+            },
+            {
+              "emoji": "🌌",
+              "lead": "No medium:",
+              "text": "it travels through a vacuum."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "equation",
+          "label": "Speed of electromagnetic waves in a vacuum",
+          "formula": "c = 1 ÷ √(μ₀ε₀)",
+          "arrows": [
+            {
+              "point": "c",
+              "label": "Speed in a vacuum (m s⁻¹)"
+            },
+            {
+              "point": "μ₀",
+              "label": "Permeability of free space (H m⁻¹)"
+            },
+            {
+              "point": "ε₀",
+              "label": "Permittivity of free space (F m⁻¹)"
+            }
+          ]
+        },
+        {
+          "type": "rows",
           "items": [
-            "ε₀ relates to the **electric field strength** due to a charged object in free space.",
-            "μ₀ relates to the **magnetic flux density** due to a current-carrying wire in free space.",
-            "Putting in the measured values gives 3.00 × 10⁸ m/s, the speed of light. So light is an electromagnetic wave."
+            {
+              "emoji": "⚡",
+              "lead": "ε₀",
+              "text": "relates to the **electric field strength** due to a charged object in free space."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "μ₀",
+              "text": "relates to the **magnetic flux density** due to a current-carrying wire in free space."
+            },
+            {
+              "emoji": "🎯",
+              "lead": "Put in their values",
+              "text": "and c comes out as the measured speed of light. So light must be an electromagnetic wave."
+            }
           ]
         },
         {
           "type": "subheading",
-          "text": "Hertz and radio waves"
+          "text": "Hertz makes radio waves"
         },
         {
           "type": "list",
           "items": [
-            "Hertz made radio waves with a spark across a gap and detected them with a loop of wire a distance away.",
-            "He measured their wavelength from standing waves formed by reflection. With the frequency known he found the speed from v = fλ.",
-            "The speed was the same as that of light. The waves also reflected, refracted and diffracted like light. This confirmed Maxwell."
+            "Hertz made an oscillating current in a transmitter, with a high voltage across a spark gap.",
+            "A **loop** of wire some distance away gave a small spark too. The wave's changing magnetic field gives a **changing flux** through the loop, which **induces an emf**. That shows the magnetic part of the wave.",
+            "A straight rod lined up with the transmitter picks up the changing electric field. That shows the electric part.",
+            "He reflected the waves off a metal sheet to make **stationary waves**. Nodes are half a wavelength apart, so measuring their spacing gives λ. Then c = fλ."
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A transmitter works at **200 MHz**. The nodes of the stationary wave are **0.75 m** apart.",
+            "λ = 2 × 0.75 = 1.5 m",
+            "c = fλ = 200 × 10⁶ × 1.5 = **3.0 × 10⁸ m s⁻¹**, the speed of light."
           ]
         },
         {
           "type": "subheading",
-          "text": "Fizeau and the speed of light"
+          "text": "Fizeau's toothed wheel"
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Send.",
-              "text": "A beam passes through a gap in a toothed wheel and travels a long distance d to a mirror."
+              "lead": "Out",
+              "text": "Light passes through a gap in a spinning toothed wheel and travels a distance d to a far mirror."
             },
             {
-              "lead": "Return.",
-              "text": "The reflected beam returns to the wheel. If the wheel has turned so that a tooth now blocks the gap, the light is cut off."
+              "lead": "Back",
+              "text": "It returns through the same part of the wheel. Speed the wheel up until the returning light is **just blocked**: the gap has moved on and a tooth is in the way."
             },
             {
-              "lead": "Calculate.",
-              "text": "The light's round trip of 2d takes the same time as the wheel takes to turn through one gap to the next tooth. So c = 2d ÷ t."
+              "lead": "Time",
+              "text": "With n teeth and f turns a second, the wheel turns from a gap to the next tooth in t = 1 ÷ (2nf). The light's trip of 2d takes this time.",
+              "why": "So c = 2d ÷ t = 4dnf."
             }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "The result showed that light has a finite speed of about 3 × 10⁸ m/s. This matched the speed Maxwell later predicted for electromagnetic waves."
+          "type": "worked",
+          "items": [
+            "A wheel with **400 teeth** first blocks the returning light at **37.5 turns a second**. The mirror is **5.0 km** away.",
+            "t = 1 ÷ (2 × 400 × 37.5) = 3.33 × 10⁻⁵ s",
+            "c = 2d ÷ t = 4dnf = 4 × 5000 × 400 × 37.5 = **3.0 × 10⁸ m s⁻¹**"
+          ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Maxwell: c = 1 ÷ √(μ₀ε₀), the same as the speed of light.",
-            "Hertz found radio waves travel at the speed of light.",
-            "Fizeau showed that the speed of light is finite and very large."
-          ]
+          "type": "paragraph",
+          "text": "Fizeau showed the speed of light is finite and huge. It matched Maxwell's value, and Hertz found radio waves travel at the same speed. Light and radio waves are the same kind of wave."
+        },
+        {
+          "type": "quick-check",
+          "q": "In c = 1 ÷ √(μ₀ε₀), what would happen to c if ε₀ were four times bigger?",
+          "options": [
+            "c would halve",
+            "c would be four times smaller",
+            "c would double"
+          ],
+          "answer": 0,
+          "right": "Right. c depends on 1 ÷ √ε₀, and √4 = 2.",
+          "wrong": "Not quite. Mind the square root."
         }
       ]
     },
     {
-      "heading": "The discovery of photoelectricity",
+      "heading": "Quanta and photons",
+      "stop": {
+        "emoji": "💡",
+        "word": "Energy in lumps"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Two problems showed that classical wave theory was incomplete. This section covers them and Einstein's answer."
+          "text": "By 1900 the wave theory seemed complete. Then two results broke it: the light from hot objects, and photoelectricity."
         },
         {
           "type": "subheading",
           "text": "Black-body radiation"
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "A **black body** absorbs all radiation that falls on it, and is the perfect emitter. Its spectrum has a peak, and where that peak sits depends only on its temperature."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "The ultraviolet catastrophe",
+            "alt": "Relative intensity against wavelength in micrometres for a black body at 5000 K. The measured curve rises from near zero at 0.2 μm to a peak of 1.0 at 0.6 μm, then falls to 0.37 at 1.2 μm and 0.01 at 4 μm. The classical prediction is 1.85 at 1.15 μm, 0.64 at 1.5 μm and 0.01 at 4 μm, and keeps rising as wavelength gets shorter.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "wavelength in μm",
+                "min": 0,
+                "max": 4,
+                "step": 1
+              },
+              "y": {
+                "title": "relative intensity",
+                "min": 0,
+                "max": 2.5,
+                "step": 0.5
+              },
+              "curve": true,
+              "series": [
+                {
+                  "name": "experiment",
+                  "points": [
+                    [
+                      0.2,
+                      0.02
+                    ],
+                    [
+                      0.3,
+                      0.26
+                    ],
+                    [
+                      0.4,
+                      0.68
+                    ],
+                    [
+                      0.5,
+                      0.95
+                    ],
+                    [
+                      0.6,
+                      1.0
+                    ],
+                    [
+                      0.7,
+                      0.92
+                    ],
+                    [
+                      0.8,
+                      0.8
+                    ],
+                    [
+                      1.0,
+                      0.56
+                    ],
+                    [
+                      1.2,
+                      0.37
+                    ],
+                    [
+                      1.5,
+                      0.21
+                    ],
+                    [
+                      2.0,
+                      0.09
+                    ],
+                    [
+                      2.5,
+                      0.04
+                    ],
+                    [
+                      3.0,
+                      0.02
+                    ],
+                    [
+                      4.0,
+                      0.01
+                    ]
+                  ]
+                },
+                {
+                  "name": "classical theory",
+                  "points": [
+                    [
+                      1.15,
+                      1.85
+                    ],
+                    [
+                      1.2,
+                      1.56
+                    ],
+                    [
+                      1.3,
+                      1.13
+                    ],
+                    [
+                      1.5,
+                      0.64
+                    ],
+                    [
+                      2.0,
+                      0.2
+                    ],
+                    [
+                      2.5,
+                      0.08
+                    ],
+                    [
+                      3.0,
+                      0.04
+                    ],
+                    [
+                      4.0,
+                      0.01
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "A hot object emits radiation over a range of wavelengths. An ideal absorber and emitter is called a **black body**.",
-            "Classical theory predicted that the intensity would rise without limit at short wavelengths. This was called the **ultraviolet catastrophe**.",
-            "Real measurements show the intensity peaks and then falls at short wavelengths.",
-            "Planck solved it by supposing that radiation is emitted only in discrete packets of energy, called **quanta**."
+            {
+              "emoji": "🤝",
+              "lead": "Long wavelengths:",
+              "text": "theory and experiment agree."
+            },
+            {
+              "emoji": "💥",
+              "lead": "Short wavelengths:",
+              "text": "classical theory says the intensity goes up **without limit**. That is the **ultraviolet catastrophe**."
+            },
+            {
+              "emoji": "⛰️",
+              "lead": "Experiment:",
+              "text": "the intensity reaches a **peak**, then falls towards zero."
+            }
           ]
         },
         {
-          "type": "subheading",
-          "text": "The photoelectric effect"
+          "type": "equation",
+          "label": "Planck's quantum",
+          "formula": "E = hf",
+          "arrows": [
+            {
+              "point": "E",
+              "label": "Energy of one quantum (J)"
+            },
+            {
+              "point": "h",
+              "label": "Planck constant, 6.63 × 10⁻³⁴ J s"
+            },
+            {
+              "point": "f",
+              "label": "Frequency (Hz)"
+            }
+          ]
         },
         {
           "type": "paragraph",
-          "text": "Light shone on a clean metal surface can release electrons. Experiments showed three results that wave theory could not explain."
+          "text": "Planck's fix: radiation is emitted only in **quanta**, each of energy hf. High-frequency quanta are big and rarely emitted, so the curve turns down at short wavelengths."
         },
         {
-          "type": "list",
-          "items": [
-            "No electrons are emitted below a **threshold frequency**, however intense the light is. Wave theory says enough intensity should always work.",
-            "Emission starts at once, even in dim light. Wave theory says energy should take time to build up.",
-            "The maximum kinetic energy of the electrons depends on frequency, not intensity. Wave theory says more intensity gives more energy."
+          "type": "tip",
+          "text": "Planck's idea is **quanta** with E = hf. Calling them photons gets no mark: photons were Einstein's later step."
+        },
+        {
+          "type": "subheading",
+          "text": "Photoelectricity"
+        },
+        {
+          "type": "paragraph",
+          "text": "Shine radiation on a clean metal and electrons can be emitted. The photoelectric note teaches hf = φ + Eₖ(max) in full. Here you need why it broke the wave theory, and what Einstein's answer means."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "What is seen",
+            "Wave theory expects",
+            "Einstein's photons explain it"
+          ],
+          "rows": [
+            [
+              "No emission below a **threshold frequency**, however bright",
+              "Bright enough light should always work",
+              "One photon gives its energy hf to one electron. Below threshold hf < φ, so none escape."
+            ],
+            [
+              "Emission starts **at once**, even in dim light",
+              "A delay while energy builds up",
+              "One photon is enough, the moment it arrives"
+            ],
+            [
+              "Eₖ(max) depends on **frequency**, not intensity",
+              "Brighter light, faster electrons",
+              "Each photon has energy hf. Brighter light means more photons, not bigger ones."
+            ]
           ]
         },
         {
@@ -221,76 +632,82 @@
           "formula": "hf = φ + Eₖ(max)",
           "arrows": [
             {
-              "point": "h",
-              "label": "Planck constant, 6.63 × 10⁻³⁴ J s"
-            },
-            {
-              "point": "f",
-              "label": "Frequency of the radiation (Hz)"
-            },
-            {
               "point": "φ",
               "label": "Work function of the metal (J)"
             },
             {
               "point": "Eₖ(max)",
-              "label": "Maximum kinetic energy of an electron (J)"
+              "label": "Most kinetic energy an electron gets (J)"
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Light arrives as **photons**, each of energy hf.",
-            "One photon gives all its energy to one electron. If hf is less than φ, no electron escapes.",
-            "More intense light means more photons, so more electrons, but the same maximum energy.",
-            "This shows that electromagnetic radiation behaves as particles as well as waves."
-          ]
+          "type": "paragraph",
+          "text": "The significance: electromagnetic radiation travels as **photons** as well as waves. Interference needs the wave picture; photoelectricity needs the particle one."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Planck: energy is emitted in quanta, which fixes the ultraviolet catastrophe.",
-            "Wave theory fails on threshold frequency, instant emission and maximum energy.",
-            "Einstein: light is photons of energy hf."
-          ]
+          "type": "quick-check",
+          "q": "Compared with a quantum of red light, a quantum of ultraviolet carries:",
+          "options": [
+            "More energy",
+            "Less energy",
+            "The same energy"
+          ],
+          "answer": 0,
+          "right": "Right. Ultraviolet has a higher frequency, and E = hf.",
+          "wrong": "Not quite. Which has the higher frequency? Then use E = hf."
         }
       ]
     },
     {
-      "heading": "Wave–particle duality",
+      "heading": "Matter waves",
+      "stop": {
+        "emoji": "🌊",
+        "word": "Particles as waves"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "If waves can behave as particles, particles may behave as waves. De Broglie proposed that they do."
+          "text": "If waves can act as particles, can particles act as waves? In 1924 de Broglie said yes: every moving particle has a wavelength."
         },
         {
           "type": "equation",
-          "label": "De Broglie wavelength",
+          "label": "De Broglie's hypothesis",
           "formula": "p = h ÷ λ",
           "arrows": [
             {
               "point": "p",
-              "label": "Momentum of the particle (kg m/s)"
+              "label": "Momentum of the particle (kg m s⁻¹)"
             },
             {
               "point": "λ",
-              "label": "Wavelength (m)"
+              "label": "Its wavelength (m)"
             }
           ]
         },
         {
+          "type": "subheading",
+          "text": "For an electron sped up by a pd"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "½mv² = eV, so (mv)² = 2meV and p = √(2meV)",
+            "Put it into λ = h ÷ p:"
+          ]
+        },
+        {
           "type": "equation",
-          "label": "Wavelength of an electron accelerated through a pd",
+          "label": "Wavelength of an electron accelerated through V",
           "formula": "λ = h ÷ √(2meV)",
           "arrows": [
             {
               "point": "m",
-              "label": "Electron mass (kg)"
+              "label": "Electron mass, 9.11 × 10⁻³¹ kg"
             },
             {
               "point": "e",
-              "label": "Electron charge (C)"
+              "label": "Electron charge, 1.60 × 10⁻¹⁹ C"
             },
             {
               "point": "V",
@@ -299,18 +716,27 @@
           ]
         },
         {
+          "type": "worked",
+          "items": [
+            "Electrons are accelerated through **1200 V**.",
+            "2meV = 2 × 9.11 × 10⁻³¹ × 1.60 × 10⁻¹⁹ × 1200 = 3.498 × 10⁻⁴⁶",
+            "√(3.498 × 10⁻⁴⁶) = 1.870 × 10⁻²³ kg m s⁻¹",
+            "λ = 6.63 × 10⁻³⁴ ÷ (1.870 × 10⁻²³) = **3.55 × 10⁻¹¹ m**"
+          ]
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider activity. Change the accelerating voltage and read the wavelength of the electrons.",
+            "alt": "Change the accelerating pd and read the de Broglie wavelength of the electrons.",
             "inputs": [
               {
                 "id": "V",
                 "label": "Accelerating pd",
                 "unit": "V",
-                "min": 10,
-                "max": 10000,
-                "step": 10,
+                "min": 50,
+                "max": 400,
+                "step": 25,
                 "value": 150
               }
             ],
@@ -325,36 +751,83 @@
           }
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "Electron diffraction"
+        },
+        {
+          "type": "rows",
           "items": [
-            "Electrons fired at a thin crystalline film, such as graphite, are diffracted and form a pattern of **rings**. Particles alone would not do this.",
-            "This is **low-energy electron diffraction**, and it shows that electrons behave as waves.",
-            "A faster electron has more momentum and a shorter wavelength, so the rings are closer to the centre."
+            {
+              "emoji": "💎",
+              "lead": "The experiment:",
+              "text": "a beam of low-energy electrons hits a thin crystal, such as graphite. A screen beyond shows **rings**."
+            },
+            {
+              "emoji": "🌊",
+              "lead": "Why it matters:",
+              "text": "diffraction is a wave effect. The ring sizes fit λ = h ÷ p, so electrons really do behave as waves."
+            },
+            {
+              "emoji": "🏎️",
+              "lead": "Faster electrons:",
+              "text": "more momentum, so a **shorter wavelength**. They diffract less and the rings get **smaller**."
+            },
+            {
+              "emoji": "🐢",
+              "lead": "Slower electrons:",
+              "text": "a longer wavelength, more diffraction, bigger rings."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "A particle of momentum p has wavelength λ = h ÷ p.",
-            "Electron diffraction is direct evidence for matter waves.",
-            "Faster electrons have shorter wavelengths and smaller rings."
+            {
+              "wrong": "λ = h ÷ √(2meV) for a proton with mₑ",
+              "right": "Use the mass of the particle you're given"
+            },
+            {
+              "wrong": "Thinking faster electrons give bigger rings",
+              "right": "Faster means shorter λ, so smaller rings"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A proton and an electron move at the same speed. Which has the longer de Broglie wavelength?",
+          "options": [
+            "The electron",
+            "The proton",
+            "They are the same"
+          ],
+          "answer": 0,
+          "right": "Right. The electron's smaller mass gives it less momentum, and λ = h ÷ p.",
+          "wrong": "Not quite. Same speed, different mass: which has less momentum?"
         }
       ]
     },
     {
       "heading": "Electron microscopes",
+      "stop": {
+        "emoji": "🔬",
+        "word": "Seeing atoms"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A microscope can only show detail about as small as its wavelength. Electrons can have a far shorter wavelength than light."
+          "text": "A microscope can't show detail much smaller than the wavelength it uses. Light's wavelength is thousands of times bigger than an atom. Electrons can do far better."
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "How big a pd?"
+        },
+        {
+          "type": "worked",
           "items": [
-            "To resolve atoms, the wavelength must be about the size of an atom, around 10⁻¹⁰ m.",
-            "From λ = h ÷ √(2meV) this needs an anode voltage of about 150 V.",
-            "Practical microscopes use thousands of volts, so the wavelength is smaller still."
+            "To see atoms you need λ about the size of an atom: **1.0 × 10⁻¹⁰ m**.",
+            "Rearrange λ = h ÷ √(2meV): V = h² ÷ (2meλ²)",
+            "V = (6.63 × 10⁻³⁴)² ÷ (2 × 9.11 × 10⁻³¹ × 1.60 × 10⁻¹⁹ × (1.0 × 10⁻¹⁰)²) = 151 V",
+            "So an anode pd of about **150 V** is enough in principle. Real microscopes use thousands of volts."
           ]
         },
         {
@@ -365,20 +838,35 @@
           "type": "steps",
           "items": [
             {
-              "lead": "Emit and accelerate.",
-              "text": "An electron gun produces electrons, accelerated through a high pd in a vacuum."
+              "lead": "Gun",
+              "text": "Thermionic emission and a high anode pd make a fast beam, in a vacuum."
             },
             {
-              "lead": "Focus.",
-              "text": "Magnetic fields from coils act as lenses and focus the beam onto a very thin sample."
+              "lead": "Condenser lens",
+              "text": "A magnetic coil makes the beam parallel and aims it at the sample."
             },
             {
-              "lead": "Transmit.",
-              "text": "Electrons pass through the thin sample. Thicker or denser parts scatter more."
+              "lead": "Sample",
+              "text": "Electrons pass through a **very thin** sample. Denser parts scatter more and look darker."
             },
             {
-              "lead": "Image.",
-              "text": "Magnetic lenses form an image on a fluorescent screen or detector."
+              "lead": "Objective and projector lenses",
+              "text": "More magnetic coils form a magnified image on a fluorescent screen or detector."
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⬆️",
+              "lead": "Higher anode pd:",
+              "text": "faster electrons, shorter λ, **finer detail**."
+            },
+            {
+              "emoji": "🥖",
+              "lead": "Too thick a sample:",
+              "text": "electrons slow down inside it, so their λ grows and the image blurs."
             }
           ]
         },
@@ -389,38 +877,72 @@
         {
           "type": "list",
           "items": [
-            "A very sharp conducting tip is brought to within about a nanometre of a conducting surface.",
-            "A small pd is applied. Electrons **tunnel** across the gap, even though classically they could not cross it.",
-            "The tunnelling current falls very rapidly as the gap grows, so it is highly sensitive to the tip height.",
-            "The tip scans across the surface. A feedback system moves the tip up and down to keep the current constant, and the tip's movement maps the surface at atomic scale."
+            "A very sharp conducting tip is held about a nanometre above a conducting surface, with a small pd between them.",
+            "Classically electrons can't cross the gap. Because they act as waves, some **tunnel** across, giving a tiny current.",
+            "The current falls very steeply as the gap widens, so it is a sensitive measure of the tip's height.",
+            "**Constant-current mode**: as the tip scans, a feedback system moves it up and down to keep the current fixed. The tip's movement maps the surface.",
+            "**Constant-height mode**: the tip stays at one height and the changing current maps the surface."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Electron microscopes use short de Broglie wavelengths to see fine detail.",
-            "A TEM sends electrons through a thin sample.",
-            "An STM measures the tunnelling current between a tip and a surface."
-          ]
+          "type": "quick-check",
+          "q": "Why must a TEM sample be very thin?",
+          "options": [
+            "So the electrons can pass through it",
+            "So it doesn't conduct",
+            "So it doesn't need a vacuum"
+          ],
+          "answer": 0,
+          "right": "Right. A TEM makes its image from electrons transmitted through the sample.",
+          "wrong": "Not quite. What does the T in TEM stand for?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State two reasons why Newton's corpuscular theory of light was preferred to Huygens' wave theory.",
-      "a": "It explained straight-line travel and sharp shadows simply, whereas waves were expected to bend round obstacles. Newton's reputation and authority were great.",
-      "marks": 2
+      "q": "A proton of mass 1.67 × 10⁻²⁷ kg moves at 2.0 × 10⁵ m s⁻¹. Calculate its de Broglie wavelength.",
+      "a": "p = 1.67 × 10⁻²⁷ × 2.0 × 10⁵ = 3.34 × 10⁻²² kg m s⁻¹. λ = 6.63 × 10⁻³⁴ ÷ (3.34 × 10⁻²²) = 2.0 × 10⁻¹² m.",
+      "marks": 2,
+      "points": [
+        "p = mv = 3.34 × 10⁻²² kg m s⁻¹",
+        "λ = h ÷ p = **2.0 × 10⁻¹² m**"
+      ]
     },
     {
-      "q": "Explain why the photoelectric effect cannot be explained by wave theory and how Einstein explained it.",
-      "a": "Wave theory predicts that any frequency should release electrons if the light is intense enough, that there would be a delay, and that maximum energy would rise with intensity. Observation shows a threshold frequency, instant emission and maximum energy depending on frequency. Einstein: light comes in photons of energy hf; one photon releases one electron if hf is at least the work function.",
-      "marks": 4
+      "q": "An electron and a proton have the same de Broglie wavelength. Which has more kinetic energy? Explain.",
+      "a": "The electron. The same wavelength means the same momentum, p = h ÷ λ. Kinetic energy is p² ÷ 2m, so the particle with the smaller mass, the electron, has more.",
+      "marks": 2,
+      "points": [
+        "Same λ means the **same momentum**.",
+        "Eₖ = p² ÷ 2m, so the **electron**, with the smaller mass, has more kinetic energy."
+      ]
     },
     {
-      "q": "Calculate the de Broglie wavelength of an electron of momentum 1.2 × 10⁻²⁴ kg m/s. (h = 6.63 × 10⁻³⁴ J s)",
-      "a": "λ = h ÷ p = 6.63 × 10⁻³⁴ ÷ 1.2 × 10⁻²⁴ = 5.5 × 10⁻¹⁰ m.",
-      "marks": 2
+      "q": "Calculate the energy of one quantum of radiation of frequency 6.0 × 10¹⁴ Hz.",
+      "a": "E = hf = 6.63 × 10⁻³⁴ × 6.0 × 10¹⁴ = 4.0 × 10⁻¹⁹ J",
+      "marks": 1,
+      "points": [
+        "E = hf = **4.0 × 10⁻¹⁹ J**"
+      ]
+    },
+    {
+      "q": "A TEM is used with a sample that is too thick. Explain why the image is less detailed.",
+      "a": "Electrons lose speed as they pass through the thick sample. Their momentum falls, so their de Broglie wavelength increases and the resolution gets worse.",
+      "marks": 2,
+      "points": [
+        "Electrons **slow down** in the sample.",
+        "Lower momentum gives a **longer wavelength**, so less detail can be resolved."
+      ]
+    },
+    {
+      "q": "In an STM the gap between the tip and the surface is made a little wider. State and explain what happens to the tunnelling current.",
+      "a": "It falls sharply. The chance of an electron tunnelling across the gap drops steeply as the gap widens.",
+      "marks": 2,
+      "points": [
+        "The current **falls sharply**.",
+        "The **probability of tunnelling** drops steeply with gap width."
+      ]
     }
   ],
   "boards": {
@@ -432,13 +954,31 @@
         "AQA 3.12.2.4",
         "AQA 3.12.2.5",
         "AQA 3.12.2.6"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "03402ab4-928b-47cf-98e7-057c6d90a64d",
+        "source": "AQA sample null, Paper 3 (BD), Q02.3",
+        "question": "A narrow beam of electrons is produced by attracting the electrons emitted from a filament wire to a positively charged metal plate which has a small hole in it.\n\nThe potential difference between the filament wire and the metal plate is 4800 V.\n\n**Calculate the de Broglie wavelength of the electrons in the beam.**",
+        "marks": 4,
+        "think": [
+          "The pd gives each electron kinetic energy eV, so ½mv² = eV gives the speed.",
+          "Momentum is mv, and λ = h ÷ mv.",
+          "Or go straight there with λ = h ÷ √(2meV)."
+        ],
+        "answer_points": [
+          "½mv² = eV, so v = √(2eV ÷ m)",
+          "v = √(2 × 1.6 × 10⁻¹⁹ × 4800 ÷ (9.11 × 10⁻³¹)) = **4.1 × 10⁷ m s⁻¹**",
+          "λ = h ÷ mv = 6.63 × 10⁻³⁴ ÷ (9.11 × 10⁻³¹ × 4.1 × 10⁷)",
+          "λ = **1.8 × 10⁻¹¹ m**"
+        ],
+        "tip": "Four marks follow the steps in order: rearrange for v, find v, set up λ = h ÷ mv, then the answer. Show each one."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
     "spec_point_ids": [
       "e6fbb0f6-d987-4969-bcdf-79563c16fb94",
       "39d92a98-20d7-4b73-90ae-94fa3e2d25c1",
@@ -447,8 +987,10 @@
       "36cc3fea-934b-4e10-b9e9-ef05027fb646",
       "81077b17-d4a2-42f9-9804-223580c6017a"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "03402ab4-928b-47cf-98e7-057c6d90a64d"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }

@@ -3,393 +3,402 @@
   "concept_id": "phys-053",
   "subject": "physics",
   "title": "Speed, velocity and distance–time graphs",
-  "key_idea": "Speed is how fast something moves and has no direction. Velocity is speed in a given direction. Average speed is distance divided by time. The gradient of a distance–time graph is the speed.",
+  "key_idea": "**Speed** is distance divided by time, and has no direction. **Velocity** is speed in a given direction. On a distance–time graph, the gradient of the line is the speed.",
   "sections": [
     {
-      "heading": "Distance, displacement, speed and velocity",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "How fast, which way" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers four quantities that describe motion and which of them have a direction."
+          "text": "Everything that moves has a speed. Physics also asks which way it is going. This note shows how to work out speed, and how to read it from a graph."
         },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Distance",
-              "meaning": "How far an object moves. It has no direction, so it is a scalar."
-            },
-            {
-              "term": "Displacement",
-              "meaning": "The distance in a straight line from the start to the finish, with its direction. It is a vector."
-            },
-            {
-              "term": "Speed",
-              "meaning": "How fast an object moves. It has no direction, so it is a scalar."
-            },
-            {
-              "term": "Velocity",
-              "meaning": "The speed of an object in a given direction. It is a vector."
-            }
+            { "term": "Distance", "meaning": "How far an object moves along its path. It has **no direction**." },
+            { "term": "Displacement", "meaning": "How far an object ends up from its start, in a straight line, **with the direction**." },
+            { "term": "Speed", "meaning": "The distance travelled per unit time. It has **no direction**." },
+            { "term": "Velocity", "meaning": "Speed in a **given direction**." }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Two cars can have the same speed but different velocities if they move in different directions.",
-            "If the road bends, the direction changes, so the velocity changes.",
-            "The speed of a moving object is rarely constant, so we often use the average speed."
+            { "emoji": "🔢", "lead": "Scalar:", "text": "a size only. Distance and speed are **scalars**." },
+            { "emoji": "🧭", "lead": "Vector:", "text": "a size and a direction. Displacement and velocity are **vectors**." },
+            { "emoji": "🔄", "lead": "Same speed, new velocity:", "text": "a car that turns a corner at a steady speed changes its velocity, because its direction changes." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Distance and speed are scalars. Displacement and velocity are vectors.",
-            "Velocity is speed in a given direction."
-          ]
+          "type": "paragraph",
+          "text": "Give a displacement as a size and a direction, such as 400 m due east. A walk round a winding path has a bigger distance than its displacement."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort descriptions of motion into scalars and vectors.",
+            "prompt": "Does it give a direction?",
+            "groups": ["Scalar: size only", "Vector: size and direction"],
+            "items": [
+              { "text": "A runner's speed of 5 m/s", "group": 0 },
+              { "text": "A walk of 800 m in total", "group": 0 },
+              { "text": "A train moving at 50 m/s", "group": 0 },
+              { "text": "A plane flying at 230 m/s due south", "group": 1 },
+              { "text": "Ending up 300 m north-west of home", "group": 1 },
+              { "text": "A ball moving at 12 m/s straight up", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Two lorries both travel at 20 m/s, one heading north and one heading south. What is the same for both?",
+          "options": ["Their speed", "Their velocity", "Both their speed and velocity"],
+          "answer": 0,
+          "right": "Right. The speeds match, but the directions don't, so the velocities are different.",
+          "wrong": "Not quite. Velocity includes the direction. Do the lorries go the same way?"
         }
       ]
     },
     {
-      "heading": "Calculating speed",
+      "heading": "Working out speed",
+      "stop": { "emoji": "🧮", "word": "Distance over time" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers the equation linking speed, distance and time."
-        },
-        {
-          "type": "equation",
-          "label": "Speed",
-          "formula": "v = s ÷ t",
-          "arrows": [
-            {
-              "point": "v",
-              "label": "Average speed (m/s)"
-            },
-            {
-              "point": "s",
-              "label": "Distance travelled (m)"
-            },
-            {
-              "point": "t",
-              "label": "Time taken (s)"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "For an object moving at constant speed, rearrange to find the distance travelled in a given time."
+          "text": "This stop gives the speed equation and shows how to use it."
         },
         {
           "type": "equation",
           "label": "Distance travelled",
-          "formula": "s = v × t"
+          "formula": "s = v × t",
+          "arrows": [
+            { "point": "s", "label": "Distance (m)" },
+            { "point": "v", "label": "Speed (m/s)" },
+            { "point": "t", "label": "Time (s)" }
+          ]
         },
+        { "type": "equation", "label": "Speed", "formula": "v = s ÷ t" },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "For motion that is not uniform, the average speed is the total distance divided by the total time.",
-            "Convert all quantities to metres and seconds before you substitute.",
-            "To find a time, rearrange the equation as shown below."
+            "A horse trots **960 m** in **160 s**. Calculate its speed.",
+            "v = s ÷ t",
+            "v = 960 ÷ 160",
+            "v = **6 m/s**"
           ]
         },
         {
-          "type": "equation",
-          "label": "Time taken",
-          "formula": "t = s ÷ v"
+          "type": "worked",
+          "items": [
+            "A drone flies at a steady **13 m/s** for **40 s**. How far does it go?",
+            "s = v × t",
+            "s = 13 × 40",
+            "s = **520 m**"
+          ]
+        },
+        { "type": "subheading", "text": "Average speed" },
+        {
+          "type": "paragraph",
+          "text": "Real speeds keep changing. For a whole trip, use **average speed** = total distance ÷ total time. Stops count in the total time."
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Write the equation.",
-              "text": "v = s ÷ t"
-            },
-            {
-              "lead": "Substitute.",
-              "text": "A cyclist travels 1200 m in 80 s: v = 1200 ÷ 80"
-            },
-            {
-              "lead": "Evaluate.",
-              "text": "v = 15 m/s"
-            }
+            "A bus goes **2000 m** in **250 s**, waits at a stop for **50 s**, then goes **1600 m** in **150 s**.",
+            "Total distance = 2000 + 1600 = 3600 m",
+            "Total time = 250 + 50 + 150 = 450 s",
+            "Average speed = 3600 ÷ 450 = **8 m/s**"
+          ]
+        },
+        { "type": "subheading", "text": "Units first" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📏", "lead": "Kilometres to metres:", "text": "multiply by 1000." },
+            { "emoji": "⏱️", "lead": "Minutes to seconds:", "text": "multiply by 60. One hour is 3600 s." },
+            { "emoji": "🚗", "lead": "km/h to m/s:", "text": "72 km/h means 72 000 m in 3600 s, and 72 000 ÷ 3600 = 20 m/s." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Dividing kilometres by minutes", "right": "Change to metres and seconds first" },
+            { "wrong": "Leaving out the time spent stopped", "right": "Average speed uses the total time" }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the average speed from a distance and a time.",
-            "question": "A cyclist travels {d} m in {t} s. Calculate the average speed of the cyclist.",
+            "alt": "Calculate a distance from a steady speed and a time.",
+            "question": "A car travels at a steady {v} m/s for {t} s. Calculate the distance it travels.",
             "variables": [
-              {
-                "id": "d",
-                "min": 300,
-                "max": 800,
-                "step": 100
-              },
-              {
-                "id": "t",
-                "min": 60,
-                "max": 120,
-                "step": 10
-              }
+              { "id": "v", "min": 23, "max": 31, "step": 4 },
+              { "id": "t", "min": 33, "max": 63, "step": 6 }
             ],
-            "answer": {
-              "formula": "d / t",
-              "unit": "m/s",
-              "decimals": 2
-            },
-            "working": ["v = s ÷ t", "v = {d} ÷ {t}", "v = {answer} m/s"]
+            "answer": { "formula": "v * t", "unit": "m", "decimals": 0 },
+            "working": ["s = v × t", "s = {v} × {t}", "s = {answer} m"]
           }
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "slider",
-            "alt": "Change the speed and the time to see the distance travelled at constant speed.",
-            "inputs": [
-              {
-                "id": "v",
-                "label": "Type of movement",
-                "choices": [
-                  {
-                    "label": "Walking (about 1.5 m/s)",
-                    "value": 1.5
-                  },
-                  {
-                    "label": "Running (about 3 m/s)",
-                    "value": 3
-                  },
-                  {
-                    "label": "Cycling (about 6 m/s)",
-                    "value": 6
-                  }
-                ]
-              },
-              {
-                "id": "t",
-                "label": "Time",
-                "unit": "s",
-                "min": 20,
-                "max": 600,
-                "step": 20,
-                "value": 60
-              }
-            ],
-            "outputs": [
-              {
-                "label": "Distance travelled",
-                "unit": "m",
-                "formula": "v * t",
-                "decimals": 0,
-                "bar": true
-              },
-              {
-                "label": "Distance travelled",
-                "unit": "km",
-                "formula": "v * t / 1000",
-                "decimals": 2
-              }
-            ]
-          }
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Speed is distance divided by time, and distance is speed multiplied by time.",
-            "Average speed is total distance divided by total time."
-          ]
+          "type": "quick-check",
+          "q": "A scooter goes 1.5 km in 5 minutes. Which sum gives its speed in m/s?",
+          "options": ["1.5 ÷ 5", "1500 ÷ 5", "1500 ÷ 300"],
+          "answer": 2,
+          "right": "Yes. 1500 m and 300 s, so the speed is 5 m/s.",
+          "wrong": "Not quite. Change both into metres and seconds first."
         }
       ]
     },
     {
-      "heading": "Measuring speed in the laboratory",
+      "heading": "Measuring speed",
+      "stop": { "emoji": "⏱️", "word": "Time a distance" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers how to measure the speed of an object such as a trolley, a toy car or a ripple."
+          "text": "To measure a speed you need two readings: a distance and a time."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Measuring a speed: mark two points, measure the distance between them, time the object between them, then divide.",
+            "stops": [
+              { "emoji": "📍", "label": "Mark", "word": "Two points" },
+              { "emoji": "📏", "label": "Measure", "word": "The distance" },
+              { "emoji": "⏱️", "label": "Time", "word": "Point to point" },
+              { "emoji": "➗", "label": "Divide", "word": "Distance ÷ time" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📏", "lead": "Short distances:", "text": "a metre rule or a ruler." },
+            { "emoji": "🛞", "lead": "Long distances outside:", "text": "a **tape measure** or a **trundle wheel**." },
+            { "emoji": "⏱️", "lead": "Time by hand:", "text": "a stopwatch or stop clock." },
+            { "emoji": "🔦", "lead": "Time electronically:", "text": "**light gates** and a timer or data logger. The object breaks a beam of light, and the timer records when." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A person takes a moment to react when starting and stopping a stopwatch. Light gates remove this **reaction time**, so they time short events more accurately."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Measure a distance.",
-              "text": "Use a metre rule or marks a set distance apart."
-            },
-            {
-              "lead": "Measure a time.",
-              "text": "Start a stopwatch at the first mark and stop it at the second. Or use a light gate to record the time."
-            },
-            {
-              "lead": "Calculate.",
-              "text": "Divide the distance by the time."
-            },
-            {
-              "lead": "Improve the result.",
-              "text": "Repeat the measurement and calculate an average."
-            }
+            { "lead": "Choose where.", "text": "To find the speed at one place, time the object over a short distance there.", "why": "Over a long stretch you only get the average speed." },
+            { "lead": "Repeat.", "text": "Take each reading several times and find the mean.", "why": "This reduces the effect of random errors." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "A light gate uses a beam of light and records the time it is interrupted.",
-            "To find the speed at the bottom of a slope, measure over a short distance at the bottom.",
-            "Timing the whole slope gives the average speed down the slope, not the speed at the bottom.",
-            "Record readings to a consistent number of decimal places."
-          ]
+          "type": "tip",
+          "text": "Mark schemes for these questions give marks for a distance measured, a time measured, and speed = distance ÷ time. Name the instrument for each one."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Measure a distance and a time, then divide the distance by the time.",
-            "Repeat and average to improve the result."
-          ]
+          "type": "quick-check",
+          "q": "Why do light gates give a more accurate time than a hand-held stopwatch?",
+          "options": ["They remove human reaction time", "They measure the distance too", "They make the object move faster"],
+          "answer": 0,
+          "right": "Right. No one has to press a button, so there is no delay.",
+          "wrong": "Not quite. What slows a person down when using a stopwatch?"
         }
       ]
     },
     {
       "heading": "Distance–time graphs",
+      "stop": { "emoji": "📈", "word": "Slope is speed" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers how to read speed from a distance–time graph."
+          "text": "A distance–time graph shows how far an object has gone at each moment. Its **gradient** (steepness) is the speed."
         },
         {
-          "type": "table",
-          "columns": ["What the line does", "What it shows"],
-          "rows": [
-            ["Horizontal line", "The distance does not change, so the object is stationary."],
-            ["Straight sloping line", "A constant speed."],
-            ["Steeper straight line", "A higher speed."],
-            ["Curved line, getting steeper", "The speed is increasing."],
-            ["Curved line, getting less steep", "The speed is decreasing."]
-          ]
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The speed of an object is the gradient of its distance–time graph.",
-            "To find the gradient, divide the change in distance by the change in time.",
-            "Read the distance and time from the axes and keep the units in metres and seconds.",
-            "(AQA: Higher tier) For a curve, the speed at a time is the gradient of a tangent drawn at that time."
+            { "emoji": "➖", "lead": "Flat line:", "text": "the distance isn't changing, so the object is **at rest**." },
+            { "emoji": "📐", "lead": "Straight sloping line:", "text": "a **constant speed**. Steeper means faster." },
+            { "emoji": "⤴️", "lead": "Curve getting steeper:", "text": "the object is **speeding up** (accelerating)." },
+            { "emoji": "⤵️", "lead": "Curve getting flatter:", "text": "the object is **slowing down** (decelerating)." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Distance–time graph of a journey",
-            "alt": "A distance–time graph of a car journey. The car travels 900 m in 60 s at a steady 15 m/s, is stationary from 60 s to 90 s, then travels faster along a steeper line to 1800 m at 120 s. The line then curves, getting less steep, as the car slows down and stops at 2700 m. A gradient triangle on the first part shows 600 m ÷ 40 s = 15 m/s.",
+            "title": "A cyclist's ride",
+            "alt": "Distance–time graph. The line rises straight from (0 s, 0 m) to (50 s, 200 m), stays flat at 200 m until 80 s, then rises more steeply to (130 s, 550 m). A gradient triangle on the last part runs from (80 s, 200 m) across to 130 s and up to 550 m.",
             "brief": {
               "kind": "line-graph",
-              "x": {
-                "title": "time in s",
-                "min": 0,
-                "max": 180,
-                "step": 20
-              },
-              "y": {
-                "title": "distance in m",
-                "min": 0,
-                "max": 3000,
-                "step": 300
-              },
+              "x": { "title": "time in s", "min": 0, "max": 140, "step": 20 },
+              "y": { "title": "distance in m", "min": 0, "max": 600, "step": 100 },
               "series": [
-                {
-                  "name": "journey",
-                  "points": [
-                    [0, 0],
-                    [60, 900],
-                    [90, 900],
-                    [120, 1800],
-                    [130, 2075],
-                    [140, 2300],
-                    [150, 2475],
-                    [160, 2600],
-                    [170, 2675],
-                    [180, 2700]
-                  ]
-                }
+                { "name": "cyclist", "points": [[0, 0], [50, 200], [80, 200], [130, 550]] }
               ],
               "lines": [
-                {
-                  "from": [20, 300],
-                  "to": [60, 300]
-                },
-                {
-                  "from": [60, 300],
-                  "to": [60, 900]
-                }
+                { "from": [80, 200], "to": [130, 200] },
+                { "from": [130, 200], "to": [130, 550] }
               ]
             }
           }
         },
+        { "type": "subheading", "text": "Finding the gradient" },
         {
-          "type": "key-points",
+          "type": "steps",
           "items": [
-            "Speed is the gradient of a distance–time graph.",
-            "A horizontal line means stationary. A steeper line means a faster speed."
+            { "lead": "Pick two points on the line.", "text": "Choose points far apart where the line crosses clear grid values." },
+            { "lead": "Find the change in distance.", "text": "Read it up the side: the height of the triangle." },
+            { "lead": "Find the change in time.", "text": "Read it along the bottom: the width of the triangle." },
+            { "lead": "Divide.", "text": "Speed = change in distance ÷ change in time." }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Last part of the ride: from (80 s, 200 m) to (130 s, 550 m).",
+            "Change in distance = 550 − 200 = 350 m",
+            "Change in time = 130 − 80 = 50 s",
+            "Speed = 350 ÷ 50 = **7 m/s**"
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "First part: 200 ÷ 50 = 4 m/s.",
+            "From 50 s to 80 s the line is flat, so the cyclist is stopped.",
+            "Average speed for the whole ride: 550 ÷ 130 = 4.2 m/s, to 2 significant figures."
+          ]
+        },
+        { "type": "subheading", "text": "Drawing one from results" },
+        {
+          "type": "list",
+          "items": [
+            "Put **time** on the x-axis and **distance** on the y-axis, with units.",
+            "Choose scales that use most of the grid, and plot each point neatly.",
+            "Join the points with a straight line or a smooth curve, whichever fits."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Line P on a distance–time graph is steeper than line Q. Both are straight. What does that tell you?",
+          "options": ["P is moving faster than Q", "P has travelled further than Q", "P is speeding up"],
+          "answer": 0,
+          "right": "Yes. A steeper gradient means a bigger speed.",
+          "wrong": "Not quite. The gradient is the speed. Is a straight line speeding up?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "The winner of a marathon runs 42 000 m in 5600 s. Calculate the average speed.",
-      "a": "v = 42 000 ÷ 5600 = 7.5 m/s.",
-      "marks": 3
+      "q": "Define velocity.",
+      "a": "Velocity is speed in a given direction.",
+      "marks": 1,
+      "points": ["**Speed** in a given **direction**"]
     },
     {
-      "q": "State the difference between speed and velocity.",
-      "a": "Speed has magnitude only and is a scalar. Velocity is speed in a given direction and is a vector.",
-      "marks": 2
+      "q": "A ferry crosses a bay 4.2 km wide in 15 minutes. Calculate its average speed in m/s.",
+      "a": "4.2 km = 4200 m and 15 minutes = 900 s. Average speed = 4200 ÷ 900 = 4.7 m/s.",
+      "marks": 3,
+      "points": ["4200 m and 900 s", "4200 ÷ 900", "**4.7 m/s**"]
     },
     {
-      "q": "Describe how you could find the average speed of a ball bearing falling through a liquid.",
-      "a": "Measure a distance with a ruler and the time to fall that distance with a stop clock. Use speed = distance ÷ time. Repeat and average.",
-      "marks": 3
+      "q": "A jogger runs at a steady 4 m/s. How long does it take to cover 1.8 km?",
+      "a": "t = s ÷ v = 1800 ÷ 4 = 450 s.",
+      "marks": 2,
+      "points": ["t = 1800 ÷ 4", "**450 s**"]
+    },
+    {
+      "q": "The line on a distance–time graph curves and gets less steep. Describe the motion.",
+      "a": "The object is slowing down (decelerating), because the gradient, which is the speed, is getting smaller.",
+      "marks": 2,
+      "points": ["**Slowing down**", "The gradient (speed) is decreasing"]
+    },
+    {
+      "q": "Describe how you could measure the speed of a snail crawling along a table.",
+      "a": "Mark two points on the table and measure the distance between them with a ruler. Time the snail from one mark to the other with a stopwatch. Speed = distance ÷ time.",
+      "marks": 3,
+      "points": ["Measure a distance with a **ruler**", "Time it with a **stopwatch**", "Speed = distance ÷ time"]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.5.6.1", "AQA T 6.5.4.1"],
       "worked_example": {
-        "exemplar_id": "a0bb04a4-c228-4094-ac54-e15be9995c4f",
-        "source": "AQA jun 2021, Paper 2 (F), Q07.7",
-        "question": "A conveyor belt moves a can at a speed of 1.7 m/s. Calculate the time taken to move the can 3.3 m at this speed. Give your answer to 2 significant figures.",
-        "marks": 4,
-        "answer_points": ["3.3 = 1.7 × t", "t = 3.3 ÷ 1.7", "t = 1.941 s", "t = 1.9 s"],
-        "tip": "The last mark is for rounding to 2 significant figures. A correctly rounded answer from a wrongly used value of the data can still score it."
+        "exemplar_id": "aee38b70-88e7-4d7f-8325-547e3a632a31",
+        "source": "AQA jun 2022, Paper 2 (H), Q03.5",
+        "question": "Two speed cameras are placed some distance apart on a road with bends. They determine the average speed of cars between the cameras.\n\nThe average speed of a car between the cameras and the average velocity of the car between the cameras are different.\n\n**Explain why.**",
+        "marks": 3,
+        "think": [
+          "What does velocity have that speed doesn't?",
+          "What happens to a car's direction on a road with bends?",
+          "Link the change in direction to the velocity."
+        ],
+        "answer_points": [
+          "Velocity is a vector and speed is a scalar: velocity includes direction",
+          "The road is not straight",
+          "So the direction changes, and the velocity changes"
+        ],
+        "tip": "The scheme also accepts the driver changing lanes as a change of direction."
       },
       "extra": [
         {
-          "heading": "Typical speeds and circular motion",
+          "heading": "Tangents and circles (Higher tier)",
+          "stop": { "emoji": "🎯", "word": "Speed at a moment" },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "Typical values are walking about 1.5 m/s, running about 3 m/s and cycling about 6 m/s.",
-                "A typical value for the speed of sound in air is 330 m/s.",
-                "The speed a person can walk, run or cycle depends on age, terrain, fitness and distance travelled.",
-                "(Higher tier) Motion in a circle has constant speed but changing velocity, because the direction keeps changing."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
+              "type": "paragraph",
+              "text": "(Higher tier) When a distance–time line curves, the speed keeps changing. To find the speed at one moment, draw a **tangent**."
+            },
             {
-              "type": "list",
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "A tangent on a curve",
+                "alt": "Distance–time graph of an object speeding up. The curve passes through (0 s, 0 m), (2 s, 2 m), (4 s, 8 m), (6 s, 18 m) and (8 s, 32 m). A straight tangent touches the curve at 4 s and runs from (2 s, 0 m) to (6 s, 16 m).",
+                "brief": {
+                  "kind": "line-graph",
+                  "x": { "title": "time in s", "min": 0, "max": 8, "step": 1 },
+                  "y": { "title": "distance in m", "min": 0, "max": 35, "step": 5 },
+                  "series": [
+                    { "name": "object", "points": [[0, 0], [2, 2], [4, 8], [6, 18], [8, 32]] }
+                  ],
+                  "curve": true,
+                  "lines": [{ "from": [2, 0], "to": [6, 16] }]
+                }
+              }
+            },
+            {
+              "type": "steps",
               "items": [
-                "A displacement is given as a **magnitude** and a **direction**, for example a distance in metres and a compass direction.",
-                "On a route that is not straight, the total distance travelled is greater than the magnitude of the displacement.",
-                "It is not only moving objects that have varying speed. The speed of sound and the speed of the wind also vary.",
-                "To draw a distance–time graph from measurements, plot time on the x-axis and distance on the y-axis, then draw a straight line or smooth curve of best fit."
+                { "lead": "Draw the tangent.", "text": "A straight line that just touches the curve at that time, with the same slope as the curve there." },
+                { "lead": "Make it long.", "text": "Extend it well either side, so its gradient is easy to read." },
+                { "lead": "Find its gradient.", "text": "Pick two points on the tangent and divide the change in distance by the change in time." }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "The tangent at 4 s passes through (2 s, 0 m) and (6 s, 16 m).",
+                "Change in distance = 16 − 0 = 16 m",
+                "Change in time = 6 − 2 = 4 s",
+                "Speed at 4 s = 16 ÷ 4 = **4 m/s**"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "(Higher tier) An object moving in a circle can keep a **constant speed** while its **velocity changes**. Its direction changes all the time, as with a car on a roundabout or a satellite in orbit."
+            },
+            {
+              "type": "quick-check",
+              "q": "(Higher tier) A child rides a carousel horse at a steady speed. Is the child's velocity constant?",
+              "options": ["Yes, because the speed is steady", "No, because the direction keeps changing"],
+              "answer": 1,
+              "right": "Right. Velocity includes direction, and in a circle the direction never stays the same.",
+              "wrong": "Not quite. Velocity has a size and a direction. Which one changes?"
             }
           ]
         }
@@ -398,119 +407,141 @@
     "edexcel": {
       "spec_codes": ["EDEX 2.6", "EDEX 2.7", "EDEX 2.11"],
       "worked_example": {
-        "exemplar_id": "2e9c8e5c-5026-4b3e-9bc9-2ff5836efdeb",
-        "source": "EDEXCEL jun 2018, Paper 1 (F), Q4(c)",
-        "question": "A skier goes down a hill. Describe how her speed at the bottom of the slope could be determined.",
-        "marks": 3,
-        "answer_points": [
-          "Measure a distance at the bottom, or use markers a certain distance apart.",
-          "Start a timer at the first marker.",
-          "Stop the timer at the second marker.",
-          "Use speed = distance ÷ time."
+        "exemplar_id": "3fc87c9b-1ec3-49cb-925a-354f4c826982",
+        "source": "EDEXCEL nov 2020, Paper 1 (H), Q2(b)",
+        "question": "A student lifts a toy car from a bench and places the toy car at the top of a slope.\n\nThe student lets the toy car roll down the slope.\n\n**Describe how the student could find, by experiment, the speed of the toy car at the bottom of the slope.**",
+        "marks": 4,
+        "think": [
+          "Speed needs a distance and a time.",
+          "The speed at the bottom needs a short distance at the bottom, not the whole slope.",
+          "Add one detail that makes it better: a light gate, or repeating and averaging."
         ],
-        "tip": "Any three points score. Using a light gate, not over the whole slope, is also accepted."
+        "answer_points": [
+          "Measure a relevant distance, such as a marked distance along the bench at the bottom, or the length of the car",
+          "Measure the time to travel that distance",
+          "Use speed = distance ÷ time",
+          "A detail, such as using a light gate at the bottom, or repeating and averaging"
+        ],
+        "tip": "Writing only \"record the distance and time it\" scores 2 of the 4 marks. Say which distance and how you time it."
       },
       "extra": [
         {
-          "heading": "Laboratory methods for measuring speed",
+          "heading": "More lab methods",
+          "stop": { "emoji": "🔦", "word": "Gates and tape" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Each method measures a distance and a time, then uses speed = distance ÷ time."
+              "text": "Your course asks for a range of lab methods. Each one still measures a distance and a time."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "**Two light gates**: measure the distance between the gates with a ruler. The electronic timer records the time taken to travel from one gate to the other.",
-                "**One light gate**: fix a card of measured length to the trolley. The timer records how long the card blocks the beam. Speed = length of card ÷ time.",
-                "**Ticker-tape**: the timer prints dots on the tape at equal time intervals. Measure the distance between the dots.",
-                "A video camera, a speed camera or a data logger can also record the time.",
-                "Electronic timing removes human reaction time, so it gives a more accurate time than a hand-operated stopwatch."
+                { "emoji": "🚦", "lead": "Two light gates:", "text": "measure the distance between them. The timer records how long the trolley takes from one to the other." },
+                { "emoji": "🪪", "lead": "One light gate:", "text": "fix a card of known length to the trolley. The timer records how long the card blocks the beam." },
+                { "emoji": "🎞️", "lead": "Ticker tape:", "text": "a timer prints dots on a paper tape at equal time intervals. Wider gaps mean a faster speed." }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A card **4.0 cm** long blocks a light gate for **0.025 s**.",
+                "4.0 cm = 0.040 m",
+                "v = 0.040 ÷ 0.025",
+                "v = **1.6 m/s**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "With one light gate, what two measurements give the speed?",
+              "options": ["The card's length and the time the beam is blocked", "The trolley's mass and the time", "The gate's height and the card's length"],
+              "answer": 0,
+              "right": "Yes. Length ÷ time blocked gives the speed.",
+              "wrong": "Not quite. Speed is always a distance divided by a time."
             }
           ]
         }
       ]
     },
     "ocr": {
-      "spec_codes": ["OCR P2.1a", "OCR P2.1b", "OCR P2.1g"],
+      "spec_codes": ["OCR P2.1a", "OCR P2.1b", "OCR P2.1g", "OCR P2.1e", "OCR P2.1h"],
       "worked_example": {
-        "exemplar_id": "d5e394a6-b6dc-4a80-b581-26756a1418fd",
-        "source": "OCR jun 2025, Paper 2, Q22(b)(ii)",
-        "question": "A student drops a rock into a pond from a height of 1.5 m. The rock makes ripples. Describe how the student uses a metre ruler and a stop clock to determine the speed of the ripples.",
-        "marks": 3,
-        "answer_points": [
-          "Use the metre ruler to measure a set distance the ripple travels.",
-          "Use the stop clock to measure the time for a ripple to travel the set distance.",
-          "Speed = distance travelled ÷ time taken."
+        "exemplar_id": "30a4a353-d941-4b99-9e81-1c8940e6c661",
+        "source": "OCR jun 2022, Paper 1, Q23(a)",
+        "question": "Two students decide to determine the mean speed of cars passing outside their school.\n\n**Describe how the students will take the measurements they need to be able to calculate the mean speed of a car.**",
+        "marks": 4,
+        "think": [
+          "Speed needs a distance and a time, so plan both.",
+          "Say where the distance is, and what you measure it with.",
+          "Say what you time, and what you time it with."
         ],
-        "tip": "Measuring the distance a ripple travels in a set time, or the time it takes to travel a set distance, scores 2 marks. There is a second method using wavelength × frequency."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Outside the laboratory, measure a long distance with a **tape measure** or a **trundle wheel**.",
-                "To find the mean speed of a car, mark two points along the road and measure the distance between them. Use a stopwatch to time the car from one point to the other."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Mark two points along the road",
+          "Measure the distance between the two points",
+          "Use a tape measure or trundle wheel to measure it",
+          "Measure the time the car takes between the two points",
+          "Use a stopwatch or stop clock to measure it"
+        ],
+        "tip": "Any four points score. The scheme gives no mark for a ruler, a speed gun, a camera or light gates here."
+      }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 1.2.1",
-        "CAIE 1.2.2",
-        "CAIE 1.2.3",
-        "CAIE 1.2.4",
-        "CAIE 1.2.5",
-        "CAIE 1.2.6",
-        "CAIE 1.1.3"
-      ],
+      "spec_codes": ["CAIE 1.2.1", "CAIE 1.2.2", "CAIE 1.2.3", "CAIE 1.2.4", "CAIE 1.2.5", "CAIE 1.2.6", "CAIE 1.1.3"],
       "worked_example": {
-        "exemplar_id": "f97cac24-3749-4a86-8c88-d498ad23c6a5",
-        "source": "CAMBRIDGE jun 2023, Paper 41, Q1(a)(ii)",
-        "question": "A river flows at a speed of 0.54 m/s. A swimmer starts at point P and swims at a constant speed of 0.72 m/s relative to the water and at right angles to the current. After 1.5 minutes, the swimmer reaches point Q.\n\nCalculate the distance between P and Q.",
-        "marks": 3,
+        "exemplar_id": "8dea2a49-dc15-45cc-89bb-21644ce8c73d",
+        "source": "CAMBRIDGE mar 2025, Paper 42, Q4(a)(ii)",
+        "question": "A train has a maximum speed of 200 km/h. It accelerates from rest with constant acceleration of 0.70 m/s².\n\n**Show that the maximum speed of the train is approximately 56 m/s.**",
+        "marks": 2,
+        "think": [
+          "Change kilometres into metres.",
+          "Change hours into seconds.",
+          "Divide metres by seconds."
+        ],
         "answer_points": [
-          "The time is 1.5 × 60 = 90 s.",
-          "The two speeds are at right angles, so the speed over the ground is √(0.54² + 0.72²) = 0.90 m/s.",
-          "distance = speed × time = 0.90 × 90",
-          "distance = 81 m"
-        ]
+          "200 km = 200 000 m (× 1000 seen)",
+          "Divide by 60 × 60 = 3600 s: 200 000 ÷ 3600 = 55.6 m/s"
+        ],
+        "tip": "Show both conversions. Each one is a mark."
       },
       "extra": [
         {
-          "heading": "Measuring small distances and short times",
+          "heading": "Speed–time graphs and short times",
+          "stop": { "emoji": "📉", "word": "Read the shape" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A single small distance or a short time is hard to measure accurately, so measure many of them together."
+              "text": "Your course also asks you to read motion from the shape of a **speed–time graph**. Here the line shows speed, not distance."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Time 20 swings of a pendulum and divide by 20 to find the period of one swing.",
-                "Measure the thickness of a stack of identical sheets and divide by the number of sheets.",
-                "Dividing by the number of repeats shares the timing error across all of them."
+                { "emoji": "0️⃣", "lead": "Flat line on the time axis:", "text": "the speed is zero, so the object is **at rest**." },
+                { "emoji": "➖", "lead": "Flat line above the axis:", "text": "a **constant speed**." },
+                { "emoji": "↗️", "lead": "Line sloping up:", "text": "the object is **accelerating**." },
+                { "emoji": "↘️", "lead": "Line sloping down:", "text": "the object is **decelerating**." }
               ]
-            }
-          ]
-        },
-        {
-          "heading": "Speed–time graphs",
-          "blocks": [
+            },
             {
-              "type": "list",
+              "type": "mistakes",
               "items": [
-                "A horizontal line on a speed–time graph is a constant speed.",
-                "A line sloping up means the object is accelerating. A line sloping down means it is decelerating.",
-                "A line along the time axis, at zero speed, means the object is at rest."
+                { "wrong": "A flat speed–time line means stopped", "right": "Only a flat line at zero speed means stopped" }
               ]
+            },
+            { "type": "subheading", "text": "Timing many at once" },
+            {
+              "type": "paragraph",
+              "text": "A very short time is hard to measure, so time many of them together and divide. Time 20 swings of a pendulum, then divide by 20 for one swing."
+            },
+            {
+              "type": "paragraph",
+              "text": "Your reaction time error is the same whatever you time, so spreading it over 20 swings makes it much smaller for each one."
+            },
+            {
+              "type": "quick-check",
+              "q": "A speed–time graph is a flat line at 6 m/s. What is the object doing?",
+              "options": ["At rest", "Moving at a constant speed", "Accelerating"],
+              "answer": 1,
+              "right": "Yes. The speed stays at 6 m/s.",
+              "wrong": "Not quite. This graph shows speed, not distance. What is the speed doing?"
             }
           ]
         }
@@ -521,21 +552,29 @@
       "worked_example": {
         "exemplar_id": "a3ad4156-ba58-4e45-9bab-83a08bc170a1",
         "source": "EDEXCEL jun 2022, Paper 1 (P), Q3(b)(iii)",
-        "question": "An ultrasonic device sends a pulse of sound to a wall and receives the reflection. The sound travels at 345 m/s. The distance from the device to the wall is 2.35 m.\n\nCalculate the time between the sound wave being emitted and received by the device.",
+        "question": "An ultrasonic distance-measuring device can be used to measure the length of a room. A sound wave from the device travels at 345 m/s.\n\nThe device emits a sound wave. The sound wave travels to the wall, reflects back to the device and is received by the device. The distance from the device to the wall is 2.35 m.\n\n**Calculate the time between the sound wave being emitted and received by the device.**",
         "marks": 4,
+        "think": [
+          "The sound goes to the wall and back, so it travels twice the distance.",
+          "Rearrange speed = distance ÷ time to make time the subject.",
+          "Divide the total distance by the speed."
+        ],
         "answer_points": [
           "speed = distance ÷ time",
-          "The sound travels to the wall and back, so the distance is doubled: 2 × 2.35 = 4.70 m",
+          "Distance doubled: 2 × 2.35 = 4.70 m",
           "345 = 4.70 ÷ time",
           "time = 0.0136 s"
-        ]
+        ],
+        "tip": "Forgetting to double the distance (0.0068 s) still scores 3 marks, but the last mark needs the factor of 2."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "e168775c-87b7-4c03-a4be-2430ba23030b",
       "d4a9de4a-a77e-4ee9-b0b9-999936a1910a",
@@ -557,18 +596,10 @@
     ],
     "exemplar_ids": [
       "aee38b70-88e7-4d7f-8325-547e3a632a31",
-      "c5d45cb4-eca3-45c8-8c9d-c0807ff2434e",
-      "a0bb04a4-c228-4094-ac54-e15be9995c4f",
-      "2e9c8e5c-5026-4b3e-9bc9-2ff5836efdeb",
       "3fc87c9b-1ec3-49cb-925a-354f4c826982",
-      "262a8b01-428c-43b8-97c5-269c404f834c",
-      "13413b6a-45c1-4efc-8979-1893dab97618",
-      "d5e394a6-b6dc-4a80-b581-26756a1418fd",
-      "3d9aa9a8-534c-49c7-aa23-9e4d4959f9af",
-      "f97cac24-3749-4a86-8c88-d498ad23c6a5",
+      "30a4a353-d941-4b99-9e81-1c8940e6c661",
+      "8dea2a49-dc15-45cc-89bb-21644ce8c73d",
       "a3ad4156-ba58-4e45-9bab-83a08bc170a1"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    ]
   }
 }

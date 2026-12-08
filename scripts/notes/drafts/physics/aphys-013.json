@@ -3,347 +3,463 @@
   "concept_id": "aphys-013",
   "subject": "physics",
   "title": "Moments, couples and equilibrium",
-  "key_idea": "The moment of a force is the force times the perpendicular distance from the pivot. A body is in equilibrium when there is no resultant force and no resultant moment, so the clockwise moments equal the anticlockwise moments about any point.",
+  "key_idea": "The moment of a force is the force times the perpendicular distance from the pivot to its line of action. A body is in equilibrium when there is no resultant force and no resultant moment, so clockwise moments equal anticlockwise moments about any point.",
   "sections": [
     {
-      "heading": "Moment of a force and centre of gravity",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A force can turn an object about a point. This section covers the moment of a force and where the weight of an object acts."
+          "text": "A force can do two things: push an object along, or turn it. This note is about the turning."
         },
+        {
+          "type": "paragraph",
+          "text": "Engineers use it to make sure a shelf, a crane or a bridge stays still. You will use it to find an unknown force or distance on anything that balances."
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Moment of a force",
-              "meaning": "The force multiplied by the perpendicular distance from the pivot to the line of action of the force."
-            },
-            {
-              "term": "Line of action",
-              "meaning": "The straight line along which a force acts."
-            },
-            {
-              "term": "Centre of gravity",
-              "meaning": "The single point through which the whole weight of an object may be taken to act."
-            },
-            {
-              "term": "Centre of mass",
-              "meaning": "The point at which the whole mass of an object may be taken to be concentrated."
-            }
+            { "term": "Pivot", "meaning": "The point an object turns about, also called the axis of rotation." },
+            { "term": "Line of action", "meaning": "The straight line a force acts along, drawn out as far as you need." },
+            { "term": "Perpendicular distance", "meaning": "The shortest distance from the pivot to the line of action, at right angles to it." },
+            { "term": "Coplanar", "meaning": "All in the same flat plane, like forces drawn on one sheet of paper." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Where should you push a door to open it most easily?",
+          "options": ["Next to the hinges", "In the middle", "At the edge furthest from the hinges"],
+          "answer": 2,
+          "right": "Right. The further the force is from the pivot, the bigger its turning effect.",
+          "wrong": "Not quite. The hinges are the pivot. Where is the force furthest from them?"
+        }
+      ]
+    },
+    {
+      "heading": "The moment of a force",
+      "stop": { "emoji": "🔧", "word": "Force times distance" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how to measure a force's turning effect, called its **moment**."
         },
         {
           "type": "equation",
           "label": "Moment of a force",
-          "formula": "moment = F × x",
+          "formula": "moment = Fx",
           "arrows": [
-            {
-              "point": "moment",
-              "label": "Turning effect about the pivot (N m)"
-            },
-            {
-              "point": "F",
-              "label": "Force (N)"
-            },
-            {
-              "point": "x",
-              "label": "Perpendicular distance from pivot (m)"
-            }
+            { "point": "moment", "label": "Turning effect about the point (N m)" },
+            { "point": "F", "label": "Force (N)" },
+            { "point": "x", "label": "Perpendicular distance to the force (m)" }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A moment is clockwise or anticlockwise about a chosen point.",
-            "The distance must be measured at right angles to the force. If the force is at an angle θ to the rod, the perpendicular distance is d sin θ.",
-            "A longer spanner gives a greater moment for the same force.",
-            "The centre of gravity of a uniform regular solid is at its centre. In a uniform gravitational field it is at the same point as the centre of mass.",
-            "The weight of an object can be drawn as one force acting at its centre of gravity."
+            { "emoji": "🔄", "lead": "Each moment has a sense:", "text": "clockwise or anticlockwise about the point you choose." },
+            { "emoji": "📐", "lead": "At right angles only.", "text": "If a force is at an angle θ to a rod, use its **perpendicular part**, F sin θ, times the length along the rod." },
+            { "emoji": "📍", "lead": "Through the pivot:", "text": "a force whose line of action passes through the pivot has **no moment** about it." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Finding the centre of gravity experimentally"
-        },
-        {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Hang",
-              "text": "Hang an irregular flat card from a pin so it swings freely."
-            },
-            {
-              "lead": "Plumb line",
-              "text": "Hang a plumb line from the pin. Mark where it crosses the card."
-            },
-            {
-              "lead": "Repeat",
-              "text": "Hang the card from two more holes and mark each line."
-            },
-            {
-              "lead": "Intersection",
-              "text": "The lines cross at the centre of gravity. The card balances on a pin placed there."
-            }
+            "You pull on the end of a **0.40 m** spanner with **50 N**, at **30°** to the spanner. Find the moment.",
+            "Perpendicular part of the force = 50 × sin 30° = 25 N",
+            "Moment = 25 × 0.40 = **10 N m**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Moment = force × perpendicular distance from the pivot.",
-            "The weight of an object acts through its centre of gravity.",
-            "A hanging object comes to rest with its centre of gravity vertically below the pivot."
+            { "wrong": "Multiplying the whole force by the length of the rod when the force is at an angle", "right": "Use the perpendicular part, F sin θ, or the perpendicular distance" },
+            { "wrong": "Measuring the distance to the end of the object", "right": "Measure from the pivot to where the force acts" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes give no marks for force × distance when the force isn't at right angles. Any definition you write needs the word **perpendicular**, or an equivalent such as “at right angles”."
+        },
+        {
+          "type": "quick-check",
+          "q": "A 20 N force acts at right angles to a rod, 0.30 m from the pivot. What is its moment?",
+          "options": ["6.0 N m", "66.7 N m", "0.015 N m"],
+          "answer": 0,
+          "right": "Right. 20 × 0.30 = 6.0 N m.",
+          "wrong": "Not quite. Moment is force × distance. Multiply, don't divide."
         }
       ]
     },
     {
-      "heading": "Couples and torque",
+      "heading": "Centre of gravity",
+      "stop": { "emoji": "🎯", "word": "Where weight acts" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Some forces turn an object without moving it as a whole. This section covers the couple."
+          "text": "Every bit of an object has weight. To take moments, you need one point where all of that weight can be taken to act."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Couple",
-              "meaning": "A pair of equal and opposite coplanar forces whose lines of action do not coincide. It produces rotation only."
-            },
-            {
-              "term": "Torque of a couple",
-              "meaning": "One of the forces multiplied by the perpendicular distance between the lines of action of the forces."
-            }
+            { "term": "Centre of gravity", "meaning": "The single point through which the whole weight of an object can be taken to act." },
+            { "term": "Centre of mass", "meaning": "The single point where the whole mass of an object can be taken to be concentrated." }
           ]
         },
         {
-          "type": "equation",
-          "label": "Torque of a couple",
-          "formula": "torque = F × d",
-          "arrows": [
-            {
-              "point": "torque",
-              "label": "Turning effect of the couple (N m)"
-            },
-            {
-              "point": "F",
-              "label": "One of the two forces (N)"
-            },
-            {
-              "point": "d",
-              "label": "Perpendicular distance between forces (m)"
-            }
-          ]
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The two forces are equal and opposite, so the resultant force is zero. The object does not accelerate in a straight line.",
-            "The forces do not act along the same line, so they have a resultant torque and cause rotation only.",
-            "Examples are turning a steering wheel with two hands, a tap or a key.",
-            "The torque of a couple is the same about any point, because the total moment of the two forces is the same about every point."
+            { "emoji": "🧊", "lead": "Uniform regular solid:", "text": "the centre of mass is at its **centre**. A uniform beam's weight acts at its midpoint." },
+            { "emoji": "🌍", "lead": "In a uniform gravitational field,", "text": "the centre of gravity and the centre of mass are at the same point." },
+            { "emoji": "🪝", "lead": "A hanging object", "text": "comes to rest with its centre of gravity directly below the point it hangs from." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "A couple is two equal, opposite, parallel forces. It gives rotation without translation.",
-            "Torque of a couple = one force × the perpendicular distance between the forces."
-          ]
+          "type": "quick-check",
+          "q": "A uniform metre rule is pivoted at its 20 cm mark. How far from the pivot does its weight act?",
+          "options": ["20 cm", "30 cm", "50 cm"],
+          "answer": 1,
+          "right": "Right. The weight acts at the 50 cm mark, and 50 − 20 = 30 cm.",
+          "wrong": "Not quite. Where is the centre of a uniform metre rule? Measure from the pivot to there."
         }
       ]
     },
     {
-      "heading": "The principle of moments and equilibrium",
+      "heading": "The principle of moments",
+      "stop": { "emoji": "⚖️", "word": "Balance the turns" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An object that is not accelerating and not turning is in equilibrium. This section covers the conditions for this."
+          "text": "When an object balances, the turning effects in each direction cancel out. That gives you an equation to solve."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Principle of moments",
-              "meaning": "For a body in equilibrium, the sum of the clockwise moments about any point equals the sum of the anticlockwise moments about that point."
-            },
-            {
-              "term": "Equilibrium",
-              "meaning": "There is no resultant force and no resultant torque on the body."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Forces in equilibrium: the resultant force is zero, so there is no linear acceleration.",
-            "Moments in equilibrium: the resultant moment is zero about any point, so there is no angular acceleration.",
-            "Choose a pivot where an unknown force acts. That force then has no moment about it, which removes it from the equation."
+            { "term": "Principle of moments", "meaning": "For a body in equilibrium, the sum of clockwise moments about any point equals the sum of anticlockwise moments about that point." }
           ]
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Question",
-              "text": "A uniform 2.0 m plank of weight 40 N is pivoted at its centre. A 60 N child sits 0.80 m to the left of the pivot. How far to the right must an 80 N adult sit?"
+              "lead": "Choose the point",
+              "text": "Take moments about a point where an unknown force acts, such as a hinge or pivot.",
+              "why": "That force has no moment there, so it drops out of the equation."
             },
-            {
-              "lead": "Moments",
-              "text": "Clockwise = anticlockwise: 80 × d = 60 × 0.80"
-            },
-            {
-              "lead": "Answer",
-              "text": "d = 48 / 80 = 0.60 m"
+            { "lead": "Include the beam", "text": "Put the object's own weight at its centre of gravity." },
+            { "lead": "Sort", "text": "List each moment as clockwise or anticlockwise." },
+            { "lead": "Solve", "text": "Set clockwise = anticlockwise and solve for the unknown." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A uniform plank on a pivot",
+            "alt": "A 4.0 m uniform plank on a pivot 1.0 m from its left end. A child of weight 500 N sits at the left end, 1.0 m from the pivot. The plank's weight, 200 N, acts at its centre, 1.0 m right of the pivot. An unknown force F acts down at the right end, 3.0 m from the pivot.",
+            "brief": {
+              "kind": "moments",
+              "length": 4,
+              "unit": "m",
+              "pivot": 1,
+              "forces": [
+                { "at": 0, "direction": "down", "name": "child", "size": 500, "distance": "value" },
+                { "at": 2, "direction": "down", "name": "weight", "size": 200, "distance": "value" },
+                { "at": 4, "direction": "down", "name": "F", "size": null, "distance": "value" }
+              ]
             }
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Find F, the downward force at the right end that keeps the plank level.",
+            "Anticlockwise: 500 × 1.0 = 500 N m. Clockwise: 200 × 1.0 + F × 3.0",
+            "500 = 200 + 3.0F, so F = 300 ÷ 3.0 = **100 N**",
+            "The forces balance too: the pivot pushes up with 500 + 200 + 100 = **800 N**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice calculation. Use the principle of moments to find a distance on a balanced beam.",
-            "question": "A beam is balanced on a pivot. A {F1} N weight hangs {d1} m to the left of the pivot. A {F2} N weight hangs on the right. How far from the pivot must it hang? Ignore the weight of the beam.",
+            "alt": "Use the principle of moments to find a distance on a balanced beam.",
+            "question": "A light beam is balanced on a pivot. A {F1} N weight hangs {d1} m to the left of the pivot. A {F2} N weight hangs on the right. How far from the pivot must it hang?",
             "variables": [
-              {
-                "id": "F1",
-                "min": 20,
-                "max": 40,
-                "step": 10
-              },
-              {
-                "id": "d1",
-                "min": 0.2,
-                "max": 0.8,
-                "step": 0.1
-              },
-              {
-                "id": "F2",
-                "min": 20,
-                "max": 40,
-                "step": 10
-              }
+              { "id": "F1", "min": 20, "max": 40, "step": 10 },
+              { "id": "d1", "min": 0.2, "max": 0.8, "step": 0.1 },
+              { "id": "F2", "min": 20, "max": 40, "step": 10 }
             ],
-            "answer": {
-              "formula": "F1 * d1 / F2",
-              "unit": "m",
-              "decimals": 2
-            },
-            "working": [
-              "Clockwise moments = anticlockwise moments",
-              "{F2} × d = {F1} × {d1}",
-              "d = {answer} m"
+            "answer": { "formula": "F1 * d1 / F2", "unit": "m", "decimals": 2 },
+            "working": ["Clockwise moments = anticlockwise moments", "{F2} × d = {F1} × {d1}", "d = {answer} m"]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A shelf is held by a hinge at the wall and a wire. Why take moments about the hinge?",
+          "options": [
+            "The hinge force then has no moment, so it drops out",
+            "Moments only balance about a hinge",
+            "The shelf's weight acts at the hinge"
+          ],
+          "answer": 0,
+          "right": "Right. The hinge force is unknown, and it has no moment about its own point.",
+          "wrong": "Not quite. Moments balance about any point. Which force would you like to get rid of?"
+        }
+      ]
+    },
+    {
+      "heading": "Couples",
+      "stop": { "emoji": "🔄", "word": "Turn, don't move" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sometimes two forces turn an object without pushing it anywhere. Think of both hands on a steering wheel."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Couple", "meaning": "A pair of equal, opposite, parallel coplanar forces whose lines of action are not the same." },
+            { "term": "Torque of a couple", "meaning": "One force × the perpendicular distance between the two lines of action." }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Torque of a couple",
+          "formula": "torque = Fd",
+          "arrows": [
+            { "point": "torque", "label": "Turning effect of the couple (N m)" },
+            { "point": "F", "label": "One of the two forces (N)" },
+            { "point": "d", "label": "Perpendicular distance between them (m)" }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🤝", "lead": "Resultant force is zero,", "text": "because the forces are equal and opposite. So no acceleration in a line." },
+            { "emoji": "🌀", "lead": "Resultant torque is not zero,", "text": "because they act along different lines. So a couple produces **rotation only**." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A driver pushes with **15 N** each side of a steering wheel of diameter **0.40 m**, in opposite directions.",
+            "Torque = Fd = 15 × 0.40 = **6.0 N m**"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A couple has a torque of 12 N m. The two forces are 0.30 m apart. What is each force?",
+          "options": ["40 N", "3.6 N", "20 N"],
+          "answer": 0,
+          "right": "Right. F = torque ÷ d = 12 ÷ 0.30 = 40 N.",
+          "wrong": "Not quite. Rearrange torque = Fd to find F."
+        }
+      ]
+    },
+    {
+      "heading": "Equilibrium and the triangle of forces",
+      "stop": { "emoji": "🔺", "word": "Close the triangle" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop puts both conditions for balance together, and shows a quick way to handle three forces."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⏸️", "lead": "No resultant force,", "text": "in any direction. So no acceleration." },
+            { "emoji": "🛑", "lead": "No resultant moment,", "text": "about any point. So no turning." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "When three coplanar forces keep an object in equilibrium, their lines of action pass through one point. Drawn tip to tail, they make a **closed triangle**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Drawing a triangle of forces in four stages: draw the first force to scale, draw the second from its tip, the third force closes the triangle, then measure or use trigonometry.",
+            "stops": [
+              { "emoji": "⬇️", "label": "First", "word": "Draw one force to scale" },
+              { "emoji": "➡️", "label": "Second", "word": "Start at its tip" },
+              { "emoji": "🔺", "label": "Third", "word": "Closes the gap" },
+              { "emoji": "📏", "label": "Read off", "word": "Measure or use trig" }
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Three coplanar forces"
+          "type": "worked",
+          "items": [
+            "A **20 N** lamp hangs from a cord. A horizontal string pulls it sideways with **15 N**, and it hangs still. Find the tension in the cord.",
+            "Weight down and the 15 N pull across form a right-angled triangle. The tension closes it.",
+            "Tension = √(20² + 15²) = √625 = **25 N**",
+            "Angle of the cord to the vertical: tan θ = 15 ÷ 20 = 0.75, so θ = **37°**"
+          ]
         },
         {
           "type": "list",
           "items": [
-            "Three coplanar forces are in equilibrium if their resultant is zero and their lines of action pass through one point.",
-            "Drawn tip to tail, the three vectors form a closed triangle, called the triangle of forces.",
-            "The triangle can be drawn to scale, or the sides found using trigonometry.",
-            "If the triangle does not close, there is a resultant force."
+            "Instead of a triangle, you can **resolve**: split each force into two directions at right angles, and make each direction add to zero.",
+            "If the arrows don't close the triangle, there is a resultant force."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Equilibrium needs zero resultant force and zero resultant moment.",
-            "Principle of moments: clockwise moments = anticlockwise moments about any point.",
-            "Three forces in equilibrium make a closed vector triangle."
-          ]
+          "type": "quick-check",
+          "q": "Three forces act on an object. Drawn tip to tail, they leave a gap. What does that tell you?",
+          "options": ["It is in equilibrium", "There is a resultant force", "There is a couple"],
+          "answer": 1,
+          "right": "Right. The gap is the resultant force. In equilibrium the triangle closes.",
+          "wrong": "Not quite. What shape do forces in equilibrium make?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the principle of moments.",
-      "a": "For a body in equilibrium, the sum of the clockwise moments about any point equals the sum of the anticlockwise moments about the same point.",
-      "marks": 2
+      "q": "Define the moment of a force about a point.",
+      "a": "The force multiplied by the perpendicular distance from the point to the line of action of the force.",
+      "marks": 1,
+      "points": ["Force × **perpendicular** distance from the point to the **line of action**"]
     },
     {
-      "q": "Two forces of 15 N, equal and opposite, act on a wheel at opposite ends of a diameter of 0.40 m. Calculate the torque of the couple.",
-      "a": "Torque = F × d = 15 × 0.40 = 6.0 N m.",
-      "marks": 2
+      "q": "A force of 80 N acts on the end of a 0.25 m spanner, at 60° to the spanner. Find its moment about the nut.",
+      "a": "Perpendicular part = 80 × sin 60° = 69.3 N. Moment = 69.3 × 0.25 = 17 N m.",
+      "marks": 2,
+      "points": ["Perpendicular part = 80 × sin 60° = 69.3 N", "Moment = 69.3 × 0.25 = **17 N m**"]
+    },
+    {
+      "q": "A uniform 2.0 m beam of weight 60 N rests on a pivot 0.50 m from its left end. What weight hung at the left end keeps it level?",
+      "a": "The beam's weight acts at 1.0 m, which is 0.50 m right of the pivot: 60 × 0.50 = 30 N m. The load is 0.50 m left: W × 0.50 = 30, so W = 60 N.",
+      "marks": 2,
+      "points": ["Beam's moment = 60 × 0.50 = 30 N m", "W × 0.50 = 30, so W = **60 N**"]
     },
     {
       "q": "State the two conditions for a body to be in equilibrium.",
-      "a": "The resultant force on it is zero, and the resultant torque (moment) about any point is zero.",
-      "marks": 2
+      "a": "There is no resultant force on it, and no resultant moment about any point.",
+      "marks": 2,
+      "points": ["**Resultant force** = 0", "**Resultant moment** (about any point) = 0"]
+    },
+    {
+      "q": "Explain why a couple makes an object rotate but not accelerate along a line.",
+      "a": "The two forces are equal and opposite, so the resultant force is zero and there is no linear acceleration. They act along different lines, so there is a resultant torque, which causes rotation.",
+      "marks": 2,
+      "points": ["Equal and opposite forces: **resultant force is zero**.", "Different lines of action: a **resultant torque** turns it."]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.4.1.2"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "The position of the centre of mass of a uniform regular solid is at its centre.",
-                "Moment of a couple is the force multiplied by the perpendicular distance between the lines of action of the forces."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "6d289252-ec84-407e-8804-48538e60ebf3",
+        "source": "AQA jun 2022, Paper 1, Q03.4",
+        "question": "A garden gate is closed by a pulley system. A horizontal cable C passes over a pulley and is attached to the gate at D.\n\nWith the gate open, the angle between the gate and the horizontal cable C is 12°. The distance from the hinge to D, along the gate, is 0.95 m. The tension in the horizontal cable C is 41 N.\n\n**Calculate the moment of the tension about the hinge.**",
+        "marks": 2,
+        "think": [
+          "The cable isn't at right angles to the gate, so you can't use 41 × 0.95.",
+          "Find the part of the tension at right angles to the gate: 41 sin 12°.",
+          "Multiply that by the distance from the hinge."
+        ],
+        "answer_points": [
+          "Component at right angles to the gate = 41 × sin 12° = 8.52 N",
+          "Moment = 8.52 × 0.95 = **8.1 N m**"
+        ],
+        "tip": "Simply multiplying 41 N by 0.95 m scores zero. Finding the perpendicular distance, 0.95 sin 12°, and multiplying by 41 N works just as well."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 2.23", "EDEX 2.24"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Use the centre of gravity of an extended body.",
-                "Apply the principle of moments to an extended body in equilibrium, with x measured perpendicular to the line of action about the axis of rotation."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "2dc89a54-5469-4f66-bb6f-1e3a5b317f52",
+        "source": "EDEXCEL jun 2025, Paper 3, Q3(a)(i)",
+        "question": "A student sets a digital balance to zero and then places a prism on the balance.\n\nA uniform metre rule is pivoted at its 5.0 cm mark. The metre rule is then supported horizontally at the 30.0 cm mark by the prism. The metre rule is in equilibrium.\n\n**Explain why the increase in mass recorded by the balance is not equal to the mass of the metre rule.**",
+        "marks": 2,
+        "think": [
+          "Where does the rule's weight act? A uniform rule's centre of gravity is at the 50 cm mark.",
+          "Compare distances from the pivot: the prism is 25 cm away, the weight 45 cm away.",
+          "For moments to balance, the nearer force has to be the bigger one."
+        ],
+        "answer_points": [
+          "The prism is not at the centre of gravity: they are **different distances from the pivot**.",
+          "So, for the moments about the pivot to balance, the force from the prism must be **larger than the weight** of the rule."
+        ],
+        "tip": "An answer built from an equation, such as F × 25 = W × 45, earns the marks too."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 4.1.1",
-        "CAIE 4.1.2",
-        "CAIE 4.1.3",
-        "CAIE 4.1.4",
-        "CAIE 4.2.1",
-        "CAIE 4.2.2",
-        "CAIE 4.2.3"
-      ]
+      "spec_codes": ["CAIE 4.1.1", "CAIE 4.1.2", "CAIE 4.1.3", "CAIE 4.1.4", "CAIE 4.2.1", "CAIE 4.2.2", "CAIE 4.2.3"],
+      "worked_example": {
+        "exemplar_id": "033210cf-94d6-4dc6-b9f6-b5ded337824c",
+        "source": "CAMBRIDGE nov 2024, Paper 22, Q3(c)(i)",
+        "question": "A wire is used to hold a uniform shelf AB horizontally in equilibrium. The shelf is attached to a wall by a hinge at A. The wire is connected to the midpoint of shelf AB at an angle of 50° to the horizontal.\n\nThe length of shelf AB is 0.65 m and its weight is 33 N. A cup of weight 1.5 N rests on the shelf with its centre of gravity at a horizontal distance of 0.12 m from B.\n\n**By taking moments about A, determine the tension in the wire.**",
+        "marks": 3,
+        "think": [
+          "The shelf's weight acts at its midpoint, 0.325 m from A. The cup is 0.65 − 0.12 = 0.53 m from A.",
+          "Only the vertical part of the tension, T sin 50°, turns the shelf about A. It acts 0.325 m from A.",
+          "Set clockwise moments equal to anticlockwise moments and solve for T."
+        ],
+        "answer_points": [
+          "Moments about A: 33 × 0.325, 1.5 × 0.53 and T sin 50° × 0.325",
+          "33 × 0.325 + 1.5 × 0.53 = T sin 50° × 0.325",
+          "Tension = **46 N**"
+        ],
+        "tip": "Each moment needs its perpendicular distance from A, so only T sin 50° turns the shelf. Any one correct moment earns the first mark, so write each one down."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 3.2.3a",
-        "OCR 3.2.3b",
-        "OCR 3.2.3c",
-        "OCR 3.2.3d",
-        "OCR 3.2.3e",
-        "OCR 3.2.3f"
-      ],
+      "spec_codes": ["OCR 3.2.3a", "OCR 3.2.3b", "OCR 3.2.3c", "OCR 3.2.3d", "OCR 3.2.3e", "OCR 3.2.3f"],
+      "worked_example": {
+        "exemplar_id": "e3e92baf-c9b3-4a9d-9f18-8fc9e43bd1b2",
+        "source": "OCR jun 2019, Paper 3, Q4(a)",
+        "question": "At an airport, the conveyor belt for suitcases moves at a constant speed of 1.5 m s⁻¹. A suitcase of mass 8.0 kg is carried on the belt, which is inclined at an angle of 30° to the horizontal.\n\nThe frictional force F prevents the suitcase of weight W from sliding to the bottom of the belt. The normal contact force on the suitcase is R.\n\n**By using a vector triangle, or by resolving forces, calculate the magnitude of forces F and R.**",
+        "marks": 3,
+        "think": [
+          "Constant speed means equilibrium: W, F and R close a triangle.",
+          "Find W = mg first.",
+          "Resolve along the belt (F balances W sin 30°) and at right angles to it (R balances W cos 30°)."
+        ],
+        "answer_points": [
+          "W = 8.0 × 9.81 = 78.5 N",
+          "F = W sin 30° = **39 N**",
+          "R = W cos 30° = **68 N**"
+        ],
+        "tip": "Swapping sin and cos, so F and R come out the wrong way round, loses a mark. A careful scale drawing earns full marks if it is within 2 N."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Finding the centre of gravity",
+          "stop": { "emoji": "🪡", "word": "Hang, plumb, repeat" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "You can find the centre of gravity of a flat, irregular shape, called a lamina, by hanging it up."
+            },
+            {
+              "type": "steps",
               "items": [
-                "Torque of a couple is written as torque = Fd.",
-                "Know the difference between centre of mass and centre of gravity, and how to find the centre of gravity by experiment.",
-                "Equilibrium of an object under forces and torques, and the condition for three coplanar forces with a triangle of forces."
+                {
+                  "lead": "Hang",
+                  "text": "Make a small hole near the edge. Hang the card from a pin through it so it swings freely.",
+                  "why": "It comes to rest with its centre of gravity directly below the pin."
+                },
+                { "lead": "Plumb line", "text": "Hang a plumb line from the same pin, and mark the vertical line it makes on the card." },
+                { "lead": "Repeat", "text": "Hang the card from a second hole, well away from the first, and mark the new vertical." },
+                { "lead": "Cross", "text": "The centre of gravity is where the lines cross. A third line through the same point checks it." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why must the card swing freely on the pin?",
+              "options": [
+                "So it can settle with its centre of gravity below the pin",
+                "So the plumb line hangs straight",
+                "So the card doesn't tear"
+              ],
+              "answer": 0,
+              "right": "Right. Friction at the pin could stop it short of that position, and the line would be wrong.",
+              "wrong": "Not quite. Where does a freely hanging object's centre of gravity end up?"
             }
           ]
         }
@@ -352,8 +468,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "695323f6-e98a-45da-9cbc-16189cb116a8",
       "77cc635b-2dd9-4b67-98cf-acb606f41358",
@@ -372,8 +490,11 @@
       "cfbfb554-71d2-4e7f-ba2f-4a27ea09ae60",
       "2d7712bb-8939-42be-ace6-7ca0f38074cc"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "6d289252-ec84-407e-8804-48538e60ebf3",
+      "2dc89a54-5469-4f66-bb6f-1e3a5b317f52",
+      "033210cf-94d6-4dc6-b9f6-b5ded337824c",
+      "e3e92baf-c9b3-4a9d-9f18-8fc9e43bd1b2"
+    ]
   }
 }

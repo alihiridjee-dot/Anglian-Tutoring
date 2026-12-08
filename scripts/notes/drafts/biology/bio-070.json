@@ -1,16 +1,73 @@
 {
   "format": 1,
   "concept_id": "bio-070",
-  "title": "The eye",
   "subject": "biology",
-  "key_idea": "The eye is a sense organ that detects light. The cornea and lens focus light onto the retina, which sends impulses along the optic nerve to the brain. The iris controls how much light enters, and the lens changes shape to focus on near or distant objects. (Separate science)",
+  "title": "The eye",
+  "key_idea": "The cornea and lens refract light onto the retina, where rods and cones send impulses along the optic nerve to the brain. The iris changes the pupil's size to control how much light gets in. The lens changes shape to focus on near or distant objects.",
   "sections": [
     {
-      "heading": "Structure of the eye",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "A living camera" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) The eye is a sensory receptor organ. This section covers each main part and the job it does."
+          "text": "The eye is a **sense organ**: it contains receptor cells that detect light. It has to do two jobs well. It must let in the right amount of light, and it must focus that light into a sharp image."
+        },
+        {
+          "type": "paragraph",
+          "text": "This topic is Biology only."
+        },
+        {
+          "type": "analogy",
+          "text": "A camera works a lot like an eye. Light comes in through a hole that can open and close, a lens focuses it, and a sensor at the back turns it into a signal that travels down a cable.",
+          "map": [
+            { "emoji": "📷", "lead": "The camera's lens", "text": "is the **cornea and lens**. They bend light to focus it." },
+            { "emoji": "⭕", "lead": "The hole that opens and closes", "text": "is the **pupil**, made bigger or smaller by the iris." },
+            { "emoji": "🖼️", "lead": "The sensor", "text": "is the **retina**, covered in light receptor cells." },
+            { "emoji": "🔌", "lead": "The cable", "text": "is the **optic nerve**, carrying impulses to the brain." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Refract", "meaning": "To bend light as it passes from one material into another." },
+            { "term": "Receptor", "meaning": "A cell that detects a stimulus. In the eye, the stimulus is light." },
+            { "term": "Pupil reflex", "meaning": "The automatic change in pupil size when the light gets brighter or dimmer." },
+            { "term": "Accommodation", "meaning": "Changing the shape of the lens to focus on near or distant objects." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In the camera picture, which part of the eye is the sensor?",
+          "options": ["The retina", "The lens", "The iris"],
+          "answer": 0,
+          "right": "Right. The retina holds the receptor cells that detect light.",
+          "wrong": "Not quite. Which part detects the light and turns it into a signal?"
+        }
+      ]
+    },
+    {
+      "heading": "Parts and their jobs",
+      "stop": { "emoji": "👁️", "word": "Parts and jobs" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Light passes through the front of the eye and is focused on the back. Follow it on the trail, then tap each part to learn its job."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The path of light: through the cornea, the pupil and the lens onto the retina; then impulses go along the optic nerve to the brain.",
+            "stops": [
+              { "emoji": "💡", "label": "Cornea", "word": "Bends light" },
+              { "emoji": "⭕", "label": "Pupil", "word": "Lets light in" },
+              { "emoji": "🔍", "label": "Lens", "word": "Fine focus" },
+              { "emoji": "🖼️", "label": "Retina", "word": "Detects light" },
+              { "emoji": "🧠", "label": "Optic nerve", "word": "Impulses to brain" }
+            ]
+          }
         },
         {
           "type": "diagram",
@@ -19,197 +76,259 @@
             "alt": "A self-test: tap each part of the eye to learn its job, then test yourself.",
             "prompt": "Tap a part of the eye to see what it does.",
             "parts": [
-              {
-                "name": "Cornea",
-                "detail": "The transparent front of the eye. It refracts (bends) light as it enters."
-              },
-              {
-                "name": "Iris",
-                "detail": "A ring of muscle that controls how much light enters the eye by changing the size of the pupil."
-              },
-              {
-                "name": "Pupil",
-                "detail": "The hole in the middle of the iris that lets light through."
-              },
-              {
-                "name": "Lens",
-                "detail": "Refracts light to focus it on the retina. It can change shape to focus on near and distant objects."
-              },
-              {
-                "name": "Ciliary muscles",
-                "detail": "Muscles around the lens that change its shape. They work with the suspensory ligaments."
-              },
-              {
-                "name": "Suspensory ligaments",
-                "detail": "Fibres that hold the lens in place and pull on it, or slacken, to change its shape."
-              },
-              {
-                "name": "Retina",
-                "detail": "The light-sensitive layer at the back of the eye. It contains receptor cells (rods and cones) and the image is focused on it."
-              },
-              {
-                "name": "Optic nerve",
-                "detail": "Carries impulses from the retina to the brain."
-              }
+              { "name": "Cornea", "detail": "The clear, curved front of the eye. Being transparent lets light in; being curved refracts the light." },
+              { "name": "Iris", "detail": "The coloured ring of muscle. It changes the size of the pupil to control how much light enters." },
+              { "name": "Pupil", "detail": "The hole in the middle of the iris. Light passes through it to reach the lens." },
+              { "name": "Lens", "detail": "Clear and flexible. It refracts light to focus it on the retina, and changes shape for near or distant objects." },
+              { "name": "Ciliary muscles", "detail": "A ring of muscle around the lens. Contracting or relaxing changes how hard the ligaments pull on the lens." },
+              { "name": "Suspensory ligaments", "detail": "Strong fibres joining the ciliary muscles to the lens. When pulled tight they pull the lens thin." },
+              { "name": "Retina", "detail": "The layer at the back of the eye where light is focused. It holds the receptor cells, rods and cones." },
+              { "name": "Optic nerve", "detail": "A bundle of sensory neurones. It carries impulses from the retina to the brain." }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "The retina has two types of receptor cell. **Rod cells** detect the intensity of light and work in dim light. They do not detect colour.",
-            "**Cone cells** are responsible for colour vision and work in bright light.",
-            "Both types send impulses along the optic nerve to the brain. The brain processes the information, so you see.",
-            "If the retina is damaged, light may not be detected, or information may not be sent to the brain."
+            { "wrong": "The iris lets light through to the lens.", "right": "Light goes through the pupil. The iris is the muscle around it." },
+            { "wrong": "Only the lens refracts light.", "right": "The cornea refracts it too, and does most of the bending." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Light is refracted by the cornea and the lens, and is focused on the retina.",
-            "Rods work in dim light. Cones give colour vision.",
-            "Impulses pass along the optic nerve to the brain."
-          ]
+          "type": "quick-check",
+          "q": "Why must the cornea be transparent?",
+          "options": ["So light can pass through it into the eye", "So it can change shape", "So it can detect colour"],
+          "answer": 0,
+          "right": "Right. Light has to get through the cornea before anything else can happen.",
+          "wrong": "Not quite. What would happen to the light if the cornea were cloudy?"
         }
       ]
     },
     {
-      "heading": "Adjusting to light and to distance",
+      "heading": "Rods and cones",
+      "stop": { "emoji": "🌗", "word": "Dim and bright" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The eye adjusts in two ways. It controls how much light gets in, and it focuses on near or far objects."
+          "text": "The retina has two kinds of light receptor cell. Each works best in a different amount of light."
         },
         {
-          "type": "subheading",
-          "text": "The pupil reflex"
+          "type": "rows",
+          "items": [
+            { "emoji": "🌙", "lead": "Rods", "text": "detect the **intensity** of light. They are very sensitive, so they work in dim light, but they can't tell colours apart: you see in shades of grey." },
+            { "emoji": "🌈", "lead": "Cones", "text": "give **colour vision**. They need bright light to work." },
+            { "emoji": "⚡", "lead": "Both", "text": "turn light into impulses, which travel along the optic nerve to the brain." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You walk outside on a moonlit night. Which cells are doing most of the work?",
+          "options": ["Rods", "Cones", "Neither: the retina switches off"],
+          "answer": 0,
+          "right": "Right. Rods work in dim light, which is why colours are hard to see at night.",
+          "wrong": "Not quite. Which receptor works when there is not much light?"
+        }
+      ]
+    },
+    {
+      "heading": "The pupil reflex",
+      "stop": { "emoji": "🌞", "word": "Bright or dim" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The iris changes the size of the pupil when the light changes. It is a **reflex**: fast and automatic, with no thinking."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "☀️", "lead": "Bright light:", "text": "the pupil gets **smaller**. Less light enters, which stops the retina being damaged." },
+            { "emoji": "🌑", "lead": "Dim light:", "text": "the pupil gets **bigger**. More light reaches the retina, so you can still see." }
+          ]
+        },
+        { "type": "subheading", "text": "The two muscles in the iris" },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) For one course, this muscle detail is Supplement. It is core for the other courses."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⭕", "lead": "Circular muscles", "text": "run round the pupil like a ring. When they contract, the pupil gets smaller." },
+            { "emoji": "☀️", "lead": "Radial muscles", "text": "run outwards like the spokes of a wheel. When they contract, the pupil gets bigger." }
+          ]
         },
         {
           "type": "list",
           "items": [
-            "In **bright light**, the circular muscles in the iris contract and the radial muscles relax. The pupil gets smaller.",
-            "This reduces the amount of light entering the eye and protects the retina.",
-            "In **dim light**, the radial muscles contract and the circular muscles relax. The pupil gets larger so more light enters.",
-            "This is a reflex, so it is automatic and rapid."
+            "(Supplement) The two sets are **antagonistic**: when one contracts, the other relaxes.",
+            "(Supplement) Bright light: circular contract, radial relax. Dim light: radial contract, circular relax."
           ]
         },
         {
-          "type": "subheading",
-          "text": "Accommodation"
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The ciliary muscles change the pupil.", "right": "The iris muscles change the pupil. Ciliary muscles change the lens." },
+            { "wrong": "The pupil gets bigger to protect the eye.", "right": "It gets smaller in bright light to protect the retina." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "(Supplement) The radial muscles of the iris contract. What is happening?",
+          "options": ["The pupil is widening because the light is dim", "The pupil is narrowing because the light is bright", "The lens is getting thicker"],
+          "answer": 0,
+          "right": "Right. Radial muscles pull the pupil wider, letting more light in.",
+          "wrong": "Not quite. Radial muscles are like spokes. Which way do they pull the pupil?"
+        }
+      ]
+    },
+    {
+      "heading": "Focusing near and far",
+      "stop": { "emoji": "🔭", "word": "Near and far" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Light from a near object spreads out more than light from a distant one. So the lens must bend it more. **Accommodation** changes the lens's shape to do that."
         },
         {
           "type": "paragraph",
-          "text": "Accommodation is the change in the shape of the lens that lets the eye focus on objects at different distances. The ciliary muscles and suspensory ligaments control it."
+          "text": "(Supplement) For one course, accommodation is Supplement. It is core for the other courses."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📱", "lead": "Near object:", "text": "the ciliary muscles **contract**, so the ring gets smaller. The suspensory ligaments **slacken**. The lens goes **thicker** and more curved, and refracts light **more**." },
+            { "emoji": "🏔️", "lead": "Distant object:", "text": "the ciliary muscles **relax**, so the ring gets wider. The suspensory ligaments are pulled **tight**. They pull the lens **thin**, so it refracts light only **slightly**." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Either way, the light is focused on the **retina**, and the image is sharp."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "A predictor: pick a situation and see how the iris, ciliary muscles, suspensory ligaments and lens respond.",
-            "prompt": "Pick what the eye is looking at.",
+            "alt": "Pick what the eye is doing and see how the pupil, ciliary muscles, suspensory ligaments and lens respond.",
+            "prompt": "Pick what the eye is doing",
             "result_labels": ["Pupil", "Ciliary muscles", "Suspensory ligaments", "Lens"],
             "options": [
               {
-                "label": "A bright light",
-                "results": [
-                  "Gets smaller. Circular muscles contract, radial muscles relax.",
-                  "No change",
-                  "No change",
-                  "No change"
-                ],
-                "explanation": "Less light enters the eye, which protects the retina."
+                "label": "Stepping into sunshine",
+                "results": ["Gets smaller", "No change", "No change", "No change"],
+                "explanation": "A reflex cuts the light reaching the retina, which protects it."
               },
               {
-                "label": "A dim room",
-                "results": [
-                  "Gets larger. Radial muscles contract, circular muscles relax.",
-                  "No change",
-                  "No change",
-                  "No change"
-                ],
-                "explanation": "More light is needed to form an image on the retina."
+                "label": "Walking into a dark cinema",
+                "results": ["Gets bigger", "No change", "No change", "No change"],
+                "explanation": "More light can reach the rods, so you can see in the dim light."
               },
               {
-                "label": "A near object",
-                "results": [
-                  "No change",
-                  "Contract, so their diameter gets smaller",
-                  "Loosen (slacken)",
-                  "Thicker and more curved. It refracts light more."
-                ],
-                "explanation": "The thicker lens bends the light rays more, so they focus on the retina."
+                "label": "Threading a needle",
+                "results": ["No change", "Contract", "Slacken", "Thicker, refracts more"],
+                "explanation": "A near object needs light bent more, so the lens is allowed to bulge."
               },
               {
-                "label": "A distant object",
-                "results": [
-                  "No change",
-                  "Relax",
-                  "Pulled tight",
-                  "Thinner and less curved. It refracts light less."
-                ],
-                "explanation": "A thin lens bends the light rays less, so a distant object is focused on the retina."
+                "label": "Watching a plane in the sky",
+                "results": ["No change", "Relax", "Pulled tight", "Thinner, refracts less"],
+                "explanation": "A distant object needs light bent only slightly, so the lens is pulled thin."
               }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Bright light: the pupil gets smaller. Dim light: the pupil gets larger.",
-            "Near object: ciliary muscles contract, ligaments loosen, the lens is thicker.",
-            "Distant object: ciliary muscles relax, ligaments are tight, the lens is thinner."
+            { "wrong": "The suspensory ligaments relax.", "right": "Ligaments aren't muscles. Say they slacken or loosen, or are pulled tight." },
+            { "wrong": "The lens gets bigger for a near object.", "right": "It gets thicker, or more curved." },
+            { "wrong": "Muscles contract, so the ligaments are pulled tight.", "right": "The muscle ring narrows, so the ligaments slacken." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The suspensory ligaments are pulled tight. What shape is the lens?",
+          "options": ["Thin", "Thick and rounded", "It doesn't change"],
+          "answer": 0,
+          "right": "Right. Tight ligaments pull the lens thin, for a distant object.",
+          "wrong": "Not quite. What would pulling on the edges of a soft lens do to it?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Name the part of the eye that contains the receptor cells.",
-      "a": "The retina.",
-      "marks": 1
+      "q": "The cornea is transparent and curved. Explain how each of these features helps it do its job.",
+      "a": "Transparent: lets light pass through into the eye. Curved: refracts the light, helping to focus it on the retina.",
+      "marks": 2,
+      "points": ["**Transparent**, so light can pass through.", "**Curved**, so it refracts light towards the retina."]
     },
     {
-      "q": "Describe how the pupil changes when a person moves from a dim room to bright sunlight.",
-      "a": "The circular muscles in the iris contract and the radial muscles relax. The pupil gets smaller, so less light enters the eye.",
-      "marks": 2
+      "q": "A cat's pupils are wide at dusk and narrow slits at midday. Explain the advantage of each.",
+      "a": "Wide at dusk: more light enters, so it can see in dim light. Narrow at midday: less light enters, so the retina is not damaged.",
+      "marks": 2,
+      "points": ["Wide: **more light** reaches the retina in dim light.", "Narrow: less light, so the **retina** is protected."]
     },
     {
-      "q": "Describe what happens to the lens when the eye focuses on a near object.",
-      "a": "The ciliary muscles contract, the suspensory ligaments loosen, and the lens becomes thicker and more curved so light is refracted more.",
-      "marks": 3
+      "q": "Suggest why someone's eyes may feel tired after hours of reading a book held close to their face.",
+      "a": "To focus on a near object the ciliary muscles must stay contracted, so the lens stays thick. Keeping the muscles contracted for a long time tires them.",
+      "marks": 2,
+      "points": ["Near focus needs the **ciliary muscles** contracted,", "and they stay **contracted** for a long time."]
+    },
+    {
+      "q": "Explain why the lens of the eye needs to be flexible.",
+      "a": "The lens must change shape to focus objects at different distances. It gets thicker to refract light more for a near object, and is pulled thinner for a distant one, so the light always focuses on the retina.",
+      "marks": 2,
+      "points": ["It changes **shape** to focus near and distant objects (accommodation).", "Thicker refracts light **more**, thinner refracts it less, so light focuses on the retina."]
+    },
+    {
+      "q": "In someone's eye, the suspensory ligaments are pulled tight and the pupil is wide. Suggest what they are looking at, and how bright the light is.",
+      "a": "A distant object, in dim light.",
+      "marks": 2,
+      "points": ["Tight ligaments: a **distant** object.", "Wide pupil: **dim** light."]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 5.5"],
       "worked_example": {
-        "exemplar_id": "5f03b7fb-b868-4f16-be9c-3143d2070927",
-        "source": "AQA jun 2019, Paper 2 (H), Q04.1",
-        "question": "The human eye can focus on objects at different distances. A person's eye forms a clear image of a distant object.\n\nExplain how the person's eye could adjust to form a clear image of a nearer object.",
-        "marks": 6,
-        "answer_points": [
-          "The ciliary muscles contract.",
-          "So the ciliary muscles have a smaller diameter.",
-          "The suspensory ligaments loosen (slacken).",
-          "The lens becomes thicker (more curved).",
-          "The thicker lens is more convergent, so light rays are refracted (bent) more.",
-          "Light rays are focused on the retina."
+        "exemplar_id": "4369fc94-49cb-46aa-9cc3-0c12d2589f47",
+        "source": "AQA jun 2020, Paper 2 (H), Q06.4",
+        "question": "**Describe how the brain receives information about light entering the eye.** You should include the names of structures in your answer.",
+        "marks": 3,
+        "think": [
+          "Where in the eye is light detected?",
+          "What does that part send, and along what kind of neurone?",
+          "Name the structure that carries it to the brain."
         ],
-        "tip": "Each of the six points earns a mark. Say the suspensory ligaments loosen or slacken. Do not write relax."
+        "answer_points": [
+          "Cells in the **retina** (rods and cones) are sensitive to light.",
+          "An **impulse** passes along a sensory neurone,",
+          "along the **optic nerve** to the brain."
+        ],
+        "tip": "Name the structures, as the question asks: retina and optic nerve."
       },
       "extra": [
         {
-          "heading": "(Separate science) Detail this course asks for",
+          "heading": "The sclera",
+          "stop": { "emoji": "🛡️", "word": "Tough white coat" },
           "blocks": [
             {
-              "type": "definitions",
+              "type": "paragraph",
+              "text": "Your course also names the outer layer of the eye."
+            },
+            {
+              "type": "rows",
               "items": [
-                {
-                  "term": "Sclera",
-                  "meaning": "The tough, white outer layer of the eyeball. It protects the inside of the eye and holds its shape."
-                }
+                { "emoji": "⚪", "lead": "The sclera", "text": "is the tough, white outer layer of the eyeball." },
+                { "emoji": "🛡️", "lead": "It is tough,", "text": "so it protects the inside of the eye from damage and keeps the eyeball's shape." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which feature of the sclera fits it for protecting the eye?",
+              "options": ["It is tough", "It is transparent", "It contains receptors"],
+              "answer": 0,
+              "right": "Right. A tough layer resists damage. The clear part at the front is the cornea.",
+              "wrong": "Not quite. What would a protective layer need to be?"
             }
           ]
         }
@@ -220,16 +339,21 @@
       "worked_example": {
         "exemplar_id": "6f5145ca-b81a-4421-9d2a-ada8da6cff15",
         "source": "EDEXCEL nov 2020, Paper 1 (F), Q7(b)",
-        "question": "Explain the functions of the two types of cell in the retina that detect light.",
+        "question": "**Explain the functions of the two types of cell in the retina that detect light.**",
         "marks": 4,
-        "answer_points": [
-          "Cone cells.",
-          "Cone cells are responsible for colour vision.",
-          "Rod cells.",
-          "Rod cells detect the intensity of light.",
-          "Both types send impulses to the brain."
+        "think": [
+          "Name both cells.",
+          "Give one job for each.",
+          "What do both of them send, and where to?"
         ],
-        "tip": "Four of these five points are needed: name each cell, give its function, and say both send impulses to the brain."
+        "answer_points": [
+          "**Cone cells**,",
+          "which are responsible for **colour vision**.",
+          "**Rod cells**,",
+          "which detect the **intensity** of light.",
+          "Both send **impulses** to the brain."
+        ],
+        "tip": "Any four points score: name each cell and link it to its job."
       }
     },
     "ocr": {
@@ -237,95 +361,100 @@
       "worked_example": {
         "exemplar_id": "b91b23f0-4243-47c4-9b44-44ae5b52372f",
         "source": "OCR jun 2018, Paper 4, Q18(b)(ii)",
-        "question": "Retinitis pigmentosa is a genetic condition that affects the eyes. The condition causes rod cells in the retina to break down.\n\nIf a baby has retinitis pigmentosa, it will have normal colour vision but will not be able to see well in dim light.\n\nExplain why.",
+        "question": "Retinitis pigmentosa is a genetic condition that affects the eyes. The condition causes rod cells in the retina to break down.\n\nIf a baby has retinitis pigmentosa, it will have normal colour vision but will not be able to see well in dim light.\n\n**Explain why.**",
         "marks": 3,
-        "answer_points": [
-          "The rod cells do not work (they are damaged).",
-          "Rod cells can work in dim light, so without them the baby cannot see well in dim light.",
-          "Rod cells cannot detect colour, so colour vision is normal. The cone cells are not broken down."
+        "think": [
+          "Which cells are lost, and which are left?",
+          "What is the job of the cells that are lost?",
+          "What do the cells that are left still do?"
         ],
-        "tip": "Saying only that the rod cells are broken down repeats the question. Say what rods and cones do."
+        "answer_points": [
+          "The **rod cells** do not work.",
+          "Rod cells work in **dim light**, so without them the baby can't see well in dim light.",
+          "Rod cells can't detect colour; the **cones** still work, so colour vision is normal."
+        ],
+        "tip": "Saying only that the rods break down repeats the question. Say what rods and cones do."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The ciliary body",
+          "stop": { "emoji": "🧵", "word": "Shapes the lens" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course names the ciliary body rather than just the ciliary muscles."
+            },
+            {
+              "type": "rows",
               "items": [
-                "The **ciliary body** is the structure around the lens that contains the ciliary muscles. It changes the shape of the lens so that light is focused on the retina (**accommodation**).",
-                "It also makes the clear fluid that fills the space between the cornea and the iris."
+                { "emoji": "💪", "lead": "The ciliary body", "text": "is the ring of tissue around the lens that holds the ciliary muscles. It changes the shape of the lens to focus light on the retina: **accommodation**." },
+                { "emoji": "💧", "lead": "It also makes fluid", "text": "the clear fluid that fills the space between the cornea and the iris." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "The muscles in the ciliary body contract. What is the eye doing?",
+              "options": ["Focusing on a near object", "Focusing on a distant object", "Making the pupil smaller"],
+              "answer": 0,
+              "right": "Right. The ring narrows, the ligaments slacken and the lens gets thicker.",
+              "wrong": "Not quite. When the ring narrows, do the ligaments pull harder or less?"
             }
           ]
         }
       ]
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 14.2.1",
-        "CAIE 14.2.2",
-        "CAIE 14.2.3",
-        "CAIE 14.2.4",
-        "CAIE 14.2.5S",
-        "CAIE 14.2.6S",
-        "CAIE 14.2.7S",
-        "CAIE 14.2.8S",
-        "CAIE 14.2.9S"
-      ],
+      "spec_codes": ["CAIE 14.2.1", "CAIE 14.2.2", "CAIE 14.2.3", "CAIE 14.2.4", "CAIE 14.2.5S", "CAIE 14.2.6S", "CAIE 14.2.7S", "CAIE 14.2.8S", "CAIE 14.2.9S"],
       "worked_example": {
-        "exemplar_id": "d8b4e005-8149-4314-aa8b-ba572358ae8c",
-        "source": "CAMBRIDGE jun 2024, Paper 42, Q2(c)",
-        "question": "Describe the distribution and function of rods and cones in the eye.",
-        "marks": 4,
-        "answer_points": [
-          "Distribution: both rods and cones are found in the retina.",
-          "There are more cones (and no rods) at the fovea.",
-          "There are no rods or cones at the blind spot.",
-          "Function: rods and cones are light receptors. They respond to light and generate impulses.",
-          "Rods respond to dim light, give night vision and a black and white (grey) image.",
-          "Cones respond to bright light and give colour vision, because different cones absorb different wavelengths of light."
+        "exemplar_id": "65f28ba2-7ff6-424a-aa5e-4e1b7ce0d64d",
+        "source": "CAMBRIDGE mar 2023, Paper 42, Q5(e)",
+        "question": "The eye is a sense organ that is part of the nervous system.\n\n**Explain why a person is unable to focus on distant objects if the suspensory ligaments become permanently overstretched.**",
+        "marks": 3,
+        "think": [
+          "What normally happens to the ciliary muscles and ligaments for a distant object?",
+          "Can an overstretched ligament still pull?",
+          "So what shape does the lens stay, and how is the light refracted?"
         ],
-        "tip": "Any four points score. Include at least one point on distribution and one on function."
+        "answer_points": [
+          "The **ciliary muscles** relax,",
+          "but the suspensory ligaments can no longer become **taut**,",
+          "so the lens is not stretched and stays **wide** (thick),",
+          "so the light's **refraction** does not change: it is not focused on the retina."
+        ],
+        "tip": "Any three points score. Follow the chain: muscles, ligaments, lens, light."
       },
       "extra": [
         {
-          "heading": "Sense organs and the blind spot",
+          "heading": "Sense organs, rods, cones and the fovea",
+          "stop": { "emoji": "🎯", "word": "Fovea and blind spot" },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course asks what a sense organ is, where the blind spot is, and (Supplement) where rods and cones are found."
+            },
             {
               "type": "definitions",
               "items": [
-                {
-                  "term": "Sense organ",
-                  "meaning": "A group of receptor cells that respond to specific stimuli: light, sound, touch, temperature and chemicals."
-                },
-                {
-                  "term": "Blind spot",
-                  "meaning": "The place where the optic nerve leaves the retina. It has no receptor cells, so it cannot detect light."
-                }
+                { "term": "Sense organ", "meaning": "A group of receptor cells that respond to a specific stimulus: light, sound, touch, temperature or chemicals." },
+                { "term": "Blind spot", "meaning": "Where the optic nerve leaves the retina. It has no rods or cones, so it can't detect light." },
+                { "term": "Fovea", "meaning": "(Supplement) A small area of the retina, opposite the lens, packed with cones. It gives the sharpest colour vision." }
               ]
             },
             {
-              "type": "paragraph",
-              "text": "The eye is a sense organ. Its receptor cells detect light."
-            }
-          ]
-        },
-        {
-          "heading": "Rods, cones and the fovea",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "(Supplement) Rods and cones are not spread evenly across the retina."
-            },
-            {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "**Rods** are spread across the retina. They are more sensitive than cones, so they give night vision.",
-                "**Cones** are concentrated at the **fovea**. There are three kinds, and each absorbs a different colour of light. Together they give colour vision.",
-                "The **fovea** is the small area of the retina where cones are densest. It gives sharp colour vision.",
-                "There are no rods or cones at the blind spot."
+                { "emoji": "🎯", "lead": "(Supplement) Cones", "text": "are packed most tightly at the **fovea**. There are **three kinds**, each absorbing a different colour of light. Together they give colour vision." },
+                { "emoji": "🌙", "lead": "(Supplement) Rods", "text": "are spread around the rest of the retina, with none at the fovea. They are **more sensitive** than cones, so they give night vision." },
+                { "emoji": "⚫", "lead": "Blind spot:", "text": "no rods or cones at all." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "(Supplement) Light from the word you're reading falls on the fovea. What does that give you?",
+              "options": ["Sharp colour vision", "Night vision only", "No vision at all"],
+              "answer": 0,
+              "right": "Right. The fovea is packed with cones, so it gives the sharpest colour image.",
+              "wrong": "Not quite. Which receptor cells are packed at the fovea?"
             }
           ]
         }
@@ -336,22 +465,29 @@
       "worked_example": {
         "exemplar_id": "3c45fed8-ea29-4771-b196-8677f3f5bc93",
         "source": "EDEXCEL jun 2022, Paper 1 (B), Q8(c)",
-        "question": "Some rats with white fur also have pink eyes.\n\nThese rats have pink eyes because they do not have pigment in their irises. This means that their irises let light pass through, unlike the coloured irises found in other rats.\n\nExplain how this difference in the iris affects vision in the rats with pink eyes.",
+        "question": "Some rats with white fur also have pink eyes.\n\nThese rats have pink eyes because they do not have pigment in their irises. This means that their irises let light pass through, unlike the coloured irises found in other rats.\n\n**Explain how this difference in the iris affects vision in the rats with pink eyes.**",
         "marks": 3,
-        "answer_points": [
-          "The iris does not block light, or blocks less light.",
-          "So the pupil changing size (dilating or constricting) has little or no effect. The iris cannot control the amount of light entering the eye.",
-          "Too much light enters the eye and falls on the retina.",
-          "This gives poor vision, or damages the retina."
+        "think": [
+          "What does a normal iris do to light that doesn't go through the pupil?",
+          "So does changing the pupil's size still work?",
+          "What happens to the retina in bright light?"
         ],
-        "tip": "Any three points score. Do not stop at saying that the iris lets light through."
+        "answer_points": [
+          "The iris does not **block** light, or blocks less.",
+          "So changing the size of the pupil has little effect: the amount of light entering can't be **controlled**.",
+          "Too much light enters and falls on the **retina**,",
+          "giving poor vision, or damaging the retina."
+        ],
+        "tip": "Any three points score. Don't stop at saying the iris lets light through: say what that does."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "c284b080-5203-45bf-ab28-fe85ee7ebb1e",
       "7ff8f794-7173-489d-a515-f773ef6a19fd",
@@ -369,13 +505,11 @@
       "71f9d6b8-72c7-42e9-af7b-2aeade72c1b9"
     ],
     "exemplar_ids": [
-      "5f03b7fb-b868-4f16-be9c-3143d2070927",
+      "4369fc94-49cb-46aa-9cc3-0c12d2589f47",
       "6f5145ca-b81a-4421-9d2a-ada8da6cff15",
       "b91b23f0-4243-47c4-9b44-44ae5b52372f",
-      "d8b4e005-8149-4314-aa8b-ba572358ae8c",
+      "65f28ba2-7ff6-424a-aa5e-4e1b7ce0d64d",
       "3c45fed8-ea29-4771-b196-8677f3f5bc93"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08",
-    "checked_at": "2026-11-09"
+    ]
   }
 }

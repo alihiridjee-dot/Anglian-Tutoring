@@ -3,88 +3,280 @@
   "concept_id": "achem-045",
   "subject": "chemistry",
   "title": "Redox titrations",
-  "key_idea": "A redox titration finds an unknown concentration by reacting a solution with an oxidising or reducing agent of known concentration. Manganate(VII) is its own indicator. Iodine is titrated with thiosulfate, using starch near the end point. The calculation uses the mole ratio from the redox equation.",
+  "key_idea": "A redox titration finds an unknown amount by reacting it with an oxidising or reducing agent of known concentration. **Manganate(VII)** is its own indicator. Iodine is titrated with **thiosulfate**, with starch near the end. The mole ratio comes from the electrons in the redox equation.",
   "sections": [
     {
-      "heading": "Titrating with manganate(VII)",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Potassium manganate(VII) is a strong oxidising agent that is purple. This section covers the method and the equations."
+          "text": "A redox titration works like an acid–base titration, but electrons move instead of protons. It tells you how much iron is in a tablet, or how strong a bleach is. The calculation always follows the same route."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The route through a redox titration calculation: moles of the known solution from the titre, the mole ratio from the equation, moles of the unknown, then scale up to the whole sample.",
+            "stops": [
+              {
+                "emoji": "🧪",
+                "label": "Titre",
+                "word": "Moles of known"
+              },
+              {
+                "emoji": "⚖️",
+                "label": "Equation",
+                "word": "Use the ratio"
+              },
+              {
+                "emoji": "🎯",
+                "label": "Unknown",
+                "word": "Moles in flask"
+              },
+              {
+                "emoji": "🔎",
+                "label": "Scale up",
+                "word": "Whole sample"
+              }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Self-indicating",
-              "meaning": "The reagent changes colour itself at the end point, so no indicator is added."
+              "term": "Standard solution",
+              "meaning": "A solution whose concentration is **known accurately**."
+            },
+            {
+              "term": "Titre",
+              "meaning": "The volume added from the burette to reach the end point."
             },
             {
               "term": "End point",
-              "meaning": "The point where the reaction is just complete."
+              "meaning": "The moment the **colour change** shows the reaction is just complete."
+            },
+            {
+              "term": "Concordant titres",
+              "meaning": "Titres that agree within **0.10 cm³**."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Put the manganate(VII) solution in the burette and the reducing agent, with excess dilute sulfuric acid, in the conical flask.",
-            "Add the manganate(VII) until one drop gives a permanent pale pink.",
-            "The purple MnO₄⁻ is reduced to almost colourless Mn²⁺, so the colour disappears until the reaction is complete.",
-            "Read the burette at the top of the meniscus, because the dark solution is hard to see through.",
-            "Use dilute sulfuric acid. Hydrochloric acid would be oxidised by manganate(VII). Nitric acid is itself an oxidising agent.",
-            "Repeat until the titres agree within 0.10 cm³."
-          ]
-        },
-        {
-          "type": "table",
-          "columns": ["Reaction", "Ionic equation"],
-          "rows": [
-            ["Fe²⁺", "MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺"],
-            ["Ethanedioate, C₂O₄²⁻", "2MnO₄⁻ + 16H⁺ + 5C₂O₄²⁻ → 2Mn²⁺ + 8H₂O + 10CO₂"]
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "The ethanedioate reaction is slow at first, so the flask is warmed to about 60 °C. The Mn²⁺ formed then acts as a catalyst."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Manganate(VII) is self-indicating. The end point is the first permanent pale pink.",
-            "Use dilute sulfuric acid, never hydrochloric or nitric acid.",
-            "The ratio is 1 MnO₄⁻ : 5 Fe²⁺ and 2 MnO₄⁻ : 5 C₂O₄²⁻."
-          ]
+          "type": "quick-check",
+          "q": "What moves from one species to another in a redox titration?",
+          "options": [
+            "Protons",
+            "Electrons",
+            "Hydroxide ions"
+          ],
+          "answer": 1,
+          "right": "Right. The oxidising agent takes electrons from the reducing agent.",
+          "wrong": "Not quite. Protons move in acid–base titrations. What moves in redox?"
         }
       ]
     },
     {
-      "heading": "Titrating iodine with thiosulfate",
+      "heading": "Carrying out the titration",
+      "stop": {
+        "emoji": "🧪",
+        "word": "Burette, flask, colour"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Many oxidising agents can be measured by making them release iodine from iodide ions. The iodine is then titrated with sodium thiosulfate."
+          "text": "A measured volume of one solution is titrated against a standard solution of the other until the colour changes."
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Add excess iodide.",
-              "text": "Add excess potassium iodide solution to the oxidising agent. Iodine forms, giving a brown solution."
+              "lead": "Pipette the sample.",
+              "text": "Use a pipette to put 25.0 cm³ of the solution into a conical flask."
             },
             {
-              "lead": "Titrate.",
-              "text": "Add sodium thiosulfate from the burette until the brown fades to pale yellow."
+              "lead": "Add excess dilute sulfuric acid.",
+              "text": "Manganate(VII) needs H⁺ to react.",
+              "why": "Too little acid and brown MnO₂ forms instead of Mn²⁺, so the ratio is wrong."
             },
             {
-              "lead": "Add starch.",
-              "text": "Add starch indicator near the end point. The solution turns blue-black."
+              "lead": "Fill the burette.",
+              "text": "Use the standard solution and note the reading."
             },
             {
-              "lead": "Finish.",
-              "text": "Continue to add thiosulfate drop by drop until the blue-black disappears and the solution is colourless."
+              "lead": "Do a rough titration.",
+              "text": "Find roughly where the end point is."
+            },
+            {
+              "lead": "Repeat carefully.",
+              "text": "Add drop by drop near the end, swirling, until you have **concordant** titres."
             }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Why sulfuric acid"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "✅",
+              "lead": "Dilute H₂SO₄:",
+              "text": "supplies H⁺ and is not oxidised by manganate(VII)."
+            },
+            {
+              "emoji": "🚫",
+              "lead": "Not HCl:",
+              "text": "manganate(VII) oxidises Cl⁻ to Cl₂, so extra MnO₄⁻ is used and the titre is too big."
+            },
+            {
+              "emoji": "🚫",
+              "lead": "Not HNO₃:",
+              "text": "it is an oxidising agent itself, so it would oxidise some of the sample."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Average only the **concordant** titres, never the rough one. One mark scheme names averaging every titre as a common error."
+        },
+        {
+          "type": "quick-check",
+          "q": "Titres are 24.60 (rough), 24.15, 24.20 and 24.55 cm³. What is the mean titre?",
+          "options": [
+            "24.18 cm³",
+            "24.38 cm³",
+            "24.40 cm³"
+          ],
+          "answer": 0,
+          "right": "Yes. Only 24.15 and 24.20 agree within 0.10 cm³: (24.15 + 24.20) ÷ 2 = 24.175.",
+          "wrong": "Not quite. Which titres are within 0.10 cm³ of each other?"
+        }
+      ]
+    },
+    {
+      "heading": "Manganate(VII) and iron(II)",
+      "stop": {
+        "emoji": "💜",
+        "word": "Purple to pink"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Potassium manganate(VII) is a strong oxidising agent that is deep purple. It oxidises Fe²⁺ to Fe³⁺ in acid."
+        },
+        {
+          "type": "equation",
+          "label": "Manganate(VII) with iron(II)",
+          "formula": "MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺",
+          "arrows": [
+            {
+              "point": "MnO₄⁻",
+              "label": "Purple, in the burette"
+            },
+            {
+              "point": "5Fe²⁺",
+              "label": "Five Fe²⁺ for each MnO₄⁻"
+            },
+            {
+              "point": "Mn²⁺",
+              "label": "Almost colourless"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🫥",
+              "lead": "Before the end point:",
+              "text": "each drop of purple turns colourless as it reacts."
+            },
+            {
+              "emoji": "🩷",
+              "lead": "At the end point:",
+              "text": "all the Fe²⁺ has gone, so one extra drop leaves a **permanent pale pink**."
+            },
+            {
+              "emoji": "🔝",
+              "lead": "Read the top of the meniscus:",
+              "text": "the purple is too dark to see the bottom."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Because the reagent shows its own end point, no indicator is added. It is **self-indicating**."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "25.0 cm³ of Fe²⁺(aq) needs 21.40 cm³ of 0.0150 mol dm⁻³ KMnO₄",
+            "n(MnO₄⁻) = 0.0150 × 21.40 ÷ 1000 = 3.21 × 10⁻⁴ mol",
+            "n(Fe²⁺) = 5 × 3.21 × 10⁻⁴ = 1.605 × 10⁻³ mol",
+            "[Fe²⁺] = 1.605 × 10⁻³ ÷ 0.0250 = **0.0642 mol dm⁻³**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the concentration of iron(II) ions from a manganate(VII) titre.",
+            "question": "25.0 cm³ of acidified Fe²⁺(aq) needs **{v}** cm³ of 0.0150 mol dm⁻³ KMnO₄. Calculate the concentration of Fe²⁺.",
+            "variables": [
+              {
+                "id": "v",
+                "min": 15,
+                "max": 28,
+                "step": 0.1
+              }
+            ],
+            "answer": {
+              "formula": "5 * 0.015 * v / 25",
+              "unit": "mol dm⁻³",
+              "decimals": 4,
+              "tolerance_percent": 1
+            },
+            "working": [
+              "n(MnO₄⁻) = 0.0150 × {v} ÷ 1000",
+              "n(Fe²⁺) = 5 × n(MnO₄⁻)",
+              "[Fe²⁺] = n(Fe²⁺) ÷ 0.0250 = **{answer} mol dm⁻³**"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is no indicator added in a manganate(VII) titration?",
+          "options": [
+            "The reaction gives off a gas at the end",
+            "Purple MnO₄⁻ turns colourless until it is in excess",
+            "Fe³⁺ is bright red"
+          ],
+          "answer": 1,
+          "right": "Right. The first drop not used up leaves the flask pale pink.",
+          "wrong": "Not quite. What colour is MnO₄⁻, and what does it become?"
+        }
+      ]
+    },
+    {
+      "heading": "Iodine and thiosulfate",
+      "stop": {
+        "emoji": "🟤",
+        "word": "Make iodine, then titrate"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Many oxidising agents are measured in two steps. First they make iodine from excess iodide. Then the iodine is titrated with sodium thiosulfate."
         },
         {
           "type": "equation",
@@ -92,12 +284,8 @@
           "formula": "I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻",
           "arrows": [
             {
-              "point": "I₂",
-              "label": "Iodine"
-            },
-            {
               "point": "2S₂O₃²⁻",
-              "label": "Thiosulfate: 2 for every I₂"
+              "label": "Two thiosulfate for each I₂"
             },
             {
               "point": "S₄O₆²⁻",
@@ -106,145 +294,469 @@
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Starch is added late because, if the solution holds a lot of iodine, the starch–iodine complex does not release the iodine easily.",
-            "The thiosulfate is the reducing agent."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Iodine is titrated with thiosulfate in the ratio 1 : 2.",
-            "Add starch near the end point. Blue-black to colourless is the end point."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Redox titration calculations",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Every titration calculation follows the same route: moles of the known solution, then the mole ratio, then the unknown."
-        },
-        {
           "type": "steps",
           "items": [
             {
-              "lead": "Moles of the known.",
-              "text": "Moles = concentration (mol/dm³) × volume (dm³)."
+              "lead": "Add excess KI.",
+              "text": "The oxidising agent turns I⁻ into I₂, giving a brown solution."
             },
             {
-              "lead": "Use the ratio.",
-              "text": "Use the equation. For manganate(VII) and Fe²⁺, moles of Fe²⁺ = 5 × moles of MnO₄⁻."
+              "lead": "Titrate with thiosulfate.",
+              "text": "The brown fades to pale yellow as the I₂ is used up."
             },
             {
-              "lead": "Find the unknown.",
-              "text": "Concentration = moles ÷ volume (dm³). Scale up for the original sample if it was diluted."
+              "lead": "Add starch near the end.",
+              "text": "It turns the solution blue-black.",
+              "why": "Added early, lots of iodine binds to the starch and is let go slowly, so the end point is unclear."
+            },
+            {
+              "lead": "Finish drop by drop.",
+              "text": "The end point is when blue-black turns **colourless**."
             }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "practice",
-            "alt": "Practise a manganate(VII) titration calculation with new numbers each time.",
-            "question": "25.0 cm³ of an acidified Fe²⁺ solution needs **{v}** cm³ of 0.0200 mol/dm³ MnO₄⁻ for the end point. Calculate the concentration of Fe²⁺ in mol/dm³.",
-            "variables": [
-              {
-                "id": "v",
-                "min": 16,
-                "max": 30,
-                "step": 0.5
-              }
+            "kind": "predictor",
+            "alt": "Pick a moment in a titration to see the colour in the flask and what it tells you.",
+            "prompt": "Pick a moment to see the flask.",
+            "result_labels": [
+              "Colour in the flask",
+              "What it tells you"
             ],
-            "answer": {
-              "formula": "5 * 0.02 * v / 25",
-              "unit": "mol/dm³",
-              "decimals": 4
-            },
-            "working": [
-              "Moles of MnO₄⁻ = 0.0200 × {v} ÷ 1000",
-              "Moles of Fe²⁺ = 5 × moles of MnO₄⁻",
-              "Concentration of Fe²⁺ = moles ÷ 0.0250 dm³ = **{answer}** mol/dm³"
+            "options": [
+              {
+                "label": "MnO₄⁻ titration, before the end",
+                "results": [
+                  "Colourless",
+                  "Each purple drop is used up at once"
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "Flask",
+                      "colour": "colourless"
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "MnO₄⁻ titration, one drop past the end",
+                "results": [
+                  "Pale pink",
+                  "All the Fe²⁺ has reacted: stop"
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "Flask",
+                      "colour": "pink"
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Thiosulfate titration, at the start",
+                "results": [
+                  "Brown",
+                  "Plenty of I₂ is still there"
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "Flask",
+                      "colour": "brown"
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Thiosulfate titration, pale yellow, starch added",
+                "results": [
+                  "Blue-black",
+                  "A little I₂ is left: go drop by drop"
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "Flask",
+                      "colour": "blue-black"
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "Thiosulfate titration, end point",
+                "results": [
+                  "Colourless",
+                  "All the I₂ has reacted: stop"
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "Flask",
+                      "colour": "colourless"
+                    }
+                  ]
+                }
+              }
             ]
           }
         },
         {
-          "type": "paragraph",
-          "text": "In a non-structured question you are not told these steps. Write the equation, find the ratio and set out the moles yourself."
+          "type": "worked",
+          "items": [
+            "10.0 cm³ of bleach, which contains ClO⁻, is made up to 250.0 cm³",
+            "25.0 cm³ of this, with excess KI and acid: ClO⁻ + 2I⁻ + 2H⁺ → Cl⁻ + I₂ + H₂O",
+            "Titre: 19.40 cm³ of 0.100 mol dm⁻³ S₂O₃²⁻, so n(S₂O₃²⁻) = 0.100 × 19.40 ÷ 1000 = 1.94 × 10⁻³ mol",
+            "n(I₂) = 1.94 × 10⁻³ ÷ 2 = 9.70 × 10⁻⁴ mol, and each I₂ came from one ClO⁻",
+            "n(ClO⁻) in 250.0 cm³ = 10 × 9.70 × 10⁻⁴ = 9.70 × 10⁻³ mol, all from the 10.0 cm³ of bleach",
+            "[ClO⁻] in the bleach = 9.70 × 10⁻³ ÷ 0.0100 = **0.970 mol dm⁻³**"
+          ]
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "An oxidising agent makes 2.0 × 10⁻⁴ mol of I₂. How much thiosulfate reacts with it?",
+          "options": [
+            "1.0 × 10⁻⁴ mol",
+            "2.0 × 10⁻⁴ mol",
+            "4.0 × 10⁻⁴ mol"
+          ],
+          "answer": 2,
+          "right": "Yes. Two S₂O₃²⁻ react with each I₂.",
+          "wrong": "Not quite. Look at the numbers in front of I₂ and S₂O₃²⁻."
+        }
+      ]
+    },
+    {
+      "heading": "Longer calculations",
+      "stop": {
+        "emoji": "🧮",
+        "word": "Scale it back"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a non-structured question no steps are given. Follow the route, and keep track of which volume each number belongs to."
+        },
+        {
+          "type": "worked",
           "items": [
-            "Convert cm³ to dm³ by dividing by 1000.",
-            "The mole ratio comes from the balanced equation.",
-            "Check that the answer scales back to the original sample."
+            "5.80 g of impure ammonium iron(II) sulfate, (NH₄)₂Fe(SO₄)₂·6H₂O (Mᵣ 392.0), is made up to 250.0 cm³",
+            "25.0 cm³ portions need a mean titre of 23.60 cm³ of 0.0120 mol dm⁻³ KMnO₄",
+            "n(MnO₄⁻) = 0.0120 × 23.60 ÷ 1000 = 2.832 × 10⁻⁴ mol",
+            "n(Fe²⁺) in 25.0 cm³ = 5 × 2.832 × 10⁻⁴ = 1.416 × 10⁻³ mol",
+            "n(Fe²⁺) in 250.0 cm³ = 10 × 1.416 × 10⁻³ = 1.416 × 10⁻² mol",
+            "Mass of pure salt = 1.416 × 10⁻² × 392.0 = 5.551 g",
+            "Purity = 5.551 ÷ 5.80 × 100 = **95.7%**"
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Forgetting to scale up from the 25.0 cm³ portion",
+              "right": "Multiply by total volume ÷ portion volume"
+            },
+            {
+              "wrong": "Using Aᵣ of Fe when the question asks for the compound",
+              "right": "Use the Mᵣ of whatever mass is asked for"
+            },
+            {
+              "wrong": "Rounding each line to 2 figures",
+              "right": "Keep at least 3 figures until the end"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A 25.0 cm³ portion came from a 200.0 cm³ flask. What do you multiply the moles in the portion by?",
+          "options": [
+            "8",
+            "10",
+            "25"
+          ],
+          "answer": 0,
+          "right": "Right. 200.0 ÷ 25.0 = 8.",
+          "wrong": "Not quite. Divide the flask volume by the portion volume."
+        }
+      ]
+    },
+    {
+      "heading": "Any redox system",
+      "stop": {
+        "emoji": "🔍",
+        "word": "Count the electrons"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "You may meet a reaction you haven't learned. The ratio still comes from the electrons: each oxidising agent takes as many as the reducing agent gives."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Bromate(V) oxidises Fe²⁺: BrO₃⁻ + 6H⁺ + 6e⁻ → Br⁻ + 3H₂O, and Fe²⁺ → Fe³⁺ + e⁻",
+            "One BrO₃⁻ takes 6e⁻ and each Fe²⁺ gives 1e⁻, so the ratio is **1 : 6**",
+            "25.0 cm³ of Fe²⁺(aq) needs 20.80 cm³ of 0.0175 mol dm⁻³ KBrO₃: n(BrO₃⁻) = 0.0175 × 20.80 ÷ 1000 = 3.64 × 10⁻⁴ mol",
+            "n(Fe²⁺) = 6 × 3.64 × 10⁻⁴ = 2.184 × 10⁻³ mol",
+            "[Fe²⁺] = 2.184 × 10⁻³ ÷ 0.0250 = **0.0874 mol dm⁻³**"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Finding an unknown oxidation number"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Find the moles of each reactant.",
+              "text": "From the volumes and concentrations."
+            },
+            {
+              "lead": "Find the electrons the known one takes.",
+              "text": "Moles × electrons in its half-equation."
+            },
+            {
+              "lead": "Share them out.",
+              "text": "Divide by the moles of the other reactant to get the change per ion."
+            },
+            {
+              "lead": "Add the change.",
+              "text": "Start oxidation number + electrons lost per ion (or − electrons gained) = the new one."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "1.0 × 10⁻³ mol of Sn²⁺ gives 2.0 × 10⁻³ mol of electrons to an oxidising agent. What does tin become?",
+          "options": [
+            "Sn³⁺",
+            "Sn⁴⁺",
+            "Sn"
+          ],
+          "answer": 1,
+          "right": "Right. Each Sn²⁺ loses two electrons, going from +2 to +4.",
+          "wrong": "Not quite. How many electrons does each Sn²⁺ lose?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the colour change at the end point when Fe²⁺ is titrated with acidified manganate(VII), and explain why no indicator is needed.",
-      "a": "Colourless or pale yellow to permanent pale pink. The manganate(VII) is purple and is reduced to almost colourless Mn²⁺, so it acts as its own indicator.",
-      "marks": 2
+      "q": "In a manganate(VII) titration, state the colour change at the end point and explain why no indicator is needed.",
+      "a": "Colourless to a permanent pale pink. Purple MnO₄⁻ is reduced to almost colourless Mn²⁺ until all the reducing agent has gone, so the first drop in excess shows the end point.",
+      "marks": 2,
+      "points": [
+        "Colourless to **permanent pale pink**",
+        "MnO₄⁻ is purple and is **reduced to colourless Mn²⁺**, so it is self-indicating"
+      ]
     },
     {
-      "q": "A 25.0 cm³ sample of iodine solution needs 20.0 cm³ of 0.100 mol/dm³ sodium thiosulfate. Calculate the concentration of the iodine.",
-      "a": "Moles of S₂O₃²⁻ = 0.100 × 0.0200 = 2.00 × 10⁻³. Moles of I₂ = 1.00 × 10⁻³. Concentration = 1.00 × 10⁻³ ÷ 0.0250 = 0.0400 mol/dm³.",
-      "marks": 3
+      "q": "Explain why hydrochloric acid is not used to acidify a manganate(VII) titration.",
+      "a": "Manganate(VII) oxidises chloride ions to chlorine, so extra MnO₄⁻ is used and the titre is too large.",
+      "marks": 2,
+      "points": [
+        "MnO₄⁻ **oxidises Cl⁻** (to Cl₂)",
+        "So **more MnO₄⁻ is used**: the titre is too high"
+      ]
     },
     {
-      "q": "Why is starch added only near the end point of an iodine–thiosulfate titration?",
-      "a": "With a lot of iodine, the starch–iodine complex forms and does not release the iodine easily. This would make the end point late and inaccurate.",
-      "marks": 1
+      "q": "20.0 cm³ of iodine solution needs 16.80 cm³ of 0.0600 mol dm⁻³ sodium thiosulfate. Calculate the concentration of iodine.",
+      "a": "n(S₂O₃²⁻) = 0.0600 × 16.80 ÷ 1000 = 1.008 × 10⁻³ mol. n(I₂) = 5.04 × 10⁻⁴ mol. [I₂] = 5.04 × 10⁻⁴ ÷ 0.0200 = 0.0252 mol dm⁻³.",
+      "marks": 3,
+      "points": [
+        "n(S₂O₃²⁻) = **1.008 × 10⁻³ mol**",
+        "n(I₂) = **5.04 × 10⁻⁴ mol**",
+        "[I₂] = **0.0252 mol dm⁻³**"
+      ]
+    },
+    {
+      "q": "1.50 × 10⁻³ mol of Ti³⁺ reacts exactly with 3.00 × 10⁻⁴ mol of MnO₄⁻, which is reduced to Mn²⁺. Find the oxidation number of titanium after the reaction.",
+      "a": "Each MnO₄⁻ gains 5e⁻, so 1.50 × 10⁻³ mol of electrons are transferred. That is one electron per Ti³⁺, so titanium goes from +3 to +4.",
+      "marks": 3,
+      "points": [
+        "Electrons gained = 5 × 3.00 × 10⁻⁴ = **1.50 × 10⁻³ mol**",
+        "**One electron** lost per Ti³⁺",
+        "New oxidation number **+4**"
+      ]
+    },
+    {
+      "q": "Explain why starch is added only near the end point of an iodine–thiosulfate titration.",
+      "a": "With a lot of iodine present, the starch–iodine complex forms and releases the iodine only slowly, so the end point would be unclear.",
+      "marks": 1,
+      "points": [
+        "Lots of iodine **binds to starch** and is released slowly, making the end point unclear."
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 5.2.3d", "OCR 5.2.3e"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "You may meet unfamiliar redox systems. Work out the mole ratio from the electrons transferred, using oxidation numbers or half-equations.",
-                "Non-structured calculations can be examined for both acid–base and redox titrations."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "OCR 5.2.3d",
+        "OCR 5.2.3e"
+      ],
+      "worked_example": {
+        "exemplar_id": "a93555aa-7824-42e7-8530-70c70d62df30",
+        "source": "OCR jun 2019, Paper 1, Q18(c)(ii)",
+        "question": "Iron(II) gluconate, C₁₂H₂₂FeO₁₄, is the active ingredient in some brands of iron supplements. A student carries out an experiment to find the mass of iron(II) gluconate in one tablet.\n\nStage 1: The student crushes two tablets and dissolves the powdered tablets in dilute sulfuric acid.\n\nStage 2: The student makes up the solution from Stage 1 to 250.0 cm³ in a volumetric flask.\n\nStage 3: The student titrates 25.0 cm³ portions of this solution with 0.00200 mol dm⁻³ potassium manganate(VII), and obtains a mean titre of 13.50 cm³. In this titration, 1 mol of manganate(VII) ions reacts with 5 mol of iron(II) ions.\n\n**Use the student's results to determine the mass, in mg, of iron(II) gluconate in one tablet. Give your answer to 3 significant figures.**",
+        "marks": 5,
+        "think": [
+          "Moles of MnO₄⁻ from the titre, then × 5 for Fe²⁺ in 25.0 cm³.",
+          "× 10 for the whole 250.0 cm³, which held two tablets.",
+          "Mᵣ of C₁₂H₂₂FeO₁₄ = 144.0 + 22.0 + 55.8 + 224.0 = 445.8.",
+          "Mass for two tablets, then halve and change g to mg."
+        ],
+        "answer_points": [
+          "n(MnO₄⁻) = 13.50 ÷ 1000 × 0.00200 = **2.70 × 10⁻⁵ mol**",
+          "n(Fe²⁺) in 25.0 cm³ = 5 × 2.70 × 10⁻⁵ = **1.35 × 10⁻⁴ mol**",
+          "n(Fe²⁺) in 250.0 cm³ = **1.35 × 10⁻³ mol**",
+          "Mass in two tablets = 1.35 × 10⁻³ × 445.8 = **0.6018 g**",
+          "Mass in one tablet = **301 mg**"
+        ],
+        "tip": "Two slips each cost a mark: not halving for one tablet (602 mg), and using 55.8 for iron instead of the gluconate's 445.8."
+      }
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 14.18", "EDEX 14.19"]
+      "spec_codes": [
+        "EDEX 14.18",
+        "EDEX 14.19"
+      ],
+      "worked_example": {
+        "exemplar_id": "42bb03b3-af91-4469-b9fa-0258d2b39aa6",
+        "source": "EDEXCEL jun 2017, Paper 3, Q7(b)",
+        "question": "Under certain conditions, dichromate(VI) ions, Cr₂O₇²⁻, can oxidise manganese(II) ions, Mn²⁺. In this reaction, dichromate(VI) ions are reduced to chromium(III) ions, in acidic conditions, according to the half-equation\n\nCr₂O₇²⁻(aq) + 14H⁺(aq) + 6e⁻ ⇌ 2Cr³⁺(aq) + 7H₂O(l)\n\nIn an experiment it was found that 20.0 cm³ of 0.100 mol dm⁻³ potassium dichromate(VI) was required to oxidise 30.0 cm³ of 0.200 mol dm⁻³ manganese(II) sulfate solution.\n\n**Use these data to calculate the final oxidation state of the manganese.**",
+        "marks": 5,
+        "think": [
+          "Find moles of each reactant from volume × concentration.",
+          "Turn them into a whole-number ratio.",
+          "One Cr₂O₇²⁻ takes 6e⁻. Share those electrons between the Mn²⁺ ions.",
+          "Add the electrons lost per Mn²⁺ to its starting +2."
+        ],
+        "answer_points": [
+          "n(Cr₂O₇²⁻) = 0.100 × 20.0 ÷ 1000 = **2.00 × 10⁻³ mol**",
+          "n(Mn²⁺) = 0.200 × 30.0 ÷ 1000 = **6.00 × 10⁻³ mol**",
+          "Ratio Cr₂O₇²⁻ : Mn²⁺ = **1 : 3**",
+          "3 Mn²⁺ lose a total of **6e⁻**, so 2e⁻ each",
+          "Final oxidation state of Mn = **+4**"
+        ],
+        "tip": "A correct +4 with no working scores only the last mark. Show the moles, the ratio and the electrons."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 28.2.9", "CAIE 28.2.10"],
+      "spec_codes": [
+        "CAIE 28.2.9",
+        "CAIE 28.2.10"
+      ],
+      "worked_example": {
+        "exemplar_id": "6ee1d055-f0e7-47de-beaf-de46875a78e4",
+        "source": "CAMBRIDGE jun 2025, Paper 42, Q2(d)(ii)",
+        "question": "Acidified manganate(VII) ions, MnO₄⁻, can be used to analyse the content of iron tablets by titration.\n\nTwo identical iron tablets are crushed and dissolved in distilled water. The resulting solution is made up to 150.0 cm³ with distilled water. 25.0 cm³ of this solution requires 18.60 cm³ of 0.0500 mol dm⁻³ acidified MnO₄⁻ to reach the end-point. All the Fe²⁺ ions are oxidised.\n\nThe relevant half-equations are shown.\n\nMnO₄⁻ + 8H⁺ + 5e⁻ ⇌ Mn²⁺ + 4H₂O\n\nFe²⁺ ⇌ Fe³⁺ + e⁻\n\n**Calculate the mass, in mg, of iron in one tablet. Assume that all the iron in the tablets is Fe²⁺. Show your working.**",
+        "marks": 4,
+        "think": [
+          "MnO₄⁻ takes 5e⁻ and Fe²⁺ gives 1, so the ratio is 1 : 5.",
+          "Scale from 25.0 cm³ to 150.0 cm³: × 6.",
+          "That is the iron in two tablets. Use Aᵣ of Fe, then halve."
+        ],
+        "answer_points": [
+          "n(MnO₄⁻) = 0.0500 × 18.60 ÷ 1000 = **9.30 × 10⁻⁴ mol**",
+          "n(Fe²⁺) in 25.0 cm³ = **4.65 × 10⁻³ mol**; in 150.0 cm³ = **2.79 × 10⁻² mol**",
+          "Mass of Fe in two tablets = 55.8 × 2.79 × 10⁻² = **1.557 g**",
+          "Mass in one tablet = **778 mg**"
+        ],
+        "tip": "Scale by 150.0 ÷ 25.0 = 6, not 10. You can scale the manganate first and then multiply by 5: both routes earn the marks."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Ethanedioate and copper(II)",
+          "stop": {
+            "emoji": "🥉",
+            "word": "Two more systems"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Copper(II) ions oxidise iodide ions. The iodine formed is then titrated with thiosulfate, which gives a way to find the concentration of Cu²⁺."
+              "text": "You also need two more reactions: manganate(VII) with ethanedioate, and copper(II) with iodide."
             },
             {
-              "type": "list",
+              "type": "subheading",
+              "text": "Manganate(VII) and ethanedioate"
+            },
+            {
+              "type": "rows",
               "items": [
-                "2Cu²⁺ + 4I⁻ → 2CuI + I₂. Copper(II) is reduced to copper(I). A white precipitate of copper(I) iodide forms in the brown solution.",
-                "Then I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻.",
-                "The ratio is 2 Cu²⁺ : 1 I₂ : 2 S₂O₃²⁻. So moles of Cu²⁺ = moles of S₂O₃²⁻."
+                {
+                  "emoji": "⚖️",
+                  "lead": "Equation:",
+                  "text": "2MnO₄⁻ + 5C₂O₄²⁻ + 16H⁺ → 2Mn²⁺ + 10CO₂ + 8H₂O, a ratio of **2 : 5**."
+                },
+                {
+                  "emoji": "🔥",
+                  "lead": "Warm to about 60 °C:",
+                  "text": "the reaction is slow at first. The Mn²⁺ it makes then catalyses it."
+                }
               ]
             },
             {
-              "type": "paragraph",
-              "text": "For any other redox system you are given suitable data. Write the half-equations, combine them and use the mole ratio."
+              "type": "worked",
+              "items": [
+                "0.335 g of sodium ethanedioate, Na₂C₂O₄ (Mᵣ 134.0), is used to standardise a KMnO₄ solution",
+                "n(C₂O₄²⁻) = 0.335 ÷ 134.0 = 0.00250 mol",
+                "n(MnO₄⁻) = 2.50 × 10⁻³ × 2 ÷ 5 = 1.00 × 10⁻³ mol",
+                "The titre is 24.10 cm³, so [MnO₄⁻] = 1.00 × 10⁻³ ÷ 0.02410 = **0.0415 mol dm⁻³**"
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Copper(II) and iodide"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🟫",
+                  "lead": "Equation:",
+                  "text": "2Cu²⁺ + 4I⁻ → 2CuI + I₂. Cu²⁺ is reduced to copper(I)."
+                },
+                {
+                  "emoji": "👀",
+                  "lead": "What you see:",
+                  "text": "a **white precipitate** of CuI in a brown iodine solution."
+                },
+                {
+                  "emoji": "🔗",
+                  "lead": "The ratio:",
+                  "text": "2Cu²⁺ give 1 I₂, which takes 2S₂O₃²⁻. So **moles of Cu²⁺ = moles of S₂O₃²⁻**."
+                }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "0.680 g of brass is dissolved and made up to 250.0 cm³. 25.0 cm³ with excess KI needs 17.30 cm³ of 0.0400 mol dm⁻³ S₂O₃²⁻",
+                "n(S₂O₃²⁻) = 0.0400 × 17.30 ÷ 1000 = 6.92 × 10⁻⁴ mol = n(Cu²⁺) in 25.0 cm³",
+                "n(Cu²⁺) in 250.0 cm³ = 6.92 × 10⁻³ mol, so mass of Cu = 6.92 × 10⁻³ × 63.5 = 0.4394 g",
+                "Copper in the brass = 0.4394 ÷ 0.680 × 100 = **64.6%**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In the copper(II) and iodide method, 3.0 × 10⁻⁴ mol of thiosulfate is used. How much Cu²⁺ was there?",
+              "options": [
+                "1.5 × 10⁻⁴ mol",
+                "3.0 × 10⁻⁴ mol",
+                "6.0 × 10⁻⁴ mol"
+              ],
+              "answer": 1,
+              "right": "Right. 2Cu²⁺ : 1I₂ : 2S₂O₃²⁻ makes copper and thiosulfate 1 : 1.",
+              "wrong": "Not quite. Follow the chain: Cu²⁺ to I₂, then I₂ to thiosulfate."
             }
           ]
         }
@@ -253,8 +765,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "9b0aa60d-828d-4bcf-9c37-f1307b7ca745",
       "d506c28d-f3d9-43da-85cf-df6897310257",
@@ -263,8 +775,12 @@
       "e8087f9f-e721-419f-b392-ae0bb1e9e3d5",
       "8fe7b77d-4a5e-4129-a7e5-3dc64f9a9c35"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "a93555aa-7824-42e7-8530-70c70d62df30",
+      "42bb03b3-af91-4469-b9fa-0258d2b39aa6",
+      "6ee1d055-f0e7-47de-beaf-de46875a78e4"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

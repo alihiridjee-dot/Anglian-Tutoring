@@ -3,304 +3,300 @@
   "concept_id": "chem-050",
   "subject": "chemistry",
   "title": "Solubility rules and making insoluble salts",
-  "key_idea": "The solubility rules tell you whether a salt dissolves in water. When two solutions are mixed and an insoluble salt could form, it appears as a precipitate. You separate it by filtering, washing with distilled water and drying.",
+  "key_idea": "The **solubility rules** tell you which salts dissolve in water. Mix two solutions, and if an insoluble salt can form, it appears as a **precipitate**. Filter it off, wash it with distilled water and dry it.",
   "sections": [
     {
-      "heading": "The solubility rules",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Dissolve or not" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "These general rules describe which common compounds dissolve in water. You need to recall them."
+          "text": "Some salts dissolve in water and some don't. A few simple rules tell you which. You use them to predict when a solid will appear, and to make an insoluble salt in the lab."
         },
         {
-          "type": "table",
-          "columns": ["Type of compound", "In water", "Exceptions"],
-          "rows": [
-            ["Sodium, potassium and ammonium salts", "All soluble", "None"],
-            ["Nitrates", "All soluble", "None"],
-            ["Chlorides", "Soluble", "Silver chloride and lead chloride are insoluble"],
-            ["Sulfates", "Soluble", "Lead, barium and calcium sulfates are insoluble"],
-            [
-              "Carbonates and hydroxides",
-              "Insoluble",
-              "Sodium, potassium and ammonium ones are soluble"
-            ]
+          "type": "analogy",
+          "text": "Two couples meet at a dance and swap partners. Most new pairs stay out on the floor. One new pair can't dance at all, so it sits down at the side.",
+          "map": [
+            { "emoji": "💃", "lead": "The couples", "text": "are the two **soluble salts** you mix." },
+            { "emoji": "🔁", "lead": "Swapping partners", "text": "is the ions pairing up in a new way." },
+            { "emoji": "🪑", "lead": "The pair that sits down", "text": "is the **precipitate**: the insoluble salt." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "definitions",
           "items": [
-            "All sodium, potassium and ammonium salts and all nitrates are soluble.",
-            "Chlorides and sulfates are soluble, with the exceptions in the table.",
-            "Carbonates and hydroxides are insoluble, except sodium, potassium and ammonium."
+            { "term": "Soluble", "meaning": "Dissolves in water." },
+            { "term": "Insoluble", "meaning": "Does not dissolve in water." },
+            { "term": "Precipitate", "meaning": "An insoluble solid that forms when two solutions are mixed." },
+            { "term": "Residue", "meaning": "The solid left on the filter paper." },
+            { "term": "Filtrate", "meaning": "The liquid that runs through the filter paper." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Making an insoluble salt: mix two solutions, filter off the precipitate, wash it with distilled water, then dry it.",
+            "stops": [
+              { "emoji": "🧪", "label": "Mix", "word": "Two solutions" },
+              { "emoji": "🫗", "label": "Filter", "word": "Keep the solid" },
+              { "emoji": "💧", "label": "Wash", "word": "Distilled water" },
+              { "emoji": "☀️", "label": "Dry", "word": "Somewhere warm" }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "You pour a mixture through filter paper. What is the liquid that comes through called?",
+          "options": ["The filtrate", "The residue", "The precipitate"],
+          "answer": 0,
+          "right": "Yes. The filtrate runs through; the solid stays behind as the residue.",
+          "wrong": "Not quite. Which word is for the liquid, not the solid?"
+        }
+      ]
+    },
+    {
+      "heading": "The solubility rules",
+      "stop": { "emoji": "📜", "word": "Learn the rules" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Learn these rules and their exceptions. The exceptions are what exam questions test."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "✅", "lead": "Sodium, potassium and ammonium salts:", "text": "**all soluble**." },
+            { "emoji": "✅", "lead": "Nitrates:", "text": "**all soluble**." },
+            { "emoji": "🧂", "lead": "Chlorides:", "text": "soluble, except **silver chloride** and **lead(II) chloride**." },
+            { "emoji": "⚗️", "lead": "Sulfates:", "text": "soluble, except **barium, calcium and lead(II)** sulfates." },
+            { "emoji": "🪨", "lead": "Carbonates:", "text": "insoluble, except sodium, potassium and ammonium carbonates." },
+            { "emoji": "🧱", "lead": "Hydroxides:", "text": "insoluble, except sodium, potassium and ammonium hydroxides. **Calcium hydroxide** is slightly soluble." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Thinking all chlorides dissolve", "right": "Silver and lead(II) chlorides are **insoluble**." },
+            { "wrong": "Thinking all carbonates and hydroxides are insoluble", "right": "Sodium, potassium and ammonium ones **dissolve**." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort salts into soluble and insoluble in water using the solubility rules.",
+            "prompt": "Sort these into soluble and insoluble in water",
+            "groups": ["Soluble", "Insoluble"],
+            "items": [
+              { "text": "Zinc nitrate", "group": 0 },
+              { "text": "Ammonium carbonate", "group": 0 },
+              { "text": "Copper(II) chloride", "group": 0 },
+              { "text": "Magnesium sulfate", "group": 0 },
+              { "text": "Potassium hydroxide", "group": 0 },
+              { "text": "Silver chloride", "group": 1 },
+              { "text": "Zinc carbonate", "group": 1 },
+              { "text": "Calcium sulfate", "group": 1 },
+              { "text": "Magnesium hydroxide", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these is insoluble in water?",
+          "options": ["Nickel carbonate", "Nickel nitrate", "Nickel chloride"],
+          "answer": 0,
+          "right": "Right. Carbonates are insoluble unless they are sodium, potassium or ammonium ones.",
+          "wrong": "Not quite. All nitrates dissolve, and so do most chlorides."
         }
       ]
     },
     {
       "heading": "Predicting a precipitate",
+      "stop": { "emoji": "🔮", "word": "Swap partners" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "When two solutions are mixed, the two compounds swap partners. If one of the new compounds is insoluble, it forms a precipitate."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Precipitate",
-              "meaning": "An insoluble solid formed when two solutions are mixed."
-            }
-          ]
+          "text": "When two salt solutions are mixed, the ions can pair up a new way. If a new pair is insoluble, it comes out as a solid."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Swap partners.",
-              "text": "Barium chloride + sodium sulfate gives barium sulfate and sodium chloride."
-            },
-            {
-              "lead": "Check each new compound against the rules.",
-              "text": "Sodium chloride is soluble. Barium sulfate is an exception, so it is insoluble."
-            },
-            {
-              "lead": "Name the precipitate.",
-              "text": "Barium sulfate is the precipitate. If both new compounds are soluble, there is no precipitate."
-            }
+            { "lead": "Swap partners.", "text": "Silver nitrate + sodium chloride could make silver chloride and sodium nitrate." },
+            { "lead": "Check each new salt.", "text": "Sodium nitrate is soluble. Silver chloride is an exception to the chloride rule, so it is insoluble." },
+            { "lead": "Name the precipitate.", "text": "Silver chloride. If both new salts are soluble, there is **no precipitate**." }
           ]
         },
         {
           "type": "paragraph",
-          "text": "You will see a solid form, or the mixture go cloudy. You will not see fizzing or bubbles."
+          "text": "A precipitate makes the mixture go **cloudy**, and the solid slowly settles. There is no fizzing."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Pick two solutions to mix and see whether a precipitate forms and what it is called.",
+            "alt": "Pick two solutions to mix and see whether a precipitate forms, and what it is.",
             "prompt": "Pick two solutions to mix",
-            "result_labels": ["New compounds formed", "Precipitate?", "What you see"],
+            "result_labels": ["New pairs", "Precipitate?", "What you see"],
             "options": [
               {
-                "label": "Barium chloride + sodium sulfate",
-                "results": [
-                  "Barium sulfate and sodium chloride",
-                  "**Yes: barium sulfate**",
-                  "A white solid forms"
-                ],
-                "explanation": "Barium sulfate is an insoluble sulfate. Sodium chloride is soluble.",
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Mixed",
-                      "colour": "colourless",
-                      "precipitate": "white"
-                    }
-                  ]
-                }
+                "label": "Silver nitrate + potassium chloride",
+                "results": ["Silver chloride and potassium nitrate", "**Yes: silver chloride**", "A white solid forms"],
+                "explanation": "Silver chloride is one of the two insoluble chlorides.",
+                "scene": { "kind": "tubes", "tubes": [{ "label": "Mixed", "colour": "colourless", "precipitate": "white" }] }
               },
               {
-                "label": "Copper sulfate + sodium hydroxide",
-                "results": [
-                  "Copper hydroxide and sodium sulfate",
-                  "**Yes: copper hydroxide**",
-                  "A solid forms"
-                ],
-                "explanation": "Hydroxides are insoluble, except sodium, potassium and ammonium.",
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Mixed",
-                      "colour": "colourless",
-                      "precipitate": "blue"
-                    }
-                  ]
-                }
+                "label": "Magnesium sulfate + sodium carbonate",
+                "results": ["Magnesium carbonate and sodium sulfate", "**Yes: magnesium carbonate**", "A white solid forms"],
+                "explanation": "Magnesium carbonate is not a sodium, potassium or ammonium carbonate, so it is insoluble.",
+                "scene": { "kind": "tubes", "tubes": [{ "label": "Mixed", "colour": "colourless", "precipitate": "white" }] }
               },
               {
-                "label": "Potassium carbonate + calcium nitrate",
-                "results": [
-                  "Calcium carbonate and potassium nitrate",
-                  "**Yes: calcium carbonate**",
-                  "A white solid forms"
-                ],
-                "explanation": "Carbonates are insoluble, except sodium, potassium and ammonium. Potassium nitrate is soluble.",
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Mixed",
-                      "colour": "colourless",
-                      "precipitate": "white"
-                    }
-                  ]
-                }
+                "label": "Iron(III) chloride + sodium hydroxide",
+                "results": ["Iron(III) hydroxide and sodium chloride", "**Yes: iron(III) hydroxide**", "A brown solid forms"],
+                "explanation": "Iron(III) hydroxide is an insoluble hydroxide.",
+                "scene": { "kind": "tubes", "tubes": [{ "label": "Mixed", "colour": "colourless", "precipitate": "brown" }] }
               },
               {
-                "label": "Iron(II) sulfate + sodium hydroxide",
-                "results": [
-                  "Iron(II) hydroxide and sodium sulfate",
-                  "**Yes: iron(II) hydroxide**",
-                  "A green solid forms"
-                ],
-                "explanation": "Iron(II) hydroxide is an insoluble hydroxide.",
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Mixed",
-                      "colour": "colourless",
-                      "precipitate": "green"
-                    }
-                  ]
-                }
+                "label": "Calcium chloride + sodium sulfate",
+                "results": ["Calcium sulfate and sodium chloride", "**Yes: calcium sulfate**", "A white solid forms"],
+                "explanation": "Calcium sulfate is one of the three insoluble sulfates. Sodium chloride is soluble.",
+                "scene": { "kind": "tubes", "tubes": [{ "label": "Mixed", "colour": "colourless", "precipitate": "white" }] }
               },
               {
-                "label": "Silver nitrate + sodium chloride",
-                "results": [
-                  "Silver chloride and sodium nitrate",
-                  "**Yes: silver chloride**",
-                  "A white solid forms"
-                ],
-                "explanation": "Silver chloride is an exception to the rule that chlorides are soluble.",
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Mixed",
-                      "colour": "colourless",
-                      "precipitate": "white"
-                    }
-                  ]
-                }
+                "label": "Zinc chloride + sodium nitrate",
+                "results": ["Zinc nitrate and sodium chloride", "**No precipitate**", "The mixture stays clear"],
+                "explanation": "All nitrates are soluble, and sodium chloride is soluble too.",
+                "scene": { "kind": "tubes", "tubes": [{ "label": "Mixed", "colour": "colourless" }] }
               },
               {
-                "label": "Lead nitrate + sodium sulfate",
-                "results": [
-                  "Lead sulfate and sodium nitrate",
-                  "**Yes: lead sulfate**",
-                  "A white solid forms"
-                ],
-                "explanation": "Lead sulfate is an exception to the rule that sulfates are soluble.",
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Mixed",
-                      "colour": "colourless",
-                      "precipitate": "white"
-                    }
-                  ]
-                }
-              },
-              {
-                "label": "Magnesium chloride + sodium hydroxide",
-                "results": [
-                  "Magnesium hydroxide and sodium chloride",
-                  "**Yes: magnesium hydroxide**",
-                  "A white solid forms"
-                ],
-                "explanation": "Magnesium hydroxide is an insoluble hydroxide.",
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Mixed",
-                      "colour": "colourless",
-                      "precipitate": "white"
-                    }
-                  ]
-                }
-              },
-              {
-                "label": "Sodium chloride + potassium nitrate",
-                "results": [
-                  "Sodium nitrate and potassium chloride",
-                  "**No precipitate**",
-                  "The mixture stays clear"
-                ],
-                "explanation": "All sodium and potassium salts are soluble, so nothing is insoluble.",
-                "scene": {
-                  "kind": "tubes",
-                  "tubes": [
-                    {
-                      "label": "Mixed",
-                      "colour": "colourless"
-                    }
-                  ]
-                }
+                "label": "Ammonium sulfate + potassium chloride",
+                "results": ["Ammonium chloride and potassium sulfate", "**No precipitate**", "The mixture stays clear"],
+                "explanation": "All ammonium and potassium salts are soluble.",
+                "scene": { "kind": "tubes", "tubes": [{ "label": "Mixed", "colour": "colourless" }] }
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Swap partners, then check both new compounds against the solubility rules.",
-            "An insoluble compound forms a precipitate. Name it.",
-            "A precipitate looks like a solid forming, or the mixture going cloudy."
-          ]
+          "type": "quick-check",
+          "q": "Copper(II) nitrate and sodium sulfate solutions are mixed. What happens?",
+          "options": ["No precipitate forms", "Copper(II) sulfate precipitates", "Sodium nitrate precipitates"],
+          "answer": 0,
+          "right": "Yes. Copper(II) sulfate is not one of the insoluble sulfates, and all nitrates dissolve.",
+          "wrong": "Not quite. Check both new salts against the sulfate and nitrate rules."
         }
       ]
     },
     {
       "heading": "Making a pure, dry insoluble salt",
+      "stop": { "emoji": "🧪", "word": "Mix, filter, wash, dry" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An insoluble salt is made by mixing two solutions. It must then be separated from the solution, washed and dried."
+          "text": "(Supplement) On one course this method is Supplement content. On every other course it is for everyone."
+        },
+        {
+          "type": "subheading",
+          "text": "Choosing the two solutions"
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "1️⃣", "lead": "One solution brings the metal ion.", "text": "A **nitrate** of that metal works, because all nitrates dissolve." },
+            { "emoji": "2️⃣", "lead": "The other brings the non-metal part.", "text": "A **sodium or potassium** salt of it works, because those all dissolve." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "So for zinc carbonate, mix zinc nitrate solution with sodium carbonate solution."
+        },
+        {
+          "type": "subheading",
+          "text": "The method"
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Dissolve each solid.", "text": "If you start with solids, dissolve each one in distilled water in its own beaker. Stir until it dissolves.", "why": "The ions can only meet and swap partners in solution." },
+            { "lead": "Mix the two solutions.", "text": "Pour one into the other and stir. The precipitate forms at once." },
+            { "lead": "Filter.", "text": "Pour the mixture through filter paper in a funnel. The insoluble salt stays on the paper as the residue.", "why": "This separates the solid salt from the solution." },
+            { "lead": "Wash.", "text": "Pour a little distilled water over the solid while it is still in the funnel.", "why": "It rinses off the other salt's solution, so your salt is **pure**." },
+            { "lead": "Dry.", "text": "Leave the solid in a warm place or a low oven, or pat it between filter papers.", "why": "Gentle drying removes the water without spoiling the salt." }
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "Put the steps for obtaining a pure, dry insoluble salt in order.",
-            "prompt": "Put the steps for a pure, dry sample of a precipitate in order",
+            "alt": "Put the steps for making a pure, dry insoluble salt from two solids in order.",
+            "prompt": "You start with two solids. Put the steps in order",
             "steps": [
-              "Mix the two solutions so the precipitate forms",
-              "Filter the mixture through filter paper in a funnel",
-              "Wash the solid on the filter paper with distilled water",
-              "Leave the solid to dry in a warm place"
+              "Dissolve each solid in distilled water",
+              "Mix the two solutions",
+              "Filter off the precipitate",
+              "Wash the solid with distilled water",
+              "Dry the solid in a warm place"
             ]
           }
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Filtering separates the solid precipitate from the solution.",
-            "Washing with distilled water removes traces of the other solution, so the salt is pure.",
-            "Drying can be done by leaving the solid in a warm place or on a windowsill, or by patting it dry with filter paper. Do not crystallise the precipitate.",
-            "The other salt stays dissolved in the filtrate. Pour the filtrate into an evaporating basin and heat to evaporate the water to get it as a solid."
+            { "wrong": "Heating the mixture to dryness instead of filtering", "right": "**Filter** first. Evaporating leaves the other salt mixed in." },
+            { "wrong": "Washing after drying", "right": "Wash **before** you dry." },
+            { "wrong": "Crystallising the filtrate to get the insoluble salt", "right": "The insoluble salt is the **residue**, not in the filtrate." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Filter, wash with distilled water, then dry.",
-            "Do not heat or evaporate the mixture before filtering."
-          ]
+          "type": "paragraph",
+          "text": "The filtrate still holds the soluble salt. You could get that one out by crystallisation, as for a soluble salt."
+        },
+        {
+          "type": "tip",
+          "text": "Filtering is the key step. Several mark schemes only give the washing and drying marks if you filtered first, and some give at most one mark if you evaporate the mixture."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is the solid washed with distilled water rather than tap water?",
+          "options": ["Tap water has dissolved substances that would stay on the solid", "Distilled water dissolves the precipitate", "Tap water reacts with the filter paper"],
+          "answer": 0,
+          "right": "Right. Distilled water adds nothing new, so the salt stays pure.",
+          "wrong": "Not quite. The point of washing is a pure salt. What could tap water leave behind?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Name the white precipitate formed when barium chloride solution reacts with dilute sulfuric acid.",
-      "a": "Barium sulfate.",
-      "marks": 1
+      "q": "Which one of these is soluble in water: silver chloride, ammonium carbonate or barium sulfate?",
+      "a": "Ammonium carbonate. All ammonium salts are soluble.",
+      "marks": 1,
+      "points": ["**Ammonium carbonate**"]
     },
     {
-      "q": "Silver nitrate solution is mixed with sodium chloride solution. Name the precipitate that forms and explain how you know.",
-      "a": "Silver chloride. Chlorides are soluble except those of silver and lead, so silver chloride is insoluble. Sodium nitrate is soluble.",
-      "marks": 2
+      "q": "Copper(II) chloride solution is mixed with sodium carbonate solution. Name the precipitate and explain how you know.",
+      "a": "Copper(II) carbonate. Carbonates are insoluble except sodium, potassium and ammonium ones. The other product, sodium chloride, is soluble.",
+      "marks": 2,
+      "points": ["**Copper(II) carbonate**", "Carbonates are insoluble unless sodium, potassium or ammonium; sodium chloride is soluble"]
     },
     {
-      "q": "Describe how to obtain a pure, dry sample of a precipitate from the reaction mixture.",
-      "a": "Filter the mixture, wash the solid with distilled water, then dry it (for example in a warm place).",
-      "marks": 3
+      "q": "Magnesium chloride solution is mixed with sodium sulfate solution. Will a precipitate form? Explain your answer.",
+      "a": "No. The possible new salts are magnesium sulfate and sodium chloride. Magnesium sulfate is not one of the insoluble sulfates, and all sodium salts are soluble.",
+      "marks": 2,
+      "points": ["**No precipitate**", "Magnesium sulfate and sodium chloride are both **soluble**"]
+    },
+    {
+      "q": "A student makes silver chloride by precipitation. Why should he filter the mixture rather than evaporate all the water from it?",
+      "a": "Evaporating would leave the other salt, which is dissolved in the solution, mixed with the silver chloride. Filtering keeps only the insoluble solid, so the product is pure.",
+      "marks": 2,
+      "points": ["Evaporating leaves the **soluble salt** mixed in", "Filtering separates the insoluble solid, giving a **pure** product"]
+    },
+    {
+      "q": "Give two ways to dry a precipitate after washing it.",
+      "a": "Any two: leave it in a warm place; put it in a low oven; pat it dry between sheets of filter paper.",
+      "marks": 2,
+      "points": ["Any two of: **warm place**, low oven, pat dry with **filter paper**"]
     }
   ],
   "boards": {
@@ -309,14 +305,19 @@
       "worked_example": {
         "exemplar_id": "d7646dc6-9e49-41ed-8c73-b2488a8dfdf5",
         "source": "EDEXCEL jun 2024, Paper 1 (H), Q6(c)",
-        "question": "When barium hydroxide solution is neutralised by dilute sulfuric acid, a white precipitate of barium sulfate is formed in the conical flask.\nDescribe an experiment to obtain a sample of pure, dry barium sulfate from the contents of the conical flask.",
+        "question": "When barium hydroxide solution is neutralised by dilute sulfuric acid, a white precipitate of barium sulfate is formed in the conical flask.\n\n**Describe an experiment to obtain a sample of pure, dry barium sulfate from the contents of the conical flask.**",
         "marks": 3,
-        "answer_points": [
-          "Filter the contents of the flask to collect the barium sulfate.",
-          "Wash the barium sulfate on the filter paper (with distilled water).",
-          "Leave it to dry in a warm place."
+        "think": [
+          "Barium sulfate is a solid in a liquid, so the first step must separate them.",
+          "Pure means rinsing off anything dissolved.",
+          "Dry means removing the water gently, after washing."
         ],
-        "tip": "The washing and drying marks depend on filtering. Crystallisation is rejected, and washing must come before drying."
+        "answer_points": [
+          "**Filter** the mixture to collect the barium sulfate",
+          "**Wash** the barium sulfate on the filter paper with distilled water",
+          "Leave it to **dry in a warm place**"
+        ],
+        "tip": "The washing and drying marks only count if you filter. Crystallisation gets no mark here, and washing must come before drying."
       }
     },
     "cambridge_igcse": {
@@ -324,23 +325,53 @@
       "worked_example": {
         "exemplar_id": "592ea391-fd96-4973-8ee7-c260596a1740",
         "source": "CAMBRIDGE jun 2025, Paper 63, Q4",
-        "question": "Lead(II) chloride, PbCl₂, is an insoluble salt. Solid lead(II) chloride can be made by reacting aqueous sodium chloride with aqueous lead(II) nitrate.\n2NaCl(aq) + Pb(NO₃)₂(aq) → 2NaNO₃(aq) + PbCl₂(s)\nDescribe how to make a pure, dry sample of solid lead(II) chloride. You are provided with solid sodium chloride, solid lead(II) nitrate, distilled water and common laboratory apparatus.",
+        "question": "Lead(II) chloride, PbCl₂, is an insoluble salt. Solid lead(II) chloride can be made by reacting aqueous sodium chloride with aqueous lead(II) nitrate.\n\n2NaCl(aq) + Pb(NO₃)₂(aq) → 2NaNO₃(aq) + PbCl₂(s)\n\n**Describe how to make a pure, dry sample of solid lead(II) chloride.**\n\nYou are provided with solid sodium chloride, solid lead(II) nitrate, distilled water and common laboratory apparatus.",
         "marks": 6,
-        "answer_points": [
-          "Add the sodium chloride and the lead(II) nitrate to water, in separate containers.",
-          "Stir or shake each one to dissolve the solid.",
-          "Mix the two solutions together in a suitable container.",
-          "Filter the mixture to collect lead(II) chloride as the residue.",
-          "Pour distilled water over the residue in the funnel to wash it.",
-          "Dry the solid, for example in a warm place or with filter paper."
+        "think": [
+          "You are given solids, so dissolve each one first.",
+          "Mix the solutions, then filter, wash and dry.",
+          "Six marks: give each step its own line."
         ],
-        "tip": "Any six of these points score the six marks."
+        "answer_points": [
+          "Add the sodium chloride and the lead(II) nitrate to water, in separate beakers",
+          "Stir to **dissolve** each solid",
+          "**Mix** the two solutions together in a beaker",
+          "**Filter** to collect the lead(II) chloride as the residue",
+          "Pour distilled water over the residue in the funnel to **wash** it",
+          "**Dry** it in a warm place or between filter papers"
+        ],
+        "tip": "Any six of these points score the six marks, so name the container and say how you dry the solid."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Precipitation as an ionic equation",
+          "stop": { "emoji": "⚡", "word": "Only the ions" },
           "blocks": [
-            { "type": "paragraph", "text": "Calcium hydroxide is **slightly soluble** in water. Treat it as an exception to the rule that hydroxides are insoluble." }
+            {
+              "type": "paragraph",
+              "text": "(Supplement) An ionic equation shows only the ions that form the precipitate. The others are **spectator ions**: they stay dissolved and don't change."
+            },
+            {
+              "type": "equation",
+              "label": "Making silver chloride",
+              "formula": "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)",
+              "arrows": [
+                { "point": "(aq)", "in": "Ag⁺(aq)", "label": "Dissolved ion" },
+                { "point": "(s)", "label": "The precipitate" }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The sodium and nitrate ions from sodium chloride and silver nitrate are spectators, so they are left out."
+            },
+            {
+              "type": "quick-check",
+              "q": "Magnesium chloride and potassium hydroxide solutions are mixed. Which ions are spectators?",
+              "options": ["K⁺ and Cl⁻", "Mg²⁺ and OH⁻", "Mg²⁺ and Cl⁻"],
+              "answer": 0,
+              "right": "Yes. Magnesium and hydroxide ions form the precipitate; the rest stay dissolved.",
+              "wrong": "Not quite. Which two ions make the insoluble solid?"
+            }
           ]
         }
       ]
@@ -350,32 +381,64 @@
       "worked_example": {
         "exemplar_id": "49cea649-c9c5-4bf4-8fb3-e36fc606100c",
         "source": "EDEXCEL jun 2023, Paper 2 (CR), Q5(a)",
-        "question": "Lead(II) bromide is an insoluble salt. It can be made by a precipitation reaction.\nPb(NO₃)₂(aq) + 2KBr(aq) → PbBr₂(s) + 2KNO₃(aq)\nDescribe how solutions of lead nitrate and potassium bromide can be used to make a pure, dry sample of lead(II) bromide.",
+        "question": "This question is about the insoluble salt, lead(II) bromide.\n\nLead(II) bromide can be made by a precipitation reaction.\n\nPb(NO₃)₂(aq) + 2KBr(aq) → PbBr₂(s) + 2KNO₃(aq)\n\n**Describe how solutions of lead nitrate and potassium bromide can be used to make a pure, dry sample of lead(II) bromide.**",
         "marks": 4,
-        "answer_points": [
-          "Mix the two solutions together.",
-          "Filter the mixture to collect the solid lead(II) bromide.",
-          "Wash the solid with deionised water.",
-          "Dry the solid, for example by leaving it in a warm place or in an oven, or with filter paper."
+        "think": [
+          "Four marks, four stages.",
+          "Make the solid, separate it, clean it, then dry it."
         ],
-        "tip": "One mark for each stage: mix, filter, wash, dry."
+        "answer_points": [
+          "**Mix** the two solutions",
+          "**Filter** to collect the solid lead(II) bromide",
+          "**Wash** the solid with distilled or deionised water",
+          "**Dry** it, for example in a warm place or with filter paper"
+        ],
+        "tip": "Heating the final solid directly gets no mark, and nor does washing it again after drying."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Practical: making lead(II) sulfate",
+          "stop": { "emoji": "🥼", "word": "Lead(II) sulfate" },
           "blocks": [
-            { "type": "paragraph", "text": "Calcium hydroxide is **slightly soluble** in water. Treat it as an exception to the rule that hydroxides are insoluble." }
+            {
+              "type": "paragraph",
+              "text": "This required practical uses the same method. Lead(II) sulfate is one of the insoluble sulfates."
+            },
+            {
+              "type": "equation",
+              "label": "The reaction",
+              "formula": "Pb(NO₃)₂(aq) + Na₂SO₄(aq) → PbSO₄(s) + 2NaNO₃(aq)",
+              "arrows": [
+                { "point": "(s)", "label": "The white precipitate" }
+              ]
+            },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Mix.", "text": "Add sodium sulfate solution, or dilute sulfuric acid, to lead(II) nitrate solution. A white solid forms." },
+                { "lead": "Filter, wash, dry.", "text": "Filter off the lead(II) sulfate, wash it with distilled water, and dry it in a warm place." },
+                { "lead": "Stay safe.", "text": "Wear gloves and eye protection.", "why": "Lead compounds are **toxic**." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does lead(II) sulfate stay on the filter paper?",
+              "options": ["It is insoluble in water", "Its crystals are bigger than the others", "It reacts with the paper"],
+              "answer": 0,
+              "right": "Right. It is one of the insoluble sulfates, so it can't pass through as a solution.",
+              "wrong": "Not quite. Think about the sulfate rule."
+            }
           ]
         }
       ]
     }
   },
   "meta": {
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-06",
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "832483eb-0aff-4234-bb84-013fb02ecb58",
       "69e99340-c1a2-43c6-b300-43c818763c53",
@@ -388,12 +451,6 @@
     ],
     "exemplar_ids": [
       "d7646dc6-9e49-41ed-8c73-b2488a8dfdf5",
-      "91819a65-6f34-488b-86cb-7d90f6474677",
-      "22a510a2-1f75-4abc-8216-4eaf3e102f8e",
-      "d82cb923-814f-4795-b100-13adf86f409a",
-      "e10f4b98-6d80-4736-9869-ccf8c81ae820",
-      "7716f560-fc9c-4f38-9099-3fef070c7d38",
-      "fb8a5052-6ad0-4a39-b096-844f438914cc",
       "592ea391-fd96-4973-8ee7-c260596a1740",
       "49cea649-c9c5-4bf4-8fb3-e36fc606100c"
     ]

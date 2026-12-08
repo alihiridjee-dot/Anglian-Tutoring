@@ -3,229 +3,305 @@
   "concept_id": "achem-010",
   "subject": "chemistry",
   "title": "Acids, neutralisation and titrations",
-  "key_idea": "Acids release H⁺ ions in water and alkalis release OH⁻ ions. Strong acids dissociate fully, weak acids only partly. Neutralisation is H⁺ + OH⁻ → H₂O, and a titration uses it to find an unknown concentration.",
+  "key_idea": "Acids release H⁺ ions in water and alkalis release OH⁻ ions. A strong acid dissociates fully, a weak acid only partly. In neutralisation H⁺ and OH⁻ make water and a salt forms. A titration uses this to find an unknown concentration.",
   "sections": [
     {
-      "heading": "Common acids and alkalis",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Learn the names and formulae of these acids and alkalis, and the ion each releases."
+          "text": "What makes a substance an acid is the **H⁺ ion** it releases in water. What makes a substance an alkali is the **OH⁻ ion**. When the two meet, they cancel out as water."
         },
         {
-          "type": "table",
-          "columns": ["Name", "Formula", "Ion released in water"],
-          "rows": [
-            ["Hydrochloric acid", "HCl", "H⁺"],
-            ["Sulfuric acid", "H₂SO₄", "H⁺ (two per molecule)"],
-            ["Nitric acid", "HNO₃", "H⁺"],
-            ["Ethanoic acid", "CH₃COOH", "H⁺"],
-            ["Sodium hydroxide", "NaOH", "OH⁻"],
-            ["Potassium hydroxide", "KOH", "OH⁻"],
-            ["Ammonia", "NH₃", "OH⁻ (by reacting with water)"]
-          ]
+          "type": "paragraph",
+          "text": "A titration uses that reaction to measure things. Add one solution to another until they just cancel, and you can work out a concentration you didn't know."
         },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Acid",
-              "meaning": "A substance that releases H⁺ ions in aqueous solution."
-            },
-            {
-              "term": "Alkali",
-              "meaning": "A water-soluble base that releases OH⁻ ions in aqueous solution."
-            }
+            { "term": "Acid", "meaning": "Releases H⁺ ions in aqueous solution." },
+            { "term": "Base", "meaning": "Reacts with an acid to neutralise it: metal oxides, carbonates, alkalis." },
+            { "term": "Alkali", "meaning": "A base that dissolves in water, releasing OH⁻ ions." },
+            { "term": "Dissociate", "meaning": "Split up into ions in solution." },
+            { "term": "Salt", "meaning": "Made when the H⁺ of an acid is replaced by a metal ion or NH₄⁺." }
+          ]
+        },
+        { "type": "subheading", "text": "The ones to know" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧪", "lead": "Hydrochloric acid, HCl:", "text": "HCl → H⁺ + Cl⁻" },
+            { "emoji": "🧪", "lead": "Sulfuric acid, H₂SO₄:", "text": "can release **two** H⁺ per molecule." },
+            { "emoji": "🧪", "lead": "Nitric acid, HNO₃:", "text": "HNO₃ → H⁺ + NO₃⁻" },
+            { "emoji": "🍶", "lead": "Ethanoic acid, CH₃COOH:", "text": "only the H on the COOH group is released." },
+            { "emoji": "🧼", "lead": "Sodium and potassium hydroxide, NaOH and KOH:", "text": "release OH⁻ directly." },
+            { "emoji": "💨", "lead": "Ammonia, NH₃:", "text": "makes OH⁻ by reacting with water: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Acids release H⁺. Alkalis release OH⁻.",
-            "Sulfuric acid can release two H⁺ per molecule.",
-            "Learn the formulae of the four acids and three alkalis."
-          ]
+          "type": "quick-check",
+          "q": "Which ion does every acid release in water?",
+          "options": ["OH⁻", "H⁺", "Cl⁻"],
+          "answer": 1,
+          "right": "Right. Releasing H⁺ ions in aqueous solution is what makes it an acid.",
+          "wrong": "Not quite. Which ion do HCl, HNO₃ and CH₃COOH all have in common?"
         }
       ]
     },
     {
       "heading": "Strong and weak acids",
+      "stop": { "emoji": "💪", "word": "How far it splits" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Strength is about how far an acid dissociates, not how concentrated it is."
+          "text": "Acids differ in how many of their molecules split into ions. That, not concentration, is what **strong** and **weak** mean."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Strong acid",
-              "meaning": "An acid that is fully dissociated in aqueous solution, e.g. HCl → H⁺ + Cl⁻."
-            },
-            {
-              "term": "Weak acid",
-              "meaning": "An acid that is only partially dissociated in aqueous solution, e.g. CH₃COOH ⇌ CH₃COO⁻ + H⁺."
-            }
+            { "term": "Strong acid", "meaning": "Fully dissociated in aqueous solution. HCl, HNO₃ and H₂SO₄." },
+            { "term": "Weak acid", "meaning": "Only partially dissociated in aqueous solution. CH₃COOH." }
           ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Strong bases such as NaOH and KOH are fully dissociated. Weak bases such as NH₃ are partially dissociated.",
-            "Strength is not concentration. A dilute solution of a strong acid can have fewer H⁺ ions than a concentrated solution of a weak one."
-          ]
-        },
-        {
-          "type": "table",
-          "columns": ["Test at equal concentration", "Strong acid", "Weak acid"],
-          "rows": [
-            ["pH (meter or universal indicator)", "Lower, about 1", "Higher, about 3"],
-            ["Conductivity", "Higher: more ions", "Lower: fewer ions"],
-            [
-              "Reaction with a reactive metal such as magnesium",
-              "Faster, more bubbles",
-              "Slower, fewer bubbles"
-            ]
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "The total amount of gas from the same moles of each acid is the same in the end, because the weak acid keeps dissociating as H⁺ is used up."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Strong: fully dissociated. Weak: partially dissociated.",
-            "Strong acids have lower pH, higher conductivity and react faster.",
-            "Strength and concentration are different things."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Neutralisation and salts",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Neutralisation is the reaction of an acid with a base. Every neutralisation makes a salt."
         },
         {
           "type": "equation",
-          "label": "Ionic equation for neutralisation",
-          "formula": "H⁺(aq) + OH⁻(aq) → H₂O(l)",
-          "where": ["This is true for any acid with any alkali."]
+          "label": "A strong acid",
+          "formula": "HCl(aq) → H⁺(aq) + Cl⁻(aq)",
+          "arrows": [{ "point": "→", "label": "Goes all the way" }]
         },
         {
-          "type": "table",
-          "columns": ["Reaction", "Products", "Example"],
-          "rows": [
-            ["Acid + alkali", "Salt + water", "HCl + NaOH → NaCl + H₂O"],
-            ["Acid + metal oxide", "Salt + water", "H₂SO₄ + CuO → CuSO₄ + H₂O"],
-            [
-              "Acid + carbonate",
-              "Salt + water + carbon dioxide",
-              "2HCl + CaCO₃ → CaCl₂ + H₂O + CO₂"
-            ]
+          "type": "equation",
+          "label": "A weak acid",
+          "formula": "CH₃COOH(aq) ⇌ CH₃COO⁻(aq) + H⁺(aq)",
+          "arrows": [{ "point": "⇌", "label": "Equilibrium: most stays as molecules" }]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "💪", "lead": "Strength", "text": "is how far the acid dissociates." },
+            { "emoji": "💧", "lead": "Concentration", "text": "is how much acid is dissolved in each dm³." },
+            { "emoji": "⚖️", "lead": "So", "text": "a dilute strong acid and a concentrated weak acid are both possible." }
+          ]
+        },
+        { "type": "subheading", "text": "With magnesium" },
+        {
+          "type": "paragraph",
+          "text": "Take the same volume and concentration of HCl and CH₃COOH, each with excess magnesium. Both give the same volume of hydrogen, but HCl gives it faster."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⚡", "lead": "Faster with HCl:", "text": "it is fully dissociated, so its **H⁺ concentration** is higher and collisions with Mg are more frequent." },
+            { "emoji": "🟰", "lead": "Same volume:", "text": "both have the same moles of acid. As H⁺ is used up, more CH₃COOH dissociates, until all its H⁺ has been released." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Saying a weak acid is a dilute acid", "right": "Weak means partly dissociated, whatever the concentration" },
+            { "wrong": "Saying a weak acid makes less gas", "right": "Same moles of acid give the same gas, only more slowly" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does 0.10 mol dm⁻³ ethanoic acid react more slowly with magnesium than 0.10 mol dm⁻³ HCl?",
+          "options": ["It has a lower concentration of acid", "It has a lower concentration of H⁺ ions", "It makes a different gas"],
+          "answer": 1,
+          "right": "Right. It is only partly dissociated, so fewer H⁺ ions are free to collide with the metal.",
+          "wrong": "Not quite. The acid concentrations are equal. What about the ions?"
+        }
+      ]
+    },
+    {
+      "heading": "Neutralisation",
+      "stop": { "emoji": "🤝", "word": "Acid meets base" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Whatever the acid and alkali, the reaction underneath is the same. H⁺ and OH⁻ join to make water, and the ions left over make a salt."
+        },
+        {
+          "type": "equation",
+          "label": "Neutralisation",
+          "formula": "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+          "arrows": [
+            { "point": "H⁺", "label": "From the acid" },
+            { "point": "OH⁻", "label": "From the alkali" },
+            { "point": "(l)", "label": "Liquid water" }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧼", "lead": "Acid + alkali", "text": "→ salt + water" },
+            { "emoji": "🪨", "lead": "Acid + metal oxide", "text": "→ salt + water" },
+            { "emoji": "🫧", "lead": "Acid + carbonate", "text": "→ salt + water + carbon dioxide" },
+            { "emoji": "💨", "lead": "Acid + ammonia", "text": "→ an ammonium salt, and nothing else" }
           ]
         },
         {
           "type": "list",
           "items": [
-            "A salt is formed when the H⁺ of an acid is replaced by a metal or ammonium ion.",
-            "Hydrochloric acid makes chlorides, sulfuric acid makes sulfates and nitric acid makes nitrates.",
-            "Write full equations with state symbols, then ionic equations by cancelling spectator ions."
+            "Hydrochloric acid makes **chlorides**, sulfuric acid makes **sulfates**, and nitric acid makes **nitrates**.",
+            "Write full equations with state symbols: 2HCl(aq) + CaCO₃(s) → CaCl₂(aq) + H₂O(l) + CO₂(g)."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Neutralisation: H⁺(aq) + OH⁻(aq) → H₂O(l).",
-            "Acid + base makes a salt; carbonates also make CO₂.",
-            "The salt name comes from the acid and the base."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick an acid and a base to see the salt, the other products and the full equation.",
+            "prompt": "Pick an acid and a base",
+            "result_labels": ["Salt", "Other products", "Full equation"],
+            "options": [
+              { "label": "HCl + NaOH", "results": ["Sodium chloride, NaCl", "Water", "HCl + NaOH → NaCl + H₂O"] },
+              { "label": "H₂SO₄ + KOH", "results": ["Potassium sulfate, K₂SO₄", "Water", "H₂SO₄ + 2KOH → K₂SO₄ + 2H₂O"] },
+              { "label": "H₂SO₄ + CuO", "results": ["Copper(II) sulfate, CuSO₄", "Water", "H₂SO₄ + CuO → CuSO₄ + H₂O"] },
+              { "label": "HNO₃ + CaO", "results": ["Calcium nitrate, Ca(NO₃)₂", "Water", "2HNO₃ + CaO → Ca(NO₃)₂ + H₂O"] },
+              {
+                "label": "HNO₃ + CaCO₃",
+                "results": ["Calcium nitrate, Ca(NO₃)₂", "Water and carbon dioxide", "2HNO₃ + CaCO₃ → Ca(NO₃)₂ + H₂O + CO₂"]
+              },
+              { "label": "HCl + NH₃", "results": ["Ammonium chloride, NH₄Cl", "None", "NH₃ + HCl → NH₄Cl"] }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Which salt forms when sulfuric acid neutralises magnesium oxide?",
+          "options": ["Magnesium sulfide", "Magnesium sulfate", "Magnesium sulfite"],
+          "answer": 1,
+          "right": "Right. Sulfuric acid always gives a sulfate: MgSO₄.",
+          "wrong": "Not quite. Which salt name goes with sulfuric acid?"
         }
       ]
     },
     {
-      "heading": "Titrations",
+      "heading": "Doing a titration",
+      "stop": { "emoji": "🧪", "word": "Burette to end point" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A titration finds the exact volume of one solution that reacts with a fixed volume of another. This section covers the method and the calculation."
+          "text": "A titration finds the exact volume of one solution that reacts with a fixed volume of another. One of them is a **standard solution**: one whose concentration you know exactly."
         },
         {
-          "type": "subheading",
-          "text": "Preparing a standard solution"
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Weigh.",
-              "text": "Weigh the solid in a weighing bottle. Dissolve it in a beaker with distilled water."
-            },
-            {
-              "lead": "Transfer.",
-              "text": "Pour into a volumetric flask. Rinse the beaker and funnel into the flask."
-            },
-            {
-              "lead": "Make up.",
-              "text": "Add water to the mark, with the bottom of the meniscus on the line. Stopper and invert to mix."
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Carrying out the titration"
+          "type": "paragraph",
+          "text": "To make one, dissolve a weighed solid in less water than you need, transfer it to a volumetric flask with the rinsings, make up to the mark and invert."
         },
         {
           "type": "steps",
           "items": [
+            { "lead": "Rinse", "text": "Rinse the burette with the solution that goes in it, then fill it.", "why": "Left-over water would dilute it." },
+            { "lead": "Pipette", "text": "Pipette 25.0 cm³ of the other solution into a conical flask. Add a few drops of indicator." },
+            { "lead": "Run in", "text": "Stand the flask on a **white tile**. Add from the burette, swirling all the time.", "why": "The tile makes the colour change easy to see." },
             {
-              "lead": "Measure.",
-              "text": "Pipette 25.0 cm³ of one solution into a conical flask. Add a few drops of indicator."
+              "lead": "End point",
+              "text": "Near the end, add **dropwise** until the indicator just changes colour.",
+              "why": "One extra drop is enough to overshoot."
             },
+            { "lead": "Read", "text": "Read the bottom of the meniscus at eye level, to the nearest **0.05 cm³**. Record to 2 decimal places." },
             {
-              "lead": "Add.",
-              "text": "Run the other solution in from a burette, swirling, until the indicator just changes colour at the end point."
-            },
-            {
-              "lead": "Repeat.",
-              "text": "Do a rough titration first, then repeat until two titres agree within 0.10 cm³. Use the mean of the concordant results."
+              "lead": "Repeat",
+              "text": "Do a rough run, then accurate ones until you have **concordant** titres: within 0.10 cm³ of each other. Take their mean."
             }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Indicator", "In acid", "In alkali"],
-          "rows": [
-            ["Methyl orange", "Red", "Yellow"],
-            ["Phenolphthalein", "Colourless", "Pink"]
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps of a titration in order.",
+            "prompt": "Put these titration steps in order.",
+            "steps": [
+              "Rinse and fill the burette",
+              "Pipette 25.0 cm³ into a conical flask",
+              "Add a few drops of indicator",
+              "Add from the burette, swirling",
+              "Add dropwise until the colour just changes",
+              "Repeat until titres are concordant"
+            ]
+          }
         },
+        { "type": "subheading", "text": "Indicators" },
         {
-          "type": "subheading",
-          "text": "Calculation"
-        },
-        {
-          "type": "steps",
+          "type": "rows",
           "items": [
-            {
-              "lead": "Moles of the known solution.",
-              "text": "n = c × V. 22.50 cm³ of 0.100 mol dm⁻³ HCl: n = 0.100 × 0.02250 = 2.25 × 10⁻³ mol."
-            },
-            {
-              "lead": "Use the equation ratio.",
-              "text": "HCl + NaOH → NaCl + H₂O is 1 : 1, so n(NaOH) = 2.25 × 10⁻³ mol."
-            },
-            {
-              "lead": "Concentration of the unknown.",
-              "text": "c = n ÷ V = 2.25 × 10⁻³ ÷ 0.0250 = 0.0900 mol dm⁻³."
-            },
-            {
-              "lead": "Convert if asked.",
-              "text": "g dm⁻³ = 0.0900 × 40.0 = 3.60 g dm⁻³."
-            }
+            { "emoji": "🟠", "lead": "Methyl orange:", "text": "red in acid, yellow in alkali. Orange at the end point." },
+            { "emoji": "🩷", "lead": "Phenolphthalein:", "text": "colourless in acid, pink in alkali." },
+            { "emoji": "🎯", "lead": "Choosing:", "text": "either works for a strong acid with a strong alkali. Use phenolphthalein for a weak acid, methyl orange for a weak base." }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "The mean-titre mark goes only to the mean of concordant titres. Leave out the rough run and any titre that doesn't agree."
+        },
+        {
+          "type": "quick-check",
+          "q": "Your titres are 24.30 (rough), 23.85, 23.40 and 23.45 cm³. Which do you average?",
+          "options": ["All four", "23.85, 23.40 and 23.45", "23.40 and 23.45"],
+          "answer": 2,
+          "right": "Right. Only those two agree within 0.10 cm³. Their mean is 23.43 cm³.",
+          "wrong": "Not quite. Which titres are within 0.10 cm³ of each other?"
+        }
+      ]
+    },
+    {
+      "heading": "Titration sums",
+      "stop": { "emoji": "🧮", "word": "Moles, ratio, concentration" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every titration sum follows the same four steps. Only the ratio and the volumes change."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A titration calculation: moles of the solution you know, the ratio from the equation, moles of the unknown, then its concentration.",
+            "stops": [
+              { "emoji": "📐", "label": "Known", "word": "n = c × V" },
+              { "emoji": "📜", "label": "Ratio", "word": "From the equation" },
+              { "emoji": "❓", "label": "Unknown", "word": "Its moles" },
+              { "emoji": "🎯", "label": "Concentration", "word": "c = n ÷ V" }
+            ]
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "25.0 cm³ of NaOH needs **22.50 cm³** of 0.100 mol dm⁻³ HCl. HCl + NaOH → NaCl + H₂O",
+            "n(HCl) = 0.100 × 0.02250 = 0.00225 mol",
+            "Ratio 1 : 1, so n(NaOH) = 0.00225 mol",
+            "c(NaOH) = 0.00225 ÷ 0.0250 = **0.0900 mol dm⁻³**",
+            "In g dm⁻³: 0.0900 × 40.0 = **3.60 g dm⁻³**"
+          ]
+        },
+        { "type": "subheading", "text": "When the ratio isn't 1 : 1" },
+        {
+          "type": "worked",
+          "items": [
+            "25.0 cm³ of H₂SO₄ needs **20.0 cm³** of 0.150 mol dm⁻³ NaOH. H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O",
+            "n(NaOH) = 0.150 × 0.0200 = 0.00300 mol",
+            "Ratio 1 : 2, so n(H₂SO₄) = 0.00300 ÷ 2 = 0.00150 mol",
+            "c(H₂SO₄) = 0.00150 ÷ 0.0250 = **0.0600 mol dm⁻³**"
+          ]
+        },
+        { "type": "subheading", "text": "When you titrate a portion" },
+        {
+          "type": "paragraph",
+          "text": "Often a solid is made up to 250.0 cm³, and you titrate 25.0 cm³ of it. That portion holds one tenth of the solid."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "**1.325 g** of Na₂CO₃ (M = 106.0) is made up to 250.0 cm³. 25.0 cm³ portions need a mean of **23.50 cm³** of HCl.",
+            "Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂",
+            "n(Na₂CO₃) in the flask = 1.325 ÷ 106.0 = 0.01250 mol",
+            "In 25.0 cm³: 0.01250 ÷ 10 = 0.001250 mol",
+            "n(HCl) = 2 × 0.001250 = 0.002500 mol",
+            "c(HCl) = 0.002500 ÷ 0.02350 = **0.106 mol dm⁻³**"
           ]
         },
         {
@@ -233,35 +309,27 @@
           "diagram": {
             "kind": "practice",
             "alt": "Calculate the concentration of sodium hydroxide from a titration.",
-            "question": "25.0 cm³ of sodium hydroxide is neutralised by {v} cm³ of 0.100 mol dm⁻³ hydrochloric acid. HCl + NaOH → NaCl + H₂O. Calculate the concentration of the sodium hydroxide in mol dm⁻³.",
-            "variables": [
-              {
-                "id": "v",
-                "min": 18,
-                "max": 30,
-                "step": 0.5
-              }
-            ],
-            "answer": {
-              "formula": "0.1 * v / 25",
-              "unit": "mol dm⁻³",
-              "decimals": 4,
-              "tolerance_percent": 1
-            },
-            "working": [
-              "n(HCl) = 0.100 × {v} ÷ 1000 mol",
-              "Ratio 1 : 1, so n(NaOH) is the same",
-              "c = n ÷ 0.0250 dm³ = {answer} mol dm⁻³"
-            ]
+            "question": "25.0 cm³ of sodium hydroxide is neutralised by {v} cm³ of 0.100 mol dm⁻³ hydrochloric acid. HCl + NaOH → NaCl + H₂O. Calculate the concentration of the sodium hydroxide.",
+            "variables": [{ "id": "v", "min": 18, "max": 30, "step": 0.5 }],
+            "answer": { "formula": "0.1 * v / 25", "unit": "mol dm⁻³", "decimals": 4, "tolerance_percent": 1 },
+            "working": ["n(HCl) = 0.100 × {v} ÷ 1000 mol", "Ratio 1 : 1, so n(NaOH) is the same", "c = n ÷ 0.0250 = {answer} mol dm⁻³"]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Concordant titres agree within 0.10 cm³.",
-            "n = c × V for the known solution, then the ratio, then c = n ÷ V.",
-            "Check the ratio in the equation; it is not always 1 : 1."
+            { "wrong": "Assuming every ratio is 1 : 1", "right": "Read the ratio from the balanced equation" },
+            { "wrong": "Forgetting the portion is one tenth", "right": "Scale up or down by 250.0 ÷ 25.0" },
+            { "wrong": "Using cm³ in c = n ÷ V", "right": "Divide cm³ by 1000 first" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "0.00400 mol of NaOH neutralises an H₂SO₄ sample. How many moles of H₂SO₄ were there?",
+          "options": ["0.00200 mol", "0.00400 mol", "0.00800 mol"],
+          "answer": 0,
+          "right": "Right. H₂SO₄ + 2NaOH: one acid needs two NaOH, so halve it.",
+          "wrong": "Not quite. Look at the ratio in H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O."
         }
       ]
     }
@@ -269,77 +337,127 @@
   "checks": [
     {
       "q": "Explain the difference between a strong acid and a weak acid. Give an example of each.",
-      "a": "A strong acid is fully dissociated in aqueous solution, e.g. hydrochloric acid. A weak acid is only partially dissociated, e.g. ethanoic acid.",
-      "marks": 2
+      "a": "A strong acid is fully dissociated in aqueous solution, such as HCl. A weak acid is only partially dissociated, such as CH₃COOH.",
+      "marks": 2,
+      "points": ["Strong: **fully dissociated** in water, such as HCl", "Weak: **partially dissociated**, such as CH₃COOH"]
     },
     {
-      "q": "Write the ionic equation for the neutralisation of hydrochloric acid with sodium hydroxide.",
+      "q": "Write the ionic equation, with state symbols, for any neutralisation of an acid by an alkali.",
       "a": "H⁺(aq) + OH⁻(aq) → H₂O(l)",
-      "marks": 1
+      "marks": 1,
+      "points": ["**H⁺(aq) + OH⁻(aq) → H₂O(l)**"]
+    },
+    {
+      "q": "Write a full equation, with state symbols, for nitric acid reacting with calcium carbonate.",
+      "a": "2HNO₃(aq) + CaCO₃(s) → Ca(NO₃)₂(aq) + H₂O(l) + CO₂(g)",
+      "marks": 2,
+      "points": ["Correct formulae: **Ca(NO₃)₂**, H₂O and CO₂", "Balanced with 2HNO₃, and correct state symbols"]
     },
     {
       "q": "25.0 cm³ of sulfuric acid is neutralised by 30.0 cm³ of 0.200 mol dm⁻³ sodium hydroxide. H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. Calculate the concentration of the acid.",
-      "a": "n(NaOH) = 0.200 × 0.0300 = 6.00 × 10⁻³ mol. n(H₂SO₄) = 3.00 × 10⁻³ mol. c = 3.00 × 10⁻³ ÷ 0.0250 = 0.120 mol dm⁻³.",
-      "marks": 3
+      "a": "n(NaOH) = 0.200 × 0.0300 = 0.00600 mol. n(H₂SO₄) = 0.00300 mol. c = 0.00300 ÷ 0.0250 = 0.120 mol dm⁻³.",
+      "marks": 3,
+      "points": ["n(NaOH) = 0.200 × 0.0300 = 0.00600 mol", "Ratio 1 : 2, so n(H₂SO₄) = **0.00300 mol**", "c = 0.00300 ÷ 0.0250 = **0.120 mol dm⁻³**"]
+    },
+    {
+      "q": "Give two things you do during a titration to make the end point accurate.",
+      "a": "Add the solution dropwise near the end point, swirling. Use a white tile under the flask to see the colour change.",
+      "marks": 2,
+      "points": ["Add **dropwise** near the end point, swirling", "Use a **white tile** to see the colour change"]
     }
   ],
   "boards": {
     "ocr_alevel": {
       "spec_codes": ["OCR 2.1.4a", "OCR 2.1.4b", "OCR 2.1.4c", "OCR 2.1.4d", "OCR 2.1.4e"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Neutralisation of acids with carbonates, metal oxides and alkalis (water-soluble bases), including full equations.",
-                "Explain strong and weak acids qualitatively, in terms of relative dissociation.",
-                "Titration calculations may be structured, with steps given, or non-structured. They may use familiar or unfamiliar acids and bases."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "760182e1-d293-432e-8e38-297f343af407",
+        "source": "OCR jun 2023, Paper 1, Q20(d)(ii)",
+        "question": "A student reacts an excess of magnesium with 25.0 cm³ of 0.500 mol dm⁻³ hydrochloric acid, HCl.\n\nThe student also reacts an excess of magnesium with 25.0 cm³ of 0.500 mol dm⁻³ ethanoic acid, CH₃COOH.\n\n**Explain why these two reactions of magnesium produce the same volume of gas but at different rates.**",
+        "marks": 3,
+        "think": [
+          "Start with strength: which acid is fully dissociated?",
+          "Rate depends on the H⁺ concentration, through how often particles collide.",
+          "Volume depends on the total H⁺ released by the end, which comes from the moles of acid."
+        ],
+        "answer_points": [
+          "HCl is a **strong** acid and fully dissociates. CH₃COOH is **weak** and only partially dissociates.",
+          "HCl has a greater **H⁺ concentration**, so collisions are more frequent and the rate is faster.",
+          "Both have the same moles of acid. More CH₃COOH dissociates as H⁺ is used up, so the **same total H⁺** is released."
+        ],
+        "tip": "Saying only that HCl is a stronger acid earns nothing. Say it fully dissociates and the other partially dissociates."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 5.11"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Calculate solution concentrations in mol dm⁻³ and g dm⁻³.",
-                "Use a range of acids, alkalis and indicators in titrations.",
-                "Both phenolphthalein and methyl orange are expected as indicators."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "d57f921b-5cab-4346-914c-f81ab662512e",
+        "source": "EDEXCEL jun 2024, Paper 3, Q9(a)(iii)",
+        "question": "The acidity of white wine is mainly due to tartaric acid, C₄H₆O₆.\n\nA 20.0 cm³ sample of the wine is pipetted into a conical flask, boiled to remove dissolved gases, and cooled. It is titrated with 0.100 mol dm⁻³ sodium hydroxide solution from a burette, using a suitable indicator. The mean titre is 20.60 cm³.\n\nC₄H₆O₆ + 2NaOH → C₄H₄O₆Na₂ + 2H₂O\n\n**Calculate the concentration, in g dm⁻³, of tartaric acid in the white wine.**",
+        "marks": 3,
+        "think": [
+          "Moles of NaOH from c × V, then halve it: the ratio is 1 : 2.",
+          "Divide by the 20.0 cm³ of wine, in dm³, to get mol dm⁻³.",
+          "Multiply by the molar mass of C₄H₆O₆ (150.0) for g dm⁻³."
+        ],
+        "answer_points": [
+          "n(NaOH) = 0.100 × 0.02060 = 0.00206 mol, so n(acid) = 0.00206 ÷ 2 = 0.00103 mol",
+          "c = 0.00103 ÷ 0.0200 = 0.0515 mol dm⁻³",
+          "0.0515 × 150.0 = **7.73 g dm⁻³**"
+        ],
+        "tip": "An error early on is carried through: you still earn the later marks if each step uses your own earlier answer correctly."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 7.2.1",
-        "CAIE 7.2.2",
-        "CAIE 7.2.4",
-        "CAIE 7.2.6",
-        "CAIE 7.2.7",
-        "CAIE 7.2.8"
-      ],
+      "spec_codes": ["CAIE 7.2.1", "CAIE 7.2.2", "CAIE 7.2.4", "CAIE 7.2.6", "CAIE 7.2.7", "CAIE 7.2.8"],
+      "worked_example": {
+        "exemplar_id": "a202dd36-6cc3-4bd2-b49d-ac84968bd13f",
+        "source": "CAMBRIDGE nov 2023, Paper 52, Q1(f)",
+        "question": "A student measures the enthalpy change of neutralisation by adding aqueous sodium hydroxide to an acid in a polystyrene cup and recording the highest temperature reached.\n\n**Suggest why the standard enthalpy change of neutralisation determined using ethanoic acid is less exothermic than the standard enthalpy change using hydrochloric acid.**",
+        "marks": 2,
+        "think": [
+          "Which of the two acids is weak?",
+          "A weak acid is mostly molecules. What must happen before its H⁺ can react with OH⁻?",
+          "Does that step take in energy or give it out?"
+        ],
+        "answer_points": [
+          "Ethanoic acid is a **weak acid**: it is only partially dissociated.",
+          "**Energy is needed to dissociate** it, so less heat is given out overall."
+        ],
+        "tip": "Both marks need the reason: naming it weak is one mark, and the energy taken in to dissociate is the other."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Telling strong from weak",
+          "stop": { "emoji": "🔬", "word": "pH, conductivity, heat" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Compare a strong and a weak acid at the **same concentration**. The strong one has more free ions, and every test shows it."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Names and formulae are limited to hydrochloric, sulfuric, nitric and ethanoic acids, and sodium hydroxide, potassium hydroxide and ammonia.",
-                "Explain the differences between strong and weak acids using a reactive metal, the pH value (pH meter or universal indicator) and conductivity.",
-                "Neutralisation is when H⁺(aq) and OH⁻(aq) form H₂O(l), and a salt is formed."
+                { "emoji": "📟", "lead": "pH meter or universal indicator:", "text": "0.1 mol dm⁻³ HCl is about pH 1. The same ethanoic acid is about pH 3." },
+                { "emoji": "💡", "lead": "Conductivity:", "text": "higher for the strong acid, because it has more ions to carry the charge." },
+                { "emoji": "🫧", "lead": "Reactive metal:", "text": "faster bubbling with the strong acid, but the same volume of gas in the end." },
+                { "emoji": "🌡️", "lead": "Neutralisation:", "text": "slightly less exothermic for a weak acid, because dissociating it takes in energy." }
               ]
+            },
+            { "type": "subheading", "text": "Bases too" },
+            {
+              "type": "definitions",
+              "items": [
+                { "term": "Strong base", "meaning": "Fully dissociated in water, such as NaOH and KOH." },
+                { "term": "Weak base", "meaning": "Only partially reacts to give OH⁻, such as NH₃." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Two acids have the same concentration. Acid X conducts electricity better. What does that tell you?",
+              "options": ["X is more concentrated", "X is the stronger acid", "X has a higher pH"],
+              "answer": 1,
+              "right": "Right. More ions means it is more dissociated, so it is the stronger acid.",
+              "wrong": "Not quite. The concentrations are equal. What does better conduction say about ions?"
             }
           ]
         }
@@ -348,10 +466,10 @@
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "82df3f38-d4a8-4c40-ac8f-85a151bf57f4",
       "7bcf5fb4-cc5c-4844-ac34-b9369cf696fe",
@@ -366,6 +484,10 @@
       "9bd5bfc4-a619-4da8-93cf-22375b90571b",
       "02d03a33-63fa-4633-b2ea-bc6dfd5357ca"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "760182e1-d293-432e-8e38-297f343af407",
+      "d57f921b-5cab-4346-914c-f81ab662512e",
+      "a202dd36-6cc3-4bd2-b49d-ac84968bd13f"
+    ]
   }
 }

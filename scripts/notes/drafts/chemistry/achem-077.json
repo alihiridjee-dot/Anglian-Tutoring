@@ -3,75 +3,1059 @@
   "concept_id": "achem-077",
   "subject": "chemistry",
   "title": "Reactions of alcohols",
-  "key_idea": "Alcohols are oxidised, dehydrated and substituted. Primary alcohols oxidise to aldehydes and then carboxylic acids. Secondary alcohols oxidise to ketones. Tertiary alcohols do not oxidise easily. Acid and heat remove water to give alkenes.",
+  "key_idea": "Acidified dichromate oxidises primary alcohols to aldehydes (distil) or carboxylic acids (reflux), and secondary alcohols to ketones; tertiary alcohols resist. Hot acid removes water to give alkenes. Halide ions with acid, or PCl₅, swap the –OH for a halogen.",
   "sections": [
     {
-      "heading": "Oxidation of alcohols",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The product of oxidation depends on the type of alcohol and the conditions. The usual oxidising agent is acidified potassium dichromate(VI), shown as [O] in equations."
+          "text": "An alcohol is a starting point. Change the reagent and the same –OH compound becomes an aldehyde, a ketone, an acid, an alkene or a halogenoalkane. This note shows you which reagent does which job."
         },
         {
-          "type": "table",
-          "columns": [
-            "Alcohol",
-            "Product",
-            "Example"
-          ],
-          "rows": [
-            [
-              "Primary",
-              "aldehyde, then carboxylic acid",
-              "CH₃CH₂OH + [O] → CH₃CHO + H₂O, then CH₃CHO + [O] → CH₃COOH"
-            ],
-            [
-              "Secondary",
-              "ketone",
-              "CH₃CH(OH)CH₃ + [O] → CH₃COCH₃ + H₂O"
-            ],
-            [
-              "Tertiary",
-              "no reaction under these conditions",
-              "the carbon has no hydrogen to lose"
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Four things an alcohol can do: be oxidised, lose water, swap its OH for a halogen, or burn.",
+            "stops": [
+              {
+                "emoji": "🍊",
+                "label": "Oxidise",
+                "word": "Carbonyl or acid"
+              },
+              {
+                "emoji": "💧",
+                "label": "Lose water",
+                "word": "Alkene"
+              },
+              {
+                "emoji": "🔄",
+                "label": "Swap the OH",
+                "word": "Halogenoalkane"
+              },
+              {
+                "emoji": "🔥",
+                "label": "Burn",
+                "word": "CO₂ and water"
+              }
             ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Oxidation",
+              "meaning": "Here, losing hydrogen from the alcohol (or gaining oxygen)."
+            },
+            {
+              "term": "[O]",
+              "meaning": "One oxygen atom from the oxidising agent, used to balance equations simply."
+            },
+            {
+              "term": "Elimination",
+              "meaning": "A small molecule, here H₂O, is removed and a C=C forms."
+            },
+            {
+              "term": "Reflux",
+              "meaning": "Heating with a condenser upright, so vapours drip back into the flask."
+            },
+            {
+              "term": "Distillation",
+              "meaning": "Heating so a volatile product boils off, condenses and is collected."
+            }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "What does [O] stand for in an oxidation equation?",
+          "options": [
+            "An oxygen molecule from the air",
+            "An oxygen atom supplied by the oxidising agent",
+            "An oxide ion"
+          ],
+          "answer": 1,
+          "right": "Right. It is shorthand for the oxidising agent's job.",
+          "wrong": "Not quite. It is a single atom, and it doesn't come from the air."
+        }
+      ]
+    },
+    {
+      "heading": "Oxidation: three classes, three outcomes",
+      "stop": {
+        "emoji": "🍊",
+        "word": "Orange to green"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The oxidising agent is **acidified potassium dichromate(VI)**, K₂Cr₂O₇ with dilute H₂SO₄. What you get depends on the class of the alcohol."
+        },
+        {
+          "type": "rows",
           "items": [
-            "The orange dichromate(VI) ion, Cr₂O₇²⁻, is reduced to green chromium(III), Cr³⁺, when oxidation occurs.",
-            "With a tertiary alcohol the mixture stays orange."
+            {
+              "emoji": "🟠",
+              "lead": "Before:",
+              "text": "dichromate(VI), **Cr₂O₇²⁻**, is orange."
+            },
+            {
+              "emoji": "🟢",
+              "lead": "After:",
+              "text": "it is reduced to **Cr³⁺**, which is green. Green means the alcohol was oxidised."
+            }
           ]
         },
         {
           "type": "subheading",
-          "text": "Controlling the product from a primary alcohol"
+          "text": "Primary: aldehyde, then acid"
         },
         {
-          "type": "list",
+          "type": "equation",
+          "label": "Primary alcohol to aldehyde",
+          "formula": "CH₃(CH₂)₄CH₂OH + [O] → CH₃(CH₂)₄CHO + H₂O",
+          "arrows": [
+            {
+              "point": "CHO",
+              "label": "Aldehyde: write CHO, never COH"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Aldehyde to carboxylic acid",
+          "formula": "CH₃(CH₂)₄CHO + [O] → CH₃(CH₂)₄COOH",
+          "arrows": [
+            {
+              "point": "COOH",
+              "label": "Carboxylic acid"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Straight to the acid in one equation: CH₃(CH₂)₄CH₂OH + 2[O] → CH₃(CH₂)₄COOH + H₂O."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of hexan-1-ol: a six-carbon chain with OH on the end carbon.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCCCO",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    176.6691823720255,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Hexan-1-ol (primary)"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of hexanal: a six-carbon chain ending in a C=O with H.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCCC=O",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    176.6691823720255,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 2,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Hexanal (aldehyde)"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of hexanoic acid: a six-carbon chain ending in a COOH group.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCCC(=O)O",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    176.6691823720255,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    7
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Hexanoic acid (carboxylic acid)"
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Secondary: ketone, and stop"
+        },
+        {
+          "type": "equation",
+          "label": "Secondary alcohol to ketone",
+          "formula": "CH₃CH₂CH(OH)CH₂CH₂CH₃ + [O] → CH₃CH₂COCH₂CH₂CH₃ + H₂O"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of hexan-3-ol: a six-carbon chain with OH on carbon 3.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCC(O)CC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    58.889727457341834,
+                    51
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Hexan-3-ol (secondary)"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of hexan-3-one: a six-carbon chain with C=O on carbon 3.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCC(=O)CC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    58.889727457341834,
+                    51
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Hexan-3-one (ketone)"
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Tertiary: no reaction"
+        },
+        {
+          "type": "paragraph",
+          "text": "To oxidise, the C–OH carbon must lose an H atom. A tertiary alcohol has **no H on that carbon**, so it isn't oxidised and the mixture stays orange."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 2-methylhexan-2-ol: a six-carbon chain with a methyl and an OH on carbon 2.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCC(C)(C)O",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    16.999999999999975,
+                    46.444863728670924
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    -29.444863728670928,
+                    33.99999999999998
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    -16.99999999999998,
+                    -12.444863728670928
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    7
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "2-methylhexan-2-ol (tertiary)"
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "**Distillation**: add the oxidising agent and distil off the aldehyde as it forms. It has a lower boiling point than the alcohol and cannot form hydrogen bonds, so it leaves before it is oxidised further.",
-            "**Reflux** with excess oxidising agent: the aldehyde stays in the flask and is oxidised to the carboxylic acid."
+            {
+              "wrong": "Leaving out the H₂O in the alcohol to aldehyde equation.",
+              "right": "Each [O] takes two H atoms from the alcohol, and they leave as **H₂O**."
+            },
+            {
+              "wrong": "Writing the aldehyde group as COH.",
+              "right": "Write **CHO**."
+            },
+            {
+              "wrong": "Saying a ketone oxidises on to an acid.",
+              "right": "Ketones are not oxidised further by dichromate."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "How many [O] are needed to turn a primary alcohol straight into its carboxylic acid?",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": 1,
+          "right": "Right. One [O] to the aldehyde, a second to the acid. One H₂O forms.",
+          "wrong": "Not quite. Count one [O] for each step."
+        }
+      ]
+    },
+    {
+      "heading": "Distil or reflux",
+      "stop": {
+        "emoji": "⚗️",
+        "word": "Control the product"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A primary alcohol can stop at the aldehyde or go on to the acid. You choose by how you heat it."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "💨",
+              "lead": "Distil:",
+              "text": "heat gently and **distil the aldehyde off as it forms**, before it meets more oxidising agent. Don't use excess oxidising agent. Gives the **aldehyde**."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Reflux:",
+              "text": "heat under reflux with **excess** oxidising agent. The aldehyde drips back and is oxidised again. Gives the **carboxylic acid**."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
+            "kind": "figure",
+            "title": "Heating under reflux",
+            "alt": "A round-bottomed flask under an upright condenser, open at the top, with cooling water going into the jacket at its lower end and out at its upper end.",
+            "brief": {
+              "kind": "apparatus-step",
+              "mode": "condenser",
+              "setup": "reflux",
+              "letters": null
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Why the aldehyde escapes: an aldehyde has no O–H, so its molecules can't hydrogen bond to each other. It has the **lowest boiling point** of the three, and boils off first."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "predictor",
-            "alt": "Pick an alcohol and conditions and see the product and the colour of acidified potassium dichromate afterwards.",
-            "prompt": "Pick an alcohol and the way it is heated with acidified potassium dichromate(VI).",
+            "alt": "Pick an alcohol and how it is heated with acidified potassium dichromate(VI), and see the organic product and the colour afterwards.",
+            "prompt": "Pick an alcohol and a method",
             "result_labels": [
               "Organic product",
-              "Colour of the mixture"
+              "Colour afterwards"
             ],
             "options": [
               {
-                "label": "Propan-1-ol, distil",
+                "label": "Hexan-1-ol, distil",
                 "results": [
-                  "Propanal, an aldehyde",
+                  "Hexanal, an aldehyde",
                   "Orange to green"
                 ],
+                "explanation": "The aldehyde boils off before it can be oxidised again.",
                 "scene": {
                   "kind": "tubes",
                   "tubes": [
@@ -83,11 +1067,12 @@
                 }
               },
               {
-                "label": "Propan-1-ol, reflux with excess",
+                "label": "Hexan-1-ol, reflux in excess",
                 "results": [
-                  "Propanoic acid, a carboxylic acid",
+                  "Hexanoic acid",
                   "Orange to green"
                 ],
+                "explanation": "The aldehyde is condensed back and oxidised further.",
                 "scene": {
                   "kind": "tubes",
                   "tubes": [
@@ -99,11 +1084,12 @@
                 }
               },
               {
-                "label": "Propan-2-ol, heat",
+                "label": "Hexan-3-ol, reflux",
                 "results": [
-                  "Propanone, a ketone",
+                  "Hexan-3-one, a ketone",
                   "Orange to green"
                 ],
+                "explanation": "A secondary alcohol stops at the ketone.",
                 "scene": {
                   "kind": "tubes",
                   "tubes": [
@@ -115,11 +1101,12 @@
                 }
               },
               {
-                "label": "2-methylpropan-2-ol, heat",
+                "label": "2-methylhexan-2-ol, reflux",
                 "results": [
-                  "No oxidation",
+                  "No reaction",
                   "Stays orange"
                 ],
+                "explanation": "No H on the C–OH carbon, so no oxidation.",
                 "scene": {
                   "kind": "tubes",
                   "tubes": [
@@ -135,73 +1122,465 @@
         },
         {
           "type": "subheading",
-          "text": "Testing for an aldehyde"
+          "text": "Aldehyde or ketone?"
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "An aldehyde can still be oxidised; a ketone can't. So a mild oxidising agent tells them apart."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Aldehydes are easily oxidised. Ketones are not. This gives a way to tell them apart.",
-            "Fehling's solution (blue) warmed with an aldehyde gives a red-brown precipitate. A ketone gives no change.",
-            "Tollens' reagent warmed with an aldehyde gives a silver mirror. A ketone gives no change."
+            {
+              "emoji": "🔵",
+              "lead": "Fehling's or Benedict's solution:",
+              "text": "warm with the sample. An aldehyde turns the **blue solution** into a **brick-red precipitate** (Cu₂O). A ketone: stays blue."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Primary alcohols give aldehydes (distil) or carboxylic acids (reflux). Secondary give ketones.",
-            "Tertiary alcohols resist oxidation.",
-            "Only aldehydes react with Fehling's solution or Tollens' reagent."
-          ]
+          "type": "quick-check",
+          "q": "You want the carboxylic acid from a primary alcohol. Which set-up?",
+          "options": [
+            "Distil, adding the alcohol a drop at a time",
+            "Reflux with excess oxidising agent",
+            "Warm with Fehling's solution"
+          ],
+          "answer": 1,
+          "right": "Right. Reflux keeps the aldehyde in the flask until it is oxidised further.",
+          "wrong": "Not quite. You need the aldehyde to stay in contact with plenty of oxidising agent."
         }
       ]
     },
     {
-      "heading": "Elimination and substitution",
+      "heading": "Losing water: alkenes",
+      "stop": {
+        "emoji": "💧",
+        "word": "Lose H₂O"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Alcohols can lose water to give alkenes, or have the –OH group replaced by a halogen. Mechanisms are not required in most courses."
+          "text": "Heat an alcohol with an acid catalyst and it loses a molecule of water. The OH and an H from the **next carbon** leave, and a C=C forms. This is **dehydration**, a type of elimination."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "**Elimination (dehydration)**: heat the alcohol with an acid catalyst, concentrated H₃PO₄ or H₂SO₄, to remove H₂O and form an alkene.",
-            "Example: CH₃CH₂OH → CH₂=CH₂ + H₂O.",
-            "Alkenes made this way can be used to make addition polymers without using monomers from crude oil."
+            {
+              "emoji": "🧪",
+              "lead": "Catalyst:",
+              "text": "**concentrated phosphoric acid**, H₃PO₄, or concentrated sulfuric acid."
+            },
+            {
+              "emoji": "🔥",
+              "lead": "Conditions:",
+              "text": "**heat**. The alkene is usually distilled off as it forms."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Dehydration",
+          "formula": "C₆H₁₃OH → C₆H₁₂ + H₂O",
+          "arrows": [
+            {
+              "point": "C₆H₁₂",
+              "label": "Alkene"
+            },
+            {
+              "point": "H₂O",
+              "label": "The water removed"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If the C–OH carbon has H atoms on more than one neighbouring carbon, more than one alkene can form. 2-methylhexan-2-ol can lose an H from a methyl group or from carbon 3."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 2-methylhex-1-ene: a C=C at the end of the chain, between carbon 1 and carbon 2.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCC(C)=C",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    6
+                  ],
+                  "order": 2,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "2-methylhex-1-ene"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 2-methylhex-2-ene: a C=C between carbon 2 and carbon 3.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCC=C(C)C",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "2-methylhex-2-ene"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Unlike oxidation, dehydration works for **tertiary** alcohols too. It only needs an H on a carbon next to the C–OH."
+        },
+        {
+          "type": "quick-check",
+          "q": "Hexan-1-ol is dehydrated. Which alkene forms?",
+          "options": [
+            "Hex-1-ene",
+            "Hex-2-ene",
+            "Cyclohexene"
+          ],
+          "answer": 0,
+          "right": "Right. The OH on carbon 1 and an H on carbon 2 leave.",
+          "wrong": "Not quite. The H comes from the carbon next to the C–OH carbon."
+        }
+      ]
+    },
+    {
+      "heading": "Swap the OH, or burn it",
+      "stop": {
+        "emoji": "🔄",
+        "word": "OH out, halogen in"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The –OH can be replaced by a halogen atom, making a halogenoalkane. This is substitution."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🟤",
+              "lead": "Bromoalkane:",
+              "text": "heat with **NaBr or KBr and sulfuric acid**. The acid and the bromide make HBr in the flask, and the HBr reacts."
+            },
+            {
+              "emoji": "🟢",
+              "lead": "Chloroalkane:",
+              "text": "**PCl₅** at room temperature. Steamy fumes of HCl appear, which is also a test for an –OH group."
+            }
           ]
         },
         {
           "type": "list",
           "items": [
-            "**Substitution**: heating an alcohol with a hydrogen halide, or with a halide salt and acid, replaces –OH by a halogen to make a halogenoalkane.",
-            "Example: CH₃CH₂OH + HBr → CH₃CH₂Br + H₂O. The HBr can be made in the flask from NaBr and H₂SO₄."
+            "NaBr + H₂SO₄ → NaHSO₄ + HBr",
+            "C₆H₁₃OH + HBr → C₆H₁₃Br + H₂O",
+            "C₆H₁₃OH + PCl₅ → C₆H₁₃Cl + POCl₃ + HCl"
           ]
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "Combustion"
+        },
+        {
+          "type": "paragraph",
+          "text": "In plenty of oxygen an alcohol burns to CO₂ and water. Balance C, then H, then O, and count the O in the alcohol."
+        },
+        {
+          "type": "worked",
           "items": [
-            "Acid and heat turn an alcohol into an alkene and water.",
-            "Acid and a halide ion turn an alcohol into a halogenoalkane."
+            "Hexan-1-ol is C₆H₁₄O.",
+            "6 C gives 6CO₂. 14 H gives 7H₂O.",
+            "O on the right = 12 + 7 = 19. The alcohol brings 1, so O₂ supplies 18: that is 9O₂.",
+            "**C₆H₁₃OH + 9O₂ → 6CO₂ + 7H₂O**"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is sulfuric acid added with sodium bromide?",
+          "options": [
+            "To dehydrate the alcohol",
+            "To make HBr in the flask",
+            "To oxidise the bromide to bromine"
+          ],
+          "answer": 1,
+          "right": "Right. HBr is the species that swaps with the –OH.",
+          "wrong": "Not quite. Which compound, made from NaBr and acid, does the substituting?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Name the product and give the observation when propan-2-ol is heated with acidified potassium dichromate(VI).",
-      "a": "Propanone (a ketone). The solution turns from orange to green.",
-      "marks": 2
+      "q": "Write an equation for the oxidation of 4-methylpentan-2-ol, CH₃CH(OH)CH₂CH(CH₃)₂, by acidified dichromate. Use [O] for the oxidising agent.",
+      "a": "CH₃CH(OH)CH₂CH(CH₃)₂ + [O] → CH₃COCH₂CH(CH₃)₂ + H₂O",
+      "marks": 2,
+      "points": [
+        "Product **CH₃COCH₂CH(CH₃)₂** (4-methylpentan-2-one, a ketone)",
+        "**[O]** on the left and **H₂O** on the right, balanced"
+      ]
     },
     {
-      "q": "Describe how to oxidise ethanol to ethanoic acid rather than ethanal.",
-      "a": "Heat under reflux with excess acidified potassium dichromate(VI), so the aldehyde formed is oxidised further.",
-      "marks": 2
+      "q": "3-methylbutan-1-ol is heated under reflux with excess acidified potassium dichromate(VI). Name the organic product and give the colour change.",
+      "a": "3-methylbutanoic acid. Orange to green.",
+      "marks": 2,
+      "points": [
+        "**3-methylbutanoic acid**",
+        "**Orange to green**"
+      ]
     },
     {
-      "q": "Give the reagent and conditions to form propene from propan-1-ol, and write the equation.",
-      "a": "Concentrated phosphoric (or sulfuric) acid and heat. CH₃CH₂CH₂OH → CH₃CH=CH₂ + H₂O.",
-      "marks": 3
+      "q": "Explain why 3-ethylpentan-3-ol, (CH₃CH₂)₃COH, is not oxidised by acidified dichromate.",
+      "a": "It is a tertiary alcohol: the carbon bonded to the OH has no hydrogen atom to lose.",
+      "marks": 1,
+      "points": [
+        "Tertiary: **no H on the C–OH carbon**"
+      ]
+    },
+    {
+      "q": "Give the reagent and conditions to dehydrate an alcohol to an alkene.",
+      "a": "Concentrated phosphoric acid (or sulfuric acid), heated.",
+      "marks": 2,
+      "points": [
+        "**Concentrated H₃PO₄** (or H₂SO₄)",
+        "**Heat**"
+      ]
+    },
+    {
+      "q": "Calculate the volume of CO₂, at RTP, made when 0.0500 mol of hexan-1-ol burns completely. (1 mol of gas occupies 24.0 dm³ at RTP.)",
+      "a": "Each mole gives 6 mol CO₂: 0.0500 × 6 = 0.300 mol. 0.300 × 24.0 = 7.20 dm³.",
+      "marks": 2,
+      "points": [
+        "Moles of CO₂ = 0.0500 × 6 = **0.300 mol**",
+        "Volume = 0.300 × 24.0 = **7.20 dm³**"
+      ]
     }
   ],
   "boards": {
@@ -211,40 +1590,105 @@
         "OCR 4.2.1d",
         "OCR 4.2.1e"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Write oxidation equations using [O] to represent the oxidising agent, for Cr₂O₇²⁻/H⁺ (K₂Cr₂O₇/H₂SO₄).",
-                "Know how reaction conditions control the oxidation product of a primary alcohol.",
-                "Elimination of H₂O in the presence of an acid catalyst such as H₃PO₄ or H₂SO₄ and heat. Mechanism not required.",
-                "Substitution with halide ions in the presence of acid, for example NaBr/H₂SO₄, to form haloalkanes. Mechanism not required."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "0541d921-7dc9-45df-96fc-9e22742697c7",
+        "source": "OCR jun 2017, Paper 2, Q19(d)",
+        "question": "This question is about alcohols.\n\nButan-1-ol can be oxidised to form two different organic products, depending on the reaction conditions used.\n\n**Describe both oxidation reactions of butan-1-ol.**\n\nFor each reaction include\n• the structure of the organic product\n• a balanced equation\n• the essential reaction conditions.\n\nIn your equations you may use [O] to represent the oxidising agent.",
+        "marks": 5,
+        "think": [
+          "Butan-1-ol is primary, so it gives an aldehyde and then a carboxylic acid.",
+          "Aldehyde: one [O], one H₂O. Acid: two [O], still one H₂O.",
+          "Conditions: distil to catch the aldehyde; reflux to go on to the acid."
+        ],
+        "answer_points": [
+          "Aldehyde: **CH₃CH₂CH₂CHO** (butanal).",
+          "Carboxylic acid: **CH₃CH₂CH₂COOH** (butanoic acid).",
+          "CH₃CH₂CH₂CH₂OH + [O] → CH₃CH₂CH₂CHO + H₂O",
+          "CH₃CH₂CH₂CH₂OH + 2[O] → CH₃CH₂CH₂COOH + H₂O",
+          "**Distillation** for the aldehyde and **reflux** for the carboxylic acid."
+        ],
+        "tip": "Write the aldehyde as CHO: CH₃CH₂CH₂COH is not accepted. Structures may be skeletal, structural or displayed."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": [
         "EDEX 6E.38"
       ],
+      "worked_example": {
+        "exemplar_id": "7438458b-d75b-4bfd-9f62-4491d6b10c18",
+        "source": "EDEXCEL jun 2018, Paper 2, Q5(d)",
+        "question": "Some alcohols can be oxidised by acidified sodium dichromate(VI), Na₂Cr₂O₇.\n\nUsing the apparatus for distillation instead of reflux is not an efficient way to produce ethanoic acid from ethanol.\n\n**Explain why.**",
+        "marks": 2,
+        "think": [
+          "Ethanol is oxidised first to the aldehyde, ethanal.",
+          "Ethanal has no hydrogen bonding, so it has a low boiling point.",
+          "In distillation it boils off before it can be oxidised on to ethanoic acid."
+        ],
+        "answer_points": [
+          "Ethanol would be oxidised to **ethanal**.",
+          "Ethanal has a **low boiling temperature**, so it distils off before ethanoic acid can form."
+        ],
+        "tip": "The reverse argument also scores: under reflux, ethanal is condensed back into the flask and oxidised to ethanoic acid."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Iodoalkanes and 50% acid",
+          "stop": {
+            "emoji": "🟣",
+            "word": "Red phosphorus, iodine"
+          },
           "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course names a halogenating agent for each halogen."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Product",
+                "Reagent"
+              ],
+              "rows": [
+                [
+                  "Chloroalkane",
+                  "PCl₅"
+                ],
+                [
+                  "Bromoalkane",
+                  "KBr with 50% concentrated sulfuric acid"
+                ],
+                [
+                  "Iodoalkane",
+                  "Red phosphorus and iodine, heated"
+                ]
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Red phosphorus and iodine make **PI₃** in the flask, which then reacts with the alcohol."
+            },
             {
               "type": "list",
               "items": [
-                "Combustion with oxygen in air.",
-                "Halogenation: PCl₅ gives chloroalkanes. 50% concentrated sulfuric acid with potassium bromide gives bromoalkanes. Red phosphorus and iodine give iodoalkanes.",
-                "Potassium dichromate(VI) in dilute sulfuric acid oxidises primary alcohols to aldehydes and carboxylic acids, and secondary alcohols to ketones.",
-                "Test for an aldehyde with Benedict's or Fehling's solution: a red precipitate forms.",
-                "Concentrated phosphoric acid forms alkenes by elimination. Descriptions of the mechanisms are not expected."
+                "2P + 3I₂ → 2PI₃",
+                "3C₆H₁₃OH + PI₃ → 3C₆H₁₃I + H₃PO₃"
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The sulfuric acid for bromination is only about 50% concentrated. Fully concentrated acid would oxidise some HBr to bromine."
+            },
+            {
+              "type": "quick-check",
+              "q": "Which reagents turn an alcohol into an iodoalkane?",
+              "options": [
+                "KI and 50% sulfuric acid",
+                "Red phosphorus and iodine",
+                "PCl₅ and iodine"
+              ],
+              "answer": 1,
+              "right": "Right. They make PI₃, which does the swap.",
+              "wrong": "Not quite. Your course uses a phosphorus halide made in the flask."
             }
           ]
         }
@@ -255,18 +1699,671 @@
         "AQA 3.3.5.2",
         "AQA 3.3.5.3"
       ],
+      "worked_example": {
+        "exemplar_id": "c2db1929-a813-443c-b04b-d917260baa39",
+        "source": "AQA jun 2019, Paper 2, Q06.1",
+        "question": "This question is about isomers.\n\n**Give a reagent and observations for a test-tube reaction to distinguish between 2-methylbutan-1-ol and 2-methylbutan-2-ol.**",
+        "marks": 3,
+        "think": [
+          "Classify them: the -1-ol is primary; the -2-ol has its OH on a carbon bonded to three carbons, so it is tertiary.",
+          "Primary alcohols are oxidised by acidified dichromate; tertiary ones are not.",
+          "Give the colour for each one."
+        ],
+        "answer_points": [
+          "Reagent: **acidified potassium dichromate(VI)**, K₂Cr₂O₇/H₂SO₄.",
+          "2-methylbutan-1-ol: orange to **green**.",
+          "2-methylbutan-2-ol: **no change**, stays orange."
+        ],
+        "tip": "A wrong reagent scores nothing. Acidified potassium manganate(VII) is also accepted: purple to colourless for the -1-ol, no change for the -2-ol."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Tollens', the elimination mechanism and distillation",
+          "stop": {
+            "emoji": "🪞",
+            "word": "Mirror, mechanism, still"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course adds a second aldehyde test, the mechanism of dehydration, and the distillation practical."
+            },
+            {
+              "type": "subheading",
+              "text": "Tollens' reagent"
+            },
+            {
+              "type": "rows",
               "items": [
-                "Use Fehling's solution and Tollens' reagent to distinguish aldehydes from ketones.",
-                "Explain how the method used to oxidise a primary alcohol decides whether an aldehyde or a carboxylic acid is obtained.",
-                "Outline the mechanism for the elimination of water from an alcohol: the –OH oxygen is protonated by the acid, water leaves, giving a carbocation, and a proton is lost from the adjacent carbon to form C=C.",
-                "Required practical: distillation of a product from a reaction. Use a still head and condenser, and collect the fraction at the right boiling range."
+                {
+                  "emoji": "🪞",
+                  "lead": "Aldehyde:",
+                  "text": "warm with Tollens' reagent ([Ag(NH₃)₂]⁺). Ag⁺ is reduced to silver: a **silver mirror** forms."
+                },
+                {
+                  "emoji": "🚫",
+                  "lead": "Ketone:",
+                  "text": "no change: the solution stays colourless."
+                }
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "The elimination mechanism"
+            },
+            {
+              "type": "paragraph",
+              "text": "Here it is for 2-methylhexan-2-ol. Each curly arrow starts at a **lone pair or a bond**."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of 2-methylhexan-2-ol.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CCCCC(C)(C)O",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        117.77945491468367,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601274,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        16.999999999999975,
+                        46.444863728670924
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670928,
+                        33.99999999999998
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        -16.99999999999998,
+                        -12.444863728670928
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        6
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        7
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "2-methylhexan-2-ol"
+              }
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "1. Arrow from O's lone pair",
+                  "text": "A curly arrow goes from a **lone pair on the O** of the OH to an H⁺ from the acid. The O now carries a + charge."
+                },
+                {
+                  "lead": "2. Arrow from the C–O bond",
+                  "text": "A curly arrow goes from the C–O bond onto the O. **H₂O leaves** and a carbocation forms.",
+                  "why": "Water is a far better leaving group than OH⁻."
+                },
+                {
+                  "lead": "3. Arrow from a C–H bond",
+                  "text": "A curly arrow goes from a C–H bond on the **next carbon** to the C–C bond beside the C⁺. The C=C forms and H⁺ is lost.",
+                  "why": "The H⁺ goes back to the acid, so the acid is a catalyst."
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of the protonated alcohol: the OH has gained an H and carries a positive charge.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CCCCC(C)(C)[OH2+]",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        117.77945491468367,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601274,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        16.999999999999975,
+                        46.444863728670924
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670928,
+                        33.99999999999998
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        -16.99999999999998,
+                        -12.444863728670928
+                      ],
+                      "h": 2,
+                      "charge": 1
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        6
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        7
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "After step 1"
+              }
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of the tertiary carbocation: carbon 2 carries a positive charge.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CCCC[C+](C)C",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        147.2243186433546,
+                        0
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        117.77945491468367,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601274,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 0,
+                      "charge": 1
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670903,
+                        -34
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        6
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "The carbocation"
+              }
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of 2-methylhex-2-ene.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CCCC=C(C)C",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        147.2243186433546,
+                        0
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        117.77945491468367,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601274,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670903,
+                        -34
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        6
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "One product: 2-methylhex-2-ene"
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "Ethanol from fermentation can be dehydrated to ethene. Polymerising that ethene gives poly(ethene) **without monomers from crude oil**."
+            },
+            {
+              "type": "subheading",
+              "text": "Distilling a product"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "1. Flask",
+                  "text": "Heat the mixture in a round-bottomed flask with anti-bumping granules.",
+                  "why": "The granules give smooth boiling."
+                },
+                {
+                  "lead": "2. Still head",
+                  "text": "Fit a still head with a **thermometer** whose bulb sits at the side arm.",
+                  "why": "It reads the temperature of the vapour leaving."
+                },
+                {
+                  "lead": "3. Condenser",
+                  "text": "Water flows into the condenser at the **bottom** and out at the top.",
+                  "why": "The jacket stays full of cold water."
+                },
+                {
+                  "lead": "4. Collect",
+                  "text": "Collect the liquid that comes over at the product's boiling point, in a flask cooled in ice.",
+                  "why": "Cooling cuts loss of a volatile product."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In step 2 of the dehydration mechanism, where does the curly arrow start?",
+              "options": [
+                "At the positive charge on O",
+                "At the C–O bond",
+                "At a lone pair on carbon"
+              ],
+              "answer": 1,
+              "right": "Right. The pair in the C–O bond moves onto the O, and water leaves.",
+              "wrong": "Not quite. An arrow starts at a bond or a lone pair, never at a charge."
             }
           ]
         }
@@ -277,33 +2374,436 @@
         "CAIE 16.1.2",
         "CAIE 16.1.4"
       ],
+      "worked_example": {
+        "exemplar_id": "e64ecf02-9b6b-466f-ad25-3a59d32c80f2",
+        "source": "CAMBRIDGE jun 2024, Paper 21, Q6(c)(iii)",
+        "question": "Q contains only hydroxyl functional groups.\n\nUnder certain conditions, 0.0020 mol of Q reacts with an excess of sodium to produce a total of 44.8 cm³ of gas at s.t.p.\n\n**Calculate the number of hydroxyl groups present in a molecule of Q.**\n\nShow your working.",
+        "marks": 2,
+        "think": [
+          "Each –OH reacts with Na to give ½H₂: ROH + Na → RONa + ½H₂.",
+          "Moles of H₂ = 44.8 ÷ 22 400 = 0.0020 mol.",
+          "0.0020 mol of Q gives 0.0020 mol H₂, so each molecule gives one H₂: two OH groups."
+        ],
+        "answer_points": [
+          "Each OH gives ½H₂: **1 mol OH : ½ mol H₂**.",
+          "0.0020 mol H₂ from 0.0020 mol Q, so **2 OH groups**."
+        ],
+        "tip": "The first mark is for the ratio of one OH to half an H₂, shown by an equation or in words."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "More reagents, sodium, esters and the iodoform test",
+          "stop": {
+            "emoji": "🧰",
+            "word": "More reactions"
+          },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "Combustion with oxygen.",
-                "Substitution to form halogenoalkanes using HX(g); KCl with concentrated H₂SO₄ or concentrated H₃PO₄; PCl₃ and heat; PCl₅; or SOCl₂.",
-                "Reaction with sodium metal: 2CH₃CH₂OH + 2Na → 2CH₃CH₂ONa + H₂. Hydrogen is given off.",
-                "Oxidation with acidified K₂Cr₂O₇ or acidified KMnO₄ to carbonyl compounds by distillation, or to carboxylic acids by refluxing. Tertiary alcohols cannot be oxidised.",
-                "Dehydration to an alkene using a heated catalyst such as Al₂O₃, or a concentrated acid.",
-                "Esterification with carboxylic acids using concentrated H₂SO₄ as catalyst, for example ethanol + ethanoic acid ⇌ ethyl ethanoate + water."
+              "type": "paragraph",
+              "text": "Your course adds more halogenating agents, two more reactions and a test for one particular group."
+            },
+            {
+              "type": "subheading",
+              "text": "Making chloroalkanes"
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Reagent",
+                "Equation, with hexan-1-ol"
+              ],
+              "rows": [
+                [
+                  "HCl(g), or KCl with conc. H₂SO₄ or conc. H₃PO₄",
+                  "C₆H₁₃OH + HCl → C₆H₁₃Cl + H₂O"
+                ],
+                [
+                  "PCl₃, heat",
+                  "3C₆H₁₃OH + PCl₃ → 3C₆H₁₃Cl + H₃PO₃"
+                ],
+                [
+                  "PCl₅, room temperature",
+                  "C₆H₁₃OH + PCl₅ → C₆H₁₃Cl + POCl₃ + HCl"
+                ],
+                [
+                  "SOCl₂",
+                  "C₆H₁₃OH + SOCl₂ → C₆H₁₃Cl + SO₂ + HCl"
+                ]
               ]
             },
             {
               "type": "subheading",
-              "text": "Tri-iodomethane test"
+              "text": "Sodium"
             },
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Sodium fizzes gently in an alcohol, giving **hydrogen** and a sodium alkoxide: 2C₆H₁₃OH + 2Na → 2C₆H₁₃ONa + H₂."
+            },
+            {
+              "type": "subheading",
+              "text": "Other routes"
+            },
+            {
+              "type": "rows",
               "items": [
-                "Warm the substance with alkaline aqueous iodine, I₂(aq) and NaOH.",
-                "A pale yellow precipitate of tri-iodomethane, CHI₃, shows the presence of a CH₃CH(OH) group attached to R in an alcohol, CH₃CH(OH)R.",
-                "The R part is left as a carboxylate ion, RCO₂⁻.",
-                "Ethanol and propan-2-ol give a positive test. Propan-1-ol does not."
+                {
+                  "emoji": "🪨",
+                  "lead": "Dehydration over Al₂O₃:",
+                  "text": "pass the alcohol vapour over **heated aluminium oxide**, as well as the hot-acid method."
+                },
+                {
+                  "emoji": "🍐",
+                  "lead": "Esters:",
+                  "text": "warm with a carboxylic acid and **concentrated H₂SO₄** catalyst. It is reversible."
+                },
+                {
+                  "emoji": "🔥",
+                  "lead": "Oxidation:",
+                  "text": "acidified **KMnO₄** works as well as dichromate: purple to colourless."
+                }
               ]
+            },
+            {
+              "type": "equation",
+              "label": "Making ethyl butanoate",
+              "formula": "CH₃CH₂CH₂COOH + CH₃CH₂OH ⇌ CH₃CH₂CH₂COOCH₂CH₃ + H₂O",
+              "arrows": [
+                {
+                  "point": "⇌",
+                  "label": "Conc. H₂SO₄ catalyst"
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of ethyl butanoate: a four-carbon acid part joined through C(=O)O to an ethyl group.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CCCC(=O)OCC",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        176.6691823720255,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        147.2243186433546,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        117.77945491468367,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601274,
+                        0
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        88.33459118601273,
+                        -34.00000000000001
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        5,
+                        6
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        6,
+                        7
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "Ethyl butanoate"
+              }
+            },
+            {
+              "type": "subheading",
+              "text": "The tri-iodomethane test"
+            },
+            {
+              "type": "paragraph",
+              "text": "Warm the alcohol with **alkaline iodine**, I₂ and NaOH(aq). A **pale yellow precipitate** of tri-iodomethane, CHI₃, shows a CH₃CH(OH) group, as in CH₃CH(OH)R."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of octan-2-ol: an eight-carbon chain with OH on carbon 2.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CCCCCCC(C)O",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        206.1140461006964,
+                        0
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        176.6691823720255,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        147.2243186433546,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        117.77945491468367,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601274,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670903,
+                        -34
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        5,
+                        6
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        6,
+                        7
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        6,
+                        8
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                },
+                "title": "Octan-2-ol: positive"
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "The rest of the molecule, R, ends up as a carboxylate ion, RCO₂⁻. Octan-2-ol gives CHI₃ and the heptanoate ion, C₆H₁₃CO₂⁻. Ethanol is the only primary alcohol that is positive."
+            },
+            {
+              "type": "quick-check",
+              "q": "Hexan-2-ol gives a positive test with alkaline iodine. Which ion forms beside the CHI₃?",
+              "options": [
+                "Pentanoate, C₄H₉CO₂⁻",
+                "Hexanoate, C₅H₁₁CO₂⁻",
+                "Heptanoate, C₆H₁₃CO₂⁻"
+              ],
+              "answer": 0,
+              "right": "Right. The CH₃ becomes CHI₃, so the ion keeps the other five carbons, counting the CO₂⁻ carbon.",
+              "wrong": "Not quite. Hexan-2-ol is CH₃CH(OH)R. The CH₃ leaves as CHI₃: count the carbons left in R plus the CO₂⁻ carbon."
             }
           ]
         }
@@ -312,8 +2812,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-08",
     "spec_point_ids": [
       "bea2c889-a715-4036-b91a-90e58487b2b1",
       "994da21d-ae0b-45f3-882b-89d47f36369a",
@@ -324,8 +2826,11 @@
       "aef92929-34d1-46a0-8595-981201eb4e4d",
       "6e51ce4c-f931-4b2f-9844-8a0b6aa7f788"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "0541d921-7dc9-45df-96fc-9e22742697c7",
+      "7438458b-d75b-4bfd-9f62-4491d6b10c18",
+      "c2db1929-a813-443c-b04b-d917260baa39",
+      "e64ecf02-9b6b-466f-ad25-3a59d32c80f2"
+    ]
   }
 }

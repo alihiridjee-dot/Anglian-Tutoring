@@ -3,199 +3,244 @@
   "concept_id": "aphys-039",
   "subject": "physics",
   "title": "Photons and the electronvolt",
-  "key_idea": "Electromagnetic radiation travels as waves but is emitted and absorbed in packets of energy called photons. A photon's energy is E = hf, so it rises with frequency. The electronvolt is the energy unit that suits photons and electrons.",
+  "key_idea": "Light travels as a wave but is given out and taken in as photons: whole packets of energy. One photon has energy E = hf = hc/λ. A brighter beam has more photons each second, not bigger ones. The electronvolt, 1.60 × 10⁻¹⁹ J, suits these tiny energies.",
   "sections": [
     {
-      "heading": "The photon model",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Electromagnetic radiation has a wave model and a photon model. Each explains different observations."
+          "text": "Light spreads and interferes like a wave. But when it hands over energy, it does so in tiny separate packets called **photons**. This idea is the start of quantum physics, and you need it for the photoelectric effect, spectra and lasers."
         },
         {
-          "type": "list",
-          "items": [
-            "The **wave model** explains interference and diffraction, which only waves show.",
-            "The **photon model** explains how radiation is emitted and absorbed: in particles, one at a time.",
-            "Both models are needed. Neither is complete alone."
+          "type": "analogy",
+          "text": "A parking meter only takes whole coins. You can't push in half a coin. Coins come in different values, and you can feed in a few each minute or a lot.",
+          "map": [
+            { "emoji": "🪙", "lead": "Each coin", "text": "is one **photon**. Energy is handed over one whole photon at a time." },
+            { "emoji": "💷", "lead": "The coin's value", "text": "is the photon's **energy**. It is set by the frequency of the light." },
+            { "emoji": "⏱️", "lead": "Coins per minute", "text": "is the **intensity**. Brighter light means more photons each second." }
           ]
         },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Photon",
-              "meaning": "A packet, or quantum, of electromagnetic energy."
-            },
-            {
-              "term": "Quantum",
-              "meaning": "The smallest amount of energy that can be exchanged. Plural: quanta."
-            }
+            { "term": "Photon", "meaning": "A single packet of electromagnetic energy." },
+            { "term": "Quantum", "meaning": "A fixed, smallest amount of energy that can't be split. Plural: quanta." },
+            { "term": "Planck constant (h)", "meaning": "The number that links a photon's energy to its frequency: 6.63 × 10⁻³⁴ J s." },
+            { "term": "Electronvolt (eV)", "meaning": "A tiny unit of energy that suits photons and electrons: 1.60 × 10⁻¹⁹ J." }
           ]
         },
         {
+          "type": "quick-check",
+          "q": "A lamp is made brighter without changing its colour. What changes?",
+          "options": [
+            "The energy of each photon",
+            "The number of photons each second",
+            "The speed of the photons"
+          ],
+          "answer": 1,
+          "right": "Right. Same colour means same frequency, so each photon has the same energy. There are just more of them.",
+          "wrong": "Not quite. In the coin picture, does a brighter beam use bigger coins or more coins?"
+        }
+      ]
+    },
+    {
+      "heading": "Waves and photons",
+      "stop": { "emoji": "🌊", "word": "Two models" },
+      "blocks": [
+        {
           "type": "paragraph",
-          "text": "The models developed over time. Light was first pictured as particles, then shown to behave as waves. Einstein later used photons to explain the photoelectric effect."
+          "text": "Physicists use two models of electromagnetic radiation. Each one explains things the other can't."
         },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "〰️", "lead": "The wave model:", "text": "radiation is a wave. It explains **diffraction**, **interference** and polarisation, which only waves show." },
+            { "emoji": "📦", "lead": "The photon model:", "text": "radiation is a stream of photons. It explains how radiation is **emitted and absorbed**, as in the photoelectric effect and line spectra." }
+          ]
+        },
+        { "type": "subheading", "text": "What a photon is" },
         {
           "type": "list",
           "items": [
-            "A photon carries one fixed quantum of energy.",
-            "A photon is not a tiny ball with mass: it has no rest mass and always travels at the speed of light.",
-            "A beam is a stream of photons. A brighter beam has more photons each second, not bigger ones."
+            "A photon is one **quantum** of electromagnetic energy.",
+            "Energy is transferred in **whole numbers of photons**, never a fraction of one. It is not continuous.",
+            "When a photon is absorbed, it gives **all** its energy to **one** electron, and the photon is gone.",
+            "A photon has no mass and no charge. In a vacuum it always travels at the speed of light, c.",
+            "The **intensity** of a beam depends on how many photons arrive each second, not on the energy of each one."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Electromagnetic radiation is emitted and absorbed as photons.",
-            "A photon is a quantum of electromagnetic energy.",
-            "Wave behaviour and particle behaviour are two models of the same radiation."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each observation by the model of light it supports: the wave model or the photon model.",
+            "prompt": "Which model does each observation support?",
+            "groups": ["Wave model", "Photon model"],
+            "items": [
+              { "text": "Light spreads out after passing through a narrow gap", "group": 0 },
+              { "text": "Two slits give a pattern of bright and dark fringes", "group": 0 },
+              { "text": "Light can be polarised by a filter", "group": 0 },
+              { "text": "Electrons leave a metal at once, even in very dim ultraviolet", "group": 1 },
+              { "text": "Below a threshold frequency, no electrons leave a metal however bright the light", "group": 1 },
+              { "text": "A gas emits light only at certain sharp wavelengths", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why do we need both models?",
+          "options": [
+            "One is old and one is new, but they say the same thing",
+            "Each explains observations that the other cannot",
+            "The wave model is for radio and the photon model is for light"
+          ],
+          "answer": 1,
+          "right": "Right. Interference needs waves, and the photoelectric effect needs photons.",
+          "wrong": "Not quite. Think about what each model explains in the sort above."
         }
       ]
     },
     {
       "heading": "Photon energy",
+      "stop": { "emoji": "⚡", "word": "E = hf" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The energy of one photon depends only on the frequency of the radiation. Higher frequency means more energy."
+          "text": "A photon's energy depends only on the frequency of the radiation. Double the frequency and you double the energy."
         },
         {
           "type": "equation",
           "label": "Photon energy",
           "formula": "E = hf",
           "arrows": [
-            {
-              "point": "E",
-              "label": "Energy of one photon (J)"
-            },
-            {
-              "point": "h",
-              "label": "Planck constant, 6.63 × 10⁻³⁴ J s"
-            },
-            {
-              "point": "f",
-              "label": "Frequency (Hz)"
-            }
+            { "point": "E", "label": "Energy of one photon (J)" },
+            { "point": "h", "label": "Planck constant, 6.63 × 10⁻³⁴ J s" },
+            { "point": "f", "label": "Frequency (Hz)" }
           ]
         },
         {
           "type": "paragraph",
-          "text": "The wave equation c = fλ links frequency and wavelength. Substituting it gives the energy in terms of wavelength."
+          "text": "The wave equation c = fλ gives f = c ÷ λ. Put that into E = hf and you get the energy from the wavelength."
         },
         {
           "type": "equation",
           "label": "Photon energy from wavelength",
-          "formula": "E = hc/λ",
+          "formula": "E = hc ÷ λ",
           "arrows": [
-            {
-              "point": "c",
-              "label": "Speed of light, 3.00 × 10⁸ m/s"
-            },
-            {
-              "point": "λ",
-              "label": "Wavelength (m)"
-            }
+            { "point": "c", "label": "Speed of light (m s⁻¹)" },
+            { "point": "λ", "label": "Wavelength (m)" }
+          ],
+          "where": ["c = 3.00 × 10⁸ m s⁻¹"]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📈", "lead": "E is proportional to f:", "text": "higher frequency, more energy per photon." },
+            { "emoji": "📉", "lead": "E is inversely proportional to λ:", "text": "shorter wavelength, more energy per photon." },
+            { "emoji": "🔵", "lead": "Blue beats red:", "text": "a blue photon carries more energy than a red one, and a gamma photon far more than a radio photon." }
           ]
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Photon energy across the spectrum",
+            "alt": "The seven regions of the electromagnetic spectrum in order from radio waves on the left to gamma rays on the right, with an arrow pointing right labelled increasing energy.",
+            "brief": {
+              "kind": "em-spectrum",
+              "regions": ["radio waves", "microwaves", "infrared", "visible light", "ultraviolet", "X-rays", "gamma rays"],
+              "blanks": [],
+              "arrow": { "label": "increasing energy", "points": "right" }
+            }
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            "A blue photon has more energy than a red photon, because blue light has a higher frequency.",
-            "A gamma ray photon has far more energy than a radio photon.",
-            "Long wavelength means low photon energy."
+            "Find the energy of a photon of frequency **6.0 × 10¹⁴ Hz**.",
+            "E = hf = 6.63 × 10⁻³⁴ × 6.0 × 10¹⁴ = **3.978 × 10⁻¹⁹ J**",
+            "Find the energy of a photon of wavelength **590 nm**.",
+            "λ = 590 × 10⁻⁹ m",
+            "E = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (590 × 10⁻⁹) = **3.371 × 10⁻¹⁹ J**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider showing that photon energy rises as wavelength falls. Move the wavelength and read the frequency and photon energy.",
+            "alt": "Move the wavelength from 200 nm to 800 nm and watch the frequency and the photon energy change. Photon energy rises as the wavelength falls.",
             "inputs": [
-              {
-                "id": "l",
-                "label": "Wavelength",
-                "unit": "nm",
-                "min": 200,
-                "max": 800,
-                "step": 10,
-                "value": 500
-              }
+              { "id": "l", "label": "Wavelength", "unit": "nm", "min": 200, "max": 800, "step": 10, "value": 500 }
             ],
             "outputs": [
-              {
-                "label": "Frequency",
-                "unit": "× 10¹⁴ Hz",
-                "formula": "3000 / l",
-                "decimals": 2
-              },
-              {
-                "label": "Photon energy",
-                "unit": "× 10⁻¹⁹ J",
-                "formula": "1989 / l",
-                "decimals": 2,
-                "bar": true
-              },
-              {
-                "label": "Photon energy",
-                "unit": "eV",
-                "formula": "1989 / l / 1.6",
-                "decimals": 2
-              }
+              { "label": "Frequency", "unit": "× 10¹⁴ Hz", "formula": "3000 / l", "decimals": 2 },
+              { "label": "Photon energy", "unit": "× 10⁻¹⁹ J", "formula": "1989 / l", "decimals": 2, "bar": true },
+              { "label": "Photon energy", "unit": "eV", "formula": "1989 / l / 1.6", "decimals": 2 }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "E = hf: photon energy is proportional to frequency.",
-            "E = hc/λ: photon energy is inversely proportional to wavelength."
+            { "wrong": "Putting λ in nanometres into hc ÷ λ", "right": "Multiply by 10⁻⁹ first, so λ is in metres" },
+            { "wrong": "Saying a longer wavelength gives more energy", "right": "E = hc ÷ λ, so a longer λ gives less" },
+            { "wrong": "Saying brighter light has more energetic photons", "right": "Brighter means more photons, each with the same hf" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Photon A has twice the wavelength of photon B. How does A's energy compare with B's?",
+          "options": ["Twice as much", "Half as much", "The same"],
+          "answer": 1,
+          "right": "Right. E = hc ÷ λ, so doubling λ halves E.",
+          "wrong": "Not quite. λ is on the bottom of hc ÷ λ."
         }
       ]
     },
     {
       "heading": "The electronvolt",
+      "stop": { "emoji": "🔋", "word": "A tiny unit" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Photon and electron energies are tiny in joules. The electronvolt is a more convenient unit."
+          "text": "Photon energies in joules are tiny, around 10⁻¹⁹ J for visible light. The electronvolt gives numbers you can picture."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Electronvolt (eV)",
-              "meaning": "The energy gained by one electron when it is accelerated through a potential difference of 1 volt."
-            }
+            { "term": "Electronvolt (eV)", "meaning": "The energy one electron gains when it moves through a potential difference of 1 V." }
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Energy transferred is charge × p.d., so W = QV. For one electron through 1 V, that is 1.60 × 10⁻¹⁹ C × 1 V."
+        },
+        {
           "type": "equation",
-          "label": "Converting eV to joules",
+          "label": "Electronvolts to joules",
           "formula": "1 eV = 1.60 × 10⁻¹⁹ J",
           "where": ["1.60 × 10⁻¹⁹ C is the charge of one electron, e"]
         },
         {
-          "type": "steps",
+          "type": "rows",
           "items": [
-            {
-              "lead": "To joules",
-              "text": "Multiply the energy in eV by 1.60 × 10⁻¹⁹."
-            },
-            {
-              "lead": "To eV",
-              "text": "Divide the energy in joules by 1.60 × 10⁻¹⁹."
-            }
+            { "emoji": "✖️", "lead": "eV to J:", "text": "multiply by 1.60 × 10⁻¹⁹." },
+            { "emoji": "➗", "lead": "J to eV:", "text": "divide by 1.60 × 10⁻¹⁹." },
+            { "emoji": "🔟", "lead": "Bigger units:", "text": "1 keV = 10³ eV and 1 MeV = 10⁶ eV, so 1 MeV = 1.60 × 10⁻¹³ J." },
+            { "emoji": "🌈", "lead": "A feel for size:", "text": "visible photons are about 1.6 to 3.1 eV." }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "A visible photon has an energy of about 2 to 3 eV.",
-            "Use the eV for atomic and photon energies, and joules when you substitute into equations such as E = hf."
+            "Give the 590 nm photon's energy of **3.371 × 10⁻¹⁹ J** in eV.",
+            "E = (3.371 × 10⁻¹⁹) ÷ (1.60 × 10⁻¹⁹) = **2.11 eV**",
+            "An electron is accelerated from rest through **2500 V**. Find the energy it gains in joules.",
+            "E = 2500 eV",
+            "E = 2500 × 1.60 × 10⁻¹⁹ = **4.00 × 10⁻¹⁶ J**"
           ]
         },
         {
@@ -204,94 +249,287 @@
             "kind": "practice",
             "alt": "A practice calculation. Given the frequency of a photon, find its energy in electronvolts.",
             "question": "A photon has a frequency of {f} × 10¹⁴ Hz. Calculate its energy in eV. (h = 6.63 × 10⁻³⁴ J s, e = 1.60 × 10⁻¹⁹ C)",
-            "variables": [
-              {
-                "id": "f",
-                "min": 4,
-                "max": 9,
-                "step": 0.5
-              }
-            ],
-            "answer": {
-              "formula": "6.63 * f / 16",
-              "unit": "eV",
-              "decimals": 2
-            },
+            "variables": [{ "id": "f", "min": 4, "max": 9, "step": 0.5 }],
+            "answer": { "formula": "6.63 * f / 16", "unit": "eV", "decimals": 2 },
             "working": [
               "E = hf = 6.63 × 10⁻³⁴ × {f} × 10¹⁴ J",
-              "Convert to eV: divide by 1.60 × 10⁻¹⁹",
+              "Divide by 1.60 × 10⁻¹⁹ to get eV",
               "E = {answer} eV"
             ]
           }
         },
+        { "type": "subheading", "text": "Masses in MeV/c²" },
         {
-          "type": "key-points",
-          "items": ["1 eV = 1.60 × 10⁻¹⁹ J.", "Convert eV to J before using E = hf with h in J s."]
+          "type": "paragraph",
+          "text": "Particle masses are often given in MeV/c². Turn the MeV into joules, then divide by c², because E = mc²."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A kaon has a mass of **494 MeV/c²**. Find its mass in kg.",
+            "E = 494 × 1.60 × 10⁻¹³ = 7.904 × 10⁻¹¹ J",
+            "m = E ÷ c² = (7.904 × 10⁻¹¹) ÷ (9.00 × 10¹⁶) = **8.78 × 10⁻²⁸ kg**"
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "In these calculations the mark schemes give a mark just for converting between eV and joules. Show that line on its own."
+        },
+        {
+          "type": "quick-check",
+          "q": "A photon has an energy of 4.8 × 10⁻¹⁹ J. What is that in eV?",
+          "options": ["0.33 eV", "3.0 eV", "7.7 eV"],
+          "answer": 1,
+          "right": "Right. (4.8 × 10⁻¹⁹) ÷ (1.60 × 10⁻¹⁹) = 3.0 eV.",
+          "wrong": "Not quite. To go from joules to eV, divide by 1.60 × 10⁻¹⁹."
+        }
+      ]
+    },
+    {
+      "heading": "Counting photons",
+      "stop": { "emoji": "🔢", "word": "Photons per second" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A beam's power is the energy it carries each second. Each photon carries hf. So the number of photons each second is the power divided by one photon's energy."
+        },
+        {
+          "type": "equation",
+          "label": "Photons per second",
+          "formula": "N = P ÷ E",
+          "arrows": [
+            { "point": "N", "label": "Photons per second (s⁻¹)" },
+            { "point": "P", "label": "Power of the beam (W)" },
+            { "point": "E", "label": "Energy of one photon (J)" }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "An ultraviolet lamp gives out **3.0 W** at a wavelength of **254 nm**. How many photons does it emit each second?",
+            "E = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (254 × 10⁻⁹) = 7.8307 × 10⁻¹⁹ J",
+            "N = 3.0 ÷ (7.8307 × 10⁻¹⁹) = **3.83 × 10¹⁸ photons per second**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "That huge number is why light looks smooth and continuous, even though it arrives in packets."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "A practice calculation. Given a beam's power in milliwatts and its wavelength, find the number of photons emitted each second.",
+            "question": "A beam of power {p} mW has a wavelength of {l} nm. Calculate the number of photons it delivers each second. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹)",
+            "variables": [
+              { "id": "p", "min": 1, "max": 10, "step": 1 },
+              { "id": "l", "min": 400, "max": 700, "step": 50 }
+            ],
+            "answer": { "formula": "p * l / 198.9", "unit": "× 10¹⁵ s⁻¹", "decimals": 2 },
+            "working": [
+              "E = hc ÷ λ = (1.989 × 10⁻²⁵) ÷ ({l} × 10⁻⁹) J",
+              "N = P ÷ E = ({p} × 10⁻³) ÷ E",
+              "N = {answer} × 10¹⁵ photons per second"
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "When you explain why brightness doesn't help, say that a photon's energy does not depend on the intensity. Mark schemes give a mark for that idea."
+        },
+        {
+          "type": "quick-check",
+          "q": "Two lasers have the same power. One is red and one is violet. Which emits more photons each second?",
+          "options": ["The red laser", "The violet laser", "They emit the same number"],
+          "answer": 0,
+          "right": "Right. Red photons carry less energy each, so it takes more of them to carry the same power.",
+          "wrong": "Not quite. N = P ÷ E. Which colour has the smaller E?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Calculate the energy in joules of a photon of frequency 5.0 × 10¹⁴ Hz. (h = 6.63 × 10⁻³⁴ J s)",
-      "a": "E = hf = 6.63 × 10⁻³⁴ × 5.0 × 10¹⁴ = 3.3 × 10⁻¹⁹ J.",
-      "marks": 2
-    },
-    {
       "q": "State what is meant by a photon.",
-      "a": "A packet (quantum) of electromagnetic energy.",
-      "marks": 1
+      "a": "A single discrete packet, or quantum, of electromagnetic energy.",
+      "marks": 1,
+      "points": ["A **quantum** (discrete packet) of **electromagnetic** energy"]
     },
     {
-      "q": "Explain why an ultraviolet photon has more energy than an infrared photon.",
-      "a": "Ultraviolet has a higher frequency (shorter wavelength). Since E = hf, a higher frequency means a larger photon energy.",
-      "marks": 2
+      "q": "An infrared photon has a wavelength of 1.2 μm. Calculate its energy in eV.",
+      "a": "E = hc ÷ λ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (1.2 × 10⁻⁶) = 1.6575 × 10⁻¹⁹ J. In eV: (1.6575 × 10⁻¹⁹) ÷ (1.60 × 10⁻¹⁹) = 1.04 eV.",
+      "marks": 2,
+      "points": ["E = hc ÷ λ = 1.66 × 10⁻¹⁹ J", "Divides by 1.60 × 10⁻¹⁹: E = **1.04 eV**"]
+    },
+    {
+      "q": "An X-ray photon has an energy of 15 keV. Calculate its frequency.",
+      "a": "E = 15 × 10³ × 1.60 × 10⁻¹⁹ = 2.40 × 10⁻¹⁵ J. f = E ÷ h = (2.40 × 10⁻¹⁵) ÷ (6.63 × 10⁻³⁴) = 3.62 × 10¹⁸ Hz.",
+      "marks": 2,
+      "points": ["E = 2.40 × 10⁻¹⁵ J", "f = E ÷ h = **3.62 × 10¹⁸ Hz**"]
+    },
+    {
+      "q": "The intensity of a beam of single-frequency light is doubled. Explain what happens to the energy of each photon and to the number of photons.",
+      "a": "The energy of each photon is unchanged, because E = hf and the frequency has not changed. The number of photons arriving each second doubles.",
+      "marks": 2,
+      "points": ["Photon energy unchanged: **E = hf** depends only on frequency", "Number of photons per second **doubles**"]
+    },
+    {
+      "q": "A beam of power 0.80 mW has a wavelength of 780 nm. Calculate the number of photons it delivers each second.",
+      "a": "E = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (780 × 10⁻⁹) = 2.55 × 10⁻¹⁹ J. N = P ÷ E = (0.80 × 10⁻³) ÷ (2.55 × 10⁻¹⁹) = 3.1 × 10¹⁵ per second.",
+      "marks": 2,
+      "points": ["E = hc ÷ λ = 2.55 × 10⁻¹⁹ J", "N = P ÷ E = **3.1 × 10¹⁵ s⁻¹**"]
+    },
+    {
+      "q": "Name one observation that is evidence for the wave model of light and one that is evidence for the photon model.",
+      "a": "Wave model: diffraction or interference of light. Photon model: the photoelectric effect (or line spectra).",
+      "marks": 2,
+      "points": ["Wave: **diffraction** or **interference**", "Photon: the **photoelectric effect** or line spectra"]
     }
   ],
   "boards": {
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 5.90", "EDEX 5.91", "EDEX 5.94"]
-    },
-    "cambridge_alevel": {
-      "spec_codes": ["CAIE 22.1.1", "CAIE 22.1.2", "CAIE 22.1.3", "CAIE 22.1.4", "CAIE 22.1.5"],
+      "spec_codes": ["EDEX 5.90", "EDEX 5.91", "EDEX 5.94"],
+      "worked_example": {
+        "exemplar_id": "d64f430a-727a-4e08-b99a-7aff75d8063a",
+        "source": "EDEXCEL jun 2025, Paper 2, Q15(a)",
+        "question": "A pulsar is a rotating neutron star. The pulsar emits electromagnetic radiation as it rotates.\n\nScientists have recently detected the highest ever energy gamma ray photons received from a pulsar.\n\nThe energy of one of these gamma ray photons was determined to be 2.0 × 10¹³ eV.\n\n**Calculate the wavelength of these gamma rays.**",
+        "marks": 4,
+        "think": [
+          "The energy is in eV, but h is in J s, so convert to joules first.",
+          "Use E = hf to find the frequency.",
+          "Use c = fλ to find the wavelength."
+        ],
+        "answer_points": [
+          "E = 2.0 × 10¹³ × 1.60 × 10⁻¹⁹ = 3.2 × 10⁻⁶ J",
+          "f = E ÷ h = (3.2 × 10⁻⁶) ÷ (6.63 × 10⁻³⁴) = 4.83 × 10²⁷ Hz",
+          "λ = c ÷ f = (3.00 × 10⁸) ÷ (4.83 × 10²⁷)",
+          "λ = **6.2 × 10⁻²⁰ m**"
+        ],
+        "tip": "Each step earns its own mark: the eV to J conversion, using E = hf, and using c = fλ. Show all three."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "How the models grew",
+          "stop": { "emoji": "📜", "word": "Particles, waves, photons" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A photon also has momentum, even though it has no mass. Its momentum is its energy divided by the speed of light."
+              "text": "The two models grew over about 300 years. Each change came from an experiment the old model couldn't explain."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "How models of light developed: Newton's particles, then Young's waves, then Maxwell's electromagnetic waves, then Planck and Einstein's quanta, then both models used today.",
+                "stops": [
+                  { "emoji": "🍎", "label": "Newton", "word": "Particles" },
+                  { "emoji": "🌊", "label": "Young", "word": "Waves" },
+                  { "emoji": "🧲", "label": "Maxwell", "word": "EM waves" },
+                  { "emoji": "📦", "label": "Planck, Einstein", "word": "Quanta" },
+                  { "emoji": "🤝", "label": "Today", "word": "Both" }
+                ]
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🍎", "lead": "Late 1600s:", "text": "Newton pictured light as a stream of tiny particles, or corpuscles. Huygens argued for waves." },
+                { "emoji": "🌊", "lead": "1801:", "text": "Young's double slits gave interference fringes. Only waves do that, so the **wave model** won." },
+                { "emoji": "🧲", "lead": "1860s:", "text": "Maxwell showed light is an **electromagnetic wave**, linked to electric and magnetic fields." },
+                { "emoji": "📦", "lead": "1900 to 1905:", "text": "Planck said energy is emitted in **quanta**. Einstein used photons to explain the **photoelectric effect**, which waves could not." },
+                { "emoji": "🤝", "lead": "Today:", "text": "we use the wave model for how light travels and the photon model for how it is emitted and absorbed." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which experiment made physicists bring particles of light back, as photons?",
+              "options": ["Young's double slits", "The photoelectric effect", "Polarisation by a filter"],
+              "answer": 1,
+              "right": "Right. The wave model could not explain why emission depends on frequency and not intensity.",
+              "wrong": "Not quite. The other two are evidence for waves."
+            }
+          ]
+        }
+      ]
+    },
+    "cambridge_alevel": {
+      "spec_codes": ["CAIE 22.1.1", "CAIE 22.1.2", "CAIE 22.1.3", "CAIE 22.1.4", "CAIE 22.1.5"],
+      "worked_example": {
+        "exemplar_id": "cf98bca4-07f9-47d0-b9cb-4dc4d8b73500",
+        "source": "CAMBRIDGE mar 2025, Paper 42, Q8(b)(iii)",
+        "question": "A laser emits red light of a single wavelength. The light is produced when electrons move from a higher energy level to a lower energy level. The difference in energy between the two levels is 1.96 eV.\n\nThe power of the beam emitted by the laser is 1.0 × 10⁻² W.\n\nThe photons are incident normally on a surface. Half of the number of photons are absorbed by the surface, and half are reflected.\n\n**Determine the average force exerted by the beam of photons on the surface.**",
+        "marks": 4,
+        "think": [
+          "Force is the rate of change of momentum, so you need photons per second and the momentum change of each.",
+          "Photons per second is P ÷ E, and each photon's momentum is p = E ÷ c.",
+          "An absorbed photon changes momentum by p. A reflected one changes by 2p."
+        ],
+        "answer_points": [
+          "Force = rate of change of momentum, and p = E ÷ c",
+          "E = 1.96 × 1.60 × 10⁻¹⁹ = 3.136 × 10⁻¹⁹ J, so N = (1.0 × 10⁻²) ÷ (3.136 × 10⁻¹⁹) = 3.2 × 10¹⁶ s⁻¹",
+          "Half the photons change momentum by p, half by 2p: an average of 1.5p each",
+          "F = 3.2 × 10¹⁶ × 1.5 × (3.136 × 10⁻¹⁹) ÷ (3.00 × 10⁸) = **5.0 × 10⁻¹¹ N**"
+        ],
+        "tip": "A mark goes for seeing that a reflected photon's momentum change is twice an absorbed one's. Say it in words before you use it."
+      },
+      "extra": [
+        {
+          "heading": "Photon momentum",
+          "stop": { "emoji": "🏓", "word": "Light pushes" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A photon has no mass, but it does carry momentum. So light pushes on whatever it hits."
             },
             {
               "type": "equation",
               "label": "Photon momentum",
-              "formula": "p = E/c",
+              "formula": "p = E ÷ c",
               "arrows": [
-                {
-                  "point": "p",
-                  "label": "Photon momentum (kg m/s)"
-                },
-                {
-                  "point": "E",
-                  "label": "Photon energy (J)"
-                },
-                {
-                  "point": "c",
-                  "label": "Speed of light (m/s)"
-                }
+                { "point": "p", "label": "Momentum (N s)" },
+                { "point": "E", "label": "Photon energy (J)" },
+                { "point": "c", "label": "Speed of light (m s⁻¹)" }
               ]
             },
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Since E = hc ÷ λ, this is the same as p = h ÷ λ. A shorter wavelength means more momentum."
+            },
+            {
+              "type": "worked",
               "items": [
-                "Since E = hf = hc/λ, this gives p = h/λ.",
-                "Shorter wavelength means more momentum.",
-                "The momentum of one photon is very small, about 10⁻²⁷ kg m/s for visible light."
+                "Find the momentum of a photon of wavelength **600 nm**.",
+                "p = h ÷ λ = (6.63 × 10⁻³⁴) ÷ (600 × 10⁻⁹) = **1.105 × 10⁻²⁷ N s**"
+              ]
+            },
+            { "type": "subheading", "text": "The force from a beam" },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Count", "text": "Photons per second, N = P ÷ E." },
+                { "lead": "Find Δp", "text": "Absorbed: each photon loses its momentum, so Δp = p. Reflected straight back: it reverses, so Δp = 2p.", "why": "Momentum is a vector, so p to −p is a change of 2p." },
+                { "lead": "Multiply", "text": "Force = rate of change of momentum = N × Δp." }
               ]
             },
             {
-              "type": "key-points",
-              "items": ["A photon has momentum p = E/c.", "For a photon, p = h/λ."]
+              "type": "paragraph",
+              "text": "For full absorption, N × p = (P ÷ E) × (E ÷ c), so F = P ÷ c. Pressure is that force divided by the area the beam hits."
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A **2.0 W** beam is fully absorbed by a black card. Find the force on the card.",
+                "F = P ÷ c = 2.0 ÷ (3.00 × 10⁸) = **6.67 × 10⁻⁹ N**",
+                "If a mirror reflected it straight back instead, F = 2 × 6.67 × 10⁻⁹ = **1.33 × 10⁻⁸ N**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A beam that was falling on black card now falls on a mirror and is reflected straight back. What happens to the force?",
+              "options": ["It halves", "It stays the same", "It doubles"],
+              "answer": 2,
+              "right": "Right. Each photon now reverses, a change of 2p instead of p.",
+              "wrong": "Not quite. What is the change in momentum when p becomes −p?"
             }
           ]
         }
@@ -299,56 +537,86 @@
     },
     "ocr_alevel": {
       "spec_codes": ["OCR 4.5.1a", "OCR 4.5.1b", "OCR 4.5.1c", "OCR 4.5.1d", "OCR 4.5.1e"],
+      "worked_example": {
+        "exemplar_id": "75ab8b5c-97a3-4af0-9645-9824d9615c7e",
+        "source": "OCR jun 2024, Paper 2, Q19(a)",
+        "question": "An X-ray telescope uses a crystal scintillation device to detect low energy X-rays from the stars.\n\nX-rays hit the crystal and cause it to emit visible light photons. These travel to the photocathode in an evacuated tube. The photocathode uses the light photons to produce electrons.\n\nEach X-ray photon detected by the telescope has an energy of 32 keV.\n\nThe light photons have a wavelength of 510 nm.\n\nThe efficiency of the crystal is 15%.\n\n**Show that each X-ray photon produces about 2000 light photons.**",
+        "marks": 3,
+        "think": [
+          "Find the energy of one light photon from E = hc ÷ λ.",
+          "Put both energies in the same unit: eV or joules.",
+          "Only 15% of the X-ray energy becomes light, so multiply by 0.15."
+        ],
+        "answer_points": [
+          "E of a light photon = (6.63 × 10⁻³⁴ × 3.0 × 10⁸) ÷ (510 × 10⁻⁹) = 3.90 × 10⁻¹⁹ J",
+          "= (3.90 × 10⁻¹⁹) ÷ (1.6 × 10⁻¹⁹) = 2.4375 eV, about 2.44 eV",
+          "Number = (32 000 ÷ 2.4375) × 0.15 = **1969**, about 2000"
+        ],
+        "tip": "In a show-that, give your answer to at least 3 significant figures, such as 1969, then say it is about 2000. Keep the unrounded photon energy for the last step."
+      },
       "extra": [
         {
-          "heading": "Estimating the Planck constant with LEDs",
+          "heading": "Finding h with LEDs",
+          "stop": { "emoji": "💡", "word": "LEDs measure h" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A light-emitting diode starts to conduct when each electron gains enough energy to make one photon. This gives a way to estimate h."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Increase the potential difference across the LED slowly until it just begins to glow.",
-                "Record this threshold potential difference V.",
-                "Measure the wavelength λ of the light from the LED with a diffraction grating, or use its stated value.",
-                "Repeat with LEDs of different colours."
-              ]
+              "text": "An LED gives out light when each electron crossing it gains just enough energy to make one photon. So at switch-on, the electron's energy eV equals the photon's energy."
             },
             {
               "type": "equation",
-              "label": "LED relation",
-              "formula": "eV = hc/λ",
+              "label": "LED at switch-on",
+              "formula": "eV = hc ÷ λ",
               "arrows": [
-                {
-                  "point": "e",
-                  "label": "Electron charge (C)"
-                },
-                {
-                  "point": "V",
-                  "label": "Threshold p.d. (V)"
-                },
-                {
-                  "point": "λ",
-                  "label": "Wavelength emitted (m)"
+                { "point": "e", "label": "Electron charge, 1.60 × 10⁻¹⁹ C" },
+                { "point": "V", "label": "Switch-on p.d. (V)" },
+                { "point": "λ", "label": "Wavelength of the LED's light (m)" }
+              ]
+            },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Set up", "text": "Put the LED in series with a protective resistor, a variable supply and an ammeter. Connect a voltmeter across the LED.", "why": "The resistor stops too big a current destroying the LED." },
+                { "lead": "Find V", "text": "Raise the p.d. slowly from zero. Record V when the LED just lights.", "why": "Look down a black tube, or note when the ammeter first reads a current, so you catch the moment accurately." },
+                { "lead": "Find λ", "text": "Measure the LED's wavelength with a diffraction grating, using nλ = d sin θ, or use the maker's value." },
+                { "lead": "Repeat", "text": "Do the same for four or five LEDs of different colours." },
+                { "lead": "Plot", "text": "Plot V against 1/λ and draw a line of best fit.", "why": "V = (hc/e) × 1/λ, so the gradient is hc/e." }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Switch-on p.d. against 1/λ",
+                "alt": "A graph of switch-on p.d. in V against 1/λ in 10⁶ m⁻¹ for five LEDs, from 629 nm red to 400 nm violet. The points are (1.59, 1.98), (1.69, 2.09), (1.90, 2.38), (2.13, 2.63) and (2.50, 3.12). The line of best fit runs from (0, 0) to (2.5, 3.1), a gradient of 1.24 × 10⁻⁶ V m.",
+                "brief": {
+                  "kind": "scatter",
+                  "x": { "title": "1/λ in 10⁶ m⁻¹", "min": 0, "max": 2.5, "step": 0.5 },
+                  "y": { "title": "switch-on p.d. in V", "min": 0, "max": 3.5, "step": 0.5 },
+                  "series": [{ "name": "LEDs", "points": [[1.59, 1.98], [1.69, 2.09], [1.9, 2.38], [2.13, 2.63], [2.5, 3.12]] }],
+                  "lines": [{ "from": [0, 0], "to": [2.5, 3.1] }]
                 }
+              }
+            },
+            {
+              "type": "worked",
+              "items": [
+                "The gradient of the line is 3.1 ÷ (2.5 × 10⁶) = **1.24 × 10⁻⁶ V m**.",
+                "Gradient = hc ÷ e, so h = gradient × e ÷ c",
+                "h = (1.24 × 10⁻⁶ × 1.60 × 10⁻¹⁹) ÷ (3.00 × 10⁸) = **6.61 × 10⁻³⁴ J s**"
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "Plot V against 1/λ for the different LEDs. The graph is a straight line through the origin.",
-                "The gradient is hc/e, so h = gradient × e / c.",
-                "No knowledge of semiconductor theory is needed."
-              ]
+              "type": "paragraph",
+              "text": "You need no semiconductor theory here. Only the energy link at switch-on matters."
             },
             {
-              "type": "key-points",
-              "items": [
-                "eV = hc/λ for an LED at the threshold.",
-                "Plot V against 1/λ and use the gradient to find h."
-              ]
+              "type": "quick-check",
+              "q": "You plot V against 1/λ for several LEDs. What does the gradient equal?",
+              "options": ["h", "hc ÷ e", "e ÷ hc"],
+              "answer": 1,
+              "right": "Right. Rearranging eV = hc ÷ λ gives V = (hc/e) × 1/λ.",
+              "wrong": "Not quite. Make V the subject of eV = hc ÷ λ."
             }
           ]
         }
@@ -357,8 +625,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "d0a68c07-29ce-471c-a295-ea51f780a5f3",
       "83f966a3-c5dd-43e3-951d-3dc06edd225a",
@@ -374,8 +644,10 @@
       "bf0ff9e6-dbba-4067-9ca6-f7165d297838",
       "43fbe7c6-5f8d-4373-9e54-d81f89da6be6"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "d64f430a-727a-4e08-b99a-7aff75d8063a",
+      "cf98bca4-07f9-47d0-b9cb-4dc4d8b73500",
+      "75ab8b5c-97a3-4af0-9645-9824d9615c7e"
+    ]
   }
 }

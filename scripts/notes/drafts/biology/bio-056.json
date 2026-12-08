@@ -3,349 +3,376 @@
   "concept_id": "bio-056",
   "subject": "biology",
   "title": "Limiting factors of photosynthesis",
-  "key_idea": "The rate of photosynthesis is limited by whichever factor is in shortest supply. Light intensity, carbon dioxide concentration, temperature and the amount of chlorophyll can each be the limiting factor. On a graph, a flat line shows that something else is now limiting.",
+  "key_idea": "Photosynthesis can only go as fast as the factor in shortest supply allows. Light intensity, carbon dioxide concentration, temperature and the amount of chlorophyll can each be that limiting factor. When a graph levels off, a different factor has become limiting.",
   "sections": [
     {
-      "heading": "What a limiting factor is",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The weakest link" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Photosynthesis only goes as fast as its scarcest need allows. This section names the factors that can hold it back."
+          "text": "Photosynthesis needs several things at once. If one of them runs short, the whole reaction slows, however much there is of the rest."
         },
+        {
+          "type": "analogy",
+          "text": "Think of making sandwiches with 20 slices of bread but only 3 fillings.",
+          "map": [
+            { "emoji": "🥪", "lead": "You can make only 3:", "text": "the fillings limit you, not the bread." },
+            { "emoji": "🍞", "lead": "More bread does nothing:", "text": "adding a factor that isn't limiting doesn't raise the rate." },
+            { "emoji": "🧀", "lead": "More fillings help:", "text": "until the bread or your time runs out, and that becomes the new limit." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Limiting factor",
-              "meaning": "The factor in shortest supply, which sets the maximum rate of photosynthesis."
-            },
-            {
-              "term": "Rate",
-              "meaning": "How much happens in a set time, for example bubbles of oxygen per second."
-            }
+            { "term": "Rate of photosynthesis", "meaning": "How much photosynthesis happens in a set time, such as oxygen made per minute." },
+            { "term": "Limiting factor", "meaning": "The factor in shortest supply. Increasing it would increase the rate." },
+            { "term": "Light intensity", "meaning": "How bright the light is." }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "**Light intensity**: how bright the light is.",
-            "**Carbon dioxide concentration**: how much carbon dioxide is available.",
-            "**Temperature**.",
-            "The amount of **chlorophyll** in the leaves."
+            { "emoji": "☀️", "lead": "Light intensity:", "text": "light supplies the energy." },
+            { "emoji": "💨", "lead": "Carbon dioxide concentration:", "text": "carbon dioxide is a reactant." },
+            { "emoji": "🌡️", "lead": "Temperature:", "text": "enzymes control the reactions." },
+            { "emoji": "🟢", "lead": "Amount of chlorophyll:", "text": "chlorophyll absorbs the light." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "A limiting factor is the one in shortest supply.",
-            "Four factors to know: light intensity, carbon dioxide, temperature and chlorophyll."
-          ]
+          "type": "paragraph",
+          "text": "(Supplement) Spotting which factor is limiting in given conditions is Supplement for one course, and core for the others."
+        },
+        {
+          "type": "quick-check",
+          "q": "A plant sits in a warm, dark cupboard with plenty of carbon dioxide. What limits its photosynthesis?",
+          "options": ["Light", "Carbon dioxide", "Temperature"],
+          "answer": 0,
+          "right": "Right. Everything else is plentiful, so the missing light sets the rate.",
+          "wrong": "Not quite. Which need is in short supply in a cupboard?"
         }
       ]
     },
     {
-      "heading": "Light intensity and carbon dioxide",
+      "heading": "Light and carbon dioxide",
+      "stop": { "emoji": "📈", "word": "Rise, then flat" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Light provides the energy and carbon dioxide is a reactant. If either is low, photosynthesis is slow."
+          "text": "Graphs for light intensity and for carbon dioxide have the same shape. Learn to read both parts of it."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "line-graph",
-            "alt": "A line graph of rate of photosynthesis against light intensity. The rate rises steeply at low light intensity, then flattens. The rising part is labelled light is limiting. The flat part is labelled another factor is limiting.",
-            "x": {
-              "label": "Light intensity",
-              "min": 0,
-              "max": 10,
-              "ticks": [0, 2, 4, 6, 8, 10],
-              "unit": "arbitrary units"
-            },
-            "y": {
-              "label": "Rate of photosynthesis"
-            },
+            "alt": "A line graph of rate of photosynthesis against light intensity. The rate rises steadily at low light intensity, then levels off. The rising part is labelled light is limiting. The flat part is labelled another factor is limiting.",
+            "x": { "label": "Light intensity", "min": 0, "max": 10, "ticks": [0, 2, 4, 6, 8, 10], "unit": "arbitrary units" },
+            "y": { "label": "Rate of photosynthesis" },
             "series": [
-              {
-                "name": "Rate of photosynthesis",
-                "points": [
-                  [0, 0.02],
-                  [1, 0.22],
-                  [2, 0.42],
-                  [3, 0.6],
-                  [4, 0.72],
-                  [5, 0.78],
-                  [6, 0.79],
-                  [8, 0.79],
-                  [10, 0.79]
-                ]
-              }
+              { "name": "Rate of photosynthesis", "points": [[0, 0.02], [1, 0.2], [2, 0.38], [3, 0.55], [4, 0.68], [5, 0.76], [6, 0.79], [8, 0.8], [10, 0.8]] }
             ],
             "bands": [
-              {
-                "from": 0,
-                "to": 5,
-                "label": "Light is limiting"
-              },
-              {
-                "from": 5,
-                "to": 10,
-                "label": "Another factor is limiting"
-              }
+              { "from": 0, "to": 5, "label": "Light is limiting" },
+              { "from": 5, "to": 10, "label": "Another factor is limiting" }
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Light intensity"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "At low light intensity, light is the limiting factor. More light gives a faster rate.",
-            "The line then levels off. Extra light makes no difference, because another factor is now limiting."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Carbon dioxide concentration"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Carbon dioxide is a reactant. A low concentration limits the rate.",
-            "More carbon dioxide gives a faster rate, until another factor becomes limiting and the line levels off."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "The rising part of a graph shows the factor on the x axis is limiting.",
-            "The flat part shows another factor is limiting."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Temperature and chlorophyll",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Temperature affects the enzymes that control photosynthesis. Chlorophyll decides how much light the plant can absorb."
-        },
-        {
-          "type": "subheading",
-          "text": "Temperature"
-        },
-        {
-          "type": "list",
-          "items": [
-            "At low temperatures the reactants and enzymes have less kinetic energy, so they collide less often and the rate is low.",
-            "As temperature rises, the particles have more kinetic energy and collide more often, so the rate increases.",
-            "At a very high temperature the enzymes are denatured and photosynthesis stops, or the rate falls."
+            { "emoji": "⬆️", "lead": "Rising part:", "text": "more light gives a faster rate, so **light is the limiting factor**." },
+            { "emoji": "➡️", "lead": "Flat part:", "text": "more light makes no difference. Something else, such as carbon dioxide or temperature, is now limiting." },
+            { "emoji": "💨", "lead": "Carbon dioxide:", "text": "the same shape. At low concentrations it limits the rate, because it is a reactant. Then the line levels off when light or temperature takes over." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "figure",
-            "title": "Rate of photosynthesis against temperature",
-            "alt": "A line graph of the rate of photosynthesis of pondweed, in bubbles per minute, against temperature from 0 to 50 °C. The rate rises to a peak of 34 bubbles per minute at the optimum, 30 °C, then falls steeply to zero at 50 °C as the enzymes are denatured.",
-            "brief": {
-              "kind": "line-graph",
-              "curve": true,
-              "x": {
-                "title": "temperature in °C",
-                "min": 0,
-                "max": 50,
-                "step": 10
-              },
-              "y": {
-                "title": "rate in bubbles per minute",
-                "min": 0,
-                "max": 40,
-                "step": 10
-              },
-              "series": [
-                {
-                  "name": "pondweed",
-                  "points": [
-                    [5, 4],
-                    [10, 8],
-                    [15, 14],
-                    [20, 22],
-                    [25, 30],
-                    [30, 34],
-                    [35, 30],
-                    [40, 16],
-                    [45, 4],
-                    [50, 0]
-                  ]
-                }
-              ]
-            }
+            "kind": "line-graph",
+            "alt": "A line graph of rate of photosynthesis against carbon dioxide concentration. The rate rises steadily at low concentrations, then levels off. The rising part is labelled carbon dioxide is limiting. The flat part is labelled another factor is limiting.",
+            "x": { "label": "Carbon dioxide concentration", "min": 0, "max": 0.12, "ticks": [0, 0.04, 0.08, 0.12], "unit": "%" },
+            "y": { "label": "Rate of photosynthesis" },
+            "series": [{ "name": "Rate of photosynthesis", "points": [[0, 0.02], [0.02, 0.3], [0.04, 0.55], [0.06, 0.72], [0.08, 0.79], [0.1, 0.8], [0.12, 0.8]] }],
+            "bands": [{ "from": 0, "to": 0.07, "label": "Carbon dioxide is limiting" }, { "from": 0.07, "to": 0.12, "label": "Another factor is limiting" }]
           }
         },
         {
-          "type": "subheading",
-          "text": "Chlorophyll"
-        },
-        {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Chlorophyll absorbs the light for photosynthesis.",
-            "A plant with less chlorophyll absorbs less light, so photosynthesis is slower.",
-            "Yellow leaves can show a shortage of magnesium ions, which are needed to make chlorophyll.",
-            "A shortage of nitrate or iron ions can have the same effect."
+            { "wrong": "The line levels off because the plant has enough.", "right": "It levels off because another factor is now limiting." },
+            { "wrong": "Light intensity is limiting on the flat part.", "right": "On the flat part, the factor on the x axis is no longer limiting." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Warmer means faster, until enzymes are denatured.",
-            "Less chlorophyll means less light absorbed and a slower rate."
-          ]
+          "type": "quick-check",
+          "q": "A plant is on the flat part of the light graph. The light is made brighter. What happens to the rate?",
+          "options": ["It stays the same", "It doubles", "It falls"],
+          "answer": 0,
+          "right": "Right. Light isn't limiting there, so more of it changes nothing.",
+          "wrong": "Not quite. Is light the limiting factor on the flat part?"
         }
       ]
     },
     {
-      "heading": "Measuring and calculating the rate",
+      "heading": "Temperature and chlorophyll",
+      "stop": { "emoji": "🌡️", "word": "Warmth and green" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "You can measure the rate by counting bubbles of oxygen from pondweed in a set time. To change light intensity, move the lamp closer to or further from the pondweed."
+          "text": "Temperature works differently: its graph rises, peaks, then falls. Chlorophyll decides how much light a leaf can use."
         },
         {
-          "type": "equation",
-          "label": "Rate of photosynthesis",
-          "formula": "rate = amount ÷ time",
-          "arrows": [
-            {
-              "point": "amount",
-              "label": "Number of bubbles or oxygen volume (cm³)"
-            },
-            {
-              "point": "time",
-              "label": "Seconds (s) or minutes (min)"
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Rate of photosynthesis and temperature",
+            "alt": "A line graph of rate of photosynthesis in arbitrary units against temperature. The rate is 3 at 5 °C, 6 at 10 °C, 10 at 15 °C, 15 at 20 °C, 21 at 25 °C and peaks at 26 at 30 °C. It then falls to 24 at 35 °C, 12 at 40 °C and 2 at 45 °C.",
+            "brief": {
+              "kind": "line-graph",
+              "curve": true,
+              "x": { "title": "temperature in °C", "min": 0, "max": 50, "step": 10 },
+              "y": { "title": "rate in arbitrary units", "min": 0, "max": 30, "step": 5 },
+              "series": [{ "name": "plant", "points": [[5, 3], [10, 6], [15, 10], [20, 15], [25, 21], [30, 26], [35, 24], [40, 12], [45, 2]] }]
             }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🥶", "lead": "Cool:", "text": "enzymes and reactant molecules have less kinetic energy, so they collide less often. The rate is slow." },
+            { "emoji": "🎯", "lead": "Optimum:", "text": "the temperature where the rate is fastest. Here it is about 30 °C." },
+            { "emoji": "🥵", "lead": "Too hot:", "text": "the enzymes' active sites change shape, so they **denature**. The rate falls quickly." }
+          ]
+        },
+        { "type": "subheading", "text": "Chlorophyll" },
+        {
+          "type": "list",
+          "items": [
+            "Less chlorophyll means less light absorbed, so a slower rate, even in bright light.",
+            "A leaf may have less chlorophyll if it is short of magnesium ions, or diseased, or in long shade.",
+            "On a variegated leaf, only the green parts can photosynthesise."
           ]
         },
         {
-          "type": "steps",
+          "type": "quick-check",
+          "q": "What is the temperature with the fastest rate called?",
+          "options": ["The optimum", "The limit", "The plateau"],
+          "answer": 0,
+          "right": "Right. Above the optimum, the rate falls as enzymes denature.",
+          "wrong": "Not quite. It's the best temperature for the enzymes."
+        }
+      ]
+    },
+    {
+      "heading": "Which one is limiting?",
+      "stop": { "emoji": "🎚️", "word": "Find the limit" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each factor sets its own top speed. The real rate is the lowest of them. Try it: change one factor and see which one is holding the rate back."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "slider",
+            "alt": "Three sliders, for light, carbon dioxide and temperature. Each sets a top rate. The rate of photosynthesis is the lowest of the three, so raising a factor that isn't the lowest makes no difference.",
+            "inputs": [
+              { "id": "L", "label": "Light", "unit": "% of full sun", "min": 0, "max": 100, "step": 10, "value": 30 },
+              { "id": "C", "label": "Carbon dioxide", "unit": "%", "min": 0.01, "max": 0.1, "step": 0.01, "value": 0.04 },
+              { "id": "T", "label": "Temperature", "unit": "°C", "min": 5, "max": 45, "step": 5, "value": 20 }
+            ],
+            "outputs": [
+              { "label": "Top rate allowed by light", "formula": "0.5 * L", "decimals": 0 },
+              { "label": "Top rate allowed by carbon dioxide", "formula": "500 * C", "decimals": 0 },
+              { "label": "Top rate allowed by temperature", "formula": "max(0, min(1.6 * T, 50 - 4 * (T - 30)))", "decimals": 0 },
+              { "label": "Rate of photosynthesis", "formula": "min(0.5 * L, 500 * C, max(0, min(1.6 * T, 50 - 4 * (T - 30))))", "decimals": 0 }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            {
-              "lead": "Data.",
-              "text": "Pondweed releases 10 bubbles in 43 seconds."
-            },
-            {
-              "lead": "Calculate.",
-              "text": "Rate = 10 ÷ 43 = 0.23255..."
-            },
-            {
-              "lead": "Round and add the unit.",
-              "text": "To 3 significant figures the rate is 0.233 bubbles per second."
-            }
+            { "emoji": "❄️", "lead": "Cold, bright winter day:", "text": "temperature is likely to limit." },
+            { "emoji": "🌆", "lead": "Warm evening at dusk:", "text": "light is likely to limit." },
+            { "emoji": "☀️", "lead": "Warm, bright summer day:", "text": "carbon dioxide is often the limit." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) These factors interact: any one of them may be the one that limits photosynthesis, and the limit can switch as conditions change."
+        },
+        {
+          "type": "quick-check",
+          "q": "Light allows 40 units, carbon dioxide 25 and temperature 35. What is the rate?",
+          "options": ["25 units", "35 units", "40 units"],
+          "answer": 0,
+          "right": "Right. The lowest top rate, carbon dioxide's, sets the rate.",
+          "wrong": "Not quite. Which factor is in shortest supply?"
+        }
+      ]
+    },
+    {
+      "heading": "Measuring the rate",
+      "stop": { "emoji": "⏱️", "word": "Amount over time" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pondweed gives off oxygen as it photosynthesises. You can collect the gas, or count bubbles, in a set time."
+        },
+        {
+          "type": "fraction",
+          "lhs": "Rate",
+          "top": "amount of oxygen (or bubbles)",
+          "bottom": "time"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Pondweed gives off 7.5 cm³ of oxygen in 5 minutes.",
+            "Rate = 7.5 ÷ 5",
+            "Rate = 1.5 cm³ per minute"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Another piece gives 96 bubbles in 4 minutes.",
+            "Rate = 96 ÷ 4 = 24 bubbles per minute"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Practise calculating a rate of photosynthesis from the time taken to release 10 bubbles.",
-            "question": "Pondweed releases 10 bubbles of oxygen in **{t} seconds**. Calculate the rate of photosynthesis in bubbles per second. Give your answer to 3 significant figures.",
+            "alt": "Work out a rate of photosynthesis from a volume of oxygen and a time.",
+            "question": "Pondweed gives off {v} cm³ of oxygen in {t} minutes. Calculate the rate of photosynthesis in cm³ per minute, to 2 decimal places.",
             "variables": [
-              {
-                "id": "t",
-                "min": 20,
-                "max": 90,
-                "step": 5
-              }
+              { "id": "v", "min": 6, "max": 15, "step": 0.5 },
+              { "id": "t", "min": 2, "max": 6, "step": 1 }
             ],
-            "answer": {
-              "formula": "10 / t",
-              "unit": "bubbles per second",
-              "decimals": 3
-            },
-            "working": ["Rate = amount ÷ time", "Rate = 10 ÷ {t} = **{answer}** bubbles per second"]
+            "answer": { "formula": "v / t", "unit": "cm³ per minute", "decimals": 2, "tolerance_percent": 2 },
+            "working": ["Rate = amount ÷ time", "Rate = {v} ÷ {t} = {answer} cm³ per minute"]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Rate = amount ÷ time. A shorter time for the same amount means a faster rate.",
-            "Always give the unit with the rate."
-          ]
+          "type": "tip",
+          "text": "Always give the unit with a rate, such as cm³ per minute or bubbles per minute."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "On a graph of rate of photosynthesis against light intensity, the line becomes flat. What does this tell you?",
-      "a": "Light intensity is no longer the limiting factor. Another factor, such as carbon dioxide concentration or temperature, is now limiting the rate.",
-      "marks": 2
+      "q": "A graph of rate of photosynthesis against carbon dioxide concentration rises, then becomes flat. Explain why it becomes flat.",
+      "a": "Carbon dioxide is no longer the limiting factor. Another factor, such as light intensity or temperature, now limits the rate, so extra carbon dioxide has no effect.",
+      "marks": 2,
+      "points": ["Carbon dioxide is **no longer limiting**.", "Another factor (light intensity or temperature) is now **limiting**."]
     },
     {
-      "q": "Explain why the rate of photosynthesis is slow at a low temperature.",
-      "a": "The reactants and enzymes have less kinetic energy, so there are fewer collisions and photosynthesis is slower.",
-      "marks": 2
+      "q": "Pondweed gives off 12.6 cm³ of oxygen in 6 minutes. Calculate the rate of photosynthesis. Give the unit.",
+      "a": "12.6 ÷ 6 = 2.1 cm³ per minute",
+      "marks": 2,
+      "points": ["12.6 ÷ 6 = **2.1**", "Unit: **cm³ per minute**"]
     },
     {
-      "q": "Pondweed releases 10 bubbles in 25 seconds. Calculate the rate of photosynthesis in bubbles per second.",
-      "a": "10 ÷ 25 = 0.4 bubbles per second.",
-      "marks": 2
+      "q": "On a cold, sunny winter morning, a field of wheat photosynthesises slowly. Suggest the limiting factor and explain why.",
+      "a": "Temperature. The enzymes and reactants have little kinetic energy, so they collide less often and the reactions are slow.",
+      "marks": 2,
+      "points": ["**Temperature** is limiting.", "Low kinetic energy, so fewer **collisions** between enzymes and reactants."]
+    },
+    {
+      "q": "A plant's rate of photosynthesis is 15 units at 20 °C and 26 units at 30 °C. Calculate the percentage increase in rate. Give your answer to 3 significant figures.",
+      "a": "Increase = 26 − 15 = 11 units. 11 ÷ 15 × 100 = 73.3%",
+      "marks": 2,
+      "points": ["Increase = 26 − 15 = **11** units", "11 ÷ 15 × 100 = **73.3%** (round only at the end)"]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.2", "AQA T 4.4.1.2"],
       "worked_example": {
-        "exemplar_id": "8088cbbf-af5e-46cf-9a58-5ffc32c6e04f",
-        "source": "AQA jun 2025, Paper 1 (H), Q04.3",
-        "question": "A student measured the time taken for pondweed to release 10 bubbles at different temperatures. The pondweed took 84 seconds at 10 °C and 25 seconds at 40 °C.\n\nExplain the difference in the rate of photosynthesis at 40 °C compared with the rate of photosynthesis at 10 °C.",
-        "marks": 3,
-        "answer_points": [
-          "The rate of photosynthesis is faster / higher at 40 °C.",
-          "The reactants / particles / molecules / enzymes have greater (kinetic) energy, or they move faster.",
-          "So they collide more frequently (more collisions in a given time)."
+        "exemplar_id": "6cc7f5b8-fb47-47cb-9a27-726762eeb37c",
+        "source": "AQA jun 2024, Paper 1 (F), Q05.4",
+        "question": "A person has two greenhouses. In each greenhouse, the plants: are all the same type; receive the same intensity of light and the same volume of water; grow in the same type of soil.\n\nThe person burns logs in a wood burner in greenhouse B. Greenhouse A has no wood burner.\n\n**Explain why the plants in greenhouse B grow faster than the plants in greenhouse A.**",
+        "marks": 4,
+        "think": [
+          "What does burning wood change in the air of the greenhouse?",
+          "Link that change to photosynthesis.",
+          "Link more photosynthesis to what the plant builds."
         ],
-        "tip": "One mark for the comparison, one for more kinetic energy and one for more frequent collisions."
+        "answer_points": [
+          "Greenhouse B is **warmer**, or has **more carbon dioxide** (burning releases it).",
+          "So more (faster) **photosynthesis**.",
+          "So more glucose (sugar) is made.",
+          "So more protein or cellulose is made, for growth."
+        ],
+        "tip": "Follow the chain all the way to growth: the last mark is for what glucose is turned into."
       },
       "extra": [
         {
-          "heading": "Interacting factors and greenhouses (Higher tier)",
+          "heading": "Factors together (Higher tier)",
+          "stop": { "emoji": "🏡", "word": "Interact and invest" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Higher tier) Any one factor may be the limiting factor, and which one it is can change. This section covers graphs with more than one factor, light distance and greenhouses."
+              "text": "(Higher tier) Your course asks you to read graphs with two or three factors, use the inverse square law, and weigh up greenhouse costs."
             },
             {
               "type": "list",
               "items": [
-                "On a graph with two or three factors, the factor that is lowest sets the rate.",
-                "Raising a factor that is not limiting has no effect on the rate.",
-                "Light intensity gets weaker as the lamp moves away: this is an inverse square relationship."
+                "On a graph with lines for two carbon dioxide levels, the higher line levels off higher: on the lower line, carbon dioxide was limiting.",
+                "Raising a factor that isn't limiting has no effect on the rate."
               ]
             },
             {
               "type": "equation",
-              "label": "Light intensity and distance (Higher tier)",
+              "label": "(Higher tier) Inverse square law",
               "formula": "light intensity ∝ 1 ÷ distance²",
               "arrows": [
-                {
-                  "point": "distance",
-                  "label": "From the lamp to the plant"
-                }
-              ],
-              "where": ["doubling the distance divides the light intensity by 4"]
+                { "point": "∝", "label": "Is proportional to" },
+                { "point": "distance²", "label": "Lamp to plant, squared" }
+              ]
             },
             {
-              "type": "list",
+              "type": "worked",
               "items": [
-                "Growers can add heat, light or carbon dioxide in a greenhouse to raise the rate.",
-                "Each one has a cost, for heating, lighting or carbon dioxide.",
-                "The extra costs might be more than the extra money from selling the crop, so the best conditions are not always the maximum ones."
+                "A lamp moves from 10 cm to 30 cm away.",
+                "The distance is 3 times greater.",
+                "3 × 3 = 9, so the light intensity falls to 1/9."
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "(Higher tier) Use the inverse square law to work out what fraction of the light reaches a plant after a lamp is moved further away.",
+                "question": "(Higher tier) A lamp is moved from {a} cm to {b} cm away from some pondweed. What fraction of the old light intensity does the pondweed now get? Give your answer as a decimal to 3 decimal places.",
+                "variables": [
+                  { "id": "a", "min": 10, "max": 30, "step": 10 },
+                  { "id": "b", "min": 40, "max": 60, "step": 10 }
+                ],
+                "answer": { "formula": "(a / b) ^ 2", "decimals": 3, "tolerance_percent": 3 },
+                "working": [
+                  "Light intensity ∝ 1 ÷ distance², so new ÷ old = (old distance ÷ new distance)²",
+                  "({a} ÷ {b})² = {answer}"
+                ]
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "💡", "lead": "Growers can add", "text": "heat, light or carbon dioxide to raise the rate and the yield." },
+                { "emoji": "💷", "lead": "Each costs money:", "text": "extra heat, light or carbon dioxide is worth it only if the extra crop sells for more than it costs. The best conditions give the most profit, not always the fastest rate." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Extra lamps cost £300 a month. They raise the value of the crop by £250 a month. Should the grower keep them?",
+              "options": ["No, they lose £50 a month", "Yes, because the rate goes up", "Yes, more light is always better"],
+              "answer": 0,
+              "right": "Right. 250 − 300 = −50, so the lamps cost more than they earn.",
+              "wrong": "Not quite. Compare what the lamps cost with what they earn."
             }
           ]
         }
@@ -356,16 +383,20 @@
       "worked_example": {
         "exemplar_id": "553289e5-36a5-4513-8f0b-5e3d24f11de1",
         "source": "EDEXCEL jun 2023, Paper 2 (H), Q5(c)",
-        "question": "A student investigated the effect of light intensity on the photosynthesis of pondweed. A light source was placed at different distances from the pondweed. The bubbles produced were counted for 2 minutes.\n\nDevise a plan to show that temperature is a limiting factor in photosynthesis. Use the same apparatus.",
+        "question": "A student investigated the effect of light intensity on the photosynthesis of pondweed. A light source was placed at different distances from the pondweed in a beaker of water. The bubbles produced were counted for 2 minutes.\n\n**Devise a plan to show that temperature is a limiting factor in photosynthesis.** Use the same apparatus.",
         "marks": 3,
-        "answer_points": [
-          "Keep the light at the same distance from the pondweed (the same light intensity is accepted).",
-          "Count the number of bubbles, or measure the oxygen (gas) produced.",
-          "Repeat at different temperatures.",
-          "Control the carbon dioxide concentration or the mass (type) of pondweed.",
-          "Any three of these four points score."
+        "think": [
+          "What becomes the variable you change?",
+          "What must you now keep the same?",
+          "What do you measure each time?"
         ],
-        "tip": "Change only the temperature, measure the rate each time, and keep another factor constant."
+        "answer_points": [
+          "Keep the light at the **same distance** (same light intensity).",
+          "**Repeat at different temperatures**.",
+          "**Count the bubbles**, or measure the oxygen produced.",
+          "Control the carbon dioxide concentration, or the mass or type of pondweed."
+        ],
+        "tip": "Any three of the four points score. Gas is accepted for oxygen."
       }
     },
     "ocr": {
@@ -373,67 +404,127 @@
       "worked_example": {
         "exemplar_id": "0f15263a-9e23-467a-94a9-6915389180e7",
         "source": "OCR jun 2025, Paper 4, Q20(c)",
-        "question": "Carp feed at the bottom of lakes and this stirs up mud into the water.\n\nThe mud contains minerals but makes the water cloudy.\n\nExplain two different effects that this could have on the microscopic plants living in the lake.",
+        "question": "Carp feed at the bottom of lakes and this stirs up mud into the water.\n\nThe mud contains minerals but makes the water cloudy.\n\n**Explain two different effects that this could have on the microscopic plants living in the lake.**",
         "marks": 4,
-        "answer_points": [
-          "Effect 1: there is less or no light for photosynthesis (the cloudy water reduces the light).",
-          "So there is less or no growth, or less food or glucose is produced.",
-          "Effect 2: the plants have more minerals available.",
-          "Minerals are used for photosynthesis, respiration, cell division, chlorophyll production, enzyme action, or to make amino acids and proteins, so there is more growth."
+        "think": [
+          "Take the cloudy water first: what does it block?",
+          "Then the minerals: what do plants use them for?",
+          "Give each effect its consequence for growth."
         ],
-        "tip": "Give one effect of the cloudiness and one effect of the minerals, each with its consequence."
+        "answer_points": [
+          "Cloudy water: **less light** for photosynthesis,",
+          "so less glucose (food) is made and less growth.",
+          "Minerals: the plants have **more minerals**,",
+          "for making chlorophyll, proteins or amino acids, so more growth."
+        ],
+        "tip": "\"Minerals are easier to take up\" earns nothing. Say what the plants use the minerals for."
       }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 6.1.8", "CAIE 6.1.11S"],
       "worked_example": {
-        "exemplar_id": "20784196-a050-44c4-8d87-8371482a82e7",
-        "source": "CAMBRIDGE nov 2023, Paper 43, Q2(b)",
-        "question": "In an experiment, thale cress plants were grown in normal atmospheric and high carbon dioxide concentrations. The transpiration rate, the mean number of chloroplasts per cell and the concentrations of starch and magnesium ions were measured.\n\nfactor measured | normal carbon dioxide | high carbon dioxide\ntranspiration rate / AU | 8.1 | 5.6\nmean number of chloroplasts per cell | 8 | 11\nconcentration of starch / µg per mg of leaf | 38 | 67\nconcentration of magnesium ions / mg per g of leaf | 2.7 | 2.3\n\nComplete the sentences about the data.\n\nIncreasing the carbon dioxide concentration caused more starch to be produced in the leaves. This shows that, at a normal carbon dioxide concentration, carbon dioxide is a ______ for photosynthesis.\n\nDuring photosynthesis, ______ molecules of carbon dioxide are required to make one molecule of glucose.\n\nThe greater number of chloroplasts per cell in the leaves grown in the higher carbon dioxide concentration means that more energy can be absorbed from ______ and transferred to ______ energy.\n\nThe transpiration rate is lower when the carbon dioxide concentration is higher. This means reduced loss of ______ from the leaves.\n\nMagnesium ion concentration is lower in these leaves because they have used the magnesium ions to make ______.",
-        "marks": 6,
-        "answer_points": [
-          "limiting factor (1 mark).",
-          "6 / six (1 mark).",
-          "(sun)light (1 mark).",
-          "chemical (1 mark).",
-          "water vapour (1 mark).",
-          "chlorophyll (1 mark)."
+        "exemplar_id": "c9fb519f-9056-4a92-9937-82e163dd792b",
+        "source": "CAMBRIDGE nov 2024, Paper 62, Q2(b)(iii)",
+        "question": "A student investigated the effect of carbon dioxide concentration on the rate of photosynthesis in leaf discs. As photosynthesis takes place, the leaf discs start to float. Sodium hydrogencarbonate solution is used as a source of carbon dioxide.\n\nTime taken for the leaf discs to float at each concentration of sodium hydrogencarbonate: 0.2%, 20 minutes; 0.4%, 17 minutes; 0.6%, 14 minutes; 0.8%, 10 minutes; 1.0%, 7 minutes.\n\n**Calculate the percentage change in the time taken for the leaf discs to float when the sodium hydrogencarbonate concentration is increased from 0.2% to 0.4%.**",
+        "marks": 2,
+        "think": [
+          "Pick out the two times.",
+          "Change ÷ starting value × 100.",
+          "The time went down, so the change is negative."
         ],
-        "tip": "One mark for each blank. Starch increased when carbon dioxide increased, so carbon dioxide was limiting."
-      }
+        "answer_points": [
+          "Change = 17 − 20 = −3 minutes.",
+          "−3 ÷ 20 × 100 = **−15%**"
+        ],
+        "tip": "One mark for picking the right data, one for the percentage change."
+      },
+      "extra": [
+        {
+          "heading": "Investigating the factors",
+          "stop": { "emoji": "🔬", "word": "Test one factor" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course asks you to investigate each factor. The method is the same each time: change one, keep the rest the same."
+            },
+            {
+              "type": "steps",
+              "items": [
+                { "lead": "Change one factor", "text": "light: move a lamp to different distances. Carbon dioxide: change the concentration of sodium hydrogencarbonate. Temperature: use water baths.", "why": "That factor is the independent variable." },
+                { "lead": "Measure the rate", "text": "collect the oxygen in a set time, count bubbles, or time leaf discs to float.", "why": "More oxygen in the same time means a faster rate." },
+                { "lead": "Keep the rest the same", "text": "same plant, same size, and the other two factors fixed. Put a beaker of water or use an LED so the lamp doesn't heat the plant.", "why": "Then only your chosen factor can change the rate." },
+                { "lead": "Repeat", "text": "take each reading three times and find a mean.", "why": "Repeats show up anomalies." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "You test light intensity. Why put a beaker of water between the lamp and the pondweed?",
+              "options": ["It absorbs heat, so temperature stays the same", "It adds carbon dioxide", "It makes the light brighter"],
+              "answer": 0,
+              "right": "Right. It stops the lamp warming the plant, so only light changes.",
+              "wrong": "Not quite. Lamps give off heat as well as light."
+            }
+          ]
+        }
+      ]
     },
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 2.20", "IGCSE 2.22", "IGCSE 5.1", "IGCSE 5.2"],
       "worked_example": {
         "exemplar_id": "d549fd98-b688-4dbf-866b-9ee31bb278ba",
         "source": "EDEXCEL jun 2022, Paper 1 (BR), Q8(b)(ii)",
-        "question": "A student investigates the effect of fertiliser on the growth of plant seedlings. Two trays have equal masses of compost and 100 seeds each. Both are under the same lamp and given the same volume of water every day. One tray has fertiliser added every day. Every four days the student dries five seedlings from each tray in an oven and finds their mass.\n\nDry mass of seedlings in g:\nDay 4: 3.5 without fertiliser, 3.8 with fertiliser\nDay 8: 4.9 without, 5.8 with\nDay 12: 5.8 without, 6.7 with\nDay 16: 6.3 without, 7.8 with\nDay 20: 6.8 without, 8.5 with\n\nThe fertiliser contains magnesium ions and nitrate ions.\n\nExplain the effect of these two ions on the growth of the seedlings.",
+        "question": "A student investigates the effect of fertiliser on the growth of plant seedlings. Two trays have equal masses of compost and 100 seeds each, equally spaced. Both are under the same lamp and given the same volume of water every day. One tray has fertiliser added every day. Every four days for 20 days, the student removes five seedlings from each tray, dries them in an oven and finds their mass.\n\nDry mass of seedlings in g, without fertiliser and with fertiliser: day 4, 3.5 and 3.8; day 8, 4.9 and 5.8; day 12, 5.8 and 6.7; day 16, 6.3 and 7.8; day 20, 6.8 and 8.5.\n\nThe fertiliser contains magnesium ions and nitrate ions.\n\n**Explain the effect of these two ions on the growth of the seedlings.**",
         "marks": 4,
-        "answer_points": [
-          "Magnesium ions are needed to make chlorophyll / chloroplasts (1 mark).",
-          "So there is more photosynthesis (1 mark).",
-          "Which produces carbohydrates / glucose / starch / cellulose (1 mark).",
-          "Nitrate ions are needed to make amino acids (1 mark).",
-          "Amino acids are used to make protein for growth (1 mark)."
+        "think": [
+          "Take each ion in turn.",
+          "Magnesium: what does it make, and what does that allow?",
+          "Nitrate: what does it make, and what is that used for?"
         ],
-        "tip": "Any four of the five points earn the four marks."
+        "answer_points": [
+          "Magnesium ions are used to make **chlorophyll**,",
+          "so more **photosynthesis**,",
+          "which makes more glucose (carbohydrate, starch, cellulose).",
+          "Nitrate ions are used to make **amino acids**,",
+          "which make **proteins** for growth."
+        ],
+        "tip": "Any four of the five points score. Each ion needs its own job."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Glasshouses and tunnels",
+          "stop": { "emoji": "🏠", "word": "Grow it inside" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This section covers what nitrate ions do, because the shared note mentions them only as a shortage."
+              "text": "Your course asks how glasshouses and polythene tunnels raise crop yields, and why two ions matter for rate."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🌡️", "lead": "Warmer inside:", "text": "the glass or polythene traps heat, so temperature limits less." },
+                { "emoji": "💨", "lead": "Extra carbon dioxide:", "text": "can be added, so carbon dioxide limits less." },
+                { "emoji": "💡", "lead": "Lighting:", "text": "lamps can lengthen the day or brighten dull weather." },
+                { "emoji": "🐛", "lead": "Fewer pests:", "text": "the cover keeps many insects out." }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "More carbon dioxide and warmth mean faster photosynthesis, so more glucose and a bigger yield. This works only until another factor limits, and too much heat denatures enzymes."
             },
             {
               "type": "list",
               "items": [
-                "Plants take in **nitrate ions** from the soil.",
-                "Nitrate ions are needed to make amino acids.",
-                "Amino acids are joined to make proteins, which plants need to grow.",
-                "A shortage of nitrate ions slows growth."
+                "Magnesium ions are needed to make chlorophyll, so a shortage slows photosynthesis.",
+                "Nitrate ions are needed to make amino acids, then proteins for growth."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A glasshouse is already warm and bright. What could the grower add to raise the rate further?",
+              "options": ["Carbon dioxide", "More oxygen", "Colder air"],
+              "answer": 0,
+              "right": "Right. With light and warmth plentiful, carbon dioxide is likely to be limiting.",
+              "wrong": "Not quite. Which reactant might be running short?"
             }
           ]
         }
@@ -442,8 +533,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "a18696a1-44c5-4707-a2c3-04ee3b01f42f",
       "fb1e6c8e-7c2a-4558-8c8e-2f2fc8a216db",
@@ -455,13 +546,13 @@
       "303c3e51-c7c8-420a-bf5e-b5527524e394"
     ],
     "exemplar_ids": [
-      "8088cbbf-af5e-46cf-9a58-5ffc32c6e04f",
+      "6cc7f5b8-fb47-47cb-9a27-726762eeb37c",
       "553289e5-36a5-4513-8f0b-5e3d24f11de1",
       "0f15263a-9e23-467a-94a9-6915389180e7",
-      "20784196-a050-44c4-8d87-8371482a82e7",
+      "c9fb519f-9056-4a92-9937-82e163dd792b",
       "d549fd98-b688-4dbf-866b-9ee31bb278ba"
     ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

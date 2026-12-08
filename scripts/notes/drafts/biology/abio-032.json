@@ -3,71 +3,157 @@
   "concept_id": "abio-032",
   "subject": "biology",
   "title": "Vaccination and types of immunity",
-  "key_idea": "Immunity can be active, where the body makes its own antibodies and memory cells, or passive, where antibodies are given ready-made. Vaccines give safe active immunity. If enough people are vaccinated, the pathogen cannot spread easily, but pathogens evolve ways of evading the immune system.",
+  "key_idea": "In **active immunity** you make your own antibodies and memory cells, so it lasts. In **passive immunity** you are given antibodies, so it is quick but short. A vaccine gives artificial active immunity, and vaccinating most people protects everyone: herd immunity.",
   "sections": [
     {
-      "heading": "Active, passive, natural and artificial immunity",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Immunity is classed in two ways: how the antibodies are made, and how the person gets the antigen or antibodies."
+          "text": "Being immune means your body can destroy a pathogen before it makes you ill. You can earn that protection yourself, or be handed it ready-made. Vaccines let you earn it without catching the disease."
+        },
+        {
+          "type": "analogy",
+          "text": "You're hungry. A friend can hand you a takeaway: you eat straight away, but tomorrow you're hungry again. Or you can learn to cook: it takes time at first, but after that you can make the meal whenever you need it.",
+          "map": [
+            {
+              "emoji": "🥡",
+              "lead": "The takeaway",
+              "text": "is **passive immunity**: antibodies handed to you, which soon run out."
+            },
+            {
+              "emoji": "👩‍🍳",
+              "lead": "Learning to cook",
+              "text": "is **active immunity**: slow the first time, because your body makes its own."
+            },
+            {
+              "emoji": "📖",
+              "lead": "The recipe you remember",
+              "text": "is your **memory cells**, ready for next time."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which kind of immunity leaves you with memory cells?",
+          "options": [
+            "Active immunity",
+            "Passive immunity",
+            "Both kinds"
+          ],
+          "answer": 0,
+          "right": "Right. Only your own immune response makes memory cells.",
+          "wrong": "Not quite. In which kind does your own body respond to the antigen?"
+        }
+      ]
+    },
+    {
+      "heading": "Four types of immunity",
+      "stop": {
+        "emoji": "🧩",
+        "word": "Two ways to sort"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the two ways immunity is sorted: who makes the antibodies, and how you came to have them."
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Active immunity",
-              "meaning": "The body makes its own antibodies after exposure to an antigen. Memory cells are formed."
+              "meaning": "Your own immune system meets an antigen and makes antibodies and memory cells."
             },
             {
               "term": "Passive immunity",
-              "meaning": "Antibodies are given to the body from outside. The body makes no antibodies and no memory cells."
+              "meaning": "You are given antibodies made by someone or something else. You make none."
             },
             {
-              "term": "Natural immunity",
-              "meaning": "Gained through normal events, such as catching a disease or breast feeding."
+              "term": "Natural",
+              "meaning": "Gained through normal life, such as catching a disease or feeding as a baby."
             },
             {
-              "term": "Artificial immunity",
-              "meaning": "Gained through a medical procedure, such as a vaccine or an injection of antibodies."
+              "term": "Artificial",
+              "meaning": "Gained through medical care, such as a vaccine or an injection of antibodies."
             }
           ]
         },
         {
-          "type": "table",
-          "columns": [
-            "Type",
-            "How it is gained",
-            "Example"
-          ],
-          "rows": [
-            [
-              "Natural active",
-              "The person catches the disease and makes antibodies.",
-              "Recovering from chickenpox."
-            ],
-            [
-              "Artificial active",
-              "A vaccine gives antigens, and the person makes antibodies.",
-              "MMR vaccine."
-            ],
-            [
-              "Natural passive",
-              "Antibodies cross the placenta or pass in breast milk.",
-              "A baby protected by its mother's antibodies."
-            ],
-            [
-              "Artificial passive",
-              "Antibodies made elsewhere are injected.",
-              "Anti-venom or tetanus antibodies after a deep wound."
-            ]
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🤒",
+              "lead": "Natural active:",
+              "text": "you catch mumps, your body fights it off, and you keep memory cells."
+            },
+            {
+              "emoji": "💉",
+              "lead": "Artificial active:",
+              "text": "a vaccine gives you the antigen, and you make your own antibodies and memory cells."
+            },
+            {
+              "emoji": "🤱",
+              "lead": "Natural passive:",
+              "text": "a baby gets its mother's antibodies across the **placenta** before birth and in breast milk after it."
+            },
+            {
+              "emoji": "🩹",
+              "lead": "Artificial passive:",
+              "text": "antibodies are injected, such as tetanus antitoxin after a deep, dirty wound in someone who isn't vaccinated."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
+            "kind": "compare",
+            "alt": "Active and passive immunity compared: who makes the antibodies, how fast protection starts, memory cells and how long it lasts.",
+            "items": [
+              "Active",
+              "Passive"
+            ],
+            "rows": [
+              {
+                "feature": "Antibodies made by",
+                "values": [
+                  "Your own plasma cells",
+                  "Someone or something else"
+                ]
+              },
+              {
+                "feature": "Protection starts",
+                "values": [
+                  "After a week or more",
+                  "At once"
+                ]
+              },
+              {
+                "feature": "Memory cells",
+                "values": [
+                  "Yes",
+                  "No"
+                ]
+              },
+              {
+                "feature": "Lasts",
+                "values": [
+                  "Years, often for life",
+                  "Weeks to months"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "sort",
-            "alt": "Sort statements into active and passive immunity.",
+            "alt": "A sorting activity: sort statements into active and passive immunity.",
             "prompt": "Is each statement about active or passive immunity?",
             "groups": [
               "Active immunity",
@@ -79,165 +165,637 @@
                 "group": 0
               },
               {
-                "text": "Protection is short-lived",
-                "group": 1
-              },
-              {
-                "text": "The person makes their own antibodies",
+                "text": "Your plasma cells make the antibodies",
                 "group": 0
-              },
-              {
-                "text": "Antibodies cross the placenta",
-                "group": 1
               },
               {
                 "text": "Takes days or weeks to develop",
                 "group": 0
               },
               {
-                "text": "Immediate protection",
+                "text": "Protection is short-lived",
+                "group": 1
+              },
+              {
+                "text": "Antibodies cross the placenta",
+                "group": 1
+              },
+              {
+                "text": "Protects straight away",
                 "group": 1
               }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "tip",
+          "text": "A vaccine gives **artificial active** immunity. One mark scheme rejects \"natural active\" for a vaccine."
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Active immunity: own antibodies, memory cells, long-lasting.",
-            "Passive immunity: antibodies given, no memory cells, short-lived.",
-            "Natural comes from normal events; artificial comes from medical treatment."
+            {
+              "wrong": "Breast milk gives a baby active immunity",
+              "right": "The antibodies are the mother's, so it is natural passive immunity"
+            },
+            {
+              "wrong": "Passive immunity lasts because antibodies stay in the blood",
+              "right": "The antibodies are broken down, and no memory cells are made"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A child catches mumps and recovers. What type of immunity does the child now have?",
+          "options": [
+            "Natural active",
+            "Artificial active",
+            "Natural passive"
+          ],
+          "answer": 0,
+          "right": "Right. The child's own body made the antibodies, through normal life.",
+          "wrong": "Not quite. Who made the antibodies, and was any medicine involved?"
         }
       ]
     },
     {
-      "heading": "Vaccines and how they work",
+      "heading": "How vaccines work",
+      "stop": {
+        "emoji": "💉",
+        "word": "Antigen, no illness"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A vaccine contains antigens that stimulate an immune response without causing the disease. It gives artificial active immunity."
+          "text": "This stop covers what goes into a vaccine, and how it leaves you with long-term immunity."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Vaccines may contain dead or weakened (attenuated) pathogens, purified antigens, or inactivated toxins.",
-            "The vaccine is injected or swallowed.",
-            "B and T cells with matching receptors are selected and cloned, and memory cells are made.",
-            "If the real pathogen arrives later, memory cells give a fast, large secondary response and the person does not become ill."
+            {
+              "emoji": "💀",
+              "lead": "Dead or inactivated:",
+              "text": "whole pathogens killed, so they can't reproduce."
+            },
+            {
+              "emoji": "🐌",
+              "lead": "Attenuated:",
+              "text": "live but weakened pathogens, which reproduce a little without causing disease."
+            },
+            {
+              "emoji": "🧩",
+              "lead": "Subunit:",
+              "text": "just the antigens, such as surface proteins, with no whole pathogen."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "Toxoid:",
+              "text": "a toxin made harmless, so the body learns to make antitoxin."
+            },
+            {
+              "emoji": "📜",
+              "lead": "mRNA:",
+              "text": "instructions your own cells use to make the antigen for a short time."
+            }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How a vaccine works: the antigen is presented, matching lymphocytes are selected and cloned, memory cells are made, and a later infection is beaten quickly.",
+            "stops": [
+              {
+                "emoji": "💉",
+                "label": "Vaccine",
+                "word": "Antigen goes in"
+              },
+              {
+                "emoji": "🍽️",
+                "label": "Macrophage",
+                "word": "Presents antigen"
+              },
+              {
+                "emoji": "🎯",
+                "label": "B and T cells",
+                "word": "Selected and cloned"
+              },
+              {
+                "emoji": "🧠",
+                "label": "Memory cells",
+                "word": "Stay for years"
+              },
+              {
+                "emoji": "🛡️",
+                "label": "Real infection",
+                "word": "Beaten fast"
+              }
+            ]
+          }
         },
         {
           "type": "paragraph",
-          "text": "A booster dose is often needed. It raises the number of memory cells and makes immunity last longer."
+          "text": "The vaccine triggers a **primary response**. If the real pathogen arrives later, memory cells give a fast secondary response, and it is destroyed before you feel ill."
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "Over time the number of memory cells falls. A **booster** dose sets off a secondary response, which makes many more memory cells, so protection lasts longer."
+        },
+        {
+          "type": "subheading",
+          "text": "How well a vaccine works"
+        },
+        {
+          "type": "paragraph",
+          "text": "In a trial, one group gets the vaccine and a control group of the same size gets a placebo. Efficacy compares how many in each group catch the disease."
+        },
+        {
+          "type": "fraction",
+          "lhs": "Efficacy (%)",
+          "top": "cases in placebo group − cases in vaccinated group",
+          "bottom": "cases in placebo group",
+          "rhs": "× 100"
+        },
+        {
+          "type": "worked",
           "items": [
-            "Vaccines contain antigens that trigger the primary response and make memory cells.",
-            "Memory cells give long-term immunity."
+            "Two groups of 3000 people. 240 in the placebo group and 30 in the vaccinated group catch the disease.",
+            "Cases prevented = 240 − 30 = 210.",
+            "Efficacy = 210 ÷ 240 × 100 = 87.5%."
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Practice: work out a vaccine's efficacy from the cases in a placebo group and a vaccinated group of the same size.",
+            "question": "In a trial, two groups of the same size were followed for a year. {u} people in the placebo group and {v} in the vaccinated group caught the disease. Calculate the efficacy of the vaccine.",
+            "variables": [
+              {
+                "id": "u",
+                "min": 100,
+                "max": 300,
+                "step": 10
+              },
+              {
+                "id": "v",
+                "min": 5,
+                "max": 50,
+                "step": 5
+              }
+            ],
+            "answer": {
+              "formula": "(u - v) / u * 100",
+              "unit": "%",
+              "decimals": 1,
+              "tolerance_percent": 1
+            },
+            "working": [
+              "Cases prevented = {u} − {v}.",
+              "Efficacy = cases prevented ÷ {u} × 100 = {answer}%."
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "Say a booster is needed because memory cell numbers have **fallen**. One mark scheme refuses \"there are no memory cells left\"."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "A vaccine contains antibodies",
+              "right": "It contains antigens; your own plasma cells make the antibodies"
+            },
+            {
+              "wrong": "A vaccine cures the disease",
+              "right": "It prevents it, by making memory cells before you meet the pathogen"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why doesn't a vaccine make you ill?",
+          "options": [
+            "The pathogen in it is dead or weakened, or only its antigens are there",
+            "It contains antibodies that kill the pathogen first",
+            "It is too small a dose to be noticed"
+          ],
+          "answer": 0,
+          "right": "Right. The antigens are there to be recognised, without a working pathogen.",
+          "wrong": "Not quite. What has been done to the pathogen before it goes in?"
         }
       ]
     },
     {
-      "heading": "Vaccination programmes and herd immunity",
+      "heading": "Vaccination programmes",
+      "stop": {
+        "emoji": "🐑",
+        "word": "Protecting the herd"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A vaccination programme tries to vaccinate enough of a population to stop a disease spreading."
+          "text": "This stop covers how vaccinating a whole population controls a disease, and what makes a programme work."
         },
         {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "When a large enough proportion of the population is vaccinated, the pathogen finds few susceptible hosts. This is **herd immunity**.",
-            "The chain of transmission is broken, so people who cannot be vaccinated, such as babies or the immunosuppressed, are also protected.",
-            "Routine vaccinations are given to everyone at set ages, such as childhood vaccines.",
-            "High coverage prevents epidemics. Eradication is possible if the pathogen has no animal reservoir, as with smallpox."
+            {
+              "term": "Herd immunity",
+              "meaning": "When so many people are immune that a pathogen can't spread, which protects people who aren't immune."
+            },
+            {
+              "term": "Epidemic",
+              "meaning": "A sudden rise in cases of a disease in one area."
+            },
+            {
+              "term": "Ring vaccination",
+              "meaning": "Vaccinating everyone around a new case, so the outbreak is boxed in."
+            }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Programmes change because pathogens and populations change."
-        },
-        {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "Influenza antigens change often, so the flu vaccine is updated each year.",
-            "Vaccines are changed when a safer or more effective one is made.",
-            "Global issues include cost, supply and storage in poor countries, war and travel, and fear or distrust of vaccines. Falling coverage allows outbreaks."
+            {
+              "lead": "Most immune",
+              "text": "A large proportion of the population is vaccinated, so few people can catch the pathogen."
+            },
+            {
+              "lead": "Chain broken",
+              "text": "An infected person is unlikely to meet anyone who can catch it, so transmission stops."
+            },
+            {
+              "lead": "Everyone protected",
+              "text": "People who can't be vaccinated, such as young babies or people with weak immune systems, are protected too.",
+              "why": "The more easily a disease spreads, the higher the share who must be immune: about 95% for measles."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Herd immunity breaks transmission and protects the unvaccinated.",
-            "Programmes need high coverage and must change as pathogens change."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "The evolutionary race between pathogens and hosts",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Pathogens that avoid the immune system survive and spread, so natural selection favours them. Hosts evolve better defences. This is the evolutionary race."
+          "type": "subheading",
+          "text": "What makes a programme succeed"
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "**Antigenic variation**: mutation changes surface antigens, so memory cells no longer recognise them. Examples: influenza and HIV.",
-            "**Hiding inside cells**: HIV and TB live inside host cells where antibodies cannot reach them.",
-            "**Destroying immune cells**: HIV kills helper T cells.",
-            "**Suppressing the response**: some pathogens release chemicals that reduce inflammation or block phagocytosis.",
-            "**Protective capsules** can stop phagocytes engulfing bacteria."
+            {
+              "emoji": "🌍",
+              "lead": "Reach:",
+              "text": "the vaccine reaches the whole population, rural as well as urban, and children early in life."
+            },
+            {
+              "emoji": "💷",
+              "lead": "Cost and supply:",
+              "text": "it is cheap or free, and there is enough of it."
+            },
+            {
+              "emoji": "🧊",
+              "lead": "Easy to store:",
+              "text": "it stays stable in heat, or a cold chain of fridges keeps it cool all the way to the patient."
+            },
+            {
+              "emoji": "1️⃣",
+              "lead": "Few doses:",
+              "text": "one dose with no boosters is easier to give than several."
+            },
+            {
+              "emoji": "🧬",
+              "lead": "Stable antigens:",
+              "text": "a pathogen that rarely changes its antigens is easier to vaccinate against."
+            },
+            {
+              "emoji": "🧑‍⚕️",
+              "lead": "Staff and trust:",
+              "text": "enough trained health workers, and education that counters fear and false stories."
+            },
+            {
+              "emoji": "🔍",
+              "lead": "Surveillance:",
+              "text": "new cases are found and traced fast, so ring vaccination can stop them spreading."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Pathogens that evade the immune system are selected for.",
-            "Evasion mechanisms are evidence for an evolutionary race."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "A predictor: pick a disease and see how easy it would be to control by vaccination, and why.",
+            "prompt": "Pick a disease",
+            "result_labels": [
+              "Control by vaccination",
+              "Why"
+            ],
+            "options": [
+              {
+                "label": "Smallpox",
+                "results": [
+                  "Easy: it was wiped out",
+                  "One stable form of the virus, no animal host, and cases were easy to spot for ring vaccination."
+                ]
+              },
+              {
+                "label": "Influenza",
+                "results": [
+                  "Hard: a new vaccine each year",
+                  "Its antigens change often, so last year's memory cells no longer fit."
+                ]
+              },
+              {
+                "label": "Measles",
+                "results": [
+                  "Possible, but slips back",
+                  "The vaccine works well, but the virus spreads so easily that cases return when uptake drops."
+                ]
+              },
+              {
+                "label": "Malaria",
+                "results": [
+                  "Very hard",
+                  "A protoctist with many antigens that change through its life cycle, and it hides inside cells."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why can a baby too young for a vaccine still be protected by a programme?",
+          "options": [
+            "So few people can carry the pathogen that it rarely reaches the baby",
+            "Vaccinated people pass their antibodies to the baby by touch",
+            "Babies cannot catch infectious diseases"
+          ],
+          "answer": 0,
+          "right": "Right. Herd immunity breaks the chain of transmission.",
+          "wrong": "Not quite. Think about how the pathogen would have to reach the baby."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Distinguish between active and passive immunity.",
-      "a": "In active immunity the body makes its own antibodies and memory cells after exposure to an antigen, and the protection is long-lasting. In passive immunity antibodies are supplied from outside; no memory cells are made and the protection is short-lived.",
-      "marks": 3
+      "q": "A newborn baby is protected against some diseases for its first few months. Name the type of immunity, and explain why it doesn't last.",
+      "a": "Natural passive immunity. The antibodies came from the mother, across the placenta or in breast milk. The baby made no memory cells, and the antibodies are broken down, so protection fades.",
+      "marks": 2,
+      "points": [
+        "**Natural passive** immunity.",
+        "Antibodies from the mother are broken down; **no memory cells** made."
+      ]
     },
     {
-      "q": "Explain how vaccination programmes help to control the spread of an infectious disease.",
-      "a": "Vaccination gives immunity to a large proportion of the population, so there are few susceptible hosts. The pathogen cannot pass easily from person to person, so transmission is broken. This is herd immunity and also protects those who are not vaccinated. It prevents epidemics.",
-      "marks": 4
+      "q": "Explain why vaccinating 96% of a town's children can protect a baby too young to be vaccinated.",
+      "a": "So many people are immune that the pathogen has very few people it can infect. Transmission breaks down, so the baby is unlikely to meet anyone carrying it. This is herd immunity.",
+      "marks": 2,
+      "points": [
+        "Few people can be infected, so **transmission** is broken.",
+        "Baby unlikely to meet an infected person: **herd immunity**."
+      ]
     },
     {
-      "q": "Explain why a new influenza vaccine is needed each year.",
-      "a": "Influenza viruses mutate, so the antigens on their surfaces change (antigenic variation). Memory cells from earlier infection or vaccination have receptors that no longer match the new antigens. A vaccine with the current antigens is needed to make matching memory cells.",
-      "marks": 3
+      "q": "In a vaccine trial, two groups of 2000 people were followed. 160 people given a placebo and 12 people given the vaccine caught the disease. Calculate the efficacy of the vaccine, and give one reason a placebo group was used.",
+      "a": "(160 − 12) ÷ 160 × 100 = 92.5%. The placebo group shows how many would catch the disease without the vaccine, so any difference is due to the vaccine.",
+      "marks": 3,
+      "points": [
+        "Cases prevented = 160 − 12 = 148.",
+        "148 ÷ 160 × 100 = **92.5%**.",
+        "Placebo group is a **control**: shows cases without the vaccine."
+      ]
+    },
+    {
+      "q": "A vaccine must be kept between 2 °C and 8 °C. Suggest why this makes a vaccination programme harder in some countries.",
+      "a": "The vaccine's proteins could be denatured if it warms up, so it would no longer work. Keeping it cold needs fridges, electricity and cold transport all the way to remote areas, which costs money that poorer countries may not have.",
+      "marks": 2,
+      "points": [
+        "Antigens / proteins may be **denatured** if warm.",
+        "Needs a **cold chain** (fridges, power, transport): costly, hard in remote areas."
+      ]
+    },
+    {
+      "q": "Explain why passive immunity protects at once, but active immunity takes a week or more.",
+      "a": "In passive immunity the antibodies are given ready-made. In active immunity the right B cells must first be selected and cloned, and then become plasma cells before antibodies are made.",
+      "marks": 2,
+      "points": [
+        "Passive: antibodies given **ready-made**.",
+        "Active: **clonal selection** and expansion into plasma cells takes time."
+      ]
     }
   ],
   "boards": {
+    "aqa_alevel": {
+      "spec_codes": [
+        "AQA 3.2.4f",
+        "AQA 3.2.4g",
+        "AQA 3.2.4k"
+      ],
+      "worked_example": {
+        "exemplar_id": "de999f3a-c4df-4bbe-928b-632c12e22554",
+        "source": "AQA jun 2018, Paper 1, Q07.1",
+        "question": "When a person is bitten by a venomous snake, the snake injects a toxin into the person. Antivenom is injected as treatment. Antivenom contains antibodies against the snake toxin. This treatment is an example of passive immunity.\n\n**Explain how the treatment with antivenom works and why it is essential to use passive immunity, rather than active immunity.**",
+        "marks": 2,
+        "think": [
+          "What do the antibodies in the antivenom do to the toxin?",
+          "How long would the person's own active response take, and is there that much time?"
+        ],
+        "answer_points": [
+          "The antibodies **bind to the toxin** and lead to its destruction, for example by agglutination or phagocytosis.",
+          "Active immunity would be **too slow**."
+        ],
+        "tip": "Make the speed point a comparison: \"passive is faster\" scores, \"passive is fast\" doesn't. Never say the antibodies kill the toxin."
+      },
+      "extra": [
+        {
+          "heading": "Ethics and evidence",
+          "stop": {
+            "emoji": "⚖️",
+            "word": "Weighing it up"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks about the ethics of vaccines and monoclonal antibodies, and how to judge the evidence for them."
+            },
+            {
+              "type": "subheading",
+              "text": "Ethical issues"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🐭",
+                  "lead": "Animals:",
+                  "text": "new vaccines are tested on animals, and monoclonal antibodies are first made using mice."
+                },
+                {
+                  "emoji": "🧑‍🔬",
+                  "lead": "Human trials:",
+                  "text": "volunteers take a risk of side effects, and must give informed consent."
+                },
+                {
+                  "emoji": "⚠️",
+                  "lead": "Side effects:",
+                  "text": "a rare side effect may be worth the risk for everyone, but can still harm a few people."
+                },
+                {
+                  "emoji": "📋",
+                  "lead": "Choice:",
+                  "text": "should vaccination be compulsory to protect the herd, or a free choice for each person?"
+                },
+                {
+                  "emoji": "💷",
+                  "lead": "Fairness:",
+                  "text": "who gets a vaccine or drug first when supplies are short, and can poorer countries afford it?"
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Judging the evidence"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "👥",
+                  "lead": "Sample size:",
+                  "text": "large groups make a real difference easier to tell from chance."
+                },
+                {
+                  "emoji": "💊",
+                  "lead": "Control group:",
+                  "text": "a placebo group shows what happens without the treatment."
+                },
+                {
+                  "emoji": "🎲",
+                  "lead": "Random and blind:",
+                  "text": "people are put in groups at random, and in a double-blind trial neither they nor the doctors know who has what."
+                },
+                {
+                  "emoji": "📊",
+                  "lead": "Statistics:",
+                  "text": "a statistical test shows whether the difference is significant."
+                },
+                {
+                  "emoji": "⏳",
+                  "lead": "Time and funding:",
+                  "text": "was everyone followed long enough, and who paid for the study?"
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why are trials of new vaccines often double-blind?",
+              "options": [
+                "So what people and doctors expect can't affect the results",
+                "So the vaccine can be tested more cheaply",
+                "So nobody gets the placebo"
+              ],
+              "answer": 0,
+              "right": "Right. If nobody knows who had the vaccine, bias can't creep in.",
+              "wrong": "Not quite. What could knowing which group you are in change?"
+            }
+          ]
+        }
+      ]
+    },
     "edexcel_alevel": {
       "spec_codes": [
         "EDEX 6.12",
         "EDEX 6.13"
       ],
+      "worked_example": {
+        "exemplar_id": "a7ed2864-b44c-4ec5-8a5a-0210075f6cb6",
+        "source": "EDEXCEL jun 2022, Paper 1, Q7(b)(iii)",
+        "question": "Measles is a contagious disease that can be controlled by vaccination. Not all parents choose to have their children vaccinated.\n\nThe incidence of measles has risen by 300% worldwide in recent years. A study has found that some B memory cells and antibodies are destroyed by the measles virus.\n\n**Explain why, following a measles infection, it may be advisable for children to repeat other vaccinations they have had.**",
+        "marks": 3,
+        "think": [
+          "What do B memory cells normally make possible if a pathogen returns?",
+          "Without them, how fast can antibodies be made?",
+          "What would repeating a vaccination give back?"
+        ],
+        "answer_points": [
+          "With memory cells lost, there is **no secondary response**.",
+          "So antibodies **can't be produced quickly**.",
+          "So there is **less immunity** to diseases the child was vaccinated against.",
+          "Repeat vaccinations make **more memory cells**."
+        ],
+        "tip": "Any three points earn the marks. Link each step to memory cells: that is what the measles virus destroyed."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The evolutionary race",
+          "stop": {
+            "emoji": "🏃",
+            "word": "An arms race"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks how pathogens' ways of dodging the immune system support the idea of an evolutionary race."
+            },
+            {
+              "type": "steps",
               "items": [
-                "Understand all four types of immunity: natural active, artificial active, natural passive and artificial passive.",
-                "The evolutionary race is supported by the pathogens' evasion mechanisms, such as antigenic variation in influenza and HIV, and HIV attacking helper T cells.",
-                "Be ready to link an evasion mechanism to why it helps the pathogen survive."
+                {
+                  "lead": "Hosts evolve",
+                  "text": "Hosts whose immune systems recognise and destroy a pathogen survive and reproduce, so better defences spread."
+                },
+                {
+                  "lead": "Pathogens evolve",
+                  "text": "A mutant pathogen that dodges those defences survives and spreads, so **evasion** spreads too."
+                },
+                {
+                  "lead": "Round again",
+                  "text": "Each side's change is a selection pressure on the other. Neither ever wins for good."
+                }
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "Evasion mechanisms"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🔀",
+                  "lead": "Changing antigens:",
+                  "text": "influenza and HIV mutate often, so memory cells and antibodies no longer fit their antigens."
+                },
+                {
+                  "emoji": "🏠",
+                  "lead": "Hiding in cells:",
+                  "text": "TB survives inside macrophages, and HIV's DNA sits quietly in helper T cells, out of reach of antibodies."
+                },
+                {
+                  "emoji": "🧱",
+                  "lead": "Resisting digestion:",
+                  "text": "TB's waxy cell wall resists enzymes, and it stops lysosomes fusing with the phagosome."
+                },
+                {
+                  "emoji": "💥",
+                  "lead": "Attacking the defenders:",
+                  "text": "HIV destroys helper T cells; TB holds back antigen presentation and helper T cells."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Each of these only makes sense as a feature selected because it beats a host defence. That is the evidence for the race."
+            },
+            {
+              "type": "quick-check",
+              "q": "How does a pathogen that changes its antigens support the evolutionary race theory?",
+              "options": [
+                "Mutants the immune system can't recognise survive, so the change is selected for",
+                "The pathogen chooses to change when it is attacked",
+                "Changing antigens makes the host's immune system weaker for good"
+              ],
+              "answer": 0,
+              "right": "Right. The host's defence is the selection pressure that favours the new antigen.",
+              "wrong": "Not quite. Think about natural selection, not choice."
             }
           ]
         }
@@ -249,60 +807,134 @@
         "CAIE 11.2.5",
         "CAIE 11.2.6"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Vaccines contain antigens that stimulate an immune response, giving long-term immunity by forming memory cells.",
-                "Vaccination programmes help to control spread by creating a high proportion of immune people (herd immunity).",
-                "Discuss limits: antigenic variation, cost, people who refuse vaccines, and diseases with no vaccine."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "9a795813-3d63-4ff7-89aa-8530c67a57cb",
+        "source": "CAMBRIDGE mar 2023, Paper 22, Q4(d)(i)",
+        "question": "Tuberculosis (TB), influenza and polio are examples of infectious diseases.\n\nPolio is a serious viral disease affecting young children. In 1996, polio caused paralysis in more than 75 000 children across Africa. A long-term vaccination programme allowed the World Health Organization (WHO) to declare that Africa was largely free of polio in 2020.\n\n**Explain how vaccination programmes can help to control the spread of infectious diseases, such as polio.**",
+        "marks": 3,
+        "think": [
+          "Who does a programme aim to vaccinate?",
+          "What does each vaccinated person gain?",
+          "What does that do to transmission across the whole population?"
+        ],
+        "answer_points": [
+          "The programme aims to vaccinate **whole populations**, or large numbers.",
+          "Vaccinated children have an **immune response** to the pathogen's antigens.",
+          "They develop **memory cells** and long-term artificial active immunity.",
+          "Vaccinated people **can't transmit** the virus to others.",
+          "This gives **herd immunity**, breaking the transmission cycle."
+        ],
+        "tip": "Any three points earn the marks. Go from the person to the population: memory cells, then no transmission, then herd immunity."
+      }
     },
     "ocr_alevel": {
       "spec_codes": [
         "OCR 4.1.1j",
         "OCR 4.1.1l"
       ],
+      "worked_example": {
+        "exemplar_id": "874ec0b2-654a-4909-a40f-3c4ddb6513c9",
+        "source": "OCR jun 2024, Paper 2, Q19(b)(iv)",
+        "question": "Vaccination can protect an individual from infectious disease. Polio is a viral disease that usually affects children and can have lifelong effects.\n\nBetween 90% and 95% of UK children are currently fully vaccinated against polio. In 2022 some particles of polio virus were detected in sewage in London. As a result, an extra dose of the polio vaccine was offered to children in London. The vaccine was not offered to children across the whole country.\n\n**Suggest why the extra vaccine was offered to children in London only.**",
+        "marks": 2,
+        "think": [
+          "Where was the virus found, so who is most at risk?",
+          "How might vaccination rates in that area compare with the rest of the country?",
+          "Would vaccinating everyone else be a good use of money?"
+        ],
+        "answer_points": [
+          "Children in London are **more at risk**, because the virus was found there.",
+          "Vaccination rates may be **lower in London** than elsewhere.",
+          "Vaccinating children outside London might **waste money**."
+        ],
+        "tip": "Any two points earn the marks. \"Cheaper\" on its own is ignored: say why it is a better use of money."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Routine vaccines and changing them",
+          "stop": {
+            "emoji": "📅",
+            "word": "The schedule"
+          },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "Give an example of each type of immunity.",
-                "Know the principle of vaccination and the role of programmes in preventing epidemics.",
-                "Know routine vaccinations, such as those given in childhood, and reasons for change: mutation of the pathogen, new vaccines, new diseases, and global travel and supply."
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.2.4f",
-        "AQA 3.2.4g",
-        "AQA 3.2.4k"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
+              "type": "paragraph",
+              "text": "Your course also asks about routine vaccinations, and why vaccines and programmes change."
+            },
             {
-              "type": "list",
+              "type": "subheading",
+              "text": "Routine vaccinations in the UK"
+            },
+            {
+              "type": "rows",
               "items": [
-                "Vaccines protect individuals and populations. The concept of herd immunity applies to populations.",
-                "Discuss the ethical issues of vaccines: possible side effects, testing on animals and people, whether vaccination should be compulsory, and fairness of access.",
-                "Evaluate methodology, evidence and data. For example, compare infection rates in vaccinated and unvaccinated groups, and ask about sample size and control groups."
+                {
+                  "emoji": "👶",
+                  "lead": "From 8 weeks:",
+                  "text": "the 6-in-1 vaccine against diphtheria, tetanus, whooping cough, polio, Hib and hepatitis B, given in three doses."
+                },
+                {
+                  "emoji": "🎂",
+                  "lead": "At 1 year:",
+                  "text": "MMR, against measles, mumps and rubella, with a second dose later."
+                },
+                {
+                  "emoji": "🧒",
+                  "lead": "Every autumn:",
+                  "text": "a flu vaccine as a nasal spray for young children."
+                },
+                {
+                  "emoji": "🎒",
+                  "lead": "At 12 to 13:",
+                  "text": "HPV, which protects against some cancers."
+                }
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "Why vaccines and programmes change"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🔀",
+                  "lead": "Pathogens change:",
+                  "text": "a new strain with new antigens needs a new vaccine, as with flu every year."
+                },
+                {
+                  "emoji": "🆕",
+                  "lead": "Better vaccines:",
+                  "text": "a safer or more effective vaccine replaces an old one, or covers more strains."
+                },
+                {
+                  "emoji": "🦠",
+                  "lead": "New diseases:",
+                  "text": "a new pathogen, such as the one that causes COVID-19, needs a new vaccine and programme."
+                },
+                {
+                  "emoji": "🚨",
+                  "lead": "Outbreaks:",
+                  "text": "extra doses are offered where a disease reappears or vaccination rates have dropped."
+                },
+                {
+                  "emoji": "✈️",
+                  "lead": "Global issues:",
+                  "text": "travel carries pathogens between countries, so travellers may need extra vaccines. Cost, war and storage limit programmes in some countries."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why might someone travelling abroad need a vaccine that isn't on their routine schedule?",
+              "options": [
+                "The disease is common where they are going, but rare at home",
+                "Routine vaccines stop working in other countries",
+                "Travelling weakens the immune system"
+              ],
+              "answer": 0,
+              "right": "Right. The risk of meeting the pathogen is what decides who needs the vaccine.",
+              "wrong": "Not quite. Think about which pathogens the traveller is likely to meet."
             }
           ]
         }
@@ -311,8 +943,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "bc758a5e-7e8c-42c0-9321-1410369b24d5",
       "9704b71a-335e-4d72-a674-7b10332389fd",
@@ -325,8 +957,13 @@
       "e6e2ed71-aef7-4cd7-9ca7-8a73d0a6caec",
       "85418ca5-af3a-4db4-ba01-d7a4df235a9a"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "de999f3a-c4df-4bbe-928b-632c12e22554",
+      "a7ed2864-b44c-4ec5-8a5a-0210075f6cb6",
+      "9a795813-3d63-4ff7-89aa-8530c67a57cb",
+      "874ec0b2-654a-4909-a40f-3c4ddb6513c9"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

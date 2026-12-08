@@ -3,266 +3,323 @@
   "concept_id": "chem-066",
   "subject": "chemistry",
   "title": "Fuel cells",
-  "key_idea": "A hydrogen fuel cell is supplied with hydrogen and oxygen from outside. Hydrogen is oxidised to produce water and a potential difference. Water is the only product, and fuel cells can be compared with rechargeable cells and batteries.",
+  "key_idea": "A hydrogen fuel cell is fed hydrogen and oxygen from outside. The hydrogen is **oxidised** to water, and that makes a potential difference. Water is the only product. Fuel cells are an alternative to rechargeable batteries.",
   "sections": [
     {
-      "heading": "How a hydrogen fuel cell works",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) This section covers what goes into a fuel cell and what comes out."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Fuel cell",
-              "meaning": "A cell supplied with a fuel, such as hydrogen, and oxygen or air from an external source, which reacts to produce a potential difference."
-            },
-            {
-              "term": "Oxidised",
-              "meaning": "Reacted with oxygen, or losing electrons."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Hydrogen is the fuel. Oxygen comes from the air.",
-            "The fuel is **oxidised** electrochemically in the cell to produce a potential difference.",
-            "The overall reaction is the oxidation of hydrogen to produce water.",
-            "Water is the only product."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Overall reaction in a hydrogen fuel cell",
-          "formula": "2H₂ + O₂ → 2H₂O",
-          "arrows": [
-            {
-              "point": "H₂",
-              "in": "2H₂ +",
-              "label": "Hydrogen, the fuel"
-            },
-            {
-              "point": "O₂",
-              "label": "Oxygen"
-            },
-            {
-              "point": "H₂O",
-              "label": "Water, the only product"
-            }
-          ]
+          "text": "A fuel cell makes electricity from a fuel, usually hydrogen. Unlike a battery, it never goes flat: it keeps working as long as you feed it."
         },
         {
           "type": "paragraph",
-          "text": "(AQA and OCR: Higher tier) At each electrode a half equation shows what happens. These are for an acidic electrolyte."
+          "text": "(Chemistry only) On some courses this whole topic is chemistry-only content. On others it is for everyone."
         },
         {
-          "type": "equation",
-          "label": "Negative electrode (anode): hydrogen oxidised",
-          "formula": "H₂ → 2H⁺ + 2e⁻",
-          "arrows": [
-            {
-              "point": "2e⁻",
-              "label": "Hydrogen loses electrons"
-            }
+          "type": "analogy",
+          "text": "A rechargeable battery is like a packed lunch. It holds a fixed amount, and when it's gone you wait while it is refilled. A fuel cell is like a canteen. It keeps serving meals as long as deliveries keep arriving.",
+          "map": [
+            { "emoji": "🥪", "lead": "The packed lunch", "text": "is the chemicals sealed inside a battery." },
+            { "emoji": "🚚", "lead": "The deliveries", "text": "are the **hydrogen** and **oxygen** fed into a fuel cell from outside." },
+            { "emoji": "🍽️", "lead": "The meals served", "text": "are the electricity." }
           ]
         },
+        { "type": "subheading", "text": "Key words" },
         {
-          "type": "equation",
-          "label": "Positive electrode (cathode): oxygen reduced",
-          "formula": "O₂ + 4H⁺ + 4e⁻ → 2H₂O",
-          "arrows": [
-            {
-              "point": "4H⁺",
-              "label": "Hydrogen ions"
-            },
-            {
-              "point": "4e⁻",
-              "label": "Electrons"
-            },
-            {
-              "point": "2H₂O",
-              "label": "Water"
-            }
-          ]
-        },
-        {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "(AQA and OCR: Higher tier) For an alkaline electrolyte the half equations are H₂ + 2OH⁻ → 2H₂O + 2e⁻ and O₂ + 2H₂O + 4e⁻ → 4OH⁻.",
-            "Doubling the first half equation and adding the second gives the overall reaction, for either electrolyte."
+            { "term": "Fuel cell", "meaning": "A cell fed with a fuel and oxygen (or air) from outside, which react to make a potential difference." },
+            { "term": "Potential difference", "meaning": "The voltage a cell makes, which pushes a current round a circuit." },
+            { "term": "Oxidised", "meaning": "Has lost electrons (or gained oxygen)." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "A fuel cell is supplied with hydrogen and oxygen, and hydrogen is oxidised to water.",
-            "Overall: 2H₂ + O₂ → 2H₂O, with water the only product."
-          ]
+          "type": "quick-check",
+          "q": "Where does the hydrogen in a fuel cell come from?",
+          "options": ["It is supplied from outside the cell", "It is sealed inside the cell when it is made", "The cell makes it from water"],
+          "answer": 0,
+          "right": "Yes. A fuel cell is fed its fuel from an outside store, like a tank.",
+          "wrong": "Not quite. Think of the canteen and its deliveries."
         }
       ]
     },
     {
-      "heading": "Fuel cells compared with rechargeable cells",
+      "heading": "Inside a hydrogen fuel cell",
+      "stop": { "emoji": "⚡", "word": "Hydrogen in, water out" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) Hydrogen fuel cells offer a possible alternative to rechargeable cells and batteries, for example to power cars."
-        },
-        {
-          "type": "table",
-          "columns": ["Feature", "Hydrogen fuel cell", "Rechargeable cell"],
-          "rows": [
-            [
-              "Energy source",
-              "Hydrogen and oxygen supplied from outside",
-              "Chemicals sealed in the cell; recharged by an external current"
-            ],
-            ["Time to refuel or recharge", "Faster to refuel", "Slower to recharge"],
-            ["Distance before refuelling", "Can travel further", "Shorter range"],
-            [
-              "Voltage",
-              "Constant while reactants are supplied",
-              "Voltage falls as the reactants are used up"
-            ],
-            [
-              "Disposal",
-              "No toxic chemicals to dispose of",
-              "May release toxic chemicals on disposal"
-            ]
-          ]
+          "text": "This stop follows the hydrogen and oxygen through the cell and shows where the electricity comes from."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sort",
-            "alt": "Sort statements into advantages and disadvantages of a hydrogen fuel cell compared with a rechargeable cell.",
-            "prompt": "Sort each statement into an advantage or a disadvantage of a hydrogen fuel cell.",
-            "groups": ["Advantage", "Disadvantage"],
-            "items": [
-              {
-                "text": "It is faster to refuel than to recharge",
-                "group": 0
-              },
-              {
-                "text": "It can travel further before refuelling",
-                "group": 0
-              },
-              {
-                "text": "The only product is water",
-                "group": 0
-              },
-              {
-                "text": "There are no toxic chemicals to dispose of at the end of its life",
-                "group": 0
-              },
-              {
-                "text": "Hydrogen is made from fossil fuels, which are not renewable",
-                "group": 1
-              },
-              {
-                "text": "Hydrogen is difficult to store",
-                "group": 1
-              },
-              {
-                "text": "Hydrogen is flammable and can be explosive",
-                "group": 1
-              },
-              {
-                "text": "There are not many hydrogen filling stations",
-                "group": 1
-              },
-              {
-                "text": "Fuel cells are expensive to manufacture",
-                "group": 1
-              }
+            "kind": "trail",
+            "alt": "A hydrogen fuel cell: hydrogen enters at the negative electrode and loses electrons, the electrons flow through the wire as a current, oxygen enters at the positive electrode and gains them, and water leaves.",
+            "stops": [
+              { "emoji": "🎈", "label": "Hydrogen in", "word": "Negative electrode" },
+              { "emoji": "➖", "label": "Oxidised", "word": "Loses electrons" },
+              { "emoji": "💡", "label": "Wire", "word": "Electrons flow" },
+              { "emoji": "🌬️", "label": "Oxygen in", "word": "Gains electrons" },
+              { "emoji": "💧", "label": "Water out", "word": "Only product" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⛽", "lead": "Hydrogen is the fuel.", "text": "Oxygen comes from the air." },
+            { "emoji": "🔋", "lead": "The hydrogen is oxidised", "text": "in the cell. Its electrons flow round the outside circuit, and that flow is the current." },
+            { "emoji": "💧", "lead": "Water is the only product.", "text": "The cell itself gives off no carbon dioxide." }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "The overall reaction",
+          "formula": "2H₂ + O₂ → 2H₂O",
+          "arrows": [
+            { "point": "2", "in": "2H₂ +", "label": "Balancing number" },
+            { "point": "O₂", "label": "Oxygen from the air" },
+            { "point": "H₂O", "label": "Water, the only product" }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In words: hydrogen + oxygen → water. It is the same reaction as hydrogen burning, but the energy comes out as electricity, not as a flame."
+        },
+        {
+          "type": "quick-check",
+          "q": "A fuel cell uses 4 molecules of oxygen. How many molecules of hydrogen does it use?",
+          "options": ["8", "4", "2"],
+          "answer": 0,
+          "right": "Right. The equation uses two H₂ for every O₂, so 4 × 2 = 8.",
+          "wrong": "Not quite. Look at the balancing numbers in front of H₂ and O₂."
+        }
+      ]
+    },
+    {
+      "heading": "(Higher tier) The half equations",
+      "stop": { "emoji": "⚖️", "word": "Electrons at electrodes" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) This stop writes what happens at each electrode as a half equation. The usual cell has an acid electrolyte, so hydrogen ions, H⁺, carry charge inside it."
+        },
+        {
+          "type": "equation",
+          "label": "Negative electrode: hydrogen is oxidised",
+          "formula": "H₂ → 2H⁺ + 2e⁻",
+          "arrows": [
+            { "point": "2e⁻", "label": "Electrons lost: oxidation" },
+            { "point": "2H⁺", "label": "Hydrogen ions move to the other side" }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Positive electrode: oxygen is reduced",
+          "formula": "O₂ + 4H⁺ + 4e⁻ → 2H₂O",
+          "arrows": [
+            { "point": "4e⁻", "label": "Electrons gained: reduction" },
+            { "point": "2H₂O", "label": "Water forms here" }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "➖", "lead": "The anode is negative here.", "text": "Oxidation always happens at the anode. In a fuel cell, hydrogen leaves electrons on it, which makes it the **negative** electrode." },
+            { "emoji": "🔄", "lead": "In electrolysis it's the other way round.", "text": "There a power supply makes the anode positive. Here the cell is the power supply." }
+          ]
+        },
+        { "type": "subheading", "text": "Adding them up" },
+        {
+          "type": "worked",
+          "items": [
+            "Oxygen needs 4 electrons, but one H₂ gives only 2. So double the hydrogen equation: 2H₂ → 4H⁺ + 4e⁻",
+            "Add the two: 2H₂ + O₂ + 4H⁺ + 4e⁻ → 4H⁺ + 4e⁻ + 2H₂O",
+            "4H⁺ and 4e⁻ appear on both sides, so cancel them.",
+            "What is left is the overall reaction: **2H₂ + O₂ → 2H₂O**"
+          ]
+        },
+        { "type": "subheading", "text": "With an alkaline electrolyte" },
+        {
+          "type": "paragraph",
+          "text": "Some fuel cells use an alkali, so hydroxide ions, OH⁻, carry the charge. The half equations change, but they still add up to the same overall reaction."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Negative electrode: H₂ + 2OH⁻ → 2H₂O + 2e⁻",
+            "Positive electrode: O₂ + 2H₂O + 4e⁻ → 4OH⁻"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Putting the electrons on the left for hydrogen", "right": "Hydrogen **loses** electrons, so they go on the right" },
+            { "wrong": "O₂ + 2e⁻ → …", "right": "One O₂ gains **4** electrons" },
+            { "wrong": "Saying hydrogen is reduced", "right": "Hydrogen is **oxidised**. Oxygen is reduced" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "(Higher tier) In an alkaline fuel cell, which ions does the positive electrode make?",
+          "options": ["Hydroxide ions, OH⁻", "Hydrogen ions, H⁺", "Oxide ions, O²⁻"],
+          "answer": 0,
+          "right": "Yes. O₂ + 2H₂O + 4e⁻ → 4OH⁻. The OH⁻ ions then carry the charge back to the negative electrode.",
+          "wrong": "Not quite. Look at the right-hand side of the alkaline equation for oxygen."
+        }
+      ]
+    },
+    {
+      "heading": "Fuel cells or rechargeable batteries?",
+      "stop": { "emoji": "🔋", "word": "Weigh it up" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Both can power a car, a phone mast or a spacecraft. This stop sets them side by side so you can judge which suits a use."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "A hydrogen fuel cell compared with a rechargeable battery for refuelling, range, voltage, products, disposal, storage and cost.",
+            "items": ["Hydrogen fuel cell", "Rechargeable battery"],
+            "rows": [
+              { "feature": "Energy from", "values": ["Hydrogen and oxygen fed in", "Chemicals sealed inside"] },
+              { "feature": "Topping up", "values": ["Quick to refuel", "Slow to recharge"] },
+              { "feature": "Range", "values": ["Goes further", "Shorter"] },
+              { "feature": "Voltage", "values": ["Steady while fed", "Falls as it runs down"] },
+              { "feature": "Products", "values": ["Only water", "None while in use"] },
+              { "feature": "End of life", "values": ["No toxic chemicals", "May release toxic chemicals"] },
+              { "feature": "Fuel", "values": ["Hydrogen: flammable, hard to store", "Charging points widespread"] },
+              { "feature": "Cost", "values": ["Expensive to make", "Cheaper"] }
             ]
           }
         },
         {
           "type": "list",
           "items": [
-            "Hydrogen can be renewable if it is made by electrolysis using renewable energy.",
-            "The fuel cell reaction itself makes only water, not carbon dioxide. Any carbon dioxide comes from making the hydrogen, for example from fossil fuels.",
-            "A fuel cell keeps working as long as hydrogen and oxygen are supplied. A non-rechargeable cell stops when a reactant is used up.",
-            "When data is given, compare the values. Do not only restate them.",
-            "Finish an evaluation with a judgement and a reason."
+            "Hydrogen is a gas, so it takes up a lot of space. It needs strong tanks and is **flammable**.",
+            "Most hydrogen is made from **fossil fuels**, which gives off carbon dioxide. Made by electrolysis with renewable electricity, it is renewable.",
+            "There are far fewer hydrogen filling stations than charging points.",
+            "A rechargeable battery wears out: after many recharges it holds less."
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort statements into advantages and disadvantages of a hydrogen fuel cell compared with a rechargeable battery.",
+            "prompt": "Is each one a plus or a minus for the fuel cell?",
+            "groups": ["Plus for the fuel cell", "Minus for the fuel cell"],
+            "items": [
+              { "text": "Refuels in minutes", "group": 0 },
+              { "text": "Only makes water", "group": 0 },
+              { "text": "Voltage stays steady", "group": 0 },
+              { "text": "Nothing toxic to throw away", "group": 0 },
+              { "text": "Hydrogen is flammable", "group": 1 },
+              { "text": "Hydrogen is bulky to store", "group": 1 },
+              { "text": "Few filling stations", "group": 1 },
+              { "text": "Costly to manufacture", "group": 1 }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Evaluating with data" },
+        {
+          "type": "steps",
           "items": [
-            "Advantages: faster refuelling, longer range, only water produced, no toxic disposal.",
-            "Disadvantages: hydrogen is flammable, hard to store, often made from fossil fuels, and few filling stations exist. Fuel cells are also expensive to manufacture."
+            { "lead": "Compare", "text": "Put the two values side by side: \"the fuel cell is quicker to refuel\".", "why": "Copying a number out of the table is not a comparison." },
+            { "lead": "Both sides", "text": "Give points for and against, from the data and from what you know." },
+            { "lead": "Judge", "text": "Finish with which is better for this use, and the main reason.", "why": "The top marks need a judgement backed by reasons." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A warehouse robot's fuel cell lasts 20 000 hours before it must be replaced. Its battery lasts 8 000 hours. Which is the best evaluation point?",
+          "options": ["The fuel cell lasts 12 000 hours longer", "The battery lasts 8 000 hours", "The fuel cell lasts 20 000 hours"],
+          "answer": 0,
+          "right": "Right. It compares the two, and 20 000 − 8 000 = 12 000 hours.",
+          "wrong": "Not quite. That only repeats one number. Which option compares them?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "(Separate science) Write the overall equation for the reaction in a hydrogen fuel cell.",
-      "a": "2H₂ + O₂ → 2H₂O",
-      "marks": 2
+      "q": "(Higher tier) At which electrode of a fuel cell is oxygen reduced, and how many electrons does each O₂ molecule gain?",
+      "a": "At the positive electrode. Each O₂ gains 4 electrons.",
+      "marks": 2,
+      "points": ["At the **positive** electrode", "Each O₂ gains **4 electrons**"]
     },
     {
-      "q": "(Separate science) Describe how a hydrogen fuel cell produces a potential difference.",
-      "a": "Hydrogen is oxidised (electrochemically) to produce water.",
-      "marks": 2
+      "q": "A fuel cell makes 6 moles of water. How many moles of hydrogen did it use?",
+      "a": "6 moles. The equation 2H₂ + O₂ → 2H₂O makes one H₂O for each H₂.",
+      "marks": 1,
+      "points": ["**6 mol**: one H₂ for each H₂O"]
     },
     {
-      "q": "(Separate science) Give one advantage and one disadvantage of a hydrogen fuel cell compared with a rechargeable cell.",
-      "a": "Advantage: faster to refuel, or travels further, or the only product is water. Disadvantage: hydrogen is made from fossil fuels, or is difficult to store, or is flammable.",
-      "marks": 2
+      "q": "Hydrogen enters a fuel cell at one electrode. Name that electrode, and explain why electrons flow from it into the wire.",
+      "a": "The negative electrode. Hydrogen loses electrons there, and they flow through the wire to the positive electrode, where oxygen gains them.",
+      "marks": 2,
+      "points": ["The **negative** electrode", "Hydrogen **loses electrons** there; they flow to the positive electrode, where oxygen gains them"]
+    },
+    {
+      "q": "A bus company says its hydrogen buses make no carbon dioxide at all. Explain why this may not be fully true.",
+      "a": "The fuel cell only makes water. But most hydrogen is made from fossil fuels, which gives off carbon dioxide.",
+      "marks": 2,
+      "points": ["The fuel cell itself makes **only water**", "Making the hydrogen from **fossil fuels** gives off carbon dioxide"]
+    },
+    {
+      "q": "Hydrogen burning and a hydrogen fuel cell have the same overall reaction. Explain how the fuel cell gives electricity instead of a flame.",
+      "a": "In the cell, hydrogen and oxygen react at separate electrodes. The electrons hydrogen loses travel through the outside wire as a current, so the energy comes out as electricity.",
+      "marks": 2,
+      "points": ["Hydrogen and oxygen react at **separate electrodes**, not mixed in a flame", "The electrons lost by hydrogen flow through the wire as a **current**"]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.5.2.2"],
       "worked_example": {
-        "exemplar_id": "cb91103b-52eb-470f-a714-4915e8666498",
-        "source": "AQA jun 2019, Paper 1 (F), Q04.6",
-        "question": "Hydrogen fuel cells or rechargeable cells can be used to power electric vehicles.\n\nSuggest one advantage and one disadvantage of using a hydrogen fuel cell compared with a rechargeable cell.",
+        "exemplar_id": "818fd5a2-95d6-4885-bce4-c5cd798dbc75",
+        "source": "AQA jun 2019, Paper 1 (H), Q06.4",
+        "question": "Hydrogen fuel cells can be used to power different forms of transport.\n\nSome diesel trains are being converted to run on hydrogen fuel cells.\n\nA newspaper article referred to the converted trains as the new 'steam trains'.\n\n**Suggest why.**",
         "marks": 2,
-        "answer_points": [
-          "Advantage, any one from: faster to refuel (than recharging); can travel further (before refuelling); hydrogen can be renewable; produces a constant voltage; no toxic chemicals released after disposal; the only product is water.",
-          "Disadvantage, any one from: hydrogen is made from fossil fuels or non-renewable resources; hydrogen is difficult to store; hydrogen is flammable or explosive; costs more to refuel; costs more to manufacture; not many hydrogen filling stations."
+        "think": [
+          "What reaction happens in the fuel cell? Hydrogen is oxidised.",
+          "What does it make? Water.",
+          "The cell is warm, so the water comes out as a gas."
         ],
-        "tip": "One mark for the advantage and one for the disadvantage."
-      },
-      "extra": [
-        {
-          "heading": "(Separate science) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Hydrogen is a gas, so a vehicle needs a large volume of it to travel a long way. This is why hydrogen is **difficult to store**.",
-                "The volume can be reduced by storing the hydrogen under higher **pressure**, by cooling it to a liquid, or by absorbing it in a solid."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "In the fuel cell, hydrogen is **oxidised** (reacts with oxygen) to make water",
+          "The water is released as **vapour** (steam)"
+        ],
+        "tip": "Saying only that fuel cells make water gets 1 mark. Name the reaction for the first mark."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 5.26C", "EDEX 5.27C"],
       "worked_example": {
         "exemplar_id": "5c6fd271-2851-4c54-9689-810ddd848783",
         "source": "EDEXCEL nov 2020, Paper 1 (H), Q7(b)",
-        "question": "Hydrogen-oxygen fuel cells can be used to provide electrical energy in a spacecraft.\n\nThe reaction that takes place in the fuel cell is\nhydrogen + oxygen → water\n\nEvaluate the advantages and disadvantages of providing electrical energy in a spacecraft using hydrogen-oxygen fuel cells rather than chemical cells.",
+        "question": "Hydrogen-oxygen fuel cells can be used to provide electrical energy in a spacecraft.\n\nThe reaction that takes place in the fuel cell is\nhydrogen + oxygen → water\n\n**Evaluate the advantages and disadvantages of providing electrical energy in a spacecraft using hydrogen-oxygen fuel cells rather than chemical cells.**",
         "marks": 6,
-        "answer_points": [
-          "Advantages: once set up, fuel cells need no maintenance and work as long as reactants are supplied.",
-          "Chemical cells have a limited lifetime and need replacing, and the voltage drops as their reactants are used up.",
-          "Used chemical cells take up space and cannot be used again, or need recharging.",
-          "Water is the only product and can be used as drinking water.",
-          "Disadvantages: hydrogen and oxygen must be supplied in gas tanks, hydrogen is a gas that is difficult to store and is flammable, and fuel cells are expensive to manufacture.",
-          "Conclusion: either cell can be chosen, with suitable reasons, for example fuel cells are better because the water is useful and chemical cells run out."
+        "think": [
+          "Think about life on a spacecraft: space is tight and nothing can be fetched.",
+          "List the pluses: a steady supply, nothing to replace, and useful water.",
+          "List the minuses: storing the gases, flammability, cost.",
+          "Finish with a judgement and a reason."
         ],
-        "tip": "This is a levels question. For the top level, describe three advantages or disadvantages and evaluate them to form a conclusion."
+        "answer_points": [
+          "Fuel cells work as long as hydrogen and oxygen are supplied, and need no maintenance once set up",
+          "Chemical cells have a limited life: their voltage drops as the reactants are used up, and they must be replaced or recharged",
+          "Used chemical cells take up space and must be carried there and back",
+          "Water is the only product, and the crew can drink it",
+          "But the hydrogen and oxygen must be carried in gas tanks; hydrogen is hard to store and flammable; fuel cells are expensive to make",
+          "Conclusion with a reason, for example: fuel cells are better, because the water is useful and chemical cells run out"
+        ],
+        "tip": "Either choice can score full marks. The top level needs points on both sides weighed up to reach a conclusion."
       }
     },
     "ocr": {
@@ -270,45 +327,59 @@
       "worked_example": {
         "exemplar_id": "27ab86f3-fc58-4c28-9014-e030aa76d66d",
         "source": "OCR jun 2018, Paper 4, Q16(d)",
-        "question": "Car manufacturers are developing cars that are powered by hydrogen/oxygen fuel cells.\n\nThe table shows some information about a 200 km journey using an electric car and a car using a fuel cell.\n\nRefuelling time in minutes: electric 360, fuel cell 4\nCost of refuelling in £: electric 3.20, fuel cell 4.20\nCO₂ emitted in kg: electric 48, fuel cell 36\nMass of car in kg: electric 1550, fuel cell 1200\n\nEvaluate the advantages and disadvantages of using a car powered by a fuel cell, rather than an electric car for the 200 km journey.",
+        "question": "Car manufacturers are developing cars that are powered by hydrogen/oxygen fuel cells.\n\nThe table shows some information about a 200 km journey using an electric car and a car using a fuel cell.\n\nRefuelling time in minutes: electric 360, fuel cell 4\nCost of refuelling in £: electric 3.20, fuel cell 4.20\nCO₂ emitted in kg: electric 48, fuel cell 36\nMass of car in kg: electric 1550, fuel cell 1200\n\n**Evaluate the advantages and disadvantages of using a car powered by a fuel cell, rather than an electric car for the 200 km journey.**",
         "marks": 3,
-        "answer_points": [
-          "Any two advantages of the fuel cell car, each as a comparison:",
-          "Refuelling time is less (4 minutes compared with 360 minutes).",
-          "It emits less CO₂ (36 kg compared with 48 kg).",
-          "The mass of the car is less (1200 kg compared with 1550 kg).",
-          "And a disadvantage: the cost of refuelling is more (£4.20 compared with £3.20)."
+        "think": [
+          "Go down the table row by row. Which car wins each row?",
+          "The fuel cell wins on time, CO₂ and mass. It loses on cost.",
+          "Write each one as a comparison, not just the number."
         ],
-        "tip": "Two advantages and one disadvantage, one mark each. Each must be a comparison, not a restatement of the data. The fuel cell reaction itself makes only water; any CO₂ in a table like this comes from making the hydrogen or the electricity."
+        "answer_points": [
+          "Two advantages, each as a comparison: the fuel cell car refuels faster, emits less CO₂, or is lighter",
+          "One disadvantage: refuelling the fuel cell car costs more"
+        ],
+        "tip": "A bare restatement of the data is ignored. Each point must compare the two cars."
       }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 4.2.1", "CAIE 4.2.2S"],
       "worked_example": {
-        "exemplar_id": "ae1d32c3-fd74-4f14-b235-b8c62cc3437d",
-        "source": "CAMBRIDGE nov 2024, Paper 41, Q5(a)(ii)",
-        "question": "Hydrogen is the first element of the Periodic Table.\n\nHydrogen is used in fuel cells to produce electricity in vehicles.\n\nGive one advantage and one disadvantage of using fuel cells instead of gasoline in vehicle engines.",
+        "exemplar_id": "20ed10d8-2b16-4e1d-99df-f0f100c20707",
+        "source": "CAMBRIDGE jun 2023, Paper 41, Q5(c)(i)",
+        "question": "Hydrogen–oxygen fuel cells can be used to produce electricity in vehicles.\n\n**Write the symbol equation for the overall reaction in a hydrogen–oxygen fuel cell.**",
         "marks": 2,
-        "answer_points": [
-          "Advantage, any one: water is the only product, or no carbon dioxide is produced, or it is more efficient.",
-          "Disadvantage, any one: hydrogen needs to be stored at high pressure, or it is hard to store, or heavy tanks are needed, or there are fewer hydrogen filling stations, or it is less efficient."
+        "think": [
+          "Hydrogen and oxygen react, and water is the only product.",
+          "Both gases are diatomic: H₂ and O₂.",
+          "O₂ has two O atoms, so you need two H₂O, and then two H₂."
         ],
-        "tip": "One mark for each side. Give a different point for each."
+        "answer_points": ["All the formulae right: H₂, O₂ and H₂O", "Balanced: **2H₂ + O₂ → 2H₂O**"]
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Fuel cells or petrol engines?",
+          "stop": { "emoji": "🚗", "word": "Against petrol" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) Compare a hydrogen–oxygen fuel cell with a petrol engine in a vehicle."
+              "text": "(Supplement) Here the fuel cell is compared with a petrol (gasoline) engine in a car, not with a battery."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "**Advantages:** water is the only product, so no carbon dioxide is made, and the fuel cell is more efficient.",
-                "**Disadvantages:** hydrogen is hard to store, needs high pressure and heavy tanks, and there are fewer hydrogen filling stations."
+                { "emoji": "💧", "lead": "Plus:", "text": "water is the only product, so the car gives off **no carbon dioxide**." },
+                { "emoji": "⚙️", "lead": "Plus:", "text": "a fuel cell turns more of its fuel's energy into useful energy, so it is **more efficient**." },
+                { "emoji": "🛢️", "lead": "Minus:", "text": "hydrogen is hard to store. It must be kept at **high pressure** in heavy tanks." },
+                { "emoji": "⛽", "lead": "Minus:", "text": "there are far fewer hydrogen filling stations than petrol stations." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "(Supplement) Why does a fuel cell car's exhaust contain no carbon dioxide, when a petrol car's does?",
+              "options": ["Hydrogen contains no carbon", "The fuel cell traps the carbon dioxide", "The tank is kept at high pressure"],
+              "answer": 0,
+              "right": "Yes. Petrol is made of hydrocarbons, so burning it makes CO₂. Hydrogen has no carbon, so it can only make water.",
+              "wrong": "Not quite. Compare what the two fuels are made of."
             }
           ]
         }
@@ -317,8 +388,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01",
     "spec_point_ids": [
       "1486a17c-869e-4c3f-81bb-eab95945b0fd",
       "ee52c863-a428-47dd-9314-954af15d6a97",
@@ -328,12 +401,10 @@
       "7e6ec4cb-a7ff-4491-868a-fb9337541201"
     ],
     "exemplar_ids": [
-      "cb91103b-52eb-470f-a714-4915e8666498",
+      "818fd5a2-95d6-4885-bce4-c5cd798dbc75",
       "5c6fd271-2851-4c54-9689-810ddd848783",
       "27ab86f3-fc58-4c28-9014-e030aa76d66d",
-      "ae1d32c3-fd74-4f14-b235-b8c62cc3437d"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27"
+      "20ed10d8-2b16-4e1d-99df-f0f100c20707"
+    ]
   }
 }

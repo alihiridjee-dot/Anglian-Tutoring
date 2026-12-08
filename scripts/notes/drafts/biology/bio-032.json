@@ -3,132 +3,202 @@
   "concept_id": "bio-032",
   "subject": "biology",
   "title": "Health and disease",
-  "key_idea": "Health is a state of complete physical, mental and social well-being, not just the absence of disease. Communicable diseases are caused by pathogens and spread between people. Non-communicable diseases are not. Diseases can interact, so one disease can make another more likely.",
+  "key_idea": "**Health** is complete physical, mental and social well-being, not just being free of disease. **Communicable** diseases are caused by pathogens and spread between people; **non-communicable** diseases are not. One disease can make another more likely.",
   "sections": [
     {
-      "heading": "Health and types of disease",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "What health means" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers what health means and the two main types of disease."
+          "text": "Being healthy is more than not being ill. This topic covers what health means, the two main kinds of disease, and how diseases can lead to one another."
         },
         {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Health",
-              "meaning": "A state of complete physical, mental and social well-being, and not merely the absence of disease or infirmity. This is the definition used by the World Health Organization (WHO)."
-            },
-            {
-              "term": "Communicable disease",
-              "meaning": "A disease caused by a pathogen that can be passed from person to person."
-            },
-            {
-              "term": "Non-communicable disease",
-              "meaning": "A disease that is not caused by a pathogen and cannot be passed from person to person."
-            }
+          "type": "paragraph",
+          "text": "The World Health Organization (WHO) defines health as a state of complete **physical, mental and social well-being**, and not merely the absence of disease or infirmity."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of health as a stool with three legs.",
+          "map": [
+            { "emoji": "💪", "lead": "Leg one:", "text": "physical well-being, your body working well." },
+            { "emoji": "🧠", "lead": "Leg two:", "text": "mental well-being, how you think and feel." },
+            { "emoji": "🤝", "lead": "Leg three:", "text": "social well-being, your friends, family and place in the community." },
+            { "emoji": "🪑", "lead": "A wobbly stool:", "text": "if any one leg is weak, you are not fully healthy, even with no disease." }
           ]
         },
         {
           "type": "subheading",
-          "text": "Communicable and non-communicable diseases"
+          "text": "Key words"
         },
         {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "Communicable diseases are caused by pathogens such as bacteria, viruses, fungi and protists. Examples are tuberculosis (TB) and AIDS.",
-            "Non-communicable diseases are not infectious. Examples are coronary heart disease and type 2 diabetes.",
-            "Non-communicable diseases can have causes such as lifestyle, diet or genes. A communicable disease cannot be inherited."
+            { "term": "Disease", "meaning": "A condition that stops part of the body working properly. Diseases are a major cause of ill health." },
+            { "term": "Pathogen", "meaning": "A microorganism that causes disease: a virus, bacterium, fungus or protist." },
+            { "term": "Immune system", "meaning": "The body's defence against pathogens, including the white blood cells." },
+            { "term": "Susceptible", "meaning": "More likely to catch or develop a disease." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A person has no disease but feels lonely and anxious all the time. Are they fully healthy?",
+          "options": ["No, their mental and social well-being are poor", "Yes, because they have no disease", "Yes, as long as they exercise"],
+          "answer": 0,
+          "right": "Right. Health covers mental and social well-being too, not just the absence of disease.",
+          "wrong": "Not quite. Think of the three legs of the stool."
+        }
+      ]
+    },
+    {
+      "heading": "Two kinds of disease",
+      "stop": { "emoji": "🦠", "word": "Catching or not" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop sorts diseases into two groups. The question to ask is: is it caused by a pathogen that can spread?"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Communicable and non-communicable diseases compared by cause, how they spread, whether they can be inherited, and examples.",
+            "items": ["Communicable", "Non-communicable"],
+            "rows": [
+              { "feature": "Cause", "values": ["A pathogen", "Not a pathogen: genes, lifestyle, diet or ageing"] },
+              { "feature": "Spread", "values": ["Passed from person to person", "Not passed from person to person"] },
+              { "feature": "Inherited?", "values": ["Never", "Some can be"] },
+              { "feature": "Examples", "values": ["Flu, tuberculosis (TB), malaria", "Coronary heart disease, most cancers"] }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧫", "lead": "Four kinds of pathogen:", "text": "viruses, bacteria, fungi and protists can all cause communicable diseases, in animals and in plants." },
+            { "emoji": "🧬", "lead": "Communicable diseases are not inherited:", "text": "you catch them, so they can't be passed on in genes." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "Sort each disease into communicable or non-communicable.",
+            "alt": "A sorting activity: sort each disease into communicable or non-communicable.",
             "prompt": "Communicable or non-communicable?",
             "groups": ["Communicable", "Non-communicable"],
             "items": [
-              {
-                "text": "Tuberculosis (TB)",
-                "group": 0
-              },
-              {
-                "text": "AIDS",
-                "group": 0
-              },
-              {
-                "text": "Barley powdery mildew",
-                "group": 0
-              },
-              {
-                "text": "Type 2 diabetes",
-                "group": 1
-              },
-              {
-                "text": "Coronary heart disease",
-                "group": 1
-              },
-              {
-                "text": "Beriberi (lack of vitamin B1)",
-                "group": 1
-              }
+              { "text": "Flu", "group": 0 },
+              { "text": "Chickenpox", "group": 0 },
+              { "text": "Malaria", "group": 0 },
+              { "text": "Athlete's foot (a fungus)", "group": 0 },
+              { "text": "Lung cancer", "group": 1 },
+              { "text": "Coronary heart disease", "group": 1 },
+              { "text": "Scurvy (lack of vitamin C)", "group": 1 },
+              { "text": "Sickle-cell anaemia (inherited)", "group": 1 }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Health covers physical, mental and social well-being.",
-            "Communicable diseases are caused by pathogens and are passed from person to person.",
-            "Non-communicable diseases are not caused by a pathogen and are not passed on."
-          ]
+          "type": "quick-check",
+          "q": "A disease is passed from parents to children in their genes. Which kind must it be?",
+          "options": ["Non-communicable", "Communicable", "It could be either"],
+          "answer": 0,
+          "right": "Yes. Communicable diseases are caught from a pathogen, never inherited.",
+          "wrong": "Not quite. Can you inherit a pathogen in your genes?"
         }
       ]
     },
     {
-      "heading": "How diseases interact",
+      "heading": "When diseases interact",
+      "stop": { "emoji": "🔗", "word": "One leads to another" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "One disease can make another more likely. This section covers the main examples."
+          "text": "This stop covers how having one disease can make you **susceptible** to another."
         },
         {
-          "type": "list",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How HIV makes tuberculosis more likely: HIV infects and destroys white blood cells, the immune system is weakened, TB bacteria are not destroyed, and the person develops TB.",
+            "stops": [
+              { "emoji": "🦠", "label": "HIV infects", "word": "White cells destroyed" },
+              { "emoji": "🛡️", "label": "Immune system", "word": "Weakened" },
+              { "emoji": "🫁", "label": "TB bacteria", "word": "Not destroyed" },
+              { "emoji": "🤒", "label": "TB develops", "word": "Second disease" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "A defective immune system makes a person more likely to get infectious diseases. HIV destroys white blood cells and weakens the immune system, so the body cannot destroy the TB pathogen as well. People with AIDS are more susceptible to TB.",
-            "Viruses living in cells can trigger cancers. For example, HPV (a virus) can lead to cervical cancer.",
-            "Immune reactions first caused by a pathogen can trigger allergies, such as skin rashes and asthma.",
-            "Severe physical ill health can lead to depression and other mental illness.",
-            "Diet, stress and life situations also affect both physical and mental health."
+            { "emoji": "🛡️", "lead": "Weak immune system, more infections:", "text": "a defect in the immune system, such as the damage HIV causes, means a person catches infectious diseases more easily." },
+            { "emoji": "🧬", "lead": "Viruses can trigger cancer:", "text": "viruses living inside cells can trigger cancers. **HPV** (human papillomavirus) can lead to cervical cancer." },
+            { "emoji": "🤧", "lead": "Infections can trigger allergies:", "text": "an immune reaction first caused by a pathogen can trigger allergies, such as skin rashes and asthma." },
+            { "emoji": "😔", "lead": "Physical illness affects the mind:", "text": "severe physical ill health can lead to depression and other mental illness." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "quick-check",
+          "q": "Which virus can trigger cervical cancer?",
+          "options": ["HPV", "HIV", "Flu virus"],
+          "answer": 0,
+          "right": "Right. HPV lives in cells of the cervix and can trigger cancer there.",
+          "wrong": "Not quite. HIV attacks the immune system. Which virus is linked to a cancer?"
+        }
+      ]
+    },
+    {
+      "heading": "More than disease",
+      "stop": { "emoji": "🌱", "word": "Life affects health" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers other things that affect both your physical and mental health."
+        },
+        {
+          "type": "rows",
           "items": [
-            "A weak immune system makes infections more likely, as HIV does for TB.",
-            "Some viruses can trigger cancers, such as HPV and cervical cancer.",
-            "Physical and mental health affect each other."
+            { "emoji": "🥦", "lead": "Diet:", "text": "too much fat or sugar can lead to obesity and heart disease; too little of a vitamin causes a deficiency disease." },
+            { "emoji": "😣", "lead": "Stress:", "text": "long-term stress can raise blood pressure and harm mental health." },
+            { "emoji": "🏚️", "lead": "Life situations:", "text": "where you live, your income and your access to clean water and healthcare all affect how healthy you are." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A family lives in a damp, crowded flat with little money for food. How could this affect their health?",
+          "options": ["Infections spread more easily and their diet may be poor", "It has no effect if they have no disease now", "It can only affect their social well-being"],
+          "answer": 0,
+          "right": "Yes. Life situations affect physical health, through infections and diet, and mental health too.",
+          "wrong": "Not quite. Think about how crowding and a poor diet affect the body."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain what a non-communicable disease is.",
-      "a": "It is not caused by a pathogen (infective organism), so it is not passed or spread from person to person.",
-      "marks": 2
+      "q": "Explain how infection with HPV can lead to a non-communicable disease.",
+      "a": "HPV is a virus that lives inside cells of the cervix. It can trigger these cells to become cancerous, causing cervical cancer, which cannot be passed from person to person.",
+      "marks": 2,
+      "points": ["The virus lives inside **cells** (of the cervix).", "It can trigger **cervical cancer**, which is non-communicable."]
     },
     {
-      "q": "Explain why people with AIDS are more susceptible to TB.",
-      "a": "HIV destroys white blood cells and weakens the immune system, so the body is unable to destroy the TB pathogen.",
-      "marks": 2
+      "q": "A man breaks his back in an accident and cannot work for many months. Suggest how this could affect his mental health.",
+      "a": "Severe physical ill health can lead to depression. Pain, being unable to work, money worries and being cut off from friends could all cause it.",
+      "marks": 2,
+      "points": ["Severe physical ill health can lead to **depression** or other mental illness.", "For example through pain, loss of income or being isolated."]
     },
     {
-      "q": "Give one example of a virus triggering a non-communicable disease.",
-      "a": "HPV can trigger cervical cancer.",
-      "marks": 1
+      "q": "In a town of 40 000 people, 120 people have a disease. How many is this per 1000 people?",
+      "a": "120 ÷ 40000 × 1000 = 3 people per 1000.",
+      "marks": 2,
+      "points": ["120 ÷ 40000 × 1000", "= **3** per 1000 people"]
+    },
+    {
+      "q": "Diet, stress and life situations can all affect health. Give one example of how each could make a person less healthy.",
+      "a": "Diet: eating too much fat can lead to obesity or heart disease. Stress: it can raise blood pressure or cause mental illness. Life situation: crowded housing can spread infections, or poverty can mean a poor diet.",
+      "marks": 3,
+      "points": ["**Diet**: e.g. too much fat leads to obesity or heart disease.", "**Stress**: e.g. raises blood pressure or harms mental health.", "**Life situation**: e.g. crowded housing spreads infection, or poverty means a poor diet."]
     }
   ],
   "boards": {
@@ -137,29 +207,68 @@
       "worked_example": {
         "exemplar_id": "d8399a0b-129b-4bb8-90c7-8ef25a315f20",
         "source": "AQA jun 2018, Paper 1 (H), Q02.1",
-        "question": "Coronary heart disease (CHD) is a non-communicable disease. Explain what a non-communicable disease is.",
+        "question": "Coronary heart disease (CHD) is a non-communicable disease. CHD is caused when fatty material builds up in the coronary arteries.\n\n**Explain what a non-communicable disease is.**",
         "marks": 2,
+        "think": [
+          "What causes a communicable disease? Say that this one isn't caused by it.",
+          "So what can't happen to it?"
+        ],
         "answer_points": [
-          "It is not caused by a pathogen (or infective organism).",
+          "It is not caused by a **pathogen** (an infective organism or microorganism).",
           "So it is not passed or spread from person to person."
         ],
-        "tip": "Two linked marks: what does not cause it, and what that means for spread."
+        "tip": "Two linked marks. This scheme ignores \"not caused by infection\": use the word pathogen or microorganism."
       },
       "extra": [
         {
-          "heading": "Epidemiological data",
+          "heading": "Reading health data",
+          "stop": { "emoji": "📊", "word": "Charts and samples" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Questions on health data ask how far the data can be trusted."
+              "text": "Your course asks you to read and draw data about how common a disease is, and to judge how far you can trust it."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "People with type 2 diabetes, by age",
+                "alt": "A bar chart of the number of people per 1000 with type 2 diabetes in four age groups: 1 per 1000 aged 0 to 19, 13 aged 20 to 39, 58 aged 40 to 59 and 130 aged 60 and over.",
+                "brief": {
+                  "kind": "bar-chart",
+                  "x": { "title": "age group in years", "categories": ["0–19", "20–39", "40–59", "60+"] },
+                  "y": { "title": "cases per 1000 people", "min": 0, "max": 140, "step": 20 },
+                  "series": [{ "name": "people per 1000", "values": [1, 13, 58, 130] }]
+                }
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "📈", "lead": "Graph to numbers:", "text": "read each bar off the axis, then you can compare groups. 130 ÷ 13 = 10, so the oldest group has 10 times the rate of the 20 to 39 group." },
+                { "emoji": "🔵", "lead": "Scatter diagrams:", "text": "plot two variables against each other. If the points slope up together, there is a positive **correlation**. A correlation does not prove one causes the other." },
+                { "emoji": "🧮", "lead": "Frequency tables and histograms:", "text": "count how many people fall in each group, then draw a bar for each group." }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Can you trust the data?"
             },
             {
               "type": "list",
               "items": [
-                "Data about a disease come from a **sample** of the population, not from everyone. The data are more **valid** if the sample is large, the study lasts a long time and other factors are controlled.",
-                "Reported numbers of cases may be inaccurate. Not all cases are reported or recorded, tests can give false positives or false negatives, and population sizes are estimates.",
-                "Survey data may be less valid because people underestimate or overestimate their habits, such as drinking alcohol, or change them over time."
+                "Data come from a **sample** of people, not everyone. Large samples, studied for a long time, give more valid results.",
+                "Other factors that could affect the disease should be controlled or matched between groups.",
+                "Not every case is reported, and people may over- or under-estimate their own habits in surveys."
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Using the chart, how many people per 1000 aged 40 to 59 have the disease?",
+              "options": ["58", "13", "130"],
+              "answer": 0,
+              "right": "Yes. The 40 to 59 bar reaches 58 on the axis.",
+              "wrong": "Not quite. Find the third bar and read across to the axis."
             }
           ]
         }
@@ -170,13 +279,17 @@
       "worked_example": {
         "exemplar_id": "21408cc8-a358-46f1-bb1e-08634c09d107",
         "source": "EDEXCEL nov 2021, Paper 1 (H), Q3(c)",
-        "question": "Explain why people with AIDS are more susceptible to TB.",
+        "question": "**Explain why people with AIDS are more susceptible to TB.**",
         "marks": 2,
-        "answer_points": [
-          "HIV destroys white blood cells, or weakens the immune system.",
-          "So the body is unable to destroy the TB pathogen, or prevent the pathogen invading the body."
+        "think": [
+          "What does HIV do to the immune system?",
+          "So what can the body no longer do to the TB pathogen?"
         ],
-        "tip": "Link the two ideas: the weakened immune system, then what the body cannot do. People with AIDS having fewer white blood cells is also accepted."
+        "answer_points": [
+          "HIV destroys **white blood cells**, or weakens the immune system (people with AIDS have fewer white blood cells).",
+          "So the body is unable to destroy the TB pathogen, or stop it invading the body."
+        ],
+        "tip": "Link the two ideas. \"Can't fight off the disease\" on its own earns nothing: say the pathogen is not destroyed."
       }
     },
     "ocr": {
@@ -184,39 +297,59 @@
       "worked_example": {
         "exemplar_id": "c61da3fc-84ca-42d6-acc0-8051a040bb6b",
         "source": "OCR jun 2019, Paper 2, Q21(a)",
-        "question": "Animals and plants can get different types of diseases. A table has four columns, headed: communicable disease caused by a bacterium; communicable disease caused by a fungus; communicable disease caused by a virus; non-communicable disease. Look at the list of four diseases: AIDS, type 2 diabetes, crown gall disease, barley powdery mildew. Write each disease in the correct column of the table.",
+        "question": "Animals and plants can get different types of diseases.\n\nLook at the list of four diseases: AIDS, type 2 diabetes, crown gall disease, barley powdery mildew.\n\nThe table has four columns. Three are communicable diseases: caused by a bacterium, caused by a fungus, and caused by a virus. The fourth is non-communicable disease.\n\n**Write each disease in the correct column of the table.**",
         "marks": 3,
-        "answer_points": [
-          "Caused by a bacterium: crown gall disease.",
-          "Caused by a fungus: barley powdery mildew.",
-          "Caused by a virus: AIDS.",
-          "Non-communicable disease: type 2 diabetes."
+        "think": [
+          "First find the one that is not caused by a pathogen.",
+          "Then match the three communicable ones to a virus, a bacterium and a fungus."
         ],
-        "tip": "Four correct gives 3 marks, two or three correct gives 2 marks and one correct gives 1 mark."
-      },
+        "answer_points": [
+          "Caused by a bacterium: **crown gall disease**.",
+          "Caused by a fungus: **barley powdery mildew**.",
+          "Caused by a virus: **AIDS**.",
+          "Non-communicable: **type 2 diabetes**."
+        ],
+        "tip": "All four right scores 3 marks; two or three right scores 2; one right scores 1."
+      }
+    },
+    "cambridge_igcse": {
+      "spec_codes": ["CAIE 10.1.2"],
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Transmissible diseases",
+          "stop": { "emoji": "🔄", "word": "Host to host" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course uses the word **transmissible** for a disease whose pathogen can be passed from one host to another."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Communicable diseases are caused by viruses, bacteria, fungi or protists.",
-                "AIDS is caused by a virus. Crown gall disease in plants is caused by a bacterium. Barley powdery mildew in plants is caused by a fungus."
+                { "emoji": "🧍", "lead": "Host:", "text": "the organism a pathogen lives in." },
+                { "emoji": "🤝", "lead": "Direct spread:", "text": "by contact with an infected person or their blood or other body fluids." },
+                { "emoji": "🦟", "lead": "Indirect spread:", "text": "through air, water, food, surfaces or an animal such as a mosquito." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which of these is a transmissible disease?",
+              "options": ["Malaria", "Scurvy", "Lung cancer"],
+              "answer": 0,
+              "right": "Yes. A mosquito passes the malaria pathogen from one host to another.",
+              "wrong": "Not quite. Which one is caused by a pathogen?"
             }
           ]
         }
       ]
-    },
-    "cambridge_igcse": {
-      "spec_codes": ["CAIE 10.1.2"]
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "c89c8a72-4d4c-4e9b-8cda-f9315692c4ab",
       "5081bd49-f175-434e-b11e-fbedabaea0cb",
@@ -230,8 +363,6 @@
       "d8399a0b-129b-4bb8-90c7-8ef25a315f20",
       "21408cc8-a358-46f1-bb1e-08634c09d107",
       "c61da3fc-84ca-42d6-acc0-8051a040bb6b"
-    ],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-27"
+    ]
   }
 }

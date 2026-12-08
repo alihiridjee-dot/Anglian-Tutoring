@@ -3,227 +3,471 @@
   "concept_id": "abio-065",
   "subject": "biology",
   "title": "Nutrient cycles and decomposition",
-  "key_idea": "Nutrients are recycled in ecosystems. Microorganisms are vital: saprobionts decompose dead material, and bacteria change nitrogen between its forms. The carbon cycle links photosynthesis, respiration and decomposition.",
+  "key_idea": "Elements like nitrogen and carbon are used again and again. **Saprobionts** break down dead matter and release simple compounds. Bacteria then change nitrogen from one form to another, so plants can take it up. Photosynthesis, respiration and decomposition keep carbon moving.",
   "sections": [
     {
-      "heading": "Decomposition by microorganisms",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Dead plants, animals and waste contain elements that other organisms need. Microorganisms break these down and return the elements to the environment."
+          "text": "The amount of nitrogen, phosphorus and carbon on Earth is fixed. Living things borrow them to build proteins, DNA and sugars, and must give them back. Microorganisms do most of the giving back."
         },
+        {
+          "type": "analogy",
+          "text": "A town has no new bricks. When a house falls down, a crew takes it apart, cleans the bricks and stacks them. A builder then uses the clean bricks for a new house.",
+          "map": [
+            { "emoji": "🏚️", "lead": "The fallen house", "text": "is **dead organic matter**: leaves, bodies, faeces and urine." },
+            { "emoji": "👷", "lead": "The demolition crew", "text": "are the **saprobionts**, which break big molecules down." },
+            { "emoji": "🧱", "lead": "The clean bricks", "text": "are **inorganic ions** such as ammonium, nitrate and phosphate." },
+            { "emoji": "🏗️", "lead": "The builder", "text": "is a **plant**, which takes up the ions and builds new organic molecules." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Saprobiont",
-              "meaning": "A decomposer, mostly bacteria and fungi, that feeds on dead organic matter by external digestion."
-            },
-            {
-              "term": "Decomposition",
-              "meaning": "The breakdown of dead organic matter into simple inorganic substances."
-            }
+            { "term": "Nutrient cycle", "meaning": "The route an element takes from the environment, through living things and back again." },
+            { "term": "Saprobiont", "meaning": "A microorganism, mainly a bacterium or fungus, that feeds on dead organic matter. Also called a saprotroph." },
+            { "term": "Extracellular digestion", "meaning": "Digesting food outside the cell, by secreting enzymes onto it." },
+            { "term": "Organic", "meaning": "A carbon compound made by living things, such as a protein or sugar." },
+            { "term": "Inorganic ion", "meaning": "A simple charged particle, such as NH₄⁺, NO₃⁻ or PO₄³⁻, that plants can absorb." }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "What do saprobionts feed on?",
+          "options": ["Dead organic matter and waste", "Living plant roots", "Nitrogen gas in the air"],
+          "answer": 0,
+          "right": "Right. They digest dead remains, faeces and urine.",
+          "wrong": "Not quite. Think of the demolition crew: what do they work on?"
+        }
+      ]
+    },
+    {
+      "heading": "Decomposition",
+      "stop": { "emoji": "🍂", "word": "Breaking down the dead" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how saprobionts break down dead matter, and what that releases."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Saprobionts secrete enzymes onto dead matter, the enzymes hydrolyse it, the saprobionts absorb the products, and they release carbon dioxide and inorganic ions.",
+            "stops": [
+              { "emoji": "🍄", "label": "Secrete", "word": "Enzymes out" },
+              { "emoji": "✂️", "label": "Hydrolyse", "word": "Big to small" },
+              { "emoji": "🧽", "label": "Absorb", "word": "Small molecules in" },
+              { "emoji": "💨", "label": "Release", "word": "CO₂ and ions" }
+            ]
+          }
+        },
+        {
+          "type": "steps",
           "items": [
-            "Saprobionts secrete **enzymes** onto dead material. This is extracellular digestion.",
-            "They absorb the soluble products, such as sugars and amino acids, for their own use.",
-            "They respire, releasing carbon dioxide, and they release ammonia, ions and minerals into the soil.",
-            "Decomposition is faster when it is warm, moist and has plenty of oxygen."
+            { "lead": "Secrete", "text": "Saprobionts secrete **enzymes** such as proteases and cellulases onto the dead matter." },
+            { "lead": "Hydrolyse", "text": "The enzymes hydrolyse proteins, nucleic acids and polysaccharides into small soluble molecules: amino acids, nucleotides and sugars." },
+            { "lead": "Absorb", "text": "The saprobionts absorb these small molecules and use them." },
+            { "lead": "Release", "text": "Their respiration releases **carbon dioxide**, and nitrogen and phosphorus come out as **ammonium** and **phosphate** ions.", "why": "These simple ions are what plants can take up." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Saprobionts digest dead material using extracellular enzymes and absorb the products.",
-            "Their activity recycles carbon, nitrogen and other elements for producers to use again."
-          ]
+          "type": "paragraph",
+          "text": "Decomposition is an enzyme-controlled process, so it is fastest when it is warm and moist, with plenty of oxygen for the saprobionts to respire."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is a fungus's digestion of a dead leaf called extracellular?",
+          "options": ["Its enzymes work outside its cells, on the leaf", "It digests the leaf inside its vacuoles", "It uses the leaf's own enzymes"],
+          "answer": 0,
+          "right": "Right. The fungus secretes enzymes onto the leaf, then absorbs the products.",
+          "wrong": "Not quite. Extra- means outside. Where are the enzymes working?"
         }
       ]
     },
     {
       "heading": "The nitrogen cycle",
+      "stop": { "emoji": "🌱", "word": "Why nitrogen matters" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Plants and animals need nitrogen to make proteins and nucleic acids. Most of the nitrogen is in the air as N₂, which they cannot use directly. Bacteria convert it between several forms."
+          "text": "This stop covers why living things need nitrogen, and the main route it takes from dead matter back into plants."
         },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧬", "lead": "Needed for:", "text": "amino acids and proteins, nucleotides in DNA and RNA, ATP and chlorophyll." },
+            { "emoji": "🌬️", "lead": "The catch:", "text": "about 78% of air is **nitrogen gas (N₂)**, but its triple bond is so strong that plants and animals can't use it." },
+            { "emoji": "🥕", "lead": "Plants absorb", "text": "**nitrate** (NO₃⁻), and some ammonium, from the soil by active transport. Animals get nitrogen by eating." }
+          ]
+        },
+        { "type": "subheading", "text": "Recycling dead matter" },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "flow",
-            "alt": "The nitrogen cycle as a loop.",
-            "loop": true,
-            "steps": [
-              "Nitrogen gas in the air",
-              "Ammonium ions (nitrogen fixation)",
-              "Nitrite then nitrate (nitrification)",
-              "Plants take up nitrate and make protein",
-              "Plants and animals die: ammonification returns ammonium ions",
-              "Denitrification turns nitrate back into N₂ gas"
+            "kind": "trail",
+            "alt": "Nitrogen in dead matter becomes ammonium by ammonification, ammonium becomes nitrite and then nitrate by nitrification, and plants absorb the nitrate and make amino acids.",
+            "stops": [
+              { "emoji": "🍂", "label": "Proteins, urea", "word": "In dead matter" },
+              { "emoji": "🧪", "label": "Ammonium NH₄⁺", "word": "Ammonification" },
+              { "emoji": "🔸", "label": "Nitrite NO₂⁻", "word": "Nitrification" },
+              { "emoji": "🔶", "label": "Nitrate NO₃⁻", "word": "Nitrification" },
+              { "emoji": "🌿", "label": "Amino acids", "word": "Made by plants" }
             ]
           }
         },
         {
-          "type": "table",
-          "columns": [
-            "Process",
-            "What happens",
-            "Bacteria involved"
-          ],
-          "rows": [
-            [
-              "Nitrogen fixation",
-              "Nitrogen gas is converted to ammonia or ammonium ions",
-              "Free-living (Azotobacter) or in root nodules (Rhizobium)"
-            ],
-            [
-              "Ammonification",
-              "Saprobionts break down proteins and urea in dead matter and waste into ammonia and ammonium ions",
-              "Saprobiotic bacteria and fungi"
-            ],
-            [
-              "Nitrification",
-              "Ammonium ions are oxidised to nitrite (Nitrosomonas), then nitrite is oxidised to nitrate (Nitrobacter)",
-              "Nitrifying bacteria"
-            ],
-            [
-              "Denitrification",
-              "Nitrate is converted to nitrogen gas, in waterlogged soil with little oxygen",
-              "Denitrifying bacteria"
-            ]
+          "type": "paragraph",
+          "text": "Two more steps join this loop to the air. **Nitrogen fixation** brings N₂ in from the air. **Denitrification** sends nitrogen back out to it."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why can't a plant use the nitrogen gas around its leaves?",
+          "options": ["N₂ is very unreactive and plants have no enzyme to break it", "N₂ can't enter leaves", "Plants only need nitrogen from animals"],
+          "answer": 0,
+          "right": "Right. The triple bond in N₂ needs a special enzyme, which only some bacteria have.",
+          "wrong": "Not quite. Air does reach the leaf. What makes N₂ hard to use?"
+        }
+      ]
+    },
+    {
+      "heading": "The four bacterial steps",
+      "stop": { "emoji": "🦠", "word": "Bacteria do the work" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the four processes bacteria carry out, and the conditions each one needs."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧲", "lead": "Nitrogen fixation:", "text": "N₂ is **reduced** to ammonia (NH₃) by the enzyme **nitrogenase**. Some fixing bacteria live free in the soil; others live in **root nodules** of legumes such as peas, beans and clover." },
+            { "emoji": "🍂", "lead": "Ammonification:", "text": "**saprobionts** turn the nitrogen in proteins, nucleic acids and urea into ammonia, which forms **ammonium ions** (NH₄⁺) in the soil." },
+            { "emoji": "🔄", "lead": "Nitrification:", "text": "**nitrifying bacteria** oxidise ammonium to **nitrite** (NO₂⁻), then nitrite to **nitrate** (NO₃⁻). It needs **oxygen**, so it happens in well-aerated soil." },
+            { "emoji": "🌫️", "lead": "Denitrification:", "text": "**denitrifying bacteria** reduce nitrate to **nitrogen gas**. They thrive in **anaerobic** soil, such as waterlogged ground." }
           ]
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "In root nodules the relationship is **mutualistic**. The bacteria give the plant ammonium for its amino acids, and the plant gives the bacteria carbohydrates."
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Plants absorb **nitrate** ions through their roots and use them to make amino acids, proteins and nucleic acids.",
-            "Animals get nitrogen by eating plants or other animals.",
-            "Nitrification needs oxygen, so it is slow in waterlogged soil, where denitrification is favoured."
+            { "wrong": "Nitrifying bacteria fix nitrogen gas.", "right": "**Nitrifying** bacteria turn ammonium into nitrate; **nitrogen-fixing** bacteria use N₂." },
+            { "wrong": "Saprobionts make nitrate.", "right": "Saprobionts stop at **ammonium**; nitrifying bacteria take it on to nitrate." },
+            { "wrong": "Denitrification needs oxygen.", "right": "It is favoured where there is **little oxygen**, as in waterlogged soil." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Nitrogen is cycled by fixation, ammonification, nitrification and denitrification, all carried out by microorganisms.",
-            "Plants take up nitrate; denitrification returns nitrogen to the air."
-          ]
+          "type": "quick-check",
+          "q": "Why do farmers sometimes grow clover in a field one year and wheat the next?",
+          "options": ["Clover's root nodules add fixed nitrogen to the soil", "Clover removes nitrate the wheat doesn't want", "Clover kills denitrifying bacteria"],
+          "answer": 0,
+          "right": "Right. When the clover's roots and leaves decay, the fixed nitrogen becomes ammonium and then nitrate for the wheat.",
+          "wrong": "Not quite. What lives in the roots of legumes like clover, and what does it do?"
         }
       ]
     },
     {
       "heading": "The carbon cycle",
+      "stop": { "emoji": "🌳", "word": "Carbon in and out" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Carbon moves between the air, living things and the ground. Biological and physical processes both play a part."
+          "text": "This stop covers how living things move carbon between the air and their bodies, and the part microorganisms play."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "**Photosynthesis** removes carbon dioxide from the air and builds carbon compounds in plants.",
-            "Animals eat plants and other animals, passing carbon compounds along food chains.",
-            "**Respiration** by all organisms returns carbon dioxide to the air.",
-            "**Decomposition** by saprobionts breaks down dead material and releases carbon dioxide by respiration.",
-            "Some carbon is locked away as fossil fuels, peat and limestone. Burning fossil fuels (combustion) releases CO₂.",
-            "Physical and chemical effects: carbon dioxide dissolves in the oceans, and marine organisms form shells of calcium carbonate."
+            { "emoji": "☀️", "lead": "Photosynthesis", "text": "takes carbon dioxide out of the air and fixes it into sugars, then into all the plant's organic molecules." },
+            { "emoji": "🐄", "lead": "Feeding", "text": "passes those carbon compounds along food chains." },
+            { "emoji": "🔥", "lead": "Respiration", "text": "by plants, animals and microorganisms returns carbon dioxide to the air." },
+            { "emoji": "🍄", "lead": "Decomposition:", "text": "saprobionts digest dead matter and waste and **respire** the products, releasing carbon dioxide. Without them, carbon would stay locked in dead bodies." },
+            { "emoji": "🟫", "lead": "Stores:", "text": "where decomposition is slow, such as in cold, waterlogged or acid bogs, dead matter builds up as **peat**. Over millions of years buried remains can become **fossil fuels**." },
+            { "emoji": "🏭", "lead": "Combustion", "text": "of fossil fuels, peat or wood releases their stored carbon as carbon dioxide." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Photosynthesis takes carbon dioxide out of the air; respiration, decomposition and combustion put it back.",
-            "Decomposition by microorganisms keeps carbon cycling instead of being locked in dead material."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "flow",
+            "alt": "Carbon dioxide in the air is fixed by photosynthesis into plants, passed to animals by feeding, enters dead matter, and is returned to the air by the respiration of decomposers.",
+            "loop": true,
+            "steps": ["CO₂ in the air", "Plants (photosynthesis)", "Animals (feeding)", "Dead matter and waste", "Decomposers respire"]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A fallen log slowly disappears over several years. How does its carbon get back to the air?",
+          "options": ["Fungi and bacteria respire the products of digesting it", "The log photosynthesises", "Its carbon is absorbed straight into the soil as nitrate"],
+          "answer": 0,
+          "right": "Right. The decomposers digest the wood and respire the sugars, giving off carbon dioxide.",
+          "wrong": "Not quite. Which process in living things gives off carbon dioxide?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Name the process by which Rhizobium bacteria help legumes, and state its product.",
-      "a": "Nitrogen fixation: nitrogen gas from the air is converted to ammonia or ammonium ions.",
-      "marks": 2
+      "q": "Explain why a pea crop can grow well in soil that is low in nitrate.",
+      "a": "Peas are legumes with root nodules containing nitrogen-fixing bacteria. The bacteria reduce nitrogen gas to ammonia, which the plant uses to make amino acids, so it doesn't depend on soil nitrate.",
+      "marks": 3,
+      "points": ["Peas have **root nodules** containing nitrogen-fixing bacteria.", "The bacteria convert **N₂ to ammonia** (ammonium).", "The plant uses this to make **amino acids** and proteins."]
     },
     {
-      "q": "Describe the roles of microorganisms in the nitrogen cycle.",
-      "a": "Saprobionts carry out ammonification, releasing ammonium from dead matter; nitrifying bacteria oxidise ammonium to nitrite and then nitrate; nitrogen-fixing bacteria turn N₂ into ammonium; denitrifying bacteria turn nitrate into N₂.",
-      "marks": 4
+      "q": "Explain how carbon in the protein of a dead rabbit can end up in the sugar of a grass plant.",
+      "a": "Saprobionts secrete enzymes that digest the protein; they absorb and respire the products, releasing carbon dioxide. The grass absorbs the carbon dioxide and fixes it into sugar by photosynthesis.",
+      "marks": 3,
+      "points": ["Saprobionts **digest** the protein with secreted enzymes and absorb the products.", "Their **respiration** releases the carbon as CO₂.", "Grass fixes the CO₂ into sugar by **photosynthesis**."]
     },
     {
-      "q": "Explain how saprobionts return carbon to the atmosphere.",
-      "a": "They secrete enzymes to digest dead organic matter, absorb the products and respire them, releasing carbon dioxide into the air.",
-      "marks": 3
+      "q": "Explain why peat builds up in cold, waterlogged bogs.",
+      "a": "Waterlogged soil has little oxygen and the cold slows enzymes, so saprobionts decompose dead plants only very slowly. The dead matter, and its carbon, builds up faster than it is broken down.",
+      "marks": 2,
+      "points": ["Little **oxygen** and low temperature slow the **saprobionts**.", "Dead matter builds up faster than it **decomposes**, so its carbon stays stored."]
+    },
+    {
+      "q": "Name the enzyme that nitrogen-fixing bacteria use, and the product it makes from nitrogen gas.",
+      "a": "Nitrogenase; ammonia.",
+      "marks": 2,
+      "points": ["**Nitrogenase**.", "**Ammonia** (NH₃), which forms ammonium ions."]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.5.4a",
-        "AQA 3.5.4b",
-        "AQA 3.5.4c",
-        "AQA 3.5.4d"
-      ],
+      "spec_codes": ["AQA 3.5.4a", "AQA 3.5.4b", "AQA 3.5.4c", "AQA 3.5.4d"],
+      "worked_example": {
+        "exemplar_id": "510267ba-e5f6-4ac1-a2ea-cc12645e03ca",
+        "source": "AQA jun 2025, Paper 2, Q10.3",
+        "question": "Tropical rainforests form in parts of the world with high annual rainfall and high mean temperatures. Nutrient recycling occurs rapidly on the ground of these rainforests. The recycling of nitrogen-containing compounds from dead organic matter sustains the growth of plants.\n\n**Describe the roles of bacteria in this recycling.**",
+        "marks": 4,
+        "think": [
+          "Start from dead matter: what are the nitrogen compounds in it turned into first, and by which bacteria?",
+          "What happens to that product next, in two steps, and by which bacteria?",
+          "Leave out fixation and denitrification: they don't recycle dead matter."
+        ],
+        "answer_points": [
+          "Proteins, amino acids or DNA (or urea) are turned into **ammonia / ammonium**.",
+          "This is done by **saprobionts**.",
+          "Ammonium is turned into **nitrite**, then **nitrate**.",
+          "This is done by **nitrifying bacteria**."
+        ],
+        "tip": "Each kind of bacteria must go with the right step: linking a step to the wrong bacteria loses that mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Phosphorus, fungi and fertilisers",
+          "stop": { "emoji": "🧑‍🌾", "word": "Farms and phosphate" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop covers the phosphorus cycle, how fungi help roots, and what happens when farmers replace lost nutrients."
+            },
+            { "type": "subheading", "text": "The phosphorus cycle" },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Phosphate is weathered out of rocks, absorbed by plants, passed to animals, released by saprobionts from dead matter and waste, and over a very long time settles into sediments that form new rock.",
+                "stops": [
+                  { "emoji": "🪨", "label": "Rocks", "word": "Weathered" },
+                  { "emoji": "🌿", "label": "Plants", "word": "Absorb phosphate" },
+                  { "emoji": "🐑", "label": "Animals", "word": "Eat plants" },
+                  { "emoji": "🍄", "label": "Saprobionts", "word": "Release phosphate" },
+                  { "emoji": "🌊", "label": "Sediments", "word": "Slowly to rock" }
+                ]
+              }
+            },
+            {
+              "type": "rows",
               "items": [
-                "Nutrients are also recycled in the phosphorus cycle. Phosphate ions in rocks and soil are taken up by plants, passed along food chains and returned by decomposers.",
-                "**Mycorrhizae** are associations between fungi and plant roots. The fungal hyphae increase the surface area for the uptake of water and inorganic ions, and the plant gives the fungus sugars.",
-                "Harvesting plants and removing livestock takes nitrates and phosphates out of the system. Natural fertilisers (manure) and artificial fertilisers replace them.",
-                "**Leaching** washes soluble nitrates and phosphates out of the soil into water.",
-                "**Eutrophication**: nutrients in the water cause algal bloom, which blocks light. Plants die, decomposers multiply and use up the oxygen, and aerobic organisms such as fish die.",
-                "The names of individual bacteria are not required."
+                { "emoji": "🧬", "lead": "Used for:", "text": "phosphate goes into **DNA, RNA, ATP** and phospholipids." },
+                { "emoji": "🚫", "lead": "No gas:", "text": "unlike nitrogen and carbon, phosphorus has no form in the air, so the cycle is slow." },
+                { "emoji": "💧", "lead": "Phosphate ions", "text": "dissolve in soil water, and some wash into rivers and the sea." }
               ]
+            },
+            { "type": "subheading", "text": "Mycorrhizae" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🍄", "lead": "What:", "text": "a mutualistic partnership between a fungus and a plant's roots." },
+                { "emoji": "🕸️", "lead": "The fungus", "text": "spreads thin **hyphae** through the soil, giving a huge surface area. It takes up **water** and **inorganic ions**, especially phosphate, and passes them to the root." },
+                { "emoji": "🍬", "lead": "The plant", "text": "gives the fungus **carbohydrates** in return." }
+              ]
+            },
+            { "type": "subheading", "text": "Fertilisers" },
+            {
+              "type": "paragraph",
+              "text": "Harvesting a crop, or taking animals away, removes the nitrogen and phosphorus in their bodies. They are never returned by decay, so farmers add **fertilisers** to replace the nitrates and phosphates."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "compare",
+                "alt": "Natural fertilisers compared with artificial fertilisers.",
+                "items": ["Natural (manure, compost)", "Artificial (inorganic)"],
+                "rows": [
+                  { "feature": "Made of", "values": ["Dead and waste organic matter", "Mined or manufactured ions"] },
+                  { "feature": "Ions released", "values": ["Slowly, as saprobionts decompose it", "At once, as it is soluble"] },
+                  { "feature": "Exact content known?", "values": ["No", "Yes"] },
+                  { "feature": "Risk of leaching", "values": ["Lower", "Higher"] }
+                ]
+              }
+            },
+            { "type": "subheading", "text": "Leaching and eutrophication" },
+            {
+              "type": "paragraph",
+              "text": "**Leaching** is rain washing soluble nitrate and phosphate out of the soil into streams and lakes. Too many nutrients in the water starts **eutrophication**."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Eutrophication: nutrients cause an algal bloom, the bloom blocks light so plants below die, saprobionts decompose them using up oxygen, and fish and other aerobic organisms die.",
+                "stops": [
+                  { "emoji": "🌧️", "label": "Leaching", "word": "Nutrients in" },
+                  { "emoji": "🟢", "label": "Algal bloom", "word": "Blocks light" },
+                  { "emoji": "🥀", "label": "Plants die", "word": "No photosynthesis" },
+                  { "emoji": "🦠", "label": "Saprobionts", "word": "Use up oxygen" },
+                  { "emoji": "🐟", "label": "Fish die", "word": "Too little oxygen" }
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "Why does a farmer's field need fertiliser when a meadow left alone does not?",
+              "options": ["Harvesting removes nutrients that would otherwise decay back into the soil", "Crops respire more than meadow plants", "Fertiliser kills the denitrifying bacteria"],
+              "answer": 0,
+              "right": "Right. In the meadow, dead plants rot where they grew; a harvested crop takes its nitrogen and phosphorus away.",
+              "wrong": "Not quite. Where do the nutrients in the plants end up in each case?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 5.21",
-        "EDEX 6.1",
-        "EDEX 6.2"
-      ],
+      "spec_codes": ["EDEX 5.21", "EDEX 6.1", "EDEX 6.2"],
+      "worked_example": {
+        "exemplar_id": "1f8e8408-8274-441c-b9e9-4879a1d20a50",
+        "source": "EDEXCEL jun 2019, Paper 1, Q5(b)",
+        "question": "The extent of decomposition is important in helping to determine the time of death of a mammal.\n\nBody farms are outdoor laboratories where experiments take place to investigate the changes that take place after death in a range of conditions. Body farms use the bodies of pigs or donated human bodies.\n\nThe effects of factors such as temperature, moisture and position of the body on the rate of decomposition can be studied.\n\n**Describe the changes that occur inside a body in the first week after death.**",
+        "marks": 3,
+        "think": [
+          "What happens to body temperature once respiration stops?",
+          "What happens to the muscles in the first day or so?",
+          "Who digests the tissues: the body's own enzymes, then bacteria. What do you see?"
+        ],
+        "answer_points": [
+          "Body **temperature falls** (algor mortis).",
+          "Muscles stiffen: **rigor mortis**.",
+          "**Autolysis**: cells are broken down by the body's own enzymes.",
+          "**Putrefaction**: bacteria cause discolouration and **bloating** with gas."
+        ],
+        "tip": "Three marks from four changes. \"Breakdown of tissues by enzymes\" is accepted for autolysis, and \"build-up of gases\" for putrefaction."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Carbon dioxide and time of death",
+          "stop": { "emoji": "🕵️", "word": "Carbon and forensics" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop covers two uses of what you know about decomposition: cutting the carbon dioxide in the air, and working out when a mammal died."
+            },
+            { "type": "subheading", "text": "Using the carbon cycle" },
+            {
+              "type": "rows",
               "items": [
-                "Knowledge of the carbon cycle can reduce atmospheric carbon dioxide: protect forests and peat bogs, plant new forests, and use biofuels in place of fossil fuels.",
-                "**Time of death** of a mammal can be worked out from the extent of decomposition, the stage of succession on the body, forensic entomology, body temperature and muscle contraction.",
-                "The body cools after death, and the temperature drop shows how long ago it died.",
-                "**Rigor mortis**, the stiffening of muscles, starts a few hours after death and later passes. The degree of contraction gives an estimate of time.",
-                "Forensic entomology uses the stage of the life cycle of insects, such as blowfly larvae, found on the body.",
-                "Different species colonise a body in a set order as it decomposes, which is a succession."
+                { "emoji": "🌲", "lead": "Plant trees:", "text": "growing forests fix carbon dioxide by photosynthesis and store it as wood: a **carbon sink**." },
+                { "emoji": "🟫", "lead": "Protect peat and seagrass:", "text": "their dead matter decomposes very slowly, so the carbon stays stored. Draining or burning them releases it." },
+                { "emoji": "🌾", "lead": "Biofuels:", "text": "burning a fuel grown this year releases about the carbon dioxide it took in while growing, if new plants replace it. It is close to **carbon neutral**." },
+                { "emoji": "⛽", "lead": "Burn fewer fossil fuels:", "text": "their carbon was taken out of the air millions of years ago, so burning them adds new carbon dioxide." }
               ]
+            },
+            { "type": "subheading", "text": "Time of death" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🌡️", "lead": "Body temperature:", "text": "with no respiration, the body cools steadily until it matches its surroundings. Useful in the first day or so." },
+                { "emoji": "💪", "lead": "Rigor mortis:", "text": "a few hours after death **ATP runs out**, so myosin heads can't detach from actin and the muscles stiffen. It wears off after a day or two as the proteins break down." },
+                { "emoji": "🫧", "lead": "Extent of decomposition:", "text": "first **autolysis**, the body's own enzymes digesting its cells; then **putrefaction**, as bacteria cause discolouration and bloating with gas; finally only the skeleton is left." },
+                { "emoji": "🪰", "lead": "Forensic entomology:", "text": "blowflies lay eggs on a body within hours. The **stage and size of the larvae** show how long ago, once temperature is allowed for." },
+                { "emoji": "🪲", "lead": "Succession:", "text": "different insect species arrive in a set order as the body changes, so the species present show the stage reached." }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Every one of these depends on temperature, moisture and where the body lies, so each gives an estimate, not an exact time."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why do the muscles stiffen a few hours after death?",
+              "options": ["ATP runs out, so myosin stays bound to actin", "Bacteria digest the muscle proteins", "The body temperature rises"],
+              "answer": 0,
+              "right": "Right. Myosin needs ATP to let go of actin, and with no respiration there is no ATP.",
+              "wrong": "Not quite. What does a myosin head need in order to detach from actin?"
             }
           ]
         }
       ]
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 6.3.1c"
-      ],
+      "spec_codes": ["OCR 6.3.1c"],
+      "worked_example": {
+        "exemplar_id": "2b0db897-7d03-492b-85b5-f033b134ed22",
+        "source": "OCR jun 2023, Paper 2, Q21(b)",
+        "question": "The element nitrogen is recycled within ecosystems.\n\n**Use your knowledge of the nitrogen cycle to suggest and explain why plants do not grow well in soil with a low oxygen content.**",
+        "marks": 2,
+        "think": [
+          "Which bacteria thrive where there is little oxygen?",
+          "What do they do to the nitrate the plant needs?"
+        ],
+        "answer_points": [
+          "Low oxygen favours **denitrifying bacteria**, so denitrification increases (or nitrification decreases).",
+          "**Nitrate** is turned into **nitrogen gas**, so less is available to the plant."
+        ],
+        "tip": "Say what happens to the nitrate: turned into nitrogen gas and lost, so the plant can't make amino acids."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Named bacteria, and carbon in rocks and oceans",
+          "stop": { "emoji": "🔬", "word": "Names and rocks" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop covers the bacteria you must name in the nitrogen cycle, and the physical and chemical parts of the carbon cycle."
+            },
+            { "type": "subheading", "text": "Named bacteria" },
+            {
+              "type": "rows",
               "items": [
-                "Know the named microorganisms in the nitrogen cycle: Azotobacter (free-living nitrogen fixer), Rhizobium (nitrogen fixer in nodules), Nitrosomonas (ammonium to nitrite) and Nitrobacter (nitrite to nitrate).",
-                "Know the role of decomposers in recycling nutrients."
+                { "emoji": "🫘", "lead": "Rhizobium:", "text": "fixes nitrogen inside the **root nodules** of legumes, in a mutualistic partnership." },
+                { "emoji": "🟤", "lead": "Azotobacter:", "text": "fixes nitrogen while living **free in the soil**." },
+                { "emoji": "1️⃣", "lead": "Nitrosomonas:", "text": "oxidises **ammonium to nitrite**." },
+                { "emoji": "2️⃣", "lead": "Nitrobacter:", "text": "oxidises **nitrite to nitrate**." }
               ]
+            },
+            { "type": "subheading", "text": "Physical and chemical effects on carbon" },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🌊", "lead": "Oceans:", "text": "carbon dioxide dissolves in sea water, and comes back out as the water warms." },
+                { "emoji": "🐚", "lead": "Shells to rock:", "text": "sea creatures build shells of **calcium carbonate**; on the sea bed these form **limestone** over millions of years." },
+                { "emoji": "🌋", "lead": "Volcanoes and weathering", "text": "release carbon dioxide from rocks." },
+                { "emoji": "⛏️", "lead": "Fossil fuels", "text": "form when buried remains are heated and squeezed over millions of years, locking carbon away until it is burned." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which named bacterium fixes nitrogen without living in a plant?",
+              "options": ["Azotobacter", "Rhizobium", "Nitrosomonas"],
+              "answer": 0,
+              "right": "Right. Azotobacter is free-living in the soil.",
+              "wrong": "Not quite. One fixer lives in root nodules; the other lives freely. Which is which?"
             }
           ]
         }
@@ -232,8 +476,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "beef33dc-c013-449d-bf21-a5f7afaa7fa7",
       "3f097ccd-2f07-48ba-9851-6d37a5f4dac2",
@@ -244,8 +490,10 @@
       "7bb21e99-38f3-4c92-b5d5-96b984bebbc3",
       "87c05225-feb3-487e-be32-3413d49f7625"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "510267ba-e5f6-4ac1-a2ea-cc12645e03ca",
+      "1f8e8408-8274-441c-b9e9-4879a1d20a50",
+      "2b0db897-7d03-492b-85b5-f033b134ed22"
+    ]
   }
 }

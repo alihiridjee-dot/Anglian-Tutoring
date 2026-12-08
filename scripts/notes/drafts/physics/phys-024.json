@@ -3,142 +3,202 @@
   "concept_id": "phys-024",
   "subject": "physics",
   "title": "Required practical: density",
-  "key_idea": "To find a density, measure the mass and the volume, then divide. Find the volume of a regular solid from its dimensions and of an irregular solid by displacement. Repeat the readings and take a mean.",
+  "key_idea": "Find a density by measuring **mass** and **volume**, then dividing. A regular solid's volume comes from a ruler. An irregular solid's comes from **displacement** in a measuring cylinder or eureka can. A liquid's mass is the full minus the empty reading.",
   "sections": [
     {
-      "heading": "Measuring mass and volume",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Measure two things"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Every density method has two measurements: the mass and the volume. This section covers how to measure each one for a regular solid, an irregular solid and a liquid."
+          "text": "In this practical you find the density of solids and liquids. Every method comes down to two measurements, **mass** and **volume**, and one division."
         },
         {
           "type": "equation",
-          "label": "Density",
-          "formula": "density = mass ÷ volume    (ρ = m ÷ V)",
+          "label": "density = mass ÷ volume",
+          "formula": "ρ = m ÷ V",
           "arrows": [
             {
               "point": "ρ",
-              "label": "Density (kg/m³ or g/cm³)"
+              "label": "Density (g/cm³ or kg/m³)"
             },
             {
               "point": "m",
-              "in": "m ÷ V",
-              "label": "Mass (kg or g)"
+              "label": "Mass (g or kg)"
             },
             {
               "point": "V",
-              "label": "Volume (m³ or cm³)"
+              "label": "Volume (cm³ or m³)"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "In the lab, masses come out in g and volumes in cm³, so densities come out in g/cm³. Multiply by 1000 for kg/m³."
+        },
+        {
+          "type": "definitions",
           "items": [
-            "Mass: use a top pan balance for every solid.",
-            "Mass of a liquid: measure the mass of the empty container, then the container with the liquid, and subtract. Or zero the balance with the empty container on it."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Volume of a regular solid"
-        },
-        {
-          "type": "equation",
-          "label": "Volume of a cuboid or cube",
-          "formula": "volume = length × width × height    (V = l × w × h)",
-          "arrows": [
             {
-              "point": "V",
-              "label": "Volume (cm³)"
+              "term": "Displacement",
+              "meaning": "An object put under water pushes aside its own volume of water."
             },
             {
-              "point": "l",
-              "in": "l × w",
-              "label": "Length (cm)"
+              "term": "Meniscus",
+              "meaning": "The curved surface of water in a measuring cylinder. Read from the bottom of the curve."
             },
             {
-              "point": "w",
-              "in": "w × h",
-              "label": "Width (cm)"
+              "term": "Parallax error",
+              "meaning": "A wrong reading from looking at a scale at an angle instead of straight on."
             },
             {
-              "point": "h",
-              "in": "× h)",
-              "label": "Height (cm)"
+              "term": "Resolution",
+              "meaning": "The smallest change an instrument can show, such as 1 cm³ or 0.01 g."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Measure each dimension with a ruler, a micrometer or Vernier callipers.",
-            "A micrometer has a smaller resolution than a metre rule, so it gives a more accurate width."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "explorer",
+            "alt": "The apparatus for the density practical. Tap each piece to see what it is for.",
+            "prompt": "Tap a piece of apparatus.",
+            "parts": [
+              {
+                "name": "Top pan balance",
+                "detail": "Measures mass in g. Zero it before use, on a level bench."
+              },
+              {
+                "name": "Ruler or vernier callipers",
+                "detail": "Measures the length, width and height of a regular solid. Callipers have a smaller resolution, so they suit small objects."
+              },
+              {
+                "name": "Measuring cylinder",
+                "detail": "Measures a volume of liquid in cm³. Read it at eye level, at the bottom of the meniscus."
+              },
+              {
+                "name": "Eureka can",
+                "detail": "A can with a spout. Filled to the spout, it pours out exactly the volume of water an object pushes aside."
+              },
+              {
+                "name": "Thread",
+                "detail": "Lowers an object gently into water, so it doesn't splash."
+              }
+            ]
+          }
         },
         {
-          "type": "subheading",
-          "text": "Volume of an irregular solid"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Use a displacement method. The object pushes aside its own volume of water.",
-            "Measuring cylinder: volume of object = final volume − initial volume.",
-            "Displacement (eureka) can: fill the can to the spout, put the object in, collect the displaced water and measure its volume in a measuring cylinder.",
-            "For a very small object, add several identical objects together. Divide the change in volume by the number of objects."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Volume of a liquid"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Pour the liquid into a measuring cylinder.",
-            "Read the volume with your eye level with the bottom of the meniscus."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Density = mass ÷ volume. Measure both.",
-            "Regular solid: calculate the volume from its dimensions. Irregular solid: use displacement.",
-            "Small objects: use several and divide the volume by the number."
-          ]
+          "type": "quick-check",
+          "q": "Which two quantities do you measure to find a density?",
+          "options": [
+            "Mass and volume",
+            "Mass and weight",
+            "Volume and temperature"
+          ],
+          "answer": 0,
+          "right": "Right. Then density = mass ÷ volume.",
+          "wrong": "Not quite. Look at the equation: what goes on the top and the bottom?"
         }
       ]
     },
     {
-      "heading": "Method for an irregular solid",
+      "heading": "A regular solid",
+      "stop": {
+        "emoji": "📐",
+        "word": "Ruler and balance"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This is the standard method for a rock or other irregular solid that sinks in water."
+          "text": "A regular solid, such as a cuboid, has straight sides. You can work out its volume from its measurements."
         },
         {
           "type": "steps",
           "items": [
             {
               "lead": "Measure the mass.",
-              "text": "Use a top pan balance."
+              "text": "Put the block on a zeroed top pan balance and record the mass in g."
             },
             {
-              "lead": "Part fill a measuring cylinder with water.",
-              "text": "Record the initial volume."
+              "lead": "Measure each side.",
+              "text": "Use a ruler, or vernier callipers or a micrometer for a small block. Measure each side in a few places and take the mean.",
+              "why": "Sides are never perfectly even, so a mean is closer to the true value."
             },
             {
-              "lead": "Place the object in the water.",
-              "text": "Record the final volume."
+              "lead": "Work out the volume.",
+              "text": "V = length × width × height, in cm³."
             },
             {
-              "lead": "Find the volume.",
-              "text": "Volume of object = final volume − initial volume."
+              "lead": "Work out the density.",
+              "text": "ρ = m ÷ V, in g/cm³."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A block measures **3.0 cm × 2.0 cm × 2.0 cm** and has a mass of **31.2 g**.",
+            "V = 3.0 × 2.0 × 2.0 = 12 cm³",
+            "ρ = 31.2 ÷ 12 = **2.6 g/cm³**, which is 2600 kg/m³"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A cube has sides of 3.0 cm. What is its volume?",
+          "options": [
+            "27 cm³",
+            "9.0 cm³",
+            "18 cm³"
+          ],
+          "answer": 0,
+          "right": "Yes. 3.0 × 3.0 × 3.0 = 27 cm³.",
+          "wrong": "Not quite. Multiply all three sides together."
+        }
+      ]
+    },
+    {
+      "heading": "An irregular solid",
+      "stop": {
+        "emoji": "🪨",
+        "word": "Sink and read"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A stone has no straight sides to measure. So you find its volume by **displacement**: sink it in water and see how much water it pushes aside."
+        },
+        {
+          "type": "subheading",
+          "text": "With a measuring cylinder"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Measure the mass first.",
+              "text": "Use a zeroed top pan balance.",
+              "why": "The stone is still dry. A wet stone would read heavier."
             },
             {
-              "lead": "Calculate the density.",
-              "text": "Use density = mass ÷ volume."
+              "lead": "Part fill a measuring cylinder.",
+              "text": "Add enough water to cover the stone. Record the starting volume.",
+              "why": "The stone must be fully under water, or part of its volume is missed."
+            },
+            {
+              "lead": "Lower the stone in on a thread.",
+              "text": "Record the new water level.",
+              "why": "Lowering it gently stops water splashing out."
+            },
+            {
+              "lead": "Subtract.",
+              "text": "Volume of stone = new reading − starting reading."
+            },
+            {
+              "lead": "Divide.",
+              "text": "Density = mass ÷ volume."
             }
           ]
         },
@@ -146,8 +206,8 @@
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Before: initial volume 50 cm³",
-            "alt": "A measuring cylinder of water read at the bottom of the meniscus: 50 cm³. This is the initial volume, before the object goes in.",
+            "title": "Before: 40 cm³",
+            "alt": "A measuring cylinder of water read at the bottom of the meniscus: 40 cm³. This is the starting volume, before the stone goes in.",
             "brief": {
               "kind": "scale-reading",
               "instrument": "measuring-cylinder",
@@ -155,7 +215,9 @@
               "max": 100,
               "step": 10,
               "minor": 5,
-              "readings": [50],
+              "readings": [
+                40
+              ],
               "unit": "cm³"
             }
           }
@@ -164,8 +226,8 @@
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "After: final volume 68 cm³",
-            "alt": "The same measuring cylinder with the object in the water: the level now reads 68 cm³. The volume of the object is 68 − 50 = 18 cm³.",
+            "title": "After: 58 cm³",
+            "alt": "The same measuring cylinder with the stone under the water: the level now reads 58 cm³. The volume of the stone is 58 − 40 = 18 cm³.",
             "brief": {
               "kind": "scale-reading",
               "instrument": "measuring-cylinder",
@@ -173,23 +235,51 @@
               "max": 100,
               "step": 10,
               "minor": 5,
-              "readings": [68],
+              "readings": [
+                58
+              ],
               "unit": "cm³"
             }
           }
         },
         {
+          "type": "paragraph",
+          "text": "The stone's volume is 58 − 40 = 18 cm³. If it has a mass of 45 g, its density is 45 ÷ 18 = 2.5 g/cm³."
+        },
+        {
+          "type": "subheading",
+          "text": "With a eureka can"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Fill to the spout.",
+              "text": "Pour water in until it just starts to drip out. Wait for the dripping to stop.",
+              "why": "Then any water that comes out later was pushed out by the object."
+            },
+            {
+              "lead": "Put a measuring cylinder under the spout.",
+              "text": "Lower the object in gently until it is fully under water."
+            },
+            {
+              "lead": "Collect every drop.",
+              "text": "The water collected has the same volume as the object."
+            }
+          ]
+        },
+        {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "Put the steps for finding the density of an irregular solid in order.",
-            "prompt": "Put the steps for finding the density of an irregular solid in order.",
+            "alt": "Put the steps for finding the density of a stone with a measuring cylinder in order.",
+            "prompt": "Put the steps in order.",
             "steps": [
-              "Measure the mass of the object with a balance",
-              "Part fill a measuring cylinder with water and record the initial volume",
-              "Place the object in the water and record the final volume",
-              "Subtract the initial volume from the final volume to find the volume of the object",
-              "Calculate the density using density = mass ÷ volume"
+              "Measure the mass of the dry stone on a balance",
+              "Part fill a measuring cylinder and record the water level",
+              "Lower the stone in on a thread and record the new level",
+              "Subtract the two readings to find the stone's volume",
+              "Divide the mass by the volume"
             ]
           }
         },
@@ -197,155 +287,339 @@
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the density of an irregular solid from its mass and the water levels before and after.",
-            "question": "A solid has a mass of {m} g. It is placed in a measuring cylinder containing 50 cm³ of water. The water level rises to {f} cm³. Calculate the density of the solid in g/cm³.",
+            "alt": "Calculate the density of an object from its mass and the water levels before and after it goes in.",
+            "question": "An object that sinks has a mass of {m} g. A measuring cylinder holds {i} cm³ of water. With the object in, the level reads {f} cm³. Calculate the density of the object.",
             "variables": [
               {
                 "id": "m",
-                "min": 40,
-                "max": 110,
+                "min": 80,
+                "max": 160,
                 "step": 10
               },
               {
+                "id": "i",
+                "min": 20,
+                "max": 40,
+                "step": 5
+              },
+              {
                 "id": "f",
-                "min": 60,
-                "max": 80,
+                "min": 55,
+                "max": 90,
                 "step": 5
               }
             ],
             "answer": {
-              "formula": "m / (f - 50)",
+              "formula": "m / (f - i)",
               "unit": "g/cm³",
-              "decimals": 2
+              "decimals": 2,
+              "tolerance_percent": 1
             },
             "working": [
-              "Volume of solid = final volume − initial volume = {f} − 50 cm³.",
+              "Volume = {f} − {i} cm³",
               "density = mass ÷ volume",
-              "density = {m} ÷ ({f} − 50)",
+              "density = {m} ÷ ({f} − {i})",
               "density = {answer} g/cm³"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Mass first, then the volume by displacement, then divide.",
-            "The volume of the object is the change in water level, not the final reading."
-          ]
+          "type": "quick-check",
+          "q": "The water level goes from 35 cm³ to 52 cm³ when an object is added. What is its volume?",
+          "options": [
+            "17 cm³",
+            "52 cm³",
+            "87 cm³"
+          ],
+          "answer": 0,
+          "right": "Right. 52 − 35 = 17 cm³.",
+          "wrong": "Not quite. The object's volume is the rise in the level, not the final reading."
         }
       ]
     },
     {
-      "heading": "Accuracy and errors",
+      "heading": "A liquid",
+      "stop": {
+        "emoji": "🧪",
+        "word": "Weigh the liquid"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Good results need careful reading and repeats. This section covers the main sources of error and how to reduce them."
+          "text": "For a liquid, the measuring cylinder gives the volume directly. The trick is finding the mass of the liquid alone."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Weigh the empty cylinder.",
+              "text": "Or put it on the balance and press zero (tare).",
+              "why": "Then you can take the cylinder's mass away, leaving just the liquid's."
+            },
+            {
+              "lead": "Pour in the liquid.",
+              "text": "Read the volume at eye level, at the bottom of the meniscus.",
+              "why": "Reading at an angle gives a parallax error."
+            },
+            {
+              "lead": "Weigh again.",
+              "text": "Mass of liquid = full reading − empty reading."
+            },
+            {
+              "lead": "Divide.",
+              "text": "Density = mass of liquid ÷ volume."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Empty cylinder: **72.0 g**. With **50.0 cm³** of oil: **118.0 g**.",
+            "Mass of oil = 118.0 − 72.0 = 46.0 g",
+            "ρ = 46.0 ÷ 50.0 = **0.92 g/cm³**"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why zero the balance with the empty cylinder on it?",
+          "options": [
+            "So the reading is the mass of the liquid alone",
+            "So the liquid doesn't spill",
+            "So the volume reads correctly"
+          ],
+          "answer": 0,
+          "right": "Yes. Zeroing takes away the cylinder's mass for you.",
+          "wrong": "Not quite. What would the reading include if you didn't?"
+        }
+      ]
+    },
+    {
+      "heading": "Variables and errors",
+      "stop": {
+        "emoji": "🎯",
+        "word": "Get it right"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers what you measure, what you keep the same, and how to make the results more accurate."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📏",
+              "lead": "You measure:",
+              "text": "the **mass** and the **volume** of each sample."
+            },
+            {
+              "emoji": "🧮",
+              "lead": "You calculate:",
+              "text": "the **density**, from mass ÷ volume."
+            },
+            {
+              "emoji": "🔒",
+              "lead": "You keep the same:",
+              "text": "the same zeroed balance and measuring cylinder, and dry samples weighed before they go in water."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Sources of error and fixes"
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Reading the cylinder from above or below",
+              "right": "Eye level with the bottom of the meniscus: no parallax error"
+            },
+            {
+              "wrong": "Eureka can not filled to the spout, or drips not collected",
+              "right": "Fill until it drips, wait, then collect every drop"
+            },
+            {
+              "wrong": "Splashing, or the object not fully under water",
+              "right": "Lower it gently on a thread until it is fully covered"
+            },
+            {
+              "wrong": "A tiny object that barely moves the water level",
+              "right": "Use several identical objects together, then divide by the number"
+            }
+          ]
         },
         {
           "type": "list",
           "items": [
-            "Read a measuring cylinder with your eye level with the water, to avoid a parallax error.",
-            "In a displacement can, fill the water to the spout before the object goes in. Collect all of the displaced water.",
-            "Use equipment with a smaller resolution, such as a micrometer rather than a metre rule.",
-            "Use a balance that reads to more decimal places, and zero it with the empty container on it.",
-            "Use a larger volume of liquid, or a measuring cylinder with smaller divisions.",
-            "Repeat the measurements and calculate a mean. This reduces the effect of random errors and helps to identify anomalies."
+            "A measuring cylinder with smaller divisions, or a balance with more decimal places, has a smaller **resolution**, so readings are more precise.",
+            "A bigger volume of liquid makes a reading error a smaller fraction of the total.",
+            "Repeat each measurement and take a mean. This reduces the effect of random errors and shows up anomalies."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Eye level with the scale, and the water level at the spout, reduce errors in the volume.",
-            "A smaller resolution means a more accurate measurement.",
-            "Repeating and finding a mean reduces the effect of random errors."
-          ]
+          "type": "tip",
+          "text": "When a question asks how to make a result **more accurate**, name a specific step, such as reading at eye level or using a cylinder with smaller divisions. Some mark schemes give no mark for \"repeat and take a mean\", though others accept it, so never give it as your only improvement."
+        },
+        {
+          "type": "quick-check",
+          "q": "A student reads a measuring cylinder looking down from above the water. What kind of error is this?",
+          "options": [
+            "Parallax error",
+            "Zero error",
+            "No error"
+          ],
+          "answer": 0,
+          "right": "Right. Viewing at an angle makes the level seem to be in the wrong place on the scale.",
+          "wrong": "Not quite. Think about the angle you look from."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe how to find the volume of a small stone using a measuring cylinder.",
-      "a": "Part fill a measuring cylinder with water and record the initial volume. Place the stone in the water and record the final volume. Volume of stone = final volume − initial volume.",
-      "marks": 3
+      "q": "A plastic cuboid measures 4.0 cm × 2.5 cm × 2.0 cm and has a mass of 24 g. Calculate its density.",
+      "a": "V = 4.0 × 2.5 × 2.0 = 20 cm³. ρ = 24 ÷ 20 = 1.2 g/cm³.",
+      "marks": 3,
+      "points": [
+        "V = 4.0 × 2.5 × 2.0 = **20 cm³**",
+        "ρ = 24 ÷ 20",
+        "= **1.2 g/cm³**"
+      ]
     },
     {
-      "q": "A student wants an accurate volume for one very small coin. How can displacement be used?",
-      "a": "Add several identical coins to the measuring cylinder. Measure the change in water level and divide by the number of coins.",
-      "marks": 2
+      "q": "An empty beaker has a mass of 85.0 g. With 40.0 cm³ of a liquid in it, the mass is 117.2 g. Calculate the density of the liquid.",
+      "a": "Mass of liquid = 117.2 − 85.0 = 32.2 g. ρ = 32.2 ÷ 40.0 = 0.805 g/cm³, about 0.81 g/cm³.",
+      "marks": 3,
+      "points": [
+        "Mass of liquid = **32.2 g**",
+        "ρ = 32.2 ÷ 40.0",
+        "= **0.81 g/cm³** (0.805)"
+      ]
     },
     {
-      "q": "A rock has a mass of 90 g. The water level rises from 50 cm³ to 80 cm³ when it is added. Calculate the density.",
-      "a": "Volume = 80 − 50 = 30 cm³. Density = 90 ÷ 30 = 3.0 g/cm³.",
-      "marks": 3
+      "q": "A student uses a eureka can. The volume of water she collects is smaller than the object's real volume. Give two possible reasons.",
+      "a": "Any two: the can was not filled to the spout; some drips were not collected; the object was not fully under water; water splashed out.",
+      "marks": 2,
+      "points": [
+        "Can **not filled to the spout**, or drips not collected",
+        "Object **not fully submerged**, or water splashed out"
+      ]
+    },
+    {
+      "q": "Explain why measuring 100 cm³ of a liquid gives a more accurate density than measuring 10 cm³ in the same cylinder.",
+      "a": "The reading error is the same size, about one division, for both volumes. It is a much smaller fraction of 100 cm³ than of 10 cm³, so the density is more accurate.",
+      "marks": 2,
+      "points": [
+        "The reading error is the **same size** for both",
+        "It is a **smaller fraction** of the bigger volume"
+      ]
+    },
+    {
+      "q": "A student has a metal cube and a small brass key. State how she should find the volume of each.",
+      "a": "Cube: measure its sides with a ruler or callipers and multiply length × width × height. Key: displacement, sinking it in a measuring cylinder or eureka can and measuring the water it pushes aside.",
+      "marks": 2,
+      "points": [
+        "Cube: measure the sides and use **length × width × height**",
+        "Key: **displacement** in a measuring cylinder or eureka can"
+      ]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": ["AQA 4.3.1.1", "AQA T 6.3.1.1"],
+      "spec_codes": [
+        "AQA 4.3.1.1",
+        "AQA T 6.3.1.1"
+      ],
       "worked_example": {
         "exemplar_id": "5211ea3c-3275-4a60-98ca-edfc7294b871",
         "source": "AQA jun 2022, Paper 1 (F), Q10.1",
-        "question": "To help identify the type of rock, a student took measurements to determine its density. Describe a method the student could use to determine the density of the rock.",
+        "question": "To help identify the type of rock, a student took measurements to determine its density.\n\n**Describe a method the student could use to determine the density of the rock.**",
         "marks": 6,
-        "answer_points": [
-          "measure the mass using a balance",
-          "part fill a measuring cylinder with water and measure the initial volume",
-          "place the rock in the water and measure the final volume",
-          "volume of rock = final volume − initial volume",
-          "use mass and volume to calculate the density",
-          "use density = mass ÷ volume"
+        "think": [
+          "A rock is irregular, so the volume comes from displacement.",
+          "Mass first, on a balance.",
+          "Then the water levels before and after, and subtract.",
+          "End with the equation."
         ],
-        "tip": "Marks are for a valid method with all key steps in a logical order. A displacement can with the displaced water collected in a measuring cylinder also scores."
+        "answer_points": [
+          "Measure the mass of the rock using a balance.",
+          "Part fill a measuring cylinder with water and record the starting volume.",
+          "Place the rock in the water and record the final volume.",
+          "Volume of rock = final volume − starting volume.",
+          "(Or: fill a eureka can to the spout, put the rock in, and measure the displaced water in a measuring cylinder.)",
+          "Density = mass ÷ volume."
+        ],
+        "tip": "Full marks need every key step in a sensible order. Either the measuring cylinder or the eureka can method scores."
       }
     },
     "edexcel": {
-      "spec_codes": ["EDEX 14.3"],
+      "spec_codes": [
+        "EDEX 14.3"
+      ],
       "worked_example": {
         "exemplar_id": "b5ba045f-13af-4d86-914e-7f6194bc0108",
         "source": "EDEXCEL jun 2019, Paper 2 (H), Q7(a)",
-        "question": "A student measures the density of glass. The student has a bag of marbles, all made from the same type of glass, a weighing balance and a plastic measuring cylinder containing water. Describe how the student could find, as accurately as possible, the density of the glass used for the marbles.",
+        "question": "A student measures the density of glass. The student has:\n\n− a bag of marbles, all made from the same type of glass\n\n− a weighing balance\n\n− a plastic measuring cylinder containing water\n\n**Describe how the student could find, as accurately as possible, the density of the glass used for the marbles.**",
         "marks": 4,
-        "answer_points": [
-          "find the mass of the marble(s) with the balance",
-          "put the marble(s) into the water and measure the change in water level",
-          "divide the mass by the volume (density = mass ÷ volume)",
-          "a suitable idea to improve accuracy, such as using several marbles, or reading the water at eye level"
+        "think": [
+          "What does the balance give you, and what does the cylinder give you?",
+          "How do you get the marbles' volume from the water level?",
+          "Then divide.",
+          "\"As accurately as possible\": what specific step helps?"
         ],
-        "tip": "The fourth mark needs a specific improvement. Repeating and averaging is ignored."
+        "answer_points": [
+          "Find the mass of the marble or marbles with the balance.",
+          "Put the marbles into the water and measure the change in water level.",
+          "Divide the mass by the volume: density = mass ÷ volume.",
+          "An accuracy step, such as using several marbles at once, or reading the water level at eye level."
+        ],
+        "tip": "The fourth mark needs a specific improvement. This scheme ignores \"repeat and take an average\"."
       }
     },
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 1.4.2"],
+      "spec_codes": [
+        "CAIE 1.4.2"
+      ],
       "worked_example": {
         "exemplar_id": "04ec1add-7a45-4cf7-819c-d1817dd4e548",
         "source": "CAMBRIDGE nov 2023, Paper 43, Q1(b)(i)",
-        "question": "Describe a method to measure the volume of an irregularly shaped solid object.",
+        "question": "An irregularly shaped solid object has a density of 2.7 g/cm³.\n\n**Describe a method to measure the volume of the irregularly shaped solid object.**",
         "marks": 2,
+        "think": [
+          "The object is irregular, so use displacement.",
+          "Two readings, then the difference."
+        ],
         "answer_points": [
-          "Measure the volume of water in a measuring cylinder, then immerse the object in it",
-          "Subtract the starting volume from the new volume to find the volume of the object",
-          "(Alternative) Fill a displacement can with water, immerse the object and measure the volume of water displaced"
+          "Measure the volume of water in a measuring cylinder, then put the object fully under the water.",
+          "Subtract the starting volume from the new volume.",
+          "(Or: fill a displacement can, put the object in, and measure the volume of water pushed out.)"
         ],
         "tip": "Either method scores both marks."
       }
     },
     "edexcel_igcse": {
-      "spec_codes": ["IGCSE 5.4"],
+      "spec_codes": [
+        "IGCSE 5.4"
+      ],
       "worked_example": {
         "exemplar_id": "61a7ad6d-195f-4b54-bd60-eed1695934f7",
         "source": "EDEXCEL jun 2024, Paper 1 (PR), Q5(a)",
-        "question": "A student needs to determine the density of some small rocks that appear to all be made of the same material. The student decides to measure the mass and the volume of each rock. Describe a method the student could use to accurately determine the mass and the volume of each rock.",
+        "question": "A student needs to determine the density of some small rocks that appear to all be made of the same material.\n\nThe student decides to measure the mass and the volume of each rock.\n\n**Describe a method the student could use to accurately determine the mass and the volume of each rock.**",
         "marks": 5,
+        "think": [
+          "Name the two instruments first.",
+          "Then the detail for the mass: zeroed, level, dry rock.",
+          "Then the detail for the volume: before and after, fully under, no spills, eye level."
+        ],
         "answer_points": [
-          "Use a balance to measure the mass",
-          "Use a measuring cylinder to measure the volume",
-          "Check that the balance reads zero before the rock is placed on it, and that it is on a level surface",
-          "Make sure the rock is dry when its mass is measured",
-          "Record the volume of water before the rock is added, and find the difference after the rock is added",
-          "Make sure the rock is fully submerged and no water is spilt",
-          "Read the measuring cylinder at eye level, at the bottom of the meniscus"
+          "Use a balance to measure the mass.",
+          "Use a measuring cylinder to measure the volume.",
+          "Check the balance reads zero and is on a level surface.",
+          "Make sure the rock is dry when you measure its mass.",
+          "Record the water level before the rock goes in, and find the difference after.",
+          "Make sure the rock is fully under water and no water is spilt.",
+          "Read the measuring cylinder at eye level, at the bottom of the meniscus."
         ],
         "tip": "Two marks are for the balance and the measuring cylinder. The other three are for any three of the detail points."
       }
@@ -353,8 +627,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "bd41094a-c05e-47a3-b02a-5fc869c893cd",
       "4b04e177-b7df-48ce-a00d-8f731a9df7fd",
@@ -365,8 +641,6 @@
       "b5ba045f-13af-4d86-914e-7f6194bc0108",
       "04ec1add-7a45-4cf7-819c-d1817dd4e548",
       "61a7ad6d-195f-4b54-bd60-eed1695934f7"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    ]
   }
 }

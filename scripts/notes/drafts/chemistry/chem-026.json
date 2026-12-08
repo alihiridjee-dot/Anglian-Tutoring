@@ -3,250 +3,340 @@
   "concept_id": "chem-026",
   "subject": "chemistry",
   "title": "Nanoparticles",
-  "key_idea": "Nanoparticles are 1 to 100 nm across, only a few hundred atoms. They have a very high surface area to volume ratio, so they behave differently from the same material in bulk and smaller amounts are needed. They have many uses, but their long-term risks are not yet known.",
+  "key_idea": "Nanoparticles are **1 to 100 nm** across, only a few hundred atoms. They have a very high **surface area to volume ratio**, so they behave differently from the same material in bulk and less is needed. Their long-term risks are not yet known.",
   "sections": [
     {
-      "heading": "How small is a nanoparticle?",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This topic is for separate science chemistry only. Nanoparticles sit between molecules and everyday dust. This section covers their size and how to convert it."
+          "text": "(Chemistry only) This topic is for separate chemistry. Nanoparticles are tiny clumps of a few hundred atoms. Being so small gives them useful new properties, and some possible risks."
         },
+        {
+          "type": "analogy",
+          "text": "Think of a block of cheese. Grate it, and the same cheese now has far more surface. It melts much faster on toast.",
+          "map": [
+            { "emoji": "🧀", "lead": "The whole block", "text": "is the material in bulk." },
+            { "emoji": "🧂", "lead": "The grated bits", "text": "are nanoparticles: the same stuff, cut very small." },
+            { "emoji": "🔥", "lead": "Melting faster", "text": "is a new property that comes from all that extra surface." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Nanometre (nm)",
-              "meaning": "One billionth of a metre, 1 × 10⁻⁹ m."
-            },
-            {
-              "term": "Nanoparticle",
-              "meaning": "A particle 1 to 100 nm across, of the order of a few hundred atoms."
-            },
-            {
-              "term": "Nanoscience",
-              "meaning": "The study of structures that are 1 to 100 nm in size."
-            }
+            { "term": "Nanometre (nm)", "meaning": "One billionth of a metre: 1 nm = 1 × 10⁻⁹ m." },
+            { "term": "Nanoparticle", "meaning": "A particle 1 to 100 nm across, of the order of a few hundred atoms." },
+            { "term": "Nanoscience", "meaning": "The study of structures 1 to 100 nm in size." },
+            { "term": "Bulk material", "meaning": "The same substance in ordinary-sized pieces." }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Type of particle", "Diameter", "In metres"],
-          "rows": [
-            ["Nanoparticle", "1 to 100 nm", "1 × 10⁻⁹ m to 1 × 10⁻⁷ m"],
-            ["Fine particle (PM2.5)", "100 to 2500 nm", "1 × 10⁻⁷ m to 2.5 × 10⁻⁶ m"],
-            ["Coarse particle (PM10, dust)", "2500 to 10 000 nm", "2.5 × 10⁻⁶ m to 1 × 10⁻⁵ m"]
+          "type": "quick-check",
+          "q": "Which of these is a nanoparticle?",
+          "options": ["A particle 55 nm across", "A particle 0.4 nm across", "A particle 3000 nm across"],
+          "answer": 0,
+          "right": "Yes. 55 nm is inside the 1 to 100 nm range.",
+          "wrong": "Not quite. A nanoparticle is between 1 and 100 nm across."
+        }
+      ]
+    },
+    {
+      "heading": "How small is small?",
+      "stop": { "emoji": "🔬", "word": "Size it up" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop places nanoparticles on the scale of sizes, and shows how to compare two sizes."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Particles from smallest to largest: an atom about 0.1 to 0.5 nm across, a small molecule under 1 nm, a nanoparticle 1 to 100 nm, and a grain you can see, many thousands of nm.",
+            "stops": [
+              { "emoji": "⚛️", "label": "Atom: about 0.1 to 0.5 nm", "word": "Smallest" },
+              { "emoji": "💧", "label": "Small molecule: under 1 nm", "word": "Tiny" },
+              { "emoji": "🟤", "label": "Nanoparticle: 1 to 100 nm", "word": "Nano" },
+              { "emoji": "🪨", "label": "Grain you can see: many thousands of nm", "word": "Bulk" }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⚛️", "lead": "Smaller than a nanoparticle:", "text": "atoms and small molecules. A proton, inside an atom, is smaller still." },
+            { "emoji": "🟤", "lead": "A nanoparticle", "text": "is from a few times to several hundred times wider than an atom." }
+          ]
+        },
+        { "type": "subheading", "text": "Compare two sizes" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Same units", "text": "Put both sizes in nm, or both in m.", "why": "You can only divide like with like." },
+            { "lead": "Divide", "text": "Big size ÷ small size." },
+            { "lead": "Say it", "text": "The answer is how many times larger the big one is." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A nanoparticle is 45 nm across. An atom is 0.3 nm across.",
+            "45 ÷ 0.3 = 150",
+            "The nanoparticle is 150 times wider than the atom."
           ]
         },
         {
           "type": "equation",
-          "label": "Converting nanometres to metres",
-          "formula": "size in m = size in nm × 10⁻⁹",
+          "label": "Nanometres to metres",
+          "formula": "35 nm = 3.5 × 10⁻⁸ m",
           "arrows": [
-            {
-              "point": "m",
-              "in": "in m =",
-              "label": "Metres"
-            },
-            {
-              "point": "nm",
-              "label": "Nanometres"
-            }
+            { "point": "nm", "label": "Nanometres" },
+            { "point": "10⁻⁸", "label": "Times 10⁻⁹, then tidy into standard form" }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "So 90 nm is 9.0 × 10⁻⁸ m. In order of size, smallest first: proton, atom, molecule, nanoparticle."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A nanoparticle is 1 to 100 nm across.",
-            "Nanoparticles are smaller than fine particles and much smaller than coarse particles (dust).",
-            "1 nm = 1 × 10⁻⁹ m."
-          ]
+          "type": "quick-check",
+          "q": "A nanoparticle is 36 nm across. An atom is 0.3 nm across. How many times wider is the nanoparticle?",
+          "options": ["120", "12", "1200"],
+          "answer": 0,
+          "right": "Yes. 36 ÷ 0.3 = 120.",
+          "wrong": "Not quite. Divide the big size by the small one."
         }
       ]
     },
     {
       "heading": "Surface area to volume ratio",
+      "stop": { "emoji": "🧊", "word": "Lots of surface" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Nanoparticles have a very high surface area compared with their volume. This section covers how to calculate the ratio for a cube."
-        },
-        {
-          "type": "equation",
-          "label": "Surface area of a cube",
-          "formula": "surface area = 6 × side²",
-          "arrows": [
-            {
-              "point": "surface area",
-              "label": "Surface area (nm²)"
-            },
-            {
-              "point": "side",
-              "label": "Length of one edge (nm)"
-            }
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Volume of a cube",
-          "formula": "volume = side³",
-          "arrows": [
-            {
-              "point": "volume",
-              "label": "Volume (nm³)"
-            }
-          ]
+          "text": "This stop shows how to work out the surface area to volume ratio of a cube, and why small particles have a big one."
         },
         {
           "type": "equation",
           "label": "Surface area to volume ratio",
-          "formula": "ratio = surface area ÷ volume"
+          "formula": "ratio = surface area ÷ volume",
+          "arrows": [
+            { "point": "surface area", "label": "6 × side² for a cube (nm²)" },
+            { "point": "volume", "label": "side³ for a cube (nm³)" }
+          ],
+          "where": ["A cube has 6 equal square faces."]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Surface area",
-              "text": "For a cube with sides 10 nm: 6 × 10² = 600 nm²."
-            },
-            {
-              "lead": "Volume",
-              "text": "10³ = 1000 nm³."
-            },
-            {
-              "lead": "Ratio",
-              "text": "600 ÷ 1000 = 0.6, which is 0.6 : 1 or 3 : 5."
-            }
+            "A cube nanoparticle has sides of 12 nm.",
+            "Surface area = 6 × 12² = 6 × 144 = 864 nm²",
+            "Volume = 12³ = 1728 nm³",
+            "Ratio = 864 ÷ 1728 = 0.5",
+            "As a simplest whole-number ratio, 864 : 1728 = 1 : 2"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧊", "lead": "Side 12 nm:", "text": "ratio 0.5" },
+            { "emoji": "📦", "lead": "Side 120 nm:", "text": "ratio 0.05" },
+            { "emoji": "🏠", "lead": "Side 1200 nm:", "text": "ratio 0.005" }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "So when the side gets **10 times smaller**, the surface area to volume ratio gets **10 times bigger**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "slider",
+            "alt": "Change the side of a cube-shaped particle and watch its surface area, volume and surface area to volume ratio change.",
+            "inputs": [
+              { "id": "L", "label": "Side of the cube", "unit": "nm", "min": 1, "max": 100, "step": 1, "value": 12 }
+            ],
+            "outputs": [
+              { "label": "Surface area", "unit": "nm²", "formula": "6 * L * L", "decimals": 0 },
+              { "label": "Volume", "unit": "nm³", "formula": "L * L * L", "decimals": 0 },
+              { "label": "Surface area to volume ratio", "formula": "6 / L", "decimals": 2 }
+            ]
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out the surface area to volume ratio of a cube-shaped nanoparticle.",
+            "question": "A cube-shaped nanoparticle has sides of {s} nm. Calculate its surface area to volume ratio as a single number.",
+            "variables": [{ "id": "s", "min": 11, "max": 19, "step": 2 }],
+            "answer": { "formula": "6 / s", "decimals": 2, "tolerance_percent": 2 },
+            "working": [
+              "Surface area = 6 × {s}²",
+              "Volume = {s}³",
+              "Ratio = surface area ÷ volume = {answer}"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Surface area = side²", "right": "That is one face. A cube has **6** faces: 6 × side²." },
+            { "wrong": "Ratio = volume ÷ surface area", "right": "Surface area goes **first**: surface area ÷ volume." },
+            { "wrong": "Volume in nm²", "right": "Area is in nm², volume is in **nm³**." }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Some mark schemes give no mark for a ratio written the wrong way round, such as 1 : 0.5 for this cube. Always put surface area first."
+        },
+        {
+          "type": "quick-check",
+          "q": "A cube nanoparticle has a surface area of 1350 nm² and a volume of 3375 nm³. What is its surface area to volume ratio?",
+          "options": ["0.4", "2.5", "4"],
+          "answer": 0,
+          "right": "Yes. 1350 ÷ 3375 = 0.4.",
+          "wrong": "Not quite. Which number goes on top: surface area or volume?"
+        }
+      ]
+    },
+    {
+      "heading": "Why small changes things",
+      "stop": { "emoji": "✨", "word": "New properties" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop links the high surface area to volume ratio to the uses of nanoparticles."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔍", "lead": "More at the surface:", "text": "a big share of the atoms sit on the outside, where reactions happen. So nanoparticles can behave differently from the **same material in bulk**." },
+            { "emoji": "🪶", "lead": "Less is needed:", "text": "a **smaller quantity** does the same job as ordinary-sized particles." }
+          ]
+        },
+        { "type": "subheading", "text": "Uses" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧴", "lead": "Sun creams:", "text": "titanium dioxide or zinc oxide nanoparticles block UV light. They are too small to see, so they look clear on the skin and cover it well." },
+            { "emoji": "⚗️", "lead": "Catalysts:", "text": "more surface for reactions, so a smaller mass speeds up a reaction." },
+            { "emoji": "👓", "lead": "Coatings on glasses:", "text": "a thinner scratch-resistant layer, so more light gets through." },
+            { "emoji": "🧦", "lead": "Silver in fabrics:", "text": "silver kills bacteria, which stops smells and infections." },
+            { "emoji": "💊", "lead": "Medicine:", "text": "nanoparticles can carry drugs into the body." },
+            { "emoji": "💄", "lead": "Also:", "text": "electronics, cosmetics and deodorants. New uses are a big area of research." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Silver nanoparticles are added to a wound dressing. What are they there for?",
+          "options": ["To kill bacteria", "To block UV light", "To make the dressing stronger"],
+          "answer": 0,
+          "right": "Yes. Silver kills bacteria, which helps stop infection.",
+          "wrong": "Not quite. What does silver do to bacteria?"
+        }
+      ]
+    },
+    {
+      "heading": "Possible risks",
+      "stop": { "emoji": "⚠️", "word": "Weigh it up" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why some scientists are worried about nanoparticles, and how to weigh benefits against risks."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "❓", "lead": "Unknown long term:", "text": "they are a **new technology**, so there has not been time to study their long-term effects." },
+            { "emoji": "🫁", "lead": "Getting in:", "text": "they can be breathed in, absorbed through the skin, or swallowed in food and drink." },
+            { "emoji": "🧫", "lead": "Inside the body:", "text": "they may pass through cell membranes into the blood, and could catalyse harmful reactions." },
+            { "emoji": "🌍", "lead": "In the environment:", "text": "some break down slowly and could **build up** in water, soil and living things." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "alt": "Change the side length of a cube-shaped nanoparticle and watch the surface area, volume and surface area to volume ratio change.",
-            "kind": "slider",
-            "inputs": [
-              {
-                "id": "L",
-                "max": 100,
-                "min": 1,
-                "step": 1,
-                "unit": "nm",
-                "label": "Side of the cube",
-                "value": 10
-              }
-            ],
-            "outputs": [
-              {
-                "unit": "nm²",
-                "label": "Surface area",
-                "formula": "6 * L^2",
-                "decimals": 0
-              },
-              {
-                "unit": "nm³",
-                "label": "Volume",
-                "formula": "L^3",
-                "decimals": 0
-              },
-              {
-                "label": "Surface area to volume ratio",
-                "formula": "6 * L^2 / L^3",
-                "decimals": 2
-              }
+            "kind": "sort",
+            "alt": "Sort each statement about nanoparticles into a benefit or a possible risk.",
+            "prompt": "Benefit or possible risk? Sort each statement.",
+            "groups": ["Benefit", "Possible risk"],
+            "items": [
+              { "text": "Less material does the same job", "group": 0 },
+              { "text": "Clear on the skin", "group": 0 },
+              { "text": "Speed up reactions", "group": 0 },
+              { "text": "Kill bacteria", "group": 0 },
+              { "text": "Can be breathed in", "group": 1 },
+              { "text": "Long-term effects not known", "group": 1 },
+              { "text": "May build up in rivers", "group": 1 },
+              { "text": "May pass into cells", "group": 1 }
             ]
           }
         },
         {
-          "type": "list",
-          "items": [
-            "As the side of a cube decreases by a factor of 10, the surface area to volume ratio increases by a factor of 10.",
-            "Nanoparticles may have different properties from the same material in bulk, because of their high surface area to volume ratio.",
-            "Smaller quantities are needed to be effective than for normal-sized particles."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Smaller particles have a higher surface area to volume ratio.",
-            "Surface area = 6 × side², volume = side³, then divide."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Uses and risks",
-      "blocks": [
-        {
           "type": "paragraph",
-          "text": "Nanoparticles are used in many products. This section covers some uses and the possible risks."
+          "text": "To evaluate a use, give a benefit, give a risk, then say which you think matters more and why."
         },
         {
-          "type": "table",
-          "rows": [
-            [
-              "Sun creams (titanium dioxide, zinc oxide)",
-              "Block UV light, and are transparent so they leave no white marks"
-            ],
-            [
-              "Catalysts",
-              "High surface area to volume ratio, so reactions are faster and less catalyst is needed"
-            ],
-            [
-              "Scratch-resistant coatings on glasses",
-              "A much thinner layer can be used, so more light passes through"
-            ],
-            [
-              "Socks with silver nanoparticles",
-              "Silver kills bacteria, which stops smells and infections"
-            ],
-            ["Medicine and drug delivery", "Can carry medication inside the body"],
-            ["Electronics", "Smaller devices, and better conductors"]
+          "type": "quick-check",
+          "q": "A student says: \"This cream looks clear on the skin, so its nanoparticles must be safe.\" What is wrong with this?",
+          "options": [
+            "Looking clear says nothing about what the particles do inside the body",
+            "Nanoparticles are always harmful",
+            "Clear creams contain no nanoparticles"
           ],
-          "columns": ["Use", "Why nanoparticles suit it"]
-        },
-        {
-          "type": "subheading",
-          "text": "Possible risks"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The long-term risks are not yet known, because nanoparticles are new technology.",
-            "They could be breathed in, absorbed through the skin or enter the bloodstream.",
-            "They could have toxic effects or catalyse harmful reactions in the body.",
-            "Some take a long time to break down in the environment."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Uses come from the high surface area to volume ratio or the tiny size.",
-            "The risks are mostly unknown long-term effects if they enter the body.",
-            "Evaluate a use by weighing the benefits against the risks."
-          ]
+          "answer": 0,
+          "right": "Yes. Looking clear is a benefit. Safety is a separate question, and the long-term effects are not yet known.",
+          "wrong": "Not quite. Is how a cream looks linked to what it might do in your body?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A cube-shaped nanoparticle has sides of 10 nm. Calculate its surface area to volume ratio.",
-      "a": "Surface area = 6 × 10² = 600 nm². Volume = 10³ = 1000 nm³. Ratio = 600 ÷ 1000 = 0.6.",
-      "marks": 3
+      "q": "A cube-shaped nanoparticle has sides of 25 nm. Calculate its surface area to volume ratio as a single number.",
+      "a": "Surface area = 6 × 25² = 3750 nm². Volume = 25³ = 15 625 nm³. Ratio = 3750 ÷ 15 625 = 0.24.",
+      "marks": 3,
+      "points": [
+        "Surface area = 6 × 25² = **3750 nm²**.",
+        "Volume = 25³ = **15 625 nm³**.",
+        "Ratio = 3750 ÷ 15 625 = **0.24**."
+      ]
     },
     {
-      "q": "Explain why nanoparticles are good catalysts.",
-      "a": "They have a large surface area to volume ratio, so reactions take place on more of the surface and the reaction is faster.",
-      "marks": 2
+      "q": "A cube-shaped nanoparticle has sides of 3 nm. Give its surface area : volume as the simplest whole-number ratio.",
+      "a": "Surface area = 6 × 3² = 54 nm². Volume = 3³ = 27 nm³. 54 : 27 = 2 : 1.",
+      "marks": 3,
+      "points": [
+        "Surface area = **54 nm²**.",
+        "Volume = **27 nm³**.",
+        "Simplest ratio = **2 : 1**."
+      ]
     },
     {
-      "q": "Give one possible risk of using nanoparticles in sun cream.",
-      "a": "They could be absorbed through the skin into the bloodstream, or the long-term risks are not known.",
-      "marks": 1
+      "q": "A nanoparticle is 1.5 × 10⁻⁸ m across. An atom is 3 × 10⁻¹⁰ m across. How many times wider is the nanoparticle?",
+      "a": "1.5 × 10⁻⁸ ÷ 3 × 10⁻¹⁰ = 50 times wider.",
+      "marks": 2,
+      "points": [
+        "Divide the big size by the small size, in the same units.",
+        "**50** times wider."
+      ]
+    },
+    {
+      "q": "Explain why nanoparticles of a substance can behave differently from large lumps of the same substance.",
+      "a": "Nanoparticles have a very high surface area to volume ratio, so a much bigger share of their atoms is at the surface, where they can react.",
+      "marks": 2,
+      "points": [
+        "Nanoparticles have a much **higher surface area to volume ratio**.",
+        "So more of the atoms are at the **surface**, where they can react."
+      ]
+    },
+    {
+      "q": "Nanoparticles washed off clothes could reach rivers. Suggest why this might be a problem.",
+      "a": "Some break down slowly, so they could build up in the water and in living things. Their long-term effects are not known.",
+      "marks": 2,
+      "points": [
+        "They may **build up** in the water or in living things, as some break down slowly.",
+        "Their **long-term effects** are not yet known."
+      ]
     }
   ],
   "boards": {
@@ -255,28 +345,49 @@
       "worked_example": {
         "exemplar_id": "92508443-90e7-44de-a48c-0e0a1a730342",
         "source": "AQA jun 2019, Paper 1 (F), Q10.3",
-        "question": "Zinc oxide can be produced as nanoparticles and as fine particles. A nanoparticle of zinc oxide is a cube of side 82 nm. Calculate the surface area of a nanoparticle of zinc oxide. Give your answer in standard form.",
+        "question": "This question is about materials and their properties. Zinc oxide can be produced as nanoparticles and as fine particles.\n\nA nanoparticle of zinc oxide is a cube of side 82 nm.\n\n**Calculate the surface area of a nanoparticle of zinc oxide.**\n\nGive your answer in standard form.",
         "marks": 3,
-        "answer_points": [
-          "Area of one face = 82² = 6724 nm².",
-          "Surface area = 6 × 6724 = 40 344 nm².",
-          "In standard form, 4.0 × 10⁴ nm²."
+        "think": [
+          "Find the area of one square face: side × side.",
+          "A cube has 6 faces, so multiply by 6.",
+          "Write the answer in standard form."
         ],
-        "tip": "One mark for each step. A cube has six equal faces."
+        "answer_points": [
+          "Area of one face = 82² = **6724 nm²**.",
+          "Surface area = 6 × 6724 = **40 344 nm²**.",
+          "In standard form: **4.0 × 10⁴ nm²**."
+        ],
+        "tip": "40 344 nm² without standard form still scores two of the three marks."
       },
       "extra": [
         {
-          "heading": "(Separate science) Detail this course asks for",
+          "heading": "Fine and coarse particles",
+          "stop": { "emoji": "🌫️", "word": "Dust and smoke" },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "Atoms and small molecules are smaller than nanoparticles. An atom has a radius of about 1 × 10⁻¹⁰ m.",
-                "To compare sizes, divide one by the other in the same units. A nanoparticle of radius 1 × 10⁻⁸ m is 100 times larger than an atom of radius 1 × 10⁻¹⁰ m.",
-                "Give surface area : volume as the **simplest whole-number ratio**. Divide both numbers by the largest number that goes into both: 96 : 64 = 3 : 2.",
-                "Nanoparticles are also used in cosmetics and deodorants. New uses are an important area of research.",
-                "Using less material for the same effect can cut cost. Disadvantages include high cost, such as socks made with expensive silver, and harm if the particles are breathed in."
+              "type": "paragraph",
+              "text": "Your course compares nanoparticles with two bigger kinds of small particle found in the air."
+            },
+            {
+              "type": "table",
+              "columns": ["Particle", "Diameter in nm", "Diameter in m"],
+              "rows": [
+                ["Nanoparticle", "1 to 100", "1 × 10⁻⁹ to 1 × 10⁻⁷"],
+                ["Fine particle (PM2.5)", "100 to 2500", "1 × 10⁻⁷ to 2.5 × 10⁻⁶"],
+                ["Coarse particle (PM10), or dust", "2500 to 10 000", "2.5 × 10⁻⁶ to 1 × 10⁻⁵"]
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Coarse particles are often called **dust**. Each time a cube's side shrinks 10 times, its ratio rises 10 times. So a nanoparticle has a far higher ratio than a fine or coarse particle."
+            },
+            {
+              "type": "quick-check",
+              "q": "A particle in the air is 600 nm across. What kind is it?",
+              "options": ["A fine particle", "A nanoparticle", "A coarse particle"],
+              "answer": 0,
+              "right": "Yes. 600 nm is between 100 and 2500 nm.",
+              "wrong": "Not quite. Check the table's size ranges."
             }
           ]
         }
@@ -285,59 +396,65 @@
     "edexcel": {
       "spec_codes": ["EDEX 9.35C", "EDEX 9.36C", "EDEX 9.37C"],
       "worked_example": {
-        "exemplar_id": "9c4d2df0-dbea-4275-a9a7-a7d6d722686e",
-        "source": "EDEXCEL jun 2024, Paper 2 (H), Q1(b)(ii)",
-        "question": "Some sunscreens contain nanoparticles of titanium dioxide. Explain why nanoparticles of titanium dioxide are used in some sunscreens.",
-        "marks": 2,
-        "answer_points": [
-          "They reflect, absorb or block UV light, so they prevent sunburn or skin damage.",
-          "The nanoparticles are very small, less than 100 nm, so they give better skin coverage and cannot be seen on the skin, because they are clear or colourless."
+        "exemplar_id": "c4ed061b-1de2-4ec2-9927-afa74333e725",
+        "source": "EDEXCEL jun 2022, Paper 2 (H), Q1(c)",
+        "question": "A different nanoparticle is cube shaped. The length of one side of this cube is 60 nm.\n\n**Show that the surface area : volume ratio for this cube is 1 : 10.**",
+        "marks": 3,
+        "think": [
+          "Surface area: 6 faces, each side × side.",
+          "Volume: side × side × side.",
+          "Divide the volume by the surface area to see how many times bigger it is."
         ],
-        "tip": "Any two points score one mark each. Link each property to its purpose."
-      },
-      "extra": [
-        {
-          "heading": "(Separate science) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "A nanoparticle is larger than an atom or a small molecule. To compare sizes, divide one by the other in the same units: a nanoparticle of radius 17 nm is about 100 times larger than a magnesium atom of radius 0.16 nm.",
-                "Give the surface area to volume ratio as the **simplest ratio**, surface area : volume. For a cube of side 90 nm, 48 600 : 729 000 is 1 : 15. A decimal such as 0.067 does not earn the final mark.",
-                "Nanoparticles can enter the body in food, drink and medicines, as well as being breathed in or absorbed through the skin. They may pass through cell membranes.",
-                "They may **build up** in living things, in water supplies and in the environment."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Surface area = 60 × 60 × 6 = **21 600 nm²**.",
+          "Volume = 60 × 60 × 60 = **216 000 nm³**.",
+          "216 000 ÷ 21 600 = **10**, so surface area : volume = **1 : 10**."
+        ],
+        "tip": "In a show-that, write out every step. The working is where the marks are."
+      }
     },
     "ocr": {
       "spec_codes": ["OCR C2.3g", "OCR C2.3h", "OCR C2.3i", "OCR C2.3j"],
       "worked_example": {
-        "exemplar_id": "6ad66d07-9204-47ff-98cb-95c7e64e258c",
-        "source": "OCR jun 2025, Paper 1, Q22(c)",
-        "question": "A cube-shaped nanoparticle has sides of length 10 nm. Calculate the surface area to volume ratio of the cube. Use the equation: surface area to volume ratio = surface area ÷ volume.",
+        "exemplar_id": "25ee20b7-e022-43c7-9800-76f002797a45",
+        "source": "OCR jun 2019, Paper 4, Q16(c)(ii)",
+        "question": "Nanoparticles are often made of silicon dioxide. Silicon dioxide is used as a catalyst.\n\n**Suggest why 1 g of silicon dioxide is more effective as a catalyst when used as nanoparticles rather than as a powder.**",
         "marks": 3,
-        "answer_points": [
-          "Surface area = 6 × 10² = 600 nm².",
-          "Volume = 10³ = 1000 nm³.",
-          "Ratio = 600 ÷ 1000 = 0.6, or 0.6 : 1, or 3 : 5."
+        "think": [
+          "Same mass, smaller pieces: what happens to the surface?",
+          "Where does a catalysed reaction take place?",
+          "Link more surface to the rate."
         ],
-        "tip": "A correct final answer scores all three marks. Do not write the ratio the wrong way round."
+        "answer_points": [
+          "Nanoparticles have a **greater surface area to volume ratio** than the powder.",
+          "Reactions take place on the **surface** of a catalyst (more places for the reaction to happen).",
+          "So there are **more frequent collisions** and the reaction is **faster**."
+        ],
+        "tip": "This scheme gives no mark for saying there is more catalyst to react with. A catalyst is not used up."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "More surface, faster change",
+          "stop": { "emoji": "⏱️", "word": "Faster at surfaces" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course asks how the ratio affects properties. Anything that happens at a surface happens faster when the ratio is higher."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Atoms and small molecules are less than 1 nm across. A water molecule, about 0.27 nm, is not a nanoparticle. A DNA strand 2.5 nm wide is.",
-                "To compare sizes, put both in the same units and divide. A 20 nm nanoparticle is 100 times larger than a silicon atom of 0.2 nm.",
-                "A higher surface area to volume ratio puts more of the material at the surface. A tablet with a higher ratio dissolves in less time, and a catalyst has more places for reactions.",
-                "Other uses: self-cleaning windows, where nanoparticles catalyse the breakdown of dirt; sports equipment, where graphene adds strength and low mass; lubricants, where sheets of graphene slide over each other."
+                { "emoji": "🥄", "lead": "Dissolving:", "text": "a higher ratio means more surface touching the water, so it dissolves in less time." },
+                { "emoji": "⚗️", "lead": "Reacting:", "text": "more surface means more collisions each second, so a faster reaction." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Which dissolves faster in hot tea: a spoon of icing sugar or a sugar lump of the same mass?",
+              "options": ["Icing sugar", "The sugar lump", "They take the same time"],
+              "answer": 0,
+              "right": "Yes. Tiny grains have a much higher surface area to volume ratio.",
+              "wrong": "Not quite. Which has more surface touching the tea?"
             }
           ]
         }
@@ -346,10 +463,8 @@
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-27",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "d473ad67-0ba8-4a56-a007-5cadda261ba9",
       "4a2a0b7f-ccc6-4247-b701-9338379ef29e",
@@ -363,8 +478,10 @@
     ],
     "exemplar_ids": [
       "92508443-90e7-44de-a48c-0e0a1a730342",
-      "9c4d2df0-dbea-4275-a9a7-a7d6d722686e",
-      "6ad66d07-9204-47ff-98cb-95c7e64e258c"
-    ]
+      "c4ed061b-1de2-4ec2-9927-afa74333e725",
+      "25ee20b7-e022-43c7-9800-76f002797a45"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

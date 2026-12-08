@@ -3,93 +3,89 @@
   "concept_id": "achem-063",
   "subject": "chemistry",
   "title": "Variable oxidation states",
-  "key_idea": "Transition metals form ions in several oxidation states, each with its own colour. Whether one state can be turned into another is predicted from standard electrode potentials: a reaction is feasible when the overall cell potential is positive. Redox titrations with manganate(VII) use these changes to find concentrations.",
+  "key_idea": "Transition metals form ions in several oxidation states, each with its own colour. Eᶿ values predict which changes happen: the more positive couple is reduced, and a positive Eᶿcell means feasible. Vanadium and chromium show the colours; zinc reduces them, hydrogen peroxide in alkali oxidises chromium(III).",
   "sections": [
     {
-      "heading": "Vanadium: four oxidation states",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Vanadium shows four oxidation states in solution, each with a different colour. Zinc in acid reduces them step by step."
+          "text": "A transition metal can lose different numbers of electrons, so it forms ions in several **oxidation states**. Each state has its own colour, and one can be turned into another by the right oxidising or reducing agent."
         },
         {
-          "type": "diagram",
-          "diagram": {
-            "kind": "predictor",
-            "alt": "Pick an oxidation state of vanadium to see its ion and colour.",
-            "prompt": "Pick an oxidation state of vanadium",
-            "result_labels": ["Ion", "Colour", "Made by"],
-            "options": [
-              {
-                "label": "+5",
-                "results": ["VO₂⁺ (vanadate(V))", "Yellow", "Starting solution"]
-              },
-              {
-                "label": "+4",
-                "results": ["VO²⁺", "Blue", "Reducing +5 with zinc in acid"]
-              },
-              {
-                "label": "+3",
-                "results": ["V³⁺", "Green", "Reducing +4 with zinc in acid"]
-              },
-              {
-                "label": "+2",
-                "results": ["V²⁺", "Violet", "Reducing +3 with zinc in acid"]
-              }
-            ]
-          }
+          "type": "paragraph",
+          "text": "Standard electrode potentials, Eᶿ, let you predict which of those changes will happen. This note uses them for vanadium, chromium and iron."
         },
         {
-          "type": "table",
-          "columns": ["Half-equation", "Eᶿ / V"],
-          "rows": [
-            ["VO₂⁺ + 2H⁺ + e⁻ ⇌ VO²⁺ + H₂O", "+1.00"],
-            ["VO²⁺ + 2H⁺ + e⁻ ⇌ V³⁺ + H₂O", "+0.34"],
-            ["V³⁺ + e⁻ ⇌ V²⁺", "−0.26"],
-            ["Zn²⁺ + 2e⁻ ⇌ Zn", "−0.76"]
-          ]
+          "type": "subheading",
+          "text": "Key words"
         },
         {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "The Eᶿ of Zn²⁺/Zn (−0.76 V) is more negative than all three vanadium couples, so zinc can reduce vanadium all the way from +5 to +2.",
-            "Colour changes in order: yellow, blue, green, violet.",
-            "A weaker reducing agent stops earlier. Its Eᶿ must be more negative than the couple you want it to reduce."
+            {
+              "term": "Oxidation state",
+              "meaning": "The charge an atom would have if all its bonds were ionic. In VO²⁺, vanadium is +4."
+            },
+            {
+              "term": "Oxidising agent",
+              "meaning": "Takes electrons from something else, and is reduced itself."
+            },
+            {
+              "term": "Reducing agent",
+              "meaning": "Gives electrons to something else, and is oxidised itself."
+            },
+            {
+              "term": "Eᶿ",
+              "meaning": "The standard electrode potential of a half-equation, written as a reduction. The more positive it is, the more the left side wants electrons."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Vanadium: +5 yellow, +4 blue, +3 green, +2 violet.",
-            "Zinc in acid reduces +5 to +2.",
-            "A reducing agent works on a couple only if its Eᶿ is more negative."
-          ]
+          "type": "quick-check",
+          "q": "What is the oxidation state of manganese in MnO₄⁻?",
+          "options": [
+            "+4",
+            "+7",
+            "−1"
+          ],
+          "answer": 1,
+          "right": "Right. Four O at −2 make −8, and the ion is −1, so Mn is +7.",
+          "wrong": "Not quite. Each O is −2, and the charges must add up to −1."
         }
       ]
     },
     {
-      "heading": "Predicting reactions with Eᶿ",
+      "heading": "Predicting with Eᶿ",
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Which way electrons go"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A reaction is feasible if its overall cell potential is positive. This uses the same rule for every redox pair."
+          "text": "Two half-equations meet. The one with the more positive Eᶿ goes forwards and is reduced. The other goes backwards and is oxidised."
         },
         {
           "type": "equation",
           "label": "Cell potential",
-          "formula": "Eᶿcell = Eᶿ(reduction) − Eᶿ(oxidation)",
+          "formula": "Eᶿcell = Eᶿ(reduced) − Eᶿ(oxidised)",
           "arrows": [
             {
               "point": "Eᶿcell",
-              "label": "Feasible if positive"
+              "label": "Positive means feasible"
             },
             {
-              "point": "Eᶿ(reduction)",
-              "label": "More positive couple: reduction"
+              "point": "Eᶿ(reduced)",
+              "label": "The more positive couple"
             },
             {
-              "point": "Eᶿ(oxidation)",
-              "label": "Less positive couple: oxidation"
+              "point": "Eᶿ(oxidised)",
+              "label": "The less positive couple"
             }
           ]
         },
@@ -97,298 +93,794 @@
           "type": "steps",
           "items": [
             {
-              "lead": "List both couples.",
-              "text": "Can Fe³⁺ oxidise I⁻? Fe³⁺/Fe²⁺ is +0.77 V and I₂/I⁻ is +0.54 V."
+              "lead": "Find both couples",
+              "text": "Can acidified MnO₄⁻ oxidise Fe²⁺? MnO₄⁻ + 8H⁺ + 5e⁻ ⇌ Mn²⁺ + 4H₂O is +1.51 V. Fe³⁺ + e⁻ ⇌ Fe²⁺ is +0.77 V."
             },
             {
-              "lead": "Choose the more positive as reduction.",
-              "text": "Fe³⁺ is reduced to Fe²⁺. I⁻ is oxidised to I₂."
+              "lead": "Pick the direction",
+              "text": "+1.51 is more positive, so MnO₄⁻ is reduced and Fe²⁺ is oxidised."
             },
             {
-              "lead": "Subtract.",
-              "text": "Eᶿcell = +0.77 − (+0.54) = +0.23 V. Positive, so the reaction is feasible."
+              "lead": "Subtract",
+              "text": "Eᶿcell = 1.51 − 0.77 = +0.74 V. Positive, so it is feasible."
+            },
+            {
+              "lead": "Match the electrons",
+              "text": "Fe²⁺ → Fe³⁺ + e⁻ gives one electron, so take it five times. Then add the two half-equations.",
+              "why": "Electrons lost must equal electrons gained. Eᶿ values are never multiplied."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The redox potential for a metal ion going from a higher to a lower oxidation state depends on pH and on the ligand.",
-            "A ligand or pH that stabilises the higher state more makes Eᶿ more negative, so the higher state is a weaker oxidising agent. Feasibility can then change.",
-            "A positive Eᶿcell says the reaction is possible, not that it is fast."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Eᶿcell = Eᶿ(reduction) − Eᶿ(oxidation); positive means feasible.",
-            "Eᶿ values change with pH and ligand.",
-            "Feasible does not mean fast."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Chromium, iron and copper",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "These interconversions and colour changes are the ones you need to know."
-        },
-        {
-          "type": "subheading",
-          "text": "Chromium"
-        },
-        {
-          "type": "table",
-          "columns": ["Change", "Reagents", "Colour change"],
-          "rows": [
-            ["Cr₂O₇²⁻ to Cr³⁺ (reduction)", "Zinc and acid", "Orange to green"],
-            ["Cr³⁺ to Cr²⁺ (further reduction)", "Zinc and acid", "Green to blue"],
-            ["Cr³⁺ to CrO₄²⁻ (oxidation)", "H₂O₂ in alkaline solution", "Green to yellow"],
-            ["CrO₄²⁻ to Cr₂O₇²⁻", "Add acid", "Yellow to orange"]
-          ]
-        },
-        {
           "type": "equation",
-          "label": "Chromate(VI) and dichromate(VI) equilibrium",
-          "formula": "2CrO₄²⁻ + 2H⁺ ⇌ Cr₂O₇²⁻ + H₂O",
-          "arrows": [
-            {
-              "point": "CrO₄²⁻",
-              "label": "Cr is +6"
-            },
-            {
-              "point": "Cr₂O₇²⁻",
-              "label": "Cr is still +6"
-            }
-          ],
-          "where": ["This is an acid-base change, not redox."]
-        },
-        {
-          "type": "subheading",
-          "text": "Iron"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Fe²⁺ (pale green) is oxidised to Fe³⁺ (yellow-brown) by H⁺/MnO₄⁻. Purple manganate(VII) turns colourless.",
-            "Fe³⁺ is reduced to Fe²⁺ by I⁻. The iodide is oxidised to iodine, which makes the solution brown."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Copper"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Cu²⁺ is reduced to Cu⁺ by I⁻. A white precipitate of CuI forms in brown iodine solution.",
-            "In water Cu⁺ is unstable and disproportionates: 2Cu⁺ → Cu²⁺ + Cu.",
-            "Disproportionation is the oxidation and reduction of the same element in one reaction."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Dichromate(VI) is orange; Cr³⁺ is green; chromate(VI) is yellow.",
-            "Fe²⁺ is oxidised by MnO₄⁻/H⁺; Fe³⁺ is reduced by I⁻.",
-            "Cu⁺ disproportionates in water to Cu²⁺ and Cu."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Redox titrations",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Manganate(VII) titrations find the amount of a reducing agent. It is its own indicator: the end point is the first permanent pink."
-        },
-        {
-          "type": "equation",
-          "label": "Manganate(VII) with iron(II)",
+          "label": "The overall equation",
           "formula": "MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O",
           "arrows": [
             {
               "point": "MnO₄⁻",
-              "label": "One MnO₄⁻"
+              "label": "Purple, Mn +7"
             },
             {
-              "point": "5",
-              "in": "5Fe²⁺",
-              "label": "Five Fe²⁺: ratio 1 : 5"
+              "point": "5Fe³⁺",
+              "label": "Pale green Fe²⁺ turns yellow"
             }
           ]
         },
         {
-          "type": "equation",
-          "label": "Manganate(VII) with ethanedioate",
-          "formula": "2MnO₄⁻ + 16H⁺ + 5C₂O₄²⁻ → 2Mn²⁺ + 10CO₂ + 8H₂O",
-          "arrows": [
-            {
-              "point": "2",
-              "in": "2MnO₄⁻",
-              "label": "Two MnO₄⁻"
-            },
-            {
-              "point": "5",
-              "in": "5C₂O₄²⁻",
-              "label": "Five C₂O₄²⁻: ratio 2 : 5"
-            }
-          ]
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Use dilute sulfuric acid, which gives the H⁺. Do not use hydrochloric acid, because MnO₄⁻ oxidises Cl⁻.",
-            "Ethanedioate is warmed to about 60 °C, because the reaction is slow at first."
+            {
+              "emoji": "🐢",
+              "lead": "Feasible is not fast.",
+              "text": "A positive Eᶿcell says a reaction can go, not that it goes quickly."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "Eᶿ is for standard conditions:",
+              "text": "1 mol dm⁻³ solutions at 298 K. Other concentrations can change the answer."
+            }
           ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Multiplying Eᶿ by 5 because the half-equation was taken five times",
+              "right": "Eᶿ stays the same; only the equation is scaled"
+            },
+            {
+              "wrong": "The more negative couple is reduced",
+              "right": "It is oxidised: it runs backwards and gives electrons"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Couple A has Eᶿ = +0.80 V and couple B has Eᶿ = −0.40 V. Which is reduced when they react?",
+          "options": [
+            "A",
+            "B"
+          ],
+          "answer": 0,
+          "right": "Right. The more positive couple goes forwards, taking electrons.",
+          "wrong": "Not quite. Which one wants electrons more?"
+        }
+      ]
+    },
+    {
+      "heading": "Vanadium",
+      "stop": {
+        "emoji": "🌈",
+        "word": "Yellow to violet"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Vanadium has four oxidation states in solution, each a different colour. Dissolving ammonium vanadate(V), NH₄VO₃, in acid gives yellow VO₂⁺."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "practice",
-            "alt": "Calculate the concentration of iron(II) from a manganate(VII) titration.",
-            "question": "25.0 cm³ of Fe²⁺(aq) needs {v} cm³ of 0.0200 mol dm⁻³ potassium manganate(VII) for complete reaction. MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O. Calculate the concentration of Fe²⁺ in mol dm⁻³.",
-            "variables": [
-              {
-                "id": "v",
-                "min": 15,
-                "max": 30,
-                "step": 0.5
-              }
+            "kind": "predictor",
+            "alt": "Pick an oxidation state of vanadium to see its ion and the colour of its solution.",
+            "prompt": "Pick an oxidation state",
+            "result_labels": [
+              "Ion",
+              "Colour"
             ],
-            "answer": {
-              "formula": "5 * 0.02 * v / 25",
-              "unit": "mol dm⁻³",
-              "decimals": 4,
-              "tolerance_percent": 1
-            },
-            "working": [
-              "n(MnO₄⁻) = 0.0200 × {v} ÷ 1000 mol",
-              "n(Fe²⁺) = 5 × n(MnO₄⁻)",
-              "c = n ÷ 0.0250 dm³ = {answer} mol dm⁻³"
+            "options": [
+              {
+                "label": "+5",
+                "results": [
+                  "VO₂⁺",
+                  "Yellow"
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "Vanadium solution",
+                      "colour": "yellow"
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "+4",
+                "results": [
+                  "VO²⁺",
+                  "Blue"
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "Vanadium solution",
+                      "colour": "blue"
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "+3",
+                "results": [
+                  "V³⁺",
+                  "Green"
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "Vanadium solution",
+                      "colour": "green"
+                    }
+                  ]
+                }
+              },
+              {
+                "label": "+2",
+                "results": [
+                  "V²⁺",
+                  "Violet"
+                ],
+                "scene": {
+                  "kind": "tubes",
+                  "tubes": [
+                    {
+                      "label": "Vanadium solution",
+                      "colour": "purple"
+                    }
+                  ]
+                }
+              }
             ]
           }
         },
         {
           "type": "subheading",
-          "text": "Tollens' reagent"
+          "text": "Reducing it step by step"
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "Zinc in acid has Eᶿ = −0.76 V. That is more negative than the first three vanadium couples below, so zinc can reduce vanadium(V) all the way to vanadium(II)."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Tollens' reagent contains [Ag(NH₃)₂]⁺. It is reduced to silver: [Ag(NH₃)₂]⁺ + e⁻ → Ag + 2NH₃.",
-            "Aldehydes reduce it and give a silver mirror. Ketones do not. This distinguishes the two."
+            {
+              "emoji": "1️⃣",
+              "lead": "VO₂⁺ + 2H⁺ + e⁻ ⇌ VO²⁺ + H₂O",
+              "text": "Eᶿ = +1.00 V"
+            },
+            {
+              "emoji": "2️⃣",
+              "lead": "VO²⁺ + 2H⁺ + e⁻ ⇌ V³⁺ + H₂O",
+              "text": "Eᶿ = +0.34 V"
+            },
+            {
+              "emoji": "3️⃣",
+              "lead": "V³⁺ + e⁻ ⇌ V²⁺",
+              "text": "Eᶿ = −0.26 V"
+            },
+            {
+              "emoji": "🛑",
+              "lead": "V²⁺ + 2e⁻ ⇌ V",
+              "text": "Eᶿ = −1.18 V: more negative than zinc, so no metal forms."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "Part way from yellow to blue the solution looks **green**. That is a mixture of yellow VO₂⁺ and blue VO²⁺, not V³⁺ yet."
+        },
+        {
+          "type": "subheading",
+          "text": "A weaker reducing agent stops sooner"
+        },
+        {
+          "type": "worked",
           "items": [
-            "MnO₄⁻ : Fe²⁺ is 1 : 5. MnO₄⁻ : C₂O₄²⁻ is 2 : 5.",
-            "The end point is the first permanent pink.",
-            "Tollens' reagent gives a silver mirror with aldehydes only."
+            "Iodide: I₂ + 2e⁻ ⇌ 2I⁻ has Eᶿ = +0.54 V",
+            "VO₂⁺ to VO²⁺: Eᶿcell = 1.00 − 0.54 = +0.46 V, feasible",
+            "VO²⁺ to V³⁺: Eᶿcell = 0.34 − 0.54 = −0.20 V, not feasible",
+            "So iodide stops at **blue VO²⁺**: 2VO₂⁺ + 4H⁺ + 2I⁻ → 2VO²⁺ + I₂ + 2H₂O"
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does the solution look green part way through the first step?",
+          "options": [
+            "V³⁺ has formed",
+            "Yellow VO₂⁺ and blue VO²⁺ are both present",
+            "Zinc ions are green"
+          ],
+          "answer": 1,
+          "right": "Right. Yellow and blue together look green before all the VO₂⁺ is used up.",
+          "wrong": "Not quite. Only the first step has started. Which two ions are there?"
+        }
+      ]
+    },
+    {
+      "heading": "Chromium",
+      "stop": {
+        "emoji": "🟠",
+        "word": "Orange, green, yellow"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chromium swaps between +6 and +3. Zinc and acid take it down; hydrogen peroxide in alkali takes it back up."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🟠",
+              "lead": "Dichromate(VI), Cr₂O₇²⁻:",
+              "text": "chromium +6, **orange**."
+            },
+            {
+              "emoji": "🟢",
+              "lead": "Chromium(III), Cr³⁺:",
+              "text": "chromium +3, **green**."
+            },
+            {
+              "emoji": "🟡",
+              "lead": "Chromate(VI), CrO₄²⁻:",
+              "text": "chromium +6, **yellow**."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Down: zinc in acid"
+        },
+        {
+          "type": "equation",
+          "label": "Dichromate(VI) reduced by zinc",
+          "formula": "Cr₂O₇²⁻ + 14H⁺ + 3Zn → 2Cr³⁺ + 3Zn²⁺ + 7H₂O",
+          "arrows": [
+            {
+              "point": "3Zn",
+              "in": "+ 3Zn →",
+              "label": "Each Zn gives 2e⁻: 6 in all"
+            },
+            {
+              "point": "2Cr³⁺",
+              "label": "Orange turns green"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Eᶿcell = 1.33 − (−0.76) = +2.09 V, using Eᶿ(Cr₂O₇²⁻/Cr³⁺) = +1.33 V. Check the charge: −2 + 14 = +12 on the left and +6 + 6 = +12 on the right."
+        },
+        {
+          "type": "subheading",
+          "text": "Up: hydrogen peroxide in alkali, then acid"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Green chromium(III) with excess hydroxide gives dark green [Cr(OH)₆]³⁻. Warming with hydrogen peroxide oxidises it to yellow chromate(VI). Adding acid turns the chromate into orange dichromate(VI).",
+            "stops": [
+              {
+                "emoji": "🟢",
+                "label": "Cr³⁺(aq)",
+                "word": "Green"
+              },
+              {
+                "emoji": "🧴",
+                "label": "Excess OH⁻",
+                "word": "Dark green [Cr(OH)₆]³⁻"
+              },
+              {
+                "emoji": "🫧",
+                "label": "H₂O₂, warm",
+                "word": "Yellow CrO₄²⁻"
+              },
+              {
+                "emoji": "🍋",
+                "label": "Add acid",
+                "word": "Orange Cr₂O₇²⁻"
+              }
+            ]
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Oxidation: 2[Cr(OH)₆]³⁻ + 3H₂O₂ → 2CrO₄²⁻ + 2OH⁻ + 8H₂O",
+            "Check O: 12 + 6 = 18 on the left and 8 + 2 + 8 = 18 on the right",
+            "Charge: −6 on the left and −4 − 2 = −6 on the right"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why alkali helps: CrO₄²⁻ + 4H₂O + 3e⁻ ⇌ [Cr(OH)₆]³⁻ + 2OH⁻ is only −0.13 V, and H₂O₂ + 2e⁻ ⇌ 2OH⁻ is +0.88 V. So Eᶿcell = 0.88 − (−0.13) = +1.01 V, and the oxidation is feasible."
+        },
+        {
+          "type": "equation",
+          "label": "Chromate(VI) and dichromate(VI)",
+          "formula": "2CrO₄²⁻ + 2H⁺ ⇌ Cr₂O₇²⁻ + H₂O",
+          "arrows": [
+            {
+              "point": "2H⁺",
+              "label": "Acid pushes it right: orange"
+            },
+            {
+              "point": "Cr₂O₇²⁻",
+              "label": "Cr is still +6"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Chromium is +6 on both sides, so this step is an acid–base equilibrium, not redox."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which change is not a redox reaction?",
+          "options": [
+            "Cr₂O₇²⁻ to Cr³⁺",
+            "[Cr(OH)₆]³⁻ to CrO₄²⁻",
+            "CrO₄²⁻ to Cr₂O₇²⁻"
+          ],
+          "answer": 2,
+          "right": "Right. Chromium stays at +6, so no electrons move.",
+          "wrong": "Not quite. Work out chromium's oxidation state on each side."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe the colour changes seen when an acidified solution containing VO₂⁺ is reduced with excess zinc.",
-      "a": "Yellow, to blue (VO²⁺), to green (V³⁺), to violet (V²⁺).",
-      "marks": 2
+      "q": "Eᶿ(Cr₂O₇²⁻/Cr³⁺) = +1.33 V and Eᶿ(Fe³⁺/Fe²⁺) = +0.77 V. Show that acidified dichromate(VI) can oxidise Fe²⁺, and write the overall equation.",
+      "a": "Eᶿcell = 1.33 − 0.77 = +0.56 V, which is positive, so it is feasible. Cr₂O₇²⁻ + 14H⁺ + 6Fe²⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H₂O",
+      "marks": 3,
+      "points": [
+        "Eᶿcell = 1.33 − 0.77 = **+0.56 V**",
+        "Positive, so **feasible**",
+        "**Cr₂O₇²⁻ + 14H⁺ + 6Fe²⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H₂O**"
+      ]
     },
     {
-      "q": "Eᶿ(Cr₂O₇²⁻/Cr³⁺) = +1.33 V and Eᶿ(Fe³⁺/Fe²⁺) = +0.77 V. Is the oxidation of Fe²⁺ by dichromate(VI) in acid feasible? Explain.",
-      "a": "Eᶿcell = +1.33 − (+0.77) = +0.56 V. This is positive, so the reaction is feasible.",
-      "marks": 2
+      "q": "Silver metal (Ag⁺/Ag, +0.80 V) is added to an acidified solution of VO₂⁺. Use the vanadium Eᶿ values in this note to predict the final vanadium ion and the colour of the solution.",
+      "a": "VO₂⁺ to VO²⁺: 1.00 − 0.80 = +0.20 V, feasible. VO²⁺ to V³⁺: 0.34 − 0.80 = −0.46 V, not feasible. So it stops at blue VO²⁺.",
+      "marks": 3,
+      "points": [
+        "VO₂⁺ → VO²⁺: **+0.20 V**, feasible",
+        "VO²⁺ → V³⁺: **−0.46 V**, not feasible",
+        "Final ion **VO²⁺**, **blue**"
+      ]
     },
     {
-      "q": "24.0 cm³ of 0.0200 mol dm⁻³ MnO₄⁻ reacts with 25.0 cm³ of Fe²⁺(aq). Calculate the concentration of Fe²⁺.",
-      "a": "n(MnO₄⁻) = 0.0200 × 0.0240 = 4.80 × 10⁻⁴ mol. n(Fe²⁺) = 5 × 4.80 × 10⁻⁴ = 2.40 × 10⁻³ mol. c = 2.40 × 10⁻³ ÷ 0.0250 = 0.0960 mol dm⁻³.",
-      "marks": 3
+      "q": "Zinc and acid are added to orange dichromate(VI) solution. State the colour change and write the overall ionic equation.",
+      "a": "Orange to green. Cr₂O₇²⁻ + 14H⁺ + 3Zn → 2Cr³⁺ + 3Zn²⁺ + 7H₂O. (With excess zinc and air kept out, the green goes on to blue Cr²⁺.)",
+      "marks": 2,
+      "points": [
+        "**Orange to green**",
+        "**Cr₂O₇²⁻ + 14H⁺ + 3Zn → 2Cr³⁺ + 3Zn²⁺ + 7H₂O**"
+      ]
+    },
+    {
+      "q": "Use the half-equations MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O and Sn²⁺ → Sn⁴⁺ + 2e⁻ to write the overall equation for manganate(VII) oxidising tin(II).",
+      "a": "2MnO₄⁻ + 16H⁺ + 5Sn²⁺ → 2Mn²⁺ + 5Sn⁴⁺ + 8H₂O",
+      "marks": 2,
+      "points": [
+        "Electrons matched: **10e⁻** (×2 and ×5)",
+        "**2MnO₄⁻ + 16H⁺ + 5Sn²⁺ → 2Mn²⁺ + 5Sn⁴⁺ + 8H₂O**"
+      ]
+    },
+    {
+      "q": "A reaction has a positive Eᶿcell, but no change is seen when the solutions are mixed. Give two possible reasons.",
+      "a": "The reaction may be very slow (high activation energy). Or the conditions are not standard, so the real cell potential is different.",
+      "marks": 2,
+      "points": [
+        "The rate may be **very slow** (high activation energy)",
+        "Conditions are **not standard** (concentration, temperature), so the actual E differs"
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 5.3.1k"],
+      "spec_codes": [
+        "OCR 5.3.1k"
+      ],
+      "worked_example": {
+        "exemplar_id": "fa9caa05-f2fd-4354-b993-49a51c864735",
+        "source": "OCR jun 2025, Paper 3, Q4(a)(iii)",
+        "question": "This question is about inorganic chemistry. It involves reactions of sulfite ions, SO₃²⁻(aq).\n\n**Construct an ionic equation for the reaction of SO₃²⁻ with H⁺/Cr₂O₇²⁻.**",
+        "marks": 2,
+        "think": [
+          "Dichromate(VI) is reduced to Cr³⁺: Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O.",
+          "Sulfite is oxidised to sulfate: SO₃²⁻ + H₂O → SO₄²⁻ + 2H⁺ + 2e⁻.",
+          "Take the sulfite one three times, add, and cancel H⁺ and H₂O."
+        ],
+        "answer_points": [
+          "SO₃²⁻ and Cr₂O₇²⁻ on the left, **Cr³⁺ and SO₄²⁻** on the right",
+          "**3SO₃²⁻ + Cr₂O₇²⁻ + 8H⁺ → 2Cr³⁺ + 3SO₄²⁻ + 4H₂O**"
+        ],
+        "tip": "Cr³⁺ must be the only chromium product: an extra chromium species such as Cr²⁺ or Cr(OH)₃ loses the mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Iron(III), copper and iodide",
+          "stop": {
+            "emoji": "🟤",
+            "word": "Iodide does the work"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course adds three more changes. You build their equations from half-equations, so practise that rather than learning them."
+            },
+            {
+              "type": "subheading",
+              "text": "Iron(III) reduced by iodide"
+            },
+            {
+              "type": "worked",
               "items": [
-                "Fe²⁺ is oxidised with H⁺/MnO₄⁻ and Fe³⁺ is reduced with I⁻.",
-                "Cr³⁺ is oxidised with H₂O₂/OH⁻ and Cr₂O₇²⁻ is reduced with Zn/H⁺.",
-                "Cu²⁺ is reduced with I⁻, and Cu⁺ readily disproportionates to Cu²⁺ and Cu in aqueous conditions.",
-                "The equations are built from half-equations and oxidation numbers, rather than learned."
+                "Fe³⁺ + e⁻ ⇌ Fe²⁺ is +0.77 V; I₂ + 2e⁻ ⇌ 2I⁻ is +0.54 V",
+                "Eᶿcell = 0.77 − 0.54 = +0.23 V, feasible",
+                "2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂: the yellow solution turns brown with iodine"
               ]
+            },
+            {
+              "type": "subheading",
+              "text": "Copper(II) reduced by iodide"
+            },
+            {
+              "type": "equation",
+              "label": "A white precipitate in a brown solution",
+              "formula": "2Cu²⁺ + 4I⁻ → 2CuI + I₂",
+              "arrows": [
+                {
+                  "point": "2CuI",
+                  "label": "White solid, Cu +1"
+                },
+                {
+                  "point": "I₂",
+                  "label": "Brown in solution, I is 0"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Copper goes from +2 to +1 and iodine from −1 to 0. It works because CuI is insoluble: Cu²⁺ + I⁻ + e⁻ ⇌ CuI has Eᶿ = +0.86 V, so Eᶿcell = 0.86 − 0.54 = +0.32 V."
+            },
+            {
+              "type": "subheading",
+              "text": "Copper(I) disproportionates"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🔀",
+                  "lead": "Disproportionation:",
+                  "text": "the same element is oxidised and reduced in one reaction."
+                },
+                {
+                  "emoji": "💧",
+                  "lead": "In water, 2Cu⁺ → Cu²⁺ + Cu.",
+                  "text": "Cu⁺ is oxidised to +2 and reduced to 0."
+                },
+                {
+                  "emoji": "🧮",
+                  "lead": "Why:",
+                  "text": "Cu⁺ + e⁻ ⇌ Cu is +0.52 V and Cu²⁺ + e⁻ ⇌ Cu⁺ is +0.15 V, so Eᶿcell = 0.52 − 0.15 = +0.37 V."
+                },
+                {
+                  "emoji": "🟫",
+                  "lead": "Seen with Cu₂O in dilute sulfuric acid:",
+                  "text": "a blue solution of Cu²⁺ and a brown solid of copper."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In 2Cu⁺ → Cu²⁺ + Cu, what happens to copper?",
+              "options": [
+                "It is only oxidised",
+                "It is only reduced",
+                "It is both oxidised and reduced"
+              ],
+              "answer": 2,
+              "right": "Right. One Cu⁺ goes up to +2 and the other down to 0.",
+              "wrong": "Not quite. Compare copper's oxidation state in each product."
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 15B.20", "EDEX 15B.21", "EDEX 15B.22", "EDEX 15B.23"],
+      "spec_codes": [
+        "EDEX 15B.20",
+        "EDEX 15B.21",
+        "EDEX 15B.22",
+        "EDEX 15B.23"
+      ],
+      "worked_example": {
+        "exemplar_id": "4b05615a-3a6d-40fa-984a-027b0fd00dca",
+        "source": "EDEXCEL jun 2018, Paper 2, Q5(a)",
+        "question": "Some alcohols can be oxidised by acidified sodium dichromate(VI), Na₂Cr₂O₇.\n\n**Balance the ionic half-equation for the reduction of the dichromate(VI) ion. Give the colours of all of the species involved, or state colourless if appropriate.**\n\nCr₂O₇²⁻ + H⁺ + e⁻ → Cr³⁺ + H₂O",
+        "marks": 2,
+        "think": [
+          "Two Cr on the left, so 2Cr³⁺ on the right.",
+          "Seven O on the left, so 7H₂O, which needs 14H⁺.",
+          "Charge: −2 + 14 = +12 on the left must become +6, so add 6e⁻."
+        ],
+        "answer_points": [
+          "**Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O**",
+          "Colours: Cr₂O₇²⁻ **orange**, H⁺ **colourless**, Cr³⁺ **green**, H₂O **colourless**"
+        ],
+        "tip": "Give a colour for every species. \"Clear\" is not accepted for colourless, and Cr³⁺ is green, not blue."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Chromium(II)",
+          "stop": {
+            "emoji": "🔵",
+            "word": "One step further"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course takes zinc's reduction of chromium one step past chromium(III)."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Dichromate(VI) is reduced to Cr³⁺ and Cr²⁺ by zinc in acidic conditions, as Eᶿ shows.",
-                "Cr₂O₇²⁻ is made by oxidising Cr³⁺ with hydrogen peroxide in alkaline conditions, then acidifying.",
-                "Use the equilibrium 2CrO₄²⁻ + 2H⁺ ⇌ Cr₂O₇²⁻ + H₂O to explain the conversion of chromate(VI) and dichromate(VI)."
+                {
+                  "emoji": "🔵",
+                  "lead": "Cr³⁺ + e⁻ ⇌ Cr²⁺ is −0.41 V.",
+                  "text": "Zinc is −0.76 V, so Eᶿcell = −0.41 − (−0.76) = +0.35 V: zinc reduces green Cr³⁺ to **blue Cr²⁺**."
+                },
+                {
+                  "emoji": "🚫",
+                  "lead": "Keep air out.",
+                  "text": "Oxygen oxidises Cr²⁺ straight back to green Cr³⁺, so the flask has a valve that lets hydrogen out but no air in."
+                },
+                {
+                  "emoji": "🔁",
+                  "lead": "The chromate equilibrium:",
+                  "text": "adding acid gives orange Cr₂O₇²⁻; adding alkali removes H⁺, so it shifts back to yellow CrO₄²⁻."
+                }
               ]
+            },
+            {
+              "type": "equation",
+              "label": "The second step",
+              "formula": "2Cr³⁺ + Zn → 2Cr²⁺ + Zn²⁺",
+              "arrows": [
+                {
+                  "point": "2Cr²⁺",
+                  "label": "Blue solution"
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why must air be kept out to see blue Cr²⁺?",
+              "options": [
+                "Air reduces it to chromium metal",
+                "Oxygen oxidises it back to Cr³⁺",
+                "Air makes the zinc react faster"
+              ],
+              "answer": 1,
+              "right": "Right. Cr²⁺ is a strong reducing agent and oxygen takes its electron.",
+              "wrong": "Not quite. Oxygen is an oxidising agent. What does it do to Cr²⁺?"
             }
           ]
         }
       ]
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.2.5.5"],
+      "spec_codes": [
+        "AQA 3.2.5.5"
+      ],
+      "worked_example": {
+        "exemplar_id": "3eeb55b9-2bd8-43c2-ac00-1747e85f130d",
+        "source": "AQA sample null, Paper 3, Q04.3",
+        "question": "In a titration, the end point was reached when 25.0 cm³ of an acidified solution containing ethanedioic acid reacted with 20.20 cm³ of 2.00 × 10⁻² mol dm⁻³ potassium manganate(VII) solution.\n\n**Deduce an equation for the reaction that occurs and use it to calculate the original concentration of the ethanedioic acid solution.**",
+        "marks": 4,
+        "think": [
+          "Ethanedioic acid gives 2CO₂ and 2e⁻; MnO₄⁻ takes 5e⁻. Match to 10e⁻.",
+          "Moles of MnO₄⁻ from the titre, then × 5/2 for the acid.",
+          "Divide by 25.0 cm³ in dm³."
+        ],
+        "answer_points": [
+          "**5H₂C₂O₄ + 6H⁺ + 2MnO₄⁻ → 2Mn²⁺ + 10CO₂ + 8H₂O**",
+          "n(MnO₄⁻) = 20.20 × 2.00 × 10⁻² ÷ 1000 = **4.04 × 10⁻⁴ mol**",
+          "n(H₂C₂O₄) = 5/2 × 4.04 × 10⁻⁴ = **1.01 × 10⁻³ mol**",
+          "c = 1.01 × 10⁻³ × 1000 ÷ 25.0 = **4.04 × 10⁻² mol dm⁻³**"
+        ],
+        "tip": "With a wrong mole ratio you can still earn the marks for moles of manganate(VII) and for the final division."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Titrations, pH and Tollens'",
+          "stop": {
+            "emoji": "🧮",
+            "word": "Count the electrons"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course asks for manganate(VII) titrations, how pH and ligands shift a redox potential, and Tollens' reagent."
+            },
+            {
+              "type": "subheading",
+              "text": "Manganate(VII) titrations"
+            },
+            {
+              "type": "rows",
               "items": [
-                "Vanadium(IV), (III) and (II) are formed by reducing vanadate(V) ions with zinc in acidic solution.",
-                "Calculations on the titrations of Fe²⁺ and C₂O₄²⁻ with MnO₄⁻, and on similar redox reactions.",
-                "Tollens' reagent distinguishes aldehydes from ketones."
+                {
+                  "emoji": "🟣",
+                  "lead": "Its own indicator:",
+                  "text": "the end point is the first **permanent pale pink**, from one drop of unused MnO₄⁻."
+                },
+                {
+                  "emoji": "🧪",
+                  "lead": "Acidify with dilute sulfuric acid,",
+                  "text": "never hydrochloric acid: MnO₄⁻ would oxidise the Cl⁻ and the titre would be too big."
+                },
+                {
+                  "emoji": "🔥",
+                  "lead": "Ethanedioate:",
+                  "text": "warm to about 60 °C, because the reaction is slow at first. MnO₄⁻ : C₂O₄²⁻ is **2 : 5**."
+                },
+                {
+                  "emoji": "🧲",
+                  "lead": "Iron(II):",
+                  "text": "MnO₄⁻ : Fe²⁺ is **1 : 5**."
+                }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "25.0 cm³ of Fe²⁺(aq) needs 22.40 cm³ of 0.0150 mol dm⁻³ MnO₄⁻",
+                "n(MnO₄⁻) = 0.0150 × 22.40 ÷ 1000 = 3.36 × 10⁻⁴ mol",
+                "n(Fe²⁺) = 5 × 3.36 × 10⁻⁴ = 1.68 × 10⁻³ mol",
+                "c(Fe²⁺) = 1.68 × 10⁻³ ÷ 0.0250 = **0.0672 mol dm⁻³**"
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Calculate the concentration of iron(II) from a manganate(VII) titration.",
+                "question": "25.0 cm³ of Fe²⁺(aq) needs {v} cm³ of 0.0150 mol dm⁻³ potassium manganate(VII). MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O. Calculate the concentration of Fe²⁺.",
+                "variables": [
+                  {
+                    "id": "v",
+                    "min": 18,
+                    "max": 28,
+                    "step": 0.2
+                  }
+                ],
+                "answer": {
+                  "formula": "5 * 0.015 * v / 25",
+                  "unit": "mol dm⁻³",
+                  "decimals": 4,
+                  "tolerance_percent": 1
+                },
+                "working": [
+                  "n(MnO₄⁻) = 0.0150 × {v} ÷ 1000",
+                  "n(Fe²⁺) = 5 × n(MnO₄⁻)",
+                  "c = n(Fe²⁺) ÷ 0.0250 = {answer} mol dm⁻³"
+                ]
+              }
+            },
+            {
+              "type": "subheading",
+              "text": "pH and ligands change Eᶿ"
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🍋",
+                  "lead": "pH:",
+                  "text": "MnO₄⁻'s half-equation uses 8H⁺, so it is a stronger oxidising agent in more acid. In alkali, ions in a lower oxidation state, such as Fe²⁺, Co²⁺ and Cr³⁺, are oxidised more easily."
+                },
+                {
+                  "emoji": "🔗",
+                  "lead": "Ligand:",
+                  "text": "Co³⁺/Co²⁺ in water is +1.82 V, so air can't oxidise [Co(H₂O)₆]²⁺. With ammonia ligands the couple is about +0.1 V, so air oxidises [Co(NH₃)₆]²⁺ to cobalt(III)."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Tollens' reagent"
+            },
+            {
+              "type": "equation",
+              "label": "Silver ions reduced to silver",
+              "formula": "[Ag(NH₃)₂]⁺ + e⁻ → Ag + 2NH₃",
+              "arrows": [
+                {
+                  "point": "Ag",
+                  "in": "→ Ag",
+                  "label": "The silver mirror"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Warm an aldehyde with Tollens' reagent and it is oxidised to a carboxylic acid (as its salt), giving a **silver mirror**. A ketone can't be oxidised this way, so nothing happens."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is hydrochloric acid not used to acidify a manganate(VII) titration?",
+              "options": [
+                "It is too weak",
+                "MnO₄⁻ oxidises chloride ions",
+                "It reacts with iron(II)"
+              ],
+              "answer": 1,
+              "right": "Right. Some MnO₄⁻ would be used on Cl⁻, so the titre would be too large.",
+              "wrong": "Not quite. Think about what MnO₄⁻ can oxidise."
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 28.2.8"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Use Eᶿ values from a data booklet to predict whether a redox reaction of a transition element or its ions is feasible.",
-                "Eᶿcell = Eᶿ(reduction) − Eᶿ(oxidation), and a positive value means feasible."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "CAIE 28.2.8"
+      ],
+      "worked_example": {
+        "exemplar_id": "86d43624-bc96-4821-a204-143ea2d3d3aa",
+        "source": "CAMBRIDGE nov 2024, Paper 41, Q3(c)(ii)",
+        "question": "Fe²⁺ ions can be oxidised to Fe³⁺ ions under alkaline conditions by suitable oxidising agents.\n\nThe half-equation for the reduction of Fe³⁺ under alkaline conditions is Fe(OH)₃ + e⁻ ⇌ Fe(OH)₂ + OH⁻, Eᶿ = −0.56 V.\n\nFour more half-equations for reactions under alkaline conditions:\n\nAl(OH)₄⁻ + 3e⁻ ⇌ Al + 4OH⁻, Eᶿ = −2.35 V\n\nClO⁻ + H₂O + 2e⁻ ⇌ Cl⁻ + 2OH⁻, Eᶿ = +0.89 V\n\nO₂ + 2H₂O + 4e⁻ ⇌ 4OH⁻, Eᶿ = +0.40 V\n\nZn(OH)₄²⁻ + 2e⁻ ⇌ Zn + 4OH⁻, Eᶿ = −1.22 V\n\n**Select two oxidising agents that can oxidise Fe²⁺ ions to Fe³⁺ ions under alkaline conditions. Write an equation, and give the Eᶿcell value, for each of the two reactions that occur.**",
+        "marks": 4,
+        "think": [
+          "An oxidising agent here must have Eᶿ more positive than −0.56 V and be on the left of its half-equation.",
+          "ClO⁻ (+0.89) and O₂ (+0.40) qualify. Al(OH)₄⁻ and Zn(OH)₄²⁻ are more negative.",
+          "Eᶿcell = 0.89 − (−0.56) = +1.45 V and 0.40 − (−0.56) = +0.96 V. Then match electrons."
+        ],
+        "answer_points": [
+          "**ClO⁻**, Eᶿcell **+1.45 V**, and **O₂**, Eᶿcell **+0.96 V**",
+          "**2Fe(OH)₂ + ClO⁻ + H₂O → Cl⁻ + 2Fe(OH)₃**",
+          "**4Fe(OH)₂ + O₂ + 2H₂O → 4Fe(OH)₃**"
+        ],
+        "tip": "The two choices and two Eᶿcell values share 2 marks: any two right earn 1, all four earn 2."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "20fe769b-714a-4ae5-837b-4456bd40a20b",
       "d6c9b503-106b-4693-b8f6-59da548b7a02",
@@ -398,8 +890,11 @@
       "ceee91de-7a3e-474b-a25e-6d7b617f3f57",
       "995cf115-d6f9-4cb2-98db-56badc528091"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "fa9caa05-f2fd-4354-b993-49a51c864735",
+      "4b05615a-3a6d-40fa-984a-027b0fd00dca",
+      "3eeb55b9-2bd8-43c2-ac00-1747e85f130d",
+      "86d43624-bc96-4821-a204-143ea2d3d3aa"
+    ]
   }
 }

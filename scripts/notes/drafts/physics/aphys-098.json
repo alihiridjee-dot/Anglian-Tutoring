@@ -3,339 +3,521 @@
   "concept_id": "aphys-098",
   "subject": "physics",
   "title": "Digital signals and logic",
-  "key_idea": "A digital signal has two voltage levels and carries information as bits. Logic gates combine digital signals, counters count clock pulses, and an astable supplies the clock. Together they are building blocks for digital systems.",
+  "key_idea": "A digital signal uses just two voltage levels, so noise can be stripped off. Analogue signals are sampled, quantised and coded in binary. Logic gates combine bits, counters count clock pulses, and an astable makes the clock.",
   "sections": [
     {
-      "heading": "Analogue and digital signals",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An analogue signal varies continuously. A digital signal uses only two voltage levels, a high and a low."
+          "text": "Sensors such as microphones, thermistors and light sensors give **analogue** signals. Phones and computers store and send **digital** ones. This topic is how you get from one to the other, and how digital circuits then work with the bits."
         },
+        {
+          "type": "analogy",
+          "text": "A dimmer switch can set a lamp to any brightness at all. An ordinary switch has just two settings: on or off.",
+          "map": [
+            { "emoji": "🎚️", "lead": "The dimmer", "text": "is an **analogue** signal: it can take any value in a range." },
+            { "emoji": "💡", "lead": "The on–off switch", "text": "is a **digital** signal: only a high level and a low level." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Bit",
-              "meaning": "One binary digit, 0 or 1."
-            },
-            {
-              "term": "Byte",
-              "meaning": "A group of 8 bits."
-            },
-            {
-              "term": "Sampling rate",
-              "meaning": "The number of samples taken per second."
-            },
-            {
-              "term": "Quantisation",
-              "meaning": "Rounding each sample to the nearest of a fixed set of levels."
-            },
-            {
-              "term": "Pulse code modulation",
-              "meaning": "Sending the sampled values as a stream of binary pulses."
-            }
+            { "term": "Analogue signal", "meaning": "A signal that varies continuously and can take any value." },
+            { "term": "Digital signal", "meaning": "A signal with only two voltage levels, high (1) and low (0)." },
+            { "term": "Bit", "meaning": "One binary digit, 0 or 1." },
+            { "term": "Byte", "meaning": "A group of 8 bits." }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Many sensors, such as a microphone or a thermistor, collect analogue data.",
-            "Binary numbers 1 to 10 are enough. Binary arithmetic is not required."
+            { "emoji": "1️⃣", "lead": "Binary numbers:", "text": "1 = 1, 2 = 10, 3 = 11, 4 = 100, 5 = 101, 6 = 110, 7 = 111, 8 = 1000, 9 = 1001, 10 = 1010." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Analogue-to-digital conversion"
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Sample",
-              "text": "Measure the analogue voltage at regular intervals, for example an audio signal."
-            },
-            {
-              "lead": "Quantise",
-              "text": "Round each sample to one of the available levels."
-            },
-            {
-              "lead": "Code",
-              "text": "Write each level as a binary number of a fixed number of bits."
-            },
-            {
-              "lead": "Transmit",
-              "text": "Send the bits as pulses using two voltage levels."
-            }
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Quality of conversion"
-        },
-        {
-          "type": "list",
-          "items": [
-            "A **higher sampling rate** follows fast changes in the signal more closely.",
-            "**More bits per sample** gives more levels, so each sample is closer to the true value.",
-            "Both improve quality, but they produce more data to store and send."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Advantages, disadvantages and noise"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Noise adds random unwanted variations to a signal.",
-            "A noisy digital signal can be recovered by deciding whether each pulse is nearer the high or the low level, then regenerating a clean pulse.",
-            "An analogue signal cannot be cleaned in this way, because noise cannot be told apart from the signal. Noise builds up and the signal degrades.",
-            "Digital advantage: noise is removed and the data can be stored and processed easily.",
-            "Digital disadvantage: it needs a wider bandwidth, and sampling loses some detail of the original."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Digital signals use two voltage levels and carry data as bits.",
-            "Conversion is sampling, quantising and coding in binary.",
-            "A higher sampling rate and more bits per sample improve quality.",
-            "Digital signals can be recovered from noise."
-          ]
+          "type": "quick-check",
+          "q": "A file holds 4000 bits. How many bytes is that?",
+          "options": ["500", "4000", "32 000"],
+          "answer": 0,
+          "right": "Right. 4000 ÷ 8 = 500 bytes.",
+          "wrong": "Not quite. How many bits are in one byte?"
         }
       ]
     },
     {
-      "heading": "Combinational logic",
+      "heading": "Analogue to digital",
+      "stop": { "emoji": "🎙️", "word": "Sample, round, code" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Logic gates are building blocks. Their internal circuits are not required, only what each does to its inputs."
+          "text": "This stop shows how an analogue signal, such as sound from a microphone, becomes a stream of bits. The whole process is **pulse code modulation** (PCM)."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Analogue to digital: sample the signal at regular times, round each sample to a level, code each level in binary, then send the bits as pulses.",
+            "stops": [
+              { "emoji": "📍", "label": "Sample", "word": "Regular times" },
+              { "emoji": "🪜", "label": "Quantise", "word": "Nearest level" },
+              { "emoji": "🔢", "label": "Code", "word": "In binary" },
+              { "emoji": "📤", "label": "Send", "word": "Two-level pulses" }
+            ]
+          }
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Sampling rate", "meaning": "How many samples are taken each second (Hz)." },
+            { "term": "Quantisation", "meaning": "Rounding each sample to the nearest of a fixed set of levels." },
+            { "term": "Bits per sample", "meaning": "How many bits code each level. It sets how many levels there are." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Sampling and quantising",
+            "alt": "Voltage level against time in ms. A smooth analogue wave starts at 3.4, rises to 6.4 at 2 ms, falls to 0.4 at 6 ms and returns to 3.4 at 8 ms. A stepped line samples it every 1 ms and holds the nearest whole level: 3, 6, 6, 6, 3, 1, 0, 1, then 3 at 8 ms.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "time in ms", "min": 0, "max": 8, "step": 1 },
+              "y": { "title": "voltage level", "min": 0, "max": 7, "step": 1 },
+              "series": [
+                { "name": "analogue", "points": [[0, 3.4], [0.5, 4.55], [1, 5.52], [1.5, 6.17], [2, 6.4], [2.5, 6.17], [3, 5.52], [3.5, 4.55], [4, 3.4], [4.5, 2.25], [5, 1.28], [5.5, 0.63], [6, 0.4], [6.5, 0.63], [7, 1.28], [7.5, 2.25], [8, 3.4]] },
+                { "name": "quantised", "points": [[0, 3], [1, 3], [1, 6], [4, 6], [4, 3], [5, 3], [5, 1], [6, 1], [6, 0], [7, 0], [7, 1], [8, 1], [8, 3]] }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The graph uses 3 bits per sample, so there are 8 levels, 0 to 7. Each sample is rounded to the nearest level and held until the next one."
+        },
+        {
+          "type": "equation",
+          "label": "Number of levels",
+          "formula": "levels = 2ⁿ",
+          "arrows": [{ "point": "ⁿ", "label": "n is the bits per sample" }]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⏱️", "lead": "Sampling rate:", "text": "must be at least **twice the highest frequency** in the signal. Too low, and false low frequencies appear: **aliasing**." },
+            { "emoji": "🪜", "lead": "More bits per sample:", "text": "more levels, so each sample is rounded by less and the copy is closer to the original." },
+            { "emoji": "💾", "lead": "The cost:", "text": "a higher rate or more bits gives more data to store, and needs a wider bandwidth to send." }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Bit rate",
+          "formula": "bit rate = sampling rate × bits per sample",
+          "where": ["Multiply by the number of channels for stereo. Divide bits by 8 for bytes."]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A vibration sensor is sampled at **4.0 kHz** with **8 bits** per sample.",
+            "Levels = 2⁸ = **256**",
+            "Bit rate = 4000 × 8 = **32 000 bits per second**",
+            "In bytes: 32 000 ÷ 8 = 4000 bytes each second."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the bit rate of a sampled signal.",
+            "question": "A signal is sampled at {fs} kHz with {n} bits per sample, on one channel. Calculate the bit rate in kbit/s.",
+            "variables": [
+              { "id": "fs", "min": 8, "max": 48, "step": 8 },
+              { "id": "n", "min": 8, "max": 24, "step": 4 }
+            ],
+            "answer": { "formula": "fs * n", "unit": "kbit/s", "decimals": 0, "tolerance_percent": 1 },
+            "working": ["bit rate = sampling rate × bits per sample", "bit rate = {fs} kHz × {n} bits", "bit rate = {answer} kbit/s"]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A signal's highest frequency is 6 kHz. What is the lowest sampling rate you should use?",
+          "options": ["12 kHz", "6 kHz", "3 kHz"],
+          "answer": 0,
+          "right": "Right. At least twice the highest frequency, or aliasing appears.",
+          "wrong": "Not quite. Sample at least twice as often as the fastest change."
+        }
+      ]
+    },
+    {
+      "heading": "Noise",
+      "stop": { "emoji": "📡", "word": "Clean it up" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Noise** is random, unwanted voltage added to a signal. Digital signals cope with it far better than analogue ones."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🌡️", "lead": "Inside the system:", "text": "thermal agitation of the electrons in every conductor." },
+            { "emoji": "⚡", "lead": "From outside:", "text": "electromagnetic interference, such as cross-talk from nearby wires or motors switching." },
+            { "emoji": "📉", "lead": "On the signal:", "text": "noise degrades its quality." },
+            { "emoji": "🐌", "lead": "On the system:", "text": "errors must be detected and data resent, so transmission is slower and less efficient." }
+          ]
+        },
+        { "type": "subheading", "text": "Regenerating a digital signal" },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Receive", "text": "The pulses arrive weakened and noisy." },
+            { "lead": "Decide", "text": "Each pulse is compared with a threshold halfway between high and low.", "why": "Noise is much smaller than the gap between the two levels." },
+            { "lead": "Rebuild", "text": "A clean, full-size pulse is sent on at the right level. The noise is gone." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "An analogue signal can't be cleaned like this. Noise looks just like the signal, so an amplifier boosts both, and noise builds up along the link."
         },
         {
           "type": "table",
-          "columns": ["Gate", "Boolean expression", "Output is 1 when"],
+          "columns": ["Digital", "Advantage or drawback"],
+          "rows": [
+            ["Noise can be removed by regeneration", "Advantage"],
+            ["Easy to store, copy, process and check for errors", "Advantage"],
+            ["Sampling and rounding lose some detail", "Drawback"],
+            ["Needs a wider bandwidth than the analogue signal", "Drawback"]
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why can a regenerator remove noise from a digital signal but not an analogue one?",
+          "options": ["It only has to decide high or low", "Digital signals carry no noise", "It filters out all high frequencies"],
+          "answer": 0,
+          "right": "Right. Small noise can't turn a high into a low, so a clean pulse can be rebuilt.",
+          "wrong": "Not quite. How many levels does a digital pulse have?"
+        }
+      ]
+    },
+    {
+      "heading": "Logic gates",
+      "stop": { "emoji": "🚦", "word": "Truth tables" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A logic gate takes bits in and gives a bit out. Treat each gate as a building block: you need what it does, not what is inside it."
+        },
+        {
+          "type": "table",
+          "columns": ["Gate", "Boolean", "Output is 1 when"],
           "rows": [
             ["NOT", "A̅", "the input is 0"],
             ["AND", "A ∙ B", "both inputs are 1"],
-            ["NAND", "A ∙ B (inverted)", "not both inputs are 1"],
+            ["NAND", "NOT (A ∙ B)", "the inputs are not both 1"],
             ["OR", "A + B", "at least one input is 1"],
-            ["NOR", "A + B (inverted)", "both inputs are 0"],
+            ["NOR", "NOT (A + B)", "both inputs are 0"],
             ["EOR", "A ⊕ B", "the inputs are different"]
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "In Boolean algebra a bar over a term means NOT, a dot means AND and a plus means OR.",
-            "A **truth table** lists every combination of inputs and the output each gives.",
-            "Gates are combined in a logic circuit, with the output of one gate feeding the input of the next."
+          "type": "table",
+          "columns": ["A", "B", "AND", "NAND", "OR", "NOR", "EOR"],
+          "rows": [
+            ["0", "0", "0", "1", "0", "1", "0"],
+            ["0", "1", "0", "1", "1", "0", "1"],
+            ["1", "0", "0", "1", "1", "0", "1"],
+            ["1", "1", "1", "0", "1", "0", "0"]
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "An interactive truth table. Pick a gate to see its output for each pair of inputs.",
-            "prompt": "Pick a gate",
+            "alt": "Pick a gate to see its output for each pair of inputs.",
+            "prompt": "Pick a gate to see its truth table.",
             "result_labels": ["A = 0, B = 0", "A = 0, B = 1", "A = 1, B = 0", "A = 1, B = 1"],
             "options": [
-              {
-                "label": "AND",
-                "results": ["0", "0", "0", "1"]
-              },
-              {
-                "label": "NAND",
-                "results": ["1", "1", "1", "0"]
-              },
-              {
-                "label": "OR",
-                "results": ["0", "1", "1", "1"]
-              },
-              {
-                "label": "NOR",
-                "results": ["1", "0", "0", "0"]
-              },
-              {
-                "label": "EOR",
-                "results": ["0", "1", "1", "0"]
-              }
+              { "label": "AND", "results": ["0", "0", "0", "1"], "explanation": "1 only when both inputs are 1." },
+              { "label": "NAND", "results": ["1", "1", "1", "0"], "explanation": "AND followed by NOT." },
+              { "label": "OR", "results": ["0", "1", "1", "1"], "explanation": "1 when either input, or both, is 1." },
+              { "label": "NOR", "results": ["1", "0", "0", "0"], "explanation": "OR followed by NOT." },
+              { "label": "EOR", "results": ["0", "1", "1", "0"], "explanation": "1 only when the inputs differ." }
             ]
           }
         },
+        { "type": "subheading", "text": "Gates in combination" },
         {
-          "type": "subheading",
-          "text": "Building a circuit from a truth table"
+          "type": "paragraph",
+          "text": "Work through a circuit one gate at a time, adding a column to the truth table for each gate's output. Take Q = (A ⊕ B) ∙ C."
         },
+        {
+          "type": "table",
+          "columns": ["A", "B", "C", "A ⊕ B", "Q"],
+          "rows": [
+            ["0", "0", "0", "0", "0"],
+            ["0", "0", "1", "0", "0"],
+            ["0", "1", "0", "1", "0"],
+            ["0", "1", "1", "1", "1"],
+            ["1", "0", "0", "1", "0"],
+            ["1", "0", "1", "1", "1"],
+            ["1", "1", "0", "0", "0"],
+            ["1", "1", "1", "0", "0"]
+          ]
+        },
+        { "type": "subheading", "text": "From a truth table to a circuit" },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Find the 1s",
-              "text": "Look at each row of the truth table where the output is 1."
-            },
-            {
-              "lead": "Describe each row",
-              "text": "Write an AND term for that row, using NOT on any input that is 0."
-            },
-            {
-              "lead": "Combine",
-              "text": "Join the terms with OR."
-            },
-            {
-              "lead": "Simplify and draw",
-              "text": "Reduce the expression if possible, then draw it with gates."
-            }
+            { "lead": "Find the 1s", "text": "Pick out each row where the output is 1." },
+            { "lead": "One AND per row", "text": "Write an AND term for that row, with a bar over any input that is 0." },
+            { "lead": "Join with OR", "text": "OR the terms together, simplify if you can, then draw the gates." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "AND, NAND, OR, NOR, NOT and EOR gates are combined in logic circuits.",
-            "A truth table gives the output for every input combination, and a circuit can be built from it."
+            "A two-input table gives Q = 1 only for A = 0, B = 1 and for A = 1, B = 0.",
+            "Row terms: A̅ ∙ B and A ∙ B̅",
+            "Q = A̅ ∙ B + A ∙ B̅. That is an **EOR** gate, built from NOT, AND and OR."
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A NAND gate has both inputs at 1. What is its output?",
+          "options": ["0", "1"],
+          "answer": 0,
+          "right": "Right. AND gives 1, and the NOT turns it to 0.",
+          "wrong": "Not quite. Work out AND first, then invert it."
         }
       ]
     },
     {
-      "heading": "Sequential logic: counters",
+      "heading": "Counters",
+      "stop": { "emoji": "🔢", "word": "Count the pulses" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A counter changes its output each time it receives a clock pulse. Its present output depends on the earlier pulses."
+          "text": "A counter is **sequential** logic: its output depends on how many clock pulses have already arrived, not just on its inputs now."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "**Inputs**: the clock, a reset that returns the count to zero, and in some counters an up/down control.",
-            "**Outputs**: the count, shown on several output lines.",
-            "A **binary counter** counts in binary: 0000, 0001, 0010 and so on.",
-            "A **BCD counter** counts 0 to 9 in binary, then returns to 0.",
-            "A **Johnson counter** passes a single moving pattern of 1s along its outputs, so only one output changes at each pulse."
+            { "emoji": "⏰", "lead": "Clock input:", "text": "each pulse moves the count on by one." },
+            { "emoji": "🔁", "lead": "Reset input:", "text": "sends the count straight back to 0." },
+            { "emoji": "↕️", "lead": "Up/down input:", "text": "on some counters, chooses whether to count up or down." },
+            { "emoji": "📤", "lead": "Outputs:", "text": "Q₀, Q₁, Q₂ … hold the count. Q₀ is the least significant bit." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Modulo-n counters"
-        },
-        {
-          "type": "list",
-          "items": [
-            "A modulo-n counter counts from 0 to n − 1 and then returns to 0.",
-            "Make one from a basic counter by using logic gates to detect the count n.",
-            "The gates output 1 at count n, and this drives the reset pin, which sends the count straight back to 0."
+          "type": "table",
+          "columns": ["Counter", "What its outputs do"],
+          "rows": [
+            ["Binary", "Count in binary: 000, 001, 010, 011, 100 … up to all 1s, then back to 0"],
+            ["BCD", "Count 0000 to 1001 (0 to 9) in binary, then go back to 0000"],
+            ["Johnson", "Fill with 1s from one end, then with 0s: 0000, 1000, 1100, 1110, 1111, 0111, 0011, 0001. Only one output changes per pulse"]
           ]
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "A Johnson counter with n outputs has 2n states, so one with five outputs has ten. Add decoding logic and it becomes a **decade counter**: a single 1 steps along ten outputs, one per pulse."
+        },
+        {
+          "type": "rows",
           "items": [
-            "A counter advances on each clock pulse and can be reset.",
-            "Binary, BCD and Johnson counters count in different patterns.",
-            "Logic on the reset pin makes a modulo-n counter."
+            { "emoji": "➗", "lead": "Each binary output halves the frequency:", "text": "Q₀ is the clock ÷ 2, Q₁ the clock ÷ 4, Q₂ the clock ÷ 8, and so on." }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A binary counter is clocked at **800 Hz**.",
+            "Q₂ changes once every 8 clock pulses for a full cycle: 800 ÷ 8 = **100 Hz**."
+          ]
+        },
+        { "type": "subheading", "text": "Modulo-n counters" },
+        {
+          "type": "paragraph",
+          "text": "A **modulo-n** counter counts 0 to n − 1, then goes back to 0. Build one from a binary counter: logic detects the count n and drives the reset pin."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "To make a modulo-5 counter, detect 5, which is 101 on Q₂ Q₁ Q₀.",
+            "Q₂ and Q₀ are both 1 for the first time at 5, so feed them to an **AND gate**.",
+            "The AND output drives reset. The count shows 0 to 4, and 5 lasts only an instant."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A binary counter is clocked at 640 Hz. What frequency comes out of Q₀?",
+          "options": ["320 Hz", "640 Hz", "1280 Hz"],
+          "answer": 0,
+          "right": "Right. Q₀ changes on every pulse, so one full cycle takes two pulses.",
+          "wrong": "Not quite. Each output divides the frequency by 2 more than the one before."
         }
       ]
     },
     {
       "heading": "Astables",
+      "stop": { "emoji": "⏱️", "word": "Make the clock" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An astable is an oscillator. It switches between high and low by itself and supplies the clock pulses."
+          "text": "An **astable** is an oscillator. It flips between high and low on its own, giving the square-wave clock pulses a counter needs."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Period",
-              "meaning": "The time for one complete pulse cycle."
-            },
-            {
-              "term": "Frequency (clock rate)",
-              "meaning": "The number of pulses per second, f = 1 ÷ T."
-            },
-            {
-              "term": "Pulse width",
-              "meaning": "The time the output is high in each cycle."
-            },
-            {
-              "term": "Duty cycle",
-              "meaning": "The pulse width as a fraction (or percentage) of the period."
-            },
-            {
-              "term": "Mark-to-space ratio",
-              "meaning": "The time high compared with the time low in each cycle."
+            { "term": "Mark", "meaning": "The time the output is high in each cycle: the pulse width." },
+            { "term": "Space", "meaning": "The time the output is low in each cycle." },
+            { "term": "Period, T", "meaning": "Mark + space: the time for one whole cycle." },
+            { "term": "Clock rate", "meaning": "The frequency of the pulses, f = 1 ÷ T." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "An astable's output",
+            "alt": "Output voltage in V against time in ms: a square wave between 0 V and 5 V. It is high from 0 to 0.6 ms, low to 1.0 ms, high again to 1.6 ms, low to 2.0 ms, high to 2.6 ms and low to 3.0 ms.",
+            "brief": {
+              "kind": "line-graph",
+              "x": { "title": "time in ms", "min": 0, "max": 3, "step": 0.5 },
+              "y": { "title": "output voltage in V", "min": 0, "max": 6, "step": 1 },
+              "series": [
+                { "name": "output", "points": [[0, 5], [0.6, 5], [0.6, 0], [1, 0], [1, 5], [1.6, 5], [1.6, 0], [2, 0], [2, 5], [2.6, 5], [2.6, 0], [3, 0]] }
+              ]
             }
-          ]
+          }
         },
         {
-          "type": "equation",
-          "label": "Frequency and period",
-          "formula": "f = 1 ÷ T",
-          "arrows": [
-            {
-              "point": "f",
-              "label": "Frequency (Hz)"
-            },
-            {
-              "point": "T",
-              "label": "Period (s)"
-            }
-          ]
+          "type": "fraction",
+          "lhs": "Duty cycle",
+          "top": "mark",
+          "bottom": "mark + space",
+          "rhs": "× 100%"
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "The running frequency is set by an external RC network.",
-            "A larger resistance or capacitance makes the capacitor charge more slowly, so the frequency is lower.",
-            "A specific circuit or device is not required."
+            "From the graph: mark = 0.6 ms and space = 0.4 ms.",
+            "T = 0.6 + 0.4 = 1.0 ms, so f = 1 ÷ 0.0010 = **1000 Hz**",
+            "Duty cycle = 0.6 ÷ 1.0 × 100% = **60%**",
+            "Mark-to-space ratio = 0.6 : 0.4 = **3 : 2**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "An astable is an oscillator that provides a clock pulse.",
-            "Frequency is 1 ÷ period, and an RC network varies it."
+            { "emoji": "🔋", "lead": "An external RC network", "text": "sets the timing. A capacitor charges and discharges through resistors." },
+            { "emoji": "🐢", "lead": "Bigger R or C:", "text": "the capacitor takes longer to charge, so the period is longer and the **frequency is lower**." }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find an astable's frequency from its mark and space times.",
+            "question": "An astable's output is high for {m} ms and low for {s} ms in each cycle. Calculate its frequency.",
+            "variables": [
+              { "id": "m", "min": 0.2, "max": 1, "step": 0.1 },
+              { "id": "s", "min": 0.2, "max": 1, "step": 0.1 }
+            ],
+            "answer": { "formula": "1000 / (m + s)", "unit": "Hz", "decimals": 0, "tolerance_percent": 1 },
+            "working": ["T = mark + space = {m} + {s} ms", "f = 1 ÷ T", "f = {answer} Hz"]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Dividing mark by space for the duty cycle", "right": "Duty cycle is mark ÷ (mark + space)" },
+            { "wrong": "Using the mark alone as the period", "right": "The period is mark + space" },
+            { "wrong": "Forgetting to turn ms into s", "right": "Convert before you use f = 1 ÷ T" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You double the capacitor in an astable's RC network. What happens to its frequency?",
+          "options": ["It falls", "It rises", "It stays the same"],
+          "answer": 0,
+          "right": "Right. The capacitor charges more slowly, so each cycle takes longer.",
+          "wrong": "Not quite. Does a bigger capacitor take more or less time to charge?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State two changes that improve the quality of an analogue-to-digital conversion.",
-      "a": "Increase the sampling rate. Increase the number of bits per sample.",
-      "marks": 2
+      "q": "Explain what is meant by quantisation, and why using more bits per sample improves a digital recording.",
+      "a": "Quantisation is rounding each sample to the nearest of a fixed set of levels. More bits give more levels, so each sample is rounded by a smaller amount and is closer to the true value.",
+      "marks": 2,
+      "points": ["Rounding each sample to the nearest available level", "More bits → more levels → smaller rounding error / closer to the original"]
     },
     {
-      "q": "Give the output of a NOR gate when A = 1 and B = 0, and explain what it means for a gate to be an EOR gate.",
-      "a": "The NOR output is 0. An EOR gate outputs 1 only when the two inputs are different.",
-      "marks": 2
+      "q": "A sensor's signal must be split into at least 3000 levels. State the smallest number of bits per sample that will do this.",
+      "a": "2¹¹ = 2048 is too few. 2¹² = 4096, so 12 bits.",
+      "marks": 1,
+      "points": ["12 bits (2¹² = 4096 ≥ 3000)"]
     },
     {
-      "q": "An astable has a period of 0.020 s and is high for 0.005 s each cycle. Calculate its frequency and duty cycle.",
-      "a": "Frequency = 1 ÷ 0.020 = 50 Hz. Duty cycle = 0.005 ÷ 0.020 = 0.25, or 25%.",
-      "marks": 3
+      "q": "Q = (A + B) ∙ C̅. State every combination of A, B and C that makes Q = 1.",
+      "a": "C must be 0, and A or B (or both) must be 1: A = 0, B = 1, C = 0; A = 1, B = 0, C = 0; A = 1, B = 1, C = 0.",
+      "marks": 2,
+      "points": ["C = 0 with at least one of A and B at 1", "All three: 010, 100, 110 (as ABC)"]
+    },
+    {
+      "q": "Explain how a 4-bit binary counter can be made into a modulo-9 counter.",
+      "a": "9 is 1001 in binary. Feed Q₃ and Q₀ into an AND gate, whose output drives the reset pin. Both are first 1 together at 9, so the counter resets at once and counts 0 to 8.",
+      "marks": 2,
+      "points": ["AND gate detects 1001 (Q₃ and Q₀)", "Its output drives reset, so the count runs 0 to 8"]
+    },
+    {
+      "q": "An astable runs at 200 Hz with a duty cycle of 30%. Calculate its mark time and its mark-to-space ratio.",
+      "a": "T = 1 ÷ 200 = 0.0050 s = 5.0 ms. Mark = 0.30 × 5.0 = 1.5 ms, space = 3.5 ms. Mark-to-space ratio = 1.5 : 3.5 = 3 : 7.",
+      "marks": 3,
+      "points": ["T = 1 ÷ 200 = 0.0050 s = 5.0 ms", "Mark = 1.5 ms", "Mark-to-space = 3 : 7"]
+    },
+    {
+      "q": "A data logger samples a thermocouple at 500 Hz with 12 bits per sample for 2.0 minutes. Calculate how many bytes of data it stores.",
+      "a": "Bit rate = 500 × 12 = 6000 bits per second. In 120 s: 6000 × 120 = 720 000 bits. 720 000 ÷ 8 = 90 000 bytes.",
+      "marks": 2,
+      "points": ["6000 × 120 = 720 000 bits", "90 000 bytes"]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.13.2.1", "AQA 3.13.5.1", "AQA 3.13.5.2", "AQA 3.13.5.3"]
+      "spec_codes": ["AQA 3.13.2.1", "AQA 3.13.5.1", "AQA 3.13.5.2", "AQA 3.13.5.3"],
+      "worked_example": {
+        "exemplar_id": "ae88cf7f-d27d-4d69-b0ae-672f507af4f4",
+        "source": "AQA jun 2024, Paper 3 (BE), Q02.1",
+        "question": "The short message service (SMS) on a mobile phone can send a maximum of 160 characters per message. Each character is represented by its own seven-bit binary code as it is converted to digital data.\n\nThe mobile phone transmits digital data at a rate of 8 kilobytes per second (kB s⁻¹) when using the SMS function.\n\n**Determine the minimum time required to send 160 characters.**",
+        "marks": 2,
+        "think": [
+          "Find the total number of bits in the message.",
+          "Put the message and the rate in the same unit: both in bits, or both in bytes.",
+          "Time = amount of data ÷ rate."
+        ],
+        "answer_points": [
+          "160 × 7 = 1120 bits, which is 1120 ÷ 8 = 140 bytes",
+          "Time = 140 ÷ (8 × 10³) = **17.5 × 10⁻³ s** (0.0175 s)"
+        ],
+        "tip": "The first mark is for turning the message into bits or bytes, so show that line. A 2 s.f. answer is accepted."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
     "spec_point_ids": [
       "eb21decd-116d-480f-9048-e576eb02009b",
       "73078dcb-d219-455f-9b4d-ca1c9973c8de",
       "138625db-7c2b-41aa-8401-ab3a439bf1e9",
       "e1be0e99-1796-4fc5-9aa6-73a290e97059"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": ["ae88cf7f-d27d-4d69-b0ae-672f507af4f4"]
   }
 }

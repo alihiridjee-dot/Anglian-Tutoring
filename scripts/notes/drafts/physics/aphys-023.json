@@ -3,32 +3,98 @@
   "concept_id": "aphys-023",
   "subject": "physics",
   "title": "Potential difference, energy and power",
-  "key_idea": "Potential difference is the energy transferred per unit charge, so W = VQ. The same idea gives eV = ½mv² for an accelerated charge and the power equations P = VI, P = I²R and P = V²/R. The kilowatt-hour is a unit of energy.",
+  "key_idea": "Potential difference is the energy transferred per unit charge, so W = VQ. A charge accelerated through a p.d. gains kinetic energy: eV = ½mv². Power is the rate of energy transfer: P = VI = I²R = V²/R. The kilowatt-hour is a unit of energy.",
   "sections": [
     {
-      "heading": "Potential difference and the volt",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A charge moving through a component transfers energy. Potential difference measures how much energy each coulomb transfers."
+          "text": "Charge flowing round a circuit carries energy from the supply to the components. This note is about how much energy each coulomb carries, how fast it is delivered, and how you pay for it."
+        },
+        {
+          "type": "analogy",
+          "text": "Picture delivery vans driving round a loop. Each van loads up at the depot, drives on, and drops off its load at each shop it passes. The vans come back empty and load up again.",
+          "map": [
+            {
+              "emoji": "🚐",
+              "lead": "Each van",
+              "text": "is a **coulomb of charge**."
+            },
+            {
+              "emoji": "🏭",
+              "lead": "The depot",
+              "text": "is the **cell**. The energy it loads onto each coulomb is its **e.m.f.**"
+            },
+            {
+              "emoji": "🏪",
+              "lead": "The load dropped at a shop",
+              "text": "is the **p.d.** across a component: the energy each coulomb leaves there."
+            },
+            {
+              "emoji": "⏱️",
+              "lead": "How much load is dropped each second",
+              "text": "sets the **power**."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Potential difference (p.d.)",
-              "meaning": "The energy transferred per unit charge as charge moves between two points. Electrical energy is changed to other forms."
+              "meaning": "The energy transferred per unit charge between two points, from electrical energy to other forms."
             },
             {
               "term": "Volt (V)",
-              "meaning": "The unit of p.d. One volt is one joule of energy transferred per coulomb of charge: 1 V = 1 J/C."
+              "meaning": "One joule per coulomb: 1 V = 1 J C⁻¹."
+            },
+            {
+              "term": "Electromotive force (e.m.f.)",
+              "meaning": "The energy a source gives to each unit of charge it drives round the circuit."
+            },
+            {
+              "term": "Power",
+              "meaning": "The rate of energy transfer, in watts: 1 W = 1 J s⁻¹."
             }
           ]
         },
         {
+          "type": "quick-check",
+          "q": "A p.d. of 6 V is across a lamp. What does that tell you?",
+          "options": [
+            "6 J of energy is transferred for each coulomb that passes through it",
+            "6 C of charge passes through it each second"
+          ],
+          "answer": 0,
+          "right": "Right. A volt is a joule per coulomb.",
+          "wrong": "Not quite. Charge per second is current. What is a volt?"
+        }
+      ]
+    },
+    {
+      "heading": "Energy per coulomb",
+      "stop": {
+        "emoji": "🔋",
+        "word": "Joules per coulomb"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop turns the definition into an equation you can use three ways."
+        },
+        {
           "type": "equation",
           "label": "Potential difference",
-          "formula": "V = W / Q",
+          "formula": "V = W ÷ Q",
           "arrows": [
             {
               "point": "V",
@@ -40,27 +106,80 @@
             },
             {
               "point": "Q",
-              "label": "Charge that moves (C)"
+              "label": "Charge that passes (C)"
             }
           ]
         },
         {
-          "type": "equation",
-          "label": "Energy transferred by a charge",
-          "formula": "W = V Q"
+          "type": "worked",
+          "items": [
+            "A lamp transfers **540 J** while **45 C** passes through it.",
+            "V = W ÷ Q = 540 ÷ 45 = **12 V**"
+          ]
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "Components and sources"
+        },
+        {
+          "type": "rows",
           "items": [
-            "A source of e.m.f. E does work W = EQ on the charge that it drives round a circuit.",
-            "The difference between e.m.f. and p.d. is covered in the note on e.m.f. and internal resistance."
+            {
+              "emoji": "💡",
+              "lead": "Through a component:",
+              "text": "**W = VQ**. V is the p.d. across it. Energy leaves the charge."
+            },
+            {
+              "emoji": "🔋",
+              "lead": "Through a source:",
+              "text": "**W = EQ**. E is the e.m.f. Energy is given to the charge."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A battery of e.m.f. **9.0 V** drives **200 C** round a circuit.",
+            "W = EQ = 9.0 × 200 = **1800 J** given to the charge"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "When you know the current"
+        },
+        {
+          "type": "paragraph",
+          "text": "Current is charge per second, so the charge that passes in a time t is **Q = It**. Put that into W = VQ."
+        },
+        {
+          "type": "equation",
+          "label": "Energy transferred in a time t",
+          "formula": "W = VIt",
+          "arrows": [
+            {
+              "point": "I",
+              "label": "Current (A)"
+            },
+            {
+              "point": "t",
+              "label": "Time (s)"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A current of **0.50 A** flows for **2.0 minutes** through a lamp with **6.0 V** across it.",
+            "t = 2.0 × 60 = 120 s",
+            "Q = It = 0.50 × 120 = 60 C",
+            "W = VQ = 6.0 × 60 = **360 J**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the energy transferred when a charge moves through a potential difference.",
+            "alt": "Calculate the energy transferred when a charge passes through a potential difference.",
             "question": "A charge of {Q} C passes through a component with a potential difference of {V} V across it. Calculate the energy transferred.",
             "variables": [
               {
@@ -81,30 +200,83 @@
               "unit": "J",
               "decimals": 0
             },
-            "working": ["W = V Q", "W = {V} × {Q}", "W = {answer} J"]
+            "working": [
+              "W = VQ",
+              "W = {V} × {Q}",
+              "W = {answer} J"
+            ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "p.d. is energy transferred per unit charge: V = W / Q.",
-            "1 V = 1 J/C.",
-            "W = VQ gives the energy transferred."
+            {
+              "wrong": "Using t in minutes in W = VIt",
+              "right": "Change the time to seconds first"
+            },
+            {
+              "wrong": "Using a component's p.d. for the energy a battery supplies",
+              "right": "Use the battery's e.m.f.: W = EQ"
+            },
+            {
+              "wrong": "V = Q ÷ W",
+              "right": "Energy on top: V = W ÷ Q"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A 12 V supply drives 30 C round a circuit. How much energy does it give the charge?",
+          "options": [
+            "2.5 J",
+            "42 J",
+            "360 J"
+          ],
+          "answer": 2,
+          "right": "Right. W = EQ = 12 × 30 = 360 J.",
+          "wrong": "Not quite. Each coulomb gets 12 J. How many coulombs are there?"
         }
       ]
     },
     {
-      "heading": "Accelerating charged particles",
+      "heading": "Speeding up charged particles",
+      "stop": {
+        "emoji": "⚡",
+        "word": "Volts into speed"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A charged particle accelerated through a p.d. gains kinetic energy equal to the energy transferred to it."
+          "text": "In a vacuum, nothing gets in the way. A charged particle pushed through a p.d. turns all the energy it is given into kinetic energy."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "An electron starts at rest, is accelerated across a potential difference V gaining energy eV, and leaves with kinetic energy ½mv².",
+            "stops": [
+              {
+                "emoji": "🛑",
+                "label": "At rest",
+                "word": "No kinetic energy"
+              },
+              {
+                "emoji": "⚡",
+                "label": "Across V",
+                "word": "Gains energy eV"
+              },
+              {
+                "emoji": "🚀",
+                "label": "Leaves",
+                "word": "Kinetic energy ½mv²"
+              }
+            ]
+          }
         },
         {
           "type": "equation",
-          "label": "Charge accelerated from rest through a p.d.",
-          "formula": "e V = ½ m v²",
+          "label": "Charge accelerated from rest",
+          "formula": "eV = ½mv²",
           "arrows": [
             {
               "point": "e",
@@ -120,24 +292,41 @@
             },
             {
               "point": "v",
-              "label": "Final speed (m/s)"
+              "label": "Final speed (m s⁻¹)"
             }
           ],
-          "where": ["e is 1.6 × 10⁻¹⁹ C for an electron."]
+          "where": [
+            "For an electron, e = 1.60 × 10⁻¹⁹ C and m = 9.11 × 10⁻³¹ kg."
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "An electron is accelerated from rest through **3000 V**.",
+            "Energy gained: eV = 1.60 × 10⁻¹⁹ × 3000 = 4.80 × 10⁻¹⁶ J",
+            "v² = 2eV ÷ m = (2 × 4.80 × 10⁻¹⁶) ÷ (9.11 × 10⁻³¹) = 1.0538 × 10¹⁵ m² s⁻²",
+            "v = √(1.0538 × 10¹⁵) = 3.246 × 10⁷ m s⁻¹",
+            "v = **3.2 × 10⁷ m s⁻¹**"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Other charged particles"
         },
         {
           "type": "list",
           "items": [
-            "The energy transferred is W = eV. It becomes kinetic energy, ½mv².",
-            "This works for electrons and for any other charged particle. Use that particle's own charge and mass.",
-            "The speed rises with the square root of the p.d., so quadrupling V only doubles v."
+            "The same idea works for protons, ions and alpha particles. Use that particle's own **charge** and **mass**.",
+            "An alpha particle has charge 2e. Through 500 V it gains 2 × 1.60 × 10⁻¹⁹ × 500 = 1.60 × 10⁻¹⁶ J.",
+            "An ion that has lost n electrons has charge ne.",
+            "v = √(2qV ÷ m), so four times the p.d. only doubles the speed."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Change the accelerating potential difference to see the speed gained by an electron starting from rest.",
+            "alt": "Change the accelerating potential difference to see the energy and speed gained by an electron that starts from rest.",
             "inputs": [
               {
                 "id": "V",
@@ -158,7 +347,7 @@
               },
               {
                 "label": "Speed gained",
-                "unit": "× 10⁷ m/s",
+                "unit": "× 10⁷ m s⁻¹",
                 "formula": "sqrt(2 * 1.6 * V / 9.11 / 100)",
                 "decimals": 2
               }
@@ -166,25 +355,33 @@
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Energy gained = eV, all as kinetic energy for a charge starting from rest.",
-            "v = √(2eV / m), so a lighter particle reaches a higher speed."
-          ]
+          "type": "quick-check",
+          "q": "An electron is accelerated through 400 V, then another through 1600 V. How do their speeds compare?",
+          "options": [
+            "The second is twice as fast",
+            "The second is four times as fast"
+          ],
+          "answer": 0,
+          "right": "Right. v depends on √V, and √4 = 2.",
+          "wrong": "Not quite. The energy is four times bigger, but energy depends on v²."
         }
       ]
     },
     {
-      "heading": "Electrical power and energy",
+      "heading": "Electrical power",
+      "stop": {
+        "emoji": "💡",
+        "word": "Energy each second"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Power is the rate of energy transfer. Combining P = VI with V = IR gives two more forms."
+          "text": "Power is energy transferred per second. Start from W = VIt and divide by t."
         },
         {
           "type": "equation",
           "label": "Electrical power",
-          "formula": "P = V I",
+          "formula": "P = VI",
           "arrows": [
             {
               "point": "P",
@@ -201,46 +398,101 @@
           ]
         },
         {
-          "type": "equation",
-          "label": "Energy transferred in a time t",
-          "formula": "W = V I t",
-          "arrows": [
-            {
-              "point": "W",
-              "label": "Energy (J)"
-            },
-            {
-              "point": "t",
-              "label": "Time (s)"
-            }
-          ]
+          "type": "subheading",
+          "text": "Two more forms"
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Start",
-              "text": "W = VQ and Q = It, so W = VIt."
-            },
-            {
-              "lead": "Divide by t",
-              "text": "P = W / t = VI."
-            },
-            {
               "lead": "Replace V",
-              "text": "Using V = IR gives P = I²R. Use this when the current is known."
+              "text": "V = IR, so P = (IR) × I = **I²R**.",
+              "why": "Use it when you know the current and the resistance."
             },
             {
               "lead": "Replace I",
-              "text": "Using I = V / R gives P = V²/R. Use this when the p.d. is known."
+              "text": "I = V ÷ R, so P = V × (V ÷ R) = **V² ÷ R**.",
+              "why": "Use it when you know the p.d. and the resistance."
             }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A heater of resistance **24 Ω** runs on **230 V**.",
+            "P = V² ÷ R = 230² ÷ 24 = 52 900 ÷ 24 = 2204 W",
+            "Check with the current: I = 230 ÷ 24 = 9.583 A, and P = VI = 230 × 9.583 = 2204 W",
+            "P = **2.2 kW** either way"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
+            "kind": "figure",
+            "title": "Power in a 4.0 Ω resistor",
+            "alt": "A graph of power against current for a 4.0 Ω resistor. It curves upwards: 1 W at 0.5 A, 4 W at 1 A, 16 W at 2 A and 36 W at 3 A.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "current in A",
+                "min": 0,
+                "max": 3,
+                "step": 0.5
+              },
+              "y": {
+                "title": "power in W",
+                "min": 0,
+                "max": 40,
+                "step": 10
+              },
+              "series": [
+                {
+                  "name": "power",
+                  "curve": true,
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.5,
+                      1
+                    ],
+                    [
+                      1,
+                      4
+                    ],
+                    [
+                      1.5,
+                      9
+                    ],
+                    [
+                      2,
+                      16
+                    ],
+                    [
+                      2.5,
+                      25
+                    ],
+                    [
+                      3,
+                      36
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "P = I²R, so doubling the current in a fixed resistor gives **four times** the power."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "practice",
-            "alt": "Calculate the power dissipated in a resistor from the current and resistance.",
+            "alt": "Calculate the power dissipated in a resistor from the current and the resistance.",
             "question": "A current of {I} A flows in a resistor of resistance {R} Ω. Calculate the power dissipated in the resistor.",
             "variables": [
               {
@@ -261,33 +513,74 @@
               "unit": "W",
               "decimals": 1
             },
-            "working": ["P = I²R", "P = {I}² × {R}", "P = {answer} W"]
+            "working": [
+              "P = I²R",
+              "P = {I}² × {R}",
+              "P = {answer} W"
+            ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "P = VI = I²R = V²/R.",
-            "W = VIt is the energy transferred in time t.",
-            "Choose the form that uses the two quantities you are given."
+            {
+              "wrong": "P = IR",
+              "right": "Square the current: P = I²R"
+            },
+            {
+              "wrong": "Using the supply voltage in V² ÷ R for one resistor in series",
+              "right": "Use the p.d. across that resistor"
+            },
+            {
+              "wrong": "Rounding I before working out P",
+              "right": "Keep every figure until the end"
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "In a \"show that\" question, mark schemes want the formula, the full substitution and the answer worked out. When the value is given as \"about\", give **one more figure** than that: for \"about 20 Ω\", write 19.6 Ω, not 20 Ω."
+        },
+        {
+          "type": "quick-check",
+          "q": "A 6.0 V lamp has a resistance of 12 Ω when lit. What is its power?",
+          "options": [
+            "0.5 W",
+            "3.0 W",
+            "72 W"
+          ],
+          "answer": 1,
+          "right": "Right. P = V² ÷ R = 36 ÷ 12 = 3.0 W.",
+          "wrong": "Not quite. You know V and R. Which form uses those two?"
         }
       ]
     },
     {
-      "heading": "The kilowatt-hour and the cost of energy",
+      "heading": "Paying for energy",
+      "stop": {
+        "emoji": "🧾",
+        "word": "Kilowatt-hours"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Electricity suppliers charge for energy in kilowatt-hours, not joules."
+          "text": "Joules are tiny next to what a home uses, so suppliers sell energy in **kilowatt-hours**. A kilowatt-hour is a unit of energy, not power."
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Kilowatt-hour (kW h)",
-              "meaning": "The energy transferred by a 1 kW device in 1 hour: 1 kW h = 3.6 × 10⁶ J."
+              "meaning": "The energy a 1 kW device transfers in 1 hour."
             }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "1 kW h = 1000 W × 3600 s",
+            "1000 × 3600 = 3 600 000",
+            "1 kW h = **3.6 × 10⁶ J**"
           ]
         },
         {
@@ -306,47 +599,140 @@
           ]
         },
         {
-          "type": "equation",
-          "label": "Cost",
-          "formula": "cost = energy (kW h) × price per kW h"
-        },
-        {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "To convert kW h to joules, multiply by 3.6 × 10⁶.",
-            "A 3 kW heater on for 2 hours transfers 6 kW h. At 30p per kW h it costs £1.80."
+            "A **2.0 kW** heater is on for **45 minutes**. Energy costs **30p** per kW h.",
+            "t = 45 ÷ 60 = 0.75 h",
+            "Energy = 2.0 × 0.75 = 1.5 kW h",
+            "Cost = 1.5 × 30 = **45p**",
+            "In joules: 1.5 × 3.6 × 10⁶ = 5.4 × 10⁶ J"
           ]
         },
         {
-          "type": "key-points",
-          "items": ["1 kW h = 3.6 × 10⁶ J.", "Cost = kilowatts × hours × price per kW h."]
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "2000 W × 0.75 h = 1500 kW h",
+              "right": "Power in kW: 2.0 × 0.75 = 1.5 kW h"
+            },
+            {
+              "wrong": "Using 45 for the time",
+              "right": "Change minutes to hours: 0.75 h"
+            },
+            {
+              "wrong": "Calling a kilowatt-hour a unit of power",
+              "right": "It is energy: power × time"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A 100 W lamp is left on for 10 hours. How much energy does it use?",
+          "options": [
+            "1000 kW h",
+            "1 kW h",
+            "0.1 kW h"
+          ],
+          "answer": 1,
+          "right": "Right. 100 W is 0.1 kW, and 0.1 × 10 = 1 kW h.",
+          "wrong": "Not quite. Change the power to kilowatts first."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Define potential difference and state what one volt means.",
-      "a": "The energy transferred per unit charge as it moves between two points. One volt is one joule per coulomb.",
-      "marks": 2
+      "q": "Define potential difference and state what one volt is.",
+      "a": "The energy transferred (from electrical to other forms) per unit charge between two points. One volt is one joule per coulomb.",
+      "marks": 2,
+      "points": [
+        "**Energy transferred per unit charge** between two points.",
+        "1 V = **1 J C⁻¹** (one joule per coulomb)."
+      ]
     },
     {
-      "q": "An electron is accelerated from rest through 2500 V. Calculate its final speed. (e = 1.6 × 10⁻¹⁹ C, m = 9.11 × 10⁻³¹ kg)",
-      "a": "eV = ½mv², so v = √(2eV/m) = √(2 × 1.6 × 10⁻¹⁹ × 2500 / 9.11 × 10⁻³¹) = 2.96 × 10⁷ m/s.",
-      "marks": 3
+      "q": "Start from P = VI and V = IR. Show that P = V² ÷ R.",
+      "a": "From V = IR, I = V ÷ R. So P = V × (V ÷ R) = V² ÷ R.",
+      "marks": 2,
+      "points": [
+        "Uses **I = V ÷ R**.",
+        "Substitutes into P = VI to get **P = V² ÷ R**."
+      ]
     },
     {
-      "q": "A 2.3 kW kettle is used for 6.0 minutes. Electricity costs 28p per kW h. Calculate the cost of the energy used.",
-      "a": "Time = 0.10 h. Energy = 2.3 × 0.10 = 0.23 kW h. Cost = 0.23 × 28 = 6.4p.",
-      "marks": 3
+      "q": "An electron is accelerated from rest through 1800 V. Calculate its final speed. (e = 1.60 × 10⁻¹⁹ C, m = 9.11 × 10⁻³¹ kg)",
+      "a": "eV = ½mv², so v = √(2eV ÷ m) = √((2 × 1.60 × 10⁻¹⁹ × 1800) ÷ (9.11 × 10⁻³¹)) = 2.5 × 10⁷ m s⁻¹.",
+      "marks": 3,
+      "points": [
+        "eV = 1.60 × 10⁻¹⁹ × 1800 = 2.88 × 10⁻¹⁶ J",
+        "Sets eV = ½mv²: v² = 6.32 × 10¹⁴ m² s⁻²",
+        "v = **2.5 × 10⁷ m s⁻¹**"
+      ]
+    },
+    {
+      "q": "An alpha particle has charge 2e. How much kinetic energy does it gain when accelerated from rest through 500 V?",
+      "a": "W = qV = 2 × 1.60 × 10⁻¹⁹ × 500 = 1.6 × 10⁻¹⁶ J.",
+      "marks": 1,
+      "points": [
+        "W = 2 × 1.60 × 10⁻¹⁹ × 500 = **1.6 × 10⁻¹⁶ J**"
+      ]
+    },
+    {
+      "q": "A 2.3 kW kettle is used for 6.0 minutes. Energy costs 28p per kW h. Calculate the cost.",
+      "a": "6.0 minutes = 0.10 h. Energy = 2.3 × 0.10 = 0.23 kW h. Cost = 0.23 × 28 = 6.4p.",
+      "marks": 2,
+      "points": [
+        "Energy = 2.3 × 0.10 = 0.23 kW h",
+        "Cost = 0.23 × 28 = **6.4p**"
+      ]
     }
   ],
   "boards": {
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 3.32", "EDEX 3.37"]
+      "spec_codes": [
+        "EDEX 3.32",
+        "EDEX 3.37"
+      ],
+      "worked_example": {
+        "exemplar_id": "a50dc690-364a-4efc-8da2-ce72e7574bb4",
+        "source": "EDEXCEL nov 2021, Paper 1, Q14(b)",
+        "question": "A vehicle is powered only by the Sun. Each of its solar panels has a terminal potential difference of 5.5 V when a current of 0.45 A is drawn from it.\n\nA bank of 380 of these solar panels is used to charge the battery in the vehicle. The panels are connected in parallel and the current provided by each panel is 0.45 A. When fully charged, the energy stored in the battery is 12 kW h.\n\n**Calculate the time, in hours, to fully charge this battery if the solar panels are in sunlight.** Assume the efficiency of charging this battery is 100%.",
+        "marks": 3,
+        "think": [
+          "Find the power of one panel with P = VI, then multiply by 380.",
+          "Power is energy per unit time, so t = E ÷ P.",
+          "Keep the energy in kW h and the power in kW, and t comes out in hours."
+        ],
+        "answer_points": [
+          "Power of the panels = 380 × 5.5 × 0.45 = 940.5 W",
+          "t = E ÷ P = 12 000 ÷ 940.5",
+          "t = **13 hours** (12.8 h)"
+        ],
+        "tip": "The marks are for P = VI for the panels and then P = E ÷ t. Change 940.5 W to 0.9405 kW so the units match the 12 kW h."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 9.2.1", "CAIE 9.2.2", "CAIE 9.2.3"]
+      "spec_codes": [
+        "CAIE 9.2.1",
+        "CAIE 9.2.2",
+        "CAIE 9.2.3"
+      ],
+      "worked_example": {
+        "exemplar_id": "7a6aa442-ff2b-4fd8-a56a-8e842c1f3763",
+        "source": "CAMBRIDGE jun 2023, Paper 21, Q7(c)",
+        "question": "A battery of electromotive force (e.m.f.) 9.6 V and negligible internal resistance is connected in series with two fixed resistors and a thermistor.\n\nThe initial energy stored in the battery is 2.6 × 10⁴ J. Assume that the e.m.f. of the battery is constant.\n\n**Determine the final energy stored in the battery after a charge of 330 C has moved through it.**",
+        "marks": 2,
+        "think": [
+          "The battery gives 9.6 J to every coulomb it drives round.",
+          "Energy given out = EQ for 330 C.",
+          "Take that away from the energy it started with."
+        ],
+        "answer_points": [
+          "Energy transferred = 9.6 × 330 = 3168 J",
+          "Final energy = 2.6 × 10⁴ − 3168 = **2.3 × 10⁴ J**"
+        ],
+        "tip": "The first mark is for E × Q with the battery's e.m.f. The second is for taking it away from the energy stored."
+      }
     },
     "ocr_alevel": {
       "spec_codes": [
@@ -356,16 +742,50 @@
         "OCR 4.2.5a",
         "OCR 4.2.5b",
         "OCR 4.2.5c"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "4717bb38-d8da-49f6-ba6f-579b7e6c538c",
+        "source": "OCR jun 2023, Paper 3, Q6(a)",
+        "question": "A 3D printer melts plastic filament and builds up an object in layers.\n\nThe electrical supply to the heater in the printer has an e.m.f., ε, of 12 V. The power of the heater is 40 W.\n\n**Calculate the resistance, R, of the heater.**",
+        "marks": 2,
+        "think": [
+          "You know the p.d. and the power, and want R.",
+          "The form with V and R is P = V² ÷ R.",
+          "Rearrange: R = V² ÷ P."
+        ],
+        "answer_points": [
+          "P = V² ÷ R, so R = 12² ÷ 40",
+          "R = **3.6 Ω**"
+        ],
+        "tip": "Either route scores: R = V² ÷ P, or I = P ÷ V and then R = V ÷ I. Give the answer to at least 2 significant figures."
+      }
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.5.1.1"]
+      "spec_codes": [
+        "AQA 3.5.1.1"
+      ],
+      "worked_example": {
+        "exemplar_id": "0bc4c1d1-1b13-4b69-8e70-22c3e1e9d845",
+        "source": "AQA jun 2020, Paper 1, Q05.2",
+        "question": "A power supply of emf 12 V and negligible internal resistance is connected to three identical 12 V, 1.5 W lamps in parallel.\n\nThe power supply is connected to the lamps using two short copper wires of negligible resistance.\n\n**Calculate the current in the power supply.**",
+        "marks": 2,
+        "think": [
+          "In parallel, each lamp has the full 12 V across it, so each works at 1.5 W.",
+          "Current in one lamp: I = P ÷ V.",
+          "The supply provides the current for all three, so multiply by 3."
+        ],
+        "answer_points": [
+          "Current in one lamp = 1.5 ÷ 12 = 0.125 A, then × 3",
+          "Current = **0.38 A**"
+        ],
+        "tip": "Give at least 2 significant figures. Rounding a lamp's resistance to 100 Ω first gives 0.36 A, so keep the exact figures."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "b831444b-f1ed-4666-bdf0-462a3ca5fd9a",
       "fed0e4a9-03e1-4b97-bd3d-3f4f114cddb8",
@@ -379,8 +799,13 @@
       "008a0ccc-fea5-41ee-b99c-5243fd2a74c2",
       "0fd2e46d-9a7a-453b-af01-4359adfbf098"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "a50dc690-364a-4efc-8da2-ce72e7574bb4",
+      "7a6aa442-ff2b-4fd8-a56a-8e842c1f3763",
+      "4717bb38-d8da-49f6-ba6f-579b7e6c538c",
+      "0bc4c1d1-1b13-4b69-8e70-22c3e1e9d845"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

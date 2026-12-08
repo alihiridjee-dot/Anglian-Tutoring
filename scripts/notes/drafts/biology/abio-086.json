@@ -3,218 +3,391 @@
   "concept_id": "abio-086",
   "subject": "biology",
   "title": "Data handling and statistics",
-  "key_idea": "Data handling means using the right units and significant figures, processing results, and drawing clear graphs. Mean, percentage change and gradient let you compare and interpret results. Statistical tests show whether a difference or a link is likely to be due to chance.",
+  "key_idea": "The mean tells you the centre of your data and the **standard deviation** its spread. A statistical test asks whether a pattern could be down to chance: start from a **null hypothesis**, calculate the statistic, and compare it with the critical value at p = 0.05.",
   "sections": [
     {
-      "heading": "Units, significant figures and presenting data",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Raw measurements need the right units and sensible rounding before they are useful. Present them in a format that makes the pattern clear."
+          "text": "Biological data are messy: no two plants or animals are the same. So when two groups look different, or two things seem linked, you need a way to tell a real effect from luck. That is what statistics does."
         },
         {
-          "type": "list",
+          "type": "analogy",
+          "text": "A friend flips a coin 10 times and gets 7 heads. Is the coin biased, or was that luck? You start by assuming it's fair, then ask how unlikely 7 heads would be. Only if it's very unlikely do you call the coin biased.",
+          "map": [
+            { "emoji": "🪙", "lead": "Assuming the coin is fair", "text": "is the **null hypothesis**: no effect, no difference, no link." },
+            { "emoji": "🎲", "lead": "How unlikely the result is", "text": "is the **probability** that it happened by chance." },
+            { "emoji": "✂️", "lead": "Your cut-off for \"too unlikely\"", "text": "is usually **5%**, written p = 0.05." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
           "items": [
-            "Always give a unit with a measurement, and put it in the column heading of a table, not in each cell.",
-            "Use appropriate units, for example µm for cells, cm³ for volumes of gas and mol dm⁻³ for concentration.",
-            "Convert units before calculating: 1 mm = 1000 µm.",
-            "Use an appropriate number of significant figures: no more than the least precise measurement in the calculation.",
-            "Record raw data to the same number of decimal places, matching the apparatus."
+            { "term": "Mean", "meaning": "The sum of the values divided by how many there are." },
+            { "term": "Standard deviation", "meaning": "How spread out the values are around the mean." },
+            { "term": "Correlation", "meaning": "A link between two variables: as one goes up, the other goes up (positive) or down (negative)." },
+            { "term": "Significant", "meaning": "Very unlikely to be due to chance: a probability below 5%." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Use a table for raw and processed data, with the independent variable in the first column.",
-            "Use a graph to show a trend or compare results.",
-            "Choose the format to fit the data: see the next section."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Put units in table headings and axis labels.",
-            "Give answers to the same number of significant figures as the least precise data."
-          ]
+          "type": "quick-check",
+          "q": "In the coin story, what is the null hypothesis?",
+          "options": ["The coin is fair", "The coin is biased", "The coin lands heads 70% of the time"],
+          "answer": 0,
+          "right": "Right. The null hypothesis always says there is no effect.",
+          "wrong": "Not quite. Which option says nothing unusual is going on?"
         }
       ]
     },
     {
-      "heading": "Processing and analysing results",
+      "heading": "Mean and standard deviation",
+      "stop": { "emoji": "📊", "word": "Centre and spread" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Processing turns raw readings into values you can compare. Analysis then uses them to reach a conclusion."
+          "text": "Two sets of data can share a mean but be spread very differently. This stop covers how to measure the spread."
+        },
+        {
+          "type": "equation",
+          "label": "Standard deviation",
+          "formula": "s = √(Σ(x − x̄)² ÷ (n − 1))",
+          "arrows": [
+            { "point": "s", "in": "s =", "label": "Standard deviation" },
+            { "point": "x", "in": "(x −", "label": "Each value" },
+            { "point": "x̄", "label": "The mean" },
+            { "point": "n", "label": "Number of values" }
+          ],
+          "where": ["Σ means \"add them all up\"."]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Five root lengths, in mm: 12, 15, 11, 14, 13",
+            "Mean: 12 + 15 + 11 + 14 + 13 = 65, and 65 ÷ 5 = **13.0 mm**",
+            "Take the mean from each value: −1, 2, −2, 1, 0",
+            "Square each one and add: 1 + 4 + 4 + 1 + 0 = **10**",
+            "Divide by n − 1: 10 ÷ 4 = 2.5",
+            "Square root: √2.5 = 1.58, so s = **1.6 mm**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🤏", "lead": "Small SD:", "text": "values bunched close to the mean. The repeats agree, so the data are **precise**." },
+            { "emoji": "↔️", "lead": "Large SD:", "text": "values spread widely. Less confidence in the mean." },
+            { "emoji": "🧮", "lead": "About 95% of values", "text": "lie within 2 SDs of the mean, if the data are **normally distributed** (bell-shaped)." }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Dividing by n", "right": "Divide by **n − 1** for a sample." },
+            { "wrong": "Forgetting the square root", "right": "The last step is always √, so s has the same unit as the data." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which set has the larger standard deviation?",
+          "options": ["10, 10, 11, 11", "2, 7, 14, 19"],
+          "answer": 1,
+          "right": "Right. Its values sit much further from their mean.",
+          "wrong": "Not quite. Which set is more spread out?"
+        }
+      ]
+    },
+    {
+      "heading": "Chance or real",
+      "stop": { "emoji": "🎲", "word": "Test the pattern" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every statistical test follows the same five steps. This stop covers them, so you can use them with any test."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The steps of a statistical test: write the null hypothesis, calculate the statistic, find the critical value at p = 0.05, compare them, then conclude.",
+            "stops": [
+              { "emoji": "🪙", "label": "Null hypothesis", "word": "No effect" },
+              { "emoji": "🧮", "label": "Calculate", "word": "The statistic" },
+              { "emoji": "📖", "label": "Critical value", "word": "From a table" },
+              { "emoji": "⚖️", "label": "Compare", "word": "Bigger or smaller" },
+              { "emoji": "✅", "label": "Conclude", "word": "Reject or accept" }
+            ]
+          }
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Null hypothesis", "meaning": "There is no significant difference, or no significant correlation, between the things you're comparing." },
+            { "term": "p = 0.05", "meaning": "A 5% probability that a result this big happened by chance. Biologists use it as the cut-off." },
+            { "term": "Critical value", "meaning": "The value from a table that your statistic must reach for p to be below 0.05." }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⬆️", "lead": "Statistic bigger than the critical value:", "text": "**reject** the null hypothesis. The result is **significant**: there is less than a 5% probability it is due to chance." },
+            { "emoji": "⬇️", "lead": "Statistic smaller than the critical value:", "text": "**accept** the null hypothesis. The result is not significant: it could be due to chance." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "To find the right row in the table, you need the number of pairs (for a correlation) or the **degrees of freedom** (for a t-test)."
+        },
+        {
+          "type": "tip",
+          "text": "Write down the critical value you used, say which value is bigger, say whether you reject the null hypothesis, and say whether the result is significant. Each of these can earn its own mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "A calculated value is smaller than the critical value at p = 0.05. What do you conclude?",
+          "options": [
+            "Accept the null hypothesis: the result could be due to chance",
+            "Reject the null hypothesis: the result is significant",
+            "The test was done wrongly"
+          ],
+          "answer": 0,
+          "right": "Right. It didn't clear the bar, so chance can't be ruled out.",
+          "wrong": "Not quite. Did the result reach the critical value?"
+        }
+      ]
+    },
+    {
+      "heading": "The t-test",
+      "stop": { "emoji": "⚖️", "word": "Two means" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The t-test asks whether the means of two samples are significantly different. The formula is given in the exam."
         },
         {
           "type": "list",
           "items": [
-            "Qualitative data is descriptive, such as a colour change. Quantitative data is numerical.",
-            "Calculate a mean of repeats, leaving out anomalies.",
-            "Calculate a percentage change to compare results that start from different values.",
-            "Calculate a rate, such as volume of gas ÷ time, or the gradient of a graph.",
-            "Calculate a range or standard deviation to show the spread of the data.",
-            "Use ratios, fractions and percentages, and use appropriate mathematical skills when analysing quantitative data."
+            "Use it for **continuous** data from two separate groups, roughly normally distributed.",
+            "Null hypothesis: there is no significant difference between the two means."
           ]
         },
         {
           "type": "equation",
-          "label": "Percentage change",
-          "formula": "percentage change = ((final value − initial value) ÷ initial value) × 100",
-          "where": ["final value and initial value = measurements in the same unit"]
+          "label": "t-test",
+          "formula": "t = |x̄₁ − x̄₂| ÷ √(s₁²/n₁ + s₂²/n₂)",
+          "arrows": [
+            { "point": "x̄₁", "label": "Mean of sample 1" },
+            { "point": "s₁", "label": "Standard deviation of sample 1" },
+            { "point": "n₁", "label": "Number in sample 1" }
+          ],
+          "where": ["The bars | | mean: ignore any minus sign."]
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Degrees of freedom", "meaning": "For a t-test, n₁ + n₂ − 2. You need it to find the right row of the table." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Ivy leaves: 11 in sun have mean length 48 mm, s = 5.0. 11 in shade have mean 56 mm, s = 6.0.",
+            "Difference in means: 56 − 48 = **8**",
+            "Under the root: 5.0² ÷ 11 + 6.0² ÷ 11 = 61 ÷ 11 = 5.545",
+            "√5.545 = 2.355",
+            "t = 8 ÷ 2.355 = **3.40**",
+            "Degrees of freedom: 11 + 11 − 2 = **20**. Critical value at p = 0.05: **2.086**",
+            "3.40 is bigger, so reject the null hypothesis: the leaves in shade are **significantly longer**."
+          ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A percentage change calculation with new numbers each time.",
-            "question": "A potato cylinder has a mass of {start} g before being left in a solution and {end} g afterwards. Calculate the percentage change in mass.",
+            "alt": "Calculate t from two means, two standard deviations and samples of 15.",
+            "question": "Sample 1: mean {a}, standard deviation {s}, n = 15. Sample 2: mean {b}, standard deviation {r}, n = 15. Calculate t.",
             "variables": [
-              {
-                "id": "start",
-                "min": 20,
-                "max": 30,
-                "step": 2
-              },
-              {
-                "id": "end",
-                "min": 18,
-                "max": 32,
-                "step": 2
-              }
+              { "id": "a", "min": 40, "max": 46, "step": 2 },
+              { "id": "b", "min": 52, "max": 60, "step": 2 },
+              { "id": "s", "min": 2, "max": 3, "step": 1 },
+              { "id": "r", "min": 2, "max": 3, "step": 1 }
             ],
-            "answer": {
-              "formula": "(end - start) / start * 100",
-              "unit": "%",
-              "decimals": 1,
-              "tolerance_percent": 2
-            },
+            "answer": { "formula": "abs(a - b) / sqrt(s * s / 15 + r * r / 15)", "decimals": 2, "tolerance_percent": 1 },
             "working": [
-              "Change in mass = final − initial = {end} − {start}.",
-              "Percentage change = (change ÷ initial) × 100 = (change ÷ {start}) × 100.",
-              "Percentage change = {answer}%. A negative answer is a loss."
+              "t = |x̄₁ − x̄₂| ÷ √(s₁²/n₁ + s₂²/n₂)",
+              "= |{a} − {b}| ÷ √({s}² ÷ 15 + {r}² ÷ 15) = {answer}"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Process the data first, then analyse it.",
-            "A conclusion must be valid: it must follow from the evidence collected."
-          ]
+          "type": "quick-check",
+          "q": "Two samples have 14 and 16 values. How many degrees of freedom does the t-test have?",
+          "options": ["28", "30", "15"],
+          "answer": 0,
+          "right": "Right. 14 + 16 − 2 = 28.",
+          "wrong": "Not quite. Add the two sample sizes, then take away 2."
         }
       ]
     },
     {
-      "heading": "Plotting and interpreting graphs",
+      "heading": "Spearman's rank",
+      "stop": { "emoji": "🔢", "word": "Rank and compare" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A graph shows the relationship between two variables. A clear one has labelled axes, sensible scales and well-placed points."
+          "text": "Spearman's rank correlation tests whether two variables measured in pairs are linked. It works on the order of the values, not the values themselves."
         },
         {
           "type": "list",
           "items": [
-            "Put the independent variable on the x axis and the dependent variable on the y axis.",
-            "Label each axis with the quantity and its unit.",
-            "Choose scales that use more than half of the grid, in equal steps.",
-            "Plot points accurately and draw a line of best fit (a smooth curve or a ruled straight line, to suit the pattern).",
-            "Use a line graph for continuous data and a bar chart for categories."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Gradients and intercepts"
-        },
-        {
-          "type": "list",
-          "items": [
-            "The gradient of a straight line is the change in y ÷ the change in x. It gives a rate.",
-            "For a curve, draw a tangent at the point and find the gradient of the tangent. This gives the rate at that moment.",
-            "The intercept is where the line crosses an axis. It shows the value of y when x is zero."
+            "Use it for **paired** data, with at least 5 pairs, where a scatter graph shows one variable going up or down as the other rises.",
+            "The line needn't be straight, and the data can be ranks or scores.",
+            "rₛ runs from **+1** (perfect positive) through **0** (none) to **−1** (perfect negative)."
           ]
         },
         {
           "type": "equation",
-          "label": "Gradient",
-          "formula": "gradient = change in y ÷ change in x",
+          "label": "Spearman's rank correlation coefficient",
+          "formula": "rₛ = 1 − 6Σd² ÷ [n(n² − 1)]",
           "arrows": [
-            {
-              "point": "change in y",
-              "label": "Difference in two y values, with unit"
-            },
-            {
-              "point": "change in x",
-              "label": "Difference in two x values, with unit"
-            }
+            { "point": "d²", "label": "Difference in ranks, squared" },
+            { "point": "n", "in": "n²", "label": "Number of pairs" }
           ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Rank x", "text": "Rank the first variable, giving 1 to the smallest." },
+            { "lead": "Rank y", "text": "Rank the second variable the same way, smallest = 1." },
+            { "lead": "Ties", "text": "Values that tie share the mean of the ranks they take up: two values in 2nd and 3rd place both get **2.5**." },
+            { "lead": "Find d", "text": "Take one rank from the other for each pair, square it, and add the squares to get Σd²." },
+            { "lead": "Substitute", "text": "Put Σd² and n into the formula." }
+          ]
+        },
+        { "type": "subheading", "text": "A worked example" },
+        {
+          "type": "paragraph",
+          "text": "A student counts daisies in 8 quadrats across a lawn, and measures the light in each as a percentage of full sun. The null hypothesis: there is no correlation between light and the number of daisies."
+        },
+        {
+          "type": "table",
+          "columns": ["Quadrat", "Light / %", "Rank", "Daisies", "Rank", "d", "d²"],
+          "rows": [
+            ["A", "20", "2", "3", "1", "1", "1"],
+            ["B", "35", "4", "8", "5", "−1", "1"],
+            ["C", "50", "6", "9", "6", "0", "0"],
+            ["D", "15", "1", "4", "2", "−1", "1"],
+            ["E", "60", "7", "12", "7", "0", "0"],
+            ["F", "40", "5", "6", "3", "2", "4"],
+            ["G", "70", "8", "14", "8", "0", "0"],
+            ["H", "25", "3", "7", "4", "−1", "1"]
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Add the d² column: Σd² = 1 + 1 + 0 + 1 + 0 + 4 + 0 + 1 = **8**",
+            "Top: 6 × 8 = 48",
+            "Bottom: 8 × (8² − 1) = 8 × 63 = 504",
+            "48 ÷ 504 = 0.0952",
+            "rₛ = 1 − 0.0952 = **0.905**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Then read the critical value for your number of pairs from the table you're given. Here is part of one."
+        },
+        {
+          "type": "table",
+          "columns": ["Number of pairs", "p = 10%", "p = 5%", "p = 1%"],
+          "rows": [
+            ["5", "0.800", "0.900", "1.000"],
+            ["6", "0.657", "0.829", "0.943"],
+            ["7", "0.571", "0.714", "0.893"],
+            ["8", "0.524", "0.643", "0.833"]
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Critical value for 8 pairs at p = 5%: **0.643**",
+            "0.905 is bigger than 0.643, so **reject** the null hypothesis.",
+            "There is a **significant positive correlation** between light and the number of daisies."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A correlation shows a link, not a cause. Something else, such as soil moisture, could change with light and affect the daisies too."
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sequence",
-            "alt": "Put the steps of drawing a graph in order.",
-            "prompt": "Put these steps of drawing a graph in order.",
-            "steps": [
-              "Decide which variable goes on each axis",
-              "Choose scales that use most of the grid",
-              "Label the axes with quantity and unit",
-              "Plot the points accurately",
-              "Draw a line of best fit"
+            "kind": "practice",
+            "alt": "Calculate Spearman's rank correlation coefficient from Σd² and the number of pairs.",
+            "question": "A study of {n} pairs of values gives Σd² = {D}. Calculate Spearman's rank correlation coefficient, rₛ.",
+            "variables": [
+              { "id": "n", "min": 7, "max": 12, "step": 1 },
+              { "id": "D", "min": 20, "max": 40, "step": 2 }
+            ],
+            "answer": { "formula": "1 - 6 * D / (n * (n * n - 1))", "decimals": 3, "tolerance_percent": 0.5 },
+            "working": [
+              "rₛ = 1 − 6Σd² ÷ n(n² − 1)",
+              "= 1 − (6 × {D}) ÷ ({n} × ({n} × {n} − 1)) = {answer}"
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Independent variable on x, dependent variable on y.",
-            "A gradient is a rate: change in y ÷ change in x."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Software, data loggers and computer modelling",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Technology can collect, process and report data faster and more precisely than doing it by hand."
-        },
-        {
-          "type": "list",
-          "items": [
-            "A data logger collects readings automatically, such as temperature, light intensity or pH, at set intervals.",
-            "Data loggers take readings more often and remove human error in timing.",
-            "Spreadsheet software processes data: it calculates means, percentage changes and standard deviation, and draws graphs.",
-            "Computer modelling predicts what happens when conditions change, without doing every experiment.",
-            "Use software and online tools to research, process data and report your findings."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Data loggers give frequent, precise readings.",
-            "Models and software help to process data and test predictions."
-          ]
+          "type": "quick-check",
+          "q": "A study finds rₛ = −0.88, and the critical value is 0.714. What does this show?",
+          "options": [
+            "A significant negative correlation",
+            "No significant correlation, because the value is negative",
+            "A significant positive correlation"
+          ],
+          "answer": 0,
+          "right": "Right. Compare the size of rₛ, ignoring its sign; the sign gives the direction.",
+          "wrong": "Not quite. Compare 0.88 with 0.714, then think about the minus sign."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "The change in a quantity is shown by a graph that is a straight line from (0, 2) to (10, 12). Calculate its gradient and say what the intercept shows.",
-      "a": "Gradient = (12 − 2) ÷ (10 − 0) = 1.0 (units y per unit x); the intercept is 2: the value of y when x is zero.",
-      "marks": 3
+      "q": "Calculate the standard deviation of these five values: 4, 7, 6, 9, 4.",
+      "a": "Mean = 30 ÷ 5 = 6. Squared differences: 4, 1, 0, 9, 4, which add to 18. 18 ÷ 4 = 4.5, and √4.5 = 2.12.",
+      "marks": 2,
+      "points": ["Mean = 30 ÷ 5 = 6; Σ(x − x̄)² = 4 + 1 + 0 + 9 + 4 = **18**", "18 ÷ 4 = 4.5; √4.5 = **2.12**"]
     },
     {
-      "q": "A plant shoot has a mass of 8.0 g and, after 24 hours in a salt solution, 6.0 g. Calculate the percentage change in mass.",
-      "a": "(6.0 − 8.0) ÷ 8.0 × 100; = −25% (a 25% decrease).",
-      "marks": 2
+      "q": "A student tests whether the number of snails in a garden is linked to the calcium content of the soil. Write a suitable null hypothesis.",
+      "a": "There is no significant correlation between the number of snails and the calcium content of the soil.",
+      "marks": 1,
+      "points": ["There is **no significant correlation** between the number of snails and soil calcium content."]
     },
     {
-      "q": "Give two advantages of using a data logger rather than recording by hand.",
-      "a": "Any two from: readings taken more often or at precise intervals; removes human error in timing or reading; can collect data over a long period or in places hard to reach; data can go straight into software for processing.",
-      "marks": 2
+      "q": "A Spearman's test on 8 pairs gives rₛ = 0.55. The critical value for 8 pairs at p = 0.05 is 0.643. What can you conclude?",
+      "a": "0.55 is smaller than 0.643, so accept the null hypothesis. There is no significant correlation: the link could be due to chance.",
+      "marks": 2,
+      "points": [
+        "0.55 is **smaller** than the critical value of 0.643, so **accept** the null hypothesis.",
+        "**No significant correlation**: the link could be due to chance."
+      ]
+    },
+    {
+      "q": "Rank these values for a Spearman's test, smallest = 1: 3, 5, 5, 8.",
+      "a": "3 gets rank 1, both 5s get rank 2.5, and 8 gets rank 4.",
+      "marks": 1,
+      "points": ["3 → 1; the two 5s → **2.5** each; 8 → 4"]
+    },
+    {
+      "q": "A study finds a significant positive correlation between ice cream sales and hay fever cases. Explain why this does not show that ice cream causes hay fever.",
+      "a": "A correlation shows only that the two are linked. A third factor, warm sunny weather, could raise both ice cream sales and pollen counts.",
+      "marks": 2,
+      "points": [
+        "Correlation shows a **link**, not a **cause**.",
+        "A third factor, such as sunny weather and high pollen, could increase both."
+      ]
     }
   ],
   "boards": {
@@ -228,80 +401,261 @@
         "OCR 1.1.3d",
         "OCR 1.2.1g",
         "OCR 1.2.2l"
+      ],
+      "worked_example": {
+        "exemplar_id": "9648f193-f882-4e4b-a22b-cee94653ae09",
+        "source": "OCR jun 2018, Paper 1, Q22(a)(i)",
+        "question": "A scientist placed ten maize seedlings in a respirometer and kept it in the dark for three hours. The respirometer contained soda-lime to remove any CO₂ produced by the seedlings. In the dark, the fluid in the capillary tube moved 3.7 mm.\n\nThe diameter of the capillary tubing was 0.1 mm. The volume of a cylinder can be calculated using the formula: volume of cylinder = πr²l\n\n**Calculate the rate of oxygen uptake by the seedlings in the dark. Give your answer to two significant figures. Show your working.**",
+        "marks": 3,
+        "think": [
+          "The formula needs the **radius**, so halve the diameter.",
+          "The fluid moved 3.7 mm, so that is l. Work out the volume of oxygen taken up.",
+          "A rate is per unit time: divide by the **3 hours**, then round to 2 s.f. at the very end."
+        ],
+        "answer_points": [
+          "r = 0.1 ÷ 2 = 0.05 mm; volume = π × 0.05² × 3.7 = **0.029 mm³**",
+          "Rate = 0.02906 ÷ 3 = 0.00969 mm³ per hour",
+          "To 2 s.f.: **9.7 × 10⁻³ mm³ h⁻¹** (or 0.0097)"
+        ],
+        "tip": "Correct working still earns two marks if the final answer isn't given to 2 s.f. Show every step."
+      },
+      "extra": [
+        {
+          "heading": "Units, figures and tables",
+          "stop": { "emoji": "📋", "word": "Tidy numbers" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Before data can be tested, they have to be recorded and processed properly. This stop covers units, significant figures and the calculations you'll do most."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "📐", "lead": "Units:", "text": "μm for cells, cm³ for volumes, mol dm⁻³ for concentration, s or min for time. Use one unit throughout." },
+                { "emoji": "🔁", "lead": "Convert first:", "text": "1 mm = 1000 μm and 1 dm³ = 1000 cm³. Make units match before you calculate." },
+                { "emoji": "🔢", "lead": "Significant figures:", "text": "give an answer to the same number of s.f. as the **least precise** data you used, and round only at the end." },
+                { "emoji": "📋", "lead": "Tables:", "text": "independent variable in the first column, quantity and unit in each heading, and the same number of decimal places down a column." }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A volume of 12 cm³ is collected in 7.0 s. What is the rate?",
+                "12 ÷ 7.0 = 1.714…",
+                "Both values are to 2 s.f., so the rate is **1.7 cm³ s⁻¹**"
+              ]
+            },
+            {
+              "type": "equation",
+              "label": "Percentage change",
+              "formula": "% change = (final − initial) ÷ initial × 100",
+              "arrows": [
+                { "point": "final", "label": "Value at the end" },
+                { "point": "initial", "in": "÷ initial", "label": "Value at the start" }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Use percentage change to compare samples that started at different sizes. A negative answer is a decrease."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "practice",
+                "alt": "Calculate the percentage change in mass of a piece of plant tissue.",
+                "question": "A piece of beetroot has a mass of {start} g. After an hour in a solution its mass is {end} g. Calculate the percentage change in mass.",
+                "variables": [
+                  { "id": "start", "min": 20, "max": 30, "step": 2 },
+                  { "id": "end", "min": 19, "max": 31, "step": 2 }
+                ],
+                "answer": { "formula": "(end - start) / start * 100", "unit": "%", "decimals": 1, "tolerance_percent": 1 },
+                "working": [
+                  "% change = (final − initial) ÷ initial × 100",
+                  "= ({end} − {start}) ÷ {start} × 100 = {answer}%"
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "You divide 4.6 by 3 (an exact count). The calculator shows 1.5333. What do you write?",
+              "options": ["1.5", "1.5333", "2"],
+              "answer": 0,
+              "right": "Right. 4.6 is to 2 s.f., so the answer is too.",
+              "wrong": "Not quite. How many s.f. does the measured value have?"
+            }
+          ]
+        },
+        {
+          "heading": "Graphs, gradients and intercepts",
+          "stop": { "emoji": "📈", "word": "Read the slope" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A graph shows how one variable depends on another. This stop covers drawing one well, and reading a gradient and an intercept from it."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "sequence",
+                "alt": "The steps of drawing a graph from a results table.",
+                "prompt": "Put the steps of drawing a graph in order.",
+                "steps": [
+                  "Put the independent variable on the x-axis and the dependent on the y-axis",
+                  "Choose even scales that make the points fill over half the grid",
+                  "Label each axis with its quantity and unit",
+                  "Plot each point accurately with a small cross",
+                  "Draw a line of best fit: a ruled line or a smooth curve"
+                ],
+                "free": [[1, 2]]
+              }
+            },
+            {
+              "type": "equation",
+              "label": "Gradient of a straight line",
+              "formula": "gradient = change in y ÷ change in x",
+              "arrows": [
+                { "point": "change in y", "label": "Rise between two points on the line" },
+                { "point": "change in x", "label": "Run between the same two points" }
+              ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A line of volume of gas (cm³) against time (s) passes through (2, 5) and (10, 21).",
+                "Change in y: 21 − 5 = 16 cm³. Change in x: 10 − 2 = 8 s",
+                "16 ÷ 8 = **2.0 cm³ s⁻¹**: the rate of gas production."
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                "For a **curve**, draw a tangent touching it at the point you want, then find the gradient of the tangent. That gives the rate at that moment.",
+                "Pick two points far apart on the line, not data points, to find a gradient.",
+                "The **intercept** is where the line crosses the y-axis: the value of y when x is zero."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A graph of enzyme activity against temperature is a curve. How do you find the rate of change at 30 °C?",
+              "options": [
+                "Draw a tangent at 30 °C and find its gradient",
+                "Divide the activity at 30 °C by 30",
+                "Read the y-intercept"
+              ],
+              "answer": 0,
+              "right": "Right. A tangent gives the slope at one point on a curve.",
+              "wrong": "Not quite. A curve's slope keeps changing. What touches it at one point?"
+            }
+          ]
+        },
+        {
+          "heading": "Data loggers and software",
+          "stop": { "emoji": "💻", "word": "Let it measure" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Computers can collect and process data for you. This stop covers when to use them."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "📟", "lead": "Data logger:", "text": "a sensor that records temperature, pH, light, O₂ or CO₂ at set intervals, for hours if needed, with no human timing error." },
+                { "emoji": "📊", "lead": "Spreadsheets:", "text": "work out means, percentage changes, standard deviations and statistical tests, and draw graphs." },
+                { "emoji": "🖥️", "lead": "Computer models:", "text": "predict what happens when you change a condition, such as how a population grows, without doing every experiment." },
+                { "emoji": "🔎", "lead": "Research and reporting:", "text": "databases and online tools to find information, and software to write up your findings." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why use a data logger to follow a reaction over 12 hours?",
+              "options": [
+                "It takes readings at exact intervals the whole time",
+                "It makes the reaction faster",
+                "It removes the need for a control"
+              ],
+              "answer": 0,
+              "right": "Right. No one has to stay awake to read it, and the timing is exact.",
+              "wrong": "Not quite. What is hard for a person to do for 12 hours?"
+            }
+          ]
+        }
       ]
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 17.1.4", "CAIE 18.2.5"],
+      "worked_example": {
+        "exemplar_id": "4241eb7e-7e71-491b-8d9f-75ceb182aa66",
+        "source": "CAMBRIDGE nov 2023, Paper 51, Q2(b)(iii)",
+        "question": "A student compared trypsin from Atlantic salmon with trypsin from domestic pigs. The student timed how long each trypsin took to break down a cube of gelatine at 20 °C, and repeated this 12 times for each type of trypsin.\n\nThe null hypothesis was: there is no difference between the time taken for trypsin from Atlantic salmon and trypsin from domestic pigs to break down a gelatine cube at 20 °C.\n\nThe calculated value of t was 2.663.\n\nDegrees of freedom | p = 0.10 | p = 0.05 | p = 0.01 | p = 0.001\n20 | 1.725 | 2.086 | 2.845 | 3.850\n21 | 1.721 | 2.080 | 2.831 | 3.819\n22 | 1.717 | 2.074 | 2.819 | 3.792\n23 | 1.714 | 2.069 | 2.807 | 3.767\n24 | 1.711 | 2.064 | 2.797 | 3.745\n\n**Using the table and the calculated value of t, state and explain what the student can conclude about the results.**",
+        "marks": 3,
+        "think": [
+          "Degrees of freedom: 12 + 12 − 2 = 22. Read across to p = 0.05.",
+          "Compare the calculated t with that critical value.",
+          "Bigger means reject the null hypothesis, so the difference is significant."
+        ],
+        "answer_points": [
+          "Critical value at 22 degrees of freedom and p = 0.05 is **2.074**.",
+          "The calculated t, 2.663, is **greater than** the critical value.",
+          "So the null hypothesis is **rejected**.",
+          "There is a **significant difference** between the two times (at p = 0.05)."
+        ],
+        "tip": "Quote the critical value you used. Reading it off the right row, for 22 degrees of freedom, is a mark on its own."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Pearson's and choosing a test",
+          "stop": { "emoji": "🧩", "word": "Pick the test" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "This course asks you to choose and use statistical tests. The formulae are given in the exam, so concentrate on when to use each test and how to read the result."
-            },
-            {
-              "type": "subheading",
-              "text": "The t-test: comparing the means of two samples"
+              "text": "Pearson's linear correlation tests for a straight-line link between two variables. This stop covers when to use it, and how to choose between all three tests."
             },
             {
               "type": "list",
               "items": [
-                "Use it when you have a continuous, normally distributed measurement from two groups, such as the heights of plants in two habitats.",
-                "State the null hypothesis: there is no significant difference between the two means.",
-                "Calculate t, then find the degrees of freedom: (n₁ + n₂) − 2.",
-                "Compare t with the critical value at the 5% level (p = 0.05).",
-                "If t is greater than the critical value, reject the null hypothesis: the difference is significant, and it is unlikely to be due to chance.",
-                "If t is less than the critical value, accept the null hypothesis: the difference could be due to chance."
+                "Use Pearson's when the data are **paired**, both variables are **continuous** and normally distributed, there are at least 5 pairs, and a scatter graph looks like a **straight line**.",
+                "Its coefficient, r, runs from +1 to −1, like rₛ. The formula is given in the exam."
               ]
             },
             {
-              "type": "equation",
-              "label": "t-test",
-              "formula": "t = (x̄₁ − x̄₂) ÷ √(s₁²/n₁ + s₂²/n₂)",
-              "where": [
-                "x̄₁, x̄₂ = the means of the two samples",
-                "s₁, s₂ = the standard deviations of the samples",
-                "n₁, n₂ = the sample sizes"
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Correlation: Spearman's rank and Pearson's linear"
-            },
-            {
-              "type": "list",
+              "type": "worked",
               "items": [
-                "Use a correlation test to find whether two variables are related, such as the abundance of a species and an abiotic factor like soil moisture.",
-                "Use Spearman's rank when the data are ranked or the relationship may not be linear.",
-                "Use Pearson's linear correlation when the data are continuous, normally distributed and the relationship looks linear.",
-                "A coefficient near +1 is a strong positive correlation, near −1 a strong negative one and near 0 no correlation.",
-                "Compare the coefficient with the critical value for the sample size at p = 0.05 to decide if it is significant.",
-                "Correlation does not prove that one variable causes the other."
+                "Flowers per plant (x): 2, 4, 6, 8, 10. Bee visits per hour (y): 3, 7, 8, 7, 9. n = 5",
+                "Means: x̄ = 30 ÷ 5 = 6 and ȳ = 34 ÷ 5 = 6.8",
+                "Σxy = 6 + 28 + 48 + 56 + 90 = 228, and n × x̄ × ȳ = 5 × 6 × 6.8 = 204",
+                "Top: 228 − 204 = 24",
+                "SDs: 3.162 for x and 2.280 for y. Bottom: 4 × 3.162 × 2.280 = 28.84",
+                "r = 24 ÷ 28.84 = **0.832**: a positive correlation."
               ]
             },
             {
-              "type": "equation",
-              "label": "Spearman's rank correlation coefficient",
-              "formula": "rₛ = 1 − (6 × Σd²) ÷ (n³ − n)",
-              "arrows": [
-                {
-                  "point": "d",
-                  "label": "Difference in ranks for each pair"
-                },
-                {
-                  "point": "n",
-                  "in": "n³",
-                  "label": "Number of pairs of values"
-                }
-              ]
+              "type": "paragraph",
+              "text": "With big samples, Spearman's critical values get small. For 30 pairs at p = 0.05, one table gives 0.362, so an rₛ of 0.41 would be significant."
             },
             {
-              "type": "key-points",
-              "items": [
-                "State a null hypothesis, calculate the statistic and compare it with the critical value at p = 0.05.",
-                "A significant correlation shows a relationship, not a cause."
-              ]
+              "type": "diagram",
+              "diagram": {
+                "kind": "sort",
+                "alt": "Choose the right statistical test for each study.",
+                "prompt": "Which test fits each study?",
+                "groups": ["t-test", "Spearman's rank", "Pearson's"],
+                "items": [
+                  { "text": "Compare the mean wing length of moths from two woods", "group": 0 },
+                  { "text": "Is mean leaf area different in sun and shade?", "group": 0 },
+                  { "text": "Link between rank in a dominance order and number of matings", "group": 1 },
+                  { "text": "Link between two variables whose scatter graph curves upward", "group": 1 },
+                  { "text": "Link between body length and mass, normally distributed, on a straight-line scatter", "group": 2 },
+                  { "text": "Link between two continuous variables in a clearly linear pattern", "group": 2 }
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "A scatter graph of two continuous variables shows a clear straight-line pattern, and both are normally distributed. Which test fits best?",
+              "options": ["Pearson's linear correlation", "The t-test", "Spearman's rank, because the data aren't ranks"],
+              "answer": 0,
+              "right": "Right. Straight line, continuous and normal: that's Pearson's.",
+              "wrong": "Not quite. Are you comparing two means, or looking for a straight-line link?"
             }
           ]
         }
@@ -310,8 +664,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
     "spec_point_ids": [
       "ac7b1c84-8478-456a-8597-2c306ecd0df8",
       "d2b0dacb-a2ac-4918-bc7d-9e519023f72d",
@@ -324,8 +678,8 @@
       "d07a8d92-c4fd-4edd-9fed-78dab65fba66",
       "82bf0859-e9d7-4843-b600-650138471918"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": ["9648f193-f882-4e4b-a22b-cee94653ae09", "4241eb7e-7e71-491b-8d9f-75ceb182aa66"],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }

@@ -3,346 +3,449 @@
   "concept_id": "aphys-015",
   "subject": "physics",
   "title": "Conservation of momentum and collisions",
-  "key_idea": "In a closed system the total momentum is the same before and after an interaction. This holds in every collision and explosion. Kinetic energy is conserved only in an elastic collision.",
+  "key_idea": "In a closed system, with no resultant external force, the total momentum is the same before and after any collision or explosion. Momentum is a vector, so give it a sign. Kinetic energy is conserved only in an elastic collision.",
   "sections": [
     {
-      "heading": "The principle of conservation of momentum",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section states the principle and explains why it is true."
+          "text": "When things crash, bounce or fly apart, the forces between them are huge and hard to measure. You don't need them. One quantity, the total **momentum**, stays the same, so you can find speeds after from speeds before."
+        },
+        {
+          "type": "analogy",
+          "text": "Two skaters stand still on smooth ice, then push each other away. Neither had any motion to start with, yet both now move. The lighter skater glides off faster. Together their motion still adds to nothing, because they move in opposite directions.",
+          "map": [
+            { "emoji": "⛸️", "lead": "The skaters", "text": "are the **objects** that interact." },
+            { "emoji": "🧊", "lead": "The smooth ice", "text": "means **no external force**: nothing outside the pair pushes them." },
+            { "emoji": "🤝", "lead": "The push", "text": "is the pair of **equal and opposite** forces between them." }
+          ]
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Momentum", "meaning": "Mass × velocity, p = mv. A vector, in kg m s⁻¹ (or N s)." },
+            { "term": "Closed system", "meaning": "A group of objects with no resultant external force on it. Also called an isolated system." },
+            { "term": "Collision", "meaning": "Objects hit and push on each other for a short time." },
+            { "term": "Explosion", "meaning": "Objects start together and are pushed apart, often from rest." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A 2.0 kg ball moves left at 3.0 m s⁻¹. Taking right as positive, what is its momentum?",
+          "options": ["6.0 kg m s⁻¹", "−6.0 kg m s⁻¹", "−1.5 kg m s⁻¹"],
+          "answer": 1,
+          "right": "Right. p = 2.0 × (−3.0) = −6.0 kg m s⁻¹. The sign shows it moves left.",
+          "wrong": "Not quite. Multiply mass by velocity, and keep the sign for the direction."
+        }
+      ]
+    },
+    {
+      "heading": "Why momentum is conserved",
+      "stop": { "emoji": "⚖️", "word": "Equal and opposite" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop states the principle and shows that it comes straight from Newton's laws."
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Closed system",
-              "meaning": "A group of objects with no resultant external force acting on it."
-            },
-            {
               "term": "Conservation of momentum",
-              "meaning": "The total momentum of a closed system stays constant."
+              "meaning": "The total momentum of a system is constant, provided no resultant external force acts on it."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The total momentum of a closed system before an interaction equals the total momentum after it.",
-            "Momentum is a vector, so give each momentum a sign in one dimension.",
-            "It follows from Newton's laws. The two objects exert equal and opposite forces on each other (third law).",
-            "The forces act for the same time, so the impulses are equal and opposite.",
-            "One object gains the momentum that the other loses, so the total does not change."
+            { "emoji": "🔁", "lead": "Third law:", "text": "when A pushes B, B pushes A with a force that is **equal and opposite**." },
+            { "emoji": "⏱️", "lead": "Same time:", "text": "the two forces act for exactly the same time, Δt." },
+            { "emoji": "📦", "lead": "Second law:", "text": "force × time is the change in momentum, so A and B get **equal and opposite** changes." },
+            { "emoji": "🟰", "lead": "So the total stays the same:", "text": "whatever momentum B gains, A loses." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Total momentum is conserved when no external force acts.",
-            "It follows from Newton's second and third laws."
-          ]
+          "type": "paragraph",
+          "text": "An external force, such as friction from the ground, breaks this. That's why the schemes like collisions on ice, air tracks and frictionless surfaces."
+        },
+        {
+          "type": "tip",
+          "text": "When you state the principle, the second mark is for the condition: **no resultant external force** acts, or the system is **isolated**. Without it, the statement scores one mark at most."
+        },
+        {
+          "type": "quick-check",
+          "q": "Two trolleys collide on a rough floor. Why might momentum not seem to be conserved?",
+          "options": ["Kinetic energy is lost", "Friction is an external force", "The trolleys have different masses"],
+          "answer": 1,
+          "right": "Right. Friction from the floor acts from outside the pair, so the system isn't closed.",
+          "wrong": "Not quite. What condition does the principle need?"
         }
       ]
     },
     {
-      "heading": "Collisions and explosions in one dimension",
+      "heading": "Collisions and explosions in a line",
+      "stop": { "emoji": "➡️", "word": "Signs, then sums" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Choose a positive direction, then add up the momentum before and after."
+          "text": "In one dimension, pick a positive direction, then set the total momentum before equal to the total after."
         },
         {
           "type": "equation",
           "label": "Conservation of momentum",
           "formula": "m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂",
           "arrows": [
-            {
-              "point": "m₁",
-              "in": "m₁u₁",
-              "label": "Mass of object 1 (kg)"
-            },
-            {
-              "point": "u₁",
-              "label": "Velocity of object 1 before (m/s)"
-            },
-            {
-              "point": "m₂",
-              "in": "m₂u₂",
-              "label": "Mass of object 2 (kg)"
-            },
-            {
-              "point": "v₁",
-              "label": "Velocity of object 1 after (m/s)"
-            }
+            { "point": "m₁", "in": "m₁u₁", "label": "Mass of object 1 (kg)" },
+            { "point": "u₁", "label": "Velocity of 1 before (m s⁻¹)" },
+            { "point": "v₁", "label": "Velocity of 1 after (m s⁻¹)" },
+            { "point": "m₂", "in": "m₂u₂", "label": "Mass of object 2 (kg)" }
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Direction",
-              "text": "Choose one direction as positive."
-            },
-            {
-              "lead": "Before",
-              "text": "Add the momenta before. A cart of 2.0 kg at +3.0 m/s hits a stationary 1.0 kg cart: total = 6.0 kg m/s."
-            },
-            {
-              "lead": "After",
-              "text": "Add the momenta after. If the carts stick, total = (2.0 + 1.0) × v."
-            },
-            {
-              "lead": "Equate",
-              "text": "Set before equal to after: 6.0 = 3.0v, so v = 2.0 m/s."
-            }
+            "A **2.0 kg** trolley at **3.0 m s⁻¹** hits a stationary **1.0 kg** trolley. They stick together. Take its direction as positive.",
+            "Before: 2.0 × 3.0 + 1.0 × 0 = 6.0 kg m s⁻¹",
+            "After: (2.0 + 1.0) × v = 3.0v",
+            "So v = 6.0 ÷ 3.0 = **2.0 m s⁻¹**, in the same direction"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider for two trolleys that collide and stick together. It shows the shared velocity after the collision and the kinetic energy lost.",
+            "alt": "A slider for two trolleys that collide and stick together. It shows the shared velocity after the collision and the kinetic energy before and after.",
             "inputs": [
-              {
-                "id": "m1",
-                "label": "Mass of trolley 1",
-                "unit": "kg",
-                "min": 0.5,
-                "max": 3,
-                "step": 0.5,
-                "value": 2
-              },
-              {
-                "id": "u1",
-                "label": "Velocity of trolley 1",
-                "unit": "m/s",
-                "min": 1,
-                "max": 6,
-                "step": 0.5,
-                "value": 3
-              },
-              {
-                "id": "m2",
-                "label": "Mass of trolley 2",
-                "unit": "kg",
-                "min": 0.5,
-                "max": 3,
-                "step": 0.5,
-                "value": 1
-              },
-              {
-                "id": "u2",
-                "label": "Velocity of trolley 2",
-                "unit": "m/s",
-                "min": -3,
-                "max": 3,
-                "step": 0.5,
-                "value": 0
-              }
+              { "id": "m1", "label": "Mass of trolley 1", "unit": "kg", "min": 0.5, "max": 3, "step": 0.5, "value": 2 },
+              { "id": "u1", "label": "Velocity of trolley 1", "unit": "m s⁻¹", "min": 1, "max": 6, "step": 0.5, "value": 3 },
+              { "id": "m2", "label": "Mass of trolley 2", "unit": "kg", "min": 0.5, "max": 3, "step": 0.5, "value": 1 },
+              { "id": "u2", "label": "Velocity of trolley 2 (minus: towards trolley 1)", "unit": "m s⁻¹", "min": -3, "max": 0, "step": 0.5, "value": 0 }
             ],
             "outputs": [
-              {
-                "label": "Velocity after (stuck together)",
-                "unit": "m/s",
-                "formula": "(m1 * u1 + m2 * u2) / (m1 + m2)",
-                "decimals": 2
-              },
-              {
-                "label": "Kinetic energy before",
-                "unit": "J",
-                "formula": "0.5 * m1 * u1 * u1 + 0.5 * m2 * u2 * u2",
-                "decimals": 2
-              },
-              {
-                "label": "Kinetic energy after",
-                "unit": "J",
-                "formula": "(m1 * u1 + m2 * u2) * (m1 * u1 + m2 * u2) / (2 * (m1 + m2))",
-                "decimals": 2
-              }
+              { "label": "Velocity after (stuck together)", "unit": "m s⁻¹", "formula": "(m1 * u1 + m2 * u2) / (m1 + m2)", "decimals": 2 },
+              { "label": "Kinetic energy before", "unit": "J", "formula": "0.5 * m1 * u1 * u1 + 0.5 * m2 * u2 * u2", "decimals": 2 },
+              { "label": "Kinetic energy after", "unit": "J", "formula": "(m1 * u1 + m2 * u2) * (m1 * u1 + m2 * u2) / (2 * (m1 + m2))", "decimals": 2 }
             ]
           }
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "Head-on, and explosions"
+        },
+        {
+          "type": "rows",
           "items": [
-            "In an **explosion** the objects start together with zero total momentum.",
-            "They move apart with equal and opposite momenta, so the total is still zero.",
-            "The lighter piece moves away faster than the heavier piece."
+            { "emoji": "↔️", "lead": "Moving towards each other:", "text": "one velocity is **negative**. Leave the minus sign in the sum." },
+            { "emoji": "💣", "lead": "An explosion from rest:", "text": "the total momentum is **zero** before, so it is zero after. The pieces have equal and opposite momenta." },
+            { "emoji": "🪶", "lead": "The lighter piece", "text": "moves off faster, because the same momentum is shared by a smaller mass." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "Total momentum before = total momentum after, with signs for direction.",
-            "In an explosion from rest, the pieces have equal and opposite momenta."
+            "A spring pushes apart a **0.50 kg** and a **2.0 kg** trolley, starting at rest. The small one moves off at **1.2 m s⁻¹**.",
+            "Total momentum is zero: 0.50 × 1.2 = 2.0 × v",
+            "v = 0.60 ÷ 2.0 = **0.30 m s⁻¹**, the other way"
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the shared velocity of two trolleys that meet head-on and stick together.",
+            "question": "A {m1} kg trolley moving right at {u1} m s⁻¹ meets a {m2} kg trolley moving left at {u2} m s⁻¹. They stick together. Find their velocity just after, taking right as positive.",
+            "variables": [
+              { "id": "m1", "min": 2, "max": 4, "step": 0.5 },
+              { "id": "u1", "min": 2, "max": 5, "step": 0.5 },
+              { "id": "m2", "min": 0.5, "max": 1.5, "step": 0.5 },
+              { "id": "u2", "min": 0.5, "max": 2, "step": 0.5 }
+            ],
+            "answer": { "formula": "(m1 * u1 - m2 * u2) / (m1 + m2)", "unit": "m s⁻¹", "decimals": 2 },
+            "working": [
+              "Before: {m1} × {u1} + {m2} × (−{u2})",
+              "After: ({m1} + {m2}) × v",
+              "v = {answer} m s⁻¹, to the right"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Adding both momenta when the objects move towards each other", "right": "Give the one moving the other way a negative velocity" },
+            { "wrong": "Using only one mass after they stick", "right": "Joined objects move with the total mass, m₁ + m₂" },
+            { "wrong": "Saying a fired object makes the target go backwards", "right": "The target moves the same way as the object that hit it" }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "In a 'show that', every stage must be seen: write the momentum equation with the numbers in, minus sign included, before the answer."
+        },
+        {
+          "type": "quick-check",
+          "q": "A gun recoils when it fires a bullet. Why is its recoil speed much smaller than the bullet's speed?",
+          "options": ["The gun has much more mass", "The gun's momentum is smaller", "Friction slows the gun"],
+          "answer": 0,
+          "right": "Right. Their momenta are equal in size, so the much bigger mass has a much smaller speed.",
+          "wrong": "Not quite. Starting from rest, how do the two momenta compare?"
         }
       ]
     },
     {
       "heading": "Collisions in two dimensions",
+      "stop": { "emoji": "📐", "word": "Each direction alone" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Momentum is a vector, so it is conserved separately in each of two perpendicular directions."
+          "text": "Momentum is a vector, so it is conserved in each of two perpendicular directions **separately**. Resolve every momentum, then write one equation for each direction."
         },
         {
-          "type": "steps",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Solving a two-dimensional collision in four stages: choose axes, resolve each velocity, conserve momentum along each axis, then combine the components.",
+            "stops": [
+              { "emoji": "✏️", "label": "Axes", "word": "x along the start" },
+              { "emoji": "📏", "label": "Resolve", "word": "v cos θ, v sin θ" },
+              { "emoji": "⚖️", "label": "Conserve", "word": "x, then y" },
+              { "emoji": "🔺", "label": "Combine", "word": "Pythagoras and tan" }
+            ]
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            {
-              "lead": "Axes",
-              "text": "Choose two perpendicular directions, for example x and y."
-            },
-            {
-              "lead": "Resolve",
-              "text": "Split every velocity into components. A speed v at angle θ to the x-axis has components v cos θ and v sin θ."
-            },
-            {
-              "lead": "Conserve x",
-              "text": "Total x-momentum before = total x-momentum after."
-            },
-            {
-              "lead": "Conserve y",
-              "text": "Total y-momentum before = total y-momentum after."
-            },
-            {
-              "lead": "Combine",
-              "text": "Use Pythagoras and tan θ to find the final speed and direction."
-            }
+            "A **2.0 kg** ball at **5.0 m s⁻¹** along x hits a stationary **3.0 kg** ball. The 2.0 kg ball leaves at **3.0 m s⁻¹** at **60°** above the x-axis. Find the 3.0 kg ball's velocity.",
+            "Along x: 2.0 × 5.0 = 2.0 × 3.0 cos 60° + 3.0vₓ, so 10.0 = 3.0 + 3.0vₓ",
+            "vₓ = 7.0 ÷ 3.0 = 2.33 m s⁻¹",
+            "Along y, nothing before: 0 = 2.0 × 3.0 sin 60° + 3.0vᵧ, so vᵧ = −1.73 m s⁻¹",
+            "Speed = √(2.33² + 1.73²) = **2.9 m s⁻¹**",
+            "tan θ = 1.73 ÷ 2.33, so θ = **37° below the x-axis**"
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "If the total momentum is along x, the final y-components must cancel.",
-            "So the two objects leave on opposite sides of the x-axis, unless both stay on it."
+            { "emoji": "↕️", "lead": "No y-momentum before", "text": "means the y-components after are equal and opposite. The objects leave on **opposite sides** of the line." },
+            { "emoji": "📍", "lead": "Two objects stick at right angles:", "text": "add their momenta like vectors, with Pythagoras, then divide by the total mass." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Resolve into perpendicular components.",
-            "Momentum is conserved in each direction separately."
-          ]
+          "type": "quick-check",
+          "q": "A puck moving along x hits a stationary puck. One goes off above the x-axis. Where does the other go?",
+          "options": ["Also above the x-axis", "Below the x-axis", "Straight back"],
+          "answer": 1,
+          "right": "Right. The y-momentum was zero before, so the two y-components must cancel.",
+          "wrong": "Not quite. What was the total momentum at right angles to x before?"
         }
       ]
     },
     {
-      "heading": "Elastic and inelastic collisions",
+      "heading": "Elastic or inelastic",
+      "stop": { "emoji": "💥", "word": "Check the energy" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Momentum is always conserved. Kinetic energy may or may not be."
+          "text": "Momentum is conserved in every collision. Kinetic energy is not always. Comparing the total kinetic energy before and after tells you which kind of collision you have."
         },
         {
-          "type": "table",
-          "columns": ["Property", "Elastic collision", "Inelastic collision"],
-          "rows": [
-            ["Total momentum", "Conserved", "Conserved"],
-            [
-              "Total kinetic energy",
-              "Conserved",
-              "Some is transferred to other forms, such as heat and sound"
-            ],
-            [
-              "Speed of approach and separation",
-              "Relative speed of approach = relative speed of separation",
-              "Relative speed of separation is smaller than the relative speed of approach"
+          "type": "definitions",
+          "items": [
+            { "term": "Perfectly elastic", "meaning": "Total kinetic energy after equals total kinetic energy before." },
+            { "term": "Inelastic", "meaning": "Some kinetic energy is transferred to other forms, such as thermal energy and sound." },
+            { "term": "Totally inelastic", "meaning": "The objects stick together. The most kinetic energy that can be lost is lost." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "The trolleys that stuck: before, ½ × 2.0 × 3.0² = 9.0 J",
+            "After: ½ × 3.0 × 2.0² = 6.0 J",
+            "3.0 J of kinetic energy went to thermal energy and sound, so it is **inelastic**",
+            "If instead the 2.0 kg trolley went on at 1.0 m s⁻¹ and the 1.0 kg one at 4.0 m s⁻¹: momentum 2.0 + 4.0 = 6.0 kg m s⁻¹, kinetic energy 1.0 + 8.0 = 9.0 J",
+            "Same momentum and the same 9.0 J: that one is **perfectly elastic**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔋", "lead": "Total energy is always conserved.", "text": "In an inelastic collision only the **kinetic** energy goes down." },
+            { "emoji": "🎆", "lead": "In an explosion", "text": "kinetic energy goes **up**, from a store such as a spring, a chemical or a nucleus." },
+            { "emoji": "🚫", "lead": "Kinetic energy is a scalar.", "text": "Add the ½mv² of each object as plain numbers; never give it a direction." }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "For an inelastic collision, write that **kinetic energy is not conserved** (or is lost), while total energy and momentum are conserved."
+        },
+        {
+          "type": "quick-check",
+          "q": "In a collision, the total kinetic energy is 12 J before and 12 J after. Momentum is conserved. What kind of collision is it?",
+          "options": ["Perfectly elastic", "Inelastic", "An explosion"],
+          "answer": 0,
+          "right": "Right. No kinetic energy was transferred, so it is perfectly elastic.",
+          "wrong": "Not quite. Did the total kinetic energy change?"
+        }
+      ]
+    },
+    {
+      "heading": "Momentum then energy",
+      "stop": { "emoji": "🎯", "word": "Hit, then swing" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A favourite question fires something into a block, which then rises. Split it into stages. Each stage keeps a different thing the same."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The stages of a pellet fired into a hanging block: the pellet has kinetic energy, the hit conserves momentum but not kinetic energy, then the block swings up turning kinetic energy into gravitational potential energy.",
+            "stops": [
+              { "emoji": "🔫", "label": "Fire", "word": "Pellet has KE" },
+              { "emoji": "💥", "label": "Hit", "word": "Momentum kept" },
+              { "emoji": "🔥", "label": "Lost", "word": "KE to heat" },
+              { "emoji": "⬆️", "label": "Swing", "word": "KE to GPE" }
             ]
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A **0.010 kg** pellet sticks in a **0.490 kg** hanging block. The block rises **0.20 m**. Find the pellet's speed.",
+            "Swing, energy: ½v² = gh, so v = √(2 × 9.81 × 0.20) = 1.98 m s⁻¹",
+            "Hit, momentum: 0.010 × u = 0.500 × 1.98",
+            "u = 0.99 ÷ 0.010 = **99 m s⁻¹**",
+            "Kinetic energy falls from ½ × 0.010 × 99² = 49 J to about 1.0 J: a very inelastic hit"
           ]
         },
         {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "To decide whether a collision is elastic, compare the total kinetic energy before and after.",
-            "If the totals are equal, it is elastic. If the total after is smaller, it is inelastic.",
-            "A **perfectly inelastic** collision is one where the objects stick together.",
-            "Kinetic energy cannot increase in a collision. In an explosion it does increase, because stored energy is released."
+            { "wrong": "Using kinetic energy to link the pellet's speed to the block's", "right": "Use momentum for the hit: kinetic energy isn't conserved there" },
+            { "wrong": "Using the block's mass alone after the hit", "right": "The pellet is inside it, so use the total mass" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Momentum is conserved in all collisions.",
-            "Kinetic energy is conserved only in an elastic collision."
-          ]
+          "type": "tip",
+          "text": "In longer answers, the schemes credit each stage on its own: momentum conserved in the hit, the collision inelastic, and at the top all the kinetic energy left after the hit turned into gravitational potential energy."
+        },
+        {
+          "type": "quick-check",
+          "q": "A lump of putty and a rubber ball, of equal mass and speed, are each thrown at a hanging sandbag. The putty sticks; the rubber ball bounces straight back. Which makes the sandbag swing higher?",
+          "options": ["The rubber ball", "The putty", "Both the same"],
+          "answer": 0,
+          "right": "Right. A ball that bounces back changes its momentum more, so the sandbag gains more momentum and more kinetic energy.",
+          "wrong": "Not quite. Compare each thrown object's change in momentum: stopping, or bouncing back."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A 1500 kg car moving at 4.0 m/s hits a stationary 1000 kg car. They lock together. Calculate their speed immediately after the collision.",
-      "a": "Momentum before = 1500 × 4.0 = 6000 kg m/s. Momentum after = (1500 + 1000) × v. So v = 6000 / 2500 = 2.4 m/s.",
-      "marks": 3
+      "q": "A friend says that momentum is always conserved. Write the principle properly, including the condition your friend left out.",
+      "a": "The total momentum of a system stays constant, provided no resultant external force acts on it.",
+      "marks": 2,
+      "points": ["Total momentum before = total momentum after (or stays constant)", "Provided **no resultant external force** acts (an isolated system)"]
     },
     {
-      "q": "A stationary 0.50 kg trolley is released by a spring and moves off at 1.2 m/s. A 1.5 kg trolley moves the other way. Calculate its speed.",
-      "a": "Total momentum is zero, so the momenta are equal and opposite. 0.50 × 1.2 = 1.5 × v. So v = 0.40 m/s.",
-      "marks": 3
+      "q": "A 1200 kg car at 5.0 m s⁻¹ hits a stationary 800 kg car, and they lock together. Find their speed just after, and the kinetic energy lost.",
+      "a": "6000 = 2000v, so v = 3.0 m s⁻¹. KE before = 15 000 J; after = 9000 J; lost 6000 J.",
+      "marks": 3,
+      "points": ["1200 × 5.0 = 2000v, so v = **3.0 m s⁻¹**", "KE before = ½ × 1200 × 5.0² = 15 000 J and after = ½ × 2000 × 3.0² = 9000 J", "Lost = **6000 J**"]
     },
     {
-      "q": "Describe how you would decide whether a collision between two objects was elastic or inelastic.",
-      "a": "Calculate the total kinetic energy before and after the collision. If it is the same, the collision is elastic. If the total is less after, it is inelastic.",
-      "marks": 2
+      "q": "Two identical trolleys roll towards each other at 2.0 m s⁻¹ and 1.0 m s⁻¹, and stick together. Find their velocity after.",
+      "a": "Taking the first direction as positive: m × 2.0 − m × 1.0 = 2m × v, so v = 0.50 m s⁻¹ in the first trolley's direction.",
+      "marks": 2,
+      "points": ["2.0m − 1.0m = 2mv, with one velocity negative", "v = **0.50 m s⁻¹**, in the direction the faster trolley was moving"]
+    },
+    {
+      "q": "Explain how you would decide whether a collision is perfectly elastic or inelastic.",
+      "a": "Calculate the total kinetic energy before and after. If it is the same, the collision is perfectly elastic. If it is less after, it is inelastic.",
+      "marks": 2,
+      "points": ["Compare total kinetic energy before and after", "Same: **perfectly elastic**; less after: **inelastic**"]
+    },
+    {
+      "q": "A 4.0 kg puck at 3.0 m s⁻¹ hits a stationary 4.0 kg puck. They move off at right angles, the first at 30° to its old direction. Find the speed of the first puck after.",
+      "a": "Along the old direction: 12 = 4.0v₁ cos 30° + 4.0v₂ cos 60°. Across: 4.0v₁ sin 30° = 4.0v₂ sin 60°. So v₁ = 3.0 cos 30° = 2.6 m s⁻¹.",
+      "marks": 3,
+      "points": ["Momentum conserved along the original direction", "Momentum conserved at right angles to it", "v₁ = **2.6 m s⁻¹**"]
     }
   ],
   "boards": {
-    "aqa_alevel": {
-      "spec_codes": ["AQA 3.4.1.6"]
-    },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 2.22", "EDEX 6.99", "EDEX 6.101", "EDEX 6.102"],
+      "worked_example": {
+        "exemplar_id": "b0ecc64b-b24d-4d0d-81b9-e919773e667b",
+        "source": "EDEXCEL jun 2022, Paper 3, Q7(a)",
+        "question": "A projectile of mass 65 g is fired vertically upwards into a stationary wooden block of mass 2.400 kg.\n\nThe projectile becomes embedded in the block. They both move vertically upwards through a vertical displacement of 55 cm before momentarily coming to rest.\n\n**Calculate the energy dissipated as the projectile hits the block.**",
+        "marks": 6,
+        "think": [
+          "Work backwards. The rise of 55 cm gives the speed of block and projectile just after the hit.",
+          "Momentum is conserved in the hit, so that speed gives the projectile's speed before.",
+          "Energy dissipated = kinetic energy before the hit − kinetic energy just after."
+        ],
+        "answer_points": [
+          "Energy at the top: Eₚ = mgΔh = 2.465 × 9.81 × 0.55 = 13.3 J",
+          "This was the kinetic energy just after: ½ × 2.465 × v² = 13.3 J, so v = 3.285 m s⁻¹",
+          "Momentum: 0.065 × u = 2.465 × 3.285, so u = 124.58 m s⁻¹ (keep this unrounded)",
+          "Kinetic energy of the projectile before: ½ × 0.065 × 124.58² = 504.4 J",
+          "Energy dissipated = 504.4 − 13.3 = **491 J**, about 490 J"
+        ],
+        "tip": "There is a mark for each link in the chain: the rise, the speed after, p = mv, momentum conserved, the projectile's kinetic energy, then 490 J."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Kinetic energy from momentum",
+          "stop": { "emoji": "🧮", "word": "Energy from momentum" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "You must derive and use the kinetic energy of a non-relativistic particle in terms of its momentum."
+              "text": "When you know a particle's momentum but not its speed, you can still find its kinetic energy. You need to derive this equation as well as use it."
             },
             {
               "type": "steps",
               "items": [
-                {
-                  "lead": "Start",
-                  "text": "Eₖ = ½mv²."
-                },
-                {
-                  "lead": "Multiply",
-                  "text": "Multiply the top and bottom by m: Eₖ = ½m²v² / m."
-                },
-                {
-                  "lead": "Substitute",
-                  "text": "Since p = mv, m²v² = p²."
-                }
+                { "lead": "Start", "text": "Eₖ = ½mv²" },
+                { "lead": "Multiply top and bottom by m", "text": "Eₖ = m²v² ÷ 2m" },
+                { "lead": "Use p = mv", "text": "m²v² = p², so Eₖ = p² ÷ 2m" }
               ]
             },
             {
               "type": "equation",
               "label": "Kinetic energy in terms of momentum",
-              "formula": "Eₖ = p² / (2m)",
+              "formula": "Eₖ = p² / 2m",
               "arrows": [
-                {
-                  "point": "Eₖ",
-                  "label": "Kinetic energy (J)"
-                },
-                {
-                  "point": "p",
-                  "label": "Momentum (kg m/s)"
-                },
-                {
-                  "point": "m",
-                  "label": "Mass (kg)"
-                }
+                { "point": "Eₖ", "label": "Kinetic energy (J)" },
+                { "point": "p", "label": "Momentum (kg m s⁻¹)" },
+                { "point": "m", "label": "Mass (kg)" }
               ]
             },
             {
-              "type": "list",
+              "type": "worked",
               "items": [
-                "For two particles with the same momentum, the lighter one has the **greater** kinetic energy.",
-                "Use this form when the momentum is known and the speed is not."
+                "A neutron of mass **1.67 × 10⁻²⁷ kg** has momentum **2.0 × 10⁻²⁰ kg m s⁻¹**. Find its kinetic energy.",
+                "Eₖ = (2.0 × 10⁻²⁰)² ÷ (2 × 1.67 × 10⁻²⁷)",
+                "Eₖ = **1.2 × 10⁻¹³ J**"
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🪶", "lead": "Same momentum, smaller mass:", "text": "more kinetic energy. When a nucleus splits from rest, the light fragment carries most of it." },
+                { "emoji": "🚀", "lead": "Only at speeds well below c.", "text": "Near the speed of light the equation is **not valid**, and it gives an energy far too high." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A particle's momentum doubles and its mass stays the same. What happens to its kinetic energy?",
+              "options": ["It doubles", "It is four times as big", "It halves"],
+              "answer": 1,
+              "right": "Right. Eₖ goes with p², so doubling p multiplies it by four.",
+              "wrong": "Not quite. Look at the power on p in the equation."
             }
           ]
         }
@@ -350,18 +453,56 @@
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 3.3.1", "CAIE 3.3.2", "CAIE 3.3.3", "CAIE 3.3.4"],
+      "worked_example": {
+        "exemplar_id": "e17aadb0-2fed-45ee-acc6-04d6a6f7ba9f",
+        "source": "CAMBRIDGE jun 2024, Paper 21, Q3(b)",
+        "question": "An object of mass 2m is travelling at a speed of 5.0 m s⁻¹ in a straight line. It collides with an object of mass 3m which is initially stationary.\n\nAfter the collision, the object of mass 2m moves with velocity v at an angle of 30° to its original direction of motion. The object of mass 3m moves with velocity w, also at an angle of 30° to the original direction, on the other side of it.\n\n**By considering the conservation of momentum in two dimensions, calculate the magnitudes of v and w.**",
+        "marks": 4,
+        "think": [
+          "Write one momentum equation along the original direction and one at right angles to it.",
+          "At right angles there was no momentum before, so the two components after are equal and opposite.",
+          "That gives v in terms of w. Put it into the first equation."
+        ],
+        "answer_points": [
+          "Along the original direction: 2m × 5.0 = 2mv cos 30° + 3mw cos 30°",
+          "At right angles: 2mv sin 30° = 3mw sin 30°, so v = 1.5w",
+          "So 10 = 6w cos 30°, and w = 10 ÷ (6 × 0.866) = **1.9 m s⁻¹**",
+          "v = 1.5 × 1.92 = **2.9 m s⁻¹**"
+        ],
+        "tip": "Each direction earns its own mark, so write both momentum equations before you solve. The two speeds then score a mark each."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Speeds of approach and separation",
+          "stop": { "emoji": "🔁", "word": "Approach, then separation" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "For a perfectly elastic collision there is a second fact to recall, and it is often quicker to use than kinetic energy."
+            },
+            {
+              "type": "rows",
               "items": [
-                "You must be able to **state** the principle of conservation of momentum.",
-                "For an elastic collision, recall that total kinetic energy is conserved. The relative speed of approach equals the relative speed of separation.",
-                "Problems can be elastic or inelastic, in one or two dimensions.",
-                "The coefficient of restitution is not needed."
+                { "emoji": "🧲", "lead": "Relative speed of approach", "text": "is how fast the two objects close in on each other before." },
+                { "emoji": "🏃", "lead": "Relative speed of separation", "text": "is how fast they move apart after." },
+                { "emoji": "🟰", "lead": "Elastic:", "text": "the two are **equal**. Total kinetic energy is conserved too." }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "The elastic trolleys: 2.0 kg at 3.0 m s⁻¹ hits 1.0 kg at rest, and they leave at 1.0 m s⁻¹ and 4.0 m s⁻¹.",
+                "Approach: 3.0 − 0 = 3.0 m s⁻¹",
+                "Separation: 4.0 − 1.0 = 3.0 m s⁻¹, the same, so the collision is elastic"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Two balls approach each other at 2.0 m s⁻¹ and 3.0 m s⁻¹ and collide elastically. What is their relative speed of separation?",
+              "options": ["1.0 m s⁻¹", "5.0 m s⁻¹", "6.0 m s⁻¹"],
+              "answer": 1,
+              "right": "Right. They close at 2.0 + 3.0 = 5.0 m s⁻¹, so they separate at 5.0 m s⁻¹.",
+              "wrong": "Not quite. Moving towards each other, how fast does the gap close?"
             }
           ]
         }
@@ -369,26 +510,50 @@
     },
     "ocr_alevel": {
       "spec_codes": ["OCR 3.5.2a", "OCR 3.5.2b", "OCR 3.5.2c"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Be able to apply the principle to collisions and other interactions of bodies, in one and in two dimensions.",
-                "Know the terms **perfectly elastic collision** and **inelastic collision**."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "8e72475b-ad66-4d58-bb2f-376d0afb4bb1",
+        "source": "OCR nov 2020, Paper 1, Q18(d)(ii)",
+        "question": "An arrow is fired horizontally to the right at 68 m s⁻¹ into a target at very close range. The arrow sticks into the target. The collision between the arrow and the target is inelastic.\n\nThe target is mounted on wheels. The target has a much larger mass than the mass of the arrow.\n\n**Using ideas of momentum, explain the velocity of the target immediately after the arrow sticks into the target.**",
+        "marks": 2,
+        "think": [
+          "Momentum is conserved: the arrow's momentum before is shared by arrow and target after.",
+          "Its direction stays the same, so the target moves to the right.",
+          "The same momentum on a much bigger mass means a much smaller speed."
+        ],
+        "answer_points": [
+          "Momentum is conserved.",
+          "The target moves **to the right**, with a velocity **much smaller** than 68 m s⁻¹."
+        ],
+        "tip": "Saying the target goes backwards gets no mark. It moves the same way as the arrow."
+      }
+    },
+    "aqa_alevel": {
+      "spec_codes": ["AQA 3.4.1.6"],
+      "worked_example": {
+        "exemplar_id": "b88ad084-c496-44e5-bbb3-894551e2a20c",
+        "source": "AQA jun 2018, Paper 1, Q06.2",
+        "question": "Two railway trucks A and B travel towards each other on the same straight, horizontal railway line. They are involved in an inelastic collision: they join when they collide and then move together.\n\nTruck A has a total mass of 16 000 kg and truck B has a total mass of 12 000 kg. Just before the collision, truck A was moving at a speed of 2.8 m s⁻¹ and truck B was moving at a speed of 3.1 m s⁻¹.\n\n**Show that the speed of the joined trucks immediately after the collision is about 0.3 m s⁻¹.**",
+        "marks": 3,
+        "think": [
+          "They move towards each other, so take A's direction as positive and give B a negative velocity.",
+          "After joining, the mass is 16 000 + 12 000 = 28 000 kg.",
+          "Set the total momentum before equal to the total after."
+        ],
+        "answer_points": [
+          "Applies conservation of momentum.",
+          "16 000 × 2.8 − 12 000 × 3.1 = 28 000v",
+          "v = 7600 ÷ 28 000 = **0.27 m s⁻¹**"
+        ],
+        "tip": "It is a 'show that', so the substitution must be seen, with the right signs. The equation with the minus sign earns the first two marks."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "4bd768db-5e44-47e1-bff9-c73955b7af47",
       "3ea7b469-0a84-4dbb-a546-e230da95189e",
@@ -402,8 +567,11 @@
       "7af828d4-3cb8-4b9b-889e-43c8c50ef8a7",
       "686721ad-e607-4d2e-b27c-37361af1d42c"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "b0ecc64b-b24d-4d0d-81b9-e919773e667b",
+      "e17aadb0-2fed-45ee-acc6-04d6a6f7ba9f",
+      "8e72475b-ad66-4d58-bb2f-376d0afb4bb1",
+      "b88ad084-c496-44e5-bbb3-894551e2a20c"
+    ]
   }
 }

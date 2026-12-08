@@ -3,354 +3,368 @@
   "concept_id": "phys-035",
   "subject": "physics",
   "title": "Radioactive decay and nuclear radiation",
-  "key_idea": "Unstable nuclei give out radiation in a random process called **radioactive decay**. Alpha, beta and gamma radiation differ in what they are, how far they travel and how strongly they ionise. Alpha is the most ionising and the least penetrating. Gamma is the opposite.",
+  "key_idea": "An unstable nucleus gives out radiation to become more stable. This **radioactive decay** is random. Alpha is the most ionising and the least penetrating, gamma the least ionising and the most penetrating, and beta sits between them.",
   "sections": [
     {
-      "heading": "Unstable nuclei and radioactive decay",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Unstable nuclei" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Some atomic nuclei are unstable. The nucleus gives out radiation as it changes to become more stable."
+          "text": "Some nuclei are **unstable**. Sooner or later each one changes, giving out radiation from its nucleus, and becomes more stable. This is **radioactive decay**."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of popcorn in a hot pan. You can't say which kernel will pop next, or when. But with thousands of kernels, you can say how many pop each second.",
+          "map": [
+            { "emoji": "🌽", "lead": "Each kernel", "text": "is one unstable nucleus." },
+            { "emoji": "💥", "lead": "A pop", "text": "is one nucleus decaying and giving out radiation." },
+            { "emoji": "⏱️", "lead": "Pops each second", "text": "is the activity of the sample." }
+          ]
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Radioactive decay",
-              "meaning": "A random process in which an unstable nucleus gives out radiation."
-            },
-            {
-              "term": "Activity",
-              "meaning": "The rate at which a source of unstable nuclei decays. It is measured in becquerel (Bq)."
-            },
-            {
-              "term": "Count rate",
-              "meaning": "The number of decays recorded each second by a detector such as a Geiger-Müller tube."
-            },
-            {
-              "term": "Background radiation",
-              "meaning": "The radiation always present around us, which a detector also counts."
-            }
+            { "term": "Radioactive decay", "meaning": "An unstable nucleus changing and giving out radiation, so it becomes more stable." },
+            { "term": "Random", "meaning": "You can't predict **which** nucleus will decay next, or **when**. Decay is also spontaneous: nothing outside sets it off." },
+            { "term": "Ionising radiation", "meaning": "Radiation that knocks electrons off atoms, turning them into **ions**." }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "A Geiger-Müller (GM) tube is attached to a counter. Each time radiation enters the tube, the counter adds one count."
-        },
-        {
-          "type": "equation",
-          "label": "Count rate",
-          "formula": "count rate = number of counts ÷ time",
-          "arrows": [
-            {
-              "point": "count rate",
-              "label": "Counts per second"
-            },
-            {
-              "point": "number of counts",
-              "label": "No unit"
-            },
-            {
-              "point": "time",
-              "label": "Seconds (s)"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "To find the count rate from the source alone, subtract the background count rate."
-        },
-        {
-          "type": "equation",
-          "label": "Corrected count rate",
-          "formula": "corrected count rate = measured count rate - background count rate",
-          "where": ["All three rates are in counts per second."]
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "practice",
-            "alt": "Calculate a corrected count rate from a number of counts, a time and the background.",
-            "question": "A Geiger-Müller tube and counter records {c} counts in {t} seconds near a radioactive rock. The background count rate is {b} counts per second. Calculate the corrected count rate for the rock.",
-            "variables": [
-              {
-                "id": "c",
-                "min": 300,
-                "max": 3000,
-                "step": 30
-              },
-              {
-                "id": "t",
-                "min": 30,
-                "max": 120,
-                "step": 30
-              },
-              {
-                "id": "b",
-                "min": 0.2,
-                "max": 0.5,
-                "step": 0.1
-              }
-            ],
-            "answer": {
-              "formula": "c / t - b",
-              "unit": "counts per second",
-              "decimals": 2
-            },
-            "working": [
-              "Count rate = {c} ÷ {t}",
-              "Corrected count rate = count rate - {b}",
-              "Corrected count rate = {answer} counts per second"
-            ]
-          }
-        },
-        {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Radioactive decay is random and gives out radiation from the nucleus.",
-            "Activity is measured in becquerel (Bq). Count rate is the counts each second.",
-            "Subtract the background count rate to find the count rate from the source."
+            { "emoji": "🎲", "lead": "Random in direction too:", "text": "the radiation can shoot out of a nucleus in any direction." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A sample holds millions of unstable nuclei. Can you tell which one will decay next?",
+          "options": ["No, decay is random", "Yes, the oldest one", "Yes, the one nearest the surface"],
+          "answer": 0,
+          "right": "Right. Like the popcorn, each nucleus decays at a moment nobody can predict.",
+          "wrong": "Not quite. Think about the kernels in the pan."
         }
       ]
     },
     {
-      "heading": "Alpha, beta, gamma and neutron radiation",
+      "heading": "What comes out",
+      "stop": { "emoji": "☢️", "word": "Alpha, beta, gamma" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Four types of radiation may be emitted from an unstable nucleus. The properties you need are what each is, how far it penetrates and how strongly it ionises."
+          "text": "An unstable nucleus can give out four kinds of radiation."
         },
         {
-          "type": "definitions",
+          "type": "rows",
           "items": [
-            {
-              "term": "Ionising",
-              "meaning": "Able to knock electrons off atoms and turn them into ions."
-            },
-            {
-              "term": "Penetration",
-              "meaning": "How far the radiation passes through a material before it is stopped."
-            }
+            { "emoji": "🔴", "lead": "Alpha particle (α):", "text": "**two protons and two neutrons**, the same as a **helium nucleus**. Charge +2." },
+            { "emoji": "🔵", "lead": "Beta particle (β):", "text": "a **high-speed electron** thrown out of the nucleus. Charge −1." },
+            { "emoji": "🌈", "lead": "Gamma ray (γ):", "text": "**electromagnetic radiation** from the nucleus. No charge and no mass." },
+            { "emoji": "⚪", "lead": "Neutron (n):", "text": "some unstable nuclei throw out a neutron. No charge." }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Property", "Alpha (α)", "Beta (β)", "Gamma (γ)"],
-          "rows": [
-            [
-              "What it is",
-              "Two neutrons and two protons, the same as a helium nucleus",
-              "A neutron turns into a proton and a fast electron. The electron shoots out of the nucleus.",
-              "Electromagnetic radiation from the nucleus"
-            ],
-            ["Charge", "+2", "-1", "None"],
-            [
-              "Ionising power",
-              "Most ionising",
-              "Less than alpha, more than gamma",
-              "Least ionising"
-            ],
-            [
-              "Stopped by",
-              "Paper or skin",
-              "A thin sheet of aluminium",
-              "Reduced by several cm of lead or thick concrete"
-            ],
-            ["Range in air", "A few cm", "Up to about 1 m", "Very large distances"]
+          "type": "subheading",
+          "text": "Where a beta particle comes from"
+        },
+        {
+          "type": "paragraph",
+          "text": "There are no electrons in a nucleus. In beta decay, a **neutron turns into a proton and an electron**. The proton stays, and the electron shoots out."
+        },
+        {
+          "type": "equation",
+          "label": "Beta decay inside the nucleus",
+          "formula": "neutron → proton + electron",
+          "arrows": [
+            { "point": "proton", "label": "Stays in the nucleus" },
+            { "point": "electron", "label": "Leaves: the beta particle" }
           ]
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "(Supplement) If your course splits topics into Core and Supplement, the neutron turning into a proton is Supplement."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these is an electromagnetic wave?",
+          "options": ["Gamma", "Alpha", "Beta"],
+          "answer": 0,
+          "right": "Yes. Gamma is a wave, like light but with far more energy. Alpha and beta are particles.",
+          "wrong": "Not quite. Two of these are particles with a charge. Which one isn't?"
+        }
+      ]
+    },
+    {
+      "heading": "Ionising and penetrating",
+      "stop": { "emoji": "🧱", "word": "What stops it" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The three kinds differ in how strongly they ionise, how far they get through materials, and how far they travel in air."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Alpha, beta and gamma compared. Alpha: charge +2, most ionising, stopped by paper or skin, a few cm in air. Beta: charge −1, medium ionising, stopped by a few mm of aluminium, about a metre in air. Gamma: no charge, least ionising, only reduced by thick lead or concrete, travels a very long way in air.",
+            "items": ["Alpha", "Beta", "Gamma"],
+            "rows": [
+              { "feature": "Charge", "values": ["+2", "−1", "0"] },
+              { "feature": "Ionising power", "values": ["Strong", "Medium", "Weak"] },
+              { "feature": "Stopped by", "values": ["Paper or skin", "A few mm of aluminium", "Reduced by thick lead or concrete"] },
+              { "feature": "Range in air", "values": ["A few cm", "About 1 m", "A very long way"] }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "Alpha is the least penetrating and the most ionising. Gamma is the most penetrating and the least ionising.",
-            "A neutron (n) can also be emitted from an unstable nucleus.",
-            "Alpha, beta and gamma radiation are all ionising."
+            { "emoji": "🔁", "lead": "The two go opposite ways.", "text": "Each time radiation ionises an atom it loses some energy. Alpha ionises so strongly that it runs out of energy in a short distance. Gamma ionises weakly, so it goes much further." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "Sort the properties into alpha, beta and gamma.",
+            "alt": "Sort each property into alpha, beta or gamma.",
             "prompt": "Sort each property into the radiation it describes.",
             "groups": ["Alpha", "Beta", "Gamma"],
             "items": [
-              {
-                "text": "The same as a helium nucleus",
-                "group": 0
-              },
-              {
-                "text": "Stopped by paper or skin",
-                "group": 0
-              },
-              {
-                "text": "Most ionising",
-                "group": 0
-              },
-              {
-                "text": "Range in air of a few cm",
-                "group": 0
-              },
-              {
-                "text": "A high-speed electron from the nucleus",
-                "group": 1
-              },
-              {
-                "text": "Stopped by a thin sheet of aluminium",
-                "group": 1
-              },
-              {
-                "text": "Range in air of up to about 1 m",
-                "group": 1
-              },
-              {
-                "text": "An electromagnetic wave from the nucleus",
-                "group": 2
-              },
-              {
-                "text": "Reduced by several cm of lead",
-                "group": 2
-              },
-              {
-                "text": "Least ionising",
-                "group": 2
-              },
-              {
-                "text": "Travels very large distances in air",
-                "group": 2
-              }
+              { "text": "Same as a helium nucleus", "group": 0 },
+              { "text": "Stopped by a sheet of paper", "group": 0 },
+              { "text": "Most strongly ionising", "group": 0 },
+              { "text": "A few cm in air", "group": 0 },
+              { "text": "Fast electron from the nucleus", "group": 1 },
+              { "text": "Stopped by a few mm of aluminium", "group": 1 },
+              { "text": "About 1 m in air", "group": 1 },
+              { "text": "Electromagnetic wave", "group": 2 },
+              { "text": "Only reduced by thick lead", "group": 2 },
+              { "text": "Least ionising", "group": 2 }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Alpha: helium nucleus, +2, most ionising, stopped by paper, a few cm in air.",
-            "Beta: fast electron, -1, stopped by thin aluminium, up to about 1 m in air.",
-            "Gamma: electromagnetic radiation, no charge, least ionising, reduced by thick lead."
+            { "wrong": "Gamma is stopped by lead", "right": "Thick lead only reduces gamma" },
+            { "wrong": "Gamma is the most dangerous, so the most ionising", "right": "Gamma is the least ionising; it is the most penetrating" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A source sits in a closed cardboard box. Which radiation can't get out?",
+          "options": ["Alpha", "Beta", "Gamma"],
+          "answer": 0,
+          "right": "Right. Alpha is stopped by something as thin as paper or card.",
+          "wrong": "Not quite. Which one is the least penetrating?"
         }
       ]
     },
     {
-      "heading": "Measuring and identifying radiation",
+      "heading": "Detecting and counting",
+      "stop": { "emoji": "📟", "word": "Count the clicks" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A Geiger-Müller tube detects radiation and counts it."
+          "text": "You can't see radiation, so you detect it. Then you count how much arrives."
         },
         {
-          "type": "subheading",
-          "text": "Comparing the count rates of two sources"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Put each source near the front of the tube, one at a time, at the same distance.",
-            "Measure the count for the same time period for each source.",
-            "Measure the background count, and take it into account.",
-            "Repeat the readings and take averages."
+            { "emoji": "📟", "lead": "Geiger–Müller tube:", "text": "connected to a **counter**. Each time radiation enters the tube, the counter adds one." },
+            { "emoji": "🎞️", "lead": "Photographic film:", "text": "radiation darkens it. The more radiation, the darker it gets." }
+          ]
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Activity", "meaning": "How many nuclei in a source decay each second. Measured in **becquerels (Bq)**: 1 Bq is one decay per second. It falls as time goes on." },
+            { "term": "Count rate", "meaning": "How many counts a detector records each second (counts/s) or each minute (counts/min)." },
+            { "term": "Background radiation", "meaning": "Radiation that is around us all the time. A detector counts it even with no source." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The count rate is less than the activity. The radiation goes out in all directions, and only some of it enters the detector."
+        },
+        {
+          "type": "equation",
+          "label": "Count rate",
+          "formula": "count rate = counts ÷ time",
+          "arrows": [
+            { "point": "count rate", "label": "Counts per second (counts/s)" },
+            { "point": "counts", "label": "Number of counts recorded" },
+            { "point": "time", "label": "Time counted for (s)" }
           ]
         },
         {
           "type": "subheading",
-          "text": "Identifying the radiation"
+          "text": "Taking away the background"
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) If your course splits topics into Core and Supplement, correcting for background is Supplement."
         },
         {
           "type": "steps",
           "items": [
-            {
-              "lead": "Measure the background.",
-              "text": "Record the count with no source present."
-            },
-            {
-              "lead": "Measure with no barrier.",
-              "text": "Place the source near the detector and record the count."
-            },
-            {
-              "lead": "Add paper.",
-              "text": "A large drop in count rate shows that alpha is emitted."
-            },
-            {
-              "lead": "Add thin aluminium.",
-              "text": "A further drop shows that beta is emitted."
-            },
-            {
-              "lead": "Add thick lead.",
-              "text": "If the count was still above background with the aluminium in place, gamma is emitted. Thick lead reduces this count further. If the count was already at background with aluminium, there is no gamma."
-            }
+            { "lead": "Background", "text": "Take every source away. Count for a set time, several times, and find the mean count rate.", "why": "Background changes from moment to moment, so a mean is more reliable." },
+            { "lead": "Source", "text": "Put the source near the tube and count for a set time." },
+            { "lead": "Subtract", "text": "Corrected count rate = measured count rate − background count rate." }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "To test the range in air, move the detector away in steps and record the count each time until it reaches the background value.",
-            "Alpha radiation is not detected beyond a few cm. Beta and gamma radiation are still detected further away.",
-            "The count rate is less than the activity because not all the radiation emitted is detected. It spreads out in all directions."
+            "A tube records **2 160** counts in **120 s** near a source. Background is **0.40 counts/s**.",
+            "Count rate = 2 160 ÷ 120 = 18.0 counts/s",
+            "Corrected count rate = 18.0 − 0.40 = **17.6 counts/s**"
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Use a GM tube with the same distance and the same time, and allow for background.",
-            "Paper stops alpha, thin aluminium stops beta and thick lead reduces gamma.",
-            "The count rate is less than the activity."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate a corrected count rate from a number of counts, a time and a background count rate, with new numbers each time.",
+            "question": "A Geiger–Müller tube records {c} counts in {t} s near a source. The background count rate is {b} counts/s. Calculate the corrected count rate.",
+            "variables": [
+              { "id": "c", "min": 800, "max": 4000, "step": 200 },
+              { "id": "t", "min": 200, "max": 400, "step": 200 },
+              { "id": "b", "min": 0.5, "max": 0.9, "step": 0.1 }
+            ],
+            "answer": { "formula": "c / t - b", "unit": "counts/s", "decimals": 2 },
+            "working": [
+              "count rate = {c} ÷ {t}",
+              "corrected count rate = ({c} ÷ {t}) − {b}",
+              "corrected count rate = {answer} counts/s"
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "Put both rates in the **same unit** before you subtract. Taking a rate per second away from a count per minute gives a wrong answer."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is the count rate from a source always less than its activity?",
+          "options": ["Only some of the radiation enters the detector", "The detector adds background", "Some nuclei stop decaying"],
+          "answer": 0,
+          "right": "Yes. The radiation spreads out in every direction, and most of it misses the tube.",
+          "wrong": "Not quite. Which way does the radiation go when it leaves the source?"
         }
       ]
     },
     {
-      "heading": "Choosing a source of radiation",
+      "heading": "Which radiation is it?",
+      "stop": { "emoji": "🔍", "word": "Paper, aluminium, lead" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The best source for a job depends on how far its radiation travels and how ionising it is."
+          "text": "To find out what a source gives out, put different absorbers between it and a Geiger–Müller tube, one at a time."
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "A smoke detector uses alpha radiation. Beta and gamma radiation would penetrate smoke, so no change in count rate would be detected.",
-            "Alpha radiation cannot pass through a plastic case. A beta source would be more hazardous in a smoke detector, because it is more penetrating and could pass through the case.",
-            "A tumour can be treated with an alpha source inside the body, because alpha has a short range and the source must be close. A gamma source can be outside the body, because gamma is penetrating.",
-            "A beta source implanted near cancer cells has a short range in tissue. This increases the chance of killing the cancer cells and decreases the risk to healthy cells.",
-            "A gamma or beta source injected into the body can be detected by a camera outside the body, because the radiation passes out through the skin.",
-            "Beta particles cannot penetrate a metal container, so they do not reach people outside it."
+            { "lead": "Background", "text": "Measure the background count with no source." },
+            { "lead": "No absorber", "text": "Count with the source a few cm from the tube." },
+            { "lead": "Paper", "text": "A big drop means **alpha** is given out." },
+            { "lead": "Aluminium", "text": "A few mm of aluminium. A further big drop means **beta**." },
+            { "lead": "Lead", "text": "Still above background with aluminium in place? Then **gamma** is given out. Thick lead brings the count down further." }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Outside the body, alpha is stopped by skin so the risk is low.",
-            "Inside the body (internal contamination), alpha is absorbed by living tissue and is highly ionising. It causes greater harm to cells, tissues and DNA.",
-            "Radiation increases the risk of cancer and mutation, so stand as far away as possible from a source."
+            { "emoji": "⚖️", "lead": "Fair test:", "text": "keep the distance and the counting time the same. Only the absorber changes. Repeat each count and find the mean." },
+            { "emoji": "📏", "lead": "Range in air:", "text": "move the tube away step by step until the count falls to background. Alpha isn't detected beyond a few cm." },
+            { "emoji": "🧤", "lead": "Stay safe:", "text": "handle the source with tongs, keep it at arm's length, and put it back in its lead box as soon as you can." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "Reading the results"
+        },
+        {
+          "type": "worked",
           "items": [
-            "Use alpha where a short range is needed and gamma where radiation must pass through material.",
-            "Alpha outside the body is low risk. Alpha inside the body is high risk."
+            "Counts in 60 s. Background: **30**. No absorber: **1 180**. Paper: **655**. Aluminium: **650**. Lead: **48**.",
+            "Paper: 1 180 → 655, a big drop. Some radiation was stopped, so **alpha** is given out.",
+            "Aluminium: 655 → 650, no real change. So there is **no beta**.",
+            "650 is far above background, and lead cuts it down. So **gamma** is given out too."
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Give the evidence, then the conclusion: \"the count fell a lot with paper, so alpha\". On some mark schemes the conclusion only scores if the evidence is there."
+        },
+        {
+          "type": "quick-check",
+          "q": "Putting paper in front of the tube makes no difference to the count. What does that tell you?",
+          "options": ["The source gives out no alpha", "The source gives out only alpha", "The source gives out no gamma"],
+          "answer": 0,
+          "right": "Right. Paper stops alpha, so if paper changes nothing, there was no alpha to stop.",
+          "wrong": "Not quite. Which radiation does paper stop?"
+        }
+      ]
+    },
+    {
+      "heading": "Picking the right source",
+      "stop": { "emoji": "🎯", "word": "Match the job" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Which radiation suits a job depends on how far it must get and how much harm it could do on the way."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🌈", "lead": "Must pass through a lot of material:", "text": "only gamma gets through thick materials and out of the body." },
+            { "emoji": "🎯", "lead": "Must be absorbed close by:", "text": "alpha gives up all its energy within a few cm of air, or less in the body." },
+            { "emoji": "🧍", "lead": "Alpha outside the body:", "text": "low risk, because the skin stops it." },
+            { "emoji": "⚠️", "lead": "Alpha inside the body:", "text": "high risk. It is absorbed by living cells and is strongly ionising, so it can damage cells and DNA." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A detector must pick up radiation from a source through the thick steel wall of a tank. Which radiation should the source give out?",
+          "options": ["Gamma", "Beta", "Alpha"],
+          "answer": 0,
+          "right": "Yes. Only gamma gets through thick steel.",
+          "wrong": "Not quite. Which radiation is the most penetrating?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State what an alpha particle, a beta particle and a gamma ray are.",
-      "a": "An alpha particle is two protons and two neutrons, the same as a helium nucleus. A beta particle is a high-speed electron from the nucleus. A gamma ray is electromagnetic radiation from the nucleus.",
-      "marks": 3
+      "q": "Put alpha, beta and gamma in order of how far they travel in air, shortest first, and give a rough range for each.",
+      "a": "Alpha, a few cm. Beta, about 1 m. Gamma, a very long way.",
+      "marks": 3,
+      "points": ["**Alpha**: a few cm", "**Beta**: about 1 m", "**Gamma**: a very long way"]
     },
     {
-      "q": "A counter records 1500 counts in 30 seconds. Calculate the count rate.",
-      "a": "Count rate = 1500 ÷ 30 = 50 counts per second.",
-      "marks": 2
+      "q": "A source has an activity of 250 Bq. State what this means, and calculate how many nuclei in the source decay in 1 minute.",
+      "a": "250 nuclei decay each second. In 1 minute, 250 × 60 = 15 000 nuclei decay.",
+      "marks": 2,
+      "points": ["**250 nuclei decay each second**", "250 × 60 = **15 000** nuclei in 1 minute"]
     },
     {
-      "q": "A source's count rate drops to the background level when a thin sheet of aluminium is placed in front of the detector. It was reduced when paper was added. What does the source emit?",
-      "a": "Alpha and beta radiation, but no gamma. The drop with paper shows alpha. Radiation passing paper but stopped by aluminium shows beta. The count falling to background with aluminium shows no gamma.",
-      "marks": 3
+      "q": "A beta particle is an electron, yet there are no electrons in a nucleus. Explain where it comes from.",
+      "a": "A neutron in the nucleus turns into a proton and an electron. The proton stays in the nucleus and the electron is thrown out at high speed.",
+      "marks": 2,
+      "points": ["A **neutron turns into a proton** and an electron", "The **electron** is thrown out of the nucleus at high speed"]
+    },
+    {
+      "q": "Name two things that can detect ionising radiation.",
+      "a": "A Geiger–Müller tube (with a counter), and photographic film.",
+      "marks": 2,
+      "points": ["**Geiger–Müller tube** (and counter)", "**Photographic film**"]
+    },
+    {
+      "q": "Alpha is the most ionising radiation. Explain why it also has the shortest range.",
+      "a": "Each time it ionises an atom it loses energy. Alpha ionises so many atoms close together that it loses all its energy in a short distance.",
+      "marks": 2,
+      "points": ["Ionising an atom **uses up energy**", "Alpha ionises strongly, so it **loses its energy quickly** and stops after a short distance"]
     }
   ],
   "boards": {
@@ -359,103 +373,164 @@
       "worked_example": {
         "exemplar_id": "f347217b-d577-42bd-8af9-5268b58f5746",
         "source": "AQA jun 2022, Paper 1 (H), Q06.3",
-        "question": "A teacher wanted to find out what nuclear radiation is emitted from a source.\n\nThe teacher placed different barriers between the source and a detector and recorded the count for 30 seconds after each barrier was put in place.\n\nWith no barrier the count was 985.\nWith paper (0.1 mm) the count was 149.\nWith aluminium (5.0 mm) the count was 0.\nNo count was recorded with lead.\n\nExplain what nuclear radiation was emitted by the source.",
+        "question": "A teacher wanted to find out what nuclear radiation is emitted from a source. The teacher placed different barriers between the source and a detector, and recorded the count for 30 seconds after each barrier was put in place.\n\nNo barrier: count 985\nPaper, 0.1 mm thick: count 149\nAluminium, 5.0 mm thick: count 0\nLead, 20.0 mm thick: count 0\n\n**Explain what nuclear radiation was emitted by the source.**",
         "marks": 4,
-        "answer_points": [
-          "Some radiation is stopped by paper (the count fell from 985 to 149).",
-          "So the source emits alpha radiation.",
-          "Some radiation passes through paper but is stopped by aluminium.",
-          "So the source emits beta radiation (but does not emit gamma)."
+        "think": [
+          "Paper made a big drop. What does paper stop?",
+          "Some got through paper but none through aluminium. What does aluminium stop?",
+          "Nothing got through aluminium, so is there any gamma?"
         ],
-        "tip": "The second and fourth marks depend on the first and third. State the barrier effect before naming the radiation."
+        "answer_points": [
+          "Some radiation is stopped by paper,",
+          "so the source emits alpha radiation.",
+          "Some radiation passes through paper but is stopped by aluminium,",
+          "so the source emits beta radiation (and no gamma)."
+        ],
+        "tip": "Each conclusion scores only with its evidence: say what the paper and the aluminium did before you name the radiation."
       }
     },
     "edexcel": {
       "spec_codes": ["EDEX 6.10", "EDEX 6.11", "EDEX 6.14", "EDEX 6.15", "EDEX 6.16"],
-      "extra": [
-        {
-          "heading": "Positrons and photographic film",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "A positron (β⁺) is also emitted from some unstable nuclei. Alpha, beta (β⁻), positron and gamma radiation are all ionising radiations.",
-                "Photographic film can also be used to detect radiation. Radiation darkens the film, so the film shows where radiation has been, as well as a Geiger-Müller tube counting it."
-              ]
-            }
-          ]
-        }
-      ],
       "worked_example": {
         "exemplar_id": "9f6f0a72-69dc-46fb-9d6c-248bd578f50f",
         "source": "EDEXCEL jun 2019, Paper 1 (H), Q8(a)(ii)",
-        "question": "Some tumours inside the body can be treated by using either alpha radiation or gamma radiation.\n\nExplain why the source of alpha radiation is usually inside the body but the source of gamma radiation can be outside the body.",
+        "question": "Energy from the nuclei of atoms can be used in medical diagnosis and treatment.\n\nSome tumours inside the body can be treated by using either alpha radiation or gamma radiation.\n\n**Explain why the source of alpha radiation is usually inside the body but the source of gamma radiation can be outside the body.**",
         "marks": 4,
-        "answer_points": [
-          "Alpha has a short range or low penetration.",
-          "So the source needs to be close to the tumour.",
-          "Gamma has a long range or high penetration.",
-          "So gamma can get into the body from outside, passing through the skin."
+        "think": [
+          "How far does alpha get through the body? So where must the source be?",
+          "How far does gamma get? So can it start outside?",
+          "Give a property and what it means for each radiation."
         ],
-        "tip": "Saying alpha is highly ionising, or gamma weakly ionising, is accepted. But 'alpha is more ionising than gamma' scores only 1 mark by itself."
-      }
+        "answer_points": [
+          "Alpha has a short range (low penetration),",
+          "so its source needs to be close to the tumour.",
+          "Gamma has a long range (high penetration),",
+          "so it can get into the body from outside."
+        ],
+        "tip": "Two marks for each radiation: its property, then what that means. Saying only that alpha is more ionising than gamma earns 1 mark."
+      },
+      "extra": [
+        {
+          "heading": "Positrons",
+          "stop": { "emoji": "➕", "word": "Beta plus" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Some unstable nuclei give out a fifth kind of radiation."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "➕", "lead": "Positron (β⁺):", "text": "like an electron but with a **positive** charge. It is thrown out when a proton in the nucleus turns into a neutron." },
+                { "emoji": "⚡", "lead": "All ionising:", "text": "alpha, β⁻ (beta minus), β⁺ (positron) and gamma are all **ionising radiations**." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "What charge does a positron carry?",
+              "options": ["Positive", "Negative", "None"],
+              "answer": 0,
+              "right": "Right. β⁺ is the positive version of the electron.",
+              "wrong": "Not quite. Look at the + in β⁺."
+            }
+          ]
+        }
+      ]
     },
     "ocr": {
       "spec_codes": ["OCR P6.1d", "OCR P6.1l"],
       "worked_example": {
-        "exemplar_id": "3be2e063-41e8-46cc-87f3-e5f0036ac44d",
-        "source": "OCR jun 2019, Paper 2, Q23(b)(iii)",
-        "question": "Scientist 1 wants to identify the type of radiation emitted by isotope A.\n\nThis is a list of equipment Scientist 1 has in his laboratory:\n• radiation detector\n• piece of thick lead\n• piece of cardboard\n• piece of aluminium.\n\nDescribe how Scientist 1 does the experiment and explain how they can work out the type of radiation emitted.\n\nYou may include a diagram in your answer.",
-        "marks": 4,
-        "answer_points": [
-          "Place one absorber between the detector and isotope A, then change the absorber and repeat (maximum two marks for the method).",
-          "Measure the background count with no source (also credited).",
-          "A drop in count rate with the cardboard indicates alpha.",
-          "A drop in count rate with the aluminium indicates beta.",
-          "A drop with the lead, or all the materials being penetrated, indicates gamma (maximum two marks for the conclusions)."
+        "exemplar_id": "9904f0a9-936e-47cc-a896-1cfc85d85f15",
+        "source": "OCR jun 2025, Paper 2, Q18(c)(i)",
+        "question": "Carbon-14 is radioactive and gives out beta particles. Technicians store carbon-14 as a gas in sealed metal containers.\n\n**Explain how the sealed metal containers prevent the technicians from being irradiated by beta particles emitted from carbon-14.**",
+        "marks": 2,
+        "think": [
+          "What stops beta particles?",
+          "So do they reach the technicians?"
         ],
-        "tip": "Up to two marks for the method and up to two for linking drops in count rate to radiation. Stopped or absorbed is accepted for a drop in count rate."
+        "answer_points": [
+          "Beta particles can't penetrate the metal container (the metal absorbs them).",
+          "So the beta particles don't reach the technicians."
+        ],
+        "tip": "Name the beta particles or the radiation. Writing only \"it\" or \"the particles\" is not enough."
       }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 5.2.1.3",
-        "CAIE 5.2.1.4",
-        "CAIE 5.2.2.1",
-        "CAIE 5.2.2.2",
-        "CAIE 5.2.2.3S",
-        "CAIE 5.2.2.4S",
-        "CAIE 5.2.3.1",
-        "CAIE 5.2.3.3S",
-        "CAIE 4.5.4.3S",
-        "CAIE 5.2.1.5S",
-        "CAIE 5.2.3.2",
-        "CAIE 5.2.3.4S"
-      ],
+      "spec_codes": ["CAIE 5.2.1.3", "CAIE 5.2.1.4", "CAIE 5.2.2.1", "CAIE 5.2.2.2", "CAIE 5.2.2.3S", "CAIE 5.2.2.4S", "CAIE 5.2.3.1", "CAIE 5.2.3.3S", "CAIE 4.5.4.3S", "CAIE 5.2.1.5S", "CAIE 5.2.3.2", "CAIE 5.2.3.4S"],
       "worked_example": {
-        "exemplar_id": "152ab475-0866-4ace-9a6b-fcf79b51af98",
-        "source": "CAMBRIDGE jun 2025, Paper 43, Q11(c)",
-        "question": "A different element decays by the emission of an alpha particle (α-particle).\n\nGive two reasons why α-particles are more strongly ionising than β-particles.",
+        "exemplar_id": "bb649cf7-8c05-45c7-9660-148c2e3521dd",
+        "source": "CAMBRIDGE mar 2025, Paper 42, Q9(b)(i)",
+        "question": "Strontium-90 is used to measure the thickness of metal sheets in industry. Strontium-90 decays by emitting beta (β) particles, which pass through a metal sheet to a detector.\n\nOne metal sheet is 0.75 mm thick.\n\n**Suggest why strontium-90 is a suitable radioactive source to measure the thickness of the metal sheets.**",
         "marks": 2,
+        "think": [
+          "Can beta particles get through 0.75 mm of metal?",
+          "What happens to the count if the sheet gets thicker or thinner?"
+        ],
         "answer_points": [
-          "Alpha particles have greater kinetic energy than beta particles.",
-          "Alpha particles have greater charge than beta particles."
-        ]
+          "The number of beta particles detected changes with the thickness of the metal, so the count rate shows the thickness.",
+          "Beta particles can pass through thin metal, but are stopped by thick metal."
+        ],
+        "tip": "Both marks need the idea that the count rate changes with thickness. Only saying beta passes through thin metal earns 1."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Why alpha ionises more",
+          "stop": { "emoji": "⚡", "word": "Energy and charge" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "(Supplement) Two things make alpha particles more strongly ionising than beta particles."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Radiation is emitted from the nucleus spontaneously, and in a random direction.",
-                "Count rate is measured in counts per second or counts per minute.",
-                "(Supplement) Alpha and beta radiation are deflected in opposite directions by electric fields and by magnetic fields, because they have opposite charges. Beta is deflected more, because it has a much smaller mass. Gamma radiation is not deflected, because it has no charge.",
-                "(Supplement) Alpha is more strongly ionising than beta because it has more kinetic energy and more charge.",
-                "(Supplement) An isotope can be radioactive because its nucleus has too many neutrons or is too heavy to be stable. Decay makes the nucleus more stable and reduces the number of excess neutrons.",
-                "Alpha decay and beta decay change the nucleus into the nucleus of a different element.",
-                "Gamma emission removes excess energy and does not change the make-up of the nucleus."
+                { "emoji": "🔋", "lead": "More kinetic energy:", "text": "an alpha particle carries more energy to knock electrons off atoms." },
+                { "emoji": "➕", "lead": "More charge:", "text": "+2 against −1, so it pulls on electrons in nearby atoms more strongly." }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Bending in fields",
+          "stop": { "emoji": "🧲", "word": "Charge decides direction" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "(Supplement) Charged particles are pushed sideways by electric fields and by magnetic fields."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "↔️", "lead": "Alpha and beta bend opposite ways,", "text": "because their charges are opposite." },
+                { "emoji": "↪️", "lead": "Beta bends more,", "text": "because its mass is far smaller, even though its charge is smaller." },
+                { "emoji": "⬆️", "lead": "Gamma goes straight on,", "text": "because it has no charge." },
+                { "emoji": "⚡", "lead": "Electric field:", "text": "alpha bends towards the negative plate, beta towards the positive plate." },
+                { "emoji": "🖐️", "lead": "Magnetic field:", "text": "use Fleming's left-hand rule. For beta, point the current finger the opposite way to its motion, because it is negative." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Alpha, beta and gamma pass between two charged plates. Which one bends the most?",
+              "options": ["Beta", "Alpha", "Gamma"],
+              "answer": 0,
+              "right": "Right. Beta has a tiny mass, so the same kind of push turns it much more.",
+              "wrong": "Not quite. Gamma doesn't bend at all. Which charged particle is far lighter?"
+            }
+          ]
+        },
+        {
+          "heading": "Why some nuclei decay",
+          "stop": { "emoji": "⚖️", "word": "Too many neutrons" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "(Supplement) An isotope may be radioactive because its nucleus has **too many neutrons**, or is **too heavy**."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "📉", "lead": "Decay makes it more stable.", "text": "Beta decay turns a neutron into a proton, so it reduces the excess of neutrons." },
+                { "emoji": "🔀", "lead": "A new element.", "text": "Alpha or beta decay changes the number of protons, so the nucleus becomes a different element. Gamma doesn't change it." }
               ]
             }
           ]
@@ -465,53 +540,30 @@
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 7.4", "IGCSE 7.5", "IGCSE 7.6", "IGCSE 7.9", "IGCSE 7.7", "IGCSE 7.11"],
       "worked_example": {
-        "exemplar_id": "9293eb2f-8586-4c5a-949b-e99ee451bbf6",
-        "source": "EDEXCEL jan 2023, Paper 1 (P), Q4(a)(ii)",
-        "question": "A teacher investigates the count rate detected from a radioactive source.\n\nDescribe how the teacher could measure the count rate from a radioactive source and correct the count rate for background radiation.",
-        "marks": 4,
+        "exemplar_id": "59c0414e-7609-47be-af68-cac33d4daeb4",
+        "source": "EDEXCEL jun 2025, Paper 1 (P), Q9(c)(ii)",
+        "question": "A protactinium generator can produce samples of an isotope called protactinium-234m.\n\nThe activity of an isotope is the total amount of radiation emitted each second. The teacher estimates that only 5% of the total radiation emitted is detected by the radiation detector.\n\n**Estimate the activity of the isotope when the count rate is 840 counts per second.**\n\nGive the unit.",
+        "marks": 3,
+        "think": [
+          "The detector sees only 5% of what is given out, so the activity is bigger than the count rate.",
+          "5% is 0.05. Divide the count rate by it.",
+          "Activity is measured in becquerels."
+        ],
         "answer_points": [
-          "Use a Geiger-Müller tube with a counter and a timer.",
-          "Remove the source from the room.",
-          "Measure the background count several times and calculate the mean.",
-          "Subtract the background count from the readings with the source."
-        ]
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "In the penetration experiment, only the absorber changes. Photographic film can be used instead of a Geiger-Müller tube."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Keep the distance from the source to the detector, the counting time and the thickness of each absorber the same, so the test is fair.",
-                "Repeat each count and take a mean, so the results are reliable.",
-                "Stay as far from the source as possible and handle it with tongs.",
-                "Keep the source in a lead-lined box and take it out for as short a time as possible."
-              ]
-            },
-            {
-              "type": "list",
-              "items": [
-                "The activity of a source decreases over time.",
-                "Alpha emission: the mass number falls by 4 and the atomic number falls by 2.",
-                "Beta emission: the mass number stays the same and the atomic number rises by 1.",
-                "Gamma emission: neither number changes.",
-                "Neutron emission: the mass number falls by 1 and the atomic number stays the same."
-              ]
-            }
-          ]
-        }
-      ]
+          "Activity = 840 ÷ 0.05",
+          "= 16 800",
+          "Unit: Bq (becquerels)"
+        ],
+        "tip": "The unit mark stands on its own, so write Bq even if the number goes wrong."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "b758998b-5e89-4aa6-b4c0-684260f47d93",
       "cce72e59-8593-4696-be59-8733ba238025",
@@ -538,29 +590,9 @@
     "exemplar_ids": [
       "f347217b-d577-42bd-8af9-5268b58f5746",
       "9f6f0a72-69dc-46fb-9d6c-248bd578f50f",
-      "3be2e063-41e8-46cc-87f3-e5f0036ac44d",
-      "58fac85b-081a-4f7c-822b-dd60c8a036df",
-      "da2dae51-3472-49da-bcf4-fac6bcac1c52",
-      "8f50a1b7-3887-404a-917d-d2243f24354f",
-      "9bad4361-ece9-4256-bd3e-d187bdb7c1f8",
-      "066c6803-7940-478f-81f4-33cca111068e",
-      "4c3d6c5d-52f7-401c-9ae7-cd08a25e2065",
-      "df36e75c-950a-4db9-aaea-7851a5356a2c",
-      "5dc9f15d-f737-4494-979d-ee4f82ae5a4a",
-      "3a2372ed-a2d0-4c02-a316-13333420e7f5",
-      "28de87b0-2ed5-4645-b6aa-5f8901d1246f",
       "9904f0a9-936e-47cc-a896-1cfc85d85f15",
-      "0c4a5d35-bf5d-4378-bc33-51691df12783",
-      "e4f890fc-6b20-4a2c-8832-569d2e3386c3",
-      "8490d86b-253f-4285-9351-d3214fb9ae85",
-      "84ef354b-4f3b-4427-86b1-72a388ea4cb6",
-      "2e1246fc-ca2a-44f5-9c95-630a6dd8a840",
-      "4a037802-3133-4fa6-b8d1-6ab1f2c5a7e1",
-      "9ee57bf9-ac42-4874-a191-53d1b4c95aff",
-      "152ab475-0866-4ace-9a6b-fcf79b51af98",
-      "9293eb2f-8586-4c5a-949b-e99ee451bbf6"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+      "bb649cf7-8c05-45c7-9660-148c2e3521dd",
+      "59c0414e-7609-47be-af68-cac33d4daeb4"
+    ]
   }
 }

@@ -3,141 +3,83 @@
   "concept_id": "chem-034",
   "subject": "chemistry",
   "title": "Limiting reactants",
-  "key_idea": "(Higher tier) In a reaction with two reactants, one is often in excess. The reactant that is completely used up is the limiting reactant. It limits the amount of product, so the amount of product is worked out from the limiting reactant.",
+  "key_idea": "(Higher tier) When two reactants are mixed, one is often used up first. That is the **limiting reactant**. The reaction stops when it runs out, so it sets how much product you can make. The other reactant is **in excess**.",
   "sections": [
     {
-      "heading": "Limiting and excess reactants",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "Who runs out"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) Reactants are not always mixed in exactly the right amounts. This section covers what happens when one runs out first."
+          "text": "(Higher tier) Reactants are rarely mixed in exactly the right amounts. One runs out first and the reaction stops. This note shows how to spot it and how much product it allows."
+        },
+        {
+          "type": "paragraph",
+          "text": "On one course this whole note is Supplement content. On the others it is Higher tier."
+        },
+        {
+          "type": "analogy",
+          "text": "A workshop builds bikes. Each bike needs 2 wheels and 1 frame. There are 10 wheels and 4 frames. Only 4 bikes can be built, and 2 wheels are left over.",
+          "map": [
+            {
+              "emoji": "🖼️",
+              "lead": "The frames",
+              "text": "are the **limiting reactant**: they run out first."
+            },
+            {
+              "emoji": "🛞",
+              "lead": "The spare wheels",
+              "text": "are the reactant **in excess**: some is left over."
+            },
+            {
+              "emoji": "📋",
+              "lead": "2 wheels per frame",
+              "text": "is the ratio from the balanced equation."
+            },
+            {
+              "emoji": "🚲",
+              "lead": "The bikes",
+              "text": "are the product. Their number is set by the frames."
+            }
+          ]
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Limiting reactant",
-              "meaning": "The reactant that is completely used up. It limits the amount of products."
+              "meaning": "The reactant that is used up first. It limits how much product forms."
             },
             {
-              "term": "Excess reactant",
+              "term": "In excess",
               "meaning": "The reactant that is left over when the reaction stops."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "An excess of one reactant is often used to make sure all of the other reactant reacts.",
-            "When the limiting reactant is used up, the reaction stops.",
-            "Adding more of the excess reactant does not make more product.",
-            "Adding more of the limiting reactant makes more product."
-          ]
-        },
-        {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Same acid, different chip sizes",
-            "alt": "Volume of carbon dioxide against time for the same amount of acid, the limiting reactant, with excess small or large marble chips: the small chips react faster, but both level off at the same 60 cm³.",
+            "title": "Hydrogen and chlorine, before and after",
+            "alt": "Box A, before: 3 hydrogen molecules and 5 chlorine molecules. Box B, after: 6 hydrogen chloride molecules and 2 chlorine molecules left over. Hydrogen was the limiting reactant.",
             "brief": {
-              "kind": "line-graph",
-              "x": {
-                "title": "time in minutes",
-                "min": 0,
-                "max": 14,
-                "step": 2
-              },
-              "y": {
-                "title": "volume of CO₂ in cm³",
-                "min": 0,
-                "max": 70,
-                "step": 10
-              },
-              "series": [
+              "kind": "particle-diagram",
+              "boxes": [
                 {
-                  "name": "small chips",
-                  "curve": true,
-                  "points": [
-                    [0, 0],
-                    [1, 30],
-                    [2, 45],
-                    [3, 52],
-                    [4, 56],
-                    [6, 59],
-                    [8, 60],
-                    [14, 60]
+                  "arrangement": "gas",
+                  "particles": [
+                    { "atoms": ["white", "white"], "count": 3 },
+                    { "atoms": ["black", "black"], "count": 5 }
                   ]
                 },
                 {
-                  "name": "large chips",
-                  "curve": true,
-                  "points": [
-                    [0, 0],
-                    [1, 18],
-                    [2, 30],
-                    [3, 39],
-                    [4, 45],
-                    [6, 53],
-                    [8, 56],
-                    [10, 58],
-                    [12, 59],
-                    [14, 60]
-                  ]
-                }
-              ]
-            }
-          }
-        },
-        {
-          "type": "diagram",
-          "diagram": {
-            "kind": "figure",
-            "title": "Twice the acid, twice the gas",
-            "alt": "Volume of carbon dioxide against time with excess marble chips and 25 cm³ or 50 cm³ of the same acid: doubling the limiting reactant doubles the final volume, from 60 cm³ to 120 cm³.",
-            "brief": {
-              "kind": "line-graph",
-              "x": {
-                "title": "time in minutes",
-                "min": 0,
-                "max": 14,
-                "step": 2
-              },
-              "y": {
-                "title": "volume of CO₂ in cm³",
-                "min": 0,
-                "max": 140,
-                "step": 20
-              },
-              "series": [
-                {
-                  "name": "25 cm³ of acid",
-                  "curve": true,
-                  "points": [
-                    [0, 0],
-                    [1, 30],
-                    [2, 45],
-                    [3, 52],
-                    [4, 56],
-                    [6, 59],
-                    [8, 60],
-                    [14, 60]
-                  ]
-                },
-                {
-                  "name": "50 cm³ of acid",
-                  "curve": true,
-                  "points": [
-                    [0, 0],
-                    [1, 35],
-                    [2, 60],
-                    [3, 79],
-                    [4, 90],
-                    [6, 105],
-                    [8, 113],
-                    [10, 116],
-                    [12, 119],
-                    [14, 120]
+                  "arrangement": "gas",
+                  "particles": [
+                    { "atoms": ["white", "black"], "count": 6 },
+                    { "atoms": ["black", "black"], "count": 2 }
                   ]
                 }
               ]
@@ -146,230 +88,495 @@
         },
         {
           "type": "equation",
-          "label": "Magnesium and hydrochloric acid",
-          "formula": "Mg + 2HCl → MgCl₂ + H₂",
+          "label": "Hydrogen and chlorine",
+          "formula": "H₂ + Cl₂ → 2HCl",
           "arrows": [
             {
-              "point": "Mg",
-              "in": "Mg +",
-              "label": "1 mol of Mg"
+              "point": "H₂",
+              "label": "White pairs in the boxes"
             },
             {
-              "point": "2",
-              "in": "2HCl",
-              "label": "Needs 2 mol of HCl"
+              "point": "Cl₂",
+              "label": "Black pairs in the boxes"
             }
-          ],
-          "where": [
-            "0.5 mol of Mg and 0.5 mol of HCl: only 0.25 mol of Mg can react, so Mg is in excess."
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "The limiting reactant is used up first.",
-            "The limiting reactant decides how much product forms.",
-            "The excess reactant is left over."
+            {
+              "emoji": "🅰️",
+              "lead": "Before.",
+              "text": "3 H₂ molecules and 5 Cl₂ molecules. They react 1 : 1."
+            },
+            {
+              "emoji": "🅱️",
+              "lead": "After.",
+              "text": "All 3 H₂ have reacted with 3 Cl₂, making 6 HCl. 2 Cl₂ are left over."
+            },
+            {
+              "emoji": "🛑",
+              "lead": "So",
+              "text": "hydrogen is the **limiting reactant** and chlorine is **in excess**."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In H₂ + Cl₂ → 2HCl, you mix 5 molecules of H₂ with 2 molecules of Cl₂. Which is the limiting reactant?",
+          "options": [
+            "Cl₂",
+            "H₂",
+            "Neither"
+          ],
+          "answer": 0,
+          "right": "Yes. They react 1 : 1, so the 2 Cl₂ run out while 3 H₂ are left.",
+          "wrong": "Not quite. They react one to one. Which one is there less of?"
         }
       ]
     },
     {
-      "heading": "Finding the limiting reactant",
+      "heading": "Why one is in excess",
+      "stop": {
+        "emoji": "🎯",
+        "word": "Use it all"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Higher tier) Compare the moles you have with the moles the equation needs. The ratio from the equation is essential."
+          "text": "(Higher tier) This stop covers why chemists add too much of one reactant, and what that does to the product."
         },
         {
-          "type": "steps",
+          "type": "rows",
           "items": [
             {
-              "lead": "Equation.",
-              "text": "2Al + Fe₂O₃ → 2Fe + Al₂O₃. The mixture is 1.00 kg of Al and 3.00 kg of Fe₂O₃. Ar: Al = 27, Fe = 56, O = 16."
+              "emoji": "🎯",
+              "lead": "Why add an excess?",
+              "text": "So that **all of the other reactant** is used up. None of it is wasted."
             },
             {
-              "lead": "Moles of each.",
-              "text": "Mr of Fe₂O₃ = 160. Fe₂O₃: 3000 ÷ 160 = 18.75 mol. Al: 1000 ÷ 27 = 37.0 mol."
+              "emoji": "🛑",
+              "lead": "When does it stop?",
+              "text": "The reaction stops as soon as the limiting reactant is **used up**."
             },
             {
-              "lead": "Use the ratio.",
-              "text": "18.75 mol of Fe₂O₃ needs 2 × 18.75 = 37.5 mol of Al."
-            },
-            {
-              "lead": "Compare.",
-              "text": "There is only 37.0 mol of Al, which is less than 37.5 mol. Aluminium is the limiting reactant."
+              "emoji": "🪨",
+              "lead": "How can you tell?",
+              "text": "If a solid reactant is **left over** at the end, that solid was in excess. The other reactant was limiting."
             }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Do not compare the moles directly. 37.0 is not the same as 18.75, but the equation needs twice as many moles of Al.",
-            "Do not decide by the masses alone. Convert to moles first."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Calculating the product"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Use the moles of the **limiting** reactant and the ratio to find the moles of product.",
-            "For 108 g of Al (4 mol) with 1.21 kg of CuCl₂ in 2Al + 3CuCl₂ → 3Cu + 2AlCl₃: 4 mol of Al makes 6 mol of Cu, but 8.996 mol of CuCl₂ could make 8.996 mol.",
-            "Al is limiting, so the mass of Cu = 6 × 63.5 = 381 g."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "alt": "Practise finding the moles of hydrogen made when one reactant limits the reaction.",
-            "kind": "practice",
-            "answer": {
-              "unit": "mol",
-              "formula": "min(m / 24, 0.4 / 2)",
-              "decimals": 2
-            },
-            "working": [
-              "Moles of Mg = {m} ÷ 24. Mg : H₂ = 1 : 1, so Mg could make {m} ÷ 24 mol of H₂",
-              "HCl : H₂ = 2 : 1, so 0.40 mol of HCl could make 0.40 ÷ 2 = 0.20 mol of H₂",
-              "The limiting reactant gives the smaller amount: **{answer} mol**"
+            "kind": "figure",
+            "title": "Excess copper carbonate, two volumes of acid",
+            "alt": "Volume of carbon dioxide against time for excess copper carbonate with 20 cm³ or 40 cm³ of the same hydrochloric acid. The 20 cm³ line levels off at 48 cm³. The 40 cm³ line levels off at 96 cm³.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in seconds",
+                "min": 0,
+                "max": 120,
+                "step": 20
+              },
+              "y": {
+                "title": "volume of CO₂ in cm³",
+                "min": 0,
+                "max": 100,
+                "step": 20
+              },
+              "series": [
+                {
+                  "name": "20 cm³ of acid",
+                  "curve": true,
+                  "points": [
+                    [0, 0],
+                    [10, 22],
+                    [20, 36],
+                    [30, 43],
+                    [40, 46],
+                    [60, 48],
+                    [120, 48]
+                  ]
+                },
+                {
+                  "name": "40 cm³ of acid",
+                  "curve": true,
+                  "points": [
+                    [0, 0],
+                    [10, 24],
+                    [20, 44],
+                    [30, 60],
+                    [40, 72],
+                    [60, 86],
+                    [80, 93],
+                    [100, 96],
+                    [120, 96]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            "The copper carbonate is in excess, so the **acid is limiting**.",
+            "Each line goes flat when the acid is used up.",
+            "Twice the acid makes **twice the gas**: 48 cm³ becomes 96 cm³.",
+            "Adding more copper carbonate would not change either final volume."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each change by whether it makes more product or the same amount, when one reactant is limiting.",
+            "prompt": "One reactant is limiting. Does each change make more product in the end?",
+            "groups": [
+              "More product",
+              "Same amount of product"
             ],
-            "question": "Mg + 2HCl → MgCl₂ + H₂. **{m} g** of magnesium (Ar = 24) reacts with 0.40 mol of hydrochloric acid. Calculate the number of moles of hydrogen made.",
-            "variables": [
-              {
-                "id": "m",
-                "max": 7.2,
-                "min": 2.4,
-                "step": 1.2
-              }
+            "items": [
+              { "text": "Add more of the limiting reactant", "group": 0 },
+              { "text": "Add more of the excess reactant", "group": 1 },
+              { "text": "Grind the excess solid into a powder", "group": 1 },
+              { "text": "Warm the mixture", "group": 1 },
+              { "text": "Double the mass of the limiting reactant", "group": 0 },
+              { "text": "Use a bigger flask", "group": 1 }
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "tip",
+          "text": "Asked how you can tell which reactant was limiting? Say the other reactant is left over at the end. One mark scheme gives no mark for only saying the limiting one was used up first."
+        },
+        {
+          "type": "quick-check",
+          "q": "Excess copper carbonate reacts with some acid. Then you add more copper carbonate. What happens to the final volume of gas?",
+          "options": [
+            "It stays the same",
+            "It doubles",
+            "It goes up a little"
+          ],
+          "answer": 0,
+          "right": "Right. The acid is limiting, and there is no more of it to react.",
+          "wrong": "Not quite. Which reactant runs out, the carbonate or the acid?"
+        }
+      ]
+    },
+    {
+      "heading": "Finding the limiting reactant",
+      "stop": {
+        "emoji": "⚖️",
+        "word": "Compare the moles"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) You can't compare masses, because atoms have different masses. Turn each mass into moles, then use the ratio from the equation."
+        },
+        {
+          "type": "steps",
           "items": [
-            "Moles of each reactant, then use the equation ratio.",
-            "The reactant that runs out first is limiting.",
-            "Use the limiting reactant to find the amount of product."
+            {
+              "lead": "Find the moles of each reactant.",
+              "text": "moles = mass ÷ Mᵣ (or Aᵣ for an element made of atoms)."
+            },
+            {
+              "lead": "Use the ratio.",
+              "text": "Work out how much of the second reactant the first one needs.",
+              "why": "Mark schemes give the deciding mark for using the ratio from the equation."
+            },
+            {
+              "lead": "Compare.",
+              "text": "If there is more than it needs, the second is in excess. If there is less, the second is limiting."
+            }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "2Na + Cl₂ → 2NaCl. 4.6 g of sodium meets 14.2 g of chlorine. Aᵣ: Na = 23, Cl = 35.5",
+            "Na: 4.6 ÷ 23 = 0.2 mol",
+            "Cl₂: Mᵣ = 2 × 35.5 = 71, so 14.2 ÷ 71 = 0.2 mol",
+            "The ratio Na : Cl₂ is 2 : 1. So 0.2 mol of Na needs 0.2 ÷ 2 = 0.1 mol of Cl₂",
+            "There is 0.2 mol of Cl₂, more than 0.1 mol. Chlorine is **in excess**, so sodium is the **limiting reactant**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "➗",
+              "lead": "A quick way.",
+              "text": "Divide each reactant's moles by its number in the equation. Na: 0.2 ÷ 2 = 0.1. Cl₂: 0.2 ÷ 1 = 0.2. The **smaller** answer is the limiting reactant."
+            },
+            {
+              "emoji": "👀",
+              "lead": "Equal moles is not a tie.",
+              "text": "Here both had 0.2 mol, yet sodium ran out. The equation needs twice as much sodium."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Picking the reactant with the smaller mass",
+              "right": "Turn masses into **moles** first."
+            },
+            {
+              "wrong": "Comparing the two mole numbers straight away",
+              "right": "Use the **ratio** from the balanced equation."
+            },
+            {
+              "wrong": "Using the Aᵣ of Cl for chlorine gas",
+              "right": "Chlorine is Cl₂, so its Mᵣ is **71**."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In N₂ + 3H₂ → 2NH₃, you mix 2 mol of N₂ with 3 mol of H₂. Which is the limiting reactant?",
+          "options": [
+            "H₂",
+            "N₂",
+            "Neither"
+          ],
+          "answer": 0,
+          "right": "Yes. 2 mol of N₂ would need 6 mol of H₂, and there is only 3 mol.",
+          "wrong": "Not quite. Use the 1 : 3 ratio. How much H₂ would 2 mol of N₂ need?"
+        }
+      ]
+    },
+    {
+      "heading": "How much product",
+      "stop": {
+        "emoji": "🧪",
+        "word": "Follow the limiter"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(Higher tier) The limiting reactant sets the most product you can make. So always work out the product from the limiting reactant, never from the one in excess."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Carry on with 2Na + Cl₂ → 2NaCl. Sodium is limiting, with 0.2 mol",
+            "Na : NaCl is 2 : 2, so 0.2 mol of Na makes 0.2 mol of NaCl",
+            "Mᵣ of NaCl = 23 + 35.5 = 58.5",
+            "Most NaCl = 0.2 × 58.5 = **11.7 g**",
+            "Cl₂ left over: 0.2 − 0.1 = 0.1 mol, which is 0.1 × 71 = 7.1 g"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⚖️",
+              "lead": "In masses.",
+              "text": "The mass of product is set by the **mass of the limiting reactant**. 4.6 g of sodium can never make more than 11.7 g of salt."
+            },
+            {
+              "emoji": "✖️",
+              "lead": "Double it.",
+              "text": "9.2 g of sodium, with chlorine still in excess, makes 2 × 11.7 = 23.4 g."
+            },
+            {
+              "emoji": "➕",
+              "lead": "Extra excess does nothing.",
+              "text": "More chlorine still gives 11.7 g, because the sodium has run out."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the most iron sulfide that forms when iron and sulfur are heated together.",
+            "question": "Fe + S → FeS. You heat **{m} g** of iron (Aᵣ = 56) with 3.2 g of sulfur (Aᵣ = 32). What is the most iron sulfide (Mᵣ = 88) that can form?",
+            "variables": [
+              {
+                "id": "m",
+                "min": 2.8,
+                "max": 8.4,
+                "step": 1.4
+              }
+            ],
+            "answer": {
+              "formula": "min(m / 56, 0.1) * 88",
+              "unit": "g",
+              "decimals": 1
+            },
+            "working": [
+              "Moles of Fe = {m} ÷ 56. Moles of S = 3.2 ÷ 32 = 0.10",
+              "The ratio is 1 : 1, so the reactant with fewer moles is limiting",
+              "Mass of FeS = moles of the limiting reactant × 88 = {answer} g"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "The other reactant stays in excess. You double the mass of the limiting reactant. What happens to the most product you can make?",
+          "options": [
+            "It doubles",
+            "It stays the same",
+            "It halves"
+          ],
+          "answer": 0,
+          "right": "Right. Twice the moles of limiting reactant makes twice the moles of product.",
+          "wrong": "Not quite. Which reactant sets the amount of product?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "What is a limiting reactant?",
-      "a": "The reactant that is completely used up, so it limits the amount of product formed.",
-      "marks": 1
+      "q": "Why do chemists often add one reactant in excess?",
+      "a": "So that all of the other reactant reacts and none of it is wasted.",
+      "marks": 1,
+      "points": [
+        "To make sure **all of the other reactant** is used up."
+      ]
     },
     {
-      "q": "0.5 mol of hydrochloric acid is mixed with 0.5 mol of magnesium: Mg + 2HCl → MgCl₂ + H₂. Which is in excess?",
-      "a": "Magnesium. 0.5 mol of HCl reacts with only 0.25 mol of Mg, so Mg is in excess.",
-      "marks": 2
+      "q": "In 2SO₂ + O₂ → 2SO₃, 6 mol of SO₂ is mixed with 4 mol of O₂. Which reactant is in excess, and by how many moles?",
+      "a": "6 mol of SO₂ needs 3 mol of O₂. There is 4 mol, so O₂ is in excess by 1 mol.",
+      "marks": 2,
+      "points": [
+        "6 mol of SO₂ needs **3 mol** of O₂ (2 : 1 ratio).",
+        "**O₂** is in excess, by **1 mol**."
+      ]
     },
     {
-      "q": "Why is it wrong to say 18.75 mol of Fe₂O₃ is limiting because 18.75 is less than 37.0 mol of Al in 2Al + Fe₂O₃ → 2Fe + Al₂O₃?",
-      "a": "The equation needs 2 mol of Al for each 1 mol of Fe₂O₃. 18.75 mol of Fe₂O₃ needs 37.5 mol of Al, so Al is limiting.",
-      "marks": 2
+      "q": "Excess copper(II) oxide is stirred into warm dilute sulfuric acid. Explain why adding more copper(II) oxide does not make more copper sulfate.",
+      "a": "The sulfuric acid is the limiting reactant and is all used up. The extra copper(II) oxide has nothing left to react with, so the amount of product stays the same.",
+      "marks": 2,
+      "points": [
+        "The **acid is the limiting reactant** and is used up.",
+        "So the extra copper(II) oxide has **nothing to react with**."
+      ]
+    },
+    {
+      "q": "4Li + O₂ → 2Li₂O. 1.4 g of lithium is heated with 3.2 g of oxygen. Find the limiting reactant and the most lithium oxide that forms. (Aᵣ: Li = 7, O = 16)",
+      "a": "Li: 1.4 ÷ 7 = 0.2 mol. O₂: 3.2 ÷ 32 = 0.1 mol. 0.2 mol of Li needs 0.05 mol of O₂, so lithium is limiting. It makes 0.1 mol of Li₂O, which is 0.1 × 30 = 3.0 g.",
+      "marks": 3,
+      "points": [
+        "Li 1.4 ÷ 7 = **0.2 mol** and O₂ 3.2 ÷ 32 = **0.1 mol**",
+        "0.2 mol of Li needs only 0.05 mol of O₂, so **lithium is limiting**",
+        "0.1 mol of Li₂O (Mᵣ 30), so **3.0 g**"
+      ]
+    },
+    {
+      "q": "Fe + S → FeS. 11.2 g of iron is heated with 8.0 g of sulfur. What mass of sulfur is left over? (Aᵣ: Fe = 56, S = 32)",
+      "a": "Fe: 11.2 ÷ 56 = 0.2 mol. S: 8.0 ÷ 32 = 0.25 mol. Iron is limiting, so 0.2 mol of S reacts, which is 6.4 g. 8.0 − 6.4 = 1.6 g is left.",
+      "marks": 3,
+      "points": [
+        "Fe **0.2 mol** and S **0.25 mol**, so iron is limiting",
+        "S that reacts = 0.2 × 32 = **6.4 g**",
+        "Left over = 8.0 − 6.4 = **1.6 g**"
+      ]
     }
   ],
   "boards": {
     "aqa": {
       "spec_codes": ["AQA 4.3.2.4", "AQA T 5.3.2.4"],
       "worked_example": {
-        "exemplar_id": "fb5039c7-5d6d-4f41-a394-568e28bf15df",
-        "source": "AQA jun 2020, Paper 1 (H), Q06.2",
-        "question": "A mixture contains 1.00 kg of aluminium and 3.00 kg of iron oxide.\n\nThe equation for the reaction is:\n\n2Al + Fe₂O₃ → 2Fe + Al₂O₃\n\nRelative atomic masses (Ar): O = 16, Al = 27, Fe = 56\n\nShow that aluminium is the limiting reactant.",
-        "marks": 4,
-        "answer_points": [
-          "Mr of Fe₂O₃ = 160 (1)",
-          "Moles of Fe₂O₃ = 3000 ÷ 160 = 18.75 mol (1)",
-          "Moles of Al = 1000 ÷ 27 = 37.0 mol (1)",
-          "Aluminium is limiting because 37.0 mol is less than the 2 × 18.75 = 37.5 mol needed (1)"
+        "exemplar_id": "86e59367-6a67-4df9-8e0c-dbdc3418a4b7",
+        "source": "AQA jun 2022, Paper 1 (H), Q07.4",
+        "question": "108 g of aluminium reacts with 1.21 kg of copper chloride to produce copper.\n\nThe equation for the reaction is:\n\n2Al + 3CuCl₂ → 3Cu + 2AlCl₃\n\n**Calculate the maximum mass of copper produced in grams (g).**\n\nYou should determine the limiting reactant.\n\nRelative atomic masses (Aᵣ): Al = 27, Cu = 63.5\n\nRelative formula masses (Mᵣ): CuCl₂ = 134.5, AlCl₃ = 133.5",
+        "marks": 6,
+        "think": [
+          "Turn both masses into moles. 1.21 kg is 1210 g.",
+          "Use the ratios to see how much copper each reactant could make.",
+          "The smaller amount of copper wins: that reactant is limiting. Multiply its moles of copper by 63.5."
         ],
-        "tip": "Saying that the iron oxide is in excess, because 18.75 mol is more than the 18.5 mol needed, also scores the last mark."
-      },
-      "extra": [
-        {
-          "heading": "(Higher tier) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "A solid left over at the end is the **excess** reactant. If marble chips or zinc oxide remain, the acid was the **limiting reactant**.",
-                "The same amount in moles of limiting reactant makes the same final amount of product, however fast the reaction goes. Marble chips of different sizes reacting with the same amount of acid give the same final volume of gas.",
-                "On a graph of product against time, the line goes flat when the limiting reactant is used up."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "Moles of Al = 108 ÷ 27 = 4",
+          "Moles of CuCl₂ = 1210 ÷ 134.5 = 8.996",
+          "4 mol of Al gives 6 mol of Cu, but 8.996 mol of CuCl₂ gives 8.996 mol of Cu",
+          "So **aluminium is the limiting reactant**",
+          "Mass of Cu = 6 × 63.5",
+          "= **381 g**"
+        ],
+        "tip": "8.996 may be rounded to 9. A slip in the moles still earns the later marks if you use your own numbers correctly."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 1.52"],
       "worked_example": {
         "exemplar_id": "c07f6686-ba36-425f-bd4e-bb8424bd3423",
         "source": "EDEXCEL jun 2018, Paper 2 (H), Q9(b)(ii)",
-        "question": "The balanced equation for this reaction is\n\nMg + 2HCl → MgCl₂ + H₂\n\nIn a further experiment, 0.5 mol of hydrochloric acid, HCl, were mixed with 0.5 mol of magnesium, Mg.\n\nUse the equation to show that, in this experiment, the magnesium is in excess.",
+        "question": "The balanced equation for this reaction is\n\nMg + 2HCl → MgCl₂ + H₂\n\nIn a further experiment, 0.5 mol of hydrochloric acid, HCl, were mixed with 0.5 mol of magnesium, Mg.\n\n**Use the equation to show that, in this experiment, the magnesium is in excess.**",
         "marks": 1,
-        "answer_points": [
-          "The equation shows two HCl reacting with one Mg, so 0.5 mol of HCl reacts with 0.25 mol of Mg. There is 0.5 mol of Mg, so Mg is in excess."
+        "think": [
+          "Read the ratio from the equation: 1 Mg to 2 HCl.",
+          "Work out how much Mg the 0.5 mol of HCl can react with."
         ],
-        "tip": "Any one of: ratio 2 : 1, 1 mol HCl reacts with 0.5 mol Mg, or 0.5 mol HCl reacts with 0.25 mol Mg."
+        "answer_points": [
+          "The equation shows **two HCl react with one Mg**, so 0.5 mol of HCl reacts with only 0.25 mol of Mg. There is 0.5 mol of Mg, so Mg is in excess."
+        ],
+        "tip": "Any correct use of the 2 : 1 ratio scores the mark, such as 1 mol of HCl reacting with 0.5 mol of Mg."
       }
     },
     "ocr": {
       "spec_codes": ["OCR C3.1k"],
       "worked_example": {
-        "exemplar_id": "e10748c6-64ab-4dd9-90ff-379a2f7f80fa",
-        "source": "OCR jun 2024, Paper 3, Q22(c)(ii)",
-        "question": "The student reacts the magnesium carbonate they have made with hydrochloric acid.\n\nThe student uses 0.2 mol of hydrochloric acid in the reaction. The hydrochloric acid is the limiting reagent.\n\nAt the end of the reaction, 0.82 g of magnesium carbonate is left unreacted.\n\nCalculate the mass of magnesium carbonate that the student uses in the reaction.\n\nRelative atomic mass (Ar): C = 12.0, Mg = 24.3, O = 16.0",
+        "exemplar_id": "c8a90738-e622-42f7-902d-6083c0c855c9",
+        "source": "OCR jun 2018, Paper 3, Q22",
+        "question": "Copper oxide can be reduced to copper by reaction with hydrogen.\n\nCuO + H₂ → Cu + H₂O\n\nA reaction mixture contains 1.59 g of copper oxide and 0.20 g of hydrogen.\n\n1.27 g of copper and 0.36 g of water are made.\n\n**Calculate the number of moles of each substance to determine the limiting reactant in this reaction.**\n\nExplain your choice.\n\nThe relative atomic mass of Cu is 63.5, of O is 16 and of H is 1.",
         "marks": 4,
-        "answer_points": [
-          "0.1 mol of MgCO₃ reacts with 0.2 mol of HCl (the 1 : 2 mole ratio) (1)",
-          "Mr of MgCO₃ = 84.3 (1)",
-          "Mass of MgCO₃ that reacted = 0.1 × 84.3 = 8.43 g (1)",
-          "Mass of MgCO₃ used = 8.43 + 0.82 = 9.25 g (1)"
+        "think": [
+          "Find each Mᵣ: CuO = 79.5, H₂ = 2, H₂O = 18.",
+          "moles = mass ÷ Mᵣ for all four substances.",
+          "The ratio is 1 : 1, so the reactant with fewer moles runs out first."
         ],
-        "tip": "The correct answer, 9.25 g, scores all four marks."
-      },
-      "extra": [
-        {
-          "heading": "(Higher tier) Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "A solid left over at the end is the **excess** reactant. If marble chips or zinc oxide remain, the acid was the **limiting reactant**.",
-                "The same amount in moles of limiting reactant makes the same final amount of product, however fast the reaction goes. Marble chips of different sizes reacting with the same amount of acid give the same final volume of gas.",
-                "On a graph of product against time, the line goes flat when the limiting reactant is used up."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": [
+          "CuO: 1.59 ÷ 79.5 = 0.02 mol. H₂: 0.20 ÷ 2 = 0.1 mol",
+          "Cu: 1.27 ÷ 63.5 = 0.02 mol. H₂O: 0.36 ÷ 18 = 0.02 mol",
+          "The limiting reactant is **copper oxide**",
+          "Because there are fewer moles of it than of hydrogen: all the copper oxide is used up and hydrogen is left over"
+        ],
+        "tip": "All four mole values score two marks, and two or three score one. Just restating the moles does not explain the choice."
+      }
     },
     "cambridge_igcse": {
-      "spec_codes": ["CAIE 3.3.5S"]
+      "spec_codes": ["CAIE 3.3.5S"],
+      "worked_example": {
+        "exemplar_id": "4d1ac846-96d6-469d-8c65-709b320091be",
+        "source": "CAMBRIDGE nov 2023, Paper 43, Q4(a)(i)",
+        "question": "Zinc reacts with dilute sulfuric acid. Aqueous zinc sulfate is one of the products.\n\nPowdered zinc is added to dilute sulfuric acid. The mixture is stirred. More zinc is added, with stirring, until the zinc is in excess.\n\nZn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g)\n\nThe mixture is then filtered.\n\n**Name the limiting reactant.**",
+        "marks": 1,
+        "think": [
+          "Zinc is added until it is in excess, so zinc is left over.",
+          "The reactant that is used up is the other one."
+        ],
+        "answer_points": [
+          "**Dilute sulfuric acid**"
+        ],
+        "tip": "The zinc cannot be limiting, because some is left over at the end. The reactant that is all used up is the other one."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "f560f102-8cf7-4174-8fdd-40934a71d926",
       "bf18ae89-f962-4974-81a1-d62b773bf1f4",
       "3c87b0d7-54da-4932-aaa7-490c045c050c"
     ],
     "exemplar_ids": [
-      "fb5039c7-5d6d-4f41-a394-568e28bf15df",
+      "86e59367-6a67-4df9-8e0c-dbdc3418a4b7",
       "c07f6686-ba36-425f-bd4e-bb8424bd3423",
-      "e10748c6-64ab-4dd9-90ff-379a2f7f80fa"
+      "c8a90738-e622-42f7-902d-6083c0c855c9",
+      "4d1ac846-96d6-469d-8c65-709b320091be"
     ]
   }
 }

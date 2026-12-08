@@ -3,84 +3,187 @@
   "concept_id": "aphys-048",
   "subject": "physics",
   "title": "Particle accelerators and detectors",
-  "key_idea": "Electric fields accelerate charged particles and magnetic fields bend their paths. Linacs and cyclotrons use both to reach high energies. A charged particle in a magnetic field moves in a circle of radius r = p / BQ. High energies are needed to probe nucleons and to create new particles.",
+  "key_idea": "Electric fields speed charged particles up and magnetic fields bend them into curves of radius r = p ÷ BQ. Linacs and cyclotrons use both. High energies give short wavelengths to see inside nucleons, and the energy to create massive new particles.",
   "sections": [
     {
-      "heading": "Thermionic emission and electric fields",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Electrons for an accelerator are released from a heated metal and then accelerated by a potential difference."
+          "text": "To find out what protons are made of, or to make brand-new particles, physicists smash particles together at enormous energies. An **accelerator** gets them up to speed. A **detector** records what comes out."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⚡",
+              "lead": "Electric fields",
+              "text": "push on a charge along the field, so they **speed it up**."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "Magnetic fields",
+              "text": "push at right angles to the motion, so they **bend its path** without changing its speed."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Thermionic emission",
-              "meaning": "The release of electrons from the surface of a heated metal, because the heat gives them enough energy to escape."
+              "meaning": "Electrons escaping from a heated metal surface, because heating gives them enough energy to leave."
+            },
+            {
+              "term": "Linac",
+              "meaning": "A linear accelerator: a straight line of tubes with gaps between them."
+            },
+            {
+              "term": "Cyclotron",
+              "meaning": "An accelerator where a magnetic field bends particles round and round between two hollow D-shaped electrodes, the **dees**."
+            },
+            {
+              "term": "Ionise",
+              "meaning": "Knock electrons out of atoms, leaving charged ions behind."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "A hot filament releases electrons.",
-            "A potential difference between the filament and a second electrode accelerates them.",
-            "The electrons gain kinetic energy equal to the work done by the electric field.",
-            "A magnetic field applied sideways deflects the beam, because the force is at right angles to the motion."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Energy gained from a potential difference",
-          "formula": "½mv² = QV",
-          "arrows": [
-            {
-              "point": "m",
-              "label": "Mass of the particle (kg)"
-            },
-            {
-              "point": "v",
-              "label": "Speed gained (m/s)"
-            },
-            {
-              "point": "Q",
-              "label": "Charge of the particle (C)"
-            },
-            {
-              "point": "V",
-              "label": "Accelerating potential difference (V)"
-            }
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Heated metal releases electrons by thermionic emission.",
-            "A potential difference accelerates charged particles. A magnetic field deflects them."
-          ]
+          "type": "quick-check",
+          "q": "Which field can change a charged particle's speed?",
+          "options": [
+            "An electric field",
+            "A magnetic field",
+            "Both equally"
+          ],
+          "answer": 0,
+          "right": "Right. A magnetic force is always at right angles to the motion, so it only changes direction.",
+          "wrong": "Not quite. Which force acts at right angles to the motion?"
         }
       ]
     },
     {
-      "heading": "Linacs, cyclotrons and r = p / BQ",
+      "heading": "Freeing and accelerating electrons",
+      "stop": {
+        "emoji": "🔥",
+        "word": "Heat, then push"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A charged particle moving at right angles to a magnetic field feels a force at right angles to its velocity, so it travels in a circle."
+          "text": "Electrons for a beam come from a hot filament by thermionic emission. A p.d. between the filament and a positive anode then accelerates them."
         },
         {
           "type": "equation",
-          "label": "Radius of the circular path",
-          "formula": "r = p / BQ",
+          "label": "Energy gained from a p.d.",
+          "formula": "½mv² = QV",
+          "arrows": [
+            {
+              "point": "m",
+              "label": "Mass (kg)"
+            },
+            {
+              "point": "v",
+              "label": "Speed gained (m s⁻¹)"
+            },
+            {
+              "point": "Q",
+              "label": "Charge (C)"
+            },
+            {
+              "point": "V",
+              "label": "Accelerating p.d. (V)"
+            }
+          ],
+          "where": [
+            "The work done by the field, QV, becomes kinetic energy. The particle starts from rest."
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "An electron is accelerated from rest through **2000 V**. Find its speed.",
+            "Eₖ = QV = 1.60 × 10⁻¹⁹ × 2000 = 3.20 × 10⁻¹⁶ J",
+            "v² = 2Eₖ ÷ m = (2 × 3.20 × 10⁻¹⁶) ÷ (9.11 × 10⁻³¹) = 7.03 × 10¹⁴ m² s⁻²",
+            "v = √(7.03 × 10¹⁴) = **2.65 × 10⁷ m s⁻¹**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Using the proton's mass for an electron",
+              "right": "Electron mass is 9.11 × 10⁻³¹ kg"
+            },
+            {
+              "wrong": "Forgetting the ½ when finding v",
+              "right": "v = √(2QV ÷ m)"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The accelerating p.d. is made four times bigger. What happens to the electrons' speed?",
+          "options": [
+            "It doubles",
+            "It goes up four times",
+            "It goes up sixteen times"
+          ],
+          "answer": 0,
+          "right": "Right. Eₖ goes up four times, and v depends on √Eₖ.",
+          "wrong": "Not quite. Kinetic energy depends on v², not v."
+        }
+      ]
+    },
+    {
+      "heading": "Bending in a magnetic field",
+      "stop": {
+        "emoji": "🌀",
+        "word": "Curve radius"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A charge moving at right angles to a magnetic field feels a force BQv at right angles to its velocity. That force keeps pulling it towards a centre, so it moves in a circle."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Force",
+              "text": "The magnetic force BQv is the centripetal force, mv² ÷ r."
+            },
+            {
+              "lead": "Equate",
+              "text": "BQv = mv² ÷ r"
+            },
+            {
+              "lead": "Rearrange",
+              "text": "Cancel one v: r = mv ÷ BQ, and mv is the momentum p.",
+              "why": "\"Derive\" questions give a mark for setting the two forces equal."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "Radius of the path",
+          "formula": "r = p ÷ BQ",
           "arrows": [
             {
               "point": "r",
-              "label": "Radius of the path (m)"
+              "label": "Radius of the circle (m)"
             },
             {
               "point": "p",
-              "label": "Momentum, mv (kg m/s)"
+              "label": "Momentum, mv (kg m s⁻¹)"
             },
             {
               "point": "B",
@@ -88,191 +191,450 @@
             },
             {
               "point": "Q",
-              "label": "Charge of the particle (C)"
+              "label": "Charge (C)"
             }
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
+          "items": [
+            "A proton moves at **2.0 × 10⁷ m s⁻¹** at right angles to a **0.50 T** field. Find r.",
+            "p = mv = 1.67 × 10⁻²⁷ × 2.0 × 10⁷ = 3.34 × 10⁻²⁰ kg m s⁻¹",
+            "BQ = 0.50 × 1.60 × 10⁻¹⁹ = 8.0 × 10⁻²⁰",
+            "r = (3.34 × 10⁻²⁰) ÷ (8.0 × 10⁻²⁰) = **0.42 m**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "slider",
+            "alt": "Move the proton's speed and the magnetic flux density and watch the radius of its circular path change.",
+            "inputs": [
+              {
+                "id": "v",
+                "label": "Proton speed",
+                "unit": "× 10⁶ m s⁻¹",
+                "min": 1,
+                "max": 30,
+                "step": 1,
+                "value": 20
+              },
+              {
+                "id": "B",
+                "label": "Flux density",
+                "unit": "T",
+                "min": 0.1,
+                "max": 2.0,
+                "step": 0.1,
+                "value": 0.5
+              }
+            ],
+            "outputs": [
+              {
+                "label": "Momentum",
+                "unit": "× 10⁻²¹ kg m s⁻¹",
+                "formula": "1.67 * v",
+                "decimals": 1
+              },
+              {
+                "label": "Radius",
+                "unit": "cm",
+                "formula": "1.04375 * v / B",
+                "decimals": 1,
+                "bar": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
           "items": [
             {
-              "lead": "Force",
-              "text": "The magnetic force is BQv. It is the centripetal force, mv² / r."
+              "emoji": "⬆️",
+              "lead": "More momentum:",
+              "text": "a bigger circle."
             },
             {
-              "lead": "Equate",
-              "text": "BQv = mv² / r."
-            },
-            {
-              "lead": "Rearrange",
-              "text": "r = mv / BQ = p / BQ."
+              "emoji": "🧲",
+              "lead": "Stronger field or bigger charge:",
+              "text": "a tighter circle."
             }
           ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A greater momentum gives a larger radius. A stronger field gives a smaller radius."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "A practice calculation. Find the radius of the circular path of a charged particle in a magnetic field using r = p / BQ.",
-            "question": "A particle with charge 1.60 × 10⁻¹⁹ C and momentum {a} × 10⁻²¹ kg m/s moves at right angles to a magnetic field of flux density {b} T. Calculate the radius of its path.",
+            "alt": "A practice calculation. Find the radius of a proton's path in a magnetic field from its speed and the flux density.",
+            "question": "A proton moves at {v} × 10⁶ m s⁻¹ at right angles to a uniform magnetic field of flux density {B} T. Calculate the radius of its path in cm. (proton mass = 1.67 × 10⁻²⁷ kg, e = 1.60 × 10⁻¹⁹ C)",
             "variables": [
               {
-                "id": "a",
-                "min": 20,
-                "max": 100,
-                "step": 10
+                "id": "v",
+                "min": 2,
+                "max": 20,
+                "step": 2
               },
               {
-                "id": "b",
-                "min": 0.5,
-                "max": 2,
-                "step": 0.5
+                "id": "B",
+                "min": 0.2,
+                "max": 1.0,
+                "step": 0.1
               }
             ],
             "answer": {
-              "formula": "a * 1e-21 / (b * 1.6e-19)",
-              "unit": "m",
-              "decimals": 3
+              "formula": "1.04375 * v / B",
+              "unit": "cm",
+              "decimals": 1
             },
-            "working": ["r = p / BQ", "r = ({a} × 10⁻²¹) / ({b} × 1.60 × 10⁻¹⁹)", "r = {answer} m"]
+            "working": [
+              "p = mv = 1.67 × 10⁻²⁷ × {v} × 10⁶ kg m s⁻¹",
+              "r = p ÷ BQ = p ÷ ({B} × 1.60 × 10⁻¹⁹)",
+              "r = {answer} cm"
+            ]
           }
         },
         {
-          "type": "subheading",
-          "text": "The linear accelerator (linac)"
+          "type": "quick-check",
+          "q": "A particle's momentum is doubled and the field is doubled too. What happens to r?",
+          "options": [
+            "It doubles",
+            "It stays the same",
+            "It halves"
+          ],
+          "answer": 1,
+          "right": "Right. p and B both double, so p ÷ BQ is unchanged.",
+          "wrong": "Not quite. p is on top of r = p ÷ BQ and B is underneath."
+        }
+      ]
+    },
+    {
+      "heading": "The linac",
+      "stop": {
+        "emoji": "🛤️",
+        "word": "Gaps and tubes"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A linac is a straight line of hollow metal **drift tubes**. The particle is pushed forward in every gap, and coasts through every tube."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A particle in a linac: it leaves the source, speeds up across a gap, drifts at constant speed inside a tube while the p.d. reverses, then speeds up across the next gap into a longer tube.",
+            "stops": [
+              {
+                "emoji": "🔫",
+                "label": "Source",
+                "word": "Particles enter"
+              },
+              {
+                "emoji": "⚡",
+                "label": "Gap",
+                "word": "Field accelerates"
+              },
+              {
+                "emoji": "🚇",
+                "label": "Tube",
+                "word": "No field: drifts"
+              },
+              {
+                "emoji": "🔄",
+                "label": "p.d. reverses",
+                "word": "While it's inside"
+              },
+              {
+                "emoji": "📏",
+                "label": "Next tube",
+                "word": "Longer"
+              }
+            ]
+          }
         },
         {
           "type": "list",
           "items": [
-            "A line of hollow metal tubes (drift tubes) is joined to an alternating potential difference.",
-            "A particle is accelerated in each gap between tubes. Inside a tube there is no field, so it drifts at constant speed.",
-            "The polarity switches each time the particle is in a tube, so every gap speeds it up.",
-            "The tubes get longer along the line, because the speed rises while the time in each tube stays the same."
+            "Neighbouring tubes are joined to **opposite terminals** of an **alternating** supply.",
+            "In each gap there is an electric field, so the particle **accelerates** there.",
+            "Inside a tube there is no field, because the whole metal tube is at one potential. So it moves at constant speed. While it is inside, the p.d. reverses.",
+            "So when it reaches the next gap, the tube ahead is attracting it again."
           ]
         },
         {
           "type": "subheading",
-          "text": "The cyclotron"
+          "text": "Why the tubes get longer"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⏱️",
+              "lead": "The supply's frequency is fixed,",
+              "text": "so the particle must spend the **same time** in every tube."
+            },
+            {
+              "emoji": "🏃",
+              "lead": "Its speed rises",
+              "text": "at every gap, and time = length ÷ speed. So each tube must be **longer** than the one before."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why doesn't the particle speed up while it is inside a drift tube?",
+          "options": [
+            "There is no electric field inside the tube",
+            "The magnetic field slows it",
+            "The tube is uncharged"
+          ],
+          "answer": 0,
+          "right": "Right. Acceleration happens only in the gaps, where the field is.",
+          "wrong": "Not quite. Where is the electric field in a linac?"
+        }
+      ]
+    },
+    {
+      "heading": "The cyclotron",
+      "stop": {
+        "emoji": "🎡",
+        "word": "Spiral outwards"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A cyclotron uses the same push-in-a-gap idea, but a magnetic field bends the particle round so it uses one gap again and again."
         },
         {
           "type": "list",
           "items": [
-            "Two hollow D-shaped metal chambers (dees) sit in a vacuum, with a gap between them.",
-            "A uniform magnetic field at right angles to the dees bends the particles into semicircles.",
-            "An alternating potential difference across the gap speeds the particles up each time they cross.",
-            "Greater speed means a larger radius, so the path spirals outwards until the particles leave the edge."
+            "Two hollow **dees** sit in a vacuum with a gap between them.",
+            "A uniform **magnetic field**, at right angles to the dees, bends the particle into a semicircle inside each dee.",
+            "An **alternating p.d.** across the gap accelerates it every time it crosses.",
+            "Faster means a bigger radius, so the path spirals outwards until the beam leaves at the edge."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sequence",
-            "alt": "A sequencing activity. Put the steps of how a cyclotron accelerates a particle in order.",
-            "prompt": "Put the steps of one pass through a cyclotron in order.",
+            "alt": "A sequencing activity. Put the stages of one round of a cyclotron in order.",
+            "prompt": "Put one round of a cyclotron in order.",
             "steps": [
-              "A particle is accelerated across the gap by the potential difference.",
-              "It enters a dee, where only the magnetic field acts on it.",
+              "The p.d. across the gap accelerates the particle.",
+              "It enters a dee, where only the magnetic field acts.",
               "The magnetic field bends it through a semicircle.",
-              "The potential difference reverses while it is in the dee.",
-              "It crosses the gap again and gains more speed.",
-              "The radius of its next semicircle is larger."
+              "The p.d. reverses while it is inside the dee.",
+              "It crosses the gap again and speeds up.",
+              "Its next semicircle has a larger radius."
+            ],
+            "free": [
+              [
+                2,
+                3
+              ]
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "Why one fixed frequency works"
+        },
+        {
+          "type": "paragraph",
+          "text": "The time for a semicircle is its length ÷ speed: πr ÷ v. Since r = mv ÷ BQ, that is πm ÷ BQ. The speed cancels, so **every half-turn takes the same time**."
+        },
+        {
+          "type": "worked",
           "items": [
-            "r = p / BQ comes from setting the magnetic force equal to the centripetal force.",
-            "A linac uses alternating potential difference across gaps between drift tubes.",
-            "A cyclotron uses a magnetic field to bend particles in semicircles between accelerating gaps."
+            "Find the supply frequency for protons in a **1.0 T** field.",
+            "One full turn takes 2πm ÷ BQ, so f = BQ ÷ 2πm",
+            "f = (1.0 × 1.60 × 10⁻¹⁹) ÷ (2π × 1.67 × 10⁻²⁷) = **1.52 × 10⁷ Hz**"
           ]
+        },
+        {
+          "type": "tip",
+          "text": "In a cyclotron answer, say that the time in each dee stays the same, or that the p.d.'s frequency is constant. Mark schemes give a mark for it."
+        },
+        {
+          "type": "quick-check",
+          "q": "In a cyclotron, which field makes the particle go faster?",
+          "options": [
+            "The magnetic field inside the dees",
+            "The electric field across the gap"
+          ],
+          "answer": 1,
+          "right": "Right. The magnetic field only steers it; the gap's electric field does the work.",
+          "wrong": "Not quite. Which force acts along the direction of motion?"
         }
       ]
     },
     {
-      "heading": "Detectors and high-energy collisions",
+      "heading": "Detectors, energy and lifetimes",
+      "stop": {
+        "emoji": "🔭",
+        "word": "Why so fast"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Detectors show the paths of charged particles after a collision. This section covers how, and why such high energies are used."
+          "text": "Detectors record the particles that come out of a collision. They work on two ideas: **ionisation** and **deflection**."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A charged particle **ionises** the atoms it passes, leaving a trail that is detected.",
-            "A magnetic field **deflects** the particle, so the track curves.",
-            "The direction of the curve shows the sign of the charge.",
-            "The radius of the curve shows the momentum, from r = p / BQ.",
-            "Neutral particles leave no track."
+            {
+              "emoji": "☁️",
+              "lead": "Ionisation:",
+              "text": "a charged particle knocks electrons out of atoms along its path, leaving a trail of ions that the detector picks up as a track."
+            },
+            {
+              "emoji": "↩️",
+              "lead": "Deflection:",
+              "text": "a magnetic field curves each track. The way it curves gives the **sign of the charge**; the radius gives the **momentum**, from r = p ÷ BQ."
+            },
+            {
+              "emoji": "👻",
+              "lead": "Neutral particles",
+              "text": "don't ionise, so they leave no track."
+            }
           ]
         },
         {
           "type": "subheading",
-          "text": "Why high energies are needed"
+          "text": "Why such high energies"
         },
         {
           "type": "list",
           "items": [
-            "To see detail, the de Broglie wavelength of the probe must be about as small as the object, and λ = h / p.",
-            "A very small wavelength needs a very large momentum, so a very high energy.",
-            "Firing high-energy electrons at nucleons shows that they contain smaller particles, the quarks.",
-            "High energy is also needed to create new, more massive particles, because E = mc²."
+            "To see detail, the probe's de Broglie wavelength must be about the size of the thing, or smaller. A nucleon is about **10⁻¹⁵ m** across.",
+            "λ = h ÷ p, so a tiny λ needs a huge momentum: p = 6.63 × 10⁻³⁴ ÷ 10⁻¹⁵ = 6.63 × 10⁻¹⁹ kg m s⁻¹. That means energies of around a GeV.",
+            "Electrons at these energies scatter off **point-like charges inside** protons and neutrons: the quarks.",
+            "Making a new, massive particle needs energy to become its mass, by **E = mc²**. Since c² is huge, a little mass needs a lot of energy."
           ]
         },
         {
           "type": "subheading",
-          "text": "Lifetimes at high speed"
+          "text": "Living longer at high speed"
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "Unstable particles moving close to the speed of light **live longer**, measured in the lab, than the same particles at rest. This only matters when the speed is a large fraction of c."
+        },
+        {
+          "type": "worked",
           "items": [
-            "Particles moving close to the speed of light live longer, as measured in the laboratory, than the same particles at rest.",
-            "This relativistic increase matters only when the speed is a large fraction of c.",
-            "It lets unstable particles travel further before they decay and be detected.",
-            "Relativistic equations are not needed."
+            "Muons made high in the atmosphere live 2.2 μs at rest. They move at about 0.99c.",
+            "Without the effect: 0.99 × 3.00 × 10⁸ × 2.2 × 10⁻⁶ = 653 m before decaying",
+            "Yet many reach the ground, about 10 km below. Their lifetime, measured from the ground, is much longer."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Detectors use ionisation to show tracks and a magnetic field to curve them.",
-            "High energy means a short wavelength, which probes the structure of nucleons.",
-            "Fast particles last longer than the same particles at rest."
-          ]
+          "type": "paragraph",
+          "text": "The same effect lets short-lived particles from an accelerator travel far enough to reach a detector."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why does probing inside a proton need a very high-energy beam?",
+          "options": [
+            "To give a wavelength smaller than the proton",
+            "To make the beam easier to bend",
+            "To stop the particles ionising"
+          ],
+          "answer": 0,
+          "right": "Right. λ = h ÷ p, so only a huge momentum gives a wavelength around 10⁻¹⁵ m.",
+          "wrong": "Not quite. Think about the de Broglie wavelength and the size of a proton."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain how electrons are produced and accelerated in a particle accelerator.",
-      "a": "A heated metal filament releases electrons by thermionic emission. A potential difference between the filament and another electrode accelerates them.",
-      "marks": 3
+      "q": "What is thermionic emission?",
+      "a": "The release of electrons from the surface of a heated metal.",
+      "marks": 1,
+      "points": [
+        "Electrons released from a **heated metal** surface"
+      ]
     },
     {
-      "q": "Derive r = p / BQ for a charged particle moving at right angles to a magnetic field.",
-      "a": "The magnetic force BQv provides the centripetal force mv² / r. So BQv = mv² / r, giving r = mv / BQ = p / BQ.",
-      "marks": 3
+      "q": "An alpha particle (charge 3.20 × 10⁻¹⁹ C, mass 6.64 × 10⁻²⁷ kg) moves at 1.2 × 10⁷ m s⁻¹ at right angles to a 0.80 T field. Calculate the radius of its path.",
+      "a": "p = 6.64 × 10⁻²⁷ × 1.2 × 10⁷ = 7.97 × 10⁻²⁰ kg m s⁻¹. r = (7.97 × 10⁻²⁰) ÷ (0.80 × 3.20 × 10⁻¹⁹) = 0.31 m.",
+      "marks": 2,
+      "points": [
+        "p = mv = 7.97 × 10⁻²⁰ kg m s⁻¹",
+        "r = p ÷ BQ = **0.31 m**"
+      ]
     },
     {
-      "q": "Explain why the drift tubes in a linac get longer along the accelerator.",
-      "a": "The particles speed up, but the potential difference alternates at a fixed frequency, so the time in each tube is the same. At a greater speed they cover a greater distance in that time, so the tubes must be longer.",
-      "marks": 3
+      "q": "Explain why the p.d. in a cyclotron can alternate at one fixed frequency even though the particles speed up.",
+      "a": "The radius grows in proportion to the speed, so the semicircle's length grows in step. The time for each half-turn, πm ÷ BQ, does not depend on speed.",
+      "marks": 2,
+      "points": [
+        "r ∝ v, so the path is longer by the same factor as the speed",
+        "Time per half-turn = πm ÷ BQ is **constant**"
+      ]
+    },
+    {
+      "q": "Explain why a particle in a linac only gains energy in the gaps between the tubes.",
+      "a": "The electric field is only in the gaps. Inside a hollow metal tube there is no field, so the particle moves at constant speed.",
+      "marks": 2,
+      "points": [
+        "The **electric field** is only across the gaps",
+        "No field inside a tube, so **constant speed** there"
+      ]
+    },
+    {
+      "q": "Explain why energies of around a GeV are needed to study the structure of a neutron.",
+      "a": "The probe's de Broglie wavelength must be about the neutron's size, 10⁻¹⁵ m, or less. λ = h ÷ p, so that needs a very large momentum, so a very high energy.",
+      "marks": 2,
+      "points": [
+        "λ must be about **10⁻¹⁵ m** or less",
+        "λ = h ÷ p, so **large momentum**, so high energy"
+      ]
+    },
+    {
+      "q": "A particle made in a collision travels much further before decaying than its lifetime at rest times its speed. Explain why.",
+      "a": "It moves at a large fraction of the speed of light, so its lifetime measured in the lab is longer than at rest.",
+      "marks": 2,
+      "points": [
+        "It moves close to the **speed of light**",
+        "Its lifetime measured in the lab is **increased**"
+      ]
     }
   ],
   "boards": {
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 8.132", "EDEX 8.133", "EDEX 8.134", "EDEX 8.136", "EDEX 8.139"]
+      "spec_codes": [
+        "EDEX 8.132",
+        "EDEX 8.133",
+        "EDEX 8.134",
+        "EDEX 8.136",
+        "EDEX 8.139"
+      ],
+      "worked_example": {
+        "exemplar_id": "60cbc54b-d4ee-4055-a7a9-96c14bb1da93",
+        "source": "EDEXCEL jun 2018, Paper 1, Q15(c)(ii)",
+        "question": "The Higgs particle was discovered using the Large Hadron Collider (LHC). Two beams of very high energy protons, moving in opposite directions, were made to collide.\n\nThe beams of protons are contained within a ring of superconducting magnets.\n\nmagnetic field strength = 8.3 T\n\ncircumference of the ring = 27 km\n\n**Calculate the momentum of a proton in a beam.**",
+        "marks": 3,
+        "think": [
+          "r = p ÷ BQ rearranges to p = BQr, so you need the radius.",
+          "Get r from the circumference: C = 2πr, with C in metres.",
+          "The proton's charge is e = 1.60 × 10⁻¹⁹ C."
+        ],
+        "answer_points": [
+          "Use of circumference = 2πr: r = 27 000 ÷ 2π = 4300 m",
+          "Use of p = BQr: p = 8.3 × 1.60 × 10⁻¹⁹ × 4300",
+          "p = **5.7 × 10⁻¹⁵ N s**"
+        ],
+        "tip": "Using C = 2πr and using p = BQr each earn a mark, so show both lines even if the final number slips."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "0a4c1b06-59dc-416b-894a-00bbbe3409d7",
       "3f7e81e7-878a-43bb-ab7e-49ee370f3d60",
@@ -280,8 +642,10 @@
       "1e209d4e-1ef3-45d5-bb44-90c3913b3f12",
       "f164d498-f259-4833-b7dc-b6381dac76d7"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "60cbc54b-d4ee-4055-a7a9-96c14bb1da93"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

@@ -3,103 +3,306 @@
   "concept_id": "aphys-096",
   "subject": "physics",
   "title": "Semiconductor components and sensors",
-  "key_idea": "A MOSFET is a voltage-controlled switch with a very high input resistance. A Zener diode holds a steady voltage in reverse breakdown. A photodiode turns light into current, and a Hall effect sensor turns a magnetic field into a voltage.",
+  "key_idea": "A MOSFET is a switch worked by voltage, with an insulated gate and a huge input resistance. A Zener diode holds a steady voltage in reverse breakdown. A photodiode turns light into current, and a Hall effect sensor turns a magnetic field into a voltage.",
   "sections": [
     {
-      "heading": "The MOSFET",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A MOSFET is a three-terminal transistor. The voltage on one terminal controls the current between the other two."
+          "text": "Electronic systems need parts that switch, parts that hold a voltage steady, and sensors that notice the world. This note meets four of them. Ordinary diodes, thermistors, LDRs and potential dividers are in the circuits notes."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔌",
+              "lead": "MOSFET:",
+              "text": "a small voltage switches a big current."
+            },
+            {
+              "emoji": "🧱",
+              "lead": "Zener diode:",
+              "text": "holds a **steady voltage**."
+            },
+            {
+              "emoji": "💡",
+              "lead": "Photodiode:",
+              "text": "senses **light**."
+            },
+            {
+              "emoji": "🧲",
+              "lead": "Hall effect sensor:",
+              "text": "senses a **magnetic field**."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Gate",
-              "meaning": "The control terminal. It is insulated from the rest of the device."
+              "term": "Semiconductor",
+              "meaning": "A material such as silicon whose conduction can be controlled. n-type carries current mainly by electrons, p-type by holes."
             },
             {
-              "term": "Source",
-              "meaning": "The terminal the current leaves the channel by (the 0 V side in a simple switch)."
+              "term": "Forward bias",
+              "meaning": "A diode connected so that it conducts easily."
             },
             {
-              "term": "Drain",
-              "meaning": "The terminal the channel current enters, connected through a load to the supply."
+              "term": "Reverse bias",
+              "meaning": "A diode connected the other way, so almost no current flows."
             },
             {
-              "term": "Threshold voltage, Vₜₕ",
-              "meaning": "The gate-source voltage at which the MOSFET starts to conduct."
+              "term": "Input resistance",
+              "meaning": "How much a device resists current flowing into its input. High means it draws almost none."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Only the N-channel, enhancement mode MOSFET is needed.",
-            "**V_GS** is the gate-source voltage. **V_DS** is the drain-source voltage. The drain current is **I_D**.",
-            "The gate is insulated, so almost no current enters it. The input resistance is very high."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Characteristics and behaviour"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Below Vₜₕ there is no channel. The MOSFET is off and the drain current is almost zero.",
-            "Above Vₜₕ a channel forms. The drain current rises quickly as V_GS rises.",
-            "For a given V_GS, raising V_DS makes the drain current rise and then level off at a saturation value, written I_DSS. A larger V_GS gives a larger saturation current.",
-            "A gate-source voltage well above Vₜₕ turns the device fully on."
-          ]
-        },
-        {
-          "type": "subheading",
-          "text": "Uses"
-        },
-        {
-          "type": "list",
-          "items": [
-            "As a **switch**: a small voltage at the gate switches a much larger current through a load such as a motor or lamp.",
-            "As a device with a very high input resistance: it can be driven by a weak sensor signal without drawing current from it."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "V_GS above Vₜₕ switches an N-channel enhancement MOSFET on.",
-            "The insulated gate gives a very high input resistance.",
-            "Drain current levels off at I_DSS."
-          ]
+          "type": "quick-check",
+          "q": "Which of the four parts would you use to hold a voltage steady?",
+          "options": [
+            "Zener diode",
+            "Photodiode",
+            "Hall effect sensor"
+          ],
+          "answer": 0,
+          "right": "Right. In reverse breakdown its voltage barely changes.",
+          "wrong": "Not quite. Two of these are sensors. Which one isn't?"
         }
       ]
     },
     {
-      "heading": "The Zener diode",
+      "heading": "The MOSFET",
+      "stop": {
+        "emoji": "🔌",
+        "word": "A voltage switch"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A Zener diode has an anode and a cathode. It conducts like an ordinary diode when forward biased, and is built to work safely in reverse breakdown."
+          "text": "A MOSFET is a transistor with three terminals. The voltage on one, the gate, controls the current between the other two. You need the **N-channel, enhancement mode** type only."
         },
         {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "In the reverse direction almost no current flows until the **Zener breakdown voltage** is reached.",
-            "At that voltage the current rises steeply, above a typical minimum operating current.",
-            "In breakdown the voltage across the diode stays almost constant as the current changes."
+            {
+              "term": "Source",
+              "meaning": "Where the channel current leaves. As a simple switch it goes straight to 0 V."
+            },
+            {
+              "term": "Drain",
+              "meaning": "Where the channel current enters, through the load from the supply."
+            },
+            {
+              "term": "Gate",
+              "meaning": "The control terminal. It is insulated from the rest of the device."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Inside it"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🟫",
+              "lead": "Body:",
+              "text": "a slab of **p-type** silicon."
+            },
+            {
+              "emoji": "🟦",
+              "lead": "Source and drain:",
+              "text": "two **n-type** regions set into it, with a gap between them."
+            },
+            {
+              "emoji": "🧊",
+              "lead": "Insulator:",
+              "text": "a thin layer of **silicon dioxide** separates the gate's metal from the silicon. Almost no current can enter the gate, so the **input resistance is very high**."
+            },
+            {
+              "emoji": "🌉",
+              "lead": "The channel:",
+              "text": "a positive gate voltage attracts electrons to just under the oxide. Above a certain voltage they form an n-type **channel** joining source and drain."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "The voltages and currents"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "V_GS",
+              "meaning": "Gate–source voltage: the control voltage."
+            },
+            {
+              "term": "V_DS",
+              "meaning": "Drain–source voltage across the MOSFET."
+            },
+            {
+              "term": "Threshold voltage, Vₜₕ",
+              "meaning": "The V_GS at which the channel forms and the MOSFET starts to conduct."
+            },
+            {
+              "term": "I_DSS",
+              "meaning": "The tiny drain–source leakage current that flows when the MOSFET is off (V_GS = 0)."
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
+            "kind": "figure",
+            "title": "Drain current against gate voltage",
+            "alt": "Drain current in A against gate–source voltage in V. The current is zero up to the threshold of 2 V, then rises ever more steeply: 0.1 A at 2.5 V, 0.4 A at 3 V, 1.6 A at 4 V and 3.6 A at 5 V.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "gate–source voltage in V",
+                "min": 0,
+                "max": 6,
+                "step": 1
+              },
+              "y": {
+                "title": "drain current in A",
+                "min": 0,
+                "max": 4,
+                "step": 1
+              },
+              "curve": true,
+              "series": [
+                {
+                  "name": "MOSFET",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      2.5,
+                      0.1
+                    ],
+                    [
+                      3,
+                      0.4
+                    ],
+                    [
+                      3.5,
+                      0.9
+                    ],
+                    [
+                      4,
+                      1.6
+                    ],
+                    [
+                      4.5,
+                      2.5
+                    ],
+                    [
+                      5,
+                      3.6
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⛔",
+              "lead": "V_GS below Vₜₕ:",
+              "text": "no channel, so the MOSFET is **off**. Only the leakage current I_DSS flows."
+            },
+            {
+              "emoji": "✅",
+              "lead": "V_GS above Vₜₕ:",
+              "text": "the channel forms and the drain current rises steeply. Well above Vₜₕ, it is fully **on**."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "What it's used for"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔀",
+              "lead": "As a switch:",
+              "text": "source to 0 V, load between the drain and the supply. A few volts on the gate switch a large current through a motor, lamp or relay."
+            },
+            {
+              "emoji": "🪶",
+              "lead": "High input resistance:",
+              "text": "it takes almost no current from whatever drives its gate, so a logic gate or a weak sensor can control it without being **loaded**."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Asked why a MOSFET suits a logic gate, mark schemes credit **large input impedance**, or that it causes **no loading** of the gate's output."
+        },
+        {
+          "type": "quick-check",
+          "q": "V_GS is 1 V and the threshold voltage is 2 V. What is the drain current?",
+          "options": [
+            "Almost zero: just the tiny leakage I_DSS",
+            "Its biggest value",
+            "Half its biggest value"
+          ],
+          "answer": 0,
+          "right": "Right. Below the threshold there is no channel, so the MOSFET is off.",
+          "wrong": "Not quite. Is V_GS above or below the threshold?"
+        }
+      ]
+    },
+    {
+      "heading": "The Zener diode",
+      "stop": {
+        "emoji": "🧱",
+        "word": "A steady voltage"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Zener diode has an **anode** and a **cathode**, like any diode. Forward biased it conducts like an ordinary diode. It is built to be used the other way round, in **reverse breakdown**."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "line-graph",
-            "alt": "Characteristic curve of a Zener diode. For forward voltage the current rises after about 0.6 volts. In reverse the current is almost zero until the breakdown voltage, then rises steeply while the voltage stays almost constant.",
+            "alt": "Characteristic curve of a Zener diode. Forward, the current rises sharply after about 0.6 V. In reverse, the current is almost zero until the breakdown voltage of about 5.2 V, then rises almost straight down while the voltage hardly changes.",
             "x": {
               "label": "Voltage across diode",
-              "min": -6,
+              "min": -8,
               "max": 2,
               "ticks": [
+                -8,
                 -6,
                 -4,
                 -2,
@@ -117,23 +320,27 @@
                 "name": "Zener diode",
                 "points": [
                   [
-                    -6,
-                    0.05
+                    -5.6,
+                    0.02
                   ],
                   [
-                    -5,
+                    -5.5,
                     0.15
                   ],
                   [
-                    -4.9,
+                    -5.4,
                     0.3
                   ],
                   [
-                    -4.8,
-                    0.48
+                    -5.3,
+                    0.42
                   ],
                   [
-                    -0.5,
+                    -5.2,
+                    0.49
+                  ],
+                  [
+                    -4.5,
                     0.5
                   ],
                   [
@@ -141,102 +348,363 @@
                     0.5
                   ],
                   [
-                    0.8,
-                    0.7
+                    0.6,
+                    0.53
                   ],
                   [
-                    1.2,
-                    0.95
+                    0.7,
+                    0.68
                   ],
                   [
-                    1.4,
-                    1
+                    0.78,
+                    0.9
+                  ],
+                  [
+                    0.82,
+                    1.0
                   ]
                 ]
               }
             ],
             "markers": [
               {
-                "x": -4.9,
+                "x": -5.2,
                 "label": "Breakdown voltage"
               }
             ]
           }
         },
         {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧱",
+              "lead": "Below breakdown:",
+              "text": "in reverse, almost no current flows."
+            },
+            {
+              "emoji": "📉",
+              "lead": "At the breakdown voltage:",
+              "text": "the reverse current rises very steeply, while the voltage across the diode stays **almost constant**."
+            },
+            {
+              "emoji": "🎚️",
+              "lead": "Minimum operating current:",
+              "text": "a few mA. Below it the diode isn't fully in breakdown, on the bend of the curve, and its voltage isn't steady."
+            }
+          ]
+        },
+        {
           "type": "subheading",
-          "text": "Uses"
+          "text": "As a constant voltage source"
         },
         {
-          "type": "list",
-          "items": [
-            "**Constant voltage source**: connect the Zener in reverse across the output, in series with a resistor. The resistor takes the surplus voltage.",
-            "**Reference voltage**: the steady Zener voltage is compared with another voltage, for example at a comparator input.",
-            "Use as a stabiliser is not required."
+          "type": "paragraph",
+          "text": "Connect the Zener in **reverse** across the output, with a **resistor** in series to the supply. The Zener holds the output at its breakdown voltage. The resistor drops the rest of the supply voltage and limits the current."
+        },
+        {
+          "type": "equation",
+          "label": "Series resistor",
+          "formula": "R = (V_s − V_Z) ÷ I",
+          "arrows": [
+            {
+              "point": "V_s",
+              "label": "Supply voltage (V)"
+            },
+            {
+              "point": "V_Z",
+              "label": "Zener breakdown voltage (V)"
+            },
+            {
+              "point": "I",
+              "label": "Current through the resistor (A)"
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "A Zener diode is used in reverse breakdown, where its voltage stays almost constant.",
-            "With a series resistor it gives a constant voltage or a reference voltage."
+            "A **12 V** supply feeds a **6.2 V** Zener. The load takes **10 mA** and the Zener needs at least **5 mA**.",
+            "The resistor must carry 10 + 5 = 15 mA",
+            "R = (12 − 6.2) ÷ 0.015 = 387 Ω",
+            "So R must be **no more than 387 Ω**. A standard 330 Ω resistor works."
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out the series resistor for a Zener constant voltage source.",
+            "question": "A {Vs} V supply feeds a 5.1 V Zener diode through a series resistor. The current in the resistor is {I} mA. Calculate the resistance.",
+            "variables": [
+              {
+                "id": "Vs",
+                "min": 8,
+                "max": 14,
+                "step": 1
+              },
+              {
+                "id": "I",
+                "min": 10,
+                "max": 30,
+                "step": 5
+              }
+            ],
+            "answer": {
+              "formula": "(Vs - 5.1) * 1000 / I",
+              "unit": "Ω",
+              "decimals": 0,
+              "tolerance_percent": 1
+            },
+            "working": [
+              "Voltage across the resistor = {Vs} − 5.1",
+              "R = ({Vs} − 5.1) ÷ ({I} × 10⁻³)",
+              "R = {answer} Ω"
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The same steady voltage makes a **reference voltage**: something fixed for another voltage to be compared with, for example at one input of a comparator."
+        },
+        {
+          "type": "quick-check",
+          "q": "A Zener diode is in breakdown. The current through it doubles. What happens to the voltage across it?",
+          "options": [
+            "It stays almost the same",
+            "It doubles",
+            "It halves"
+          ],
+          "answer": 0,
+          "right": "Right. In breakdown the curve is almost vertical: big change in current, tiny change in voltage.",
+          "wrong": "Not quite. Look at the steep part of the graph."
         }
       ]
     },
     {
       "heading": "The photodiode",
+      "stop": {
+        "emoji": "💡",
+        "word": "Light into current"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A photodiode is a diode whose current depends on the light falling on it."
+          "text": "In a photodiode, photons give electrons enough energy to make extra **charge carriers**. More light means more carriers and more current."
+        },
+        {
+          "type": "subheading",
+          "text": "Two ways to use it"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔋",
+              "lead": "Photovoltaic mode:",
+              "text": "no supply. It acts like a tiny solar cell and makes its own voltage."
+            },
+            {
+              "emoji": "🔦",
+              "lead": "Photo-conductive mode:",
+              "text": "**reverse biased**. The reverse current rises in step with the light intensity."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Photo-conductive mode is used as a **detector**: it responds faster, and its current varies **linearly** with the light."
+        },
+        {
+          "type": "subheading",
+          "text": "Characteristic curves"
         },
         {
           "type": "list",
           "items": [
-            "In **photo-conductive mode** it is reverse biased. Light creates charge carriers, so the reverse current rises as the light gets brighter.",
-            "The current is almost zero in the dark and grows in proportion to the light intensity.",
-            "It is used as a detector in optical systems, such as a receiver for light pulses from an optic fibre.",
-            "Its **characteristic curves** show current against voltage for different light levels."
+            "Plot current against voltage, one curve for each light level.",
+            "In reverse bias each curve is almost flat: the reverse current hardly depends on the voltage, only on the **light intensity**.",
+            "Brighter light gives a curve further from the axis. In the dark a tiny **dark current** still flows."
           ]
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "Spectral response"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Spectral response of a silicon photodiode",
+            "alt": "Relative sensitivity against wavelength in μm. It rises from 0.15 at 0.4 μm to 0.55 at 0.6 μm and a peak of 1.0 at 0.9 μm, then falls to 0.7 at 1.0 μm and 0.05 at 1.1 μm.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "wavelength in μm",
+                "min": 0.4,
+                "max": 1.2,
+                "step": 0.2
+              },
+              "y": {
+                "title": "relative sensitivity",
+                "min": 0,
+                "max": 1.2,
+                "step": 0.2
+              },
+              "curve": true,
+              "series": [
+                {
+                  "name": "photodiode",
+                  "points": [
+                    [
+                      0.4,
+                      0.15
+                    ],
+                    [
+                      0.5,
+                      0.35
+                    ],
+                    [
+                      0.6,
+                      0.55
+                    ],
+                    [
+                      0.7,
+                      0.75
+                    ],
+                    [
+                      0.8,
+                      0.92
+                    ],
+                    [
+                      0.9,
+                      1.0
+                    ],
+                    [
+                      1.0,
+                      0.7
+                    ],
+                    [
+                      1.1,
+                      0.05
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
           "items": [
-            "The **spectral response curve** shows how sensitive the photodiode is at each wavelength.",
-            "It has a peak sensitivity at one wavelength and responds less to wavelengths either side of it.",
-            "With a **scintillator**, which gives a flash of light when an atomic particle hits it, a photodiode detects the particle."
+            {
+              "emoji": "🎯",
+              "lead": "A peak:",
+              "text": "the photodiode is most sensitive at one wavelength, here in the near infrared."
+            },
+            {
+              "emoji": "📉",
+              "lead": "A cut-off:",
+              "text": "at long wavelengths each photon has too little energy to free a carrier, so the response drops to zero."
+            },
+            {
+              "emoji": "🧩",
+              "lead": "So:",
+              "text": "match the photodiode to the light it must detect, such as the infrared pulses from an optic fibre."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "In photo-conductive mode, reverse current rises with light intensity.",
-            "A scintillator and photodiode together detect atomic particles."
-          ]
+          "type": "subheading",
+          "text": "Detecting particles"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "A particle hits a scintillator, which gives a flash of light. A reverse-biased photodiode turns the flash into a pulse of current, which is counted.",
+            "stops": [
+              {
+                "emoji": "⚛️",
+                "label": "Particle",
+                "word": "Hits crystal"
+              },
+              {
+                "emoji": "✨",
+                "label": "Scintillator",
+                "word": "Flash of light"
+              },
+              {
+                "emoji": "💡",
+                "label": "Photodiode",
+                "word": "Current pulse"
+              },
+              {
+                "emoji": "🔢",
+                "label": "Counter",
+                "word": "Counts it"
+              }
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "Explaining why dark current must be small, schemes want the idea of **noise**, or of a big difference in signal between light and dark."
+        },
+        {
+          "type": "quick-check",
+          "q": "A photodiode in photo-conductive mode is moved into brighter light. What happens to its reverse current?",
+          "options": [
+            "It increases",
+            "It decreases",
+            "It stays the same"
+          ],
+          "answer": 0,
+          "right": "Right. More photons free more charge carriers, so more current.",
+          "wrong": "Not quite. What does each extra photon do inside the diode?"
         }
       ]
     },
     {
       "heading": "The Hall effect sensor",
+      "stop": {
+        "emoji": "🧲",
+        "word": "Sensing a field"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A Hall effect sensor gives an output voltage that depends on the magnetic field through it. The principles of operation are not required."
+          "text": "A Hall effect sensor gives an output **voltage** that depends on the magnetic field through it. You don't need to know how it works inside, only its two uses."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "As a **magnetic field sensor** it monitors attitude, the orientation of an object, by sensing the Earth's field direction.",
-            "In a **tachometer** a magnet on a rotating shaft passes the sensor once per turn. Each pass gives a pulse, and the pulse rate gives the rotation rate."
+            {
+              "emoji": "🧭",
+              "lead": "Monitoring attitude:",
+              "text": "attitude is which way an object is pointing. Sensors at right angles measure the Earth's field in each direction, so a phone, aircraft or satellite can tell its orientation."
+            },
+            {
+              "emoji": "⚙️",
+              "lead": "Tachometer:",
+              "text": "a small magnet on a spinning shaft passes the sensor once each turn. Each pass gives a voltage **pulse**. Count the pulses to find the rotation rate."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A shaft carries **one** magnet. The sensor counts **150 pulses in 3.0 s**.",
+            "Turns per second = 150 ÷ 3.0 = 50 per second",
+            "Turns per minute = 50 × 60 = **3000 rpm**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "sort",
-            "alt": "A sorting activity. Match each use to the component that provides it.",
-            "prompt": "Which component is used for each job?",
+            "alt": "Sort each job to the component that does it.",
+            "prompt": "Which component does each job?",
             "groups": [
               "MOSFET",
               "Zener diode",
@@ -244,11 +712,11 @@
             ],
             "items": [
               {
-                "text": "Switching a large current with a small gate voltage",
+                "text": "Switching a motor from a small gate voltage",
                 "group": 0
               },
               {
-                "text": "Very high input resistance",
+                "text": "Leakage current I_DSS when off",
                 "group": 0
               },
               {
@@ -264,37 +732,71 @@
                 "group": 2
               },
               {
-                "text": "Detector in an optical system",
+                "text": "Receiver for an optic fibre",
                 "group": 2
               }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "A Hall effect sensor senses magnetic field.",
-            "It is used to monitor attitude and in a tachometer."
-          ]
+          "type": "quick-check",
+          "q": "A shaft carries two magnets. The sensor gives 20 pulses a second. How many turns a second does the shaft make?",
+          "options": [
+            "10",
+            "20",
+            "40"
+          ],
+          "answer": 0,
+          "right": "Right. Two pulses per turn, so 20 ÷ 2 = 10 turns a second.",
+          "wrong": "Not quite. How many pulses does one turn give?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State what happens to an N-channel enhancement MOSFET when V_GS is below the threshold voltage, and why its input resistance is very high.",
-      "a": "It is off (no channel, drain current almost zero). The gate is insulated from the channel, so almost no current flows into it.",
-      "marks": 3
+      "q": "A Zener diode of breakdown voltage 5.6 V is fed from a 9.0 V supply through a 220 Ω resistor. Calculate the current in the resistor.",
+      "a": "I = (9.0 − 5.6) ÷ 220 = 0.0155 A = 15 mA",
+      "marks": 2,
+      "points": [
+        "Voltage across resistor = 9.0 − 5.6 = 3.4 V",
+        "I = 3.4 ÷ 220 = 0.0155 A, about **15 mA**"
+      ]
     },
     {
-      "q": "Describe how a Zener diode and a resistor give a constant voltage source.",
-      "a": "The Zener is connected in reverse, in series with the resistor. Above the breakdown voltage the voltage across the Zener stays almost constant, so the output across it is constant. The resistor takes the rest of the supply voltage.",
-      "marks": 3
+      "q": "Describe how the drain current of an N-channel enhancement MOSFET changes as V_GS is raised from 0 V to well above the threshold voltage.",
+      "a": "Below Vₜₕ only a tiny leakage current flows, because there is no channel. Once V_GS passes Vₜₕ a channel forms and the drain current rises steeply.",
+      "marks": 2,
+      "points": [
+        "Below Vₜₕ: almost **zero** (only leakage), as there is no channel.",
+        "Above Vₜₕ: a channel forms and the current **rises steeply**."
+      ]
     },
     {
-      "q": "Describe how a photodiode in photo-conductive mode and a scintillator detect an atomic particle.",
-      "a": "The particle makes the scintillator give a flash of light. The light falls on the reverse-biased photodiode, so its reverse current rises, which is detected.",
-      "marks": 3
+      "q": "Why is a Zener diode used in reverse breakdown, not forward bias, to give a reference voltage?",
+      "a": "In breakdown the voltage across it stays almost constant over a wide range of current, at a fixed and known value.",
+      "marks": 1,
+      "points": [
+        "In breakdown its voltage stays **almost constant** whatever the current."
+      ]
+    },
+    {
+      "q": "A Hall effect tachometer has one magnet on the shaft. The pulses are 12.5 ms apart. Calculate the rotation rate in revolutions per minute.",
+      "a": "Turns per second = 1 ÷ 0.0125 = 80. Turns per minute = 80 × 60 = 4800 rpm.",
+      "marks": 2,
+      "points": [
+        "1 ÷ 0.0125 = 80 turns per second",
+        "80 × 60 = **4800 rpm**"
+      ]
+    },
+    {
+      "q": "A photodiode's response peaks at 0.9 μm and falls to almost zero at 1.1 μm. Explain why it can't detect radiation of 1.3 μm.",
+      "a": "Photons of 1.3 μm have too little energy to free charge carriers in the photodiode, so no extra current flows.",
+      "marks": 2,
+      "points": [
+        "Longer wavelength means **less energy per photon**.",
+        "Too little to **free charge carriers**, so no current."
+      ]
     }
   ],
   "boards": {
@@ -304,21 +806,40 @@
         "AQA 3.13.1.2",
         "AQA 3.13.1.3",
         "AQA 3.13.1.4"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "6a6e0e06-490b-4bd3-ba0d-4d6e5a861ab2",
+        "source": "AQA jun 2021, Paper 3 (BE), Q01.4",
+        "question": "The drain–source leakage current I_DSS for an individual MOSFET is about 10 nA.\n\nA mobile phone has a central processing unit (CPU) which uses a microchip where millions of MOSFETs are combined. The technical specification for the mobile phone is:\n\nNumber of transistors in the CPU: 8.5 × 10⁹\nBattery capacity: 3110 mA h\nPhone time available on stand-by from one full charge: about 12 hours\n\nA fully charged battery with a capacity of 1 A h allows 3600 C of charge to flow through it before it is fully discharged.\n\nThe I_DSS value for each MOSFET used in the mobile phone CPU must be different from that measured in the individual MOSFET.\n\n**Discuss, using the data provided, the reason for this difference.**",
+        "marks": 3,
+        "think": [
+          "On stand-by the transistors are off, so each leaks I_DSS. Multiply by the number of transistors.",
+          "Find the charge the battery holds: 3600 C for every A h.",
+          "Time = charge ÷ current. Compare it with 12 hours."
+        ],
+        "answer_points": [
+          "Leakage current on stand-by = 8.5 × 10⁹ × 10 × 10⁻⁹ = **85 A**",
+          "Battery charge = 3600 × 3.110 = **1.12 × 10⁴ C**",
+          "t = 1.12 × 10⁴ ÷ 85 = **132 s**, much less than 12 hours, so each CPU MOSFET must have a far smaller I_DSS."
+        ],
+        "tip": "Each mark is for a calculation that leads somewhere: one with the CPU data, one with the battery data, and a conclusion from comparing them."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
     "spec_point_ids": [
       "a5fe90a5-dca7-4cbc-b1a6-d43f14f14a0a",
       "e7e983f5-b69f-45cc-baca-51b0f5c2b2c2",
       "f4aeead4-ddb5-4891-bfbf-37c883ac290a",
       "e5591511-a945-488f-a5c4-89786cca774f"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "6a6e0e06-490b-4bd3-ba0d-4d6e5a861ab2"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }

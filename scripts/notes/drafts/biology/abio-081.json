@@ -3,163 +3,565 @@
   "concept_id": "abio-081",
   "subject": "biology",
   "title": "Recombinant DNA technology",
-  "key_idea": "Recombinant DNA combines DNA from different organisms. A gene is obtained, cut into a vector such as a plasmid and put into a host cell. If the gene is expressed, the host makes a useful protein, such as human insulin.",
+  "key_idea": "**Recombinant DNA** joins DNA from different sources. A gene is cut out, copied from mRNA or built from nucleotides, then sealed into a **vector** with **DNA ligase**. **Marker genes** find the host cells that took it up, and those cells make the protein.",
   "sections": [
     {
-      "heading": "Obtaining the gene",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Genetic engineering is the deliberate manipulation of genetic material to modify the characteristics of an organism. A gene is transferred so that it is expressed in the new organism."
+          "text": "People with diabetes inject human insulin made by bacteria. The bacteria were given the human insulin gene. This topic covers how a gene is moved from one organism into another so that it still works."
+        },
+        {
+          "type": "analogy",
+          "text": "Think of copying one recipe out of a cookbook and pasting it into a different book. You cut it out, glue it onto a carrier page, and post that page to the new book's owner, who then cooks from it.",
+          "map": [
+            {
+              "emoji": "✂️",
+              "lead": "The scissors",
+              "text": "are **restriction enzymes**, which cut DNA at set sequences."
+            },
+            {
+              "emoji": "🧴",
+              "lead": "The glue",
+              "text": "is **DNA ligase**, which seals the cut ends together."
+            },
+            {
+              "emoji": "📮",
+              "lead": "The carrier page",
+              "text": "is the **vector**, often a plasmid."
+            },
+            {
+              "emoji": "👩‍🍳",
+              "lead": "The new owner who cooks it",
+              "text": "is the **host cell**, which makes the protein."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Recombinant DNA",
-              "meaning": "DNA made by joining DNA from two or more different organisms."
+              "meaning": "DNA made by joining DNA from two or more different sources, often different species, into one molecule."
             },
             {
-              "term": "Transgenic organism",
-              "meaning": "An organism that contains a gene from another species."
+              "term": "Genetic engineering",
+              "meaning": "Deliberately changing genetic material to modify particular characteristics of an organism."
             },
             {
               "term": "Vector",
-              "meaning": "A carrier, such as a plasmid, used to take a gene into a host cell."
+              "meaning": "Something that carries DNA into a host cell, such as a plasmid or a virus."
+            },
+            {
+              "term": "Transgenic organism",
+              "meaning": "An organism that carries a gene from another species."
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "The genetic code is universal, and so are transcription and translation. A gene from one species can therefore be read in another."
+          "text": "This works because the **genetic code is universal**. Every organism reads the same triplets as the same amino acids, and transcription and translation work the same way. So a bacterium can read a human gene."
         },
         {
-          "type": "list",
-          "items": [
-            "**From the donor's DNA**: restriction endonucleases cut the DNA either side of the gene. They cut at specific base sequences, often leaving short single-stranded 'sticky ends'.",
-            "**From mRNA**: the donor cell makes lots of mRNA for the protein. Reverse transcriptase makes complementary DNA (cDNA) from it, and DNA polymerase makes the second strand. The cDNA has no introns.",
-            "**Chemically**: a 'gene machine' joins nucleotides in the right order, using the known amino acid sequence."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A gene can be cut out with restriction enzymes, made from mRNA with reverse transcriptase, or built in a gene machine.",
-            "The universal genetic code allows a gene to work in another species."
-          ]
+          "type": "quick-check",
+          "q": "Which of these is recombinant DNA?",
+          "options": [
+            "A bacterial plasmid carrying a human gene",
+            "A human chromosome copied by PCR",
+            "mRNA made in a bacterium from its own gene"
+          ],
+          "answer": 0,
+          "right": "Right. It joins DNA from two different sources into one molecule.",
+          "wrong": "Not quite. Look for DNA from two different sources in one molecule."
         }
       ]
     },
     {
-      "heading": "Inserting the gene into a host",
+      "heading": "Cutting the gene out",
+      "stop": {
+        "emoji": "✂️",
+        "word": "Sticky ends"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The gene is joined into a vector with the right control sequences, then the vector is taken up by host cells."
+          "text": "This stop covers the first way to get a gene: cut it out of the donor's DNA with restriction enzymes."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🎯",
+              "lead": "Restriction endonucleases",
+              "text": "cut DNA at one specific base sequence, the **recognition site**. Each enzyme has its own."
+            },
+            {
+              "emoji": "🔑",
+              "lead": "Why so specific:",
+              "text": "the **shape** of the recognition site is complementary to the enzyme's active site."
+            },
+            {
+              "emoji": "🔄",
+              "lead": "Palindromic sites:",
+              "text": "most sites read the same on both strands, each read 5′ to 3′."
+            },
+            {
+              "emoji": "🍯",
+              "lead": "Sticky ends:",
+              "text": "many enzymes cut the two strands at staggered points. That leaves short **single-stranded** tails of unpaired bases."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Reading a sticky end"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "One enzyme's site is **GAATTC**, and it cuts between G and A on each strand.",
+            "Top strand: 5′ G | AATTC 3′. The other strand reads 3′ CTTAA | G 5′.",
+            "Each piece is left with **AATT** unpaired, hanging off one end.",
+            "AATT is complementary to TTAA, so any two ends cut by this enzyme can base-pair."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "That is why the **same restriction enzyme** is used on the donor DNA and on the vector: their sticky ends then match."
+        },
+        {
+          "type": "quick-check",
+          "q": "Another enzyme cuts the site AAGCTT between the two As on each strand. Which bases are left unpaired on each sticky end?",
+          "options": [
+            "AGCT",
+            "AAGC",
+            "TTCG"
+          ],
+          "answer": 0,
+          "right": "Right. After the cut, A | AGCTT leaves AGCT hanging, and the other strand does the same.",
+          "wrong": "Not quite. Write the site out, cut after the first A, and see which four bases have no partner."
+        }
+      ]
+    },
+    {
+      "heading": "Making the gene",
+      "stop": {
+        "emoji": "🏭",
+        "word": "From mRNA or scratch"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the two ways to make a gene instead of cutting it out."
+        },
+        {
+          "type": "subheading",
+          "text": "From mRNA"
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "sequence",
-            "alt": "The steps in making a recombinant plasmid and a transformed host.",
-            "prompt": "Put the steps of genetic engineering with a plasmid in order.",
-            "steps": [
-              "Obtain the gene and add a promoter and terminator",
-              "Cut the plasmid with the same restriction enzyme, to give matching sticky ends",
-              "Mix the gene and plasmid. Sticky ends base-pair and DNA ligase joins the sugar-phosphate backbones",
-              "Transform host cells with the recombinant plasmid",
-              "Identify transformed cells using a marker gene",
-              "Culture the transformed cells so they express the gene"
+            "kind": "trail",
+            "alt": "Making a gene from mRNA: take mRNA from a cell that makes the protein, reverse transcriptase makes single-stranded cDNA, DNA polymerase makes it double-stranded.",
+            "stops": [
+              {
+                "emoji": "🧫",
+                "label": "mRNA",
+                "word": "From busy cells"
+              },
+              {
+                "emoji": "↩️",
+                "label": "Reverse transcriptase",
+                "word": "Makes cDNA"
+              },
+              {
+                "emoji": "🧬",
+                "label": "DNA polymerase",
+                "word": "Second strand"
+              }
             ]
           }
         },
         {
           "type": "list",
           "items": [
-            "**Restriction endonucleases** cut the plasmid at the same sequence, so the cut ends are complementary to the gene's ends.",
-            "**DNA ligase** forms phosphodiester bonds to seal the gene into the plasmid, making recombinant DNA.",
-            "A **promoter** must be added to the gene, because the host's RNA polymerase needs it to start transcription. A terminator marks the end.",
-            "Host cells take up the plasmid when they are treated to make them permeable, for example with calcium ions and heat shock, or by electroporation, which uses an electric pulse.",
-            "Only a few cells take up the plasmid, so they have to be identified."
+            "Choose cells that make lots of the protein, such as plasma cells for an antibody. They hold lots of its **mRNA**.",
+            "**Reverse transcriptase** uses the mRNA as a template to make a single strand of **complementary DNA (cDNA)**.",
+            "**DNA polymerase** then builds the second strand, giving double-stranded DNA.",
+            "The mRNA has already been spliced, so the cDNA has **no introns**. Bacteria can't remove introns, so this matters."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Restriction enzymes cut, ligase joins, and the promoter lets the gene be expressed.",
-            "Host cells must be made to take up the recombinant plasmid."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Marker genes and gene editing",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Marker genes show which cells have taken up the gene and are expressing it."
+          "type": "subheading",
+          "text": "From nucleotides"
         },
         {
           "type": "list",
           "items": [
-            "The marker gene is placed in the vector next to the desired gene.",
-            "A gene for a **fluorescent product**, such as green fluorescent protein (GFP), makes transformed cells glow under UV light. This confirms the gene is expressed.",
-            "Antibiotic-resistance genes can also be used: only cells with the plasmid survive on a medium containing the antibiotic.",
-            "**Gene editing** is a form of genetic engineering. It inserts, deletes or replaces DNA at specific sites in the genome."
+            "Find the gene's base sequence, or the protein's amino acid sequence, in a **database**.",
+            "A **gene machine** joins nucleotides in that order, building short lengths that are then joined into the gene.",
+            "It needs no donor cells, has **no introns**, and the sequence can be changed or improved at will."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "A marker gene shows which cells carry the new gene.",
-            "Gene editing changes DNA at a chosen site."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort six statements by the way of getting a gene they describe.",
+            "prompt": "Which way of getting a gene is each one about?",
+            "groups": [
+              "Cut from DNA",
+              "Made from mRNA",
+              "Made from nucleotides"
+            ],
+            "items": [
+              {
+                "text": "Restriction enzymes find the gene's ends",
+                "group": 0
+              },
+              {
+                "text": "The gene may still contain introns",
+                "group": 0
+              },
+              {
+                "text": "Reverse transcriptase makes a single strand",
+                "group": 1
+              },
+              {
+                "text": "Starts in cells that make lots of the protein",
+                "group": 1
+              },
+              {
+                "text": "A gene machine joins nucleotides",
+                "group": 2
+              },
+              {
+                "text": "Needs only the sequence from a database",
+                "group": 2
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is mRNA taken from cells that make lots of the protein?",
+          "options": [
+            "They hold many copies of that protein's mRNA",
+            "Their DNA has no introns",
+            "They already contain reverse transcriptase"
+          ],
+          "answer": 0,
+          "right": "Right. A cell busy making the protein is transcribing its gene, so its mRNA is plentiful.",
+          "wrong": "Not quite. What does a cell make lots of when it is making lots of one protein?"
         }
       ]
     },
     {
-      "heading": "Making proteins for medicine",
+      "heading": "Into a vector",
+      "stop": {
+        "emoji": "⭕",
+        "word": "Cut, paste, seal"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Genetically modified organisms can produce human proteins for use as drugs. Microorganisms, animals and plants are all used."
+          "text": "This stop covers how the gene is joined into a plasmid, and what has to go in with it."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⭕",
+              "lead": "Plasmids:",
+              "text": "small rings of DNA in bacteria. They **replicate** inside the host, have a **restriction site** that can be cut open, and are easy to put back into bacteria."
+            },
+            {
+              "emoji": "🚦",
+              "lead": "A promoter:",
+              "text": "added in front of the gene. The host's **RNA polymerase** binds to it to start transcription. A bacterium won't recognise a human promoter, so its own kind must be added."
+            },
+            {
+              "emoji": "🛑",
+              "lead": "A terminator:",
+              "text": "added at the end, so transcription stops at the right place."
+            },
+            {
+              "emoji": "🏷️",
+              "lead": "A marker gene:",
+              "text": "goes in too, so cells that took up the plasmid can be found later."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put five steps for making a recombinant plasmid in order.",
+            "prompt": "Put the steps for making a recombinant plasmid in order.",
+            "steps": [
+              "Add a promoter and terminator to the gene",
+              "Cut the plasmid with the same restriction enzyme",
+              "Mix the gene and the cut plasmids",
+              "Sticky ends pair up by hydrogen bonds",
+              "DNA ligase seals the sugar–phosphate backbones"
+            ],
+            "free": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
         },
         {
           "type": "list",
           "items": [
-            "**Insulin** for diabetes is made by bacteria or yeast carrying the human gene.",
-            "**Factor VIII** is a blood-clotting protein, used to treat haemophilia.",
-            "**Adenosine deaminase** is used to treat a form of severe combined immunodeficiency (SCID).",
-            "Recombinant proteins are identical to human ones, so there is less chance of an immune reaction than with proteins from animals.",
-            "They can be made in large amounts, and are free from infectious agents that could be in donated human blood or tissue.",
-            "Production can be scaled up in fermenters, and it avoids the ethical objections to using animals."
+            "Complementary sticky ends **anneal**: their bases join by hydrogen bonds.",
+            "**DNA ligase** then forms **phosphodiester bonds** in condensation reactions, sealing the gene into the plasmid backbone.",
+            "The result is a **recombinant plasmid**."
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "GM organisms make human proteins such as insulin and factor VIII.",
-            "Recombinant proteins are safe, pure and made in quantity."
+            {
+              "wrong": "DNA ligase forms hydrogen bonds between the sticky ends.",
+              "right": "Sticky ends pair by hydrogen bonds; ligase forms phosphodiester bonds."
+            },
+            {
+              "wrong": "DNA polymerase joins the gene into the plasmid.",
+              "right": "DNA ligase joins it in. DNA polymerase builds new strands."
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What does the terminator added after the gene do?",
+          "options": [
+            "It stops transcription at the end of the gene",
+            "It stops translation at the stop codon",
+            "It stops the plasmid replicating"
+          ],
+          "answer": 0,
+          "right": "Right. RNA polymerase stops there, so the mRNA ends in the right place.",
+          "wrong": "Not quite. The promoter starts transcription. What ends it?"
+        }
+      ]
+    },
+    {
+      "heading": "Into the host",
+      "stop": {
+        "emoji": "🦠",
+        "word": "Find the winners"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how the plasmid gets into host cells, and how you find the few cells that took it up."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Transformation",
+              "meaning": "A host cell taking up a vector carrying new DNA."
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧊",
+              "lead": "Calcium ions and heat shock:",
+              "text": "cold calcium chloride, then a quick spell of heat, makes bacterial membranes more permeable."
+            },
+            {
+              "emoji": "⚡",
+              "lead": "Electroporation:",
+              "text": "a short **electric pulse** opens temporary pores in the membrane, and the plasmid slips in."
+            },
+            {
+              "emoji": "🎲",
+              "lead": "Low success:",
+              "text": "only a small fraction of cells take up a plasmid, and some plasmids closed up without the gene."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Marker genes"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "💊",
+              "lead": "Antibiotic resistance:",
+              "text": "grow the cells on agar containing that antibiotic. Only cells holding the plasmid survive."
+            },
+            {
+              "emoji": "🟢",
+              "lead": "Fluorescent product:",
+              "text": "a gene such as GFP. Cells that make it **glow under UV light**."
+            },
+            {
+              "emoji": "🔗",
+              "lead": "Proof of expression:",
+              "text": "put the marker gene under the **same promoter** as the gene you want. If the marker is expressed, the gene beside it is too."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The cells that pass are grown in a **fermenter**. They copy the gene every time they divide, and make the protein, which is then extracted and purified."
+        },
+        {
+          "type": "tip",
+          "text": "A marker gene is a **gene** carried in the vector, so the cell makes the marker itself. Staining cells with a fluorescent dye is not a marker gene."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why are bacteria given a short electric pulse after plasmids are added?",
+          "options": [
+            "It opens pores in the membrane so plasmids can enter",
+            "It joins the gene into the plasmid",
+            "It kills the cells that have no plasmid"
+          ],
+          "answer": 0,
+          "right": "Right. That is electroporation: the membrane briefly becomes permeable.",
+          "wrong": "Not quite. What stops a plasmid getting into a cell in the first place?"
+        }
+      ]
+    },
+    {
+      "heading": "Medicines from GM organisms",
+      "stop": {
+        "emoji": "💉",
+        "word": "Human proteins"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers the human proteins made this way, and why they are better than the alternatives."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🍬",
+              "lead": "Insulin:",
+              "text": "treats type 1 diabetes. Once taken from pigs and cattle; now made by GM bacteria or yeast."
+            },
+            {
+              "emoji": "🩸",
+              "lead": "Factor VIII:",
+              "text": "a clotting protein, given to people with **haemophilia**. Once taken only from donated blood plasma."
+            },
+            {
+              "emoji": "🛡️",
+              "lead": "Adenosine deaminase (ADA):",
+              "text": "an enzyme missing in one form of **SCID**, a severe immune disorder. Given by injection."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Why recombinant proteins"
+        },
+        {
+          "type": "list",
+          "items": [
+            "They are **identical to the human protein**, so they work well and rarely trigger an immune response.",
+            "**No risk of infection**: nothing comes from donated blood, which once passed on HIV and hepatitis through factor VIII.",
+            "They can be made in **large amounts**, all the time, at lower cost.",
+            "Fewer **ethical and religious objections** than proteins from slaughtered animals."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Three kinds of host"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🦠",
+              "lead": "Microorganisms:",
+              "text": "bacteria and yeast grown in fermenters."
+            },
+            {
+              "emoji": "🐐",
+              "lead": "Animals:",
+              "text": "the gene goes into an embryo, joined to a promoter that only works in the **mammary glands**. The protein is collected from the milk."
+            },
+            {
+              "emoji": "🌱",
+              "lead": "Plants:",
+              "text": "the protein builds up in leaves or seeds, and is extracted from them."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why did factor VIII from GM cells replace factor VIII purified from donated blood?",
+          "options": [
+            "It carries no risk of passing on a virus from a donor",
+            "It is a different, stronger protein",
+            "It works without being injected"
+          ],
+          "answer": 0,
+          "right": "Right. Nothing in it came from another person's blood.",
+          "wrong": "Not quite. What could donated blood carry besides the protein?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain the roles of restriction endonuclease and DNA ligase in making recombinant DNA.",
-      "a": "Restriction endonuclease cuts the plasmid and the gene at specific base sequences, leaving matching sticky ends. DNA ligase joins the sugar-phosphate backbones of the gene and plasmid to seal them together.",
-      "marks": 4
+      "q": "Give two features of a plasmid that make it useful as a vector.",
+      "a": "It replicates inside the host cell, so the gene is copied every time the cell divides. It has a site that a restriction enzyme can cut, and it can carry a marker gene.",
+      "marks": 2,
+      "points": [
+        "It **replicates** inside the host, so the gene is copied when the cell divides.",
+        "It has a **restriction site** to cut open, or it carries a **marker gene**."
+      ]
     },
     {
-      "q": "Explain why a promoter must be transferred with the gene into a bacterium.",
-      "a": "RNA polymerase in the host must bind to the promoter to start transcription. Without the promoter the gene would not be transcribed, so the protein would not be made.",
-      "marks": 2
+      "q": "Complementary sticky ends on a gene and a plasmid have paired up. Explain why DNA ligase is still needed.",
+      "a": "The sticky ends are held only by hydrogen bonds between bases. The sugar–phosphate backbone of each strand still has a gap. Ligase forms phosphodiester bonds to seal those gaps, so the gene is joined permanently.",
+      "marks": 2,
+      "points": [
+        "Paired sticky ends are held only by **hydrogen bonds**; the backbone still has gaps.",
+        "Ligase forms **phosphodiester bonds** that seal the **sugar–phosphate backbone**."
+      ]
     },
     {
-      "q": "Explain how a gene for a fluorescent protein can be used to show that a gene has been expressed.",
-      "a": "The fluorescent marker gene is transferred with the desired gene. Cells that express the transferred genes make the fluorescent protein, so they glow under UV light and can be identified.",
-      "marks": 3
+      "q": "Give two advantages of making a gene in a gene machine rather than from mRNA.",
+      "a": "No donor cells or mRNA are needed, only the sequence from a database. The sequence can be designed or changed, for example to alter an amino acid.",
+      "marks": 2,
+      "points": [
+        "No **donor cells** or mRNA needed: only the **sequence** from a database.",
+        "The sequence can be **designed or changed** at will."
+      ]
+    },
+    {
+      "q": "Bacteria are grown on agar containing an antibiotic, and the plasmid carries a gene for resistance to it. Some colonies grow but make none of the human protein. Suggest why.",
+      "a": "Those bacteria took up a plasmid that closed up without the human gene. It still carries the resistance gene, so they survive, but they have no gene for the protein.",
+      "marks": 2,
+      "points": [
+        "They took up a plasmid that **closed up without the gene**.",
+        "It still has the **resistance gene**, so they survive but cannot make the protein."
+      ]
     }
   ],
   "boards": {
@@ -171,35 +573,130 @@
         "AQA 3.8.4.1d",
         "AQA 3.8.4.1e"
       ],
+      "worked_example": {
+        "exemplar_id": "25a82cbb-63ee-4f20-a714-90565d901b05",
+        "source": "AQA jun 2018, Paper 2, Q08.5",
+        "question": "Soybeans contain a protein known as P34 that causes an allergic response in some people. Scientists have created transgenic soybeans that do not make P34. They used recombinant plasmids as vectors to transform soybean cells.\n\n**Describe the roles of two named types of enzymes used to insert DNA fragments into plasmids.**",
+        "marks": 2,
+        "think": [
+          "Name each enzyme: the question says named types.",
+          "One opens the plasmid. The other closes it with the fragment inside."
+        ],
+        "answer_points": [
+          "A **restriction endonuclease** cuts the plasmid.",
+          "**DNA ligase** joins the DNA fragment into the plasmid."
+        ],
+        "tip": "One mark each: give the enzyme's name and what it does to the plasmid or fragment."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Amplifying and the issues",
+          "stop": {
+            "emoji": "⚖️",
+            "word": "Copies and choices"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Amplifying DNA fragments"
+              "type": "paragraph",
+              "text": "This stop covers the two ways to make many copies of a fragment, and how to weigh up the issues the technology raises."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "**In vitro**: the polymerase chain reaction (PCR) copies fragments in a machine.",
-                "**In vivo**: transformed host cells are cultured, and copy the fragment each time the cells divide.",
-                "Promoter and terminator regions are added to the fragment so that it is expressed in the host."
+                {
+                  "emoji": "🧪",
+                  "lead": "In vitro, by PCR:",
+                  "text": "the fragment is copied in a machine by heating to 95 °C, cooling to about 55 °C and warming to 72 °C, again and again. Fast, and needs no living cells."
+                },
+                {
+                  "emoji": "🦠",
+                  "lead": "In vivo, by cloning in cells:",
+                  "text": "the fragment goes into a vector with a promoter, terminator and marker gene. Transformed host cells are cultured, and copy it each time they divide."
+                }
               ]
             },
             {
-              "type": "subheading",
-              "text": "Issues"
+              "type": "paragraph",
+              "text": "In vivo is slower, but the cells also **make the protein**, and the gene is cut and pasted precisely. The full PCR method is in the PCR note."
             },
             {
-              "type": "list",
+              "type": "subheading",
+              "text": "Weighing it up"
+            },
+            {
+              "type": "rows",
               "items": [
-                "You must be able to interpret information on recombinant DNA technology.",
-                "Evaluate ethical, financial and social issues of its use and ownership in agriculture, industry and medicine.",
-                "Balance the humanitarian benefits (for example food or medicine for poor countries) against opposition from environmentalists and anti-globalisation activists.",
-                "Relate recombinant DNA technology to gene therapy, where a working allele is delivered to a patient's cells.",
-                "You do not need to recall specific marker genes in a written paper."
+                {
+                  "emoji": "🌾",
+                  "lead": "Agriculture:",
+                  "text": "crops that resist pests or survive drought, against fears of genes spreading to wild plants."
+                },
+                {
+                  "emoji": "🏭",
+                  "lead": "Industry:",
+                  "text": "enzymes made cheaply in microorganisms, against worries about firms owning **patents** on organisms."
+                },
+                {
+                  "emoji": "💊",
+                  "lead": "Medicine:",
+                  "text": "safe human proteins and, later, **gene therapy**, where a working allele is put into a patient's cells."
+                },
+                {
+                  "emoji": "🌍",
+                  "lead": "Humanitarian versus opposition:",
+                  "text": "GM food and medicine could help poorer countries. **Environmentalists** fear harm to ecosystems; **anti-globalisation** activists fear large companies controlling seed and farmers."
+                }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "sort",
+                "alt": "Sort six points about recombinant DNA technology into arguments for and concerns.",
+                "prompt": "Is each point an argument for, or a concern?",
+                "groups": [
+                  "Argument for",
+                  "Concern"
+                ],
+                "items": [
+                  {
+                    "text": "Rice with extra vitamin A for poorer countries",
+                    "group": 0
+                  },
+                  {
+                    "text": "Human insulin with no animals used",
+                    "group": 0
+                  },
+                  {
+                    "text": "Crops that need less pesticide",
+                    "group": 0
+                  },
+                  {
+                    "text": "A company patents a seed farmers must rebuy",
+                    "group": 1
+                  },
+                  {
+                    "text": "A new gene spreads to wild relatives",
+                    "group": 1
+                  },
+                  {
+                    "text": "Poorer farmers can't afford the seed",
+                    "group": 1
+                  }
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "Why might an anti-globalisation campaigner oppose a GM crop that gives higher yields?",
+              "options": [
+                "A few large companies would control the seed farmers depend on",
+                "The crop's genetic code is not universal",
+                "The crop cannot be grown in fields"
+              ],
+              "answer": 0,
+              "right": "Right. The worry is about ownership and power, not the science.",
+              "wrong": "Not quite. Think about who owns the seed."
             }
           ]
         }
@@ -209,17 +706,71 @@
       "spec_codes": [
         "EDEX 8.17"
       ],
+      "worked_example": {
+        "exemplar_id": "f4e8cb82-5f92-4c4d-80a4-0992a6cadd96",
+        "source": "EDEXCEL jun 2018, Paper 3, Q7(e)",
+        "question": "Scientists used enzymes to genetically modify a harmless species of *Escherichia coli*.\n\n**Describe the functions of the enzymes used to genetically modify bacteria.**",
+        "marks": 4,
+        "think": [
+          "Which enzyme cuts, and what does it cut?",
+          "What shape are the cut ends left in?",
+          "Which enzyme joins, which bonds does it make, and what is the product called?"
+        ],
+        "answer_points": [
+          "**Restriction endonuclease** cuts the plasmid, or isolates the gene.",
+          "It leaves **sticky ends**.",
+          "**Ligase** joins the isolated gene into the plasmid.",
+          "Ligase forms **phosphodiester bonds** between nucleotides.",
+          "**Recombinant DNA**, or a recombinant plasmid, is produced."
+        ],
+        "tip": "Four marks from five points. Name the bonds ligase makes: phosphodiester bonds is a mark on its own."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Choosing a host",
+          "stop": {
+            "emoji": "🐐",
+            "word": "Bugs, beasts, plants"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop covers why a drug might be made in a microorganism, an animal or a plant."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Drugs can be produced using GM **microorganisms** (for example bacteria making insulin), **animals** and **plants**.",
-                "Animals and plants can be modified to secrete the drug in milk, eggs or plant tissue, from which it is purified.",
-                "Microorganisms grow quickly and cheaply in fermenters, and make large amounts of the product."
+                {
+                  "emoji": "🦠",
+                  "lead": "Microorganisms:",
+                  "text": "grow fast in fermenters, are cheap, and are easy to transform. But bacteria can't fold or modify some complex human proteins correctly."
+                },
+                {
+                  "emoji": "🐐",
+                  "lead": "Animals:",
+                  "text": "can make complex human proteins and modify them correctly. A promoter that works only in the mammary glands puts the protein in the **milk**, ready to collect."
+                },
+                {
+                  "emoji": "🌱",
+                  "lead": "Plants:",
+                  "text": "cheap to grow on a large scale with sunlight and water. The protein can be extracted from leaves, or eaten in the plant tissue."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Animal hosts raise **welfare** concerns, and GM plants grown outdoors could spread pollen. So the host is chosen to suit the protein."
+            },
+            {
+              "type": "quick-check",
+              "q": "A human protein only works once sugar groups have been added to it after translation. Which host is the better choice?",
+              "options": [
+                "A GM goat",
+                "A GM bacterium"
+              ],
+              "answer": 0,
+              "right": "Right. Animal cells can modify proteins after translation; bacteria often can't do it correctly.",
+              "wrong": "Not quite. Which kind of cell has the machinery to add to a protein after it is made?"
             }
           ]
         }
@@ -236,18 +787,77 @@
         "CAIE 19.1.7",
         "CAIE 19.2.1"
       ],
+      "worked_example": {
+        "exemplar_id": "4e99268f-ca98-456c-ac60-5212595d8a94",
+        "source": "CAMBRIDGE nov 2023, Paper 42, Q4(a)",
+        "question": "A marker gene can be used when a gene of interest is introduced into a plant by genetic engineering.\n\n**Describe and explain how the use of a marker gene coding for a fluorescent product can show that the introduced gene of interest is being expressed in plants.**",
+        "marks": 4,
+        "think": [
+          "Where does the marker gene go, and what does it share with the gene of interest?",
+          "If they share a promoter, what happens to both genes?",
+          "How do you see the marker's product, and what does seeing it tell you?"
+        ],
+        "answer_points": [
+          "The marker gene is added **with the gene of interest**.",
+          "Both use the **same promoter**.",
+          "So both genes are **transcribed together**, and both proteins are made.",
+          "Shine **UV light** on the plant to see the fluorescence.",
+          "Fluorescence shows the gene of interest is being **expressed**."
+        ],
+        "tip": "Four marks from several points. The same promoter is the key idea: it is what links the glow to the gene of interest."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Gene editing",
+          "stop": {
+            "emoji": "✏️",
+            "word": "Edit in place"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "This stop covers gene editing, a form of genetic engineering that changes DNA where it already sits."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Learn the exact definition: **recombinant DNA** is DNA formed by combining DNA from different sources.",
-                "Genes can be extracted from a donor, synthesised from the donor's mRNA, or synthesised chemically from nucleotides.",
-                "DNA polymerase makes the second strand of cDNA, and reverse transcriptase makes the first.",
-                "The advantages of recombinant human proteins (insulin, factor VIII, adenosine deaminase) are: exact human structure, fewer side effects, no risk of infection, ethical acceptability and large-scale production."
+                {
+                  "emoji": "📍",
+                  "lead": "What it is:",
+                  "text": "the **insertion, deletion or replacement** of DNA at a **specific site** in the genome."
+                },
+                {
+                  "emoji": "🧭",
+                  "lead": "How it finds the site:",
+                  "text": "in CRISPR–Cas9, a short **guide RNA** is complementary to the target sequence and leads the Cas9 enzyme there."
+                },
+                {
+                  "emoji": "✂️",
+                  "lead": "The cut:",
+                  "text": "Cas9 cuts both DNA strands at that one place."
+                },
+                {
+                  "emoji": "🩹",
+                  "lead": "The repair:",
+                  "text": "as the cell repairs the cut, bases may be lost, or a supplied DNA template can be copied in."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Unlike adding a gene in a plasmid, nothing need be carried in by a vector to stay, and the change lands exactly where it is aimed."
+            },
+            {
+              "type": "quick-check",
+              "q": "What decides where Cas9 cuts the DNA?",
+              "options": [
+                "A guide RNA with a sequence complementary to the target",
+                "A restriction site that every gene has",
+                "A promoter in front of the target gene"
+              ],
+              "answer": 0,
+              "right": "Right. The guide RNA base-pairs with the target and brings Cas9 to it.",
+              "wrong": "Not quite. What pairs with the target DNA by complementary bases?"
             }
           ]
         }
@@ -257,27 +867,29 @@
       "spec_codes": [
         "OCR 6.1.3f"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Describe the principles of genetic engineering: isolating a gene from one organism and placing it in another using a suitable vector.",
-                "The techniques include restriction enzymes, plasmids and DNA ligase to form recombinant DNA with the desired gene.",
-                "**Electroporation** uses a short electric pulse to make the cell membrane permeable so that the plasmid can enter."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "d07da560-f059-400e-8b8c-0759325f1761",
+        "source": "OCR jun 2017, Paper 2, Q21(d)",
+        "question": "Bacteria can be genetically modified to produce human insulin.\n\nInstead of isolating DNA that contains the insulin gene, mRNA that codes for insulin is extracted from human pancreas cells.\n\n**What needs to be done with the mRNA in order for the rest of the genetic modification to be completed?**",
+        "marks": 2,
+        "think": [
+          "Plasmids are DNA, so the mRNA must become DNA.",
+          "Which enzyme copies RNA into DNA?",
+          "What turns the single strand into a double strand?"
+        ],
+        "answer_points": [
+          "Make **cDNA**, complementary DNA, from the mRNA.",
+          "Using **reverse transcriptase**.",
+          "Then make it double-stranded with **DNA polymerase**."
+        ],
+        "tip": "Two marks from three points. Name reverse transcriptase: that is the step the question is testing."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
     "spec_point_ids": [
       "a8861253-6d5d-4505-9635-7c2bdb111fe8",
       "0b9fa89d-ba51-457e-99f5-0981e7c6c314",
@@ -295,8 +907,13 @@
       "76427d4f-d479-4c95-86b6-5b71954ee13c",
       "16419fa6-849b-4856-b06a-0d53d43bc8a4"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "25a82cbb-63ee-4f20-a714-90565d901b05",
+      "f4e8cb82-5f92-4c4d-80a4-0992a6cadd96",
+      "4e99268f-ca98-456c-ac60-5212595d8a94",
+      "d07da560-f059-400e-8b8c-0759325f1761"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }

@@ -3,306 +3,520 @@
   "concept_id": "aphys-041",
   "subject": "physics",
   "title": "Energy levels and line spectra",
-  "key_idea": "Electrons in an isolated atom can only have certain energies. When an electron drops to a lower level, the atom emits a photon with exactly the difference in energy. That is why atoms give line spectra, not a smooth rainbow.",
+  "key_idea": "An electron in an isolated atom can only have certain energies, called energy levels. When it drops between two levels, one photon carries away the difference: hf = E₁ − E₂. So each element gives its own set of sharp lines.",
   "sections": [
     {
-      "heading": "Excitation and ionisation",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An atom's electrons can only have certain fixed energies, called energy levels. The levels are discrete, so energies in between are not allowed."
+          "text": "Heat a gas or pass a current through it, and it glows with only a few sharp colours. Each element has its own set. The lines show that electrons in atoms have only certain energies, and they tell astronomers what stars are made of."
         },
+        {
+          "type": "analogy",
+          "text": "You can stand on the rungs of a ladder, but never between them. To climb, you need exactly enough energy to reach a higher rung. When you step down, you give out exactly the energy between the two rungs.",
+          "map": [
+            { "emoji": "🪜", "lead": "The rungs", "text": "are the **energy levels**. An electron can only be on one of them." },
+            { "emoji": "👣", "lead": "The bottom rung", "text": "is the **ground state**, the lowest energy." },
+            { "emoji": "🧗", "lead": "Climbing off the top", "text": "is **ionisation**: the electron leaves the atom." },
+            { "emoji": "💡", "lead": "Stepping down", "text": "gives out one **photon** with exactly the energy between the rungs." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Ground state",
-              "meaning": "The lowest energy level of an atom."
-            },
-            {
-              "term": "Excitation",
-              "meaning": "An electron moves to a higher energy level, taking energy from a photon or a collision."
-            },
-            {
-              "term": "Ionisation",
-              "meaning": "An electron gains enough energy to leave the atom completely."
-            }
+            { "term": "Energy level", "meaning": "One of the fixed energies an electron in an atom is allowed to have." },
+            { "term": "Ground state", "meaning": "The lowest energy level of the atom." },
+            { "term": "Excitation", "meaning": "An electron moves up to a higher energy level." },
+            { "term": "De-excitation", "meaning": "An electron drops to a lower level and the atom emits a photon." },
+            { "term": "Ionisation", "meaning": "An electron gains enough energy to leave the atom completely." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Energy levels have negative values. Zero is the energy of a free electron at rest, outside the atom.",
-            "The more negative the level, the more tightly bound the electron.",
-            "Ionisation energy is the energy needed to take an electron from the ground state to zero energy.",
-            "Energy levels are quoted in joules or in eV. Convert with 1 eV = 1.60 × 10⁻¹⁹ J."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "An electron colliding with an atom can excite or ionise it if it has enough kinetic energy. A photon must have exactly the right energy to excite an electron."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Electron energies in an atom are discrete.",
-            "Levels are negative; ionisation reaches zero."
-          ]
+          "type": "quick-check",
+          "q": "Why does a glowing gas give only certain colours?",
+          "options": [
+            "Its electrons can only drop between fixed energy levels",
+            "The gas filters out the other colours",
+            "Its atoms are too cold to make the rest"
+          ],
+          "answer": 0,
+          "right": "Right. Only certain energy gaps exist, so only certain photon energies, and so certain colours.",
+          "wrong": "Not quite. Think about the rungs of the ladder."
         }
       ]
     },
     {
-      "heading": "Transitions and photons",
+      "heading": "Energy levels",
+      "stop": { "emoji": "🪜", "word": "Rungs below zero" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "When an electron falls from a higher level E₁ to a lower level E₂, the atom emits one photon. The photon carries away the difference in energy."
+          "text": "In an isolated gas atom, far from its neighbours, an electron's energy is **quantised**: it can take only certain discrete values."
         },
         {
-          "type": "equation",
-          "label": "Photon from a transition",
-          "formula": "hf = E₁ − E₂ = ΔE",
-          "arrows": [
-            {
-              "point": "h",
-              "label": "Planck constant (J s)"
-            },
-            {
-              "point": "f",
-              "label": "Frequency of the photon (Hz)"
-            },
-            {
-              "point": "E₁",
-              "label": "Upper energy level (J)"
-            },
-            {
-              "point": "E₂",
-              "label": "Lower energy level (J)"
-            }
+          "type": "rows",
+          "items": [
+            { "emoji": "0️⃣", "lead": "Zero:", "text": "the energy of an electron that has just escaped the atom, at rest." },
+            { "emoji": "➖", "lead": "Bound levels are negative:", "text": "a bound electron has less energy than a free one. You must give it energy to free it." },
+            { "emoji": "⬇️", "lead": "More negative is lower:", "text": "the ground state is the most negative level, and the most tightly bound." }
           ]
         },
+        { "type": "subheading", "text": "Reading a level diagram" },
         {
-          "type": "equation",
-          "label": "Wavelength form",
-          "formula": "hc/λ = ΔE",
-          "arrows": [
-            {
-              "point": "c",
-              "label": "Speed of light (m/s)"
-            },
-            {
-              "point": "λ",
-              "label": "Wavelength (m)"
-            }
+          "type": "paragraph",
+          "text": "An energy level diagram draws each level as a horizontal line, with the highest at the top. Here are the levels of a made-up atom X, which the rest of this note uses."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🆓", "lead": "Free electron:", "text": "0 eV" },
+            { "emoji": "4️⃣", "lead": "n = 4:", "text": "−1.2 eV" },
+            { "emoji": "3️⃣", "lead": "n = 3:", "text": "−2.4 eV" },
+            { "emoji": "2️⃣", "lead": "n = 2:", "text": "−4.8 eV" },
+            { "emoji": "1️⃣", "lead": "n = 1, ground state:", "text": "−12.0 eV" }
           ]
         },
         {
           "type": "list",
           "items": [
-            "A bigger energy gap gives a higher frequency and a shorter wavelength.",
-            "Absorption is the reverse: a photon is absorbed only if hf equals the gap between two levels.",
-            "Photons whose energy matches no gap (and is below the ionisation energy) pass through without being absorbed."
+            "The **ionisation energy** is the energy to take an electron from the ground state to zero: 12.0 eV for atom X.",
+            "Levels may be given in eV or J. 1 eV = 1.60 × 10⁻¹⁹ J, so −12.0 eV is −1.92 × 10⁻¹⁸ J.",
+            "The levels get closer together towards the top."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Atom X's energy levels, with A marking ionisation",
+            "alt": "Energy levels of an atom drawn to scale, lowest first: n = 1 (−12 eV), n = 2 (−4.8 eV), n = 3 (−2.4 eV), n = 4 (−1.2 eV), level 5 from the bottom (0 eV). Arrows: A up from n = 1 to level 5 from the bottom.",
+            "brief": {
+              "kind": "energy-levels",
+              "levels": [
+                {
+                  "name": "n = 1",
+                  "energy": -12
+                },
+                {
+                  "name": "n = 2",
+                  "energy": -4.8
+                },
+                {
+                  "name": "n = 3",
+                  "energy": -2.4
+                },
+                {
+                  "name": "n = 4",
+                  "energy": -1.2
+                },
+                {
+                  "name": "",
+                  "energy": 0
+                }
+              ],
+              "transitions": [
+                {
+                  "from": 0,
+                  "to": 4,
+                  "letter": "A"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "An electron in atom X is in the n = 3 level. How much energy does it need to escape?",
+          "options": ["2.4 eV", "9.6 eV", "12.0 eV"],
+          "answer": 0,
+          "right": "Right. From −2.4 eV up to 0 eV is 2.4 eV.",
+          "wrong": "Not quite. Escaping means reaching 0 eV. How far up is that from n = 3?"
+        }
+      ]
+    },
+    {
+      "heading": "Excitation and ionisation",
+      "stop": { "emoji": "💥", "word": "Collisions and photons" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An electron in an atom can be lifted to a higher level in two ways. They follow different rules."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🎱", "lead": "A colliding electron", "text": "can hand over **part** of its kinetic energy. It only needs at least the gap. It carries on with whatever is left." },
+            { "emoji": "📦", "lead": "A photon", "text": "is absorbed **whole or not at all**. Its energy must **exactly** equal a gap, unless it has enough to ionise the atom." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "An electron accelerated from rest through a p.d. of V volts gains V electronvolts of kinetic energy, because the work done on it is eV."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "An electron is accelerated from rest through **10.0 V** and hits an atom X in its ground state. What can it do?",
+            "Its kinetic energy is 10.0 eV = 10.0 × 1.60 × 10⁻¹⁹ = 1.60 × 10⁻¹⁸ J",
+            "Its speed: v² = (2 × 1.60 × 10⁻¹⁸) ÷ (9.11 × 10⁻³¹) = 3.513 × 10¹², so v = 1.87 × 10⁶ m s⁻¹",
+            "To n = 2 needs −4.8 − (−12.0) = 7.2 eV, and to n = 3 needs −2.4 − (−12.0) = 9.6 eV. Both are possible.",
+            "To n = 4 needs 10.8 eV and ionising needs 12.0 eV. Neither is possible.",
+            "If it excites n = 3, it leaves with 10.0 − 9.6 = **0.4 eV**"
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "A colliding electron must have exactly the gap", "right": "It needs at least the gap; it keeps the rest" },
+            { "wrong": "A photon can give up part of its energy", "right": "A photon is absorbed whole, so it must match a gap" },
+            { "wrong": "Ionisation energy is the energy of the top level", "right": "It is the gap from the ground state to zero" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A photon of 9.0 eV meets atom X in its ground state. What happens?",
+          "options": [
+            "It lifts the electron to n = 2 and keeps 1.8 eV",
+            "It passes through, because 9.0 eV matches no gap",
+            "It ionises the atom"
+          ],
+          "answer": 1,
+          "right": "Right. A photon can't be partly absorbed, and 9.0 eV is neither 7.2 eV, 9.6 eV nor 10.8 eV.",
+          "wrong": "Not quite. A photon is absorbed whole or not at all."
+        }
+      ]
+    },
+    {
+      "heading": "Photons from jumps",
+      "stop": { "emoji": "🌈", "word": "One drop, one photon" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An excited electron soon drops back down. Each drop emits one photon, carrying away the exact energy difference, ΔE, between the two levels."
+        },
+        {
+          "type": "equation",
+          "label": "Photon from a transition",
+          "formula": "hf = E₁ − E₂",
+          "arrows": [
+            { "point": "f", "label": "Photon frequency (Hz)" },
+            { "point": "E₁", "label": "Higher level (J)" },
+            { "point": "E₂", "label": "Lower level (J)" }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "In terms of wavelength",
+          "formula": "hc ÷ λ = ΔE"
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📏", "lead": "Bigger gap:", "text": "higher frequency, shorter wavelength." },
+            { "emoji": "🔁", "lead": "Absorption:", "text": "the same equation run backwards. A photon is absorbed only if hf equals a gap." },
+            { "emoji": "🔢", "lead": "Counting lines:", "text": "with N levels there are N(N − 1) ÷ 2 possible drops. Atom X's four levels give 4 × 3 ÷ 2 = 6 lines." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Find the wavelength of the photon when an electron in atom X drops from n = 3 to n = 2.",
+            "ΔE = −2.4 − (−4.8) = 2.4 eV",
+            "ΔE = 2.4 × 1.60 × 10⁻¹⁹ = 3.84 × 10⁻¹⁹ J",
+            "f = ΔE ÷ h = (3.84 × 10⁻¹⁹) ÷ (6.63 × 10⁻³⁴) = 5.792 × 10¹⁴ Hz",
+            "λ = c ÷ f = (3.00 × 10⁸) ÷ (5.792 × 10¹⁴) = 5.180 × 10⁻⁷ m = **518 nm**, green light"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "A slider for hydrogen energy level transitions. Choose a transition and read the photon energy, frequency and wavelength.",
+            "alt": "Pick one of the six drops between atom X's four energy levels and read the photon's energy, frequency and wavelength. Bigger drops give higher frequencies and shorter wavelengths.",
             "inputs": [
               {
                 "id": "d",
-                "label": "Transition",
+                "label": "Drop in atom X",
                 "choices": [
-                  {
-                    "label": "n = 3 to n = 2",
-                    "value": 1.89
-                  },
-                  {
-                    "label": "n = 4 to n = 2",
-                    "value": 2.55
-                  },
-                  {
-                    "label": "n = 5 to n = 2",
-                    "value": 2.86
-                  },
-                  {
-                    "label": "n = 2 to n = 1",
-                    "value": 10.2
-                  },
-                  {
-                    "label": "n = 3 to n = 1",
-                    "value": 12.09
-                  }
+                  { "label": "n = 4 to n = 3", "value": 1.2 },
+                  { "label": "n = 3 to n = 2", "value": 2.4 },
+                  { "label": "n = 4 to n = 2", "value": 3.6 },
+                  { "label": "n = 2 to n = 1", "value": 7.2 },
+                  { "label": "n = 3 to n = 1", "value": 9.6 },
+                  { "label": "n = 4 to n = 1", "value": 10.8 }
                 ]
               }
             ],
             "outputs": [
-              {
-                "label": "Photon energy",
-                "unit": "eV",
-                "formula": "d",
-                "decimals": 2,
-                "bar": true
-              },
-              {
-                "label": "Frequency",
-                "unit": "× 10¹⁴ Hz",
-                "formula": "d * 2.413",
-                "decimals": 1
-              },
-              {
-                "label": "Wavelength",
-                "unit": "nm",
-                "formula": "1240 / d",
-                "decimals": 0
-              }
+              { "label": "Photon energy", "unit": "eV", "formula": "d", "decimals": 1, "bar": true },
+              { "label": "Frequency", "unit": "× 10¹⁴ Hz", "formula": "d * 16 / 6.63", "decimals": 2 },
+              { "label": "Wavelength", "unit": "nm", "formula": "1243.125 / d", "decimals": 0 }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Photon energy equals the difference between two levels: hf = E₁ − E₂.",
-            "Only certain photon energies are possible, so only certain frequencies."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "A practice calculation. Given the energy gap between two levels in eV, find the wavelength of the photon emitted.",
+            "question": "An electron drops between two levels {d} eV apart. Calculate the wavelength of the photon emitted, in nm. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, e = 1.60 × 10⁻¹⁹ C)",
+            "variables": [{ "id": "d", "min": 1.5, "max": 4, "step": 0.1 }],
+            "answer": { "formula": "1243.125 / d", "unit": "nm", "decimals": 0 },
+            "working": [
+              "ΔE = {d} × 1.60 × 10⁻¹⁹ J",
+              "λ = hc ÷ ΔE = (1.989 × 10⁻²⁵) ÷ ΔE",
+              "λ = {answer} nm"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Which drop in atom X gives the longest wavelength?",
+          "options": ["n = 4 to n = 3", "n = 2 to n = 1", "n = 4 to n = 1"],
+          "answer": 0,
+          "right": "Right. It is the smallest gap, 1.2 eV, so the lowest-energy photon and the longest wavelength.",
+          "wrong": "Not quite. Longest wavelength means the least energy. Which gap is smallest?"
         }
       ]
     },
     {
-      "heading": "Types of spectrum",
+      "heading": "Three kinds of spectrum",
+      "stop": { "emoji": "🔭", "word": "Bright lines, dark lines" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A spectrum shows the wavelengths present in light. There are three kinds."
+          "text": "Spread light out with a diffraction grating or a prism and you see its spectrum. There are three kinds."
         },
         {
-          "type": "table",
-          "columns": ["Spectrum", "Appearance", "How it forms"],
-          "rows": [
-            [
-              "Continuous",
-              "A smooth band of all colours",
-              "Hot solid, liquid or dense gas emits all wavelengths"
-            ],
-            [
-              "Emission line",
-              "Bright coloured lines on a dark background",
-              "A hot, low-pressure gas emits photons as electrons fall between levels"
-            ],
-            [
-              "Absorption line",
-              "Dark lines across a continuous spectrum",
-              "Cool gas in front of a continuous source absorbs photons that match its energy gaps"
-            ]
+          "type": "rows",
+          "items": [
+            { "emoji": "🌈", "lead": "Continuous:", "text": "every wavelength, a smooth band of colour. A hot solid, a liquid or a dense gas gives it." },
+            { "emoji": "✨", "lead": "Emission line:", "text": "bright lines on a dark background. A hot, low-pressure gas gives it, as excited electrons drop down." },
+            { "emoji": "🌑", "lead": "Absorption line:", "text": "dark lines across a continuous spectrum. Cooler gas in front of a hot source gives it." }
           ]
+        },
+        { "type": "subheading", "text": "How the dark lines form" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How an absorption line forms: white light enters cooler gas, photons matching a gap are absorbed, electrons are excited, they de-excite and re-emit in all directions, and a dark line is left at that wavelength.",
+            "stops": [
+              { "emoji": "🔦", "label": "White light", "word": "All wavelengths" },
+              { "emoji": "☁️", "label": "Cooler gas", "word": "Matching photons absorbed" },
+              { "emoji": "⬆️", "label": "Excitation", "word": "Electrons jump up" },
+              { "emoji": "🎆", "label": "Re-emission", "word": "Every direction" },
+              { "emoji": "🌑", "label": "Dark line", "word": "Few reach you" }
+            ]
+          }
         },
         {
           "type": "list",
           "items": [
-            "The dark lines in an absorption spectrum are at the same wavelengths as the bright lines in the emission spectrum of the same gas.",
-            "Each element has its own pattern of lines, because each has its own energy levels. Line spectra are evidence for discrete energy levels.",
-            "The lines in light from a star identify the elements in its atmosphere."
+            "Only photons whose energy **equals a gap** are absorbed, so only certain wavelengths go missing.",
+            "The excited atoms re-emit, but in **all directions**, so few of those photons carry on towards you. The line stays dark.",
+            "An element's dark lines sit at **the same wavelengths** as its bright emission lines."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "A line spectrum is evidence for discrete energy levels.",
-            "Absorption lines match the emission lines of the same element."
-          ]
+          "type": "paragraph",
+          "text": "Each element has its own levels, so its own pattern of lines, like a fingerprint. The dark lines in starlight come from the star's cooler outer gas, so they show which elements are there."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each source by the kind of spectrum it gives: continuous, emission line or absorption line.",
+            "prompt": "Which spectrum does each give?",
+            "groups": ["Continuous", "Emission line", "Absorption line"],
+            "items": [
+              { "text": "A glowing hot filament lamp", "group": 0 },
+              { "text": "Molten iron", "group": 0 },
+              { "text": "A low-pressure sodium street lamp", "group": 1 },
+              { "text": "A tube of neon with a current through it", "group": 1 },
+              { "text": "White light after passing through cool hydrogen", "group": 2 },
+              { "text": "A star seen through its own cooler outer gas", "group": 2 }
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "When you explain dark lines, say the absorbed energy is re-emitted in all directions. Mark schemes credit that point."
+        },
+        {
+          "type": "quick-check",
+          "q": "A gas's emission spectrum has a bright line at 518 nm. Where would its absorption spectrum show a dark line?",
+          "options": ["At 518 nm", "At a longer wavelength", "Nowhere: absorption lines don't match"],
+          "answer": 0,
+          "right": "Right. The same gap absorbs and emits the same photon energy, so the same wavelength.",
+          "wrong": "Not quite. Absorption and emission use the same pair of levels."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State what is meant by an excited atom.",
-      "a": "An atom in which an electron is in a higher energy level than the ground state.",
-      "marks": 1
+      "q": "State what is meant by the ground state of an atom.",
+      "a": "The lowest energy level an electron in the atom can occupy.",
+      "marks": 1,
+      "points": ["The **lowest energy level** of the atom"]
     },
     {
-      "q": "An electron falls from an energy level of −1.5 eV to one of −3.4 eV. Calculate the wavelength of the photon emitted. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m/s, e = 1.60 × 10⁻¹⁹ C)",
-      "a": "ΔE = 1.9 eV = 1.9 × 1.60 × 10⁻¹⁹ = 3.04 × 10⁻¹⁹ J. λ = hc/ΔE = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ ÷ 3.04 × 10⁻¹⁹ = 6.5 × 10⁻⁷ m.",
-      "marks": 3
+      "q": "An atom has levels at −6.0 eV and −2.2 eV. Calculate the wavelength of the photon emitted when an electron drops between them, and name the region of the spectrum.",
+      "a": "ΔE = 3.8 eV = 3.8 × 1.60 × 10⁻¹⁹ = 6.08 × 10⁻¹⁹ J. λ = hc ÷ ΔE = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (6.08 × 10⁻¹⁹) = 3.27 × 10⁻⁷ m, which is ultraviolet.",
+      "marks": 3,
+      "points": ["ΔE = 3.8 eV = 6.08 × 10⁻¹⁹ J", "λ = hc ÷ ΔE = **3.27 × 10⁻⁷ m**", "**Ultraviolet**"]
     },
     {
-      "q": "Explain why an absorption spectrum has dark lines.",
-      "a": "Atoms in a cool gas absorb photons whose energy equals the gap between two of their levels. Those wavelengths are removed from the continuous spectrum, leaving dark lines.",
-      "marks": 3
+      "q": "An electron in atom X (levels −12.0, −4.8, −2.4 and −1.2 eV) is excited to n = 4. It returns to the ground state, in one drop or in several. List every photon energy it could emit.",
+      "a": "It can drop straight down or in steps, so any pair of levels can give a photon: 1.2, 2.4, 3.6, 7.2, 9.6 and 10.8 eV.",
+      "marks": 2,
+      "points": ["It can return in **steps**, so a drop between **any two levels** is possible", "**1.2, 2.4, 3.6, 7.2, 9.6 and 10.8 eV**"]
+    },
+    {
+      "q": "An electron with 8.0 eV of kinetic energy hits atom X (levels −12.0, −4.8, −2.4 and −1.2 eV) in its ground state. Explain whether it can excite the atom, and state its kinetic energy afterwards if it does.",
+      "a": "Yes. Reaching n = 2 needs 7.2 eV, which is less than 8.0 eV. A colliding electron can give up part of its energy, so it leaves with 8.0 − 7.2 = 0.8 eV.",
+      "marks": 2,
+      "points": ["Gap to n = 2 is 7.2 eV, less than 8.0 eV, so it **can** excite it (only to n = 2)", "Electron leaves with **0.8 eV**"]
+    },
+    {
+      "q": "Explain why the light given out by atom X forms separate lines rather than a smooth band of colour.",
+      "a": "The electron in atom X can only be in discrete energy levels. When it drops, it emits one photon whose energy equals the gap between two levels. Only certain gaps exist, and E = hf, so only certain frequencies are emitted.",
+      "marks": 3,
+      "points": ["Electrons have **discrete energy levels**", "Photon energy **equals the difference** between two levels", "Only certain gaps, and **E = hf**, so only certain frequencies"]
+    },
+    {
+      "q": "Describe how an emission line spectrum and an absorption line spectrum of the same element look different.",
+      "a": "The emission spectrum is bright lines on a dark background. The absorption spectrum is dark lines on a continuous spectrum, at the same wavelengths.",
+      "marks": 2,
+      "points": ["Emission: **bright lines** on a dark background", "Absorption: **dark lines** on a continuous spectrum, at the same wavelengths"]
     }
   ],
   "boards": {
     "aqa_alevel": {
       "spec_codes": ["AQA 3.2.2.2", "AQA 3.2.2.3"],
+      "worked_example": {
+        "exemplar_id": "e1783d71-1abb-4ea3-93ff-9a9663e2a933",
+        "source": "AQA jun 2022, Paper 1, Q01.5",
+        "question": "**Explain, with reference to the processes within an atom, the difference between an emission spectrum and an absorption spectrum.**",
+        "marks": 3,
+        "think": [
+          "Say what carries the energy in and out of the atom.",
+          "For absorption: which way does the atom move between levels?",
+          "For emission: which way does it move?"
+        ],
+        "answer_points": [
+          "A **photon** carries the energy in or out",
+          "Absorption: the atom absorbs a photon and is **excited** to a higher energy level",
+          "Emission: the atom **de-excites** to a lower energy level and emits a photon"
+        ],
+        "tip": "Don't say the transitions only go to or from the ground state. The scheme takes a mark off for that."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "The fluorescent tube",
+          "stop": { "emoji": "🏮", "word": "Ultraviolet to visible" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A fluorescent tube shows ionisation and excitation at work."
+              "text": "A fluorescent tube uses both ionisation and excitation to make light."
             },
             {
               "type": "steps",
               "items": [
-                {
-                  "lead": "Electrons",
-                  "text": "A high voltage accelerates electrons through mercury vapour in the tube."
-                },
-                {
-                  "lead": "Excitation",
-                  "text": "Colliding electrons excite mercury atoms."
-                },
-                {
-                  "lead": "De-excitation",
-                  "text": "The atoms fall back and emit ultraviolet photons."
-                },
-                {
-                  "lead": "Coating",
-                  "text": "A fluorescent coating on the tube absorbs the ultraviolet and re-emits visible light."
-                }
+                { "lead": "Accelerate", "text": "A high p.d. across the tube accelerates free electrons through mercury vapour at low pressure." },
+                { "lead": "Collide", "text": "The electrons hit mercury atoms. Some collisions **ionise** atoms, freeing more electrons. Others **excite** them.", "why": "Ionisation keeps a supply of charge carriers, so the tube keeps conducting." },
+                { "lead": "De-excite", "text": "The excited mercury atoms drop back and emit photons, mostly ultraviolet.", "why": "Mercury's energy gaps are large, so the photons are high energy." },
+                { "lead": "Convert", "text": "The coating on the inside of the glass absorbs the ultraviolet. Its own atoms are excited, then drop in several smaller steps, each emitting a visible photon." }
               ]
             },
             {
-              "type": "list",
-              "items": [
-                "Some collisions ionise the mercury atoms, which keeps the tube conducting.",
-                "Without the coating the tube would give out mostly ultraviolet."
-              ]
-            },
-            {
-              "type": "key-points",
-              "items": [
-                "Collisions excite and ionise the gas.",
-                "The coating turns ultraviolet into visible light."
-              ]
+              "type": "quick-check",
+              "q": "Why does the coating give out visible light rather than ultraviolet?",
+              "options": [
+                "Its electrons drop back in smaller steps, so each photon has less energy",
+                "The glass slows the ultraviolet down",
+                "It absorbs the visible light and lets the ultraviolet through"
+              ],
+              "answer": 0,
+              "right": "Right. Several small drops give several lower-energy photons, which are visible.",
+              "wrong": "Not quite. Think about the size of each energy drop."
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 5.96"]
+      "spec_codes": ["EDEX 5.96"],
+      "worked_example": {
+        "exemplar_id": "6de3345f-5f1e-4997-9fc3-9018e5ba6c88",
+        "source": "EDEXCEL jun 2024, Paper 2, Q18(b)",
+        "question": "Some energy levels of a hydrogen atom are:\n\nn = 5: −0.54 eV\nn = 4: −0.85 eV\nn = 3: −1.51 eV\nn = 2: −3.40 eV\nn = 1: −13.6 eV\n\nThe absorption spectrum for hydrogen includes a set of lines that all derive from transitions involving the n = 2 energy level. One of these lines is known as the hydrogen-alpha line.\n\nwavelength of hydrogen-alpha line = 656.46 nm\n\n**Deduce the transition involved in the formation of the hydrogen-alpha line.**",
+        "marks": 4,
+        "think": [
+          "Turn the wavelength into a frequency with c = fλ.",
+          "Use ΔE = hf, then convert to eV to compare with the levels.",
+          "Add ΔE to −3.40 eV and see which level you land on."
+        ],
+        "answer_points": [
+          "f = c ÷ λ = (3.00 × 10⁸) ÷ (656.46 × 10⁻⁹) = 4.57 × 10¹⁴ Hz",
+          "ΔE = hf = 6.63 × 10⁻³⁴ × 4.57 × 10¹⁴ = 3.03 × 10⁻¹⁹ J",
+          "ΔE = (3.03 × 10⁻¹⁹) ÷ (1.60 × 10⁻¹⁹) = 1.89 eV",
+          "−3.40 + 1.89 = −1.51 eV, so the transition is between **n = 2 and n = 3**"
+        ],
+        "tip": "The last mark needs both the 1.89 eV and the named levels. Show the sum that lands on −1.51 eV."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 22.4.1", "CAIE 22.4.2", "CAIE 22.4.3"]
+      "spec_codes": ["CAIE 22.4.1", "CAIE 22.4.2", "CAIE 22.4.3"],
+      "worked_example": {
+        "exemplar_id": "3e1323f2-dd5e-46d4-a3c0-ea496f11f172",
+        "source": "CAMBRIDGE mar 2023, Paper 42, Q7(a)",
+        "question": "A beam of white light passes through a cloud of cool gas. The spectrum of the transmitted light is viewed and contains a number of dark lines.\n\n**Explain why these dark lines occur.**",
+        "marks": 4,
+        "think": [
+          "What happens to a photon that an electron in the gas absorbs?",
+          "Which photons can be absorbed?",
+          "Why don't the re-emitted photons fill the line back in?"
+        ],
+        "answer_points": [
+          "A photon is absorbed by an electron, which is **excited**",
+          "The photon's energy **equals the difference** between two energy levels",
+          "That photon energy corresponds to a **single frequency** (wavelength)",
+          "The electron de-excites and emits a photon **in any direction**, so few continue in the beam"
+        ],
+        "tip": "Four separate ideas each earn a mark. Include the last one: the electron re-emits a photon in any direction."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": [
-        "OCR 5.5.2a",
-        "OCR 5.5.2b",
-        "OCR 5.5.2c",
-        "OCR 5.5.2d",
-        "OCR 5.5.2e",
-        "OCR 5.5.2f"
-      ]
+      "spec_codes": ["OCR 5.5.2a", "OCR 5.5.2b", "OCR 5.5.2c", "OCR 5.5.2d", "OCR 5.5.2e", "OCR 5.5.2f"],
+      "worked_example": {
+        "exemplar_id": "2dee4168-9376-40bf-b673-40e01d6230b1",
+        "source": "OCR nov 2021, Paper 1, Q23(b)(v)",
+        "question": "The light from each star in a triple-star system, passing through a diffraction grating, shows an absorption line spectrum.\n\n**Explain how a specific absorption line is produced in this type of spectrum in terms of photons and electrons.**",
+        "marks": 3,
+        "think": [
+          "Start with the light the star gives out, then the gas it passes through.",
+          "Say what an electron does when it absorbs a photon.",
+          "Say which photons can be absorbed."
+        ],
+        "answer_points": [
+          "Photons in a **continuous spectrum** pass through the star's cooler outer gas",
+          "A photon is **absorbed by an electron**, which moves to a higher energy level",
+          "This happens only if the photon's energy **matches the gap** between two levels; the energy is re-emitted in all directions"
+        ],
+        "tip": "Any three of the scheme's points earn the marks, so name photons and electrons in separate, clear steps."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-08",
     "spec_point_ids": [
       "b0c09844-ea3c-4543-833b-91cdc9b18c83",
       "96b94854-ea58-4297-8b47-81efd0e38265",
@@ -317,8 +531,11 @@
       "c349d345-28bd-4ad8-a685-6c364e826e28",
       "8d6c07a8-7670-4892-a8cc-3dd2f2707672"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "e1783d71-1abb-4ea3-93ff-9a9663e2a933",
+      "6de3345f-5f1e-4997-9fc3-9018e5ba6c88",
+      "3e1323f2-dd5e-46d4-a3c0-ea496f11f172",
+      "2dee4168-9376-40bf-b673-40e01d6230b1"
+    ]
   }
 }

@@ -3,40 +3,77 @@
   "concept_id": "aphys-024",
   "subject": "physics",
   "title": "Resistance and I-V characteristics",
-  "key_idea": "Resistance is potential difference divided by current, R = V / I. Ohm's law says the current in a metal at constant temperature is directly proportional to the p.d. An I-V graph shows how a component behaves, and only a straight line through the origin means a constant resistance.",
+  "key_idea": "Resistance is potential difference divided by current, R = V ÷ I. Ohm's law says that for a conductor at constant temperature the current is directly proportional to the p.d. An I–V graph shows how a component behaves: only a straight line through the origin means constant resistance.",
   "sections": [
     {
-      "heading": "Resistance and Ohm's law",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Resistance measures how hard it is to push current through a component. It is defined for every component, whether or not it obeys Ohm's law."
+          "text": "Every component resists the current through it. This note is about measuring that resistance, and about the graphs that show how it changes for resistors, lamps, diodes and thermistors."
+        },
+        {
+          "type": "paragraph",
+          "text": "Exam questions ask you to sketch these graphs, read them, and explain their shapes."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Resistance",
-              "meaning": "The potential difference across a component divided by the current in it."
+              "meaning": "The p.d. across a component divided by the current through it."
             },
             {
               "term": "Ohm (Ω)",
-              "meaning": "The unit of resistance. One ohm is one volt per ampere."
+              "meaning": "The unit of resistance: one volt per ampere."
             },
             {
-              "term": "Ohm's law",
-              "meaning": "For a metallic conductor at constant temperature, the current is directly proportional to the potential difference across it."
+              "term": "I–V characteristic",
+              "meaning": "A graph of current against p.d. for one component."
             },
             {
               "term": "Ohmic conductor",
-              "meaning": "A conductor that obeys Ohm's law, so its resistance is constant."
+              "meaning": "A conductor that obeys Ohm's law, so its resistance stays constant."
             }
           ]
         },
         {
+          "type": "quick-check",
+          "q": "A component has 6.0 V across it and 2.0 A through it. What is its resistance?",
+          "options": [
+            "3.0 Ω",
+            "12 Ω",
+            "0.33 Ω"
+          ],
+          "answer": 0,
+          "right": "Right. R = V ÷ I = 6.0 ÷ 2.0 = 3.0 Ω.",
+          "wrong": "Not quite. Resistance is p.d. divided by current."
+        }
+      ]
+    },
+    {
+      "heading": "Working out resistance",
+      "stop": {
+        "emoji": "🧱",
+        "word": "Volts per amp"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop gives you the equation and its three uses."
+        },
+        {
           "type": "equation",
           "label": "Resistance",
-          "formula": "R = V / I",
+          "formula": "R = V ÷ I",
           "arrows": [
             {
               "point": "R",
@@ -44,94 +81,498 @@
             },
             {
               "point": "V",
-              "label": "Potential difference (V)"
+              "label": "P.d. across the component (V)"
             },
             {
               "point": "I",
-              "label": "Current (A)"
+              "label": "Current through it (A)"
             }
           ]
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "Rearranged, it is **V = IR**. A bigger resistance needs a bigger p.d. to push the same current."
+        },
+        {
+          "type": "worked",
           "items": [
-            "Ohm's law is a special case: I ∝ V only while the temperature and other physical conditions stay constant.",
-            "R = V / I is a definition. It does not mean that V and I are proportional.",
-            "Unless a question says otherwise, treat an ammeter as ideal (zero resistance) and a voltmeter as ideal (infinite resistance)."
+            "A **47 Ω** resistor carries **0.20 A**.",
+            "V = IR = 0.20 × 47 = **9.4 V**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "In a series circuit"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use the p.d. across **that** component, not the supply. In series, the supply's p.d. is shared, so take away the p.d. across the other parts."
+        },
+        {
+          "type": "worked",
           "items": [
-            "R = V / I always defines resistance.",
-            "Ohm's law holds only at constant temperature, and only for ohmic conductors.",
-            "Ideal ammeter: zero resistance. Ideal voltmeter: infinite resistance."
+            "A 12 V supply with no internal resistance is in series with a lamp and a resistor. The lamp has 4.5 V across it and the current is 0.30 A.",
+            "P.d. across the resistor = 12 − 4.5 = 7.5 V",
+            "R = 7.5 ÷ 0.30 = **25 Ω**"
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate a resistance from a potential difference and a current.",
+            "question": "A component has a p.d. of {V} V across it and a current of {I} A through it. Calculate its resistance.",
+            "variables": [
+              {
+                "id": "V",
+                "min": 1.5,
+                "max": 12,
+                "step": 1.5
+              },
+              {
+                "id": "I",
+                "min": 0.1,
+                "max": 2,
+                "step": 0.1
+              }
+            ],
+            "answer": {
+              "formula": "V / I",
+              "unit": "Ω",
+              "decimals": 1
+            },
+            "working": [
+              "R = V ÷ I",
+              "R = {V} ÷ {I}",
+              "R = {answer} Ω"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "R = I ÷ V",
+              "right": "P.d. on top: R = V ÷ I"
+            },
+            {
+              "wrong": "Using a current in mA as if it were in A",
+              "right": "20 mA = 0.020 A"
+            },
+            {
+              "wrong": "Using the supply p.d. for one part of a series circuit",
+              "right": "Use the p.d. across that part only"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A 150 Ω resistor carries 40 mA. What is the p.d. across it?",
+          "options": [
+            "6.0 V",
+            "6000 V",
+            "3.75 V"
+          ],
+          "answer": 0,
+          "right": "Right. V = IR = 0.040 × 150 = 6.0 V.",
+          "wrong": "Not quite. Change 40 mA to amps first."
         }
       ]
     },
     {
-      "heading": "I-V characteristics of components",
+      "heading": "Ohm's law",
+      "stop": {
+        "emoji": "📏",
+        "word": "Straight through zero"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An I-V characteristic plots current against p.d. for a component. Its shape shows how the resistance changes."
+          "text": "R = V ÷ I works for every component at every moment. Ohm's law is something only some conductors obey."
         },
         {
-          "type": "table",
-          "columns": ["Component", "Shape of the I-V graph", "Resistance"],
-          "rows": [
-            [
-              "Resistor or metal wire at constant temperature",
-              "Straight line through the origin",
-              "Constant"
-            ],
-            [
-              "Filament lamp",
-              "Curve that flattens as p.d. rises, symmetric about the origin",
-              "Increases as the current increases"
-            ],
-            [
-              "Semiconductor diode",
-              "Almost zero current in reverse and below about 0.6 V forward, then a steep rise",
-              "Very high in reverse, falls sharply once conducting"
-            ],
-            [
-              "LED",
-              "Like a diode but with a higher forward threshold; it emits light when it conducts",
-              "Very high in reverse, falls sharply once conducting"
-            ],
-            [
-              "NTC thermistor",
-              "Curve that steepens as current heats it",
-              "Decreases as the current increases"
-            ]
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Ohm's law",
+              "meaning": "For a conductor at constant temperature, the current is directly proportional to the p.d. across it."
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📖",
+              "lead": "R = V ÷ I is a definition.",
+              "text": "It doesn't say that V and I are proportional."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "Ohm's law is a special case.",
+              "text": "I ∝ V only while the **temperature** and other physical conditions stay the same."
+            },
+            {
+              "emoji": "📈",
+              "lead": "On a graph:",
+              "text": "an ohmic conductor gives a **straight line through the origin**."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Is it ohmic? Test the data"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Divide",
+              "text": "Work out V ÷ I for at least two rows of data."
+            },
+            {
+              "lead": "Compare",
+              "text": "If V ÷ I is the same each time, the resistance is constant and the component is ohmic.",
+              "why": "Constant V ÷ I means I is directly proportional to V."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "The mark is for a straight line **through the origin**, or for I **directly proportional** to V. A straight section that misses the origin doesn't show Ohm's law."
+        },
+        {
+          "type": "quick-check",
+          "q": "Which I–V graph shows a component obeying Ohm's law?",
+          "options": [
+            "A straight line through the origin",
+            "A straight line that starts at 0.5 V",
+            "A curve through the origin"
+          ],
+          "answer": 0,
+          "right": "Right. Only then is V ÷ I the same at every point.",
+          "wrong": "Not quite. Work out V ÷ I at two points on it. Is it the same?"
+        }
+      ]
+    },
+    {
+      "heading": "Resistors and filament lamps",
+      "stop": {
+        "emoji": "💡",
+        "word": "Hotter means harder"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Here are the first two graphs you must sketch. Both are symmetric: turn the p.d. round and the current reverses."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "I–V graphs: resistor and lamp",
+            "alt": "Current against p.d. from −6 V to 6 V. A 10 Ω resistor gives a straight line through the origin, reaching 0.6 A at 6 V. A filament lamp gives an S-shaped curve through the origin that flattens: 0.22 A at 2 V, 0.34 A at 4 V and 0.40 A at 6 V, and the same in reverse.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "p.d. in V",
+                "min": -6,
+                "max": 6,
+                "step": 2
+              },
+              "y": {
+                "title": "current in A",
+                "min": -0.6,
+                "max": 0.6,
+                "step": 0.2
+              },
+              "series": [
+                {
+                  "name": "resistor",
+                  "points": [
+                    [
+                      -6,
+                      -0.6
+                    ],
+                    [
+                      6,
+                      0.6
+                    ]
+                  ]
+                },
+                {
+                  "name": "filament lamp",
+                  "curve": true,
+                  "points": [
+                    [
+                      -6,
+                      -0.4
+                    ],
+                    [
+                      -4,
+                      -0.34
+                    ],
+                    [
+                      -2,
+                      -0.22
+                    ],
+                    [
+                      -1,
+                      -0.13
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0.13
+                    ],
+                    [
+                      2,
+                      0.22
+                    ],
+                    [
+                      4,
+                      0.34
+                    ],
+                    [
+                      6,
+                      0.4
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📏",
+              "lead": "Resistor at constant temperature:",
+              "text": "a straight line through the origin. The resistance is constant."
+            },
+            {
+              "emoji": "💡",
+              "lead": "Filament lamp:",
+              "text": "a curve that flattens as the p.d. grows. The resistance **increases** as the current increases."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Why the lamp curves"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Heating",
+              "text": "A bigger current transfers more energy to the filament each second, so its **temperature rises**."
+            },
+            {
+              "lead": "Vibrations",
+              "text": "The metal ions vibrate with a bigger amplitude."
+            },
+            {
+              "lead": "Collisions",
+              "text": "The free electrons collide with the ions more often, so the **resistance increases**."
+            },
+            {
+              "lead": "Shape",
+              "text": "The current rises less than in proportion to the p.d., so the graph flattens."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Reading R from a curve"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Read a point off the lamp's curve: at 4.0 V the current is 0.34 A.",
+            "R = V ÷ I = 4.0 ÷ 0.34 = **12 Ω**",
+            "At 6.0 V: R = 6.0 ÷ 0.40 = **15 Ω**. The hotter lamp has the bigger resistance."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Taking R as the gradient of the I–V curve",
+              "right": "Use R = V ÷ I at that point"
+            },
+            {
+              "wrong": "\"The gradient of a straight I–V line is R\"",
+              "right": "With I up the side, the gradient is 1 ÷ R"
+            },
+            {
+              "wrong": "\"The lamp's resistance increases because the current increases\"",
+              "right": "Say why: the filament gets hotter"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which change makes a filament lamp's resistance bigger?",
+          "options": [
+            "Raising the p.d. across it",
+            "Reversing the p.d. across it",
+            "Lowering the current"
+          ],
+          "answer": 0,
+          "right": "Right. More p.d. drives more current, so the filament gets hotter.",
+          "wrong": "Not quite. Which change makes the filament hotter?"
+        }
+      ]
+    },
+    {
+      "heading": "Diodes, LEDs and thermistors",
+      "stop": {
+        "emoji": "🚦",
+        "word": "One way, warm up"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "These components are made from semiconductors, and none of them obeys Ohm's law."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "I–V graph: diode",
+            "alt": "Current in mA against p.d. from −1.0 V to 1.0 V for a silicon diode. The current is zero for all reverse p.d.s and for forward p.d.s up to about 0.5 V. Above that it rises steeply: 5 mA at 0.6 V, 20 mA at 0.7 V and 40 mA at 0.75 V.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "p.d. in V",
+                "min": -1,
+                "max": 1,
+                "step": 1
+              },
+              "y": {
+                "title": "current in mA",
+                "min": 0,
+                "max": 40,
+                "step": 10
+              },
+              "series": [
+                {
+                  "name": "diode",
+                  "curve": true,
+                  "points": [
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.45,
+                      0
+                    ],
+                    [
+                      0.55,
+                      1.5
+                    ],
+                    [
+                      0.6,
+                      5
+                    ],
+                    [
+                      0.7,
+                      20
+                    ],
+                    [
+                      0.75,
+                      40
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "↪️",
+              "lead": "Semiconductor diode:",
+              "text": "lets current through in one direction only. In reverse, almost no current flows: its resistance is very high."
+            },
+            {
+              "emoji": "🚪",
+              "lead": "Threshold p.d.:",
+              "text": "forward current only flows above about **0.6 V** for a silicon diode. Then it rises steeply, and the resistance falls."
+            },
+            {
+              "emoji": "🔴",
+              "lead": "LED:",
+              "text": "the same shape, but with a higher threshold, often around 2 V. It gives out light once it conducts."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "Thermistor (NTC):",
+              "text": "a curve that gets **steeper**. A bigger current warms it, more charge carriers are freed, and its resistance **falls**."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Protecting an LED"
+        },
+        {
+          "type": "paragraph",
+          "text": "Above the threshold, a tiny rise in p.d. gives a huge rise in current. So a diode or LED is put in series with a **protective resistor** that takes the rest of the supply's p.d."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "An LED is in series with a 330 Ω resistor and a 9.0 V battery. The LED has 2.0 V across it.",
+            "P.d. across the resistor = 9.0 − 2.0 = 7.0 V",
+            "I = V ÷ R = 7.0 ÷ 330 = 0.021 A = **21 mA**",
+            "The same current flows through the LED."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Pick a component to see what its I-V graph looks like and how its resistance changes.",
+            "alt": "Pick a component to see what its I–V graph looks like and how its resistance changes.",
             "prompt": "Pick a component.",
-            "result_labels": ["I-V graph", "Resistance as p.d. rises", "Obeys Ohm's law?"],
+            "result_labels": [
+              "I–V graph",
+              "Resistance as the p.d. rises",
+              "Obeys Ohm's law?"
+            ],
             "options": [
               {
                 "label": "Resistor at constant temperature",
-                "results": ["Straight line through the origin", "Stays constant", "Yes"]
+                "results": [
+                  "Straight line through the origin",
+                  "Stays constant",
+                  "Yes"
+                ]
               },
               {
                 "label": "Filament lamp",
                 "results": [
                   "Curve that flattens",
-                  "Increases, because the filament gets hotter",
+                  "Increases, as the filament gets hotter",
                   "No"
                 ]
               },
               {
                 "label": "Semiconductor diode",
                 "results": [
-                  "Flat, then a steep rise in the forward direction only",
+                  "Zero, then a steep rise in the forward direction only",
                   "Very high until the threshold, then it falls",
                   "No"
                 ]
@@ -139,8 +580,8 @@
               {
                 "label": "NTC thermistor",
                 "results": [
-                  "Curve that steepens",
-                  "Decreases, because more carriers are released as it warms",
+                  "Curve that gets steeper",
+                  "Decreases, as warming frees more charge carriers",
                   "No"
                 ]
               }
@@ -148,57 +589,15 @@
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Only a straight line through the origin shows constant resistance.",
-            "A diode conducts in one direction only, above a threshold p.d.",
-            "A filament lamp's resistance increases and a thermistor's decreases as current rises."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Why a filament lamp curves",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "The resistance of a filament lamp increases as the current increases, because its temperature increases."
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Heating",
-              "text": "A larger current transfers more energy to the filament each second, so its temperature rises."
-            },
-            {
-              "lead": "Vibrations",
-              "text": "The metal ions vibrate with larger amplitude."
-            },
-            {
-              "lead": "Collisions",
-              "text": "The conduction electrons collide with the ions more often."
-            },
-            {
-              "lead": "Resistance",
-              "text": "The current rises less than in proportion to the p.d., so R = V / I increases."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Read resistance at a point from the values of V and I there: R = V / I.",
-            "Do not use the gradient of a curve. With I on the y-axis, the gradient of a straight line through the origin is 1 ÷ R.",
-            "If V is on the y-axis, the gradient of a straight line through the origin is R itself."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Higher temperature means more frequent electron-ion collisions and a larger resistance.",
-            "For a curve, find R at a point as V divided by I, not from the slope."
-          ]
+          "type": "quick-check",
+          "q": "A diode is connected the wrong way round to a 3 V cell. What current flows?",
+          "options": [
+            "Almost none",
+            "A large current"
+          ],
+          "answer": 0,
+          "right": "Right. In reverse a diode has a very high resistance.",
+          "wrong": "Not quite. Which way does a diode let current through?"
         }
       ]
     }
@@ -206,79 +605,221 @@
   "checks": [
     {
       "q": "State Ohm's law.",
-      "a": "The current in a metallic conductor is directly proportional to the potential difference across it, provided the temperature stays constant.",
-      "marks": 2
+      "a": "For a conductor at constant temperature, the current through it is directly proportional to the potential difference across it.",
+      "marks": 2,
+      "points": [
+        "Current is **directly proportional** to p.d.",
+        "Only at **constant temperature** (constant physical conditions)."
+      ]
     },
     {
-      "q": "Explain why the I-V graph of a filament lamp is a curve that flattens at high p.d.",
-      "a": "A larger current makes the filament hotter. The ions vibrate more and collide with the electrons more often, so the resistance increases. Current then rises less than in proportion to p.d.",
-      "marks": 3
+      "q": "Explain why the I–V graph of a filament lamp flattens at high p.d.",
+      "a": "A bigger current heats the filament. The ions vibrate more, so the electrons collide with them more often and the resistance increases. The current then rises less than in proportion to the p.d.",
+      "marks": 3,
+      "points": [
+        "Bigger current means a **higher temperature**.",
+        "Ions vibrate more, so **more collisions** with the electrons.",
+        "**Resistance increases**, so the current rises less than in proportion to the p.d."
+      ]
     },
     {
-      "q": "At 4.0 V a lamp carries 0.50 A, and at 8.0 V it carries 0.70 A. Calculate its resistance at each p.d. and say whether it is ohmic.",
-      "a": "At 4.0 V: R = 4.0 ÷ 0.50 = 8.0 Ω. At 8.0 V: R = 8.0 ÷ 0.70 = 11 Ω. The resistance changes, so it is not ohmic.",
-      "marks": 3
+      "q": "A component carries 0.25 A at 3.0 V and 0.50 A at 9.0 V. Is it ohmic? Show your working.",
+      "a": "R = 3.0 ÷ 0.25 = 12 Ω and R = 9.0 ÷ 0.50 = 18 Ω. The resistance changes, so it is not ohmic.",
+      "marks": 2,
+      "points": [
+        "3.0 ÷ 0.25 = 12 Ω and 9.0 ÷ 0.50 = 18 Ω",
+        "The resistance changes, so it is **not ohmic**."
+      ]
+    },
+    {
+      "q": "A current of 0.15 A flows through a 68 Ω resistor. Calculate the p.d. across it.",
+      "a": "V = IR = 0.15 × 68 = 10.2 V, about 10 V.",
+      "marks": 1,
+      "points": [
+        "V = 0.15 × 68 = **10 V** (10.2 V)"
+      ]
+    },
+    {
+      "q": "Describe the I–V characteristic of a semiconductor diode.",
+      "a": "Almost no current in reverse. In the forward direction almost no current below a threshold of about 0.6 V, then the current rises steeply.",
+      "marks": 2,
+      "points": [
+        "Almost **no current in reverse** (very high resistance).",
+        "Forward: current only above a **threshold** of about 0.6 V, then rises steeply."
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.5.1.2"],
+      "spec_codes": [
+        "AQA 3.5.1.2"
+      ],
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Meters and swapped axes",
+          "stop": {
+            "emoji": "🔄",
+            "word": "Check the axes"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Questions can put either I or V along the bottom, so read the axes before you read a gradient."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Questions can put either I or V on the horizontal axis. Work out which axis is which before reading a gradient.",
-                "Treat meters as ideal unless the question says otherwise.",
-                "Ohm's law is a special case of I ∝ V under constant physical conditions, not a definition of resistance."
+                {
+                  "emoji": "↕️",
+                  "lead": "I up the side:",
+                  "text": "a straight line through the origin has gradient 1 ÷ R."
+                },
+                {
+                  "emoji": "↔️",
+                  "lead": "V up the side:",
+                  "text": "the same line has gradient R. A lamp's curve then bends upwards instead of flattening."
+                },
+                {
+                  "emoji": "🎛️",
+                  "lead": "Ideal meters:",
+                  "text": "unless a question says otherwise, an ammeter has **zero** resistance and a voltmeter has **infinite** resistance."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A graph has V up the side and I along the bottom. A resistor gives a straight line through the origin with gradient 20 V A⁻¹. What is its resistance?",
+              "options": [
+                "20 Ω",
+                "0.05 Ω"
+              ],
+              "answer": 0,
+              "right": "Right. With V up the side, the gradient is V ÷ I, which is R.",
+              "wrong": "Not quite. Which quantity is on top in the gradient here?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 3.33", "EDEX 3.38"]
+      "spec_codes": [
+        "EDEX 3.33",
+        "EDEX 3.38"
+      ],
+      "worked_example": {
+        "exemplar_id": "ecb681e7-4e13-42ad-974e-fafa17b0341b",
+        "source": "EDEXCEL jun 2017, Paper 3, Q8(b)(i)",
+        "question": "A student plotted a graph of current against potential difference for a light emitting diode (LED).\n\nThe student wrote the following conclusion: \"The graph shows that in general the LED is not an ohmic conductor. However, for potential differences greater than +2 V, Ohm's law is obeyed since the graph is linear in this region.\"\n\n**Criticise the student's conclusion.**",
+        "marks": 2,
+        "think": [
+          "What does an ohmic conductor's I–V graph look like? A straight line **through the origin**.",
+          "The LED's straight part starts above 2 V, so it can't pass through the origin.",
+          "So V ÷ I changes along it, and Ohm's law is not obeyed there."
+        ],
+        "answer_points": [
+          "An ohmic conductor's I–V graph is a **straight line through the origin** (I is directly proportional to V).",
+          "So Ohm's law is **not obeyed** for the LED, even where the graph is linear."
+        ],
+        "tip": "The second mark depends on the first. State what an ohmic graph looks like before you say the LED fails."
+      }
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 9.3.1", "CAIE 9.3.2", "CAIE 9.3.3", "CAIE 9.3.4", "CAIE 9.3.5"]
+      "spec_codes": [
+        "CAIE 9.3.1",
+        "CAIE 9.3.2",
+        "CAIE 9.3.3",
+        "CAIE 9.3.4",
+        "CAIE 9.3.5"
+      ],
+      "worked_example": {
+        "exemplar_id": "983b08df-1ef4-4f7d-86e2-ac0f8b1fea5f",
+        "source": "CAMBRIDGE jun 2024, Paper 22, Q5(b)(i)",
+        "question": "A battery of electromotive force (e.m.f.) 9.0 V and negligible internal resistance is connected in series with a variable resistor X and a thermistor Y.\n\nThe current in the circuit is 1.1 × 10⁻² A. The potential difference across Y is 4.0 V.\n\n**Calculate the resistance of X.**",
+        "marks": 2,
+        "think": [
+          "In series, the battery's 9.0 V is shared between X and Y.",
+          "So the p.d. across X is 9.0 − 4.0 = 5.0 V.",
+          "The same current flows through both, so R = V ÷ I for X."
+        ],
+        "answer_points": [
+          "R = V ÷ I = (9.0 − 4.0) ÷ (1.1 × 10⁻²)",
+          "R = **450 Ω**"
+        ],
+        "tip": "Use the p.d. across X only. Dividing the full 9.0 V by the current gives the total resistance, not X's."
+      }
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 4.2.3a", "OCR 4.2.3b", "OCR 4.2.3c"],
+      "spec_codes": [
+        "OCR 4.2.3a",
+        "OCR 4.2.3b",
+        "OCR 4.2.3c"
+      ],
+      "worked_example": {
+        "exemplar_id": "63209fc3-cbe7-413e-88c9-8d2a789ee73b",
+        "source": "OCR jun 2024, Paper 2, Q16(c)",
+        "question": "A student investigates how the resistance of a thermistor varies with temperature by measuring current and voltage. The thermistor is in a water bath, and a thermometer measures the water's temperature.\n\nAn NTC thermistor's resistance decreases as its temperature increases. A PTC thermistor's resistance increases as its temperature increases.\n\nThe results are:\n\n30 °C: 0.75 mA at 3.00 V. 40 °C: 1.10 mA at 3.00 V. 50 °C: 1.51 mA at 3.00 V. 60 °C: 2.10 mA at 3.00 V. 70 °C: 2.80 mA at 3.00 V. 80 °C: 3.66 mA at 3.00 V. 90 °C: 4.76 mA at 3.00 V.\n\n**Describe, using calculations from the data, how the resistance of the thermistor varies for increasing temperature. Hence determine whether the thermistor was an NTC or a PTC thermistor.**",
+        "marks": 3,
+        "think": [
+          "The p.d. stays at 3.00 V while the current goes up as it warms.",
+          "Work out R = V ÷ I for at least two rows. Change mA to A.",
+          "Falling resistance with rising temperature is NTC."
+        ],
+        "answer_points": [
+          "The current increases as the temperature increases, at constant p.d.",
+          "R at 30 °C = 3.00 ÷ (0.75 × 10⁻³) = 4000 Ω; at 90 °C = 3.00 ÷ (4.76 × 10⁻³) = 630 Ω",
+          "The resistance **decreases**, so it is an **NTC** thermistor."
+        ],
+        "tip": "The middle mark needs resistances worked out from at least two rows. Saying the current rises is not enough on its own."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Investigating I–V characteristics",
+          "stop": {
+            "emoji": "🔬",
+            "word": "Measure, then plot"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "You must know how to investigate the characteristics of ohmic and non-ohmic components."
+              "text": "You need to know how to measure an I–V characteristic for ohmic and non-ohmic components."
             },
             {
               "type": "steps",
               "items": [
                 {
                   "lead": "Circuit",
-                  "text": "Put the component in series with an ammeter and connect a voltmeter across it only."
+                  "text": "Put the component in series with an ammeter. Connect a voltmeter across the component only."
                 },
                 {
-                  "lead": "Vary the p.d.",
-                  "text": "Use a variable resistor as a potential divider, or a variable supply, to change the p.d. from zero in small steps."
+                  "lead": "Vary",
+                  "text": "Use a variable resistor as a potential divider, or a variable supply, to change the p.d. from zero in small steps.",
+                  "why": "A potential divider lets the p.d. go right down to zero."
                 },
                 {
                   "lead": "Record",
-                  "text": "Read V and I at each step. Reverse the connections to cover negative values."
+                  "text": "Read V and I at each step. Swap the connections round to get negative values."
                 },
                 {
-                  "lead": "Safety",
-                  "text": "Keep the current low enough that the component does not overheat or burn out. Put a protective resistor in series with a diode or LED."
+                  "lead": "Protect",
+                  "text": "Keep the current low so nothing overheats. Put a protective resistor in series with a diode or LED.",
+                  "why": "Above its threshold, a diode's current rises very steeply."
                 },
                 {
                   "lead": "Analyse",
-                  "text": "Enter the results in a spreadsheet, plot I against V, and calculate V / I for each row to see how R changes."
+                  "text": "Put the results in a spreadsheet. Plot I against V, and work out V ÷ I for each row to see how R changes."
                 }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why use a potential divider rather than a variable resistor in series?",
+              "options": [
+                "It lets the p.d. go all the way down to zero",
+                "It makes the current bigger"
+              ],
+              "answer": 0,
+              "right": "Right. A series variable resistor can never bring the p.d. across the component to zero.",
+              "wrong": "Not quite. Think about the smallest p.d. each set-up can give."
             }
           ]
         }
@@ -287,8 +828,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "60d75ce9-34f7-42d1-8f10-fb185f76f046",
       "044087db-228f-4c99-803e-4498fbf4ddec",
@@ -302,8 +843,12 @@
       "9ad0fd2b-7e4f-4f43-8211-6c6724ba97f0",
       "d1236b8b-4864-42bd-8f6b-7e7ebb80a2c7"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "ecb681e7-4e13-42ad-974e-fafa17b0341b",
+      "983b08df-1ef4-4f7d-86e2-ac0f8b1fea5f",
+      "63209fc3-cbe7-413e-88c9-8d2a789ee73b"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

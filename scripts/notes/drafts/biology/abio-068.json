@@ -3,289 +3,620 @@
   "concept_id": "abio-068",
   "subject": "biology",
   "title": "Nerve impulses",
-  "key_idea": "A neurone at rest is negative inside, about −70 mV. A stimulus that reaches the threshold opens sodium ion channels and triggers an all-or-nothing action potential. A refractory period follows. Myelin makes the impulse jump between nodes.",
+  "key_idea": "At rest the inside of an axon is about −70 mV. Past threshold, sodium ions rush in and it reaches about +40 mV; then potassium ions leave and it recovers. Every action potential is the same size, and myelin makes them jump from node to node.",
   "sections": [
     {
-      "heading": "The resting potential",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A neurone at rest has a potential difference across its membrane. The inside is negative compared with the outside."
+          "text": "A nerve impulse isn't a current flowing down a wire. It is a wave of ions crossing the axon membrane, one patch after the next. This note covers how the axon gets ready, fires, recovers, and passes the impulse on."
         },
         {
-          "type": "list",
+          "type": "analogy",
+          "text": "Picture a line of dominoes. Each one falls and knocks the next, so the wave runs down the line. A fallen domino can't fall again until someone stands it back up.",
+          "map": [
+            {
+              "emoji": "🧱",
+              "lead": "A standing domino",
+              "text": "is a patch of membrane at its **resting potential**, ready to fire."
+            },
+            {
+              "emoji": "💥",
+              "lead": "A domino falling",
+              "text": "is an **action potential** in that patch."
+            },
+            {
+              "emoji": "🧍",
+              "lead": "Standing it back up",
+              "text": "is the **refractory period**: the patch can't fire again until it has recovered."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
           "items": [
-            "The resting potential is about −70 mV.",
-            "The sodium-potassium pump uses ATP to move 3 Na⁺ out of the neurone and 2 K⁺ in.",
-            "This leaves a high Na⁺ concentration outside and a high K⁺ concentration inside.",
-            "The membrane is more permeable to K⁺ than to Na⁺, because there are more open potassium ion channels.",
-            "K⁺ diffuses out down its concentration gradient, but Na⁺ cannot easily diffuse in.",
-            "The result is a net loss of positive charge from the inside, which sets up the electrochemical gradient."
+            {
+              "term": "Membrane potential",
+              "meaning": "The voltage across a membrane: the inside compared with the outside, in millivolts (mV)."
+            },
+            {
+              "term": "Resting potential",
+              "meaning": "The membrane potential of an axon that isn't carrying an impulse: about −70 mV."
+            },
+            {
+              "term": "Action potential",
+              "meaning": "A brief reversal of the membrane potential, to about +40 mV, and back."
+            },
+            {
+              "term": "Depolarisation",
+              "meaning": "The inside becoming less negative."
+            },
+            {
+              "term": "Voltage-gated channel",
+              "meaning": "An ion channel that opens or closes when the membrane potential changes."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A membrane potential changes from −70 mV to −40 mV. What is that called?",
+          "options": [
+            "Depolarisation",
+            "Hyperpolarisation",
+            "Repolarisation"
+          ],
+          "answer": 0,
+          "right": "Right. The inside has become less negative.",
+          "wrong": "Not quite. Is the inside getting more negative or less negative?"
+        }
+      ]
+    },
+    {
+      "heading": "The resting potential",
+      "stop": {
+        "emoji": "🔋",
+        "word": "Charged and ready"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers why the inside of a resting axon is negative, and how it stays that way."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Pump",
+              "text": "**Sodium–potassium pumps** move **3 Na⁺ out** for every **2 K⁺ in**, by active transport.",
+              "why": "This needs ATP from respiration. It builds up more Na⁺ outside and more K⁺ inside."
+            },
+            {
+              "lead": "Leak",
+              "text": "Some potassium ion channels are always open, but most sodium ion channels are closed. So the membrane is **far more permeable to K⁺** than to Na⁺."
+            },
+            {
+              "lead": "Out",
+              "text": "K⁺ ions **diffuse out** down their concentration gradient. Far fewer Na⁺ ions leak back in."
+            },
+            {
+              "lead": "Negative",
+              "text": "Positive charge leaves, while large **negatively charged proteins** stay inside. The inside settles at about **−70 mV** compared with the outside."
+            }
           ]
         },
         {
           "type": "definitions",
           "items": [
             {
-              "term": "Resting potential",
-              "meaning": "The potential difference across a neurone membrane when it is not conducting an impulse."
-            },
-            {
               "term": "Electrochemical gradient",
-              "meaning": "The combined effect of a concentration gradient and an electrical gradient on an ion."
+              "meaning": "The pull on an ion from its concentration gradient and from the charge across the membrane, together."
             }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "The sodium-potassium pump moves 3 Na⁺ out and 2 K⁺ in using ATP.",
-            "The membrane is far more permeable to K⁺ than to Na⁺ at rest.",
-            "The inside is about −70 mV relative to the outside."
-          ]
+          "type": "paragraph",
+          "text": "At rest, Na⁺ has a steep electrochemical gradient inwards: there is more of it outside, and the negative inside attracts it. That is why it rushes in the moment its channels open."
+        },
+        {
+          "type": "quick-check",
+          "q": "At rest, which ion is the membrane most permeable to?",
+          "options": [
+            "Potassium ions",
+            "Sodium ions",
+            "Neither"
+          ],
+          "answer": 0,
+          "right": "Right. Some potassium channels are open at rest, so K⁺ leaks out.",
+          "wrong": "Not quite. Which ion leaks out and leaves the inside negative?"
         }
       ]
     },
     {
       "heading": "The action potential",
+      "stop": {
+        "emoji": "⚡",
+        "word": "Up and back"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A stimulus that reaches the threshold opens voltage-gated channels and the membrane potential changes rapidly."
+          "text": "This stop covers what happens in one patch of membrane when it fires, millisecond by millisecond."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "One action potential",
+            "alt": "A graph of membrane potential in mV against time in ms. It sits at −70 mV, rises to the threshold of −55 mV at 1.3 ms, shoots up to a peak of +40 mV at 1.6 ms, falls to −70 mV at 2.3 ms, dips to −78 mV at 2.7 ms, and is back at −70 mV by 4 ms.",
+            "brief": {
+              "kind": "line-graph",
+              "x": {
+                "title": "time in ms",
+                "min": 0,
+                "max": 5,
+                "step": 1
+              },
+              "y": {
+                "title": "membrane potential in mV",
+                "min": -80,
+                "max": 40,
+                "step": 20
+              },
+              "series": [
+                {
+                  "name": "membrane potential",
+                  "points": [
+                    [
+                      0,
+                      -70
+                    ],
+                    [
+                      1,
+                      -70
+                    ],
+                    [
+                      1.3,
+                      -55
+                    ],
+                    [
+                      1.6,
+                      40
+                    ],
+                    [
+                      2.3,
+                      -70
+                    ],
+                    [
+                      2.7,
+                      -78
+                    ],
+                    [
+                      3.4,
+                      -73
+                    ],
+                    [
+                      4,
+                      -70
+                    ],
+                    [
+                      5,
+                      -70
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
         },
         {
           "type": "steps",
           "items": [
             {
               "lead": "Stimulus",
-              "text": "Some sodium ion channels open and Na⁺ diffuses in, so the membrane starts to depolarise."
+              "text": "A stimulus opens a few sodium ion channels. Na⁺ ions diffuse in and the membrane starts to **depolarise**."
             },
             {
               "lead": "Threshold",
-              "text": "If the potential reaches about −50 mV, many more voltage-gated sodium ion channels open. This is positive feedback."
+              "text": "At about **−55 mV**, many **voltage-gated sodium ion channels** open.",
+              "why": "Na⁺ entering depolarises the membrane further, which opens more channels: **positive feedback**."
             },
             {
-              "lead": "Depolarisation",
-              "text": "Na⁺ floods in and the inside becomes positive, reaching about +40 mV."
+              "lead": "Peak",
+              "text": "Na⁺ floods in. The inside becomes positive, reaching about **+40 mV**."
             },
             {
-              "lead": "Sodium channels close",
-              "text": "Voltage-gated sodium ion channels close and voltage-gated potassium ion channels open."
+              "lead": "Repolarise",
+              "text": "The sodium channels close and **voltage-gated potassium ion channels** open. K⁺ ions diffuse out and the inside becomes negative again."
             },
             {
-              "lead": "Repolarisation",
-              "text": "K⁺ diffuses out, so the inside becomes negative again."
+              "lead": "Overshoot",
+              "text": "The potassium channels are slow to close, so too many K⁺ leave. The potential dips below −70 mV: **hyperpolarisation**."
             },
             {
-              "lead": "Hyperpolarisation",
-              "text": "Too much K⁺ leaves, so the potential dips below −70 mV. Potassium channels then close and the resting potential is restored."
+              "lead": "Reset",
+              "text": "The potassium channels close and the resting potential of −70 mV is restored."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "All or nothing"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🚫",
+              "lead": "Below threshold:",
+              "text": "no action potential at all."
+            },
+            {
+              "emoji": "✅",
+              "lead": "At or above threshold:",
+              "text": "an action potential, always the **same size**, however big the stimulus."
+            },
+            {
+              "emoji": "📶",
+              "lead": "A stronger stimulus:",
+              "text": "gives **more action potentials per second**. The brain reads the strength from the **frequency**."
             }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "line-graph",
-            "alt": "A line graph of membrane potential against time. It rests, rises sharply to a peak, falls below the resting level, then returns to rest.",
-            "x": {
-              "label": "Time",
-              "min": 0,
-              "max": 6,
-              "ticks": [
-                0,
-                1,
-                2,
-                3,
-                4,
-                5,
-                6
-              ],
-              "unit": "ms"
-            },
-            "y": {
-              "label": "Membrane potential (low to high)"
-            },
-            "series": [
-              {
-                "name": "Membrane potential",
-                "points": [
-                  [
-                    0,
-                    0.2
-                  ],
-                  [
-                    1,
-                    0.2
-                  ],
-                  [
-                    1.5,
-                    0.4
-                  ],
-                  [
-                    2,
-                    0.9
-                  ],
-                  [
-                    2.5,
-                    0.55
-                  ],
-                  [
-                    3,
-                    0.1
-                  ],
-                  [
-                    3.5,
-                    0.05
-                  ],
-                  [
-                    4.5,
-                    0.15
-                  ],
-                  [
-                    5,
-                    0.2
-                  ],
-                  [
-                    6,
-                    0.2
-                  ]
-                ]
-              }
-            ],
-            "markers": [
-              {
-                "x": 1.5,
-                "label": "Threshold"
-              },
-              {
-                "x": 2,
-                "label": "Peak"
-              }
-            ],
-            "bands": [
-              {
-                "from": 2,
-                "to": 4.5,
-                "label": "Refractory period"
-              }
+            "kind": "sequence",
+            "alt": "Put the seven events of an action potential in order.",
+            "prompt": "Put the events of an action potential in order",
+            "steps": [
+              "A stimulus opens a few Na⁺ channels",
+              "The membrane reaches threshold",
+              "Many voltage-gated Na⁺ channels open",
+              "Inside reaches about +40 mV",
+              "Na⁺ channels close, K⁺ channels open",
+              "K⁺ diffuse out and the membrane repolarises",
+              "Too many K⁺ leave: hyperpolarisation"
             ]
           }
         },
         {
-          "type": "list",
-          "items": [
-            "The all-or-nothing principle: if the stimulus does not reach the threshold, no action potential occurs. If it does, the action potential is always the same size.",
-            "A bigger stimulus does not give a bigger action potential. It gives more action potentials per second."
-          ]
+          "type": "tip",
+          "text": "Write that ions diffuse **into the axon** or **out of the axon**. The membrane is what they cross, not where they end up."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Depolarisation is Na⁺ entering. Repolarisation is K⁺ leaving.",
-            "Opening of sodium channels is positive feedback, because Na⁺ entry opens more channels.",
-            "An action potential is all or nothing."
-          ]
+          "type": "quick-check",
+          "q": "Why is opening the voltage-gated sodium channels called positive feedback?",
+          "options": [
+            "Na⁺ entering depolarises the membrane, which opens more Na⁺ channels",
+            "The inside becomes positive",
+            "It restores the resting potential"
+          ],
+          "answer": 0,
+          "right": "Right. The change makes more of the same change: each opening leads to more openings.",
+          "wrong": "Not quite. Feedback is about a change causing more change. What does sodium entering do to the other channels?"
         }
       ]
     },
     {
       "heading": "The refractory period",
+      "stop": {
+        "emoji": "⏸️",
+        "word": "Time to recover"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "After an action potential, the section of membrane cannot be stimulated for a short time."
+          "text": "This stop covers the short time after an action potential when that patch of membrane can't fire again, and why that matters."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Voltage-gated sodium ion channels are closed and cannot open straight away, so no new action potential can start.",
-            "The potassium channels are open, and the resting potential is restored during this time.",
-            "This ensures impulses are discrete, with a gap between each one.",
-            "It ensures impulses travel in one direction only, because the part of the axon behind cannot fire again.",
-            "It limits the frequency of impulses, because a new action potential must wait for recovery."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "The refractory period stops a new action potential starting straight away.",
-            "It keeps impulses separate and moving in one direction.",
-            "It sets a maximum frequency of impulses."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Moving the impulse along the axon",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "An action potential at one point causes the next point to depolarise, so the impulse moves along the axon."
-        },
-        {
-          "type": "list",
-          "items": [
-            "In a non-myelinated axon, local currents of Na⁺ spread to the next section and open its sodium channels. The impulse travels along the whole length of the membrane.",
-            "In a myelinated axon, myelin stops ions crossing the membrane, so action potentials occur only at the nodes of Ranvier.",
-            "Local circuits of ions carry the depolarisation from one node to the next. The impulse appears to jump, which is called **saltatory conduction**.",
-            "Less of the membrane has to depolarise, so the impulse travels much faster."
+            {
+              "emoji": "🔒",
+              "lead": "Absolute refractory period:",
+              "text": "the voltage-gated sodium channels are closed and **can't reopen** yet. No stimulus, however strong, starts a new action potential."
+            },
+            {
+              "emoji": "🔓",
+              "lead": "Relative refractory period:",
+              "text": "the membrane is still hyperpolarised. A new action potential needs a **bigger stimulus** than usual."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Recovery:",
+              "text": "K⁺ leaving repolarises the membrane, the potassium channels close, and the resting potential returns."
+            }
           ]
         },
         {
           "type": "subheading",
-          "text": "Factors that affect conduction speed"
+          "text": "Why it matters"
         },
         {
-          "type": "table",
-          "columns": [
-            "Factor",
-            "Effect on speed",
-            "Reason"
-          ],
-          "rows": [
-            [
-              "Myelination",
-              "Faster",
-              "Saltatory conduction between nodes"
-            ],
-            [
-              "Axon diameter",
-              "Faster in a wider axon",
-              "Less resistance to the flow of ions"
-            ],
-            [
-              "Temperature",
-              "Faster when warmer, up to a limit",
-              "Ions diffuse faster and enzymes in respiration work faster"
-            ]
-          ]
-        },
-        {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Saltatory conduction is jumping between nodes of Ranvier.",
-            "Myelin, a wider axon and a higher temperature all increase speed.",
-            "A non-myelinated axon conducts along its whole length, which is slower."
+            {
+              "emoji": "🟰",
+              "lead": "Discrete impulses:",
+              "text": "each action potential is separate from the next; they can't merge."
+            },
+            {
+              "emoji": "➡️",
+              "lead": "One direction:",
+              "text": "the patch just behind an impulse is refractory, so the impulse can only move forwards."
+            },
+            {
+              "emoji": "🧢",
+              "lead": "A top speed for firing:",
+              "text": "a new action potential must wait for the last to finish, which **limits the frequency** of impulses."
+            }
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Suppose one action potential and its refractory period take **2 ms**: 2 ms = 0.002 s.",
+            "The most action potentials that fit in one second: 1 ÷ 0.002 = **500**.",
+            "So the highest possible frequency is **500 impulses per second**."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A patch of axon has just fired. Why can't the impulse travel back the way it came?",
+          "options": [
+            "The patch behind is in its refractory period",
+            "The myelin sheath blocks it",
+            "Sodium ions can only move forwards"
+          ],
+          "answer": 0,
+          "right": "Right. The membrane behind can't fire again yet, so only the patch in front can.",
+          "wrong": "Not quite. Think of the fallen dominoes behind the wave."
+        }
+      ]
+    },
+    {
+      "heading": "Passing it along",
+      "stop": {
+        "emoji": "🏃",
+        "word": "Node to node"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how one patch firing sets off the next, along a bare axon and along a myelinated one."
+        },
+        {
+          "type": "subheading",
+          "text": "A non-myelinated axon"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Spread",
+              "text": "Na⁺ ions that entered at the active patch diffuse sideways inside the axon. These are **local circuits**."
+            },
+            {
+              "lead": "Trigger",
+              "text": "They depolarise the patch just ahead to threshold, so its voltage-gated sodium channels open and it fires."
+            },
+            {
+              "lead": "Repeat",
+              "text": "Patch after patch fires, all along the **whole length** of the axon. That takes time, so the impulse is slow."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "A myelinated axon"
+        },
+        {
+          "type": "paragraph",
+          "text": "The myelin sheath and its gaps, the nodes of Ranvier, are taught in the note on receptors and neurones. Here is what they do to the impulse."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Saltatory conduction: an action potential at one node of Ranvier, a local circuit runs under the insulating myelin to the next node, that node depolarises to threshold and fires.",
+            "stops": [
+              {
+                "emoji": "⚡",
+                "label": "Node 1",
+                "word": "Fires"
+              },
+              {
+                "emoji": "🔁",
+                "label": "Local circuit",
+                "word": "Under the myelin"
+              },
+              {
+                "emoji": "🎯",
+                "label": "Node 2",
+                "word": "Reaches threshold"
+              },
+              {
+                "emoji": "⚡",
+                "label": "Node 2",
+                "word": "Fires"
+              }
+            ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧱",
+              "lead": "Insulated:",
+              "text": "myelin is an **electrical insulator**. Ions can't cross the membrane under it."
+            },
+            {
+              "emoji": "📍",
+              "lead": "Nodes only:",
+              "text": "depolarisation happens only at the **nodes of Ranvier**, where the voltage-gated channels are."
+            },
+            {
+              "emoji": "🦘",
+              "lead": "Jumping:",
+              "text": "local circuits are longer, running from node to node, so the action potential seems to jump. This is **saltatory conduction**."
+            },
+            {
+              "emoji": "🚀",
+              "lead": "Faster:",
+              "text": "far less membrane has to depolarise, so a myelinated axon can conduct at up to about 100 m/s, against a few m/s for a thin non-myelinated one."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Working out a speed"
+        },
+        {
+          "type": "equation",
+          "label": "Conduction speed",
+          "formula": "speed = distance ÷ time",
+          "arrows": [
+            {
+              "point": "speed",
+              "label": "Speed (m/s)"
+            },
+            {
+              "point": "distance",
+              "label": "Distance between electrodes (m)"
+            },
+            {
+              "point": "time",
+              "label": "Time taken (s)"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Two electrodes on an axon are **6.0 cm** apart. The impulse takes **0.75 ms** to pass from one to the other.",
+            "Convert to metres: 6.0 ÷ 100 = 0.060 m.",
+            "Convert to seconds: 0.75 ÷ 1000 = 0.00075 s.",
+            "Speed: 0.060 ÷ 0.00075 = **80 m/s**."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "6.0 ÷ 0.75 = 8 m/s",
+              "right": "Convert cm to m and ms to s first"
+            },
+            {
+              "wrong": "The impulse jumps along the myelin",
+              "right": "It jumps from node to node; the myelin is where it can't happen"
+            },
+            {
+              "wrong": "Myelin speeds the ions up",
+              "right": "Myelin stops ions crossing, so fewer patches have to fire"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the conduction speed of an impulse from the distance between two electrodes and the time it takes.",
+            "question": "Two electrodes are {d} cm apart on an axon. An impulse takes {t} ms to pass between them. Calculate the conduction speed in m/s.",
+            "variables": [
+              {
+                "id": "d",
+                "min": 3,
+                "max": 9,
+                "step": 1
+              },
+              {
+                "id": "t",
+                "min": 1,
+                "max": 3,
+                "step": 0.2
+              }
+            ],
+            "answer": {
+              "formula": "(d / 100) / (t / 1000)",
+              "unit": "m/s",
+              "decimals": 1
+            },
+            "working": [
+              "Convert: cm ÷ 100 gives m, and ms ÷ 1000 gives s.",
+              "speed = ({d} ÷ 100) ÷ ({t} ÷ 1000) = {answer} m/s"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "In a myelinated axon, where does depolarisation happen?",
+          "options": [
+            "Only at the nodes of Ranvier",
+            "Only under the myelin",
+            "All along the axon"
+          ],
+          "answer": 0,
+          "right": "Right. Myelin stops ions crossing everywhere else.",
+          "wrong": "Not quite. Where is the membrane bare?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain how a resting potential is maintained across the membrane of a neurone.",
-      "a": "The sodium-potassium pump uses ATP to move 3 Na⁺ out and 2 K⁺ in. The membrane is more permeable to K⁺ than Na⁺, so K⁺ diffuses out. This makes the inside negative compared with the outside, about −70 mV.",
-      "marks": 4
+      "q": "A neurone's refractory period lasts 2.5 ms. Calculate the highest number of impulses it could carry in one second.",
+      "a": "2.5 ms = 0.0025 s. 1 ÷ 0.0025 = 400 impulses per second.",
+      "marks": 2,
+      "points": [
+        "2.5 ms = **0.0025 s**.",
+        "1 ÷ 0.0025 = **400** impulses per second."
+      ]
     },
     {
-      "q": "Explain what happens when the membrane potential reaches the threshold.",
-      "a": "Voltage-gated sodium ion channels open and Na⁺ diffuses in. The entry of Na⁺ opens more channels (positive feedback). The inside becomes positive, an action potential results, and it is the same size whatever the stimulus (all or nothing).",
-      "marks": 4
+      "q": "An impulse travels 1.2 m along a motor neurone in 20 ms. Calculate its speed in m/s.",
+      "a": "20 ms = 0.020 s. 1.2 ÷ 0.020 = 60 m/s.",
+      "marks": 2,
+      "points": [
+        "20 ms = **0.020 s**.",
+        "1.2 ÷ 0.020 = **60 m/s**."
+      ]
     },
     {
-      "q": "Give two reasons why the refractory period is important.",
-      "a": "It makes impulses discrete and separate. It means impulses travel in one direction only. It limits the frequency of impulses (any two).",
-      "marks": 2
+      "q": "A stronger stimulus does not make an action potential bigger. How is the strength of a stimulus shown in a neurone?",
+      "a": "Action potentials are all or nothing, so all are the same size. A stronger stimulus gives a higher frequency of action potentials.",
+      "marks": 2,
+      "points": [
+        "Action potentials are **all or nothing**: always the same size.",
+        "A stronger stimulus gives a **higher frequency** of action potentials."
+      ]
+    },
+    {
+      "q": "Explain why sodium ions move into the axon as soon as the voltage-gated sodium channels open.",
+      "a": "There are more sodium ions outside than inside, and the inside is negative, which attracts positive ions. So they diffuse in down their electrochemical gradient.",
+      "marks": 2,
+      "points": [
+        "Higher **Na⁺ concentration outside**; the **negative inside** attracts positive ions.",
+        "So Na⁺ **diffuse in** down their **electrochemical gradient**."
+      ]
+    },
+    {
+      "q": "Explain why an impulse travels in one direction only along an axon.",
+      "a": "The patch of membrane the impulse has just left is in its refractory period. Its sodium channels can't reopen, so only the patch ahead can be depolarised to threshold.",
+      "marks": 2,
+      "points": [
+        "The membrane behind is in its **refractory period**: its Na⁺ channels can't reopen.",
+        "So only the membrane **ahead** can reach threshold."
+      ]
     }
   ],
   "boards": {
@@ -298,17 +629,117 @@
         "AQA 3.6.2.1e",
         "AQA 3.6.2.1f"
       ],
+      "worked_example": {
+        "exemplar_id": "4557bd2c-e9b3-4627-be8f-7c2a9da5559d",
+        "source": "AQA jun 2021, Paper 2, Q02.2",
+        "question": "**Explain why the speed of transmission of impulses is faster along a myelinated axon than along a non-myelinated axon.**",
+        "marks": 3,
+        "think": [
+          "What does myelin do to the membrane under it? It **insulates** it.",
+          "So where can depolarisation happen in a myelinated axon? Only at the **nodes**, so it jumps.",
+          "Now the contrast: in a non-myelinated axon, where does it happen?"
+        ],
+        "answer_points": [
+          "Myelin gives **electrical insulation**.",
+          "In a myelinated axon, depolarisation happens only at the **nodes of Ranvier**: **saltatory conduction**.",
+          "In a non-myelinated axon, depolarisation happens along the **whole length** of the axon."
+        ],
+        "tip": "Say electrical insulation: this scheme gives no mark for thermal insulation. Write impulses or depolarisation, never messages or signals."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "A myelinated motor neurone",
+          "stop": {
+            "emoji": "💪",
+            "word": "The parts"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "You need to know the structure of a myelinated motor neurone. The note on receptors and neurones explains each part; here they are in order, from the CNS out to the muscle."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "explorer",
+                "alt": "Tap each part of a myelinated motor neurone to see what it does.",
+                "prompt": "Tap a part of the motor neurone",
+                "parts": [
+                  {
+                    "name": "Dendrites",
+                    "detail": "Short branches on the cell body that receive impulses from other neurones."
+                  },
+                  {
+                    "name": "Cell body",
+                    "detail": "Holds the nucleus, with many mitochondria for ATP and rough ER to make proteins. It sits in the CNS."
+                  },
+                  {
+                    "name": "Axon",
+                    "detail": "One long fibre that carries impulses away from the cell body to the effector."
+                  },
+                  {
+                    "name": "Schwann cell",
+                    "detail": "Wraps round the axon many times; its layers of membrane form the myelin sheath."
+                  },
+                  {
+                    "name": "Myelin sheath",
+                    "detail": "A lipid-rich layer that insulates the axon, so ions can't cross the membrane under it."
+                  },
+                  {
+                    "name": "Node of Ranvier",
+                    "detail": "A gap between Schwann cells where the membrane is bare and depolarisation can happen."
+                  },
+                  {
+                    "name": "Axon terminals",
+                    "detail": "The branched ends that meet the muscle fibre at neuromuscular junctions."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "heading": "Diameter and temperature",
+          "stop": {
+            "emoji": "🌡️",
+            "word": "What else speeds it"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Myelination is the biggest factor in conduction speed. Two others matter too."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Know the structure of a myelinated motor neurone: cell body, dendrites, axon, Schwann cells, myelin sheath and nodes of Ranvier.",
-                "The refractory period must be described as producing discrete impulses and limiting the frequency of impulse transmission.",
-                "Know the passage of an action potential along both non-myelinated and myelinated axons."
+                {
+                  "emoji": "↔️",
+                  "lead": "Wider axon, faster:",
+                  "text": "there is **less resistance** to ions flowing along inside it, and fewer ions leak out through the membrane, so the local circuits reach further."
+                },
+                {
+                  "emoji": "🌡️",
+                  "lead": "Warmer, faster:",
+                  "text": "ions **diffuse faster**, and the pumps run faster on more ATP from respiration."
+                },
+                {
+                  "emoji": "🔥",
+                  "lead": "Too hot:",
+                  "text": "above about 40 °C, channel and pump proteins start to **denature**, and conduction fails."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Two non-myelinated axons are at the same temperature. Which conducts faster?",
+              "options": [
+                "The wider one",
+                "The narrower one",
+                "They are the same"
+              ],
+              "answer": 0,
+              "right": "Right. A wider axon has less resistance to the ions flowing inside it.",
+              "wrong": "Not quite. Think of water flowing through a wide pipe and a narrow one."
             }
           ]
         }
@@ -318,17 +749,25 @@
       "spec_codes": [
         "EDEX 8.3"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Explain conduction of an action potential in terms of changes in membrane permeability to sodium and potassium ions, and the role of myelination in saltatory conduction."
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "bdd59479-8d21-4318-8c79-bbdd34c9698d",
+        "source": "EDEXCEL jun 2023, Paper 3, Q5(a)(iii)",
+        "question": "Peripheral nerves are formed from bundles of axons. Each axon is surrounded by a myelin sheath.\n\n**Describe the role of ion channels in the conduction of a nerve impulse.**",
+        "marks": 5,
+        "think": [
+          "Two kinds of channel, two halves of the action potential: **sodium** first, then **potassium**.",
+          "For each one say three things: the channel **opens**, which way the ions **diffuse**, and what that does to the membrane.",
+          "Don't forget the switch-over: sodium channels **close** as potassium channels open."
+        ],
+        "answer_points": [
+          "**Sodium ion channels open**.",
+          "Sodium ions **diffuse into** the axon.",
+          "This **depolarises** the membrane.",
+          "Sodium ion channels **close** and **potassium ion channels open**.",
+          "Potassium ions **diffuse out** of the axon, **repolarising** the membrane."
+        ],
+        "tip": "Five marks means five separate steps. Give each channel opening, each ion movement with its direction, and each change to the membrane."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
@@ -336,45 +775,55 @@
         "CAIE 15.1.7",
         "CAIE 15.1.8"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Describe the resting potential, the events of an action potential and the way the resting potential is restored during the refractory period.",
-                "Explain the importance of the refractory period in determining the frequency of impulses: a higher frequency needs a shorter recovery time, and the refractory period sets an upper limit."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "e38a1f80-e06b-4e5c-8fc0-8b84381e5621",
+        "source": "CAMBRIDGE jun 2023, Paper 41, Q7(b)(iii)",
+        "question": "Neurones need to maintain a resting potential before an action potential can occur.\n\n**Describe how a neurone maintains a resting potential.**",
+        "marks": 4,
+        "think": [
+          "What uses ATP to move ions? The **sodium–potassium pump**: which ions, which way, and how many of each?",
+          "Which ion leaks back across the membrane more easily? **Potassium**, so it diffuses out.",
+          "Finish with the result: which side ends up more negative?"
+        ],
+        "answer_points": [
+          "The **sodium–potassium pump** moves ions by **active transport**.",
+          "It moves **3 Na⁺ out** for every **2 K⁺ in**.",
+          "The membrane is **more permeable to K⁺**, so more K⁺ diffuses out than Na⁺ diffuses in.",
+          "So the **inside is more negative** than the outside."
+        ],
+        "tip": "Give the numbers: three sodium ions out for two potassium ions in earns its own mark."
+      }
     },
     "ocr_alevel": {
       "spec_codes": [
         "OCR 5.1.3c"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Know that the opening of sodium channels in the generation of an action potential is an example of positive feedback.",
-                "Know the significance of the frequency of impulse transmission: a stronger stimulus produces more impulses per second, not a bigger impulse."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "b4831236-3605-41df-b012-981d9105d4ab",
+        "source": "OCR jun 2018, Paper 1, Q21(a)(i)",
+        "question": "Tetrodotoxin (TTX) is a neurotoxin that can cause paralysis.\n\nThe following has been discovered about the effects of TTX on nerve cells:\n\n• TTX binds to the external surface of the voltage-gated sodium ion channels in the axon membrane.\n\n• Binding of TTX changes the tertiary structure of the channel.\n\n• This means the channel cannot open.\n\n**Using the information provided, explain how TTX affects the activity of neurones.**",
+        "marks": 4,
+        "think": [
+          "If the sodium channels can't open, what can't sodium ions do?",
+          "Without that, can the membrane depolarise or reach threshold?",
+          "Follow it on: no action potential, no impulse along the axon, no transmitter released at the end."
+        ],
+        "answer_points": [
+          "**Sodium ions cannot enter** the axon.",
+          "There is **no depolarisation**: the membrane stays at its **resting potential**.",
+          "**No action potential** is generated, so no impulse is conducted along the axon.",
+          "So **no neurotransmitter** is released at the end of the neurone."
+        ],
+        "tip": "Say what happens with TTX present. Describing a normal action potential instead caps the answer at 3 marks."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "3b4b8215-4e30-47c1-86ee-03834a7b1d3e",
       "41fcd722-7dba-42f0-80e1-6e1ac4be871c",
@@ -388,8 +837,11 @@
       "4ec2ff86-d23f-4944-8bb5-9d962d3fb336",
       "18de8d9c-5862-406e-b40d-a308c5a3db40"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "4557bd2c-e9b3-4627-be8f-7c2a9da5559d",
+      "bdd59479-8d21-4318-8c79-bbdd34c9698d",
+      "e38a1f80-e06b-4e5c-8fc0-8b84381e5621",
+      "b4831236-3605-41df-b012-981d9105d4ab"
+    ]
   }
 }

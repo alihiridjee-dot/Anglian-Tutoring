@@ -3,251 +3,597 @@
   "concept_id": "achem-096",
   "subject": "chemistry",
   "title": "Planning, risk and evaluating experiments",
-  "key_idea": "A good experiment tests one idea fairly, with the right apparatus, and with the risks controlled. Every measurement has an uncertainty, which you can calculate as a percentage. Evaluating means judging the results, spotting anomalies and limits, and suggesting specific improvements.",
+  "key_idea": "A good plan changes one variable, measures one, controls the rest and keeps risks low. Every measurement carries an uncertainty and some error. Evaluating means tracing how an error changes the answer and naming a specific fix.",
   "sections": [
     {
-      "heading": "Planning an experiment",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Planning turns a question into a method that can answer it. This section covers choosing apparatus, controlling variables and checking the method suits the aim."
+          "text": "Every practical starts as a question. Planning turns it into a safe, fair method. Evaluating asks afterwards how far you can trust the answer, and how to make it better."
         },
         {
-          "type": "list",
-          "items": [
-            "State the aim and the quantity that must be measured to answer it.",
-            "Choose apparatus and techniques that suit the quantities and the precision needed. Use chemistry from the course to justify the choice.",
-            "The **independent variable** is the one you change. The **dependent variable** is the one you measure.",
-            "**Control variables** are kept the same so that only the independent variable can affect the result. Examples are temperature, volumes, concentrations, mass of solid and particle size.",
-            "Plan enough values of the independent variable, with repeats, to show a trend."
-          ]
-        },
-        {
-          "type": "definitions",
-          "items": [
+          "type": "analogy",
+          "text": "You want to know if more sugar makes a cake rise higher. Bake two cakes that differ only in sugar: same flour, same oven, same time. If you change the oven too, you can't tell which change did it.",
+          "map": [
             {
-              "term": "Control variable",
-              "meaning": "A quantity kept constant so that it cannot affect the result."
+              "emoji": "🍬",
+              "lead": "The sugar",
+              "text": "is the **independent variable**: the one thing you change."
             },
             {
-              "term": "Valid method",
-              "meaning": "A method that measures what it claims to measure, with other variables controlled."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Before using a method, check that it meets the expected outcome. Ask whether it measures the right quantity, to a suitable precision, and whether the data collected can answer the question."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Change one variable, measure one, and control the rest.",
-            "Choose apparatus to match the precision the question needs."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Risk, hazards and precautions",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A hazard is something that can cause harm. This section covers how to assess a risk and choose control measures."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Hazard",
-              "meaning": "A substance or process that can cause harm, such as a corrosive acid or a flammable liquid."
+              "emoji": "📏",
+              "lead": "How high it rises",
+              "text": "is the **dependent variable**: what you measure."
             },
             {
-              "term": "Risk",
-              "meaning": "The chance that the hazard causes harm in the way it is used."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Look up the hazard data for each reagent and product, and note the hazard symbol and the way it can cause harm.",
-            "Choose a control measure that deals with that hazard. Use a smaller amount or a lower concentration, a fume cupboard for toxic or irritant vapours, or eye protection for corrosive liquids.",
-            "Use a water bath or electric heater, not a naked flame, for flammable liquids.",
-            "Add concentrated acids slowly and with cooling. Do not heat a closed system.",
-            "Dispose of waste correctly, for example heavy metal solutions in a labelled waste bottle."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "When choosing between two procedures, select the one that gives the product or data needed with the lower risk, and justify it using the hazard data."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Match each hazard to a specific precaution.",
-            "Justify a procedure using hazard data and the chemistry involved."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Uncertainty, error and precision",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Every measurement is only as good as the apparatus. This section covers uncertainty, percentage uncertainty and how to reduce it."
-        },
-        {
-          "type": "definitions",
-          "items": [
-            {
-              "term": "Uncertainty",
-              "meaning": "The margin either side of a measured value within which the true value is expected to lie, such as ±0.05 cm³."
-            },
-            {
-              "term": "Precision",
-              "meaning": "How close repeated measurements are to each other."
-            },
-            {
-              "term": "Accuracy",
-              "meaning": "How close a measurement is to the true value."
-            },
-            {
-              "term": "Anomaly",
-              "meaning": "A result that does not fit the pattern of the others."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Each piece of apparatus has an uncertainty, shown on it or taken as half of the smallest division. Examples are ±0.05 cm³ for a burette reading and ±0.001 g for a balance.",
-            "A titre is the difference between two burette readings, so double the uncertainty of one reading.",
-            "A **random error** makes repeated results scatter either way. Repeating and averaging reduces it.",
-            "A **systematic error** shifts every result the same way, such as a balance that is not zeroed. Repeating does not remove it."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Percentage uncertainty",
-          "formula": "% uncertainty = (uncertainty ÷ measured value) × 100",
-          "arrows": [
-            {
-              "point": "uncertainty",
-              "in": "(uncertainty",
-              "label": "Same unit as the measured value"
+              "emoji": "🔥",
+              "lead": "The flour, oven and time",
+              "text": "are **control variables**: kept the same so the test is fair."
             }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "practice",
-            "alt": "A calculation of the percentage uncertainty in a titre from burette readings, with new numbers each time.",
-            "question": "A burette reading has an uncertainty of ±0.05 cm³. A titre is the difference between two readings and has a volume of {v} cm³. Calculate the percentage uncertainty in the titre.",
-            "variables": [
+            "kind": "trail",
+            "alt": "The life of a practical: plan the method, assess the risks, carry it out, record the results, then evaluate.",
+            "stops": [
               {
-                "id": "v",
-                "min": 10,
-                "max": 30,
-                "step": 0.5
+                "emoji": "📝",
+                "label": "Plan",
+                "word": "Fair method"
+              },
+              {
+                "emoji": "⚠️",
+                "label": "Risk assess",
+                "word": "Stay safe"
+              },
+              {
+                "emoji": "🧪",
+                "label": "Do it",
+                "word": "Measure"
+              },
+              {
+                "emoji": "📋",
+                "label": "Record",
+                "word": "Results"
+              },
+              {
+                "emoji": "🔎",
+                "label": "Evaluate",
+                "word": "Trust and improve"
               }
-            ],
-            "answer": {
-              "formula": "0.10 / v * 100",
-              "unit": "%",
-              "decimals": 2
-            },
-            "working": [
-              "Uncertainty in titre = 2 × 0.05 = ±0.10 cm³",
-              "% uncertainty = (0.10 ÷ {v}) × 100 = {answer} %"
             ]
           }
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
           "items": [
-            "The percentage uncertainty falls when the measured quantity is larger, because the same uncertainty is a smaller fraction.",
-            "To minimise it, measure larger amounts, use apparatus with a smaller uncertainty, or use a method with fewer separate readings.",
-            "The percentage error compares a result with an accepted value: (difference from accepted value ÷ accepted value) × 100.",
-            "When quantities are added or subtracted, add their absolute uncertainties. When they are multiplied or divided, add their percentage uncertainties."
+            {
+              "term": "Independent variable",
+              "meaning": "The variable you change on purpose."
+            },
+            {
+              "term": "Dependent variable",
+              "meaning": "The variable you measure, to see how it responds."
+            },
+            {
+              "term": "Control variable",
+              "meaning": "A variable you keep the same, so it can't affect the result."
+            },
+            {
+              "term": "Valid",
+              "meaning": "A method is valid if it measures what it sets out to, with everything else controlled."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Percentage uncertainty = uncertainty ÷ value × 100.",
-            "Use bigger measurements or better apparatus to reduce it.",
-            "Random error is reduced by repeats. Systematic error is not."
-          ]
+          "type": "quick-check",
+          "q": "You change the concentration of an acid and time how long a reaction takes. Which is the dependent variable?",
+          "options": [
+            "The concentration",
+            "The time",
+            "The temperature"
+          ],
+          "answer": 1,
+          "right": "Right. Time is what you measure, and it depends on the concentration you chose.",
+          "wrong": "Not quite. Which one do you read off at the end?"
         }
       ]
     },
     {
-      "heading": "Evaluating results and methods",
+      "heading": "Hazards and risks",
+      "stop": {
+        "emoji": "⚠️",
+        "word": "Stay safe"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Evaluation is judging how far the data can be trusted. This section covers drawing conclusions, anomalies, limitations and improvements."
+          "text": "Before any practical you write a risk assessment. It rests on two words that sound alike but mean different things."
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Hazard",
+              "meaning": "Something that could cause harm: a substance that is corrosive, flammable, toxic or an irritant, or a process such as heating."
+            },
+            {
+              "term": "Risk",
+              "meaning": "How likely harm is, and how bad, in the way you actually use it."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A hazard belongs to the substance. A risk depends on the hazard **and** on how much you use, how concentrated it is, and what you do with it. A volatile substance gets into the air; one dissolved in water mostly stays put."
+        },
+        {
+          "type": "subheading",
+          "text": "Control measures"
+        },
+        {
+          "type": "paragraph",
+          "text": "A control measure lowers the risk. Match each one to the hazard it deals with."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔥",
+              "lead": "Flammable liquid:",
+              "text": "heat with a **water bath** or electric heater, never a naked flame."
+            },
+            {
+              "emoji": "💨",
+              "lead": "Toxic or irritant vapour:",
+              "text": "work in a **fume cupboard**."
+            },
+            {
+              "emoji": "🧴",
+              "lead": "Corrosive or irritant liquid:",
+              "text": "wear **eye protection** and gloves, and use the lowest concentration that works."
+            },
+            {
+              "emoji": "🤏",
+              "lead": "Any hazard:",
+              "text": "use the **smallest amount** that does the job."
+            },
+            {
+              "emoji": "♻️",
+              "lead": "Harmful waste:",
+              "text": "pour it into a labelled waste bottle, not down the sink."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A reaction gives off a toxic gas. Which control measure deals with that hazard?",
+          "options": [
+            "Wear gloves",
+            "Do it in a fume cupboard",
+            "Heat it in a water bath"
+          ],
+          "answer": 1,
+          "right": "Right. A fume cupboard draws the gas away before you can breathe it in.",
+          "wrong": "Not quite. How does a gas reach you?"
+        }
+      ]
+    },
+    {
+      "heading": "Variables and a fair method",
+      "stop": {
+        "emoji": "🎛️",
+        "word": "Change one thing"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A fair method changes one variable, measures one, and keeps the rest the same. Then any change in the result must come from the variable you chose."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort the variables in a rate experiment: magnesium ribbon reacting with hydrochloric acid of different concentrations, timing how long the gas takes to reach 20 cm³.",
+            "prompt": "Magnesium reacts with acids of different concentrations. You time how long 20 cm³ of gas takes. Sort the variables.",
+            "groups": [
+              "Independent",
+              "Dependent",
+              "Control"
+            ],
+            "items": [
+              {
+                "text": "Concentration of the acid",
+                "group": 0
+              },
+              {
+                "text": "Time to collect 20 cm³ of gas",
+                "group": 1
+              },
+              {
+                "text": "Temperature of the acid",
+                "group": 2
+              },
+              {
+                "text": "Volume of acid",
+                "group": 2
+              },
+              {
+                "text": "Length of magnesium ribbon",
+                "group": 2
+              },
+              {
+                "text": "Surface area of the magnesium",
+                "group": 2
+              }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Choosing apparatus"
         },
         {
           "type": "list",
           "items": [
-            "A conclusion must follow from the data and answer the aim. Do not claim more than the results show.",
-            "Compare repeats. Results that agree closely are precise. A result that is far from the rest is an **anomaly** and is repeated or excluded with a reason.",
-            "Compare the result with an accepted value to judge accuracy, and decide whether the difference is larger than the combined uncertainty.",
-            "A limitation is a weakness in the procedure, such as heat loss in calorimetry, gas escaping before collection, or a colour change that is hard to judge."
+            "Pick apparatus that measures to the precision you need. A **pipette** or **burette** measures a volume far more precisely than a measuring cylinder.",
+            "Use chemistry to justify a choice. A gas syringe suits a gas that dissolves in water; collecting it over water would lose some.",
+            "Plan enough values of the independent variable, with repeats, to show a trend."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Does the method meet its aim?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Check the plan before you use it. Does it measure the quantity the aim needs? Can every reaction finish? Can anything escape, or get in, and change a mass or volume?"
+        },
+        {
+          "type": "quick-check",
+          "q": "You need exactly 25.0 cm³ of a solution. Which apparatus measures it most precisely?",
+          "options": [
+            "A 50 cm³ measuring cylinder",
+            "A 25.0 cm³ pipette",
+            "A 100 cm³ beaker"
+          ],
+          "answer": 1,
+          "right": "Right. A pipette is made to deliver one volume, to about ±0.04 cm³.",
+          "wrong": "Not quite. Which one is made to measure one volume only?"
+        }
+      ]
+    },
+    {
+      "heading": "Errors and uncertainty",
+      "stop": {
+        "emoji": "🎯",
+        "word": "Random or systematic"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No measurement is perfect. Errors come in two kinds, and they need different fixes."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Random and systematic errors side by side: what they do, an example, and how to reduce them.",
+            "items": [
+              "Random error",
+              "Systematic error"
+            ],
+            "rows": [
+              {
+                "feature": "What it does",
+                "values": [
+                  "Scatters results either side of the true value",
+                  "Shifts every result the same way"
+                ]
+              },
+              {
+                "feature": "Example",
+                "values": [
+                  "Judging an end point colour by eye",
+                  "A balance that reads 0.02 g too high"
+                ]
+              },
+              {
+                "feature": "Repeating helps?",
+                "values": [
+                  "Yes: the mean is closer to the truth",
+                  "No: every repeat is shifted"
+                ]
+              },
+              {
+                "feature": "Fix",
+                "values": [
+                  "Repeat and take a mean",
+                  "Change the method or recalibrate"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Precise",
+              "meaning": "Repeated results agree closely with each other."
+            },
+            {
+              "term": "Accurate",
+              "meaning": "A result is close to the true value."
+            },
+            {
+              "term": "Uncertainty",
+              "meaning": "The range either side of a reading where the true value is expected to lie, such as ±0.05 cm³."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Percentage uncertainty"
+        },
+        {
+          "type": "fraction",
+          "lhs": "% uncertainty =",
+          "top": "uncertainty",
+          "bottom": "measured value",
+          "rhs": "× 100"
+        },
+        {
+          "type": "paragraph",
+          "text": "A burette reading is ±0.05 cm³. A titre is one reading taken away from another, so it carries **two** uncertainties."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Burette readings: 0.50 cm³ and 22.80 cm³, so the titre is 22.30 cm³",
+            "Uncertainty in the titre = 2 × 0.05 = ±0.10 cm³",
+            "% uncertainty = 0.10 ÷ 22.30 × 100 = **0.45%**"
           ]
         },
         {
           "type": "paragraph",
-          "text": "An improvement must be specific and linked to a limitation. Say what to change and what effect it has on the result."
+          "text": "The same doubling applies to a mass found by weighing before and after, and to a temperature change."
         },
         {
-          "type": "table",
-          "columns": ["Limitation", "Specific improvement"],
-          "rows": [
-            [
-              "Heat lost to the surroundings",
-              "Use a lid and insulation, and extrapolate the temperature graph back to the time of mixing"
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Work out the percentage uncertainty in a titre from two burette readings.",
+            "question": "Each burette reading is ±0.05 cm³. A titre is {v} cm³. Calculate the percentage uncertainty in the titre.",
+            "variables": [
+              {
+                "id": "v",
+                "min": 18.0,
+                "max": 24.0,
+                "step": 0.4
+              }
             ],
-            [
-              "Large percentage uncertainty in a small volume",
-              "Use a larger volume or a more precise piece of apparatus"
-            ],
-            ["Few data points", "Take more values of the independent variable and repeat each"],
-            [
-              "Subjective end point",
-              "Use a pH meter or a colorimeter instead of judging colour by eye"
+            "answer": {
+              "formula": "2 * 0.05 / v * 100",
+              "unit": "%",
+              "decimals": 2
+            },
+            "working": [
+              "Two readings, so the uncertainty is 2 × 0.05 = ±0.10 cm³",
+              "% uncertainty = 0.10 ÷ {v} × 100 = {answer}%"
             ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Making it smaller"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📈",
+              "lead": "Measure more:",
+              "text": "a bigger mass, volume or temperature change. The same uncertainty is then a smaller fraction."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Use better apparatus:",
+              "text": "a balance to 3 decimal places instead of 2."
+            },
+            {
+              "emoji": "1️⃣",
+              "lead": "Take fewer readings:",
+              "text": "for example, tare the balance so the mass is one reading, not two."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "subheading",
+          "text": "Percentage error"
+        },
+        {
+          "type": "paragraph",
+          "text": "Percentage error compares your result with an accepted value. If it is bigger than your total percentage uncertainty, something other than the apparatus is at work: look for a systematic error."
+        },
+        {
+          "type": "fraction",
+          "lhs": "% error =",
+          "top": "your value − accepted value",
+          "bottom": "accepted value",
+          "rhs": "× 100"
+        },
+        {
+          "type": "tip",
+          "text": "Call a balance with more decimal places **more precise**, or say it has a **higher resolution**. It isn't \"more accurate\": a balance can read to 0.001 g and still read wrongly."
+        },
+        {
+          "type": "quick-check",
+          "q": "Repeating a measurement and taking the mean reduces which kind of error?",
+          "options": [
+            "Random error",
+            "Systematic error",
+            "Both equally"
+          ],
+          "answer": 0,
+          "right": "Right. Random errors scatter both ways, so they partly cancel in a mean.",
+          "wrong": "Not quite. Would repeats help if every reading were shifted the same way?"
+        }
+      ]
+    },
+    {
+      "heading": "Evaluating a method",
+      "stop": {
+        "emoji": "🔎",
+        "word": "Judge and improve"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Evaluating means judging your results, finding the method's weak points, and saying exactly how to fix them."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Conclusions must be supported by the data.",
-            "Name the limitation, then give the specific change that fixes it."
+            {
+              "emoji": "🚩",
+              "lead": "Anomaly:",
+              "text": "a result that doesn't fit the pattern. Leave it out of a mean and say why, or repeat it."
+            },
+            {
+              "emoji": "🧾",
+              "lead": "Conclusion:",
+              "text": "state only what the data show, and say how far they support the aim."
+            },
+            {
+              "emoji": "🔧",
+              "lead": "Limitation:",
+              "text": "a weakness in the method or apparatus that pushes results away from the true value."
+            }
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Follow an error through"
+        },
+        {
+          "type": "paragraph",
+          "text": "Exam questions often ask what one error does to a final answer. Trace it one quantity at a time."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Magnesium is heated in a crucible to make magnesium oxide. Some white smoke of MgO escapes.",
+            "The mass gained is the mass of oxygen. Lost MgO makes the gain **smaller**.",
+            "Smaller mass of oxygen means **fewer moles of O** are calculated.",
+            "So the Mg : O ratio comes out **greater than 1 : 1**.",
+            "Fix: keep the lid on, lifting it only a little and briefly to let air in."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Improvements that earn marks"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Make each improvement **specific** and tie it to a limitation: say what to change and why it helps.",
+            "**Heat to constant mass**: heat, cool, weigh, and repeat until two masses agree. Then the reaction has finished.",
+            "Spread a solid out or grind it to a powder, so all of it reacts."
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Repeat the experiment",
+              "right": "Repeats don't fix a systematic error. Name the change to the method"
+            },
+            {
+              "wrong": "Heat it for longer",
+              "right": "Heat to constant mass, so you know it has finished"
+            },
+            {
+              "wrong": "Use more accurate apparatus",
+              "right": "Name it: a burette instead of a measuring cylinder"
+            },
+            {
+              "wrong": "Human error",
+              "right": "Name the exact step and what went wrong in it"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What does \"heat to constant mass\" mean?",
+          "options": [
+            "Heat for exactly ten minutes",
+            "Heat, cool and weigh until the mass stops changing",
+            "Heat until the solid changes colour"
+          ],
+          "answer": 1,
+          "right": "Right. Two weighings that agree show nothing more is being lost.",
+          "wrong": "Not quite. How would you prove nothing more is happening?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why measuring a larger volume with the same piece of apparatus gives a smaller percentage uncertainty.",
-      "a": "The absolute uncertainty of the apparatus stays the same. Percentage uncertainty is uncertainty ÷ volume × 100, so dividing by a larger volume gives a smaller percentage.",
-      "marks": 2
+      "q": "Explain the difference between a hazard and a risk.",
+      "a": "A hazard is something that can cause harm, such as a corrosive acid. A risk is how likely harm is in the way it is used, which depends on the amount and conditions.",
+      "marks": 2,
+      "points": [
+        "**Hazard**: something that can cause harm.",
+        "**Risk**: the chance of harm in the way it is used, which depends on the **amount** and conditions."
+      ]
     },
     {
-      "q": "A balance reads to ±0.001 g. A student weighs 0.250 g of solid. Calculate the percentage uncertainty.",
-      "a": "0.001 ÷ 0.250 × 100 = 0.4 %.",
-      "marks": 2
+      "q": "Ethanol is warmed in a practical. Give its hazard and a control measure for it.",
+      "a": "It is flammable, so warm it in a water bath or with an electric heater, with no naked flame.",
+      "marks": 2,
+      "points": [
+        "Ethanol is **flammable**.",
+        "Warm it in a **water bath** or with an electric heater; no naked flame."
+      ]
     },
     {
-      "q": "In a calorimetry experiment the temperature rise is lower than the accepted value. Suggest one limitation and one specific improvement.",
-      "a": "Limitation: heat lost to the surroundings. Improvement: use a lid and insulation (for example a lagged cup), or extrapolate the cooling curve back to the time of mixing.",
-      "marks": 2
+      "q": "A thermometer reads to ±0.5 °C. A temperature rises from 19.0 °C to 31.5 °C. Calculate the percentage uncertainty in the temperature rise.",
+      "a": "Rise = 12.5 °C. Uncertainty = 2 × 0.5 = 1.0 °C. 1.0 ÷ 12.5 × 100 = 8.0%.",
+      "marks": 2,
+      "points": [
+        "Two readings: uncertainty = 2 × 0.5 = **±1.0 °C**",
+        "1.0 ÷ 12.5 × 100 = **8.0%**"
+      ]
+    },
+    {
+      "q": "A pH meter reads 0.2 units too high every time. What kind of error is this, and will repeating the readings help?",
+      "a": "A systematic error. Repeating won't help, because every reading is too high by the same amount; recalibrate the meter with buffer solutions.",
+      "marks": 2,
+      "points": [
+        "**Systematic** error.",
+        "Repeats don't help: each is shifted the same way. **Recalibrate** the meter."
+      ]
+    },
+    {
+      "q": "In a calorimetry experiment, heat is lost to the air. What does this do to the calculated enthalpy change of an exothermic reaction?",
+      "a": "The temperature rise is smaller, so less heat appears to be released and the enthalpy change comes out less exothermic (less negative).",
+      "marks": 2,
+      "points": [
+        "The measured **temperature rise is smaller**.",
+        "So ΔH comes out **less exothermic** than the true value."
+      ]
     }
   ],
   "boards": {
@@ -265,46 +611,145 @@
         "OCR 1.2.1h",
         "OCR 1.2.1i"
       ],
+      "worked_example": {
+        "exemplar_id": "7104aae2-2102-46d0-ad70-e3a557b19923",
+        "source": "OCR jun 2019, Paper 3, Q3(a)(iii)",
+        "question": "A student wants to identify an unknown oxide of lead. The plan is to reduce it to lead by heating it in a stream of methane gas.\n\nThe method: weigh an empty dish, add the lead oxide and reweigh. Pass methane through a tube holding the dish and heat the dish for 10 minutes. Pass cold air through the tube to cool the dish, then weigh the dish and contents.\n\nThe student was not sure that all the oxygen had been removed from the lead oxide.\n\n**Suggest two modifications that the student could make to their method to be confident that all the oxygen had been removed. Explain your reasoning.**",
+        "marks": 2,
+        "think": [
+          "Ask why some oxide might be left: it may not have reacted for long enough, or not all of it was reached.",
+          "Ask what could put oxygen back: hot lead cooled in air.",
+          "Give a specific change for each, with its reason."
+        ],
+        "answer_points": [
+          "**Heat to constant mass**: this shows all the lead oxide has reacted.",
+          "**Cool the dish in methane** or nitrogen, not air, so hot lead can't react with oxygen again.",
+          "Or: **spread out or powder** the oxide, or use **excess methane**, so all of it reacts."
+        ],
+        "tip": "\"Heat for longer\" scores only when it is linked to constant mass. Repeating and taking a mean gets no mark here."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Research and sources",
+          "stop": {
+            "emoji": "📚",
+            "word": "Find and cite"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Know how to approach practical problems in context, and how to use and cite sources."
+              "text": "Your course also asks you to research a method and say where your information came from."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Apply investigative approaches to a practical problem set in an unfamiliar context, using the chemistry from the course.",
-                "Use research skills, online and offline: websites, textbooks and other printed scientific sources.",
-                "Judge a source by who wrote it, whether it can be checked, and how recent it is.",
-                "Cite every source correctly, giving enough detail for a reader to find it again.",
-                "Identify anomalies in measurements and give the limitations of a procedure and the apparatus."
+                {
+                  "emoji": "🔍",
+                  "lead": "Search widely:",
+                  "text": "websites, textbooks and other printed scientific sources, online and offline."
+                },
+                {
+                  "emoji": "🧐",
+                  "lead": "Judge each source:",
+                  "text": "who wrote it, whether its data can be checked, and how recent it is."
+                },
+                {
+                  "emoji": "🏷️",
+                  "lead": "Cite it:",
+                  "text": "give the author, title, date and where to find it, such as the web address and the date you read it."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Why should you cite a source?",
+              "options": [
+                "So a reader can find and check it",
+                "To make the report longer",
+                "Because every source is reliable"
+              ],
+              "answer": 0,
+              "right": "Right. A citation lets anyone trace and check the information.",
+              "wrong": "Not quite. What would a reader need to check your facts?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 5.12", "EDEX 5.13", "EDEX 5.16", "EDEX 18C.21"],
+      "spec_codes": [
+        "EDEX 5.12",
+        "EDEX 5.13",
+        "EDEX 5.16",
+        "EDEX 18C.21"
+      ],
+      "worked_example": {
+        "exemplar_id": "8f9b706b-b47c-4638-bee4-60cafa480b38",
+        "source": "EDEXCEL jun 2025, Paper 3, Q4(c)",
+        "question": "An experiment follows the reaction between iodine and propanone in acid. Solutions of iodine, sulfuric acid and propanone are mixed in a conical flask, and a 10.0 cm³ sample is taken after 2 minutes.\n\nCH₃COCH₃ + I₂ → CH₃COCH₂I + HI (catalysed by H⁺)\n\nOne of the products, iodopropanone (CH₃COCH₂I), is corrosive, strongly irritating to the eyes and can cause breathing difficulties.\n\n**Explain why a risk assessment for this experiment says it does not have to be carried out in a fume cupboard.**",
+        "marks": 2,
+        "think": [
+          "Iodopropanone is clearly a hazard. The question is about risk.",
+          "Risk depends on the amount and how it is used. How much forms, and does it get into the air?"
+        ],
+        "answer_points": [
+          "Risk depends on both the **hazard** and the **amount** of a substance.",
+          "Only a **small amount** of iodopropanone forms, and it **stays in solution**: it is not a gas."
+        ],
+        "tip": "\"Harmful fumes\" earns nothing. The marks are for linking risk to the amount and to the product staying in solution."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Choosing a procedure",
+          "stop": {
+            "emoji": "🧯",
+            "word": "Pick and justify"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Know how to select and justify procedures for reactions of functional groups, using hazard data."
+              "text": "Your course asks you to choose a procedure for reactions of organic compounds, and justify it from hazard data."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Select a procedure for a reaction such as oxidation, esterification or hydrolysis, and justify the choice from the chemistry and the hazards.",
-                "Use hazard data to identify control measures. For example, use a heating mantle or water bath for flammable organic liquids, and a fume cupboard for volatile or toxic vapours.",
-                "Calculate measurement uncertainties and measurement errors in results, and comment on sources of error in the procedure.",
-                "Know how to minimise percentage error and percentage uncertainty by choice of quantities and apparatus."
+                {
+                  "emoji": "🔁",
+                  "lead": "Reflux:",
+                  "text": "heat a mixture for a long time with a condenser upright. Volatile, flammable vapours condense and run back, so none escapes."
+                },
+                {
+                  "emoji": "💧",
+                  "lead": "Distillation:",
+                  "text": "collect a volatile product as soon as it forms, such as an aldehyde before it is oxidised further."
+                },
+                {
+                  "emoji": "♨️",
+                  "lead": "Heating:",
+                  "text": "use a heating mantle or water bath for flammable organic liquids."
+                },
+                {
+                  "emoji": "💨",
+                  "lead": "Fume cupboard:",
+                  "text": "for volatile reagents that are toxic, such as concentrated acids that fume, or a product that is a toxic gas."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Justify a choice with the chemistry and the hazard together: say what could go wrong, then how your choice prevents it."
+            },
+            {
+              "type": "quick-check",
+              "q": "Why is a mixture of flammable organic liquids heated under reflux rather than in an open flask?",
+              "options": [
+                "The vapours condense and return, so none escapes",
+                "It makes the reaction exothermic",
+                "It removes the product at once"
+              ],
+              "answer": 0,
+              "right": "Right. The condenser stops flammable vapour escaping and keeps the reactants in the flask.",
+              "wrong": "Not quite. What does the upright condenser do to the vapour?"
             }
           ]
         }
@@ -313,8 +758,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01",
     "spec_point_ids": [
       "876665b3-28ef-4c09-8e4d-34c8f2f711f7",
       "e710ef4a-da28-4c16-878f-7d230bfe8d89",
@@ -332,8 +779,9 @@
       "8970a390-3f31-45bf-89a2-d59d0cd41f86",
       "9bde86f6-ba47-4929-881c-221c50a2146f"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "7104aae2-2102-46d0-ad70-e3a557b19923",
+      "8f9b706b-b47c-4638-bee4-60cafa480b38"
+    ]
   }
 }

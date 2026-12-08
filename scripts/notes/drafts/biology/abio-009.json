@@ -3,31 +3,53 @@
   "concept_id": "abio-009",
   "subject": "biology",
   "title": "Eukaryotic cell ultrastructure",
-  "key_idea": "Eukaryotic cells have a nucleus and membrane-bound organelles, each with a job. Electron microscopes reveal their ultrastructure. Plant cells also have a cell wall, chloroplasts and a large vacuole. The rER and Golgi apparatus work together to make and export proteins.",
+  "key_idea": "A eukaryotic cell keeps its DNA in a nucleus and has membrane-bound organelles, each with a job. The rER, Golgi apparatus and vesicles work in order to make, modify and export proteins. Plant cells add a cellulose wall, chloroplasts and a large permanent vacuole.",
   "sections": [
     {
-      "heading": "Organelles of eukaryotic cells",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "All living organisms are made of cells with some common features: a cell surface membrane, cytoplasm, genetic material and ribosomes. Eukaryotic cells add a nucleus and other organelles."
+          "text": "Every living thing is made of cells. All cells share a cell surface membrane, cytoplasm, ribosomes and DNA. Eukaryotic cells, such as yours and a plant's, also have a nucleus and many organelles. An electron microscope shows them in detail."
         },
+        {
+          "type": "analogy",
+          "text": "Think of a cell as a factory that makes and ships goods. Head office keeps the blueprints. Workshops build the goods, a packing room labels and wraps them, and vans carry them out of the door.",
+          "map": [
+            { "emoji": "🏢", "lead": "Head office", "text": "is the **nucleus**, which holds the DNA." },
+            { "emoji": "🛠️", "lead": "The workshops", "text": "are the **ribosomes** and **rough ER**, where proteins are built and folded." },
+            { "emoji": "📦", "lead": "The packing room", "text": "is the **Golgi apparatus**, which modifies and packages proteins." },
+            { "emoji": "🚚", "lead": "The vans", "text": "are **vesicles**, which carry proteins around and out of the cell." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Ultrastructure",
-              "meaning": "The detailed structure of a cell seen with an electron microscope."
-            },
-            {
-              "term": "Organelle",
-              "meaning": "A structure inside a cell with a specific function, often surrounded by a membrane."
-            },
-            {
-              "term": "Eukaryotic cell",
-              "meaning": "A cell whose DNA is held in a nucleus, with membrane-bound organelles."
-            }
+            { "term": "Eukaryotic cell", "meaning": "A cell whose DNA is in a nucleus, with membrane-bound organelles." },
+            { "term": "Organelle", "meaning": "A structure in a cell with a particular job." },
+            { "term": "Ultrastructure", "meaning": "The fine detail of a cell, seen with an electron microscope." },
+            { "term": "Vesicle", "meaning": "A small sac of membrane that carries substances around the cell." }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which of these do all cells have, eukaryotic or not?",
+          "options": ["Ribosomes", "A nucleus", "Mitochondria"],
+          "answer": 0,
+          "right": "Right. Every cell has ribosomes, a membrane, cytoplasm and DNA.",
+          "wrong": "Not quite. Bacteria have no nucleus and no mitochondria. What do they still need to make proteins?"
+        }
+      ]
+    },
+    {
+      "heading": "The organelles and their jobs",
+      "stop": { "emoji": "🏭", "word": "Parts and jobs" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers each organelle's structure and function. Tap through them, then test yourself."
         },
         {
           "type": "diagram",
@@ -36,350 +58,525 @@
             "alt": "The organelles of eukaryotic cells. Tap each one to see its structure and function.",
             "prompt": "Tap an organelle to see its structure and function.",
             "parts": [
-              {
-                "name": "Cell surface membrane",
-                "detail": "A phospholipid bilayer around the cell. It controls what enters and leaves."
-              },
-              {
-                "name": "Nucleus",
-                "detail": "Surrounded by a double membrane (the nuclear envelope) with pores. It holds chromosomes of linear DNA bound to proteins, and one or more nucleoli that make ribosomal RNA and assemble ribosomes."
-              },
-              {
-                "name": "Rough endoplasmic reticulum",
-                "detail": "Flattened, membrane-bound sacs with ribosomes on the surface. It makes proteins and folds them and carries them through the sacs."
-              },
-              {
-                "name": "Smooth endoplasmic reticulum",
-                "detail": "Tubular membranes with no ribosomes. It makes and stores lipids and steroids and carbohydrates."
-              },
-              {
-                "name": "Golgi apparatus",
-                "detail": "A stack of flattened sacs with vesicles. It modifies and packages proteins and makes lysosomes."
-              },
-              {
-                "name": "Mitochondrion",
-                "detail": "A double membrane, with the inner one folded into cristae, around a matrix. It is the site of aerobic respiration, making ATP. It has small circular DNA and 70S ribosomes."
-              },
-              {
-                "name": "Chloroplast",
-                "detail": "A double membrane around stroma and stacks of thylakoids called grana. It is the site of photosynthesis. It has small circular DNA and 70S ribosomes."
-              },
-              {
-                "name": "Ribosome",
-                "detail": "A tiny structure of rRNA and protein, with no membrane. It makes proteins. They are 80S in the cytoplasm and on the rER, and 70S in mitochondria and chloroplasts."
-              },
-              {
-                "name": "Lysosome",
-                "detail": "A membrane-bound sac of hydrolytic enzymes. It digests worn organelles and material taken into the cell."
-              },
-              {
-                "name": "Centriole",
-                "detail": "A pair of hollow cylinders of microtubules near the nucleus in animal cells. They help to form the spindle in cell division."
-              },
-              {
-                "name": "Cell wall",
-                "detail": "A rigid layer outside the membrane of plant and algal cells (made of cellulose) and fungal cells (made of chitin). It supports the cell and stops it bursting."
-              },
-              {
-                "name": "Vacuole",
-                "detail": "A large permanent sac in plant cells, surrounded by a membrane called the tonoplast. It holds cell sap and keeps the cell turgid."
-              }
+              { "name": "Cell surface membrane", "detail": "A phospholipid bilayer with proteins around the cell. It controls what enters and leaves." },
+              { "name": "Nucleus", "detail": "A double membrane, the nuclear envelope, with pores. Inside are chromosomes of linear DNA wound round histone proteins, and one or more nucleoli." },
+              { "name": "Nucleolus", "detail": "A dense region inside the nucleus. It makes ribosomal RNA and assembles ribosomes." },
+              { "name": "Rough endoplasmic reticulum", "detail": "Flattened membrane sacs, called cisternae, covered in ribosomes. Proteins made there fold inside the sacs and are carried in vesicles to the Golgi." },
+              { "name": "Smooth endoplasmic reticulum", "detail": "Membrane tubes and sacs with no ribosomes. It makes and stores lipids, such as triglycerides and steroids." },
+              { "name": "Golgi apparatus", "detail": "A curved stack of flattened membrane sacs. It modifies proteins and lipids, for example adding carbohydrate, packages them into vesicles and makes lysosomes." },
+              { "name": "Mitochondrion", "detail": "A double membrane, the inner one folded into cristae, around a matrix. Site of aerobic respiration, which makes ATP. Contains small circular DNA and 70S ribosomes." },
+              { "name": "Chloroplast", "detail": "In plants and algae. A double membrane around a fluid stroma and stacks of thylakoids called grana. Site of photosynthesis. Contains small circular DNA and 70S ribosomes." },
+              { "name": "Ribosome", "detail": "Made of rRNA and protein, with no membrane. The site of protein synthesis. 80S in the cytoplasm and on rER, smaller 70S in mitochondria and chloroplasts." },
+              { "name": "Lysosome", "detail": "A sac with a single membrane, holding hydrolytic enzymes. It fuses with vesicles holding old organelles or engulfed pathogens and digests them by hydrolysis. It can also fuse with the cell surface membrane and release its enzymes by exocytosis." },
+              { "name": "Cell wall", "detail": "Outside the membrane in plants and algae, made of cellulose, and in fungi, made of chitin. It gives strength and stops the cell bursting." },
+              { "name": "Vacuole", "detail": "In plant cells: a large permanent sac of cell sap, bounded by a membrane called the tonoplast. It keeps the cell turgid." }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "The nucleus in more detail" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📜", "lead": "Holds the code:", "text": "its DNA carries the genes that code for every **polypeptide** the cell makes." },
+            { "emoji": "📝", "lead": "Transcription:", "text": "genes are copied into mRNA, which leaves through the **nuclear pores**." },
+            { "emoji": "🧬", "lead": "Replication:", "text": "DNA is copied here before the cell divides." },
+            { "emoji": "⚙️", "lead": "Ribosomes:", "text": "the **nucleolus** makes rRNA and builds ribosomes." }
+          ]
+        },
+        { "type": "subheading", "text": "One membrane, two or none" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "A sorting activity. Organelles are sorted by how many membranes surround them.",
+            "prompt": "Sort each structure by its membranes.",
+            "groups": ["Double membrane", "Single membrane", "No membrane"],
+            "items": [
+              { "text": "Nucleus", "group": 0 },
+              { "text": "Mitochondrion", "group": 0 },
+              { "text": "Chloroplast", "group": 0 },
+              { "text": "Lysosome", "group": 1 },
+              { "text": "Golgi apparatus", "group": 1 },
+              { "text": "Smooth ER", "group": 1 },
+              { "text": "Vacuole", "group": 1 },
+              { "text": "Ribosome", "group": 2 },
+              { "text": "Centriole", "group": 2 }
             ]
           }
         },
         {
           "type": "list",
           "items": [
-            "Many organelles are surrounded by a membrane, so a cell can keep different reactions in separate compartments.",
-            "Mitochondria and chloroplasts have a double membrane, their own circular DNA and 70S ribosomes.",
-            "Specialised cells are organised into tissues, tissues into organs and organs into systems."
+            "Membranes split the cell into **compartments**, so different reactions can happen in different places.",
+            "Mitochondria and chloroplasts have their own DNA. It is **circular**, short and not bound to histones. Nuclear DNA is linear and wound round histones.",
+            "They also have their own **70S** ribosomes, smaller than the 80S ones in the cytoplasm. S is a measure of size from how fast a particle settles in a centrifuge."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Learn each organelle's structure and its link to its function.",
-            "Cells with a specific job have more of the organelles that job needs."
-          ]
+          "type": "quick-check",
+          "q": "Which organelle makes triglycerides and steroids?",
+          "options": ["Smooth ER", "Rough ER", "Nucleolus"],
+          "answer": 0,
+          "right": "Right. Smooth ER has no ribosomes and makes lipids.",
+          "wrong": "Not quite. Rough ER makes proteins. Which ER has no ribosomes?"
         }
       ]
     },
     {
-      "heading": "Other structures in eukaryotic cells",
+      "heading": "Making and exporting a protein",
+      "stop": { "emoji": "📦", "word": "Make, fold, ship" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Some cells have extra structures that suit their job."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Cilia** are short, hair-like projections that beat to move fluid or mucus over the cell surface.",
-            "**Flagella** are longer, whip-like projections that beat to move the whole cell, for example a sperm.",
-            "**Microvilli** are tiny finger-like folds of the membrane that increase its surface area for absorption.",
-            "**Plasmodesmata** are narrow channels through plant cell walls, which link the cytoplasm of neighbouring cells.",
-            "**Microtubules** are hollow protein tubes. They make up centrioles, cilia, flagella and the spindle, and vesicles and organelles move along them.",
-            "**Pits** are thin areas of the wall where many plasmodesmata are found."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Cilia and flagella move things; microvilli increase surface area.",
-            "Plasmodesmata let substances pass between plant cells."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Comparing plant and animal cells",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Plant and animal cells share many organelles. Plant cells also have structures linked to support and photosynthesis."
-        },
-        {
-          "type": "table",
-          "columns": [
-            "Feature",
-            "Animal cell",
-            "Plant cell"
-          ],
-          "rows": [
-            [
-              "Cell wall",
-              "Absent",
-              "Present, made of cellulose, with a middle lamella of pectin between cells"
-            ],
-            [
-              "Chloroplasts",
-              "Absent",
-              "Present in cells exposed to light"
-            ],
-            [
-              "Amyloplasts",
-              "Absent",
-              "Present in storage cells, where they store starch"
-            ],
-            [
-              "Vacuole",
-              "Small and temporary, if present",
-              "Large and permanent, with a tonoplast"
-            ],
-            [
-              "Centrioles",
-              "Present",
-              "Absent in higher plants"
-            ],
-            [
-              "Plasmodesmata and pits",
-              "Absent",
-              "Present in the cell wall"
-            ],
-            [
-              "Shape",
-              "Variable, often rounded",
-              "Fixed, often regular"
-            ],
-            [
-              "Carbohydrate store",
-              "Glycogen",
-              "Starch"
-            ]
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Both have a nucleus, rough and smooth ER, Golgi apparatus, mitochondria, ribosomes, lysosomes and a cell surface membrane.",
-            "The **middle lamella** is a layer of pectin that glues neighbouring plant cells together."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Plant cells have a wall, chloroplasts and a large vacuole; animal cells do not.",
-            "Both types have a nucleus, mitochondria, ER, Golgi apparatus and ribosomes."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Making and exporting proteins",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Several organelles work in order to make a protein, process it and release it from the cell. Digestive enzymes released from cells are called extracellular enzymes."
+          "text": "This stop covers how organelles work in order to make a protein and release it. Enzymes made this way and released to work outside the cell are **extracellular enzymes**."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "flow",
-            "alt": "The route of a protein from nucleus to the outside of the cell.",
+            "alt": "The route of a protein from the nucleus to the outside of the cell.",
             "steps": [
               "DNA in the nucleus is copied into mRNA",
-              "Ribosomes on the rER make the protein",
-              "Protein enters the rER and is folded",
-              "Vesicle carries protein to the Golgi",
-              "Golgi modifies and packages the protein",
-              "Secretory vesicle fuses with the membrane and releases the protein"
+              "Ribosomes on the rER make the polypeptide",
+              "It folds inside the rER",
+              "A vesicle carries it to the Golgi",
+              "The Golgi modifies and packages it",
+              "A vesicle fuses with the membrane and releases it"
+            ]
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            { "lead": "Code", "text": "The gene is copied into mRNA in the nucleus. The mRNA leaves through a nuclear pore." },
+            { "lead": "Build", "text": "Ribosomes on the **rough ER** read the mRNA and make the polypeptide." },
+            { "lead": "Fold", "text": "The polypeptide passes into the rER and folds into its 3D shape.", "why": "Bonds form between R groups here, giving the tertiary structure." },
+            { "lead": "Carry", "text": "The rER pinches off a **vesicle**, which takes the protein to the Golgi apparatus." },
+            { "lead": "Modify", "text": "The Golgi modifies the protein, for example adding carbohydrate to make a **glycoprotein**, and packages it in a secretory vesicle." },
+            { "lead": "Release", "text": "The vesicle moves to the cell surface membrane, fuses with it, and releases the protein by **exocytosis**." }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Mitochondria** supply the ATP for making the protein and moving the vesicles.",
+            "A protein that belongs in the membrane, such as a channel, stays in it when the vesicle fuses.",
+            "Some Golgi vesicles hold hydrolytic enzymes and stay in the cell as **lysosomes**.",
+            "Cells that secrete a lot of protein, such as pancreas cells, have a lot of rER and Golgi apparatus."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Say mitochondria **make ATP**. Mark schemes refuse \"produce energy\"."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "The Golgi apparatus makes proteins", "right": "Ribosomes make them. The Golgi modifies and packages them" },
+            { "wrong": "Proteins go from the rER straight out of the cell", "right": "They go rER, vesicle, Golgi, vesicle, then membrane" },
+            { "wrong": "The Golgi only deals with proteins", "right": "It modifies lipids too, making glycolipids" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Where is carbohydrate added to a protein to make a glycoprotein?",
+          "options": ["Golgi apparatus", "Nucleolus", "Ribosome"],
+          "answer": 0,
+          "right": "Right. The Golgi modifies proteins, for example by adding carbohydrate.",
+          "wrong": "Not quite. Which organelle modifies and packages proteins?"
+        }
+      ]
+    },
+    {
+      "heading": "Centrioles, cilia and flagella",
+      "stop": { "emoji": "🧵", "word": "Tubes that move" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers structures built from **microtubules**: hollow tubes of the protein tubulin."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🎯", "lead": "Centrioles", "text": "are a pair of short hollow cylinders of microtubules, at right angles, near the nucleus of animal cells. They have no membrane." },
+            { "emoji": "🧹", "lead": "Cilia", "text": "are short, hair-like projections of the membrane. Many beat together to move fluid or mucus across the cell surface." },
+            { "emoji": "🏊", "lead": "Flagella", "text": "are longer, whip-like projections, usually one or two. They beat to move the whole cell, such as a sperm." }
+          ]
+        },
+        { "type": "subheading", "text": "Centrioles in cell division" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "What centrioles do in a cell cycle: they copy themselves before mitosis, move to opposite poles, and organise microtubules into the spindle.",
+            "stops": [
+              { "emoji": "👯", "label": "Copy", "word": "Before mitosis" },
+              { "emoji": "🚶", "label": "Move apart", "word": "To opposite poles" },
+              { "emoji": "🕸️", "label": "Build spindle", "word": "Organise microtubules" }
             ]
           }
         },
         {
           "type": "list",
           "items": [
-            "mRNA leaves the nucleus through a pore and attaches to a ribosome on the rER.",
-            "The protein passes into the inside of the rER, where it is folded into its shape.",
-            "A piece of rER pinches off as a **vesicle** and carries the protein to the Golgi apparatus.",
-            "The Golgi modifies the protein, for example by adding a carbohydrate, and packages it in a secretory vesicle.",
-            "The vesicle moves to the cell surface membrane and fuses with it, releasing the protein by **exocytosis**.",
-            "Some Golgi vesicles stay in the cell as lysosomes."
+            "Centrioles organise microtubules. They act as a **microtubule organising centre**.",
+            "Each centriole copies itself during interphase, in the S or G2 phase, before mitosis.",
+            "In prophase the two pairs move to opposite poles of the cell and form the **spindle** between them."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Order: nucleus, ribosome on rER, rER, vesicle, Golgi, vesicle, cell surface membrane.",
-            "Cells that secrete a lot of protein have a lot of rER and Golgi."
-          ]
+          "type": "quick-check",
+          "q": "What is the job of cilia on cells lining an airway?",
+          "options": ["Beat to move mucus along", "Increase surface area for absorption", "Move the whole cell"],
+          "answer": 0,
+          "right": "Yes. Many cilia beat together to sweep mucus across the surface.",
+          "wrong": "Not quite. Cilia are many short hairs. What would they move on a fixed cell?"
         }
       ]
     },
     {
-      "heading": "Recognising organelles in electron micrographs",
+      "heading": "Plant cells and animal cells",
+      "stop": { "emoji": "🌱", "word": "Shared and different" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "In a TEM image, you recognise an organelle by its shape, its membranes and its size. Learn the clues below."
+          "text": "This stop covers what plant and animal cells share, and what only one of them has. Both are eukaryotic."
         },
         {
-          "type": "table",
-          "columns": [
-            "Organelle",
-            "Clue in a micrograph"
-          ],
-          "rows": [
-            [
-              "Nucleus",
-              "Large and round, with a double envelope with gaps (pores) and darker chromatin inside"
-            ],
-            [
-              "Mitochondrion",
-              "Oval or rod shape, double membrane with inner folds (cristae)"
-            ],
-            [
-              "Chloroplast",
-              "Larger oval, with stacks of discs (grana) and often starch grains"
-            ],
-            [
-              "Rough ER",
-              "Flattened sacs studded with tiny dark dots (ribosomes)"
-            ],
-            [
-              "Smooth ER",
-              "Tubes and sacs with no dots"
-            ],
-            [
-              "Golgi apparatus",
-              "Curved stack of flattened sacs, with small vesicles at the edges"
-            ],
-            [
-              "Lysosome",
-              "Small, round, dense, with a single membrane"
-            ],
-            [
-              "Cell wall",
-              "Thick layer outside the cell surface membrane"
+          "type": "paragraph",
+          "text": "**Both** have a nucleus, rough and smooth ER, Golgi apparatus, mitochondria, ribosomes, lysosomes, cytoplasm and a cell surface membrane."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "compare",
+            "alt": "Plant and animal cells compared by cell wall, chloroplasts, vacuole, centrioles, plasmodesmata and carbohydrate store.",
+            "items": ["Animal cell", "Plant cell"],
+            "rows": [
+              { "feature": "Cell wall", "values": ["None", "Cellulose"] },
+              { "feature": "Chloroplasts", "values": ["None", "In cells that get light"] },
+              { "feature": "Vacuole", "values": ["Small and temporary, if any", "Large and permanent, with a tonoplast"] },
+              { "feature": "Centrioles", "values": ["Present", "Absent in flowering plants"] },
+              { "feature": "Plasmodesmata", "values": ["None", "Through the walls"] },
+              { "feature": "Carbohydrate store", "values": ["Glycogen granules", "Starch grains"] }
             ]
+          }
+        },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Tonoplast", "meaning": "The membrane round a plant cell's vacuole." },
+            { "term": "Plasmodesmata", "meaning": "Narrow channels through plant cell walls that link the cytoplasm of neighbouring cells." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Which structure is found in animal cells but not in the cells of flowering plants?",
+          "options": ["Centrioles", "Golgi apparatus", "Mitochondria"],
+          "answer": 0,
+          "right": "Right. Flowering plant cells make a spindle without centrioles.",
+          "wrong": "Not quite. Both cell types have the other two."
+        }
+      ]
+    },
+    {
+      "heading": "Reading micrographs",
+      "stop": { "emoji": "🖼️", "word": "Spot the organelle" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how to name organelles in an electron micrograph from their shape, membranes and size."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⚪", "lead": "Nucleus:", "text": "the largest round shape, with a double envelope broken by pores, and darker patches of chromatin." },
+            { "emoji": "🫘", "lead": "Mitochondrion:", "text": "oval or rod-shaped, with a double membrane and inner folds, the **cristae**." },
+            { "emoji": "🍃", "lead": "Chloroplast:", "text": "a bigger oval with stacks of discs, the **grana**, and often pale starch grains." },
+            { "emoji": "📚", "lead": "Golgi apparatus:", "text": "a curved stack of flattened sacs with small round vesicles at the edges." },
+            { "emoji": "🟤", "lead": "Rough ER:", "text": "flattened sacs lined with tiny dark dots, the ribosomes. Smooth ER has no dots." },
+            { "emoji": "⚫", "lead": "Lysosome:", "text": "a small, dense round sac with a single membrane." }
           ]
         },
         {
           "type": "list",
           "items": [
-            "A TEM shows a thin slice, so the same organelle may look round, oval or long, depending on the angle of the cut.",
-            "An SEM shows the outside surface in 3D.",
-            "Use the scale bar or the magnification to work out the real size."
+            "A **TEM** image is a thin slice. The same organelle can look round, oval or long, depending on the angle of the cut.",
+            "An **SEM** image shows the surface in 3D, so you see the outside of cells, not their organelles.",
+            "A **photomicrograph** shows the nucleus, cell wall, chloroplasts and vacuole, but not ribosomes or the inside of mitochondria."
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Use membranes, folds and dots on the surface to name organelles.",
-            "A slice through an organelle can look different depending on the cut."
-          ]
+          "type": "quick-check",
+          "q": "A TEM image shows an oval with two membranes and folded inner membranes, but no stacks of discs. What is it?",
+          "options": ["Mitochondrion", "Chloroplast", "Lysosome"],
+          "answer": 0,
+          "right": "Right. The inner folds are cristae.",
+          "wrong": "Not quite. A chloroplast would show grana, and a lysosome has one membrane."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe the structure of a mitochondrion and state its function.",
-      "a": "It has a double membrane, with the inner membrane folded into cristae, around a matrix; it contains small circular DNA and 70S ribosomes. It is the site of aerobic respiration, making ATP.",
-      "marks": 3
+      "q": "State the function of the nucleolus.",
+      "a": "It makes ribosomal RNA and assembles ribosomes.",
+      "marks": 1,
+      "points": ["Makes **rRNA** and assembles **ribosomes**."]
     },
     {
-      "q": "Describe the route taken by a protein that is made on the rER and secreted from the cell.",
-      "a": "Made on ribosomes on the rER and folded inside it; carried in a vesicle to the Golgi apparatus; modified and packaged in a secretory vesicle; the vesicle fuses with the cell surface membrane and releases the protein by exocytosis.",
-      "marks": 4
+      "q": "Give two ways the DNA in a mitochondrion differs from the DNA in the nucleus.",
+      "a": "Mitochondrial DNA is circular, while nuclear DNA is linear. It is not bound to histones, while nuclear DNA is. It is also shorter.",
+      "marks": 2,
+      "points": ["**Circular**, not linear.", "Not bound to **histones**, or shorter."]
     },
     {
-      "q": "State three structures found in a plant cell but not in an animal cell.",
-      "a": "Any three from: cellulose cell wall, chloroplasts, large permanent vacuole with tonoplast, plasmodesmata, pits, amyloplasts.",
-      "marks": 3
+      "q": "Cells in the pancreas secrete digestive enzymes. Explain why they have a lot of rough ER, Golgi apparatus and mitochondria.",
+      "a": "Rough ER has ribosomes that make and fold the enzymes. The Golgi modifies and packages them into vesicles for secretion. Mitochondria make the ATP the process needs.",
+      "marks": 3,
+      "points": [
+        "Rough ER: ribosomes **make** the enzyme, which **folds** inside it.",
+        "Golgi: **modifies** and **packages** it into vesicles.",
+        "Mitochondria: make **ATP** for synthesis and transport."
+      ]
+    },
+    {
+      "q": "A Golgi stack has 4 sacs, each 20 nm thick, with 3 gaps of 30 nm between them. Calculate the height of the stack in μm.",
+      "a": "4 × 20 = 80 nm. 3 × 30 = 90 nm. 80 + 90 = 170 nm = 0.17 μm.",
+      "marks": 2,
+      "points": ["Sacs plus gaps: 80 + 90 = **170 nm**.", "Converted: **0.17 μm**."]
+    },
+    {
+      "q": "Name three structures found in plant cells but not in animal cells.",
+      "a": "Any three: cellulose cell wall, chloroplasts, large permanent vacuole with a tonoplast, plasmodesmata.",
+      "marks": 3,
+      "points": ["**Cellulose cell wall**.", "**Chloroplasts**.", "**Large permanent vacuole**, or plasmodesmata."]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": [
-        "AQA 3.2.1.1a",
-        "AQA 3.2.1.1b"
-      ]
-    },
-    "edexcel_alevel": {
-      "spec_codes": [
-        "EDEX 3.1",
-        "EDEX 3.2",
-        "EDEX 3.3",
-        "EDEX 3.5",
-        "EDEX 4.7",
-        "EDEX 4.8"
-      ]
-    },
-    "cambridge_alevel": {
-      "spec_codes": [
-        "CAIE 1.2.1",
-        "CAIE 1.2.2",
-        "CAIE 1.2.3"
-      ]
-    },
-    "ocr_alevel": {
-      "spec_codes": [
-        "OCR 2.1.1g",
-        "OCR 2.1.1h",
-        "OCR 2.1.1i",
-        "OCR 2.1.1j"
-      ],
+      "spec_codes": ["AQA 3.2.1.1a", "AQA 3.2.1.1b"],
+      "worked_example": {
+        "exemplar_id": "7ed5f15d-5334-47a9-82ad-e61523d956e8",
+        "source": "AQA jun 2022, Paper 1, Q01.1",
+        "question": "**Describe the structure and function of the nucleus.**",
+        "marks": 4,
+        "think": [
+          "The question has two halves, so give both: what it is made of, then what it does.",
+          "Structure: the envelope and pores, the chromosomes, the nucleolus.",
+          "Function: storing the code, copying DNA, making mRNA, making ribosomes."
+        ],
+        "answer_points": [
+          "A **nuclear envelope**, a double membrane, with **pores**.",
+          "**Chromosomes**, or chromatin: DNA bound to histones.",
+          "One or more **nucleoli**.",
+          "Holds the **genetic information** that codes for polypeptides.",
+          "**DNA replication** happens here.",
+          "**Transcription**: mRNA is made here.",
+          "Makes **rRNA** and ribosomes."
+        ],
+        "tip": "At most 2 marks go to structure and 2 to function, so you need both. \"Genetic material\" alone doesn't score for chromosomes."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Cells, tissues, organs and systems",
+          "stop": { "emoji": "🫀", "word": "Cells build organs" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The cytoskeleton is a network of protein fibres in the cytoplasm. It has three jobs."
+              "text": "Your course also asks how specialised cells are organised in a large multicellular organism."
             },
             {
-              "type": "list",
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "Levels of organisation: specialised cells form tissues, tissues form organs, and organs form organ systems.",
+                "stops": [
+                  { "emoji": "🔵", "label": "Cell", "word": "Specialised" },
+                  { "emoji": "🧱", "label": "Tissue", "word": "One cell type" },
+                  { "emoji": "🫁", "label": "Organ", "word": "Several tissues" },
+                  { "emoji": "🧍", "label": "System", "word": "Organs together" }
+                ]
+              }
+            },
+            {
+              "type": "definitions",
               "items": [
-                "It gives **mechanical strength** to the cell and helps it keep its shape.",
-                "It aids **transport** inside cells: vesicles and organelles move along microtubules, driven by motor proteins.",
-                "It enables **cell movement**: it moves cilia and flagella, and changes the shape of the cell in amoeboid movement.",
-                "Microtubules also make the spindle in cell division."
+                { "term": "Tissue", "meaning": "A group of similar cells of one type working together, such as muscle tissue." },
+                { "term": "Organ", "meaning": "Several kinds of tissue working together for a function, such as the stomach." },
+                { "term": "Organ system", "meaning": "Several organs working together, such as the digestive system." }
               ]
             },
             {
               "type": "paragraph",
-              "text": "The interrelationship of organelles is the route in the protein pathway: nucleus, rER, vesicle, Golgi, vesicle, cell surface membrane."
+              "text": "A specialised cell has more of the organelles its job needs. A muscle cell is packed with mitochondria to make ATP. A cell that secretes enzymes has lots of rough ER and Golgi apparatus."
+            },
+            {
+              "type": "quick-check",
+              "q": "The cells in a group are all of one type. What is the group called?",
+              "options": ["A tissue", "An organ", "An organ system"],
+              "answer": 0,
+              "right": "Right. An organ contains more than one type of tissue.",
+              "wrong": "Not quite. Organs are made of several kinds of tissue."
+            }
+          ]
+        }
+      ]
+    },
+    "ocr_alevel": {
+      "spec_codes": ["OCR 2.1.1g", "OCR 2.1.1h", "OCR 2.1.1i", "OCR 2.1.1j"],
+      "worked_example": {
+        "exemplar_id": "bfd005cc-ee72-49c2-9d19-2aa453232d57",
+        "source": "OCR jun 2023, Paper 1, Q18(b)(i)",
+        "question": "Mutations in genes coding for proteins in the cytoskeleton have been associated with several diseases of the nervous system.\n\n**Give three functions of the cytoskeleton.**",
+        "marks": 3,
+        "think": [
+          "Think of three headings: strength, transport inside the cell, movement.",
+          "Then add the work in cell division: the spindle and moving chromosomes.",
+          "Give one clear function on each line."
+        ],
+        "answer_points": [
+          "**Movement of cells**, or changing cell shape, as in phagocytosis.",
+          "**Strengthening** or supporting the cell, keeping its shape.",
+          "**Moving organelles** or vesicles, as tracks for motor proteins.",
+          "Holding organelles in place.",
+          "Forming the **spindle**, and moving chromosomes in division."
+        ],
+        "tip": "Naming cilia or flagella alone earns nothing: say it moves the cell."
+      },
+      "extra": [
+        {
+          "heading": "The cytoskeleton",
+          "stop": { "emoji": "🕸️", "word": "Strength, transport, movement" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks why the cytoskeleton matters. It is a network of protein fibres, including microtubules and actin filaments, through the cytoplasm."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "💪", "lead": "Mechanical strength:", "text": "it supports the cell, keeps its shape and holds organelles in place." },
+                { "emoji": "🛤️", "lead": "Transport:", "text": "vesicles and organelles are pulled along microtubules by **motor proteins**, using ATP." },
+                { "emoji": "🏃", "lead": "Cell movement:", "text": "it makes cilia and flagella beat, and changes the cell's shape, as when a phagocyte engulfs a bacterium." },
+                { "emoji": "✂️", "lead": "Division:", "text": "microtubules form the spindle that pulls chromosomes apart." }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "So the cytoskeleton links the organelles that make and secrete a protein: it carries the vesicles from the rER to the Golgi and on to the membrane."
+            },
+            {
+              "type": "quick-check",
+              "q": "A drug stops motor proteins working. What happens first?",
+              "options": ["Vesicles stop moving along microtubules", "The cell wall weakens", "Ribosomes stop making protein"],
+              "answer": 0,
+              "right": "Right. Motor proteins walk vesicles along the microtubule tracks.",
+              "wrong": "Not quite. What do motor proteins carry along microtubules?"
+            }
+          ]
+        }
+      ]
+    },
+    "edexcel_alevel": {
+      "spec_codes": ["EDEX 3.1", "EDEX 3.2", "EDEX 3.3", "EDEX 3.5", "EDEX 4.7", "EDEX 4.8"],
+      "worked_example": {
+        "exemplar_id": "1c5d05de-47af-48e7-9752-8dd78dab90b2",
+        "source": "EDEXCEL jun 2024, Paper 1, Q4(b)(ii)",
+        "question": "Cystic fibrosis is caused by mutations in the gene coding for the cystic fibrosis transmembrane conductance regulator (CFTR) protein. Some mutations change the primary structure of the CFTR protein.\n\n**Describe how the CFTR protein is transported from the ribosome to the cell membrane.**",
+        "marks": 3,
+        "think": [
+          "Follow the protein's route: ribosome, rER, Golgi, vesicle, membrane.",
+          "Say what happens at each stop, not just its name.",
+          "CFTR stays in the membrane, so end with the vesicle fusing."
+        ],
+        "answer_points": [
+          "It moves into the **rER**, where it is **folded** into its tertiary structure.",
+          "It is carried to the **Golgi apparatus**, where it is **modified** and packaged into vesicles.",
+          "The **vesicles fuse** with the cell membrane, putting the protein into it."
+        ],
+        "tip": "Exocytosis earns nothing here: the protein stays in the membrane. Say the vesicle fuses with it."
+      },
+      "extra": [
+        {
+          "heading": "More plant cell structures",
+          "stop": { "emoji": "🥔", "word": "Lamella, pits, amyloplasts" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks for three more plant cell structures, and how to spot them in electron micrographs."
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "🍯", "lead": "Middle lamella:", "text": "a thin layer of **pectin** between neighbouring cell walls. It glues the cells together. In a micrograph it is a dark line between two walls." },
+                { "emoji": "🕳️", "lead": "Pits:", "text": "thin areas of the cell wall where neighbouring cells meet. Many plasmodesmata pass through them." },
+                { "emoji": "🥔", "lead": "Amyloplasts:", "text": "organelles that store **starch**, found in storage cells such as potato. In a micrograph they are full of large pale starch grains." }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Amyloplasts are found only in plant cells. A vacuole can't tell a plant cell apart on its own, because some animal cells have small vacuoles too."
+            },
+            {
+              "type": "quick-check",
+              "q": "Which layer holds two neighbouring plant cells together?",
+              "options": ["The middle lamella", "The tonoplast", "The cell surface membrane"],
+              "answer": 0,
+              "right": "Right. Its pectin glues the walls together.",
+              "wrong": "Not quite. The tonoplast surrounds the vacuole."
+            }
+          ]
+        }
+      ]
+    },
+    "cambridge_alevel": {
+      "spec_codes": ["CAIE 1.2.1", "CAIE 1.2.2", "CAIE 1.2.3"],
+      "worked_example": {
+        "exemplar_id": "4cc9bd10-8a49-4ba2-a852-ed21773403e5",
+        "source": "CAMBRIDGE jun 2023, Paper 23, Q6(b)",
+        "question": "Oligosaccharides are carbohydrates that contain three to ten monomers in their chain.\n\nCells use oligosaccharides to make glycoproteins, which are transported to cell surface membranes.\n\n**Describe the roles of the rough endoplasmic reticulum and the Golgi body in synthesising glycoproteins.**",
+        "marks": 4,
+        "think": [
+          "Split your answer into the two organelles, and write about both.",
+          "rER: polypeptide made at ribosomes, folded, sent off in vesicles.",
+          "Golgi: sugars added, packaged into vesicles for the membrane."
+        ],
+        "answer_points": [
+          "rER: **translation** at the ribosomes makes the polypeptide.",
+          "rER: the polypeptide **folds** inside it.",
+          "rER: it is packaged into **transport vesicles** to the Golgi body.",
+          "Golgi: **glycosylation**, attaching the oligosaccharide.",
+          "Golgi: packaging into **secretory vesicles** for the cell surface membrane.",
+          "Checking for misfolded proteins, or other modification such as building quaternary structure."
+        ],
+        "tip": "Full marks need something about both organelles."
+      },
+      "extra": [
+        {
+          "heading": "Microvilli",
+          "stop": { "emoji": "🖐️", "word": "More surface" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course also asks for microvilli. They are tiny finger-like folds of the cell surface membrane."
+            },
+            {
+              "type": "list",
+              "items": [
+                "They greatly increase the **surface area** of the membrane.",
+                "So more carrier and channel proteins fit in it, for faster absorption.",
+                "They line cells that absorb a lot, such as those of the small intestine and kidney tubules.",
+                "Don't mix them up with cilia: microvilli don't beat."
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "What do microvilli do for an intestine cell?",
+              "options": ["Increase surface area for absorption", "Beat to move food along", "Make digestive enzymes"],
+              "answer": 0,
+              "right": "Right. More membrane means more absorption.",
+              "wrong": "Not quite. Microvilli don't move. What does folding a membrane give you more of?"
             }
           ]
         }
@@ -388,8 +585,10 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28",
     "spec_point_ids": [
       "0c5d3399-cc11-419e-a196-8121c46e1186",
       "710667b6-fb4e-41b4-801c-c0b74597bac0",
@@ -407,8 +606,11 @@
       "937f427d-0e51-49e4-86cb-0a80a2c24791",
       "fc40cf0a-7510-4e7f-98d9-97fb57fd9963"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "7ed5f15d-5334-47a9-82ad-e61523d956e8",
+      "bfd005cc-ee72-49c2-9d19-2aa453232d57",
+      "1c5d05de-47af-48e7-9752-8dd78dab90b2",
+      "4cc9bd10-8a49-4ba2-a852-ed21773403e5"
+    ]
   }
 }

@@ -3,47 +3,91 @@
   "concept_id": "aphys-033",
   "subject": "physics",
   "title": "Lenses",
-  "key_idea": "A converging lens focuses parallel rays at its principal focus; a diverging lens spreads them. Lens power is 1 / f, and 1/u + 1/v = 1/f locates the image. Real images can be projected; virtual images cannot.",
+  "key_idea": "A converging lens brings parallel rays to a focus; a diverging lens spreads them out. Power is P = 1 ÷ f, and powers add. The lens equation 1/u + 1/v = 1/f finds the image, and a negative v means it is virtual.",
   "sections": [
     {
-      "heading": "Focal length and power",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A lens changes the direction of light by refraction at its two curved surfaces. The two types do opposite jobs."
+          "text": "A lens bends light by refraction at its two curved faces. Cameras, glasses, projectors and your own eyes all use lenses to form images. You need to find where an image forms, how big it is, and whether it is real."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Converging lens",
-              "meaning": "A lens, thicker in the middle, that brings parallel rays to a point called the principal focus."
+              "meaning": "Thicker in the middle. It bends parallel rays inwards to meet at a point."
             },
             {
               "term": "Diverging lens",
-              "meaning": "A lens, thinner in the middle, that spreads parallel rays so they seem to come from a point behind the lens."
+              "meaning": "Thinner in the middle. It spreads parallel rays out."
+            },
+            {
+              "term": "Principal axis",
+              "meaning": "The line through the centre of the lens, at right angles to it."
+            },
+            {
+              "term": "Principal focus (F)",
+              "meaning": "Where rays parallel to the axis meet, or seem to come from, after the lens."
             },
             {
               "term": "Focal length (f)",
               "meaning": "The distance from the centre of the lens to the principal focus."
-            },
-            {
-              "term": "Power (P)",
-              "meaning": "A measure of how strongly a lens bends light. It is 1 / f."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "Parallel rays pass through a lens and spread out. What kind of lens is it?",
+          "options": [
+            "Converging",
+            "Diverging"
+          ],
+          "answer": 1,
+          "right": "Right. A diverging lens spreads parallel rays out.",
+          "wrong": "Not quite. A converging lens brings rays together."
+        }
+      ]
+    },
+    {
+      "heading": "Focal length and power",
+      "stop": {
+        "emoji": "🔍",
+        "word": "Strength in dioptres"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A lens that bends light more strongly brings parallel rays to a focus closer to it. Its power measures that."
+        },
+        {
+          "type": "rows",
           "items": [
-            "A converging lens has a real principal focus on the far side. Its focal length is positive.",
-            "A diverging lens has a virtual principal focus on the same side as the incoming light. Its focal length is negative."
+            {
+              "emoji": "🎯",
+              "lead": "Converging lens:",
+              "text": "parallel rays really meet at F on the far side. F is **real**, and f is **positive**."
+            },
+            {
+              "emoji": "🎆",
+              "lead": "Diverging lens:",
+              "text": "parallel rays spread as if they came from F on the near side. F is **virtual**, and f is **negative**."
+            }
           ]
         },
         {
           "type": "equation",
           "label": "Power of a lens",
-          "formula": "P = 1 / f",
+          "formula": "P = 1 ÷ f",
           "arrows": [
             {
               "point": "P",
@@ -56,20 +100,90 @@
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "A short focal length means a powerful lens.",
-            "One dioptre is a power of 1 m⁻¹. A lens of focal length 0.25 m has power +4.0 D."
+            {
+              "emoji": "📏",
+              "lead": "f in metres:",
+              "text": "1 D = 1 m⁻¹. Change centimetres to metres first."
+            },
+            {
+              "emoji": "💪",
+              "lead": "Shorter f:",
+              "text": "a more powerful lens."
+            },
+            {
+              "emoji": "➖",
+              "lead": "Sign:",
+              "text": "converging lenses have positive power, diverging lenses negative."
+            }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Lenses in combination"
+          "type": "worked",
+          "items": [
+            "A diverging lens has focal length **50 cm**. Find its power.",
+            "f = −0.50 m (negative, because it diverges)",
+            "P = 1 ÷ (−0.50) = **−2.0 D**",
+            "A converging lens has power **+8.0 D**. Find its focal length.",
+            "f = 1 ÷ 8.0 = 0.125 m = **12.5 cm**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the power of a converging lens from its focal length in centimetres.",
+            "question": "A converging lens has a focal length of {f} cm. Calculate its power.",
+            "variables": [
+              {
+                "id": "f",
+                "min": 5,
+                "max": 50,
+                "step": 5
+              }
+            ],
+            "answer": {
+              "formula": "100 / f",
+              "unit": "D",
+              "decimals": 1
+            },
+            "working": [
+              "f = {f} ÷ 100 m",
+              "P = 1 ÷ f",
+              "P = {answer} D"
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "Lens A has f = 10 cm and lens B has f = 50 cm. Both are converging. Which is more powerful?",
+          "options": [
+            "A",
+            "B",
+            "They are equally powerful"
+          ],
+          "answer": 0,
+          "right": "Right. A shorter focal length means more power: A is +10 D and B is +2.0 D.",
+          "wrong": "Not quite. P = 1 ÷ f, so what does a smaller f do to P?"
+        }
+      ]
+    },
+    {
+      "heading": "Lenses together",
+      "stop": {
+        "emoji": "➕",
+        "word": "Powers add"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Thin lenses touching each other act like one lens. Its power is the sum of their powers."
         },
         {
           "type": "equation",
-          "label": "Thin lenses in contact",
-          "formula": "P = P₁ + P₂ + P₃ + ...",
+          "label": "Thin lenses in combination",
+          "formula": "P = P₁ + P₂ + P₃ + …",
           "arrows": [
             {
               "point": "P",
@@ -78,33 +192,75 @@
             },
             {
               "point": "P₁ + P₂ + P₃",
-              "label": "Powers of the separate lenses (D)"
+              "label": "Each lens's power (D)"
             }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Powers add for thin lenses placed together. A diverging lens contributes a negative power."
+          "type": "worked",
+          "items": [
+            "A **+6.0 D** lens touches a **−2.5 D** lens. Find the focal length of the pair.",
+            "P = 6.0 + (−2.5) = 3.5 D",
+            "f = 1 ÷ 3.5 = 0.28571 m",
+            "f = **28.6 cm**"
+          ]
         },
         {
-          "type": "key-points",
-          "items": ["P = 1 / f, with f in metres.", "Powers of thin lenses in contact add."]
+          "type": "paragraph",
+          "text": "Your eye works this way too: the cornea and the lens behind it add their powers."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Adding focal lengths",
+              "right": "Add powers, then take 1 ÷ P"
+            },
+            {
+              "wrong": "Dropping the minus sign of a diverging lens",
+              "right": "Its power is negative, so it subtracts"
+            },
+            {
+              "wrong": "1 ÷ 20 for f = 20 cm",
+              "right": "1 ÷ 0.20 m = 5.0 D"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Two identical converging lenses, each +4.0 D, are put together. What is the focal length of the pair?",
+          "options": [
+            "12.5 cm",
+            "25 cm",
+            "50 cm"
+          ],
+          "answer": 0,
+          "right": "Right. P = 8.0 D, so f = 1 ÷ 8.0 = 0.125 m.",
+          "wrong": "Not quite. Add the powers first, then take 1 ÷ P."
         }
       ]
     },
     {
-      "heading": "Ray diagrams and images",
+      "heading": "Ray diagrams",
+      "stop": {
+        "emoji": "✏️",
+        "word": "Two rays find it"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A ray diagram locates the image of one point on an object. Draw two of these three rays from the top of the object. Where they meet is the image of that point."
+          "text": "A ray diagram finds the image of the top of an object. Draw two rays from it. Where they cross, or seem to cross, is the top of the image."
+        },
+        {
+          "type": "subheading",
+          "text": "A converging lens"
         },
         {
           "type": "steps",
           "items": [
             {
               "lead": "Parallel ray",
-              "text": "A ray parallel to the axis is refracted through the principal focus (converging lens)."
+              "text": "A ray parallel to the axis bends to pass through F on the far side."
             },
             {
               "lead": "Central ray",
@@ -112,54 +268,225 @@
             },
             {
               "lead": "Focal ray",
-              "text": "A ray through the principal focus on the object side leaves parallel to the axis."
+              "text": "A ray through F on the near side leaves parallel to the axis."
             }
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A converging lens",
+            "alt": "An object 2 cm tall stands 30 cm from a converging lens of focal length 10 cm. The parallel ray and the central ray cross 15 cm beyond the lens, forming a real, inverted image 1 cm tall.",
+            "brief": {
+              "kind": "ray-diagram",
+              "setup": "converging-lens",
+              "focalLength": 10,
+              "objectDistance": 30,
+              "objectHeight": 2,
+              "twoF": true,
+              "names": true
+            }
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "A diverging lens"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Parallel ray",
+              "text": "A ray parallel to the axis bends outwards, as if it came from F on the near side. Draw that line back dashed."
+            },
+            {
+              "lead": "Central ray",
+              "text": "A ray through the centre goes straight on."
+            },
+            {
+              "lead": "Find the image",
+              "text": "The image is where the dashed line meets the central ray, on the object's side."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "A diverging lens",
+            "alt": "An object 3 cm tall stands 30 cm from a diverging lens of focal length 20 cm. The rays spread out after the lens. Traced back, they meet 12 cm in front of the lens, on the object's side, forming a virtual, upright image 1.2 cm tall.",
+            "brief": {
+              "kind": "ray-diagram",
+              "setup": "diverging-lens",
+              "focalLength": 20,
+              "objectDistance": 30,
+              "objectHeight": 3,
+              "twoF": false,
+              "names": true
+            }
+          }
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Real image",
-              "meaning": "An image formed where rays actually meet. It can be shown on a screen."
+              "meaning": "Where rays really meet. It can be projected onto a screen."
             },
             {
               "term": "Virtual image",
-              "meaning": "An image formed where rays only appear to come from. It cannot be shown on a screen."
+              "meaning": "Where rays only seem to come from, traced back. It can't be projected."
             }
           ]
         },
         {
-          "type": "table",
-          "columns": ["Object position (converging lens)", "Image"],
-          "rows": [
-            ["Beyond 2f", "Real, inverted, smaller"],
-            ["Between f and 2f", "Real, inverted, larger"],
-            ["Closer than f", "Virtual, upright, larger, on the same side as the object"]
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each image by whether it is real or virtual.",
+            "prompt": "Is each image real or virtual?",
+            "groups": [
+              "Real",
+              "Virtual"
+            ],
+            "items": [
+              {
+                "text": "The picture a projector throws on a wall",
+                "group": 0
+              },
+              {
+                "text": "The image on a camera's sensor",
+                "group": 0
+              },
+              {
+                "text": "A distant window focused onto paper by a converging lens",
+                "group": 0
+              },
+              {
+                "text": "Print seen through a magnifying glass",
+                "group": 1
+              },
+              {
+                "text": "Any image of a real object in a diverging lens",
+                "group": 1
+              },
+              {
+                "text": "The image of an object placed inside F of a converging lens",
+                "group": 1
+              }
+            ]
+          }
         },
         {
-          "type": "list",
-          "items": [
-            "A diverging lens always gives a virtual, upright, smaller image, closer to the lens than the object.",
-            "A magnifying glass is a converging lens with the object inside the focal length."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A real image can be projected onto a screen; a virtual image cannot.",
-            "Inside the focal length, a converging lens gives a virtual, magnified image."
-          ]
+          "type": "quick-check",
+          "q": "Why can't a diverging lens form a real image of a real object?",
+          "options": [
+            "The rays always spread out after it, so they never meet",
+            "It absorbs too much light",
+            "Its focal length is too long"
+          ],
+          "answer": 0,
+          "right": "Right. The rays only seem to come from a point, so the image is virtual.",
+          "wrong": "Not quite. Look at the rays leaving the diverging lens in the picture."
         }
       ]
     },
     {
-      "heading": "The lens equation and magnification",
+      "heading": "Where the image forms",
+      "stop": {
+        "emoji": "🖼️",
+        "word": "Move the object"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The lens equation links the object distance u, image distance v and focal length f. Use the real-is-positive convention."
+          "text": "For a converging lens, the image depends on how far the object is from the lens, compared with f and 2f."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "predictor",
+            "alt": "Pick an object distance for a converging lens of focal length 10 cm and see the image it forms.",
+            "prompt": "A converging lens has f = 10 cm. Where is the object?",
+            "result_labels": [
+              "Image distance v",
+              "Real or virtual",
+              "Way up and size"
+            ],
+            "options": [
+              {
+                "label": "30 cm (beyond 2F)",
+                "results": [
+                  "15 cm, far side",
+                  "Real",
+                  "Inverted, half the size"
+                ],
+                "explanation": "1/v = 1/10 − 1/30, so v = 15 cm and m = 15 ÷ 30 = 0.5."
+              },
+              {
+                "label": "20 cm (at 2F)",
+                "results": [
+                  "20 cm, far side",
+                  "Real",
+                  "Inverted, same size"
+                ],
+                "explanation": "1/v = 1/10 − 1/20, so v = 20 cm and m = 1."
+              },
+              {
+                "label": "15 cm (between F and 2F)",
+                "results": [
+                  "30 cm, far side",
+                  "Real",
+                  "Inverted, twice the size"
+                ],
+                "explanation": "1/v = 1/10 − 1/15, so v = 30 cm and m = 2."
+              },
+              {
+                "label": "10 cm (at F)",
+                "results": [
+                  "No image",
+                  "None",
+                  "Rays leave parallel"
+                ],
+                "explanation": "1/v = 1/10 − 1/10 = 0, so the image is at infinity."
+              },
+              {
+                "label": "5 cm (inside F)",
+                "results": [
+                  "−10 cm, object's side",
+                  "Virtual",
+                  "Upright, twice the size"
+                ],
+                "explanation": "1/v = 1/10 − 1/5 = −1/10, so v = −10 cm. This is a magnifying glass."
+              }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "You want a converging lens to throw a big, sharp picture onto a far wall. Where should the slide go?",
+          "options": [
+            "Beyond 2F",
+            "Between F and 2F",
+            "Inside F"
+          ],
+          "answer": 1,
+          "right": "Right. Between F and 2F gives a real, magnified image far away, as in a projector.",
+          "wrong": "Not quite. You need a real image, and a bigger one."
+        }
+      ]
+    },
+    {
+      "heading": "The lens equation",
+      "stop": {
+        "emoji": "🧮",
+        "word": "Find it by numbers"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The lens equation finds the image without a drawing. It needs a sign rule called **real is positive**."
         },
         {
           "type": "equation",
@@ -181,17 +508,29 @@
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Distances to real objects and real images are positive.",
-            "f is positive for a converging lens and negative for a diverging lens.",
-            "A negative v means a virtual image, on the same side as the object."
+            {
+              "emoji": "✅",
+              "lead": "Real is positive:",
+              "text": "distances to a real object or a real image are positive."
+            },
+            {
+              "emoji": "👻",
+              "lead": "Virtual is negative:",
+              "text": "a negative v means a **virtual** image, on the object's side."
+            },
+            {
+              "emoji": "🔍",
+              "lead": "f's sign:",
+              "text": "positive for a converging lens, negative for a diverging lens."
+            }
           ]
         },
         {
           "type": "equation",
           "label": "Magnification",
-          "formula": "m = image height / object height = v / u",
+          "formula": "m = image height ÷ object height = v ÷ u",
           "arrows": [
             {
               "point": "m",
@@ -201,17 +540,32 @@
           ]
         },
         {
-          "type": "list",
+          "type": "paragraph",
+          "text": "Use the sizes of v and u for m. An m bigger than 1 means the image is bigger than the object."
+        },
+        {
+          "type": "worked",
           "items": [
-            "The size of m is what matters: m > 1 means a magnified image, m < 1 a diminished one.",
-            "With the real-is-positive convention, v is negative for a virtual image, so v / u is negative."
+            "A stamp is **9.0 cm** from a converging lens of focal length **12 cm**. Find the image.",
+            "1/v = 1/f − 1/u = 1/12 − 1/9.0 = −0.027778 cm⁻¹",
+            "v = 1 ÷ (−0.027778) = −36 cm, so the image is **virtual**, 36 cm from the lens on the stamp's side",
+            "m = 36 ÷ 9.0 = **4.0**: upright and four times bigger"
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "An object **30 cm** from a diverging lens of focal length **20 cm** (f = −20 cm), **3.0 cm** tall, as in the picture above.",
+            "1/v = 1/f − 1/u = −1/20 − 1/30 = −0.083333 cm⁻¹",
+            "v = 1 ÷ (−0.083333) = −12 cm: a **virtual** image",
+            "m = 12 ÷ 30 = 0.40, so image height = 0.40 × 3.0 = **1.2 cm**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Use the lens equation to find an image distance.",
+            "alt": "Use the lens equation to find the image distance for a converging lens.",
             "question": "An object is {u} cm from a converging lens of focal length {f} cm. Calculate the image distance.",
             "variables": [
               {
@@ -232,34 +586,91 @@
               "unit": "cm",
               "decimals": 1
             },
-            "working": ["1/v = 1/f − 1/u", "1/v = 1/{f} − 1/{u}", "v = {answer} cm"]
+            "working": [
+              "1/v = 1/f − 1/u",
+              "1/v = 1/{f} − 1/{u}",
+              "v = {answer} cm"
+            ]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "1/u + 1/v = 1/f, with real distances positive.",
-            "m = v / u = image height ÷ object height."
+            {
+              "wrong": "v = f − u",
+              "right": "Work with reciprocals, then flip at the end"
+            },
+            {
+              "wrong": "Forgetting the last flip",
+              "right": "1/v is not v: take 1 ÷ your answer"
+            },
+            {
+              "wrong": "u in cm and f in m",
+              "right": "Use one unit for all three"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "You work out v = −15 cm. What does the minus sign tell you?",
+          "options": [
+            "The image is virtual, on the object's side",
+            "The image is upside down",
+            "You have made a mistake"
+          ],
+          "answer": 0,
+          "right": "Right. Under real is positive, a negative v means a virtual image.",
+          "wrong": "Not quite. In the real-is-positive rule, what are negative distances?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A converging lens has a focal length of 20 cm. Calculate its power.",
-      "a": "P = 1 / f = 1 / 0.20 = +5.0 D.",
-      "marks": 2
+      "q": "A diverging lens has a focal length of 16 cm. Calculate its power, with its sign.",
+      "a": "f = −0.16 m, so P = 1 ÷ (−0.16) = −6.3 D.",
+      "marks": 2,
+      "points": [
+        "f = −0.16 m (in metres, negative)",
+        "P = **−6.3 D**"
+      ]
     },
     {
-      "q": "An object is 30 cm from a converging lens of focal length 10 cm. Calculate the image distance and the magnification.",
-      "a": "1/v = 1/10 − 1/30 = 2/30, so v = 15 cm. m = v / u = 15 / 30 = 0.50.",
-      "marks": 3
+      "q": "A +3.0 D lens is placed against a converging lens of focal length 50 cm. Calculate the focal length of the combination.",
+      "a": "The second lens is 1 ÷ 0.50 = +2.0 D. P = 3.0 + 2.0 = 5.0 D, so f = 1 ÷ 5.0 = 0.20 m.",
+      "marks": 2,
+      "points": [
+        "P = 3.0 + 2.0 = **5.0 D**",
+        "f = **0.20 m**"
+      ]
+    },
+    {
+      "q": "An object 2.4 cm tall is 18 cm from a converging lens of focal length 6.0 cm. Calculate the image distance and the image height, and say whether the image is real.",
+      "a": "1/v = 1/6.0 − 1/18 = 0.1111, so v = 9.0 cm. It is positive, so the image is real. m = 9.0 ÷ 18 = 0.50, so the image is 0.50 × 2.4 = 1.2 cm tall.",
+      "marks": 3,
+      "points": [
+        "1/v = 1/6.0 − 1/18, v = **9.0 cm**, real",
+        "m = v ÷ u = 0.50",
+        "Image height = **1.2 cm**"
+      ]
     },
     {
       "q": "State the difference between a real image and a virtual image.",
-      "a": "A real image is formed where rays actually meet and can be shown on a screen. A virtual image is where rays only seem to come from and cannot be shown on a screen.",
-      "marks": 2
+      "a": "A real image forms where rays actually meet and can be projected onto a screen. A virtual image is where rays only appear to come from and cannot be projected.",
+      "marks": 2,
+      "points": [
+        "Real: rays **actually meet**, can be projected",
+        "Virtual: rays only **appear to come from** it, can't be projected"
+      ]
+    },
+    {
+      "q": "Explain why a converging lens forms no image when the object is exactly at its principal focus.",
+      "a": "Rays from a point at F leave the lens parallel to each other. Parallel rays never meet, and don't seem to come from a point, so no image forms (it is at infinity).",
+      "marks": 2,
+      "points": [
+        "Rays from F leave the lens **parallel**",
+        "They never meet, so there is **no image** (at infinity)"
+      ]
     }
   ],
   "boards": {
@@ -272,13 +683,31 @@
         "EDEX 5.79",
         "EDEX 5.80",
         "EDEX 5.81"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "d07b552c-8759-49c2-96eb-95052cf3ea93",
+        "source": "EDEXCEL jun 2022, Paper 2, Q11(a)",
+        "question": "The lens of a mobile phone camera has a focal length of 4.25 mm. Light is focused onto light sensors at the back of the camera.\n\nThe camera is initially focused on an object in the far distance.\n\n**Calculate the displacement of the lens that would be required to focus on an object 25.0 cm from the camera.**",
+        "marks": 4,
+        "think": [
+          "A far-away object focuses at F, so the lens starts 4.25 mm from the sensor.",
+          "Use the lens equation with u = 25.0 cm, in the same unit as f.",
+          "The lens must move by v − f."
+        ],
+        "answer_points": [
+          "1/0.250 + 1/v = 1/(4.25 × 10⁻³), with u and f in metres",
+          "1/v = 235.29 − 4.00 = 231.29 m⁻¹, so v = 4.3235 × 10⁻³ m",
+          "Displacement = v − f = 4.3235 − 4.25 = 0.0735 mm",
+          "The lens moves **0.07 mm** away from the sensor"
+        ],
+        "tip": "One mark is just for putting u and f in the same unit. Convert before you substitute."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "d5437c7f-e554-49df-baf0-1e48ac40f2ad",
       "1e07f49f-5364-418a-a575-4e156bd7cfde",
@@ -288,8 +717,10 @@
       "1393a09e-11fc-445b-b7de-659f2fe0a9bb",
       "d273c8c9-bf95-4131-a424-3b473468b4b2"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "d07b552c-8759-49c2-96eb-95052cf3ea93"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

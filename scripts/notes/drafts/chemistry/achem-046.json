@@ -3,197 +3,457 @@
   "concept_id": "achem-046",
   "subject": "chemistry",
   "title": "Electrode potentials and electrochemical cells",
-  "key_idea": "A half-cell has an electrode potential, measured against the standard hydrogen electrode under standard conditions. Two half-cells joined by a salt bridge make a cell. The cell potential is the more positive electrode potential minus the more negative one.",
+  "key_idea": "Every half-cell has an electrode potential: how strongly it pulls in electrons. You measure it against the standard hydrogen electrode, at 0.00 V. Join two half-cells and the cell potential is the more positive Eᶿ minus the more negative one.",
   "sections": [
     {
-      "heading": "Standard electrode potentials",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A half-cell holds a species and its oxidised or reduced form. This section covers what Eᶿ means and the standard hydrogen electrode."
+          "text": "A redox reaction moves electrons from one species to another. Split it into two halves, in two beakers, and the electrons have to travel through a wire. That flow is electricity, and its voltage tells you how keen each half is to gain electrons."
+        },
+        {
+          "type": "analogy",
+          "text": "Two teams play tug of war with a rope. Each team pulls with its own strength. The rope moves towards the stronger team, and how hard it moves depends on the difference between the two pulls.",
+          "map": [
+            {
+              "emoji": "🧑‍🤝‍🧑",
+              "lead": "Each team",
+              "text": "is a **half-cell**."
+            },
+            {
+              "emoji": "💪",
+              "lead": "How hard a team pulls",
+              "text": "is its **electrode potential**: how strongly it pulls in electrons."
+            },
+            {
+              "emoji": "🪢",
+              "lead": "The rope moving",
+              "text": "is the electrons flowing through the wire, towards the stronger puller."
+            },
+            {
+              "emoji": "📏",
+              "lead": "The difference in pull",
+              "text": "is the **cell potential**, the voltage you read."
+            }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Half-cell",
+              "meaning": "One half of a redox system: a species and its oxidised or reduced form, with an electrode."
+            },
+            {
+              "term": "Electrode",
+              "meaning": "The solid conductor that dips into the half-cell and joins it to the wire."
+            },
+            {
+              "term": "Oxidised form",
+              "meaning": "The member of the pair with fewer electrons, such as Cu²⁺ in Cu²⁺/Cu."
+            },
+            {
+              "term": "Reduced form",
+              "meaning": "The member with more electrons, such as Cu."
+            },
+            {
+              "term": "emf",
+              "meaning": "Electromotive force: the voltage of a cell when no current flows, in volts (V)."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In the Zn²⁺/Zn half-cell, which is the oxidised form?",
+          "options": ["Zn²⁺", "Zn"],
+          "answer": 0,
+          "right": "Right. Zn²⁺ has two fewer electrons than a zinc atom.",
+          "wrong": "Not quite. Which one has lost electrons?"
+        }
+      ]
+    },
+    {
+      "heading": "Half-equations and Eᶿ",
+      "stop": { "emoji": "⚡", "word": "Signs tell you" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop covers how a half-cell is written, and what its electrode potential means."
+        },
+        {
+          "type": "paragraph",
+          "text": "By the **IUPAC convention**, every electrode half-equation is written as a **reduction**: electrons on the left, the oxidised form gaining them."
+        },
+        {
+          "type": "equation",
+          "label": "A half-cell, written as a reduction",
+          "formula": "Cu²⁺(aq) + 2e⁻ ⇌ Cu(s)   Eᶿ = +0.34 V",
+          "arrows": [
+            { "point": "Cu²⁺(aq)", "label": "Oxidised form" },
+            { "point": "2e⁻", "label": "Electrons gained: always on the left" },
+            { "point": "Cu(s)", "label": "Reduced form" },
+            { "point": "+0.34 V", "label": "Always give a sign and volts" }
+          ]
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Standard electrode potential, Eᶿ",
-              "meaning": "The potential of a half-cell, measured against the standard hydrogen electrode, under standard conditions."
+              "meaning": "The potential of a half-cell measured against the standard hydrogen electrode, under standard conditions."
             },
             {
               "term": "Standard conditions",
-              "meaning": "Temperature 298 K, gas pressure 100 kPa and 1.00 mol/dm³ for every ion in solution."
+              "meaning": "298 K, 100 kPa for any gas, and 1.00 mol dm⁻³ for every ion in solution."
             },
             {
               "term": "Standard cell potential, Eᶿcell",
-              "meaning": "The potential difference (emf) of a cell made from two half-cells under standard conditions."
+              "meaning": "The emf of a cell made of two half-cells, both under standard conditions."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Half-equations for electrodes are written as reductions: oxidised form + ne⁻ ⇌ reduced form. This is the IUPAC convention.",
-            "Example: Cu²⁺(aq) + 2e⁻ ⇌ Cu(s), Eᶿ = +0.34 V.",
-            "The more positive Eᶿ is, the more easily the species on the left is reduced.",
-            "The more negative Eᶿ is, the more easily the species on the right is oxidised."
+            {
+              "emoji": "➕",
+              "lead": "A more positive Eᶿ:",
+              "text": "the oxidised form on the left **gains electrons more easily**. It is the better oxidising agent."
+            },
+            {
+              "emoji": "➖",
+              "lead": "A more negative Eᶿ:",
+              "text": "the reduced form on the right **loses electrons more easily**. It is the better reducing agent."
+            }
           ]
         },
         {
-          "type": "subheading",
-          "text": "The standard hydrogen electrode"
-        },
-        {
-          "type": "paragraph",
-          "text": "The potential of one half-cell cannot be measured alone. A reference electrode is needed, so every value is measured against the same one."
-        },
-        {
-          "type": "list",
-          "items": [
-            "A platinum electrode, coated in platinum black, is dipped in 1.00 mol/dm³ H⁺(aq), usually hydrochloric acid.",
-            "Hydrogen gas at 100 kPa is bubbled over the electrode at 298 K.",
-            "2H⁺(aq) + 2e⁻ ⇌ H₂(g). Its Eᶿ is defined as 0.00 V.",
-            "Platinum is inert and gives a surface where H⁺ and H₂ can exchange electrons."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Eᶿ is measured against the standard hydrogen electrode under standard conditions.",
-            "Standard conditions are 298 K, 100 kPa and 1.00 mol/dm³.",
-            "Half-equations are written as reductions, with electrons on the left."
-          ]
+          "type": "quick-check",
+          "q": "Ag⁺(aq) + e⁻ ⇌ Ag(s) has Eᶿ = +0.80 V. Zn²⁺(aq) + 2e⁻ ⇌ Zn(s) has Eᶿ = −0.76 V. Which ion is more easily reduced?",
+          "options": ["Ag⁺", "Zn²⁺"],
+          "answer": 0,
+          "right": "Yes. Its Eᶿ is more positive, so it gains electrons more readily.",
+          "wrong": "Not quite. Which value is more positive?"
         }
       ]
     },
     {
-      "heading": "Measuring electrode potentials",
+      "heading": "The standard hydrogen electrode",
+      "stop": { "emoji": "🎈", "word": "The zero point" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Different half-cells need different set-ups. This section covers the three main types and the parts of a cell."
+          "text": "This stop covers the reference that every Eᶿ is measured against, and why you need one."
+        },
+        {
+          "type": "paragraph",
+          "text": "A voltmeter needs two connections, so it can only ever read the **difference** between two electrodes. You can't measure one half-cell on its own. So every half-cell is measured against the same reference, given a value of zero by agreement."
+        },
+        {
+          "type": "equation",
+          "label": "The standard hydrogen electrode",
+          "formula": "2H⁺(aq) + 2e⁻ ⇌ H₂(g)   Eᶿ = 0.00 V",
+          "arrows": [
+            { "point": "2H⁺(aq)", "label": "1.00 mol dm⁻³, e.g. HCl" },
+            { "point": "H₂(g)", "label": "Hydrogen gas at 100 kPa" },
+            { "point": "0.00 V", "label": "Defined as zero" }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔩",
+              "lead": "A platinum electrode,",
+              "text": "coated in platinum black for a large surface. Platinum is **inert** and conducts, so H⁺ and H₂ swap electrons on it."
+            },
+            {
+              "emoji": "💨",
+              "lead": "Hydrogen gas at 100 kPa",
+              "text": "bubbles over the platinum."
+            },
+            {
+              "emoji": "🧪",
+              "lead": "A solution of H⁺(aq) at 1.00 mol dm⁻³,",
+              "text": "such as 1.00 mol dm⁻³ hydrochloric acid."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "298 K",
+              "text": "is the temperature."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The hydrogen electrode is awkward to keep steady. Labs often use a **secondary standard** instead: a half-cell whose Eᶿ has already been measured against hydrogen, such as a silver/silver chloride electrode."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why is a platinum electrode used in the hydrogen electrode?",
+          "options": [
+            "It is inert and conducts electrons",
+            "It reacts with hydrogen to make H⁺",
+            "It is the cheapest metal that conducts"
+          ],
+          "answer": 0,
+          "right": "Right. It carries electrons to and from the H⁺/H₂ pair without taking part.",
+          "wrong": "Not quite. The electrode must not join in the reaction."
+        }
+      ]
+    },
+    {
+      "heading": "Building and measuring half-cells",
+      "stop": { "emoji": "🔧", "word": "Three set-ups" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "What goes in the beaker depends on the pair. There are three kinds, and the exam asks you to describe each one."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🥄",
+              "lead": "A metal and its ions:",
+              "text": "the metal itself is the electrode, dipped in a 1.00 mol dm⁻³ solution of its ions. Example: Zn in Zn²⁺(aq)."
+            },
+            {
+              "emoji": "🫧",
+              "lead": "A non-metal and its ions:",
+              "text": "the gas bubbles at 100 kPa over a **platinum electrode** in 1.00 mol dm⁻³ of its ions. Example: Cl₂ over Pt in Cl⁻(aq)."
+            },
+            {
+              "emoji": "🔀",
+              "lead": "Two ions of one element:",
+              "text": "both ions are in one beaker with a **platinum electrode**. Example: Fe³⁺ and Fe²⁺. Their concentrations are equal, usually 1.00 mol dm⁻³ each."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort half-cells by their electrode: the metal itself, or platinum.",
+            "prompt": "Which electrode does each half-cell use?",
+            "groups": ["The metal itself", "A platinum electrode"],
+            "items": [
+              { "text": "Zn²⁺/Zn", "group": 0 },
+              { "text": "Ag⁺/Ag", "group": 0 },
+              { "text": "Ni²⁺/Ni", "group": 0 },
+              { "text": "H⁺/H₂", "group": 1 },
+              { "text": "Br₂/Br⁻", "group": 1 },
+              { "text": "Fe³⁺/Fe²⁺", "group": 1 },
+              { "text": "MnO₄⁻/Mn²⁺", "group": 1 }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Joining two half-cells" },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Measuring an electrode potential: set up the half-cell, join it to a standard hydrogen electrode with a salt bridge and a wire, then read the voltmeter.",
+            "stops": [
+              { "emoji": "🧪", "label": "Half-cell", "word": "Standard conditions" },
+              { "emoji": "🌉", "label": "Salt bridge", "word": "Ions move" },
+              { "emoji": "🔌", "label": "Wire", "word": "Electrons move" },
+              { "emoji": "📟", "label": "Voltmeter", "word": "Read the emf" }
+            ]
+          }
         },
         {
           "type": "list",
           "items": [
-            "A **metal in its ions**: the metal is the electrode and dips in 1.00 mol/dm³ of its ions, for example Zn in Zn²⁺(aq).",
-            "A **non-metal and its ions**: gas is bubbled over a platinum electrode in a solution of its ions, for example Cl₂ over Pt in Cl⁻(aq).",
-            "**Ions of the same element** in different oxidation states, for example Fe³⁺ and Fe²⁺: both ions are in the same beaker, with a platinum electrode. Their concentrations are equal, usually 1.00 mol/dm³.",
-            "The two half-cells are joined by a salt bridge, for example filter paper soaked in potassium nitrate solution. It completes the circuit with moving ions.",
-            "A high-resistance voltmeter connects the electrodes, so almost no current flows and the reading is the emf."
+            "The **salt bridge** is filter paper or a tube soaked in a salt solution, usually **potassium nitrate**. Its ions move to complete the circuit without mixing the two solutions.",
+            "The salt must not react with either solution. Potassium chloride is no good with Ag⁺, because Ag⁺ and Cl⁻ form a precipitate of silver chloride.",
+            "A **high-resistance voltmeter** joins the electrodes. Almost no current flows, so it reads the full emf.",
+            "Join a half-cell to the hydrogen electrode and the reading is its Eᶿ. If the half-cell is the positive electrode, Eᶿ is positive. If it is the negative electrode, Eᶿ is negative."
+          ]
+        },
+        { "type": "subheading", "text": "Why the conditions matter" },
+        {
+          "type": "paragraph",
+          "text": "Each half-cell is an equilibrium. Change a concentration, the temperature or a gas pressure and the position of that equilibrium moves, so the electrode potential, E, moves too."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "⬆️",
+              "lead": "More Cu²⁺(aq):",
+              "text": "Cu²⁺ + 2e⁻ ⇌ Cu shifts right, so E becomes **more positive**."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Less Cu²⁺(aq):",
+              "text": "the equilibrium shifts left, so E becomes **less positive**."
+            }
           ]
         },
         {
           "type": "paragraph",
-          "text": "The conditions matter. If the temperature, pressure or concentrations change, the electrode potential, E, changes with them."
+          "text": "That's why values are only comparable under the same standard conditions. A value measured under other conditions is written E, not Eᶿ."
         },
         {
-          "type": "key-points",
-          "items": [
-            "Metals use their own ions. Non-metals and ions of one element use a platinum electrode.",
-            "The salt bridge completes the circuit. A high-resistance voltmeter reads the emf.",
-            "A change in conditions changes E, so use standard conditions to measure Eᶿ."
-          ]
+          "type": "quick-check",
+          "q": "The concentration of Zn²⁺ in a Zn²⁺/Zn half-cell is lowered. What happens to its electrode potential?",
+          "options": ["It becomes more negative", "It becomes less negative", "It stays the same"],
+          "answer": 0,
+          "right": "Yes. Less Zn²⁺ pushes Zn²⁺ + 2e⁻ ⇌ Zn to the left, so the half-cell gains electrons less readily.",
+          "wrong": "Not quite. Which way does the equilibrium shift when you remove Zn²⁺?"
         }
       ]
     },
     {
       "heading": "Cell potentials and cell diagrams",
+      "stop": { "emoji": "🔋", "word": "Positive minus negative" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Two half-cells make a cell. This section covers how to find the emf and write the diagram."
+          "text": "Join any two half-cells and you have a cell. This stop covers its emf, which way the electrons go, and how to write it down."
         },
         {
           "type": "equation",
           "label": "Standard cell potential",
           "formula": "Eᶿcell = Eᶿ(positive electrode) − Eᶿ(negative electrode)",
           "arrows": [
-            {
-              "point": "Eᶿcell",
-              "label": "Cell potential (V)"
-            },
-            {
-              "point": "Eᶿ(positive electrode)",
-              "label": "The more positive Eᶿ"
-            },
-            {
-              "point": "Eᶿ(negative electrode)",
-              "label": "The more negative Eᶿ"
-            }
-          ],
-          "where": ["Do not multiply Eᶿ by the number of electrons."]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Oxidation happens at the negative electrode. Reduction happens at the positive electrode.",
-            "Electrons flow through the external wire from the negative electrode to the positive electrode.",
-            "Example: Eᶿcell for Zn and Cu = +0.34 − (−0.76) = +1.10 V."
+            { "point": "Eᶿcell", "label": "Cell potential (V): always positive" },
+            { "point": "Eᶿ(positive electrode)", "label": "The more positive Eᶿ (V)" },
+            { "point": "Eᶿ(negative electrode)", "label": "The more negative Eᶿ (V)" }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Writing a cell diagram"
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "➕",
+              "lead": "Positive electrode:",
+              "text": "the half-cell with the more positive Eᶿ. **Reduction** happens here, so its half-equation goes forwards."
+            },
+            {
+              "emoji": "➖",
+              "lead": "Negative electrode:",
+              "text": "the more negative Eᶿ. **Oxidation** happens here, so its half-equation runs backwards."
+            },
+            {
+              "emoji": "➡️",
+              "lead": "Electrons flow",
+              "text": "through the wire from the negative electrode to the positive electrode."
+            }
+          ]
         },
+        { "type": "subheading", "text": "Step by step: a zinc and copper cell" },
+        {
+          "type": "worked",
+          "items": [
+            "Write down both values: Zn²⁺/Zn is **−0.76 V** and Cu²⁺/Cu is **+0.34 V**",
+            "Copper is more positive, so copper is the **positive electrode** and zinc the negative one",
+            "Eᶿcell = +0.34 − (−0.76) = +1.10",
+            "Give the sign and unit: Eᶿcell = **+1.10 V**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Zinc is oxidised: Zn(s) → Zn²⁺(aq) + 2e⁻. Copper(II) ions are reduced: Cu²⁺(aq) + 2e⁻ → Cu(s)."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Doubling Eᶿ because two electrons are involved",
+              "right": "Never multiply Eᶿ by the number of electrons"
+            },
+            {
+              "wrong": "A negative Eᶿcell",
+              "right": "You took them the wrong way round: positive minus negative"
+            },
+            {
+              "wrong": "Eᶿcell = 1.10",
+              "right": "Write the sign and the unit: +1.10 V"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate a standard cell potential from two standard electrode potentials.",
+            "question": "A cell is made from two half-cells. The positive electrode has Eᶿ = +{a} V. The negative electrode has Eᶿ = {b} V. Calculate Eᶿcell.",
+            "variables": [
+              { "id": "a", "min": 0.1, "max": 1.6, "step": 0.01 },
+              { "id": "b", "min": -2.4, "max": -0.1, "step": 0.01 }
+            ],
+            "answer": { "formula": "a - b", "unit": "V", "decimals": 2 },
+            "working": [
+              "Eᶿcell = Eᶿ(positive electrode) − Eᶿ(negative electrode)",
+              "Eᶿcell = +{a} − ({b}) = +{answer} V"
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Writing a cell diagram" },
         {
           "type": "list",
           "items": [
-            "A single line | shows a phase boundary, for example between a solid and a solution.",
-            "A double line ‖ shows the salt bridge.",
-            "The negative electrode (oxidation) goes on the left. The positive electrode (reduction) goes on the right.",
-            "Zn(s) | Zn²⁺(aq) ‖ Cu²⁺(aq) | Cu(s)",
-            "With a platinum electrode: Pt(s) | Fe²⁺(aq), Fe³⁺(aq) ‖ Ag⁺(aq) | Ag(s).",
-            "With hydrogen: Pt(s) | H₂(g) | H⁺(aq) ‖ Cu²⁺(aq) | Cu(s)."
+            "A single line | is a **phase boundary**, such as between a solid and a solution.",
+            "A double line ‖ is the **salt bridge**.",
+            "The negative electrode goes on the **left** and the positive electrode on the **right**.",
+            "Each side reads in the direction of its reaction: the left side as an oxidation, the right side as a reduction.",
+            "Species in the same solution are separated by a comma. A platinum electrode goes on the outside."
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "The zinc and copper cell",
+          "formula": "Zn(s) | Zn²⁺(aq) ‖ Cu²⁺(aq) | Cu(s)",
+          "arrows": [
+            { "point": "Zn(s) | Zn²⁺(aq)", "label": "Oxidation: Zn → Zn²⁺" },
+            { "point": "‖", "label": "Salt bridge" },
+            { "point": "Cu²⁺(aq) | Cu(s)", "label": "Reduction: Cu²⁺ → Cu" }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔩",
+              "lead": "With platinum on the right:",
+              "text": "Ni(s) | Ni²⁺(aq) ‖ Fe³⁺(aq), Fe²⁺(aq) | Pt(s)"
+            },
+            {
+              "emoji": "🎈",
+              "lead": "With hydrogen on the left:",
+              "text": "Pt(s) | H₂(g) | H⁺(aq) ‖ Ag⁺(aq) | Ag(s)"
+            }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "slider",
-            "alt": "Choose a right-hand and a left-hand half-cell and see the cell potential.",
+            "alt": "Pick a left-hand and a right-hand half-cell and see Eᶿcell worked out as right minus left. A negative answer means the cell diagram is written the wrong way round.",
             "inputs": [
               {
                 "id": "right",
                 "label": "Right-hand half-cell (Eᶿ in V)",
                 "choices": [
-                  {
-                    "label": "Zn²⁺/Zn (−0.76)",
-                    "value": -0.76
-                  },
-                  {
-                    "label": "Fe²⁺/Fe (−0.44)",
-                    "value": -0.44
-                  },
-                  {
-                    "label": "Cu²⁺/Cu (+0.34)",
-                    "value": 0.34
-                  },
-                  {
-                    "label": "Ag⁺/Ag (+0.80)",
-                    "value": 0.8
-                  }
+                  { "label": "Zn²⁺/Zn (−0.76)", "value": -0.76 },
+                  { "label": "Fe²⁺/Fe (−0.44)", "value": -0.44 },
+                  { "label": "Cu²⁺/Cu (+0.34)", "value": 0.34 },
+                  { "label": "Ag⁺/Ag (+0.80)", "value": 0.8 }
                 ]
               },
               {
                 "id": "left",
                 "label": "Left-hand half-cell (Eᶿ in V)",
                 "choices": [
-                  {
-                    "label": "Zn²⁺/Zn (−0.76)",
-                    "value": -0.76
-                  },
-                  {
-                    "label": "Fe²⁺/Fe (−0.44)",
-                    "value": -0.44
-                  },
-                  {
-                    "label": "Cu²⁺/Cu (+0.34)",
-                    "value": 0.34
-                  },
-                  {
-                    "label": "Ag⁺/Ag (+0.80)",
-                    "value": 0.8
-                  }
+                  { "label": "Zn²⁺/Zn (−0.76)", "value": -0.76 },
+                  { "label": "Fe²⁺/Fe (−0.44)", "value": -0.44 },
+                  { "label": "Cu²⁺/Cu (+0.34)", "value": 0.34 },
+                  { "label": "Ag⁺/Ag (+0.80)", "value": 0.8 }
                 ]
               }
             ],
@@ -208,51 +468,140 @@
           }
         },
         {
-          "type": "subheading",
-          "text": "The electrochemical series"
+          "type": "paragraph",
+          "text": "If the slider shows a negative value, the half-cell on the right is really the negative electrode. Swap the two sides and the value turns positive."
         },
+        {
+          "type": "quick-check",
+          "q": "A cell is made from Zn²⁺/Zn (−0.76 V) and Ag⁺/Ag (+0.80 V). What is Eᶿcell?",
+          "options": ["+1.56 V", "+0.04 V", "−1.56 V"],
+          "answer": 0,
+          "right": "Right. +0.80 − (−0.76) = +1.56 V.",
+          "wrong": "Not quite. Take the more negative value away from the more positive one, and mind the double minus."
+        }
+      ]
+    },
+    {
+      "heading": "The electrochemical series",
+      "stop": { "emoji": "🪜", "word": "Rank by Eᶿ" },
+      "blocks": [
         {
           "type": "paragraph",
-          "text": "List the half-equations in order of Eᶿ, from the most negative to the most positive. This is the electrochemical series."
+          "text": "List the half-equations in order of Eᶿ and you have the **electrochemical series**. It ranks oxidising and reducing agents at a glance."
         },
         {
-          "type": "list",
-          "items": [
-            "The reduced forms (right-hand side) at the top, such as Li and Zn, are strong reducing agents.",
-            "The oxidised forms (left-hand side) at the bottom, such as F₂ and MnO₄⁻, are strong oxidising agents."
+          "type": "table",
+          "columns": ["Half-equation", "Eᶿ / V"],
+          "rows": [
+            ["Li⁺(aq) + e⁻ ⇌ Li(s)", "−3.04"],
+            ["Mg²⁺(aq) + 2e⁻ ⇌ Mg(s)", "−2.37"],
+            ["Zn²⁺(aq) + 2e⁻ ⇌ Zn(s)", "−0.76"],
+            ["2H⁺(aq) + 2e⁻ ⇌ H₂(g)", "0.00"],
+            ["Cu²⁺(aq) + 2e⁻ ⇌ Cu(s)", "+0.34"],
+            ["Br₂(aq) + 2e⁻ ⇌ 2Br⁻(aq)", "+1.09"],
+            ["F₂(g) + 2e⁻ ⇌ 2F⁻(aq)", "+2.87"]
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Eᶿcell = Eᶿ(positive) − Eᶿ(negative).",
-            "The negative electrode is on the left of a cell diagram. Electrons flow from it.",
-            "The electrochemical series ranks half-equations by Eᶿ."
+            {
+              "emoji": "🔝",
+              "lead": "Most negative Eᶿ:",
+              "text": "the species on the **right** is the strongest **reducing agent**. Here, Li."
+            },
+            {
+              "emoji": "🔚",
+              "lead": "Most positive Eᶿ:",
+              "text": "the species on the **left** is the strongest **oxidising agent**. Here, F₂."
+            }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Asked for the strongest reducing agent, name the **metal**, such as Li, not its ion. One mark scheme gives no mark for the ion."
+        },
+        {
+          "type": "quick-check",
+          "q": "From the table, which is the strongest oxidising agent apart from F₂?",
+          "options": ["Br₂", "Br⁻", "Li"],
+          "answer": 0,
+          "right": "Yes. Br₂ is on the left with the next most positive Eᶿ, +1.09 V.",
+          "wrong": "Not quite. Oxidising agents sit on the left, and the stronger ones have more positive values."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State the conditions that define a standard electrode potential.",
-      "a": "298 K, 100 kPa pressure for any gas, and 1.00 mol/dm³ concentration of ions.",
-      "marks": 3
+      "q": "Define the standard cell potential, Eᶿcell.",
+      "a": "The emf of a cell made of two half-cells under standard conditions: 298 K, 100 kPa and 1.00 mol dm⁻³ ions.",
+      "marks": 2,
+      "points": [
+        "The **emf** (voltage) of a cell of two half-cells, with no current flowing.",
+        "Under **standard conditions**: 298 K, 100 kPa for gases, 1.00 mol dm⁻³ ions."
+      ]
     },
     {
-      "q": "Calculate Eᶿcell for a cell made from Fe³⁺/Fe²⁺ (+0.77 V) and Zn²⁺/Zn (−0.76 V), and write its cell diagram.",
-      "a": "Eᶿcell = +0.77 − (−0.76) = +1.53 V. Zn(s) | Zn²⁺(aq) ‖ Fe³⁺(aq), Fe²⁺(aq) | Pt(s)",
-      "marks": 3
+      "q": "A cell is made from Ni²⁺/Ni (Eᶿ = −0.25 V) and Ag⁺/Ag (Eᶿ = +0.80 V). Calculate Eᶿcell and state which electrode is negative.",
+      "a": "Eᶿcell = +0.80 − (−0.25) = +1.05 V. Nickel is the negative electrode.",
+      "marks": 2,
+      "points": ["Eᶿcell = +0.80 − (−0.25) = **+1.05 V**", "The **nickel** electrode is negative."]
     },
     {
-      "q": "Explain why a platinum electrode is used in the Fe³⁺/Fe²⁺ half-cell.",
-      "a": "Both ions are in solution, so there is no metal electrode. Platinum is inert and conducts, so electrons can pass to or from the ions.",
-      "marks": 2
+      "q": "Mg²⁺/Mg has Eᶿ = −2.37 V and Pb²⁺/Pb has Eᶿ = −0.13 V. Write the cell diagram and calculate Eᶿcell.",
+      "a": "Mg(s) | Mg²⁺(aq) ‖ Pb²⁺(aq) | Pb(s). Eᶿcell = −0.13 − (−2.37) = +2.24 V.",
+      "marks": 2,
+      "points": [
+        "Mg(s) | Mg²⁺(aq) ‖ Pb²⁺(aq) | Pb(s)",
+        "Eᶿcell = −0.13 − (−2.37) = **+2.24 V**"
+      ]
+    },
+    {
+      "q": "Explain why a Br₂/Br⁻ half-cell needs a platinum electrode.",
+      "a": "Neither Br₂ nor Br⁻ is a solid conductor, so there is nothing to make the electrode from. Platinum is inert and conducts, so electrons pass to and from the bromine species.",
+      "marks": 2,
+      "points": [
+        "No species in the half-cell is a **solid metal** to act as the electrode.",
+        "Platinum is **inert** and **conducts** electrons."
+      ]
+    },
+    {
+      "q": "Why is potassium chloride not used in the salt bridge of a cell containing an Ag⁺/Ag half-cell?",
+      "a": "Cl⁻ ions react with Ag⁺ ions to form a precipitate of silver chloride, which changes the Ag⁺ concentration.",
+      "marks": 1,
+      "points": ["Cl⁻ **reacts with Ag⁺** to form a silver chloride precipitate."]
+    },
+    {
+      "q": "The concentration of Cu²⁺ in a Cu²⁺/Cu half-cell is raised above 1.00 mol dm⁻³. Explain what happens to its electrode potential.",
+      "a": "It becomes more positive. The equilibrium Cu²⁺ + 2e⁻ ⇌ Cu shifts to the right, so the half-cell gains electrons more readily.",
+      "marks": 2,
+      "points": [
+        "E becomes **more positive**.",
+        "Cu²⁺ + 2e⁻ ⇌ Cu **shifts right**, removing electrons."
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 5.2.3f", "OCR 5.2.3g", "OCR 5.2.3h"]
+      "spec_codes": ["OCR 5.2.3f", "OCR 5.2.3g", "OCR 5.2.3h"],
+      "worked_example": {
+        "exemplar_id": "bf76d31d-9a54-4397-84e9-9b3799e0c1f1",
+        "source": "OCR jun 2024, Paper 1, Q21(d)(ii)",
+        "question": "Six redox systems are shown. State symbols have been omitted.\n\n1: Li⁺ + e⁻ ⇌ Li   Eᶿ = −3.04 V\n\n2: 2H₂O + 2e⁻ ⇌ H₂ + 2OH⁻   Eᶿ = −0.83 V\n\n3: 2H⁺ + 2e⁻ ⇌ H₂   Eᶿ = 0.00 V\n\n4: O₂ + 2H₂O + 4e⁻ ⇌ 4OH⁻   Eᶿ = +0.40 V\n\n5: Li⁺ + CoO₂ + e⁻ ⇌ LiCoO₂   Eᶿ = +1.16 V\n\n6: O₂ + 4H⁺ + 4e⁻ ⇌ 2H₂O   Eᶿ = +1.23 V\n\nHydrogen–oxygen fuel cells can operate in acidic or in alkaline conditions.\n\n**Show that for acidic and alkaline hydrogen–oxygen fuel cells, the standard cell potentials, and the overall cell equations, are the same.**",
+        "marks": 3,
+        "think": [
+          "Pick the two acidic systems with H₂ and O₂ (3 and 6) and the two alkaline ones (2 and 4).",
+          "In each pair, the more positive system is reduced and goes forwards. Work out positive minus negative for each.",
+          "Reverse the hydrogen half-equation, scale it so the electrons match, add, and cancel what appears on both sides."
+        ],
+        "answer_points": [
+          "Acidic: Eᶿ = 1.23 − 0.00 = **1.23 V**. Alkaline: Eᶿ = 0.40 − (−0.83) = **1.23 V**.",
+          "Acidic: 2H₂ → 4H⁺ + 4e⁻ and O₂ + 4H⁺ + 4e⁻ → 2H₂O, so **2H₂ + O₂ → 2H₂O**.",
+          "Alkaline: 2H₂ + 4OH⁻ → 4H₂O + 4e⁻ and O₂ + 2H₂O + 4e⁻ → 4OH⁻, so **2H₂ + O₂ → 2H₂O**."
+        ],
+        "tip": "Each overall equation needs working to back it up: the half-equations written out, or which system goes forwards and which backwards."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": [
@@ -264,51 +613,183 @@
         "EDEX 14.8",
         "EDEX 14.9",
         "EDEX 14.13"
-      ]
+      ],
+      "worked_example": {
+        "exemplar_id": "c070d4b1-284b-4686-a9a6-8a4532fe23df",
+        "source": "EDEXCEL jun 2017, Paper 1, Q3(c)(ii)",
+        "question": "Use these electrode potentials to answer the question.\n\nI₂(aq) + 2e⁻ ⇌ 2I⁻(aq)   Eᶿ = +0.54 V\n\nFe³⁺(aq) + e⁻ ⇌ Fe²⁺(aq)   Eᶿ = +0.77 V\n\nBr₂(aq) + 2e⁻ ⇌ 2Br⁻(aq)   Eᶿ = +1.09 V\n\nMnO₂(s) + 4H⁺(aq) + 2e⁻ ⇌ Mn²⁺(aq) + 2H₂O(l)   Eᶿ = +1.23 V\n\nCl₂(aq) + 2e⁻ ⇌ 2Cl⁻(aq)   Eᶿ = +1.36 V\n\nMnO₄⁻(aq) + 8H⁺(aq) + 5e⁻ ⇌ Mn²⁺(aq) + 4H₂O(l)   Eᶿ = +1.51 V\n\n**Write the ionic equation and calculate the Eᶿcell value for the reaction between MnO₄⁻ ions and Br⁻ ions in acidic solution.**\n\nState symbols are not required.",
+        "marks": 3,
+        "think": [
+          "MnO₄⁻ has the more positive Eᶿ, so it is reduced: its half-equation goes forwards.",
+          "Br⁻ is oxidised: 2Br⁻ → Br₂ + 2e⁻. Match the electrons: 2 × 5e⁻ and 5 × 2e⁻ give 10e⁻.",
+          "Add the half-equations and cancel the electrons. Then Eᶿcell is positive minus negative."
+        ],
+        "answer_points": [
+          "All species on the correct sides, with no electrons left in the equation.",
+          "Balanced: **2MnO₄⁻ + 16H⁺ + 10Br⁻ → 2Mn²⁺ + 8H₂O + 5Br₂**",
+          "Eᶿcell = 1.51 − 1.09 = **+0.42 V**"
+        ],
+        "tip": "The Eᶿcell mark needs the right pair of half-cells: there is no credit carried forward from a wrong equation."
+      }
     },
     "aqa_alevel": {
       "spec_codes": ["AQA 3.1.11.1"],
+      "worked_example": {
+        "exemplar_id": "2cc7324c-8d7b-498d-a7f1-97ac17d1b796",
+        "source": "AQA jun 2024, Paper 1, Q06.3",
+        "question": "Some standard electrode potentials are shown.\n\nO₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l)   Eᶿ = +1.23 V\n\nVO₂⁺(aq) + 2H⁺(aq) + e⁻ → VO²⁺(aq) + H₂O(l)   Eᶿ = +1.00 V\n\nVO²⁺(aq) + 2H⁺(aq) + e⁻ → V³⁺(aq) + H₂O(l)   Eᶿ = +0.34 V\n\nV³⁺(aq) + e⁻ → V²⁺(aq)   Eᶿ = −0.26 V\n\nFe²⁺(aq) + 2e⁻ → Fe(s)   Eᶿ = −0.44 V\n\nZn²⁺(aq) + 2e⁻ → Zn(s)   Eᶿ = −0.76 V\n\nV²⁺(aq) + 2e⁻ → V(s)   Eᶿ = −1.20 V\n\nMg²⁺(aq) + 2e⁻ → Mg(s)   Eᶿ = −2.38 V\n\nTwo half-cells, Fe²⁺(aq)/Fe(s) and VO²⁺(aq)/V³⁺(aq), are connected.\n\n**Calculate the EMF of this cell.**\n\n**Give the conventional representation for this cell.**\n\n**Give a half-equation for the reaction that occurs at the negative electrode.**",
+        "marks": 3,
+        "think": [
+          "Find the two values: VO²⁺/V³⁺ is +0.34 V and Fe²⁺/Fe is −0.44 V. The vanadium half-cell is positive.",
+          "EMF is positive minus negative.",
+          "The negative electrode (iron) goes on the left, read as an oxidation. The vanadium species need a platinum electrode on the far right.",
+          "At the negative electrode, iron is oxidised."
+        ],
+        "answer_points": [
+          "EMF = +0.34 − (−0.44) = **+0.78 V**",
+          "**Fe(s) | Fe²⁺(aq) ‖ VO²⁺(aq), H⁺(aq), V³⁺(aq) | Pt(s)**",
+          "**Fe(s) → Fe²⁺(aq) + 2e⁻**"
+        ],
+        "tip": "Leaving H⁺ out of the right-hand side of the representation is allowed. Both accepted answers end with the platinum electrode, Pt(s)."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Predicting reactions and measuring EMF",
+          "stop": { "emoji": "🧰", "word": "Which way, and RP8" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "You measure the emf of a cell in the required practical. The Nernst equation is not required."
+              "text": "Your course asks you to use Eᶿ values to say which way a simple redox reaction goes, and to measure a cell's EMF in required practical 8."
             },
+            { "type": "subheading", "text": "Which way it goes" },
             {
               "type": "steps",
               "items": [
                 {
-                  "lead": "Make the half-cells.",
-                  "text": "Clean each metal. Place each in 1.00 mol/dm³ of its ions."
+                  "lead": "Find both half-equations",
+                  "text": "and their Eᶿ values in the table."
                 },
                 {
-                  "lead": "Join them.",
-                  "text": "Connect with a salt bridge and a voltmeter."
+                  "lead": "More positive goes forwards.",
+                  "text": "The half-equation with the more positive Eᶿ happens as written: a reduction.",
+                  "why": "Its oxidised form gains electrons more readily."
                 },
                 {
-                  "lead": "Read the emf.",
-                  "text": "Record the voltage. Repeat with other metals and a reference electrode where needed."
+                  "lead": "More negative goes backwards.",
+                  "text": "The other half-equation runs in reverse: an oxidation."
+                },
+                {
+                  "lead": "Check the EMF.",
+                  "text": "For the reaction as you wrote it, positive minus negative must come out positive."
                 }
               ]
             },
             {
               "type": "paragraph",
-              "text": "Use Eᶿ values to predict the direction of simple redox reactions, calculate cell emf and write the conventional cell representation."
+              "text": "Example: Br₂/Br⁻ is +1.09 V and I₂/I⁻ is +0.54 V. So bromine is reduced and iodide is oxidised: Br₂ + 2I⁻ → 2Br⁻ + I₂. Iodine will not oxidise bromide ions."
+            },
+            { "type": "subheading", "text": "Required practical 8" },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Clean the metals",
+                  "text": "with emery paper, then rinse.",
+                  "why": "An oxide layer on the surface would change the reading."
+                },
+                {
+                  "lead": "Make the half-cells",
+                  "text": "with each metal in a 1.00 mol dm⁻³ solution of its ions."
+                },
+                {
+                  "lead": "Join them",
+                  "text": "with a salt bridge of filter paper soaked in saturated potassium nitrate, and wires to a high-resistance voltmeter."
+                },
+                {
+                  "lead": "Read the EMF",
+                  "text": "and note which electrode is positive."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "For the hydrogen electrode, write **100 kPa** and a 1.00 mol dm⁻³ acid such as HCl. Your mark scheme gives no mark for 1 atm, 101 kPa, or 0.5 mol dm⁻³ sulfuric acid."
+            },
+            {
+              "type": "quick-check",
+              "q": "Cl₂/Cl⁻ is +1.36 V and Fe³⁺/Fe²⁺ is +0.77 V. What happens when chlorine is added to Fe²⁺(aq)?",
+              "options": [
+                "Cl₂ oxidises Fe²⁺ to Fe³⁺",
+                "Fe³⁺ oxidises Cl⁻ to Cl₂",
+                "Nothing happens"
+              ],
+              "answer": 0,
+              "right": "Right. Cl₂/Cl⁻ is more positive, so chlorine is reduced and Fe²⁺ is oxidised.",
+              "wrong": "Not quite. Which half-equation has the more positive Eᶿ? That one goes forwards."
             }
           ]
         }
       ]
     },
     "cambridge_alevel": {
-      "spec_codes": ["CAIE 24.2.1", "CAIE 24.2.2", "CAIE 24.2.3", "CAIE 24.2.4"]
+      "spec_codes": ["CAIE 24.2.1", "CAIE 24.2.2", "CAIE 24.2.3", "CAIE 24.2.4"],
+      "worked_example": {
+        "exemplar_id": "5b236936-192a-4751-ac19-5f04467cbe5a",
+        "source": "CAMBRIDGE jun 2024, Paper 41, Q4(a)",
+        "question": "**Define standard electrode potential, Eᶿ, including a description of standard conditions.**",
+        "marks": 2,
+        "think": [
+          "Two marks: one for what is measured, one for the conditions.",
+          "What: the voltage of a half-cell, compared with the standard hydrogen electrode.",
+          "Conditions: concentration, pressure and temperature, each with its value and unit."
+        ],
+        "answer_points": [
+          "The voltage of a half-cell **compared with the standard hydrogen electrode**.",
+          "Ions at **1 mol dm⁻³**, **101 kPa** and **298 K**."
+        ],
+        "tip": "The second mark needs all three conditions together: 1 mol dm⁻³, 101 kPa and 298 K."
+      },
+      "extra": [
+        {
+          "heading": "Standard pressure on your course",
+          "stop": { "emoji": "🎯", "word": "101 kPa" },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Your course takes standard pressure as **101 kPa** (1 atm), not 100 kPa. Use it everywhere a definition asks for standard conditions."
+            },
+            {
+              "type": "definitions",
+              "items": [
+                {
+                  "term": "Standard conditions",
+                  "meaning": "298 K, 101 kPa, and 1.00 mol dm⁻³ for every ion in solution."
+                },
+                {
+                  "term": "Standard hydrogen electrode",
+                  "meaning": "Platinum in contact with H₂(g) at 101 kPa and H⁺(aq) at 1.00 mol dm⁻³, at 298 K. Eᶿ = 0.00 V."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "On your course, what is standard pressure?",
+              "options": ["101 kPa", "100 Pa", "1 kPa"],
+              "answer": 0,
+              "right": "Right. 101 kPa, which is 1 atm.",
+              "wrong": "Not quite. It is about atmospheric pressure, in kilopascals."
+            }
+          ]
+        }
+      ]
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30",
     "spec_point_ids": [
       "5aefa4a9-d62e-46e9-8030-4c3107d14d40",
       "ea6f7cfb-f85a-4f3d-947a-f28e43c4fdb9",
@@ -327,8 +808,11 @@
       "c84e2225-2898-47f7-a22e-d9cfa2b0a497",
       "2f880b85-d683-4986-a4ca-01a5dcba50b0"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "bf76d31d-9a54-4397-84e9-9b3799e0c1f1",
+      "c070d4b1-284b-4686-a9a6-8a4532fe23df",
+      "2cc7324c-8d7b-498d-a7f1-97ac17d1b796",
+      "5b236936-192a-4751-ac19-5f04467cbe5a"
+    ]
   }
 }

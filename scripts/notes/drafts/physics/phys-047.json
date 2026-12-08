@@ -3,321 +3,361 @@
   "concept_id": "phys-047",
   "subject": "physics",
   "title": "Forces and elasticity",
-  "key_idea": "Stretching, bending or compressing an object needs more than one force. For a spring, force is directly proportional to extension until the limit of proportionality (Hooke's law). The work done on the spring is stored as elastic potential energy.",
+  "key_idea": "Changing an object's shape needs **more than one force**. An elastic object goes back to its shape; an inelastic one doesn't. For a spring, **F = k × e** until the limit of proportionality, and the energy stored is ½ × k × e².",
   "sections": [
     {
-      "heading": "Changing the shape of an object",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Squash, stretch, bend" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Forces can stretch, bend or compress an object. This section covers what is needed and what happens when the force is removed."
+          "text": "Forces don't only make things speed up or slow down. They can also change an object's **size and shape**: stretch it, squash it or bend it."
         },
         {
-          "type": "list",
-          "items": [
-            "To change the shape of an object, **two or more forces** must act on it, in different directions.",
-            "Stretching is an example: the forces pull in opposite directions. Compressing is the same idea, with the forces pushing in.",
-            "Fixing one end of an object counts as the second force.",
-            "This applies to stationary objects, such as a spring held in a clamp."
-          ]
+          "type": "paragraph",
+          "text": "This note shows what happens when you do that, how far a spring stretches for each newton, and how much energy it stores."
         },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Elastic deformation",
-              "meaning": "The object returns to its original shape or length when the force is removed."
-            },
-            {
-              "term": "Inelastic (plastic) deformation",
-              "meaning": "The object does not return to its original shape or length when the force is removed."
-            },
-            {
-              "term": "Extension",
-              "meaning": "The increase in length of a spring: extended length minus original length."
-            }
+            { "term": "Extension", "meaning": "How much **longer** an object gets: stretched length − original length." },
+            { "term": "Compression", "meaning": "How much **shorter** an object gets when it is squashed." },
+            { "term": "Elastic deformation", "meaning": "The object goes **back to its original shape and length** when the forces are removed." },
+            { "term": "Inelastic (plastic) deformation", "meaning": "The object **stays changed**: it doesn't go back when the forces are removed." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Changing shape needs two or more forces.",
-            "An elastic object returns to its original shape.",
-            "An inelastically deformed object stays changed."
-          ]
+          "type": "quick-check",
+          "q": "A spring is 11.0 cm long. With a weight hung on it, it is 14.2 cm long. What is its extension?",
+          "options": ["14.2 cm", "3.2 cm", "25.2 cm"],
+          "answer": 1,
+          "right": "Right. Extension is the increase in length: 14.2 − 11.0 = 3.2 cm.",
+          "wrong": "Not quite. Extension is how much longer it got, not its new length."
         }
       ]
     },
     {
-      "heading": "Force and extension: Hooke's law",
+      "heading": "Why it takes two forces",
+      "stop": { "emoji": "🤲", "word": "Pull both ends" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "For a spring, the extension is directly proportional to the force, provided the limit of proportionality is not exceeded."
+          "text": "This stop explains why one force on its own can't stretch, squash or bend a still object."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pull a spring with one hand and nothing holding the other end, and the whole spring just moves towards you. To change its shape, something must **pull or push back** on the other end."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "↔️", "lead": "Stretching:", "text": "two forces **pull** in opposite directions. A spring hung from a clamp has its weight pulling down and the clamp pulling up." },
+            { "emoji": "🗜️", "lead": "Compressing:", "text": "two forces **push** towards each other, like squeezing a sponge between your hands." },
+            { "emoji": "🏊", "lead": "Bending:", "text": "forces act at different places. On a diving board, the diver pushes down at the end and the support holds the other end." }
+          ]
+        },
+        { "type": "subheading", "text": "Does it go back?" },
+        {
+          "type": "paragraph",
+          "text": "Elastic behaviour is the ability of a material to **recover its original shape** once the forces are taken away. Stretch a spring too far, though, and it stays longer for good."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort changes of shape into elastic deformation and inelastic deformation.",
+            "prompt": "Does it go back to its original shape?",
+            "groups": ["Elastic: goes back", "Inelastic: stays changed"],
+            "items": [
+              { "text": "A spring gently stretched, then let go", "group": 0 },
+              { "text": "A rubber band stretched round a book", "group": 0 },
+              { "text": "A trampoline after a jump", "group": 0 },
+              { "text": "A squeezed sponge", "group": 0 },
+              { "text": "A drinks can crushed underfoot", "group": 1 },
+              { "text": "A paperclip bent open", "group": 1 },
+              { "text": "Modelling clay pressed flat", "group": 1 },
+              { "text": "A spring pulled far too hard", "group": 1 }
+            ]
+          }
+        },
+        {
+          "type": "quick-check",
+          "q": "A spring hangs from a clamp with a mass on the end. Which two forces stretch it?",
+          "options": [
+            "The mass's weight down and the clamp's pull up",
+            "The mass's weight down only",
+            "Air resistance and the weight"
+          ],
+          "answer": 0,
+          "right": "Yes. One force pulls each end, in opposite directions.",
+          "wrong": "Not quite. One force alone would just make the spring move. What holds the top?"
+        }
+      ]
+    },
+    {
+      "heading": "Force and extension",
+      "stop": { "emoji": "🌀", "word": "Newtons per metre" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop gives the equation that links the force on a spring to its extension."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hang more weight on a spring and it stretches more. Double the force and the extension doubles. The extension is **directly proportional** to the force, as long as you don't pass the **limit of proportionality**. This is **Hooke's law**."
         },
         {
           "type": "equation",
           "label": "Force on a spring",
           "formula": "F = k × e",
           "arrows": [
-            {
-              "point": "F",
-              "label": "Force (N)"
-            },
-            {
-              "point": "k",
-              "label": "Spring constant (N/m)"
-            },
-            {
-              "point": "e",
-              "label": "Extension or compression (m)"
-            }
+            { "point": "F", "label": "Force (N)" },
+            { "point": "k", "label": "Spring constant (N/m)" },
+            { "point": "e", "label": "Extension (m)" }
+          ],
+          "where": ["Some courses write the extension as x. It also works for compression."]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **spring constant** k is the force per unit extension: how many newtons it takes to stretch the spring by 1 metre. A **stiff** spring has a **big k**."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A spring has k = **125 N/m**. Find the force that stretches it by **4.4 cm**.",
+            "Change cm to m: 4.4 ÷ 100 = 0.044 m",
+            "F = k × e = 125 × 0.044 = 5.5",
+            "F = **5.5 N**"
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Convert to metres",
-              "text": "A spring extends by 1.50 cm: e = 0.015 m."
-            },
-            {
-              "lead": "Substitute",
-              "text": "A force of 2.88 N: 2.88 = k × 0.015."
-            },
-            {
-              "lead": "Rearrange",
-              "text": "k = 2.88 ÷ 0.015."
-            },
-            {
-              "lead": "Calculate",
-              "text": "k = 192 N/m."
-            }
+            "A force of **2.7 N** stretches a spring by **3.6 cm**. Find k.",
+            "e = 3.6 ÷ 100 = 0.036 m",
+            "k = F ÷ e = 2.7 ÷ 0.036 = 75",
+            "k = **75 N/m**"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) Defining k as force per unit extension, and using k = F ÷ x, is Supplement content on one course and core on the others."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Putting the spring's whole length in as e", "right": "Use the extension: new length − original length" },
+            { "wrong": "Leaving the extension in cm or mm", "right": "Change it to metres first" },
+            { "wrong": "Using F = k × e past the limit of proportionality", "right": "It only works on the straight part of the graph" }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the force needed to stretch a spring of a given spring constant by a given extension in centimetres. New numbers each time.",
-            "question": "A spring has a spring constant of {k} N/m. Calculate the force needed to extend it by {e} cm.",
+            "alt": "Calculate the force needed to stretch a spring, from its spring constant and an extension in centimetres.",
+            "question": "A spring has a spring constant of {k} N/m. Calculate the force needed to stretch it by {e} cm.",
             "variables": [
-              {
-                "id": "k",
-                "min": 20,
-                "max": 100,
-                "step": 10
-              },
-              {
-                "id": "e",
-                "min": 2,
-                "max": 20,
-                "step": 2
-              }
+              { "id": "k", "min": 15, "max": 95, "step": 10 },
+              { "id": "e", "min": 3, "max": 27, "step": 4 }
             ],
-            "answer": {
-              "formula": "k * e / 100",
-              "unit": "N",
-              "decimals": 1
-            },
-            "working": [
-              "Convert the extension to metres: {e} cm ÷ 100",
-              "F = k × e",
-              "F = {k} × ({e} ÷ 100)",
-              "F = {answer} N"
-            ]
+            "answer": { "formula": "k * e / 100", "unit": "N", "decimals": 2, "tolerance_percent": 1 },
+            "working": ["e = {e} ÷ 100 m", "F = k × e = {k} × ({e} ÷ 100)", "F = {answer} N"]
           }
         },
         {
-          "type": "subheading",
-          "text": "Force-extension graphs"
-        },
+          "type": "quick-check",
+          "q": "Spring A has k = 40 N/m. Spring B has k = 160 N/m. The same force acts on each. Which stretches more?",
+          "options": ["Spring A", "Spring B", "They stretch the same"],
+          "answer": 0,
+          "right": "Right. A smaller k means fewer newtons per metre, so it stretches further for the same force.",
+          "wrong": "Not quite. k is the force for each metre of stretch. Which spring needs less force per metre?"
+        }
+      ]
+    },
+    {
+      "heading": "Force–extension graphs",
+      "stop": { "emoji": "📈", "word": "Straight, then curved" },
+      "blocks": [
         {
-          "type": "list",
-          "items": [
-            "A **linear** relationship gives a straight line through the origin. Force and extension are directly proportional.",
-            "A **non-linear** relationship gives a curve. The extension is no longer proportional to the force.",
-            "A spring is linear up to its limit of proportionality, then the line curves.",
-            "In the linear part, the spring constant is the force divided by the extension.",
-            "Beyond the elastic limit, the spring is inelastically deformed and does not return to its original length.",
-            "A spring with a low spring constant is easy to stretch: a given force gives a large extension."
-          ]
+          "type": "paragraph",
+          "text": "This stop shows how to read a force–extension graph, and where Hooke's law stops working."
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "Limit of proportionality",
-            "alt": "A force–extension graph for a spring, with a straight line drawn through the origin. Up to 4 N the force is proportional to the extension, 1 N for every 2 cm. Beyond 8 cm the curve bends away from the straight line: the limit of proportionality is at 4 N and 8 cm.",
+            "title": "A spring stretched past its limit",
+            "alt": "Force against extension for a spring. The points lie on a straight line through the origin up to 7.0 N at 20 cm: 1.4 N for every 4 cm. After that the curve bends away below the straight line drawn through the origin: 7.8 N at 24 cm, 8.3 N at 28 cm, 8.6 N at 32 cm.",
             "brief": {
               "kind": "line-graph",
-              "x": {
-                "title": "extension in cm",
-                "min": 0,
-                "max": 14,
-                "step": 2
-              },
-              "y": {
-                "title": "force in N",
-                "min": 0,
-                "max": 7,
-                "step": 1
-              },
+              "x": { "title": "extension in cm", "min": 0, "max": 32, "step": 4 },
+              "y": { "title": "force in N", "min": 0, "max": 10, "step": 1 },
               "curve": true,
               "series": [
                 {
                   "name": "spring",
-                  "points": [
-                    [0, 0],
-                    [2, 1],
-                    [4, 2],
-                    [6, 3],
-                    [8, 4],
-                    [10, 4.7],
-                    [12, 5.2],
-                    [14, 5.5]
-                  ]
+                  "points": [[0, 0], [4, 1.4], [8, 2.8], [12, 4.2], [16, 5.6], [20, 7.0], [24, 7.8], [28, 8.3], [32, 8.6]]
                 }
               ],
-              "lines": [
-                {
-                  "from": [0, 0],
-                  "to": [14, 7]
-                }
-              ]
+              "lines": [{ "from": [0, 0], "to": [28, 9.8] }]
             }
           }
         },
         {
-          "type": "equation",
-          "label": "Spring constant (linear part)",
-          "formula": "k = F ÷ e"
+          "type": "rows",
+          "items": [
+            { "emoji": "📏", "lead": "Linear part:", "text": "a **straight line through the origin**. Force and extension are directly proportional. Here that is up to 7.0 N." },
+            { "emoji": "🎯", "lead": "Limit of proportionality:", "text": "the point where the line **starts to curve**. Here it is at 7.0 N and 20 cm." },
+            { "emoji": "〰️", "lead": "Non-linear part:", "text": "a **curve**. The extension is no longer proportional to the force, so F = k × e no longer works." }
+          ]
         },
         {
-          "type": "key-points",
+          "type": "paragraph",
+          "text": "(Supplement) Using the term limit of proportionality and finding it on a graph is Supplement content on one course and core on the others."
+        },
+        {
+          "type": "paragraph",
+          "text": "Stretch it further still and you pass the **elastic limit**. Beyond that, the spring is inelastically deformed: it won't go back to its original length."
+        },
+        { "type": "subheading", "text": "k from the gradient" },
+        {
+          "type": "rows",
           "items": [
-            "F = k × e, with the extension in metres.",
-            "Convert centimetres or millimetres to metres first.",
-            "Beyond the limit of proportionality the relationship is non-linear."
+            { "emoji": "⬆️", "lead": "Force on the y-axis:", "text": "the gradient of the straight part **is k**. Here, 7.0 ÷ 0.20 = 35, so k = 35 N/m." },
+            { "emoji": "➡️", "lead": "Extension on the y-axis:", "text": "the gradient is **1 ÷ k**. Find the gradient, then k = 1 ÷ gradient." }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Check which quantity is on which axis before you use a gradient. Courses draw this graph both ways round."
+        },
+        { "type": "subheading", "text": "Other stretchy things" },
+        {
+          "type": "paragraph",
+          "text": "A metal wire behaves like a spring at first: a straight line, then a curve. A **rubber band** is **non-linear** almost from the start, so it has no single spring constant."
+        },
+        {
+          "type": "quick-check",
+          "q": "On a force–extension graph for a spring, what does it mean when the line starts to curve?",
+          "options": [
+            "The spring has passed its limit of proportionality",
+            "The spring constant has got bigger",
+            "The force has stopped increasing"
+          ],
+          "answer": 0,
+          "right": "Yes. Past that point, force and extension are no longer proportional.",
+          "wrong": "Not quite. A straight line means proportional. What does a curve mean?"
         }
       ]
     },
     {
-      "heading": "Energy stored in a spring",
+      "heading": "Energy in a stretched spring",
+      "stop": { "emoji": "🔋", "word": "Work becomes energy" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A force that stretches or compresses a spring does work. Provided the spring is not inelastically deformed, the work done equals the elastic potential energy stored."
+          "text": "This stop shows how much energy a stretched or squashed spring stores."
+        },
+        {
+          "type": "paragraph",
+          "text": "The force that stretches a spring **does work** on it. That work is stored as **elastic potential energy**. If the spring isn't inelastically deformed, the work done and the energy stored are equal."
         },
         {
           "type": "equation",
-          "label": "Elastic potential energy",
-          "formula": "Ee = ½ × k × e²",
+          "label": "Energy stored in a spring",
+          "formula": "Eₑ = ½ × k × e²",
           "arrows": [
-            {
-              "point": "Ee",
-              "label": "Elastic potential energy (J)"
-            },
-            {
-              "point": "k",
-              "label": "Spring constant (N/m)"
-            },
-            {
-              "point": "e",
-              "in": "e²",
-              "label": "Extension (m)"
-            }
+            { "point": "Eₑ", "label": "Elastic potential energy (J)" },
+            { "point": "k", "label": "Spring constant (N/m)" },
+            { "point": "e", "in": "e²", "label": "Extension (m)" }
+          ],
+          "where": ["Use it only up to the limit of proportionality."]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A spring with k = **220 N/m** is stretched by **6.5 cm**. Find the energy stored.",
+            "e = 6.5 ÷ 100 = 0.065 m",
+            "Square it first: 0.065² = 0.004225",
+            "Eₑ = 0.5 × 220 × 0.004225 = 0.46475",
+            "Eₑ = **0.46 J** (2 significant figures)"
           ]
         },
         {
-          "type": "steps",
+          "type": "paragraph",
+          "text": "Because the extension is squared, doubling the extension makes the energy **four times** bigger."
+        },
+        {
+          "type": "mistakes",
           "items": [
-            {
-              "lead": "Convert to metres",
-              "text": "A spring with k = 8500 N/m is compressed by 1.2 cm: e = 0.012 m."
-            },
-            {
-              "lead": "Substitute",
-              "text": "Ee = ½ × 8500 × 0.012²."
-            },
-            {
-              "lead": "Calculate",
-              "text": "Ee = 0.612 J."
-            }
+            { "wrong": "Forgetting to square the extension", "right": "Square e before you multiply" },
+            { "wrong": "Squaring ½ × k × e all together", "right": "Only the extension is squared" },
+            { "wrong": "Using the extension in cm", "right": "Change it to metres first" }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "slider",
-            "alt": "Change the spring constant and the extension and see the force and the energy stored.",
-            "inputs": [
-              {
-                "id": "k",
-                "label": "Spring constant",
-                "unit": "N/m",
-                "min": 50,
-                "max": 500,
-                "step": 50,
-                "value": 200
-              },
-              {
-                "id": "e",
-                "label": "Extension",
-                "unit": "m",
-                "min": 0.02,
-                "max": 0.2,
-                "step": 0.02,
-                "value": 0.1
-              }
+            "kind": "practice",
+            "alt": "Calculate the energy stored in a stretched spring.",
+            "question": "A spring has a spring constant of {k} N/m. It is stretched by {e} m. Calculate the energy stored in the spring.",
+            "variables": [
+              { "id": "k", "min": 65, "max": 315, "step": 50 },
+              { "id": "e", "min": 0.13, "max": 0.19, "step": 0.06 }
             ],
-            "outputs": [
-              {
-                "label": "Force",
-                "unit": "N",
-                "formula": "k * e",
-                "decimals": 1
-              },
-              {
-                "label": "Energy stored",
-                "unit": "J",
-                "formula": "0.5 * k * e^2",
-                "decimals": 2
-              }
-            ]
+            "answer": { "formula": "0.5 * k * e * e", "unit": "J", "decimals": 2, "tolerance_percent": 1 },
+            "working": ["Eₑ = ½ × k × e²", "Eₑ = 0.5 × {k} × {e}²", "Eₑ = {answer} J"]
           }
         },
         {
-          "type": "paragraph",
-          "text": "Doubling the extension doubles the force but makes the stored energy four times bigger, because the extension is squared."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Ee = ½ × k × e². The extension is squared.",
-            "The work done equals the energy stored, up to the limit of proportionality.",
-            "Always give the unit, J."
-          ]
+          "type": "quick-check",
+          "q": "A spring's extension is tripled, still below its limit of proportionality. What happens to the energy stored?",
+          "options": ["It triples", "It goes up 6 times", "It goes up 9 times"],
+          "answer": 2,
+          "right": "Right. The extension is squared, and 3² = 9.",
+          "wrong": "Not quite. Look at the power on e in the equation."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Describe the difference between elastic deformation and inelastic deformation.",
-      "a": "An elastically deformed object returns to its original shape or length when the force is removed. An inelastically deformed object does not.",
-      "marks": 2
+      "q": "Explain why more than one force is needed to stretch a spring that stays still.",
+      "a": "With only one force the spring would just move in the direction of that force. A second force in the opposite direction is needed so the spring stays still and changes shape.",
+      "marks": 2,
+      "points": [
+        "One force alone would make the spring **move**, not stretch",
+        "A second force acts the **opposite way** on the other end"
+      ]
     },
     {
-      "q": "A force of 4.0 N gives an extension of 0.064 m. Calculate the spring constant.",
-      "a": "k = F ÷ e = 4.0 ÷ 0.064 = 62.5 N/m.",
-      "marks": 3
+      "q": "Describe the difference between elastic and inelastic deformation.",
+      "a": "After elastic deformation the object returns to its original shape and length when the forces are removed. After inelastic deformation it does not.",
+      "marks": 2,
+      "points": [
+        "Elastic: **returns** to its original shape when the force is removed",
+        "Inelastic: **does not return** to its original shape"
+      ]
     },
     {
-      "q": "A spring with a spring constant of 30 N/m is stretched by 4.0 cm. Calculate the energy transferred.",
-      "a": "e = 0.04 m. Ee = ½ × 30 × 0.04² = 0.024 J.",
-      "marks": 3
+      "q": "A spring has a spring constant of 340 N/m. Calculate the force needed to compress it by 2.5 cm.",
+      "a": "e = 0.025 m. F = k × e = 340 × 0.025 = 8.5 N.",
+      "marks": 3,
+      "points": ["2.5 cm = **0.025 m**", "F = 340 × 0.025", "F = **8.5 N**"]
+    },
+    {
+      "q": "A graph has extension on the y-axis and force on the x-axis. How would you find the spring constant from it?",
+      "a": "Find the gradient of the straight part of the line. The spring constant is 1 ÷ gradient.",
+      "marks": 2,
+      "points": ["Gradient of the **straight part**", "k = **1 ÷ gradient**"]
+    },
+    {
+      "q": "A spring stores 0.98 J when it is stretched by 0.14 m. Calculate its spring constant.",
+      "a": "0.98 = ½ × k × 0.14². 0.14² = 0.0196, so k = 0.98 ÷ (0.5 × 0.0196) = 100 N/m.",
+      "marks": 3,
+      "points": ["0.98 = ½ × k × 0.14²", "k = 0.98 ÷ (0.5 × 0.0196)", "k = **100 N/m**"]
     }
   ],
   "boards": {
@@ -326,135 +366,108 @@
       "worked_example": {
         "exemplar_id": "acfb5091-078c-4013-b9c0-649fa681c5af",
         "source": "AQA jun 2020, Paper 2 (H), Q04.5",
-        "question": "A door is fitted with a lock. The lock contains a spring. When the door unlocks, a force of 2.88 N is applied to the spring. The spring extends by 1.50 cm. Calculate the spring constant of the spring.",
+        "question": "A door is fitted with a lock. The lock contains a spring.\n\nWhen the door unlocks, a force of 2.88 N is applied to the spring. The spring extends by 1.50 cm.\n\n**Calculate the spring constant of the spring.**",
         "marks": 4,
+        "think": [
+          "The extension is in cm: change it to metres.",
+          "Put the numbers into F = k × e.",
+          "Rearrange for k and work it out."
+        ],
         "answer_points": [
           "1.50 cm = 0.015 m",
           "2.88 = k × 0.015",
-          "k = 2.88 / 0.015",
+          "k = 2.88 ÷ 0.015",
           "k = 192 N/m"
         ],
-        "tip": "One mark each for converting, substituting, rearranging and the answer. Without the conversion, the later method marks can still be awarded."
-      },
-      "extra": [
-        {
-          "heading": "Energy transfers from a spring",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "When a stretched or compressed spring is released, its **elastic potential energy** is transferred to other stores, such as the kinetic energy store of a toy car or the gravitational potential energy store of a jumping gymnast.",
-                "For the maximum possible speed or height, assume all of the stored energy is transferred."
-              ]
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Energy stored.",
-                  "text": "A spring with k = 64 N/m is compressed by 0.075 m: Ee = ½ × 64 × 0.075² = 0.18 J."
-                },
-                {
-                  "lead": "Kinetic energy.",
-                  "text": "All 0.18 J goes to the kinetic energy store of a 0.052 kg toy car: 0.18 = ½ × 0.052 × v²."
-                },
-                {
-                  "lead": "Rearrange.",
-                  "text": "v² = 0.18 ÷ (½ × 0.052)"
-                },
-                {
-                  "lead": "Calculate.",
-                  "text": "v = 2.6 m/s to 2 significant figures."
-                }
-              ]
-            }
-          ]
-        }
-      ]
+        "tip": "Forgetting to convert loses only the first mark. The substitution and rearrangement can still score."
+      }
     },
     "edexcel": {
       "spec_codes": ["EDEX 15.1", "EDEX 15.2", "EDEX 15.3", "EDEX 15.4", "EDEX 15.5"],
       "worked_example": {
         "exemplar_id": "1ea68aa4-d222-44cc-9596-0bece2e9075d",
         "source": "EDEXCEL jun 2019, Paper 2 (F), Q5(c)",
-        "question": "A spring has a spring constant of 250 N/m. Calculate the work done in stretching the spring by 0.30 m. State the unit. Use the equation E = ½ × k × x².",
+        "question": "Another spring has a spring constant of 250 N/m.\n\n**Calculate the work done in stretching the spring by 0.30 m.**\n\nState the unit.\n\nUse the equation E = ½ × k × x²",
         "marks": 3,
-        "answer_points": [
-          "Substitution: E = ½ × 250 × 0.30²",
-          "Evaluation: E = 11.25, which is 11",
-          "Unit: joule (J)"
+        "think": [
+          "The extension is already in metres.",
+          "Square 0.30, then multiply by ½ and by 250.",
+          "Work done is energy, so give the energy unit."
         ],
-        "tip": "The unit is an independent mark. No power of ten errors are allowed in the evaluation."
+        "answer_points": [
+          "E = ½ × 250 × 0.30²",
+          "E = 11.25, so about 11",
+          "Unit: joules (J)"
+        ],
+        "tip": "The unit is a separate mark, so you can get it even if the number is wrong."
       }
     },
     "ocr": {
-      "spec_codes": [
-        "OCR P2.3a",
-        "OCR P2.3b",
-        "OCR P2.3c",
-        "OCR P2.3d",
-        "OCR P2.3e",
-        "OCR P2.3f",
-        "OCR P7.1e"
-      ],
+      "spec_codes": ["OCR P2.3a", "OCR P2.3b", "OCR P2.3c", "OCR P2.3d", "OCR P2.3e", "OCR P2.3f", "OCR P7.1e"],
       "worked_example": {
         "exemplar_id": "cf253643-9739-43e0-96ae-b81c743ab04f",
         "source": "OCR jun 2022, Paper 1, Q22(b)(i)",
-        "question": "A climber investigates how a rope stretches with different forces. The results: force 0 N, 10 N, 20 N, 30 N, 40 N gives extension 0.00 m, 0.15 m, 0.3 m, 0.45 m, 0.60 m. Calculate the spring constant for the rope. Give your answer to two significant figures. Use the equation: force = extension × spring constant.",
+        "question": "A climber investigates how a rope stretches with different forces. The climber's results are shown in the table.\n\nForce (N): 0, 10, 20, 30, 40\nExtension (m): 0.00, 0.15, 0.3, 0.45, 0.60\n\n**Calculate the spring constant for the rope. Give your answer to two significant figures.**\n\nUse the equation: force = extension × spring constant",
         "marks": 4,
+        "think": [
+          "Rearrange: spring constant = force ÷ extension.",
+          "Pick any matching pair from the table.",
+          "Round to 2 significant figures at the end."
+        ],
         "answer_points": [
-          "Spring constant = force / extension",
-          "Substitute any pair of values from the table: 40 / 0.6",
+          "Spring constant = force ÷ extension",
+          "40 ÷ 0.60 (or any matching pair)",
           "66.7 N/m",
           "67 N/m to 2 significant figures"
         ],
-        "tip": "Any two matching values from the table can be used. The final mark is for rounding to 2 significant figures."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Springs side by side, in **parallel**, share the force between them.",
-                "For the same force, the extension is inversely proportional to the number of springs in parallel. Doubling the number of springs halves the extension."
-              ]
-            }
-          ]
-        }
-      ]
+        "tip": "Any pair of values from the table scores. The last mark is only for rounding correctly to 2 significant figures."
+      }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 1.5.1.1", "CAIE 1.5.1.2", "CAIE 1.5.1.9S", "CAIE 1.5.1.10S"],
       "worked_example": {
         "exemplar_id": "70f3a99c-78f2-4c0f-b121-9f1f2beae5c8",
         "source": "CAMBRIDGE nov 2024, Paper 43, Q2(a)",
-        "question": "Describe an experiment to determine the spring constant of a spring. State the apparatus you need, details of how to take measurements, and how to calculate the spring constant.",
+        "question": "**Describe an experiment to determine the spring constant of a spring.**\n\nState:\n• the apparatus you need\n• details of how to take measurements\n• how to calculate the spring constant",
         "marks": 4,
-        "answer_points": [
-          "Hang masses (weights) from the bottom of the spring.",
-          "Use a ruler to measure the extension of the spring.",
-          "Calculate the spring constant using k = F ÷ x, or find k from the gradient of a load-extension graph.",
-          "Any one of: repeat with different masses and plot a graph of load against extension; measure the final and initial lengths and subtract to find the extension; use a pointer on the bottom of the spring for more accurate readings on the ruler."
+        "think": [
+          "What do you hang on the spring, and what do you measure it with?",
+          "How do you get the extension from two lengths?",
+          "Which equation, or which graph, gives k?"
         ],
-        "tip": "The graph method uses the straight part of the line. Its gradient is the spring constant."
+        "answer_points": [
+          "Hang masses (weights) on the bottom of the spring",
+          "Use a metre rule to measure the lengths and work out the extension",
+          "Use k = F ÷ x, or find k from the gradient of a load–extension graph",
+          "Any one of: repeat with different loads and plot load against extension; subtract the original length from the stretched length; use a pointer on the spring for a sharper reading"
+        ],
+        "tip": "Saying only \"measure the extension\" isn't enough for the fourth mark. Say how: two lengths subtracted, a pointer, or a graph from several loads."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Load–extension graphs",
+          "stop": { "emoji": "🪝", "word": "Hang, measure, plot" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Some questions use different words for the same ideas."
+              "text": "Your course calls the force on the spring the **load**, so a load–extension graph is a force–extension graph. You also need to describe how to get one."
             },
             {
-              "type": "list",
+              "type": "steps",
               "items": [
-                "The load is the force on the spring, so a load-extension graph is a force-extension graph.",
-                "(Supplement) The limit of proportionality is the point on the graph where the straight line starts to curve.",
-                "Mark the limit of proportionality at the end of the straight part of the line."
+                { "lead": "Measure the original length.", "text": "Hang the spring by a metre rule and read its length with no load." },
+                { "lead": "Add a load.", "text": "Hang a known weight on it and read the new length." },
+                { "lead": "Work out the extension.", "text": "Extension = new length − original length.", "why": "The extension, not the length, is proportional to the load." },
+                { "lead": "Repeat and plot.", "text": "Add loads one at a time. Plot load against extension and draw the best-fit line." }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A spring is 48 mm long with no load and 57 mm long with a load. What is the extension?",
+              "options": ["9 mm", "57 mm", "105 mm"],
+              "answer": 0,
+              "right": "Right. 57 − 48 = 9 mm.",
+              "wrong": "Not quite. Take the original length away from the new length."
             }
           ]
         }
@@ -465,23 +478,28 @@
       "worked_example": {
         "exemplar_id": "51ed2a8e-8840-4909-97b4-a2b0981b869e",
         "source": "EDEXCEL jan 2022, Paper 1 (P), Q9(b)(iv)",
-        "question": "A student investigates how the extension of a spring varies when the mass attached to the spring is changed. The student calculates the force each mass applies to the spring. Force in N and extension in cm: 0.0 and 0.0; 1.0 and 2.5; 2.0 and 5.0; 3.0 and 9.8; 4.0 and 10.0; 5.0 and 12.5; 6.0 and 15.5; 7.0 and 19.5. Explain whether the spring obeys Hooke's law.",
+        "question": "A student investigates how the extension of a spring varies when the mass attached to the spring is changed. The student calculates the force each mass applies to the spring. The table shows the student's results.\n\nForce in N: 0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0\nExtension in cm: 0.0, 2.5, 5.0, 9.8, 10.0, 12.5, 15.5, 19.5\n\n**Explain whether the spring obeys Hooke's law.**",
         "marks": 3,
-        "answer_points": [
-          "Hooke's law says that the force is directly proportional to the extension.",
-          "If the spring obeys it, the graph is a straight line through the origin.",
-          "Up to 2.0 N the extension is 2.5 cm for each newton, so the line is straight through the origin.",
-          "At 3.0 N the extension is 9.8 cm, not 7.5 cm, so the line is no longer straight.",
-          "So the spring does not obey Hooke's law over the whole range. It obeys it only up to 2.0 N, before the elastic limit is passed."
+        "think": [
+          "Hooke's law: force and extension are proportional.",
+          "Check the extension for each newton: is it the same each time?",
+          "Spot any reading that doesn't fit, and ignore it when you judge where the pattern really stops."
         ],
-        "tip": "Any three of these points earn the marks. Check the extension for each newton: if it is not constant, the line is not straight."
+        "answer_points": [
+          "Hooke's law: extension is directly proportional to force",
+          "Up to 5.0 N the extension goes up by 2.5 cm for every newton, so the line is straight and passes through the origin",
+          "One point is off the line: at 3.0 N the extension should be 7.5 cm, not 9.8 cm, so that reading is an anomaly and the line is drawn through the others",
+          "Above 5.0 N the extension per newton grows, so the line curves",
+          "So the spring obeys Hooke's law up to 5.0 N, but not beyond, once it passes its limit of proportionality"
+        ],
+        "tip": "Any three points score: say what Hooke's law is, whether the line is straight, whether it goes through the origin, and whether the limit has been passed. Judge the line from all the points, not from one odd reading."
       }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
     "spec_point_ids": [
       "b595be2c-0ca5-46d1-b9e8-c678a8f8db12",
       "6dfedda3-a826-4037-a47d-356898bc91ea",
@@ -510,7 +528,7 @@
       "70f3a99c-78f2-4c0f-b121-9f1f2beae5c8",
       "51ed2a8e-8840-4909-97b4-a2b0981b869e"
     ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09"
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01"
   }
 }

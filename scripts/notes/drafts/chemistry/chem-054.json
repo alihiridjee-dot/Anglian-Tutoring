@@ -3,197 +3,135 @@
   "concept_id": "chem-054",
   "subject": "chemistry",
   "title": "Electrolysis of molten ionic compounds",
-  "key_idea": "When a molten binary ionic compound is electrolysed with inert electrodes, the metal forms at the negative electrode and the non-metal forms at the positive electrode. Positive metal ions are attracted to the cathode. Negative non-metal ions are attracted to the anode.",
+  "key_idea": "Melt a binary ionic compound and pass a current through it. The **metal** forms at the cathode (negative electrode) and the **non-metal** forms at the anode (positive electrode). There is no water, so those are the only two products.",
   "sections": [
     {
-      "heading": "Predicting the products",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section covers how to name the product at each electrode for a molten binary ionic compound."
+          "text": "Electrolysis uses electricity to split an ionic compound into its elements. Here the compound is **molten**: melted, with no water in it. This is how very reactive metals, such as sodium, are made."
         },
+        {
+          "type": "paragraph",
+          "text": "A quick recap of how electrolysis works. Melting frees the ions to move. Each ion moves to the electrode with the opposite charge."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "Electrolysis of a molten compound in four stages: melt it, the ions move to the opposite electrode, the ions gain or lose electrons, and elements form.",
+            "stops": [
+              { "emoji": "🔥", "label": "Melt", "word": "Ions set free" },
+              { "emoji": "🧲", "label": "Move", "word": "To opposite charge" },
+              { "emoji": "⚡", "label": "Discharge", "word": "Electrons swap" },
+              { "emoji": "🧱", "label": "Elements", "word": "One at each electrode" }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Binary compound",
-              "meaning": "A compound made of two elements, such as lead bromide, PbBr₂."
-            },
-            {
-              "term": "Molten",
-              "meaning": "Melted, so the ions are free to move."
-            },
-            {
-              "term": "Inert electrode",
-              "meaning": "An electrode that does not react, so it only carries the current."
-            },
-            {
-              "term": "Cation",
-              "meaning": "A positive ion. It moves to the cathode and forms the metal."
-            },
-            {
-              "term": "Anion",
-              "meaning": "A negative ion. It moves to the anode and forms the non-metal."
-            }
+            { "term": "Binary compound", "meaning": "A compound of just two elements, such as lead bromide, PbBr₂." },
+            { "term": "Cation", "meaning": "A positive ion. It moves to the cathode." },
+            { "term": "Anion", "meaning": "A negative ion. It moves to the anode." },
+            { "term": "Inert electrode", "meaning": "An electrode that does not react. It only carries the current." },
+            { "term": "Discharged", "meaning": "What happens to an ion at an electrode: it gains or loses electrons and becomes an atom or molecule." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In a molten ionic compound, where do the cations go?",
+          "options": ["To the cathode (negative electrode)", "To the anode (positive electrode)"],
+          "answer": 0,
+          "right": "Yes. Cations are positive, so they are attracted to the negative electrode.",
+          "wrong": "Not quite. A cation is positive. Opposite charges attract."
+        }
+      ]
+    },
+    {
+      "heading": "Which product forms where",
+      "stop": { "emoji": "🎯", "word": "Metal minus, non-metal plus" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop gives you the rule for predicting the products. In a binary ionic compound, the metal is always the positive ion and the non-metal is the negative ion."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "➖", "lead": "Cathode (negative electrode):", "text": "the metal cations are discharged, so the **metal** forms." },
+            { "emoji": "➕", "lead": "Anode (positive electrode):", "text": "the non-metal anions are discharged, so the **non-metal** forms." }
+          ]
+        },
+        {
+          "type": "equation",
+          "label": "The spec's example: molten lead bromide",
+          "formula": "PbBr₂(l) → Pb(l) + Br₂(g)",
+          "arrows": [
+            { "point": "Pb(l)", "label": "Metal: forms at the cathode" },
+            { "point": "Br₂(g)", "label": "Non-metal: forms at the anode" }
           ]
         },
         {
           "type": "list",
           "items": [
-            "The compound must be molten. A solid cannot be electrolysed because its ions cannot move.",
-            "The **metal** forms at the cathode (negative electrode).",
-            "The **non-metal** forms at the anode (positive electrode).",
-            "Name the element, not the ion: write chlorine, not chloride. Halogens form molecules such as Cl₂ and Br₂."
-          ]
-        },
-        {
-          "type": "table",
-          "columns": ["Molten compound", "Negative electrode", "Positive electrode"],
-          "rows": [
-            ["Lead bromide", "Lead", "Bromine"],
-            ["Zinc chloride", "Zinc", "Chlorine"],
-            ["Sodium chloride", "Sodium", "Chlorine"],
-            ["Copper chloride", "Copper", "Chlorine"],
-            ["Potassium iodide", "Potassium", "Iodine"]
+            "A halide gives a **halogen** at the anode: chlorine, bromine or iodine. Halogens are molecules: Cl₂, Br₂, I₂.",
+            "An oxide gives **oxygen** at the anode, from the oxide ions, O²⁻.",
+            "Name the element, not the ion. Bromide ions become bromine."
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "predictor",
-            "alt": "Choose a molten compound to see the product at each electrode.",
+            "alt": "Pick a molten compound to see the product at each electrode and why.",
             "prompt": "Pick a molten compound",
-            "result_labels": ["Negative electrode (cathode)", "Positive electrode (anode)", "Why"],
+            "result_labels": ["Cathode (negative electrode)", "Anode (positive electrode)", "Why"],
             "options": [
               {
-                "label": "Lead bromide",
-                "results": [
-                  "**Lead**",
-                  "**Bromine**",
-                  "Pb²⁺ is positive and goes to the cathode. Br⁻ is negative and goes to the anode."
-                ],
+                "label": "Lithium chloride",
+                "results": ["**Lithium**", "**Chlorine**", "Li⁺ cations go to the cathode. Cl⁻ anions go to the anode."],
                 "scene": {
                   "kind": "electrolysis",
-                  "ions": ["Pb²⁺", "Br⁻"],
-                  "negative": {
-                    "product": "Lead",
-                    "form": "metal",
-                    "metal": "grey"
-                  },
-                  "positive": {
-                    "product": "Bromine",
-                    "form": "gas"
-                  },
+                  "ions": ["Li⁺", "Cl⁻"],
+                  "negative": { "product": "Lithium", "form": "metal", "metal": "silver" },
+                  "positive": { "product": "Chlorine", "form": "gas" },
                   "molten": true
                 }
               },
               {
-                "label": "Zinc chloride",
-                "results": [
-                  "**Zinc**",
-                  "**Chlorine**",
-                  "Zn²⁺ is positive and goes to the cathode. Cl⁻ is negative and goes to the anode."
-                ],
+                "label": "Calcium bromide",
+                "results": ["**Calcium**", "**Bromine**", "Ca²⁺ cations go to the cathode. Br⁻ anions go to the anode."],
                 "scene": {
                   "kind": "electrolysis",
-                  "ions": ["Zn²⁺", "Cl⁻"],
-                  "negative": {
-                    "product": "Zinc",
-                    "form": "metal",
-                    "metal": "grey"
-                  },
-                  "positive": {
-                    "product": "Chlorine",
-                    "form": "gas"
-                  },
+                  "ions": ["Ca²⁺", "Br⁻"],
+                  "negative": { "product": "Calcium", "form": "metal", "metal": "grey" },
+                  "positive": { "product": "Bromine", "form": "gas" },
                   "molten": true
                 }
               },
               {
-                "label": "Sodium chloride",
-                "results": [
-                  "**Sodium**",
-                  "**Chlorine**",
-                  "Na⁺ is positive and goes to the cathode. Cl⁻ is negative and goes to the anode."
-                ],
+                "label": "Sodium iodide",
+                "results": ["**Sodium**", "**Iodine**", "Na⁺ cations go to the cathode. I⁻ anions go to the anode."],
                 "scene": {
                   "kind": "electrolysis",
-                  "ions": ["Na⁺", "Cl⁻"],
-                  "negative": {
-                    "product": "Sodium",
-                    "form": "metal",
-                    "metal": "silver"
-                  },
-                  "positive": {
-                    "product": "Chlorine",
-                    "form": "gas"
-                  },
+                  "ions": ["Na⁺", "I⁻"],
+                  "negative": { "product": "Sodium", "form": "metal", "metal": "silver" },
+                  "positive": { "product": "Iodine", "form": "gas" },
                   "molten": true
                 }
               },
               {
-                "label": "Copper chloride",
-                "results": [
-                  "**Copper**",
-                  "**Chlorine**",
-                  "Cu²⁺ is positive and goes to the cathode. Cl⁻ is negative and goes to the anode."
-                ],
+                "label": "Magnesium oxide",
+                "results": ["**Magnesium**", "**Oxygen**", "Mg²⁺ cations go to the cathode. O²⁻ anions go to the anode."],
                 "scene": {
                   "kind": "electrolysis",
-                  "ions": ["Cu²⁺", "Cl⁻"],
-                  "negative": {
-                    "product": "Copper",
-                    "form": "metal",
-                    "metal": "copper"
-                  },
-                  "positive": {
-                    "product": "Chlorine",
-                    "form": "gas"
-                  },
-                  "molten": true
-                }
-              },
-              {
-                "label": "Potassium iodide",
-                "results": [
-                  "**Potassium**",
-                  "**Iodine**",
-                  "K⁺ is positive and goes to the cathode. I⁻ is negative and goes to the anode."
-                ],
-                "scene": {
-                  "kind": "electrolysis",
-                  "ions": ["K⁺", "I⁻"],
-                  "negative": {
-                    "product": "Potassium",
-                    "form": "metal",
-                    "metal": "silver"
-                  },
-                  "positive": {
-                    "product": "Iodine",
-                    "form": "gas"
-                  },
-                  "molten": true
-                }
-              },
-              {
-                "label": "Magnesium bromide",
-                "results": [
-                  "**Magnesium**",
-                  "**Bromine**",
-                  "Mg²⁺ is positive and goes to the cathode. Br⁻ is negative and goes to the anode."
-                ],
-                "scene": {
-                  "kind": "electrolysis",
-                  "ions": ["Mg²⁺", "Br⁻"],
-                  "negative": {
-                    "product": "Magnesium",
-                    "form": "metal",
-                    "metal": "silver"
-                  },
-                  "positive": {
-                    "product": "Bromine",
-                    "form": "gas"
-                  },
+                  "ions": ["Mg²⁺", "O²⁻"],
+                  "negative": { "product": "Magnesium", "form": "metal", "metal": "silver" },
+                  "positive": { "product": "Oxygen", "form": "gas" },
                   "molten": true
                 }
               }
@@ -201,67 +139,149 @@
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "Molten binary compound: metal at the negative electrode, non-metal at the positive electrode.",
-            "Write the element (chlorine, bromine), not the ion (chloride, bromide)."
+            { "wrong": "Bromide forms at the anode", "right": "**Bromine** forms. Bromide is the ion it came from." },
+            { "wrong": "The metal forms at the anode", "right": "Metal ions are positive, so the metal forms at the **cathode**." }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes give no mark for chloride or bromide as a product. Write the element: chlorine, bromine."
+        },
+        {
+          "type": "quick-check",
+          "q": "Molten strontium chloride is electrolysed. What forms at the anode?",
+          "options": ["Chlorine", "Chloride", "Strontium"],
+          "answer": 0,
+          "right": "Right. Chloride ions lose electrons at the anode and become chlorine, Cl₂.",
+          "wrong": "Not quite. The anode gets the non-metal. Name the element, not the ion."
         }
       ]
     },
     {
-      "heading": "Why the products form there",
+      "heading": "Only two products",
+      "stop": { "emoji": "✌️", "word": "No water here" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This section links the products to the movement of ions."
+          "text": "This stop explains why a molten compound is so easy to predict. It holds just two kinds of ion, so there are only two possible products."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Metal ions are positively charged, so they are attracted to the negative electrode.",
-            "Non-metal ions are negatively charged, so they are attracted to the positive electrode.",
-            "A molten metal halide, such as potassium bromide, contains only a metal and a halogen. Hydrogen and oxygen cannot form from it.",
-            "Hydrogen can form instead of a metal only when the compound is in solution, because water supplies hydrogen ions."
+            { "emoji": "🚫", "lead": "No hydrogen:", "text": "hydrogen comes from H⁺ ions in water. A molten compound has no water." },
+            { "emoji": "🚫", "lead": "No oxygen from a halide:", "text": "a molten chloride, bromide or iodide has no oxide or hydroxide ions." },
+            { "emoji": "💧", "lead": "In solution it changes:", "text": "water adds H⁺ and OH⁻ ions, so hydrogen or oxygen can form. That is the next note." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "In the laboratory and in industry"
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort each product of a molten compound by the electrode it forms at.",
+            "prompt": "Which electrode does each product form at?",
+            "groups": ["Cathode (negative electrode)", "Anode (positive electrode)"],
+            "items": [
+              { "text": "Lithium", "group": 0 },
+              { "text": "Calcium", "group": 0 },
+              { "text": "Barium", "group": 0 },
+              { "text": "Silver", "group": 0 },
+              { "text": "Iodine", "group": 1 },
+              { "text": "Bromine", "group": 1 },
+              { "text": "Oxygen (from an oxide)", "group": 1 },
+              { "text": "Fluorine", "group": 1 }
+            ]
+          }
         },
         {
-          "type": "list",
+          "type": "quick-check",
+          "q": "Which of these could never form when a molten metal bromide is electrolysed?",
+          "options": ["Hydrogen", "Bromine", "The metal"],
+          "answer": 0,
+          "right": "Yes. Hydrogen needs H⁺ ions from water, and a molten compound has none.",
+          "wrong": "Not quite. Which product would need water to be there?"
+        }
+      ]
+    },
+    {
+      "heading": "Lead bromide in the lab",
+      "stop": { "emoji": "🥽", "word": "What you see" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Molten lead bromide is the standard lab example. You need to know how it is set up and what you see at each electrode."
+        },
+        {
+          "type": "steps",
           "items": [
-            "Molten lead bromide is electrolysed in a fume cupboard, because the bromine fumes are toxic.",
-            "Anhydrous zinc chloride is a safer alternative for practical work.",
-            "In industry the products are kept apart, so that they do not react together and form the compound again."
+            {
+              "lead": "Set up",
+              "text": "Put solid lead bromide in a heat-proof dish. Dip two **graphite** electrodes into it and connect them to a d.c. supply and a bulb.",
+              "why": "Graphite is inert and has a very high melting point, so it doesn't react or melt in the hot salt. Platinum works too."
+            },
+            {
+              "lead": "Fume cupboard",
+              "text": "Do it all in a fume cupboard.",
+              "why": "Bromine vapour is toxic."
+            },
+            {
+              "lead": "Heat",
+              "text": "Heat the dish strongly until the solid melts.",
+              "why": "The bulb stays off while the salt is solid. It lights once the salt is molten."
+            },
+            {
+              "lead": "Watch",
+              "text": "Keep the current on and watch each electrode."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "rows",
           "items": [
-            "Ions move to the electrode with the opposite charge.",
-            "Halogen fumes such as bromine are toxic, so the electrolysis is done in a fume cupboard."
+            { "emoji": "🩶", "lead": "At the cathode:", "text": "a **shiny grey metal** forms: lead. It is molten at this temperature and collects under the electrode." },
+            { "emoji": "🟤", "lead": "At the anode:", "text": "**brown vapour** bubbles off: bromine." }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Describe bromine as **brown**. Orange on its own can cost you the mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why must the electrodes be inert?",
+          "options": ["So they don't react with the melt or the products", "So they melt and mix with the salt", "So they push the ions along"],
+          "answer": 0,
+          "right": "Right. An inert electrode just carries the current, so the only products come from the compound.",
+          "wrong": "Not quite. Inert means unreactive. What would go wrong if the electrode joined in?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Name the product at each electrode when molten magnesium chloride is electrolysed.",
-      "a": "Negative electrode: magnesium. Positive electrode: chlorine.",
-      "marks": 2
+      "q": "Molten calcium iodide is electrolysed with inert electrodes. Name the product at each electrode.",
+      "a": "Negative electrode (cathode): calcium. Positive electrode (anode): iodine.",
+      "marks": 2,
+      "points": ["Cathode (negative): **calcium**", "Anode (positive): **iodine** (not iodide)"]
     },
     {
-      "q": "Why is the metal formed at the negative electrode?",
-      "a": "Metal ions are positively charged, so they are attracted to the negative electrode.",
-      "marks": 2
+      "q": "Molten lithium bromide contains Li⁺ and Br⁻ ions. Which is the cation and which is the anion? Say which electrode each moves to.",
+      "a": "Li⁺ is the cation and moves to the cathode. Br⁻ is the anion and moves to the anode.",
+      "marks": 2,
+      "points": ["**Li⁺** is the cation: it moves to the **cathode** (negative)", "**Br⁻** is the anion: it moves to the **anode** (positive)"]
     },
     {
-      "q": "Why is the electrolysis of molten lead bromide done in a fume cupboard?",
-      "a": "Bromine fumes are toxic (poisonous).",
-      "marks": 1
+      "q": "A molten binary compound gives barium at the cathode and oxygen at the anode. Name the compound and give its formula.",
+      "a": "Barium oxide, BaO.",
+      "marks": 2,
+      "points": ["**Barium oxide**", "**BaO** (Ba²⁺ and O²⁻ in a 1:1 ratio)"]
+    },
+    {
+      "q": "Molten sodium sulfide, Na₂S, is electrolysed with inert electrodes. Name the product at each electrode and the ion it comes from.",
+      "a": "Cathode: sodium, from Na⁺ ions. Anode: sulfur, from S²⁻ ions.",
+      "marks": 2,
+      "points": ["Cathode (negative): **sodium**, from Na⁺ ions", "Anode (positive): **sulfur**, from S²⁻ (sulfide) ions"]
     }
   ],
   "boards": {
@@ -270,13 +290,15 @@
       "worked_example": {
         "exemplar_id": "4686aca3-953c-4331-83ca-1019889c16f0",
         "source": "AQA jun 2019, Paper 1 (F), Q02.4",
-        "question": "Molten copper chloride can be electrolysed.\n\nState the product at each electrode when molten copper chloride is electrolysed.",
+        "question": "Molten copper chloride can be electrolysed.\n\n**State the product at each electrode when molten copper chloride is electrolysed.**",
         "marks": 2,
-        "answer_points": [
-          "Negative electrode: copper (Cu is allowed).",
-          "Positive electrode: chlorine (Cl₂ or Cl is allowed)."
+        "think": [
+          "Copper chloride holds copper ions, Cu²⁺, and chloride ions, Cl⁻.",
+          "The positive copper ions go to the negative electrode and become **copper**.",
+          "The negative chloride ions go to the positive electrode and become **chlorine**."
         ],
-        "tip": "Chloride and Cl⁻ are not accepted. If the elements are the wrong way round, 1 mark is available."
+        "answer_points": ["Negative electrode: **copper**", "Positive electrode: **chlorine**"],
+        "tip": "Chloride or Cl⁻ gets no mark. If you swap the two products round, you can still get 1 mark."
       }
     },
     "edexcel": {
@@ -284,78 +306,74 @@
       "worked_example": {
         "exemplar_id": "c6789ecf-1320-456b-8ab0-b300bab06646",
         "source": "EDEXCEL nov 2021, Paper 1 (H), Q5(a)",
-        "question": "A sample of molten potassium bromide is electrolysed.\n\nWhat are the two products formed?",
+        "question": "This question is about electrolysis.\n\nA sample of molten potassium bromide is electrolysed.\n\n**What are the two products formed?**",
         "marks": 1,
-        "answer_points": [
-          "Potassium and bromine.",
-          "Neither hydrogen nor oxygen is a product of this electrolysis."
+        "think": [
+          "Molten means no water, so only potassium ions and bromide ions are there.",
+          "The metal forms at the cathode and the non-metal at the anode."
         ],
-        "tip": "This was a multiple-choice question. Only the pair potassium and bromine is correct."
+        "answer_points": ["**Potassium** and **bromine**"],
+        "tip": "Any answer with hydrogen or oxygen in it is wrong: molten potassium bromide has no water and no oxide ions."
       }
     },
     "ocr": {
       "spec_codes": ["OCR C3.4a", "OCR C3.4b"],
       "worked_example": {
-        "exemplar_id": "4f8090fe-7457-445f-a8f9-91cb95a10d36",
-        "source": "OCR nov 2020, Paper 1, Q18(a)(ii)",
-        "question": "A teacher demonstrates the electrolysis of molten lead bromide.\n\nPredict the products made at each electrode.\n\nPositive electrode ______\nNegative electrode ______",
+        "exemplar_id": "c19a2ddd-ee6e-4112-8dc4-3e12a23c7cdd",
+        "source": "OCR jun 2018, Paper 1, Q20(d)",
+        "question": "A student investigates the electrolysis of some molten (liquid) salts.\n\n**Complete the table.**\n\nPotassium chloride, KCl: product at cathode is potassium; product at anode is ______\n\nLead iodide, PbI₂: product at cathode is ______; product at anode is iodine",
         "marks": 2,
-        "answer_points": ["Positive electrode: bromine.", "Negative electrode: lead."],
-        "tip": "Bromide is not allowed. If the two are reversed, 1 mark is available."
+        "think": [
+          "Each salt is a metal with a non-metal, so the metal goes at the cathode and the non-metal at the anode.",
+          "Potassium chloride: the anode gets the chloride ions, which become chlorine.",
+          "Lead iodide: the cathode gets the lead ions, which become lead."
+        ],
+        "answer_points": ["Potassium chloride, anode: **chlorine**", "Lead iodide, cathode: **lead**"],
+        "tip": "Cl₂ and Pb are fine. Chloride, Cl⁻ and Pb²⁺ get no mark: they are ions, not products."
       }
     },
     "cambridge_igcse": {
       "spec_codes": ["CAIE 4.1.5", "CAIE 4.1.3", "CAIE 4.1.10S"],
       "worked_example": {
-        "exemplar_id": "2efdb452-4b29-42b8-879a-19162915f4ad",
-        "source": "CAMBRIDGE nov 2023, Paper 42, Q4(b)(iv)",
-        "question": "Molten lead(II) chloride, PbCl₂, is electrolysed using inert electrodes. Chlorine gas forms at the anode and escapes from the apparatus.\nDescribe what is observed at the cathode.",
+        "exemplar_id": "db713bb0-6c4e-48f6-86c7-58453b98bbd8",
+        "source": "CAMBRIDGE jun 2025, Paper 22, Q10",
+        "question": "Molten zinc oxide is electrolysed using inert electrodes.\n\n**Identify the product at each electrode.**",
         "marks": 1,
-        "answer_points": ["A shiny grey solid forms (lead)."]
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "You should be able to describe what is seen when molten lead(II) bromide is electrolysed with inert electrodes."
-            },
-            {
-              "type": "list",
-              "items": [
-                "At the cathode, lead forms as a shiny grey solid.",
-                "At the anode, bromine forms as a brown gas."
-              ]
-            }
-          ]
-        }
-      ]
+        "think": [
+          "Zinc oxide holds zinc ions, Zn²⁺, and oxide ions, O²⁻.",
+          "Zinc ions are positive, so zinc forms at the cathode.",
+          "Oxide ions are negative, so oxygen forms at the anode."
+        ],
+        "answer_points": ["Anode: **oxygen**; cathode: **zinc**"]
+      }
     },
     "edexcel_igcse": {
       "spec_codes": ["IGCSE 1.58C"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "At the anode, bromine forms as a brown vapour.",
-                "Graphite or platinum electrodes are used. They are inert and withstand the high temperature of the molten salt."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "aafea875-a908-474c-b107-97a34ba598fe",
+        "source": "EDEXCEL jun 2024, Paper 2 (C), Q6(c)(i)",
+        "question": "A scientist electrolyses molten lead(II) bromide.\n\n**Explain why lead(II) bromide needs to be molten rather than solid for electrolysis to occur.**",
+        "marks": 3,
+        "think": [
+          "Electrolysis needs charged particles that can move.",
+          "In the solid, where are the ions? Held in place in a lattice.",
+          "Melting lets them move, so the melt can carry a current."
+        ],
+        "answer_points": [
+          "In the solid, the ions are in **fixed positions** in a lattice",
+          "so no ions are **free to move**",
+          "When molten, the ions are free to move, so it can **conduct electricity**"
+        ],
+        "tip": "Say ions. Moving electrons gets no mark, and so does saying it is a solution."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
-    "checked_by": "sonnet-science-check",
-    "checked_at": "2026-10-06",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "24b3667d-6f02-4295-84bc-b762b2a1b865",
       "de3da8fa-7f72-4358-a3ac-93fa2a03071a",
@@ -367,8 +385,9 @@
     "exemplar_ids": [
       "4686aca3-953c-4331-83ca-1019889c16f0",
       "c6789ecf-1320-456b-8ab0-b300bab06646",
-      "4f8090fe-7457-445f-a8f9-91cb95a10d36",
-      "2efdb452-4b29-42b8-879a-19162915f4ad"
+      "c19a2ddd-ee6e-4112-8dc4-3e12a23c7cdd",
+      "db713bb0-6c4e-48f6-86c7-58453b98bbd8",
+      "aafea875-a908-474c-b107-97a34ba598fe"
     ]
   }
 }

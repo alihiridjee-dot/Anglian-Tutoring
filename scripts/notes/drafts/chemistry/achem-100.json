@@ -3,64 +3,518 @@
   "concept_id": "achem-100",
   "subject": "chemistry",
   "title": "Organic and inorganic preparations",
-  "key_idea": "A preparation has the same stages each time: react the starting materials, separate the product from the mixture, purify it and test its purity. Know the technique used for each stage and why, for liquids and for solids, and the main points of the core preparations.",
+  "key_idea": "Every preparation runs the same road: react, separate the crude product, purify it, test its purity, then work out the percentage yield. Liquids are washed, dried and redistilled. Solids are recrystallised and tested by melting point.",
   "sections": [
     {
-      "heading": "Preparing and purifying an organic liquid",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A liquid product is made, separated, dried and distilled. This section covers each stage and its purpose."
+          "text": "A preparation makes a compound in the lab. What comes out of the flask first is never pure: it's mixed with leftover reactants, catalyst, water and side products. So every preparation ends with separating, purifying and checking."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The road of every preparation: react, separate the crude product, purify it, test its purity, then work out the yield.",
+            "stops": [
+              {
+                "emoji": "🔥",
+                "label": "React",
+                "word": "Usually under reflux"
+              },
+              {
+                "emoji": "🫗",
+                "label": "Separate",
+                "word": "Crude product"
+              },
+              {
+                "emoji": "✨",
+                "label": "Purify",
+                "word": "Liquid or solid"
+              },
+              {
+                "emoji": "🌡️",
+                "label": "Test",
+                "word": "Boiling or melting point"
+              },
+              {
+                "emoji": "📊",
+                "label": "Yield",
+                "word": "Actual over theoretical"
+              }
+            ]
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
+        },
+        {
+          "type": "definitions",
+          "items": [
+            {
+              "term": "Crude product",
+              "meaning": "The impure product, before it has been purified."
+            },
+            {
+              "term": "Quickfit apparatus",
+              "meaning": "Glassware with ground-glass joints that slot straight into each other, with no rubber bungs."
+            },
+            {
+              "term": "Limiting reactant",
+              "meaning": "The reactant that runs out first. It sets the most product you could make."
+            },
+            {
+              "term": "Percentage yield",
+              "meaning": "How much product you actually got, as a percentage of the most you could have got."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each technique is taught step by step in the apparatus and techniques note. This note puts them in order for real preparations."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why are ground-glass joints used instead of rubber bungs?",
+          "options": [
+            "Organic vapours and solvents can attack rubber",
+            "Rubber bungs are too expensive",
+            "Glass joints let air in"
+          ],
+          "answer": 0,
+          "right": "Right. Glass joints fit tightly and don't react with or dissolve in organic liquids.",
+          "wrong": "Not quite. Think about what hot organic vapour does to rubber."
+        }
+      ]
+    },
+    {
+      "heading": "Making a liquid: an ester",
+      "stop": {
+        "emoji": "🍐",
+        "word": "React and distil"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Here is a liquid preparation from start to finish: making **ethyl ethanoate**, a sweet-smelling ester, from ethanol and ethanoic acid. Concentrated sulfuric acid is the catalyst."
+        },
+        {
+          "type": "paragraph",
+          "text": "CH₃COOH + CH₃CH₂OH ⇌ CH₃COOCH₂CH₃ + H₂O"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Ethanoic acid",
+            "alt": "Skeletal formula of ethanoic acid: a methyl group joined to a carbon with a C=O and an OH.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC(=O)O",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Ethanol",
+            "alt": "Skeletal formula of ethanol: a two-carbon zigzag ending in an OH group.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCO",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Ethyl ethanoate",
+            "alt": "Skeletal formula of ethyl ethanoate: an ethyl group joined through an O to a carbon with a C=O and a methyl group.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCOC(C)=O",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    5
+                  ],
+                  "order": 2,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            }
+          }
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "React.",
-              "text": "Heat the reactants under reflux in Quickfit apparatus, so the volatile mixture boils for a long time without loss."
+              "lead": "Mix",
+              "text": "Put ethanol and excess ethanoic acid in a round-bottomed flask. Add a few drops of concentrated sulfuric acid and some anti-bumping granules.",
+              "why": "Excess acid pushes the equilibrium to the right. The granules give smooth boiling."
             },
             {
-              "lead": "Distil.",
-              "text": "Set the apparatus for distillation to collect the product, or to separate it from the reaction mixture, by its boiling point."
+              "lead": "Reflux",
+              "text": "Fit an upright condenser using Quickfit joints and heat with a water bath or heating mantle.",
+              "why": "The reaction is slow, and reflux lets it boil for a long time without losing the volatile ethanol or ester."
             },
             {
-              "lead": "Wash and extract.",
-              "text": "Transfer to a separating funnel. Add water or a solution to wash out acid or water-soluble impurities, shake, vent, and run off the lower layer."
-            },
-            {
-              "lead": "Dry.",
-              "text": "Add an anhydrous salt such as MgSO₄ or CaCl₂. Swirl until the liquid is clear and the solid no longer clumps, then decant or filter."
-            },
-            {
-              "lead": "Redistil.",
-              "text": "Distil again, collecting only the fraction that boils at the boiling point of the product."
+              "lead": "Distil",
+              "text": "Rearrange the apparatus for distillation. Collect the liquid that comes over below about 80 °C.",
+              "why": "The ester boils at 77 °C, so it distils off and leaves the acids behind. This is the crude ester."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "**Quickfit** apparatus has ground glass joints, so that flasks, condensers and still heads fit together without bungs.",
-            "Determine the boiling temperature of the product during the final distillation. It matches the data-book value if the liquid is pure.",
-            "Which layer is which depends on density. The aqueous layer is the lower layer if the organic liquid is less dense than water.",
-            "A drying agent removes traces of water. It must not react with the product."
-          ]
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Apparatus for heating under reflux",
+            "alt": "A round-bottomed flask under an upright condenser, open at the top, with cooling water going into the jacket at its lower end and out at its upper end.",
+            "brief": {
+              "kind": "apparatus-step",
+              "mode": "condenser",
+              "setup": "reflux",
+              "letters": null
+            }
+          }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Reflux, then separate, wash, dry and redistil.",
-            "Collect only the fraction that boils at the product's boiling point."
-          ]
+          "type": "quick-check",
+          "q": "Why is the mixture heated under reflux, rather than distilled straight away?",
+          "options": [
+            "So the slow reaction has time to happen without losing volatile substances",
+            "So the ester boils away",
+            "To dry the mixture"
+          ],
+          "answer": 0,
+          "right": "Yes. Distilling at once would take off ethanol before it had reacted.",
+          "wrong": "Not quite. Is the reaction fast or slow? What would distilling remove?"
         }
       ]
     },
     {
-      "heading": "Preparing and purifying an organic solid",
+      "heading": "Purifying the liquid",
+      "stop": {
+        "emoji": "🫗",
+        "word": "Wash, dry, redistil"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A solid product is filtered, recrystallised and tested by melting point. This section covers the stages in order."
+          "text": "The crude ester still holds acid, water and some ethanol. Wash it, dry it and distil it again."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Wash",
+              "text": "Shake the crude ester with sodium carbonate solution in a separating funnel. Open the tap often.",
+              "why": "The carbonate reacts with leftover acid. That makes carbon dioxide, so the pressure must be let out."
+            },
+            {
+              "lead": "Pick your layer",
+              "text": "Ethyl ethanoate (density 0.90 g cm⁻³) is less dense than the water layer, so it floats on **top**. Run off the lower, aqueous layer and throw it away.",
+              "why": "The denser liquid is always the lower layer. Work out which one holds your product before you run anything off."
+            },
+            {
+              "lead": "Dry",
+              "text": "Run the ester into a dry flask and add **anhydrous magnesium sulfate** or calcium chloride. Swirl until the liquid is clear.",
+              "why": "The anhydrous salt takes up the dissolved water."
+            },
+            {
+              "lead": "Redistil",
+              "text": "Filter or decant off the solid, then distil again. Collect only what comes over within a degree or two of 77 °C.",
+              "why": "Anything boiling at another temperature is an impurity and is left out."
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🌡️",
+              "lead": "Testing a liquid's purity:",
+              "text": "a pure liquid boils at one fixed temperature that matches the data book value."
+            },
+            {
+              "emoji": "⚠️",
+              "lead": "An impure liquid",
+              "text": "boils over a range of temperatures."
+            }
+          ]
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Assuming the organic layer is always on top",
+              "right": "Compare densities: an organic liquid denser than water sinks"
+            },
+            {
+              "wrong": "Describing recrystallisation for a liquid",
+              "right": "Liquids are washed, dried and redistilled"
+            },
+            {
+              "wrong": "Redistilling with the drying agent still in",
+              "right": "Filter or decant it off first"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A different organic product has a density of 1.50 g cm⁻³. The aqueous layer is 1.05 g cm⁻³. Which layer do you keep?",
+          "options": [
+            "The top layer",
+            "The bottom layer"
+          ],
+          "answer": 1,
+          "right": "Right. The product is denser, so it sinks to the bottom.",
+          "wrong": "Not quite. Which liquid is denser, and where does a denser liquid go?"
+        }
+      ]
+    },
+    {
+      "heading": "Purifying a solid",
+      "stop": {
+        "emoji": "💎",
+        "word": "Recrystallise, then test"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A solid product is collected by **filtration under reduced pressure**, then purified by **recrystallisation**. Its melting point tells you whether it is pure."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔥",
+              "lead": "Hot solvent dissolves",
+              "text": "the product and the soluble impurities."
+            },
+            {
+              "emoji": "❄️",
+              "lead": "On cooling,",
+              "text": "the product is much less soluble, so it crystallises. The impurities are only present in small amounts, so they stay dissolved."
+            },
+            {
+              "emoji": "🧹",
+              "lead": "Insoluble impurities",
+              "text": "are removed by filtering the hot solution before it cools."
+            }
+          ]
         },
         {
           "type": "diagram",
@@ -79,130 +533,219 @@
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Use the **minimum** amount of hot solvent, so that the product crystallises as the solution cools.",
-            "Soluble impurities stay in solution because there is little of each.",
-            "Filtration under reduced pressure uses a Buchner flask and funnel connected to a pump. It is fast and leaves the solid drier.",
-            "Wash with cold solvent so that the crystals do not dissolve.",
-            "A pure solid has a sharp melting point at the data-book value. An impure sample melts lower and over a range.",
-            "Calculate the percentage yield from the mass of pure product obtained. Some is always lost on transfer and recrystallisation."
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Percentage yield",
-          "formula": "percentage yield = (actual mass ÷ theoretical mass) × 100",
-          "arrows": [
             {
-              "point": "actual mass",
-              "label": "Mass of product made (g)"
+              "emoji": "✅",
+              "lead": "Pure solid:",
+              "text": "melts sharply at the data book value."
             },
             {
-              "point": "theoretical mass",
-              "label": "Mass from the equation (g)"
+              "emoji": "⚠️",
+              "lead": "Impure solid:",
+              "text": "melts lower and over a wider range."
             }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Recrystallise: minimum hot solvent, cool, filter, wash cold, dry.",
-            "Melting point shows purity: sharp for pure, low and wide for impure."
-          ]
+          "type": "tip",
+          "text": "Dry the crystals in air, between filter papers, in a warm oven or in a desiccator. Mark schemes give no mark for mixing the crystals with a drying agent such as magnesium sulfate: that is for liquids."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why are the filtered crystals washed with cold solvent, not hot?",
+          "options": [
+            "Hot solvent would dissolve some of the product",
+            "Cold solvent dissolves the product faster",
+            "Hot solvent would add impurities"
+          ],
+          "answer": 0,
+          "right": "Right. Cold solvent rinses the impure solution off the surface but dissolves very little product.",
+          "wrong": "Not quite. What does hot solvent do to the product?"
         }
       ]
     },
     {
-      "heading": "The core preparations",
+      "heading": "Percentage yield",
+      "stop": {
+        "emoji": "📊",
+        "word": "Moles in, mass out"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The core practicals apply these techniques to particular reactions. This section covers what each shows."
+          "text": "You never get all the product the equation promises. Percentage yield measures how close you came."
         },
         {
-          "type": "table",
-          "columns": ["Practical", "Key points"],
-          "rows": [
-            [
-              "Rates of hydrolysis of halogenoalkanes",
-              "Warm halogenoalkane with ethanol and aqueous silver nitrate in a water bath. Time the appearance of the precipitate. Iodoalkanes react fastest, because the C–I bond is weakest."
+          "type": "fraction",
+          "lhs": "Percentage yield =",
+          "top": "actual mass of product",
+          "bottom": "theoretical mass of product",
+          "rhs": "× 100"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Limiting reactant",
+              "text": "Find the moles of the reactant that runs out first: n = m ÷ M."
+            },
+            {
+              "lead": "Ratio",
+              "text": "Use the equation to find the moles of product it could make."
+            },
+            {
+              "lead": "Theoretical mass",
+              "text": "Multiply by the product's molar mass."
+            },
+            {
+              "lead": "Yield",
+              "text": "Divide the mass you actually got by that, and multiply by 100."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "9.20 g of ethanol reacts with excess ethanoic acid. 11.44 g of pure ethyl ethanoate is collected.",
+            "M(ethanol, C₂H₆O) = 46.0 g mol⁻¹. Moles: 9.20 ÷ 46.0 = 0.200 mol",
+            "The ratio is 1 : 1, so at most 0.200 mol of ester can form.",
+            "M(ethyl ethanoate, C₄H₈O₂) = 88.0 g mol⁻¹. Theoretical mass: 0.200 × 88.0 = 17.6 g",
+            "Percentage yield: 11.44 ÷ 17.6 × 100 = 65.0%"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the theoretical mass of ethyl ethanoate from a mass of ethanol.",
+            "question": "{m} g of ethanol (M = 46.0 g mol⁻¹) reacts with excess ethanoic acid. Calculate the theoretical mass of ethyl ethanoate (M = 88.0 g mol⁻¹) that could form.",
+            "variables": [
+              {
+                "id": "m",
+                "min": 2.3,
+                "max": 11.5,
+                "step": 0.46
+              }
             ],
-            [
-              "Oxidation of ethanol",
-              "Add acidified potassium dichromate(VI) to ethanol. Distil to collect ethanal, or reflux to form ethanoic acid. Orange turns green."
-            ],
-            [
-              "Chlorination of 2-methylpropan-2-ol",
-              "Shake the alcohol with concentrated hydrochloric acid in a separating funnel. Wash with sodium hydrogencarbonate, dry and distil to give 2-chloro-2-methylpropane."
-            ],
-            [
-              "Preparation of aspirin",
-              "Heat 2-hydroxybenzoic acid with ethanoic anhydride and acid catalyst. Cool, filter and recrystallise. Check purity by melting point."
-            ],
-            [
-              "Preparation of a transition metal complex",
-              "Mix solutions of the metal ion and the ligand, isolate the complex by filtration, wash and dry it, then calculate the yield."
+            "answer": {
+              "formula": "m / 46.0 * 88.0",
+              "unit": "g",
+              "decimals": 2
+            },
+            "working": [
+              "n(ethanol) = {m} ÷ 46.0, and the ratio is 1 : 1",
+              "mass of ester = n × 88.0 = {answer} g"
             ]
+          }
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔄",
+              "lead": "Reversible reaction:",
+              "text": "an equilibrium never goes all the way to products."
+            },
+            {
+              "emoji": "🧴",
+              "lead": "Losses:",
+              "text": "product is left behind on glassware, in the aqueous layer, in the drying agent and in the recrystallisation solvent."
+            },
+            {
+              "emoji": "🔀",
+              "lead": "Side reactions",
+              "text": "turn some reactant into other products."
+            }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Heat flammable liquids with a water bath or electric heater, not a naked flame.",
-            "Reflux is used when a reaction is slow and the reagents or products are volatile.",
-            "In oxidation of an alcohol, distilling off the aldehyde as it forms stops further oxidation. Reflux gives the carboxylic acid."
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Halogenoalkane hydrolysis rate depends on the carbon–halogen bond strength.",
-            "Distil to stop at the aldehyde and reflux to reach the acid."
-          ]
+          "type": "quick-check",
+          "q": "Which mass goes on the bottom of the percentage yield fraction?",
+          "options": [
+            "The mass you actually collected",
+            "The theoretical mass from the equation",
+            "The mass of the limiting reactant"
+          ],
+          "answer": 1,
+          "right": "Right. Actual on top, theoretical underneath.",
+          "wrong": "Not quite. You compare what you got with the most you could have got. Which is the whole?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Explain why an organic liquid is dried with anhydrous magnesium sulfate before redistillation.",
-      "a": "To remove traces of water; the solid absorbs water so that it does not distil over or contaminate the product.",
-      "marks": 2
+      "q": "7.40 g of propanoic acid (M = 74.0 g mol⁻¹) is turned into methyl propanoate (M = 88.0 g mol⁻¹), reacting 1 : 1. 5.28 g of pure ester is collected. Calculate the percentage yield.",
+      "a": "n(acid) = 7.40 ÷ 74.0 = 0.100 mol. Theoretical mass = 0.100 × 88.0 = 8.80 g. Yield = 5.28 ÷ 8.80 × 100 = 60.0%.",
+      "marks": 3,
+      "points": [
+        "n(propanoic acid) = 7.40 ÷ 74.0 = **0.100 mol**",
+        "Theoretical mass = 0.100 × 88.0 = **8.80 g**",
+        "Yield = 5.28 ÷ 8.80 × 100 = **60.0%**"
+      ]
     },
     {
-      "q": "Describe how a student can tell that a recrystallised solid is pure.",
-      "a": "Measure its melting point: a pure solid melts sharply at the data-book value, while an impure one melts at a lower temperature over a range.",
-      "marks": 2
+      "q": "How does measuring the boiling point of a redistilled liquid show whether it is pure?",
+      "a": "A pure liquid boils at a single, fixed temperature that matches the data book value; an impure one boils over a range.",
+      "marks": 2,
+      "points": [
+        "Pure: boils at **one fixed temperature** that **matches the data book value**.",
+        "Impure: boils over a **range** of temperatures."
+      ]
     },
     {
-      "q": "State why the crystals are washed with cold solvent, not hot solvent, after filtration.",
-      "a": "Cold solvent removes the remaining impurities without dissolving the product; hot solvent would dissolve some of the crystals and lower the yield.",
-      "marks": 2
+      "q": "Give two properties that a drying agent for an organic liquid must have.",
+      "a": "It must be anhydrous so it can absorb water, and it must not react with or dissolve in the organic product.",
+      "marks": 2,
+      "points": [
+        "It is **anhydrous** (it takes up water).",
+        "It **doesn't react with** (or dissolve in) the product."
+      ]
+    },
+    {
+      "q": "Explain why using too much hot solvent in recrystallisation lowers the yield.",
+      "a": "The solution isn't saturated, so when it cools more of the product stays dissolved and is lost in the filtrate.",
+      "marks": 2,
+      "points": [
+        "The solution is **not saturated** when hot.",
+        "So more product **stays dissolved** on cooling and is lost in the filtrate."
+      ]
+    },
+    {
+      "q": "Give one reason why the yield of an ester made by reflux is always below 100%.",
+      "a": "The reaction is reversible and reaches equilibrium; or product is lost during transfers, washing, drying or distillation.",
+      "marks": 1,
+      "points": [
+        "The reaction is an **equilibrium**, **or** product is **lost** when it is moved, washed, dried or distilled."
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 4.2.3a", "OCR 6.2.5a"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Know the techniques and procedures in the specification for preparing and purifying organic compounds."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Use Quickfit apparatus for distillation and heating under reflux.",
-                "Prepare and purify an organic liquid: use a separating funnel to remove an organic layer from an aqueous layer, dry with an anhydrous salt such as MgSO₄ or CaCl₂, and redistil.",
-                "Purify an organic solid by filtration under reduced pressure, recrystallisation and measurement of melting points."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "OCR 4.2.3a",
+        "OCR 6.2.5a"
+      ],
+      "worked_example": {
+        "exemplar_id": "e03ff929-c916-4178-9c43-5ce6c786f637",
+        "source": "OCR jun 2025, Paper 2, Q19(b)(ii)",
+        "question": "Propan-1-ol can be reacted to form 1-bromopropane. Their boiling points are: propan-1-ol 97 °C; 1-bromopropane 71 °C.\n\nThe reaction is carried out in a flask. After the reaction, the flask contains a mixture of an organic layer (density = 1.35 g cm⁻³) and an aqueous layer (density = 1.04 g cm⁻³).\n\n**Describe how to obtain pure 1-bromopropane from the mixture.**",
+        "marks": 4,
+        "think": [
+          "Two layers of liquid means a **separating funnel**.",
+          "Compare densities: 1.35 is more than 1.04, so the organic layer, with the product, is at the **bottom**.",
+          "The organic layer still holds water, so dry it with an anhydrous salt.",
+          "Finally redistil, collecting the liquid at the product's boiling point."
+        ],
+        "answer_points": [
+          "Put the mixture in a **separating funnel**.",
+          "Keep the **bottom (organic) layer**, which contains the 1-bromopropane.",
+          "Dry it with an **anhydrous salt** such as MgSO₄ or CaCl₂.",
+          "**Redistil** and collect the fraction at **71 °C**."
+        ],
+        "tip": "Give the steps in order. Marking stops if the answer switches to purifying a solid, such as dissolving in the minimum hot solvent."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": [
@@ -214,23 +757,1331 @@
         "EDEX 18C.CP16",
         "EDEX 15B.CP12"
       ],
+      "worked_example": {
+        "exemplar_id": "febf4861-a1ca-4cbf-ae44-844fbdf54fcb",
+        "source": "EDEXCEL jun 2019, Paper 3, Q8(a)(i)",
+        "question": "1-Bromobutane can be prepared from butan-1-ol and hydrogen bromide. The hydrogen bromide is made from sodium bromide and 50% concentrated sulfuric acid.\n\nCH₃CH₂CH₂CH₂OH + HBr → CH₃CH₂CH₂CH₂Br + H₂O\n\nStep 1: Dissolve the sodium bromide in distilled water in a pear-shaped flask, then add 20.0 cm³ of butan-1-ol.\n\nStep 2: Surround the flask with an ice bath to **cool the mixture**, before adding concentrated sulfuric acid drop by drop.\n\nStep 3: Remove the flask from the ice bath and add a few **anti-bumping granules** to the reaction mixture.\n\nStep 4: Set up the apparatus for **heating under reflux**. Heat the mixture for 30 minutes, then allow the apparatus to cool.\n\nStep 5: Rearrange the apparatus for distillation and heat until no more 1-bromobutane distils over.\n\n**Parts of the method are in bold in Steps 2, 3 and 4. Give a reason why each of these parts is necessary.**",
+        "marks": 3,
+        "think": [
+          "Three bold parts, three marks: one reason each.",
+          "Adding concentrated sulfuric acid to water gives out a lot of heat, so the flask is cooled first.",
+          "Anti-bumping granules are about **how** the mixture boils.",
+          "Reflux is about **not losing** volatile substances while heating."
+        ],
+        "answer_points": [
+          "Cool: the reaction with concentrated sulfuric acid is **very exothermic**.",
+          "Anti-bumping granules: they give **smooth boiling** and stop **violent, sudden boiling**.",
+          "Reflux: it stops **volatile** reactants or products **escaping**; the vapour condenses and returns."
+        ],
+        "tip": "Saying the cooling is \"to slow the reaction\" or \"to stop it being violent\" earns nothing: name the heat given out."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Your core practical preparations",
+          "stop": {
+            "emoji": "🧪",
+            "word": "Five practicals"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Know a longer list of purification techniques, and the reasons for them."
+              "text": "Your course names five practicals that use these techniques. Learn what each one does, what you see and why each step is there."
             },
             {
-              "type": "list",
+              "type": "subheading",
+              "text": "Rates of hydrolysis of halogenoalkanes"
+            },
+            {
+              "type": "paragraph",
+              "text": "Compare 1-chlorobutane, 1-bromobutane and 1-iodobutane. Water hydrolyses each one, releasing halide ions: R–X + H₂O → R–OH + H⁺ + X⁻. Silver ions in the water show the halide as a precipitate."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "1-Chlorobutane",
+                "alt": "Skeletal formula of 1-chlorobutane: a four-carbon chain with Cl on the end carbon.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CCCCCl",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        117.77945491468367,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601274,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "Cl",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                }
+              }
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "1-Bromobutane",
+                "alt": "Skeletal formula of 1-bromobutane: a four-carbon chain with Br on the end carbon.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CCCCBr",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        117.77945491468367,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601274,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "Br",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                }
+              }
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "1-Iodobutane",
+                "alt": "Skeletal formula of 1-iodobutane: a four-carbon chain with I on the end carbon.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CCCCI",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        117.77945491468367,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601274,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 2,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "I",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                }
+              }
+            },
+            {
+              "type": "steps",
               "items": [
-                "Heating under reflux, solvent extraction in a separating funnel, distillation, drying with an anhydrous salt and boiling temperature determination for a liquid.",
-                "Purification by washing, for example with sodium hydrogencarbonate solution to remove acid.",
-                "**Steam distillation** separates a compound that is immiscible with water, and decomposes or has a high boiling point. It distils below 100 °C with the steam.",
-                "Melting temperature determination, and boiling temperature determination, as tests of purity.",
-                "Know the core practicals: halogenoalkane hydrolysis rates, oxidation of ethanol, chlorination of 2-methylpropan-2-ol, preparation of aspirin and preparation of a transition metal complex."
+                {
+                  "lead": "Same amounts",
+                  "text": "Put equal amounts of each halogenoalkane in separate tubes with a little ethanol.",
+                  "why": "Halogenoalkanes don't mix with water; ethanol lets them mix with the aqueous solution. Equal amounts make it a fair test."
+                },
+                {
+                  "lead": "Warm",
+                  "text": "Stand the tubes and some aqueous silver nitrate in a water bath at the same temperature.",
+                  "why": "Temperature changes rate, so it must be the same for all three."
+                },
+                {
+                  "lead": "Time",
+                  "text": "Add the silver nitrate to each tube and time how long a precipitate takes to appear.",
+                  "why": "A shorter time means faster hydrolysis."
+                }
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🥇",
+                  "lead": "1-Iodobutane is fastest:",
+                  "text": "the C–I bond is the **weakest**, so it breaks most easily. A yellow precipitate of AgI."
+                },
+                {
+                  "emoji": "🥈",
+                  "lead": "1-Bromobutane:",
+                  "text": "a cream precipitate of AgBr."
+                },
+                {
+                  "emoji": "🥉",
+                  "lead": "1-Chlorobutane is slowest:",
+                  "text": "the C–Cl bond is the strongest. A white precipitate of AgCl."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Oxidising ethanol"
+            },
+            {
+              "type": "paragraph",
+              "text": "Acidified potassium dichromate(VI) oxidises ethanol. The orange dichromate turns **green** as it is reduced to Cr³⁺. How far the oxidation goes depends on the set-up."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Ethanal",
+                "alt": "Skeletal formula of ethanal: a methyl group joined to a CHO group.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CC=O",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                }
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "💨",
+                  "lead": "To stop at ethanal:",
+                  "text": "use excess ethanol and **distil the ethanal off as it forms**: CH₃CH₂OH + [O] → CH₃CHO + H₂O. Ethanal boils at 21 °C, so cool the receiver in ice."
+                },
+                {
+                  "emoji": "🔁",
+                  "lead": "To go on to ethanoic acid:",
+                  "text": "use excess oxidising agent and **heat under reflux**, then distil: CH₃CH₂OH + 2[O] → CH₃COOH + H₂O."
+                },
+                {
+                  "emoji": "🧱",
+                  "lead": "Test the distillate:",
+                  "text": "warm it with Fehling's or Benedict's solution. An aldehyde turns the blue solution into a **brick-red precipitate**."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Chlorinating 2-methylpropan-2-ol"
+            },
+            {
+              "type": "paragraph",
+              "text": "This tertiary alcohol reacts with concentrated hydrochloric acid at room temperature: (CH₃)₃COH + HCl → (CH₃)₃CCl + H₂O."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "2-Methylpropan-2-ol",
+                "alt": "Skeletal formula of 2-methylpropan-2-ol: a central carbon with three methyl groups and an OH.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CC(C)(C)O",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670903,
+                        -34
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        34
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                }
+              }
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "2-Chloro-2-methylpropane",
+                "alt": "Skeletal formula of 2-chloro-2-methylpropane: a central carbon with three methyl groups and a Cl.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CC(C)(C)Cl",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670903,
+                        -34
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        34
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "Cl",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                }
+              }
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Shake",
+                  "text": "Shake the alcohol with concentrated hydrochloric acid in a separating funnel for several minutes, opening the tap now and then.",
+                  "why": "Shaking mixes the layers so they react; the tap releases pressure."
+                },
+                {
+                  "lead": "Separate",
+                  "text": "Let the layers settle and run off the lower, aqueous layer.",
+                  "why": "The product (density 0.84 g cm⁻³) is less dense than the acid, so it is on top."
+                },
+                {
+                  "lead": "Wash",
+                  "text": "Shake the product with sodium hydrogencarbonate solution, releasing the CO₂, then run off the aqueous layer.",
+                  "why": "It removes leftover acid."
+                },
+                {
+                  "lead": "Dry and redistil",
+                  "text": "Dry with anhydrous sodium sulfate, decant, and redistil, collecting the liquid near its boiling point of 51 °C.",
+                  "why": "This removes water and anything with another boiling point."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Making aspirin"
+            },
+            {
+              "type": "paragraph",
+              "text": "2-Hydroxybenzoic acid reacts with ethanoic anhydride, with a few drops of concentrated acid as catalyst. Its OH group becomes an ester group, and ethanoic acid is the other product."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "2-Hydroxybenzoic acid",
+                "alt": "Skeletal formula of 2-hydroxybenzoic acid: a benzene ring with a COOH group and, next to it, an OH group.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "OC(=O)c1ccccc1O",
+                  "atoms": [
+                    {
+                      "symbol": "O",
+                      "at": [
+                        58.88972745734184,
+                        17.000000000000004
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.44486372867092,
+                        0
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        29.44486372867091,
+                        -34.00000000000001
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17.000000000000004
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670896,
+                        -3.774758283725533e-14
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -58.889727457341834,
+                        16.99999999999994
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -58.88972745734186,
+                        50.999999999999964
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670985,
+                        67.99999999999996
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -3.774758283725533e-14,
+                        50.99999999999999
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        29.444863728670853,
+                        68.00000000000004
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        5,
+                        6
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        6,
+                        7
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        7,
+                        8
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        8
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        8,
+                        9
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": [
+                    [
+                      3,
+                      4,
+                      5,
+                      6,
+                      7,
+                      8
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Ethanoic anhydride",
+                "alt": "Skeletal formula of ethanoic anhydride: two ethanoyl groups joined through one O atom.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CC(=O)OC(C)=O",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        117.77945491468367,
+                        17
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        88.33459118601274,
+                        0
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        88.33459118601273,
+                        -34.00000000000001
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        58.889727457341834,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670917,
+                        0
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670903,
+                        -34
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        0,
+                        17
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        6
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": []
+                }
+              }
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "title": "Aspirin",
+                "alt": "Skeletal formula of aspirin: a benzene ring with a COOH group and, next to it, an ester group O–C(=O)–CH₃.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "CC(=O)Oc1ccccc1C(=O)O",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.88972745734187,
+                        -50.999999999999986
+                      ],
+                      "h": 3,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670942,
+                        -34
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        3.852566450400627e-14,
+                        -51.000000000000014
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        29.44486372867092,
+                        0
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        17.000000000000004
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670896,
+                        -3.774758283725533e-14
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -58.889727457341834,
+                        16.99999999999994
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -58.88972745734186,
+                        50.999999999999964
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -29.444863728670985,
+                        67.99999999999996
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        -3.774758283725533e-14,
+                        50.99999999999999
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670853,
+                        68.00000000000004
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        29.444863728670814,
+                        102.00000000000006
+                      ],
+                      "h": 0,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "O",
+                      "at": [
+                        58.889727457341806,
+                        51.0000000000001
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        3
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        5,
+                        6
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        6,
+                        7
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        7,
+                        8
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        8,
+                        9
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        9
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        9,
+                        10
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        10,
+                        11
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        10,
+                        12
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": [
+                    [
+                      4,
+                      5,
+                      6,
+                      7,
+                      8,
+                      9
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Warm",
+                  "text": "Warm the two reactants and the catalyst in a water bath for about 15 minutes.",
+                  "why": "A water bath gives gentle, even heat with no flame."
+                },
+                {
+                  "lead": "Precipitate",
+                  "text": "Add cold water, then cool in ice.",
+                  "why": "Water destroys the leftover anhydride, and aspirin is barely soluble in cold water, so it comes out as a solid."
+                },
+                {
+                  "lead": "Collect",
+                  "text": "Filter under reduced pressure.",
+                  "why": "Fast, and leaves the crude solid fairly dry."
+                },
+                {
+                  "lead": "Purify and test",
+                  "text": "Recrystallise from the minimum hot solvent, dry, and measure the melting temperature.",
+                  "why": "Pure aspirin melts sharply at about 136 °C."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "A transition metal complex"
+            },
+            {
+              "type": "paragraph",
+              "text": "For example, ammonia replaces four water ligands around copper(II): [Cu(H₂O)₆]²⁺ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O. The pale blue solution turns **deep blue**."
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "lead": "Dissolve",
+                  "text": "Dissolve weighed copper(II) sulfate in a little water.",
+                  "why": "You need its mass to work out the yield."
+                },
+                {
+                  "lead": "Add ligand",
+                  "text": "Add concentrated ammonia in a fume cupboard until the solution is deep blue.",
+                  "why": "Ammonia vapour is toxic and irritant."
+                },
+                {
+                  "lead": "Crystallise",
+                  "text": "Add ethanol and cool.",
+                  "why": "The complex salt is much less soluble in ethanol, so it crystallises."
+                },
+                {
+                  "lead": "Collect",
+                  "text": "Filter under reduced pressure, wash with a little cold ethanol and leave to dry.",
+                  "why": "Then weigh it and work out the percentage yield."
+                }
+              ]
+            },
+            {
+              "type": "subheading",
+              "text": "Steam distillation"
+            },
+            {
+              "type": "paragraph",
+              "text": "Some compounds don't mix with water and would break down at their own boiling point. Blow steam through the mixture: the compound distils over with the water **below 100 °C**. Then separate it from the water in a separating funnel."
+            },
+            {
+              "type": "quick-check",
+              "q": "In the oxidation of ethanol, why is ethanal distilled off as soon as it forms?",
+              "options": [
+                "So it isn't oxidised further to ethanoic acid",
+                "So the dichromate stays orange",
+                "Because ethanal is a solid"
+              ],
+              "answer": 0,
+              "right": "Right. Left in the flask with the oxidising agent, it would be oxidised again.",
+              "wrong": "Not quite. What would the oxidising agent do to ethanal if it stayed in the flask?"
             }
           ]
         }
@@ -239,8 +2090,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
     "spec_point_ids": [
       "766cebd3-e1fd-4e3a-8092-10eb1ed6a96c",
       "66fb4778-cddc-43fd-90d1-7c066e012b3d",
@@ -252,8 +2103,11 @@
       "bf42fb06-9cf6-40b8-8f93-6001decea475",
       "32443815-ce2a-442c-b6a9-b82a71e0c13e"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "e03ff929-c916-4178-9c43-5ce6c786f637",
+      "febf4861-a1ca-4cbf-ae44-844fbdf54fcb"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-08"
   }
 }

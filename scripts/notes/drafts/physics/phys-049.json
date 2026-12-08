@@ -3,336 +3,397 @@
   "concept_id": "phys-049",
   "subject": "physics",
   "title": "Moments, levers and gears",
-  "key_idea": "(Separate science) A force can turn an object about a pivot. The turning effect is the moment, **moment = force × perpendicular distance**. A balanced object has equal clockwise and anticlockwise moments. Levers and gears use this to transmit turning effects.",
+  "key_idea": "A force can turn an object about a pivot. Its turning effect is its **moment**: force × perpendicular distance from the pivot. A balanced object has equal clockwise and anticlockwise moments. Levers and gears pass turning effects on, and can multiply the force.",
   "sections": [
     {
-      "heading": "The moment of a force",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Forces that turn" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) This section covers how a force makes an object rotate and how to calculate the turning effect."
+          "text": "Some forces don't just push things along. They make them turn: a door on its hinges, a spanner on a nut, a see-saw. This note shows how to work out a turning effect, and how levers and gears use it."
         },
+        {
+          "type": "analogy",
+          "text": "Push a door right next to its hinges. It hardly moves. Push the same door at the handle, far from the hinges, and it swings open easily. The same push turns it much more when it acts further from the hinges.",
+          "map": [
+            { "emoji": "🚪", "lead": "The hinges", "text": "are the **pivot**, the point the door turns about." },
+            { "emoji": "✋", "lead": "Your push", "text": "is the **force**." },
+            { "emoji": "📏", "lead": "How far from the hinges you push", "text": "is the **distance** that sets how big the turning effect is." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Pivot",
-              "meaning": "The fixed point an object turns around."
-            },
-            {
-              "term": "Moment",
-              "meaning": "The turning effect of a force about a pivot."
-            },
-            {
-              "term": "Clockwise and anticlockwise",
-              "meaning": "The two directions a force can turn an object about a pivot."
-            }
+            { "term": "Pivot", "meaning": "The fixed point an object turns about. Also called a fulcrum." },
+            { "term": "Moment", "meaning": "The turning effect of a force about a pivot." },
+            { "term": "Line of action", "meaning": "The line along which a force acts, drawn through its arrow." },
+            { "term": "Perpendicular distance", "meaning": "The shortest distance from the pivot to the line of action, at right angles to it." },
+            { "term": "Equilibrium", "meaning": "Balanced: no resultant force and no resultant moment, so the object stays still." }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "A force can cause an object to rotate about a pivot.",
-            "A bigger force gives a bigger moment.",
-            "A bigger distance from the pivot gives a bigger moment.",
-            "The distance is measured at right angles from the pivot to the line of action of the force."
-          ]
+          "type": "paragraph",
+          "text": "(Physics only) If your course splits physics from combined science, this whole topic is physics only."
+        },
+        {
+          "type": "quick-check",
+          "q": "You push a door near its hinges instead of at the handle, with the same force. What happens to the turning effect?",
+          "options": ["It is smaller", "It is bigger", "It stays the same"],
+          "answer": 0,
+          "right": "Right. The force now acts closer to the pivot, so its moment is smaller.",
+          "wrong": "Not quite. Think about how far the push is from the hinges."
+        }
+      ]
+    },
+    {
+      "heading": "The moment of a force",
+      "stop": { "emoji": "🔧", "word": "Force times distance" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop shows how to work out the size of a moment, and which way it turns."
         },
         {
           "type": "equation",
           "label": "Moment of a force",
           "formula": "M = F × d",
           "arrows": [
-            {
-              "point": "M",
-              "label": "Moment (N m)"
-            },
-            {
-              "point": "F",
-              "label": "Force (N)"
-            },
-            {
-              "point": "d",
-              "label": "Perpendicular distance from pivot (m)"
-            }
+            { "point": "M", "label": "Moment (N m)" },
+            { "point": "F", "label": "Force (N)" },
+            { "point": "d", "label": "Perpendicular distance from pivot (m)" }
           ]
         },
         {
-          "type": "paragraph",
-          "text": "Convert centimetres to metres before substituting. Divide by 100."
+          "type": "rows",
+          "items": [
+            { "emoji": "💪", "lead": "Bigger force,", "text": "bigger moment." },
+            { "emoji": "📏", "lead": "Further from the pivot,", "text": "bigger moment. This is why spanners and door handles are long." },
+            { "emoji": "📐", "lead": "Measure at right angles", "text": "from the pivot to the line of action of the force." },
+            { "emoji": "📌", "lead": "The unit is the newton metre,", "text": "**N m**. Change cm into m first: divide by 100." }
+          ]
+        },
+        { "type": "subheading", "text": "Clockwise or anticlockwise" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🔃", "lead": "Downward force right of the pivot:", "text": "it turns the object **clockwise**." },
+            { "emoji": "🔄", "lead": "Downward force left of the pivot:", "text": "it turns the object **anticlockwise**." },
+            { "emoji": "🎯", "lead": "Force through the pivot:", "text": "its distance is zero, so it has no moment." }
+          ]
         },
         {
-          "type": "steps",
+          "type": "list",
           "items": [
-            {
-              "lead": "Convert.",
-              "text": "A force of 2.0 N acts 7.5 cm from a pivot: 7.5 cm = 0.075 m."
-            },
-            {
-              "lead": "Substitute.",
-              "text": "M = 2.0 × 0.075"
-            },
-            {
-              "lead": "Evaluate.",
-              "text": "M = 0.15 N m"
-            }
+            "A see-saw turns about the pivot at its middle.",
+            "A spanner turns about the centre of the nut.",
+            "A wheelbarrow turns about its wheel.",
+            "A diving board turns about the end fixed to the wall."
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "You push at right angles on a spanner with 36 N, 35 cm from the centre of the nut. Find the moment.",
+            "35 cm = 35 ÷ 100 = 0.35 m",
+            "M = F × d = 36 × 0.35",
+            "M = **12.6 N m**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
-            "alt": "Calculate the moment of a force when the distance is given in centimetres.",
-            "question": "A force of {F} N acts at right angles to a spanner, {d} cm from the pivot. Calculate the moment of the force in N m.",
+            "alt": "Work out the moment of a force on a spanner from a force and a distance in centimetres, with new numbers each time.",
+            "question": "You push at right angles on a spanner with a force of {F} N, {d} cm from the centre of the nut. Calculate the moment of the force in N m.",
             "variables": [
-              {
-                "id": "F",
-                "min": 2,
-                "max": 20,
-                "step": 1
-              },
-              {
-                "id": "d",
-                "min": 5,
-                "max": 50,
-                "step": 5
-              }
+              { "id": "F", "min": 43, "max": 67, "step": 4 },
+              { "id": "d", "min": 21, "max": 37, "step": 4 }
             ],
-            "answer": {
-              "formula": "F * d / 100",
-              "unit": "N m",
-              "decimals": 2
-            },
+            "answer": { "formula": "F * d / 100", "unit": "N m", "decimals": 2 },
             "working": ["{d} cm = {d} ÷ 100 m", "M = F × d = {F} × ({d} ÷ 100)", "M = {answer} N m"]
           }
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "The moment of a force is its turning effect about a pivot.",
-            "M = F × d, with d measured at right angles from the pivot.",
-            "The unit is the newton-metre (N m)."
+            { "wrong": "Leaving the distance in cm and calling the answer N m", "right": "Change cm to m first, or give the answer in **N cm**" },
+            { "wrong": "Measuring the distance along a slanted bar", "right": "Use the **perpendicular** distance to the line of action" },
+            { "wrong": "Using mass in kg as the force", "right": "Use the **weight** in N" }
           ]
+        },
+        {
+          "type": "tip",
+          "text": "For a bigger moment with the same force, say \"apply the force further from the pivot\": mark schemes credit that. Some refuse only \"make the lever longer\", so say where the force acts."
+        },
+        {
+          "type": "quick-check",
+          "q": "A downward force acts on a beam to the left of its pivot. Which way does it turn the beam?",
+          "options": ["Anticlockwise", "Clockwise", "It doesn't turn it"],
+          "answer": 0,
+          "right": "Yes. The left side goes down, so the beam turns anticlockwise.",
+          "wrong": "Not quite. Picture the left end of the beam being pushed down."
         }
       ]
     },
     {
-      "heading": "Balanced objects and the principle of moments",
+      "heading": "Balancing a beam",
+      "stop": { "emoji": "⚖️", "word": "Turns that cancel" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) This section covers what happens when the turning effects on an object are equal."
+          "text": "This stop shows when a beam balances, and how to find a missing force or distance."
         },
         {
           "type": "equation",
           "label": "Principle of moments",
           "formula": "total clockwise moment = total anticlockwise moment",
-          "where": [
-            "Both moments are taken about the same pivot.",
-            "This is true when the object is balanced, which means it is in equilibrium."
-          ]
+          "where": ["True for a balanced object, with every moment taken about the same pivot."]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "If the clockwise moment is bigger, the object turns clockwise.",
-            "If the anticlockwise moment is bigger, the object turns anticlockwise.",
-            "If the two moments are equal, the object does not turn.",
-            "To rebalance an object, change a force or move it to a different distance from the pivot."
+            { "emoji": "🔃", "lead": "Clockwise total bigger:", "text": "the beam turns clockwise." },
+            { "emoji": "🔄", "lead": "Anticlockwise total bigger:", "text": "the beam turns anticlockwise." },
+            { "emoji": "⚖️", "lead": "Totals equal:", "text": "no resultant moment, so the beam stays balanced." }
           ]
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "figure",
-            "title": "A balanced see-saw",
-            "alt": "A beam balanced on a pivot at its centre. A 400 N force acts 1.5 m to the left of the pivot and a 600 N force acts 1.0 m to the right. The anticlockwise moment, 400 × 1.5 = 600 N m, equals the clockwise moment, 600 × 1.0 = 600 N m.",
+            "title": "A balanced beam",
+            "alt": "A 4 m beam on a pivot at its middle. A 320 N force pushes down 1.5 m to the left of the pivot. A 400 N force pushes down an unknown distance d to the right.",
             "brief": {
               "kind": "moments",
               "length": 4,
               "unit": "m",
               "pivot": 2,
               "forces": [
-                {
-                  "at": 0.5,
-                  "direction": "down",
-                  "name": "",
-                  "size": 400,
-                  "distance": "value"
-                },
-                {
-                  "at": 3,
-                  "direction": "down",
-                  "name": "",
-                  "size": 600,
-                  "distance": "value"
-                }
+                { "at": 0.5, "direction": "down", "name": "", "size": 320, "distance": "value" },
+                { "at": 3.2, "direction": "down", "name": "", "size": 400, "distance": "d" }
               ]
             }
           }
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Find one moment.",
-              "text": "A 650 N load is 0.75 m from the pivot: moment = 650 × 0.75 = 487.5 N m."
-            },
-            {
-              "lead": "Balance it.",
-              "text": "A 160 N effort must give the same moment: 160 × d = 487.5."
-            },
-            {
-              "lead": "Rearrange.",
-              "text": "d = 487.5 ÷ 160 = 3.05 m, which is about 3 m."
-            }
+            "The 320 N force is 1.5 m left of the pivot. The 400 N force balances it. How far right of the pivot is the 400 N force?",
+            "Anticlockwise moment = 320 × 1.5 = 480 N m",
+            "Clockwise moment = 400 × d",
+            "Balanced, so 400 × d = 480",
+            "d = 480 ÷ 400 = **1.2 m** from the pivot"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "slider",
-            "alt": "Balance a see-saw by changing the force and distances on each side of the pivot.",
-            "inputs": [
-              {
-                "id": "F1",
-                "label": "Force on the left",
-                "unit": "N",
-                "min": 10,
-                "max": 50,
-                "step": 5,
-                "value": 30
-              },
-              {
-                "id": "d1",
-                "label": "Distance of left force from pivot",
-                "unit": "m",
-                "min": 0.2,
-                "max": 1,
-                "step": 0.1,
-                "value": 0.6
-              },
-              {
-                "id": "d2",
-                "label": "Distance of right force from pivot",
-                "unit": "m",
-                "min": 0.2,
-                "max": 1,
-                "step": 0.1,
-                "value": 0.4
-              }
+            "kind": "practice",
+            "alt": "Find the weight that balances a see-saw from the other child's weight and distance, with new numbers each time.",
+            "question": "A see-saw is balanced on a pivot at its middle. A child of weight {w} N sits {a} m to the left of the pivot. A second child sits 1.5 m to the right. Calculate the weight of the second child.",
+            "variables": [
+              { "id": "w", "min": 330, "max": 480, "step": 30 },
+              { "id": "a", "min": 1.1, "max": 1.4, "step": 0.1 }
             ],
-            "outputs": [
-              {
-                "label": "Anticlockwise moment of the left force",
-                "unit": "N m",
-                "formula": "F1 * d1",
-                "decimals": 1
-              },
-              {
-                "label": "Force needed on the right to balance",
-                "unit": "N",
-                "formula": "F1 * d1 / d2",
-                "decimals": 0,
-                "bar": true
-              }
+            "answer": { "formula": "w * a / 1.5", "unit": "N", "decimals": 0 },
+            "working": [
+              "Anticlockwise moment = {w} × {a} N m",
+              "Balanced, so weight × 1.5 = {w} × {a}",
+              "Weight = {w} × {a} ÷ 1.5 = {answer} N"
             ]
           }
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "slider",
+            "alt": "Change the force on the left and the two distances, and see the force needed on the right to balance the beam.",
+            "inputs": [
+              { "id": "F1", "label": "Force on the left", "unit": "N", "min": 10, "max": 50, "step": 5, "value": 35 },
+              { "id": "d1", "label": "Its distance from the pivot", "unit": "m", "min": 0.2, "max": 1, "step": 0.1, "value": 0.8 },
+              { "id": "d2", "label": "Distance of the right force from the pivot", "unit": "m", "min": 0.2, "max": 1, "step": 0.1, "value": 0.6 }
+            ],
+            "outputs": [
+              { "label": "Anticlockwise moment", "unit": "N m", "formula": "F1 * d1", "decimals": 1 },
+              { "label": "Force needed on the right to balance", "unit": "N", "formula": "F1 * d1 / d2", "decimals": 0, "bar": true }
+            ]
+          }
+        },
+        { "type": "subheading", "text": "More than one force on a side" },
+        {
+          "type": "paragraph",
+          "text": "Work out each force's moment, then add up the moments on each side. The beam balances when the two totals are equal."
+        },
+        {
+          "type": "worked",
           "items": [
-            "Balanced means total clockwise moment equals total anticlockwise moment about the same pivot.",
-            "To balance with a smaller distance, you need a bigger force."
+            "Left of the pivot: 180 N at 2.0 m and 250 N at 0.6 m. On the right, one force acts 1.7 m from the pivot. What force balances the beam?",
+            "Total anticlockwise = 180 × 2.0 + 250 × 0.6 = 360 + 150 = 510 N m",
+            "Balanced, so F × 1.7 = 510",
+            "F = 510 ÷ 1.7 = **300 N**"
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "(Supplement) If your course splits topics into Core and Supplement, more than one force on a side is Supplement. Courses without that split teach it to everyone."
+        },
+        {
+          "type": "quick-check",
+          "q": "A balanced beam has a 60 N m anticlockwise moment. One force on the right makes 25 N m clockwise. What clockwise moment must the other forces on the right make?",
+          "options": ["35 N m", "85 N m", "60 N m"],
+          "answer": 0,
+          "right": "Right. The clockwise total must be 60 N m, and 60 − 25 = 35.",
+          "wrong": "Not quite. Both totals must be equal. What do you add to 25 to make 60?"
         }
       ]
     },
     {
-      "heading": "Levers and gears",
+      "heading": "Levers",
+      "stop": { "emoji": "🪨", "word": "Small push, big lift" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "(Separate science) Levers and gears are simple machines that transmit the turning effect of a force."
+          "text": "A lever is a bar that turns about a pivot. It passes a turning effect from where you push to where the load is."
         },
         {
-          "type": "subheading",
-          "text": "Levers"
-        },
-        {
-          "type": "list",
+          "type": "definitions",
           "items": [
-            "A lever turns about a pivot, also called a fulcrum.",
-            "The effort is the force you apply. The load is the force you want to move.",
-            "If the effort is further from the pivot than the load, the moments can be equal with a smaller effort.",
-            "This makes the lever a force multiplier. A crowbar and a wheelbarrow work this way."
+            { "term": "Effort", "meaning": "The force you apply to the lever." },
+            { "term": "Load", "meaning": "The force the lever has to move or hold." },
+            { "term": "Force multiplier", "meaning": "A machine that lets a small force move a bigger one." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Gears"
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How a lever lifts a heavy load: push far from the pivot, make a big moment, balance the load's moment, and the small effort moves a large load.",
+            "stops": [
+              { "emoji": "✋", "label": "Push", "word": "Effort far from the pivot" },
+              { "emoji": "🔄", "label": "Moment", "word": "Big distance, big moment" },
+              { "emoji": "⚖️", "label": "Balance", "word": "Equals the load's moment" },
+              { "emoji": "🪨", "label": "Lift", "word": "Small effort, large load" }
+            ]
+          }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Meshed gears have teeth that fit together.",
-            "A force on one gear causes a moment about the pivot of the next gear, so it turns.",
-            "The second gear turns in the opposite direction.",
-            "The smaller gear, with fewer teeth, turns faster than the larger gear.",
-            "A small gear driving a large gear gives a bigger moment on the large gear, so the pair works as a force multiplier."
+            { "emoji": "📏", "lead": "Effort far, load close:", "text": "the effort's distance is bigger, so a **smaller force** gives the same moment." },
+            { "emoji": "➗", "lead": "Ratios:", "text": "if the effort is 8 times further from the pivot than the load, it needs only one eighth of the load's force." },
+            { "emoji": "🧰", "lead": "Everyday levers:", "text": "crowbars, wheelbarrows, claw hammers and bottle openers." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A long bar lifts a 1200 N rock. The rock is 0.20 m from the pivot and you push 1.6 m from it. What effort balances the rock?",
+            "Load's moment = 1200 × 0.20 = 240 N m",
+            "Effort × 1.6 = 240",
+            "Effort = 240 ÷ 1.6 = **150 N**",
+            "Check with the ratio: 1.6 ÷ 0.20 = 8, and 1200 ÷ 8 = 150"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A lever has the effort 6 times further from the pivot than the load. The load is 390 N. What effort balances it?",
+          "options": ["65 N", "2340 N", "390 N"],
+          "answer": 0,
+          "right": "Yes. Six times the distance needs one sixth of the force: 390 ÷ 6 = 65 N.",
+          "wrong": "Not quite. A bigger distance means you need a smaller force, not a bigger one."
+        }
+      ]
+    },
+    {
+      "heading": "Gears",
+      "stop": { "emoji": "⚙️", "word": "Teeth push teeth" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Gears are wheels with teeth. When two gears mesh, the teeth of one push on the teeth of the other."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "👉", "lead": "A force at the teeth:", "text": "the driving gear pushes on the next gear's teeth. That force has a **moment** about the next gear's pivot, so it turns." },
+            { "emoji": "🔁", "lead": "Opposite ways:", "text": "two meshed gears turn in **opposite directions**." },
+            { "emoji": "🏎️", "lead": "Small gear, fast:", "text": "the gear with fewer teeth turns more times." }
           ]
         },
         {
           "type": "equation",
-          "label": "Meshed gears",
-          "formula": "turns of gear A × teeth on gear A = turns of gear B × teeth on gear B",
-          "where": [
-            "Turns is the number of complete turns of that gear.",
-            "Teeth is the number of teeth on that gear. The same number of teeth pass the meshing point on both gears."
+          "label": "Two meshed gears",
+          "formula": "turns of A × teeth on A = turns of B × teeth on B",
+          "where": ["The same number of teeth pass the meeting point on each gear."]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "An 18-tooth gear drives a 45-tooth gear. The large gear makes 5 turns. How many turns does the small gear make?",
+            "Teeth passing = 5 × 45 = 225",
+            "Turns of small gear = 225 ÷ 18 = **12.5 turns**"
+          ]
+        },
+        { "type": "subheading", "text": "Gears as force multipliers" },
+        {
+          "type": "list",
+          "items": [
+            "The force where the teeth meet is the same on both gears.",
+            "A bigger gear has a bigger radius, so that force acts further from its pivot and gives a **bigger moment**.",
+            "The **gear ratio** compares the teeth. An 18-tooth gear driving a 45-tooth gear has a ratio of 45 : 18 = 2.5 : 1.",
+            "So the large gear turns with 2.5 times the moment, but only 1 turn for every 2.5 turns of the small gear. A 4.4 N m moment on the small gear gives 4.4 × 2.5 = 11 N m on the large one."
           ]
         },
         {
-          "type": "steps",
+          "type": "rows",
           "items": [
-            {
-              "lead": "Example.",
-              "text": "A gear with 20 teeth turns a gear with 60 teeth, and the large gear makes 2 turns."
-            },
-            {
-              "lead": "Substitute.",
-              "text": "turns of small gear × 20 = 2 × 60"
-            },
-            {
-              "lead": "Evaluate.",
-              "text": "turns of small gear = 120 ÷ 20 = 6 turns"
-            }
+            { "emoji": "🐢", "lead": "Small gear drives large:", "text": "bigger moment, slower turning. Good for climbing hills on a bike." },
+            { "emoji": "🐇", "lead": "Large gear drives small:", "text": "smaller moment, faster turning." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "A lever with the effort far from the pivot needs less force to balance the load.",
-            "Meshed gears turn in opposite directions and the smaller gear turns faster."
-          ]
+          "type": "quick-check",
+          "q": "A small gear drives a large gear. Compared with the small gear, the large gear turns…",
+          "options": ["more slowly, with a bigger moment", "faster, with a bigger moment", "more slowly, with a smaller moment"],
+          "answer": 0,
+          "right": "Right. Same force at the teeth, bigger radius: bigger moment, fewer turns.",
+          "wrong": "Not quite. The force at the teeth is the same, but which gear has the bigger radius?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A force of 20 N acts at right angles 0.30 m from a pivot. Calculate the moment of the force.",
-      "a": "Moment = 20 × 0.30 = 6.0 N m.",
-      "marks": 2
+      "q": "Explain why the handle of a door is fixed on the edge furthest from the hinges.",
+      "a": "The handle is at the largest distance from the pivot (the hinges). Moment = force × distance, so the same push gives the biggest moment there, and less force is needed to open the door.",
+      "marks": 2,
+      "points": ["The handle is the **greatest distance from the pivot**", "So the same force gives a **bigger moment** (less force is needed)"]
     },
     {
-      "q": "State the principle of moments.",
-      "a": "For a system in equilibrium, the sum of the clockwise moments equals the sum of the anticlockwise moments about the same point.",
-      "marks": 2
+      "q": "A nut needs a moment of 21 N m to loosen it. You can push at right angles with 60 N. How far from the nut must you push?",
+      "a": "21 = 60 × d, so d = 21 ÷ 60 = 0.35 m.",
+      "marks": 2,
+      "points": ["21 = 60 × d", "d = **0.35 m**"]
     },
     {
-      "q": "Explain why the effort needed to lift the load with a wheelbarrow is smaller than the load.",
-      "a": "The effort is at a bigger distance from the pivot than the load, so a smaller force gives the same moment.",
-      "marks": 2
+      "q": "A plank is pivoted at its middle. A 200 N force acts 1.2 m left of the pivot. On the right, a 150 N force acts 0.4 m from the pivot and a force F acts 0.8 m from it. The plank balances. Calculate F.",
+      "a": "Anticlockwise = 200 × 1.2 = 240 N m. Clockwise = 150 × 0.4 + F × 0.8 = 60 + 0.8F. So 0.8F = 180, and F = 180 ÷ 0.8 = 225 N.",
+      "marks": 3,
+      "points": ["Anticlockwise moment = 200 × 1.2 = **240 N m**", "Clockwise total = 150 × 0.4 + F × 0.8 = 60 + 0.8F", "F = 180 ÷ 0.8 = **225 N**"]
+    },
+    {
+      "q": "A 21-tooth gear meshes with a 56-tooth gear. The 56-tooth gear makes 6 turns. How many turns does the 21-tooth gear make, and which way does it turn?",
+      "a": "6 × 56 = 336 teeth pass, and 336 ÷ 21 = 16 turns. It turns the opposite way to the large gear.",
+      "marks": 3,
+      "points": ["6 × 56 = 336 teeth pass", "336 ÷ 21 = **16 turns**", "In the **opposite direction** to the 56-tooth gear"]
+    },
+    {
+      "q": "A 12-tooth gear drives a 42-tooth gear. A moment of 0.6 N m turns the 12-tooth gear. What moment does the 42-tooth gear turn with, and why is it bigger?",
+      "a": "The gear ratio is 42 ÷ 12 = 3.5, so the moment is 0.6 × 3.5 = 2.1 N m. The force at the teeth is the same on both gears, but the large gear's radius is bigger, so force × distance is bigger.",
+      "marks": 3,
+      "points": ["Gear ratio = 42 ÷ 12 = 3.5", "Moment = 0.6 × 3.5 = **2.1 N m**", "Same **force at the teeth**, but a **bigger radius**, so a bigger moment"]
     }
   ],
   "boards": {
@@ -341,10 +402,15 @@
       "worked_example": {
         "exemplar_id": "0340d0c0-80fe-4106-a799-a3b9b34e97d9",
         "source": "AQA jun 2024, Paper 2 (H), Q02.6",
-        "question": "A child applies a force of 2.0 N on gear A of a toy. The perpendicular distance between the force and the pivot is 7.5 cm. Calculate the moment of the force about the pivot.",
+        "question": "There are some toy gears on the front of a baby walker. The child applies a force of 2.0 N on gear A.\n\nThe perpendicular distance between the force and the pivot is 7.5 cm.\n\n**Calculate the moment of the force about the pivot.**",
         "marks": 3,
+        "think": [
+          "The equation is M = F × d.",
+          "The distance is in cm: change it to m first.",
+          "Multiply, and give the unit N m."
+        ],
         "answer_points": ["7.5 cm = 0.075 m", "M = 2.0 × 0.075", "M = 0.15 N m"],
-        "tip": "One mark for converting the distance, one for substituting and one for the answer. A correct substitution of a distance that was not converted still earns the substitution mark."
+        "tip": "Forgetting to convert cm costs only the first mark: a right substitution and answer with 7.5 still score."
       }
     },
     "edexcel": {
@@ -352,39 +418,51 @@
       "worked_example": {
         "exemplar_id": "c8edd2a2-4406-402e-8931-306be9ae319d",
         "source": "EDEXCEL jun 2018, Paper 2 (F), Q5(b)(iii)",
-        "question": "A lever is used to lift a heavy load. The weight of the load is 650 N. The centre of the load is 0.75 m from the pivot. An effort of 160 N is applied to the end of the lever to balance the load. Calculate the distance between the effort and the pivot.",
+        "question": "A lever is used to lift a heavy load. The weight of the load is 650 N. The centre of the load is 0.75 m from the pivot.\n\nAn effort of 160 N is applied to the end of the lever to balance the load.\n\n**Calculate the distance between the effort and the pivot.**",
         "marks": 3,
-        "answer_points": [
-          "Moment of the load = 650 × 0.75 = 487.5 N m",
-          "160 × distance = 487.5",
-          "distance = 487.5 ÷ 160 = 3.05 m, which rounds to 3 m (490 ÷ 160 gives 3.1 m)"
+        "think": [
+          "Balanced, so the effort's moment equals the load's moment.",
+          "Write 160 × distance = 650 × 0.75.",
+          "Divide both sides by 160."
         ],
-        "tip": "Marks are for substitution, rearrangement and evaluation. Any value that rounds to 3 is accepted, and a power of ten error loses marks. Full marks for the correct answer without working."
+        "answer_points": [
+          "160 × distance = 650 × 0.75 = 487.5",
+          "distance = 487.5 ÷ 160",
+          "distance = 3.0 m (any value that rounds to 3)"
+        ],
+        "tip": "The right answer alone scores full marks, but a power of ten slip costs marks."
       },
       "extra": [
         {
-          "heading": "(Separate science) Detail this course asks for",
+          "heading": "Gears joined by a chain",
+          "stop": { "emoji": "🚲", "word": "Chain and sprockets" },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "In a push-up, the arms give the upward force and the body turns about the feet, which act as the **pivot**.",
-                "A claw hammer pulling out a nail is a lever that turns about a pivot.",
-                "A plotting compass needle turns about the pivot at its centre.",
-                "On a bicycle, the force on the pedals turns the large gear wheel."
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Gears joined by a chain"
+              "type": "paragraph",
+              "text": "On a bicycle, the pedals turn a front gear wheel. A chain links it to a small gear wheel on the back wheel."
             },
             {
               "type": "list",
               "items": [
-                "Gears joined by a chain turn in the same direction.",
-                "The chain moves the same distance round each gear, so turns × teeth is the same for both gears.",
-                "A 48-tooth gear driving a 12-tooth gear has a **gear ratio** of 4:1. The small gear turns 4 times for each turn of the large gear."
+                "Gears joined by a chain turn in the **same direction**.",
+                "The chain moves the same distance round both gears, so turns × teeth is the same for both."
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "The front gear has 44 teeth and turns 1.4 times each second. The back gear has 16 teeth. How fast does the back gear turn?",
+                "Teeth passing each second = 1.4 × 44 = 61.6",
+                "Back gear turns = 61.6 ÷ 16 = **3.85 times each second**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Two gears are joined by a chain. How do their directions compare?",
+              "options": ["They turn the same way", "They turn opposite ways"],
+              "answer": 0,
+              "right": "Right. The chain carries the motion round, so both turn the same way.",
+              "wrong": "Not quite. Meshed gears turn opposite ways. What changes when a chain links them?"
             }
           ]
         }
@@ -395,116 +473,63 @@
       "worked_example": {
         "exemplar_id": "d08616af-485f-406b-9c88-acdf9b054941",
         "source": "OCR nov 2020, Paper 3, Q22(a)",
-        "question": "A boy of mass 70 kg stands on the end of a diving board at a distance of 1.8 m from the wall. Calculate the moment of the boy standing on the diving board. Gravitational field strength on Earth = 10 N/kg.",
+        "question": "A boy of mass 70 kg stands on the end of a diving board at a distance of 1.8 m from the wall.\n\nGravitational field strength on Earth = 10 N/kg.\n\n**Calculate the moment of the boy standing on the diving board.**",
         "marks": 4,
-        "answer_points": [
-          "Force = 70 × 10 = 700 N",
-          "Moment = force × distance",
-          "Moment = 700 × 1.8",
-          "Moment = 1260 N m"
+        "think": [
+          "The force is his weight, not his mass: weight = mass × g.",
+          "The wall end is the pivot, so the distance is 1.8 m.",
+          "Moment = force × distance."
         ],
-        "tip": "A correct answer of 1260 N m, or 1300 N m, scores all 4 marks. Using mass instead of weight loses a mark."
-      },
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "subheading",
-              "text": "Pivots and turning direction"
-            },
-            {
-              "type": "list",
-              "items": [
-                "A see-saw turns about a pivot at its centre.",
-                "A diving board is fixed at the wall, so the wall end is the pivot.",
-                "A wheelbarrow turns about its wheel.",
-                "A spanner turns a nut about the centre of the nut.",
-                "A downward force to the right of a pivot turns the object **clockwise**. To the left of the pivot it turns the object **anticlockwise**."
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Ratios and force multipliers"
-            },
-            {
-              "type": "list",
-              "items": [
-                "In a balanced lever, the force ratio is the inverse of the distance ratio. An effort 4 times further from the pivot than the load needs a quarter of the load's force.",
-                "The **gear ratio** compares the numbers of teeth. A 60-tooth gear and a 20-tooth gear have a gear ratio of 3:1, so the small gear turns 3 times for each turn of the large gear.",
-                "The force at the teeth is the same on both gears, but the larger gear has the larger radius.",
-                "So when a small gear drives a large gear, the moment is multiplied by the gear ratio and the speed of turning is divided by it."
-              ]
-            }
-          ]
-        }
-      ]
+        "answer_points": ["Force = 70 × 10 = 700 N", "Moment = force × distance", "Moment = 700 × 1.8", "Moment = 1260 N m"],
+        "tip": "Using the mass, 70, instead of the weight still scores 3 marks if the rest is right, but loses one."
+      }
     },
     "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 1.5.2.1",
-        "CAIE 1.5.2.2",
-        "CAIE 1.5.2.3",
-        "CAIE 1.5.2.4",
-        "CAIE 1.5.2.5S",
-        "CAIE 1.5.2.6S"
-      ],
+      "spec_codes": ["CAIE 1.5.2.1", "CAIE 1.5.2.2", "CAIE 1.5.2.3", "CAIE 1.5.2.4", "CAIE 1.5.2.5S", "CAIE 1.5.2.6S"],
       "worked_example": {
         "exemplar_id": "fe139eb2-dc4f-4ab0-aa5d-a5753f9f1295",
         "source": "CAMBRIDGE jun 2025, Paper 41, Q2(b)",
-        "question": "Describe how a uniform metre ruler, a pivot and a selection of masses can be used to demonstrate that there is no resultant moment on an object in equilibrium. You may include a labelled diagram in your answer.",
+        "question": "**Describe how a uniform metre ruler, a pivot and a selection of masses can be used to demonstrate that there is no resultant moment on an object in equilibrium.**\n\nYou may include a labelled diagram in your answer.",
         "marks": 4,
+        "think": [
+          "Start with the ruler balanced on the pivot at its centre.",
+          "Add masses on both sides until it balances again.",
+          "Say how you work out each moment, then compare the two sides."
+        ],
         "answer_points": [
           "Place the centre of the metre ruler on the pivot.",
           "Add a mass on one side of the pivot, then add a mass on the other side to balance the ruler.",
           "Moment = force × perpendicular distance from the pivot.",
-          "In equilibrium, the sum of the clockwise moments equals the sum of the anticlockwise moments."
+          "When balanced, the sum of the clockwise moments = the sum of the anticlockwise moments."
         ],
-        "tip": "Measure each distance from the pivot to the mass to get the moments."
+        "tip": "A labelled diagram of the ruler on its pivot can earn the first mark."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Showing there is no resultant moment",
+          "stop": { "emoji": "📏", "word": "Ruler on a pivot" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "(Supplement) This experiment shows that there is no resultant moment on an object in equilibrium."
+              "text": "(Supplement) This experiment shows that a balanced object has no resultant moment."
             },
             {
               "type": "steps",
               "items": [
-                {
-                  "lead": "Balance.",
-                  "text": "Rest a uniform metre ruler on a pivot at its centre, so that it is level."
-                },
-                {
-                  "lead": "Load.",
-                  "text": "Hang masses on each side of the pivot and move them until the ruler is level again."
-                },
-                {
-                  "lead": "Measure.",
-                  "text": "Measure the distance from the pivot to each mass."
-                },
-                {
-                  "lead": "Calculate.",
-                  "text": "Find each moment as weight × distance from the pivot."
-                },
-                {
-                  "lead": "Compare.",
-                  "text": "The total clockwise moment equals the total anticlockwise moment."
-                }
+                { "lead": "Balance", "text": "Rest a uniform metre ruler on a pivot at its 50 cm mark, so it is level.", "why": "The ruler's own weight then acts through the pivot and has no moment." },
+                { "lead": "Load", "text": "Hang a mass on one side. Hang a different mass on the other side and slide it until the ruler is level again." },
+                { "lead": "Measure", "text": "Measure each mass's distance from the pivot." },
+                { "lead": "Calculate", "text": "Work out each moment: weight × distance from the pivot." },
+                { "lead": "Compare", "text": "The clockwise total equals the anticlockwise total. Repeat with other masses and positions." }
               ]
             },
             {
-              "type": "subheading",
-              "text": "More than one force on a side"
-            },
-            {
-              "type": "list",
-              "items": [
-                "(Supplement) Add up all the moments on each side of the pivot, then compare the two totals.",
-                "An object is in equilibrium when there is no resultant force and no resultant moment."
-              ]
+              "type": "quick-check",
+              "q": "Why is the ruler balanced at its centre before any masses are added?",
+              "options": ["So its own weight has no moment", "So the masses don't slide", "So the ruler doesn't bend"],
+              "answer": 0,
+              "right": "Right. Its weight then acts through the pivot, so only the masses make moments.",
+              "wrong": "Not quite. Where does the ruler's own weight act, and how far is that from the pivot?"
             }
           ]
         }
@@ -515,31 +540,54 @@
       "worked_example": {
         "exemplar_id": "48e0e0b3-d5ac-48b0-9908-2878047d7c48",
         "source": "EDEXCEL nov 2021, Paper 2 (P), Q5(c)",
-        "question": "A student investigates how the support forces acting on a metre rule are affected by the position of a mass hanger. The metre rule is suspended from its 10 cm and 90 cm marks using two newton meters, A and B. A mass hanger with a weight of 5 N is placed on the rule and moved to different positions. Using ideas about moments, explain why the reading on newton meter A decreases as the mass hanger is moved towards newton meter B.",
+        "question": "A student investigates how the support forces on a metre rule are affected by the position of a mass hanger.\n\nThe metre rule hangs from two newton meters, A and B, at its 10 cm and 90 cm marks. A mass hanger with a weight of 5 N is placed on the rule. The student moves the hanger to a different position each time and records both readings.\n\n**Using ideas about moments, explain why the reading on newton meter A decreases as the mass hanger is moved towards newton meter B.**",
         "marks": 3,
-        "answer_points": [
-          "The clockwise moments equal the anticlockwise moments, so the moments must balance.",
-          "The distance of the mass hanger from newton meter B decreases.",
-          "So the anticlockwise moment of the weight about B decreases, which means the clockwise moment of the reading on A decreases, so its reading decreases."
+        "think": [
+          "Take moments about B, so A's force is the only unknown.",
+          "What happens to the hanger's distance from B as it moves?",
+          "The moments still balance, so what must A's moment do?"
         ],
-        "tip": "Take moments about newton meter B. Any three points earn the marks."
+        "answer_points": [
+          "The clockwise moments equal the anticlockwise moments: they must balance.",
+          "The distance of the mass hanger from B decreases.",
+          "So the moment of the hanger's weight about B decreases.",
+          "So the moment of A's force about B decreases, and A's reading falls."
+        ],
+        "tip": "Any three of these four points score. Follow the change through to the reading on A."
       },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "A beam on two supports",
+          "stop": { "emoji": "🌉", "word": "Share the load" },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A light beam rests on two supports, one at each end, with a heavy load on it."
+              "text": "A light beam rests on a support at each end, with a heavy object on it. The two upward forces share the object's weight."
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "The two upward support forces add up to the weight of the load.",
-                "The support nearer the load carries more of the weight.",
-                "Moving the load towards one support increases that support force and decreases the other.",
-                "Find each support force by taking moments about the other support."
+                { "emoji": "➕", "lead": "Add up:", "text": "the two upward forces together equal the weight." },
+                { "emoji": "📍", "lead": "Nearer support:", "text": "carries **more** of the weight." },
+                { "emoji": "➡️", "lead": "Move the load towards one support:", "text": "that support's force rises and the other's falls." }
               ]
+            },
+            {
+              "type": "worked",
+              "items": [
+                "A 2.0 m light beam rests on supports A and B at its ends. A 600 N load sits 0.5 m from A. Find both support forces.",
+                "Take moments about A: force at B × 2.0 = 600 × 0.5 = 300",
+                "Force at B = 300 ÷ 2.0 = **150 N**",
+                "Force at A = 600 − 150 = **450 N**"
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "The load in the example slides to the middle of the beam. What are the two support forces now?",
+              "options": ["300 N each", "450 N at A and 150 N at B", "600 N each"],
+              "answer": 0,
+              "right": "Right. In the middle it is the same distance from both, so they share it equally.",
+              "wrong": "Not quite. The two forces still add up to 600 N. How do they share it from the middle?"
             }
           ]
         }
@@ -548,10 +596,10 @@
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-11-09",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-01",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "902f9bae-80b4-4ae9-a694-ac872acb1b2c",
       "f576ed8e-5c87-4a38-9cb7-35554d577ed8",
@@ -573,12 +621,7 @@
     ],
     "exemplar_ids": [
       "0340d0c0-80fe-4106-a799-a3b9b34e97d9",
-      "f61be628-6799-4d53-8f09-c6a66634f2cb",
-      "36fc9662-3d1b-480d-bec0-84eafb1524ab",
-      "894873b8-a8d8-4684-a4de-e96714142f1e",
       "c8edd2a2-4406-402e-8931-306be9ae319d",
-      "ddc5581c-2cfe-46fd-b0ab-96f9ada7be75",
-      "c84bb2de-130a-4a8a-97ef-eed70fdc5c88",
       "d08616af-485f-406b-9c88-acdf9b054941",
       "fe139eb2-dc4f-4ab0-aa5d-a5753f9f1295",
       "48e0e0b3-d5ac-48b0-9908-2878047d7c48"

@@ -3,146 +3,592 @@
   "concept_id": "achem-066",
   "subject": "chemistry",
   "title": "Naming and formulae of organic compounds",
-  "key_idea": "A **hydrocarbon** contains carbon and hydrogen only. Organic compounds are grouped into **homologous series**, each with a **functional group** that decides its reactions. A systematic name is built from the longest carbon chain, the functional group and the side groups.",
+  "key_idea": "Organic compounds fall into homologous series, each with a functional group that sets its reactions. One molecule can be written six ways, from empirical to skeletal. Its IUPAC name comes from the longest chain, the functional group as suffix, and numbered side groups.",
   "sections": [
     {
-      "heading": "Hydrocarbons, series and functional groups",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Organic compounds fall into families. This section covers the key terms used to describe a family and the molecules in it."
+          "text": "Millions of carbon compounds exist, so chemists need a way to sort them and a name that pins down each one. This note covers the families they fall into, the ways of drawing them, and the rules for naming them."
+        },
+        {
+          "type": "analogy",
+          "text": "A postal address finds one house among millions. It gives the street, the house number, and what kind of building it is.",
+          "map": [
+            {
+              "emoji": "🛣️",
+              "lead": "The street",
+              "text": "is the **longest carbon chain**, which gives the stem of the name."
+            },
+            {
+              "emoji": "🔢",
+              "lead": "The house number",
+              "text": "is the **number of the carbon** a group sits on."
+            },
+            {
+              "emoji": "🏠",
+              "lead": "The kind of building",
+              "text": "is the **functional group**, which gives the ending, such as -ol or -one."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Hydrocarbon",
-              "meaning": "A compound made of carbon and hydrogen atoms only."
-            },
-            {
-              "term": "Homologous series",
-              "meaning": "A family of compounds with the same functional group, in which each member differs from the next by CH₂."
+              "meaning": "A compound of carbon and hydrogen only."
             },
             {
               "term": "Functional group",
-              "meaning": "The atom or group of atoms that is responsible for the characteristic reactions of a compound."
+              "meaning": "The atom or group of atoms responsible for a compound's characteristic reactions."
             },
             {
-              "term": "General formula",
-              "meaning": "The simplest algebraic formula for any member of a homologous series, such as CₙH₂ₙ₊₂ for alkanes."
+              "term": "Homologous series",
+              "meaning": "A family of compounds with the same functional group, each successive member differing by CH₂."
             },
             {
               "term": "Alkyl group",
-              "meaning": "An alkane with one hydrogen removed, with the general formula CₙH₂ₙ₊₁. It is written R when its identity does not matter."
+              "meaning": "An alkane with one hydrogen removed, CₙH₂ₙ₊₁, such as methyl, CH₃–. Written R in general formulae."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "Members of a series have **similar chemical properties**, because they share a functional group.",
-            "Physical properties change gradually along the series, for example boiling point rises as the chain gets longer.",
-            "The functional group decides how a molecule reacts. The rest of the molecule is mostly unreactive.",
-            "Carbon skeletons can be straight chains, branched chains or rings (cyclic)."
-          ]
-        },
-        {
-          "type": "table",
-          "columns": ["Series", "Functional group", "Example"],
-          "rows": [
-            ["Alkane", "C–C and C–H single bonds only", "CH₃CH₃ (ethane)"],
-            ["Alkene", "C=C", "CH₂=CH₂ (ethene)"],
-            ["Halogenoalkane", "–F, –Cl, –Br, –I", "CH₃CH₂Br (bromoethane)"],
-            ["Alcohol", "–OH", "CH₃CH₂OH (ethanol)"],
-            ["Aldehyde", "–CHO", "CH₃CHO (ethanal)"],
-            ["Ketone", "C=O in the chain", "CH₃COCH₃ (propanone)"],
-            ["Carboxylic acid", "–COOH", "CH₃COOH (ethanoic acid)"],
-            ["Ester", "–COO– in the chain", "CH₃COOCH₃ (methyl ethanoate)"],
-            ["Amine", "–NH₂", "CH₃CH₂NH₂ (ethylamine)"],
-            ["Nitrile", "–C≡N", "CH₃CN (ethanenitrile)"]
-          ]
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "A hydrocarbon has carbon and hydrogen only.",
-            "A homologous series has one functional group, and each member differs by CH₂.",
-            "The functional group decides the chemical properties."
-          ]
+          "type": "quick-check",
+          "q": "Which of these is a hydrocarbon?",
+          "options": [
+            "C₂H₅OH",
+            "C₃H₈",
+            "CH₃Cl"
+          ],
+          "answer": 1,
+          "right": "Right. Propane contains only carbon and hydrogen.",
+          "wrong": "Not quite. Look for the one with no element other than C and H."
         }
       ]
     },
     {
-      "heading": "Ways of writing a formula",
+      "heading": "Families of compounds",
+      "stop": {
+        "emoji": "👪",
+        "word": "Same group, same reactions"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "One molecule can be shown in six ways. Each gives a different amount of detail, and the examples below use butan-2-ol."
+          "text": "This stop shows what members of one homologous series share, and how to spot each family from its functional group."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🧪",
+              "lead": "Same chemical reactions,",
+              "text": "because they share a **functional group**. The rest of the chain is mostly unreactive."
+            },
+            {
+              "emoji": "📈",
+              "lead": "Physical properties change gradually.",
+              "text": "Each extra CH₂ adds London forces, so boiling point rises along the series."
+            },
+            {
+              "emoji": "🧮",
+              "lead": "One general formula",
+              "text": "fits every member, such as CₙH₂ₙ₊₂ for alkanes."
+            },
+            {
+              "emoji": "🌡️",
+              "lead": "The group also sets physical properties.",
+              "text": "An –OH group can hydrogen bond, so an alcohol boils far higher than an alkane of similar size."
+            }
+          ]
         },
         {
           "type": "table",
-          "columns": ["Type of formula", "What it shows", "Butan-2-ol"],
+          "columns": [
+            "Series",
+            "Functional group",
+            "Name ending or start",
+            "Example"
+          ],
           "rows": [
-            ["Empirical", "The simplest whole-number ratio of atoms of each element", "C₄H₁₀O"],
-            ["Molecular", "The actual number of atoms of each element", "C₄H₁₀O"],
-            ["General", "An algebraic formula for the whole series", "CₙH₂ₙ₊₁OH for alcohols"],
             [
-              "Structural",
-              "The minimum detail needed to show how the atoms are arranged",
-              "CH₃CH(OH)CH₂CH₃"
+              "Alkane",
+              "C–C and C–H only",
+              "-ane",
+              "propane"
             ],
             [
-              "Displayed",
-              "Every atom and every bond drawn out",
-              "All C–H, C–C, C–O and O–H bonds drawn"
+              "Alkene",
+              "C=C",
+              "-ene",
+              "pent-1-ene"
             ],
             [
-              "Skeletal",
-              "Carbon chain as a zig-zag with hydrogens on carbon left out; functional groups shown",
-              "A zig-zag of four carbons with OH on the second"
+              "Halogenoalkane",
+              "–Cl, –Br, –I",
+              "chloro-, bromo-, iodo-",
+              "1-iodopropane"
+            ],
+            [
+              "Alcohol",
+              "–OH",
+              "-ol (or hydroxy-)",
+              "propan-2-ol"
+            ],
+            [
+              "Aldehyde",
+              "–CHO, at the chain end",
+              "-al",
+              "hexanal"
+            ],
+            [
+              "Ketone",
+              "C=O inside the chain",
+              "-one",
+              "butanone"
+            ],
+            [
+              "Carboxylic acid",
+              "–COOH",
+              "-oic acid",
+              "pentanoic acid"
+            ],
+            [
+              "Ester",
+              "–COO–",
+              "alkyl …-oate",
+              "ethyl methanoate"
+            ],
+            [
+              "Acyl chloride",
+              "–COCl",
+              "-oyl chloride",
+              "ethanoyl chloride"
+            ],
+            [
+              "Amide",
+              "–CONH₂",
+              "-amide",
+              "propanamide"
+            ],
+            [
+              "Amine",
+              "–NH₂",
+              "-amine (or amino-)",
+              "propan-1-amine"
+            ],
+            [
+              "Nitrile",
+              "–C≡N",
+              "-nitrile",
+              "butanenitrile"
+            ],
+            [
+              "Arene",
+              "Benzene ring",
+              "-benzene (or phenyl-)",
+              "methylbenzene"
             ]
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "In a **skeletal formula** each corner and each line end is a carbon atom. Hydrogens on carbon are not drawn.",
-            "Atoms other than carbon and hydrogen are always drawn, as are hydrogens in a functional group such as O–H.",
-            "A **displayed formula** shows the bond between every pair of atoms, including each C–H bond.",
-            "A ring is drawn as a polygon. Cyclohexane is a plain hexagon."
-          ]
+          "type": "subheading",
+          "text": "Chains, branches and rings"
+        },
+        {
+          "type": "paragraph",
+          "text": "A carbon skeleton is **straight-chained**, **branched** or **cyclic** (a ring). These three have six carbons each."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of hexane: a zig-zag line of six carbon atoms.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCCCC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    147.2243186433546,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Straight chain: hexane"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 2-methylpentane: a five-carbon zig-zag with a one-carbon branch on the second carbon.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCC(C)C",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Branched: 2-methylpentane"
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of cyclohexane: a plain hexagon.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "C1CCCCC1",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    34.00000000000001
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.44486372867092,
+                    51.000000000000014
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    34
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.88972745734183,
+                    -7.549516567451066e-15
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670903,
+                    -16.999999999999996
+                  ],
+                  "h": 2,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    0,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Cyclic: cyclohexane"
+          }
         },
         {
           "type": "subheading",
           "text": "Using a general formula"
         },
         {
-          "type": "equation",
-          "label": "General formula of an alkane",
-          "formula": "CₙH₂ₙ₊₂",
-          "arrows": [
-            {
-              "point": "ₙ",
-              "in": "Cₙ",
-              "label": "Number of carbon atoms"
-            }
+          "type": "table",
+          "columns": [
+            "Series",
+            "General formula"
+          ],
+          "rows": [
+            [
+              "Alkanes",
+              "CₙH₂ₙ₊₂"
+            ],
+            [
+              "Alkenes and cycloalkanes",
+              "CₙH₂ₙ"
+            ],
+            [
+              "Alcohols",
+              "CₙH₂ₙ₊₁OH (or CₙH₂ₙ₊₂O)"
+            ],
+            [
+              "Aldehydes and ketones",
+              "CₙH₂ₙO"
+            ],
+            [
+              "Carboxylic acids and esters",
+              "CₙH₂ₙO₂"
+            ]
           ]
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Count the carbons.",
-              "text": "An alkane with 7 carbon atoms has n = 7."
-            },
-            {
-              "lead": "Substitute.",
-              "text": "Hydrogens = 2n + 2 = 2 × 7 + 2 = 16."
-            },
-            {
-              "lead": "Write the formula.",
-              "text": "The molecular formula is C₇H₁₆."
-            }
+            "An alkene with 5 carbon atoms: n = 5",
+            "Hydrogens = 2n = 2 × 5 = 10",
+            "Molecular formula: **C₅H₁₀**"
           ]
         },
         {
@@ -170,117 +616,950 @@
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Empirical formula is the simplest ratio. Molecular formula is the actual number of atoms.",
-            "Structural shows the arrangement, displayed shows every bond, skeletal shows the carbon chain only.",
-            "Put n into a general formula to get the molecular formula of any member."
-          ]
+          "type": "quick-check",
+          "q": "Which compound is the next member after C₃H₇OH in its series?",
+          "options": [
+            "C₄H₉OH",
+            "C₄H₈OH",
+            "C₃H₉OH"
+          ],
+          "answer": 0,
+          "right": "Right. Add one CH₂: C₃H₇OH + CH₂ gives C₄H₉OH.",
+          "wrong": "Not quite. Each successive member has one more CH₂."
         }
       ]
     },
     {
-      "heading": "Naming organic compounds",
+      "heading": "Six ways to write a formula",
+      "stop": {
+        "emoji": "✍️",
+        "word": "Six formulae"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "IUPAC names follow fixed rules, so every compound has one unambiguous name. Learn the stems first, then the order of the rules."
+          "text": "One molecule can be written in six ways, each with a different amount of detail. Here they are for butanoic acid."
         },
         {
           "type": "table",
-          "columns": ["Carbons", "Stem", "Alkane", "Alkyl group"],
+          "columns": [
+            "Formula",
+            "What it shows",
+            "Butanoic acid"
+          ],
           "rows": [
-            ["1", "meth-", "methane", "methyl"],
-            ["2", "eth-", "ethane", "ethyl"],
-            ["3", "prop-", "propane", "propyl"],
-            ["4", "but-", "butane", "butyl"],
-            ["5", "pent-", "pentane", "pentyl"],
-            ["6", "hex-", "hexane", "hexyl"],
-            ["7", "hept-", "heptane", "heptyl"],
-            ["8", "oct-", "octane", "octyl"],
-            ["9", "non-", "nonane", "nonyl"],
-            ["10", "dec-", "decane", "decyl"]
+            [
+              "Empirical",
+              "Simplest whole-number ratio of atoms",
+              "C₂H₄O"
+            ],
+            [
+              "Molecular",
+              "Actual number of atoms of each element",
+              "C₄H₈O₂"
+            ],
+            [
+              "General",
+              "Algebraic formula for the whole series",
+              "CₙH₂ₙO₂"
+            ],
+            [
+              "Structural",
+              "Minimal detail showing the arrangement",
+              "CH₃CH₂CH₂COOH"
+            ],
+            [
+              "Displayed",
+              "Every atom and every bond",
+              "Every C–H, C–C, C=O, C–O and O–H bond drawn"
+            ],
+            [
+              "Skeletal",
+              "Carbon skeleton and functional groups",
+              "Drawn below"
+            ]
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Molecular formula C₄H₈O₂",
+            "Every number divides by 2: 4 ÷ 2 = 2, 8 ÷ 2 = 4, 2 ÷ 2 = 1",
+            "Empirical formula: **C₂H₄O**"
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of butanoic acid: a three-carbon zig-zag ending in a carbon with a double-bonded O and an OH.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CCCC(=O)O",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    2,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "Skeletal formula of butanoic acid"
+          }
+        },
+        {
+          "type": "subheading",
+          "text": "Reading a skeletal formula"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "📍",
+              "lead": "Each corner and each line end",
+              "text": "is a **carbon atom**."
+            },
+            {
+              "emoji": "🙈",
+              "lead": "Hydrogens on carbon are not drawn.",
+              "text": "Each carbon has enough H to make four bonds."
+            },
+            {
+              "emoji": "🔤",
+              "lead": "Every other atom is drawn,",
+              "text": "with any H on it: O, OH, Cl, N, NH₂."
+            },
+            {
+              "emoji": "〰️",
+              "lead": "A double line",
+              "text": "is a double bond, such as C=O or C=C."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A **displayed formula** is the opposite extreme. Draw every atom as its symbol and every bond as a line, including each C–H and the O–H."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Writing CH₃ at the end of a skeletal chain",
+              "right": "A bare line end already means CH₃"
+            },
+            {
+              "wrong": "Leaving out the H of –OH in a skeletal formula",
+              "right": "Hydrogens on atoms other than carbon are always drawn"
+            },
+            {
+              "wrong": "Skipping the O–H bond in a displayed formula",
+              "right": "Displayed means every bond, O–H included"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "In the skeletal formula of butanoic acid, how many hydrogens sit on the carbon at the left end?",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": 2,
+          "right": "Right. A line end is a carbon with one bond drawn, so it carries three H: a CH₃.",
+          "wrong": "Not quite. Carbon makes four bonds. How many are drawn at a line end?"
+        }
+      ]
+    },
+    {
+      "heading": "Naming a compound",
+      "stop": {
+        "emoji": "🏷️",
+        "word": "Build the name"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "IUPAC names follow fixed rules, so each name fits one compound. Learn the stems, then follow the steps."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Carbons",
+            "Stem",
+            "Alkyl group"
+          ],
+          "rows": [
+            [
+              "1",
+              "meth-",
+              "methyl"
+            ],
+            [
+              "2",
+              "eth-",
+              "ethyl"
+            ],
+            [
+              "3",
+              "prop-",
+              "propyl"
+            ],
+            [
+              "4",
+              "but-",
+              "butyl"
+            ],
+            [
+              "5",
+              "pent-",
+              "pentyl"
+            ],
+            [
+              "6",
+              "hex-",
+              "hexyl"
+            ],
+            [
+              "7",
+              "hept-",
+              "heptyl"
+            ],
+            [
+              "8",
+              "oct-",
+              "octyl"
+            ],
+            [
+              "9",
+              "non-",
+              "nonyl"
+            ],
+            [
+              "10",
+              "dec-",
+              "decyl"
+            ]
           ]
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Find the longest carbon chain",
-              "text": "that contains the functional group. This gives the stem."
+              "lead": "Find the longest chain",
+              "text": "that contains the main functional group. Its length gives the **stem**. A ring adds cyclo-."
             },
             {
-              "lead": "Name the functional group",
-              "text": "with a suffix such as -ol, -al, -one, -oic acid or -ene, or a prefix such as chloro- or bromo-."
+              "lead": "Pick the suffix",
+              "text": "from the main functional group. If there are two, the higher one in this order is the suffix: acid, ester, acyl chloride, amide, nitrile, aldehyde, ketone, alcohol, amine.",
+              "why": "The other group becomes a prefix, such as hydroxy- or amino-."
             },
             {
               "lead": "Number the chain",
-              "text": "from the end that gives the functional group the lowest number."
+              "text": "from the end that gives the suffix group the lowest number, then any C=C, then the side groups."
             },
             {
-              "lead": "Name each side group",
-              "text": "as an alkyl group or halogen, with the number of the carbon it is on."
+              "lead": "Add the prefixes",
+              "text": "Side groups and halogens go first, in alphabetical order, with di- or tri- for repeats."
             },
             {
-              "lead": "Assemble the name.",
-              "text": "Side groups go first in alphabetical order. Use di-, tri- or tetra- for repeats, and commas between numbers."
+              "lead": "Punctuate",
+              "text": "Commas between numbers, hyphens between numbers and letters: 2,2-dimethyl-."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "subheading",
+          "text": "Two worked names"
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 2-chloro-3-methylbutane: a four-carbon chain with Cl on carbon 2 and a methyl branch on carbon 3.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC(C)C(C)Cl",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    51
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "Cl",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 0,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "2-chloro-3-methylbutane"
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            "CH₃CH₂CH(CH₃)CH₂OH is **2-methylbutan-1-ol**. The chain has four carbons, the –OH is on carbon 1 and a methyl group is on carbon 2.",
-            "CH₃CHBrCH₃ is **2-bromopropane**. The bromine is on the middle carbon.",
-            "A ring takes the prefix cyclo-, as in cyclohexane (C₆H₁₂).",
-            "Numbers are separated from letters by hyphens, and numbers from each other by commas, as in 2,3-dimethylpentane."
+            "CH₃CH(CH₃)CHClCH₃: the longest chain is 4 carbons, so butane",
+            "From either end the groups sit on carbons 2 and 3",
+            "A tie, so the group first in the alphabet gets the lower number: chloro before methyl",
+            "Name: **2-chloro-3-methylbutane**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 4-methylpentan-2-one: a five-carbon chain with C=O at carbon 2 and a methyl branch on carbon 4.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC(=O)CC(C)C",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    88.33459118601273,
+                    -34.00000000000001
+                  ],
+                  "h": 0,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670903,
+                    -34
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 2,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    4,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "4-methylpentan-2-one"
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            "Learn the stems meth- to dec-.",
-            "The longest chain with the functional group gives the stem, and the numbering gives the functional group the lowest number.",
-            "Side groups are listed alphabetically before the stem."
+            "CH₃COCH₂CH(CH₃)₂: 5 carbons with C=O inside the chain, so pentan-…-one",
+            "Number from the left so the C=O is on carbon 2, not 4",
+            "The methyl branch is then on carbon 4",
+            "Name: **4-methylpentan-2-one**"
           ]
+        },
+        {
+          "type": "subheading",
+          "text": "Special cases"
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "🔚",
+              "lead": "Aldehydes and acids",
+              "text": "always have the functional carbon as carbon 1, so it gets no number: butanal, pentanoic acid."
+            },
+            {
+              "emoji": "🧷",
+              "lead": "Nitriles",
+              "text": "count the carbon of –C≡N in the chain: CH₃CH₂CH₂CN is **butanenitrile**."
+            },
+            {
+              "emoji": "🤝",
+              "lead": "Esters",
+              "text": "name the alkyl group on the O first, then the acid part: CH₃CH₂COOCH₃ is **methyl propanoate**."
+            },
+            {
+              "emoji": "🔗",
+              "lead": "Two groups",
+              "text": "keep the higher one as the suffix: CH₃CH(OH)CH₂COOH is **3-hydroxybutanoic acid**."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes ignore a missing hyphen or comma. A misspelt group, such as \"methly\", has been refused."
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "2-ethylbutane",
+              "right": "The longest chain runs through the ethyl: 3-methylpentane"
+            },
+            {
+              "wrong": "propyl methanoate for CH₃CH₂COOCH₃",
+              "right": "The alkyl on the O comes first: methyl propanoate"
+            },
+            {
+              "wrong": "propanenitrile for CH₃CH₂CH₂CN",
+              "right": "Count the CN carbon: butanenitrile"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What is the name of CH₃CH₂CH₂CHO?",
+          "options": [
+            "Butanal",
+            "Butan-1-al",
+            "Propanal"
+          ],
+          "answer": 0,
+          "right": "Right. Four carbons with the aldehyde carbon as carbon 1, which needs no number.",
+          "wrong": "Not quite. Count every carbon, including the one in –CHO."
+        }
+      ]
+    },
+    {
+      "heading": "From a name to a structure",
+      "stop": {
+        "emoji": "🔁",
+        "word": "Name to structure"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "You must also go the other way: read a name and draw the molecule. Work from the end of the name back to the start."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Read the stem",
+              "text": "and draw that many carbons in a chain (or a ring for cyclo-)."
+            },
+            {
+              "lead": "Number the chain",
+              "text": "from one end."
+            },
+            {
+              "lead": "Place the suffix group",
+              "text": "on the carbon its number gives."
+            },
+            {
+              "lead": "Add the prefixes",
+              "text": "each on its numbered carbon."
+            },
+            {
+              "lead": "Fill in hydrogens",
+              "text": "so every carbon has four bonds (structural and displayed formulae only)."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "alt": "Skeletal formula of 3-methylpentan-2-ol: a five-carbon chain with OH on carbon 2 and a methyl branch on carbon 3.",
+            "brief": {
+              "kind": "skeletal-formula",
+              "smiles": "CC(O)C(C)CC",
+              "atoms": [
+                {
+                  "symbol": "C",
+                  "at": [
+                    117.77945491468367,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    88.33459118601274,
+                    0
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "O",
+                  "at": [
+                    88.33459118601273,
+                    -34.00000000000001
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    17
+                  ],
+                  "h": 1,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    58.889727457341834,
+                    51
+                  ],
+                  "h": 3,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    29.444863728670917,
+                    0
+                  ],
+                  "h": 2,
+                  "charge": 0
+                },
+                {
+                  "symbol": "C",
+                  "at": [
+                    0,
+                    17
+                  ],
+                  "h": 3,
+                  "charge": 0
+                }
+              ],
+              "bonds": [
+                {
+                  "atoms": [
+                    0,
+                    1
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    2
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    1,
+                    3
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    4
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    3,
+                    5
+                  ],
+                  "order": 1,
+                  "wedge": null
+                },
+                {
+                  "atoms": [
+                    5,
+                    6
+                  ],
+                  "order": 1,
+                  "wedge": null
+                }
+              ],
+              "rings": []
+            },
+            "title": "3-methylpentan-2-ol"
+          }
+        },
+        {
+          "type": "worked",
+          "items": [
+            "3-methylpentan-2-ol: pentan- means 5 carbons, C1–C2–C3–C4–C5",
+            "-2-ol: OH on carbon 2",
+            "3-methyl: a CH₃ branch on carbon 3",
+            "Structural formula: **CH₃CH(OH)CH(CH₃)CH₂CH₃**",
+            "Check: molecular formula C₆H₁₄O fits alcohols, CₙH₂ₙ₊₁OH with n = 6"
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "How many carbon atoms are in one molecule of 2,3-dimethylhexane?",
+          "options": [
+            "6",
+            "8",
+            "5"
+          ],
+          "answer": 1,
+          "right": "Right. Six in the hexane chain plus two methyl groups.",
+          "wrong": "Not quite. Count the chain and the branches."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Give the molecular formula of the alkane with 12 carbon atoms.",
-      "a": "C₁₂H₂₆, from CₙH₂ₙ₊₂ with n = 12.",
-      "marks": 1
+      "q": "Alkenes have the general formula CₙH₂ₙ. Give the molecular formula and the relative molecular mass, Mᵣ, of the alkene with six carbon atoms. (Aᵣ: C = 12.0, H = 1.0)",
+      "a": "C₆H₁₂. Mᵣ = 6 × 12.0 + 12 × 1.0 = 84.0",
+      "marks": 2,
+      "points": [
+        "**C₆H₁₂**",
+        "Mᵣ = 6 × 12.0 + 12 × 1.0 = **84.0**"
+      ]
     },
     {
-      "q": "Name CH₃CH(CH₃)CH₂CH₂OH, and state what its skeletal formula would show.",
-      "a": "3-methylbutan-1-ol. The skeletal formula is a zig-zag of four carbons with OH at one end and a methyl branch on the third carbon, with no hydrogens on carbon drawn.",
-      "marks": 3
+      "q": "Give the IUPAC name of CH₃CH(CH₃)CH₂CH₂Cl.",
+      "a": "1-chloro-3-methylbutane",
+      "marks": 1,
+      "points": [
+        "**1-chloro-3-methylbutane**"
+      ]
     },
     {
-      "q": "Explain what is meant by a homologous series, and why its members have similar chemical properties.",
-      "a": "A family of compounds with the same functional group, where each member differs from the next by CH₂. They have similar chemical properties because the functional group is responsible for the reactions.",
-      "marks": 3
+      "q": "Give the structural formula of 2-methylpropan-2-ol.",
+      "a": "(CH₃)₃COH, or CH₃C(OH)(CH₃)CH₃",
+      "marks": 1,
+      "points": [
+        "**(CH₃)₃COH**: OH and a methyl on the middle carbon of propane"
+      ]
+    },
+    {
+      "q": "Hexane has the molecular formula C₆H₁₄. Give its empirical formula and explain why the two formulae differ.",
+      "a": "C₃H₇. The molecular formula gives the actual number of atoms; the empirical formula gives the simplest whole-number ratio, so both numbers are halved.",
+      "marks": 2,
+      "points": [
+        "Empirical formula **C₃H₇**",
+        "Molecular = **actual** number of atoms; empirical = **simplest whole-number ratio**"
+      ]
+    },
+    {
+      "q": "Ethanol and propan-1-ol react in the same way with sodium, but propan-1-ol has the higher boiling point. Explain both facts.",
+      "a": "Both have the –OH functional group, which decides their reactions. Propan-1-ol has a longer chain, so stronger London forces between molecules and a higher boiling point.",
+      "marks": 2,
+      "points": [
+        "Same **functional group** (–OH), so the same reactions",
+        "Longer chain: stronger **London forces**, higher boiling point"
+      ]
     }
   ],
   "boards": {
     "ocr_alevel": {
-      "spec_codes": ["OCR 4.1.1a", "OCR 4.1.1b", "OCR 4.1.1c", "OCR 4.1.1d"],
+      "spec_codes": [
+        "OCR 4.1.1a",
+        "OCR 4.1.1b",
+        "OCR 4.1.1c",
+        "OCR 4.1.1d"
+      ],
+      "worked_example": {
+        "exemplar_id": "7eed1877-6f0c-4bb6-af77-5da2d08e3d6c",
+        "source": "OCR nov 2020, Paper 2, Q19(a)(i)",
+        "question": "Compound F is a member of a homologous series.\n\n**Explain the term homologous series.**",
+        "marks": 2,
+        "think": [
+          "What do all members share? The same functional group, so the same reactions.",
+          "How do neighbours differ? By one CH₂, from each member to the next."
+        ],
+        "answer_points": [
+          "Series of compounds with the **same functional group** (or same chemical reactions)",
+          "Each **successive** member differs by **CH₂**"
+        ],
+        "tip": "Say each successive member differs by CH₂: \"differs by CH₂\" alone is not enough, and \"same molecular formula\" is wrong."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Chains, rings and saturation",
+          "stop": {
+            "emoji": "💍",
+            "word": "Rings and bonds"
+          },
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Hydrocarbons and their rings and chains are described with extra terms, and the saturated or unsaturated nature of a molecule matters."
+              "text": "Your course uses five more words to describe a hydrocarbon's skeleton and bonds, and set symbols for two rings."
             },
             {
               "type": "definitions",
               "items": [
                 {
                   "term": "Aliphatic",
-                  "meaning": "A compound of carbon and hydrogen joined in straight chains, branched chains or non-aromatic rings."
+                  "meaning": "Carbon and hydrogen joined in straight chains, branched chains or non-aromatic rings."
                 },
                 {
                   "term": "Alicyclic",
@@ -288,54 +1567,246 @@
                 },
                 {
                   "term": "Aromatic",
-                  "meaning": "A compound that contains a benzene ring."
+                  "meaning": "Contains a benzene ring."
                 },
                 {
                   "term": "Saturated",
-                  "meaning": "Having single carbon–carbon bonds only."
+                  "meaning": "Single carbon–carbon bonds only."
                 },
                 {
                   "term": "Unsaturated",
-                  "meaning": "Having multiple carbon–carbon bonds, including C=C, C≡C and aromatic rings."
+                  "meaning": "Contains multiple carbon–carbon bonds: C=C, C≡C or an aromatic ring."
                 }
               ]
             },
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Cyclohexane is drawn as a plain hexagon. Benzene is a hexagon with a circle inside, or with alternating double bonds, as here."
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "figure",
+                "alt": "Skeletal formula of benzene: a hexagon with alternating double bonds.",
+                "brief": {
+                  "kind": "skeletal-formula",
+                  "smiles": "c1ccccc1",
+                  "atoms": [
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        0
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        0,
+                        34.00000000000001
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.44486372867092,
+                        51.000000000000014
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.889727457341834,
+                        34
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        58.88972745734183,
+                        -7.549516567451066e-15
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    },
+                    {
+                      "symbol": "C",
+                      "at": [
+                        29.444863728670903,
+                        -16.999999999999996
+                      ],
+                      "h": 1,
+                      "charge": 0
+                    }
+                  ],
+                  "bonds": [
+                    {
+                      "atoms": [
+                        0,
+                        1
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        1,
+                        2
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        2,
+                        3
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        3,
+                        4
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        4,
+                        5
+                      ],
+                      "order": 2,
+                      "wedge": null
+                    },
+                    {
+                      "atoms": [
+                        0,
+                        5
+                      ],
+                      "order": 1,
+                      "wedge": null
+                    }
+                  ],
+                  "rings": [
+                    [
+                      0,
+                      1,
+                      2,
+                      3,
+                      4,
+                      5
+                    ]
+                  ]
+                },
+                "title": "Benzene"
+              }
+            },
+            {
+              "type": "rows",
               "items": [
-                "Benzene is drawn as a hexagon with an inner circle, or as a hexagon with alternating double bonds.",
-                "In a structural formula the carboxyl group is written COOH and the ester group COO.",
-                "R represents an alkyl group, or any other part of a molecule that does not take part in the reaction."
+                {
+                  "emoji": "🔤",
+                  "lead": "R",
+                  "text": "stands for an alkyl group, or any part of a molecule that takes no part in the reaction."
+                },
+                {
+                  "emoji": "✏️",
+                  "lead": "In structural formulae",
+                  "text": "write the carboxyl group as COOH and the ester group as COO."
+                }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "sort",
+                "alt": "Sort hydrocarbons into saturated and unsaturated.",
+                "prompt": "Saturated or unsaturated?",
+                "groups": [
+                  "Saturated",
+                  "Unsaturated"
+                ],
+                "items": [
+                  {
+                    "text": "Octane",
+                    "group": 0
+                  },
+                  {
+                    "text": "Cyclopentane",
+                    "group": 0
+                  },
+                  {
+                    "text": "2,2-dimethylbutane",
+                    "group": 0
+                  },
+                  {
+                    "text": "Pent-2-ene",
+                    "group": 1
+                  },
+                  {
+                    "text": "Ethyne, HC≡CH",
+                    "group": 1
+                  },
+                  {
+                    "text": "Methylbenzene",
+                    "group": 1
+                  }
+                ]
+              }
+            },
+            {
+              "type": "quick-check",
+              "q": "Methylcyclohexane is a ring of six carbons with a methyl group. Which term fits it?",
+              "options": [
+                "Alicyclic",
+                "Aromatic",
+                "Unsaturated"
+              ],
+              "answer": 0,
+              "right": "Right. It is a non-aromatic ring with a side chain, and all its C–C bonds are single.",
+              "wrong": "Not quite. Does it contain a benzene ring, or any C=C?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 6A.1", "EDEX 6A.2", "EDEX 6A.3", "EDEX 6A.4"]
+      "spec_codes": [
+        "EDEX 6A.1",
+        "EDEX 6A.2",
+        "EDEX 6A.3",
+        "EDEX 6A.4"
+      ]
     },
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.3.1.1"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "You must be able to go in both directions between a name and a structure."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Draw structural, displayed and skeletal formulae for a given compound.",
-                "Name a compound from its structure, for chains and rings of up to six carbon atoms.",
-                "Draw the structure of a compound from its name, with the same limit of six carbon atoms in a chain or ring."
-              ]
-            }
-          ]
-        }
-      ]
+      "spec_codes": [
+        "AQA 3.3.1.1"
+      ],
+      "worked_example": {
+        "exemplar_id": "61b51309-90c2-482a-92df-5a901116792d",
+        "source": "AQA jun 2018, Paper 2, Q02.1",
+        "question": "Halogenoalkanes are useful compounds in synthesis. A reaction pathway starts from CH₂(OH)CH(CH₃)CH₂Br, which reacts with NaOH in its first step.\n\n**Give the IUPAC name for CH₂(OH)CH(CH₃)CH₂Br.**",
+        "marks": 1,
+        "think": [
+          "The longest chain is three carbons, so propane, with a methyl branch in the middle.",
+          "–OH is the suffix, -ol, and gets the lowest number: carbon 1.",
+          "Then Br is on carbon 3 and methyl on carbon 2. Prefixes go alphabetically: bromo before methyl."
+        ],
+        "answer_points": [
+          "**3-bromo-2-methylpropan-1-ol**"
+        ],
+        "tip": "The 3 and the 1 are essential. The 2 may be left out, but any other number is wrong."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
@@ -348,32 +1819,27 @@
         "CAIE 29.1.2",
         "CAIE 29.1.3"
       ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "The nomenclature you need is limited, and the way a molecule is built is described with set words."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Name simple aliphatic compounds with up to six carbon atoms.",
-                "Esters and amides may have six carbons on each side of the –COO– or amide link, but their chains are straight only. Nitriles are also straight chains only.",
-                "Rings with a single ring of up to six carbon atoms can be named.",
-                "Describe a molecule as straight-chained, branched or cyclic."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "069ff0ae-6a8d-4964-9a67-b53734c850ee",
+        "source": "CAMBRIDGE nov 2023, Paper 22, Q4(a)(ii)",
+        "question": "Lactic acid, CH₃CH(OH)COOH, and pyruvic acid, CH₃COCOOH, both contain two functional groups.\n\n**Give the systematic name of lactic acid.**",
+        "marks": 1,
+        "think": [
+          "Three carbons including the –COOH carbon: propanoic acid.",
+          "The acid outranks the alcohol, so –OH becomes the prefix hydroxy-.",
+          "The acid carbon is carbon 1, so the OH is on carbon 2."
+        ],
+        "answer_points": [
+          "**2-hydroxypropanoic acid**"
+        ],
+        "tip": "The acid group's carbon is always carbon 1, so it never needs a number in the name."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "f3e3a423-5f8a-44b7-a716-af3c73ccd7d5",
       "328fd04f-6392-4054-9d45-e70603bf29b7",
@@ -393,8 +1859,12 @@
       "523108fb-aba3-4ee3-8d38-848a8f81b308",
       "02199a9a-fcd6-4d26-b3fc-c7121f54e30b"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "7eed1877-6f0c-4bb6-af77-5da2d08e3d6c",
+      "61b51309-90c2-482a-92df-5a901116792d",
+      "069ff0ae-6a8d-4964-9a67-b53734c850ee"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-30"
   }
 }

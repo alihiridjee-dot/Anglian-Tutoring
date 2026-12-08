@@ -3,117 +3,184 @@
   "concept_id": "aphys-037",
   "subject": "physics",
   "title": "Diffraction and diffraction gratings",
-  "key_idea": "Waves spread out through gaps and round obstacles, most when the gap is about one wavelength. A diffraction grating with slit spacing d gives sharp maxima at angles where d sin θ = nλ.",
+  "key_idea": "Waves spread out through a gap or round an edge, most when the gap is about one wavelength. A grating's many slits give sharp maxima where d sin θ = nλ, so measuring an angle gives the wavelength.",
   "sections": [
     {
-      "heading": "Diffraction at a gap",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Waves spread out when they pass through a gap or round the edge of an obstacle. This is diffraction, and all waves do it."
+          "text": "You can hear someone talking round a corner, but you cannot see them. Both sound and light spread out through the doorway. Sound spreads far more, because its wavelength is close to the doorway's width."
+        },
+        {
+          "type": "paragraph",
+          "text": "This spreading is **diffraction**. A diffraction grating uses it to split light into its colours and measure wavelengths very precisely."
+        },
+        {
+          "type": "subheading",
+          "text": "Key words"
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Diffraction",
-              "meaning": "The spreading of a wave as it passes through a gap or round an obstacle."
+              "meaning": "The spreading of a wave as it passes through a gap or round an edge, into the region behind it."
             },
             {
-              "term": "Huygens' construction",
-              "meaning": "Every point on a wavefront acts as a source of secondary wavelets. The new wavefront is the line that touches the wavelets."
+              "term": "Diffraction grating",
+              "meaning": "A slide with many parallel, equally spaced slits, often hundreds per millimetre."
+            },
+            {
+              "term": "Order, n",
+              "meaning": "The number of a maximum, counting out from the straight-through one, n = 0."
             }
           ]
         },
         {
-          "type": "list",
-          "items": [
-            "The effect is greatest when the gap is about the same size as the wavelength.",
-            "A gap much wider than λ gives little spreading: the wave goes through almost straight, with a shadow at the sides.",
-            "A narrower gap, or a longer wavelength, gives more spreading.",
-            "The wavelength and frequency do not change. Only the direction does."
-          ]
-        },
-        {
-          "type": "steps",
-          "items": [
-            {
-              "lead": "Wavefront",
-              "text": "A plane wavefront reaches a gap."
-            },
-            {
-              "lead": "Wavelets",
-              "text": "Each point in the gap sends out secondary wavelets in all forward directions."
-            },
-            {
-              "lead": "New wavefront",
-              "text": "The wavelets overlap. Near the edges there is no wavelet to join the line, so the new wavefront curves and spreads into the shadow."
-            },
-            {
-              "lead": "Obstacle",
-              "text": "Behind an obstacle, wavelets from points beside its edge spread into the shadow region, so the wave bends round it."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Ripple tanks show this: water waves of fixed wavelength pass through a gap whose width is varied."
-        },
-        {
-          "type": "key-points",
-          "items": [
-            "Diffraction is greatest when the gap is comparable to λ.",
-            "Huygens' construction treats each point on a wavefront as a source of wavelets."
-          ]
+          "type": "quick-check",
+          "q": "A doorway is about 1 m wide. Why does sound spread round it much more than light?",
+          "options": [
+            "Sound is faster than light",
+            "Sound's wavelength is close to 1 m; light's is far smaller",
+            "Light cannot diffract"
+          ],
+          "answer": 1,
+          "right": "Right. Spreading is greatest when the gap is about one wavelength. Light's wavelength is under a millionth of a metre.",
+          "wrong": "Not quite. Compare each wave's wavelength with the gap."
         }
       ]
     },
     {
-      "heading": "Single slits",
+      "heading": "Gaps and edges",
+      "stop": {
+        "emoji": "🚪",
+        "word": "How much it spreads"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Light through a single narrow slit forms a pattern on a screen. It has a wide, bright central maximum with fainter maxima either side."
+          "text": "This stop shows what decides how far a wave spreads after a gap."
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "The central maximum is wider and much brighter than the others.",
-            "A narrower slit gives a wider central maximum.",
-            "A longer wavelength gives a wider central maximum.",
-            "With white light the central maximum is white, and the fringes at the sides are coloured, with red furthest out."
+            {
+              "emoji": "🎯",
+              "lead": "Gap about one wavelength:",
+              "text": "the wave spreads out widely, almost in semicircles."
+            },
+            {
+              "emoji": "🚧",
+              "lead": "Gap much wider than λ:",
+              "text": "it goes through nearly straight, with only the edges curving, and a shadow either side."
+            },
+            {
+              "emoji": "🪨",
+              "lead": "An obstacle or edge:",
+              "text": "the wave bends into the shadow behind it, more for longer wavelengths."
+            },
+            {
+              "emoji": "🔁",
+              "lead": "Unchanged:",
+              "text": "the wavelength, frequency and speed stay the same. Only the direction spreads."
+            }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Narrower slit or longer wavelength means a wider central maximum.",
-            "White light gives a white centre with coloured edges."
-          ]
+          "type": "paragraph",
+          "text": "A ripple tank shows this. Send straight ripples of one wavelength at a gap, then make the gap narrower and watch the ripples beyond spread more."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "sort",
+            "alt": "Sort changes into those that make a wave spread more after a gap and those that make it spread less.",
+            "prompt": "A wave passes through a gap. Does each change make it spread more or less?",
+            "groups": [
+              "Spreads more",
+              "Spreads less"
+            ],
+            "items": [
+              {
+                "text": "Narrow the gap towards λ",
+                "group": 0
+              },
+              {
+                "text": "Use a longer wavelength",
+                "group": 0
+              },
+              {
+                "text": "Use lower-frequency sound",
+                "group": 0
+              },
+              {
+                "text": "Widen the gap far beyond λ",
+                "group": 1
+              },
+              {
+                "text": "Use a shorter wavelength",
+                "group": 1
+              },
+              {
+                "text": "Use higher-frequency sound",
+                "group": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "tip",
+          "text": "To define diffraction, say what the wave passes (a gap or an edge) and that it **spreads out**. One mark scheme gives a mark for each part."
+        },
+        {
+          "type": "quick-check",
+          "q": "Ripples pass through a gap and diffract. What happens to their wavelength?",
+          "options": [
+            "It gets longer",
+            "It stays the same",
+            "It gets shorter"
+          ],
+          "answer": 1,
+          "right": "Right. Diffraction changes only the direction the wave travels, not its speed, frequency or wavelength.",
+          "wrong": "Not quite. The water beyond the gap is the same, and so is the source."
         }
       ]
     },
     {
       "heading": "The diffraction grating",
+      "stop": {
+        "emoji": "🌈",
+        "word": "Many slits, sharp lines"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A diffraction grating has many equally spaced slits. It gives sharp, bright maxima at precise angles."
+          "text": "This stop explains why a grating gives bright, sharp maxima at fixed angles, and how to find them."
         },
         {
           "type": "steps",
           "items": [
             {
               "lead": "Spacing",
-              "text": "Neighbouring slits are a distance d apart, where d = 1 / (lines per metre)."
+              "text": "Neighbouring slits are a distance d apart: d = 1 ÷ (lines per metre)."
             },
             {
               "lead": "Path difference",
-              "text": "At angle θ, light from adjacent slits differs in path by d sin θ."
+              "text": "Light leaving two neighbouring slits at angle θ differs in path by d sin θ."
             },
             {
               "lead": "Maximum",
-              "text": "The waves from all slits add in phase when this path difference is a whole number of wavelengths, nλ."
+              "text": "When d sin θ is a whole number of wavelengths, nλ, light from every slit arrives in phase and adds."
+            },
+            {
+              "lead": "Elsewhere",
+              "text": "At other angles, the waves from hundreds of slits cancel almost completely.",
+              "why": "That is why the maxima are so sharp and bright."
             }
           ]
         },
@@ -128,12 +195,12 @@
             },
             {
               "point": "θ",
-              "label": "Angle from straight-through to maximum"
+              "label": "Angle from straight through"
             },
             {
               "point": "n",
               "in": "nλ",
-              "label": "Order of the maximum"
+              "label": "Order: 0, 1, 2 …"
             },
             {
               "point": "λ",
@@ -142,20 +209,65 @@
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "The n = 0 maximum is straight on. Orders n = 1, 2, ... lie symmetrically on both sides.",
-            "The highest order seen is the largest whole number n with nλ < d, because sin θ cannot exceed 1.",
-            "A grating with more lines per millimetre has a smaller d, so the maxima are further apart.",
-            "Longer wavelengths are diffracted through larger angles, so white light is split into a spectrum of each order."
+            "Light of **589 nm** falls normally on a grating with **250 lines per mm**. Find the first-order angle and how many maxima there are.",
+            "d = 1 ÷ (250 × 10³) = 4.0 × 10⁻⁶ m",
+            "sin θ = λ ÷ d = 589 × 10⁻⁹ ÷ (4.0 × 10⁻⁶) = 0.14725, so θ = **8.47°**",
+            "Highest order: sin θ cannot pass 1, so n ≤ d ÷ λ = 4.0 × 10⁻⁶ ÷ (589 × 10⁻⁹) = 6.79. Round down: n = 6",
+            "Maxima: 6 each side plus the centre: 2 × 6 + 1 = **13**"
           ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "slider",
+            "alt": "Change the lines per mm of a grating and the wavelength of the light. See the slit spacing, sin θ for the first order, and d ÷ λ, whose whole-number part is the highest order seen.",
+            "inputs": [
+              {
+                "id": "N",
+                "label": "Lines per mm",
+                "min": 100,
+                "max": 800,
+                "step": 50,
+                "value": 300
+              },
+              {
+                "id": "lam",
+                "label": "Wavelength",
+                "unit": "nm",
+                "min": 400,
+                "max": 700,
+                "step": 10,
+                "value": 550
+              }
+            ],
+            "outputs": [
+              {
+                "label": "Slit spacing d",
+                "unit": "μm",
+                "formula": "1000 / N",
+                "decimals": 2
+              },
+              {
+                "label": "sin θ, first order",
+                "formula": "lam * N / 1000000",
+                "decimals": 3
+              },
+              {
+                "label": "d ÷ λ",
+                "formula": "1000000 / (lam * N)",
+                "decimals": 2
+              }
+            ]
+          }
         },
         {
           "type": "diagram",
           "diagram": {
             "kind": "practice",
             "alt": "Find sin of the angle to a grating maximum.",
-            "question": "A grating has {N} lines per mm. Light of wavelength {lam} nm falls normally on it. Calculate sin θ for the order n = {n} maximum.",
+            "question": "A grating has {N} lines per mm. Light of wavelength {lam} nm falls normally on it. Calculate sin θ for the order {n} maximum.",
             "variables": [
               {
                 "id": "N",
@@ -180,95 +292,477 @@
               "formula": "n * lam * N * 0.000001",
               "decimals": 3
             },
-            "working": ["d = 1 / ({N} × 10³) m", "sin θ = nλ / d", "sin θ = {answer}"]
+            "working": [
+              "d = 1 ÷ ({N} × 10³) m",
+              "sin θ = nλ ÷ d = {n} × {lam} × 10⁻⁹ × {N} × 10³",
+              "sin θ = {answer}"
+            ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Gratings give sharper and brighter maxima than a double slit, so wavelengths can be measured more precisely.",
-            "Gratings split light into spectra for finding which elements are in a star or a lamp, and for measuring wavelengths."
+            {
+              "emoji": "🔬",
+              "lead": "More lines per mm:",
+              "text": "smaller d, so the maxima are further apart and fewer orders fit."
+            },
+            {
+              "emoji": "🌈",
+              "lead": "White light:",
+              "text": "the centre is white. Each order is a spectrum, violet nearest the centre and red furthest out. Higher orders are dimmer, and they can overlap."
+            },
+            {
+              "emoji": "⭐",
+              "lead": "Uses:",
+              "text": "splitting light from stars and lamps to find which elements are present, and measuring wavelengths. Its maxima are sharper and brighter than a double slit's, so angles can be measured more precisely."
+            }
           ]
         },
         {
-          "type": "key-points",
+          "type": "mistakes",
           "items": [
-            "d sin θ = nλ, with d = 1 / lines per metre.",
-            "A grating gives sharp maxima that are good for measuring wavelength."
+            {
+              "wrong": "Using lines per mm as d",
+              "right": "d = 1 ÷ lines per metre: 250 per mm is 2.5 × 10⁵ per m"
+            },
+            {
+              "wrong": "Using the angle between the two first-order maxima as θ",
+              "right": "θ is measured from the straight-through direction: halve that angle"
+            },
+            {
+              "wrong": "Rounding d ÷ λ up for the highest order",
+              "right": "Always round down: sin θ cannot be more than 1"
+            },
+            {
+              "wrong": "Using λ = ax ÷ D for a grating",
+              "right": "The angles are big, so use d sin θ = nλ"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "A grating has 800 lines per mm. What is the slit spacing d?",
+          "options": [
+            "800 m",
+            "1.25 × 10⁻³ m",
+            "1.25 × 10⁻⁶ m"
+          ],
+          "answer": 2,
+          "right": "Right. 800 per mm is 8.0 × 10⁵ per m, and 1 ÷ (8.0 × 10⁵) = 1.25 × 10⁻⁶ m.",
+          "wrong": "Not quite. Change to lines per metre first, then take 1 over it."
+        }
+      ]
+    },
+    {
+      "heading": "Measuring a wavelength",
+      "stop": {
+        "emoji": "📏",
+        "word": "Laser, grating, screen"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop gives the method for finding the wavelength of laser light with a grating and a ruler."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "lead": "Set up",
+              "text": "Shine the laser normally onto the grating, with a white screen beyond it."
+            },
+            {
+              "lead": "Measure D",
+              "text": "Measure the distance D from the grating to the screen with a tape measure."
+            },
+            {
+              "lead": "Measure x",
+              "text": "Measure x, from the central maximum to the nth-order maximum.",
+              "why": "Measure from the nth maximum on one side to the other and halve it: a bigger length has a smaller percentage uncertainty."
+            },
+            {
+              "lead": "Angle",
+              "text": "tan θ = x ÷ D. Do not use the small-angle shortcut: these angles are large."
+            },
+            {
+              "lead": "Wavelength",
+              "text": "λ = d sin θ ÷ n."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A grating with **350 lines per mm**. On a screen **1.50 m** away, the first-order spot is **0.341 m** from the centre. Find λ.",
+            "d = 1 ÷ (350 × 10³) = 2.857 × 10⁻⁶ m",
+            "tan θ = 0.341 ÷ 1.50 = 0.2273, so θ = 12.81°",
+            "λ = d sin θ = 2.857 × 10⁻⁶ × sin 12.81° = **6.33 × 10⁻⁷ m**, or 633 nm"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "👁️",
+              "lead": "Safety:",
+              "text": "never look into the beam or a reflection of it. Use a low-power laser and keep it below eye level."
+            },
+            {
+              "emoji": "📐",
+              "lead": "Accuracy:",
+              "text": "use a large D, and use higher orders, so each length and angle is bigger compared with its uncertainty."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why measure from the first-order spot on the left to the one on the right, then halve it?",
+          "options": [
+            "It makes the spots brighter",
+            "A longer length has a smaller percentage uncertainty",
+            "It changes the angle"
+          ],
+          "answer": 1,
+          "right": "Right. The ruler's uncertainty is the same, so doubling the length halves its percentage uncertainty.",
+          "wrong": "Not quite. Think about the ruler's uncertainty compared with the length measured."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "State what happens to the central maximum of a single-slit diffraction pattern when the slit is made narrower.",
-      "a": "The central maximum becomes wider (and less bright).",
-      "marks": 1
+      "q": "Water waves of wavelength 2.0 cm meet two gaps, one 2.0 cm wide and one 20 cm wide. Which gap gives more diffraction? Explain.",
+      "a": "The 2.0 cm gap, because diffraction is greatest when the gap is about the same size as the wavelength.",
+      "marks": 2,
+      "points": [
+        "The **2.0 cm** gap.",
+        "Diffraction is greatest when the gap is about **equal to the wavelength**."
+      ]
     },
     {
-      "q": "A grating has 300 lines per mm. Light of wavelength 600 nm is incident normally. Calculate the angle of the first-order maximum.",
-      "a": "d = 1 / 300 000 = 3.33 × 10⁻⁶ m. sin θ = λ / d = 600 × 10⁻⁹ / 3.33 × 10⁻⁶ = 0.18, so θ = 10.4°.",
-      "marks": 3
+      "q": "Light of wavelength 470 nm falls normally on a grating with 450 lines per mm. Calculate the angle of the first-order maximum.",
+      "a": "d = 1 ÷ (450 × 10³) = 2.22 × 10⁻⁶ m. sin θ = 470 × 10⁻⁹ ÷ (2.22 × 10⁻⁶) = 0.2115, so θ = 12.2°.",
+      "marks": 3,
+      "points": [
+        "d = 1 ÷ (450 × 10³) = 2.22 × 10⁻⁶ m",
+        "sin θ = λ ÷ d = 0.2115",
+        "θ = **12.2°**"
+      ]
     },
     {
-      "q": "Explain why a diffraction grating is better than a double slit for measuring a wavelength.",
-      "a": "The maxima are much sharper and brighter, so their angles can be measured more precisely.",
-      "marks": 2
+      "q": "Explain why a diffraction grating gives a more precise value of a wavelength than a double slit.",
+      "a": "Its maxima are much sharper and brighter, and further apart, so their angles can be measured with a smaller percentage uncertainty.",
+      "marks": 2,
+      "points": [
+        "The maxima are **sharper and brighter** (and more widely spaced).",
+        "So the angle can be measured more **precisely**."
+      ]
+    },
+    {
+      "q": "Light of wavelength 450 nm falls normally on a grating with 380 lines per mm. How many maxima are produced in total?",
+      "a": "d = 2.63 × 10⁻⁶ m. d ÷ λ = 5.85, so the highest order is 5. Total = 2 × 5 + 1 = 11.",
+      "marks": 3,
+      "points": [
+        "d = 1 ÷ (380 × 10³) = 2.63 × 10⁻⁶ m",
+        "n ≤ d ÷ λ = 5.85, so the highest order is **5**",
+        "Total = 2 × 5 + 1 = **11**"
+      ]
+    },
+    {
+      "q": "The third-order maximum for light of wavelength 620 nm is at 40.0° from the straight-through direction. Calculate the number of lines per mm on the grating.",
+      "a": "d = 3 × 620 × 10⁻⁹ ÷ sin 40.0° = 2.89 × 10⁻⁶ m. Lines per mm = 1 ÷ d ÷ 1000 = 346.",
+      "marks": 3,
+      "points": [
+        "d = nλ ÷ sin θ = 3 × 620 × 10⁻⁹ ÷ sin 40.0°",
+        "d = 2.89 × 10⁻⁶ m",
+        "About **346 lines per mm**"
+      ]
+    },
+    {
+      "q": "A grating gives a first-order maximum at 12.0° for light of wavelength 500 nm. Calculate the angle of the second-order maximum.",
+      "a": "sin θ₂ = 2 × sin 12.0° = 0.4158, so θ₂ = 24.6°. It is not simply double the angle.",
+      "marks": 2,
+      "points": [
+        "sin θ ∝ n, so sin θ₂ = 2 × sin 12.0° = 0.4158",
+        "θ₂ = **24.6°**"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.3.2.2"],
+      "spec_codes": [
+        "AQA 3.3.2.2"
+      ],
+      "worked_example": {
+        "exemplar_id": "770bb32a-a590-4e98-8f94-d8ae7d13e2bf",
+        "source": "AQA jun 2024, Paper 1, Q03.5",
+        "question": "Light passes at normal incidence through a diffraction grating. The number of lines per metre for the grating is G. The light's spectrum contains two lines, X and Y, close together.\n\nA scientist wants to obtain an accurate value for the difference in wavelength between line X and line Y. She has two options:\n\n• option 1: to analyse the second-order spectrum from the original grating\n• option 2: to analyse the first-order spectrum from a grating with 2G lines per metre.\n\n**Discuss which option she should choose.**",
+        "marks": 3,
+        "think": [
+          "Write the grating equation with G: sin θ = nGλ.",
+          "Compare n = 2 with G with n = 1 with 2G. What happens to the angles?",
+          "If the separations are the same, what else differs between a second-order and a first-order spectrum?"
+        ],
+        "answer_points": [
+          "sin θ = nGλ: doubling n and doubling G change **nG** the same way.",
+          "So the **angular separations are the same** in both options.",
+          "Choose **option 2**: the second-order spectrum could **overlap** with other orders and is dimmer, so the lines are less clear."
+        ],
+        "tip": "Compare the two options with the equation before choosing. This mark scheme gives the choice mark only with a reason, such as overlapping orders or a brighter first order."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "One slit",
+          "stop": {
+            "emoji": "🔦",
+            "word": "The single-slit pattern"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course also asks what light from a single narrow slit looks like on a screen. You only describe it: no graph or equation is needed."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Derive d sin θ = nλ: the path difference between light from adjacent slits is d sin θ, and a maximum needs this to be nλ.",
-                "A plane transmission grating is used at normal incidence. The use of a spectrometer is not needed.",
-                "The graph of intensity against angle for a single slit is not required."
+                {
+                  "emoji": "⬜",
+                  "lead": "Central maximum:",
+                  "text": "much **brighter** than the rest, and about **twice as wide** as the others."
+                },
+                {
+                  "emoji": "▫️",
+                  "lead": "Either side:",
+                  "text": "fainter maxima, each about the same width, with dark gaps between."
+                },
+                {
+                  "emoji": "🤏",
+                  "lead": "Narrower slit:",
+                  "text": "more spreading, so a wider central maximum."
+                },
+                {
+                  "emoji": "🌈",
+                  "lead": "Longer wavelength:",
+                  "text": "a wider central maximum, with the side maxima further apart."
+                },
+                {
+                  "emoji": "⚪",
+                  "lead": "White light:",
+                  "text": "a white centre, with side maxima showing colours, violet on the inside and red on the outside."
+                }
               ]
+            },
+            {
+              "type": "paragraph",
+              "text": "You may also be asked to derive d sin θ = nλ. Use the path difference steps from the grating stop, in order."
+            },
+            {
+              "type": "quick-check",
+              "q": "A single slit is made narrower. What happens to the central maximum?",
+              "options": [
+                "It gets wider",
+                "It gets narrower",
+                "It stays the same width"
+              ],
+              "answer": 0,
+              "right": "Right. A narrower slit diffracts the light more, so the central maximum spreads wider.",
+              "wrong": "Not quite. Does a narrower gap give more or less spreading?"
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 5.83", "EDEX 5.84"]
-    },
-    "cambridge_alevel": {
-      "spec_codes": ["CAIE 8.2.1", "CAIE 8.2.2", "CAIE 8.4.1"],
+      "spec_codes": [
+        "EDEX 5.83",
+        "EDEX 5.84"
+      ],
+      "worked_example": {
+        "exemplar_id": "3daed31c-121d-49e9-8d5d-87c99bee3a97",
+        "source": "EDEXCEL jun 2023, Paper 3, Q1(a)",
+        "question": "A student used a laser pointer to direct monochromatic light normal to the plane of a diffraction grating. A diffraction pattern was produced on a screen. The distance between the first order maximum and the central maximum was x. The distance between the diffraction grating and the screen was D.\n\nThe diffraction grating had 300 lines per mm. The laser pen was marked with λ = 520 nm.\n\nx = 43.5 cm\nD = 2.75 m\n\n**Determine whether the spacing of the diffraction pattern was consistent with these values.**",
+        "marks": 4,
+        "think": [
+          "Find θ from tan θ = x ÷ D, in metres.",
+          "Find d from the lines per mm.",
+          "Use d sin θ = nλ with n = 1, and compare with 520 nm."
+        ],
+        "answer_points": [
+          "tan θ = 0.435 ÷ 2.75, so θ = 8.99°",
+          "d = 1 ÷ (3 × 10⁵) = 3.333 × 10⁻⁶ m",
+          "λ = d sin θ = 3.333 × 10⁻⁶ × sin 8.99° = 5.21 × 10⁻⁷ m",
+          "λ ≈ 521 nm, which agrees with 520 nm, so the spacing is **consistent** with the values."
+        ],
+        "tip": "Finish with a comparison and a conclusion. The last mark is for saying the values agree, not just for the number."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Huygens' construction",
+          "stop": {
+            "emoji": "🌀",
+            "word": "Wavelets"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course uses Huygens' construction to explain what happens to a wave at a slit or an obstacle."
+            },
+            {
+              "type": "definitions",
               "items": [
-                "Know experiments that show diffraction, such as water waves in a ripple tank through a gap.",
-                "State the effect of gap width relative to wavelength: a gap much larger than λ gives almost no spreading; a gap about λ spreads waves widely."
+                {
+                  "term": "Huygens' construction",
+                  "meaning": "Every point on a wavefront acts as a source of secondary wavelets. The new wavefront is the line that touches all of them."
+                }
               ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "trail",
+                "alt": "A straight wavefront reaches a gap. Each point in the gap sends out wavelets. The line touching them is the new wavefront, which curves at the edges and spreads into the shadow.",
+                "stops": [
+                  {
+                    "emoji": "➡️",
+                    "label": "Wavefront arrives",
+                    "word": "At the gap"
+                  },
+                  {
+                    "emoji": "⭕",
+                    "label": "Wavelets",
+                    "word": "From each point"
+                  },
+                  {
+                    "emoji": "〰️",
+                    "label": "New wavefront",
+                    "word": "Touches them all"
+                  },
+                  {
+                    "emoji": "↗️",
+                    "label": "Edges curve",
+                    "word": "Into the shadow"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🚪",
+                  "lead": "At a slit:",
+                  "text": "only the points inside the gap send out wavelets. At the edges nothing cancels the sideways part, so the new wavefront curves round into the shadow."
+                },
+                {
+                  "emoji": "🪨",
+                  "lead": "At an obstacle:",
+                  "text": "wavelets from points just beside its edge spread into the region behind it, so the wave bends round."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "In Huygens' construction, what is the new wavefront?",
+              "options": [
+                "The line touching all the secondary wavelets",
+                "The line joining the slit edges",
+                "The first wavelet only"
+              ],
+              "answer": 0,
+              "right": "Right. It is the envelope of the wavelets.",
+              "wrong": "Not quite. Every point sends out a wavelet. What line do they all share?"
             }
           ]
         }
       ]
     },
+    "cambridge_alevel": {
+      "spec_codes": [
+        "CAIE 8.2.1",
+        "CAIE 8.2.2",
+        "CAIE 8.4.1"
+      ],
+      "worked_example": {
+        "exemplar_id": "0c300431-b018-479d-a9c6-3401a109eda6",
+        "source": "CAMBRIDGE jun 2025, Paper 23, Q6(b)(ii)",
+        "question": "Light of wavelength 720 nm in a vacuum is incident normally on a diffraction grating. A screen is parallel to the grating. An interference pattern is seen on the screen and the angle between the second-order maxima is 52°.\n\n**Calculate the number of lines per unit length in the diffraction grating.**",
+        "marks": 3,
+        "think": [
+          "The 52° is between the two second-order maxima, either side of the centre. What is θ?",
+          "Rearrange d sin θ = nλ for d, with n = 2.",
+          "Lines per metre = 1 ÷ d."
+        ],
+        "answer_points": [
+          "θ = 52 ÷ 2 = 26°, and d = nλ ÷ sin θ",
+          "d = (2 × 720 × 10⁻⁹) ÷ sin 26° = 3.3 × 10⁻⁶ m",
+          "Lines per metre = 1 ÷ (3.3 × 10⁻⁶) = **3.0 × 10⁵ m⁻¹**"
+        ],
+        "tip": "Halve the 52° first: θ is measured from the straight-through direction, not between the two maxima."
+      }
+    },
     "ocr_alevel": {
-      "spec_codes": ["OCR 5.5.2g", "OCR 5.5.2h"],
+      "spec_codes": [
+        "OCR 5.5.2g",
+        "OCR 5.5.2h"
+      ],
+      "worked_example": {
+        "exemplar_id": "12ade92a-09c4-469d-acc1-87fdb78833a7",
+        "source": "OCR jun 2024, Paper 1, Q19",
+        "question": "**Describe how to determine the wavelength λ of a monochromatic laser pointer using a diffraction grating.**\n\nAs part of your answer, explain how to\n\n• analyse the measurements collected using a graphical method\n• improve the accuracy of the measurements taken.\n\nYou are given the number of lines per mm for the diffraction grating.",
+        "marks": 6,
+        "think": [
+          "Describe the set-up and what you measure for each order.",
+          "Turn the measurements into angles, and choose a graph whose gradient gives λ.",
+          "Say how to make the lengths and angles more accurate, and how to stay safe."
+        ],
+        "answer_points": [
+          "Shine the laser normally on the grating towards a white screen or wall; never look into the beam.",
+          "Measure the distance from grating to screen, and from the central maximum to each order's maximum (or measure each angle directly).",
+          "Find each θ from tan θ = x ÷ D. Convert lines per mm to the line spacing d.",
+          "Plot d sin θ against n: the gradient is **λ**.",
+          "Accuracy: use a large distance to the screen, in a big room."
+        ],
+        "tip": "Use d sin θ = nλ, never the double-slit formula: this mark scheme treats that as wrong physics."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "A graph for λ",
+          "stop": {
+            "emoji": "📈",
+            "word": "Gradient is λ"
+          },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Your course asks you to analyse a grating experiment with a graph."
+            },
+            {
+              "type": "rows",
               "items": [
-                "Use a transmission grating to determine the wavelength of light: shine a laser normally on it, measure the distance from the grating to the screen and the distance from the centre to a maximum.",
-                "Find θ from tan θ = (distance along the screen) ÷ (distance to the screen), then use d sin θ = nλ.",
-                "Proof of the grating equation is not required. A spectrometer is not needed."
+                {
+                  "emoji": "📏",
+                  "lead": "For each order n:",
+                  "text": "measure x on both sides, find θ from tan θ = x ÷ D, and work out sin θ."
+                },
+                {
+                  "emoji": "📈",
+                  "lead": "Plot sin θ against n:",
+                  "text": "a straight line through the origin with gradient λ ÷ d. So λ = gradient × d."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A graph of sin θ against n has gradient 0.350. The grating has d = 1.80 × 10⁻⁶ m. What is λ?",
+              "options": [
+                "630 nm",
+                "350 nm",
+                "180 nm"
+              ],
+              "answer": 0,
+              "right": "Right. λ = gradient × d = 0.350 × 1.80 × 10⁻⁶ = 6.30 × 10⁻⁷ m.",
+              "wrong": "Not quite. The gradient is λ ÷ d."
             }
           ]
         }
@@ -277,8 +771,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
     "spec_point_ids": [
       "8b1ce6ef-7cd5-4d06-9add-00e7213cda2a",
       "837ad8e3-1342-40c3-b530-4da7a4a95dc9",
@@ -289,8 +783,13 @@
       "400d9ce0-71e4-431d-842e-9bc25006b548",
       "192c4b3d-d88e-4580-a9a1-efbfffbc47cc"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "770bb32a-a590-4e98-8f94-d8ae7d13e2bf",
+      "3daed31c-121d-49e9-8d5d-87c99bee3a97",
+      "0c300431-b018-479d-a9c6-3401a109eda6",
+      "12ade92a-09c4-469d-acc1-87fdb78833a7"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-11-28"
   }
 }

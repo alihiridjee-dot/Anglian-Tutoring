@@ -3,14 +3,18 @@
   "concept_id": "aphys-076",
   "subject": "physics",
   "title": "Alternating current, transformers and rectification",
-  "key_idea": "An alternating current reverses direction regularly. Its r.m.s. value is the peak value divided by √2. Transformers use electromagnetic induction to step an alternating p.d. up or down, with Vₛ/Vₚ = Nₛ/Nₚ.",
+  "key_idea": "An alternating current reverses direction again and again. Its r.m.s. value, peak ÷ √2, gives the same heating as that steady current. A transformer uses induction to step an alternating p.d. up or down: Vₛ ÷ Vₚ = Nₛ ÷ Nₚ.",
   "sections": [
     {
-      "heading": "Describing alternating current",
+      "heading": "Start here",
+      "stop": {
+        "emoji": "🧭",
+        "word": "The big picture"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "An alternating current (or p.d.) repeatedly reverses direction. In a sinusoidal supply it follows a sine wave."
+          "text": "Mains electricity is **alternating**: the current flows one way, then the other, 50 times a second in the UK. A.c. is easy to step up and down with transformers, which is why the grid uses it."
         },
         {
           "type": "definitions",
@@ -21,50 +25,15 @@
             },
             {
               "term": "Frequency, f",
-              "meaning": "The number of cycles per second, in hertz (Hz)."
+              "meaning": "The number of cycles each second, in hertz (Hz). f = 1 ÷ T."
             },
             {
-              "term": "Peak value, x₀",
-              "meaning": "The largest value of the current or voltage, measured from zero."
-            }
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "Frequency",
-          "formula": "f = 1 / T",
-          "arrows": [
-            {
-              "point": "f",
-              "label": "Frequency (Hz)"
+              "term": "Peak value",
+              "meaning": "The biggest value of the current or p.d., measured from zero: I₀ or V₀."
             },
             {
-              "point": "T",
-              "label": "Period (s)"
-            }
-          ]
-        },
-        {
-          "type": "equation",
-          "label": "A sinusoidal current or voltage",
-          "formula": "x = x₀ sin ωt",
-          "arrows": [
-            {
-              "point": "x",
-              "in": "x =",
-              "label": "Current or p.d. at time t"
-            },
-            {
-              "point": "x₀",
-              "label": "Peak value"
-            },
-            {
-              "point": "ω",
-              "label": "Angular frequency, 2πf (rad/s)"
-            },
-            {
-              "point": "t",
-              "label": "Time (s)"
+              "term": "Peak-to-peak value",
+              "meaning": "From the top of the wave to the bottom: twice the peak value."
             }
           ]
         },
@@ -77,7 +46,13 @@
               "label": "Time",
               "min": 0,
               "max": 40,
-              "ticks": [0, 10, 20, 30, 40],
+              "ticks": [
+                0,
+                10,
+                20,
+                30,
+                40
+              ],
               "unit": "ms"
             },
             "y": {
@@ -88,23 +63,74 @@
               {
                 "name": "Alternating voltage",
                 "points": [
-                  [0.0, 0.5],
-                  [2.5, 0.854],
-                  [5.0, 1.0],
-                  [7.5, 0.854],
-                  [10.0, 0.5],
-                  [12.5, 0.146],
-                  [15.0, 0.0],
-                  [17.5, 0.146],
-                  [20.0, 0.5],
-                  [22.5, 0.854],
-                  [25.0, 1.0],
-                  [27.5, 0.854],
-                  [30.0, 0.5],
-                  [32.5, 0.146],
-                  [35.0, 0.0],
-                  [37.5, 0.146],
-                  [40.0, 0.5]
+                  [
+                    0.0,
+                    0.5
+                  ],
+                  [
+                    2.5,
+                    0.854
+                  ],
+                  [
+                    5.0,
+                    1.0
+                  ],
+                  [
+                    7.5,
+                    0.854
+                  ],
+                  [
+                    10.0,
+                    0.5
+                  ],
+                  [
+                    12.5,
+                    0.146
+                  ],
+                  [
+                    15.0,
+                    0.0
+                  ],
+                  [
+                    17.5,
+                    0.146
+                  ],
+                  [
+                    20.0,
+                    0.5
+                  ],
+                  [
+                    22.5,
+                    0.854
+                  ],
+                  [
+                    25.0,
+                    1.0
+                  ],
+                  [
+                    27.5,
+                    0.854
+                  ],
+                  [
+                    30.0,
+                    0.5
+                  ],
+                  [
+                    32.5,
+                    0.146
+                  ],
+                  [
+                    35.0,
+                    0.0
+                  ],
+                  [
+                    37.5,
+                    0.146
+                  ],
+                  [
+                    40.0,
+                    0.5
+                  ]
                 ]
               }
             ],
@@ -124,34 +150,43 @@
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Period is the time for one cycle, and f = 1/T.",
-            "A sinusoidal a.c. is x = x₀ sin ωt, with ω = 2πf."
-          ]
+          "type": "quick-check",
+          "q": "One cycle of an a.c. supply takes 5.0 ms. What is its frequency?",
+          "options": [
+            "200 Hz",
+            "5 Hz",
+            "20 Hz"
+          ],
+          "answer": 0,
+          "right": "Right. f = 1 ÷ T = 1 ÷ 0.0050 s = 200 Hz.",
+          "wrong": "Not quite. Turn the period into seconds, then use f = 1 ÷ T."
         }
       ]
     },
     {
       "heading": "Root-mean-square values",
+      "stop": {
+        "emoji": "🔥",
+        "word": "Same heating as d.c."
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The current averages to zero over a cycle, so the average is useless for power. The r.m.s. value is used instead."
+          "text": "Over a cycle an a.c. averages to zero, yet it still heats a resistor. So we describe it by its **r.m.s. value**: the steady current that would heat the resistor at the same rate."
         },
         {
           "type": "definitions",
           "items": [
             {
               "term": "Root-mean-square (r.m.s.) value",
-              "meaning": "The value of the steady direct current or voltage that would deliver the same mean power to a resistor."
+              "meaning": "The steady direct current or p.d. that gives the same mean power in a resistor as the alternating one."
             }
           ]
         },
         {
           "type": "equation",
           "label": "R.m.s. current",
-          "formula": "Iᵣₘₛ = I₀ / √2",
+          "formula": "Iᵣₘₛ = I₀ ÷ √2",
           "arrows": [
             {
               "point": "Iᵣₘₛ",
@@ -166,7 +201,7 @@
         {
           "type": "equation",
           "label": "R.m.s. p.d.",
-          "formula": "Vᵣₘₛ = V₀ / √2",
+          "formula": "Vᵣₘₛ = V₀ ÷ √2",
           "arrows": [
             {
               "point": "Vᵣₘₛ",
@@ -182,71 +217,238 @@
           "type": "steps",
           "items": [
             {
-              "lead": "Power",
-              "text": "In a resistor, P = I²R. With I = I₀ sin ωt, P varies as sin² ωt."
+              "lead": "Power swings",
+              "text": "In a resistor P = I²R. As I goes up and down, P swings between 0 and the peak power I₀²R."
             },
             {
-              "lead": "Average",
-              "text": "The mean value of sin² ωt is ½, so the mean power is ½ I₀² R, which is half the maximum power."
+              "lead": "Mean power",
+              "text": "For a sine wave the mean of I² is half of I₀², so the **mean power is half the peak power**: ½I₀²R."
             },
             {
-              "lead": "Compare",
-              "text": "A direct current Iᵣₘₛ gives power Iᵣₘₛ² R. Setting it equal to ½ I₀² R gives Iᵣₘₛ = I₀/√2."
+              "lead": "Match a steady current",
+              "text": "Iᵣₘₛ²R = ½I₀²R, so Iᵣₘₛ = I₀ ÷ √2."
             }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "The mean power in a resistor is half the maximum power.",
-            "Mains 230 V is an r.m.s. value. The peak is 230 × √2 = 325 V."
+            "A sinusoidal p.d. has a peak of **15 V** and a period of **4.0 ms**.",
+            "f = 1 ÷ 0.0040 = **250 Hz**",
+            "Vᵣₘₛ = 15 ÷ √2 = **10.6 V**"
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
           "items": [
-            "The r.m.s. value is the peak value divided by √2.",
-            "Mean power in a resistor is half the peak power."
+            "UK mains is **230 V r.m.s.**",
+            "Peak: V₀ = 230 × √2 = **325 V**",
+            "Peak-to-peak: 2 × 325 = **650 V**"
           ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "A **50 Ω** heater carries an a.c. with a peak of **2.0 A**.",
+            "Iᵣₘₛ² = 2.0² ÷ 2 = 2.0 A²",
+            "Mean power = Iᵣₘₛ²R = 2.0 × 50 = **100 W**. The peak power, I₀²R, is 200 W."
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the r.m.s. value of a sinusoidal p.d. from its peak value.",
+            "question": "A sinusoidal p.d. has a peak value of {V} V. Calculate its r.m.s. value.",
+            "variables": [
+              {
+                "id": "V",
+                "min": 5,
+                "max": 60,
+                "step": 5
+              }
+            ],
+            "answer": {
+              "formula": "V/sqrt(2)",
+              "unit": "V",
+              "decimals": 2
+            },
+            "working": [
+              "Vᵣₘₛ = V₀ ÷ √2",
+              "Vᵣₘₛ = {V} ÷ √2",
+              "Vᵣₘₛ = {answer} V"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
+          "items": [
+            {
+              "wrong": "Multiplying the peak by √2 to get the r.m.s.",
+              "right": "R.m.s. is smaller: divide the peak by √2"
+            },
+            {
+              "wrong": "Treating 230 V as the peak",
+              "right": "Mains values are r.m.s.; the peak is 325 V"
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An a.c. voltmeter reads 20 V. What is the peak p.d.?",
+          "options": [
+            "28 V",
+            "14 V",
+            "40 V"
+          ],
+          "answer": 0,
+          "right": "Right. Meters read r.m.s., so V₀ = 20 × √2 = 28 V.",
+          "wrong": "Not quite. Is the peak bigger or smaller than the r.m.s. value?"
         }
       ]
     },
     {
-      "heading": "Transformers",
+      "heading": "Reading an oscilloscope",
+      "stop": {
+        "emoji": "📺",
+        "word": "Read the screen"
+      },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A transformer changes the size of an alternating p.d. It works by electromagnetic induction between two coils on a shared core."
+          "text": "An oscilloscope draws a p.d. against time on a grid. Two settings turn grid squares into volts and seconds."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "↕️",
+              "lead": "Y-gain (volts per division):",
+              "text": "peak p.d. = divisions from the centre line to a peak × Y-gain."
+            },
+            {
+              "emoji": "↔️",
+              "lead": "Time base (time per division):",
+              "text": "period = divisions for one cycle × time base."
+            },
+            {
+              "emoji": "📍",
+              "lead": "Y-shift:",
+              "text": "moves the whole trace up or down, to centre it."
+            }
+          ]
         },
         {
           "type": "steps",
           "items": [
             {
-              "lead": "Primary current",
-              "text": "An alternating current in the primary coil produces an alternating flux in the iron core."
+              "lead": "Fit the wave",
+              "text": "Set the time base so one or more whole cycles fit on the screen."
             },
             {
-              "lead": "Flux linkage",
-              "text": "The core guides almost all the flux through the secondary coil."
+              "lead": "Measure the period",
+              "text": "Count the divisions across several cycles, then divide by the number of cycles.",
+              "why": "A longer distance gives a smaller percentage uncertainty."
             },
             {
-              "lead": "Induced e.m.f.",
-              "text": "The changing flux linkage induces an alternating e.m.f. in the secondary coil."
+              "lead": "Measure the peak",
+              "text": "Read the peak-to-peak height, halve it, and multiply by the Y-gain."
+            },
+            {
+              "lead": "Work it out",
+              "text": "f = 1 ÷ T, and Vᵣₘₛ = V₀ ÷ √2."
             }
           ]
         },
         {
+          "type": "worked",
+          "items": [
+            "Y-gain **5.0 V/div**: each peak is **3.2 divisions** above the centre line. Time base **2.0 ms/div**: one cycle spans **4.0 divisions**.",
+            "V₀ = 3.2 × 5.0 = 16 V, so Vᵣₘₛ = 16 ÷ √2 = **11.3 V**",
+            "T = 4.0 × 2.0 = 8.0 ms, so f = 1 ÷ 0.0080 = **125 Hz**"
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "emoji": "➖",
+              "lead": "As a d.c. voltmeter:",
+              "text": "a steady p.d. lifts the flat trace. Shift in divisions × Y-gain gives the p.d."
+            },
+            {
+              "emoji": "🔍",
+              "lead": "Smaller uncertainty:",
+              "text": "choose settings that make the trace as big as fits on the screen."
+            }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "The time base is halved. What happens to the trace of the same a.c.?",
+          "options": [
+            "It stretches sideways: fewer cycles on screen",
+            "It squashes sideways: more cycles on screen",
+            "It gets taller"
+          ],
+          "answer": 0,
+          "right": "Right. Each division now stands for less time, so one cycle covers more divisions.",
+          "wrong": "Not quite. The time base sets time per division. What happens to a cycle's width?"
+        }
+      ]
+    },
+    {
+      "heading": "Transformers",
+      "stop": {
+        "emoji": "🔌",
+        "word": "Step up, step down"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A transformer is two coils wound on one iron core. It changes the size of an alternating p.d. using electromagnetic induction."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How a transformer works: an alternating current in the primary coil makes an alternating flux; the iron core carries the flux through the secondary coil; the changing flux linkage induces an alternating e.m.f. in the secondary.",
+            "stops": [
+              {
+                "emoji": "〰️",
+                "label": "Primary coil",
+                "word": "A.c. flows"
+              },
+              {
+                "emoji": "🧲",
+                "label": "Iron core",
+                "word": "Flux alternates"
+              },
+              {
+                "emoji": "🔗",
+                "label": "Secondary coil",
+                "word": "Flux links it"
+              },
+              {
+                "emoji": "⚡",
+                "label": "Output",
+                "word": "E.m.f. induced"
+              }
+            ]
+          }
+        },
+        {
           "type": "equation",
           "label": "Transformer equation",
-          "formula": "Vₛ / Vₚ = Nₛ / Nₚ",
+          "formula": "Vₛ ÷ Vₚ = Nₛ ÷ Nₚ",
           "arrows": [
             {
               "point": "Vₛ",
-              "label": "P.d. across the secondary (V)"
+              "label": "Secondary p.d. (V)"
             },
             {
               "point": "Vₚ",
-              "label": "P.d. across the primary (V)"
+              "label": "Primary p.d. (V)"
             },
             {
               "point": "Nₛ",
@@ -259,20 +461,65 @@
           ]
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "More turns on the secondary than the primary gives a step-up transformer.",
-            "Fewer turns on the secondary gives a step-down transformer.",
-            "For an ideal transformer there is no power loss: VₛIₛ = VₚIₚ, so Iₚ/Iₛ = Vₛ/Vₚ.",
-            "A transformer does not work with direct current, because a steady current gives a steady flux and no e.m.f.",
-            "The core is made of soft iron, which is easy to magnetise and demagnetise. It is laminated, meaning built from thin insulated sheets."
+            {
+              "emoji": "⬆️",
+              "lead": "Step-up:",
+              "text": "more turns on the secondary, so a bigger output p.d."
+            },
+            {
+              "emoji": "⬇️",
+              "lead": "Step-down:",
+              "text": "fewer turns on the secondary, so a smaller output p.d."
+            },
+            {
+              "emoji": "⚖️",
+              "lead": "Ideal (100% efficient):",
+              "text": "power in = power out, VₚIₚ = VₛIₛ, so **Iₚ ÷ Iₛ = Nₛ ÷ Nₚ**. Step the p.d. up and the current steps down."
+            },
+            {
+              "emoji": "🚫",
+              "lead": "No d.c.:",
+              "text": "a steady current makes a steady flux, so nothing is induced in the secondary."
+            },
+            {
+              "emoji": "📚",
+              "lead": "A laminated core:",
+              "text": "thin iron sheets, insulated from each other. Iron carries the flux easily; the insulation cuts the currents induced in the core itself."
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "An ideal transformer has **1000** primary turns on **230 V** mains and **40** secondary turns. The secondary current is **1.5 A**.",
+            "Vₛ = 230 × 40 ÷ 1000 = **9.2 V**",
+            "Iₚ = 1.5 × 40 ÷ 1000 = **0.060 A**",
+            "Check: 9.2 × 1.5 = 13.8 W, and 230 × 0.060 = 13.8 W"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
+            "kind": "figure",
+            "title": "A step-down transformer from 230 V to 9.2 V",
+            "alt": "A transformer: an iron core with a coil on each side. The primary coil, on the left, is marked 230 V and 1000 turns; the secondary coil, on the right, 9.2 V and 40 turns.",
+            "brief": {
+              "kind": "transformer",
+              "vp": 230,
+              "vs": 9.2,
+              "np": 1000,
+              "ns": 40,
+              "letters": {}
+            }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
             "kind": "slider",
-            "alt": "A slider activity for an ideal transformer. Change the primary p.d., the primary current and the numbers of turns and see the secondary p.d. and current.",
+            "alt": "An ideal transformer. Change the primary p.d., the primary current and the numbers of turns, and see the secondary p.d. and current.",
             "inputs": [
               {
                 "id": "vp",
@@ -320,7 +567,7 @@
                 "label": "Secondary current (ideal)",
                 "unit": "A",
                 "formula": "ip*np/ns",
-                "decimals": 2
+                "decimals": 3
               },
               {
                 "label": "Power in and out (ideal)",
@@ -332,129 +579,271 @@
           }
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Calculate the output p.d. of an ideal transformer from its turns.",
+            "question": "A transformer has {Np} turns on its primary and {Ns} turns on its secondary. The primary p.d. is {Vp} V. Calculate the secondary p.d.",
+            "variables": [
+              {
+                "id": "Np",
+                "min": 200,
+                "max": 2000,
+                "step": 200
+              },
+              {
+                "id": "Ns",
+                "min": 20,
+                "max": 200,
+                "step": 20
+              },
+              {
+                "id": "Vp",
+                "min": 25,
+                "max": 250,
+                "step": 25
+              }
+            ],
+            "answer": {
+              "formula": "Vp*Ns/Np",
+              "unit": "V",
+              "decimals": 2
+            },
+            "working": [
+              "Vₛ = Vₚ × Nₛ ÷ Nₚ",
+              "Vₛ = {Vp} × {Ns} ÷ {Np}",
+              "Vₛ = {answer} V"
+            ]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Vₛ/Vₚ = Nₛ/Nₚ.",
-            "A step-up transformer raises the p.d. and lowers the current.",
-            "It needs a changing flux, so a.c. is required."
+            {
+              "wrong": "Current ratio the same way up as the turns ratio",
+              "right": "It's flipped: Iₛ ÷ Iₚ = Nₚ ÷ Nₛ"
+            },
+            {
+              "wrong": "A step-up transformer gives more power",
+              "right": "At best power out = power in"
+            }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "An ideal transformer steps a p.d. up by a factor of 5. What happens to the current?",
+          "options": [
+            "It is divided by 5",
+            "It is multiplied by 5",
+            "It stays the same"
+          ],
+          "answer": 0,
+          "right": "Right. Power in = power out, so if V goes up 5 times, I goes down 5 times.",
+          "wrong": "Not quite. An ideal transformer keeps VI the same."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "A mains supply has an r.m.s. voltage of 230 V. Calculate its peak voltage.",
-      "a": "V₀ = √2 × Vᵣₘₛ = √2 × 230 = 325 V.",
-      "marks": 2
+      "q": "An oscilloscope shows a sinusoidal p.d. with a peak-to-peak value of 44 V. Calculate its peak and r.m.s. p.d.",
+      "a": "V₀ = 44 ÷ 2 = 22 V. Vᵣₘₛ = 22 ÷ √2 = 15.6 V.",
+      "marks": 2,
+      "points": [
+        "V₀ = 44 ÷ 2 = 22 V",
+        "Vᵣₘₛ = 22 ÷ √2 = 15.6 V"
+      ]
     },
     {
-      "q": "An ideal transformer has 500 turns on the primary and 50 on the secondary. The primary has 230 V a.c. and a current of 0.40 A. Calculate the secondary p.d. and current.",
-      "a": "Vₛ = 230 × 50/500 = 23 V. Iₛ = Iₚ × Nₚ/Nₛ = 0.40 × 10 = 4.0 A.",
-      "marks": 3
+      "q": "An ideal transformer steps 9.0 V up to 180 V. Its primary coil has 150 turns and takes a current of 4.0 A. Calculate the number of turns on the secondary and the secondary current.",
+      "a": "Nₛ = 150 × 180 ÷ 9.0 = 3000 turns. Iₛ = 4.0 × 9.0 ÷ 180 = 0.20 A.",
+      "marks": 3,
+      "points": [
+        "Nₛ ÷ Nₚ = Vₛ ÷ Vₚ used",
+        "Nₛ = 3000 turns",
+        "Iₛ = 0.20 A (from VₚIₚ = VₛIₛ)"
+      ]
     },
     {
-      "q": "Explain why a transformer does not work with a direct current.",
-      "a": "A steady current in the primary produces a steady flux in the core. There is no changing flux linkage in the secondary, so no e.m.f. is induced.",
-      "marks": 2
+      "q": "A 400 Hz sinusoidal p.d. with an r.m.s. value of 4.4 V is shown on an oscilloscope. The time base is 0.50 ms/div and the Y-gain 2.0 V/div. How many divisions does one cycle span, and how far above the centre line is each peak?",
+      "a": "T = 1 ÷ 400 = 0.0025 s, or 2.5 ms, so one cycle spans 2.5 ÷ 0.50 = 5.0 divisions. V₀ = 4.4 × √2 = 6.22 V, so each peak is 6.22 ÷ 2.0 = 3.11, about 3.1 divisions up.",
+      "marks": 3,
+      "points": [
+        "T = 2.5 ms, so 5.0 divisions",
+        "V₀ = 4.4 × √2 = 6.22 V",
+        "6.22 ÷ 2.0 = about 3.1 divisions"
+      ]
+    },
+    {
+      "q": "State what is meant by the r.m.s. value of an alternating current.",
+      "a": "The value of the steady direct current that would give the same mean power (heating) in a resistor.",
+      "marks": 2,
+      "points": [
+        "The steady (direct) current",
+        "that gives the same mean power in a resistor"
+      ]
+    },
+    {
+      "q": "A sinusoidal alternating current gives a mean power of 81 W in a 50 Ω resistor. Calculate the peak current.",
+      "a": "Mean power = ½I₀²R, so I₀² = 2 × 81 ÷ 50 = 3.24, and I₀ = 1.8 A.",
+      "marks": 2,
+      "points": [
+        "Mean power = ½ × peak power, or Iᵣₘₛ = I₀ ÷ √2",
+        "I₀ = 1.8 A"
+      ]
     }
   ],
   "boards": {
     "aqa_alevel": {
-      "spec_codes": ["AQA 3.7.5.5", "AQA 3.7.5.6"],
+      "spec_codes": [
+        "AQA 3.7.5.5",
+        "AQA 3.7.5.6"
+      ],
+      "worked_example": {
+        "exemplar_id": "21a57077-2c97-4f08-aa60-d3267a4629ea",
+        "source": "AQA jun 2022, Paper 2, Q05.1",
+        "question": "A transformer has a primary coil and a secondary coil wound on an iron core.\n\n**Explain the functions of the core and the secondary coil.**",
+        "marks": 3,
+        "think": [
+          "The core's job: carry the flux from the primary through the secondary.",
+          "The secondary's job: sit in that changing flux.",
+          "A changing flux linkage induces an e.m.f., and its size depends on the turns."
+        ],
+        "answer_points": [
+          "The core **increases the flux linkage** from the primary coil to the secondary coil, compared with an air core.",
+          "The secondary coil has a **changing (alternating) flux** linking it.",
+          "So an **e.m.f. is induced** in it, set by the number of turns on the coils."
+        ],
+        "tip": "Words such as \"channels\" or \"concentrates\" the flux are fine for the core mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Losses and the National Grid",
+          "stop": {
+            "emoji": "🏭",
+            "word": "Losses and pylons"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Peak-to-peak and the oscilloscope"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Peak-to-peak value is twice the peak value, 2V₀.",
-                "Mains of 230 V r.m.s. has a peak of about 325 V and a peak-to-peak value of about 650 V."
-              ]
-            },
-            {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Y-gain",
-                  "text": "The Y-gain control sets volts per division. Peak voltage = vertical divisions × Y-gain."
-                },
-                {
-                  "lead": "Time base",
-                  "text": "The time base sets time per division. Period = horizontal divisions per cycle × time base."
-                },
-                {
-                  "lead": "Frequency",
-                  "text": "f = 1 / T."
-                },
-                {
-                  "lead": "Direct voltage",
-                  "text": "A d.c. input moves the trace up or down by a steady amount. Read the shift in divisions × Y-gain."
-                }
-              ]
-            },
-            {
-              "type": "subheading",
-              "text": "Efficiency and losses in a transformer"
+              "type": "paragraph",
+              "text": "Your course also asks how efficient a real transformer is, where its energy goes, and why the grid sends power at high p.d."
             },
             {
               "type": "equation",
               "label": "Transformer efficiency",
-              "formula": "Efficiency = IₛVₛ / IₚVₚ",
+              "formula": "efficiency = IₛVₛ ÷ IₚVₚ",
               "arrows": [
                 {
                   "point": "IₛVₛ",
-                  "label": "Secondary current and p.d."
+                  "label": "Power out (W)"
                 },
                 {
                   "point": "IₚVₚ",
-                  "label": "Primary current and p.d."
+                  "label": "Power in (W)"
                 }
               ]
             },
             {
-              "type": "list",
+              "type": "worked",
               "items": [
-                "Eddy currents: the changing flux induces currents in the iron core itself, which heat it. A laminated core has a higher resistance in the direction of these currents, so they are smaller.",
-                "Resistance of the coils causes I²R heating. Thick copper wire reduces it.",
-                "Flux leakage: some flux from the primary does not pass through the secondary.",
-                "Hysteresis: energy is lost each time the core is magnetised and demagnetised. Soft iron keeps this small."
+                "A transformer takes **0.42 A** from **230 V** and gives **15 A** at **6.0 V**.",
+                "Power in = 230 × 0.42 = 96.6 W, and power out = 6.0 × 15 = 90 W",
+                "Efficiency = 90 ÷ 96.6 = 0.93, or **93%**"
+              ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "🌀",
+                  "lead": "Eddy currents:",
+                  "text": "the changing flux induces currents in the core, which heat it. Laminating it, thin sheets with insulation between, cuts them."
+                },
+                {
+                  "emoji": "🔥",
+                  "lead": "Coil resistance:",
+                  "text": "I²R heating in the windings. Use thick, low-resistance copper wire."
+                },
+                {
+                  "emoji": "💨",
+                  "lead": "Flux leakage:",
+                  "text": "some primary flux misses the secondary. Wind the coils close together on one core."
+                },
+                {
+                  "emoji": "🔁",
+                  "lead": "Magnetising the core:",
+                  "text": "energy is lost each time the core is magnetised one way, then the other. Soft iron keeps this small."
+                }
               ]
             },
             {
               "type": "subheading",
-              "text": "Power transmission"
+              "text": "Why the grid uses high p.d."
             },
             {
-              "type": "paragraph",
-              "text": "Power is P = IV, so a high p.d. means a low current for the same power. Power loss in the cables is I²R."
-            },
-            {
-              "type": "table",
-              "columns": ["Sending 50 kW through cables of 2.0 Ω", "At 500 V", "At 5000 V"],
-              "rows": [
-                ["Current", "100 A", "10 A"],
-                ["Power lost in the cables", "20 kW (40%)", "200 W (0.4%)"]
-              ]
-            },
-            {
-              "type": "key-points",
+              "type": "worked",
               "items": [
-                "Transmit at high p.d. so the current, and the I²R loss, is small.",
-                "Transformer losses come from eddy currents, coil resistance, flux leakage and hysteresis."
+                "Send **50 kW** through cables of total resistance **2.0 Ω**.",
+                "At 500 V: I = 50 000 ÷ 500 = 100 A, and loss = I²R = 100² × 2.0 = **20 000 W**, 40% of it",
+                "At 5000 V: I = 50 000 ÷ 5000 = 10 A, and loss = 10² × 2.0 = **200 W**, just 0.4%"
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "⬆️",
+                  "lead": "High p.d., low current:",
+                  "text": "P = IV, so the same power needs less current. Loss is I²R, so ten times the p.d. cuts the loss a hundredfold."
+                },
+                {
+                  "emoji": "⚠️",
+                  "lead": "But not too high:",
+                  "text": "very high p.d.s need much better insulation and taller pylons."
+                }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "The transmission p.d. is doubled for the same power. What happens to the power lost in the cables?",
+              "options": [
+                "It falls to a quarter",
+                "It halves",
+                "It doubles"
+              ],
+              "answer": 0,
+              "right": "Right. The current halves, and the loss I²R falls by 2² = 4.",
+              "wrong": "Not quite. Find what happens to I first, then square it."
             }
           ]
         }
       ]
     },
     "edexcel_alevel": {
-      "spec_codes": ["EDEX 7.128", "EDEX 7.129"]
+      "spec_codes": [
+        "EDEX 7.128",
+        "EDEX 7.129"
+      ],
+      "worked_example": {
+        "exemplar_id": "d05829e4-13cd-49ff-a692-af1a616e88da",
+        "source": "EDEXCEL jun 2025, Paper 3, Q10(c)",
+        "question": "The potential difference (p.d.) from a power pack alternates at a frequency of 50 Hz. The root-mean-square (r.m.s.) value of the output p.d. is measured to be 8.5 V using an a.c. voltmeter. The output from the power pack is connected to a resistor of resistance 1.5 Ω.\n\nThe lab technician used an oscilloscope to determine the supply frequency and check the r.m.s. output p.d. displayed by the voltmeter.\n\n**Describe the methods the technician should use.**",
+        "marks": 6,
+        "think": [
+          "Frequency: get whole waves on the screen, then measure a period with the time base.",
+          "P.d.: measure a peak height with the Y-gain (voltage sensitivity).",
+          "Convert: f = 1 ÷ T, and Vᵣₘₛ = V₀ ÷ √2 to compare with the voltmeter."
+        ],
+        "answer_points": [
+          "Connect the oscilloscope across the supply and **adjust the time base** so a complete wave is seen.",
+          "Measure the horizontal **distance from peak to peak**.",
+          "**Time base × that distance** gives the time for one cycle, T.",
+          "Use **f = 1 ÷ T** to find the frequency.",
+          "Use the **voltage sensitivity × the amplitude** of a peak to find the peak p.d.",
+          "Use **Vᵣₘₛ = V₀ ÷ √2** and compare with the voltmeter reading."
+        ],
+        "tip": "Several complete cycles on the screen are fine, as long as you measure across them and divide by the number of cycles."
+      }
     },
     "cambridge_alevel": {
       "spec_codes": [
@@ -467,33 +856,174 @@
         "CAIE 21.2.3",
         "CAIE 21.2.4"
       ],
+      "worked_example": {
+        "exemplar_id": "3ba4bd0a-eea5-4be1-a843-4d031bf47859",
+        "source": "CAMBRIDGE jun 2025, Paper 44, Q8(b)(iii)",
+        "question": "A bridge rectifier supplies a load resistor. A capacitor is connected so that it smooths the potential difference (p.d.) across the load resistor. The difference between the maximum and minimum values of the smoothed p.d. is 33% of the peak p.d. V₀.\n\nThe resistance of the load resistor is now increased. The capacitance of the capacitor is unchanged.\n\n**State and explain the effect of this change on the smoothed output p.d.**",
+        "marks": 2,
+        "think": [
+          "Between peaks the capacitor discharges through the load.",
+          "How fast it discharges is set by the time constant RC.",
+          "A bigger R means a bigger RC, so a slower fall."
+        ],
+        "answer_points": [
+          "The **time constant (RC) is increased**.",
+          "So the p.d. falls less between peaks: a **larger minimum p.d.**, or a smaller difference between maximum and minimum."
+        ],
+        "tip": "Name the time constant: \"it discharges more slowly\" with no reason may not earn the first mark."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Rectifying and smoothing",
+          "stop": {
+            "emoji": "🔀",
+            "word": "One way only"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "Half-wave and full-wave rectification"
-            },
-            {
               "type": "paragraph",
-              "text": "Rectification changes an alternating current into a current that flows in one direction. A diode conducts in one direction only."
+              "text": "Your course also asks for the sine equation, and for how diodes and a capacitor turn a.c. into a steady d.c."
             },
             {
-              "type": "list",
+              "type": "equation",
+              "label": "A sinusoidal current or p.d.",
+              "formula": "x = x₀ sin ωt",
+              "arrows": [
+                {
+                  "point": "x₀",
+                  "label": "Peak value"
+                },
+                {
+                  "point": "ω",
+                  "label": "Angular frequency, 2πf (rad s⁻¹)"
+                },
+                {
+                  "point": "t",
+                  "label": "Time (s)"
+                }
+              ]
+            },
+            {
+              "type": "worked",
               "items": [
-                "Half-wave: a single diode in series with the load lets through only the half-cycles in one direction. The output is zero for the other half of each cycle.",
-                "Full-wave: four diodes in a bridge direct both half-cycles through the load in the same direction. The output is always positive.",
-                "The full-wave output peaks twice as often as the half-wave output."
+                "A current is I = 2.0 sin(100πt), in amps.",
+                "Peak I₀ = 2.0 A, and ω = 100π = 2πf, so f = **50 Hz** and T = 1 ÷ 50 = **0.020 s**",
+                "Iᵣₘₛ = 2.0 ÷ √2 = **1.41 A**"
               ]
             },
             {
-              "type": "table",
-              "columns": ["Type", "Diodes", "Output"],
-              "rows": [
-                ["Half-wave", "1", "One pulse per cycle, then zero"],
-                ["Full-wave (bridge)", "4", "Two pulses per cycle, no gaps"]
+              "type": "subheading",
+              "text": "Rectification"
+            },
+            {
+              "type": "definitions",
+              "items": [
+                {
+                  "term": "Rectification",
+                  "meaning": "Turning an alternating current or p.d. into one that flows in one direction only."
+                },
+                {
+                  "term": "Diode",
+                  "meaning": "A component that conducts in one direction only."
+                }
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                {
+                  "emoji": "1️⃣",
+                  "lead": "Half-wave: one diode",
+                  "text": "in series with the load. It passes one half of each cycle and **removes** the other, so the output is zero half the time."
+                },
+                {
+                  "emoji": "4️⃣",
+                  "lead": "Full-wave: four diodes in a bridge.",
+                  "text": "In each half-cycle **two diodes conduct**, steering the current the same way through the load. The other half is **reversed**, not removed."
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "diagram": {
+                "kind": "line-graph",
+                "alt": "Half-wave rectified p.d. against time for a 50 Hz supply: a positive hump from 0 to 10 ms, zero from 10 to 20 ms, then a hump from 20 to 30 ms and zero again.",
+                "x": {
+                  "label": "Time",
+                  "min": 0,
+                  "max": 40,
+                  "ticks": [
+                    0,
+                    10,
+                    20,
+                    30,
+                    40
+                  ],
+                  "unit": "ms"
+                },
+                "y": {
+                  "label": "Output p.d."
+                },
+                "series": [
+                  {
+                    "name": "Half-wave",
+                    "points": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        2.5,
+                        0.707
+                      ],
+                      [
+                        5,
+                        1
+                      ],
+                      [
+                        7.5,
+                        0.707
+                      ],
+                      [
+                        10,
+                        0
+                      ],
+                      [
+                        15,
+                        0
+                      ],
+                      [
+                        20,
+                        0
+                      ],
+                      [
+                        22.5,
+                        0.707
+                      ],
+                      [
+                        25,
+                        1
+                      ],
+                      [
+                        27.5,
+                        0.707
+                      ],
+                      [
+                        30,
+                        0
+                      ],
+                      [
+                        35,
+                        0
+                      ],
+                      [
+                        40,
+                        0
+                      ]
+                    ]
+                  }
+                ]
+              }
             },
             {
               "type": "subheading",
@@ -503,91 +1033,316 @@
               "type": "steps",
               "items": [
                 {
-                  "lead": "Charging",
-                  "text": "A capacitor in parallel with the load charges to the peak p.d. while the rectified p.d. rises."
+                  "lead": "Charge",
+                  "text": "A capacitor in parallel with the load charges up to the peak p.d."
                 },
                 {
-                  "lead": "Diode off",
-                  "text": "When the supply p.d. falls below the capacitor p.d., the diode stops conducting."
+                  "lead": "Diode stops",
+                  "text": "As the supply falls below the capacitor's p.d., the diodes stop conducting."
                 },
                 {
-                  "lead": "Discharging",
-                  "text": "The capacitor supplies the load. Its p.d. falls slowly, with time constant RC, until the next peak recharges it."
+                  "lead": "Discharge",
+                  "text": "The capacitor drives current through the load. Its p.d. falls, with time constant RC, until the next peak tops it up."
                 }
               ]
             },
             {
-              "type": "list",
+              "type": "diagram",
+              "diagram": {
+                "kind": "line-graph",
+                "alt": "Full-wave rectified p.d. against time for a 50 Hz supply: a hump every 10 ms with no gaps. The smoothed p.d. stays near the peak, falling slightly between humps and rising back at each peak.",
+                "x": {
+                  "label": "Time",
+                  "min": 0,
+                  "max": 40,
+                  "ticks": [
+                    0,
+                    10,
+                    20,
+                    30,
+                    40
+                  ],
+                  "unit": "ms"
+                },
+                "y": {
+                  "label": "Output p.d."
+                },
+                "series": [
+                  {
+                    "name": "Full-wave",
+                    "points": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        2.5,
+                        0.707
+                      ],
+                      [
+                        5,
+                        1
+                      ],
+                      [
+                        7.5,
+                        0.707
+                      ],
+                      [
+                        10,
+                        0
+                      ],
+                      [
+                        12.5,
+                        0.707
+                      ],
+                      [
+                        15,
+                        1
+                      ],
+                      [
+                        17.5,
+                        0.707
+                      ],
+                      [
+                        20,
+                        0
+                      ],
+                      [
+                        22.5,
+                        0.707
+                      ],
+                      [
+                        25,
+                        1
+                      ],
+                      [
+                        27.5,
+                        0.707
+                      ],
+                      [
+                        30,
+                        0
+                      ],
+                      [
+                        32.5,
+                        0.707
+                      ],
+                      [
+                        35,
+                        1
+                      ],
+                      [
+                        37.5,
+                        0.707
+                      ],
+                      [
+                        40,
+                        0
+                      ]
+                    ]
+                  },
+                  {
+                    "name": "Smoothed",
+                    "points": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        2.5,
+                        0.707
+                      ],
+                      [
+                        5,
+                        1
+                      ],
+                      [
+                        13.5,
+                        0.89
+                      ],
+                      [
+                        15,
+                        1
+                      ],
+                      [
+                        23.5,
+                        0.89
+                      ],
+                      [
+                        25,
+                        1
+                      ],
+                      [
+                        33.5,
+                        0.89
+                      ],
+                      [
+                        35,
+                        1
+                      ],
+                      [
+                        40,
+                        0.94
+                      ]
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "rows",
               "items": [
-                "A larger capacitance gives a larger RC, so the p.d. falls less between peaks.",
-                "A larger load resistance also gives a larger RC and a smoother output.",
-                "A full-wave rectified supply is smoother than half-wave, because the capacitor is recharged twice as often."
+                {
+                  "emoji": "🐢",
+                  "lead": "Bigger C or bigger load R:",
+                  "text": "bigger RC, so a slower fall and a **smaller ripple**."
+                },
+                {
+                  "emoji": "⚡",
+                  "lead": "Full-wave smooths better:",
+                  "text": "the capacitor is topped up twice each cycle, so it has less time to fall."
+                },
+                {
+                  "emoji": "📉",
+                  "lead": "Half-wave power:",
+                  "text": "half of each cycle is missing, so the mean power is half that of full-wave."
+                }
               ]
             },
             {
-              "type": "key-points",
-              "items": [
-                "A bridge of four diodes gives full-wave rectification.",
-                "A large capacitor and a large load resistance give a smoother output."
-              ]
+              "type": "quick-check",
+              "q": "How many of the four diodes in a bridge rectifier conduct at any instant while current flows?",
+              "options": [
+                "Two",
+                "One",
+                "Four"
+              ],
+              "answer": 0,
+              "right": "Right. One pair conducts in each half-cycle, the other pair in the next.",
+              "wrong": "Not quite. The current needs a way in and a way out of the bridge."
             }
           ]
         }
       ]
     },
     "ocr_alevel": {
-      "spec_codes": ["OCR 6.3.3e", "OCR 6.3.3f"],
+      "spec_codes": [
+        "OCR 6.3.3e",
+        "OCR 6.3.3f"
+      ],
+      "worked_example": {
+        "exemplar_id": "96de3eb8-06b7-47c0-9f1e-fc038aaa7def",
+        "source": "OCR jun 2017, Paper 2, Q22(b)(ii)",
+        "question": "In a transformer circuit, the primary coil is connected to an alternating voltage supply. A filament lamp is connected to the output of the secondary coil.\n\nThe primary coil has 400 turns and the secondary coil has 20 turns. The potential difference across the lamp is 12 V and it dissipates 24 W. The transformer is 100% efficient.\n\n1. **Calculate the current in the primary coil.**\n\n2. The alternating voltage supply is replaced by a battery and an open switch in series. The switch is closed. The lamp is lit for a short period of time and then remains off. **Explain this observation.**",
+        "marks": 4,
+        "think": [
+          "Lamp current: I = P ÷ V. Then use the turns ratio, flipped, for the primary current.",
+          "Closing the switch makes the primary current rise from zero, so the flux changes for a moment.",
+          "Once the current is steady, the flux linkage stops changing."
+        ],
+        "answer_points": [
+          "Iₛ = 24 ÷ 12 = **2.0 A**",
+          "Iₚ = 20 ÷ 400 × 2.0 = **0.10 A**",
+          "At the start the primary current, and so the flux, is **changing (increasing)**, so an e.m.f. is induced and the lamp lights.",
+          "Then the current and flux linkage are **constant**, so **no e.m.f.** is induced and the lamp goes off."
+        ],
+        "tip": "Finding the primary p.d. first works too: 12 × 20 = 240 V, then 24 ÷ 240 = 0.10 A."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Generators and testing transformers",
+          "stop": {
+            "emoji": "🧪",
+            "word": "Generate and test"
+          },
           "blocks": [
             {
-              "type": "subheading",
-              "text": "A simple a.c. generator"
+              "type": "paragraph",
+              "text": "Your course also asks how a simple generator makes a.c., and how to test a transformer in the lab."
             },
             {
               "type": "steps",
               "items": [
                 {
-                  "lead": "Rotating coil",
-                  "text": "A coil is turned in a uniform magnetic field, so its flux linkage changes continuously."
+                  "lead": "Turn a coil",
+                  "text": "A coil spins in a uniform field, so its flux linkage NΦ = BAN cos θ keeps changing."
                 },
                 {
-                  "lead": "Slip rings",
-                  "text": "Slip rings and carbon brushes connect the rotating coil to the external circuit."
+                  "lead": "Faraday",
+                  "text": "The changing flux linkage induces an e.m.f., which reverses every half turn: an alternating e.m.f."
                 },
                 {
-                  "lead": "Output",
-                  "text": "The induced e.m.f. is sinusoidal. It is greatest when the plane of the coil is parallel to the field and zero when it is at right angles to it."
+                  "lead": "Connect",
+                  "text": "Slip rings and carbon brushes carry the output from the spinning coil."
                 }
               ]
             },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Turning faster gives a higher frequency and a larger peak e.m.f.",
-                "A stronger field, more turns or a larger area give a larger peak e.m.f."
+                {
+                  "emoji": "⬆️",
+                  "lead": "Biggest e.m.f.:",
+                  "text": "the coil's plane lies **along** the field. The flux linkage is zero but changing fastest."
+                },
+                {
+                  "emoji": "0️⃣",
+                  "lead": "Zero e.m.f.:",
+                  "text": "the plane is at right angles to the field. The flux linkage is biggest but not changing."
+                },
+                {
+                  "emoji": "⏩",
+                  "lead": "Spin faster:",
+                  "text": "a higher frequency and a bigger peak e.m.f."
+                }
               ]
             },
             {
               "type": "subheading",
-              "text": "Investigating a transformer"
+              "text": "Testing a transformer"
             },
             {
-              "type": "list",
+              "type": "steps",
               "items": [
-                "Use a laminated iron core with primary and secondary coils and an a.c. supply.",
-                "Use voltmeters to measure the p.d. across each coil, and ammeters for the currents.",
-                "Change the number of turns on one coil and compare Vₛ/Vₚ with Nₛ/Nₚ.",
-                "Compare VₛIₛ with VₚIₚ. They are not quite equal, because a real transformer has losses."
+                {
+                  "lead": "Set up",
+                  "text": "Wind primary and secondary coils on a laminated iron core. Connect the primary to an a.c. supply."
+                },
+                {
+                  "lead": "Measure",
+                  "text": "Use an oscilloscope or a.c. voltmeter across each coil, and a.c. ammeters for the currents."
+                },
+                {
+                  "lead": "Vary",
+                  "text": "Change the secondary turns, N, and record the secondary e.m.f., E, each time."
+                },
+                {
+                  "lead": "Analyse",
+                  "text": "Plot E against N. A straight line through the origin shows E ∝ N."
+                }
               ]
             },
             {
-              "type": "key-points",
+              "type": "rows",
               "items": [
-                "A generator turns a coil in a field to produce an alternating e.m.f.",
-                "Measure p.d. and current on both coils to test a transformer."
+                {
+                  "emoji": "⚖️",
+                  "lead": "Compare powers:",
+                  "text": "VₛIₛ comes out a little less than VₚIₚ, because a real transformer loses some energy as heat."
+                }
               ]
+            },
+            {
+              "type": "quick-check",
+              "q": "Where is a generator coil when its induced e.m.f. is zero?",
+              "options": [
+                "Its plane is at right angles to the field",
+                "Its plane lies along the field",
+                "Halfway between the two"
+              ],
+              "answer": 0,
+              "right": "Right. There the flux linkage is at its biggest, and for an instant it isn't changing.",
+              "wrong": "Not quite. The e.m.f. depends on how fast the flux linkage changes, not how big it is."
             }
           ]
         }
@@ -596,8 +1351,8 @@
   },
   "meta": {
     "status": "draft",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-30",
     "spec_point_ids": [
       "68a0bd2e-a524-4377-a1a7-2e3ed78e1f59",
       "70301dff-9a5a-4c24-9760-47fb2280bbb3",
@@ -614,8 +1369,13 @@
       "4bf0007f-6dcd-4494-8532-7c4d230a2ca6",
       "7dfad840-2992-48a2-9e33-f3712049d336"
     ],
-    "exemplar_ids": [],
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11"
+    "exemplar_ids": [
+      "21a57077-2c97-4f08-aa60-d3267a4629ea",
+      "d05829e4-13cd-49ff-a692-af1a616e88da",
+      "3ba4bd0a-eea5-4be1-a843-4d031bf47859",
+      "96de3eb8-06b7-47c0-9f1e-fc038aaa7def"
+    ],
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-08"
   }
 }

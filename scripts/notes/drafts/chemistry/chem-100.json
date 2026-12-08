@@ -1,38 +1,25 @@
 {
+  "format": 1,
   "concept_id": "chem-100",
+  "subject": "chemistry",
   "title": "Sustainability: reduce, reuse and recycle",
-  "key_idea": "Many of the Earth's resources are finite, so we should use less, reuse products and recycle materials. Recycling metals, glass and polymers saves raw materials, energy and landfill space, but materials must be collected and sorted first.",
+  "key_idea": "Many of the Earth's resources are **finite**: they will run out. Using less, reusing products and recycling materials saves raw materials, energy and landfill space. Whether recycling is worth it depends on cost, energy and how valuable the material is.",
   "sections": [
     {
-      "heading": "Finite and renewable resources",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "Using the Earth" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Humans use the Earth's resources for warmth, shelter, food and transport. This section covers the types of resource and what sustainable means."
+          "text": "Everything you use comes from the Earth: fuel for warmth and transport, metal and stone for buildings, crops for food. Some of these resources can be replaced. Others will one day run out."
         },
+        { "type": "subheading", "text": "Key words" },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Finite resource",
-              "meaning": "A resource that is used up faster than it forms, so it will eventually run out. Crude oil and metal ores are examples."
-            },
-            {
-              "term": "Renewable resource",
-              "meaning": "A resource that can be replaced as it is used, such as wood from replanted trees."
-            },
-            {
-              "term": "Sustainable development",
-              "meaning": "Development that meets the needs of the current generation without compromising the needs of future generations."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "Natural resources, supplemented by agriculture, provide food, timber, clothing and fuels.",
-            "Some natural products are supplemented or replaced by agricultural and synthetic products. Polymers can replace wood or wool.",
-            "Finite resources from the Earth, oceans and atmosphere are processed to provide energy and materials."
+            { "term": "Finite resource", "meaning": "One that will run out, because it is used far faster than it forms. Crude oil and metal ores are finite." },
+            { "term": "Renewable resource", "meaning": "One that is replaced as fast as it is used, such as wood from trees that are replanted." },
+            { "term": "Sustainable development", "meaning": "Meeting the needs of people today without stopping future generations from meeting their own needs." }
           ]
         },
         {
@@ -41,388 +28,419 @@
             "kind": "sort",
             "alt": "Sort each resource into finite or renewable.",
             "prompt": "Finite or renewable?",
-            "groups": [
-              "Finite",
-              "Renewable"
-            ],
+            "groups": ["Finite", "Renewable"],
             "items": [
-              {
-                "text": "Crude oil",
-                "group": 0
-              },
-              {
-                "text": "Copper ore",
-                "group": 0
-              },
-              {
-                "text": "Coal",
-                "group": 0
-              },
-              {
-                "text": "Wood from replanted trees",
-                "group": 1
-              },
-              {
-                "text": "Wool from sheep",
-                "group": 1
-              },
-              {
-                "text": "Crops grown on farms",
-                "group": 1
-              }
+              { "text": "Crude oil", "group": 0 },
+              { "text": "Iron ore", "group": 0 },
+              { "text": "Natural gas", "group": 0 },
+              { "text": "Sand for glass", "group": 0 },
+              { "text": "Cotton from a farm", "group": 1 },
+              { "text": "Timber from a replanted forest", "group": 1 },
+              { "text": "Sugar cane", "group": 1 }
             ]
           }
         },
         {
-          "type": "key-points",
-          "items": [
-            "Finite resources will run out. Renewable resources can be replaced.",
-            "Sustainable development protects the needs of future generations."
-          ]
+          "type": "paragraph",
+          "text": "Chemists help by finding processes that use less energy and fewer raw materials, and new products that replace scarce ones."
+        },
+        {
+          "type": "quick-check",
+          "q": "Coal took millions of years to form. Is it finite or renewable?",
+          "options": ["Finite", "Renewable"],
+          "answer": 0,
+          "right": "Right. We burn it far faster than it can form, so it will run out.",
+          "wrong": "Not quite. Can it be replaced in a human lifetime?"
         }
       ]
     },
     {
       "heading": "Reduce, reuse and recycle",
+      "stop": { "emoji": "♻️", "word": "The three Rs" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Metals, glass, building materials, clay ceramics and most plastics come from limited raw materials. Using them less, or using them again, saves resources."
+          "text": "Metals, glass, building materials, clay ceramics and most plastics are made from **limited raw materials**. Making them also uses a lot of energy, mostly from fossil fuels. So every product saved helps twice."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "📉", "lead": "Reduce:", "text": "use less in the first place, such as lighter packaging." },
+            { "emoji": "🔁", "lead": "Reuse:", "text": "use the product again for the same job. Glass bottles can be washed and refilled." },
+            { "emoji": "♻️", "lead": "Recycle:", "text": "break the material down and make something new. Glass bottles can be crushed and melted into different glass products." }
+          ]
+        },
+        { "type": "subheading", "text": "What the three Rs save" },
+        {
+          "type": "list",
+          "items": [
+            "**Raw materials**, which are limited.",
+            "**Energy**, so less fossil fuel is burned and less carbon dioxide is released.",
+            "**Waste**, so less goes to landfill.",
+            "**Mining and quarrying**, which scar the land, destroy habitats and make noise and dust."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Some products can't be reused, so they are recycled into something different. That is still worth doing if it costs less energy and money than making the new product from raw materials, and if people want to buy it."
+        },
+        {
+          "type": "quick-check",
+          "q": "Old car tyres are shredded and used to make playground surfaces. Is that reuse or recycling?",
+          "options": ["Reuse", "Recycling"],
+          "answer": 1,
+          "right": "Right. The material is broken down and made into a different product.",
+          "wrong": "Not quite. Are the tyres still doing the job of a tyre?"
+        }
+      ]
+    },
+    {
+      "heading": "Recycling metals",
+      "stop": { "emoji": "🔩", "word": "Melt and recast" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Metals are recycled by **melting** them and **recasting** or reshaping them into new products. Melting scrap takes far less energy than extracting the metal from its ore."
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "How a metal is recycled: collected, sorted from other materials, shredded, melted, then cast into new products.",
+            "stops": [
+              { "emoji": "🚛", "label": "Collect", "word": "Scrap metal" },
+              { "emoji": "🧲", "label": "Sort", "word": "By type of metal" },
+              { "emoji": "✂️", "label": "Shred", "word": "Small pieces" },
+              { "emoji": "🔥", "label": "Melt", "word": "In a furnace" },
+              { "emoji": "🏗️", "label": "Cast", "word": "New products" }
+            ]
+          }
         },
         {
           "type": "list",
           "items": [
-            "Reducing the use of materials cuts the use of raw materials and energy sources.",
-            "It also reduces waste and environmental impacts.",
-            "Getting raw materials by quarrying and mining causes environmental impacts."
+            "How much sorting is needed depends on the metal and on what the new product needs. A wire must be very pure. A girder can be less pure.",
+            "Some **scrap steel** is added to iron from a blast furnace. Then less iron has to be extracted from iron ore."
+          ]
+        },
+        { "type": "subheading", "text": "Working out the energy saved" },
+        {
+          "type": "paragraph",
+          "text": "Say making 1 kg of steel from iron ore uses 24 MJ, and making it from scrap uses 9 MJ. How much is saved?"
+        },
+        {
+          "type": "worked",
+          "items": [
+            "Energy saved for each kilogram: 24 − 9 = **15 MJ**",
+            "For 50 kg of steel: 15 × 50 = **750 MJ**",
+            "As a percentage of the energy from ore: 15 ÷ 24 × 100 = **62.5%**"
           ]
         },
         {
           "type": "diagram",
           "diagram": {
-            "kind": "compare",
-            "alt": "Reuse compared with recycle.",
-            "items": [
-              "Reuse",
-              "Recycle"
+            "kind": "practice",
+            "alt": "Work out the percentage of energy saved by recycling a metal instead of extracting it from its ore.",
+            "question": "Making 1 kg of a metal from its ore uses {a} MJ. Making 1 kg from scrap uses {b} MJ. Calculate the percentage of energy saved by recycling.",
+            "variables": [
+              { "id": "a", "min": 40, "max": 90, "step": 5 },
+              { "id": "b", "min": 6, "max": 30, "step": 2 }
             ],
-            "rows": [
-              {
-                "feature": "What happens",
-                "values": [
-                  "The product is used again for the same job.",
-                  "The material is made into a new product, often for a different use."
-                ]
-              },
-              {
-                "feature": "Example",
-                "values": [
-                  "Glass bottles are washed and refilled.",
-                  "Glass bottles are crushed and melted to make different glass products."
-                ]
-              }
+            "answer": { "formula": "(a - b) / a * 100", "unit": "%", "decimals": 1, "tolerance_percent": 1 },
+            "working": [
+              "Energy saved per kg = {a} − {b} MJ",
+              "Percentage saved = energy saved ÷ energy from ore × 100",
+              "= ({a} − {b}) ÷ {a} × 100 = {answer}%"
             ]
           }
         },
         {
-          "type": "subheading",
-          "text": "Recycling metals"
-        },
-        {
-          "type": "list",
+          "type": "mistakes",
           "items": [
-            "Metals are recycled by melting and recasting, or reforming into different products.",
-            "Scrap copper wire is heated until the copper melts, then recast into new products such as water pipes.",
-            "Some scrap steel is added to iron from a blast furnace. This reduces the amount of iron that needs to be extracted from iron ore.",
-            "The amount of separation needed depends on the material and the properties the final product needs."
+            { "wrong": "Dividing the energy saved by the recycled energy", "right": "Divide by the energy from ore: that is what you compare against" },
+            { "wrong": "Recycling is cheaper, so it's better", "right": "Say why: less energy, conserves ore, less waste" }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Reusing and recycling reduce the use of limited resources. Recycling makes materials into new products.",
-            "Metals are recycled by melting and recasting them."
-          ]
+          "type": "quick-check",
+          "q": "Why does recycling a metal cut carbon dioxide emissions?",
+          "options": [
+            "Recycled metal absorbs carbon dioxide",
+            "It needs less energy, so less fossil fuel is burned",
+            "Melting metal gives off oxygen"
+          ],
+          "answer": 1,
+          "right": "Yes. Most of the energy comes from burning fossil fuels, so less energy means less carbon dioxide.",
+          "wrong": "Not quite. Where does most of the energy for industry come from?"
         }
       ]
     },
     {
-      "heading": "Benefits and problems of recycling",
+      "heading": "Deciding whether to recycle",
+      "stop": { "emoji": "⚖️", "word": "Is it worth it?" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Recycling is more sustainable than extracting new materials, but it is not free of problems."
+          "text": "Recycling isn't free. Every material has to be collected, sorted, cleaned and transported first, and that uses energy and money. So each case is weighed up."
         },
         {
-          "type": "subheading",
-          "text": "Benefits"
-        },
-        {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "It conserves finite raw materials such as metal ores.",
-            "It uses less energy than extracting the metal from its ore.",
-            "It produces less waste and uses less landfill.",
-            "It avoids the environmental impacts of mining and quarrying.",
-            "It causes fewer greenhouse gas emissions."
+            { "emoji": "⚡", "lead": "Energy:", "text": "is the energy saved bigger than the energy used to collect, transport and reprocess it?" },
+            { "emoji": "💷", "lead": "Cost:", "text": "is it cheaper than making the product new? Collecting and sorting cost money; recycled material can be sold." },
+            { "emoji": "💎", "lead": "Value and scarcity:", "text": "a rare or expensive metal, found in tiny amounts in the Earth's crust, is most worth recycling." },
+            { "emoji": "🧹", "lead": "Sorting:", "text": "mixed or dirty materials are harder and costlier to separate." },
+            { "emoji": "🛒", "lead": "Demand:", "text": "someone must want to buy the recycled product." },
+            { "emoji": "🌍", "lead": "Environment:", "text": "less mining, less landfill, less carbon dioxide." }
           ]
         },
         {
-          "type": "subheading",
-          "text": "Problems"
+          "type": "paragraph",
+          "text": "Life cycle assessments weigh up a product's impact from start to finish: they have their own note. Plants and bacteria can also extract metals from low-grade ores and waste, which the biological extraction note covers."
         },
         {
-          "type": "list",
+          "type": "tip",
+          "text": "Mark schemes often ignore \"cheaper\" or \"better for the environment\" on its own. Give the actual reason, such as less energy or conserving a finite ore."
+        },
+        {
+          "type": "quick-check",
+          "q": "Collecting and sorting a waste material would use more energy than recycling it saves. What does that tell a council?",
+          "options": [
+            "Recycle it anyway: recycling always saves energy",
+            "On energy alone, recycling it isn't worth it",
+            "Bury it, because landfill uses no energy"
+          ],
+          "answer": 1,
+          "right": "Right. Recycling only saves energy if the saving is bigger than the energy spent collecting and sorting.",
+          "wrong": "Not quite. Compare the energy used with the energy saved."
+        }
+      ]
+    },
+    {
+      "heading": "The problem with plastics",
+      "stop": { "emoji": "🧴", "word": "Built to last" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Plastics are polymers. The property that makes them useful, being **unreactive**, is what makes them hard to get rid of."
+        },
+        {
+          "type": "paragraph",
+          "text": "(Chemistry only) On some GCSE courses the problems of plastics are for separate chemistry only. On other courses, everyone learns them."
+        },
+        {
+          "type": "rows",
           "items": [
-            "Materials must be collected and separated before they can be recycled.",
-            "Polymers must be sorted so they can be melted and reformed into a new product.",
-            "Polymers are made from crude oil, which is finite, and most are not biodegradable, so they persist in landfill.",
-            "Burning polymers for disposal produces gases that may be toxic."
+            { "emoji": "🛢️", "lead": "Starting materials.", "text": "Most plastics are made from **crude oil**, which is finite." },
+            { "emoji": "🕳️", "lead": "Landfill.", "text": "Most plastics are **not biodegradable**: microorganisms can't break them down. They stay for hundreds of years, and landfill sites fill up." },
+            { "emoji": "🌊", "lead": "Oceans.", "text": "Plastic litter builds up in the sea. Animals get tangled in it or swallow it." },
+            { "emoji": "🔥", "lead": "Burning.", "text": "Burning plastics releases carbon dioxide, a greenhouse gas, and can give off **toxic gases**." }
+          ]
+        },
+        { "type": "subheading", "text": "Recycling plastics" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "✅", "lead": "For:", "text": "saves crude oil, cuts landfill and litter, uses less energy than making new plastic, and avoids the gases from burning." },
+            { "emoji": "❌", "lead": "Against:", "text": "plastics must be **sorted by type** before they can be melted and reformed. Collecting and sorting is costly, and the recycled plastic is often lower quality." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Recycling conserves ores, saves energy and cuts waste.",
-            "Recycling needs collection and sorting, especially for polymers.",
-            "Polymers come from finite crude oil and last a long time in landfill."
-          ]
+          "type": "paragraph",
+          "text": "Some polyesters, called **biopolyesters**, are biodegradable, so they don't build up in the same way."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why must different types of plastic be separated before recycling?",
+          "options": [
+            "So each type can be melted and reformed into a new product",
+            "Because plastics react with each other when mixed",
+            "So they can be burned more easily"
+          ],
+          "answer": 0,
+          "right": "Right. Different polymers melt differently, so a mixture makes a poor product.",
+          "wrong": "Not quite. Think about what happens to the plastic next."
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "What is sustainable development?",
-      "a": "Development that meets the needs of the current generation without compromising the needs of future generations.",
-      "marks": 2
+      "q": "Explain the difference between reusing a glass jam jar and recycling it.",
+      "a": "Reusing means washing it and using it again as a jar. Recycling means crushing and melting the glass to make a new glass product.",
+      "marks": 2,
+      "points": ["**Reuse**: the jar is cleaned and used again for the same job", "**Recycle**: the glass is crushed and **melted** to make a new product"]
     },
     {
-      "q": "Suggest two reasons why recycling scrap copper is more sustainable than extracting copper from its ore.",
-      "a": "Any two from: it uses less energy, it conserves copper ore, it produces less waste, it avoids the environmental impact of mining.",
-      "marks": 2
+      "q": "Making 1 kg of a metal from its ore needs 48 MJ. Making 1 kg from scrap needs 12 MJ. Calculate the percentage of energy saved by recycling.",
+      "a": "48 − 12 = 36 MJ saved. 36 ÷ 48 × 100 = 75%",
+      "marks": 2,
+      "points": ["Energy saved = 48 − 12 = **36 MJ**", "36 ÷ 48 × 100 = **75%**"]
     },
     {
-      "q": "Describe how scrap copper wire can be recycled to make new copper pipes.",
-      "a": "The wire is heated until the copper melts. The molten copper is recast or reformed into pipes.",
-      "marks": 2
+      "q": "Explain why plastic waste builds up in the oceans, and give one problem it causes.",
+      "a": "Most plastics are unreactive and not biodegradable, so they don't break down. Animals get tangled in them or swallow them.",
+      "marks": 2,
+      "points": ["Plastics are **not biodegradable** (unreactive), so they don't break down", "One problem: animals **swallow** it or get **tangled** in it"]
     },
     {
-      "q": "State two problems caused by the disposal of polymers.",
-      "a": "Any two from: they last a long time in landfill, they are not biodegradable, landfill sites fill up quickly, burning them produces toxic gases.",
-      "marks": 2
+      "q": "Suggest two reasons why a bin of mixed plastic waste is harder to recycle than a bin of steel cans.",
+      "a": "The plastics must be sorted by type before melting; sorting takes time and money; the recycled plastic is lower quality.",
+      "marks": 2,
+      "points": ["Plastics must be **sorted by type** before they can be melted and reformed", "Sorting adds **cost** (or the product is lower quality)"]
+    },
+    {
+      "q": "A town council is deciding whether to start collecting glass for recycling. Give three factors it should weigh up.",
+      "a": "Cost of collecting, sorting and transporting; energy used compared with energy saved; whether anyone will buy the recycled glass; landfill space saved.",
+      "marks": 3,
+      "points": ["The **cost** of collecting, sorting and transporting the glass", "The **energy used** compared with the energy saved", "The **demand** for recycled glass (or landfill space saved)"]
     }
   ],
   "boards": {
     "aqa": {
-      "spec_codes": [
-        "AQA 4.10.1.1",
-        "AQA T 5.10.1.1",
-        "AQA 4.10.2.2",
-        "AQA T 5.10.2.2"
-      ],
+      "spec_codes": ["AQA 4.10.1.1", "AQA T 5.10.1.1", "AQA 4.10.2.2", "AQA T 5.10.2.2"],
       "worked_example": {
         "exemplar_id": "2a38386e-a289-4a76-9b16-e10913a41de3",
         "source": "AQA jun 2021, Paper 2 (H), Q08.3",
-        "question": "Copper can be obtained by:\n• processing copper ores\n• recycling scrap copper.\n\nSuggest three reasons why recycling scrap copper is a more sustainable way of obtaining copper than processing copper ores.",
+        "question": "Copper can be obtained by:\n• processing copper ores\n• recycling scrap copper.\n\n**Suggest three reasons why recycling scrap copper is a more sustainable way of obtaining copper than processing copper ores.**",
         "marks": 3,
-        "answer_points": [
-          "Recycling conserves copper ores, because copper ores are finite.",
-          "Recycling uses less energy.",
-          "Recycling reduces waste, or reduces the use of landfill.",
-          "Mining and quarrying cause environmental impacts, which recycling avoids."
+        "think": [
+          "Sustainable means saving resources for the future. So what does recycling save?",
+          "It saves the **ore**, which is finite, and the **energy** needed to extract the copper.",
+          "It also cuts **waste** and the damage done by mining."
         ],
-        "tip": "Any three score. References to cost are ignored."
-      }
-    },
-    "edexcel": {
-      "spec_codes": [
-        "EDEX 4.10",
-        "EDEX 9.23C",
-        "EDEX 9.24C"
-      ],
-      "worked_example": {
-        "exemplar_id": "21780e96-cb5e-4cad-8b92-3493fa5cb765",
-        "source": "EDEXCEL jun 2024, Paper 1 (H), Q5(a)",
-        "question": "This question is about the extraction of metals.\n\nGive two advantages of obtaining metals by recycling rather than by extracting them from their metal ores.",
-        "marks": 2,
         "answer_points": [
-          "Any two from: preserves ore reserves, because ores are finite.",
-          "Prevents waste of the metal.",
-          "Uses less energy, or less electricity.",
-          "Less fossil fuel is burned.",
-          "Less carbon dioxide or greenhouse gas is emitted.",
-          "Less waste material is formed.",
-          "Does not fill up landfill."
+          "It **conserves copper ores**, which are finite.",
+          "It uses **less energy**.",
+          "It produces **less waste** (less landfill), or avoids the environmental impact of mining."
         ],
-        "tip": "One mark for each advantage, up to two. Cost arguments and vague statements about the environment are ignored."
+        "tip": "Cost gets no mark here. Give three different reasons, not one reason three ways."
       },
       "extra": [
         {
-          "heading": "Recycling metals: energy and cost",
+          "heading": "Natural, farmed and made",
+          "stop": { "emoji": "🌾", "word": "Replacing nature" },
           "blocks": [
             {
-              "type": "list",
-              "items": [
-                "Extracting aluminium by electrolysis uses large amounts of **electricity**, which is expensive. Recycling avoids this.",
-                "Extracting iron needs large amounts of heat and releases carbon dioxide when the carbon burns. Recycling avoids both.",
-                "Using less energy conserves **fossil fuels** as well as cutting greenhouse gas emissions.",
-                "Link any cost point to the energy saved. A bare statement that recycling is cheaper is not credited."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "(Separate science) Polymers: making, recycling and disposal",
-          "blocks": [
+              "type": "paragraph",
+              "text": "Natural resources give us food, timber, clothing and fuels. Farming adds to them, and chemistry can replace some with **synthetic** products."
+            },
             {
-              "type": "list",
+              "type": "rows",
               "items": [
-                "Making polymers uses crude oil, which is finite, and cracking needs a lot of energy. Generating that energy may release carbon dioxide.",
-                "Sorting polymers by hand takes time, containers may need washing first, and some polymers cannot be recycled.",
-                "Polymers are hard to break down into their **monomers**, and recycling can need a lot of energy.",
-                "Burning polymers also releases carbon dioxide, a greenhouse gas. Polymer litter on land and in the sea can harm wildlife."
+                { "emoji": "🧶", "lead": "Fibres:", "text": "cotton and silk are partly replaced by polymers such as nylon and polyester." },
+                { "emoji": "🪵", "lead": "Timber:", "text": "wild forests are supplemented by managed plantations, and wood by plastics for window frames." },
+                { "emoji": "🌱", "lead": "Fertilisers:", "text": "manure is supplemented by fertilisers made in factories." },
+                { "emoji": "🧴", "lead": "Rubber:", "text": "natural rubber from trees is supplemented by synthetic rubber made from crude oil." }
               ]
+            },
+            { "type": "subheading", "text": "Reading resource data" },
+            {
+              "type": "paragraph",
+              "text": "You may be given charts or tables of resource data. Use **orders of magnitude** to judge how big a difference is. One order of magnitude is ten times bigger; three orders of magnitude is a thousand times bigger."
+            },
+            {
+              "type": "paragraph",
+              "text": "For example, 2 × 10⁶ tonnes is three orders of magnitude more than 2 × 10³ tonnes. A difference that large is significant; a difference of a few per cent usually isn't."
+            },
+            {
+              "type": "quick-check",
+              "q": "How many orders of magnitude bigger is 5 × 10⁷ than 5 × 10⁵?",
+              "options": ["One", "Two", "Seven"],
+              "answer": 1,
+              "right": "Right. The powers are 7 and 5, so it is 10² times, a hundred times, bigger.",
+              "wrong": "Not quite. Subtract the powers of ten."
             }
           ]
         }
       ]
     },
-    "ocr": {
-      "spec_codes": [
-        "OCR C6.1m",
-        "OCR C6.1n"
-      ],
+    "edexcel": {
+      "spec_codes": ["EDEX 4.10", "EDEX 9.23C", "EDEX 9.24C"],
       "worked_example": {
-        "exemplar_id": "2f615415-7375-4616-88bb-d19bccd8870c",
-        "source": "OCR nov 2020, Paper 2, Q23(c)(ii)",
-        "question": "Drinks cans are often made from aluminium.\n\n4.0 kg of bauxite makes 1.0 kg of aluminium.\n285 000 kJ of energy is needed to make 1.0 kg of aluminium from bauxite.\n\nAluminium can be recycled.\n\n4.0 kg of recycled aluminium makes 3.8 kg of aluminium.\n14 250 kJ of energy is needed to produce 1.0 kg of aluminium from recycled aluminium.\n\nDescribe and explain two advantages of recycling aluminium.\n\nUse the information in the question in your answer.",
-        "marks": 3,
-        "answer_points": [
-          "Recycling saves energy compared with extracting aluminium from bauxite: 14 250 kJ instead of 285 000 kJ per kg.",
-          "Recycling makes more aluminium from the same mass of starting material: 3.8 kg from 4.0 kg, compared with 1.0 kg from 4.0 kg of bauxite.",
-          "Other credited ideas: aluminium is not wasted, it is a finite resource, less waste or less greenhouse gas is produced, or less landfill is needed."
+        "exemplar_id": "a4c18f58-ba03-4aa2-8b65-6b84ddb9a888",
+        "source": "EDEXCEL jun 2019, Paper 2 (F), Q3(b)",
+        "question": "Polymer molecules can be made by joining together large numbers of small molecules called monomers.\n\nPlastics are polymers.\n\n**State two problems caused by the disposal of polymers.**",
+        "marks": 2,
+        "think": [
+          "There are two ways to dispose of a polymer: bury it or burn it.",
+          "Buried: it **doesn't biodegrade**, so it lasts and landfill fills up.",
+          "Burned: it gives off **toxic gases**."
         ],
-        "tip": "Any three marks. The answer must be comparative, and numbers alone are ignored."
-      },
+        "answer_points": [
+          "Polymers are **not biodegradable** (they last a very long time in landfill, so landfill sites fill up).",
+          "Burning them produces **toxic gases** (or they harm wildlife)."
+        ],
+        "tip": "Each different problem scores one mark. Think of what goes wrong when polymers are buried and when they are burned."
+      }
+    },
+    "ocr": {
+      "spec_codes": ["OCR C6.1m", "OCR C6.1n"],
+      "worked_example": {
+        "exemplar_id": "51bff396-4e18-4e1a-bdb9-5fb42b2630eb",
+        "source": "OCR jun 2019, Paper 2, Q18(c)",
+        "question": "This question is about the extraction of metals.\n\nThe table shows some information about aluminium and zinc.\n\nAluminium: cost of 1 kg £1.31; amount in Earth's crust 8.1%\nZinc: cost of 1 kg £2.51; amount in Earth's crust 0.0078%\n\n**Suggest two reasons why it could be more important to recycle zinc than aluminium.**\n\n**Use information from the table to help you.**",
+        "marks": 2,
+        "think": [
+          "Compare the costs: zinc costs **more** per kilogram.",
+          "Compare the amounts in the crust: there is **far less** zinc, so it will run out sooner."
+        ],
+        "answer_points": [
+          "Zinc **costs more** than aluminium.",
+          "There is **much less zinc** in the Earth's crust than aluminium."
+        ],
+        "tip": "Use both rows of the table: one point about cost, and one about how much is in the Earth's crust."
+      }
+    },
+    "cambridge_igcse": {
+      "spec_codes": ["CAIE 11.8.4", "CAIE 11.8.5", "CAIE 11.8.11S", "CAIE 10.3.4"],
       "extra": [
         {
-          "heading": "A recycling process: aluminium",
+          "heading": "(Supplement) Recycling PET",
+          "stop": { "emoji": "🍶", "word": "Back to monomers" },
           "blocks": [
             {
-              "type": "steps",
-              "items": [
-                {
-                  "lead": "Sort",
-                  "text": "Separate the aluminium from other metals and materials."
-                },
-                {
-                  "lead": "Shred",
-                  "text": "Crush or shred it into small pieces."
-                },
-                {
-                  "lead": "Melt",
-                  "text": "Heat the pieces until the aluminium melts."
-                },
-                {
-                  "lead": "Cast",
-                  "text": "Pour the molten aluminium into moulds and let it cool to a solid."
-                }
-              ]
-            },
-            {
               "type": "paragraph",
-              "text": "This is viable because recycling needs much less energy than extracting aluminium from bauxite, and it gives far more metal from the same mass of starting material."
+              "text": "(Supplement) PET is the polyester used for drinks bottles. It can be chemically broken down into its **monomers**. The monomers are then **re-polymerised** to make new PET."
             },
             {
               "type": "diagram",
               "diagram": {
-                "kind": "figure",
-                "title": "Exam figures: energy per kg",
-                "alt": "A bar chart of the figures given in the OCR exam question in this note: 285 MJ (285 000 kJ) to make 1 kg of aluminium from bauxite but only 14.25 MJ (14 250 kJ) from recycled aluminium, one twentieth as much.",
-                "brief": {
-                  "kind": "bar-chart",
-                  "x": {
-                    "title": "how the aluminium is made",
-                    "categories": [
-                      "from bauxite",
-                      "recycled"
-                    ]
-                  },
-                  "y": {
-                    "title": "energy per kg in MJ",
-                    "min": 0,
-                    "max": 300,
-                    "step": 50
-                  },
-                  "series": [
-                    {
-                      "name": "energy",
-                      "values": [
-                        285,
-                        14.25
-                      ]
-                    }
-                  ]
-                }
+                "kind": "trail",
+                "alt": "Used PET bottles are broken down into their monomers, which are joined up again into new PET.",
+                "stops": [
+                  { "emoji": "🍶", "label": "Used PET", "word": "Old bottles" },
+                  { "emoji": "🧩", "label": "Monomers", "word": "Broken down" },
+                  { "emoji": "🔗", "label": "New PET", "word": "Re-polymerised" }
+                ]
               }
-            }
-          ]
-        },
-        {
-          "heading": "Factors that affect decisions on recycling",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "How **scarce** the material is: the less there is in the Earth's crust, the more important it is to recycle.",
-                "How much the material **costs**: a metal that costs more per kilogram is more worth recycling.",
-                "The energy saved and the carbon dioxide saved by recycling, compared with making new material.",
-                "The mass of raw materials needed and the percentage of the product that is recycled.",
-                "Compare the figures. Quoting a value on its own is not credited, and a cost point needs an explanation."
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "cambridge_igcse": {
-      "spec_codes": [
-        "CAIE 11.8.4",
-        "CAIE 11.8.5",
-        "CAIE 11.8.11S",
-        "CAIE 10.3.4"
-      ],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "This section adds two points about plastics."
             },
             {
-              "type": "list",
-              "items": [
-                "Plastics build up in the oceans, as well as in landfill sites.",
-                "(Supplement) PET can be converted back into its monomers. The monomers can then be re-polymerised to make new PET."
-              ]
+              "type": "quick-check",
+              "q": "What happens to PET in this kind of recycling?",
+              "options": [
+                "It is turned back into monomers, which are polymerised again",
+                "It is burned to release energy",
+                "It is buried until it biodegrades"
+              ],
+              "answer": 0,
+              "right": "Right. Taking it back to monomers means the new PET is as good as the old.",
+              "wrong": "Not quite. Look at the trail above."
             }
           ]
         }
       ]
     },
     "edexcel_igcse": {
-      "spec_codes": [
-        "IGCSE 4.47",
-        "IGCSE 4.50C"
-      ]
+      "spec_codes": ["IGCSE 4.47", "IGCSE 4.50C"]
     }
   },
   "meta": {
     "status": "draft",
-    "written_by": "sonnet-5-5",
-    "written_at": "2026-10-01",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-12-02",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-02",
     "spec_point_ids": [
       "3aa2613d-e699-4ce5-820c-8a9240ea2273",
       "1aaeaa9e-1550-4cab-8c5d-b6d6d29c7ced",
@@ -439,12 +457,8 @@
     ],
     "exemplar_ids": [
       "2a38386e-a289-4a76-9b16-e10913a41de3",
-      "21780e96-cb5e-4cad-8b92-3493fa5cb765",
-      "2f615415-7375-4616-88bb-d19bccd8870c"
-    ],
-    "checked_by": "sonnet-science-check, opus-5-5-audit-2026-11-08",
-    "checked_at": "2026-11-09"
-  },
-  "format": 1,
-  "subject": "chemistry"
+      "a4c18f58-ba03-4aa2-8b65-6b84ddb9a888",
+      "51bff396-4e18-4e1a-bdb9-5fb42b2630eb"
+    ]
+  }
 }

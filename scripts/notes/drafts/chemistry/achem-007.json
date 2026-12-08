@@ -3,110 +3,182 @@
   "concept_id": "achem-007",
   "subject": "chemistry",
   "title": "Reacting masses, gas volumes and solutions",
-  "key_idea": "Every mole calculation follows the same path: convert what you are given into moles, use the balanced equation ratio, then convert the moles into what you are asked for. The reagent that runs out first is the limiting reagent.",
+  "key_idea": "Every reacting-quantity sum follows one path. Turn what you are given into moles, use the ratio in the balanced equation, then turn the moles you want into a mass, a gas volume or a concentration. The reactant that runs out first limits the product.",
   "sections": [
     {
-      "heading": "Amount of substance in moles",
+      "heading": "Start here",
+      "stop": { "emoji": "🧭", "word": "The big picture" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "There are three ways to find an amount in moles, depending on whether you have a mass, a gas volume or a solution."
+          "text": "A balanced equation tells you how many particles react, not how many grams. So you can't go straight from a mass of one substance to a mass of another. You go through **moles**."
+        },
+        {
+          "type": "paragraph",
+          "text": "Once you can do that, you can work out how much product a reaction makes, how much reactant you need, and what volume of gas comes off."
+        },
+        {
+          "type": "analogy",
+          "text": "A pancake recipe says 2 eggs for every 1 cup of flour. You count eggs and cups, not their weights. If you have 6 eggs and 2 cups of flour, the flour runs out first and decides how many pancakes you make.",
+          "map": [
+            { "emoji": "📜", "lead": "The recipe", "text": "is the **balanced equation**. It gives the ratio." },
+            { "emoji": "🥚", "lead": "Counting eggs", "text": "is counting **moles**: the ratio works in moles, not grams." },
+            { "emoji": "🥣", "lead": "The flour running out", "text": "is the **limiting reagent**. It sets how much product forms." }
+          ]
+        },
+        { "type": "subheading", "text": "Key words" },
+        {
+          "type": "definitions",
+          "items": [
+            { "term": "Amount of substance, n", "meaning": "How many particles, counted in moles (mol)." },
+            { "term": "Molar mass, M", "meaning": "The mass of one mole, in g mol⁻¹. It equals Mᵣ in grams." },
+            { "term": "Molar gas volume", "meaning": "The volume of one mole of any gas: 24.0 dm³ at room temperature and pressure." },
+            { "term": "Concentration, c", "meaning": "The amount dissolved in each dm³ of solution, in mol dm⁻³." },
+            { "term": "Stoichiometry", "meaning": "The mole ratio in which substances react, read from the balanced equation." }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "Why can't you use the equation's numbers to compare masses directly?",
+          "options": ["The numbers are a ratio of moles, not grams", "Masses always stay the same", "The numbers only apply to gases"],
+          "answer": 0,
+          "right": "Right. The balancing numbers count particles, so they give a mole ratio.",
+          "wrong": "Not quite. Do the balancing numbers count particles or grams?"
+        }
+      ]
+    },
+    {
+      "heading": "Three ways to moles",
+      "stop": { "emoji": "🔢", "word": "Get to moles" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This stop gives the three formulas that turn a mass, a gas volume or a solution into moles."
         },
         {
           "type": "equation",
-          "label": "From mass",
+          "label": "From a mass",
           "formula": "n = m ÷ M",
           "arrows": [
-            {
-              "point": "n",
-              "label": "Amount (mol)"
-            },
-            {
-              "point": "m",
-              "label": "Mass (g)"
-            },
-            {
-              "point": "M",
-              "label": "Molar mass (g mol⁻¹)"
-            }
+            { "point": "n", "label": "Amount (mol)" },
+            { "point": "m", "label": "Mass (g)" },
+            { "point": "M", "label": "Molar mass (g mol⁻¹)" }
           ]
         },
         {
           "type": "equation",
-          "label": "From gas volume",
-          "formula": "n = V ÷ Vₘ",
+          "label": "From a gas volume",
+          "formula": "n = V ÷ 24.0",
           "arrows": [
-            {
-              "point": "V",
-              "in": "V ÷",
-              "label": "Gas volume (dm³)"
-            },
-            {
-              "point": "Vₘ",
-              "label": "Molar gas volume (dm³ mol⁻¹)"
-            }
+            { "point": "V", "label": "Gas volume (dm³)" },
+            { "point": "24.0", "label": "Molar gas volume (dm³ mol⁻¹)" }
           ],
-          "where": ["Vₘ is about 24 dm³ mol⁻¹ at room temperature and pressure."]
+          "where": ["24.0 dm³ mol⁻¹ is for room temperature and pressure. Use 24 000 if V is in cm³."]
         },
         {
           "type": "equation",
           "label": "From a solution",
           "formula": "n = c × V",
           "arrows": [
-            {
-              "point": "c",
-              "label": "Concentration (mol dm⁻³)"
-            },
-            {
-              "point": "V",
-              "label": "Volume (dm³)"
-            }
+            { "point": "c", "label": "Concentration (mol dm⁻³)" },
+            { "point": "V", "label": "Volume (dm³)" }
           ]
         },
         {
-          "type": "list",
+          "type": "worked",
           "items": [
-            "Change cm³ to dm³ by dividing by 1000.",
-            "To change concentration between units: g dm⁻³ = mol dm⁻³ × molar mass.",
-            "Work from the substance you know to the one you want, never straight from mass to mass."
+            "4.00 g of NaOH (M = 40.0 g mol⁻¹): n = 4.00 ÷ 40.0 = **0.100 mol**",
+            "60.0 cm³ of CO₂ is 0.0600 dm³: n = 0.0600 ÷ 24.0 = **0.00250 mol**",
+            "25.0 cm³ of 0.200 mol dm⁻³ acid is 0.0250 dm³: n = 0.200 × 0.0250 = **0.00500 mol**"
+          ]
+        },
+        { "type": "subheading", "text": "Two units for concentration" },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "🧪", "lead": "mol dm⁻³", "text": "counts moles in each dm³." },
+            { "emoji": "⚖️", "lead": "g dm⁻³", "text": "weighs grams in each dm³. Multiply mol dm⁻³ by the molar mass to get it." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "worked",
+          "items": ["0.200 mol dm⁻³ NaOH: 0.200 × 40.0 = **8.00 g dm⁻³**", "Going back: 8.00 ÷ 40.0 = 0.200 mol dm⁻³"]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "practice",
+            "alt": "Find the amount in moles in a volume of solution.",
+            "question": "How many moles of HCl are in {v} cm³ of {c} mol dm⁻³ hydrochloric acid?",
+            "variables": [
+              { "id": "v", "min": 10, "max": 50, "step": 5 },
+              { "id": "c", "min": 0.1, "max": 1, "step": 0.05 }
+            ],
+            "answer": { "formula": "c * v / 1000", "unit": "mol", "decimals": 4, "tolerance_percent": 1 },
+            "working": ["Change cm³ to dm³: {v} ÷ 1000", "n = c × V = {c} × {v} ÷ 1000", "n = {answer} mol"]
+          }
+        },
+        {
+          "type": "mistakes",
           "items": [
-            "Convert to moles first.",
-            "Use n = m ÷ M, n = V ÷ Vₘ or n = c × V.",
-            "Convert cm³ to dm³ before using concentration."
+            { "wrong": "Using a volume in cm³ in n = c × V", "right": "Divide cm³ by 1000 to get dm³ first" },
+            { "wrong": "Using 24.0 for a solution", "right": "24.0 dm³ mol⁻¹ is only for gases" },
+            { "wrong": "Treating g dm⁻³ as if it were mol dm⁻³", "right": "Divide g dm⁻³ by the molar mass to get mol dm⁻³" }
           ]
+        },
+        {
+          "type": "quick-check",
+          "q": "What is the concentration in g dm⁻³ of 0.500 mol dm⁻³ NaCl (M = 58.5 g mol⁻¹)?",
+          "options": ["0.00855 g dm⁻³", "29.3 g dm⁻³", "117 g dm⁻³"],
+          "answer": 1,
+          "right": "Right. 0.500 × 58.5 = 29.3 g dm⁻³.",
+          "wrong": "Not quite. To go from moles to grams, do you multiply or divide by M?"
         }
       ]
     },
     {
-      "heading": "Using the equation: reacting masses and gas volumes",
+      "heading": "Using the equation",
+      "stop": { "emoji": "⚖️", "word": "Known to wanted" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The coefficients in a balanced equation give the ratio of amounts, in moles. This section covers using that ratio to find masses and gas volumes, for reactants or products."
+          "text": "This stop uses the mole ratio to get from the substance you know about to the one you want. It works for reactants, products, or one of each."
         },
         {
-          "type": "steps",
+          "type": "diagram",
+          "diagram": {
+            "kind": "trail",
+            "alt": "The path for every reacting-quantity calculation: start from what you are given, turn it into moles, use the ratio from the equation, get moles of what you want, then turn that into the answer.",
+            "stops": [
+              { "emoji": "📏", "label": "Given", "word": "Mass, volume, c and V" },
+              { "emoji": "🔢", "label": "Moles known", "word": "Use a formula" },
+              { "emoji": "⚖️", "label": "Ratio", "word": "From the equation" },
+              { "emoji": "🎯", "label": "Moles wanted", "word": "Scale by the ratio" },
+              { "emoji": "✅", "label": "Answer", "word": "Back to grams or dm³" }
+            ]
+          }
+        },
+        {
+          "type": "worked",
           "items": [
-            {
-              "lead": "Write the balanced equation.",
-              "text": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂"
-            },
-            {
-              "lead": "Find moles of the known substance.",
-              "text": "2.50 g of CaCO₃ (M = 100.1): n = 2.50 ÷ 100.1 = 0.0250 mol."
-            },
-            {
-              "lead": "Use the ratio.",
-              "text": "1 mol CaCO₃ gives 1 mol CO₂, so n(CO₂) = 0.0250 mol."
-            },
-            {
-              "lead": "Convert to what is asked.",
-              "text": "Volume = 0.0250 × 24.0 = 0.600 dm³ = 600 cm³."
-            }
+            "What volume of CO₂ forms when **2.50 g** of CaCO₃ reacts with excess acid?",
+            "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂",
+            "n(CaCO₃) = 2.50 ÷ 100.1 = 0.0250 mol",
+            "The ratio CaCO₃ : CO₂ is 1 : 1, so n(CO₂) = 0.0250 mol",
+            "V = 0.0250 × 24.0 = **0.600 dm³** (600 cm³)"
+          ]
+        },
+        { "type": "subheading", "text": "Working backwards" },
+        {
+          "type": "paragraph",
+          "text": "The same path runs the other way. Start from the product you need and work back to the reactant."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "What mass of CaCO₃ gives **2.40 dm³** of CO₂?",
+            "n(CO₂) = 2.40 ÷ 24.0 = 0.100 mol, so n(CaCO₃) = 0.100 mol",
+            "m = 0.100 × 100.1 = **10.0 g**"
           ]
         },
         {
@@ -114,190 +186,407 @@
           "diagram": {
             "kind": "practice",
             "alt": "Calculate the volume of carbon dioxide made from a mass of calcium carbonate.",
-            "question": "{m} g of calcium carbonate (molar mass 100.1 g mol⁻¹) reacts completely with excess hydrochloric acid. What volume of carbon dioxide forms at room temperature and pressure (1 mol = 24.0 dm³)? Give the volume in cm³.",
-            "variables": [
-              {
-                "id": "m",
-                "min": 0.5,
-                "max": 5,
-                "step": 0.25
-              }
-            ],
-            "answer": {
-              "formula": "m / 100.1 * 24000",
-              "unit": "cm³",
-              "decimals": 0,
-              "tolerance_percent": 2
-            },
+            "question": "{m} g of calcium carbonate (M = 100.1 g mol⁻¹) reacts with excess hydrochloric acid. What volume of carbon dioxide forms at room temperature and pressure? Give it in cm³.",
+            "variables": [{ "id": "m", "min": 0.5, "max": 5, "step": 0.25 }],
+            "answer": { "formula": "m / 100.1 * 24000", "unit": "cm³", "decimals": 0, "tolerance_percent": 2 },
             "working": [
               "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂",
-              "n(CaCO₃) = {m} ÷ 100.1 mol; n(CO₂) is the same, 1 : 1",
-              "Volume = n × 24.0 dm³ = {answer} cm³"
+              "n(CaCO₃) = {m} ÷ 100.1 mol, and n(CO₂) is the same (1 : 1)",
+              "V = n × 24 000 cm³ = {answer} cm³"
             ]
           }
         },
         {
-          "type": "list",
+          "type": "rows",
           "items": [
-            "Gas volumes at the same temperature and pressure react in the same ratio as the coefficients. 2 dm³ of H₂ needs 1 dm³ of O₂ to make water.",
-            "Reacting masses work in both directions: from reactant mass to product mass, or from a required product mass back to the reactant needed.",
-            "Give an answer to the same number of significant figures as the data, or one more."
+            { "emoji": "🎯", "lead": "Significant figures:", "text": "give the answer to the number the question asks for. If it doesn't say, match the fewest in the data." },
+            { "emoji": "🧮", "lead": "Keep the full number", "text": "in your calculator between steps. Round only at the end." }
           ]
         },
         {
-          "type": "key-points",
-          "items": [
-            "Moles of known, then ratio, then moles of wanted.",
-            "Gas volumes react in the ratio of the coefficients.",
-            "The ratio works for reactants and for products."
-          ]
+          "type": "tip",
+          "text": "Mark schemes give a mark for each stage: moles of the known, moles from the ratio, then the final quantity. Show every line, so a slip early on still earns the later marks."
+        },
+        {
+          "type": "quick-check",
+          "q": "In Mg + 2HCl → MgCl₂ + H₂, you have 0.0300 mol of HCl. How many moles of Mg react with it?",
+          "options": ["0.0600 mol", "0.0300 mol", "0.0150 mol"],
+          "answer": 2,
+          "right": "Right. The ratio Mg : HCl is 1 : 2, so you need half as much Mg.",
+          "wrong": "Not quite. For every 2 HCl, how many Mg react?"
         }
       ]
     },
     {
-      "heading": "Solutions and limiting reagents",
+      "heading": "Gas volumes",
+      "stop": { "emoji": "🎈", "word": "Volumes keep the ratio" },
       "blocks": [
         {
           "type": "paragraph",
-          "text": "For solutions, concentration and volume give the amount. When two reactants are mixed, one may run out first."
+          "text": "At the same temperature and pressure, one mole of any gas takes up the same volume. So for gases, the **volume ratio is the mole ratio**. You don't need moles at all."
         },
         {
-          "type": "steps",
+          "type": "worked",
           "items": [
-            {
-              "lead": "Amount of acid.",
-              "text": "25.0 cm³ of 0.100 mol dm⁻³ HCl: n = 0.100 × 0.0250 = 2.50 × 10⁻³ mol."
-            },
-            {
-              "lead": "Ratio.",
-              "text": "Mg + 2HCl → MgCl₂ + H₂, so 2 mol HCl reacts with 1 mol Mg."
-            },
-            {
-              "lead": "Mass of Mg needed.",
-              "text": "n(Mg) = 1.25 × 10⁻³ mol, mass = 1.25 × 10⁻³ × 24.3 = 0.0304 g."
-            }
+            "CH₄ + 2O₂ → CO₂ + 2H₂O. You burn **50 cm³** of methane.",
+            "O₂ needed = 2 × 50 = **100 cm³**",
+            "CO₂ made = 1 × 50 = **50 cm³**",
+            "Water is a liquid once cooled to room temperature, so it has no gas volume."
+          ]
+        },
+        { "type": "subheading", "text": "Finding a hydrocarbon's formula" },
+        {
+          "type": "paragraph",
+          "text": "Burn a hydrocarbon in excess oxygen and cool it. The gas left is CO₂ and spare O₂. Pass it through aqueous sodium hydroxide, which absorbs the CO₂. The drop in volume is the CO₂."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "**10 cm³** of a hydrocarbon burns in **80 cm³** of O₂. After cooling, **60 cm³** of gas is left. NaOH reduces it to **30 cm³**.",
+            "CO₂ = 60 − 30 = 30 cm³. That is 3 CO₂ per hydrocarbon, so it has **3 carbons**.",
+            "O₂ left = 30 cm³, so O₂ used = 80 − 30 = 50 cm³: 5 O₂ per hydrocarbon.",
+            "3 O₂ went into 3 CO₂. The other 2 O₂ made 4 H₂O, so there are **8 hydrogens**.",
+            "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O"
           ]
         },
         {
-          "type": "subheading",
-          "text": "Limiting reagent"
+          "type": "mistakes",
+          "items": [
+            { "wrong": "Counting water as a gas after cooling", "right": "At room temperature water is a liquid" },
+            { "wrong": "Taking all the gas left as CO₂", "right": "Only the drop with NaOH is CO₂" }
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "20 cm³ of ethene burns: C₂H₄ + 3O₂ → 2CO₂ + 2H₂O. What volume of O₂ does it use?",
+          "options": ["20 cm³", "40 cm³", "60 cm³", "80 cm³"],
+          "answer": 2,
+          "right": "Right. The ratio C₂H₄ : O₂ is 1 : 3, so 3 × 20 = 60 cm³.",
+          "wrong": "Not quite. For gases the volume ratio is the mole ratio. What is the ratio here?"
+        }
+      ]
+    },
+    {
+      "heading": "Which reactant runs out",
+      "stop": { "emoji": "🏁", "word": "Limiting and excess" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When two reactants are mixed, one usually runs out first. This stop shows how to find it, and how to use it for the yield."
         },
         {
           "type": "definitions",
           "items": [
-            {
-              "term": "Limiting reagent",
-              "meaning": "The reactant that is used up first. It decides how much product forms."
-            },
-            {
-              "term": "Excess reagent",
-              "meaning": "The reactant left over when the reaction stops."
-            }
+            { "term": "Limiting reagent", "meaning": "The reactant used up first. It decides how much product forms." },
+            { "term": "Excess reagent", "meaning": "The reactant left over when the reaction stops." }
           ]
         },
         {
           "type": "steps",
           "items": [
+            { "lead": "Moles of each", "text": "Work out the moles of both reactants." },
             {
-              "lead": "Find the moles of each reactant.",
-              "text": "0.0500 mol Mg and 2.50 × 10⁻³ mol HCl."
+              "lead": "Divide by the coefficient",
+              "text": "Divide each by its number in the equation.",
+              "why": "This puts both on the same footing: how many 'lots' of the reaction each could supply."
             },
-            {
-              "lead": "Divide each by its coefficient.",
-              "text": "Mg: 0.0500 ÷ 1 = 0.0500. HCl: 2.50 × 10⁻³ ÷ 2 = 1.25 × 10⁻³."
-            },
-            {
-              "lead": "The smaller value is the limiting reagent.",
-              "text": "HCl is limiting. Calculate the product from HCl."
+            { "lead": "Smaller wins", "text": "The smaller result is the limiting reagent. Work out the product from it." }
+          ]
+        },
+        {
+          "type": "worked",
+          "items": [
+            "**0.243 g** of Mg is added to **50.0 cm³** of 0.200 mol dm⁻³ HCl. Mg + 2HCl → MgCl₂ + H₂",
+            "n(Mg) = 0.243 ÷ 24.3 = 0.0100 mol",
+            "n(HCl) = 0.200 × 0.0500 = 0.0100 mol",
+            "Mg: 0.0100 ÷ 1 = 0.0100. HCl: 0.0100 ÷ 2 = 0.00500. HCl is **limiting**.",
+            "n(H₂) = 0.0100 ÷ 2 = 0.00500 mol, so V = 0.00500 × 24.0 = **0.120 dm³**"
+          ]
+        },
+        { "type": "subheading", "text": "Percentage yield" },
+        {
+          "type": "fraction",
+          "lhs": "percentage yield",
+          "top": "actual mass of product",
+          "bottom": "theoretical mass of product",
+          "rhs": "× 100"
+        },
+        {
+          "type": "paragraph",
+          "text": "The **theoretical mass** is what you'd get if all the limiting reagent turned into product. If it is 2.00 g and you collect 1.50 g, the yield is 1.50 ÷ 2.00 × 100 = 75.0%."
+        },
+        { "type": "subheading", "text": "Finding the ratio from results" },
+        {
+          "type": "paragraph",
+          "text": "You can run this backwards to find an equation. Measure the moles that react, then divide each by the smallest."
+        },
+        {
+          "type": "worked",
+          "items": [
+            "0.0500 mol of a metal reacts with 0.100 mol of HCl and gives 0.0500 mol of H₂.",
+            "Divide by 0.0500: metal 1, HCl 0.100 ÷ 0.0500 = 2, H₂ 1",
+            "So the equation is **M + 2HCl → MCl₂ + H₂**."
+          ]
+        },
+        {
+          "type": "quick-check",
+          "q": "0.10 mol of N₂ and 0.20 mol of H₂ react: N₂ + 3H₂ → 2NH₃. Which is limiting?",
+          "options": ["N₂", "H₂", "Neither"],
+          "answer": 1,
+          "right": "Right. N₂: 0.10 ÷ 1 = 0.10. H₂: 0.20 ÷ 3 = 0.067. H₂ gives the smaller number.",
+          "wrong": "Not quite. Divide each amount by its number in the equation, then compare."
+        }
+      ]
+    },
+    {
+      "heading": "Measuring in the lab",
+      "stop": { "emoji": "🧪", "word": "Weigh, pipette, collect" },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every calculation starts from a measured mass or volume. This stop covers the apparatus, and how to make a solution of exact concentration."
+        },
+        {
+          "type": "rows",
+          "items": [
+            { "emoji": "⚖️", "lead": "Weigh by difference:", "text": "weigh the boat with the solid, tip it out, then reweigh the empty boat. The difference is what went in." },
+            { "emoji": "💧", "lead": "Pipette:", "text": "delivers one fixed volume accurately, such as 25.0 cm³." },
+            { "emoji": "📐", "lead": "Burette:", "text": "delivers any volume. Read the bottom of the meniscus at eye level." },
+            { "emoji": "🧴", "lead": "Volumetric flask:", "text": "holds one exact volume, such as 250.0 cm³, when filled to the mark." },
+            { "emoji": "🎈", "lead": "Gas syringe:", "text": "collects a gas and reads its volume directly." },
+            { "emoji": "🫧", "lead": "Upturned measuring cylinder:", "text": "collects gas over water, for a gas that doesn't dissolve much in water." }
+          ]
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "kind": "figure",
+            "title": "Collecting carbon dioxide in a gas syringe",
+            "alt": "Apparatus for collecting a gas: a gas syringe, the delivery tube going into its nozzle. The gas going in is labelled CO₂.",
+            "brief": {
+              "kind": "apparatus-step",
+              "mode": "gas-collection",
+              "gas": "CO₂",
+              "method": "gas-syringe",
+              "flawed": false,
+              "letter": null
             }
+          }
+        },
+        { "type": "subheading", "text": "Making a standard solution" },
+        {
+          "type": "worked",
+          "items": [
+            "You want **250.0 cm³** of 0.100 mol dm⁻³ Na₂CO₃ (M = 106.0 g mol⁻¹).",
+            "n = 0.100 × 0.2500 = 0.0250 mol",
+            "m = 0.0250 × 106.0 = **2.65 g**"
           ]
         },
         {
-          "type": "list",
+          "type": "steps",
           "items": [
-            "From the equation you can deduce the stoichiometric ratio of the reactants, for example by finding the moles that react from experimental data and dividing by the smallest.",
-            "A titre, a mass change or a gas volume can all give the amount of one reactant."
+            { "lead": "Weigh", "text": "Weigh 2.65 g of the solid by difference." },
+            {
+              "lead": "Dissolve",
+              "text": "Dissolve it in a beaker in **less** distilled water than 250 cm³.",
+              "why": "You need room to rinse in and make up to the mark."
+            },
+            {
+              "lead": "Transfer and rinse",
+              "text": "Pour it into a 250 cm³ volumetric flask. Rinse the beaker and rod into the flask.",
+              "why": "Rinsing carries every bit of the solid into the flask."
+            },
+            { "lead": "Make up", "text": "Add distilled water until the bottom of the meniscus sits on the mark." },
+            { "lead": "Mix", "text": "Stopper the flask and invert it several times.", "why": "Otherwise the solution isn't the same concentration throughout." }
           ]
         },
         {
-          "type": "key-points",
+          "type": "diagram",
+          "diagram": {
+            "kind": "sequence",
+            "alt": "Put the steps for making a standard solution in order.",
+            "prompt": "Put these steps for making a standard solution in order.",
+            "steps": [
+              "Weigh the solid by difference",
+              "Dissolve it in a little distilled water in a beaker",
+              "Pour the solution into a volumetric flask",
+              "Rinse the beaker into the flask",
+              "Add water until the meniscus is on the mark",
+              "Stopper and invert the flask"
+            ]
+          }
+        },
+        { "type": "subheading", "text": "Diluting a solution" },
+        {
+          "type": "paragraph",
+          "text": "Adding water doesn't change the moles of solute. It only spreads them through a bigger volume."
+        },
+        {
+          "type": "worked",
           "items": [
-            "Moles of a reactant ÷ coefficient: the smallest is limiting.",
-            "Work out the product from the limiting reagent.",
-            "Concentration in g dm⁻³ = mol dm⁻³ × molar mass."
+            "25.0 cm³ of 0.500 mol dm⁻³ acid is made up to 250.0 cm³.",
+            "n = 0.500 × 0.0250 = 0.0125 mol",
+            "New c = 0.0125 ÷ 0.2500 = **0.0500 mol dm⁻³**"
           ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark schemes give no mark for dissolving the solid in the full volume of water, such as 250 cm³. Use less, then make up to the mark."
+        },
+        {
+          "type": "quick-check",
+          "q": "Why do you rinse the beaker into the volumetric flask?",
+          "options": ["To cool the solution", "So all the solute ends up in the flask", "To dilute the solution to half"],
+          "answer": 1,
+          "right": "Right. Any solution left in the beaker would make the concentration too low.",
+          "wrong": "Not quite. What is still clinging to the beaker after you pour?"
         }
       ]
     }
   ],
   "checks": [
     {
-      "q": "Calculate the mass of magnesium oxide formed when 1.215 g of magnesium burns completely in oxygen. 2Mg + O₂ → 2MgO. (A_r: Mg 24.3, O 16.0.)",
-      "a": "n(Mg) = 1.215 ÷ 24.3 = 0.0500 mol. n(MgO) = 0.0500 mol. Mass = 0.0500 × 40.3 = 2.015 g (about 2.02 g).",
-      "marks": 3
+      "q": "2.43 g of magnesium burns completely: 2Mg + O₂ → 2MgO. Find the mass of magnesium oxide formed. (Mg 24.3, O 16.0)",
+      "a": "n(Mg) = 2.43 ÷ 24.3 = 0.100 mol. n(MgO) = 0.100 mol. Mass = 0.100 × 40.3 = 4.03 g.",
+      "marks": 3,
+      "points": ["n(Mg) = 2.43 ÷ 24.3 = **0.100 mol**", "Ratio 2 : 2, so n(MgO) = 0.100 mol", "Mass = 0.100 × 40.3 = **4.03 g**"]
     },
     {
-      "q": "Calculate the concentration, in g dm⁻³, of 0.250 mol dm⁻³ sodium hydroxide, NaOH (M = 40.0 g mol⁻¹).",
+      "q": "Give the concentration of 0.250 mol dm⁻³ NaOH in g dm⁻³. (M = 40.0 g mol⁻¹)",
       "a": "0.250 × 40.0 = 10.0 g dm⁻³.",
-      "marks": 1
+      "marks": 1,
+      "points": ["0.250 × 40.0 = **10.0 g dm⁻³**"]
     },
     {
-      "q": "0.0200 mol of zinc is added to 40.0 cm³ of 0.500 mol dm⁻³ HCl. Zn + 2HCl → ZnCl₂ + H₂. Which reagent is limiting? Calculate the volume of hydrogen formed at room temperature and pressure (1 mol = 24.0 dm³).",
-      "a": "n(HCl) = 0.500 × 0.0400 = 0.0200 mol. Zn needs 0.0400 mol HCl, so HCl is limiting. n(H₂) = 0.0100 mol. Volume = 0.0100 × 24.0 = 0.240 dm³ (240 cm³).",
-      "marks": 4
+      "q": "0.0200 mol of zinc is added to 40.0 cm³ of 0.500 mol dm⁻³ HCl. Zn + 2HCl → ZnCl₂ + H₂. Find the limiting reagent and the volume of hydrogen at room temperature and pressure.",
+      "a": "n(HCl) = 0.500 × 0.0400 = 0.0200 mol. Zn would need 0.0400 mol, so HCl is limiting. n(H₂) = 0.0100 mol, V = 0.240 dm³.",
+      "marks": 3,
+      "points": ["n(HCl) = 0.500 × 0.0400 = 0.0200 mol", "Zn would need 0.0400 mol HCl, so **HCl is limiting**", "n(H₂) = 0.0100 mol, so V = 0.0100 × 24.0 = **0.240 dm³**"]
+    },
+    {
+      "q": "Propane burns: C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. What volumes of oxygen are used and of carbon dioxide made when 15 cm³ of propane burns?",
+      "a": "O₂ = 5 × 15 = 75 cm³. CO₂ = 3 × 15 = 45 cm³.",
+      "marks": 2,
+      "points": ["Volume ratio = mole ratio: O₂ = **75 cm³**", "CO₂ = **45 cm³**"]
+    },
+    {
+      "q": "What volume of 1.00 mol dm⁻³ acid do you need to make 100.0 cm³ of 0.250 mol dm⁻³ acid?",
+      "a": "n needed = 0.250 × 0.1000 = 0.0250 mol. Volume = 0.0250 ÷ 1.00 = 0.0250 dm³, which is 25.0 cm³.",
+      "marks": 2,
+      "points": ["n = 0.250 × 0.1000 = 0.0250 mol", "V = 0.0250 ÷ 1.00 = 0.0250 dm³, which is **25.0 cm³**"]
+    },
+    {
+      "q": "Describe how you would make up an exact volume of a standard solution from a weighed solid.",
+      "a": "Dissolve the solid in less distilled water than the final volume. Transfer it to a volumetric flask, rinsing the beaker in. Make up to the mark and invert to mix.",
+      "marks": 3,
+      "points": ["Dissolve in **less** distilled water than the final volume, in a beaker", "Transfer to a **volumetric flask** and rinse the beaker into it", "Make up to the mark with distilled water and **invert** to mix"]
     }
   ],
   "boards": {
     "ocr_alevel": {
       "spec_codes": ["OCR 2.1.3e", "OCR 2.1.3g", "OCR 2.1.3i"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Express concentration in mol dm⁻³ and in g dm⁻³.",
-                "Know the techniques for measuring mass: weigh by difference, using a balance to the right precision.",
-                "Know the techniques for measuring solution volumes: pipette for a fixed volume, burette for a variable volume, volumetric flask for making up a solution.",
-                "Know the techniques for measuring gas volumes: a gas syringe or an upturned measuring cylinder or burette over water."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "aa901f44-7fbf-4d2d-ab76-0f1dee804bfc",
+        "source": "OCR jun 2024, Paper 3, Q1(d)",
+        "question": "A student is provided with hydrated copper(II) nitrate, Cu(NO₃)₂•3H₂O.\n\nThe student needs to prepare a standard solution of Cu(NO₃)₂•3H₂O with a concentration of 0.200 mol dm⁻³. The student has access to usual laboratory apparatus and equipment.\n\n**Describe how the student would prepare 100.0 cm³ of this solution, giving quantities, apparatus and method.**",
+        "marks": 5,
+        "think": [
+          "Start with the sum: n = c × V for 100.0 cm³, then m = n × M. The molar mass includes the 3H₂O.",
+          "Then the method: dissolve, transfer and rinse, make up, mix.",
+          "Name the apparatus: a beaker, a 100 cm³ volumetric flask, distilled water."
+        ],
+        "answer_points": [
+          "n = 0.200 × 100.0 ÷ 1000 = 0.0200 mol",
+          "M = 241.5 g mol⁻¹, so mass = 0.0200 × 241.5 = **4.83 g**",
+          "Dissolve the solid in **less than 100 cm³** of distilled water in a beaker.",
+          "Transfer to a **100 cm³ volumetric flask** and rinse the beaker into it.",
+          "Make up to the mark with distilled water, then **invert** the flask to mix."
+        ],
+        "tip": "Dissolving the solid in 100 cm³ or more of water loses the method mark. A mass given to two or more decimal places matches a lab balance."
+      }
     },
     "edexcel_alevel": {
       "spec_codes": ["EDEX 5.7", "EDEX 5.8", "EDEX 5.9", "EDEX 5.10"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Calculations may involve reactants, products or both.",
-                "Reacting volumes of gases can be found two ways: from the equation using amount of substance, or using the molar volume of gases.",
-                "For gases at the same temperature and pressure, the volume ratio equals the mole ratio in the equation."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "006e9627-a9dd-44ae-9b0b-4509b93d2609",
+        "source": "EDEXCEL jun 2025, Paper 2, Q5(a)",
+        "question": "Hydrochloric acid reacts with a metal carbonate.\n\nXCO₃(s) + 2HCl(aq) → XCl₂(aq) + CO₂(g) + H₂O(l)\n\nOne student used 0.355 g of calcium carbonate.\n\n**Calculate the minimum volume, in cm³, of 0.100 mol dm⁻³ hydrochloric acid that would completely react with this mass of calcium carbonate.**\n\nGive your answer to an appropriate number of significant figures. [Calcium carbonate molar mass = 100.1 g mol⁻¹]",
+        "marks": 4,
+        "think": [
+          "Turn the mass of CaCO₃ into moles with n = m ÷ M.",
+          "The ratio CaCO₃ : HCl is 1 : 2, so double it.",
+          "Then V = n ÷ c gives dm³. Multiply by 1000 for cm³."
+        ],
+        "answer_points": [
+          "n(CaCO₃) = 0.355 ÷ 100.1 = 0.003546 mol",
+          "n(HCl) = 0.003546 × 2 = 0.007092 mol",
+          "V = 0.007092 ÷ 0.100 = 0.07092 dm³",
+          "V = **70.9 cm³** (or 71 cm³)"
+        ],
+        "tip": "The last mark needs cm³ and 2 or 3 significant figures: 71 or 70.9. 71.0 is refused, because 70.93 rounds to 70.9, not 71.0."
+      }
     },
     "aqa_alevel": {
       "spec_codes": ["AQA 3.1.2.5"],
+      "worked_example": {
+        "exemplar_id": "1901aaed-b56e-4d83-8f1a-c2d63da46c3a",
+        "source": "AQA jun 2020, Paper 2, Q04.5",
+        "question": "Aspirin can be made by reacting salicylic acid with ethanoic anhydride. One mole of each reacts to give one mole of aspirin.\n\nA 6.01 g sample of salicylic acid (Mᵣ = 138.0) is reacted with 10.5 cm³ of ethanoic anhydride (Mᵣ = 102.0). The density of ethanoic anhydride is 1.08 g cm⁻³. In the reaction the yield of aspirin is 84.1%.\n\n**Show by calculation which reagent is in excess. Calculate the mass, in g, of aspirin (Mᵣ = 180.0) produced.**",
+        "marks": 5,
+        "think": [
+          "The anhydride is a liquid measured by volume. Mass = volume × density, then moles.",
+          "The ratio is 1 : 1, so the reagent with more moles is in excess.",
+          "Theoretical aspirin comes from the limiting reagent. Multiply by 0.841 for the yield."
+        ],
+        "answer_points": [
+          "n(salicylic acid) = 6.01 ÷ 138.0 = 0.0436 mol",
+          "Mass of anhydride = 10.5 × 1.08 = 11.34 g",
+          "n(anhydride) = 11.34 ÷ 102.0 = 0.111 mol",
+          "So **ethanoic anhydride is in excess**.",
+          "Mass of aspirin = 0.0436 × 0.841 × 180.0 = **6.59 g**"
+        ],
+        "tip": "You must both show the moles and say which reagent is in excess. A wrong amount earlier still earns the later marks if you carry it through."
+      },
       "extra": [
         {
-          "heading": "Detail this course asks for",
+          "heading": "Atom economy",
+          "stop": { "emoji": "♻️", "word": "Atoms not wasted" },
           "blocks": [
             {
-              "type": "list",
+              "type": "paragraph",
+              "text": "Yield tells you how much product you collected. **Atom economy** tells you how much of the reactants' mass could ever end up in the product you want."
+            },
+            {
+              "type": "fraction",
+              "lhs": "percentage atom economy",
+              "top": "Mᵣ of desired product",
+              "bottom": "sum of Mᵣ of all reactants",
+              "rhs": "× 100"
+            },
+            {
+              "type": "worked",
               "items": [
-                "Write balanced equations for reactions studied, and balance equations for unfamiliar reactions when the reactants and products are given.",
-                "Use balanced equations to calculate masses, gas volumes and concentrations and volumes for reactions in solution.",
-                "Required practical 1: make up a volumetric solution and carry out a simple acid–base titration. Percentage yield and atom economy are covered in their own note."
+                "C₂H₅Br + NaOH → C₂H₅OH + NaBr. You want the ethanol.",
+                "Reactants: 108.9 + 40.0 = 148.9",
+                "Atom economy = 46.0 ÷ 148.9 × 100 = **30.9%**",
+                "C₂H₄ + H₂O → C₂H₅OH has one product, so its atom economy is **100%**."
               ]
+            },
+            {
+              "type": "rows",
+              "items": [
+                { "emoji": "💷", "lead": "Economic:", "text": "less of the reactant you paid for is wasted, and there is less waste to get rid of." },
+                { "emoji": "🌍", "lead": "Environmental:", "text": "fewer by-products, less waste to landfill, and raw materials last longer." },
+                { "emoji": "🤝", "lead": "Ethical:", "text": "using finite resources more fully is fairer to future generations." }
+              ]
+            },
+            {
+              "type": "quick-check",
+              "q": "A reaction has only one product. What is its atom economy?",
+              "options": ["50%", "100%", "It depends on the yield"],
+              "answer": 1,
+              "right": "Right. All the reactant atoms end up in the one product.",
+              "wrong": "Not quite. Atom economy comes from the equation, not the yield. Where do all the atoms go?"
             }
           ]
         }
@@ -305,31 +594,31 @@
     },
     "cambridge_alevel": {
       "spec_codes": ["CAIE 2.4.1"],
-      "extra": [
-        {
-          "heading": "Detail this course asks for",
-          "blocks": [
-            {
-              "type": "list",
-              "items": [
-                "Include percentage yield in reacting-mass calculations: percentage yield = (actual mass ÷ theoretical mass) × 100, where the theoretical mass comes from the limiting reagent.",
-                "Use gas volumes such as in the burning of hydrocarbons, where the gas volume ratio gives the equation.",
-                "Identify the limiting reagent and the excess reagent.",
-                "Deduce stoichiometric relationships from the results of calculations.",
-                "Give answers to the number of significant figures asked for or given in the data. Do not lose or invent figures."
-              ]
-            }
-          ]
-        }
-      ]
+      "worked_example": {
+        "exemplar_id": "0cf222e5-c766-446d-8ccb-8363a4f75c53",
+        "source": "CAMBRIDGE nov 2023, Paper 51, Q2(c)(iv)",
+        "question": "A student needs a solution of 0.200 mol dm⁻³ C₆H₅N₂Cl(aq) for a rate experiment.\n\n**Describe how the student should make a standard solution of 100.0 cm³ of 0.200 mol dm⁻³ C₆H₅N₂Cl(aq) starting from a solution of 0.500 mol dm⁻³ C₆H₅N₂Cl(aq).**\n\nGive the name and size of any key apparatus which should be used and describe how the student should ensure the volume is exactly 100.0 cm³. Write your answer using a series of numbered steps.",
+        "marks": 3,
+        "think": [
+          "Work out the moles needed in the final solution, then the volume of the stronger solution that holds them.",
+          "Measure that volume accurately: a burette can deliver any volume.",
+          "Make it up to exactly 100.0 cm³ in a volumetric flask, then mix."
+        ],
+        "answer_points": [
+          "Volume needed = 0.200 × 100.0 ÷ 0.500 = **40.0 cm³** of the 0.500 mol dm⁻³ solution.",
+          "Measure it with a **50 cm³ burette** into a **100 cm³ volumetric flask**.",
+          "Make up to the mark with distilled water, then **invert** the flask to mix."
+        ],
+        "tip": "The last mark needs both making up to the mark and mixing. A measuring cylinder isn't accurate enough for the 40.0 cm³."
+      }
     }
   },
   "meta": {
     "status": "draft",
-    "checked_by": "sonnet-science-check, opus-5-5-arrows-check-2026-11-09",
-    "checked_at": "2026-10-11",
-    "written_by": "claude-sonnet-5-5",
-    "written_at": "2026-10-11",
+    "written_by": "claude-opus-5-5-road-2026-11-28",
+    "written_at": "2026-11-28",
+    "checked_by": "opus-5-5-road-check",
+    "checked_at": "2026-12-08",
     "spec_point_ids": [
       "51746682-6a25-4fa2-be3c-5a2f9d76495d",
       "e6598cc5-abea-49f6-9089-9d7bee7eab29",
@@ -341,6 +630,11 @@
       "7b4b1799-91db-4d19-b6df-8bb038aa9f3a",
       "5d578ea2-3ce8-4b17-be89-0a5ea67a277c"
     ],
-    "exemplar_ids": []
+    "exemplar_ids": [
+      "aa901f44-7fbf-4d2d-ab76-0f1dee804bfc",
+      "006e9627-a9dd-44ae-9b0b-4509b93d2609",
+      "1901aaed-b56e-4d83-8f1a-c2d63da46c3a",
+      "0cf222e5-c766-446d-8ccb-8363a4f75c53"
+    ]
   }
 }
