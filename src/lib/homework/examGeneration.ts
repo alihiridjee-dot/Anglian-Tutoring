@@ -322,7 +322,7 @@ export function buildGenerationPrompt(
       block("request", { count, format, tutor_notes: notes, grounding }),
       format === "written"
         ? `Write exactly ${count} written questions. answer_type is short, long or numeric. marks is an integer from 1 to 30, justified by the rubric. mark_scheme must contain the answer and all credit rules.`
-        : `Write exactly ${count} MCQs. Each has exactly four distinct, plausible options and one correct answer. ${OPTION_CHECKS_GUIDE} correct_index is a zero-based integer from 0 to 3. Vary its position across the set. explanation must identify why the keyed answer is correct.`,
+        : `Write exactly ${count} MCQs. Each has exactly four distinct, plausible options and one correct answer. A student picks one option, so a question that asks for two or more things ("Which two particles…") has every option name that many ("protons and neutrons"); where each option names one thing, ask "Which cells…", never "Which two cells…". ${OPTION_CHECKS_GUIDE} correct_index is a zero-based integer from 0 to 3. Vary its position across the set. explanation must identify why the keyed answer is correct.`,
       ...(order ? [order] : []),
       ...(format === "written" ? [MARK_SCHEME_LAYOUT] : []),
       ...(figures ? [FIGURE_GUIDE] : []),
