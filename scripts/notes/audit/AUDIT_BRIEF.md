@@ -77,11 +77,13 @@ Read the note five times, once for each. They find different things.
   "partially permeable", "per unit time", "delocalised", "resultant"). Where a
   scheme refuses a phrase, the note does not teach it. Check a `tip` or a
   `mistakes` line against every scheme in the pack before trusting it.
-- The exact word, where the level expects one: mass, volume, concentration or
-  number of moles, not "amount", unless amount in moles is meant; ions, atoms or
+- The exact word, where marks hang on it: in a definition, a rule, a worked
+  answer, a check's marking points. Mass, volume, concentration or number of
+  moles, not "amount", unless amount in moles is meant; ions, atoms or
   molecules, not "particles", where it matters which; rate, not "speed", of a
-  reaction; energy is transferred, not "used up"; greater, not "bigger", for a
-  quantity.
+  reaction; energy is transferred, not "used up". In ordinary explanation a
+  plain word that is true ("bigger", "goes up") stays: do not trade the note's
+  friendly voice for a formal one.
 - A unit with every quantity, the right one, written the standard way.
   Significant figures in an answer match the data given.
 - One name for one thing through the whole note, unless two names are taught
@@ -96,7 +98,9 @@ Read the note five times, once for each. They find different things.
 - Every primary spec point of every course is taught, in the shared stops or
   in that course's `extra`, to the depth its pack questions need.
 - A real gap is filled with the lightest block that does it, in the stop where
-  it belongs, or in the course's `extra` when only that course asks for it.
+  it belongs, or in the course's `extra` when only that course asks for it. A
+  course with no `extra` may gain one stop for this, built as the road brief
+  says; nothing else adds a stop.
 - Nothing beyond the spec is presented as something a student must know.
 
 **4. Readability: can a beginner follow it, in order, alone?**

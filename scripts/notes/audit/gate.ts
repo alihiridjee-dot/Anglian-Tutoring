@@ -132,7 +132,9 @@ for (const id of ids) {
         x.worked_example.source !== y?.worked_example?.source)
     )
       problems.push(`boards.${b}: the worked example cites a different question`);
-    if ((x?.extra ?? []).length !== (y?.extra ?? []).length)
+    // A course with no extra may gain one stop for content it alone asks for.
+    const [extraWas, extraNow] = [(x?.extra ?? []).length, (y?.extra ?? []).length];
+    if (extraNow !== extraWas && !(extraWas === 0 && extraNow === 1))
       problems.push(`boards.${b}: an extra stop was added or removed`);
   }
   if (was.sections.length !== now.sections.length) problems.push("a stop was added or removed");
