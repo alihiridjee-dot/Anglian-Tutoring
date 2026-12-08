@@ -81,7 +81,8 @@ rewrite or reformat a file: the tool changes the figure's lines and nothing else
   and voltages) beside a trail of what happens in it is a different picture,
   and may be added.
 - **A swap loses nothing.** Only a `figure`, a `line-graph` or a `flow` may be
-  replaced: never an interactive (`practice`, `slider`, `predictor`, `sort`,
+  replaced, and never a drawing of a molecule (a skeletal or displayed formula,
+  dot-and-cross): never an interactive (`practice`, `slider`, `predictor`, `sort`,
   `sequence`, `explorer`, `punnett`), a `trail`, a `compare` or a
   chromatography drawing. Everything the old picture told the student must
   still be in the new one or in the note's words: its values, its names
@@ -98,6 +99,57 @@ rewrite or reformat a file: the tool changes the figure's lines and nothing else
 - Molecules are not part of this pass: `ROAD_BRIEF.md` draws those from SMILES.
   Circuits and the older `food-web` are drawn by a model, so a note can't use
   them (a food web in a note is a `trophic-web`).
+
+## What each kind can't do
+
+Found in the first pass (55 figures in 45 notes, from 133 candidates). Read the
+kind's guide all the same. Where a kind can't show what the note says, the
+answer is none.
+
+- `apparatus-step`: gas collection draws only the delivery arrow and the
+  collector, and over water it draws a gas jar, not a measuring cylinder. The
+  condenser drawings always label water in and out, put a thermometer level
+  with the side arm, and collect in a beaker: not for a note that names
+  another vessel ("a flask cooled in ice"). No fractional distillation, no
+  calorimeter, no electrolysis cell.
+- `cell-division`: its DNA graph prints 2C and 4C, and G₁, S, G₂. Only for a
+  note that teaches DNA content in those words.
+- `energy-levels`: needs 1 to 3 lettered arrows, so the title says what each
+  letter marks. Name the 0 eV level "" unless the note says n = ∞.
+- `enthalpy-cycle`: formation and combustion only; long species don't fit. No
+  Born–Haber or solution cycle.
+- `eye-optics`: parallel rays from a distant object only, so short sight, not
+  long sight as "near objects blur". Its one label is "retina".
+- `feedback-loop`: fixed words for each loop ("hypothalamus", "α cells",
+  "β cells", "water potential", "hypothalamus and pituitary"). Every one must
+  be a word the note teaches. One direction to a picture.
+- `feynman`: the exchange line is labelled (γ, W⁻); the title names it.
+- `hr-diagram`: 2 to 5 named stars, luminosity in Suns. Not for a note that
+  names only the Sun or uses absolute magnitude.
+- `math-curve`: values to 2 decimal places and curves named by letter, so it
+  can't keep a named curve or hit most half-lives and RC decays exactly. Axis
+  titles are at most 28 characters.
+- `metabolic-cycle`: compounds, carbon numbers and CO₂ only: not the reduced
+  NAD, reduced FAD or ATP of each step.
+- `metal-lattice`: Li, Na, K, Mg, Ca or Al (no copper or iron), drawn with its
+  charge and that many electrons to an ion; an alloy is always "larger atoms
+  of a different metal".
+- `orbit-diagram`: two fixed named bodies with built-in values, on circles,
+  with velocity and force arrows.
+- `oscilloscope`: the trace is a whole or half number of divisions high, and a
+  volts-per-division setting is always printed.
+- `polymer-unit`: addition polymers only, in square brackets.
+- `sankey`: one stage; band names of one or two words; each band at least a
+  tenth of the input.
+- `transformer`: needs turns as well as voltages.
+- `vector-diagram`: resolves one vector; on a slope it labels the normal
+  contact force R, so the title says so if the note doesn't.
+- `vessel-pressure`: tissue fluid only, and the arteriole end must be at least
+  1 kPa above the oncotic pressure.
+- `vsepr`: one simple molecule to a drawing; no complex ions, no C=C centre.
+- No kind draws: a d-orbital splitting diagram, an electrochemical cell, a
+  wire between magnet poles, a telescope, the specific heat capacity practical,
+  glands on a body outline.
 
 ## The writer's report
 
