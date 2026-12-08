@@ -20,8 +20,9 @@
  * Every figure is drawn and held to the figure checker before anything is
  * written, and the note must still pass the validator afterwards. The edit is
  * made in the file's own text, so only the figure's lines change and the rest
- * keeps the formatting it had. `restore` puts a note back as it is in git;
- * `sign` is the checker's, and sets meta.checked_at to today.
+ * keeps the formatting it had. `restore` puts a note back as it was when the
+ * pass started (the commit named in BASE); `sign` is the checker's, and sets
+ * meta.checked_at to today.
  */
 import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
@@ -34,8 +35,11 @@ import { drawNoteFigure, noteFigureProblems } from "../../../src/lib/notes/noteF
 import { validateNote, type Note, type NoteBlock } from "../../../src/lib/notes/noteFormat";
 import { noteMathsProblems } from "../../../src/lib/notes/noteMaths";
 
-const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../../..");
+const HERE = dirname(fileURLToPath(import.meta.url));
+const ROOT = resolve(HERE, "../../..");
 const DRAFTS = "scripts/notes/drafts";
+/** The commit the pass started from: what a note is restored to, and what the gate compares with. */
+export const BASE = readFileSync(join(HERE, "BASE"), "utf8").trim();
 /** The pictures a figure may take the place of. Interactives, trails and compares stay. */
 export const STAND_INS = ["figure", "line-graph", "flow"];
 
@@ -286,8 +290,8 @@ if (import.meta.main) {
     console.log(`${id}: ${command} ${where} written. Run outline again: addresses below it moved.`);
   } else if (command === "restore") {
     const file = fileOf(args[0]);
-    writeFileSync(join(ROOT, file), execFileSync("git", ["-C", ROOT, "show", `HEAD:${file}`]));
-    console.log(`${args[0]}: back as it is in git`);
+    writeFileSync(join(ROOT, file), execFileSync("git", ["-C", ROOT, "show", `${BASE}:${file}`]));
+    console.log(`${args[0]}: back as it was before the pass`);
   } else if (command === "sign") {
     const file = fileOf(args[0]);
     const raw = readFileSync(join(ROOT, file), "utf8");

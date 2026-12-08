@@ -6,11 +6,12 @@
  *
  *   bun scripts/notes/figures-pass/gate.ts [--base <ref>] [--ids a,b] [--signed]
  *
- * The base is the commit the pass started from (HEAD by default, for work not
- * yet committed). Prints what each note gained, and under it any number a new
- * figure shows that the note's own words never state, for the checker to work
- * out. --signed also refuses a note whose check date has not moved: the one
- * to run before anything is loaded. Exits 1 on a violation.
+ * The base is the commit the pass started from (the one named in BASE, unless
+ * --base gives another), so work committed along the way is still compared.
+ * Prints what each note gained, and under it any number a new figure shows
+ * that the note's own words never state, for the checker to work out.
+ * --signed also refuses a note whose check date has not moved: the one to run
+ * before anything is loaded. Exits 1 on a violation.
  */
 import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
@@ -18,12 +19,12 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { drawNoteFigure } from "../../../src/lib/notes/noteFigures";
 import type { Note, NoteBlock, NoteSection } from "../../../src/lib/notes/noteFormat";
-import { STAND_INS } from "./figure-block";
+import { BASE as PASS_BASE, STAND_INS } from "./figure-block";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../../..");
 const args = process.argv.slice(2);
 const valueOf = (flag: string) => (args.includes(flag) ? args[args.indexOf(flag) + 1] : null);
-const BASE = valueOf("--base") ?? "HEAD";
+const BASE = valueOf("--base") ?? PASS_BASE;
 const only = valueOf("--ids") ? new Set(valueOf("--ids")!.split(",")) : null;
 const SIGNED = args.includes("--signed");
 /** Most figures the pass adds to one note. */
@@ -118,6 +119,7 @@ let bad = 0;
 for (const f of changed) {
   const id = f.split("/").pop()!.slice(0, -5);
   if (only && !only.has(id)) continue;
+  only?.delete(id);
   const problems: string[] = [];
   const lines: string[] = [];
   const was: Note = JSON.parse(git("show", `${BASE}:${f}`));
@@ -197,6 +199,7 @@ for (const f of changed) {
   if (problems.length) bad++;
 }
 
+for (const id of only ?? []) console.log(`· ${id}  as it was before the pass`);
 console.log(
   `\n${notes} notes, ${figures} figures (${swaps} in place of a stand-in). ${bad ? `${bad} with a violation.` : "Nothing else changed."}`,
 );

@@ -23,7 +23,11 @@ figure is. This brief says how this pass adds one.
      feedback loop or a cycle, a shape-only graph where code now draws the real
      curve. The right picture goes in its place.
    - **none**: no stop needs a picture an exam would print, or the note has it
-     already. This is a good answer, and often the right one.
+     already. This is a good answer, and often the right one. It is also the
+     answer whenever the picture can't be made right: the kind refuses the
+     note's own numbers, a swap would lose something and an add would picture
+     the idea twice, or the note's words lean on the stand-in's own letters or
+     labels ("A = −B + C").
 3. Write the brief, try it, and put it in:
    - `figure-block.ts kinds` lists every picture code draws; any of them may be
      used, old or new. `figure-block.ts guide <kind>` gives that kind's rules.
@@ -51,7 +55,10 @@ rewrite or reformat a file: the tool changes the figure's lines and nothing else
   is in the note's own words, or follows from them by a sum a student can see
   (1800 J in and 1170 J useful leaves 630 J wasted). Use the numbers of the
   worked example or the sentence the figure sits under, so the picture and the
-  working agree. A figure never teaches something the note does not.
+  working agree. A figure never teaches something the note does not. Never
+  change or round a number so that a brief draws: if the kind refuses the
+  note's numbers (a trace 3.2 divisions high, a half-life the curve can't
+  hit), there is no figure.
 - **It is at the note's level.** A GCSE or IGCSE note (`bio-`, `chem-`, `phys-`,
   `ibio-`, `ichem-`, `iphys-`) gets only pictures its courses examine: no
   Feynman diagram, orbital boxes, N–Z chart or enthalpy cycle there. If the
@@ -61,16 +68,22 @@ rewrite or reformat a file: the tool changes the figure's lines and nothing else
   every value and name. Where a kind must have a letter (an energy-level
   transition), the title says what the letter marks.
 - **It sits where it is taught.** In the stop that teaches it, straight after
-  the block that introduces it: the opening sentence, or the worked example
-  whose numbers it draws. Never after a stop's quick check.
+  the last block that gives what it shows: the sentence that introduces it, the
+  rows that list its values, or the worked example whose numbers it draws.
+  Never after a stop's quick check.
 - **One picture of one idea.** Don't add a figure beside a picture, trail or
   interactive that already shows the same thing. That is a swap, or nothing.
+  A drawing of the thing itself (the column, the transformer with its turns
+  and voltages) beside a trail of what happens in it is a different picture,
+  and may be added.
 - **A swap loses nothing.** Only a `figure`, a `line-graph` or a `flow` may be
   replaced: never an interactive (`practice`, `slider`, `predictor`, `sort`,
   `sequence`, `explorer`, `punnett`), a `trail`, a `compare` or a
   chromatography drawing. Everything the old picture told the student must
-  still be in the new one or in the note's words. If it would not be, add
-  instead, or leave the note alone.
+  still be in the new one or in the note's words: its values, its names
+  (a curve's "Lemmings (prey)" is not kept by a curve called A), its read-off
+  lines. If it would not be, leave the note alone. A graph that only shows a
+  shape stays unless the stop gives the values the real curve needs.
 - **The title is a plain phrase** saying what the picture is of: "Where the
   blender's energy goes", "The Krebs cycle". Sentence case, no full stop, at
   most 60 characters, and no board, paper or year. Leave the alt text out: the
@@ -103,8 +116,8 @@ note gained. For each new figure, read the whole note, then:
 4. **Right place and title.** After the block that introduces it; a title that
    names it plainly and gives no board, paper or year.
 5. **Swaps** (the gate marks them `~`). Read the old picture in
-   `git diff -- scripts/notes/drafts/<subject>/<id>.json`: nothing it told the
-   student has been lost.
+   `git diff $(cat scripts/notes/figures-pass/BASE) -- scripts/notes/drafts/<subject>/<id>.json`:
+   nothing it told the student has been lost.
 
 Put right what is wrong with `remove` and `after`. A figure that can't be made
 right comes out; if that leaves the note with no new figure, `restore` it.

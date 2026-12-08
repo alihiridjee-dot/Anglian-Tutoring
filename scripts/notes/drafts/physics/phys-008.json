@@ -154,12 +154,25 @@
           "diagram": {
             "kind": "figure",
             "title": "Where the lawnmower's energy goes",
-            "alt": "A bar chart of energy in joules for the lawnmower engine: 9000 J input, 3150 J useful and 5850 J wasted. The useful and wasted bars add up to the input bar.",
+            "alt": "A Sankey diagram drawn to scale: fuel (9000 J) in from the left, splitting into useful (3150 J) straight on as the useful output, and wasted (5850 J) wasted, turning down.",
             "brief": {
-              "kind": "bar-chart",
-              "x": { "title": "energy", "categories": ["input", "useful", "wasted"] },
-              "y": { "title": "energy in J", "min": 0, "max": 9000, "step": 1500 },
-              "series": [{ "name": "energy", "values": [9000, 3150, 5850] }]
+              "kind": "sankey",
+              "unit": "J",
+              "input": {
+                "name": "fuel",
+                "value": 9000
+              },
+              "useful": {
+                "name": "useful",
+                "value": 3150
+              },
+              "wasted": [
+                {
+                  "name": "wasted",
+                  "value": 5850
+                }
+              ],
+              "showValues": true
             }
           }
         },
